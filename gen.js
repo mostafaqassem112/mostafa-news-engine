@@ -73,7 +73,7 @@ function country(it){
 }
 function score(it,now){
   const age=Math.max(0,(now-it.ts)/3600000);
-  let s=50-age*1.2+it.w;
+  let s=50-age*2.2+it.w;
   const b=it.title+" "+it.summary;
   if(EGY.some(k=>b.includes(k))) s+=18;
   if(JUNK.some(k=>it.title.includes(k))) s-=25;
