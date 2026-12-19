@@ -71,4 +71,11 @@ jobs:
           git config user.name "news-bot"
           git config user.email "news-bot@users.noreply.github.com"
           git add archive.json || true
-          if git diff --cached --quiet; then echo "archive unchanged"; else git commit -m "archive $(date -u +%FT%TZ)" && git push; fi
+          if git diff --cached --quiet; then echo "archive unchanged"; exit 0; fi
+          git commit -m "archive $(date -u +%FT%TZ)" || true
+          ok=0
+          for i in 1 2 3 4; do
+            if git pull --rebase --autostash --quiet && git push --quiet; then ok=1; break; fi
+            sleep 4
+          done
+          [ "$ok" = "1" ] && echo "archive pushed" || echo "archive push skipped (next run will retry)"
