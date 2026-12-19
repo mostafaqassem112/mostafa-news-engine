@@ -1,23 +1,5 @@
 [
  {
-  "id": "82e4ac6b3c",
-  "title": "رزان جمال ترقص على أغنية «مافيا» لمحمد رمضان في احتفال انتهاء تصوير مسلسلها الجديد",
-  "label": "فن، لبنان",
-  "cat": "فن"
- },
- {
-  "id": "883c9892c0",
-  "title": "كيف يكافح المجتمع المسيحي القديم في غزة من أجل البقاء على قيد الحياة بعد سنوات من الحرب والنزوح",
-  "label": "اقتصاد",
-  "cat": "اقتصاد"
- },
- {
-  "id": "96ae25cc96",
-  "title": "ترامب يقول إنه سيلتقي زعيم كوريا الشمالية “في وقت ما من العام المقبل”",
-  "label": "عربي، أمريكا",
-  "cat": "عربي"
- },
- {
   "id": "9f5c5316b2",
   "title": "تداعيات حرب الشرق الأوسط: كيف هزّت أسعار النفط والتضخم العالمي في 2026؟",
   "label": "اقتصاد",
@@ -54,11 +36,11 @@
    "ts": 1797604943000,
    "cat": "فن",
    "country": "",
-   "score": 8.372317499999994,
+   "score": 8.18918705555555,
    "verifiedBy": [
     "الشرق الأوسط"
    ],
-   "verifiedAt": 1797686158068,
+   "verifiedAt": 1797686458000,
    "matches": 1,
    "world": false,
    "realImg": "https://static.srpcdigital.com/styles/1200x600/public/2026-12/1916988.png.webp?VersionId=RbjcUkRemZ2.edxZiFVFuJA1g4KOMuyx",
@@ -931,11 +913,11 @@
    "ts": 1797604399000,
    "cat": "تكنولوجيا",
    "country": "الصين",
-   "score": 10.039873055555553,
+   "score": 9.856742611111109,
    "verifiedBy": [
     "الشرق الأوسط"
    ],
-   "verifiedAt": 1797686158068,
+   "verifiedAt": 1797686458000,
    "matches": 2,
    "world": true,
    "realImg": "https://static.srpcdigital.com/styles/1200x600/public/2026-12/1916927.jpeg.webp?VersionId=E1y2bUUSRxlz2P175oyhwOtzO1t0TaUj",
@@ -1998,7 +1980,7 @@
    "verifiedBy": [
     "الخبر دلوقتي"
    ],
-   "verifiedAt": 1797686164981,
+   "verifiedAt": 1797686466721,
    "matches": 1,
    "world": false,
    "realImg": "",
@@ -2780,12 +2762,12 @@
    "ts": 1797671543000,
    "cat": "عالمي",
    "country": "أمريكا",
-   "score": 70.0723175,
+   "score": 69.88918705555555,
    "verifiedBy": [
     "CNN عربي",
     "عربي21"
    ],
-   "verifiedAt": 1797686158066,
+   "verifiedAt": 1797686457998,
    "matches": 2,
    "world": true,
    "realImg": "https://cnn-arabic-images.cnn.io/cloudinary/image/upload/w_1920,h_1008,c_fill,q_auto,g_center/t_cnnarabic_watermark_logo_v5/cnnarabic/2026/12/19/images/353127.jpg",
@@ -3154,12 +3136,12 @@
    "ts": 1797674975000,
    "cat": "سياسة",
    "country": "أمريكا",
-   "score": 79.16965083333334,
+   "score": 78.98652038888889,
    "verifiedBy": [
     "Egyptian Gazette",
     "BBC World"
    ],
-   "verifiedAt": 1797686158066,
+   "verifiedAt": 1797686457998,
    "matches": 2,
    "world": true,
    "realImg": "https://egyptian-gazette.com/wp-content/uploads/2026/12/images-4-4.webp",
@@ -3231,12 +3213,12 @@
    "ts": 1797673731000,
    "cat": "سياسة",
    "country": "إسرائيل",
-   "score": 78.40942861111111,
+   "score": 78.22629816666667,
    "verifiedBy": [
     "Egyptian Gazette",
     "Al Jazeera English"
    ],
-   "verifiedAt": 1797686158066,
+   "verifiedAt": 1797686457998,
    "matches": 2,
    "world": true,
    "realImg": "https://egyptian-gazette.com/wp-content/uploads/2026/12/download-13.webp",
@@ -3272,11 +3254,11 @@
    "ts": 1797672243000,
    "cat": "سياسة",
    "country": "لبنان",
-   "score": 77.50009527777777,
+   "score": 77.31696483333333,
    "verifiedBy": [
     "سكاي نيوز عربية"
    ],
-   "verifiedAt": 1797686158066,
+   "verifiedAt": 1797686457998,
    "matches": 1,
    "world": true,
    "realImg": "https://www.skynewsarabia.com/images/v2/2026/12/19/1912329/1200/630/1-1912329.jpeg",
@@ -3312,11 +3294,11 @@
    "ts": 1797671337000,
    "cat": "عربي",
    "country": "",
-   "score": 70.94642861111112,
+   "score": 70.76329816666666,
    "verifiedBy": [
     "سكاي نيوز عربية"
    ],
-   "verifiedAt": 1797686158066,
+   "verifiedAt": 1797686457998,
    "matches": 1,
    "world": false,
    "realImg": "https://www.skynewsarabia.com/images/v1/2026/12/19/1912328/1200/630/1-1912328.jpg",
@@ -3935,11 +3917,11 @@
    "ts": 1797669995000,
    "cat": "رياضة",
    "country": "",
-   "score": 53.1263175,
+   "score": 52.943187055555555,
    "verifiedBy": [
     "CNN عربي"
    ],
-   "verifiedAt": 1797686158067,
+   "verifiedAt": 1797686457999,
    "matches": 1,
    "world": false,
    "realImg": "https://media.cnn.com/api/v1/images/stellar/prod/353124.jpg?c=16x9&q=w_800,c_fill",
@@ -4054,11 +4036,11 @@
    "ts": 1797668160000,
    "cat": "تكنولوجيا",
    "country": "ألمانيا",
-   "score": 50.00492861111111,
+   "score": 49.82179816666667,
    "verifiedBy": [
     "DW عربية"
    ],
-   "verifiedAt": 1797686158067,
+   "verifiedAt": 1797686457999,
    "matches": 1,
    "world": true,
    "realImg": "",
@@ -4073,7 +4055,7 @@
     "body": "وبحسب ما أوردته شبكة التحرير الصحفي الألمانية (RND)، أمس الجمعة، استنادا إلى أحدث بيانات المكتب الاتحادي للشرطة الجنائية (BKA)، فإن عدد الإسلاميين المصنفين على أنهم أشخاص خطرون أمنيا يبلغ حاليا 411 شخصا. في المقابل، يبلغ عدد المصنفين ضمن اليمين المتطرف 67 شخصا، مقابل 18 شخصا من اليسار المتطرف.\nوشدد متحدث باسم المكتب الاتحادي للشرطة الجنائية ، في تصريح لشبكة التحرير الصحفي الألمانية، على أن \"عدد الأشخاص المصنفين خطرين أمنيا، بوصفه معيارا منفردا، لا يقدم مؤشرا على مستوى التهديد الأمني في كل مجال من مجالات التطرف\".\nويطلق وصف \"الأشخاص الخطرين أمنيا\" على المتطرفين الذين ترى السلطات أنهم قد يقدمون على ارتكاب أعمال عنف، مثل الهجمات الإرهابية. ويخضع هؤلاء لمراقبة المكتب الاتحادي لحماية الدستور ، أو أحد مكاتب حماية الدستور في الولايات الألمانية، ما لم يكونوا في السجن أو يقيموا خارج البلاد.\nوفي 19 ديسمبر/ كانون الأول 2016، قاد المتطرف الإسلاموي أنيس العامري شاحنة استولى عليها إلى داخل سوق عيد الميلاد في برلين، ما أسفر عن مقتل 12 شخصا. وتوفي ضحية آخر بعد سنوات متأثرا بإصاباته.\nومن المقرر أن تقرع أجراس كنيسة القيصر فيلهلم التذكارية في برلين 13 مرة، اليوم السبت (19 كانون الأول/ ديسمبر 2026)، عند الساعة الثامنة ودقيقتين مساء (20:02)، وهو التوقيت الذي وقع فيه الهجوم ، تخليدا لذكرى الضحايا الثلاثة عشر."
    },
    "en": {
-    "title": "By a large margin, Islamists top the list of those classified as security threats in Germany",
+    "title": "By a large margin... Islamists top the list of those classified as security threats in Germany",
     "summary": "Recent data from the German Criminal Police reveal that Islamists continue to top the list of people classified as security risks, with a large difference from right-wing and left-wing extremists, coinciding with the commemoration of the terrorist attack on the Christmas market in Berlin.",
     "body": "According to what the German Press Editorial Network (RND) reported yesterday, Friday, based on the latest data from the Federal Criminal Police Office (BKA), the number of Islamists classified as security dangerous persons currently stands at 411 people. On the other hand, the number of people classified as part of the extreme right is 67 people, compared to 18 people from the extreme left. A spokesman for the Federal Criminal Police Office stressed, in a statement to the German Press Editorial Network, that “the number of people classified as security risks, as a single criterion, does not provide an indication of the level of the security threat in each area of ​​extremism.” “Security-dangerous persons” are termed extremists whom the authorities believe may commit acts of violence, such as terrorist attacks. They are subject to supervision by the Federal Office for the Protection of the Constitution, or one of the offices for the protection of the Constitution in the German states, unless they are in prison or reside outside the country. On December 19, 2016, Islamist extremist Anis Al-Amri drove a seized truck into a Christmas market in Berlin, killing 12 people. Another victim died years later from his injuries. The bells of the Kaiser Wilhelm Memorial Church in Berlin are scheduled to ring 13 times today, Saturday (December 19, 2026), at eight and two minutes in the evening (20:02), the time when the attack occurred, in memory of the thirteen victims."
    }
@@ -4092,11 +4074,11 @@
    "ts": 1797669127000,
    "cat": "فن",
    "country": "فرنسا",
-   "score": 49.59587305555556,
+   "score": 49.41274261111111,
    "verifiedBy": [
     "France 24 English"
    ],
-   "verifiedAt": 1797686158067,
+   "verifiedAt": 1797686457999,
    "matches": 1,
    "world": true,
    "realImg": "",
@@ -4366,11 +4348,11 @@
    "ts": 1797614120000,
    "cat": "تكنولوجيا",
    "country": "",
-   "score": 15.980484166666663,
+   "score": 15.79735372222222,
    "verifiedBy": [
     "الشرق الأوسط"
    ],
-   "verifiedAt": 1797686158067,
+   "verifiedAt": 1797686458000,
    "matches": 1,
    "world": false,
    "realImg": "https://static.srpcdigital.com/styles/1200x600/public/2026-12/1917141.jpeg.webp?VersionId=KvGuIXQWei9sjaUn5d538aH2uSlKXoWk",
@@ -4385,7 +4367,7 @@
     "body": "نجح فريق من الباحثين في آيرلندا في تطوير نموذج مخبري يحاكي غضاريف المفاصل البشرية، في خطوة قد تسهم في تسريع تطوير علاجات أكثر فاعلية لالتهاب المفاصل، والحد من التلف الدائم الذي يصيب الغضاريف والعظام نتيجة المرض.\nوأوضح الباحثون من كلية ترينيتي دبلن أن النموذج الجديد يتيح إنتاج كميات كافية من الأنسجة الغضروفية لاختبار الأدوية ودراسة تأثير الالتهاب عليها. ونُشرت النتائج، الخميس، في دورية (Materials Today Bio).\nوتصيب أمراض المفاصل الالتهابية، بما فيها التهاب المفاصل الروماتويدي، ملايين الأشخاص حول العالم، وتتسبب في التهاب النسيج الذي يبطّن المفصل من الداخل. ويُفرز هذا النسيج عند التهابه جزيئات تؤدي تدريجياً إلى تلف الغضاريف وتآكل العظام، ما يسبب آلاماً شديدة ويحدّ من القدرة على الحركة، وقد يؤدي إلى الإعاقة.\nورغم توافر أدوية لمواجهة هذه الأمراض، فإن فاعليتها تتفاوت بين المرضى، وقد تتراجع قدرتها على السيطرة على المرض بمرور الوقت.\nويتمثل أحد أبرز التحديات أمام تطوير علاجات أكثر فاعلية في نقص النماذج البحثية التي تحاكي بدقة غضاريف المفاصل البشرية، إذ يُعد فهم الآليات التي تتسبب من خلالها الجزيئات التي يفرزها النسيج الملتهب في تلف الغضاريف أمراً أساسياً لتطوير أدوية قادرة على السيطرة على الالتهاب وحماية الغضاريف والعظام من التلف الدائم.\nوتعتمد الاختبارات التقليدية للأدوية على الفئران، لكن نتائجها قد تتفاوت من حيوان لآخر، فضلاً عما تثيره من تساؤلات أخلاقية. كما طوّر العلماء أنسجة دقيقة في المختبر ونماذج تُعرف باسم «الغضروف على رقاقة» تحاكي البيئة الطبيعية للغضاريف، إلا أن إنتاجها على نطاق واسع مع الحفاظ على خصائص الغضاريف البشرية ظل تحدياً.\nوللتغلب على هذه العقبات، جمع الباحثون بين منصتين بحثيتين قائمتين لتطوير نموذج موحد يتميز بأداء أفضل وإمكانية إنتاجه على نطاق واسع، بما يتيح توفير كميات كافية من الأنسجة الغضروفية لإجراء اختبارات الأدوية.\nووفقاً للباحثين، فإن هذه التقنية قد تساعد على فهم كيفية تسبب الالتهاب في تدهور الغضاريف، وتقييم فاعلية الأدوية في الحد من هذا التلف، ما يمهّد لتطوير علاجات أكثر دقة واستهدافاً للآليات المسببة للمرض.\nورغم أن الابتكار لا يزال في مرحلة التحقق الأولي من جدواه، فإنه قد يسهم مستقبلاً في تحسين طرق اختبار الأدوية وتطوير علاجات تحدّ من تلف المفاصل، وتخفف الألم، وتحافظ على القدرة على الحركة، بما ينعكس إيجاباً على جودة حياة المرضى، بحسب الفريق.\nووفقاً للدراسة، فإنه إلى جانب الفوائد الصحية المحتملة، قد يسهم تطوير علاجات أكثر فاعلية في تخفيف الأعباء الاقتصادية لهذه الأمراض، إذ تشير التقديرات إلى أن التهاب المفاصل الروماتويدي يكلّف الاقتصاد الأوروبي أكثر من 25 مليار يورو سنوياً.\nوفي آيرلندا وحدها، يعاني نحو 58 ألف شخص أمراض المفاصل الالتهابية، بتكلفة إجمالية تُقدّر بنحو 700 مليون يورو سنوياً، ما يعكس أهمية تطوير علاجات قادرة على الحد من مضاعفات المرض وتقليل الأعباء المترتبة عليه."
    },
    "en": {
-    "title": "A new technology paves the way for the precise treatment of arthritis",
+    "title": "A new technology paves the way for precise treatment of arthritis",
     "summary": "A team of researchers in Ireland has succeeded in developing a laboratory model that mimics human joint cartilage, in a step that may contribute to accelerating the development of more effective treatments for arthritis, and reducing perman",
     "body": "A team of researchers in Ireland has succeeded in developing a laboratory model that mimics human joint cartilage, in a step that may contribute to accelerating the development of more effective treatments for arthritis, and reducing permanent damage to cartilage and bones as a result of the disease. Researchers from Trinity College Dublin explained that the new model allows the production of sufficient quantities of cartilage tissue to test drugs and study the effect of inflammation on them. The results were published on Thursday in the journal Materials Today Bio. Inflammatory joint diseases, including rheumatoid arthritis, affect millions of people around the world and cause inflammation of the tissue that lines the joint from the inside. When inflamed, this tissue secretes molecules that gradually lead to cartilage damage and bone erosion, causing severe pain, limiting the ability to move, and may lead to disability. Although medications are available to combat these diseases, their effectiveness varies between patients, and their ability to control the disease may decline over time. One of the most significant challenges to developing more effective treatments is the lack of research models that accurately mimic human joint cartilage. Understanding the mechanisms by which molecules secreted by inflamed tissue cause cartilage damage is essential for developing drugs capable of controlling inflammation and protecting cartilage and bones from permanent damage. Traditional drug tests rely on mice, but their results may vary from one animal to another, in addition to raising ethical questions. Scientists have also developed in vitro microtissues and models known as “cartilage on a chip” that mimic the natural environment of cartilage, but producing them on a large scale while maintaining the properties of human cartilage has remained a challenge. To overcome these obstacles, the researchers combined two existing research platforms to develop a standardized model that has better performance and can be produced on a large scale, allowing sufficient amounts of cartilage tissue to be available for drug testing. According to the researchers, this technology may help understand how inflammation causes cartilage deterioration, and evaluate the effectiveness of drugs in reducing this damage, which paves the way for the development of more precise and targeted treatments for the mechanisms that cause the disease. Although the innovation is still in the preliminary verification phase of its feasibility, it may contribute in the future to improving methods for testing drugs and developing treatments that limit joint damage, relieve pain, and maintain the ability to move, which will reflect positively on the quality of life of patients, according to the team. According to the study, in addition to the potential health benefits, the development of more effective treatments may contribute to reducing the economic burdens of these diseases, as estimates indicate that rheumatoid arthritis costs the European economy more than 25 billion euros annually. In Ireland alone, about 58,000 people suffer from inflammatory joint diseases, at a total cost estimated at about 700 million euros annually, which reflects the importance of developing treatments capable of reducing the complications of the disease and reducing the burdens resulting from it."
    }
@@ -4442,11 +4424,11 @@
    "ts": 1797595200000,
    "cat": "تكنولوجيا",
    "country": "",
-   "score": 4.418261944444438,
+   "score": 4.235131499999994,
    "verifiedBy": [
     "UN News"
    ],
-   "verifiedAt": 1797686158068,
+   "verifiedAt": 1797686458000,
    "matches": 1,
    "world": false,
    "realImg": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/12/18-12-2026-UN-DESA-Internet-Governance-04.jpg/image770x420cropped.jpg",
@@ -4480,11 +4462,11 @@
    "ts": 1797595200000,
    "cat": "صحة",
    "country": "",
-   "score": 4.418261944444438,
+   "score": 4.235131499999994,
    "verifiedBy": [
     "UN News"
    ],
-   "verifiedAt": 1797686158068,
+   "verifiedAt": 1797686458000,
    "matches": 1,
    "world": false,
    "realImg": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/12/18-12-2026_UNICEF_Afghanistan.jpg/image770x420cropped.jpg",
@@ -4632,11 +4614,11 @@
    "ts": 1797673416000,
    "cat": "اقتصاد",
    "country": "",
-   "score": 60.21692861111111,
+   "score": 60.033798166666664,
    "verifiedBy": [
     "France 24 English"
    ],
-   "verifiedAt": 1797686158066,
+   "verifiedAt": 1797686457999,
    "matches": 1,
    "world": false,
    "realImg": "",
@@ -4790,11 +4772,11 @@
    "ts": 1797675389000,
    "cat": "رياضة",
    "country": "فرنسا",
-   "score": 54.422650833333336,
+   "score": 54.23952038888889,
    "verifiedBy": [
     "الأناضول"
    ],
-   "verifiedAt": 1797686158067,
+   "verifiedAt": 1797686457999,
    "matches": 1,
    "world": true,
    "realImg": "https://web-cdnprod.aa.com.tr/uploads/Contents/2026/12/19/thumbs_b_c_1f9b7eb60db7dac344137da97d2e96c0.jpg",
@@ -4946,11 +4928,11 @@
    "ts": 1797676675000,
    "cat": "فن",
    "country": "الصين",
-   "score": 52.20853972222222,
+   "score": 52.025409277777776,
    "verifiedBy": [
     "فرانس 24 عربي"
    ],
-   "verifiedAt": 1797686158067,
+   "verifiedAt": 1797686457999,
    "matches": 1,
    "world": true,
    "realImg": "",
@@ -5099,12 +5081,12 @@
    "ts": 1797678030000,
    "cat": "اقتصاد",
    "country": "أمريكا",
-   "score": 62.03659527777778,
+   "score": 61.853464833333334,
    "verifiedBy": [
     "Euronews",
     "Al Jazeera English"
    ],
-   "verifiedAt": 1797686158066,
+   "verifiedAt": 1797686457999,
    "matches": 2,
    "world": true,
    "realImg": "https://images.euronews.com/articles/stories/10/04/17/51/1200x675_cmsv2_d28c902b-4a07-5f5a-8b5f-bf9c3a76a4f7-10041751.jpg",
@@ -5121,7 +5103,7 @@
    "ar": {
     "title": "ويهدد ترامب بسحب القوات الأمريكية من كوريا الجنوبية بسبب تكاليف التجارة والدفاع",
     "summary": "وقلل مسؤولون كوريون جنوبيون من احتمالية الانسحاب الوشيك بعد أن اتفق الرئيسان الأمريكي والكوري الجنوبي على مواصلة المحادثات بشأن التجارة والأمن، بما في ذلك الغواصات التي تعمل بالطاقة النووية.",
-    "body": "وهدد الرئيس الأمريكي دونالد ترامب بسحب القوات الأمريكية من كوريا الجنوبية ما لم تخفض سيول فائضها التجاري مع الولايات المتحدة وتساهم بشكل أكبر في تكلفة الحفاظ على القوات الأمريكية. وجاء هذا التحذير في الوقت الذي خاطب فيه ترامب وسائل الإعلام إلى جانب الرئيس الكوري الجنوبي لي جاي ميونغ في منتجعه مارالاغو في بالم بيتش بولاية فلوريدا يوم الجمعة. ومهاجمًا الموقف التجاري الملائم لكوريا الجنوبية، قال ترامب إن الولايات المتحدة قد تسحب قواتها من كوريا الجنوبية إذا لم يتم التوصل إلى اتفاق بين البلدين. لكنه أضاف أن البلدين يعملان على ترتيب لتمكين القوات الأمريكية من البقاء. وقال: \"نحن نعمل على صفقة ما حيث يبقى جيشنا ويكون الجميع سعداء\". وقال ترامب إن الولايات المتحدة تعاني من عجز تجاري قدره 90 مليار دولار (84.1 مليار يورو) مع كوريا الجنوبية، وإن نحو 45 ألف جندي أمريكي متمركزون في البلاد. ومع ذلك، يتمركز حوالي 28500 جندي أمريكي في كوريا الجنوبية ويلعبون دورًا أساسيًا في التحالف الدفاعي الذي تأسس بعد الحرب الكورية التي دارت رحاها بين عامي 1950 و1953. وبموجب اتفاقية التدابير الخاصة الحالية، ستدفع سيول حوالي 1.52 تريليون وون (1.1 مليار دولار) للمساعدة في تمويل القوات الأمريكية في عام 2026. وفقا لأرقام مكتب الإحصاء الأمريكي، بلغ العجز التجاري في السلع الأمريكية مع كوريا الجنوبية ما يقرب من 81.7 مليار دولار في الأشهر العشرة الأولى من عام 2026، وهو ما يتجاوز بالفعل 56.5 مليار دولار المسجلة لعام 2025 بأكمله. وأرجع المسؤولون الكوريون الجنوبيون الكثير من هذه الزيادة إلى صادرات أشباه الموصلات، والتي تعززت بسبب الطلب المتزايد من صناعة الذكاء الاصطناعي. وبعد اجتماعهما الذي استمر ساعتين تقريبا، قال مستشار الأمن القومي الكوري الجنوبي، وي سونج لاك، إن الولايات المتحدة ركزت على اتساع الخلل في الميزان التجاري وتكلفة تمركز القوات الأمريكية في كوريا الجنوبية. وفي وقت لاحق، قال مسؤول كبير في المكتب الرئاسي في كوريا الجنوبية إن تصريحات ترامب تهدف على ما يبدو إلى معالجة العجز التجاري وليس الإشارة إلى تغيير في سياسة الأمن الإقليمي، محذرا من المبالغة في تفسيرها. وخلال اجتماعهما، طرحت كوريا الجنوبية أيضًا إجراءات مختلفة للمساعدة في تخفيف المخاوف الأمريكية بشأن التجارة. وشمل ذلك الوفاء بالاستثمارات القائمة، وتشجيع المزيد من الاستثمارات من قبل الشركات الكورية الجنوبية في صناعة أشباه الموصلات، وزيادة واردات النفط والغاز الأمريكي. وبشكل منفصل، تحدث الجانبان عن المزيد من الواردات من الغاز الطبيعي المسال الأمريكي، لكن سيول أوضحت أن هذه ليست مرتبطة باستثمارات محتملة في مشروع للغاز الطبيعي المسال في ألاسكا - والذي تتم دراسته. وقبل الاجتماع، أكد لي التزام كوريا الجنوبية بتعزيز قدراتها الدفاعية وحدد هدفا طويل المدى يتمثل في زيادة الإنفاق الدفاعي إلى 3.5% من الناتج المحلي الإجمالي. وأكد عزم سيئول على الحفاظ على شراكة دفاعية قوية مع الولايات المتحدة. وبينما اتفق الزعيمان على مواصلة مناقشة التجارة والدفاع، لم يتم الإعلان عن اتفاق جديد بشأن أي من القضيتين. وعلى الرغم من الخلافات حول الدفاع والتجارة، قال مسؤولون كوريون جنوبيون إن الاجتماع ساعد في تنشيط المحادثات الأمنية بين البلدين. ودعا لي ترامب إلى تسريع المحادثات بشأن التعاون في كل من الغواصات التي تعمل بالطاقة النووية والطاقة النووية - بما في ذلك الأحكام المتعلقة بتوريد الوقود النووي وتأمين الحق في تخصيب اليورانيوم وإعادة معالجة الوقود النووي المستهلك للاستخدام المدني السلمي. وقد تم الاتفاق على مثل هذا التعاون في الماضي، لكن التقدم تعرقل. ووفقا لمسؤول رئاسي كبير في كوريا الجنوبية، اتفق الزعيمان على تكثيف المحادثات الأمنية، بينما تأمل سيول في ترتيب التبادلات بين الجانبين في أوائل عام 2027. وأضاف أنه مع ذلك ستكون هناك حاجة إلى اتفاق منفصل آخر للمضي قدما في خطة سيول لتطوير غواصات تعمل بالطاقة النووية وتأمين الوقود النووي لها. كما أشارت سيول إلى التقدم المحرز نحو نقل السيطرة التشغيلية للقوات الكورية الجنوبية في زمن الحرب من واشنطن إلى سيول. ومرة أخرى، لم يتم تحديد إطار زمني محدد. أكد كلا الزعيمين التزامهما بالتعاون في بناء السفن - بما في ذلك السفن الحربية - مع إدراك أن هذا أمر مشترك"
+    "body": "وهدد الرئيس الأمريكي دونالد ترامب بسحب القوات الأمريكية من كوريا الجنوبية ما لم تخفض سيول فائضها التجاري مع الولايات المتحدة وتساهم بشكل أكبر في تكلفة الحفاظ على القوات الأمريكية. وجاء هذا التحذير في الوقت الذي خاطب فيه ترامب وسائل الإعلام إلى جانب الرئيس الكوري الجنوبي لي جاي ميونغ في منتجعه مارالاغو في بالم بيتش بولاية فلوريدا يوم الجمعة. ومهاجمًا الموقف التجاري الملائم لكوريا الجنوبية، قال ترامب إن الولايات المتحدة قد تسحب قواتها من كوريا الجنوبية إذا لم يتم التوصل إلى اتفاق بين البلدين. لكنه أضاف أن البلدين يعملان على ترتيب لتمكين القوات الأمريكية من البقاء. وقال: \"نحن نعمل على صفقة ما حيث يبقى جيشنا ويكون الجميع سعداء\". وقال ترامب إن الولايات المتحدة تعاني من عجز تجاري قدره 90 مليار دولار (84.1 مليار يورو) مع كوريا الجنوبية، وإن نحو 45 ألف جندي أمريكي متمركزون في البلاد. ومع ذلك، يتمركز حوالي 28500 جندي أمريكي في كوريا الجنوبية ويلعبون دورًا أساسيًا في التحالف الدفاعي الذي تأسس بعد الحرب الكورية التي دارت رحاها بين عامي 1950 و1953. وبموجب اتفاقية التدابير الخاصة الحالية، ستدفع سيول حوالي 1.52 تريليون وون (1.1 مليار دولار) للمساعدة في تمويل القوات الأمريكية في عام 2026. وفقا لأرقام مكتب الإحصاء الأمريكي، بلغ العجز التجاري في السلع الأمريكية مع كوريا الجنوبية ما يقرب من 81.7 مليار دولار في الأشهر العشرة الأولى من عام 2026، وهو ما يتجاوز بالفعل 56.5 مليار دولار المسجلة لعام 2025 بأكمله. وأرجع المسؤولون الكوريون الجنوبيون الكثير من هذه الزيادة إلى صادرات أشباه الموصلات، والتي تعززت بسبب الطلب المتزايد من صناعة الذكاء الاصطناعي. وبعد اجتماعهما الذي استمر ساعتين تقريبا، قال مستشار الأمن القومي الكوري الجنوبي، وي سونج لاك، إن الولايات المتحدة ركزت على اتساع الخلل في الميزان التجاري وتكلفة تمركز القوات الأمريكية في كوريا الجنوبية. وفي وقت لاحق، قال مسؤول كبير في المكتب الرئاسي في كوريا الجنوبية إن تصريحات ترامب تهدف على ما يبدو إلى معالجة العجز التجاري وليس الإشارة إلى تغيير في سياسة الأمن الإقليمي، محذرا من المبالغة في تفسيرها. وخلال اجتماعهما، طرحت كوريا الجنوبية أيضًا إجراءات مختلفة للمساعدة في تخفيف المخاوف الأمريكية بشأن التجارة. وشمل ذلك الوفاء بالاستثمارات القائمة، وتشجيع المزيد من الاستثمارات من قبل الشركات الكورية الجنوبية في صناعة أشباه الموصلات، وزيادة واردات النفط والغاز الأمريكي. وبشكل منفصل، تحدث الجانبان عن المزيد من الواردات من الغاز الطبيعي المسال الأمريكي، لكن سيول أوضحت أن هذه ليست مرتبطة باستثمارات محتملة في مشروع للغاز الطبيعي المسال في ألاسكا - والذي تتم دراسته. وقبل الاجتماع، أكد لي التزام كوريا الجنوبية بتعزيز قدراتها الدفاعية وحدد هدفا طويل المدى يتمثل في زيادة الإنفاق الدفاعي إلى 3.5% من الناتج المحلي الإجمالي. وأكد عزم سيئول على الحفاظ على شراكة دفاعية قوية مع الولايات المتحدة. وبينما اتفق الزعيمان على مواصلة مناقشة التجارة والدفاع، لم يتم الإعلان عن اتفاق جديد بشأن أي من القضيتين. وعلى الرغم من الخلافات حول الدفاع والتجارة، قال مسؤولون كوريون جنوبيون إن الاجتماع ساعد في تنشيط المحادثات الأمنية بين البلدين. ودعا لي ترامب إلى تسريع المحادثات بشأن التعاون في كل من الغواصات التي تعمل بالطاقة النووية والطاقة النووية - بما في ذلك الأحكام المتعلقة بتوريد الوقود النووي وتأمين الحق في تخصيب اليورانيوم وإعادة معالجة الوقود النووي المستهلك للاستخدام المدني السلمي. وقد تم الاتفاق على مثل هذا التعاون في الماضي، لكن التقدم تعرقل. ووفقا لمسؤول رئاسي كبير في كوريا الجنوبية، اتفق الزعيمان على تكثيف المحادثات الأمنية، بينما تأمل سيول في ترتيب التبادلات بين الجانبين في أوائل عام 2027. وأضاف أنه مع ذلك، ستكون هناك حاجة إلى اتفاق منفصل آخر للمضي قدمًا في خطة سيول لتطوير غواصات تعمل بالطاقة النووية وتأمين الوقود النووي لها. كما أشارت سيول إلى التقدم المحرز نحو نقل السيطرة التشغيلية للقوات الكورية الجنوبية في زمن الحرب من واشنطن إلى سيول. ومرة أخرى، لم يتم تحديد إطار زمني محدد. أكد كلا الزعيمين التزامهما بالتعاون في بناء السفن - بما في ذلك السفن الحربية - مع إدراك أن هذا أمر مشترك"
    }
   }
  },
@@ -5178,11 +5160,11 @@
    "ts": 1797678484000,
    "cat": "اقتصاد",
    "country": "إسرائيل",
-   "score": 65.31403972222222,
+   "score": 65.13090927777777,
    "verifiedBy": [
     "Al Jazeera English"
    ],
-   "verifiedAt": 1797686158066,
+   "verifiedAt": 1797686457999,
    "matches": 2,
    "world": true,
    "realImg": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1797678475.jpg?resize=1920%2C1080&amp;quality=80",
@@ -5216,11 +5198,11 @@
    "ts": 1797678000000,
    "cat": "صحة",
    "country": "الهند",
-   "score": 59.01826194444445,
+   "score": 58.8351315,
    "verifiedBy": [
     "Al Jazeera English"
    ],
-   "verifiedAt": 1797686158066,
+   "verifiedAt": 1797686457999,
    "matches": 1,
    "world": true,
    "realImg": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1797592732.jpg?resize=1920%2C1080&amp;quality=80",
@@ -5294,12 +5276,12 @@
    "ts": 1797679683000,
    "cat": "عالمي",
    "country": "",
-   "score": 75.04676194444444,
+   "score": 74.8636315,
    "verifiedBy": [
     "CNN عربي",
     "القدس العربي دولي"
    ],
-   "verifiedAt": 1797686158066,
+   "verifiedAt": 1797686457998,
    "matches": 2,
    "world": false,
    "realImg": "https://media.cnn.com/api/v1/images/stellar/prod/353141.jpg?c=16x9&q=w_800,c_fill",
@@ -5605,12 +5587,12 @@
    "ts": 1797680940000,
    "cat": "اقتصاد",
    "country": "إيران",
-   "score": 62.814928611111114,
+   "score": 62.63179816666667,
    "verifiedBy": [
     "القدس العربي دولي",
     "الشرق الأوسط"
    ],
-   "verifiedAt": 1797686158066,
+   "verifiedAt": 1797686457999,
    "matches": 2,
    "world": true,
    "realImg": "https://cdn.alquds.com/uploads/ec4cde67b8a9bd2c5951d45ecaa3831e.jpg",
@@ -5644,14 +5626,14 @@
    "ts": 1797680933000,
    "cat": "سياسة",
    "country": "",
-   "score": 63.53935927777778,
+   "score": 62.62752038888889,
    "verifiedBy": [
     "القدس العربي دولي",
     "القدس العربي",
     "الشرق الأوسط"
    ],
-   "verifiedAt": 1797684962876,
-   "matches": 4,
+   "verifiedAt": 1797686457999,
+   "matches": 3,
    "world": false,
    "realImg": "https://cdn.alquds.com/uploads/47b96c2e2969a33e9f3cbfba4a75a197.jpg",
    "realVideo": "",
@@ -5667,7 +5649,7 @@
    "en": {
     "title": "The judiciary issues its ruling in the case of Maradona’s death",
     "summary": "Buenos Aires: The six-month trial that witnessed poignant moments over the death of Argentine football legend Diego Maradona in 2020 will reach its climax on Tuesday, when judges issue their ruling on whether the medical team’s negligence caused his death. Three doctors, two nurses, and a psychologist are accused of failing to provide the necessary care for Maradona during his recovery period [",
-    "body": "The six-month trial reaches its climax today, Tuesday, when judges issue their ruling on whether the medical team’s negligence caused the death of soccer legend Diego Maradona in 2020. Three doctors, two nurses, and a psychologist face charges of negligence in providing the necessary care to Maradona during his recovery from surgery to remove a blood clot in the brain. The football star was found dead in his bed inside a house he rented for his recovery period in Tigre, a suburb of Buenos Aires. His death at the age of sixty from a heart attack and pulmonary edema plunged the country into grief amid the Covid-19 pandemic. Tens of thousands of Argentines defied social distancing rules to catch a last glimpse of one of the greatest players in football history.  The prosecution believes that the defendants ignored clear indicators of the rapid deterioration of Maradona's health, such as severe swelling in his abdomen, edema, and his robotic voice. The star's fans are set to gather outside the court to await the verdict and his eldest son is expected to attend the sentencing hearing. The defendants held each other accountable for deficiencies in the medical care provided to Maradona, as the house where he died lacked basic medical equipment. The neurosurgeon rejected the accusations against him, stressing that he was completely devoted to caring for his patient and was not with him for fame or money."
+    "body": "The six-month trial reaches its climax today, Tuesday, when judges issue their ruling on whether the medical team’s negligence caused the death of soccer legend Diego Maradona in 2020. Three doctors, two nurses, and a psychologist face charges of negligence in providing the necessary care to Maradona during his recovery from surgery to remove a blood clot in the brain. The football star was found dead in his bed inside a house he rented for his recovery period in Tigre, a suburb of Buenos Aires. His death at the age of sixty from a heart attack and pulmonary edema plunged the country into grief amid the Covid-19 pandemic. Tens of thousands of Argentines defied social distancing rules to catch a last glimpse of one of the greatest players in football history. The public prosecution requested prison sentences ranging from four to twelve years against the defendants, considering that they left Maradona to his fate. Three of the defendants face charges of murder with probable intent, i.e. taking actions or refraining from taking actions despite the awareness that doing so would likely lead to death. The Public Prosecutor emphasized that the defendants, even if convicted, will not go to prison before exhausting the appeals process. The defense lawyer for one of the main defendants said that if the ruling was unfavorable to them, they would certainly appeal it. The judges heard the testimonies of more than seventy witnesses during sessions that sometimes extended for sixteen hours and witnessed verbal altercations and emotionally charged moments. The late star's daughter quickly left the courtroom clutching her forehead after the defense showed a video of her father's autopsy. The prosecution believes that the defendants ignored clear indicators of the rapid deterioration of Maradona's health, such as severe swelling in his abdomen, edema, and his robotic voice. The star's fans are set to gather outside the court to await the verdict and his eldest son is expected to attend the sentencing hearing. The defendants held each other accountable for deficiencies in the medical care provided to Maradona, as the house where he died lacked basic medical equipment. The neurosurgeon rejected the accusations against him, stressing that he was completely devoted to caring for his patient and was not with him for fame or money."
    }
   }
  },
@@ -5760,11 +5742,11 @@
    "ts": 1797679848000,
    "cat": "تكنولوجيا",
    "country": "",
-   "score": 60.147595277777775,
+   "score": 59.96446483333333,
    "verifiedBy": [
     "Al Jazeera English"
    ],
-   "verifiedAt": 1797686158066,
+   "verifiedAt": 1797686457999,
    "matches": 1,
    "world": false,
    "realImg": "https://www.aljazeera.com/wp-content/uploads/2026/11/AP26316465392119-1795493874.jpg?resize=1920%2C1440",
@@ -5781,7 +5763,7 @@
    "ar": {
     "title": "لماذا يتقاتل العالم على رقائق الذكاء الاصطناعي؟",
     "summary": "تقوم الحكومات بإيقاف شحنات رقائق الكمبيوتر المتقدمة عند الحدود.",
-    "body": "يمكن لشريحة كمبيوتر تعمل بالذكاء الاصطناعي (AI) أن تتناسب مع راحة يدك، لكن تدريب نموذج واحد للذكاء الاصطناعي قد يستغرق الآلاف منها. عندما قامت شركة التكنولوجيا الأمريكية Meta بتدريب أكبر نسخة من نموذج Llama 3.1 في عام 2024، استخدمت أكثر من 16000 شريحة معالجة تعمل بالذكاء الاصطناعي من تصنيع شركة Nvidia، شركة أشباه الموصلات الأكثر قيمة في العالم. وفي 15 ديسمبر، تم الكشف عن أن إنفيديا أبلغت العملاء الصينيين بأنها ستعلق شحنات العديد من شرائح الذكاء الاصطناعي الخاصة بها، بما في ذلك النماذج التي لا تزال واشنطن تسمح لها ببيعها للصين. لم يكن سبب الإيقاف المؤقت واضحًا، لكن إنفيديا وجدت نفسها في قلب فضيحة تتعلق بتهريب الرقائق إلى الصين في الأسابيع الأخيرة - وقد تم تسليط الضوء عليها من خلال مزاعم بأن رئيسها التنفيذي، جنسن هوانغ، كان على علاقة مع جاسوس صيني مشتبه به. إذن ما الذي يجعل هذه الرقائق ذات قيمة كبيرة، وما مدى السيطرة التي يمكن أن تمارسها الحكومات على من يمكنه استخدامها؟ عندما يقوم برنامج الدردشة الآلي بإنشاء رد، فإنه يقسم النص إلى وحدات صغيرة تسمى الرموز، والتي يمكن أن تكون كلمات أو أجزاء من الكلمات. للتنبؤ بالرمز المميز الذي سيأتي بعد ذلك، يقوم النموذج بإجراء العديد من الحسابات المشابهة باستخدام صفوف وأعمدة من الأرقام. يمكن لوحدة المعالجة المركزية للكمبيوتر (CPU) إجراء تلك الحسابات، لكن وحدة معالجة الرسومات (GPU)، المصممة في الأصل لرسم الصور على الشاشة، يمكنها تقسيم العمل بين العديد من وحدات المعالجة الأصغر التي تعمل في نفس الوقت. هذه هي رقائق الذكاء الاصطناعي المتقدمة. يستخدم المطورون هذه المعالجات لتدريب نماذج الذكاء الاصطناعي، وتعديلها عندما يتعلمون من الأمثلة. في كل مرة يطرح فيها المستخدم سؤالاً على نموذج الذكاء الاصطناعي المُدرب، فإنه يتطلب قوة حاسوبية مرة أخرى لتوليد الإجابة. وتعرف هذه المرحلة بالاستدلال. بالنسبة لشركة تدير برنامج دردشة آلي، فإن تكلفة الإجابة على سؤال واحد مهمة. حتى التوفير البسيط في كل استجابة يمكن أن يزيد عندما يستخدم ملايين الأشخاص الخدمة كل يوم. وهذا يمنح الشركات حافزًا لتصميم معالجات خصيصًا لخدماتها الخاصة. على سبيل المثال، طورت شركة جوجل وحدة المعالجة الموترية (TPU)، وهي شريحة مصممة للتعامل مع أنواع الحسابات المستخدمة في التعلم الآلي. يتضح الحجم المتزايد للإنفاق على الرقائق المتقدمة من حسابات نفيديا. وحققت أعمال مراكز البيانات الخاصة بها 107.6 مليار دولار في الأشهر الثلاثة المنتهية في أكتوبر 2026، ارتفاعًا من 51.2 مليار دولار في العام السابق و30.8 مليار دولار في نفس الفترة من عام 2024. وتشمل هذه الأرقام مبيعات معدات الشبكات التي تربط المعالجات في مراكز البيانات. وهي تغطي أعمال شركة واحدة فقط. في الوقت الحالي، لا تستطيع أي شركة بمفردها تصنيع شرائح الذكاء الاصطناعي المتقدمة. خذ بعين الاعتبار وحدة معالجة الرسوميات Blackwell من Nvidia. صممته الشركة الأمريكية، لكن شركة تصنيع أشباه الموصلات التايوانية (TSMC) تصنع قطعتي السيليكون اللتين تعملان معًا كمعالج واحد. وتحتوي فيما بينها على 208 مليار ترانزستور، وهي المفاتيح الصغيرة التي تجعل الحوسبة الرقمية ممكنة. يستخدم صانعو الرقائق الطباعة الحجرية فوق البنفسجية القصوى (EUV) - وهي عملية \"طباعة\" تعتمد على الضوء وطول موجي قصير جدًا - لنحت دوائر ترانزستور مجهرية على رقائق السيليكون لصنع هذه الرقائق المتقدمة. الشركة الهولندية ASML هي الشركة الوحيدة التي تصنع آلات الأشعة فوق البنفسجية هذه تجاريًا. تحتاج المعالجات أيضًا إلى تدفق مستمر للبيانات لإبقاء وحدات الحوسبة العديدة الخاصة بها مشغولة. تعد شركتا Samsung وSK Hynix من كوريا الجنوبية من بين الشركات التي توفر الذاكرة ذات النطاق الترددي العالي التي تجعل ذلك ممكنًا. قال كريس ميلر، المؤرخ في جامعة تافتس ومؤلف كتاب حرب الرقائق، في مقابلة مع مجلة Big Think: \"لا توجد منطقة واحدة اليوم يمكنها أن تصنع الرقائق المتطورة بمفردها\". إن الاعتماد على البلدان والمناطق الأخرى يمنح الحكومات نفوذاً على ما يمكن أن تنتجه البلدان الأخرى. يمكنهم تقييد بيع الرقائق الجاهزة وكذلك الأدوات اللازمة لتصنيعها. وفي أكتوبر 2022، فرضت واشنطن قيودا على الصادرات إلى الصين من المعالجات المتقدمة والمعدات المستخدمة في تصنيعها. وقالت إن بكين قد تستخدم هذه التكنولوجيا للتخطيط العسكري، أو تطوير أنظمة مستقلة وإجراء المراقبة"
+    "body": "يمكن لشريحة كمبيوتر تعمل بالذكاء الاصطناعي (AI) أن تتناسب مع راحة يدك، لكن تدريب نموذج واحد للذكاء الاصطناعي قد يستغرق الآلاف منها. عندما قامت شركة التكنولوجيا الأمريكية Meta بتدريب أكبر نسخة من نموذج Llama 3.1 في عام 2024، استخدمت أكثر من 16000 شريحة معالجة تعمل بالذكاء الاصطناعي من تصنيع شركة Nvidia، شركة أشباه الموصلات الأكثر قيمة في العالم. وفي 15 ديسمبر، تم الكشف عن أن إنفيديا أبلغت العملاء الصينيين بأنها ستعلق شحنات العديد من شرائح الذكاء الاصطناعي الخاصة بها، بما في ذلك النماذج التي لا تزال واشنطن تسمح لها ببيعها للصين. لم يكن سبب الإيقاف المؤقت واضحًا، لكن إنفيديا وجدت نفسها في قلب فضيحة تتعلق بتهريب الرقائق إلى الصين في الأسابيع الأخيرة - وقد تم تسليط الضوء عليها من خلال مزاعم بأن رئيسها التنفيذي، جنسن هوانغ، كان على علاقة مع جاسوس صيني مشتبه به. إذن ما الذي يجعل هذه الرقائق ذات قيمة كبيرة، وما مدى السيطرة التي يمكن أن تمارسها الحكومات على من يمكنه استخدامها؟ عندما يقوم برنامج الدردشة الآلي بإنشاء رد، فإنه يقسم النص إلى وحدات صغيرة تسمى الرموز، والتي يمكن أن تكون كلمات أو أجزاء من الكلمات. للتنبؤ بالرمز المميز الذي سيأتي بعد ذلك، يقوم النموذج بإجراء العديد من الحسابات المشابهة باستخدام صفوف وأعمدة من الأرقام. يمكن لوحدة المعالجة المركزية للكمبيوتر (CPU) إجراء تلك الحسابات، لكن وحدة معالجة الرسومات (GPU)، المصممة في الأصل لرسم الصور على الشاشة، يمكنها تقسيم العمل بين العديد من وحدات المعالجة الأصغر التي تعمل في نفس الوقت. هذه هي رقائق الذكاء الاصطناعي المتقدمة. يستخدم المطورون هذه المعالجات لتدريب نماذج الذكاء الاصطناعي، وتعديلها عندما يتعلمون من الأمثلة. في كل مرة يطرح فيها المستخدم سؤالاً على نموذج الذكاء الاصطناعي المُدرب، فإنه يتطلب قوة حاسوبية مرة أخرى لتوليد الإجابة. وتعرف هذه المرحلة بالاستدلال. بالنسبة لشركة تدير برنامج دردشة آلي، فإن تكلفة الإجابة على سؤال واحد مهمة. حتى التوفير البسيط في كل استجابة يمكن أن يزيد عندما يستخدم ملايين الأشخاص الخدمة كل يوم. وهذا يعطي الشركات حافزًا لتصميم المعالجات خصيصًا لخدماتها الخاصة. على سبيل المثال، طورت شركة جوجل وحدة المعالجة الموترية (TPU)، وهي شريحة مصممة للتعامل مع أنواع الحسابات المستخدمة في التعلم الآلي. يتضح الحجم المتزايد للإنفاق على الرقائق المتقدمة من حسابات نفيديا. وحققت أعمال مراكز البيانات الخاصة بها 107.6 مليار دولار في الأشهر الثلاثة المنتهية في أكتوبر 2026، ارتفاعًا من 51.2 مليار دولار في العام السابق و30.8 مليار دولار في نفس الفترة من عام 2024. وتشمل هذه الأرقام مبيعات معدات الشبكات التي تربط المعالجات في مراكز البيانات. وهي تغطي أعمال شركة واحدة فقط. في الوقت الحالي، لا تستطيع أي شركة بمفردها تصنيع شرائح الذكاء الاصطناعي المتقدمة. خذ بعين الاعتبار وحدة معالجة الرسوميات Blackwell من Nvidia. صممته الشركة الأمريكية، لكن شركة تصنيع أشباه الموصلات التايوانية (TSMC) تصنع قطعتي السيليكون اللتين تعملان معًا كمعالج واحد. وتحتوي فيما بينها على 208 مليار ترانزستور، وهي المفاتيح الصغيرة التي تجعل الحوسبة الرقمية ممكنة. يستخدم صانعو الرقائق الطباعة الحجرية فوق البنفسجية القصوى (EUV) - وهي عملية \"طباعة\" تعتمد على الضوء وطول موجي قصير للغاية - لنحت دوائر ترانزستور مجهرية على رقائق السيليكون لصنع هذه الرقائق المتقدمة. الشركة الهولندية ASML هي الشركة الوحيدة التي تقوم بتصنيع آلات الأشعة فوق البنفسجية هذه تجاريًا. تحتاج المعالجات أيضًا إلى تدفق مستمر للبيانات لإبقاء وحدات الحوسبة العديدة الخاصة بها مشغولة. تعد شركتا Samsung وSK Hynix من كوريا الجنوبية من بين الشركات التي توفر الذاكرة ذات النطاق الترددي العالي التي تجعل ذلك ممكنًا. قال كريس ميلر، المؤرخ في جامعة تافتس ومؤلف كتاب حرب الرقائق، في مقابلة مع مجلة Big Think: \"لا توجد منطقة واحدة اليوم يمكنها أن تصنع الرقائق المتطورة بمفردها\". إن الاعتماد على البلدان والمناطق الأخرى يمنح الحكومات نفوذاً على ما يمكن أن تنتجه البلدان الأخرى. يمكنهم تقييد بيع الرقائق الجاهزة وكذلك الأدوات اللازمة لتصنيعها. وفي أكتوبر 2022، فرضت واشنطن قيودا على الصادرات إلى الصين من المعالجات المتقدمة والمعدات المستخدمة في تصنيعها. وقالت إن بكين قد تستخدم هذه التكنولوجيا للتخطيط العسكري، أو تطوير أنظمة مستقلة وإجراء المراقبة"
    }
   }
  },
@@ -5875,11 +5857,11 @@
    "ts": 1797680560000,
    "cat": "سياسة",
    "country": "فرنسا",
-   "score": 64.58270638888888,
+   "score": 64.39957594444445,
    "verifiedBy": [
     "France 24 English"
    ],
-   "verifiedAt": 1797686158066,
+   "verifiedAt": 1797686457999,
    "matches": 2,
    "world": true,
    "realImg": "",
@@ -5913,11 +5895,11 @@
    "ts": 1797678631000,
    "cat": "سياسة",
    "country": "روسيا",
-   "score": 63.40387305555556,
+   "score": 63.22074261111111,
    "verifiedBy": [
     "France 24 English"
    ],
-   "verifiedAt": 1797686158066,
+   "verifiedAt": 1797686457999,
    "matches": 1,
    "world": true,
    "realImg": "",
@@ -5951,12 +5933,12 @@
    "ts": 1797678082000,
    "cat": "سياسة",
    "country": "أمريكا",
-   "score": 83.06837305555555,
+   "score": 82.88524261111111,
    "verifiedBy": [
     "Egypt Independent",
     "DW English"
    ],
-   "verifiedAt": 1797686158066,
+   "verifiedAt": 1797686457998,
    "matches": 2,
    "world": true,
    "realImg": "https://amayei.nyc3.digitaloceanspaces.com/2026/12/gettyimages-50839559_jpg.jpg",
@@ -6068,11 +6050,11 @@
    "ts": 1797682488000,
    "cat": "فن",
    "country": "الصين",
-   "score": 55.76092861111111,
+   "score": 55.57779816666667,
    "verifiedBy": [
     "الشرق الأوسط"
    ],
-   "verifiedAt": 1797686158066,
+   "verifiedAt": 1797686457999,
    "matches": 1,
    "world": true,
    "realImg": "https://static.srpcdigital.com/styles/1200x600/public/2026-12/1917954.jpeg.webp?VersionId=jF8kdmf243q7ZVAdHmDuAWzjrHKrc2_R",
@@ -6089,7 +6071,7 @@
    "en": {
     "title": "Canceling the pre-screening of the movie “Dione - Part Three” in China",
     "summary": "The preliminary showing of the third part of the movie “Dione” in China was canceled after it was scheduled for next week, according to what was announced today (Saturday) through the film’s official account on the Weibo platform.",
-    "body": "The preliminary showing of the third part of the film “Dion” in China was canceled after it was scheduled for next week, according to what was announced today (Saturday) through the film’s official account on the Weibo platform, amid controversy over one of the costumes worn by the film’s hero, Timothée Chalamet, which was inspired by a costume for the Dalai Lama. Beijing considers the spiritual leader of Tibet, the 91-year-old Buddhist monk - who lives in exile - a separatist, and denounces any contact with him by foreign governments. According to the specified date, the final part of the science fiction series, directed by Canadian director Denis Villeneuve, is scheduled to be shown in cinemas on the Chinese mainland on December 31, but the cancellation of the official preview raised doubts about its release in theaters on its scheduled date. The Hollywood Reporter reported that Beijing regulators informed local cinemas that a “red line” had been crossed regarding the film “Dione: Part III.” The magazine reported, citing unnamed sources, that the regulatory authorities' move was prompted by comments made by the film's costume designer, Jacqueline West, about one of the costumes worn by Chalamet, who plays the character Paul Atreides. West told W magazine in an interview published on December 11 that the outfit was “inspired by a design I saw the Dalai Lama wearing, but it was hand-sewn in Italy.” She added that Chalamet “loved” this heavy brown garment that resembled monk clothing, and quoted him as saying that when he put it on, he “came down with his body to the ground like a hermit in a yoga position.” Statements issued by several cinemas in Beijing and Shenzhen announced the cancellation of pre-screenings scheduled for the end of this week, but without specifying the reason. Most cinemas explained that they had received “notices” in this regard, and canceled screenings “for certain reasons,” according to what Agence France-Presse reported. The film's official account announced on the Chinese Weibo platform, on Saturday afternoon, the cancellation of the official preview screening, which was scheduled for Monday and Tuesday. The statement attributed the cancellation to “changes made to the organization of events.” The same official account announced that director Denis Villeneuve would visit Beijing on Monday and Tuesday to attend the preliminary screenings of the film. The film's release in cinemas has not been canceled yet. Tickets for the preliminary screenings scheduled for the end of next week, as well as the December 31 screenings, the official start date of the film, are still available for sale on Chinese platforms. Legendary Entertainment, whose subsidiary The Hollywood Reporter reported handled distribution in China, was not immediately available for comment when contacted by Agence France-Presse. The first and second parts of the “Dione” series achieved great commercial success in China. International screenings for the third part of the film adapted from Frank Herbert's classic science fiction books opened in Los Angeles on Wednesday. Critics' opinions on the two films varied, but together they are expected to generate revenues of up to $500 million in North America alone, according to estimates by The Box Office Company. Users of the Weibo platform expressed their disappointment, but at the same time expressed their support for the tough stance that the Chinese authorities seem to have taken. One of them said: “Will the efforts of the blameless film makers, fans and crew be in vain in this way?” Another user considered that “producing a film that will be shown around the world is very difficult, as each country has its own red lines,” adding, “However, I support the decision of the Film Censorship Board.” The process of obtaining approval to show foreign films in Chinese cinemas is sometimes difficult. Marvel was not able to return to the profitable Chinese cinema market until 2023, after a four-year absence, despite the widespread popularity of the work of this studio, which is owned by Disney. The Chinese Film Administration, affiliated with the Communist Party's Propaganda Department, did not provide any explanation for this absence. However, during that period, “Disney” refused to delete content related to same-sex relationships from “Marvel” films, including “Eternals” in 2021, and “Doctor Strange in the Multiverse of Sadness” in 2022. Taking into account sensitive issues in China is not limited to cinema, and is not limited to the Dalai Lama, but also includes other political and historical topics. In October, state television stopped broadcasting Spanish football league matches following statements made by French player Kylian Mbappe about former Chinese leader Mao Zedong. Mbappe, with whom Chinese brands canceled several partnerships, apologized for his statements, which he described as “unthought-out,” while the Spanish League expressed its “deep regret” for them."
+    "body": "The preliminary showing of the third part of the film “Dion” in China was canceled after it was scheduled for next week, according to what was announced today (Saturday) through the film’s official account on the Weibo platform, amid controversy over one of the costumes worn by the film’s hero, Timothée Chalamet, which was inspired by a costume for the Dalai Lama. Beijing considers the spiritual leader of Tibet, the 91-year-old Buddhist monk - who lives in exile - a separatist, and denounces any contact with him by foreign governments. According to the specified date, the final part of the science fiction series, directed by Canadian director Denis Villeneuve, is scheduled to be shown in cinemas on the Chinese mainland on December 31, but the cancellation of the official preview raised doubts about its release in theaters on its scheduled date. The Hollywood Reporter reported that Beijing regulators informed local cinemas that a “red line” had been crossed regarding the film “Dione: Part III.” The magazine reported, citing unnamed sources, that the regulatory authorities' move was prompted by comments made by the film's costume designer, Jacqueline West, about one of the costumes worn by Chalamet, who plays the character Paul Atreides. West told W magazine in an interview published on December 11 that the outfit was “inspired by a design I saw the Dalai Lama wearing, but it was hand-sewn in Italy.” She added that Chalamet “loved” this heavy brown garment that resembled monk clothing, and quoted him as saying that when he put it on, he “came down with his body to the ground like a hermit in a yoga position.” Statements issued by several cinemas in Beijing and Shenzhen announced the cancellation of pre-screenings scheduled for this weekend, but without specifying the reason. Most cinemas explained that they had received “notices” in this regard, and canceled screenings “for certain reasons,” according to what Agence France-Presse reported. The film's official account announced on the Chinese Weibo platform, on Saturday afternoon, the cancellation of the official preview screening, which was scheduled for Monday and Tuesday. The statement attributed the cancellation to “changes made to the organization of events.” The same official account announced that director Denis Villeneuve would visit Beijing on Monday and Tuesday to attend the preliminary screenings of the film. The film's release in cinemas has not been canceled yet. Tickets for the preliminary screenings scheduled for the end of next week, as well as the December 31 screenings, the official start date of the film, are still available for sale on Chinese platforms. Legendary Entertainment, whose subsidiary The Hollywood Reporter reported handled distribution in China, was not immediately available for comment when contacted by Agence France-Presse. The first and second parts of the “Dione” series achieved great commercial success in China. International screenings for the third part of the film adapted from Frank Herbert's classic science fiction books opened in Los Angeles on Wednesday. Critics' opinions on the two films varied, but together they are expected to generate revenues of up to $500 million in North America alone, according to estimates by The Box Office Company. Users of the Weibo platform expressed their disappointment, but at the same time expressed their support for the tough stance that the Chinese authorities seem to have taken. One of them said: “Will the efforts of the blameless film makers, fans and crew be in vain in this way?” Another user considered that “producing a film that will be shown around the world is very difficult, as each country has its own red lines,” adding, “However, I support the decision of the Film Censorship Board.” The process of obtaining approval to show foreign films in Chinese cinemas is sometimes difficult. Marvel was not able to return to the profitable Chinese cinema market until 2023, after a four-year absence, despite the widespread popularity of the work of this studio, which is owned by Disney. The Chinese Film Administration, affiliated with the Communist Party's Propaganda Department, did not provide any explanation for this absence. However, during that period, “Disney” refused to delete content related to same-sex relationships from “Marvel” films, including “Eternals” in 2021, and “Doctor Strange in the Multiverse of Sadness” in 2022. Taking into account sensitive issues in China is not limited to cinema, and is not limited to the Dalai Lama, but also includes other political and historical topics. In October, state television stopped broadcasting Spanish football league matches following statements made by French player Kylian Mbappé about former Chinese leader Mao Zedong. Mbappe, with whom Chinese brands canceled several partnerships, apologized for his statements, which he described as “unthought-out,” while the Spanish League expressed its “deep regret” for them."
    }
   }
  },
@@ -6106,13 +6088,13 @@
    "ts": 1797682330000,
    "cat": "سياسة",
    "country": "",
-   "score": 63.66437305555556,
+   "score": 63.481242611111114,
    "verifiedBy": [
     "القدس العربي دولي",
     "سكاي نيوز عربية",
     "BBC عربي"
    ],
-   "verifiedAt": 1797686158066,
+   "verifiedAt": 1797686457999,
    "matches": 3,
    "world": false,
    "realImg": "https://cdn.alquds.com/uploads/c809d7c97e2e171a30fcc41e0ce21b8e.jpg",
@@ -6224,11 +6206,11 @@
    "ts": 1797682860000,
    "cat": "عربي",
    "country": "ألمانيا",
-   "score": 58.988261944444446,
+   "score": 58.8051315,
    "verifiedBy": [
     "DW عربية"
    ],
-   "verifiedAt": 1797686158066,
+   "verifiedAt": 1797686457999,
    "matches": 1,
    "world": true,
    "realImg": "",
@@ -6262,11 +6244,11 @@
    "ts": 1797683402000,
    "cat": "عالمي",
    "country": "",
-   "score": 78.31948416666667,
+   "score": 78.13635372222222,
    "verifiedBy": [
     "سكاي نيوز عربية"
    ],
-   "verifiedAt": 1797686158066,
+   "verifiedAt": 1797686457998,
    "matches": 1,
    "world": false,
    "realImg": "https://www.skynewsarabia.com/images/v1/2026/12/19/1912344/1200/630/1-1912344.jpeg",
@@ -6338,11 +6320,11 @@
    "ts": 1797669512000,
    "cat": "عالمي",
    "country": "",
-   "score": 68.83115083333334,
+   "score": 68.64802038888888,
    "verifiedBy": [
     "CNN عربي"
    ],
-   "verifiedAt": 1797686158066,
+   "verifiedAt": 1797686457998,
    "matches": 1,
    "world": false,
    "realImg": "https://media.cnn.com/api/v1/images/stellar/prod/353122.jpg?c=16x9&q=w_800,c_fill",
@@ -6376,12 +6358,12 @@
    "ts": 1797683146000,
    "cat": "سياسة",
    "country": "",
-   "score": 64.16303972222222,
+   "score": 63.97990927777778,
    "verifiedBy": [
     "القدس العربي دولي",
     "القدس العربي"
    ],
-   "verifiedAt": 1797686158066,
+   "verifiedAt": 1797686457999,
    "matches": 2,
    "world": false,
    "realImg": "https://cdn.alquds.com/uploads/37a29ddb7030ad116217c02967e5a45a.jpg",
@@ -6415,11 +6397,11 @@
    "ts": 1797683771000,
    "cat": "اقتصاد",
    "country": "اليابان",
-   "score": 66.54498416666667,
+   "score": 66.36185372222222,
    "verifiedBy": [
     "سكاي نيوز عربية"
    ],
-   "verifiedAt": 1797686158066,
+   "verifiedAt": 1797686457998,
    "matches": 1,
    "world": true,
    "realImg": "https://www.skynewsarabia.com/images/v1/2026/12/19/1912348/1200/630/1-1912348.JPG",
@@ -6532,12 +6514,12 @@
    "ts": 1797684099000,
    "cat": "سياسة",
    "country": "",
-   "score": 84.74542861111111,
+   "score": 84.56229816666666,
    "verifiedBy": [
     "Egyptian Gazette",
     "France 24 English"
    ],
-   "verifiedAt": 1797686158065,
+   "verifiedAt": 1797686457998,
    "matches": 2,
    "world": false,
    "realImg": "https://egyptian-gazette.com/wp-content/uploads/2026/12/Protest-against-the-high-cost-of-living-and-austerity-in-France.webp",
@@ -6732,12 +6714,12 @@
    "ts": 1797684960000,
    "cat": "سياسة",
    "country": "السعودية",
-   "score": 65.27159527777778,
+   "score": 65.08846483333333,
    "verifiedBy": [
     "Gulf Times",
     "Gulf News"
    ],
-   "verifiedAt": 1797686158066,
+   "verifiedAt": 1797686457999,
    "matches": 2,
    "world": true,
    "realImg": "https://www.gulf-times.com/gulftimes/uploads/images/2026/12/19/532107.png",
@@ -6771,11 +6753,11 @@
    "ts": 1797684859000,
    "cat": "اقتصاد",
    "country": "إسرائيل",
-   "score": 64.20987305555556,
+   "score": 64.0267426111111,
    "verifiedBy": [
     "الأناضول"
    ],
-   "verifiedAt": 1797686158066,
+   "verifiedAt": 1797686457999,
    "matches": 1,
    "world": true,
    "realImg": "https://web-cdnprod.aa.com.tr/uploads/Contents/2026/12/19/thumbs_b_c_64d8ad176c767b2da8124639d0cadc53.jpg",
@@ -6886,11 +6868,11 @@
    "ts": 1797683592000,
    "cat": "سياسة",
    "country": "فرنسا",
-   "score": 64.43559527777778,
+   "score": 64.25246483333333,
    "verifiedBy": [
     "فرانس 24 عربي"
    ],
-   "verifiedAt": 1797686158066,
+   "verifiedAt": 1797686457999,
    "matches": 1,
    "world": true,
    "realImg": "",
@@ -6998,12 +6980,12 @@
   "title": "مصر تدين استهداف محطة توزيع الأحمال الكهربائية بمنطقة جازان بالسعودية",
   "label": "عربي، السعودية",
   "cat": "عربي",
-  "ts": 1797686153904,
+  "ts": 1797686453505,
   "s": {
    "link": "https://www.youm7.com/story/2026/12/19/مصر-تدين-استهداف-محطة-توزيع-الأحمال-الكهربائية-بمنطقة-جازان-بالسعودية/7660966",
    "src": "اليوم السابع",
    "lang": "ar",
-   "ts": 1797686153904,
+   "ts": 1797686453505,
    "cat": "عربي",
    "country": "السعودية",
    "score": 77,
@@ -7011,7 +6993,7 @@
     "اليوم السابع",
     "الشرق الأوسط"
    ],
-   "verifiedAt": 1797686158066,
+   "verifiedAt": 1797686457998,
    "matches": 2,
    "world": true,
    "realImg": "https://img.youm7.com/xlarge/202604081218161816_418.jpg",
@@ -7026,7 +7008,7 @@
     "body": "أدانت جمهورية مصر العربية بأشد العبارات اليوم السبت استمرار الاعتداءات التي تستهدف أراضي المملكة العربية السعودية الشقيقة، وآخرها استهداف محطة توزيع الأحمال الكهربائية في منطقة جازان ، بما يمثل انتهاكاً صارخاً لسيادة المملكة وتهديداً لأمنها واستقرارها، فضلاً عما تشكله هذه الاعتداءات من خطر على المنشآت المدنية والاقتصادية وسلامة المدنيين، ومخالفة واضحة لقواعد القانون الدولي.\nوأكدت مصر - فى بيان صادر عن وزارة الخارجية والتعاون الدولي والمصريين بالخارج-تضامنها الكامل مع المملكة العربية السعودية الشقيقة، ووقوفها إلى جانبها في كل ما تتخذه من إجراءات لحماية أمنها وصون سيادتها وسلامة مواطنيها.\nوشددت على أن أمن المملكة جزء لا يتجزأ من الأمن القومي المصري وأمن واستقرار المنطقة.\nكما دعت إلى الوقف الفوري لهذه الاعتداءات، وتجنب استهداف المنشآت المدنية والبنية التحتية، وتغليب الحلول السياسية والمسارات الدبلوماسية بما يحول دون اتساع دائرة التوتر ويحفظ أمن المنطقة واستقرارها."
    },
    "en": {
-    "title": "Egypt condemns the targeting of the electrical load distribution station in the Jizan region in Saudi Arabia",
+    "title": "Egypt condemns the targeting of the electrical load distribution station in the Jazan region in Saudi Arabia",
     "summary": "The Arab Republic of Egypt condemned in the strongest terms today, Saturday, the continued attacks targeting the territory of the sister Kingdom of Saudi Arabia, the latest of which is targeting the electrical load distribution station in the Jizan region. Source: Al-Youm Al-Sabea Egypt condemns the targeting of the electrical load distribution station in the Jizan region in Saudi Arabia.",
     "body": "The Arab Republic of Egypt condemned in the strongest terms today, Saturday, the continued attacks targeting the territory of the sisterly Kingdom of Saudi Arabia, the latest of which was targeting the electrical load distribution station in the Jazan region, which represents a blatant violation of the Kingdom’s sovereignty and a threat to its security and stability, in addition to the danger these attacks pose to civil and economic facilities and the safety of civilians, and a clear violation of the rules of international law. Egypt affirmed - in a statement issued by the Ministry of Foreign Affairs, International Cooperation and Egyptians Abroad - its full solidarity with the sister Kingdom of Saudi Arabia, and its standing by its side in all the measures it takes to protect its security and preserve its sovereignty and the safety of its citizens. She stressed that the Kingdom's security is an integral part of Egyptian national security and the security and stability of the region. It also called for an immediate cessation of these attacks, avoiding targeting civilian facilities and infrastructure, and giving priority to political solutions and diplomatic paths in order to prevent the expansion of the circle of tension and preserve the security and stability of the region."
    }
@@ -7083,11 +7065,11 @@
    "ts": 1797685951000,
    "cat": "عربي",
    "country": "إيران",
-   "score": 58.87720638888889,
+   "score": 58.69407594444444,
    "verifiedBy": [
     "الأناضول"
    ],
-   "verifiedAt": 1797686158066,
+   "verifiedAt": 1797686457999,
    "matches": 1,
    "world": true,
    "realImg": "https://web-cdnprod.aa.com.tr/uploads/Contents/2026/12/19/thumbs_b_c_626af0e41ba48e31ff62cd37a7ddde38.jpg",
@@ -7121,11 +7103,11 @@
    "ts": 1797685872000,
    "cat": "عربي",
    "country": "اليمن",
-   "score": 58.82892861111111,
+   "score": 58.645798166666665,
    "verifiedBy": [
     "الأناضول"
    ],
-   "verifiedAt": 1797686158066,
+   "verifiedAt": 1797686457999,
    "matches": 1,
    "world": true,
    "realImg": "https://web-cdnprod.aa.com.tr/uploads/Contents/2026/12/19/thumbs_b_c_f28cb6e411836efa269910d18951411f.jpg",
@@ -7146,6 +7128,121 @@
     "title": "Yemen... raids in Taiz and appeals to lift its siege and be repelled in Marib",
     "summary": "- The Yemeni army announces the killing of Houthis as a result of an air strike in Taiz Governorate, without announcing changes in the map of control",
     "body": "On Saturday, the Yemeni army announced that 198 members of the Houthi group were killed as a result of 66 air strikes in Taiz Governorate, southwest of the country, while the government sent appeals to 3 international organizations to end the siege of the city, coinciding with the army’s announcement of confronting Houthi attacks in Ma’rib Governorate (central). These developments come in light of the continuing battles in Taiz, without government forces announcing the recovery of new areas, the day after the Houthis claimed control of more than 19 villages south of the city of Taiz, the center of the governorate. Meanwhile, the humanitarian crisis in the city is exacerbated by the continued Houthi siege and the closure of its outlets, amid government warnings that the lives of more than 1.6 million civilians are at risk. The Taiz Military Axis announced, in a statement on Saturday, the killing of 198 Houthis, including leaders, and the wounding of others as a result of 66 air strikes on the group’s military sites and gatherings in the governorate, as part of Operation “Yemen Dawn.” The axis indicated that the raids caused losses to the group's military capabilities, without revealing whether they resulted in the recovery of areas under Houthi control. On Friday, the Houthis claimed control of more than 19 villages south of the city of Taiz, without an immediate comment from government forces regarding those claims. Taiz Governorate is witnessing a division in control between government forces and the Houthis, with the former controlling the governorate center and other areas, while the group has expanded its scope of control over the past weeks in rural and coastal areas, according to Anadolu’s correspondent. Taiz is gaining strategic importance because it connects northern and southern Yemen, in addition to its extension on the Red Sea coast near the Bab al-Mandab Strait, one of the most important international sea lanes. As military operations continued in Taiz, the Yemeni government intensified its efforts with international institutions to pressure the Houthis to lift the siege imposed on the city and secure the arrival of humanitarian aid. On Saturday, Yemeni Foreign Minister Afrah Al-Zuba sent letters to the President of the International Committee of the Red Cross, Mirjana Spolijaric Egger, the International President of Doctors Without Borders, Muhammad Javid, and the Director-General of the International Organization for Migration, Amy Pope, in which she informed them of the seriousness of the humanitarian conditions in Taiz. Al-Zuba warned that the complete closure of the city’s ports threatens the lives of more than 1.6 million civilians, including about 250,000 displaced people. It considered that depriving civilians of food, water, medicine, and fuel and using starvation as a means of war constitutes a grave violation of international law and international humanitarian law. The three organizations called for pressure on the Houthis to lift the siege on Taiz immediately, reopen roads, and ensure safe corridors for the delivery of humanitarian aid and urgent medical supplies. This move comes a day after the Yemeni government called on the United Nations and the UN Security Council to take urgent measures to end the siege of Taiz and hold those responsible for violations against civilians accountable. Since the beginning of last October, the Houthis have tightened their siege on the city, which led to a sharp decline in food, medicine and fuel supplies, leading to the closure of its last outlets, according to the Yemeni government. In Ma'rib Governorate, the media center of the Yemeni Armed Forces announced, on Saturday, that it had confronted Houthi movements and attacks on three fronts in the governorate, as part of Operation \"Yemen Dawn.\" He added that government forces targeted Houthi sites and gatherings and responded to their sources of fire, announcing human and material losses among the group's ranks without specifying their size. The statement did not mention changes in the map of control in the governorate, which is rich in oil and gas, and which has been witnessing renewed battles for months, without either party making decisive progress on the ground, according to Anatolia monitoring. Marib is one of the most prominent fronts of confrontation between government forces and the Houthis, as the former controls the city of Marib, the center of the governorate, and its oil and gas fields, while the group controls a number of rural districts. Since July 2026, Yemen has witnessed a renewed military escalation between government forces and the Houthis, especially in the governorates of Taiz, Lahj, and Ma’rib, which led to the displacement of hundreds of thousands of civilians and the exacerbation of the humanitarian crisis. The escalation ended a period of relative calm that Yemen witnessed following a truce that began in April 2022 under UN auspices. The war in Yemen dates back to the Houthis taking control of the capital, Sanaa, and other governorates in September 2014, before the Saudi-led coalition to support legitimacy in Yemen intervened in March 2015, in support of the internationally recognized Yemeni government. The Houthis control most of the northern and western governorates, while government forces and their allies control most of the southern and eastern governorates, with the conflict over control continuing in several governorates, most notably Taiz and Marib."
+   }
+  }
+ },
+ {
+  "id": "50de9500ae",
+  "title": "الخارجية الأمريكية تهدد بترحيل آلاف اللاجئين الصوماليين من الولايات المتحدة",
+  "label": "سياسة، أمريكا",
+  "cat": "سياسة",
+  "ts": 1797685927000,
+  "s": {
+   "link": "https://www.bbc.com/arabic/articles/c920x0kenndeo?at_medium=RSS&at_campaign=rss",
+   "src": "BBC عربي",
+   "lang": "ar",
+   "ts": 1797685927000,
+   "cat": "سياسة",
+   "country": "أمريكا",
+   "score": 68.67940927777778,
+   "verifiedBy": [
+    "BBC عربي"
+   ],
+   "verifiedAt": 1797686457998,
+   "matches": 1,
+   "world": true,
+   "realImg": "https://ichef.bbci.co.uk/news/1200/branded_arabic/2170/live/269b5810-fba0-11f1-884f-fddda5f6509e.jpg",
+   "realVideo": "",
+   "hasRealMedia": true,
+   "imgLicensed": false,
+   "singleSource": true,
+   "numbersRemoved": [],
+   "ar": {
+    "title": "الخارجية الأمريكية تهدد بترحيل آلاف اللاجئين الصوماليين من الولايات المتحدة",
+    "summary": "قال مساعد وزير الخارجية الأمريكي إن اللاجئين الصوماليين يعتمدون على إعانات الرعاية الاجتماعية الفيدرالية \"بنسبة تفوق نسبتهم بين السكان\"، وإن \"مبالغ كبيرة من عائدات (هذه الإعانات) تُرسل إلى الصومال\".",
+    "body": "قالت وزارة الخارجية الأمريكية إن آلاف اللاجئين الصوماليين المقيمين في الولايات المتحدة، الذين لا يملكون وضع الإقامة الدائمة، قد يتعرضون للترحيل لأن وجودهم \"يترتب عليه تداعيات سلبية خطيرة على السياسة الخارجية\".\nوأصدر وزير الخارجية، ماركو روبيو، القرار يوم الجمعة، ما يمهد الطريق لترحيل اللاجئين الصوماليين الذين سُمح لهم بدخول البلاد بموجب وضع إنساني خاص، لكنهم لم يحصلوا على البطاقة الخضراء التي تمنحهم الإقامة الدائمة.\nوقال ديلان جونسون، مساعد وزير الخارجية للشؤون العامة، إن الصومال يشكل \"تهديداً إرهابياً مستمراً\" للولايات المتحدة، وهو موقف أعربت عنه إدارة ترامب مراراً.\nوقال البيت الأبيض إن القرار يؤثر على أكثر من 4 آلاف و440 مواطناً صومالياً.\nوقالت منظمة غير ربحية تُعنى بشؤون اللاجئين إن الولايات المتحدة أعادت توطين نحو 8600 لاجئ صومالي، منذ أكتوبر/ تشرين الأول 2022، وإن هذه المجموعة لن تتأثر بالقرار.\nويمكن للاجئين الصوماليين التقدم بطلب للحصول على الإقامة الدائمة، بعد مرور عام على وجودهم في الولايات المتحدة.\nوقال جونسون في بيان: \"يستخدم الإرهابيون مناطق في الصومال كملاذات آمنة يخططون منها ويسهّلونها لتنفيذ عملياتهم\"، مضيفاً أن ذلك يشكل تهديداً للأمن القومي.\nوقال إن القرار \"سيسمح لوزارة الأمن الداخلي بالبدء في عمليات ترحيل آلاف المواطنين الصوماليين، الذين لم يندمجوا في المجتمع الأمريكي\".\nوزعم أيضاً أن اللاجئين الصوماليين يعتمدون على إعانات الرعاية الاجتماعية الفيدرالية \"بنسبة تفوق نسبتهم بين السكان\"، وأن \"مبالغ كبيرة من عائدات الاحتيال للحصول على المساعدات العامة، الذي يرتكبه صوماليون في الولايات المتحدة، تُرسل إلى الصومال\".\nوتأتي هذه الخطوة في إطار أحدث إجراءات إدارة ترامب، لتشديد حملتها على مجتمع المهاجرين الصوماليين في الولايات المتحدة.\nوفي يناير/ كانون الثاني، بدأ عناصر وكالة إنفاذ قوانين الهجرة والجمارك الأمريكية (ICE) تكثيف المداهمات التي تستهدف المقيمين في ولاية مينيسوتا، التي يعيش فيها نحو 80 ألف صومالي، وهي أكبر جالية صومالية في البلاد.\nكما ألغت الإدارة وضع الحماية المؤقتة للمواطنين الصوماليين، وهو وضع يحمي حامليه من الترحيل، ويُمنح للأشخاص الذين يُعتقد أنهم سيواجهون خطراً إذا عادوا إلى بلدانهم، بسبب الحروب أو الكوارث الطبيعية أو غيرها من الظروف الاستثنائية.\nووصفت منظمة \"غلوبال ريفيوج\"، وهي منظمة غير ربحية ذات مرجعية دينية تعمل في مجال إعادة توطين اللاجئين، الخطوة التي اتخذها روبيو ووزارة الخارجية الأمريكية بأنها \"قاسية\"، مضيفة أن كل شخص يتأثر بالقرار دخل الولايات المتحدة بعد \"اجتياز أصعب وأشمل إجراءات الفحص الأمني، التي تطبقها الحكومة الفيدرالية على أي مسافر\".\nويُلزم القانون الفيدرالي اللاجئين بالتقدم بطلب للحصول على البطاقة الخضراء، التي تمنحهم الإقامة الدائمة القانونية، بعد مرور عام على وجودهم في الولايات المتحدة. لكن المنظمة قالت إن وكالة خدمات المواطنة والهجرة الأمريكية \"جمّدت إلى حد كبير البت في طلبات الحصول على البطاقة الخضراء، المقدمة من اللاجئين الذين وصلوا حديثاً\".\nوقالت رئيسة منظمة \"غلوبال ريفيوج\"، كريش أومارا فيغناراجاه، في بيان: \"لقد أجرت حكومتنا فحوصاً أمنية لهذه الأُسر، ورحبت بها، وطلبت منها أن تبني حياة هنا\".\nوأضافت: \"لقد التزموا بالقانون وفعلوا كل ما طُلب منهم. وانتظر كثيرون منهم أشهراً للبت في طلبات الحصول على البطاقة الخضراء، التي رفضت وكالة فيدرالية معالجتها، والآن تريد الحكومة نفسها انتزاعهم من منازلهم بسبب تأخير تسببت فيه هي نفسها\".\nوقال البيت الأبيض إنه \"لا يمكن إخضاع المواطنين الصوماليين للفحص والتدقيق الأمنيين على نحو سليم\"، بسبب الظروف الفوضوية في بلدهم.\nوفي ديسمبر/ كانون الأول من العام الماضي، قال ترامب إنه لا يريد وجود الصوماليين في الولايات المتحدة، وإن البلاد \"ستسير في الاتجاه الخاطئ إذا واصلنا استقبال النفايات\".\nاستخدمنا الذكاء الاصطناعي للمساعدة في ترجمة هذا المقال الذي كُتب في الأصل باللغة الإنجليزية. وقد راجع أحد صحفيي بي بي سي هذه الترجمة قبل نشرها. المزيد عن كيفية استخدامنا للذكاء الاصطناعي ."
+   },
+   "en": {
+    "title": "The US State Department threatens to deport thousands of Somali refugees from the United States",
+    "summary": "The US Assistant Secretary of State said that Somali refugees depend on federal welfare benefits “out of proportion to the population,” and that “large amounts of (these benefits) proceeds are sent to Somalia.”",
+    "body": "The US State Department said that thousands of Somali refugees residing in the United States, who do not have permanent resident status, could face deportation because their presence “has serious negative foreign policy implications.” Secretary of State Marco Rubio issued the decision on Friday, paving the way for the deportation of Somali refugees who were allowed into the country under special humanitarian status but did not obtain the green card that grants them permanent residency. Dylan Johnson, Assistant Secretary of State for Public Affairs, said Somalia poses a “continuing terrorist threat” to the United States, a position the Trump administration has repeatedly expressed. The White House said that the decision affects more than 4,440 Somali citizens. A non-profit organization concerned with refugee affairs said that the United States has resettled about 8,600 Somali refugees since October 2022, and that this group will not be affected by the decision. Somali refugees can apply for permanent residency after one year in the United States. “Terrorists use areas in Somalia as safe havens from which they plan and facilitate their operations,” Johnson said in a statement, adding that this constitutes a threat to national security. He said that the decision \"will allow the Department of Homeland Security to begin deporting thousands of Somali citizens who have not integrated into American society.\" He also claimed that Somali refugees depend on federal welfare benefits “out of proportion to the population,” and that “large amounts of the proceeds of public assistance fraud, perpetrated by Somalis in the United States, are sent to Somalia.” This step comes as part of the Trump administration's latest measures to tighten its crackdown on the Somali immigrant community in the United States. In January, US Immigration and Customs Enforcement (ICE) agents began intensifying raids targeting residents of Minnesota, where about 80,000 Somalis live, the largest Somali community in the country. The administration also abolished temporary protected status for Somali citizens, a status that protects its holders from deportation and is granted to people who are believed to be at risk if they return to their countries, due to wars, natural disasters, or other exceptional circumstances. Global Refuge, a religiously based non-profit organization working in the field of refugee resettlement, described the step taken by Rubio and the US State Department as “cruel,” adding that every person affected by the decision entered the United States after “passing the most difficult and comprehensive security screening procedures that the federal government applies to any traveler.” Federal law requires refugees to apply for a green card, which grants them legal permanent residency, after one year in the United States. But the organization said that the US Citizenship and Immigration Services Agency \"has largely frozen the processing of applications for green cards submitted by newly arrived refugees.\" “Our government conducted security checks on these families, welcomed them, and asked them to build a life here,” Global Refuge President Krish Omara Vignarajah said in a statement. She added: \"They adhered to the law and did everything they were asked to do. Many of them waited months for green card applications, which a federal agency refused to process, and now the same government wants to take them from their homes because of a delay it caused itself.\" The White House said that “Somali citizens cannot be subjected to proper security screening and scrutiny,” due to the chaotic conditions in their country. In December last year, Trump said that he did not want Somalis in the United States, and that the country \"will go in the wrong direction if we continue to receive waste.\" We used artificial intelligence to help translate this article, which was originally written in English. This translation was reviewed by a BBC journalist before publication. More about how we use AI."
+   }
+  }
+ },
+ {
+  "id": "f1e6f68e25",
+  "title": "شهيدان بغارة إسرائيلية في جنوب لبنان",
+  "label": "سياسة، إسرائيل",
+  "cat": "سياسة",
+  "ts": 1797686177000,
+  "s": {
+   "link": "https://www.alquds.co.uk/%d8%b4%d9%87%d9%8a%d8%af%d8%a7%d9%86-%d8%a8%d8%ba%d8%a7%d8%b1%d8%a9-%d8%a5%d8%b3%d8%b1%d8%a7%d8%a6%d9%8a%d9%84%d9%8a%d8%a9-%d9%81%d9%8a-%d8%ac%d9%86%d9%88%d8%a8-%d9%84%d8%a8%d9%86%d8%a7%d9%86/",
+   "src": "القدس العربي",
+   "lang": "ar",
+   "ts": 1797686177000,
+   "cat": "سياسة",
+   "country": "إسرائيل",
+   "score": 65.83218705555555,
+   "verifiedBy": [
+    "القدس العربي",
+    "الشرق الأوسط"
+   ],
+   "verifiedAt": 1797686457999,
+   "matches": 2,
+   "world": true,
+   "realImg": "https://www.alquds.co.uk/wp-content/uploads/2026/12/lebanon-damar-man-walking.jpg",
+   "realVideo": "",
+   "hasRealMedia": true,
+   "imgLicensed": false,
+   "singleSource": false,
+   "numbersRemoved": [],
+   "ar": {
+    "title": "شهيدان بغارة إسرائيلية في جنوب لبنان",
+    "summary": "بيروت (لبنان): استشهد شخصان بغارة من مسيرة إسرائيلية في جنوب لبنان، وفق ما أفادت الوكالة الوطنية للإعلام الرسمية السبت، فيما أعلن الجيش الإسرائيلي أنه استهدف عنصرين في حزب الله. وأوردت الوكالة الوطنية للإعلام الرسمية “تمكن فريق من الهيئة الصحية الإسلامية صباح اليوم من سحب جثمانَي شهيدين، جراء غارة شنتها مسيرة إسرائيلية امس مستهدفة سيارة كانا [",
+    "body": "بيروت (لبنان): استشهد شخصان بغارة من مسيرة إسرائيلية في جنوب لبنان، وفق ما أفادت الوكالة الوطنية للإعلام الرسمية السبت، فيما أعلن الجيش الإسرائيلي أنه استهدف عنصرين في حزب الله .\nوأوردت الوكالة الوطنية للإعلام الرسمية “تمكن فريق من الهيئة الصحية الإسلامية صباح اليوم من سحب جثمانَي شهيدين، جراء غارة شنتها مسيرة إسرائيلية امس مستهدفة سيارة كانا فيها على طريق الجرمق – العيشية”.\nمن جهته، قال الجيش الإسرائيلي في بيان إنه أغار على “عنصرين إرهابيين من حزب الله كانا يستقلان دراجة نارية بالقرب من المنطقة الأمنية”.\nوخاضت إسرائيل وحزب الله مواجهتين خلال الأعوام الأخيرة، بدأت الأولى في 2023 على خلفية الحرب في قطاع غزة، والثانية في آذار/مارس 2026 على خلفية الحرب في الشرق الأوسط. ونتيجة الحرب الأخيرة، احتلت الدولة العبرية أجزاء واسعة من جنوب لبنان، حيث أعلنت إقامة “منطقة أمنية”، وتواصل عمليات نسف المنازل والبنى التحتية بذريعة تفكيك البنى العسكرية للحزب.\nوأجرت الحكومة اللبنانية مفاوضات مباشرة مع إسرائيل برعاية أمريكية، أبرم بموجبها البلدان في حزيران/يونيو اتفاق إطار نصّ على نزع سلاح حزب الله وانسحاب الدولة العبرية تدريجيا من الأراضي التي تحتلها في جنوب لبنان، وانتشار الجيش اللبناني بدءا من مناطق “تجريبية”. ولم يحصل الانسحاب الى الآن سوى من بلدة واحدة.\nومطلع تشرين الثاني/نوفمبر، أفادت وزارة الصحة اللبنانية عن مقتل شخص جراء غارة اسرائيلية على دراجة نارية في جنوب لبنان.\nوأعلن الجيش الإسرائيلي الاثنين أنه هاجم مواقع تحت الأرض “تُستخدم لتخزين الوسائل القتالية التابعة لتنظيم حزب الله الإرهابي” في منطقة البقاع بشرق لبنان."
+   },
+   "en": {
+    "title": "Two martyrs in an Israeli raid in southern Lebanon",
+    "summary": "Beirut (Lebanon): Two people were killed in a raid from an Israeli march in southern Lebanon, according to what the official National News Agency reported on Saturday, while the Israeli army announced that it had targeted two members of Hezbollah. The official National News Agency reported, “This morning, a team from the Islamic Health Authority was able to retrieve the bodies of two martyrs, as a result of a raid launched by an Israeli march yesterday, targeting a car that [",
+    "body": "Beirut (Lebanon): Two people were killed in a raid from an Israeli march in southern Lebanon, according to what the official National News Agency reported on Saturday, while the Israeli army announced that it had targeted two members of Hezbollah. The official National News Agency reported, “This morning, a team from the Islamic Health Authority was able to retrieve the bodies of two martyrs, as a result of a raid launched by an Israeli march yesterday, targeting a car they were in on the Al-Jarmak-Al-Aishiya road.” For its part, the Israeli army said in a statement that it raided “two Hezbollah terrorist members who were riding a motorcycle near the security zone.” Israel and Hezbollah have fought two confrontations in recent years, the first began in 2023 against the backdrop of the war in the Gaza Strip, and the second in March 2026 against the backdrop of the war in the Middle East. As a result of the recent war, the Hebrew state occupied large parts of southern Lebanon, where it declared the establishment of a “security zone,” and continues to blow up homes and infrastructure under the pretext of dismantling the party’s military structures. The Lebanese government conducted direct negotiations with Israel under American auspices, according to which the two countries concluded in June a framework agreement that stipulated the disarmament of Hezbollah, the gradual withdrawal of the Hebrew state from the lands it occupies in southern Lebanon, and the deployment of the Lebanese army, starting from “experimental” areas. So far, only one town has withdrawn. In early November, the Lebanese Ministry of Health reported that a person had been killed as a result of an Israeli raid on a motorcycle in southern Lebanon. The Israeli army announced on Monday that it had attacked underground sites “used to store weapons belonging to the Hezbollah terrorist organization” in the Bekaa region in eastern Lebanon."
+   }
+  }
+ },
+ {
+  "id": "b4b9bcc93f",
+  "title": "يقول المدرب بونتينج إن خروج يانسن من الدوري الهندي الممتاز ترك فريق البنجاب كينغز \"في مأزق\".",
+  "label": "رياضة",
+  "cat": "رياضة",
+  "ts": 1797685123000,
+  "s": {
+   "link": "https://www.aljazeera.com/sports/2026/12/19/marco-jansen-indian-premier-league-cricket-ipl-ricky-ponting-punjab-kings?traffic_source=rss",
+   "src": "Al Jazeera English",
+   "lang": "en",
+   "ts": 1797685123000,
+   "cat": "رياضة",
+   "country": "",
+   "score": 47.18807594444444,
+   "verifiedBy": [
+    "Al Jazeera English"
+   ],
+   "verifiedAt": 1797686457999,
+   "matches": 1,
+   "world": false,
+   "realImg": "https://www.aljazeera.com/wp-content/uploads/2026/12/AFP__20250408__39KE9KA__v1__HighRes__CricketIndIplT20PunjabChennai-1797683501_589773-1797683786.jpg?resize=1200%2C630&amp;quality=80",
+   "realVideo": "",
+   "hasRealMedia": true,
+   "imgLicensed": false,
+   "singleSource": true,
+   "numbersRemoved": [],
+   "en": {
+    "title": "Jansen’s IPL exit left Punjab Kings ‘in the lurch’, says coach Ponting",
+    "summary": "South Africa's Jansen announced his decision to quit the IPL late last month despite being retained by Punjab.",
+    "body": "Punjab Kings head coach Ricky Ponting said South African all-rounder Marco Jansen ⁠had ⁠left the franchise “in the lurch” by pulling out of the Indian Premier League (IPL).\nJansen ⁠announced his retirement from the IPL on November 30 despite being retained by Punjab, and opted to forgo his $830,000 contract to balance ⁠his workload, prioritise his mental wellbeing and spend more time at home.\nPunjab, who had retained Jansen for 70 million Indian rupees ($760,000), then signed New Zealand fast bowler Trent Boult for 52 ‌million Indian rupees ($560,000) at the mini auction this month.\n“We needed a new-ball bowler, considering that Marco Jansen left us in the lurch a bit,” former Australia captain Ponting said on Triple M commentary, during the second test between Australia and New Zealand in Adelaide on ⁠Saturday.\nPonting added that while he had not heard from Jansen since his decision to withdraw, the Australian spoke to his manager “a few times”.\n“This is the last year of this IPL cycle. Hence we went for someone like Trent Boult. Sometimes you are just looking to get that one really high-quality year out of a player, and that’s exactly what we needed,” Ponting said.\nJansen was the first of three players to ⁠withdraw from the IPL despite ⁠being retained by their franchises, with Mitchell Marsh and Liam Livingstone opting for lucrative Pakistan Super League (PSL) deals that shook the cricketing world.\nLater, BCCI secretary ‌Devajit Saikia warned that the doors to the IPL and the BCCI would be “ closed forever ” ‌to individuals who had breached their IPL contracts.\n“I know they have all got together as a group with the BCCI. You plan your whole year around it. Most of these guys have pulled out post-retention. The BCCI is probably not happy with where these players are going.”\nThe 2027 season of the IPL, the world’s most lucrative franchise cricket tournament, begins on March 27, with the final to be held on May 30."
+   },
+   "ar": {
+    "title": "يقول المدرب بونتينج إن خروج يانسن من الدوري الهندي الممتاز ترك فريق البنجاب كينغز \"في مأزق\".",
+    "summary": "أعلن الجنوب أفريقي يانسن قراره بالانسحاب من الدوري الهندي الممتاز أواخر الشهر الماضي على الرغم من احتفاظ البنجاب به.",
+    "body": "قال ريكي بونتينج، المدير الفني لفريق بنجاب كينغز، إن لاعب جنوب إفريقيا متعدد المستويات ماركو يانسن قد ترك الامتياز \"في مأزق\" بالانسحاب من الدوري الهندي الممتاز (IPL). أعلن يانسن ⁠ اعتزاله من الدوري الهندي الممتاز في 30 نوفمبر على الرغم من احتفاظه به في ولاية البنجاب، واختار التخلي عن عقده الذي تبلغ قيمته 830 ألف دولار لتحقيق التوازن بين عبء العمل وإعطاء الأولوية لصحته العقلية وقضاء المزيد من الوقت في المنزل. البنجاب، الذي احتفظ بجانسن مقابل 70 مليون روبية هندية (760 ألف دولار)، ثم وقع مع لاعب البولينغ النيوزيلندي السريع ترينت بولت مقابل 52 مليون روبية هندية (560 ألف دولار) في المزاد المصغر هذا الشهر. قال كابتن أستراليا السابق بونتينج في تعليق تريبل إم، خلال الاختبار الثاني بين أستراليا ونيوزيلندا في أديلايد يوم السبت: \"كنا بحاجة إلى لاعب كرة جديد، مع الأخذ في الاعتبار أن ماركو يانسن تركنا في مأزق قليلاً\". وأضاف بونتينج أنه على الرغم من أنه لم يسمع من يانسن منذ قراره بالانسحاب، إلا أن الأسترالي تحدث إلى مدير أعماله \"عدة مرات\". \"هذا هو العام الأخير من دورة IPL هذه. ومن ثم اخترنا شخصًا مثل ترينت بولت. قال بونتينج: \"في بعض الأحيان، تتطلع فقط إلى الحصول على هذا العام عالي الجودة حقًا من اللاعب، وهذا هو بالضبط ما نحتاجه\". كان يانسن أول ثلاثة لاعبين ينسحبون من الدوري الهندي الممتاز على الرغم من احتفاظهم بامتيازاتهم، حيث اختار ميتشل مارش وليام ليفينغستون صفقات مربحة في الدوري الباكستاني الممتاز (PSL) هزت عالم الكريكيت. في وقت لاحق، حذر سكرتير غرفة تجارة وصناعة البحرين ‌ديفاجيت سايكيا من أن أبواب IPL وBCCI ستكون \"مغلقة إلى الأبد\" ‌ أمام الأفراد الذين انتهكوا عقود IPL الخاصة بهم. \"أعلم أنهم اجتمعوا جميعًا كمجموعة مع بنك الاعتماد والتجارة الدولي. أنت تخطط لعامك بأكمله حول هذا الموضوع. لقد انسحب معظم هؤلاء الأشخاص بعد الاحتفاظ بهم. ربما لا يكون بنك الاعتماد والتجارة الدولي سعيدًا بالمكان الذي يتجه إليه هؤلاء اللاعبون.\nيبدأ موسم 2027 من بطولة IPL، وهي بطولة الكريكيت الأكثر ربحًا في العالم، في 27 مارس، على أن تقام المباراة النهائية في 30 مايو."
    }
   }
  }
