@@ -1,121 +1,5 @@
 [
  {
-  "id": "12ea0d39c2",
-  "title": "لماذا يتقاتل العالم على رقائق الذكاء الاصطناعي؟",
-  "label": "تكنولوجيا",
-  "cat": "تكنولوجيا",
-  "ts": 1797679848000,
-  "s": {
-   "link": "https://www.aljazeera.com/economy/2026/12/19/why-is-the-world-fighting-over-ai-chips?traffic_source=rss",
-   "src": "Al Jazeera English",
-   "lang": "en",
-   "ts": 1797679848000,
-   "cat": "تكنولوجيا",
-   "country": "",
-   "score": 44.748646388888886,
-   "verifiedBy": [
-    "Al Jazeera English"
-   ],
-   "verifiedAt": 1797711355025,
-   "matches": 1,
-   "world": false,
-   "realImg": "https://www.aljazeera.com/wp-content/uploads/2026/11/AP26316465392119-1795493874.jpg?resize=1920%2C1440",
-   "realVideo": "",
-   "hasRealMedia": true,
-   "imgLicensed": false,
-   "singleSource": true,
-   "numbersRemoved": [],
-   "en": {
-    "title": "Why is the world fighting over AI chips?",
-    "summary": "Governments are stopping shipments of advanced computer chips at borders.",
-    "body": "An artificial intelligence (AI) computer chip can fit into the palm of your hand, but training a single AI model can take thousands of them.\nWhen United States technology company Meta trained the largest version of its Llama 3.1 model in 2024, it used more than 16,000 AI processing chips manufactured by Nvidia, the world’s most valuable semiconductor company.\nOn December 15, it was revealed that Nvidia had told Chinese customers it was suspending shipments of several of its AI chips, including models that Washington still allowed it to sell to China. The reason for the pause was unclear, but Nvidia has found itself at the centre of a scandal over chip smuggling to China in recent weeks – thrown into the spotlight by allegations that its CEO, Jensen Huang , had an affair with a suspected Chinese spy.\nSo what makes these chips so valuable, and how much control can governments exercise over who gets to use them?\nWhen a chatbot generates a reply, it breaks text into small units called tokens, which can be words or parts of words. To predict which token comes next, the model performs many similar calculations using rows and columns of numbers.\nA computer’s central processing unit (CPU) can perform those calculations, but a graphics processing unit (GPU), originally designed to draw images on a screen, can divide the work among many smaller processing units that operate at the same time. These are advanced AI chips.\nDevelopers use these processors to train AI models, adjusting as they learn from examples. Every time a user asks a trained AI model a question, it requires computing power again to generate an answer. That stage is known as inference.\nFor a company running a chatbot, the cost of answering a single question matters. Even a small saving on each response can add up when millions of people are using the service every day.\nThat gives companies an incentive to design processors specifically for their own services. Google, for example, developed the tensor processing unit (TPU), a chip designed to handle the kinds of calculations used in machine learning.\nThe expanding scale of spending on advanced chips is evident from Nvidia’s accounts. Its data centre business generated $107.6bn in the three months ending in October 2026, up from $51.2bn a year earlier and $30.8bn in the same period in 2024.\nThose figures include sales of networking equipment that connects processors in data centres. They cover only one company’s business.\nAt the moment, no single company can make advanced AI chips all alone.\nConsider Nvidia’s Blackwell GPU. The US company designed it, but Taiwan Semiconductor Manufacturing Company (TSMC) makes the two pieces of silicon that work together as a single processor. Between them, they contain 208 billion transistors, the tiny switches that make digital computing possible.\nChipmakers use extreme ultraviolet (EUV) lithography – a light-based “printing” process with a super-short wavelength- to carve microscopic transistor circuits onto silicon wafers to make these advanced chips. Dutch company ASML is the only company that manufactures these EUV machines commercially.\nThe processors also need a steady flow of data to keep their many computing units busy. South Korea’s Samsung and SK Hynix are among the companies that supply the high-bandwidth memory that makes this possible.\n“There’s not a single region today that can make cutting-edge chips on its own,” Chris Miller, a historian at Tufts University and author of Chip War, said in an interview with the publication Big Think .\nDependence on other countries and regions gives governments influence over what other countries can produce. They can restrict the sale of finished chips as well as the tools needed to make them.\nIn October 2022, Washington imposed restrictions on exports to China of advanced processors and equipment used to manufacture them. It said Beijing might use the technology for military planning, or develop autonomous systems and conduct surveillance"
-   },
-   "ar": {
-    "title": "لماذا يتقاتل العالم على رقائق الذكاء الاصطناعي؟",
-    "summary": "تقوم الحكومات بإيقاف شحنات رقائق الكمبيوتر المتقدمة عند الحدود.",
-    "body": "يمكن لشريحة كمبيوتر تعمل بالذكاء الاصطناعي (AI) أن تتناسب مع راحة يدك، لكن تدريب نموذج واحد للذكاء الاصطناعي قد يستغرق الآلاف منها. عندما قامت شركة التكنولوجيا الأمريكية Meta بتدريب أكبر نسخة من نموذج Llama 3.1 في عام 2024، استخدمت أكثر من 16000 شريحة معالجة تعمل بالذكاء الاصطناعي من تصنيع شركة Nvidia، شركة أشباه الموصلات الأكثر قيمة في العالم. وفي 15 ديسمبر، تم الكشف عن أن إنفيديا أبلغت العملاء الصينيين بأنها ستعلق شحنات العديد من شرائح الذكاء الاصطناعي الخاصة بها، بما في ذلك النماذج التي لا تزال واشنطن تسمح لها ببيعها للصين. لم يكن سبب الإيقاف المؤقت واضحًا، لكن إنفيديا وجدت نفسها في قلب فضيحة تتعلق بتهريب الرقائق إلى الصين في الأسابيع الأخيرة - وقد تم تسليط الضوء عليها من خلال مزاعم بأن رئيسها التنفيذي، جنسن هوانغ، كان على علاقة مع جاسوس صيني مشتبه به. إذن ما الذي يجعل هذه الرقائق ذات قيمة كبيرة، وما مدى السيطرة التي يمكن أن تمارسها الحكومات على من يمكنه استخدامها؟ عندما يقوم برنامج الدردشة الآلي بإنشاء رد، فإنه يقسم النص إلى وحدات صغيرة تسمى الرموز، والتي يمكن أن تكون كلمات أو أجزاء من الكلمات. للتنبؤ بالرمز المميز الذي سيأتي بعد ذلك، يقوم النموذج بإجراء العديد من الحسابات المشابهة باستخدام صفوف وأعمدة من الأرقام. يمكن لوحدة المعالجة المركزية للكمبيوتر (CPU) إجراء تلك الحسابات، لكن وحدة معالجة الرسومات (GPU)، المصممة في الأصل لرسم الصور على الشاشة، يمكنها تقسيم العمل بين العديد من وحدات المعالجة الأصغر التي تعمل في نفس الوقت. هذه هي رقائق الذكاء الاصطناعي المتقدمة. يستخدم المطورون هذه المعالجات لتدريب نماذج الذكاء الاصطناعي، وتعديلها عندما يتعلمون من الأمثلة. في كل مرة يطرح فيها المستخدم سؤالاً على نموذج الذكاء الاصطناعي المُدرب، فإنه يتطلب قوة حاسوبية مرة أخرى لتوليد الإجابة. وتعرف هذه المرحلة بالاستدلال. بالنسبة لشركة تدير برنامج دردشة آلي، فإن تكلفة الإجابة على سؤال واحد مهمة. حتى التوفير البسيط في كل استجابة يمكن أن يزيد عندما يستخدم ملايين الأشخاص الخدمة كل يوم. وهذا يعطي الشركات حافزًا لتصميم المعالجات خصيصًا لخدماتها الخاصة. على سبيل المثال، طورت شركة جوجل وحدة المعالجة الموترية (TPU)، وهي شريحة مصممة للتعامل مع أنواع الحسابات المستخدمة في التعلم الآلي. يتضح الحجم المتزايد للإنفاق على الرقائق المتقدمة من حسابات نفيديا. وحققت أعمال مراكز البيانات الخاصة بها 107.6 مليار دولار في الأشهر الثلاثة المنتهية في أكتوبر 2026، ارتفاعًا من 51.2 مليار دولار في العام السابق و30.8 مليار دولار في نفس الفترة من عام 2024. وتشمل هذه الأرقام مبيعات معدات الشبكات التي تربط المعالجات في مراكز البيانات. وهي تغطي أعمال شركة واحدة فقط. في الوقت الحالي، لا تستطيع أي شركة بمفردها تصنيع شرائح الذكاء الاصطناعي المتقدمة. خذ بعين الاعتبار وحدة معالجة الرسوميات Blackwell من Nvidia. صممته الشركة الأمريكية، لكن شركة تصنيع أشباه الموصلات التايوانية (TSMC) تصنع قطعتي السيليكون اللتين تعملان معًا كمعالج واحد. وتحتوي فيما بينها على 208 مليار ترانزستور، وهي المفاتيح الصغيرة التي تجعل الحوسبة الرقمية ممكنة. يستخدم صانعو الرقائق الطباعة الحجرية فوق البنفسجية القصوى (EUV) - وهي عملية \"طباعة\" تعتمد على الضوء وطول موجي قصير للغاية - لنحت دوائر ترانزستور مجهرية على رقائق السيليكون لصنع هذه الرقائق المتقدمة. الشركة الهولندية ASML هي الشركة الوحيدة التي تصنع آلات الأشعة فوق البنفسجية هذه تجاريًا. تحتاج المعالجات أيضًا إلى تدفق مستمر للبيانات لإبقاء وحدات الحوسبة العديدة الخاصة بها مشغولة. تعد شركتا Samsung وSK Hynix من كوريا الجنوبية من بين الشركات التي توفر الذاكرة ذات النطاق الترددي العالي التي تجعل ذلك ممكنًا. قال كريس ميلر، المؤرخ في جامعة تافتس ومؤلف كتاب حرب الرقائق، في مقابلة مع مجلة Big Think: \"لا توجد منطقة واحدة اليوم يمكنها أن تصنع الرقائق المتطورة بمفردها\". إن الاعتماد على البلدان والمناطق الأخرى يمنح الحكومات نفوذاً على ما يمكن أن تنتجه البلدان الأخرى. يمكنهم تقييد بيع الرقائق الجاهزة وكذلك الأدوات اللازمة لتصنيعها. وفي أكتوبر 2022، فرضت واشنطن قيودا على الصادرات إلى الصين من المعالجات المتقدمة والمعدات المستخدمة في تصنيعها. وقالت إن بكين قد تستخدم هذه التكنولوجيا للتخطيط العسكري، أو تطوير أنظمة مستقلة وإجراء المراقبة"
-   }
-  }
- },
- {
-  "id": "5af5732206",
-  "title": "مقتل 7 جنود روس في حريق بمستشفى عسكري",
-  "label": "صحة",
-  "cat": "صحة",
-  "ts": 1797685981000,
-  "s": {
-   "link": "https://aawsat.com/node/5354540",
-   "src": "الشرق الأوسط",
-   "lang": "ar",
-   "ts": 1797685981000,
-   "cat": "صحة",
-   "country": "",
-   "score": 58.843006555555554,
-   "verifiedBy": [
-    "الشرق الأوسط"
-   ],
-   "verifiedAt": 1797687880577,
-   "matches": 1,
-   "world": false,
-   "realImg": "https://static.srpcdigital.com/styles/1200x600/public/2026-12/1918020.jpeg.webp?VersionId=ZIS1RjF4KAN7Wk48nDtErWbDyX_d3Pdd",
-   "realVideo": "",
-   "hasRealMedia": true,
-   "imgLicensed": false,
-   "singleSource": true,
-   "numbersRemoved": [],
-   "ar": {
-    "title": "مقتل 7 جنود روس في حريق بمستشفى عسكري",
-    "summary": "لقي سبعة جنود روس حتفهم، اليوم (السبت)، في حريق اندلع في مستشفى عسكري في مدينة فولغوغراد، وفق ما أفاد متحدث باسم الجيش وسائل إعلام رسمية.",
-    "body": "لقي سبعة جنود روس حتفهم، اليوم (السبت)، في حريق اندلع في مستشفى عسكري في مدينة فولغوغراد، وفق ما أفاد متحدث باسم الجيش وسائل إعلام رسمية.\nوقالت قيادة المنطقة العسكرية الجنوبية، في بيان أوردته وكالة «تاس»، إن الحريق اندلع خلال الليل جراء «تماس كهربائي» في جناح عزل خشبي مخصص للمصابين بالسل. وأضاف البيان: «لقي سبعة جنود متعاقدين كانوا في جناح العزل بالمستشفى حتفهم جراء الحريق»."
-   },
-   "en": {
-    "title": "7 Russian soldiers were killed in a fire in a military hospital",
-    "summary": "Seven Russian soldiers were killed today (Saturday) in a fire that broke out in a military hospital in the city of Volgograd, according to what an army spokesman told official media.",
-    "body": "Seven Russian soldiers were killed today (Saturday) in a fire that broke out in a military hospital in the city of Volgograd, according to what an army spokesman told official media. The Southern Military District Command said, in a statement reported by TASS, that the fire broke out during the night as a result of an “electrical short circuit” in a wooden isolation ward designated for people infected with tuberculosis. The statement added: “Seven contract soldiers who were in the isolation ward of the hospital died as a result of the fire.”"
-   }
-  }
- },
- {
-  "id": "38548b13ad",
-  "title": "أزمة سلامة الغذاء في الهند: تهديد متزايد للصحة العامة",
-  "label": "صحة، الهند",
-  "cat": "صحة",
-  "ts": 1797678000000,
-  "s": {
-   "link": "https://www.aljazeera.com/video/101-east/2026/12/19/indias-food-safety-crisis-a-growing-threat-to-public-health?traffic_source=rss",
-   "src": "Al Jazeera English",
-   "lang": "en",
-   "ts": 1797678000000,
-   "cat": "صحة",
-   "country": "الهند",
-   "score": 57.55139727777778,
-   "verifiedBy": [
-    "Al Jazeera English"
-   ],
-   "verifiedAt": 1797688558798,
-   "matches": 1,
-   "world": true,
-   "realImg": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1797592732.jpg?resize=1920%2C1080&amp;quality=80",
-   "realVideo": "",
-   "hasRealMedia": true,
-   "imgLicensed": false,
-   "singleSource": true,
-   "numbersRemoved": [
-    "101"
-   ],
-   "en": {
-    "title": "India’s food safety crisis: A growing threat to public health",
-    "summary": "From toxic chemicals to unhygienic kitchens, East investigates India's food safety crisis",
-    "body": "From toxic chemicals to unhygienic kitchens, 101 East investigates India’s food safety crisis.\nBut what consumers are eating could be making them sick – with contaminated kitchens, factories and supply chains.\nThe country is now undergoing an unprecedented food safety crackdown, with raids exposing poor hygiene and toxic chemicals destined for mass consumption."
-   },
-   "ar": {
-    "title": "أزمة سلامة الغذاء في الهند: تهديد متزايد للصحة العامة",
-    "summary": "من المواد الكيميائية السامة إلى المطابخ غير الصحية، يحقق إيست في أزمة سلامة الغذاء في الهند",
-    "body": "من المواد الكيميائية السامة إلى المطابخ غير الصحية، يحقق موقع 101 إيست في أزمة سلامة الغذاء في الهند. لكن ما يأكله المستهلكون يمكن أن يصيبهم بالمرض، بسبب تلوث المطابخ والمصانع وسلاسل التوريد. وتشهد البلاد الآن حملة غير مسبوقة بشأن سلامة الأغذية، حيث كشفت المداهمات عن سوء النظافة والمواد الكيميائية السامة المخصصة للاستهلاك الشامل."
-   }
-  }
- },
- {
   "id": "fe8b18dba2",
   "title": "منظمة \"برو أزول\" تحذر من سحب الحماية من اللاجئين السوريين في ألمانيا",
   "label": "عربي، ألمانيا",
@@ -208,11 +92,11 @@
    "ts": 1797682488000,
    "cat": "فن",
    "country": "الصين",
-   "score": 33.578901222222214,
+   "score": 33.210361500000005,
    "verifiedBy": [
     "الشرق الأوسط"
    ],
-   "verifiedAt": 1797722456011,
+   "verifiedAt": 1797723058238,
    "matches": 1,
    "world": true,
    "realImg": "https://static.srpcdigital.com/styles/1200x600/public/2026-12/1917954.jpeg.webp?VersionId=jF8kdmf243q7ZVAdHmDuAWzjrHKrc2_R",
@@ -784,12 +668,12 @@
    "ts": 1797688337000,
    "cat": "صحة",
    "country": "",
-   "score": 41.15329011111111,
+   "score": 40.78475038888889,
    "verifiedBy": [
     "France 24 English",
     "Euronews"
    ],
-   "verifiedAt": 1797722456010,
+   "verifiedAt": 1797723058237,
    "matches": 3,
    "world": false,
    "realImg": "",
@@ -1177,11 +1061,11 @@
    "ts": 1797689010000,
    "cat": "صحة",
    "country": "",
-   "score": 41.56456788888889,
+   "score": 41.196028166666665,
    "verifiedBy": [
     "France 24 English"
    ],
-   "verifiedAt": 1797722456010,
+   "verifiedAt": 1797723058237,
    "matches": 1,
    "world": false,
    "realImg": "",
@@ -1292,11 +1176,11 @@
    "ts": 1797708093000,
    "cat": "سياسة",
    "country": "فرنسا",
-   "score": 60.22640122222222,
+   "score": 59.8578615,
    "verifiedBy": [
     "NYT World"
    ],
-   "verifiedAt": 1797722456009,
+   "verifiedAt": 1797723058236,
    "matches": 1,
    "world": true,
    "realImg": "",
@@ -1795,11 +1679,11 @@
    "ts": 1797691273000,
    "cat": "عالمي",
    "country": "",
-   "score": 60.947512333333336,
+   "score": 60.57897261111111,
    "verifiedBy": [
     "سكاي نيوز عربية"
    ],
-   "verifiedAt": 1797722456009,
+   "verifiedAt": 1797723058236,
    "matches": 1,
    "world": false,
    "realImg": "https://www.skynewsarabia.com/images/v1/2026/12/19/1912358/1200/630/1-1912358.jpg",
@@ -2494,11 +2378,11 @@
    "ts": 1797694219000,
    "cat": "فن",
    "country": "",
-   "score": 40.74784566666666,
+   "score": 40.37930594444444,
    "verifiedBy": [
     "الشرق الأوسط"
    ],
-   "verifiedAt": 1797722456010,
+   "verifiedAt": 1797723058237,
    "matches": 1,
    "world": false,
    "realImg": "https://static.srpcdigital.com/styles/1200x600/public/2026-12/1918203.jpeg.webp?VersionId=FkIImFPNxAgDsKt5P.xClYQi0EleUqIP",
@@ -2572,12 +2456,12 @@
    "ts": 1797715033000,
    "cat": "عربي",
    "country": "إسرائيل",
-   "score": 55.46751233333333,
+   "score": 55.09897261111111,
    "verifiedBy": [
     "القدس العربي",
     "الأناضول"
    ],
-   "verifiedAt": 1797722456010,
+   "verifiedAt": 1797723058236,
    "matches": 2,
    "world": true,
    "realImg": "https://www.alquds.co.uk/wp-content/uploads/2026/12/4ipj-14.jpg",
@@ -2611,11 +2495,11 @@
    "ts": 1797694259000,
    "cat": "فن",
    "country": "",
-   "score": 40.77229011111111,
+   "score": 40.40375038888889,
    "verifiedBy": [
     "الشرق الأوسط"
    ],
-   "verifiedAt": 1797722456010,
+   "verifiedAt": 1797723058237,
    "matches": 1,
    "world": false,
    "realImg": "https://static.srpcdigital.com/styles/1200x600/public/2026-12/1918076.jpeg.webp?VersionId=sBF5a90snq1x2Vz.7yXi8rzFHWRCgjex",
@@ -2807,11 +2691,11 @@
    "ts": 1797694849000,
    "cat": "فن",
    "country": "",
-   "score": 41.13284566666667,
+   "score": 40.764305944444445,
    "verifiedBy": [
     "الشرق الأوسط"
    ],
-   "verifiedAt": 1797722456010,
+   "verifiedAt": 1797723058237,
    "matches": 1,
    "world": false,
    "realImg": "https://static.srpcdigital.com/styles/1200x600/public/2026-12/1918279.jpeg.webp?VersionId=M2b8.bbb2VatIvU1kRuDbs8A2e5jbX3V",
@@ -2845,13 +2729,13 @@
    "ts": 1797693570000,
    "cat": "سياسة",
    "country": "إسرائيل",
-   "score": 70.35123455555555,
+   "score": 69.98269483333334,
    "verifiedBy": [
     "Egypt Independent",
     "France 24 English",
     "Al Jazeera English"
    ],
-   "verifiedAt": 1797722456009,
+   "verifiedAt": 1797723058236,
    "matches": 3,
    "world": true,
    "realImg": "https://amayei.nyc3.digitaloceanspaces.com/2026/12/2026-12-19t121718z-1040867532-rc20bpahkhmu-rtrmadp-3-syria-security-israel-un-nepal_jpg.jpg",
@@ -3662,12 +3546,12 @@
   "title": "تنفيذ حكم الإعدام بحق منفذين هجوم كنيسة الكرك بالأردن اليوم",
   "label": "سياسة، الأردن",
   "cat": "سياسة",
-  "ts": 1797722451577,
+  "ts": 1797723054452,
   "s": {
    "link": "https://www.youm7.com/story/2026/12/19/تنفيذ-حكم-الإعدام-بحق-منفذين-هجوم-كنيسة-الكرك-بالأردن-اليوم/7661264",
    "src": "اليوم السابع",
    "lang": "ar",
-   "ts": 1797722451577,
+   "ts": 1797723054452,
    "cat": "سياسة",
    "country": "الأردن",
    "score": 65,
@@ -3675,7 +3559,7 @@
     "اليوم السابع",
     "الرؤية عمان"
    ],
-   "verifiedAt": 1797722456009,
+   "verifiedAt": 1797723058236,
    "matches": 2,
    "world": true,
    "realImg": "https://img.youm7.com/xlarge/202610230943514351_37.jpg",
@@ -3907,11 +3791,11 @@
    "ts": 1797700775000,
    "cat": "اقتصاد",
    "country": "السعودية",
-   "score": 56.75429011111111,
+   "score": 56.38575038888889,
    "verifiedBy": [
     "Al Jazeera English"
    ],
-   "verifiedAt": 1797722456009,
+   "verifiedAt": 1797723058236,
    "matches": 2,
    "world": true,
    "realImg": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1797700703.jpg?resize=1920%2C1080&amp;quality=80",
@@ -3987,11 +3871,11 @@
    "ts": 1797704273000,
    "cat": "سياسة",
    "country": "روسيا",
-   "score": 57.89195677777778,
+   "score": 57.523417055555555,
    "verifiedBy": [
     "NYT World"
    ],
-   "verifiedAt": 1797722456009,
+   "verifiedAt": 1797723058236,
    "matches": 1,
    "world": true,
    "realImg": "",
@@ -4103,11 +3987,11 @@
    "ts": 1797700944000,
    "cat": "اقتصاد",
    "country": "",
-   "score": 56.85756788888889,
+   "score": 56.489028166666664,
    "verifiedBy": [
     "Al Jazeera English"
    ],
-   "verifiedAt": 1797722456009,
+   "verifiedAt": 1797723058236,
    "matches": 1,
    "world": false,
    "realImg": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1797700858.jpg?resize=1200%2C675",
@@ -4141,11 +4025,11 @@
    "ts": 1797702296000,
    "cat": "اقتصاد",
    "country": "روسيا",
-   "score": 56.68379011111111,
+   "score": 56.315250388888884,
    "verifiedBy": [
     "BBC عربي"
    ],
-   "verifiedAt": 1797722456009,
+   "verifiedAt": 1797723058236,
    "matches": 1,
    "world": true,
    "realImg": "https://ichef.bbci.co.uk/news/1200/branded_arabic/0da7/live/b6d4dbf0-fbbd-11f1-9370-d5018922a27d.jpg",
@@ -5425,12 +5309,12 @@
   "title": "نتنياهو يتوعد: سنواصل الاحتجاجات حتى إسقاط حكومة آيزنكوت",
   "label": "سياسة، إسرائيل",
   "cat": "سياسة",
-  "ts": 1797722451577,
+  "ts": 1797723054452,
   "s": {
    "link": "https://www.youm7.com/story/2026/12/19/نتنياهو-يتوعد-سنواصل-الاحتجاجات-حتى-إسقاط-حكومة-آيزنكوت/7661537",
    "src": "اليوم السابع",
    "lang": "ar",
-   "ts": 1797722451577,
+   "ts": 1797723054452,
    "cat": "سياسة",
    "country": "إسرائيل",
    "score": 65,
@@ -5440,7 +5324,7 @@
     "عربي21",
     "الأناضول"
    ],
-   "verifiedAt": 1797722456009,
+   "verifiedAt": 1797723058236,
    "matches": 4,
    "world": true,
    "realImg": "https://img.youm7.com/xlarge/20260626090837837_429.jpg",
@@ -5474,19 +5358,18 @@
    "ts": 1797708243000,
    "cat": "رياضة",
    "country": "تونس",
-   "score": 52.31806788888889,
+   "score": 51.94952816666667,
    "verifiedBy": [
-    "الأناضول",
-    "الشرق الأوسط"
+    "الأناضول"
    ],
-   "verifiedAt": 1797722456010,
-   "matches": 2,
+   "verifiedAt": 1797723058237,
+   "matches": 1,
    "world": true,
    "realImg": "https://web-cdnprod.aa.com.tr/uploads/Contents/2026/12/19/thumbs_b_c_2147cdb083b0a2e11b07dd6bfe06870e.jpg",
    "realVideo": "",
    "hasRealMedia": true,
    "imgLicensed": false,
-   "singleSource": false,
+   "singleSource": true,
    "numbersRemoved": [],
    "ar": {
     "title": "قدم.. الزمالك يعزز صدارته بأبطال إفريقيا بثلاثية أمام يانغ أفريكانز",
@@ -6258,11 +6141,11 @@
    "ts": 1797711529000,
    "cat": "عربي",
    "country": "الأردن",
-   "score": 55.326178999999996,
+   "score": 54.95763927777778,
    "verifiedBy": [
     "سكاي نيوز عربية"
    ],
-   "verifiedAt": 1797722456010,
+   "verifiedAt": 1797723058236,
    "matches": 1,
    "world": true,
    "realImg": "https://www.skynewsarabia.com/images/v1/2026/11/16/1905051/1200/630/1-1905051.jpeg",
@@ -6849,12 +6732,12 @@
    "ts": 1797712792000,
    "cat": "فن",
    "country": "",
-   "score": 71.09801233333333,
+   "score": 70.7294726111111,
    "verifiedBy": [
     "CNN عربي",
     "القدس العربي دولي"
    ],
-   "verifiedAt": 1797722456009,
+   "verifiedAt": 1797723058236,
    "matches": 2,
    "world": false,
    "realImg": "https://cnn-arabic-images.cnn.io/cloudinary/image/upload/w_1920,h_1008,c_fill,q_auto,g_center/t_cnnarabic_watermark_logo_v5/cnnarabic/2026/12/20/images/353165.jpg",
@@ -6888,11 +6771,11 @@
    "ts": 1797709560000,
    "cat": "سياسة",
    "country": "ألمانيا",
-   "score": 59.122901222222225,
+   "score": 58.7543615,
    "verifiedBy": [
     "DW عربية"
    ],
-   "verifiedAt": 1797722456009,
+   "verifiedAt": 1797723058236,
    "matches": 1,
    "world": true,
    "realImg": "",
@@ -6926,11 +6809,11 @@
    "ts": 1797712697000,
    "cat": "عالمي",
    "country": "",
-   "score": 58.039956777777775,
+   "score": 57.67141705555555,
    "verifiedBy": [
     "BBC World"
    ],
-   "verifiedAt": 1797722456009,
+   "verifiedAt": 1797723058236,
    "matches": 1,
    "world": false,
    "realImg": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/7db4/live/870e45c0-fbe8-11f1-a108-ebdb8a0af33b.jpg",
@@ -7040,11 +6923,11 @@
    "ts": 1797712905000,
    "cat": "عربي",
    "country": "إيران",
-   "score": 54.16706788888889,
+   "score": 53.798528166666664,
    "verifiedBy": [
     "فرانس 24 عربي"
    ],
-   "verifiedAt": 1797722456010,
+   "verifiedAt": 1797723058236,
    "matches": 1,
    "world": true,
    "realImg": "",
@@ -7196,11 +7079,11 @@
    "ts": 1797668160000,
    "cat": "تكنولوجيا",
    "country": "ألمانيا",
-   "score": 27.82290122222222,
+   "score": 27.454361499999997,
    "verifiedBy": [
     "DW عربية"
    ],
-   "verifiedAt": 1797722456011,
+   "verifiedAt": 1797723058238,
    "matches": 1,
    "world": true,
    "realImg": "",
@@ -7234,12 +7117,12 @@
    "ts": 1797714233000,
    "cat": "عربي",
    "country": "السعودية",
-   "score": 54.978623444444445,
+   "score": 54.61008372222222,
    "verifiedBy": [
     "عربي21",
     "الأناضول"
    ],
-   "verifiedAt": 1797722456010,
+   "verifiedAt": 1797723058236,
    "matches": 2,
    "world": true,
    "realImg": "",
@@ -7350,11 +7233,11 @@
    "ts": 1797713536000,
    "cat": "اقتصاد",
    "country": "إسرائيل",
-   "score": 64.552679,
+   "score": 64.18413927777777,
    "verifiedBy": [
     "Al Jazeera English"
    ],
-   "verifiedAt": 1797722456009,
+   "verifiedAt": 1797723058236,
    "matches": 1,
    "world": true,
    "realImg": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1797713529.jpg?resize=1920%2C1080&amp;quality=80",
@@ -7467,11 +7350,11 @@
    "ts": 1797715064000,
    "cat": "سياسة",
    "country": "السودان",
-   "score": 63.486456777777775,
+   "score": 63.11791705555555,
    "verifiedBy": [
     "France 24 English"
    ],
-   "verifiedAt": 1797722456009,
+   "verifiedAt": 1797723058236,
    "matches": 1,
    "world": true,
    "realImg": "",
@@ -7538,12 +7421,12 @@
   "title": "إجلاء رئيس الكنيست الإسرائيلى من منزله بعد قيام متظاهرين بحصاره",
   "label": "عربي، إسرائيل",
   "cat": "عربي",
-  "ts": 1797722451577,
+  "ts": 1797723054452,
   "s": {
    "link": "https://www.youm7.com/story/2026/12/19/إجلاء-رئيس-الكنيست-الإسرائيلى-من-منزله-بعد-قيام-متظاهرين-بحصاره/7661305",
    "src": "اليوم السابع",
    "lang": "ar",
-   "ts": 1797722451577,
+   "ts": 1797723054452,
    "cat": "عربي",
    "country": "إسرائيل",
    "score": 59,
@@ -7551,7 +7434,7 @@
     "اليوم السابع",
     "الأناضول"
    ],
-   "verifiedAt": 1797722456009,
+   "verifiedAt": 1797723058236,
    "matches": 2,
    "world": true,
    "realImg": "https://img.youm7.com/xlarge/202610210825202520_37.jpg",
@@ -7624,12 +7507,12 @@
    "ts": 1797715745000,
    "cat": "سياسة",
    "country": "إسرائيل",
-   "score": 61.902623444444444,
+   "score": 61.53408372222222,
    "verifiedBy": [
     "القدس العربي دولي",
     "القدس العربي"
    ],
-   "verifiedAt": 1797722456009,
+   "verifiedAt": 1797723058236,
    "matches": 2,
    "world": true,
    "realImg": "https://cdn.alquds.com/uploads/1f1cbcd38563752d162ce66f9b923340.jpg",
@@ -7663,12 +7546,12 @@
    "ts": 1797715595000,
    "cat": "اقتصاد",
    "country": "فرنسا",
-   "score": 61.810956777777776,
+   "score": 61.44241705555555,
    "verifiedBy": [
     "فرانس 24 عربي",
     "القدس العربي دولي"
    ],
-   "verifiedAt": 1797722456009,
+   "verifiedAt": 1797723058236,
    "matches": 2,
    "world": true,
    "realImg": "",
@@ -7702,11 +7585,11 @@
    "ts": 1797715322000,
    "cat": "سياسة",
    "country": "روسيا",
-   "score": 61.644123444444446,
+   "score": 61.27558372222222,
    "verifiedBy": [
     "فرانس 24 عربي"
    ],
-   "verifiedAt": 1797722456009,
+   "verifiedAt": 1797723058236,
    "matches": 1,
    "world": true,
    "realImg": "",
@@ -7740,11 +7623,11 @@
    "ts": 1797714662000,
    "cat": "سياسة",
    "country": "إسرائيل",
-   "score": 63.80754233333333,
+   "score": 60.87225038888889,
    "verifiedBy": [
     "فرانس 24 عربي"
    ],
-   "verifiedAt": 1797718254924,
+   "verifiedAt": 1797723058236,
    "matches": 1,
    "world": true,
    "realImg": "",
@@ -7778,12 +7661,12 @@
    "ts": 1797678082000,
    "cat": "سياسة",
    "country": "أمريكا",
-   "score": 60.886345666666664,
+   "score": 60.51780594444444,
    "verifiedBy": [
     "Egypt Independent",
     "DW English"
    ],
-   "verifiedAt": 1797722456009,
+   "verifiedAt": 1797723058236,
    "matches": 2,
    "world": true,
    "realImg": "https://amayei.nyc3.digitaloceanspaces.com/2026/12/gettyimages-50839559_jpg.jpg",
@@ -7817,12 +7700,12 @@
    "ts": 1797717398000,
    "cat": "عالمي",
    "country": "",
-   "score": 76.91279011111111,
+   "score": 76.54425038888888,
    "verifiedBy": [
     "سكاي نيوز عربية",
     "الشرق الأوسط"
    ],
-   "verifiedAt": 1797722456009,
+   "verifiedAt": 1797723058236,
    "matches": 2,
    "world": false,
    "realImg": "https://www.skynewsarabia.com/images/v1/2026/12/20/1912395/1200/630/1-1912395.jpg",
@@ -8018,12 +7901,12 @@
    "ts": 1797718386000,
    "cat": "سياسة",
    "country": "الأردن",
-   "score": 63.516567888888886,
+   "score": 63.14802816666666,
    "verifiedBy": [
     "عربي21",
     "BBC عربي"
    ],
-   "verifiedAt": 1797722456009,
+   "verifiedAt": 1797723058236,
    "matches": 2,
    "world": true,
    "realImg": "",
@@ -8178,11 +8061,11 @@
    "ts": 1797718296000,
    "cat": "رياضة",
    "country": "",
-   "score": 45.46156788888889,
+   "score": 45.09302816666667,
    "verifiedBy": [
     "Al Jazeera English"
    ],
-   "verifiedAt": 1797722456010,
+   "verifiedAt": 1797723058237,
    "matches": 1,
    "world": false,
    "realImg": "https://www.aljazeera.com/wp-content/uploads/2026/12/2026-12-13T143253Z_38712325_UP1EMCD14ERDK_RTRMADP_3_SOCCER-ENGLAND-ARS-BOU-1797714983.jpg?resize=1920%2C1440",
@@ -8297,13 +8180,13 @@
    "ts": 1797720477000,
    "cat": "اقتصاد",
    "country": "أمريكا",
-   "score": 67.79440122222222,
+   "score": 67.4258615,
    "verifiedBy": [
     "BBC عربي",
     "الرؤية عمان",
     "سكاي نيوز عربية"
    ],
-   "verifiedAt": 1797722456009,
+   "verifiedAt": 1797723058236,
    "matches": 3,
    "world": true,
    "realImg": "https://ichef.bbci.co.uk/news/1200/branded_arabic/1f24/live/26393c40-fbdf-11f1-8a11-ef5424b11305.jpg",
@@ -8337,11 +8220,11 @@
    "ts": 1797720120000,
    "cat": "سياسة",
    "country": "ألمانيا",
-   "score": 65.57623455555556,
+   "score": 65.20769483333333,
    "verifiedBy": [
     "DW عربية"
    ],
-   "verifiedAt": 1797722456009,
+   "verifiedAt": 1797723058236,
    "matches": 2,
    "world": true,
    "realImg": "",
@@ -8413,12 +8296,12 @@
    "ts": 1797721330000,
    "cat": "سياسة",
    "country": "",
-   "score": 65.315679,
+   "score": 64.94713927777778,
    "verifiedBy": [
     "القدس العربي دولي",
     "الأناضول"
    ],
-   "verifiedAt": 1797722456009,
+   "verifiedAt": 1797723058236,
    "matches": 2,
    "world": false,
    "realImg": "https://cdn.alquds.com/uploads/f56deb98f345df5374e3f05d3d0a3397.jpg",
@@ -8455,11 +8338,11 @@
    "ts": 1797711454000,
    "cat": "سياسة",
    "country": "إسرائيل",
-   "score": 61.28034566666667,
+   "score": 60.911805944444446,
    "verifiedBy": [
     "France 24 English"
    ],
-   "verifiedAt": 1797722456009,
+   "verifiedAt": 1797723058236,
    "matches": 1,
    "world": true,
    "realImg": "",
@@ -8493,12 +8376,12 @@
    "ts": 1797721018000,
    "cat": "عالمي",
    "country": "",
-   "score": 59.12501233333333,
+   "score": 58.756472611111114,
    "verifiedBy": [
     "القدس العربي دولي",
     "الشرق الأوسط"
    ],
-   "verifiedAt": 1797722456009,
+   "verifiedAt": 1797723058236,
    "matches": 2,
    "world": false,
    "realImg": "https://cdn.alquds.com/uploads/19c7e7411a75cc555da6e98de1592567.jpg",
@@ -8593,6 +8476,121 @@
     "title": "The execution of those convicted of the Karak Church attack and their families disown the bodies",
     "summary": "In the early hours of Sunday morning, a Jordanian source announced the execution of a number of convicts, including the perpetrators of the attack on the Karak Church last October.",
     "body": "In the early hours of Sunday morning, a Jordanian source announced the execution of a number of convicts, including the perpetrators of the attack on the Karak Church last October. The source stated, \"The competent authorities will undertake the burial of the bodies of terrorists who were executed after their relatives disavowed them.\" He added that \"burial procedures will be carried out by the competent authorities, in accordance with the laws,\" while \"it will not be allowed to hold funeral ceremonies or open funeral homes for them.\" Earlier on Saturday, Amer Al-Halsa, a lawyer for the victims of the attack that targeted the Hamoud Church in Karak Governorate, southern Jordan, revealed that the authorities will implement, on Saturday night, the death sentences issued against the three convicts in the incident, in addition to those convicted in terrorist cases that targeted citizens and members of the security services in different regions of the Kingdom. The authorities said that the attack, which took place in Karak Governorate, resulted in the death of 9 people. Witnesses reported that gunmen opened fire for several minutes during a funeral ceremony in a Greek Orthodox church in the village of Hamoud on October 23. The authorities described the incident as a “terrorist act carried out by extremists,” warning that they would not tolerate such violence. The men were convicted of crimes that included carrying out terrorist acts that claimed the lives of people, possessing weapons and ammunition for terrorist purposes, and promoting the ideas of a terrorist group. Jordanian King Abdullah II called for a firm response following the attack, stressing that terrorists will not be allowed to threaten his country's unity and security. Days after the incident, Jordan announced that it had launched air strikes in southern Syria, resulting in the killing of more than 20 Islamic State militants, after concluding that the perpetrators of the attack on the church had ties to terrorist groups based in this region. Jordan later acknowledged that its raids in Syria resulted in the killing of civilians, and the two countries agreed to form a joint security committee to review the incident and its repercussions."
+   }
+  }
+ },
+ {
+  "id": "0157e4ac34",
+  "title": "عندما يصبح الجمهور جزءًا من القصة: الواقع الافتراضي ومستقبل المسرح الغامر (1-2)",
+  "label": "فن",
+  "cat": "فن",
+  "ts": 1797723000000,
+  "s": {
+   "link": "https://egyptian-gazette.com/op-ed/when-the-audience-becomes-part-of-the-story-virtual-reality-and-the-future-of-immersive-theatre-1-2/",
+   "src": "Egyptian Gazette",
+   "lang": "en",
+   "ts": 1797723000000,
+   "cat": "فن",
+   "country": "",
+   "score": 77.96769483333333,
+   "verifiedBy": [
+    "Egyptian Gazette",
+    "NYT World"
+   ],
+   "verifiedAt": 1797723058236,
+   "matches": 2,
+   "world": false,
+   "realImg": "https://egyptian-gazette.com/wp-content/uploads/2026/12/Professor-Mahmoud.webp",
+   "realVideo": "",
+   "hasRealMedia": true,
+   "imgLicensed": false,
+   "singleSource": false,
+   "numbersRemoved": [],
+   "en": {
+    "title": "When the audience becomes part of the story: Virtual reality and the future of immersive theatre (1-2)",
+    "summary": "By Mahmoud Kamel Theatre has always been an art based on imagination. For many centuries, audiences have sat in front of a stage and watched actors present stories through words, movement, music, lighting and scenery. But what happens when the audience is no longer only watching the story? What happens when spectators become participants, enter [",
+    "body": "Theatre has always been an art based on imagination. For many centuries, audiences have sat in front of a stage and watched actors present stories through words, movement, music, lighting and scenery. But what happens when the audience is no longer only watching the story? What happens when spectators become participants, enter the dramatic world themselves and experience events from inside rather than watching them from a distance?\nThis is one of the interesting questions that have appeared with the growing relationship between theatre and digital technology. In his book AI, AR, and VR in Theatre and Performance, Shane Pike discusses this change through the work of CREW, a Belgian company that has spent many years experimenting with virtual reality and immersive performance.\nCREW was founded in 1990 by Eric Joris. It brings together artists, performers, researchers, programmers, designers and technology specialists. The company’s work combines art, science and technology, and explores new ways of changing the audience’s experience of theatre. Joris believes that technology should not only be used to decorate the stage or provide attractive visual effects. It should help create new kinds of human experience.\nIn traditional theatre, the audience usually remains outside the dramatic action. Spectators watch the characters, follow the story and react emotionally or intellectually to what happens on stage. Immersive theatre changes this relationship.\nInstead of remaining passive observers, audience members are invited to enter the dramatic environment, explore its spaces and sometimes have an effect on how the experience develops. In this way, they become participants rather than spectators.\nThis change becomes especially important when virtual reality is used. By wearing VR equipment, participants can enter digitally created environments while moving inside a real physical space. The difference between the world around them and the world they see through their headsets becomes an important part of the theatrical experience.\nFor CREW, movement is one of the main elements of successful immersive theatre. Participants should not simply stand in one place and watch virtual images. They should have the chance to move, explore and interact with their surroundings. Movement helps them experience the virtual environment more completely and gives real meaning to their participation.\nPike explains that the connection between physical movement and virtual experience is central to Joris’s approach. The audience’s body remains in the real world, while their imagination moves into another world. Both experiences take place at the same time.\nOne of the most interesting ideas developed by Joris is that successful virtual reality theatre does not require the audience to forget the real world completely.\nOn the contrary, participants should remain aware of their physical presence while they experience the virtual environment. Joris describes this situation as having “one foot in reality”.\nThis idea is different from the common belief that the best virtual experience is one that creates a perfect illusion. In cinema, filmmakers often try to make audiences forget that they are watching a film. In immersive theatre, however, creating a complete illusion is not always the main aim.\nBeing aware of two worlds at the same time can itself become part of the artistic experience. Participants know that they are physically standing in a room, but at the same time they may feel that they are walking through another place, meeting unfamiliar characters or experiencing events that do not exist in their real surroundings.\nThis combination of awareness and illusion gives immersive theatre its special character. It also gives artists the opportunity to explore questions related to identity, memory, perception and the meaning of reality.\nCREW’s experiments are not only concerned with technological effects. They also aim to explore the human condition by giving part"
+   },
+   "ar": {
+    "title": "عندما يصبح الجمهور جزءًا من القصة: الواقع الافتراضي ومستقبل المسرح الغامر (1-2)",
+    "summary": "بقلم: محمود كامل كان المسرح دائمًا فنًا يعتمد على الخيال. لقرون عديدة، جلس الجمهور أمام خشبة المسرح وشاهد الممثلين وهم يقدمون القصص من خلال الكلمات والحركة والموسيقى والإضاءة والمناظر الطبيعية. ولكن ماذا يحدث عندما لا يعود الجمهور يشاهد القصة فقط؟ ماذا يحدث عندما يصبح المتفرجون مشاركين، أدخل [",
+    "body": "لقد كان المسرح دائمًا فنًا يعتمد على الخيال. لقرون عديدة، جلس الجمهور أمام خشبة المسرح وشاهد الممثلين وهم يقدمون القصص من خلال الكلمات والحركة والموسيقى والإضاءة والمناظر الطبيعية. ولكن ماذا يحدث عندما لا يعود الجمهور يشاهد القصة فقط؟ ماذا يحدث عندما يصبح المتفرجون مشاركين، ويدخلون العالم الدرامي بأنفسهم ويختبرون الأحداث من الداخل بدلاً من مشاهدتها من مسافة بعيدة؟ هذا أحد الأسئلة المثيرة للاهتمام التي ظهرت مع تنامي العلاقة بين المسرح والتكنولوجيا الرقمية. في كتابه الذكاء الاصطناعي والواقع المعزز والواقع الافتراضي في المسرح والأداء، يناقش شين بايك هذا التغيير من خلال عمل CREW، وهي شركة بلجيكية أمضت سنوات عديدة في تجربة الواقع الافتراضي والأداء الغامر. تأسست CREW في عام 1990 على يد إريك يوريس. فهو يجمع بين الفنانين وفناني الأداء والباحثين والمبرمجين والمصممين والمتخصصين في مجال التكنولوجيا. يجمع عمل الشركة بين الفن والعلوم والتكنولوجيا، ويستكشف طرقًا جديدة لتغيير تجربة الجمهور في المسرح. يعتقد يوريس أن التكنولوجيا لا ينبغي أن تستخدم فقط لتزيين المسرح أو توفير تأثيرات بصرية جذابة. ينبغي أن يساعد في خلق أنواع جديدة من الخبرة الإنسانية. في المسرح التقليدي، عادة ما يبقى الجمهور خارج الحدث الدرامي. يشاهد المتفرجون الشخصيات ويتابعون القصة ويتفاعلون عاطفيًا أو فكريًا مع ما يحدث على المسرح. المسرح الغامر يغير هذه العلاقة. بدلاً من البقاء مراقبين سلبيين، تتم دعوة أفراد الجمهور للدخول إلى البيئة الدرامية واستكشاف مساحاتها وفي بعض الأحيان يكون لهم تأثير على كيفية تطور التجربة. وبهذه الطريقة يصبحون مشاركين وليس متفرجين. يصبح هذا التغيير مهمًا بشكل خاص عند استخدام الواقع الافتراضي. ومن خلال ارتداء معدات الواقع الافتراضي، يمكن للمشاركين الدخول إلى بيئات تم إنشاؤها رقميًا أثناء التنقل داخل مساحة مادية حقيقية. يصبح الفرق بين العالم من حولهم والعالم الذي يرونه من خلال سماعات الرأس جزءًا مهمًا من التجربة المسرحية. بالنسبة لـ CREW، تعد الحركة أحد العناصر الرئيسية للمسرح الغامر الناجح. لا ينبغي للمشاركين الوقوف في مكان واحد ومشاهدة الصور الافتراضية. يجب أن تتاح لهم الفرصة للتحرك والاستكشاف والتفاعل مع المناطق المحيطة بهم. تساعدهم الحركة على تجربة البيئة الافتراضية بشكل أكمل وتعطي معنى حقيقيًا لمشاركتهم. يوضح بايك أن العلاقة بين الحركة الجسدية والتجربة الافتراضية أمر أساسي في نهج يوريس. يبقى جسد الجمهور في العالم الحقيقي، بينما ينتقل خيالهم إلى عالم آخر. كلتا التجربتين تحدثان في نفس الوقت. إحدى الأفكار الأكثر إثارة للاهتمام التي طورها جوريس هي أن مسرح الواقع الافتراضي الناجح لا يتطلب من الجمهور أن ينسى العالم الحقيقي تمامًا. على العكس من ذلك، يجب على المشاركين أن يظلوا على دراية بوجودهم الجسدي أثناء تجربتهم في البيئة الافتراضية. ويصف يوريس هذا الوضع بأنه \"يمتلك قدماً واحدة في الواقع\". تختلف هذه الفكرة عن الاعتقاد السائد بأن أفضل تجربة افتراضية هي تلك التي تخلق الوهم المثالي. في السينما، يحاول صناع الأفلام في كثير من الأحيان جعل الجمهور ينسى أنهم يشاهدون فيلمًا. ومع ذلك، في المسرح الغامر، لا يكون خلق الوهم الكامل هو الهدف الرئيسي دائمًا. إن إدراك عالمين في نفس الوقت يمكن أن يصبح في حد ذاته جزءًا من التجربة الفنية. يعرف المشاركون أنهم يقفون جسديًا في غرفة، ولكنهم في نفس الوقت قد يشعرون أنهم يسيرون في مكان آخر، أو يلتقون بشخصيات غير مألوفة أو يختبرون أحداثًا غير موجودة في محيطهم الحقيقي. هذا المزيج من الوعي والوهم يمنح المسرح الغامر طابعه الخاص. كما أنه يمنح الفنانين الفرصة لاستكشاف الأسئلة المتعلقة بالهوية والذاكرة والإدراك ومعنى الواقع. لا تقتصر تجارب CREW على التأثيرات التكنولوجية. كما أنها تهدف إلى استكشاف حالة الإنسان من خلال إعطاء جزء"
+   }
+  }
+ },
+ {
+  "id": "34116916d0",
+  "title": "مسؤول أردني: إعدام مدانين في هجوم كنيسة الكرك \"خلال ساعات\"",
+  "label": "سياسة، الأردن",
+  "cat": "سياسة",
+  "ts": 1797721745000,
+  "s": {
+   "link": "https://arabic.cnn.com/middle-east/article/2026/12/20/jordanian-official-execution-of-those-convicted-karak-church-attack",
+   "src": "CNN عربي",
+   "lang": "ar",
+   "ts": 1797721745000,
+   "cat": "سياسة",
+   "country": "الأردن",
+   "score": 66.20075038888889,
+   "verifiedBy": [
+    "CNN عربي"
+   ],
+   "verifiedAt": 1797723058236,
+   "matches": 1,
+   "world": true,
+   "realImg": "https://media.cnn.com/api/v1/images/stellar/prod/353179.jpg?c=16x9&q=w_800,c_fill",
+   "realVideo": "",
+   "hasRealMedia": true,
+   "imgLicensed": false,
+   "singleSource": true,
+   "numbersRemoved": [],
+   "ar": {
+    "title": "مسؤول أردني: إعدام مدانين في هجوم كنيسة الكرك \"خلال ساعات\"",
+    "summary": "قال وزير الاتصال الحكومي الناطق باسم الحكومة الأردنية، محمد المومني، مساء السبت، إنه سيتم إعدام المتورطين في حادثتي كنيسة بلدة حمود في محافظة الكرك، ومقتل عريف بالأمن العام، \"خلال ساعات\".",
+    "body": "وقال المومني، في تصريحات لقناة \"المملكة\" الرسمية، مساء السبت، إنه \"سيتم تنفيذ حكم الإعدام خلال الساعات القادمة بحق إرهابيين مسوا أمن الوطن والمواطن\"، وأن الجهات المعنية نقلت المحكومين إلى المكان المخصص لتنفيذ حكم الإعدام بحقهم، وأن الجهات المختصة ستتولى إبلاغ ذويهم واستكمال إجراءات الدفن وفق القوانين المعتمدة.\nوأكد المومني، أن \"الدولة لن تتهاون في التعامل مع القضايا الإرهابية التي شهدتها المملكة، ومنها قضية الاعتداء الإرهابي في بلدة حمود بمحافظة الكرك، وقضية استشهاد العريف جواد السلايطة\" في العاصمة عمّان.\nوقال المومني إن \"القضاء الأردني قال كلمته في هذه القضايا\"، مضيفا أن \"الأحكام الصادرة بحق المدانين خضعت للإجراءات القانونية والدستورية المقررة\".\nوشدد المومني على أن \"الدولة الأردنية ماضية في تطبيق القانون وإنفاذ العدالة بحق كل من تورط ويتورط في أعمال إرهابية تستهدف أمن المملكة وسلامة مواطنيها\"، وأن \"الاعتداء على الأردن ومؤسساته وأبنائه لن يمر دون محاسبة\".\nلاحقاً، قال مصدر مطلع لـ\"المملكة\" إن \"الجهات المختصة ستتولى دفن جثامين من نُفذت بحقهم أحكام الإعدام، بعد تبرؤ ذويهم منهم\"، مضيفاً أنه \"لن يسمح بإجراء مراسم تشييع أو فتح بيوت عزاء لهم\" .\nكانت محكمة التمييز في الأردن قد قررت في نوفمبر/تشرين الثاني الماضي التصديق على حكم محكمة أمن الدولة بإعدام ثلاثة مدانين في قضية الهجوم على كنيسة بلدة حمود بمحافظة الكرك، الذي أودي بحياة تسعة أشخاص، إضافة إلى 30 مصاباً.\nكما تعتزم السلطات الأردنية تنفيذ حكم الإعدام بحق مُطلق النار على العريف في مديرية الأمن العام الأردني، جواد علي خلف السلايطة، الذي قتل في 5 نوفمبر إثر هجوم في عمّان."
+   },
+   "en": {
+    "title": "Jordanian official: Two convicts in the Karak Church attack were executed “within hours”",
+    "summary": "The Minister of Government Communications and spokesman for the Jordanian government, Muhammad Al-Momani, said on Saturday evening that those involved in the two incidents at the church in the town of Hamoud in Karak Governorate, and the killing of a Public Security corporal, will be executed “within hours.”",
+    "body": "Al-Momani said, in statements to the official “Al-Mamlaka” channel, on Saturday evening, that “the death sentence will be carried out in the coming hours against terrorists who harmed the security of the homeland and the citizen,” and that the concerned authorities have transferred the convicts to the place designated for carrying out the death sentence against them, and that the competent authorities will be responsible for informing their families and completing the burial procedures in accordance with the approved laws. Al-Momani stressed, “The state will not be lenient in dealing with the terrorist cases that the Kingdom witnessed, including the case of the terrorist attack in the town of Hamoud in Karak Governorate, and the case of the martyrdom of Corporal Jawad Al-Salaita” in the capital, Amman. Al-Momani said, “The Jordanian judiciary has had its say in these cases,” adding that “the sentences issued against the convicts were subject to the established legal and constitutional procedures.” Momani stressed that \"the Jordanian state will continue to implement the law and enforce justice against everyone who has been involved in terrorist acts targeting the security of the Kingdom and the safety of its citizens,\" and that \"the attack on Jordan, its institutions, and its people will not pass without accountability.\" Later, an informed source told Al-Mamlaka that “the competent authorities will undertake the burial of the bodies of those against whom death sentences were carried out, after their families disowned them,” adding that “it will not be allowed to hold funeral ceremonies or open funeral homes for them.” Last November, the Court of Cassation in Jordan decided to ratify the State Security Court’s ruling to execute three convicts in the case of the attack on the church of the town of Hamoud in Karak Governorate, which killed nine people, in addition to 30 wounded. The Jordanian authorities also intend to implement the death sentence against the shooter of the corporal in the Jordanian Public Security Directorate, Jawad Ali Khalaf al-Salaita, who was killed on November 5 following an attack in Amman."
+   }
+  }
+ },
+ {
+  "id": "67411d33d2",
+  "title": "رغم النقص.. رافينيا يقود برشلونة لعبور سوسيداد",
+  "label": "رياضة",
+  "cat": "رياضة",
+  "ts": 1797722656000,
+  "s": {
+   "link": "https://www.skynewsarabia.com/sport/1912401-%D8%B1%D8%BA%D9%85-%D8%A7%D9%84%D9%86%D9%82%D8%B5-%D8%B1%D8%A7%D9%81%D9%8A%D9%86%D9%8A%D8%A7-%D9%8A%D9%82%D9%88%D8%AF-%D8%A8%D8%B1%D8%B4%D9%84%D9%88%D9%86%D8%A9-%D9%84%D8%B9%D8%A8%D9%88%D8%B1-%D8%B3%D9%88%D8%B3%D9%8A%D8%AF%D8%A7%D8%AF",
+   "src": "سكاي نيوز عربية",
+   "lang": "ar",
+   "ts": 1797722656000,
+   "cat": "رياضة",
+   "country": "",
+   "score": 45.75747261111111,
+   "verifiedBy": [
+    "سكاي نيوز عربية"
+   ],
+   "verifiedAt": 1797723058237,
+   "matches": 1,
+   "world": false,
+   "realImg": "https://www.skynewsarabia.com/images/v1/2026/12/20/1912400/1200/630/1-1912400.JPG",
+   "realVideo": "",
+   "hasRealMedia": true,
+   "imgLicensed": false,
+   "singleSource": true,
+   "numbersRemoved": [],
+   "ar": {
+    "title": "رغم النقص.. رافينيا يقود برشلونة لعبور سوسيداد",
+    "summary": "سجل رافينيا مهاجم برشلونة هدفين في بداية قوية لفريقه المنقوص، ليفوز 3-صفر على ضيفه ريال سوسيداد في الدوري الإسباني، السبت.",
+    "body": "وتجاوز الفريق الكتالوني طرد لاعبه جيرارد ⁠مارتين في الشوط الأول، ليوسع الفارق في صدارة الدوري إلى 11 نقطة.\nوأضاف جواو كانسيلو الهدف الثالث بتسديدة قوية بعد الاستراحة، مؤكدا فوز برشلونة الـ17 في ‌18 مباراة بالدوري، ويدخل عطلة الأعياد برصيد 51 نقطة.\nوحقق حامل اللقب بهذا الفوز انتصاره رقم 12 ‌تواليا في جميع ‌المسابقات، في أفضل سلسلة نتائج للفريق تحت قيادة المدير الفني الألماني هانز فليك.\nورفع رافينيا رصيده بهدفي السبت إلى 24 هدفا في الدوري، موسعا الفارق في صدارة الترتيب إلى 9 أهداف عن ‌كيليان مبابي نجم ريال مدريد، أقرب منافسيه."
+   },
+   "en": {
+    "title": "Despite the shortage... Rafinha leads Barcelona to cross Sociedad",
+    "summary": "Barcelona striker Rafinha scored two goals in a strong start for his deficient team, winning 3-0 at home to Real Sociedad in the Spanish League, on Saturday.",
+    "body": "The Catalan team overcame the expulsion of its player Gerard Martin in the first half, expanding the gap at the top of the league to 11 points. Joao Cancelo added the third goal with a powerful shot after the break, confirming Barcelona's 17th victory in 18 league matches, and entering the holiday break with 51 points. With this victory, the defending champion achieved his 12th successive victory in all competitions, in the best series of results for the team under the leadership of German coach Hansi Flick. Rafinha raised his tally with Saturday's goals to 24 goals in the league, expanding the gap at the top of the standings to 9 goals over Real Madrid star Kylian Mbappe, his closest competitor."
    }
   }
  }
