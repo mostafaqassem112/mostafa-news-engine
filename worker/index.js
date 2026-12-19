@@ -38,6 +38,17 @@ async function dispatch(env, force) {
   return { status: res.status, ok: res.ok, body };
 }
 
+async function genImage(env, prompt, seed) {
+  const r = await env.AI.run("@cf/black-forest-labs/flux-1-schnell", {
+    prompt: prompt.slice(0, 400),
+    steps: 4,
+    seed: seed || 1,
+  });
+  const b64 = r.image;
+  const bin = Uint8Array.from(atob(b64), c => c.charCodeAt(0));
+  return bin;
+}
+
 export default {
   async scheduled(event, env, ctx) {
     ctx.waitUntil(dispatch(env, false));
@@ -51,6 +62,19 @@ export default {
       const force = url.searchParams.get("force") === "1";
       const r = await dispatch(env, force);
       return new Response(JSON.stringify(r), { status: r.ok ? 200 : 502, headers: { "content-type": "application/json" } });
+    }
+    if (url.pathname === "/gen") {
+      const key = url.searchParams.get("key") || request.headers.get("x-rebuild-key");
+      if (!env.REBUILD_KEY || key !== env.REBUILD_KEY) return new Response("forbidden\n", { status: 403 });
+      const prompt = url.searchParams.get("prompt") || "";
+      const seed = parseInt(url.searchParams.get("seed") || "1", 10);
+      if (!prompt) return new Response("prompt required\n", { status: 400 });
+      try {
+        const bytes = await genImage(env, prompt, seed);
+        return new Response(bytes, { headers: { "content-type": "image/jpeg", "cache-control": "public, max-age=86400" } });
+      } catch (e) {
+        return new Response(JSON.stringify({ error: String(e).slice(0, 200) }), { status: 502, headers: { "content-type": "application/json" } });
+      }
     }
     if (url.pathname === "/status") {
       const r = await fetch(`${API}/repos/${env.REPO}/actions/workflows/hourly.yml/runs?per_page=3`, { headers: ghHeaders(env) });
