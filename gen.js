@@ -32,7 +32,13 @@ const FEEDS=[
  {name:"Gulf News",url:"https://gulfnews.com/feed/",lang:"en",w:6,cat:"عربي"},
  {name:"Gulf Times",url:"https://www.gulf-times.com/rssFeed/8",lang:"en",w:6,cat:"عربي"},
  {name:"القدس العربي دولي",url:"https://alquds.com/ar/rss",lang:"ar",w:6,cat:"عالمي"},
- {name:"الرؤية عمان",url:"https://alroya.om/rss",lang:"ar",w:5,cat:"عربي"}
+ {name:"الرؤية عمان",url:"https://alroya.om/rss",lang:"ar",w:5,cat:"عربي"},
+ {name:"عربي21",url:"https://arabi21.com/feed",lang:"ar",w:6,cat:"عربي"},
+ {name:"CNN عربي",url:"https://arabic.cnn.com/api/v1/rss/rss.xml",lang:"ar",w:7,cat:"عالمي"},
+ {name:"الأناضول",url:"https://www.aa.com.tr/ar/rss/default?cat=guncel",lang:"ar",w:5,cat:"عربي"},
+ {name:"عربي بوست",url:"https://arabicpost.net/feed",lang:"ar",w:5,cat:"عربي"},
+ {name:"نون بوست",url:"https://www.noonpost.com/feed",lang:"ar",w:4,cat:"عربي"},
+ {name:"اليوم السابع",url:"https://www.youm7.com/rss/SectionRss?SectionID=65",lang:"ar",w:5,cat:"عربي"}
 ];
 const CATS={
  "رياضة":["مباراة","الدوري","دورى","الأهلي","الزمالك","بيراميدز","الهلال","الترجي","لاعب","منتخب","كأس","ملعب","هدف","المصري","سموحة","الاتحاد","فوز","تعادل","المونديال","أولمبي","football","match","league","goal","club","sport","Cup","Olympic"],
