@@ -1,9 +1,9 @@
 import json, os, hashlib
 from PIL import Image, ImageDraw, ImageFont
 
-KU_XB = os.environ.get("FONT_XB", "/usr/share/fonts/truetype/noto/NotoKufiArabic-ExtraBold.ttf")
-KU_M  = os.environ.get("FONT_M", "/usr/share/fonts/truetype/noto/NotoKufiArabic-Medium.ttf")
-LAT   = os.environ.get("FONT_LAT", "/usr/share/fonts/truetype/dejavu/DejaVuSans-Bold.ttf")
+KU_XB = "/usr/share/fonts/truetype/noto/NotoKufiArabic-ExtraBold.ttf"
+KU_M  = "/usr/share/fonts/truetype/noto/NotoKufiArabic-Medium.ttf"
+LAT   = "/usr/share/fonts/truetype/dejavu/DejaVuSans-Bold.ttf"
 
 COL = {"رياضة":"#0f766e","اقتصاد":"#b45309","تكنولوجيا":"#6d28d9","فن":"#be185d",
        "سياسة":"#1d4ed8","عربي":"#0e7490","عالمي":"#7c3aed","صحة":"#15803d","أخبار":"#475569"}
@@ -103,7 +103,7 @@ def wrap(dr, txt, far, flat, maxw):
     return lines
 
 
-def illustration(w, h, cat, acc):
+def illustration(w, h, cat, acc, seed=0):
     """generated illustrative panel: category motif, clearly a graphic not a photo"""
     im = Image.new("RGB", (w, h), (14, 22, 38))
     dr = ImageDraw.Draw(im)
@@ -114,7 +114,8 @@ def illustration(w, h, cat, acc):
         dr.line([(0, y), (w, y)], fill=(int(14 + a[0]*0.18*t), int(22 + a[1]*0.18*t), int(38 + a[2]*0.18*t)))
     cx, cy = w // 2, h // 2
     # soft rings
-    for r in range(int(w*0.42), 20, -26):
+    step = 26 + (seed % 5) * 7
+    for r in range(int(w*0.42) - (seed % 3) * 12, 20, -step):
         dr.ellipse([cx-r, cy-r, cx+r, cy+r], outline=(a[0], a[1], a[2]), width=2)
 
     def line(pts, width=10, fill=a):
@@ -172,8 +173,8 @@ def illustration(w, h, cat, acc):
 logo = Image.open("/tmp/gen/site/assets/logo.png").convert("RGBA")
 
 
-def story_card(cat, chiplabel, title, out_path):
-    """one 1200x630 story card: illustration + logo + kicker + chip + headline. No source name."""
+def story_card(cat, chiplabel, title, out_path, real_path=None, seed=0, ai_path=None):
+    """1200x630 story card. Real event photo when we have one, else a varied category illustration."""
     acc = COL.get(cat, "#475569")
     im = Image.new("RGB", (W, H), (11, 18, 32))
     dr = ImageDraw.Draw(im)
@@ -183,16 +184,32 @@ def story_card(cat, chiplabel, title, out_path):
     dr.rectangle([0, 0, W, 12], fill=hexrgb(acc))
     dr.rectangle([0, H-88, W, H], fill=(17, 25, 42))
 
-    # ---- illustration panel (left) ----
-    pw, ph = 470, 430
-    panel = illustration(pw, ph, cat, acc)
-    im.paste(panel, (40, 78))
-    dr.rectangle([40, 78, 40+pw, 78+ph], outline=(60, 72, 96), width=2)
-    fi = ImageFont.truetype(KU_M, 22)
-    dr.text((40+pw//2, 78+ph+16), "رسم توضيحي", font=fi, fill=(150, 162, 184),
-            anchor="ma", direction="rtl", language="ar")
+    photo = real_path if (real_path and os.path.exists(real_path)) else (ai_path if (ai_path and os.path.exists(ai_path)) else None)
+    has_photo = bool(photo)
+    if has_photo:
+        try:
+            ph = Image.open(photo).convert("RGB").resize((W, H), Image.LANCZOS)
+            im.paste(ph, (0, 0))
+            # dark wash so white Arabic text stays readable over any photo
+            ov = Image.new("RGBA", (W, H), (0, 0, 0, 0))
+            od = ImageDraw.Draw(ov)
+            for x in range(W):
+                a = 0
+                if x > 380:
+                    a = int(min(232, (x - 380) / (W - 380) * 250))
+                od.line([(x, 0), (x, H)], fill=(9, 15, 28, a))
+            for y in range(H):
+                if y > 470:
+                    od.line([(0, y), (W, y)], fill=(9, 15, 28, min(200, int((y - 470) / 160 * 200))))
+            im = Image.alpha_composite(im.convert("RGBA"), ov).convert("RGB")
+            dr = ImageDraw.Draw(im)
+        except Exception:
+            has_photo = False
+    if not has_photo:
+        # no photo at all: keep it clean, colour block on the left, no illustration
+        dr.rounded_rectangle([40, 78, 510, 508], radius=18, fill=(18 + (seed % 7) * 3, 26, 44))
+        dr.rectangle([40, 78, 46, 508], fill=hexrgb(acc))
 
-    # ---- text column (right) ----
     right = W - 44
     dr.rounded_rectangle([right-98, 38, right, 136], radius=22, fill=(255, 255, 255))
     lg = logo.resize((88, 88), Image.LANCZOS)
@@ -203,7 +220,6 @@ def story_card(cat, chiplabel, title, out_path):
             fill=(201, 162, 39), anchor="rm")
 
     fchip = ImageFont.truetype(KU_M, 26)
-    flat_chip = ImageFont.truetype(LAT, 22)
     label = arabic_only(chiplabel)
     tw = dr.textlength(label, font=fchip, direction="rtl", language="ar")
     dr.rounded_rectangle([right-tw-36, 156, right, 206], radius=10, fill=hexrgb(acc))
@@ -212,11 +228,11 @@ def story_card(cat, chiplabel, title, out_path):
 
     fh = ImageFont.truetype(KU_XB, 52)
     flat_h = ImageFont.truetype(LAT, 44)
-    maxw = right - 540
+    maxw = right - (540 if not has_photo else 470)
     ttl = sanitize(title)
     lines = wrap(dr, ttl, fh, flat_h, maxw)[:4]
-    sp = 84                      # room for Arabic dots so they never sit on the next line
-    if len(lines) > 3:           # long headlines: shrink so 4 lines still fit above the footer
+    sp = 84
+    if len(lines) > 3:
         fh = ImageFont.truetype(KU_XB, 42)
         flat_h = ImageFont.truetype(LAT, 36)
         lines = wrap(dr, ttl, fh, flat_h, maxw)[:4]
@@ -227,29 +243,22 @@ def story_card(cat, chiplabel, title, out_path):
         draw_rtl(dr, right, y, ln, fh, flat_h, (255, 255, 255))
         y += sp
 
+    cap = ""
+    if photo:
+        cap = "صورة من الحدث" if (real_path and os.path.exists(real_path)) else "صورة مولّدة بالذكاء الاصطناعي"
+    if cap:
+        fc = ImageFont.truetype(KU_M, 21)
+        wcap = dr.textlength(cap, font=fc, direction="rtl", language="ar")
+        dr.text((44 + wcap, H-52), cap, font=fc, fill=(205, 213, 226),
+                anchor="rs", direction="rtl", language="ar")
     dr.text((W-44, H-52), "mostafa-news.pages.dev", font=ImageFont.truetype(LAT, 20),
-            fill=(140, 152, 174), anchor="ra")
+            fill=(150, 160, 180), anchor="ra")
 
     im.save(out_path, optimize=True)
     os.makedirs("/tmp/gen/site/assets/thumb", exist_ok=True)
     im.resize((480, 252), Image.LANCZOS).save(
         "/tmp/gen/site/assets/thumb/" + os.path.basename(out_path).replace(".png", ".jpg"),
         "JPEG", quality=72, optimize=True)
-    pass
-
-
-n = 0
-for s in d["stories"]:
-    story_card(s["cat"], s["cat"] + (("، " + s["country"]) if s.get("country") else ""),
-               s["ar"]["title"], "/tmp/gen/site/assets/og/" + sid(s) + ".png")
-    n += 1
-print("og images:", n)
-
-if os.path.exists("/tmp/gen/archive.json"):
-    arch = json.load(open("/tmp/gen/archive.json", encoding="utf-8"))
-    for a in arch:
-        story_card(a["cat"], a["label"], a["title"], "/tmp/gen/site/assets/og/" + a["id"] + ".png")
-    print("archive cards:", len(arch))
 
 
 # ---------- homepage + world OG cards: same layout as story cards ----------
@@ -316,6 +325,26 @@ def site_card(path, kicker, title, sub, foot, cat, acc):
             fill=(140, 152, 174), anchor="ra")
     im.save(path, optimize=True)
 
+
+n = 0
+for s in d["stories"]:
+    _id = sid(s)
+    story_card(s["cat"], s["cat"] + (("، " + s["country"]) if s.get("country") else ""),
+               s["ar"]["title"], "/tmp/gen/site/assets/og/" + _id + ".png",
+               real_path="/tmp/gen/site/assets/real/%s.jpg" % _id,
+               seed=int(_id[:4], 16),
+               ai_path="/tmp/gen/site/assets/ai/%s.jpg" % _id)
+    n += 1
+print("og images:", n)
+
+if os.path.exists("/tmp/gen/archive.json"):
+    arch = json.load(open("/tmp/gen/archive.json", encoding="utf-8"))
+    for a in arch:
+        story_card(a["cat"], a["label"], a["title"], "/tmp/gen/site/assets/og/" + a["id"] + ".png",
+                   real_path="/tmp/gen/site/assets/real/%s.jpg" % a["id"],
+                   seed=int(a["id"][:4], 16),
+                   ai_path="/tmp/gen/site/assets/ai/%s.jpg" % a["id"])
+    print("archive cards:", len(arch))
 
 nsrc = len({s["src"] for s in d["stories"]})
 site_card("/tmp/gen/site/assets/og.png",
