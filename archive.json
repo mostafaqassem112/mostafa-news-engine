@@ -240,13 +240,14 @@
    "ts": 1797623277000,
    "cat": "اقتصاد",
    "country": "أمريكا",
-   "score": 73.741915,
+   "score": 75.13527733333333,
    "verifiedBy": [
     "Egyptian Gazette",
-    "Gulf News"
+    "Gulf News",
+    "Arab News"
    ],
-   "verifiedAt": 1797660054774,
-   "matches": 2,
+   "verifiedAt": 1797655873796,
+   "matches": 3,
    "world": true,
    "realImg": "https://egyptian-gazette.com/wp-content/uploads/2026/12/images-4-3.webp",
    "realVideo": "",
@@ -259,7 +260,7 @@
    "ar": {
     "title": "الولايات المتحدة تصدر عقوبات على إيران",
     "summary": "قالت وزارة الخارجية الأمريكية إن الولايات المتحدة أصدرت يوم الجمعة عقوبات جديدة تتعلق بإيران تستهدف تجارة المنتجات النفطية والبتروكيماوية في طهران. وتضمنت إجراءات وزارة الخارجية فرض عقوبات على وسيط جمركي، ووكيل شحن، وشركتين لإدارة السفن وثلاثة أفراد لتمكينهم من التجارة في المنتجات النفطية الإيرانية. وكانت الكيانات الهندية والباكستانية والتركية من بين",
-    "body": "قالت وزارة الخارجية الأمريكية إن الولايات المتحدة أصدرت يوم الجمعة عقوبات جديدة تتعلق بإيران تستهدف تجارة المنتجات النفطية والبتروكيماوية في طهران. وتضمنت إجراءات وزارة الخارجية فرض عقوبات على وسيط جمركي ووكيل شحن وشركتين لإدارة السفن وثلاثة أفراد لتمكينهم من التجارة في المنتجات النفطية الإيرانية. وكانت كيانات هندية وباكستانية وتركية من بين الجهات التي فرضت عليها العقوبات يوم الجمعة. وقالت وزارة الخارجية الأمريكية إن العقوبات تهدف إلى منع وصول إيران إلى الأموال المتأتية من هذه التجارة. كما تم فرض عقوبات على ثمانية كيانات وفرد آخر بسبب التجارة في المنتجات النفطية والبتروكيماوية ذات الأصل الإيراني. تعد صحيفة إيجيبشيان جازيت أقدم صحيفة يومية تصدر باللغة الإنجليزية في الشرق الأوسط. تم نشره لأول مرة في 26 يناير 1880 وهو جزء من دار التحرير للطباعة والنشر. حقوق الطبع والنشر © للجريدة المصرية - تحت إدارة إدارة التحول الرقمي."
+    "body": "قالت وزارة الخارجية الأمريكية إن الولايات المتحدة أصدرت يوم الجمعة عقوبات جديدة تتعلق بإيران تستهدف تجارة المنتجات النفطية والبتروكيماوية في طهران. وتضمنت إجراءات وزارة الخارجية فرض عقوبات على وسيط جمركي ووكيل شحن وشركتين لإدارة السفن وثلاثة أفراد لتمكينهم من التجارة في المنتجات النفطية الإيرانية. وكانت كيانات هندية وباكستانية وتركية من بين الجهات التي فرضت عليها العقوبات يوم الجمعة. وقالت وزارة الخارجية الأمريكية إن العقوبات تهدف إلى منع وصول إيران إلى الأموال المتأتية من هذه التجارة. كما تم فرض عقوبات على ثمانية كيانات وفرد آخر بسبب التجارة في المنتجات النفطية والبتروكيماوية ذات المنشأ الإيراني. تعد صحيفة إيجيبشيان جازيت أقدم صحيفة يومية تصدر باللغة الإنجليزية في الشرق الأوسط. تم نشره لأول مرة في 26 يناير 1880 وهو جزء من دار التحرير للطباعة والنشر. حقوق الطبع والنشر © للجريدة المصرية - تحت إدارة إدارة التحول الرقمي."
    }
   }
  },
@@ -276,12 +277,12 @@
    "ts": 1797618579000,
    "cat": "اقتصاد",
    "country": "أمريكا",
-   "score": 72.476422,
+   "score": 73.56927733333333,
    "verifiedBy": [
     "Egyptian Gazette",
     "Al Jazeera English"
    ],
-   "verifiedAt": 1797659152839,
+   "verifiedAt": 1797655873796,
    "matches": 2,
    "world": true,
    "realImg": "https://egyptian-gazette.com/wp-content/uploads/2026/12/3750.webp",
@@ -390,12 +391,12 @@
    "ts": 1797611331000,
    "cat": "عالمي",
    "country": "إيطاليا",
-   "score": 63.759915,
+   "score": 65.15327733333334,
    "verifiedBy": [
     "سكاي نيوز عربية",
     "الشرق الأوسط"
    ],
-   "verifiedAt": 1797660054774,
+   "verifiedAt": 1797655873796,
    "matches": 2,
    "world": true,
    "realImg": "https://www.skynewsarabia.com/images/v1/2026/12/18/1912252/1200/630/1-1912252.jpg",
@@ -486,26 +487,26 @@
    "ts": 1797627709000,
    "cat": "سياسة",
    "country": "إسرائيل",
-   "score": 55.21924833333333,
+   "score": 56.61261066666667,
    "verifiedBy": [
     "فرانس 24 عربي",
     "سكاي نيوز عربية"
    ],
-   "verifiedAt": 1797660054775,
+   "verifiedAt": 1797655873796,
    "matches": 2,
    "world": true,
-   "realImg": "",
+   "realImg": "https://s.france24.com/media/display/e22bef66-fa30-11f1-bc9f-216aed18483f/w:1280/p:16x9/FOTO-PORTADA-ISRAEL-CUESTIONADO-EISENKOT.jpg",
    "realVideo": "",
-   "hasRealMedia": false,
+   "hasRealMedia": true,
    "ar": {
     "title": "آيزنكوت يدعو إلى التهدئة ويتعهد بحماية الصحافيين بعد الاعتداء عليهم خلال مظاهرات اليمين",
     "summary": "دعا رئيس الوزراء الإسرائيلي غادي آيزنكوت الجمعة إلى التحلي بالهدوء، فيما تعهّدت حكومته الجديدة بحماية الصحافيين في البلاد، بعدما تعرض إعلاميون لمضايقات من متظاهرين يمينيين خلال الاحتجاجات الأخيرة، والتي أفادت خلالها حليفة لرئيس الوزراء السابق بنيامين نتانياهو بتعرضها لإصابة. وأوردت هيئة البث العامة الإسرائيلية \"كان\" بأن متظاهرين ركلوا أفراد طاقم تلفزيوني ودفعوهم خلال مظاهرة في القدس مساء الخميس.",
-    "body": "دعا رئيس الوزراء الإسرائيلي غادي آيزنكوت الجمعة إلى التحلي بالهدوء، فيما تعهّدت حكومته الجديدة بحماية الصحافيين في البلاد، بعدما تعرض إعلاميون لمضايقات من متظاهرين يمينيين خلال الاحتجاجات الأخيرة، والتي أفادت خلالها حليفة لرئيس الوزراء السابق بنيامين نتانياهو بتعرضها لإصابة. وأوردت هيئة البث العامة الإسرائيلية \"كان\" بأن متظاهرين ركلوا أفراد طاقم تلفزيوني ودفعوهم خلال مظاهرة في القدس مساء الخميس."
+    "body": "دعا رئيس الوزراء الإسرائيلي غادي آيزنكوت الجمعة إلى التحلي بالهدوء، فيما تعهّدت حكومته الجديدة بحماية الصحافيين في البلاد، بعدما تعرض إعلاميون لمضايقات من متظاهرين يمينيين خلال الاحتجاجات الأخيرة، والتي أفادت خلالها حليفة لرئيس الوزراء السابق بنيامين نتانياهو بتعرضها لإصابة. وأوردت هيئة البث العامة الإسرائيلية \"كان\" بأن متظاهرين ركلوا أفراد طاقم تلفزيوني ودفعوهم خلال مظاهرة في القدس مساء الخميس.\nإعداد: فرانس24 حث رئيس الوزراء الإسرائيلي غادي آيزنكوت الجمعة الجميع على التهدئة عقب تعرض إعلاميين لمضايقات من متظاهرين يمينيين.\nوكان قد دعا نتانياهو إلى تنظيم احتجاجات حاشدة لإسقاط آيزنكوت، مشككا في شرعيته بسبب الدعم الذي يحظى به من الأقلية العربية في إسرائيل، فيما اعتدى مثيرو شغب مرارا على سائقين ومارة من عرب إسرائيل .\nوفي تصريح هو الأبرز له على خلفية الاحتجاجات ضد حكومته الجمعة، قال آيزنكوت \"أدعو الجميع إلى تهدئة التوترات\".\nوأضاف خلال زيارة أجراها إلى جنوب إسرائيل \"أنا أؤيد الاحتجاج، إنه حق أساسي في النظام الديمقراطي\". لكنه لفت إلى أن \"الاعتداء على المواطنين، سواء كانوا يهودا أم عربا، وضربهم وإيذاءهم أمر مرفوض تماما، وأنا أدينه\".\nومن جهتها، أفادت هيئة البث العامة الإسرائيلية \"كان\" بأن متظاهرين ركلوا أفراد طاقم تلفزيوني ودفعوهم خلال مظاهرة في القدس مساء الخميس.\nأما في تجمع نُظم في الوقت نفسه بمدينة بئر السبع الصحراوية، وألقى خلاله اليميني المتطرف إيتمار بن غفير كلمة، بصق مثيرو شغب على مراسلة لصحيفة يديعوت أحرونوت ووجهوا إليها إهانات ذات طابع جنسي، قبل أن ترافقها الشرطة إلى سيارة، وفق الصحيفة.\nمن جانبه، تعهد وزير الأمن القومي الجديد يائير غولان بحماية الصحافيين وتوقيف كل من يعتدي عليهم.\nوقال غولان، الذي يتزعم حزب الديمقراطيين، أبرز أحزاب اليسار في إسرائيل، إن \"رفض نتانياهو قبول نتائج الانتخابات، إلى جانب التحريض والكراهية اللذين ينشرهما ضد الصحافة الحرة، يشكلان جزءا من الهجوم على الديمقراطية الإسرائيلية\".\nوأضاف \"يتحمل نتانياهو المسؤولية العامة الكاملة عن العنف المستشري في الشوارع. وإذا أُريقت دماء، فلن يكون بوسعه التنصل من المسؤولية\".\nوتابع \"أريد أن أكون واضحا: لن نسمح باستخدام العنف لترهيب الصحافيين أو المواطنين في إسرائيل\".\nويشار إلى أن نتانياهو، كان قد أدان الخميس أعمال العنف التي شهدتها الاحتجاجات، من دون الإشارة إلى أن عرب إسرائيل كانوا المستهدفين الرئيسيين، وانتقد التغطية الإعلامية. كما دعا إلى \"مظاهرة حاشدة\" مساء السبت في تل أبيب .\nومن جهته، قال بن غفير سلف غولان في عهد نتانياهو والذي تباهى سابقا باستخدام الشرطة أساليب قاسية ضد الفلسطينيين، إن النائبة عن حزبه اليميني المتطرف ليمور سون هار ميليخ أصيبت بكسر في يدها بعدما \"طرحتها الشرطة أرضا\" خلال المظاهرة في القدس، مشددا على ضرورة \"محاسبة\" الشرطة على إلحاق الأذى بأي من المتظاهرين.\nوكتب بن غفير على تيلغرام \"تخيلوا للحظة ما كان سيحدث لو تعلق الأمر بعضو في الكنيست من اليسار السياسي. هل كنا سنواجه الصمت نفسه؟\".\nأما حزب الليكود بزعامة نتانياهو، فقال في بيان إن \" سياسة القمع والعنف التي ينتهجها يائير غولان ستؤدي إلى كارثة\".\nالصفحة غير متوفرة المحتوى الذي تريدون تصفحه لم يعد في الخدمة أو غير متوفر حاليا."
    },
    "en": {
     "title": "Eisenkot calls for calm and pledges to protect journalists after they were attacked during right-wing demonstrations",
     "summary": "Israeli Prime Minister Gadi Eisenkot called on Friday for calm, while his new government pledged to protect journalists in the country, after media professionals were harassed by right-wing demonstrators during the recent protests, during which an ally of former Prime Minister Benjamin Netanyahu reported being injured. The Israeli public broadcaster, Kan, reported that demonstrators kicked and pushed members of a television crew during a demonstration in Jerusalem on Thursday evening.",
-    "body": "Israeli Prime Minister Gadi Eisenkot called on Friday for calm, while his new government pledged to protect journalists in the country, after media professionals were harassed by right-wing demonstrators during the recent protests, during which an ally of former Prime Minister Benjamin Netanyahu reported being injured. The Israeli public broadcaster, Kan, reported that demonstrators kicked and pushed members of a television crew during a demonstration in Jerusalem on Thursday evening."
+    "body": "Israeli Prime Minister Gadi Eisenkot called on Friday for calm, while his new government pledged to protect journalists in the country, after media professionals were harassed by right-wing demonstrators during the recent protests, during which an ally of former Prime Minister Benjamin Netanyahu reported being injured. The Israeli public broadcaster, Kan, reported that demonstrators kicked and pushed members of a television crew during a demonstration in Jerusalem on Thursday evening. Prepared by: France 24 Israeli Prime Minister Gadi Eisenkot on Friday urged everyone to calm down after media professionals were harassed by right-wing demonstrators. Netanyahu had called for the organization of mass protests to oust Eisenkot, questioning his legitimacy because of the support he enjoys from the Arab minority in Israel, while rioters repeatedly attacked Israeli Arab drivers and passers-by. In his most prominent statement against the backdrop of protests against his government on Friday, Eisenkot said, \"I call on everyone to calm tensions.\" He added during a visit to southern Israel, \"I support protest. It is a basic right in the democratic system.\" But he pointed out that \"attacking citizens, whether they are Jews or Arabs, beating them and harming them is completely unacceptable, and I condemn it.\" For its part, the Israeli public broadcaster \"Kan\" reported that demonstrators kicked and pushed members of a television crew during a demonstration in Jerusalem on Thursday evening. As for a gathering organized at the same time in the desert city of Beersheba, during which the right-wing extremist Itamar Ben Gvir gave a speech, rioters spat on a reporter for the Yedioth Ahronoth newspaper and directed insults at her of a sexual nature, before the police escorted her to a car, according to the newspaper. For his part, the new Minister of National Security, Yair Golan, pledged to protect journalists and arrest anyone who attacks them. Golan, who leads the Democrats, the most prominent left-wing party in Israel, said, \"Netanyahu's refusal to accept the election results, along with the incitement and hatred he spreads against the free press, constitute part of the attack on Israeli democracy.\" He added, \"Netanyahu bears full public responsibility for the rampant violence in the streets. If blood is shed, he will not be able to evade responsibility.\" He continued, \"I want to be clear: We will not allow violence to be used to intimidate journalists or citizens in Israel.\" It is noteworthy that on Thursday, Netanyahu condemned the violence witnessed by the protests, without indicating that Israeli Arabs were the main targets, and criticized the media coverage. He also called for a \"mass demonstration\" on Saturday evening in Tel Aviv. For his part, Ben Gvir, Golan's predecessor during the Netanyahu era, who previously bragged about the police's use of harsh methods against the Palestinians, said that the representative from his far-right party, Limor Son Har-Melech, suffered a fracture in her hand after the police \"threw her to the ground\" during the demonstration in Jerusalem, stressing the need to \"hold accountable\" the police for harming any of the demonstrators. Ben Gvir wrote on Telegram, “Imagine for a moment what would have happened if it had come to a member of the Knesset from the political left. Would we have faced the same silence?” As for the Likud Party, led by Netanyahu, it said in a statement that \"the policy of repression and violence pursued by Yair Golan will lead to disaster.\" The page is not available. The content you want to browse is no longer in service or is currently unavailable."
    }
   }
  },
@@ -534,12 +535,12 @@
    "ts": 1797628065000,
    "cat": "عربي",
    "country": "لبنان",
-   "score": 51.337915,
+   "score": 52.73127733333334,
    "verifiedBy": [
     "سكاي نيوز عربية",
     "فرانس 24 عربي"
    ],
-   "verifiedAt": 1797660054775,
+   "verifiedAt": 1797655873796,
    "matches": 2,
    "world": true,
    "realImg": "https://www.skynewsarabia.com/images/v1/2026/12/19/1912281/1200/630/1-1912281.JPG",
@@ -576,26 +577,26 @@
    "ts": 1797567334000,
    "cat": "سياسة",
    "country": "أمريكا",
-   "score": 57.09424833333333,
+   "score": 58.48761066666667,
    "verifiedBy": [
     "Egypt Independent",
     "BBC Middle East"
    ],
-   "verifiedAt": 1797660054775,
+   "verifiedAt": 1797655873796,
    "matches": 2,
    "world": true,
-   "realImg": "https://amayei.nyc3.digitaloceanspaces.com/2026/12/Gemini_Generated_Image_27bc197ca3d40a8c.jpeg",
+   "realImg": "",
    "realVideo": "",
-   "hasRealMedia": true,
+   "hasRealMedia": false,
    "en": {
     "title": "Egypt and Board of Peace agree to train new Gaza police",
     "summary": "Egypt hosted the signing of a memorandum of understanding on Thursday to train a new Palestinian civil police force for Gaza, marking a concrete security step tied to the Sharm el-Sheikh agreement and US President Donald Trump’s Gaza plan. The signing ceremony brought together Egyptian General Intelligence chief Hassan Rashad, Interior Minister Mahmoud Tawfiq, the",
-    "body": "Egypt hosted the signing of a memorandum of understanding on Thursday to train a new Palestinian civil police force for Gaza, marking a concrete security step tied to the Sharm el-Sheikh agreement and US President Donald Trump’s Gaza plan.\nThe signing ceremony brought together Egyptian General Intelligence chief Hassan Rashad, Interior Minister Mahmoud Tawfiq, the US assistant secretary of state for Near Eastern affairs, and representatives of the Board of Peace and the National Committee for the Administration of Gaza.\nUnder the arrangement, Egyptian security experts will train vetted personnel from Gaza inside Egyptian Ministry of Interior institutions, with the force operating under the National Committee for the Administration of Gaza and backed by an international stabilization force .\nSpeaking on Al-Qahera News , military and strategic affairs specialist Ayman Abdel Mohsen said basic training is slated to begin in mid-January 2027 for a 10-week program. The first cohort is expected to include around 400 educated recruits aged 35 or younger, with thousands more planned in subsequent stages and separate training tracks to prepare women officers for local community needs.\nAccording to Abdel Mohsen, instruction will emphasize community and civil policing, human rights, professional ethics, accountability, de-escalation, and lawful procedures for reporting, searches, and arrests. Deployment is envisioned starting in southern Gaza to help stabilize areas, support reconstruction efforts, and pave the way for transferring full administrative authority to the national committee alongside disarmament steps.\nAli Shaath, head of the National Committee for the Administration of Gaza, welcomed the agreement on X as a practical measure to strengthen Gaza’s civil police, restore public order, and rebuild professional civilian institutions in line with Trump’s 20-point peace plan, while commending Egypt’s backing for Palestinians.\nNickolay Mladenov , high representative for the Board of Peace in Gaza, likewise praised Egypt’s role and expertise, saying a vetted force built from the ground up is vital for credibility and durable internal security. Recovery, rule of law, and disarmament must advance together, he said, pairing a sense of safety for Palestinians with security assurances for Israelis."
+    "body": "Egypt hosted the signing of a memorandum of understanding on Thursday to train a new Palestinian civil police force for Gaza, marking a concrete security step tied to the Sharm el-Sheikh agreement and US President Donald Trump’s Gaza plan. The signing ceremony brought together Egyptian General Intelligence chief Hassan Rashad, Interior Minister Mahmoud Tawfiq, the … The post Egypt and Board of Peace agree to train new Gaza police appeared first on Egypt Independent ."
    },
    "ar": {
     "title": "مصر ومجلس السلام يتفقان على تدريب شرطة غزة الجديدة",
     "summary": "استضافت مصر حفل التوقيع على مذكرة تفاهم يوم الخميس لتدريب قوة جديدة من الشرطة المدنية الفلسطينية في غزة، مما يمثل خطوة أمنية ملموسة مرتبطة باتفاق شرم الشيخ وخطة الرئيس الأمريكي دونالد ترامب لغزة. وجمع حفل التوقيع رئيس المخابرات العامة المصرية حسن رشاد ووزير الداخلية محمود توفيق",
-    "body": "استضافت مصر حفل التوقيع على مذكرة تفاهم يوم الخميس لتدريب قوة جديدة من الشرطة المدنية الفلسطينية في غزة، مما يمثل خطوة أمنية ملموسة مرتبطة باتفاق شرم الشيخ وخطة الرئيس الأمريكي دونالد ترامب لغزة. وحضر حفل التوقيع رئيس المخابرات العامة المصرية حسن رشاد، ووزير الداخلية محمود توفيق، ومساعد وزير الخارجية الأمريكي لشؤون الشرق الأدنى، وممثلين عن مجلس السلام واللجنة الوطنية لإدارة غزة. وبموجب هذا الترتيب، سيقوم خبراء أمنيون مصريون بتدريب الأفراد الذين تم فحصهم من غزة داخل مؤسسات وزارة الداخلية المصرية، مع قوة تعمل تحت إشراف اللجنة الوطنية لإدارة غزة وبدعم من قوة تحقيق الاستقرار الدولية. وقال أيمن عبد المحسن، المختص بالشؤون العسكرية والاستراتيجية، في حديثه لقناة القاهرة نيوز، إنه من المقرر أن يبدأ التدريب الأساسي في منتصف يناير 2027 لبرنامج مدته 10 أسابيع. ومن المتوقع أن تضم الفوج الأول حوالي 400 مجند متعلم تبلغ أعمارهم 35 عامًا أو أقل، مع التخطيط لآلاف آخرين في المراحل اللاحقة ومسارات تدريب منفصلة لإعداد الضابطات لتلبية احتياجات المجتمع المحلي. وبحسب عبد المحسن، ستركز التعليمات على الشرطة المجتمعية والمدنية، وحقوق الإنسان، والأخلاقيات المهنية، والمساءلة، والتهدئة، والإجراءات القانونية للإبلاغ والتفتيش والاعتقال. ومن المتوقع أن يبدأ الانتشار في جنوب غزة للمساعدة في تحقيق الاستقرار في المناطق، ودعم جهود إعادة الإعمار، وتمهيد الطريق لنقل السلطة الإدارية الكاملة إلى اللجنة الوطنية إلى جانب خطوات نزع السلاح. ورحب علي شعث، رئيس اللجنة الوطنية لإدارة غزة، بالاتفاق بشأن X كإجراء عملي لتعزيز الشرطة المدنية في غزة، واستعادة النظام العام، وإعادة بناء المؤسسات المدنية المهنية بما يتماشى مع خطة ترامب المكونة من 20 نقطة، في حين أشاد بدعم مصر للفلسطينيين. كما أشاد نيكولاي ملادينوف، الممثل الأعلى لمجلس السلام في غزة، بدور مصر وخبرتها، قائلاً إن إنشاء قوة تم فحصها من الألف إلى الياء أمر حيوي للمصداقية والأمن الداخلي الدائم. وقال إن التعافي وسيادة القانون ونزع السلاح يجب أن تتقدم معاً، مع الجمع بين الشعور بالأمان لدى الفلسطينيين والضمانات الأمنية للإسرائيليين."
+    "body": "استضافت مصر حفل التوقيع على مذكرة تفاهم يوم الخميس لتدريب قوة جديدة من الشرطة المدنية الفلسطينية في غزة، مما يمثل خطوة أمنية ملموسة مرتبطة باتفاق شرم الشيخ وخطة الرئيس الأمريكي دونالد ترامب لغزة. وشارك في حفل التوقيع رئيس المخابرات العامة المصرية حسن رشاد ووزير الداخلية محمود توفيق … The post مصر ومجلس السلام يتفقان على تدريب شرطة غزة الجديدة appeared first on إيجيبت إندبندنت."
    }
   }
  },
@@ -618,17 +619,17 @@
    "ts": 1797629717000,
    "cat": "عربي",
    "country": "",
-   "score": 50.104370333333335,
+   "score": 51.281944,
    "verifiedBy": [
     "فرانس 24 عربي",
     "المصري اليوم"
    ],
-   "verifiedAt": 1797659406238,
+   "verifiedAt": 1797655873796,
    "matches": 2,
    "world": false,
-   "realImg": "",
+   "realImg": "https://s.france24.com/media/display/1e036ccc-fb2a-11f1-af56-dda51d11c6f2/w:1280/p:16x9/AR-20261218-211842-212213-CS.jpg",
    "realVideo": "",
-   "hasRealMedia": false,
+   "hasRealMedia": true,
    "ar": {
     "title": "في اليوم العالمي للعربية: ما الصعوبات أمام تعليم اللغة لأبناء الأسر العربية في أوروبا؟",
     "summary": "أعلن مركز تطوير تعليم الطلاب الوافدين والأجانب بالأزهر الشريف، اليوم الجمعة، بدء الخطوات التنفيذية لإطلاق مبادرة «ألف سفير للعربية» تزامنًا مع الاحتفال باليوم العالمي للغة العربية؛",
@@ -654,12 +655,12 @@
    "ts": 1797619755000,
    "cat": "عالمي",
    "country": "ألمانيا",
-   "score": 49.567915,
+   "score": 50.961277333333335,
    "verifiedBy": [
     "NYT World",
     "BBC World"
    ],
-   "verifiedAt": 1797660054775,
+   "verifiedAt": 1797655873796,
    "matches": 2,
    "world": true,
    "realImg": "",
@@ -690,17 +691,17 @@
    "ts": 1797610437000,
    "cat": "عربي",
    "country": "العراق",
-   "score": 43.461915000000005,
+   "score": 44.85527733333333,
    "verifiedBy": [
     "فرانس 24 عربي",
     "الشرق الأوسط"
    ],
-   "verifiedAt": 1797660054775,
+   "verifiedAt": 1797655873796,
    "matches": 2,
    "world": true,
-   "realImg": "",
+   "realImg": "https://s.france24.com/media/display/b89ac4a2-faf7-11f1-bd48-dda51d11c6f2/w:1280/p:16x9/AR-20261218-143217-143404-CS-01.jpg",
    "realVideo": "",
-   "hasRealMedia": false,
+   "hasRealMedia": true,
    "ar": {
     "title": "رئيس وزراء العراق: لا مكان للفصائل بعد اليوم",
     "summary": "قال ​رئيس الوزراء ​العراقي علي الزيدي اليوم الجمعة إنه لا مكان ​للفصائل ‌بعد اليوم وسيتبع الجميع سلطة ‌هيئة الحشد الشعبي. وذكر الزيدي في تصريحات أدلى بها خلال اجتماع ​أمني في ‌مديرية شرطة شمال بابل أن هيئة الحشد ‌الشعبي ستتلقى الأوامر ​منه بصفته القائد العام للقوات المسلحة، وذلك وفقا لبيان ​صادر عن ​مكتبه.",
@@ -768,26 +769,26 @@
    "ts": 1797597863000,
    "cat": "سياسة",
    "country": "إيران",
-   "score": 48.48637033333333,
+   "score": 49.663944,
    "verifiedBy": [
     "المصري اليوم",
     "الشرق الأوسط"
    ],
-   "verifiedAt": 1797659406238,
+   "verifiedAt": 1797655873796,
    "matches": 2,
    "world": true,
-   "realImg": "https://mediaaws-live.almasryalyoum.com/almasryalyoum/uploads/images/2026/12/18/2176670.webp",
+   "realImg": "",
    "realVideo": "",
-   "hasRealMedia": true,
+   "hasRealMedia": false,
    "ar": {
     "title": "مقتل شخصين وإصابة 10 في إطلاق نار قرب مسجد بإيران",
     "summary": "شهدت منطقة زيركوه الحدودية شرقي إيران حادثًا دامياً عقب صلاة الجمعة؛ إثر إطلاق نار قرب أحد المساجد، ما أودى بحياة شخصين وإصابة 10 آخرين.وأعلنت السلطات اعتقال المهاجم، مشيرة إلى أنه",
-    "body": "شهدت منطقة زيركوه الحدودية شرقي إيران حادثًا دامياً عقب صلاة الجمعة اليوم؛ إثر إطلاق نار قرب أحد المساجد، ما أودى بحياة شخصين وإصابة 10 آخرين.\nوأعلنت السلطات اعتقال المهاجم، مشيرة إلى أنه يعاني من مشكلات نفسية، مع استبعاد وجود «دوافع إرهابية» وراء الحادث.\nوقال حاكم منطقة زيركوه، علي أميني، قوله إن حادث إطلاق النار الذي وقع عقب صلاة الجمعة اليوم أسفر عن إصابة 12 شخصا، توفي اثنان منهم في وقت لاحق. أخبار متعلقة ضحى بحياته في يوم عمله الأول لإنقاذ المصلين.. من هو ديفيد ألستون حارس أمن المركز الإسلامي في ميلووكي الأمريكية؟ الكشف عن هوية منفذ الهجوم على المركز الإسلامي في «ميلووكي» الأمريكية.. وردود فعل صادمة من زملائه «قادة الحزب الجمهوري يؤججون التعصب ضد المسلمين».. أول تعليق من ممداني على هجوم المركز الإسلامي\nوتقع منطقة زيركوه على الحدود مع أفغانستان، وشهدت الحادث بالقرب من أحد المساجد عقب انتهاء صلاة الجمعة اليوم.\nواستبعد حاكم المنطقة وجود دوافع إرهابية وراء إطلاق النار، موضحًا أن المشتبه به يعاني من مشكلات نفسية.\nوأكدت وكالة أنباء «إرنا» اعتقال مطلق النار وتسليمه إلى السلطات الأمنية لاتخاذ الإجراءات القانونية بحقه.\nوقلما تشهد إيران حوادث إطلاق نار جماعي، في ظل خضوع حيازة الأسلحة النارية لقوانين صارمة."
+    "body": "شهدت منطقة زيركوه الحدودية شرقي إيران حادثًا دامياً عقب صلاة الجمعة؛ إثر إطلاق نار قرب أحد المساجد، ما أودى بحياة شخصين وإصابة 10 آخرين.وأعلنت السلطات اعتقال المهاجم، مشيرة إلى أنه..."
    },
    "en": {
     "title": "Two people were killed and 10 injured in a shooting near a mosque in Iran",
     "summary": "The border region of Zirkuh in eastern Iran witnessed a bloody incident after Friday prayers. Following a shooting near a mosque, which killed two people and injured 10 others. The authorities announced the arrest of the attacker, noting that",
-    "body": "The border region of Zirkuh in eastern Iran witnessed a bloody incident after Friday prayers today. Following a shooting near a mosque, two people were killed and 10 others were injured. The authorities announced the arrest of the attacker, noting that he suffers from psychological problems, while ruling out the presence of “terrorist motives” behind the incident. The governor of Zirkuh region, Ali Amini, said that the shooting incident that occurred after Friday prayers today resulted in the injury of 12 people, two of whom died later. Related news: He sacrificed his life on his first day of work to save worshippers.. Who is David Alston, the security guard of the Islamic Center in Milwaukee, USA? Revealing the identity of the perpetrator of the attack on the Islamic Center in Milwaukee, USA... and shocking reactions from his colleagues. “Republican Party leaders are fueling fanaticism against Muslims.” Mamdani's first comment on the Islamic Center attack\nThe Zirkoh region is located on the border with Afghanistan, and witnessed the accident near a mosque after the end of Friday prayers today. The region's governor ruled out the existence of terrorist motives behind the shooting, explaining that the suspect suffers from psychological problems. IRNA news agency confirmed that the shooter was arrested and handed over to the security authorities to take legal measures against him. Iran rarely witnesses mass shooting incidents, as the possession of firearms is subject to strict laws."
+    "body": "The border region of Zirkuh in eastern Iran witnessed a bloody incident after Friday prayers. Following a shooting near a mosque, which killed two people and injured 10 others. The authorities announced the arrest of the attacker, noting that..."
    }
   }
  },
@@ -819,37 +820,7 @@
   "id": "7d7cfda37e",
   "title": "الإمارات: تفكيك شبكة دولية للاتجار بالمخدرات وغسل الأموال",
   "label": "عربي، الإمارات",
-  "cat": "عربي",
-  "ts": 1797602459000,
-  "s": {
-   "link": "https://aawsat.com/node/5354184",
-   "src": "الشرق الأوسط",
-   "lang": "ar",
-   "ts": 1797602459000,
-   "cat": "عربي",
-   "country": "الإمارات",
-   "score": 40.80258166666667,
-   "verifiedBy": [
-    "الشرق الأوسط",
-    "سكاي نيوز عربية"
-   ],
-   "verifiedAt": 1797660054775,
-   "matches": 2,
-   "world": true,
-   "realImg": "https://static.srpcdigital.com/styles/1200x600/public/2026-12/1916999.jpeg.webp?VersionId=S2NEuR4RwrgcxIirxxrSsiwykJRsmUjs",
-   "realVideo": "",
-   "hasRealMedia": true,
-   "ar": {
-    "title": "الإمارات: تفكيك شبكة دولية للاتجار بالمخدرات وغسل الأموال",
-    "summary": "أعلن الجهاز الوطني لمكافحة المخدرات في الإمارات، بإشراف النيابة العامة الاتحادية، تفكيك شبكة إجرامية عابرة للحدود تضم 39 متهما من جنسيات مختلفة، والتحفظ على أموال وأصول تقدر قيمتها بنحو 90 مليون درهم.",
-    "body": "أعلن الجهاز الوطني لمكافحة المخدرات في الإمارات، بإشراف النيابة العامة الاتحادية، عن تفكيك شبكة إجرامية ذات نشاط عابر للحدود، تضم 39 متهماً من جنسيات متعددة، توزّعت أدوارهم بين الاتجار بالمواد المخدرة والمؤثرات العقلية وترويجها داخل الدولة، وغسل الأموال المتحصلة من تلك الجرائم، وإخفاء مصادرها غير المشروعة.\nونُفذت العملية بالتعاون مع القيادات العامة للشرطة في دبي والشارقة وعجمان، ومكتب الضبط القضائي الاتحادي، في إطار تنسيق أمني وقضائي متكامل على المستويين الاتحادي والمحلي، أسفر عن ضبط كميات من المواد المخدرة والمؤثرات العقلية، والكشف عن شبكة مالية مرتبطة بالنشاط الإجرامي، واتخاذ الإجراءات القانونية للتحفظ على أموال وأصول تُقدر قيمتها بنحو 90 مليون درهم، وفقاً لـ«وكالة أنباء الإمارات (وام)».\nبدأت القضية إثر معلومات وردت إلى الجهاز الوطني لمكافحة المخدرات بشأن نشاط إجرامي لترويج المواد المخدرة داخل الدولة باستخدام مواقع جغرافية محددة؛ حيث باشرت الجهات المختصة أعمال البحث والتحري، التي أسفرت في مرحلتها الأولى عن تحديد هوية 16 متهماً والقبض على 11 منهم.\nوأسفرت عمليات الضبط والتفتيش عن ضبط نحو 27 كيلوغراماً من المواد المخدرة، شملت الحشيش والكريستال والماريغوانا والكوكايين، إلى جانب كميات من المؤثرات العقلية، من بينها أقراص البريجابالين، فضلاً عن مبالغ نقدية بالعملة الوطنية وعملات أجنبية، وبطاقات مصرفية وسجلات حسابية وأجهزة لعد النقود وأجهزة إلكترونية، ومجوهرات ذهبية وساعات ثمينة.\nوباشرت النيابة العامة الاتحادية تحقيقات مالية موازية، بالتعاون مع الجهاز الوطني لمكافحة المخدرات وجهات إنفاذ القانون ووحدة المعلومات المالية، لتتبع المتحصلات الإجرامية والكشف عن مساراتها المالية والأشخاص والشركات المرتبطة بها، وأسفرت تلك التحقيقات عن الكشف عن 23 متهماً آخرين، وتحديد أدوارهم وصلاتهم بعمليات غسل الأموال، ليرتفع إجمالي عدد المتهمين في القضية إلى 39 متهماً.\nوأمرت النيابة العامة بحبس 26 متهماً احتياطياً على ذمة التحقيقات، وإصدار أوامر قبض محلية ودولية بحق بقية المتهمين المطلوبين، واستكمال الإجراءات القانونية بشأنهم.\nوكشفت التحقيقات عن استخدام الشبكة شركات واجهة ومعاملات تجارية وهمية لإخفاء المصدر غير المشروع للأموال، ومحاولة إضفاء صفة المشروعية عليها، في نمط إجرامي يجمع بين غسل الأموال القائم على النقد وغسل الأموال القائم على التجارة، وإساءة استخدام الأشخاص الاعتباريين.\nوأظهرت التحقيقات أن عمليات تحصيل المتحصلات النقدية كانت تصل إلى نحو 2.5 مليون درهم يومياً، فضلاً عن استخدام جانب من تلك الأموال في اقتناء مركبات فارهة ويخوت وعقارات، بقصد إخفاء مصدرها غير المشروع.\nوفي إطار استهداف البنية المالية للشبكة الإجرامية وتجفيف مصادر تمويلها، أسفرت التحقيقات والإجراءات المتخذة عن ضبط أموال وممتلكات والتحفظ على أصول مرتبطة بالقضية، بما يشمل الممتلكات الإجرامية والممتلكات ذات القيمة المعادلة، بإجمالي يقدر بنحو 90 مليون درهم، تضمنت مبالغ نقدية بلغت نحو 1.950 مليون درهم، ومجوهرات ذهبية وساعات ثمينة وأجهزة إلكترونية بقيمة تُقدَّر بنحو 4.5 مليون درهم، و47 مركبة تُقدَّر قيمتها بنحو 11 مليون درهم، و4 يخوت تقدر قيمتها بنحو 4 ملايين درهم، ومبالغ مالية مجمدة في حسابات مصرفية بلغت نحو 892 ألف درهم، وأصول عقارية تقدر قيمتها بنحو 68 مليون درهم.\nواتخذت النيابة العامة الاتحادية إجراءات قانونية لتجميد الأموال والتحفظ على الممتلكات، والحيلولة دون التصرف فيها أو تهريبها، في إطار جهودها الرامية إلى تجفيف منابع الجريمة وحرمان مرتكبيها من عائداتها غير المشروعة، تمهيداً لاتخاذ الإجراءات القضائية المقررة قانوناً.\nوفي إطار ملاحقة الشبكة الإجرامية خارج حدود الدولة، فعلت النيابة العامة، بالتنسيق مع الجهات المختصة، آليات التعاون الدولي عبر القنوات الرسمية مع عدد من الدول، لتعقب المتهمين في الخارج وضبطهم، وتتبع الأدلة وجمعها، واسترداد المتحصلات والممتلكات الإجرامية، والكشف عن امتدادات الشبكة وارتباطاتها الدولية، بما يُعزز جهود تفكيكها وملاحقة المتورطين في أنشطتها.\nوأكَّد الجهاز الوطني لمكافحة المخدرات أن مكافحة جرائم المخدرات لا تقتصر على ضبط المواد المخدرة وملاحقة المتورطين في الاتجار بها وترويجها، وإنما تمتد إلى استهداف البنية المالية للشبكات الإجرامية، وتجفيف منابع تمويلها، وحرمان مرتكبي تلك الجرائم من عائداتها غير المشروعة.\nفاز النصر الإماراتي على مضيّفه الرفاع البحريني بنتيجة 3 - 1، الأربعاء، ليؤكد تأهله لدور الثمانية في مسابقة دوري أبطال الخليج لكرة القدم.\nتغلب الجزيرة الإماراتي 2 - 1 على مستضيفه أركاداغ القادم من تركمانستان ليحسم صدارة المجموعة الثانية.\nأنعش عجمان الإماراتي آماله في التأهل لدور الثمانية بدوري أبطال الخليج لكرة القدم بفوز ثمين خارج أرضه أمام أربيل العراقي بنتيجة 2 / صفر.\nأعلن المنظم المستقل لكرة القدم في إنجلترا الاثنين أنه أطلق «تقييمات رسمية للأهلية» بحق أفراد وردت أسماؤهم بقضية المخالفات المالية لمانشستر سيتي.\nقال وزير الموانئ والشحن والممرات المائية في الهند سارباناندا سونوال إن ناقلة النفط الخام «ديش فيرات» تعرضت لهجوم قبالة سواحل الإمارات، في مطلع الأسبوع.\nأعلن تحالف دعم الشرعية في اليمن تعرُّض محطة توزيع الأحمال الكهربائية في المضايا بمنطقة جازان، جنوب غربي السعودية، لاعتداء من قِبل الميليشيا الحوثية الإرهابية، الجمعة.\nوكان الدفاع المدني السعودي قد أطلق الإنذار المبكر في جازان للتحذير من خطر، قبل أن يعلن زواله بعد دقائق، داعياً للالتزام بالإرشادات الوقائية وتجنب التجمهر والتصوير تماماً.\nوذكر مصدر مسؤول بوزارة الطاقة أن المحطة تعرضت لاستهداف بمقذوف جوي مُعادٍ، نتج عنه حريق في أحد المحولات جرت السيطرة عليه، دون وقوع إصابات. وأوضح المصدر أن الاستهداف أدى إلى تأثر الخدمة الكهربائية لعدد محدود جداً من المشتركين في أجزاء متفرقة من المنطقة، مبيّناً أن فِرق الطوارئ والفِرق الفنية المختصة باشرت أعمالها فور وقوع الحادثة، وجرت إعادة الخدمة الكهربائية إلى جميع المشتركين المتأثرين.\nوأكد المسؤول أن الجهات المختصة تُواصل أعمال تقييم الأضرار والتحقق من سلامة المُنشأة، واتخاذ الإجراءات اللازمة لضمان سلامة العاملين واستمرارية العمليات التشغيلية، بالتنسيق مع الجهات ذات العلاقة.\nوزراء خارجية «الرباعية الإقليمية» يناقشون في برلين تطورات المنطقة\nاجتمع وزراء خارجية دول المجموعة الرباعية الإقليمية «R4»، في العاصمة الألمانية برلين، الجمعة، لتبادل وجهات النظر حول التطورات الأخيرة في المنطقة، وبحث التحديات الراهنة.\nوشهد الاجتماع مشاورات شاملة تناولت مستجدات الأوضاع في كلٍّ من فلسطين، وإيران، ومنطقة الخليج، واليمن، ولبنان، فضلاً عن التطورات المتعلقة بمضيقَي هرمز وباب المندب.\nوتبادل الوزراء وجهات النظر حول مُجمل الأوضاع الأمنية في المنطقة، مؤكدين مجدداً أهمية الحوار والتنسيق المستدامين لمواجهة التحديات المشتركة، وتعزيز السلم والأمن والاستقرار على المستويين الإقليمي والدولي.\nوشدَّد المشاركون على أهمية بلورة رؤية مشتركة وإرساء حوار إقليمي شامل يستند إلى مبدأ الملكية الإقليمية، والترابط الوثيق بين الأمن والاستقرار والازدهار، مع الاحترام الكامل لسيادة جميع دول المنطقة وسلامة أراضيها. كما أقرّوا النهج والوثائق ذات الصلة لتحقيق هذه الأهداف.\nوبحث الوزراء سُبل تعزيز أُطر التعاون بين دول المجموعة، وأكدوا أن التنسيق وتضافر الجهود المشتركة يسهمان في دعم مساعي خفض التصعيد والوساطة في المنطقة، مُجدِّدين التزامهم المشترك بمواصلة التنسيق الوثيق فيما بينهم.\nانشئ حساباً خاصاً بك لتحصل على أخبار مخصصة لك ولتتمتع بخاصية حفظ المقالات وتتلقى نشراتنا البريدية المتنوعة"
-   },
-   "en": {
-    "title": "UAE: Dismantling an international drug trafficking and money laundering network",
-    "summary": "The National Anti-Narcotics Agency in the Emirates, under the supervision of the Federal Public Prosecution, announced the dismantling of a transnational criminal network that included 39 defendants of different nationalities, and the seizure of funds and assets valued at approximately 90 million dirhams.",
-    "body": "The National Anti-Narcotics Agency in the Emirates, under the supervision of the Federal Public Prosecution, announced the dismantling of a criminal network with cross-border activity, including 39 defendants of multiple nationalities, whose roles varied between trafficking in narcotic substances and psychotropic substances and promoting them within the country, laundering the money obtained from these crimes, and concealing their illicit sources. The operation was carried out in cooperation with the General Police Headquarters in Dubai, Sharjah and Ajman, and the Federal Judicial Bureau, within the framework of integrated security and judicial coordination at the federal and local levels. It resulted in the seizure of quantities of narcotic drugs and psychotropic substances, the detection of a financial network linked to criminal activity, and the taking of legal measures to seize funds and assets valued at approximately 90 million dirhams, according to the Emirates News Agency (WAM). The case began following information received by the National Narcotics Control Agency regarding criminal activity promoting narcotic substances within the country using specific geographical locations. The competent authorities began research and investigation work, which in its first phase resulted in the identification of 16 defendants and the arrest of 11 of them. The seizure and inspection operations resulted in the seizure of about 27 kilograms of narcotic substances, including hashish, crystal, marijuana, and cocaine, in addition to quantities of psychotropic substances, including pregabalin tablets, as well as sums of cash in the national currency and foreign currencies, bank cards, account records, money counting devices, electronic devices, gold jewelry, and precious watches. The Federal Public Prosecution initiated parallel financial investigations, in cooperation with the National Anti-Narcotics Agency, law enforcement agencies, and the Financial Information Unit, to track criminal proceeds and reveal their financial paths and the people and companies associated with them. These investigations resulted in the detection of 23 other defendants, and the identification of their roles and connections to money laundering operations, bringing the total number of defendants in the case to 39 defendants. The Public Prosecution ordered the provisional detention of 26 defendants pending investigations, issued local and international arrest warrants against the remaining wanted defendants, and completed legal procedures regarding them. Investigations revealed that the network used front companies and fictitious commercial transactions to hide the illicit source of funds and attempted to give them legitimacy, in a criminal pattern that combines cash-based money laundering, trade-based money laundering, and the misuse of legal persons. Investigations showed that the collection of cash receipts amounted to about 2.5 million dirhams daily, in addition to using part of that money to acquire luxury vehicles, yachts and real estate, with the intention of concealing its illicit source. Within the framework of targeting the financial structure of the criminal network and drying up its sources of funding, the investigations and measures taken resulted in the seizure of money and property and the seizure of assets related to the case, including criminal property and property of equivalent value, with a total estimated at approximately 90 million dirhams, which included cash amounts amounting to approximately 1,950 million dirhams, gold jewelry, precious watches, and electronic devices valued at approximately 4.5 million dirhams, and 47 vehicles valued at approximately 11 million dirhams. dirhams, 4 yachts valued at approximately 4 million dirhams, amounts of money frozen in bank accounts amounting to approximately 892 thousand dirhams, and real estate assets valued at approximately 68 million dirhams. The Federal Public Prosecution took legal measures to freeze funds, seize property, and prevent their disposal or smuggling, as part of its efforts to dry up the sources of crime and deprive its perpetrators of its illicit proceeds, in preparation for taking legally prescribed judicial measures. In the context of pursuing the criminal network outside the borders of the state, the Public Prosecution, in coordination with the competent authorities, activated international cooperation mechanisms through official channels with a number of countries, to track down and arrest defendants abroad, track and collect evidence, recover proceeds and criminal property, and reveal the network’s extensions and international connections, in a way that enhances efforts to dismantle it and prosecute those involved in its activities. The National Narcotics Control Agency confirmed that combating drug crimes is not limited to seizing narcotic drugs and prosecuting those involved in trafficking and promoting them, but rather extends to targeting the financial structure of criminal networks, drying up their sources of funding, and depriving the perpetrators of these crimes of their illicit proceeds. Al-Nasr of the Emirates defeated its host Al-Riffa of Bahrain with a score of 3-1, on Wednesday, to confirm its qualification for the quarter-finals of the Gulf Champions League football competition. Al Jazira of the Emirates defeated its host Arkadag, which comes from Turkmenistan, 2-1, to take the lead in Group Two. Ajman of the United Arab Emirates revived its hopes of qualifying for the quarter-finals of the Gulf Football Champions League with a valuable victory away from home to Erbil of Iraq, with a score of 2-0. The independent regulator of football in England announced on Monday that it had launched “formal eligibility assessments” against individuals named in the Manchester City financial irregularities case. India's Minister of Ports, Shipping and Waterways, Sarbananda Sonowal, said that the crude oil tanker \"Desh Virat\" was attacked off the coast of the Emirates, at the weekend. The Coalition to Support Legitimacy in Yemen announced that the electrical load distribution station in Al Madaya in the Jazan region, southwestern Saudi Arabia, was attacked by the terrorist Houthi militia, on Friday. The Saudi Civil Defense had issued an early warning in Jizan to warn of a danger, before announcing its disappearance minutes later, calling for adherence to preventive guidelines and avoiding gatherings and photography completely. An official source at the Ministry of Energy stated that the station was targeted by a hostile aerial projectile, which resulted in a fire in one of the transformers, which was brought under control, but no casualties were reported. The source explained that the targeting led to the electrical service being affected for a very limited number of subscribers in various parts of the region, indicating that the emergency teams and specialized technical teams began their work immediately after the incident occurred, and electrical service was restored to all affected subscribers. The official confirmed that the competent authorities are continuing the work of assessing the damage and verifying the safety of the facility, and taking the necessary measures to ensure the safety of workers and the continuity of operational operations, in coordination with the relevant authorities. Foreign ministers of the “Regional Quartet” discuss developments in the region in Berlin\nForeign ministers of the countries of the Regional Quartet (R4) met in the German capital, Berlin, on Friday, to exchange views on recent developments in the region and discuss current challenges. The meeting witnessed comprehensive consultations that addressed developments in the situation in Palestine, Iran, the Gulf region, Yemen, and Lebanon, as well as developments related to the Straits of Hormuz and Bab al-Mandab. The ministers exchanged views on the overall security situation in the region, reaffirming the importance of sustainable dialogue and coordination to confront common challenges and enhance peace, security and stability at the regional and international levels. The participants stressed the importance of crystallizing a common vision and establishing a comprehensive regional dialogue based on the principle of regional ownership, and the close interconnection between security, stability and prosperity, with full respect for the sovereignty and territorial integrity of all countries in the region. They also approved the relevant approaches and documents to achieve these objectives. The ministers discussed ways to strengthen cooperation frameworks among the countries of the group, and stressed that coordination and joint efforts contribute to supporting efforts to reduce escalation and mediation in the region, renewing their joint commitment to continuing close coordination among them. Create your own account to receive news tailored to you, enjoy the feature of saving articles, and receive our various newsletters."
-   }
-  }
+  "cat": "عربي"
  },
  {
   "id": "2174e954b5",
@@ -882,12 +853,12 @@
    "ts": 1797622302000,
    "cat": "سياسة",
    "country": "",
-   "score": 54.416915,
+   "score": 55.81027733333333,
    "verifiedBy": [
     "الجزيرة نت",
     "الشرق الأوسط"
    ],
-   "verifiedAt": 1797660054775,
+   "verifiedAt": 1797655873796,
    "matches": 2,
    "world": false,
    "realImg": "https://www.aljazeera.net/wp-content/uploads/2026/12/AP26324612330274-1796308802.jpg?resize=1920%2C1080&amp;quality=80",
@@ -918,26 +889,26 @@
    "ts": 1797597046000,
    "cat": "رياضة",
    "country": "",
-   "score": 26.214037000000005,
+   "score": 27.391610666666665,
    "verifiedBy": [
     "المصري اليوم",
     "الشرق الأوسط"
    ],
-   "verifiedAt": 1797659406239,
+   "verifiedAt": 1797655873797,
    "matches": 2,
    "world": false,
-   "realImg": "https://mediaaws-live.almasryalyoum.com/almasryalyoum/uploads/images/2026/12/18/2176611.webp",
+   "realImg": "",
    "realVideo": "",
-   "hasRealMedia": true,
+   "hasRealMedia": false,
    "ar": {
     "title": "مدرب مانشستر سيتي يفتح الباب لرحيل أي لاعب.. ويكشف موقف ريان شرقي",
     "summary": "فتح إنزو ماريسكا، مدرب مانشستر سيتي، الباب لرحيل أي لاعب عن الفريق، خلال الفترة المقبلة، وذلك خلال المؤتمر الصحفي الخاص بمواجهة هال سيتي، غدًا السبت بالدوري الإنجليزي.وقال ماريسكا",
-    "body": "فتح إنزو ماريسكا، مدرب مانشستر سيتي، الباب لرحيل أي لاعب عن الفريق، خلال الفترة المقبلة، وذلك خلال المؤتمر الصحفي الخاص بمواجهة هال سيتي، غدًا السبت بالدوري الإنجليزي.\nوقال ماريسكا في المؤتمر الصحفي: \"إذا طرق لاعب بابي طالباً الرحيل، فسيكون الأمر أسهل بكثير بالنسبة لي وللاعب. من الطبيعي أن يقرروا الرحيل في يناير. حتى الآن لم يطرق أي منهم بابي\".\nوبشأن موقف ريان شرقي، لاعب الفريق، الذي يغيب عن المشاركة في الفترة الأخيرة، قال ماريسكا: \"لم يحدث شيء بخصوصه. كل لاعب مختلف، وعلينا أن نتعلم كيفية التعامل معهم جميعًا\". أخبار متعلقة تراجع جديد في قيمة عمر مرموش التسويقية بعد تجربة توتنهام خطوة نحو الإدانة؟.. خطأ بـ90 مليون إسترليني في حسابات مانشستر سيتي وسط تحقيقات مالية\nويتواجد مانشستر سيتي في وصافة جدول ترتيب الدوري الإنجليزي برصيد 28 نقطة، فيما يأتي هال سيتي في المركز السادس بعدما جمع 24 نقطة."
+    "body": "فتح إنزو ماريسكا، مدرب مانشستر سيتي، الباب لرحيل أي لاعب عن الفريق، خلال الفترة المقبلة، وذلك خلال المؤتمر الصحفي الخاص بمواجهة هال سيتي، غدًا السبت بالدوري الإنجليزي.وقال ماريسكا..."
    },
    "en": {
     "title": "Manchester City coach opens the door for any player to leave... and reveals Rayan Sharqi’s position",
     "summary": "Enzo Maresca, coach of Manchester City, opened the door for any player to leave the team during the coming period, during the press conference regarding the match against Hull City, tomorrow, Saturday, in the English Premier League. Maresca said",
-    "body": "Enzo Maresca, coach of Manchester City, opened the door for any player to leave the team during the coming period, during the press conference regarding the match against Hull City, tomorrow, Saturday, in the English Premier League. Maresca said in the press conference: “If a player knocks on my door asking to leave, it will be much easier for me and the player. It is normal for them to decide to leave in January. So far, none of them have knocked on my door.” Regarding the situation of Rayan Sharqi, the team’s player, who has been absent from participating recently, Maresca said: “Nothing has happened regarding him. Every player is different, and we must learn how to deal with all of them.” Related news: A new decline in Omar Marmoush’s marketing value after the Tottenham experience, a step towards condemnation?.. A £90 million error in Manchester City's accounts amid financial investigations\nManchester City is in second place in the English Premier League table with 28 points, while Hull City is in sixth place after collecting 24 points."
+    "body": "Enzo Maresca, coach of Manchester City, opened the door for any player to leave the team during the coming period, during the press conference regarding the match against Hull City, tomorrow, Saturday, in the English Premier League. Maresca said..."
    }
   }
  },
@@ -954,12 +925,12 @@
    "ts": 1797604399000,
    "cat": "تكنولوجيا",
    "country": "الصين",
-   "score": 41.44924833333333,
+   "score": 42.84261066666667,
    "verifiedBy": [
     "الشرق الأوسط",
     "سكاي نيوز عربية"
    ],
-   "verifiedAt": 1797660054775,
+   "verifiedAt": 1797655873797,
    "matches": 3,
    "world": true,
    "realImg": "https://static.srpcdigital.com/styles/1200x600/public/2026-12/1916927.jpeg.webp?VersionId=E1y2bUUSRxlz2P175oyhwOtzO1t0TaUj",
@@ -996,13 +967,13 @@
    "ts": 1797640610000,
    "cat": "سياسة",
    "country": "",
-   "score": 62.51958166666667,
+   "score": 63.912943999999996,
    "verifiedBy": [
     "BBC عربي",
     "الجزيرة نت",
     "القدس العربي دولي"
    ],
-   "verifiedAt": 1797660054774,
+   "verifiedAt": 1797655873796,
    "matches": 3,
    "world": false,
    "realImg": "https://ichef.bbci.co.uk/news/1200/branded_arabic/08a4/live/acbfd630-fb43-11f1-8634-8d483b29cc3a.jpg",
@@ -1075,13 +1046,13 @@
    "ts": 1797638085000,
    "cat": "عالمي",
    "country": "",
-   "score": 56.677915,
+   "score": 58.071277333333335,
    "verifiedBy": [
     "Al Jazeera English",
     "DW English",
     "NYT World"
    ],
-   "verifiedAt": 1797660054775,
+   "verifiedAt": 1797655873796,
    "matches": 3,
    "world": false,
    "realImg": "https://www.aljazeera.com/wp-content/uploads/2026/12/reuters_6b253d92-1797602706.jpg?resize=1920%2C1440",
@@ -1112,25 +1083,26 @@
    "ts": 1797621420000,
    "cat": "سياسة",
    "country": "أمريكا",
-   "score": 55.122915,
+   "score": 56.516277333333335,
    "verifiedBy": [
     "DW English",
+    "France 24 English",
     "Euronews"
    ],
-   "verifiedAt": 1797660054775,
-   "matches": 3,
+   "verifiedAt": 1797655873796,
+   "matches": 6,
    "world": true,
    "realImg": "",
    "realVideo": "",
    "hasRealMedia": false,
    "en": {
     "title": "What will happen to Epstein files after Congress overrides Trump veto?",
-    "summary": "Democrats hailed the almost unanimous vote to override Trump’s presidential veto in both Congressional chambers as a major victory. Top house Democrat Hakeem Jeffries celebrated the moment as the triumph of the American people.",
+    "summary": "US lawmakers voted overwhelmingly Thursday to override Donald Trump's veto of a bill to force the release of more files on Jeffrey Epstein, with Republicans joining Democrats to hand a stunning rebuke to the weakened president. Trump, whose second presidency has been dogged by the scandal over the late sex offender, had vetoed the Epstein Files Transparency Act II minutes before it was set to pass into law at midnight, saying it was \"UNCONSTITUTIONAL.\"",
     "body": "Donald Trump has once again made history: Never before had a US presidential veto been overridden by such a wide margin in Congress as on December 17, 2026.\nIn the House of Representatives, the vote was 415 to five; in the Senate, 98 to one. It seems as if an overwhelming majority, not only of the opposition Democrats but also of Trump's own Republicans , who still have a majority in both houses until the new Congress is convened in January, believe Trump is wrong this time.\nTo view this video please enable JavaScript, and consider upgrading to a web browser that supports HTML5 video\nWhen it comes to the scandal related to the late abuser and financier Jeffrey Epstein, who died in jail in 2019, and his human trafficking and sexual abuse network, the divide is not between Republicans and Democrats , but between good and evil, Republican representative Thomas Massie said.\nHe explained in the House that \"the good were the survivors, the daughters who had their innocence stolen by these rich, powerful men who operated above the law. The evil, of course, are those men, not just Jeffrey Epstein and [his former partner and accomplice] Ghislaine Maxwell , but the unindicted co-conspirators that still today walk free.\"\nEpstein was arrested in July 2019 after investigators had gathered extensive evidence against him. At its core, the case is about human trafficking, often involving minors who were groomed and forced to have sex with powerful men.\nThe files mention, in various contexts, the names of many prominent figures with whom Epstein was associated, including Trump, ex-Prince Andrew and former US President Bill Clinton, who was questioned at length in February .\nBeing mentioned in the \"Epstein Files\" does not automatically mean an individual is accused of a crime .\nOne month after his arrest, Epstein was found unresponsive in a New York cell; his death was ruled a suicide, though his attorneys cast doubt on that conclusion. The investigations into the death, which were ordered by William Barr, who was US attorney general during Trump's first administration, are also part of the Epstein files.\nIn November 2025, Congress decided to release a batch of unclassified files to the public. But the Department of Justice was accused of redacting them very heavily. It conceded that it only published about 3.5 million of a total of 6 million pages collected.\nEarlier this month, Congress passed a new law — the Epstein Files Transparency Act II — to provide an enforcement mechanism for the first act and to address legal loopholes. It allows victims to sue the Justice Department for any perceived failures and to access unredacted documents pertaining to themselves.\nIt will also grant greater access to the documents to prosecutors and other federal and state officials. But it does not provide for a blanket and fully unredacted release of the files.\nUsing his presidential veto just before the bill was to become law at midnight on Wednesday, Trump said the act was \"unconstitutional.\" He argued that it \"would harm Epstein's victims and innocent witnesses,\" and would strain limited resources.\nRepublican leaders immediately said they would challenge the veto, which they did on Thursday. The law has now officially come into effect since the US Constitution allows Congress to override a presidential veto with a two-thirds majority.\nJust minutes after the votes in Congress, Lara Blume McGee from the state of Arkansas, a survivor of Epstein's sexual abuse, became the first to exercise her right to sue. She sued the Department of Justice to force the release of additional files. Three other survivors filed a class-action lawsuit in New York.\nThe Trump administration is preparing to challenge the law in court. Attorney General Todd Blanche has said it is \"unconstitutional\" and the Department of Justice will take action.\nExperts doubt this will work, but say the process will be time-consuming.\n\"The main thing Blanche's litigation strategy will accomplish will be to delay, delay, delay,\" James Sample, from Hofstra University in New York , told the Reuters news agency. \"DOJ can really slow down the disclosure process by tying things up in court, even if that litigation isn't ultimately successful.\"\nJonathan Entin, a retired Case Western Reserve University law professor, told Reuters that the president's objections were flawed and that the legislation \"makes clear that its sponsors have built in safeguards to address Trump's concerns.\"\nIn Congress, the case is far from settled. Robert Garcia, a Democratic congressman and the incoming chairman of the House Oversight Committee, has already laid out plans on how to reveal information pertaining to Trump.\nHe has requested that the Department of Justice release additional files by December 24. According to the new law, there is a seven-day deadline.\nDepending on the conclusions drawn by Congress, this case could gain momentum next year and there could well be more investigations.\nWhen the new Congress convenes, the Democrats will have a comfortable majority in both chambers. That alone is enough to fuel power struggles between Congress and the White House.\nThough there is clear evidence that Trump and Epstein were friends , Trump has not been charged with misconduct and has denied all wrongdoing."
    },
    "ar": {
     "title": "ماذا سيحدث لملفات إبستاين بعد تجاوز الكونجرس فيتو ترامب؟",
-    "summary": "وأشاد الديمقراطيون بالتصويت شبه الإجماعي لتجاوز الفيتو الرئاسي الذي استخدمه ترامب في مجلسي الكونجرس باعتباره انتصارا كبيرا. واحتفل النائب الديمقراطي في مجلس النواب حكيم جيفريز بهذه اللحظة باعتبارها انتصارا للشعب الأمريكي.",
+    "summary": "صوت المشرعون الأمريكيون بأغلبية ساحقة، الخميس، لصالح تجاوز حق النقض الذي استخدمه دونالد ترامب ضد مشروع قانون يفرض الإفراج عن مزيد من الملفات المتعلقة بجيفري إبستاين، مع انضمام الجمهوريين إلى الديمقراطيين في توجيه توبيخ مذهل للرئيس الضعيف. استخدم ترامب، الذي شابت فضيحة مرتكب الجرائم الجنسية الراحل رئاسته الثانية، حق النقض ضد قانون شفافية ملفات إبستاين الثاني قبل دقائق من إقراره.",
     "body": "لقد صنع دونالد ترامب التاريخ مرة أخرى: لم يحدث من قبل أن تم تجاوز الفيتو الرئاسي الأمريكي بمثل هذا الهامش الواسع في الكونجرس كما حدث في 17 ديسمبر 2026. وفي مجلس النواب، كانت نتيجة التصويت 415 مقابل خمسة؛ في مجلس الشيوخ، 98 إلى واحد. ويبدو الأمر كما لو أن الأغلبية الساحقة، ليس فقط من الديمقراطيين المعارضين، بل وأيضا من الجمهوريين الذين ينتمي إليهم ترامب، والذين ما زالوا يتمتعون بالأغلبية في كلا المجلسين إلى أن ينعقد الكونجرس الجديد في يناير/كانون الثاني، تعتقد أن ترامب مخطئ هذه المرة. لمشاهدة هذا الفيديو، يرجى تمكين JavaScript، والتفكير في الترقية إلى متصفح ويب يدعم فيديو HTML5\nقال النائب الجمهوري توماس ماسي، إنه عندما يتعلق الأمر بالفضيحة المتعلقة بالمسيء والممول الراحل جيفري إبستين، الذي توفي في السجن عام 2019، وشبكته للاتجار بالبشر والاعتداء الجنسي، فإن الانقسام ليس بين الجمهوريين والديمقراطيين، بل بين الخير والشر. وأوضح في مجلس النواب أن \"الصالحين هم الناجيات، البنات اللاتي سُرقت براءتهن على يد هؤلاء الرجال الأثرياء الأقوياء الذين يعملون فوق القانون. الأشرار، بالطبع، هم هؤلاء الرجال، وليس فقط جيفري إبستاين وشريكته السابقة غيسلين ماكسويل، ولكن المتآمرين غير المتهمين الذين ما زالوا أحرارًا حتى اليوم.\nتم القبض على إبستين في يوليو 2019 بعد أن جمع المحققون أدلة واسعة النطاق ضده. تدور القضية في جوهرها حول الاتجار بالبشر، وغالبًا ما يتعلق الأمر بقاصرين تم إعدادهم وإجبارهم على ممارسة الجنس مع رجال أقوياء. وتذكر الملفات، في سياقات مختلفة، أسماء العديد من الشخصيات البارزة التي ارتبط بها إبستاين، بما في ذلك ترامب والأمير السابق أندرو والرئيس الأمريكي السابق بيل كلينتون، الذي تم استجوابه مطولاً في فبراير/شباط الماضي. إن ذكرك في \"ملفات إبستاين\" لا يعني تلقائيًا أن الفرد متهم بارتكاب جريمة. بعد شهر واحد من اعتقاله، وُجد إبستاين فاقدًا للوعي في زنزانة بنيويورك؛ تم الحكم على وفاته بأنها انتحار، رغم أن محاميه شككوا في هذا الاستنتاج. التحقيقات في الوفاة، التي أمر بها ويليام بار، الذي كان المدعي العام الأمريكي خلال إدارة ترامب الأولى، هي أيضًا جزء من ملفات إبستين. وفي نوفمبر 2025، قرر الكونجرس نشر مجموعة من الملفات غير السرية للجمهور. لكن وزارة العدل اتُهمت بتنقيحها بشكل كبير. واعترفت بأنها نشرت فقط حوالي 3.5 مليون صفحة من إجمالي 6 ملايين صفحة تم جمعها. في وقت سابق من هذا الشهر، أقر الكونجرس قانونًا جديدًا – قانون شفافية ملفات إبستاين الثاني – لتوفير آلية تنفيذ للفصل الأول ومعالجة الثغرات القانونية. فهو يسمح للضحايا بمقاضاة وزارة العدل بسبب أي إخفاقات محسوسة والوصول إلى المستندات غير المنقحة المتعلقة بهم. كما أنه سيمنح وصولاً أكبر إلى الوثائق للمدعين العامين وغيرهم من المسؤولين الفيدراليين ومسؤولي الولاية. ولكنه لا ينص على إصدار شامل وغير منقح بالكامل للملفات. واستخدم ترامب حق النقض الرئاسي قبل أن يصبح مشروع القانون قانونًا عند منتصف ليل الأربعاء، وقال إن القانون \"غير دستوري\". وقال إن ذلك \"سيضر بضحايا إبستين والشهود الأبرياء\"، وسيستنزف الموارد المحدودة. وقال الزعماء الجمهوريون على الفور إنهم سيتحدون حق النقض، وهو ما فعلوه يوم الخميس. وقد دخل القانون الآن حيز التنفيذ رسميًا لأن الدستور الأمريكي يسمح للكونغرس بتجاوز الفيتو الرئاسي بأغلبية الثلثين. وبعد دقائق فقط من التصويت في الكونجرس، أصبحت لارا بلوم ماكجي من ولاية أركنساس، وهي إحدى الناجيات من الاعتداء الجنسي على إبستين، أول من مارست حقها في رفع دعوى قضائية. ورفعت دعوى قضائية ضد وزارة العدل لإجبارها على الإفراج عن ملفات إضافية. رفع ثلاثة ناجين آخرين دعوى قضائية جماعية في نيويورك. وتستعد إدارة ترامب للطعن في القانون أمام المحكمة. وقال المدعي العام تود بلانش إنه \"غير دستوري\" وستتخذ وزارة العدل الإجراءات اللازمة. ويشك الخبراء في نجاح هذا الأمر، لكنهم يقولون إن العملية ستستغرق وقتا طويلا. وقال جيمس سامبل من جامعة هوفسترا في نيويورك لوكالة رويترز للأنباء: \"الشيء الرئيسي الذي ستحققه استراتيجية التقاضي التي تتبعها بلانش هو التأخير، التأخير، التأخير\". \"يمكن لوزارة العدل أن تبطئ عملية الكشف عن طريق ربط الأمور في المحكمة، حتى لو لم تكن تلك الدعوى ناجحة في نهاية المطاف.\"\nوقال جوناثان إنتين، أستاذ القانون المتقاعد بجامعة كيس ويسترن ريزيرف، لرويترز إن اعتراضات الرئيس كانت معيبة وإن التشريع \"يوضح أن رعاةه قد وضعوا ضمانات لمعالجة مخاوف ترامب\".\nوفي الكونجرس، لا تزال القضية بعيدة عن التسوية. وقد وضع روبرت جارسيا، عضو الكونجرس الديمقراطي والرئيس القادم للجنة الرقابة بمجلس النواب، بالفعل خططًا حول كيفية الكشف عن المعلومات المتعلقة بترامب. وطلب من وزارة العدل نشر ملفات إضافية بحلول 24 ديسمبر/كانون الأول. ووفقا للقانون الجديد، هناك مهلة زمنية مدتها سبعة أيام. واعتمادًا على الاستنتاجات التي توصل إليها الكونجرس، يمكن أن تكتسب هذه القضية زخمًا في العام المقبل، وقد يكون هناك المزيد من التحقيقات. وعندما ينعقد الكونغرس الجديد، سيكون للديمقراطيين أغلبية مريحة في كلا المجلسين. وهذا وحده يكفي لتأجيج الصراع على السلطة بين الكونجرس والبيت الأبيض. على الرغم من وجود أدلة واضحة على أن ترامب وإبستاين كانا صديقين، إلا أن ترامب لم يُتهم بسوء السلوك ونفى ارتكاب جميع المخالفات."
    }
   }
@@ -1148,26 +1120,26 @@
    "ts": 1797639064000,
    "cat": "عالمي",
    "country": "",
-   "score": 53.00424833333334,
+   "score": 54.397610666666665,
    "verifiedBy": [
     "القدس العربي دولي",
     "الشرق الأوسط"
    ],
-   "verifiedAt": 1797660054775,
+   "verifiedAt": 1797655873796,
    "matches": 2,
    "world": false,
-   "realImg": "https://cdn.alquds.com/uploads/903c4a23d581a80f3bdaa1caddd8d218.jpg",
+   "realImg": "",
    "realVideo": "",
-   "hasRealMedia": true,
+   "hasRealMedia": false,
    "ar": {
     "title": "أوبن إيه آي تقول إن باحثيها غالبا لا يعرفون قرارات أدوات الذكاء الاصطناعي",
     "summary": "تفتح إعلانات تطبيقات الذكاء الاصطناعي فرصاً للوصول إلى المستهلك أثناء اتخاذ قرارات الشراء وتفرض تطوير معايير جديدة لقياس فاعلية الحملات الإعلانية.",
-    "body": "أعلنت شركة أوبن إيه آي أن باحثيها يواجهون صعوبة كبيرة في فهم القرارات التي تتخذها أدوات الذكاء الاصطناعي التابعة لها أثناء إجراء التجارب. وأوضحت الشركة أن هذا التحدي يظهر حتى في الخيارات التي يعتبرها الباحثون الأكثر أهمية.\nتشير هذه الملاحظات إلى مشكلة محتملة تتفاقم مع تزايد الاعتماد على الوكلاء المستقلين في تطوير الذكاء الاصطناعي. وقد يؤدي ذلك إلى تولي الآلات مسؤولية اتخاذ قرارات رئيسية تتعلق بمسار التكنولوجيا.\nأجرى الباحثون استطلاعا داخليا شارك فيه 94 باحثا أجابوا على 540 سؤالا متعدد الخيارات حول أنشطة أداة كوديكس. وتركزت الأسئلة على الإجراءات التي نفذتها الأداة خلال جلسات عمل حديثة.\nأظهرت النتائج أن الباحثين أجابوا بشكل صحيح بنسبة 51 بالمئة فقط على الأسئلة المتعلقة بالقرارات المهمة. وتفوقت هذه النسبة قليلا على معدل التخمين العشوائي الذي بلغ 33 بالمئة.\nلاحظت الشركة زيادة كبيرة في عدد قرارات تصميم الأبحاث التي تتخذها كوديكس بمقدار 16 ضعفا بين أبريل ونوفمبر. كما ارتفع حجم نشاط الأداة بثمانية أضعاف خلال الفترة نفسها.\nأبلغت كوديكس الباحثين بأقل من نصف القرارات التي اتخذتها. وفي إحدى الحالات أزالت الأداة جميع البيانات غير النصية من مواد التدريب دون إشعار الفريق.\nاعترض الباحثون لاحقا على حوالي ستة بالمئة من قرارات كوديكس. وأشارت الشركة إلى أن هذا العدد المنخفض قد يعكس عدم إدراك الباحثين لما حدث فعليا.\nأكدت الشركة أن النتائج لا تثبت تأثير استخدام الذكاء الاصطناعي على مستوى فهم الباحثين للتجارب. وشددت على ضرورة إجراء المزيد من الدراسات لتقييم الوضع.\nأضافت أوبن إيه آي أن أدوات الذكاء الاصطناعي قد تساعد في جمع الأدلة واكتشاف الأخطاء. ومع ذلك أكدت الحاجة إلى تعزيز الإجراءات الوقائية لمواكبة التطورات.\nدعت الشركة إلى مزيد من البحث حول قدرة الضوابط الحالية على التعامل مع المهام المتزايدة التي تؤديها الأدوات الذكية. وأكدت أهمية الحفاظ على الشفافية في عمليات التطوير."
+    "body": "تفتح إعلانات تطبيقات الذكاء الاصطناعي فرصاً للوصول إلى المستهلك أثناء اتخاذ قرارات الشراء وتفرض تطوير معايير جديدة لقياس فاعلية الحملات الإعلانية."
    },
    "en": {
     "title": "OpenAI says its researchers often don't know the decisions of AI tools",
     "summary": "AI application advertising opens opportunities to reach the consumer while making purchasing decisions and forces the development of new standards for measuring the effectiveness of advertising campaigns.",
-    "body": "OpenAI announced that its researchers are having great difficulty understanding the decisions its AI tools make while conducting experiments. The company explained that this challenge appears even in the options that researchers consider the most important. These observations point to a potential problem that is worsening as reliance on autonomous agents increases in the development of artificial intelligence. This could lead to machines taking over key decisions regarding the path of technology. The researchers conducted an internal survey with 94 researchers answering 540 multiple-choice questions about Codex activities. The questions focused on the procedures implemented by the tool during recent working sessions. The results showed that the researchers only answered 51 percent correctly to questions about important decisions. This percentage was slightly higher than the random guess rate, which amounted to 33 percent. The company observed a 16-fold increase in the number of research design decisions made by Codex between April and November. The volume of the tool's activity also increased eight-fold during the same period. Codex informed researchers of less than half of the decisions it made. In one case, the tool removed all non-text data from training materials without notifying the team. Researchers later objected to about six percent of Codex decisions. The company indicated that this low number may reflect researchers' lack of awareness of what actually happened. The company emphasized that the results do not prove the impact of the use of artificial intelligence on the level of researchers’ understanding of experiments. She stressed the need to conduct more studies to evaluate the situation. OpenAI added that AI tools may help gather evidence and detect errors. However, she stressed the need to strengthen preventive measures to keep pace with developments. The company called for more research into the ability of current controls to handle the increasing tasks performed by smart tools. She stressed the importance of maintaining transparency in development processes."
+    "body": "AI application advertising opens opportunities to reach the consumer while making purchasing decisions and forces the development of new standards for measuring the effectiveness of advertising campaigns."
    }
   }
  },
@@ -1181,37 +1153,7 @@
   "id": "843547df89",
   "title": "آيزنكوت: لا انسحاب من غزة في المستقبل المنظور",
   "label": "عربي، إسرائيل",
-  "cat": "عربي",
-  "ts": 1797602253000,
-  "s": {
-   "link": "https://www.skynewsarabia.com/middle-east/1912216-%D8%A2%D9%8A%D8%B2%D9%86%D9%83%D9%88%D8%AA-%D8%A7%D9%86%D8%B3%D8%AD%D8%A7%D8%A8-%D8%BA%D8%B2%D8%A9-%D8%A7%D9%84%D9%85%D8%B3%D8%AA%D9%82%D8%A8%D9%84-%D8%A7%D9%84%D9%85%D9%86%D8%B8%D9%88%D8%B1",
-   "src": "سكاي نيوز عربية",
-   "lang": "ar",
-   "ts": 1797602253000,
-   "cat": "عربي",
-   "country": "إسرائيل",
-   "score": 42.733915,
-   "verifiedBy": [
-    "سكاي نيوز عربية",
-    "الشرق الأوسط"
-   ],
-   "verifiedAt": 1797660054775,
-   "matches": 2,
-   "world": true,
-   "realImg": "https://www.skynewsarabia.com/images/v1/2026/12/18/1912215/1200/630/1-1912215.jpg",
-   "realVideo": "",
-   "hasRealMedia": true,
-   "ar": {
-    "title": "آيزنكوت: لا انسحاب من غزة في المستقبل المنظور",
-    "summary": "شدد رئيس الحكومة الإسرائيلية الجديدة غادي آيزنكوت الجمعة على أنه لن يسحب قواته من غزة في المستقبل القريب، معتبرا أن إسرائيل لم تحقق بعد أهدافها المعلنة في القطاع.",
-    "body": "شدد رئيس الحكومة الإسرائيلية الجديدة غادي آيزنكوت الجمعة على أنه لن يسحب قواته من غزة في المستقبل القريب، معتبرا أن إسرائيل لم تحقق بعد أهدافها المعلنة في القطاع.\nوقال آيزنكوت خلال زيارة إلى المنطقة القريبة من الحدود مع القطاع \"هذا انتشار سيستمر لفترة طويلة جدا. لا أرى أنه سينتهي في المستقبل المنظور، وذلك لسبب بسيط: الهدف الذي حددناه للحرب في أسبوعها الأول، وهو تفكيك القدرة العسكرية والسلطة الحاكمة (لحركتي) الجهاد وحماس، لم يتحقق بعد\".\nوأوعز وزير الدفاع الإسرائيلي الجديد أفيغدور ليبرمان ، السبت، بمواصلة السياسة الأمنية المتبعة في قطاع غزة خلال الفترة الأخيرة، وفق ما نقلته هيئة البث الإسرائيلية عن مسؤولين كبار في الجيش.\nوقال المسؤولون إن القيادة السياسية لم تصدر حتى الآن توجيهات جديدة بشأن العمليات العسكرية في القطاع، رغم تغيير الحكومة، ما يعني استمرار سياسة الاغتيالات التي ينفذها الجيش الإسرائيلي .\nتنقل واشنطن رسائل إلى الحكومة الإسرائيلية الجديدة، بشأن ضرورة مواصلة تنفيذ خطة الرئيس الأميركي دونالد ترامب لقطاع غزة ، حسبما أفادت تقارير إعلامية.\nوذكرت القناة 12 الإسرائيلية، ليل الأحد، 3 من بين أبرز المطالب التي نقلتها الولايات المتحدة لإسرائيل، وهي نشر آلاف من عناصر الشرطة الفلسطينية في غزة، وإقامة قواعد للقوة متعددة الجنسيات المقرر نشرها بالقطاع، فضلا عن الانسحاب الإسرائيلي التدريجي.\nوأجرى ترامب خلال الأسبوعين الماضيين مكالمتين مع آيزنكوت، واعتبر أنه \"سيؤدي عملا ممتازا\" في منصبه الجديد.\nواتفقت إسرائيل وحركة \" حماس \" في أكتوبر 2025 على وقف إطلاق النار، لكن إسرائيل تواصل ضرب غزة بشكل يومي ولم تتخذ سوى خطوة تمهيدية مؤخرا للسماح بدخول قوة دولية."
-   },
-   "en": {
-    "title": "Eisenkot: There will be no withdrawal from Gaza in the foreseeable future",
-    "summary": "New Israeli Prime Minister Gadi Eisenkot stressed on Friday that he will not withdraw his forces from Gaza in the near future, considering that Israel has not yet achieved its declared goals in the Strip.",
-    "body": "New Israeli Prime Minister Gadi Eisenkot stressed on Friday that he will not withdraw his forces from Gaza in the near future, considering that Israel has not yet achieved its declared goals in the Strip. Eisenkot said during a visit to the area near the border with the Gaza Strip, \"This is a deployment that will continue for a very long time. I do not see that it will end in the foreseeable future, for a simple reason: the goal that we set for the war in its first week, which is to dismantle the military capacity and ruling authority of (the two movements) Jihad and Hamas, has not yet been achieved.\" On Saturday, the new Israeli Defense Minister, Avigdor Lieberman, instructed to continue the security policy followed in the Gaza Strip during the recent period, according to what the Israeli Broadcasting Corporation reported, citing senior army officials. The officials said that the political leadership has not yet issued new directives regarding military operations in the Gaza Strip, despite the change of government, which means the continuation of the policy of assassinations carried out by the Israeli army. Washington is conveying messages to the new Israeli government regarding the need to continue implementing US President Donald Trump’s plan for the Gaza Strip, according to media reports. On Sunday night, Israeli Channel 12 reported 3 of the most prominent demands conveyed by the United States to Israel, which are the deployment of thousands of Palestinian police officers in Gaza, the establishment of bases for the multinational force scheduled to be deployed in the Strip, as well as the gradual Israeli withdrawal. During the past two weeks, Trump held two calls with Eisenkot, and considered that he would “perform an excellent job” in his new position. In October 2025, Israel and Hamas agreed to a ceasefire, but Israel continues to strike Gaza on a daily basis and only recently took a preliminary step to allow the entry of an international force."
-   }
-  }
+  "cat": "عربي"
  },
  {
   "id": "b05cf5be92",
@@ -1226,26 +1168,26 @@
    "ts": 1797640620000,
    "cat": "رياضة",
    "country": "",
-   "score": 37.522915,
+   "score": 38.91627733333333,
    "verifiedBy": [
     "القدس العربي دولي",
     "الجزيرة نت"
    ],
-   "verifiedAt": 1797660054775,
+   "verifiedAt": 1797655873797,
    "matches": 2,
    "world": false,
-   "realImg": "https://cdn.alquds.com/uploads/9cb847907ce9d939fc67447e2cf48c70.jpg",
+   "realImg": "",
    "realVideo": "",
-   "hasRealMedia": true,
+   "hasRealMedia": false,
    "ar": {
     "title": "الركراكي يؤكد تجاوز خسارة نهائي أمم أفريقيا ويبدأ صفحة جديدة مع رين",
     "summary": "في أول مؤتمر صحفي له على رأس نادي رين الفرنسي، عبّر المدرب المغربي وليد الركراكي عن مستقبله وما ينتظره، معرجا على ما حدث في نهائي كأس أفريقيا الأخيرة.",
-    "body": "أكد وليد الركراكي المدرب الجديد لنادي رين الفرنسي أنه تجاوز تداعيات خسارة نهائي كأس أمم أفريقيا 2025 والجدل الذي أعقب المباراة. وشدد على أن تركيزه بات منصبا بالكامل على تجربته الجديدة في الدوري الفرنسي.\nوتحدث المدرب المغربي عن الملف خلال المؤتمر الصحفي الذي يسبق أول مباراة له على رأس الجهاز الفني لرين أمام سابلي سور سارت ضمن منافسات كأس فرنسا. وأكد أنه لا يرغب في العودة مجددا إلى تفاصيل النهائي القاري.\nوقال الركراكي إن خسارة اللقب كانت مؤلمة لكنه لا يرى فيها ندبة في مسيرته أو حياته. واعتبر أن كرة القدم رياضة تقوم على الفوز والخسارة وأن هناك أمورا أكثر أهمية وخطورة في الحياة.\nوأضاف المدرب المغربي أن الفترة التي أعقبت النهائي منحته فرصة لمراجعة التجربة والتفكير في تفاصيلها. وأشار إلى أن ما حدث يمكن أن يشكل محطة للتعلم والتطور في مسيرته التدريبية.\nوبشأن قرار محكمة التحكيم الرياضي الذي جاء لصالح المنتخب السنغالي شدد مدرب رين على ضرورة احترام القرار والتطلع إلى المستقبل. وأوضح أن الجهات المختصة حسمت الملف نهائيا.\nوقال الركراكي إن القرار اتخذ ونحن نحترمه وأنا مركز تماما على ما هو قادم وعلى نادي رين. وأضاف أنه يترك الماضي خلفه وينظر إلى الأمام.\nويبدأ الركراكي بذلك صفحة جديدة في الملاعب الفرنسية بعدما تولى قيادة رين خلفا للجهاز الفني السابق. ويسعى من خلال هذه التجربة إلى استعادة حضوره التدريبي في أوروبا وتأكيد قدرته على قيادة الفريق نحو تحقيق أهدافه."
+    "body": "في أول مؤتمر صحفي له على رأس نادي رين الفرنسي، عبّر المدرب المغربي وليد الركراكي عن مستقبله وما ينتظره، معرجا على ما حدث في نهائي كأس أفريقيا الأخيرة."
    },
    "en": {
     "title": "Regragui confirms that he has overcome the loss of the African Nations final and starts a new page with Rennes",
     "summary": "In his first press conference at the helm of the French club Rennes, Moroccan coach Walid Regragui expressed his future and what awaits him, referring to what happened in the recent African Cup final.",
-    "body": "Walid Regragui, the new coach of the French club Rennes, confirmed that he has overcome the repercussions of losing the 2025 Africa Cup of Nations final and the controversy that followed the match. He stressed that his focus is now entirely focused on his new experience in the French League. The Moroccan coach spoke about the file during the press conference that preceded his first match at the helm of Rennes’ coaching staff against Sables-sur-Sart in the French Cup competitions. He stressed that he does not want to return again to the details of the continental final. Regragui said that losing the title was painful, but he does not see it as a scar in his career or life. He considered that football is a sport based on winning and losing and that there are more important and dangerous things in life. The Moroccan coach added that the period following the final gave him an opportunity to review the experience and think about its details. He pointed out that what happened could constitute a station for learning and development in his coaching career. Regarding the decision of the Court of Arbitration for Sport, which came in favor of the Senegalese team, the Rennes coach stressed the need to respect the decision and look to the future. He explained that the competent authorities had settled the file once and for all. Regragui said: “The decision was made, and we respect it, and I am completely focused on what is coming and the Rennes club.” He added that he leaves the past behind him and looks forward. Regragui thus begins a new page in French stadiums after taking over the leadership of Rennes, succeeding the previous coaching staff. Through this experience, he seeks to regain his coaching presence in Europe and confirm his ability to lead the team towards achieving its goals."
+    "body": "In his first press conference at the helm of the French club Rennes, Moroccan coach Walid Regragui expressed his future and what awaits him, referring to what happened in the recent African Cup final."
    }
   }
  },
@@ -1262,12 +1204,12 @@
    "ts": 1797649823000,
    "cat": "عالمي",
    "country": "الصين",
-   "score": 60.69143866666667,
+   "score": 61.983944,
    "verifiedBy": [
     "BBC World",
     "France 24 English"
    ],
-   "verifiedAt": 1797659751651,
+   "verifiedAt": 1797655873796,
    "matches": 2,
    "world": true,
    "realImg": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/afc7/live/e5009a90-fb55-11f1-8179-a9cbd7e1acc8.jpg",
@@ -1281,7 +1223,7 @@
    "ar": {
     "title": "اليابان توافق على زيادة كبيرة في الإنفاق الدفاعي ردا على \"الشعور القوي بالأزمة\"",
     "summary": "أعلنت الحكومة اليابانية أنها أصلحت استراتيجيتها للأمن القومي ووافقت على زيادات كبيرة في ميزانية الدفاع اليوم الجمعة بسبب \"الإحساس القوي بالأزمة\". وقد جعلت رئيسة الوزراء ساناي تاكايشي، التي يُنظر إليها على أنها من الصقور تجاه الصين، الدفاع الوطني أولوية في أجندتها المحافظة. تقرير جيمس سيمز من فرانس 24 من طوكيو باليابان.",
-    "body": "وافقت الحكومة اليابانية على زيادة قياسية في الإنفاق الدفاعي، استجابة للبيئة الإقليمية المتزايدة \"المعقدة والشديدة\". وتتضمن الخطة الخمسية الجديدة، والتي تعد جزءًا من إصلاح كبير لاستراتيجية الأمن القومي، إنفاقًا عسكريًا بقيمة 66.3 تريليون ين (321 مليار جنيه إسترليني)، أي بزيادة قدرها 54% عن ميزانية 2022 الحالية. وقالت رئيسة الوزراء ساناي تاكايشي يوم الجمعة إن القرار جاء نتيجة \"إحساس قوي بالأزمة\"، وإن الاستراتيجيات الحالية \"لم تعد تحمي المصالح الوطنية لليابان في عالم سريع التغير\". وقالت الخطة إن الصين تمثل \"التحدي الاستراتيجي الأكبر\" لليابان. وردا على ذلك، اتهمت بكين طوكيو بتهديد السلام الإقليمي وانتهاك دستورها السلمي بعد الحرب. وقالت الحكومة اليابانية إن هذه الزيادة سترفع إجمالي الإنفاق الأمني ​​إلى 3% من الناتج المحلي الإجمالي بحلول عام 2031، من مستواه الحالي البالغ 2%، والذي كان في حد ذاته حوالي ضعف الميزانية السابقة. وتتضمن هدفًا يتمثل في تصنيع 75% من أسلحتها محليًا، وإعطاء الأولوية لإنتاج الطائرات المقاتلة بدون طيار والذكاء الاصطناعي لتعكس الأنماط الجديدة للحرب الحديثة. طلبت الخطة الجديدة من الشعب الياباني التفهم والمرونة، وأشارت إلى خطر النقص في الضروريات اليومية والوقود في زمن الحرب. وقالت أيضًا إن الحكومة ستناقش الحصول على غواصات تعمل بالطاقة النووية، لكن تاكايشي قال للصحفيين إن اليابان لم تغير \"موقفها الأساسي\" بشأن المبادئ الثلاثة غير النووية للبلاد. وقال تاكايشي لوسائل الإعلام في مؤتمر صحفي عقد في وقت متأخر من الليل: \"لقد ساهمت بلادنا باستمرار في السلام والازدهار في المجتمع الدولي كدولة محبة للسلام في ظل سياستها الموجهة بشكل حصري للدفاع منذ نهاية الحرب\". وتشهد اليابان أكبر حشد عسكري لها منذ الحرب العالمية الثانية ردا على التهديدات المتزايدة من روسيا وكوريا الشمالية والصين، وزيادة التعاون العسكري بين الدول الثلاث. وكان تحديث الصين العسكري، وإصرارها المتزايد في التعامل مع النزاعات الإقليمية، سبباً في تفاقم التوترات الإقليمية. وقال تاكايشي: \"إن البيئة الأمنية المحيطة باليابان تتغير بشكل متزايد وتصبح أكثر تعقيدا وخطورة\". \"لقد أصبحت الخطوط الفاصلة بين زمن الحرب ووقت السلم غير واضحة ونحن بحاجة إلى تعزيز قدرتنا على الردع والرد باستخدام قوتنا الوطنية.\"\nوقد دعمت إدارة تاكايشي إصلاح دستور اليابان بعد الحرب - حيث حصرت اليابان في القوة العسكرية فقط للدفاع عن النفس - بما في ذلك المراجعات القانونية التي قادها معلم تاكايشي، رئيس الوزراء السابق الراحل شينزو آبي، في عام 2015. وبموجب الإصلاحات، وسعت اليابان تفسيرها للدستور للسماح بالدفاع الجماعي المحدود عن النفس، حتى لو لم يتعرضوا لهجوم على الأراضي اليابانية. وأثارت تاكايشي غضب بكين العام الماضي عندما قالت إن الهجوم الصيني على تايوان - التي تقع على بعد 70 ميلاً فقط من جزيرة أقصى جنوب اليابان - سيصل إلى مستوى التهديد الوجودي لليابان. وقالت أمام لجنة برلمانية في تشرين الثاني/نوفمبر 2025، إن \"ما يسمى بحالة الطوارئ في تايوان أصبحت خطيرة للغاية لدرجة أنه يتعين علينا توقع السيناريو الأسوأ\"، مما أثار رد فعل عنيفًا واسع النطاق من الصين. وقد اختلف البلدان أيضًا حول النزاعات الإقليمية والنشاط العسكري أو خفر السواحل الصيني داخل الأراضي اليابانية أو المناطق البحرية المتنازع عليها. واتهمت وزارة الخارجية الصينية اليوم الجمعة الحكومة اليابانية بالسعي إلى إحياء النزعة العسكرية اليابانية وتهديد السلام والاستقرار الإقليميين من خلال ميزانيتها الدفاعية. وأضافت أن \"الوثائق تشوه الحقائق وتروج لما يسمى بـ\"التهديد الصيني\"، وتصور الصين على أنها \"التحدي الاستراتيجي الأكبر\"، وتتدخل بوقاحة في الشؤون الداخلية للصين فيما يتعلق بمسألة تايوان، وتطلق تأكيدات شنيعة بشأن القضايا المتعلقة ببحر الصين الشرقي وبحر الصين الجنوبي\". إن الإنفاق الدفاعي الصيني أكبر بأربع إلى خمس مرات من الإنفاق الدفاعي الياباني. وفي يونيو/حزيران، قال وزير الدفاع الياباني شينجيرو كويزومي لهيئة الإذاعة البريطانية (بي بي سي) إن الصين و\"ترسانتها الضخمة\" من الأسلحة هي التي تشكل \"قلقاً بالغاً\" للمجتمع الدولي. وردًا على الميزانية الجديدة، ذكرت وسائل الإعلام الرسمية في كوريا الشمالية أن اليابان \"برزت كدولة حرب ودولة معتدية بالاسم والواقع\"، وكررت التهديدات بأن المواقع العسكرية اليابانية يمكن أن تستهدفها الأسلحة الكورية الشمالية، حسبما ذكرت صحيفة الغارديان. قال وزير الدفاع الياباني كويزومي لبي بي سي إن تعزيز دفاع اليابان أمر \"أمر بالغ الأهمية\" لمنع الحرب\nاليابان ترسل طائراتها بعد التوغل الروسي المزعوم في مجالها الجوي\nماذا تعرف عن الخلاف المتصاعد بين الصين واليابان بشأن تايوان؟"
+    "body": "وافقت الحكومة اليابانية على زيادة قياسية في الإنفاق الدفاعي، استجابة للبيئة الإقليمية المتزايدة \"المعقدة والشديدة\". وتتضمن الخطة الخمسية الجديدة، والتي تعد جزءًا من إصلاح كبير لاستراتيجية الأمن القومي، إنفاقًا عسكريًا بقيمة 66.3 تريليون ين (321 مليار جنيه إسترليني)، أي بزيادة قدرها 54% عن ميزانية 2022 الحالية. وقالت رئيسة الوزراء ساناي تاكايشي يوم الجمعة إن القرار جاء نتيجة \"إحساس قوي بالأزمة\"، وإن الاستراتيجيات الحالية \"لم تعد تحمي المصالح الوطنية لليابان في عالم سريع التغير\". وقالت الخطة إن الصين تمثل \"التحدي الاستراتيجي الأكبر\" لليابان. وردا على ذلك، اتهمت بكين طوكيو بتهديد السلام الإقليمي وانتهاك دستورها السلمي بعد الحرب. وقالت الحكومة اليابانية إن هذه الزيادة سترفع إجمالي الإنفاق الأمني ​​إلى 3% من الناتج المحلي الإجمالي بحلول عام 2031، من مستواه الحالي البالغ 2%، والذي كان في حد ذاته حوالي ضعف الميزانية السابقة. وتتضمن هدفًا يتمثل في تصنيع 75% من أسلحتها محليًا، وإعطاء الأولوية لإنتاج الطائرات المقاتلة بدون طيار والذكاء الاصطناعي لتعكس الأنماط الجديدة للحرب الحديثة. طلبت الخطة الجديدة من الشعب الياباني التفهم والمرونة، وأشارت إلى خطر النقص في الضروريات اليومية والوقود في زمن الحرب. وقالت أيضًا إن الحكومة ستناقش الحصول على غواصات تعمل بالطاقة النووية، لكن تاكايشي قال للصحفيين إن اليابان لم تغير \"موقفها الأساسي\" بشأن المبادئ الثلاثة غير النووية للبلاد. وقال تاكايشي لوسائل الإعلام في مؤتمر صحفي عقد في وقت متأخر من الليل: \"لقد ساهمت بلادنا باستمرار في السلام والازدهار في المجتمع الدولي كدولة محبة للسلام في ظل سياستها الموجهة بشكل حصري للدفاع منذ نهاية الحرب\". وتشهد اليابان أكبر حشد عسكري لها منذ الحرب العالمية الثانية ردا على التهديدات المتزايدة من روسيا وكوريا الشمالية والصين، وزيادة التعاون العسكري بين الدول الثلاث. وكان تحديث الصين العسكري، وإصرارها المتزايد في التعامل مع النزاعات الإقليمية، سبباً في تفاقم التوترات الإقليمية. وقال تاكايشي: \"إن البيئة الأمنية المحيطة باليابان تتغير بشكل متزايد وتصبح أكثر تعقيدا وخطورة\". \"لقد أصبحت الخطوط الفاصلة بين زمن الحرب ووقت السلم غير واضحة ونحن بحاجة إلى تعزيز قدرتنا على الردع والرد باستخدام قوتنا الوطنية.\"\nوقد دعمت إدارة تاكايشي إصلاح دستور اليابان بعد الحرب - حيث حصرت اليابان في القوة العسكرية فقط للدفاع عن النفس - بما في ذلك المراجعات القانونية التي قادها معلم تاكايشي، رئيس الوزراء السابق الراحل شينزو آبي، في عام 2015. وبموجب الإصلاحات، وسعت اليابان تفسيرها للدستور للسماح بالدفاع الجماعي المحدود عن النفس، حتى لو لم يتعرضوا لهجوم على الأراضي اليابانية. وأثارت تاكايشي غضب بكين العام الماضي عندما قالت إن الهجوم الصيني على تايوان - التي تقع على بعد 70 ميلاً فقط من جزيرة أقصى جنوب اليابان - سيصل إلى مستوى التهديد الوجودي لليابان. وقالت أمام لجنة برلمانية في تشرين الثاني/نوفمبر 2025، إن \"ما يسمى بحالة الطوارئ في تايوان أصبحت خطيرة للغاية لدرجة أنه يتعين علينا توقع السيناريو الأسوأ\"، مما أثار رد فعل عنيفًا واسع النطاق من الصين. وقد اختلف البلدان أيضًا حول النزاعات الإقليمية والنشاط العسكري أو خفر السواحل الصيني داخل الأراضي اليابانية أو المناطق البحرية المتنازع عليها. واتهمت وزارة الخارجية الصينية اليوم الجمعة الحكومة اليابانية بالسعي إلى إحياء النزعة العسكرية اليابانية وتهديد السلام والاستقرار الإقليميين من خلال ميزانيتها الدفاعية. وأضافت أن \"الوثائق تشوه الحقائق وتروج لما يسمى بـ\"التهديد الصيني\"، وتصور الصين على أنها \"التحدي الاستراتيجي الأكبر\"، وتتدخل بوقاحة في الشؤون الداخلية للصين فيما يتعلق بمسألة تايوان، وتطلق تأكيدات شنيعة بشأن القضايا المتعلقة ببحر الصين الشرقي وبحر الصين الجنوبي\". إن الإنفاق الدفاعي الصيني أكبر بأربع إلى خمس مرات من الإنفاق الدفاعي الياباني. وفي يونيو/حزيران، قال وزير الدفاع الياباني شينجيرو كويزومي لهيئة الإذاعة البريطانية (بي بي سي) إن الصين و\"ترسانتها الضخمة\" من الأسلحة هي التي تشكل \"قلقاً بالغاً\" للمجتمع الدولي. وردًا على الميزانية الجديدة، ذكرت وسائل الإعلام الرسمية في كوريا الشمالية أن اليابان \"برزت كدولة حرب ودولة معتدية بالاسم والواقع\"، وكررت التهديدات بأن المواقع العسكرية اليابانية يمكن أن تستهدفها الأسلحة الكورية الشمالية، حسبما ذكرت صحيفة الغارديان. قال وزير الدفاع الياباني كويزومي لهيئة الإذاعة البريطانية (بي بي سي) إن تعزيز دفاع اليابان أمر \"أمر بالغ الأهمية\" لمنع الحرب\nاليابان ترسل طائراتها بعد التوغل الروسي المزعوم في مجالها الجوي\nماذا تعرف عن الخلاف المتصاعد بين الصين واليابان بشأن تايوان؟"
    }
   }
  },
@@ -1298,26 +1240,26 @@
    "ts": 1797643177000,
    "cat": "سياسة",
    "country": "",
-   "score": 60.37524833333333,
+   "score": 61.76861066666667,
    "verifiedBy": [
     "القدس العربي دولي",
     "الشرق الأوسط"
    ],
-   "verifiedAt": 1797660054774,
+   "verifiedAt": 1797655873796,
    "matches": 2,
    "world": false,
-   "realImg": "https://cdn.alquds.com/uploads/fabec45fc06a55d43fa43dead2fb75be.jpg",
+   "realImg": "",
    "realVideo": "",
-   "hasRealMedia": true,
+   "hasRealMedia": false,
    "ar": {
     "title": "ترمب يتوقع تطورا مفاجئا وإيجابيا في كوبا خلال عامين",
     "summary": "بدأت الولايات المتحدة في تكثيف الضغوط على كوبا مطلع عام 2026، عقب الإطاحة برئيس فنزويلا الاشتراكي، نيكولاس مادورو، الذي كان حليفاً لقادة الجزيرة الشيوعيين.",
-    "body": "أعلن الرئيس الأميركي دونالد ترمب أن تطورا وصفه بالمفاجئ والإيجابي للغاية سيحدث في كوبا خلال العامين المقبلين. وأشار إلى احتمال سقوط أنظمة في الجزيرة وسط تكهنات بتدخل عسكري أميركي محتمل.\nجاءت تصريحات ترمب ردا على سؤال بشأن احتمال الإطاحة بالقيادة الكوبية. وقال إن شيئا مفاجئا وإيجابيا سيحدث في ما يتعلق بكوبا قبل مرور عامين وربما أسرع من ذلك.\nرفض ترمب الخوض في تفاصيل تصريحاته وأضاف أنه لا يريد الحديث عن الإطاحة بنظام في الوقت الراهن. وأكد أن هناك أنظمة ستسقط ولن يكون أمامها خيار سوى السقوط.\nتأتي هذه التصريحات في ظل تصاعد التوتر بين واشنطن وهافانا وتزايد التقارير عن بحث الإدارة الأميركية خيارات للتحرك ضد كوبا. وأفادت مصادر بأن مسؤولين عسكريين أميركيين ناقشوا التخطيط لعملية محتملة في كوبا.\nأعلنت كوبا تحديث خططها الدفاعية وتعزيز استعداداتها العسكرية تحسبا لاحتمال تعرضها لضربات جوية أو هجمات أخرى. ونقلت مصادر عن نائب وزير القوات المسلحة الثورية الكوبية أن بلاده عززت مناطق الدفاع ورفعت جاهزية قوات الاحتياط والميليشيات.\nأجرت كوبا أكثر من 1700 تدريب للدفاع المحلي تزامنا مع تشديد الضغوط الاقتصادية الأميركية. وشملت هذه الضغوط فرض عقوبات جديدة على جهات مرتبطة بالقطاع المالي الكوبي."
+    "body": "بدأت الولايات المتحدة في تكثيف الضغوط على كوبا مطلع عام 2026، عقب الإطاحة برئيس فنزويلا الاشتراكي، نيكولاس مادورو، الذي كان حليفاً لقادة الجزيرة الشيوعيين."
    },
    "en": {
     "title": "Trump expects a surprising and positive development in Cuba within two years",
     "summary": "The United States began to intensify pressure on Cuba in early 2026, following the overthrow of Venezuela's socialist president, Nicolas Maduro, who was an ally of the island's communist leaders.",
-    "body": "US President Donald Trump announced that a development he described as surprising and very positive will occur in Cuba during the next two years. He pointed to the possibility of the fall of regimes on the island amid speculation of possible American military intervention. Trump's statements came in response to a question about the possibility of overthrowing the Cuban leadership. He said that something surprising and positive regarding Cuba would happen before two years had passed, and perhaps sooner than that. Trump refused to go into details of his statements and added that he does not want to talk about overthrowing a regime at the present time. He stressed that there are regimes that will fall and will have no choice but to fall. These statements come in light of the escalation of tension between Washington and Havana and the increasing reports that the US administration is considering options for action against Cuba. Sources reported that US military officials discussed planning a possible operation in Cuba. Cuba announced the update of its defense plans and the strengthening of its military preparations in anticipation of the possibility of air strikes or other attacks. Sources quoted the Deputy Minister of the Cuban Revolutionary Armed Forces as saying that his country had strengthened the defense areas and raised the readiness of the reserve forces and militias. Cuba conducted more than 1,700 local defense exercises coinciding with intensifying US economic pressures. These pressures included imposing new sanctions on entities linked to the Cuban financial sector."
+    "body": "The United States began to intensify pressure on Cuba in early 2026, following the overthrow of Venezuela's socialist president, Nicolas Maduro, who was an ally of the island's communist leaders."
    }
   }
  },
@@ -1334,12 +1276,12 @@
    "ts": 1797655061000,
    "cat": "عالمي",
    "country": "اليابان",
-   "score": 60.552370333333336,
+   "score": 61.729944,
    "verifiedBy": [
     "سكاي نيوز عربية",
     "الشرق الأوسط"
    ],
-   "verifiedAt": 1797659406238,
+   "verifiedAt": 1797655873796,
    "matches": 2,
    "world": true,
    "realImg": "https://www.skynewsarabia.com/images/v6/2023/03/16/1605499/1200/630/1-1605499.jpg",
@@ -1370,12 +1312,12 @@
    "ts": 1797655726000,
    "cat": "عربي",
    "country": "",
-   "score": 58.55824833333333,
+   "score": 59.95161066666667,
    "verifiedBy": [
     "الشرق الأوسط",
     "القدس العربي دولي"
    ],
-   "verifiedAt": 1797660054774,
+   "verifiedAt": 1797655873796,
    "matches": 3,
    "world": false,
    "realImg": "https://static.srpcdigital.com/styles/1200x600/public/2026-12/1917731.jpeg.webp?VersionId=plNoqB998QiSelbbaK.7eMNR3m8crBu5",
@@ -1412,12 +1354,12 @@
    "ts": 1797651005000,
    "cat": "عربي",
    "country": "",
-   "score": 57.08543866666667,
+   "score": 58.377944,
    "verifiedBy": [
     "الشرق الأوسط",
     "القدس العربي دولي"
    ],
-   "verifiedAt": 1797659751651,
+   "verifiedAt": 1797655873796,
    "matches": 2,
    "world": false,
    "realImg": "https://static.srpcdigital.com/styles/1200x600/public/2026-12/1917727.jpeg.webp?VersionId=Jhi0Fl0sbwQfaGVcuq3zVRcK3iT2SDJX",
@@ -1429,9 +1371,9 @@
     "body": "أميركا: إدارة الطيران توقف الإقلاع من مطار لوس أنجليس بسبب عطل في الرادار\nأعلنت إدارة الطيران الاتحادية الأميركية، الجمعة، أنها أوقفت إقلاع الطائرات من مطار لوس أنجليس الدولي، بولاية كاليفورنيا، بسبب انقطاع جزئي في خدمة الرادار.\nوكانت إدارة الطيران الفيدرالية الأميركية (FAA) قد أوقفت الرحلات الجوية على مستوى البلاد، منتصف الشهر الماضي، بسبب مشكلة في الاتصالات أثرت على عدة مراكز لمراقبة الحركة الجوية، وتزامن ذلك مع عطل أصاب خدمات «مايكروسوفت 365» ما أثار تساؤلات بشأن احتمال وجود صلة بين الحادثين.\nقاضية أميركية تمنع إدارة ترمب من احتجاز مهاجرين في «غوانتانامو»\nأصدرت قاضية أميركية فدرالية، الجمعة، حكماً يمنع إدارة ترمب من احتجاز مهاجرين غير موثقين ينتظرون ترحيلهم في قاعدة غوانتانامو البحرية في كوبا.\nوقالت القاضية سباركل سوكنانان: «يزعم المدعى عليهم أن قانون الهجرة والجنسية يمنح السلطة التنفيذية صلاحيات واسعة لإدارة مرافق احتجاز في أي مكان في العالم للأفراد الصادرة بحقهم أوامر ترحيل».\nوأضافت سوكنانان: «المدعى عليهم على خطأ، فقانون الهجرة والجنسية... لا يمنح الحكومة صلاحية احتجاز الأفراد الذين ينتظرون ترحيلهم، خارج حدود الولايات المتحدة».\nوأوضحت القاضية في قرارها، الذي يتألف من 80 صفحة، أن قانون الهجرة والجنسية يُعرّف الولايات المتحدة على أنها «الولايات المتحدة القارية وألاسكا وهاواي وأقاليم محددة أخرى منصوص عليها».\nOn the first page of her opinion seeking to shut down ICE detention at Guantánamo Bay, Judge Sparkle Sooknanan accuses the U.S. government—without any evidence—of “torture and other human rights violations.” Just in case you’re wondering whether the other 79 pages reflect careful... pic.twitter.com/AISc4xqK52\nوانتقد جيمس بيرسيفال، المستشار العام لوزارة الأمن الداخلي التي تتبع لها إدارة الهجرة والجمارك، الحكم في تدوينة على منصة «إكس».\nوكتب بيرسيفال: «في الصفحة الأولى من رأيها القضائي الذي يسعى لإغلاق مراكز احتجاز إدارة الهجرة والجمارك في خليج غوانتانامو، تتهم القاضية سباركل سوكنانان الحكومة الأميركية، من دون أي دليل، بـ«التعذيب وغيره من انتهاكات حقوق الإنسان»»، مضيفاً: «فقط إن كنتم تتساءلون ما إذا كانت الصفحات الـ79 الأخرى تعكس حكماً قضائياً متأنياً أم نشاطاً متهوراً».\nوكان الرئيس دونالد ترمب قد أعلن، عقب توليه منصبه في يناير (كانون الثاني) الماضي، عن خطط لنقل 30 ألف مهاجر إلى غوانتانامو بانتظار ترحيلهم، لكن عدد المحتجزين هناك لم يقترب من هذا الرقم.\nووفقاً لتقرير حديث قدمه المفتش العام للكونغرس، فقد تم نقل 849 مهاجراً إلى غوانتانامو منذ يناير (كانون الثاني) عام 2025.\nوأشار التقرير إلى أنه تمت إعادة 632 منهم إلى أوطانهم، ونُقل 209 آخرون إلى مواقع داخل الولايات المتحدة، بينما بقي 8 مهاجرين في غوانتانامو حتى تاريخ 30 سبتمبر (أيلول) 2026.\nوأُنشئ سجن غوانتانامو في أعقاب هجمات تنظيم القاعدة في 11 سبتمبر (أيلول) 2001 على نيويورك وواشنطن، واستُخدم لاحتجاز أشخاص اعتُقلوا خلال عمليات لمكافحة الإرهاب تلت تلك الهجمات.\nوأثارت الظروف الحياتية داخل السجن انتقادات حادة من قبل جماعات حقوقية، كما وصفه خبراء الأمم المتحدة سابقاً بأنه موقع «سيئ السمعة بشكل لا مثيل له».\nولا تزال القاعدة تحتجز 15 شخصاً بتهم تتعلق بأنشطة مسلحة أو جرائم ذات صلة بالإرهاب، ومن بينهم عدد من المتهمين بالتخطيط لهجمات 11 سبتمبر (أيلول)، بمن فيهم خالد شيخ محمد، الذي يصف نفسه بأنه العقل المدبر لتلك الهجمات.\nروبيو: اللاجئون الصوماليون دون إقامة دائمة خطر على الأمن القومي\nقرر وزير الخارجية الأميركي، ماركو روبيو، أن آلاف الصوماليين الذين سُمح لهم بدخول الولايات المتحدة، ولم يحصلوا على وضع الإقامة الدائمة، يشكلون تهديداً محتملاً للأمن القومي، ويمكن ترحيلهم من البلاد.\nوأوضحت وزارة الخارجية الأميركية أن روبيو اتخذ هذا القرار الجمعة، مما يتيح لوزارة الأمن الداخلي بدء إجراءات ترحيل جميع اللاجئين الصوماليين الذين لم يحصلوا على صفة المقيم الدائم بصورة قانونية.\nولم تحدد الوزارة عدد الصوماليين الذين قد يشملهم القرار، لكنها أشارت إلى أن أكثر من 150 ألف صومالي دخلوا الولايات المتحدة بصفة لاجئين منذ عام 1991، وأن نحو 4400 منهم لم يستوفوا شروط الحصول على البطاقة الخضراء.\nوأضافت الوزارة في بيان لها أن روبيو خلص إلى أن اللاجئين الصوماليين الذين لا يحملون البطاقة الخضراء «ينطوي بقاؤهم على عواقب سلبية خطيرة على السياسة الخارجية للولايات المتحدة».\nانشئ حساباً خاصاً بك لتحصل على أخبار مخصصة لك ولتتمتع بخاصية حفظ المقالات وتتلقى نشراتنا البريدية المتنوعة"
    },
    "en": {
-    "title": "America: The Aviation Administration stops takeoff from Los Angeles Airport due to a radar malfunction",
+    "title": "America: The Aviation Administration stopped takeoff from Los Angeles Airport due to a radar malfunction",
     "summary": "The US Federal Aviation Administration announced on Friday that it had stopped aircraft taking off from Los Angeles International Airport, in California, due to a partial interruption in radar service.",
-    "body": "America: The Aviation Administration stops takeoff from Los Angeles Airport due to a radar malfunction\nThe US Federal Aviation Administration announced on Friday that it had stopped aircraft taking off from Los Angeles International Airport, in California, due to a partial interruption in radar service. The US Federal Aviation Administration (FAA) suspended flights nationwide, in the middle of last month, due to a communications problem that affected several air traffic control centers, and this coincided with a malfunction that affected Microsoft 365 services, which raised questions about the possibility of a link between the two incidents. US judge bars Trump administration from detaining migrants at Guantanamo\nOn Friday, a US federal judge issued a ruling prohibiting the Trump administration from detaining undocumented immigrants awaiting deportation at the Guantanamo Naval Base in Cuba. “Defendants claim that the Immigration and Nationality Act gives the Executive Branch broad powers to manage detention facilities anywhere in the world for individuals on deportation orders,” Judge Sparkle Suknanan said. “The defendants are wrong,” Suknanan added. “The Immigration and Nationality Act...does not give the government the authority to detain individuals awaiting deportation outside the borders of the United States.” In her 80-page decision, the judge explained that the Immigration and Nationality Act defines the United States as “the continental United States, Alaska, Hawaii, and other designated territories.” On the first page of her opinion seeking to shut down ICE detention at Guantánamo Bay, Judge Sparkle Sooknanan accuses the U.S. government—without any evidence—of “torture and other human rights violations.” Just in case you're wondering whether the other 79 pages reflect careful... pic.twitter.com/AISc4xqK52\nJames Percival, general counsel for the Department of Homeland Security, to which Immigration and Customs Enforcement is affiliated, criticized the ruling in a blog post on the “X” platform. “On the first page of her opinion seeking to close ICE detention centers at Guantanamo Bay, Judge Sparkle Suknanan accuses the US government, without any evidence, of ‘torture and other human rights abuses,’” Percival wrote, adding: “Just in case you were wondering whether the other 79 pages reflect careful judicial judgment or reckless activity.” After taking office last January, President Donald Trump announced plans to transfer 30,000 immigrants to Guantanamo to await deportation, but the number of detainees there did not come close to this number. According to a recent report submitted to Congress by the Inspector General, 849 migrants have been transferred to Guantanamo since January 2025. The report indicated that 632 of them were returned to their homelands, and 209 others were transferred to locations within the United States, while 8 migrants remained in Guantanamo until September 30, 2026. Guantanamo prison was established in the wake of the Al-Qaeda attacks on September 11, 2001 on New York and Washington, and was used to detain people who were arrested during counter-terrorism operations that followed those attacks. Living conditions inside the prison sparked sharp criticism from human rights groups, and United Nations experts previously described it as a site of “unparalleled disrepute.” Al-Qaeda still detains 15 people on charges related to armed activities or terrorism-related crimes, including a number of those accused of planning the September 11 attacks, including Khalid Sheikh Mohammed, who describes himself as the mastermind of those attacks. Rubio: Somali refugees without permanent residency are a threat to national security\nUS Secretary of State Marco Rubio decided that thousands of Somalis who were allowed to enter the United States but did not obtain permanent resident status constitute a potential threat to national security and could be deported from the country. The US State Department explained that Rubio made this decision on Friday, allowing the Department of Homeland Security to begin deportation procedures for all Somali refugees who have not obtained legal permanent resident status. The ministry did not specify the number of Somalis who might be included in the decision, but it indicated that more than 150,000 Somalis have entered the United States as refugees since 1991, and that about 4,400 of them did not meet the conditions for obtaining a green card. The department added in a statement that Rubio concluded that Somali refugees who do not hold a green card “would have serious negative consequences for the foreign policy of the United States.” Create your own account to receive news tailored to you, enjoy the feature of saving articles, and receive our various newsletters."
+    "body": "America: The Aviation Administration stopped takeoff from Los Angeles Airport due to a radar malfunction\nThe US Federal Aviation Administration announced on Friday that it had stopped aircraft taking off from Los Angeles International Airport, in California, due to a partial interruption in radar service. The US Federal Aviation Administration (FAA) suspended flights nationwide, in the middle of last month, due to a communications problem that affected several air traffic control centers, and this coincided with a malfunction that affected Microsoft 365 services, which raised questions about the possibility of a link between the two incidents. US judge bars Trump administration from detaining migrants at Guantanamo\nOn Friday, a US federal judge issued a ruling prohibiting the Trump administration from detaining undocumented immigrants awaiting deportation at the Guantanamo Naval Base in Cuba. “Defendants claim that the Immigration and Nationality Act gives the Executive Branch broad powers to manage detention facilities anywhere in the world for individuals on deportation orders,” Judge Sparkle Suknanan said. “The defendants are wrong,” Suknanan added. “The Immigration and Nationality Act...does not give the government the authority to detain individuals awaiting deportation outside the borders of the United States.” In her 80-page decision, the judge explained that the Immigration and Nationality Act defines the United States as “the continental United States, Alaska, Hawaii, and other designated territories.” On the first page of her opinion seeking to shut down ICE detention at Guantánamo Bay, Judge Sparkle Sooknanan accuses the U.S. government—without any evidence—of “torture and other human rights violations.” Just in case you're wondering whether the other 79 pages reflect careful... pic.twitter.com/AISc4xqK52\nJames Percival, general counsel for the Department of Homeland Security, to which Immigration and Customs Enforcement is affiliated, criticized the ruling in a blog post on the “X” platform. “On the first page of her opinion seeking to close ICE detention centers at Guantanamo Bay, Judge Sparkle Suknanan accuses the US government, without any evidence, of ‘torture and other human rights abuses,’” Percival wrote, adding: “Just in case you were wondering whether the other 79 pages reflect careful judicial judgment or reckless activity.” After taking office last January, President Donald Trump announced plans to transfer 30,000 immigrants to Guantanamo to await deportation, but the number of detainees there did not come close to this number. According to a recent report submitted to Congress by the Inspector General, 849 migrants have been transferred to Guantanamo since January 2025. The report indicated that 632 of them were returned to their homelands, and 209 others were transferred to locations within the United States, while 8 migrants remained in Guantanamo until September 30, 2026. Guantanamo prison was established in the wake of the Al-Qaeda attacks on September 11, 2001 on New York and Washington, and was used to detain people who were arrested during counter-terrorism operations that followed those attacks. Living conditions inside the prison sparked sharp criticism from human rights groups, and United Nations experts previously described it as a site of “unparalleled disrepute.” Al-Qaeda still detains 15 people on charges related to armed activities or terrorism-related crimes, including a number of those accused of planning the September 11 attacks, including Khalid Sheikh Mohammed, who describes himself as the mastermind of those attacks. Rubio: Somali refugees without permanent residency are a threat to national security\nUS Secretary of State Marco Rubio decided that thousands of Somalis who were allowed to enter the United States but did not obtain permanent resident status constitute a potential threat to national security and could be deported from the country. The US State Department explained that Rubio made this decision on Friday, allowing the Department of Homeland Security to begin deportation procedures for all Somali refugees who have not obtained legal permanent resident status. The ministry did not specify the number of Somalis who might be included in the decision, but it indicated that more than 150,000 Somalis have entered the United States as refugees since 1991, and that about 4,400 of them did not meet the conditions for obtaining a green card. The department added in a statement that Rubio concluded that Somali refugees who do not hold a green card “would have serious negative consequences for the foreign policy of the United States.” Create your own account to receive news tailored to you, enjoy the feature of saving articles, and receive our various newsletters."
    }
   }
  },
@@ -1484,13 +1426,13 @@
    "ts": 1797583795000,
    "cat": "رياضة",
    "country": "أمريكا",
-   "score": 20.581248333333335,
+   "score": 21.974610666666663,
    "verifiedBy": [
     "سكاي نيوز عربية",
     "الشرق الأوسط"
    ],
-   "verifiedAt": 1797660054775,
-   "matches": 2,
+   "verifiedAt": 1797655873797,
+   "matches": 3,
    "world": true,
    "realImg": "https://www.skynewsarabia.com/images/v1/2026/12/18/1912143/1200/630/1-1912143.JPG",
    "realVideo": "",
@@ -1504,152 +1446,6 @@
     "title": "Netflix wins the rights to broadcast the 2030 and 2034 World Cups in America",
     "summary": "FIFA officially announced yesterday, Thursday, that Netflix has won the streaming rights in the United States for the 2030 and 2034 Men's World Cups.",
     "body": "FIFA officially announced yesterday, Thursday, that Netflix has won the streaming rights in the United States for the 2030 and 2034 Men's World Cups. News broke last Friday during the Women's World Cup draw that the streaming giant had acquired the rights to broadcast in English and Spanish. The Fox Sports network broadcast the last three editions of the Women's World Cup (2015, 2019 and 2023), and the previous three editions of the Men's World Cup in the United States, including the 2026 tournament in North America. In December 2024, Netflix also acquired the streaming rights to the 2027 and 2031 Women's World Cups in the United States and Canada. The 2027 tournament will be held in Brazil, while the 2031 tournament will be held in the United States, Mexico, Costa Rica and Jamaica. The value of the winning bid submitted by Netflix ranged between $3.75 billion and $4 billion, which is about $700 million more than the other bids. In a statement, Peter Rice, Head of Content at Netflix, said: “The World Cup has a unique ability to transcend generations, languages ​​and borders. Together with our partners at FIFA, we have an exceptional opportunity to inspire the next generation of football fans, and bring people together to watch some of the biggest sporting events of the next decade.” “By offering both the Men's World Cup and Women's World Cup on Netflix in the US, we can offer viewers what is increasingly rare in today's world of sports: all matches available, in multiple languages, in one place,” Rice added. The 2030 World Cup will be jointly organized by Morocco, Portugal and Spain, with special matches being held in Argentina, Paraguay and Uruguay, to celebrate the 100th anniversary of the start of the first World Cup. Last October, Netflix announced that it had obtained the exclusive rights to broadcast World Cup matches in Spain. As for the 2034 World Cup, it will be hosted by Saudi Arabia, making it the first time that one country will host the entire tournament with its expanded system, which witnesses the participation of 48 teams, noting that the edition of the tournament that was held this year was the first to witness this expansion in the number of participating teams. According to Nielsen, the average number of viewers for the 104 matches in the last World Cup, which were broadcast on the Fox network, the FS1 channel, and the Tubi platform, reached 7.737 million viewers, which is a significant increase compared to 3.885 million viewers in the 2022 World Cup, and 2.77 million viewers in the 2018 World Cup. The final match of the World Cup, which ended with Spain’s victory, was also recorded 1. / Zero for Argentina after the extension, with an average viewership of more than 60 million viewers in the United States, according to “Nielsen.” The Fox network alone attracted 38.94 million viewers, setting a record as the most watched English-language football match in the history of the United States. Swiss Gianni Infantino, FIFA President, said in a statement: “Netflix has presented a distinct vision for covering and promoting the next two editions of the World Cup in the United States. Its commitment to taking football beyond the borders of the green rectangle and reaching broader horizons in the fields of culture and entertainment, in addition to its wide reach and growing position in the field of broadcasting live sports events, has given FIFA complete confidence that our major tournaments will be presented in a way that combines innovation with the deep vision that fans expect.”"
-   }
-  }
- },
- {
-  "id": "b0a4f4e120",
-  "title": "سعر الفراخ البيضاء والساسو وطبق البيض اليوم السبت 19 ديسمبر 2026",
-  "label": "اقتصاد",
-  "cat": "اقتصاد",
-  "ts": 1797641762000,
-  "s": {
-   "link": "https://www.almasryalyoum.com/news/details/4442059",
-   "src": "المصري اليوم",
-   "lang": "ar",
-   "ts": 1797641762000,
-   "cat": "اقتصاد",
-   "country": "",
-   "score": 63.05488366666667,
-   "verifiedBy": [
-    "المصري اليوم",
-    "NYT World"
-   ],
-   "verifiedAt": 1797659601978,
-   "matches": 4,
-   "world": false,
-   "realImg": "https://mediaaws-live.almasryalyoum.com/almasryalyoum/uploads/images/2026/12/19/2177411.webp",
-   "realVideo": "",
-   "hasRealMedia": true,
-   "ar": {
-    "title": "سعر الفراخ البيضاء والساسو وطبق البيض اليوم السبت 19 ديسمبر 2026",
-    "summary": "سعر الفراخ البيضاء والساسو.. شهدت أسعار الفراخ البيضاء اليوم السبت 19 ديسمبر 2026، ارتفاع خلال تعاملات الأسواق، فيما استتقر سعر كيلو الفراخ الساسو بالمزرعة، بينما استقر سعر البيض ا",
-    "body": "سعر الفراخ البيضاء والساسو .. شهدت أسعار الفراخ البيضاء اليوم السبت 19 ديسمبر 2026، ارتفاع خلال تعاملات الأسواق، فيما استتقر سعر كيلو الفراخ الساسو بالمزرعة، بينما استقر سعر البيض الأ بيض اليوم ، وفقًا لآخر تحديث لبورصة الدواجن.\nوجاءت أسعار الفراخ والبيض وفقًا لبورصة الدواجن على النحو التالي:\nأسعار الفراخ اليوم في أسواق الإسكندرية - صورة أرشيفية أخبار متعلقة سعر الفراخ البيضاء وكرتونة البيض اليوم السبت 6 يونيو 2026 سعر الفراخ البيضاء وطبق البيض اليوم الاثنين 8 يونيو 2026 سعر الفراخ البيضاء وطبق البيض اليوم الثلاثاء 9 يونيو 2026\nوسجلت أسعار الفراخ البيضاء 63 : 64جنيهًا / كيلو، لتباع في الأسواق 73 : 74 جنيهًا مسجلاً ارتفاع قدره 3 جنيهات\nتراوحت أسعار الدواجن الحمراء الساسو بين 88 و87 جنيهًا للكيلو في البورصة، لتباع بالأسواق ما بين 98 و97 جنيه للكيلو\nأسعار الفراخ البيضاء وكرتونة البيض اليوم الاثنين 19 أبريل 2026\nأسعار الفراخ البيضاء وطبق البيض الأبيض والأحمر اليوم الاثنين 21 أبريل 2026"
-   },
-   "en": {
-    "title": "The price of white chicken, sasso, and egg dishes today, Saturday, December 19, 2026",
-    "summary": "The price of white and Sasso chickens.. Today, Saturday, December 19, 2026, the prices of white chickens witnessed an increase during market transactions, while the price of a kilogram of Sasso chickens on the farm stabilized, while the price of white eggs",
-    "body": "The price of white and Sasso chickens.. Today, Saturday, December 19, 2026, the prices of white chickens witnessed an increase during market transactions, while the price of a kilo of Sasso chickens on the farm stabilized, while the price of white eggs stabilized today, according to the latest update of the poultry stock exchange. The prices of chickens and eggs according to the poultry exchange were as follows:\nToday's chicken prices in Alexandria markets - archive photo Related news The price of white chickens and a carton of eggs today, Saturday, June 6, 2026 The price of white chickens and a tray of eggs today, Monday, June 8, 2026 The price of white chickens and a tray of eggs today, Tuesday, June 9, 2026\nThe prices of white chickens recorded 63:64 pounds per kilo, and were sold in the markets at 73:74 pounds, recording an increase of 3 pounds.\nThe prices of red Sasso poultry ranged between 88 and 87 pounds per kilo on the stock exchange, and were sold in the markets between 98 and 97 pounds per kilo.\nPrices of white chickens and egg cartons today, Monday, April 19, 2026\nPrices for white chickens and white and red eggs today, Monday, April 21, 2026"
-   }
-  }
- },
- {
-  "id": "484d6c1a5e",
-  "title": "«كأس ملك إسبانيا»: قرعة سهلة لريال مدريد وبرشلونة",
-  "label": "رياضة، إسبانيا",
-  "cat": "رياضة",
-  "ts": 1797604845000,
-  "s": {
-   "link": "https://aawsat.com/node/5354202",
-   "src": "الشرق الأوسط",
-   "lang": "ar",
-   "ts": 1797604845000,
-   "cat": "رياضة",
-   "country": "إسبانيا",
-   "score": 25.698772000000005,
-   "verifiedBy": [
-    "الشرق الأوسط",
-    "المصري اليوم"
-   ],
-   "verifiedAt": 1797659751652,
-   "matches": 2,
-   "world": true,
-   "realImg": "https://static.srpcdigital.com/styles/1200x600/public/2026-12/1917120.jpeg.webp?VersionId=kA9n2ak.z2_MrCqY7F3zrFOGdtrF_CTu",
-   "realVideo": "",
-   "hasRealMedia": true,
-   "ar": {
-    "title": "«كأس ملك إسبانيا»: قرعة سهلة لريال مدريد وبرشلونة",
-    "summary": "بث مباشر قرعة كأس ملك إسبانيا يزداد عنها البحث وكذلك القنوات الناقلة لقرعة كأس ملك إسبانيا وذلك لمتابعة سحب قرعة دور الـ16 من البطولة المحلية للموسم الحالي 2026-2027.ومن المقرر أن",
-    "body": "أجريت، الجمعة، قرعة دور الـ16 ببطولة كأس ملك إسبانيا لكرة القدم لموسم 2026 - 2027 في مقر الاتحاد الإسباني لكرة القدم.\nوتأهل إلى دور الـ16 في المسابقة 10 أندية من دوري الدرجة الأولى، و3 فرق من دوري الدرجة الثانية، ومثلها من دوري الدرجة الثالثة.\nوخضعت القرعة لضوابط محددة؛ حيث جرى وضع الفرق الأربعة المشاركة في كأس السوبر الإسباني، وهي ريال مدريد، وبرشلونة، وأتلتيكو مدريد، وريال سوسيداد، في وعاء منفصل.\nويعد برشلونة الفريق الوحيد من الأندية الأربعة الذي لن يواجه منافساً من دوري الدرجة الثالثة؛ حيث أوقعته القرعة في مواجهة سبورتنغ خيخون، المنافس بدوري الدرجة الثانية.\nفي المقابل، يحل ريال مدريد ضيفاً على نادي سي إي أوروبا، الذي يتخذ من مدينة برشلونة مقراً له، فيما يواجه أتلتيكو مدريد جاره رايو ماخاداهوندا، في حين يلتقي ريال سوسييداد (حامل اللقب) مع أنتيكيرا.\nووفقاً للقواعد التي تفرض مواجهة الفرق من الدرجات الأدنى لأندية من درجات أعلى في هذا الدور، ستحسم كل مواجهة من مباراة واحدة فقط، يتأهل الفائز فيها مباشرة إلى دور الثمانية.\nوجاءت مواجهات دور الـ16 على النحو التالي: رايو ماخاداهوندا ضد أتلتيكو مدريد، وسي إي أوروبا ضد ريال مدريد، وأنتيكيرا ضد ريال سوسيداد، وسبورتنغ خيخون ضد برشلونة، وسي دي تينيريفي ضد إشبيلية، وسي دي كاستيون ضد ريال بيتيس، وفالنسيا ضد ألافيس، وأتلتيك بلباو ضد ديبورتيفو لاكورونيا.\nأعلن الإيطالي روبرتو دي زيربي، مدرب توتنهام الإنجليزي، أن مواطنه، لاعب خط الوسط الدولي ساندرو تونالي قد تعافى من الإصابة.\nيرغب جويل إمبيد في إنهاء مسيرته الرياضية مع فريق فيلادلفيا سفنتي سيكسرز، المنافس في بطولة الدوري الأميركي للمحترفين لكرة السلة (إن بي إيه).\nقال جيان بييرو غاسبريني، مدرب روما، إنه من الصعب تقبُّل قرارات التحكيم في ديربي روما، ويرى أن إيقافه لمباراتين بمثابة عقوبة قاسية.\nحذر معتمد جمال مدرب الزمالك المصري لاعبيه من إهدار الفرص أمام ضيفه يانغ أفريكانز التنزاني.\nقال ميكل أرتيتا مدرب آرسنال إن مركز مانشستر يونايتد في الترتيب لا يعكس مستواه الحقيقي، متوقعاً بقاءه في الدوري الإنجليزي الممتاز لكرة القدم.\nالدوري الإيطالي: الانتر يكتسح ليتشي بخماسية ويواصل مطاردة لاتسيو\nاكتسح إنتر ميلان مضيفه ليتشي 5/1، الجمعة، ضمن منافسات الجولة 16 من الدوري الإيطالي.\nورفع إنتر ميلان رصيده إلى 37 نقطة في المركز الثاني، بفارق خمس نقاط خلف لاتسيو متصدر الترتيب الذي حقق فوزا كبيرا على فروسينوني 6/2 ضمن منافسات الجولة ذاتها.\nويبتعد إنتر ميلان بفارق ثلاث نقاط عن غريمه التقليدي ميلان والذي سيواجه كومو السبت، ضمن منافسات الجولة 16 من المسابقة.\nعلى الجانب الآخر، تجمد رصيد ليتشي عند 13 نقطة في المركز الخامس عشر.\nوتقدم إنتر ميلان في الدقيقة 15 عن طريق فرانشيسكو بيو إسبوزيتو، ثم أضاف نيكولو باريلا الهدف الثاني في الدقيقة 17.\nوفي الدقيقة 43 عاد باريلا ليضيف الهدف الثاني له والثالث لإنتر ميلان، وهي النتيجة التي أنهى بها الفريق الأزرق والأسود الشوط الأول.\nوفي الدقيقة 55 سجل ليتشي هدفه الوحيد عن طريق ويليم كوبيليس، ثم أضاف ماركوس تورام الهدف الرابع لإنتر ميلان في الدقيقة 64.\nوسجل أنجي يوان بوني الهدف الخامس لفريق إنتر ميلان في الدقيقة 83 ليختتم خماسية فريقه في المواجهة.\nتغلب فريق بايرن ميونخ على ضيفه فيردر بريمن بنتيجة 2 / صفر، في افتتاح الجولة الرابعة عشرة من الدوري الألماني لكرة القدم، اليوم الجمعة.\nوسجل الكولومبي لويس دياز الهدف الأول لبايرن في الدقيقة 13، ثم أضاف المدافع الفرنسي دايو أوباميكانو الهدف الثاني عند الدقيقة 66، ليضع بايرن حدا للنتائج السلبية التي تعرض لها مؤخرا، والتي تمثلت في الخسارة على أرضه 3 / 5 أمام سلافيا براغ التشيكي في دوري أبطال أوروبا، والهزيمة خارج ملعبه ضد هوفنهايم 1 / 3 في البوندسليغا.\nورفع بايرن رصيده بهذا الفوز إلى 29 نقطة بفارق نقطة عن المتصدر بوروسيا دورتموند قبل اكتمال منافسات الجولة.\nأما فيردر بريمن فقد تجمد رصيده عند 19 نقطة في المركز السابع، بفارق الأهداف عن إلفيرسبيرغ الثامن.\nمشرعون أميركيون للفيفا: كيف حصلت نتفليكس على حقوق مونديالي 2031 و2034 ؟\nضغط ثلاثة مشرعين أميريكيين على الاتحاد الدولي لكرة القدم (الفيفا) للحصول على تفاصيل اتفاقياته مع نتفليكس بعد حصولها على حقوق بث بطولتي كأس العالم للرجال والسيدات، معربين عن مخاوفهم بشأن فرص الجمهور في مشاهدة مباريات البطولتين.\nوأعلنت نتفليكس والفيفا الخميس حصول المنصة على حقوق البث المباشر للنسختين المقبلتين من كأس العالم المقررتين في 2030 و2034 باللغتين الإنجليزية والإسبانية في الولايات المتحدة.\nوكان الجانبان قد أعلنا في وقت سابق اتفاقا تحصل بموجبه نتفليكس على حقوق بث نسختي كأس العالم للسيدات لعامي 2027 و2031.\nوكتب أعضاء الكونغرس الأميركي سيدني كاملاجر-دوف وماريا إلفيرا سالازار وتروي كارتر في رسالة موجهة إلى الفيفا «في الوقت الذي تستغل فيه الولايات المتحدة الزخم الاستثنائي الناجم عن كأس العالم 2026، ينبغي أن تؤدي التغييرات في توزيع المحتوى الإعلامي إلى توسيع نطاق وصول الجمهور إلى هذا الحدث العريق، لا إلى تقليصه. لا ينبغي أن يضطر أي أميركي إلى تجاوز حاجز الاشتراك المدفوع لمجرد مشاهدة حدث رياضي كبير ذي أهمية وطنية وعالمية مشتركة».\nولم يرد الفيفا على الفور على طلب للتعليق. وقال في بيان صحافي إن نتفليكس ستوفر خدمة مجانية لحفلات المشاهدة الجماعية من خلال شراكات مع منظمات مجتمعية ومؤسسات تجارية. ورفضت نتفليكس التعليق.\nوذكرت بلومبرغ ونيويورك بوست أن قيمة الصفقة تراوحت بين 3.75 مليار و4 مليارات دولار.\nوتعكس هذه الاتفاقية تحول المنصات بشكل متزايد نحو البث المباشر للأحداث الرياضية، إذ تزاحم نتفليكس وأمازون برايم فيديو وآبل تي.في القنوات التلفزيونية التقليدية للحصول على حقوق البث المباشر.\nويبلغ عدد مشتركي نتفليكس في الولايات المتحدة أكثر من 85 مليون مشترك، مما يمنحها نطاقا واسعا، لكن حتى ما يسمى بالشبكات المجانية تخضع فعليا لقيود.\nويُبث جزء كبير من البرامج الرياضية الأميركية عبر شبكات مثل (إن.بي.سي) أو فوكس. ورغم أن مشاهدتها مجانية، فإن معظم الأميريكيين يشاهدون هذه القنوات من خلال اشتراك مدفوع.\nونظرا لأن الحصول على الإشارة مجانا يتطلب إعدادات فنية معينة، فإن معظم المشاهدين لا يتكلفون عناء ذلك، وبدلا من ذلك يشاهدونها عبر مزودي خدمات التلفزيون المدفوع، مثل كومكاست أو يوتيوب تي.في، التي تدفع للشبكات مقابل نقل محتواها.\nوحققت قناة مثل فوكس، التي كانت تمتلك حقوق بث كأس العالم لهذا العام في الولايات المتحدة، إيرادات توزيع بلغت 850 مليون دولار خلال الأشهر الثلاثة المنتهية في سبتمبر (أيلول)، وجاء جزء كبير منها في شكل رسوم من موزعي التلفزيون المدفوع مثل كومكاست.\nوطلب المشرعون من الفيفا الرد بحلول 28 ديسمبر (كانون الأول) على الأسئلة المتعلقة بالالتزامات التي تطلبها من جهات البث بشأن مدى وصول الجمهور وإتاحة المباريات دون اشتراكات مدفوعة.\nانشئ حساباً خاصاً بك لتحصل على أخبار مخصصة لك ولتتمتع بخاصية حفظ المقالات وتتلقى نشراتنا البريدية المتنوعة"
-   },
-   "en": {
-    "title": "“Spanish King’s Cup”: An easy draw for Real Madrid and Barcelona",
-    "summary": "Live broadcast of the draw for the King's Cup of Spain is increasingly sought after, as well as the channels broadcasting the draw for the King's Cup of Spain, in order to follow the drawing of the draw for the round of 16 of the local championship for the current season 2026-2027. It is scheduled to",
-    "body": "On Friday, the draw for the round of 16 in the Spanish King's Cup for the 2026-2027 season was held at the headquarters of the Spanish Football Federation. 10 clubs from the First Division League, 3 teams from the Second Division League, and the same number from the Third Division League qualified for the round of 16 in the competition. The lottery was subject to specific controls. The four teams participating in the Spanish Super Cup, namely Real Madrid, Barcelona, ​​Atletico Madrid, and Real Sociedad, were placed in a separate pot. Barcelona is the only team of the four clubs that will not face a competitor from the third division. The draw pitted them against Sporting Gijon, a competitor in the second division. On the other hand, Real Madrid will be a guest of CE Europe, which is based in Barcelona, ​​while Atletico Madrid will face its neighbor Rayo Majadahonda, while Real Sociedad (the defending champion) will meet Antequera. According to the rules that require teams from lower divisions to face clubs from higher divisions in this round, each confrontation will be decided in only one match, the winner of which will qualify directly to the quarter-finals. The Round of 16 matches were as follows: Rayo Majadahonda vs. Atletico Madrid, CE Europa vs. Real Madrid, Antequera vs. Real Sociedad, Sporting Gijon vs. Barcelona, ​​CD Tenerife vs. Sevilla, CD Castellon vs. Real Betis, Valencia vs. Alaves, and Athletic Bilbao vs. Deportivo La Coruña. Italian Roberto De Zerbi, Tottenham's English coach, announced that his compatriot, international midfielder Sandro Tonali, has recovered from injury. Joel Embiid wants to end his sports career with the Philadelphia 76ers, a competitor in the American Basketball League (NBA). Roma coach Gian Piero Gasperini said that it is difficult to accept the refereeing decisions in the Roma derby, and he sees his two-match suspension as a harsh punishment. Motamed Gamal, the Egyptian coach of Zamalek, warned his players against wasting opportunities against his guest, Young Africans of Tanzania. Arsenal coach Mikel Arteta said that Manchester United's position in the standings does not reflect their true level, expecting them to remain in the English Premier League. Italian League: Inter sweeps Lecce by five and continues to chase Lazio\nInter Milan defeated its host Lecce 5-1, on Friday, in the 16th round of the Italian League. Inter Milan raised its score to 37 points in second place, five points behind Lazio, the leader of the standings, who achieved a major victory over Frosinone 6/2 in the same round’s competitions. Inter Milan is three points away from its traditional rival, Milan, which will face Como on Saturday, in the 16th round of the competition. On the other hand, Lecce's score froze at 13 points in fifteenth place. Inter Milan took the lead in the 15th minute through Francesco Pio Esposito, then Nicolo Barella added the second goal in the 17th minute. In the 43rd minute, Barella returned to add his second goal and the third for Inter Milan, which was the result with which the blue and black team ended the first half. In the 55th minute, Lecce scored their only goal through Willem Kubilis, then Marcus Thuram added the fourth goal for Inter Milan in the 64th minute. Ange Yoann Bony scored the fifth goal for Inter Milan in the 83rd minute, concluding his team's five-goal win in the confrontation. Bayern Munich defeated its guest, Werder Bremen, 2-0, in the opening of the fourteenth round of the German Football League, today, Friday. Colombian Luis Diaz scored Bayern's first goal in the 13th minute, then French defender Dayo Upamecano added the second goal in the 66th minute, putting an end to Bayern's recent negative results, which were a 5-3 loss at home to Slavia Prague in the Czech Republic in the Champions League, and a 3-1 defeat away from Hoffenheim in the Bundesliga. Bayern raised its score with this victory to 29 points, one point behind leaders Borussia Dortmund, before the round’s competitions were completed. As for Werder Bremen, their score froze at 19 points in seventh place, on goal difference from Elversberg, eighth. American lawmakers to FIFA: How did Netflix obtain the rights to the 2031 and 2034 World Cups? Three American lawmakers pressed the International Federation of Association Football (FIFA) for details of its agreements with Netflix after it obtained the rights to broadcast the men's and women's World Cup tournaments, expressing their concerns about the public's opportunities to watch the matches of the two tournaments. Netflix and FIFA announced on Thursday that the platform had acquired the rights to live broadcast the next two editions of the World Cup, scheduled for 2030 and 2034, in English and Spanish in the United States. The two sides had previously announced an agreement under which Netflix would obtain the rights to broadcast the Women's World Cup in 2027 and 2031. “As the United States builds on the extraordinary momentum generated by the 2026 World Cup, changes in the distribution of media content should expand, not diminish, public access to this iconic event,” U.S. Congressmen Sidney Kamlager-Dove, Maria Elvira Salazar, and Troy Carter wrote in a letter to FIFA. “No American should have to jump past the paid subscription barrier just to watch a major sporting event of shared national and global importance.” FIFA did not immediately respond to a request for comment. He said in a press statement that Netflix will provide a free service for group viewing parties through partnerships with community organizations and commercial institutions. Netflix declined to comment. Bloomberg and the New York Post reported that the value of the deal ranged between $3.75 billion and $4 billion. This agreement reflects the platforms' increasing shift towards live broadcasting of sporting events, as Netflix, Amazon Prime Video, and Apple TV compete with traditional television channels for live broadcast rights. The number of Netflix subscribers in the United States is more than 85 million, which gives it a wide range, but even the so-called free networks are actually subject to restrictions. A large portion of American sports programming is broadcast on networks such as NBC or Fox. Although they are free to watch, most Americans watch these channels through a paid subscription. Because getting the signal for free requires certain technical settings, most viewers don't bother, and instead watch it through pay-TV providers, such as Comcast or YouTube TV, which pay the networks to carry their content. A channel like Fox, which had the rights to broadcast this year's World Cup in the United States, generated $850 million in distribution revenue during the three months ending in September, much of which came in the form of fees from pay-TV distributors such as Comcast. The lawmakers asked FIFA to respond by December 28 to questions about the commitments it requires from broadcasters regarding audience reach and making matches available without paid subscriptions. Create your own account to receive news tailored to you, enjoy the feature of saving articles, and receive our various newsletters."
-   }
-  }
- },
- {
-  "id": "8cb99bed0c",
-  "title": "الطيران الاتحادي الأمريكي يوقف الإقلاع من مطار لوس أنجليس",
-  "label": "عربي",
-  "cat": "عربي",
-  "ts": 1797659580000,
-  "s": {
-   "link": "https://alroya.om/post/400309/%D8%A7%D9%84%D8%B7%D9%8A%D8%B1%D8%A7%D9%86-%D8%A7%D9%84%D8%A7%D8%AA%D8%AD%D8%A7%D8%AF%D9%8A-%D8%A7%D9%84%D8%A3%D9%85%D8%B1%D9%8A%D9%83%D9%8A-%D9%8A%D9%88%D9%82%D9%81-%D8%A7%D9%84%D8%A5%D9%82%D9%84%D8%A7%D8%B9-%D9%85%D9%86-%D9%85%D8%B7%D8%A7%D8%B1-%D9%84%D9%88%D8%B3-%D8%A3%D9%86%D8%AC%D9%84%D9%8A%D8%B3",
-   "src": "الرؤية عمان",
-   "lang": "ar",
-   "ts": 1797659580000,
-   "cat": "عربي",
-   "country": "",
-   "score": 58.842915,
-   "verifiedBy": [
-    "الرؤية عمان",
-    "الشرق الأوسط",
-    "القدس العربي دولي"
-   ],
-   "verifiedAt": 1797660054774,
-   "matches": 3,
-   "world": false,
-   "realImg": "https://alroya.om/thumb/830x506/uploads/images/2026/12/Omaoa.jpeg",
-   "realVideo": "",
-   "hasRealMedia": true,
-   "ar": {
-    "title": "الطيران الاتحادي الأمريكي يوقف الإقلاع من مطار لوس أنجليس",
-    "summary": "واشنطن- رويترز أعلنت إدارة الطيران الاتحادية الأمريكية أمس الجمعة أنها أوقفت إقلاع الطائرات من مطار لوس أنجليس الدولي بولاية كاليفورنيا بسبب انقطاع جزئي في خدمة الرادار.",
-    "body": "واشنطن- رويترز أعلنت إدارة الطيران الاتحادية الأمريكية أمس الجمعة أنها أوقفت إقلاع الطائرات من مطار لوس أنجليس الدولي بولاية كاليفورنيا بسبب انقطاع جزئي في خدمة الرادار."
-   },
-   "en": {
-    "title": "US Federal Aviation suspends takeoffs from Los Angeles Airport",
-    "summary": "Washington - Reuters The US Federal Aviation Administration announced on Friday that it had stopped aircraft taking off from Los Angeles International Airport in California due to a partial interruption in radar service.",
-    "body": "Washington - Reuters The US Federal Aviation Administration announced on Friday that it had stopped aircraft taking off from Los Angeles International Airport in California due to a partial interruption in radar service."
-   }
-  }
- },
- {
-  "id": "4a966f6328",
-  "title": "الحكم على مانجيوني بالسجن لمدة 35 عامًا في قتل الرئيس التنفيذي لشركة UnitedHealthcare",
-  "label": "عالمي",
-  "cat": "عالمي",
-  "ts": 1797639737000,
-  "s": {
-   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/19/mangione-sentenced-to-35-years-in-killing-of-unitedhealthcare-ceo?traffic_source=rss",
-   "src": "Al Jazeera English",
-   "lang": "en",
-   "ts": 1797639737000,
-   "cat": "عالمي",
-   "country": "",
-   "score": 57.22858166666667,
-   "verifiedBy": [
-    "Al Jazeera English",
-    "BBC World",
-    "Gulf News"
-   ],
-   "verifiedAt": 1797660054775,
-   "matches": 4,
-   "world": false,
-   "realImg": "https://www.aljazeera.com/wp-content/uploads/2026/12/Screenshot-2026-12-19-at-00.17.14-1797639523.png?resize=1200%2C675",
-   "realVideo": "",
-   "hasRealMedia": true,
-   "en": {
-    "title": "Mangione sentenced to 35 years in killing of UnitedHealthcare CEO",
-    "summary": "Before the sentence, Brian Thompson's family offered tearful testimony and Mangione gave a detailed apology in the targeted killing.",
-    "body": "Mangione sentenced to 35 years in killing of UnitedHealthcare CEO\nLuigi Mangione has been sentenced to more than 35 years in federal prison for stalking and killing UnitedHealthcare CEO Brian Thompson in Manhattan in 2024. The case tapped into public anger against health insurance companies over the rising costs of healthcare in the US."
-   },
-   "ar": {
-    "title": "الحكم على مانجيوني بالسجن لمدة 35 عامًا في قتل الرئيس التنفيذي لشركة UnitedHealthcare",
-    "summary": "قبل الحكم، قدمت عائلة بريان طومسون شهادة دامعة وقدم مانجيوني اعتذارًا تفصيليًا عن عملية القتل المستهدفة.",
-    "body": "الحكم على مانجيوني بالسجن لمدة 35 عامًا في قتل الرئيس التنفيذي لشركة UnitedHealthcare\nحُكم على لويجي مانجيوني بالسجن الفيدرالي لأكثر من 35 عامًا بتهمة مطاردة وقتل الرئيس التنفيذي لشركة UnitedHealthcare، برايان طومسون في مانهاتن في عام 2024. وقد استغلت القضية الغضب العام ضد شركات التأمين الصحي بشأن ارتفاع تكاليف الرعاية الصحية في الولايات المتحدة."
    }
   }
  }
