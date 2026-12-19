@@ -64,8 +64,13 @@ def ai_prompt(story):
     return "%s, %s, realistic photojournalism, natural light, no text, no watermark, no logos" % (base[:120], style)
 
 
+AI_STOP = {"flag": False}
+
+
 def get_ai(item):
     sid, prompt = item
+    if AI_STOP["flag"]:
+        return -2
     out = os.path.join(AI, sid + ".jpg")
     if os.path.exists(out):
         return 0
@@ -76,7 +81,15 @@ def get_ai(item):
             raw = urllib.request.urlopen(urllib.request.Request(url, headers=UA), timeout=90).read(9_000_000)
             cover(raw, out, 78)
             return 1
-        except Exception:
+        except Exception as e:
+            body = ""
+            try:
+                body = e.read().decode("utf-8", "replace")[:300]
+            except Exception:
+                pass
+            if "allocation" in body or "neurons" in body or "429" in str(e):
+                AI_STOP["flag"] = True
+                return -2
             continue
     return -1
 
