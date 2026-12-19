@@ -8,3 +8,6 @@ crons = ["*/5 * * * *"]
 [vars]
 REPO = "mostafaqassem112/mostafa-news-engine"
 BRANCH = "main"
+
+[ai]
+binding = "AI"
