@@ -9,12 +9,14 @@ let bad = 0;
 const drop = new Set();
 d.stories.forEach((s, i) => {
   const t = s.ar.title || "", sm = s.ar.summary || "", body = s.ar.body || "";
+  const hasArabic = /[\u0621-\u064A]/.test(t);
   const flags = [], severe = [];
   if (!sm) { flags.push("مفيش مقتطف"); severe.push(1); }
   else if (sm.length < 60) flags.push("مقتطف قصير (" + sm.length + ")");
   if (sm && overlap(t, sm) === 0) { flags.push("المقتطف ملوش علاقة بالعنوان"); severe.push(1); }
   if (/…|\.\.\./.test(sm)) { flags.push("مقتطف مقطوع (…)"); severe.push(1); }
   if (sm && /[a-zA-Z]{3,}/.test(sm) && !/[a-zA-Z]{3,}/.test(t)) flags.push("حروف لاتينية في المقتطف");
+  if (!hasArabic) { flags.push("العنوان العربي مش عربي"); severe.push(1); }
   if (!body || body.length < 200) flags.push("نص الخبر قصير");
   if (flags.length) { bad++; console.log("#" + (i + 1), s.cat, "|", t.slice(0, 50), "→", flags.join(" + ")); }
   if (severe.length) drop.add(s.link);
