@@ -176,10 +176,29 @@ fs.writeFileSync("/tmp/gen/site/world.html",worldHtml2);
 let posts="بوستات جاهزة للنشر، الخبر دلوقتي (NEWS NOW)\nآخر تحديث: "+upd+"\n"+"=".repeat(50)+"\n\n";
 d.stories.forEach((s,i)=>{posts+=`#${i+1} [${s.cat}${s.country?"، "+s.country:""}]\n[عربي]\n${s.ar.title}\n${(s.ar.summary||"").slice(0,230)}\n${s.link}\n\n[English]\n${s.en.title}\n${(s.en.summary||"").slice(0,230)}\n${s.link}\n\n`+"-".repeat(42)+"\n\n"});
 fs.writeFileSync("/tmp/gen/site/posts.txt",posts);
-// keep a card archive so older story pages never lose their illustration
+// keep every story in an archive so old links keep working and cards never vanish
 const archPath="/tmp/gen/archive.json";
 let arch=[];try{arch=JSON.parse(fs.readFileSync(archPath,"utf8"));}catch(e){}
-const seen=new Set(arch.map(a=>a.id));
-d.stories.forEach(s=>{const id=sid(s);if(!seen.has(id)){arch.push({id,title:s.ar.title,label:s.cat+(s.country?"، "+s.country:""),cat:s.cat});seen.add(id);}});
+const curIds=new Set(d.stories.map(s=>sid(s)));
+d.stories.forEach(s=>{const id=sid(s);const e={id,title:s.ar.title,label:s.cat+(s.country?"، "+s.country:""),cat:s.cat,ts:s.ts,s};
+  const i=arch.findIndex(a=>a.id===id); if(i>=0) arch[i]=e; else arch.push(e);});
+arch=arch.slice(-220);
 fs.writeFileSync(archPath,JSON.stringify(arch,null,1));
+const legacyPage=a=>`<!doctype html><html lang="ar" dir="rtl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="index,follow"><link rel="canonical" href="${BASE}/s/${a.id}"><title>${esc(a.title)} | الخبر دلوقتي</title>
+<link rel="icon" href="/assets/logo-192.png"><link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;800&display=swap" rel="stylesheet">
+<style>body{margin:0;background:#f5f6f9;font-family:"Cairo",sans-serif;color:#12182a;line-height:1.9}.wrap{max-width:760px;margin:0 auto;padding:18px}
+header{background:#0b1220;padding:10px 16px}header img{height:48px}.card{background:#fff;border-radius:16px;padding:22px 24px;margin-top:18px}
+h1{font-size:23px;line-height:1.5}.chip{background:#c1272d;color:#fff;border-radius:6px;padding:3px 9px;font-size:12px;font-weight:700}
+img.hero{width:100%;border-radius:12px;margin-top:14px}.back{display:inline-block;margin-top:16px;color:#1d4ed8;font-weight:700;text-decoration:none}</style></head><body>
+<header><a href="/"><img src="/assets/wordmark.png" alt="الخبر دلوقتي"></a></header>
+<div class="wrap"><div class="card"><span class="chip">${esc(a.label||a.cat)}</span><h1>${esc(a.title)}</h1>
+<img class="hero" src="/assets/og/${a.id}.png" alt="رسم توضيحي">
+<p style="color:#7a8496;font-size:13px;font-weight:700">خبر من أرشيف الموقع</p>
+<a class="back" href="/">← كل الأخبار</a> · <a class="back" href="/archive">الأرشيف</a></div></div></body></html>`;
+arch.filter(a=>!curIds.has(a.id)).forEach(a=>{
+  const p="/tmp/gen/site/s/"+a.id+".html";
+  if(fs.existsSync(p)) return;
+  fs.writeFileSync(p, a.s ? stpl(a.s) : legacyPage(a));
+});
 console.log("rendered",d.stories.length,"cards |",cats.length,"categories");
