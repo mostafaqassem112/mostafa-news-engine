@@ -47,11 +47,14 @@ jobs:
         run: |
           set -e
           cp "$GITHUB_WORKSPACE"/*.js "$GITHUB_WORKSPACE"/*.py "$GITHUB_WORKSPACE"/daily.json /tmp/gen/
+          if [ -f "$GITHUB_WORKSPACE/manual.json" ]; then cp "$GITHUB_WORKSPACE/manual.json" /tmp/gen/; else echo '[]' > /tmp/gen/manual.json; fi
+          if [ -d "$GITHUB_WORKSPACE/manual-media" ]; then cp -r "$GITHUB_WORKSPACE"/manual-media /tmp/gen/ 2>/dev/null || true; fi
           if [ -f "$GITHUB_WORKSPACE/archive.json" ]; then cp "$GITHUB_WORKSPACE/archive.json" /tmp/gen/; else echo '[]' > /tmp/gen/archive.json; fi
           cd /tmp/gen
           mkdir -p /tmp/gen/site/assets/ai
           if [ -d "$GITHUB_WORKSPACE/ai" ]; then cp "$GITHUB_WORKSPACE"/ai/*.jpg /tmp/gen/site/assets/ai/ 2>/dev/null || true; fi
           node gen.js
+          node manual.js
           node qualityfix.js
           node precheck.js --fix
           REBUILD_KEY="${{ secrets.REBUILD_KEY }}" python3 media.py
