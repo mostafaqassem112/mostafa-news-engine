@@ -87,6 +87,10 @@ function score(it,now){
 const norm=t=>(t||"").toLowerCase().replace(/[^\p{L}\p{N} ]/gu,"").split(/\s+/).filter(w=>w.length>2).slice(0,8).join(" ");
 
 
+function permissiveLicense(html){
+  const h=(html||"").toLowerCase();
+  return /creativecommons\.org|cc[- ]by|public domain|publicdomain|wikimedia/.test(h);
+}
 function extractMedia(html,base){
   if(!html) return {};
   const pickMeta=(prop)=>{ const re=new RegExp('<meta[^>]+(?:property|name)=["\']'+prop+'["\'][^>]*content=["\']([^"\']+)["\']','i');
@@ -106,22 +110,30 @@ function extractBody(html){
   if(!html) return "";
   let h=html.replace(/<script[\s\S]*?<\/script>/gi," ").replace(/<style[\s\S]*?<\/style>/gi," ")
            .replace(/<noscript[\s\S]*?<\/noscript>/gi," ").replace(/<!--[\s\S]*?-->/g," ")
-           .replace(/<(nav|header|footer|aside|form|figure|figcaption|iframe|svg)[\s\S]*?<\/\1>/gi," ");
-  const BOIL=/لعرض هذا المحتوى|يبدو أن إحدى التطبيقات|لتتمكن من مشاهدة|مدة القراءة|اقرأ أيض|تابعنا على|اشترك في|جميع الحقوق محفوظة|To view this content|Please allow|Subscribe|Sign up|Read more|Advertisement|Cookie policy|Accept all|اقرأ المزيد|تخطي إلى المحتوى|Skip to main|Video content|مشغل الفيديو|الإعلانات|News related|Related stories|موضوعات ذات صلة|أخبار ذات صلة|اقرأ أيضًا|اقرأ ايضا|قد يعجبك|شاهد أيضا/i;
+           .replace(/<(nav|header|footer|aside|form|figure|figcaption|iframe|svg|video|audio)[\s\S]*?<\/\1>/gi," ");
+  // prefer the article container when the page marks one
+  const art=h.match(/<article[^>]*>([\s\S]*?)<\/article>/i);
+  if(art && art[1].length>500) h=art[1];
+  const BOIL=/لعرض هذا المحتوى|يبدو أن إحدى التطبيقات|لتتمكن من مشاهدة|مدة القراءة|اقرأ أيض|تابعنا على|اشترك في|جميع الحقوق محفوظة|سجل|تسجيل الدخول|أنشئ حساب|To view this content|Please allow|Subscribe|Sign up|Sign in|Create an account|Register|Log in|Read more|Advertisement|Cookie|Accept all|اقرأ المزيد|تخطي إلى المحتوى|Skip to main|Video content|مشغل الفيديو|الإعلانات|News related|Related stories|Related:|موضوعات ذات صلة|أخبار ذات صلة|اقرأ أيضًا|اقرأ ايضا|قد يعجبك|شاهد أيضا|المزيد من|اقرأ على|تابع القراءة|Share this|Follow us|Newsletter|prompt|ai assistant/i;
   const rawPs=[...h.matchAll(/<p[^>]*>([\s\S]*?)<\/p>/gi)].map(m=>strip(m[1])).filter(t=>t.length>60);
   const seenP=new Set(); const allPs=[];
   for(const t of rawPs){
     const k=t.replace(/\s+/g," ").slice(0,80);
     if(seenP.has(k)) continue; seenP.add(k);
+    if(BOIL.test(t)) continue;
     if(/\(صور\)|\(فيديو\)/i.test(t) && t.length<400) continue;
+    // a bare headline reads like a title: short, no sentence punctuation, title-case-ish
+    const endsSentence=/[.!?\u061F،:]\s*$/.test(t);
+    if(t.length<120 && !endsSentence) continue;
+    if(t.length<70) continue;
     const head=t.slice(0,40); if(head.length>20 && t.split(head).length>2) continue;
     allPs.push(t);
   }
-  let txt=allPs.filter(t=>!BOIL.test(t)).join("\n\n");
+  let txt=allPs.join("\n\n");
   if(txt.length<120) txt="";
   txt=txt.replace(/\s*\n\s*/g,"\n").replace(/[ \t]{2,}/g," ").trim();
-  if(/تخطي إلى المحتوى|Skip to main content|Video content/i.test(txt)) txt="";
-  return txt.slice(0,7000);
+  if(/تخطي إلى المحتوى|Skip to main content|Video content|Sign up|Register/i.test(txt)) txt="";
+  return txt.slice(0,4000);
 }
 function chunks(t,max){
   const out=[]; let cur="";
@@ -201,6 +213,7 @@ async function tr(text,from,to){
   top.sort((a,b)=>b.score-a.score);
   const bodies=new Array(top.length).fill("");
   const medias=new Array(top.length).fill(null);
+  const licences=new Array(top.length).fill(false);
   const CONC=8;
   for(let i=0;i<top.length;i+=CONC){
     await Promise.all(top.slice(i,i+CONC).map(async (it,j)=>{
@@ -210,6 +223,7 @@ async function tr(text,from,to){
         const html=await r.text();
         bodies[i+j]=extractBody(html);
         medias[i+j]=extractMedia(html,it.link);
+        licences[i+j]=permissiveLicense(html);
       }catch(e){}
     }));
   }
@@ -225,7 +239,7 @@ async function tr(text,from,to){
       body?trLong(body,it.lang,need):Promise.resolve("")
     ]);
     const md=medias[idx]||{};
-    const o={link:it.link,src:it.src,lang:it.lang,ts:it.ts,cat:it.cat,country:it.country,score:it.score,verifiedBy:it.verifiedBy||[it.src],verifiedAt:it.verifiedAt||Date.now(),matches:it.matches||1,world:!!it.country&&it.country!=="مصر",realImg:md.img||"",realVideo:md.video||"",hasRealMedia:!!(md.img||md.video)};
+    const o={link:it.link,src:it.src,lang:it.lang,ts:it.ts,cat:it.cat,country:it.country,score:it.score,verifiedBy:it.verifiedBy||[it.src],verifiedAt:it.verifiedAt||Date.now(),matches:it.matches||1,world:!!it.country&&it.country!=="مصر",realImg:md.img||"",realVideo:md.video||"",hasRealMedia:!!(md.img||md.video),imgLicensed:!!licences[idx]};
     o[it.lang]={title:it.title,summary:it.summary,body};
     o[need]={title:t||it.title,summary:s||"",body:bt||""};
     return o;
