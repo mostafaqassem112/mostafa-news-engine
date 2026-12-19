@@ -1,42 +1,5 @@
 [
  {
-  "id": "efea14a4be",
-  "title": "الولايات الألمانية تصوت لصالح فرض حظر على حزب البديل من أجل ألمانيا اليميني المتطرف",
-  "label": "عالمي، ألمانيا",
-  "cat": "عالمي",
-  "ts": 1797619755000,
-  "s": {
-   "link": "https://www.nytimes.com/2026/12/18/world/europe/germany-afd-far-right.html",
-   "src": "NYT World",
-   "lang": "en",
-   "ts": 1797619755000,
-   "cat": "عالمي",
-   "country": "ألمانيا",
-   "score": 48.808302,
-   "verifiedBy": [
-    "NYT World",
-    "BBC World"
-   ],
-   "verifiedAt": 1797662332857,
-   "matches": 2,
-   "world": true,
-   "realImg": "",
-   "realVideo": "",
-   "hasRealMedia": false,
-   "imgLicensed": false,
-   "en": {
-    "title": "German States Vote to Explore a Ban on the Far-Right AfD Party",
-    "summary": "It was not clear whether the move would lead to a ban against the Alternative for Germany party, which has jolted German politics with its electoral success.",
-    "body": "It was not clear whether the move would lead to a ban against the Alternative for Germany party, which has jolted German politics with its electoral success."
-   },
-   "ar": {
-    "title": "الولايات الألمانية تصوت لصالح فرض حظر على حزب البديل من أجل ألمانيا اليميني المتطرف",
-    "summary": "ولم يكن من الواضح ما إذا كانت هذه الخطوة ستؤدي إلى حظر حزب البديل من أجل ألمانيا، الذي هز السياسة الألمانية بنجاحه الانتخابي.",
-    "body": "ولم يكن من الواضح ما إذا كانت هذه الخطوة ستؤدي إلى حظر حزب البديل من أجل ألمانيا، الذي هز السياسة الألمانية بنجاحه الانتخابي."
-   }
-  }
- },
- {
   "id": "b0ed319857",
   "title": "رئيس وزراء العراق: لا مكان للفصائل بعد اليوم",
   "label": "عربي، العراق",
@@ -2033,11 +1996,11 @@
    "ts": 1797671337000,
    "cat": "عربي",
    "country": "",
-   "score": 62.69726216666666,
+   "score": 62.51287466666666,
    "verifiedBy": [
     "سكاي نيوز عربية"
    ],
-   "verifiedAt": 1797699659202,
+   "verifiedAt": 1797699958804,
    "matches": 1,
    "world": false,
    "realImg": "https://www.skynewsarabia.com/images/v1/2026/12/19/1912328/1200/630/1-1912328.jpg",
@@ -2344,11 +2307,11 @@
    "ts": 1797699229000,
    "cat": "سياسة",
    "country": "",
-   "score": 68.74237327777777,
+   "score": 68.55798577777779,
    "verifiedBy": [
     "NYT World"
    ],
-   "verifiedAt": 1797699659202,
+   "verifiedAt": 1797699958804,
    "matches": 1,
    "world": false,
    "realImg": "",
@@ -3008,11 +2971,11 @@
    "ts": 1797668160000,
    "cat": "تكنولوجيا",
    "country": "ألمانيا",
-   "score": 41.75576216666667,
+   "score": 41.571374666666664,
    "verifiedBy": [
     "DW عربية"
    ],
-   "verifiedAt": 1797699659203,
+   "verifiedAt": 1797699958805,
    "matches": 1,
    "world": true,
    "realImg": "",
@@ -3027,7 +2990,7 @@
     "body": "وبحسب ما أوردته شبكة التحرير الصحفي الألمانية (RND)، أمس الجمعة، استنادا إلى أحدث بيانات المكتب الاتحادي للشرطة الجنائية (BKA)، فإن عدد الإسلاميين المصنفين على أنهم أشخاص خطرون أمنيا يبلغ حاليا 411 شخصا. في المقابل، يبلغ عدد المصنفين ضمن اليمين المتطرف 67 شخصا، مقابل 18 شخصا من اليسار المتطرف.\nوشدد متحدث باسم المكتب الاتحادي للشرطة الجنائية ، في تصريح لشبكة التحرير الصحفي الألمانية، على أن \"عدد الأشخاص المصنفين خطرين أمنيا، بوصفه معيارا منفردا، لا يقدم مؤشرا على مستوى التهديد الأمني في كل مجال من مجالات التطرف\".\nويطلق وصف \"الأشخاص الخطرين أمنيا\" على المتطرفين الذين ترى السلطات أنهم قد يقدمون على ارتكاب أعمال عنف، مثل الهجمات الإرهابية. ويخضع هؤلاء لمراقبة المكتب الاتحادي لحماية الدستور ، أو أحد مكاتب حماية الدستور في الولايات الألمانية، ما لم يكونوا في السجن أو يقيموا خارج البلاد.\nوفي 19 ديسمبر/ كانون الأول 2016، قاد المتطرف الإسلاموي أنيس العامري شاحنة استولى عليها إلى داخل سوق عيد الميلاد في برلين، ما أسفر عن مقتل 12 شخصا. وتوفي ضحية آخر بعد سنوات متأثرا بإصاباته.\nومن المقرر أن تقرع أجراس كنيسة القيصر فيلهلم التذكارية في برلين 13 مرة، اليوم السبت (19 كانون الأول/ ديسمبر 2026)، عند الساعة الثامنة ودقيقتين مساء (20:02)، وهو التوقيت الذي وقع فيه الهجوم ، تخليدا لذكرى الضحايا الثلاثة عشر."
    },
    "en": {
-    "title": "By a large margin, Islamists top the list of those classified as security threats in Germany",
+    "title": "By a large margin... Islamists top the list of those classified as security threats in Germany",
     "summary": "Recent data from the German Criminal Police reveal that Islamists continue to top the list of people classified as security risks, with a large difference from right-wing and left-wing extremists, coinciding with the commemoration of the terrorist attack on the Christmas market in Berlin.",
     "body": "According to what the German Press Editorial Network (RND) reported yesterday, Friday, based on the latest data from the Federal Criminal Police Office (BKA), the number of Islamists classified as security dangerous persons currently stands at 411 people. On the other hand, the number of people classified as part of the extreme right is 67 people, compared to 18 people from the extreme left. A spokesman for the Federal Criminal Police Office stressed, in a statement to the German Press Editorial Network, that “the number of people classified as security risks, as a single criterion, does not provide an indication of the level of the security threat in each area of ​​extremism.” “Security-dangerous persons” are termed extremists whom the authorities believe may commit acts of violence, such as terrorist attacks. They are subject to supervision by the Federal Office for the Protection of the Constitution, or one of the offices for the protection of the Constitution in the German states, unless they are in prison or reside outside the country. On December 19, 2016, Islamist extremist Anis Al-Amri drove a seized truck into a Christmas market in Berlin, killing 12 people. Another victim died years later from his injuries. The bells of the Kaiser Wilhelm Memorial Church in Berlin are scheduled to ring 13 times today, Saturday (December 19, 2026), at eight and two minutes in the evening (20:02), the time when the attack occurred, in memory of the thirteen victims."
    }
@@ -3046,11 +3009,11 @@
    "ts": 1797669127000,
    "cat": "فن",
    "country": "فرنسا",
-   "score": 41.34670661111112,
+   "score": 41.16231911111111,
    "verifiedBy": [
     "France 24 English"
    ],
-   "verifiedAt": 1797699659203,
+   "verifiedAt": 1797699958805,
    "matches": 1,
    "world": true,
    "realImg": "",
@@ -3630,12 +3593,12 @@
    "ts": 1797678082000,
    "cat": "سياسة",
    "country": "أمريكا",
-   "score": 74.81920661111111,
+   "score": 74.63481911111111,
    "verifiedBy": [
     "Egypt Independent",
     "DW English"
    ],
-   "verifiedAt": 1797699659202,
+   "verifiedAt": 1797699958804,
    "matches": 2,
    "world": true,
    "realImg": "https://amayei.nyc3.digitaloceanspaces.com/2026/12/gettyimages-50839559_jpg.jpg",
@@ -3708,11 +3671,11 @@
    "ts": 1797683402000,
    "cat": "عالمي",
    "country": "",
-   "score": 70.07031772222223,
+   "score": 69.88593022222221,
    "verifiedBy": [
     "سكاي نيوز عربية"
    ],
-   "verifiedAt": 1797699659202,
+   "verifiedAt": 1797699958804,
    "matches": 1,
    "world": false,
    "realImg": "https://www.skynewsarabia.com/images/v1/2026/12/19/1912344/1200/630/1-1912344.jpeg",
@@ -3738,12 +3701,12 @@
   "title": "مصر تدين استهداف محطة توزيع الأحمال الكهربائية بمنطقة جازان بالسعودية",
   "label": "عربي، السعودية",
   "cat": "عربي",
-  "ts": 1797699655421,
+  "ts": 1797699956949,
   "s": {
    "link": "https://www.youm7.com/story/2026/12/19/مصر-تدين-استهداف-محطة-توزيع-الأحمال-الكهربائية-بمنطقة-جازان-بالسعودية/7660966",
    "src": "اليوم السابع",
    "lang": "ar",
-   "ts": 1797699655421,
+   "ts": 1797699956949,
    "cat": "عربي",
    "country": "السعودية",
    "score": 77,
@@ -3753,7 +3716,7 @@
     "الرؤية عمان",
     "الشرق الأوسط"
    ],
-   "verifiedAt": 1797699659202,
+   "verifiedAt": 1797699958804,
    "matches": 4,
    "world": true,
    "realImg": "https://img.youm7.com/xlarge/202604081218161816_418.jpg",
@@ -3787,11 +3750,11 @@
    "ts": 1797679683000,
    "cat": "عالمي",
    "country": "",
-   "score": 66.7975955,
+   "score": 66.613208,
    "verifiedBy": [
     "CNN عربي"
    ],
-   "verifiedAt": 1797699659202,
+   "verifiedAt": 1797699958804,
    "matches": 1,
    "world": false,
    "realImg": "https://media.cnn.com/api/v1/images/stellar/prod/353141.jpg?c=16x9&q=w_800,c_fill",
@@ -3825,11 +3788,11 @@
    "ts": 1797686983000,
    "cat": "اقتصاد",
    "country": "إيران",
-   "score": 62.25870661111111,
+   "score": 62.07431911111111,
    "verifiedBy": [
     "Al Jazeera English"
    ],
-   "verifiedAt": 1797699659202,
+   "verifiedAt": 1797699958804,
    "matches": 1,
    "world": true,
    "realImg": "https://www.aljazeera.com/wp-content/uploads/2026/12/reuters_6b266467-1797678183.jpg?resize=1920%2C1440",
@@ -3901,11 +3864,11 @@
    "ts": 1797685927000,
    "cat": "سياسة",
    "country": "أمريكا",
-   "score": 60.613373277777775,
+   "score": 60.428985777777775,
    "verifiedBy": [
     "BBC عربي"
    ],
-   "verifiedAt": 1797699659202,
+   "verifiedAt": 1797699958804,
    "matches": 1,
    "world": true,
    "realImg": "https://ichef.bbci.co.uk/news/1200/branded_arabic/2170/live/269b5810-fba0-11f1-884f-fddda5f6509e.jpg",
@@ -4214,11 +4177,11 @@
    "ts": 1797684859000,
    "cat": "اقتصاد",
    "country": "إسرائيل",
-   "score": 55.96070661111111,
+   "score": 55.77631911111111,
    "verifiedBy": [
     "الأناضول"
    ],
-   "verifiedAt": 1797699659203,
+   "verifiedAt": 1797699958805,
    "matches": 1,
    "world": true,
    "realImg": "https://web-cdnprod.aa.com.tr/uploads/Contents/2026/12/19/thumbs_b_c_64d8ad176c767b2da8124639d0cadc53.jpg",
@@ -4447,19 +4410,18 @@
    "ts": 1797678030000,
    "cat": "اقتصاد",
    "country": "أمريكا",
-   "score": 54.143263555555556,
+   "score": 53.60304133333333,
    "verifiedBy": [
-    "Euronews",
-    "Al Jazeera English"
+    "Euronews"
    ],
-   "verifiedAt": 1797699072410,
-   "matches": 2,
+   "verifiedAt": 1797699958805,
+   "matches": 1,
    "world": true,
    "realImg": "https://images.euronews.com/articles/stories/10/04/17/51/1200x675_cmsv2_d28c902b-4a07-5f5a-8b5f-bf9c3a76a4f7-10041751.jpg",
    "realVideo": "",
    "hasRealMedia": true,
    "imgLicensed": false,
-   "singleSource": false,
+   "singleSource": true,
    "numbersRemoved": [],
    "en": {
     "title": "Trump threatens to withdraw US troops from South Korea over trade and defence costs",
@@ -4486,11 +4448,11 @@
    "ts": 1797679848000,
    "cat": "تكنولوجيا",
    "country": "",
-   "score": 51.898428833333334,
+   "score": 51.71404133333333,
    "verifiedBy": [
     "Al Jazeera English"
    ],
-   "verifiedAt": 1797699659203,
+   "verifiedAt": 1797699958805,
    "matches": 1,
    "world": false,
    "realImg": "https://www.aljazeera.com/wp-content/uploads/2026/11/AP26316465392119-1795493874.jpg?resize=1920%2C1440",
@@ -4507,7 +4469,7 @@
    "ar": {
     "title": "لماذا يتقاتل العالم على رقائق الذكاء الاصطناعي؟",
     "summary": "تقوم الحكومات بإيقاف شحنات رقائق الكمبيوتر المتقدمة عند الحدود.",
-    "body": "يمكن لشريحة كمبيوتر تعمل بالذكاء الاصطناعي (AI) أن تتناسب مع راحة يدك، لكن تدريب نموذج واحد للذكاء الاصطناعي قد يستغرق الآلاف منها. عندما قامت شركة التكنولوجيا الأمريكية Meta بتدريب أكبر نسخة من نموذج Llama 3.1 في عام 2024، استخدمت أكثر من 16000 شريحة معالجة تعمل بالذكاء الاصطناعي من تصنيع شركة Nvidia، شركة أشباه الموصلات الأكثر قيمة في العالم. وفي 15 ديسمبر، تم الكشف عن أن إنفيديا أبلغت العملاء الصينيين بأنها ستعلق شحنات العديد من شرائح الذكاء الاصطناعي الخاصة بها، بما في ذلك النماذج التي لا تزال واشنطن تسمح لها ببيعها للصين. لم يكن سبب الإيقاف المؤقت واضحًا، لكن إنفيديا وجدت نفسها في قلب فضيحة تتعلق بتهريب الرقائق إلى الصين في الأسابيع الأخيرة - وقد تم تسليط الضوء عليها من خلال مزاعم بأن رئيسها التنفيذي، جنسن هوانغ، كان على علاقة مع جاسوس صيني مشتبه به. إذن ما الذي يجعل هذه الرقائق ذات قيمة كبيرة، وما مدى السيطرة التي يمكن أن تمارسها الحكومات على من يمكنه استخدامها؟ عندما يقوم برنامج الدردشة الآلي بإنشاء رد، فإنه يقسم النص إلى وحدات صغيرة تسمى الرموز، والتي يمكن أن تكون كلمات أو أجزاء من الكلمات. للتنبؤ بالرمز المميز الذي سيأتي بعد ذلك، يقوم النموذج بإجراء العديد من الحسابات المشابهة باستخدام صفوف وأعمدة من الأرقام. يمكن لوحدة المعالجة المركزية للكمبيوتر (CPU) إجراء تلك الحسابات، لكن وحدة معالجة الرسومات (GPU)، المصممة في الأصل لرسم الصور على الشاشة، يمكنها تقسيم العمل بين العديد من وحدات المعالجة الأصغر التي تعمل في نفس الوقت. هذه هي رقائق الذكاء الاصطناعي المتقدمة. يستخدم المطورون هذه المعالجات لتدريب نماذج الذكاء الاصطناعي، وتعديلها عندما يتعلمون من الأمثلة. في كل مرة يطرح فيها المستخدم سؤالاً على نموذج الذكاء الاصطناعي المُدرب، فإنه يتطلب قوة حاسوبية مرة أخرى لتوليد الإجابة. وتعرف هذه المرحلة بالاستدلال. بالنسبة لشركة تدير برنامج دردشة آلي، فإن تكلفة الإجابة على سؤال واحد مهمة. حتى التوفير البسيط في كل استجابة يمكن أن يزيد عندما يستخدم ملايين الأشخاص الخدمة كل يوم. وهذا يمنح الشركات حافزًا لتصميم معالجات خصيصًا لخدماتها الخاصة. على سبيل المثال، طورت شركة جوجل وحدة المعالجة الموترية (TPU)، وهي شريحة مصممة للتعامل مع أنواع الحسابات المستخدمة في التعلم الآلي. يتضح الحجم المتزايد للإنفاق على الرقائق المتقدمة من حسابات نفيديا. وحققت أعمال مراكز البيانات الخاصة بها 107.6 مليار دولار في الأشهر الثلاثة المنتهية في أكتوبر 2026، ارتفاعًا من 51.2 مليار دولار في العام السابق و30.8 مليار دولار في نفس الفترة من عام 2024. وتشمل هذه الأرقام مبيعات معدات الشبكات التي تربط المعالجات في مراكز البيانات. وهي تغطي أعمال شركة واحدة فقط. في الوقت الحالي، لا تستطيع أي شركة بمفردها تصنيع شرائح الذكاء الاصطناعي المتقدمة. خذ بعين الاعتبار وحدة معالجة الرسوميات Blackwell من Nvidia. صممته الشركة الأمريكية، لكن شركة تصنيع أشباه الموصلات التايوانية (TSMC) تصنع قطعتي السيليكون اللتين تعملان معًا كمعالج واحد. وتحتوي فيما بينها على 208 مليار ترانزستور، وهي المفاتيح الصغيرة التي تجعل الحوسبة الرقمية ممكنة. يستخدم صانعو الرقائق الطباعة الحجرية فوق البنفسجية القصوى (EUV) - وهي عملية \"طباعة\" تعتمد على الضوء وطول موجي قصير للغاية - لنحت دوائر ترانزستور مجهرية على رقائق السيليكون لصنع هذه الرقائق المتقدمة. الشركة الهولندية ASML هي الشركة الوحيدة التي تصنع آلات الأشعة فوق البنفسجية هذه تجاريًا. تحتاج المعالجات أيضًا إلى تدفق مستمر للبيانات لإبقاء وحدات الحوسبة العديدة الخاصة بها مشغولة. تعد شركتا Samsung وSK Hynix من كوريا الجنوبية من بين الشركات التي توفر الذاكرة ذات النطاق الترددي العالي التي تجعل ذلك ممكنًا. قال كريس ميلر، المؤرخ في جامعة تافتس ومؤلف كتاب حرب الرقائق، في مقابلة مع مجلة Big Think: \"لا توجد منطقة واحدة اليوم يمكنها أن تصنع الرقائق المتطورة بمفردها\". إن الاعتماد على البلدان والمناطق الأخرى يمنح الحكومات نفوذاً على ما يمكن أن تنتجه البلدان الأخرى. يمكنهم تقييد بيع الرقائق الجاهزة وكذلك الأدوات اللازمة لتصنيعها. وفي أكتوبر 2022، فرضت واشنطن قيودا على الصادرات إلى الصين من المعالجات المتقدمة والمعدات المستخدمة في تصنيعها. وقالت إن بكين قد تستخدم هذه التكنولوجيا للتخطيط العسكري، أو تطوير أنظمة مستقلة وإجراء المراقبة"
+    "body": "يمكن لشريحة كمبيوتر تعمل بالذكاء الاصطناعي (AI) أن تتناسب مع راحة يدك، لكن تدريب نموذج واحد للذكاء الاصطناعي قد يستغرق الآلاف منها. عندما قامت شركة التكنولوجيا الأمريكية Meta بتدريب أكبر نسخة من نموذج Llama 3.1 في عام 2024، استخدمت أكثر من 16000 شريحة معالجة تعمل بالذكاء الاصطناعي من تصنيع شركة Nvidia، شركة أشباه الموصلات الأكثر قيمة في العالم. وفي 15 ديسمبر، تم الكشف عن أن إنفيديا أبلغت العملاء الصينيين بأنها ستعلق شحنات العديد من شرائح الذكاء الاصطناعي الخاصة بها، بما في ذلك النماذج التي لا تزال واشنطن تسمح لها ببيعها للصين. لم يكن سبب الإيقاف المؤقت واضحًا، لكن إنفيديا وجدت نفسها في قلب فضيحة تتعلق بتهريب الرقائق إلى الصين في الأسابيع الأخيرة - وقد تم تسليط الضوء عليها من خلال مزاعم بأن رئيسها التنفيذي، جنسن هوانغ، كان على علاقة مع جاسوس صيني مشتبه به. إذن ما الذي يجعل هذه الرقائق ذات قيمة كبيرة، وما مدى السيطرة التي يمكن أن تمارسها الحكومات على من يمكنه استخدامها؟ عندما يقوم برنامج الدردشة الآلي بإنشاء رد، فإنه يقسم النص إلى وحدات صغيرة تسمى الرموز، والتي يمكن أن تكون كلمات أو أجزاء من الكلمات. للتنبؤ بالرمز المميز الذي سيأتي بعد ذلك، يقوم النموذج بإجراء العديد من الحسابات المشابهة باستخدام صفوف وأعمدة من الأرقام. يمكن لوحدة المعالجة المركزية للكمبيوتر (CPU) إجراء تلك الحسابات، لكن وحدة معالجة الرسومات (GPU)، المصممة في الأصل لرسم الصور على الشاشة، يمكنها تقسيم العمل بين العديد من وحدات المعالجة الأصغر التي تعمل في نفس الوقت. هذه هي رقائق الذكاء الاصطناعي المتقدمة. يستخدم المطورون هذه المعالجات لتدريب نماذج الذكاء الاصطناعي، وتعديلها عندما يتعلمون من الأمثلة. في كل مرة يطرح فيها المستخدم سؤالاً على نموذج الذكاء الاصطناعي المُدرب، فإنه يتطلب قوة حاسوبية مرة أخرى لتوليد الإجابة. وتعرف هذه المرحلة بالاستدلال. بالنسبة لشركة تدير برنامج دردشة آلي، فإن تكلفة الإجابة على سؤال واحد مهمة. حتى التوفير البسيط في كل استجابة يمكن أن يزيد عندما يستخدم ملايين الأشخاص الخدمة كل يوم. وهذا يعطي الشركات حافزًا لتصميم المعالجات خصيصًا لخدماتها الخاصة. على سبيل المثال، طورت شركة جوجل وحدة المعالجة الموترية (TPU)، وهي شريحة مصممة للتعامل مع أنواع الحسابات المستخدمة في التعلم الآلي. يتضح الحجم المتزايد للإنفاق على الرقائق المتقدمة من حسابات نفيديا. وحققت أعمال مراكز البيانات الخاصة بها 107.6 مليار دولار في الأشهر الثلاثة المنتهية في أكتوبر 2026، ارتفاعًا من 51.2 مليار دولار في العام السابق و30.8 مليار دولار في نفس الفترة من عام 2024. وتشمل هذه الأرقام مبيعات معدات الشبكات التي تربط المعالجات في مراكز البيانات. وهي تغطي أعمال شركة واحدة فقط. في الوقت الحالي، لا تستطيع أي شركة بمفردها تصنيع شرائح الذكاء الاصطناعي المتقدمة. خذ بعين الاعتبار وحدة معالجة الرسوميات Blackwell من Nvidia. صممته الشركة الأمريكية، لكن شركة تصنيع أشباه الموصلات التايوانية (TSMC) تصنع قطعتي السيليكون اللتين تعملان معًا كمعالج واحد. وتحتوي فيما بينها على 208 مليار ترانزستور، وهي المفاتيح الصغيرة التي تجعل الحوسبة الرقمية ممكنة. يستخدم صانعو الرقائق الطباعة الحجرية فوق البنفسجية القصوى (EUV) - وهي عملية \"طباعة\" تعتمد على الضوء وطول موجي قصير للغاية - لنحت دوائر ترانزستور مجهرية على رقائق السيليكون لصنع هذه الرقائق المتقدمة. الشركة الهولندية ASML هي الشركة الوحيدة التي تقوم بتصنيع آلات الأشعة فوق البنفسجية هذه تجاريًا. تحتاج المعالجات أيضًا إلى تدفق مستمر للبيانات لإبقاء وحدات الحوسبة العديدة الخاصة بها مشغولة. تعد شركتا Samsung وSK Hynix من كوريا الجنوبية من بين الشركات التي توفر الذاكرة ذات النطاق الترددي العالي التي تجعل ذلك ممكنًا. قال كريس ميلر، المؤرخ في جامعة تافتس ومؤلف كتاب حرب الرقائق، في مقابلة مع مجلة Big Think: \"لا توجد منطقة واحدة اليوم يمكنها أن تصنع الرقائق المتطورة بمفردها\". إن الاعتماد على البلدان والمناطق الأخرى يمنح الحكومات نفوذاً على ما يمكن أن تنتجه البلدان الأخرى. يمكنهم تقييد بيع الرقائق الجاهزة وكذلك الأدوات اللازمة لتصنيعها. وفي أكتوبر 2022، فرضت واشنطن قيودا على الصادرات إلى الصين من المعالجات المتقدمة والمعدات المستخدمة في تصنيعها. وقالت إن بكين قد تستخدم هذه التكنولوجيا للتخطيط العسكري، أو تطوير أنظمة مستقلة وإجراء المراقبة"
    }
   }
  },
@@ -4682,11 +4644,11 @@
    "ts": 1797682488000,
    "cat": "فن",
    "country": "الصين",
-   "score": 47.511762166666664,
+   "score": 47.327374666666664,
    "verifiedBy": [
     "الشرق الأوسط"
    ],
-   "verifiedAt": 1797699659203,
+   "verifiedAt": 1797699958805,
    "matches": 1,
    "world": true,
    "realImg": "https://static.srpcdigital.com/styles/1200x600/public/2026-12/1917954.jpeg.webp?VersionId=jF8kdmf243q7ZVAdHmDuAWzjrHKrc2_R",
@@ -4703,7 +4665,7 @@
    "en": {
     "title": "Canceling the pre-screening of the movie “Dione - Part Three” in China",
     "summary": "The preliminary showing of the third part of the movie “Dione” in China was canceled after it was scheduled for next week, according to what was announced today (Saturday) through the film’s official account on the Weibo platform.",
-    "body": "The preliminary showing of the third part of the film “Dion” in China was canceled after it was scheduled for next week, according to what was announced today (Saturday) through the film’s official account on the Weibo platform, amid controversy over one of the costumes worn by the film’s hero, Timothée Chalamet, which was inspired by a costume for the Dalai Lama. Beijing considers the spiritual leader of Tibet, the 91-year-old Buddhist monk - who lives in exile - a separatist, and denounces any contact with him by foreign governments. According to the specified date, the final part of the science fiction series, directed by Canadian director Denis Villeneuve, is scheduled to be shown in cinemas on the Chinese mainland on December 31, but the cancellation of the official preview raised doubts about its release in theaters on its scheduled date. The Hollywood Reporter reported that Beijing regulators informed local cinemas that a “red line” had been crossed regarding the film “Dione: Part III.” The magazine reported, citing unnamed sources, that the regulatory authorities' move was prompted by comments made by the film's costume designer, Jacqueline West, about one of the costumes worn by Chalamet, who plays the character Paul Atreides. West told W magazine in an interview published on December 11 that the outfit was “inspired by a design I saw the Dalai Lama wearing, but it was hand-sewn in Italy.” She added that Chalamet “loved” this heavy brown garment that resembled monk clothing, and quoted him as saying that when he put it on, he “came down with his body to the ground like a hermit in a yoga position.” Statements issued by several cinemas in Beijing and Shenzhen announced the cancellation of pre-screenings scheduled for the end of this week, but without specifying the reason. Most cinemas explained that they had received “notices” in this regard, and canceled screenings “for certain reasons,” according to what Agence France-Presse reported. The film's official account announced on the Chinese Weibo platform, on Saturday afternoon, the cancellation of the official preview screening, which was scheduled for Monday and Tuesday. The statement attributed the cancellation to “changes made to the organization of events.” The same official account announced that director Denis Villeneuve would visit Beijing on Monday and Tuesday to attend the preliminary screenings of the film. The film's release in cinemas has not been canceled yet. Tickets for the preliminary screenings scheduled for the end of next week, as well as the December 31 screenings, the official start date of the film, are still available for sale on Chinese platforms. Legendary Entertainment, whose subsidiary The Hollywood Reporter reported handled distribution in China, was not immediately available for comment when contacted by Agence France-Presse. The first and second parts of the “Dione” series achieved great commercial success in China. International screenings for the third part of the film adapted from Frank Herbert's classic science fiction books opened in Los Angeles on Wednesday. Critics' opinions on the two films varied, but together they are expected to generate revenues of up to $500 million in North America alone, according to estimates by The Box Office Company. Users of the Weibo platform expressed their disappointment, but at the same time expressed their support for the tough stance that the Chinese authorities seem to have taken. One of them said: “Will the efforts of the blameless film makers, fans and crew be in vain in this way?” Another user considered that “producing a film that will be shown around the world is very difficult, as each country has its own red lines,” adding, “However, I support the decision of the Film Censorship Board.” The process of obtaining approval to show foreign films in Chinese cinemas is sometimes difficult. Marvel was not able to return to the profitable Chinese cinema market until 2023, after a four-year absence, despite the widespread popularity of the work of this studio, which is owned by Disney. The Chinese Film Administration, affiliated with the Communist Party's Propaganda Department, did not provide any explanation for this absence. However, during that period, “Disney” refused to delete content related to same-sex relationships from “Marvel” films, including “Eternals” in 2021, and “Doctor Strange in the Multiverse of Sadness” in 2022. Taking into account sensitive issues in China is not limited to cinema, and is not limited to the Dalai Lama, but also includes other political and historical topics. In October, state television stopped broadcasting Spanish football league matches following statements made by French player Kylian Mbappe about former Chinese leader Mao Zedong. Mbappe, with whom Chinese brands canceled several partnerships, apologized for his statements, which he described as “unthought-out,” while the Spanish League expressed its “deep regret” for them."
+    "body": "The preliminary showing of the third part of the film “Dion” in China was canceled after it was scheduled for next week, according to what was announced today (Saturday) through the film’s official account on the Weibo platform, amid controversy over one of the costumes worn by the film’s hero, Timothée Chalamet, which was inspired by a costume for the Dalai Lama. Beijing considers the spiritual leader of Tibet, the 91-year-old Buddhist monk - who lives in exile - a separatist, and denounces any contact with him by foreign governments. According to the specified date, the final part of the science fiction series, directed by Canadian director Denis Villeneuve, is scheduled to be shown in cinemas on the Chinese mainland on December 31, but the cancellation of the official preview raised doubts about its release in theaters on its scheduled date. The Hollywood Reporter reported that Beijing regulators informed local cinemas that a “red line” had been crossed regarding the film “Dione: Part III.” The magazine reported, citing unnamed sources, that the regulatory authorities' move was prompted by comments made by the film's costume designer, Jacqueline West, about one of the costumes worn by Chalamet, who plays the character Paul Atreides. West told W magazine in an interview published on December 11 that the outfit was “inspired by a design I saw the Dalai Lama wearing, but it was hand-sewn in Italy.” She added that Chalamet “loved” this heavy brown garment that resembled monk clothing, and quoted him as saying that when he put it on, he “came down with his body to the ground like a hermit in a yoga position.” Statements issued by several cinemas in Beijing and Shenzhen announced the cancellation of pre-screenings scheduled for this weekend, but without specifying the reason. Most cinemas explained that they had received “notices” in this regard, and canceled screenings “for certain reasons,” according to what Agence France-Presse reported. The film's official account announced on the Chinese Weibo platform, on Saturday afternoon, the cancellation of the official preview screening, which was scheduled for Monday and Tuesday. The statement attributed the cancellation to “changes made to the organization of events.” The same official account announced that director Denis Villeneuve would visit Beijing on Monday and Tuesday to attend the preliminary screenings of the film. The film's release in cinemas has not been canceled yet. Tickets for the preliminary screenings scheduled for the end of next week, as well as the December 31 screenings, the official start date of the film, are still available for sale on Chinese platforms. Legendary Entertainment, whose subsidiary The Hollywood Reporter reported handled distribution in China, was not immediately available for comment when contacted by Agence France-Presse. The first and second parts of the “Dione” series achieved great commercial success in China. International screenings for the third part of the film adapted from Frank Herbert's classic science fiction books opened in Los Angeles on Wednesday. Critics' opinions on the two films varied, but together they are expected to generate revenues of up to $500 million in North America alone, according to estimates by The Box Office Company. Users of the Weibo platform expressed their disappointment, but at the same time expressed their support for the tough stance that the Chinese authorities seem to have taken. One of them said: “Will the efforts of the blameless film makers, fans and crew be in vain in this way?” Another user considered that “producing a film that will be shown around the world is very difficult, as each country has its own red lines,” adding, “However, I support the decision of the Film Censorship Board.” The process of obtaining approval to show foreign films in Chinese cinemas is sometimes difficult. Marvel was not able to return to the profitable Chinese cinema market until 2023, after a four-year absence, despite the widespread popularity of the work of this studio, which is owned by Disney. The Chinese Film Administration, affiliated with the Communist Party's Propaganda Department, did not provide any explanation for this absence. However, during that period, “Disney” refused to delete content related to same-sex relationships from “Marvel” films, including “Eternals” in 2021, and “Doctor Strange in the Multiverse of Sadness” in 2022. Taking into account sensitive issues in China is not limited to cinema, and is not limited to the Dalai Lama, but also includes other political and historical topics. In October, state television stopped broadcasting Spanish football league matches following statements made by French player Kylian Mbappé about former Chinese leader Mao Zedong. Mbappe, with whom Chinese brands canceled several partnerships, apologized for his statements, which he described as “unthought-out,” while the Spanish League expressed its “deep regret” for them."
    }
   }
  },
@@ -4758,11 +4720,11 @@
    "ts": 1797676675000,
    "cat": "فن",
    "country": "الصين",
-   "score": 43.95937327777778,
+   "score": 43.77498577777778,
    "verifiedBy": [
     "فرانس 24 عربي"
    ],
-   "verifiedAt": 1797699659203,
+   "verifiedAt": 1797699958805,
    "matches": 1,
    "world": true,
    "realImg": "",
@@ -5024,11 +4986,11 @@
    "ts": 1797595200000,
    "cat": "تكنولوجيا",
    "country": "",
-   "score": -3.8309045000000026,
+   "score": -4.015292000000002,
    "verifiedBy": [
     "UN News"
    ],
-   "verifiedAt": 1797699659204,
+   "verifiedAt": 1797699958806,
    "matches": 1,
    "world": false,
    "realImg": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/12/18-12-2026-UN-DESA-Internet-Governance-04.jpg/image770x420cropped.jpg",
@@ -5045,7 +5007,7 @@
    "ar": {
     "title": "اختتام منتدى حوكمة الإنترنت بالدعوة إلى الذكاء الاصطناعي الشامل والخاضع للمساءلة",
     "summary": "مع تحول الذكاء الاصطناعي للمشهد الرقمي في حين يظل مليارات الأشخاص غير متصلين بالإنترنت، اختتم منتدى إدارة الإنترنت في نيروبي يوم الجمعة بدعوات إلى اتباع نهج أكثر شمولاً ومسؤولية ومتمحورة حول الإنسان لإدارة التكنولوجيات الناشئة.",
-    "body": "مع تحول الذكاء الاصطناعي للمشهد الرقمي في حين يظل مليارات الأشخاص غير متصلين بالإنترنت، اختتم منتدى إدارة الإنترنت في نيروبي يوم الجمعة بدعوات إلى اتباع نهج أكثر شمولاً ومسؤولية ومتمحورة حول الإنسان لإدارة التكنولوجيات الناشئة. وجمع المنتدى السنوي الحادي والعشرون أكثر من 8000 مشارك، شخصيًا وعبر الإنترنت، من أكثر من 160 دولة لمدة خمسة أيام من المناقشات حول مستقبل الإنترنت والذكاء الاصطناعي. وفي اجتماعهم لأول مرة كمنتدى دائم للأمم المتحدة، شدد المشاركون من الحكومات والمجتمع المدني والقطاع الخاص والمجتمع التقني والمنظمات الدولية على ضرورة العمل الجماعي لضمان أن يستفيد الجميع من التقدم التكنولوجي. وقال السيد لي جونهوا، وكيل الأمين العام للأمم المتحدة للشؤون الاقتصادية والاجتماعية، \"لن يتم العثور على المقياس الحقيقي لنجاح نيروبي في هذه القاعة - بل سيظهر في ما سيحدث بعد ذلك\"، وحث المندوبين على نقل رؤى المنتدى مباشرة إلى عملية صنع القرار على المستوى الحكومي الدولي وتنفيذ الميثاق الرقمي العالمي. خلال حفل الافتتاح يوم الثلاثاء، حذر الأمين العام للأمم المتحدة أنطونيو جوتيريس من أن \"التكنولوجيات الحدودية تتقدم بسرعة هائلة، وتعيد تشكيل أسس الإنترنت\".\nومع وجود أكثر من ملياري شخص لا يزالون غير متصلين بالإنترنت، شدد على الفجوة الرقمية العميقة وشدد على الحاجة إلى تمثيل الشباب والبلدان النامية في تشكيل حواجز الذكاء الاصطناعي. وشدد السيد لي على أن الولاية الدائمة للمنتدى تأتي مصحوبة بمسؤولية تحقيق تقدم ملموس عبر الاتصال، والقدرة البشرية، والتمويل، والبنية التحتية العامة الرقمية. سلط ويليام كابوجو جيتو، أمين مجلس الوزراء الكيني للمعلومات والاتصالات والاقتصاد الرقمي، الضوء على أهمية عقد المنتدى في أفريقيا - مرحبًا بعودة المجتمع الرقمي العالمي إلى نيروبي بعد مرور 15 عامًا على استضافة كينيا لمنتدى حوكمة الإنترنت السادس. وأشار إلى أن \"إفريقيا وفرت المكان المناسب للحظتين حاسمتين في إدارة مجتمع المعلومات\". \"كينيا فخورة باستقبال الشعلة كأول مضيف لمنتدى حوكمة الإنترنت الدائم.\"\nلعب الشباب دورًا حاسمًا خلال منتدى حوكمة الإنترنت لعام 2026 في تضخيم أصواتهم ومطالبتهم بالتأثير الملموس على سلامة الذكاء الاصطناعي والحقوق الرقمية ومستقبل العمل. خلال المنتدى، انضم كبار صناع السياسات إلى ممثلي الشباب في القمة العالمية للشباب في جلسة تفاعلية بين الأجيال للاستماع إلى أولويات الشباب من مختلف المناطق وترجمتها إلى مقترحات ملموسة لإدراج الشباب بشكل أفضل في إدارة الذكاء الاصطناعي. وقالت فرناندا روخا سانشيز أومانيا، ممثلة الشباب من تشيلي: \"تشعر التكنولوجيا بالفعل أن هناك خطوات عديدة أمامنا. وبينما نناقش الذكاء الاصطناعي، لا يزال أحد الأشخاص في مجتمعاتنا غير قادر على الوصول، أو لديه إمكانية الوصول ولكن بدون اتصال ذي معنى\". \"إن إغلاق هذه المسافة يتطلب منا جميعًا. إن إدارة التكنولوجيا تبدأ بالروابط بين الناس. وقد تردد صدى هذه الدعوة أيضًا في مائدة مستديرة لوسائل الإعلام للشباب شارك فيها المحامي العالمي للأمم المتحدة للحوكمة الرقمية التي تركز على الإنسان جوزيف جوردون ليفيت، الذي تحدث مع الصحفيين الشباب حول ضرورة إبقاء الفاعلية البشرية في قلب المشهد التكنولوجي سريع التطور، وخاصة في الخطاب العام وإنشاء المحتوى ومشاركته. وبينما يعيد الذكاء الاصطناعي تشكيل كيفية إنشاء المحتوى واستهلاكه، كانت التحديات المتعلقة بحماية سلامة المعلومات في مثل هذه البيئة سريعة التطور هي القاسم المشترك طوال الأسبوع. وحذرت اللجنة العلمية الدولية المستقلة المعنية بالذكاء الاصطناعي التابعة للأمم المتحدة من الكيفية التي يساهم بها الذكاء الاصطناعي في التآكل التدريجي لسلامة المعلومات، مما يؤثر على ثقة الجمهور والتماسك الاجتماعي والاستدامة المالية للصحافة نفسها. وفي منتدى حوكمة الإنترنت، سلطت حلقات النقاش المخصصة الضوء على التهديدات والفرص التي يفرضها الذكاء الاصطناعي والحاجة إلى التركيز على الطرق العملية لحماية وتعزيز سلامة المعلومات. وإلى جانب مناقشات السياسات، ركز منتدى حوكمة الإنترنت 2026 تركيزًا قويًا على تعزيز التقارير المستقلة"
+    "body": "مع تحول الذكاء الاصطناعي للمشهد الرقمي في حين يظل مليارات الأشخاص غير متصلين بالإنترنت، اختتم منتدى إدارة الإنترنت في نيروبي يوم الجمعة بدعوات إلى اتباع نهج أكثر شمولاً ومسؤولية ومتمحورة حول الإنسان لإدارة التكنولوجيات الناشئة. وجمع المنتدى السنوي الحادي والعشرون أكثر من 8000 مشارك، شخصيًا وعبر الإنترنت، من أكثر من 160 دولة لمدة خمسة أيام من المناقشات حول مستقبل الإنترنت والذكاء الاصطناعي. وفي اجتماعهم لأول مرة كمنتدى دائم للأمم المتحدة، شدد المشاركون من الحكومات والمجتمع المدني والقطاع الخاص والمجتمع التقني والمنظمات الدولية على ضرورة العمل الجماعي لضمان أن يستفيد الجميع من التقدم التكنولوجي. وقال السيد لي جونهوا، وكيل الأمين العام للأمم المتحدة للشؤون الاقتصادية والاجتماعية، \"لن يتم العثور على المقياس الحقيقي لنجاح نيروبي في هذه القاعة - بل سيظهر في ما سيحدث بعد ذلك\"، وحث المندوبين على نقل رؤى المنتدى مباشرة إلى عملية صنع القرار على المستوى الحكومي الدولي وتنفيذ الميثاق الرقمي العالمي. خلال حفل الافتتاح يوم الثلاثاء، حذر الأمين العام للأمم المتحدة أنطونيو جوتيريس من أن \"التكنولوجيات الحدودية تتقدم بسرعة هائلة، وتعيد تشكيل أسس الإنترنت\".\nومع وجود أكثر من ملياري شخص لا يزالون غير متصلين بالإنترنت، شدد على الفجوة الرقمية العميقة وشدد على الحاجة إلى تمثيل الشباب والبلدان النامية في تشكيل حواجز الذكاء الاصطناعي. وشدد السيد لي على أن الولاية الدائمة للمنتدى تأتي مصحوبة بمسؤولية تحقيق تقدم ملموس عبر الاتصال، والقدرة البشرية، والتمويل، والبنية التحتية العامة الرقمية. سلط ويليام كابوجو جيتو، أمين مجلس الوزراء الكيني للمعلومات والاتصالات والاقتصاد الرقمي، الضوء على أهمية عقد المنتدى في أفريقيا - مرحبًا بعودة المجتمع الرقمي العالمي إلى نيروبي بعد مرور 15 عامًا على استضافة كينيا لمنتدى حوكمة الإنترنت السادس. وأشار إلى أن \"إفريقيا وفرت المكان المناسب للحظتين حاسمتين في إدارة مجتمع المعلومات\". \"كينيا فخورة باستقبال الشعلة كأول مضيف لمنتدى حوكمة الإنترنت الدائم.\"\nلعب الشباب دورًا حاسمًا خلال منتدى حوكمة الإنترنت لعام 2026 في تضخيم أصواتهم ومطالبتهم بالتأثير الملموس على سلامة الذكاء الاصطناعي والحقوق الرقمية ومستقبل العمل. خلال المنتدى، انضم كبار صناع السياسات إلى ممثلي الشباب في القمة العالمية للشباب في جلسة تفاعلية بين الأجيال للاستماع إلى أولويات الشباب من مختلف المناطق وترجمتها إلى مقترحات ملموسة لإدراج الشباب بشكل أفضل في إدارة الذكاء الاصطناعي. وقالت فرناندا روخا سانشيز أومانيا، ممثلة الشباب من تشيلي: \"تشعر التكنولوجيا بالفعل أن هناك خطوات عديدة أمامنا. وبينما نناقش الذكاء الاصطناعي، لا يزال أحد الأشخاص في مجتمعاتنا غير قادر على الوصول، أو لديه إمكانية الوصول ولكن بدون اتصال ذي معنى\". \"إن إغلاق هذه المسافة يتطلب منا جميعًا. إن إدارة التكنولوجيا تبدأ بالروابط بين الناس. وقد تردد صدى هذه الدعوة أيضًا في مائدة مستديرة لوسائل الإعلام للشباب شارك فيها المحامي العالمي للأمم المتحدة للحوكمة الرقمية التي تركز على الإنسان جوزيف جوردون ليفيت، الذي تحدث مع الصحفيين الشباب حول ضرورة إبقاء الفاعلية البشرية في قلب المشهد التكنولوجي سريع التطور، وخاصة في الخطاب العام وإنشاء المحتوى ومشاركته. وبينما يعيد الذكاء الاصطناعي تشكيل كيفية إنشاء المحتوى واستهلاكه، كانت التحديات المتعلقة بحماية سلامة المعلومات في مثل هذه البيئة سريعة التطور هي القاسم المشترك طوال الأسبوع. وحذرت اللجنة العلمية الدولية المستقلة المعنية بالذكاء الاصطناعي التابعة للأمم المتحدة من الكيفية التي يساهم بها الذكاء الاصطناعي في التآكل التدريجي لسلامة المعلومات، مما يؤثر على ثقة الجمهور والتماسك الاجتماعي والاستدامة المالية للصحافة نفسها. وفي منتدى حوكمة الإنترنت، سلطت حلقات النقاش المخصصة الضوء على التهديدات والفرص التي يفرضها الذكاء الاصطناعي والحاجة إلى التركيز على الطرق العملية لحماية وتعزيز سلامة المعلومات. إلى جانب مناقشات السياسات، ركز منتدى حوكمة الإنترنت 2026 تركيزًا قويًا على تعزيز التقارير المستقلة"
    }
   }
  },
@@ -5258,13 +5220,14 @@
    "ts": 1797688337000,
    "cat": "صحة",
    "country": "",
-   "score": 55.086151055555554,
+   "score": 54.901763555555554,
    "verifiedBy": [
     "France 24 English",
+    "Euronews",
     "BBC World"
    ],
-   "verifiedAt": 1797699659203,
-   "matches": 3,
+   "verifiedAt": 1797699958805,
+   "matches": 4,
    "world": false,
    "realImg": "",
    "realVideo": "",
@@ -5274,13 +5237,13 @@
    "numbersRemoved": [],
    "en": {
     "title": "Luigi Mangione sentenced to 35 years in prison for killing health insurance CEO",
-    "summary": "Luigi Mangione was sentenced to more than 35 years in prison Friday for stalking and killing UnitedHealthcare CEO Brian Thompson, whose shooting rattled corporate America and tapped into the public’s anger over the U.S. health insurance industry.",
-    "body": "Luigi Mangione was sentenced to more than 35 years in prison Friday for stalking and killing UnitedHealthcare CEO Brian Thompson, whose shooting rattled corporate America and tapped into the public’s anger over the U.S. health insurance industry."
+    "summary": "On 4 December 2024, surveillance footage captured a masked gunman approaching UnitedHealthcare CEO Brian Thompson from behind in Midtown Manhattan and firing multiple times before fleeing the scene. Police arrested Mangione five days later in Pennsylvania.",
+    "body": "On 4 December 2024, surveillance footage captured a masked gunman approaching UnitedHealthcare CEO Brian Thompson from behind in Midtown Manhattan and firing multiple times before fleeing the scene. Police arrested Mangione five days later in Pennsylvania."
    },
    "ar": {
     "title": "الحكم على لويجي مانجيوني بالسجن لمدة 35 عامًا لقتله الرئيس التنفيذي للتأمين الصحي",
-    "summary": "حُكم على لويجي مانجيوني بالسجن لأكثر من 35 عامًا يوم الجمعة بتهمة مطاردة وقتل الرئيس التنفيذي لشركة UnitedHealthcare، بريان طومسون، الذي هز إطلاق النار عليه الشركات الأمريكية واستغل غضب الجمهور بشأن صناعة التأمين الصحي الأمريكية.",
-    "body": "حُكم على لويجي مانجيوني بالسجن لأكثر من 35 عامًا يوم الجمعة بتهمة مطاردة وقتل الرئيس التنفيذي لشركة UnitedHealthcare، بريان طومسون، الذي هز إطلاق النار عليه الشركات الأمريكية واستغل غضب الجمهور بشأن صناعة التأمين الصحي الأمريكية."
+    "summary": "في 4 ديسمبر 2024، أظهرت لقطات المراقبة مسلحًا ملثمًا يقترب من الرئيس التنفيذي لشركة UnitedHealthcare بريان طومسون من الخلف في وسط مانهاتن ويطلق النار عدة مرات قبل أن يفر من مكان الحادث. اعتقلت الشرطة مانجيوني بعد خمسة أيام في ولاية بنسلفانيا.",
+    "body": "في 4 ديسمبر 2024، أظهرت لقطات المراقبة مسلحًا ملثمًا يقترب من الرئيس التنفيذي لشركة UnitedHealthcare بريان طومسون من الخلف في وسط مانهاتن ويطلق النار عدة مرات قبل أن يفر من مكان الحادث. اعتقلت الشرطة مانجيوني بعد خمسة أيام في ولاية بنسلفانيا."
    }
   }
  },
@@ -5651,11 +5614,11 @@
    "ts": 1797689010000,
    "cat": "صحة",
    "country": "",
-   "score": 55.49742883333333,
+   "score": 55.31304133333333,
    "verifiedBy": [
     "France 24 English"
    ],
-   "verifiedAt": 1797699659203,
+   "verifiedAt": 1797699958805,
    "matches": 1,
    "world": false,
    "realImg": "",
@@ -5766,11 +5729,11 @@
    "ts": 1797689615000,
    "cat": "سياسة",
    "country": "فرنسا",
-   "score": 62.86715105555555,
+   "score": 62.68276355555555,
    "verifiedBy": [
     "NYT World"
    ],
-   "verifiedAt": 1797699659202,
+   "verifiedAt": 1797699958804,
    "matches": 1,
    "world": true,
    "realImg": "",
@@ -6192,11 +6155,11 @@
    "ts": 1797690032000,
    "cat": "اقتصاد",
    "country": "أمريكا",
-   "score": 62.12198438888889,
+   "score": 61.93759688888889,
    "verifiedBy": [
     "France 24 English"
    ],
-   "verifiedAt": 1797699659202,
+   "verifiedAt": 1797699958804,
    "matches": 1,
    "world": true,
    "realImg": "",
@@ -6269,11 +6232,11 @@
    "ts": 1797691273000,
    "cat": "عالمي",
    "country": "",
-   "score": 74.88037327777778,
+   "score": 74.69598577777778,
    "verifiedBy": [
     "سكاي نيوز عربية"
    ],
-   "verifiedAt": 1797699659202,
+   "verifiedAt": 1797699958804,
    "matches": 1,
    "world": false,
    "realImg": "https://www.skynewsarabia.com/images/v1/2026/12/19/1912358/1200/630/1-1912358.jpg",
@@ -6425,12 +6388,12 @@
    "ts": 1797687060000,
    "cat": "سياسة",
    "country": "فرنسا",
-   "score": 80.30576216666667,
+   "score": 80.12137466666667,
    "verifiedBy": [
     "Egypt Independent",
     "France 24 English"
    ],
-   "verifiedAt": 1797699659202,
+   "verifiedAt": 1797699958804,
    "matches": 2,
    "world": true,
    "realImg": "https://amayei.nyc3.digitaloceanspaces.com/2026/12/2026-12-18t125353z-1939288043-rc2capavs5qh-rtrmadp-3-france-protest_jpg.jpg",
@@ -6659,11 +6622,11 @@
    "ts": 1797697225000,
    "cat": "عالمي",
    "country": "روسيا",
-   "score": 62.51770661111111,
+   "score": 62.33331911111111,
    "verifiedBy": [
     "BBC World"
    ],
-   "verifiedAt": 1797699659202,
+   "verifiedAt": 1797699958804,
    "matches": 1,
    "world": true,
    "realImg": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/0da7/live/b6d4dbf0-fbbd-11f1-9370-d5018922a27d.jpg",
@@ -6812,11 +6775,11 @@
    "ts": 1797693118000,
    "cat": "اقتصاد",
    "country": "إسرائيل",
-   "score": 66.00787327777778,
+   "score": 65.82348577777778,
    "verifiedBy": [
     "Al Jazeera English"
    ],
-   "verifiedAt": 1797699659202,
+   "verifiedAt": 1797699958804,
    "matches": 2,
    "world": true,
    "realImg": "https://www.aljazeera.com/wp-content/uploads/2026/12/wide-1797693059.jpg?resize=1920%2C1080&amp;quality=80",
@@ -6968,11 +6931,11 @@
    "ts": 1797694219000,
    "cat": "فن",
    "country": "",
-   "score": 54.68070661111111,
+   "score": 54.49631911111111,
    "verifiedBy": [
     "الشرق الأوسط"
    ],
-   "verifiedAt": 1797699659203,
+   "verifiedAt": 1797699958805,
    "matches": 1,
    "world": false,
    "realImg": "https://static.srpcdigital.com/styles/1200x600/public/2026-12/1918203.jpeg.webp?VersionId=FkIImFPNxAgDsKt5P.xClYQi0EleUqIP",
@@ -7088,11 +7051,11 @@
    "ts": 1797694259000,
    "cat": "فن",
    "country": "",
-   "score": 54.705151055555554,
+   "score": 54.520763555555554,
    "verifiedBy": [
     "الشرق الأوسط"
    ],
-   "verifiedAt": 1797699659203,
+   "verifiedAt": 1797699958805,
    "matches": 1,
    "world": false,
    "realImg": "https://static.srpcdigital.com/styles/1200x600/public/2026-12/1918076.jpeg.webp?VersionId=sBF5a90snq1x2Vz.7yXi8rzFHWRCgjex",
@@ -7128,11 +7091,11 @@
    "ts": 1797679426000,
    "cat": "اقتصاد",
    "country": "فرنسا",
-   "score": 54.64053994444444,
+   "score": 54.45615244444444,
    "verifiedBy": [
     "الجزيرة نت"
    ],
-   "verifiedAt": 1797699659203,
+   "verifiedAt": 1797699958805,
    "matches": 1,
    "world": true,
    "realImg": "https://www.aljazeera.net/wp-content/uploads/2026/12/reuters_6b15224c-1796547148.jpg?resize=1920%2C1440",
@@ -7169,11 +7132,11 @@
    "ts": 1797683046000,
    "cat": "عربي",
    "country": "",
-   "score": 68.85276216666666,
+   "score": 68.66837466666667,
    "verifiedBy": [
     "الجزيرة نت"
    ],
-   "verifiedAt": 1797699659202,
+   "verifiedAt": 1797699958804,
    "matches": 1,
    "world": false,
    "realImg": "https://www.aljazeera.net/wp-content/uploads/2026/12/d8d8-1797236410.jpg?resize=1920%2C1080&amp;quality=80",
@@ -7284,28 +7247,28 @@
    "ts": 1797694849000,
    "cat": "فن",
    "country": "",
-   "score": 55.06570661111111,
+   "score": 54.88131911111111,
    "verifiedBy": [
     "الشرق الأوسط"
    ],
-   "verifiedAt": 1797699659203,
+   "verifiedAt": 1797699958805,
    "matches": 1,
    "world": false,
-   "realImg": "https://static.srpcdigital.com/styles/1200x600/public/2026-12/1918279.jpeg.webp?VersionId=M2b8.bbb2VatIvU1kRuDbs8A2e5jbX3V",
+   "realImg": "",
    "realVideo": "",
-   "hasRealMedia": true,
+   "hasRealMedia": false,
    "imgLicensed": false,
    "singleSource": true,
    "numbersRemoved": [],
    "ar": {
     "title": "مهرجان الإبل... المطوع يحسم «الرؤية» والحربي يظفر بـ«شلفا ولي العهد»",
     "summary": "تصدر فهد المطوع وعليان الحربي منافسات شوطي «الرؤية» و«شلفا ولي العهد» ضمن فعاليات النسخة الحادية عشرة من مهرجان الملك عبد العزيز للإبل المقام في الصياهد.",
-    "body": "تصدر فهد المطوع وعليان الحربي منافسات شوطي «الرؤية» و«شلفا ولي العهد»، السبت، ضمن فعاليات النسخة الحادية عشرة من مهرجان الملك عبد العزيز للإبل، المقام في الصياهد الجنوبية.\nوحقق المطوع المركز الأول في نهائي شوط «الرؤية» للون الشقح بمنقيته «1964»، فيما حلّ ماجد العتيبي ثانياً بمنقيته «رؤية بن عفار».\nوفي منافسات شوط «شلفا ولي العهد» للون الحمر، انتزع عليان الحربي المركز الأول بمشاركته «عرابات الحمر»، وجاء راجس الدوسري ثانياً بمشاركته «غزايز المعارك»، فيما حلّ عيد السحمه ثالثاً بمشاركته «مدركات الحمر».\nوكانت منافسات الجمعة قد شهدت تتويج بندر العتيبي بالمركز الأول في فئة «جل» للون الشعل، بمشاركته «سمو الشعل»، فيما حصد حامد العتيبي المركزين الثاني والثالث بمشاركتيه «خطامة» و«حاكمة سمارات»، وحلّ بندر العتيبي رابعاً بمشاركته «عرفا الشعل»، وجاء حامد العتيبي خامساً بمشاركته «شواشه فخر».\nوتتواصل منافسات المهرجان بمشاركة ملاك الإبل من داخل السعودية وخارجها، وسط تنافس في مختلف الفئات والألوان."
+    "body": "تصدر فهد المطوع وعليان الحربي منافسات شوطي «الرؤية» و«شلفا ولي العهد» ضمن فعاليات النسخة الحادية عشرة من مهرجان الملك عبد العزيز للإبل المقام في الصياهد."
    },
    "en": {
     "title": "Camel Festival... Al-Mutawa wins “Vision” and Al-Harbi wins “Shalfa Crown Prince”",
     "summary": "Fahd Al-Mutawa and Alyan Al-Harbi topped the “Al-Ro’ya” and “Shalfa Al-Crown” rounds as part of the activities of the eleventh edition of the King Abdulaziz Camel Festival held in Al-Sayahid.",
-    "body": "Fahd Al-Mutawa and Alyan Al-Harbi topped the “Al-Ro’ya” and “Shalfa Crown Prince” rounds, on Saturday, as part of the activities of the eleventh edition of the King Abdulaziz Camel Festival, held in the Southern Desert. Al-Mutawa achieved first place in the final of the “Al-Ru’ya” race for the color of Al-Shaqah with his purifier “1964”, while Majid Al-Otaibi came second with his purifier “Ru’ya Bin Afar”. In the competitions of the “Shalfa Crown Prince” race for the red color, Alyan Al-Harbi took first place with his participation in “Arabaat Al-Hamr”, and Rajis Al-Dosari came second with his participation in “Ghazayez Al-Ma’arik”, while Eid Al-Sahma came in third place with his participation in “Mudrakat Al-Hamr”. Friday's competitions witnessed Bandar Al-Otaibi being crowned first place in the \"Gel\" category for the color of the flame, with the participation of \"His Highness Al-Sha'al\", while Hamed Al-Otaibi won second and third place with his participation \"Khatama\" and \"Hakimah Samarat\", Bandar Al-Otaibi came fourth with his participation \"Arafa Al-Sha'al\", and Hamed Al-Otaibi came fifth with his participation \"Shawasha Fakhr\". The festival's competitions continue with the participation of camel owners from inside and outside Saudi Arabia, amid competition in various categories and colors."
+    "body": "Fahd Al-Mutawa and Alyan Al-Harbi topped the “Al-Ro’ya” and “Shalfa Al-Crown” rounds as part of the activities of the eleventh edition of the King Abdulaziz Camel Festival held in Al-Sayahid."
    }
   }
  },
@@ -7322,13 +7285,13 @@
    "ts": 1797693570000,
    "cat": "سياسة",
    "country": "إسرائيل",
-   "score": 84.2840955,
+   "score": 84.09970799999999,
    "verifiedBy": [
     "Egypt Independent",
     "Egyptian Gazette",
     "Al Jazeera English"
    ],
-   "verifiedAt": 1797699659202,
+   "verifiedAt": 1797699958804,
    "matches": 4,
    "world": true,
    "realImg": "https://amayei.nyc3.digitaloceanspaces.com/2026/12/2026-12-19t121718z-1040867532-rc20bpahkhmu-rtrmadp-3-syria-security-israel-un-nepal_jpg.jpg",
@@ -7484,11 +7447,11 @@
    "ts": 1797690725000,
    "cat": "سياسة",
    "country": "السعودية",
-   "score": 77.5454843888889,
+   "score": 77.36109688888888,
    "verifiedBy": [
     "الأناضول"
    ],
-   "verifiedAt": 1797699659202,
+   "verifiedAt": 1797699958804,
    "matches": 1,
    "world": true,
    "realImg": "https://web-cdnprod.aa.com.tr/uploads/Contents/2026/12/19/thumbs_b_c_981c4c731ec0d7bccb53796713ed587c.jpg",
@@ -7599,11 +7562,11 @@
    "ts": 1797695999000,
    "cat": "عالمي",
    "country": "أوكرانيا",
-   "score": 61.768484388888886,
+   "score": 61.58409688888889,
    "verifiedBy": [
     "BBC World"
    ],
-   "verifiedAt": 1797699659202,
+   "verifiedAt": 1797699958804,
    "matches": 1,
    "world": true,
    "realImg": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/0990/live/75b8f320-fbba-11f1-8aa7-cd9aa2e3332e.jpg",
@@ -7637,11 +7600,11 @@
    "ts": 1797697309000,
    "cat": "رياضة",
    "country": "تونس",
-   "score": 44.56903994444444,
+   "score": 44.38465244444444,
    "verifiedBy": [
     "سكاي نيوز عربية"
    ],
-   "verifiedAt": 1797699659203,
+   "verifiedAt": 1797699958805,
    "matches": 1,
    "world": true,
    "realImg": "https://www.skynewsarabia.com/images/v1/2026/12/19/1912369/1200/630/1-1912369.jpeg",
@@ -7675,11 +7638,11 @@
    "ts": 1797698019000,
    "cat": "رياضة",
    "country": "",
-   "score": 44.002928833333335,
+   "score": 43.818541333333336,
    "verifiedBy": [
     "CNN عربي"
    ],
-   "verifiedAt": 1797699659203,
+   "verifiedAt": 1797699958805,
    "matches": 1,
    "world": false,
    "realImg": "https://media.cnn.com/api/v1/images/stellar/prod/353157.jpg?c=16x9&q=w_800,c_fill",
@@ -7715,12 +7678,12 @@
    "ts": 1797698979000,
    "cat": "سياسة",
    "country": "إسرائيل",
-   "score": 65.5895955,
+   "score": 65.405208,
    "verifiedBy": [
     "فرانس 24 عربي",
     "الشرق الأوسط"
    ],
-   "verifiedAt": 1797699659202,
+   "verifiedAt": 1797699958804,
    "matches": 3,
    "world": true,
    "realImg": "",
@@ -7754,13 +7717,13 @@
    "ts": 1797698914000,
    "cat": "عالمي",
    "country": "إيران",
-   "score": 60.54987327777778,
+   "score": 60.36548577777778,
    "verifiedBy": [
     "CNN عربي",
     "القدس العربي دولي",
     "الأناضول"
    ],
-   "verifiedAt": 1797699659202,
+   "verifiedAt": 1797699958804,
    "matches": 3,
    "world": true,
    "realImg": "https://cnn-arabic-images.cnn.io/cloudinary/image/upload/w_1920,h_1008,c_fill,q_auto,g_center/t_cnnarabic_watermark_logo_v5/cnnarabic/2026/12/19/images/353158.jpg",
@@ -7783,7 +7746,7 @@
  },
  {
   "id": "e052009308",
-  "title": "المغرب: أكبر جمعية حقوقية تقدّر حصيلة ضحايا الهجرة غير النظامية نحو سبتة بنحو 145 قتيلا",
+  "title": "المغرب: أكبر جمعية حقوقية تقدّر حصيلة ضحايا الهجرة غير النظامية نحو سبتة بحوالي 145 قتيلا",
   "label": "عربي، المغرب",
   "cat": "عربي",
   "ts": 1797698954000,
@@ -7794,12 +7757,12 @@
    "ts": 1797698954000,
    "cat": "عربي",
    "country": "المغرب",
-   "score": 59.57431772222222,
+   "score": 59.38993022222222,
    "verifiedBy": [
     "فرانس 24 عربي",
     "الشرق الأوسط"
    ],
-   "verifiedAt": 1797699659203,
+   "verifiedAt": 1797699958804,
    "matches": 2,
    "world": true,
    "realImg": "",
@@ -7809,7 +7772,7 @@
    "singleSource": false,
    "numbersRemoved": [],
    "ar": {
-    "title": "المغرب: أكبر جمعية حقوقية تقدّر حصيلة ضحايا الهجرة غير النظامية نحو سبتة بنحو 145 قتيلا",
+    "title": "المغرب: أكبر جمعية حقوقية تقدّر حصيلة ضحايا الهجرة غير النظامية نحو سبتة بحوالي 145 قتيلا",
     "summary": "أفادت الجمعية المغربية لحقوق الإنسان، السبت، ​بأن حصيلة قتلى الهجرة غير النظامية نحو جيب سبتة الإسباني في أواخر يوليو/ تموز الماضي تقدر بنحو 145 شخصا، مشيرة إلى ​أن هذا العدد الذي جمعته من \"متابعات ميدانية ومعطيات من مصادر متعددة\" يبقى مرشحا للزيادة في ظل استمرار البحث عن مفقودين. وطالبت الجمعية، في تقريرها، الحكومة المغربية \"بمراجعة السياسات العمومية التي عمقت التهميش والبطالة والهشاشة في المناطق الحدودية\"، وفق تعبيرها.",
     "body": "أفادت الجمعية المغربية لحقوق الإنسان، السبت، ​بأن حصيلة قتلى الهجرة غير النظامية نحو جيب سبتة الإسباني في أواخر يوليو/ تموز الماضي تقدر بنحو 145 شخصا، مشيرة إلى ​أن هذا العدد الذي جمعته من \"متابعات ميدانية ومعطيات من مصادر متعددة\" يبقى مرشحا للزيادة في ظل استمرار البحث عن مفقودين. وطالبت الجمعية، في تقريرها، الحكومة المغربية \"بمراجعة السياسات العمومية التي عمقت التهميش والبطالة والهشاشة في المناطق الحدودية\"، وفق تعبيرها."
    },
@@ -7833,13 +7796,13 @@
    "ts": 1797698899000,
    "cat": "عربي",
    "country": "إسرائيل",
-   "score": 59.54070661111111,
+   "score": 59.35631911111111,
    "verifiedBy": [
     "القدس العربي",
     "الأناضول",
     "الشرق الأوسط"
    ],
-   "verifiedAt": 1797699659203,
+   "verifiedAt": 1797699958804,
    "matches": 3,
    "world": true,
    "realImg": "https://www.alquds.co.uk/wp-content/uploads/2026/12/5-54.jpg",
@@ -7873,11 +7836,11 @@
    "ts": 1797698815000,
    "cat": "سياسة",
    "country": "إسرائيل",
-   "score": 69.48937327777779,
+   "score": 69.30498577777777,
    "verifiedBy": [
     "Al Jazeera English"
    ],
-   "verifiedAt": 1797699659202,
+   "verifiedAt": 1797699958804,
    "matches": 1,
    "world": true,
    "realImg": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1797698805.jpg?resize=1920%2C1080&amp;quality=80",
@@ -7911,12 +7874,12 @@
    "ts": 1797699181000,
    "cat": "رياضة",
    "country": "",
-   "score": 43.713039944444446,
+   "score": 43.52865244444445,
    "verifiedBy": [
     "القدس العربي",
     "عربي21"
    ],
-   "verifiedAt": 1797699659203,
+   "verifiedAt": 1797699958805,
    "matches": 2,
    "world": false,
    "realImg": "https://www.alquds.co.uk/wp-content/uploads/2026/12/7347.jpg",
@@ -7950,11 +7913,11 @@
    "ts": 1797684769000,
    "cat": "سياسة",
    "country": "",
-   "score": 75.90570661111111,
+   "score": 75.72131911111111,
    "verifiedBy": [
     "الجزيرة نت"
    ],
-   "verifiedAt": 1797699659202,
+   "verifiedAt": 1797699958804,
    "matches": 1,
    "world": false,
    "realImg": "https://www.aljazeera.net/wp-content/uploads/2026/12/image-1797695560.jpg?resize=1920%2C1080&amp;quality=80",
@@ -7992,11 +7955,11 @@
    "ts": 1797698940000,
    "cat": "سياسة",
    "country": "السودان",
-   "score": 67.56576216666667,
+   "score": 67.38137466666666,
    "verifiedBy": [
     "DW English"
    ],
-   "verifiedAt": 1797699659202,
+   "verifiedAt": 1797699958804,
    "matches": 1,
    "world": true,
    "realImg": "",
@@ -8030,11 +7993,11 @@
    "ts": 1797687570000,
    "cat": "تكنولوجيا",
    "country": "",
-   "score": 53.617428833333335,
+   "score": 53.433041333333335,
    "verifiedBy": [
     "الجزيرة نت"
    ],
-   "verifiedAt": 1797699659203,
+   "verifiedAt": 1797699958805,
    "matches": 1,
    "world": false,
    "realImg": "https://www.aljazeera.net/wp-content/uploads/2026/12/2mkhdthshzmth-1797683151.png?resize=1200%2C630",
@@ -8046,12 +8009,51 @@
    "ar": {
     "title": "الذكاء الاصطناعي يختصر طريق بناء التطبيقات",
     "summary": "تتيح منصة لوفابل إنشاء تطبيقات أندرويد وآيفون بالأوامر النصية، مما يوسع فرص التطوير أمام غير المتخصصين، لكنه يطرح تساؤلات حول جودة التطبيقات وأمانها ومستقبل مهنة البرمجة.",
-    "body": "تتسع استخدامات الذكاء الاصطناعي في تطوير البرمجيات، مع انتقال الأدوات المعتمدة على الأوامر النصية من إنشاء المواقع والواجهات الرقمية إلى بناء تطبيقات مخصصة للهواتف الذكية، ويعكس هذا التحول توجها نحو جعل تطوير التطبيقات متاحا لشريحة أوسع من المستخدمين، بمن فيهم من لا يمتلكون خبرة سابقة في كتابة الأكواد البرمجية.\nويبرز في هذا السياق توجه منصة \"لوفابل\" (Lovable) إلى دعم إنشاء تطبيقات أصلية لنظامي أندرويد و\"آي أو إس\"، في خطوة توسع نطاق البرمجة بمساعدة الذكاء الاصطناعي، وتفتح المجال أمام تحويل الأفكار المكتوبة بلغة طبيعية إلى منتجات رقمية قابلة للتطوير والاستخدام.\nوأعلنت لوفابل إطلاق ميزة إنشاء تطبيقات أصلية للهواتف، تتيح للمستخدم وصف التطبيق الذي يريد بناءه عبر المحادثة، لتتولى المنصة إنشاء مكوناته البرمجية وتجهيزه للعمل على نظامي \"آي أو إس\" وأندرويد، وتستهدف الخطوة توسيع إمكانات المنصة التي اشتهرت بأدوات إنشاء المواقع وتطبيقات الويب باستخدام الذكاء الاصطناعي.\nوتعتمد التقنية على إتاحة وصف الفكرة بلغة طبيعية، بدلا من البدء بكتابة الأكواد يدويا. فعلى سبيل المثال، يستطيع المستخدم طلب إنشاء تطبيق لحجز المواعيد أو إدارة المهام أو متابعة التدريبات الرياضية، مع تحديد الخصائص التي يريدها وطريقة عرض المعلومات، ثم يواصل الحوار مع المنصة لإضافة الوظائف وتعديل التصميم وإصلاح المشكلات التي تظهر أثناء التطوير.\nووفقا لشرح الشركة، تستخدم التطبيقات تقنيتي \"إكسبو\" (Expo) و\"رياكت نيتف\" (React Native)، بما يسمح بإنشاء تطبيق واحد يعمل على نظامي التشغيل من خلال قاعدة برمجية مشتركة، مع الاستفادة من عناصر الواجهات والوظائف المرتبطة بالهواتف، مثل التنقل بين الشاشات والكاميرا والإشعارات. كما توفر المنصة خدمات خلفية تشمل حسابات المستخدمين وقواعد البيانات وتخزين الملفات، وهي مكونات أساسية للتطبيقات التي تحتاج إلى حفظ البيانات ومزامنتها.\nلا تتوقف العملية عند توليد الشيفرة البرمجية، إذ تتيح لوفابل معاينة التطبيق واختباره قبل نشره، ويمكن للمستخدم تجربة الواجهات من خلال معاينة أجهزة افتراضية سحابية، أو تثبيت التطبيق على هاتفه، إذ توفر نسخة أندرويد إمكانية التثبيت عبر رمز الاستجابة السريعة، بينما تعتمد نسخة آيفون على تطبيق \"تست فلايت\" (TestFlight) التابع لشركة آبل لاختبار التطبيقات قبل إصدارها.\nوتساعد المنصة كذلك في تجهيز متطلبات النشر، بما يشمل أيقونة التطبيق ووصفه وصوره ومعلوماته وسياسة الخصوصية، إلى جانب مراجعة بعض المتطلبات المرتبطة بإرشادات متجري التطبيقات، لكن النشر لا يتم تلقائيا بالكامل، إذ ترفع لوفابل نسخة التطبيق إلى خدمة \"آب ستور كونكت\" (App Store Connect) لتقديمها إلى مراجعة آبل، في حين يتعين على المستخدم تنزيل حزمة التطبيق وملفات النشر الخاصة بغوغل بلاي ورفعها عبر وحدة تحكم المطورين بنفسه.\nويعني ذلك أن الأداة تختصر خطوات تقنية وإجرائية كانت تتطلب معرفة بأدوات التطوير وإعداد بيئات العمل، لكنها لا تلغي جميع المتطلبات اللازمة لإطلاق تطبيق فعلي، فالمستخدم يحتاج إلى حساب مطور لدى المتجر المعني، كما يخضع التطبيق لمراجعة سياسات النشر، وتفرض غوغل، على سبيل المثال، على الحسابات الشخصية الجديدة المنشأة بعد 13 نوفمبر/تشرين الثاني 2023 إجراء اختبار مغلق بمشاركة 12 مختبرا على الأقل لمدة 14 يوما متواصلة قبل التقدم بطلب إتاحة التطبيق للجمهور.\nرغم الإمكانات التي توفرها هذه الأدوات، فإن تحويل الفكرة إلى تطبيق لا يعني بالضرورة الحصول على منتج متكامل أو خال من الأخطاء. فقد تنتج النماذج البرمجية واجهات جذابة ووظائف تبدو صحيحة في التجربة الأولية، لكنها قد تواجه مشكلات عند التعامل مع أعداد كبيرة من المستخدمين، أو عند دمج خدمات خارجية، أو عند العمل في ظروف استخدام مختلفة.\nكما تظل الاختبارات العملية ضرورية للتأكد من توافق التطبيق مع الأجهزة وإصدارات أنظمة التشغيل المختلفة، وسلامة وظائفه واستقراره. وتوضح إرشادات آبل للمطورين أن التطبيقات المقدمة إلى متجرها يجب أن تكون مكتملة ومختبرة على الأجهزة الفعلية، وألا تتضمن أعطالا أو محتوى مؤقتا، في حين تشترط الإفصاح عن ممارسات جمع البيانات واستخدامها.\nولا تنتهي المسؤولية بمجرد نشر التطبيق، إذ يحتاج إلى تحديثات دورية لمعالجة الثغرات، والتوافق مع إصدارات أنظمة التشغيل الجديدة، وإصلاح الأعطال والاستجابة لملاحظات المستخدمين، وهذا يجعل الصيانة وإدارة البنية الخلفية ومراقبة الأداء مهام مستمرة لا يمكن تجاوزها بمجرد إنشاء التطبيق باستخدام الأوامر النصية.\nيفتح انتشار أدوات البرمجة المعتمدة على الذكاء الاصطناعي المجال أمام أصحاب الأفكار والمشروعات الصغيرة لإنشاء تطبيقات أولية دون تحمل تكاليف التطوير التقليدية أو امتلاك معرفة متقدمة بلغات البرم"
+    "body": "تتسع استخدامات الذكاء الاصطناعي في تطوير البرمجيات، مع انتقال الأدوات المعتمدة على الأوامر النصية من إنشاء المواقع والواجهات الرقمية إلى بناء تطبيقات مخصصة للهواتف الذكية، ويعكس هذا التحول توجها نحو جعل تطوير التطبيقات متاحا لشريحة أوسع من المستخدمين، بمن فيهم من لا يمتلكون خبرة سابقة في كتابة الأكواد البرمجية.\nويبرز في هذا السياق توجه منصة \"لوفابل\" (Lovable) إلى دعم إنشاء تطبيقات أصلية لنظامي أندرويد و\"آي أو إس\"، في خطوة توسع نطاق البرمجة بمساعدة الذكاء الاصطناعي، وتفتح المجال أمام تحويل الأفكار المكتوبة بلغة طبيعية إلى منتجات رقمية قابلة للتطوير والاستخدام.\nوأعلنت لوفابل إطلاق ميزة إنشاء تطبيقات أصلية للهواتف، تتيح للمستخدم وصف التطبيق الذي يريد بناءه عبر المحادثة، لتتولى المنصة إنشاء مكوناته البرمجية وتجهيزه للعمل على نظامي \"آي أو إس\" وأندرويد، وتستهدف الخطوة توسيع إمكانات المنصة التي اشتهرت بأدوات إنشاء المواقع وتطبيقات الويب باستخدام الذكاء الاصطناعي.\nوتعتمد التقنية على إتاحة وصف الفكرة بلغة طبيعية، بدلا من البدء بكتابة الأكواد يدويا. فعلى سبيل المثال، يستطيع المستخدم طلب إنشاء تطبيق لحجز المواعيد أو إدارة المهام أو متابعة التدريبات الرياضية، مع تحديد الخصائص التي يريدها وطريقة عرض المعلومات، ثم يواصل الحوار مع المنصة لإضافة الوظائف وتعديل التصميم وإصلاح المشكلات التي تظهر أثناء التطوير.\nووفقا لشرح الشركة، تستخدم التطبيقات تقنيتي \"إكسبو\" (Expo) و\"رياكت نيتف\" (React Native)، بما يسمح بإنشاء تطبيق واحد يعمل على نظامي التشغيل من خلال قاعدة برمجية مشتركة، مع الاستفادة من عناصر الواجهات والوظائف المرتبطة بالهواتف، مثل التنقل بين الشاشات والكاميرا والإشعارات. كما توفر المنصة خدمات خلفية تشمل حسابات المستخدمين وقواعد البيانات وتخزين الملفات، وهي مكونات أساسية للتطبيقات التي تحتاج إلى حفظ البيانات ومزامنتها.\nلا تتوقف العملية عند توليد الأكواد البرمجية، إذ تتيح لوفابل معاينة التطبيق واختباره قبل نشره، ويمكن للمستخدم تجربة الواجهات من خلال معاينة أجهزة افتراضية سحابية، أو تثبيت التطبيق على هاتفه، إذ توفر نسخة أندرويد إمكانية التثبيت عبر رمز الاستجابة السريعة، بينما تعتمد نسخة آيفون على تطبيق \"تست فلايت\" (TestFlight) التابع لشركة آبل لاختبار التطبيقات قبل إصدارها.\nوتساعد المنصة كذلك في تجهيز متطلبات النشر، بما يشمل أيقونة التطبيق ووصفه وصوره ومعلوماته وسياسة الخصوصية، إلى جانب مراجعة بعض المتطلبات المرتبطة بإرشادات متجري التطبيقات، لكن النشر لا يتم تلقائيا بالكامل، إذ ترفع لوفابل نسخة التطبيق إلى خدمة \"آب ستور كونكت\" (App Store Connect) لتقديمها إلى مراجعة آبل، في حين يتعين على المستخدم تنزيل حزمة التطبيق وملفات النشر الخاصة بغوغل بلاي ورفعها عبر وحدة تحكم المطورين بنفسه.\nويعني ذلك أن الأداة تختصر خطوات تقنية وإجرائية كانت تتطلب معرفة بأدوات التطوير وإعداد بيئات العمل، لكنها لا تلغي جميع المتطلبات اللازمة لإطلاق تطبيق فعلي، فالمستخدم يحتاج إلى حساب مطور لدى المتجر المعني، كما يخضع التطبيق لمراجعة سياسات النشر، وتفرض غوغل، على سبيل المثال، على الحسابات الشخصية الجديدة المنشأة بعد 13 نوفمبر/تشرين الثاني 2023 إجراء اختبار مغلق بمشاركة 12 مختبرا على الأقل لمدة 14 يوما متواصلة قبل التقدم بطلب إتاحة التطبيق للجمهور.\nرغم الإمكانات التي توفرها هذه الأدوات، فإن تحويل الفكرة إلى تطبيق لا يعني بالضرورة الحصول على منتج متكامل أو خال من الأخطاء. فقد تنتج النماذج البرمجية واجهات جذابة ووظائف تبدو صحيحة في التجربة الأولية، لكنها قد تواجه مشكلات عند التعامل مع أعداد كبيرة من المستخدمين، أو عند دمج خدمات خارجية، أو عند العمل في ظروف استخدام مختلفة.\nكما تظل الاختبارات العملية ضرورية للتأكد من توافق التطبيق مع الأجهزة وإصدارات أنظمة التشغيل المختلفة، وسلامة وظائفه واستقراره. وتوضح إرشادات آبل للمطورين أن التطبيقات المقدمة إلى متجرها يجب أن تكون مكتملة ومختبرة على الأجهزة الفعلية، وألا تتضمن أعطالا أو محتوى مؤقتا، في حين تشترط الإفصاح عن ممارسات جمع البيانات واستخدامها.\nولا تنتهي المسؤولية بمجرد نشر التطبيق، إذ يحتاج إلى تحديثات دورية لمعالجة الثغرات، والتوافق مع إصدارات أنظمة التشغيل الجديدة، وإصلاح الأعطال والاستجابة لملاحظات المستخدمين، وهذا يجعل الصيانة وإدارة البنية الخلفية ومراقبة الأداء مهام مستمرة لا يمكن تجاوزها بمجرد إنشاء التطبيق باستخدام الأوامر النصية.\nيفتح انتشار أدوات البرمجة المعتمدة على الذكاء الاصطناعي المجال أمام أصحاب الأفكار والمشروعات الصغيرة لإنشاء تطبيقات أولية دون تحمل تكاليف التطوير التقليدية أو امتلاك معرفة متقدمة بلغات البرم"
    },
    "en": {
     "title": "Artificial intelligence shortens the path to building applications",
     "summary": "The Luvable platform allows the creation of Android and iPhone applications using text commands, which expands development opportunities for non-specialists, but raises questions about the quality and security of applications and the future of the programming profession.",
-    "body": "The uses of artificial intelligence in software development are expanding, with tools based on text commands moving from creating websites and digital interfaces to building custom applications for smartphones. This shift reflects a trend towards making application development available to a wider segment of users, including those who do not have previous experience in writing code. In this context, the Lovable platform is keen to support the creation of original applications for Android and iOS, in a step that expands the scope of programming with the help of artificial intelligence, and opens the way for transforming ideas written in natural language into digital products that can be developed and used. Luvable announced the launch of the feature of creating original applications for phones, which allows the user to describe the application he wants to build through conversation, so that the platform will create its software components and prepare it to work on the iOS and Android systems. The step aims to expand the capabilities of the platform, which is famous for tools for creating websites and web applications using artificial intelligence. The technology relies on allowing the idea to be described in natural language, instead of starting to write codes manually. For example, the user can request the creation of an application to book appointments, manage tasks, or follow sports training, specifying the features he wants and the way information is displayed, and then continue the dialogue with the platform to add functions, modify the design, and fix problems that arise during development. According to the company's explanation, the applications use Expo and React Native technologies, allowing the creation of a single application that works on both operating systems through a common software base, while taking advantage of interface elements and functions associated with phones, such as navigating between screens, the camera, and notifications. The platform also provides back-end services that include user accounts, databases, and file storage, which are essential components for applications that need to save and synchronize data. The process does not stop at generating the code, as Luvable allows the application to be previewed and tested before publishing it. The user can try out the interfaces by previewing cloud virtual devices, or installing the application on his phone, as the Android version provides the ability to install via a QR code, while the iPhone version relies on Apple’s “TestFlight” application to test applications before they are released. The platform also helps in preparing the publishing requirements, including the application icon, description, images, information, and privacy policy, in addition to reviewing some requirements related to the guidelines of the two application stores, but publishing is not completely automatic, as Luvable uploads the application copy to the App Store Connect service to submit it to Apple’s review, while the user must download the application package and Google Play publishing files and upload them via the developer console himself. This means that the tool shortens technical and procedural steps that required knowledge of development tools and setting up work environments, but it does not eliminate all the requirements necessary to launch an actual application, as the user needs a developer account with the store in question, and the application is subject to review of publishing policies, and Google, for example, requires new personal accounts created after November 13, 2023 to conduct a closed test with the participation of at least 12 laboratories for a period of 14 continuous days before submitting a request to make the application available to the public. Despite the capabilities offered by these tools, converting an idea into an application does not necessarily mean obtaining a complete or error-free product. Prototypes may produce attractive interfaces and functionality that look correct in initial experience, but they may encounter problems when dealing with large numbers of users, when integrating external services, or when working in different usage conditions. Practical tests also remain necessary to ensure the application's compatibility with different devices and operating system versions, and the safety of its functionality and stability. Apple's guidelines for developers clarify that applications submitted to its store must be complete and tested on actual devices, and not include crashes or temporary content, while requiring disclosure of data collection and use practices. The responsibility does not end once the application is published, as it needs periodic updates to address vulnerabilities, compatibility with new operating system versions, fix bugs, and respond to user feedback. This makes maintenance, back-end infrastructure management, and performance monitoring ongoing tasks that cannot be bypassed once the application is created using text commands. The proliferation of AI-based programming tools opens the way for entrepreneurs and small businesses to create prototype applications without incurring traditional development costs or having advanced knowledge of programming languages."
+    "body": "The uses of artificial intelligence in software development are expanding, with tools based on text commands moving from creating websites and digital interfaces to building custom applications for smartphones. This shift reflects a trend towards making application development available to a wider segment of users, including those who do not have previous experience in writing code. In this context, the Lovable platform is keen to support the creation of original applications for Android and iOS, in a step that expands the scope of programming with the help of artificial intelligence, and opens the way for transforming ideas written in natural language into digital products that can be developed and used. Luvable announced the launch of the feature of creating original applications for phones, which allows the user to describe the application he wants to build through conversation, so that the platform will create its software components and prepare it to work on the iOS and Android systems. The step aims to expand the capabilities of the platform, which is famous for tools for creating websites and web applications using artificial intelligence. The technology relies on allowing the idea to be described in natural language, instead of starting to write codes manually. For example, the user can request the creation of an application to book appointments, manage tasks, or follow sports training, specifying the features he wants and the way information is displayed, and then continue the dialogue with the platform to add functions, modify the design, and fix problems that arise during development. According to the company's explanation, the applications use Expo and React Native technologies, allowing the creation of a single application that works on both operating systems through a common software base, while taking advantage of interface elements and functions associated with phones, such as navigating between screens, the camera, and notifications. The platform also provides back-end services that include user accounts, databases, and file storage, which are essential components for applications that need to save and synchronize data. The process does not stop at generating code, as Luvable allows you to preview and test the application before publishing it. The user can try out the interfaces by previewing cloud virtual devices, or installing the application on his phone. The Android version provides the ability to install via a QR code, while the iPhone version relies on Apple’s “TestFlight” application to test applications before they are released. The platform also helps in preparing the publishing requirements, including the application icon, description, images, information, and privacy policy, in addition to reviewing some requirements related to the guidelines of the two application stores, but publishing is not completely automatic, as Luvable uploads the application copy to the App Store Connect service to submit it to Apple’s review, while the user must download the application package and Google Play publishing files and upload them via the developer console himself. This means that the tool shortens technical and procedural steps that required knowledge of development tools and setting up work environments, but it does not eliminate all the requirements necessary to launch an actual application, as the user needs a developer account with the store in question, and the application is subject to review of publishing policies, and Google, for example, requires new personal accounts created after November 13, 2023 to conduct a closed test with the participation of at least 12 laboratories for a period of 14 continuous days before submitting a request to make the application available to the public. Despite the capabilities offered by these tools, converting an idea into an application does not necessarily mean obtaining a complete or error-free product. Prototypes may produce attractive interfaces and functionality that look correct in initial experience, but they may encounter problems when dealing with large numbers of users, when integrating external services, or when working in different usage conditions. Practical tests also remain necessary to ensure the application's compatibility with different devices and operating system versions, and the safety of its functionality and stability. Apple's guidelines for developers clarify that applications submitted to its store must be complete and tested on actual devices, and not include crashes or temporary content, while requiring disclosure of data collection and use practices. The responsibility does not end once the application is published, as it needs periodic updates to address vulnerabilities, compatibility with new operating system versions, fix bugs, and respond to user feedback. This makes maintenance, back-end infrastructure management, and performance monitoring ongoing tasks that cannot be bypassed once the application is created using text commands. The proliferation of AI-based programming tools opens the way for entrepreneurs and small businesses to create prototype applications without incurring traditional development costs or having advanced knowledge of programming languages."
+   }
+  }
+ },
+ {
+  "id": "7d2b8df178",
+  "title": "ماذا بعد انسحاب قوات يونيفيل من لبنان؟",
+  "label": "سياسة، لبنان",
+  "cat": "سياسة",
+  "ts": 1797699546000,
+  "s": {
+   "link": "https://www.france24.com/ar/%D9%81%D9%8A%D8%AF%D9%8A%D9%88/20261219-%D9%85%D8%A7%D8%B0%D8%A7-%D8%A8%D8%B9%D8%AF-%D8%A7%D9%86%D8%B3%D8%AD%D8%A7%D8%A8-%D9%82%D9%88%D8%A7%D8%AA-%D9%8A%D9%88%D9%86%D9%8A%D9%81%D9%8A%D9%84-%D9%85%D9%86-%D9%84%D8%A8%D9%86%D8%A7%D9%86",
+   "src": "فرانس 24 عربي",
+   "lang": "ar",
+   "ts": 1797699546000,
+   "cat": "سياسة",
+   "country": "لبنان",
+   "score": 65.75170800000001,
+   "verifiedBy": [
+    "فرانس 24 عربي",
+    "الشرق الأوسط"
+   ],
+   "verifiedAt": 1797699958804,
+   "matches": 2,
+   "world": true,
+   "realImg": "",
+   "realVideo": "",
+   "hasRealMedia": false,
+   "imgLicensed": false,
+   "singleSource": false,
+   "numbersRemoved": [],
+   "ar": {
+    "title": "ماذا بعد انسحاب قوات يونيفيل من لبنان؟",
+    "summary": "في ظل التحولات الميدانية والسياسية المتسارعة، تبرز تساؤلات جوهرية تتجاوز مجرد جدول زمني لمغادرة قوات حفظ السلام، لبنان، أهمها من سيملأ الفراغ الأمني على طول الحدود بعد رحيل \"اليونيفيل\"؟ وهل سيتمكن الجيش اللبناني من بسط سيطرته الكاملة بمفرده، أم أن لبنان سيكون أمام شكل جديد من الوجود الدولي متعدد الأطراف؟ وماذا ينتظر لبنان والمنطقة غداة انتهاء حقبة استمرت عقوداً؟",
+    "body": "في ظل التحولات الميدانية والسياسية المتسارعة، تبرز تساؤلات جوهرية تتجاوز مجرد جدول زمني لمغادرة قوات حفظ السلام، لبنان، أهمها من سيملأ الفراغ الأمني على طول الحدود بعد رحيل \"اليونيفيل\"؟ وهل سيتمكن الجيش اللبناني من بسط سيطرته الكاملة بمفرده، أم أن لبنان سيكون أمام شكل جديد من الوجود الدولي متعدد الأطراف؟ وماذا ينتظر لبنان والمنطقة غداة انتهاء حقبة استمرت عقوداً؟"
+   },
+   "en": {
+    "title": "What happens after the withdrawal of UNIFIL forces from Lebanon?",
+    "summary": "In light of the rapid field and political transformations, fundamental questions arise that go beyond a mere timetable for the departure of peacekeeping forces from Lebanon, the most important of which is who will fill the security vacuum along the border after the departure of UNIFIL? Will the Lebanese army be able to extend its full control on its own, or will Lebanon face a new form of multilateral international presence? What awaits Lebanon and the region in the wake of the end of an era that lasted decades?",
+    "body": "In light of the rapid field and political transformations, fundamental questions arise that go beyond a mere timetable for the departure of peacekeeping forces from Lebanon, the most important of which is who will fill the security vacuum along the border after the departure of UNIFIL? Will the Lebanese army be able to extend its full control on its own, or will Lebanon face a new form of multilateral international presence? What awaits Lebanon and the region in the wake of the end of an era that lasted decades?"
    }
   }
  }
