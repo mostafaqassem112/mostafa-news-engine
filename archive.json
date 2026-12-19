@@ -491,12 +491,12 @@
    "ts": 1797627709000,
    "cat": "سياسة",
    "country": "إسرائيل",
-   "score": 37.982897944444446,
+   "score": 37.80261772222222,
    "verifiedBy": [
     "فرانس 24 عربي",
     "سكاي نيوز عربية"
    ],
-   "verifiedAt": 1797673562903,
+   "verifiedAt": 1797673857931,
    "matches": 2,
    "world": true,
    "realImg": "",
@@ -626,12 +626,12 @@
    "ts": 1797629717000,
    "cat": "عربي",
    "country": "",
-   "score": 33.390974944444444,
+   "score": 33.02972883333334,
    "verifiedBy": [
     "فرانس 24 عربي",
     "المصري اليوم"
    ],
-   "verifiedAt": 1797673261335,
+   "verifiedAt": 1797673857931,
    "matches": 2,
    "world": false,
    "realImg": "",
@@ -780,12 +780,12 @@
    "ts": 1797597863000,
    "cat": "سياسة",
    "country": "إيران",
-   "score": 22.924641611111106,
+   "score": 22.5633955,
    "verifiedBy": [
     "المصري اليوم",
     "الشرق الأوسط"
    ],
-   "verifiedAt": 1797673261335,
+   "verifiedAt": 1797673857931,
    "matches": 2,
    "world": true,
    "realImg": "https://mediaaws-live.almasryalyoum.com/almasryalyoum/uploads/images/2026/12/18/2176670.webp",
@@ -841,12 +841,12 @@
    "ts": 1797602459000,
    "cat": "عربي",
    "country": "الإمارات",
-   "score": 16.55234238888888,
+   "score": 16.372062166666666,
    "verifiedBy": [
     "الشرق الأوسط",
     "سكاي نيوز عربية"
    ],
-   "verifiedAt": 1797673562904,
+   "verifiedAt": 1797673857931,
    "matches": 2,
    "world": true,
    "realImg": "https://static.srpcdigital.com/styles/1200x600/public/2026-12/1916999.jpeg.webp?VersionId=S2NEuR4RwrgcxIirxxrSsiwykJRsmUjs",
@@ -933,12 +933,12 @@
    "ts": 1797597046000,
    "cat": "رياضة",
    "country": "",
-   "score": 0.4253638333333285,
+   "score": 0.06411772222222112,
    "verifiedBy": [
     "المصري اليوم",
     "الشرق الأوسط"
    ],
-   "verifiedAt": 1797673261336,
+   "verifiedAt": 1797673857931,
    "matches": 2,
    "world": false,
    "realImg": "https://mediaaws-live.almasryalyoum.com/almasryalyoum/uploads/images/2026/12/18/2176611.webp",
@@ -1359,12 +1359,12 @@
    "ts": 1797655061000,
    "cat": "عالمي",
    "country": "اليابان",
-   "score": 50.69800905555556,
+   "score": 50.51772883333334,
    "verifiedBy": [
     "سكاي نيوز عربية",
     "الشرق الأوسط"
    ],
-   "verifiedAt": 1797673562903,
+   "verifiedAt": 1797673857931,
    "matches": 2,
    "world": true,
    "realImg": "https://www.skynewsarabia.com/images/v6/2023/03/16/1605499/1200/630/1-1605499.jpg",
@@ -1379,7 +1379,7 @@
    "en": {
     "title": "Tokyo warns of a major earthquake following a 7.4-magnitude tremor off Hokkaido",
     "summary": "A strong earthquake off the coast of Japan, with a magnitude of 7.4, struck an area near the main island of Hokkaido in the north of the country, on Friday, but the Japanese Meteorological Agency confirmed that there was no danger of a tsunami.",
-    "body": "A strong earthquake off the coast of Japan, with a magnitude of 7.4, struck an area near the main island of Hokkaido in the north of the country, on Friday, but the Japanese Meteorological Agency confirmed that there was no danger of a tsunami. The agency said that the earthquake occurred on Friday evening off the eastern coast of Hokkaido Island, with a preliminary magnitude of 7.2, at a depth of 40 kilometers, at the northern end of the Chishima Trench, also known as the Kuril Trench. The agency raised the magnitude of the earthquake to 7.4 degrees in a statement issued early Saturday morning, in which it announced its warning of the possibility of a massive earthquake. The warning includes 182 municipalities along the northeastern coast of Japan. Officials said that the probability of an 8-magnitude earthquake occurring within a week rose from 0.1% to 1%, but the warning does not mean predicting the occurrence of another earthquake, and does not include a recommendation to evacuate the areas in question. Disaster Management Minister Goshi Hosono said during an emergency meeting that a massive earthquake could lead to strong ground tremors and a tsunami, but officials cannot be certain that this will happen. Hosono added, \"We ask you to remain calm and continue your daily activities and usual work, while paying close attention and taking the necessary precautions.\" Officials called on residents to review their preparations for earthquakes, including ensuring the availability of stocks of bottled drinking water and emergency food. Agency officials also urged residents to ensure that furniture is securely fastened to avoid falling during earthquakes."
+    "body": "A strong earthquake off the coast of Japan, with a magnitude of 7.4, struck an area near the main island of Hokkaido in the north of the country, on Friday, but the Japanese Meteorological Agency confirmed that there was no danger of a tsunami. The agency said that the earthquake occurred on Friday evening off the eastern coast of Hokkaido Island, with a preliminary magnitude of 7.2, at a depth of 40 kilometers, at the northern end of the Chishima Trench, also known as the Kuril Trench. The agency raised the magnitude of the earthquake to 7.4 degrees in a statement issued early Saturday morning, in which it announced its warning of the possibility of a massive earthquake. The warning includes 182 municipalities along the northeastern coast of Japan. Officials said that the chances of an 8-magnitude earthquake occurring within a week rose from 0.1% to 1%, but the warning does not mean predicting the occurrence of another earthquake, and does not include a recommendation to evacuate the areas in question. Disaster Management Minister Goshi Hosono said during an emergency meeting that a massive earthquake could lead to strong ground tremors and a tsunami, but officials cannot be certain that this will happen. Hosono added, \"We ask you to remain calm and continue your daily activities and usual work, while paying close attention and taking the necessary precautions.\" Officials called on residents to review their preparations for earthquakes, including ensuring the availability of stocks of bottled drinking water and emergency food. Agency officials also urged residents to ensure that furniture is securely fastened to avoid falling during earthquakes."
    }
   }
  },
@@ -1586,12 +1586,12 @@
    "ts": 1797659580000,
    "cat": "عربي",
    "country": "",
-   "score": 50.45962016666667,
+   "score": 50.279339944444445,
    "verifiedBy": [
     "الرؤية عمان",
     "الشرق الأوسط"
    ],
-   "verifiedAt": 1797673562903,
+   "verifiedAt": 1797673857931,
    "matches": 2,
    "world": false,
    "realImg": "https://alroya.om/thumb/830x506/uploads/images/2026/12/Omaoa.jpeg",
@@ -1660,12 +1660,12 @@
    "ts": 1797661497000,
    "cat": "اقتصاد",
    "country": "إسرائيل",
-   "score": 58.63112016666667,
+   "score": 58.450839944444446,
    "verifiedBy": [
     "القدس العربي",
     "سكاي نيوز عربية"
    ],
-   "verifiedAt": 1797673562902,
+   "verifiedAt": 1797673857931,
    "matches": 2,
    "world": true,
    "realImg": "https://www.alquds.co.uk/wp-content/uploads/2026/12/3ipj-14.jpg",
@@ -2036,7 +2036,7 @@
    "verifiedBy": [
     "الخبر دلوقتي"
    ],
-   "verifiedAt": 1797673567838,
+   "verifiedAt": 1797673862287,
    "matches": 1,
    "world": false,
    "realImg": "",
@@ -2105,12 +2105,12 @@
    "ts": 1797666370000,
    "cat": "سياسة",
    "country": "",
-   "score": 64.60906461111111,
+   "score": 64.42878438888889,
    "verifiedBy": [
     "NYT World",
     "DW English"
    ],
-   "verifiedAt": 1797673562902,
+   "verifiedAt": 1797673857930,
    "matches": 2,
    "world": false,
    "realImg": "",
@@ -2142,12 +2142,12 @@
    "ts": 1797655119000,
    "cat": "سياسة",
    "country": "العراق",
-   "score": 55.733453499999996,
+   "score": 55.55317327777777,
    "verifiedBy": [
     "الجزيرة نت",
     "BBC عربي"
    ],
-   "verifiedAt": 1797673562902,
+   "verifiedAt": 1797673857931,
    "matches": 2,
    "world": true,
    "realImg": "https://www.aljazeera.net/wp-content/uploads/2026/12/getty_6b23dc09e1-1797512201.jpg?resize=1920%2C1440",
@@ -2254,12 +2254,12 @@
    "ts": 1797658914000,
    "cat": "سياسة",
    "country": "أمريكا",
-   "score": 59.052620166666664,
+   "score": 58.87233994444444,
    "verifiedBy": [
     "سكاي نيوز عربية",
     "فرانس 24 عربي"
    ],
-   "verifiedAt": 1797673562902,
+   "verifiedAt": 1797673857931,
    "matches": 3,
    "world": true,
    "realImg": "https://www.skynewsarabia.com/images/v1/2026/12/19/1912309/1200/630/1-1912309.png",
@@ -2291,12 +2291,12 @@
    "ts": 1797652236000,
    "cat": "سياسة",
    "country": "",
-   "score": 54.97162016666667,
+   "score": 54.791339944444445,
    "verifiedBy": [
     "سكاي نيوز عربية",
     "DW عربية"
    ],
-   "verifiedAt": 1797673562902,
+   "verifiedAt": 1797673857931,
    "matches": 2,
    "world": false,
    "realImg": "https://www.skynewsarabia.com/images/v1/2026/09/22/1893739/1200/630/1-1893739.jpg",
@@ -2328,12 +2328,12 @@
    "ts": 1797667402000,
    "cat": "عالمي",
    "country": "",
-   "score": 56.23973127777778,
+   "score": 56.059451055555556,
    "verifiedBy": [
     "القدس العربي دولي",
     "سكاي نيوز عربية"
    ],
-   "verifiedAt": 1797673562902,
+   "verifiedAt": 1797673857931,
    "matches": 2,
    "world": false,
    "realImg": "https://cdn.alquds.com/uploads/1d6298439fa3716f69ed13aab4444374.jpg",
@@ -2365,12 +2365,12 @@
    "ts": 1797665250000,
    "cat": "عربي",
    "country": "إسرائيل",
-   "score": 56.924620166666664,
+   "score": 56.74433994444445,
    "verifiedBy": [
     "سكاي نيوز عربية",
     "القدس العربي دولي"
    ],
-   "verifiedAt": 1797673562902,
+   "verifiedAt": 1797673857931,
    "matches": 2,
    "world": true,
    "realImg": "https://www.skynewsarabia.com/images/v1/2026/08/12/1885818/1200/630/1-1885818.jpeg",
@@ -2402,13 +2402,13 @@
    "ts": 1797657853000,
    "cat": "عربي",
    "country": "العراق",
-   "score": 51.404231277777775,
+   "score": 51.22395105555555,
    "verifiedBy": [
     "الجزيرة نت",
     "فرانس 24 عربي",
     "الشرق الأوسط"
    ],
-   "verifiedAt": 1797673562903,
+   "verifiedAt": 1797673857931,
    "matches": 3,
    "world": true,
    "realImg": "https://www.aljazeera.net/wp-content/uploads/2026/12/image-1797668644.jpg?resize=1920%2C1080&amp;quality=80",
@@ -2440,12 +2440,12 @@
    "ts": 1797650747000,
    "cat": "سياسة",
    "country": "",
-   "score": 55.06167572222222,
+   "score": 54.881395499999996,
    "verifiedBy": [
     "NYT World",
     "BBC World"
    ],
-   "verifiedAt": 1797673562902,
+   "verifiedAt": 1797673857931,
    "matches": 2,
    "world": false,
    "realImg": "",
@@ -2477,12 +2477,12 @@
    "ts": 1797670138000,
    "cat": "سياسة",
    "country": "إسرائيل",
-   "score": 63.911731277777776,
+   "score": 63.73145105555555,
    "verifiedBy": [
     "الشرق الأوسط",
     "BBC عربي"
    ],
-   "verifiedAt": 1797673562902,
+   "verifiedAt": 1797673857930,
    "matches": 2,
    "world": true,
    "realImg": "https://static.srpcdigital.com/styles/1200x600/public/2026-12/1917816.jpeg.webp?VersionId=s_P9gGpQ58IHnx0fLNB2Tn22kpbSB1ZE",
@@ -2588,12 +2588,12 @@
    "ts": 1797670740000,
    "cat": "سياسة",
    "country": "إسرائيل",
-   "score": 63.27962016666667,
+   "score": 63.099339944444445,
    "verifiedBy": [
     "الرؤية عمان",
     "الشرق الأوسط"
    ],
-   "verifiedAt": 1797673562902,
+   "verifiedAt": 1797673857930,
    "matches": 2,
    "world": true,
    "realImg": "https://alroya.om/thumb/830x506/uploads/images/2026/12/au8bR.jpeg",
@@ -2625,12 +2625,12 @@
    "ts": 1797671880000,
    "cat": "عربي",
    "country": "إيران",
-   "score": 76.97628683333333,
+   "score": 76.79600661111111,
    "verifiedBy": [
     "القدس العربي",
     "الرؤية عمان"
    ],
-   "verifiedAt": 1797673562902,
+   "verifiedAt": 1797673857930,
    "matches": 2,
    "world": true,
    "realImg": "https://www.alquds.co.uk/wp-content/uploads/2026/12/7ipj-15.jpg",
@@ -2773,12 +2773,12 @@
    "ts": 1797660365000,
    "cat": "رياضة",
    "country": "الإمارات",
-   "score": 36.93934238888889,
+   "score": 36.759062166666666,
    "verifiedBy": [
     "الجزيرة نت",
     "الشرق الأوسط"
    ],
-   "verifiedAt": 1797673562903,
+   "verifiedAt": 1797673857931,
    "matches": 2,
    "world": true,
    "realImg": "https://www.aljazeera.net/wp-content/uploads/2026/12/reuters_6b2648d7-1797671127.jpg?resize=1920%2C1440",
@@ -2810,13 +2810,13 @@
    "ts": 1797671543000,
    "cat": "عالمي",
    "country": "أمريكا",
-   "score": 77.77034238888889,
+   "score": 77.59006216666667,
    "verifiedBy": [
     "CNN عربي",
     "عربي21",
     "الجزيرة نت"
    ],
-   "verifiedAt": 1797673562902,
+   "verifiedAt": 1797673857930,
    "matches": 3,
    "world": true,
    "realImg": "https://cnn-arabic-images.cnn.io/cloudinary/image/upload/w_1920,h_1008,c_fill,q_auto,g_center/t_cnnarabic_watermark_logo_v5/cnnarabic/2026/12/19/images/353127.jpg",
@@ -2848,12 +2848,12 @@
    "ts": 1797673132000,
    "cat": "عالمي",
    "country": "",
-   "score": 77.74139794444444,
+   "score": 77.56111772222222,
    "verifiedBy": [
     "القدس العربي دولي",
     "CNN عربي"
    ],
-   "verifiedAt": 1797673562902,
+   "verifiedAt": 1797673857930,
    "matches": 2,
    "world": false,
    "realImg": "https://cdn.alquds.com/uploads/36e76b21708a376a33d7538f7090e621.jpg",
@@ -2868,7 +2868,7 @@
    "en": {
     "title": "King Tutankhamun's royal fan was displayed for the first time at the Grand Egyptian Museum",
     "summary": "The Egyptian Ministry of Tourism and Antiquities announced that the royal fan of King Tutankhamun was displayed for the first time in front of the public, in a new addition to the king’s golden treasures displayed in the Grand Egyptian Museum.",
-    "body": "The Ministry of Tourism and Antiquities announced that the royal fan of King Tutankhamun was displayed to the public for the first time inside the King’s Hall at the Grand Egyptian Museum. This step comes after the completion of examination, documentation and restoration work, which lasted about a full year. The works aim to address the poor state of preservation of the object and address the challenges of its multiple materials. The CEO of the museum, Ahmed Ghoneim, confirmed that displaying this piece constitutes a distinctive addition to the visitors’ experience. An integrated team of Egyptian restorers and experts in the fields of antiquities, restoration and documentation participated in implementing the project. Executive Vice President for Archaeological Affairs Khaled Hassan described the fan as a rare piece of exceptional archaeological and artistic value. The fan consists of thirty ostrich feathers, fifteen white and fifteen brown, fixed in a central ivory part. Attached to the central part is an ivory handle designed in the shape of a papyrus flower and decorated with gold and violet glass. Khaled Hassan pointed out that the variety of materials reflects the ingenuity of the ancient Egyptian artist and the development of manufacturing techniques in the era of the Eighteenth Dynasty. The General Director of Restoration, Issa Zidan, stated that dealing with the fan posed a major scientific and technical challenge due to the different characteristics of the materials. The restoration process required developing a specialized plan that takes into account the nature of each material and its state of preservation, especially ostrich feathers. The fan is placed inside a display box equipped with an environmental control system that regulates temperature, humidity, and lighting, and uses nitrogen gas. The Grand Egyptian Museum, which has an area of ​​about five hundred thousand square meters near the Giza Pyramids, was opened to the public in November of the year two thousand and twenty-five. The King Tutankhamun Hall displays more than five thousand artifacts discovered in the king’s tomb in the Valley of the Kings in the year one thousand nine hundred and twenty-two."
+    "body": "The Ministry of Tourism and Antiquities announced that the royal fan of King Tutankhamun was displayed to the public for the first time inside the King’s Hall in the Grand Egyptian Museum. This step comes after the completion of examination, documentation and restoration work, which lasted about a full year. The works aim to address the poor state of preservation of the object and address the challenges of its multiple materials. The CEO of the museum, Ahmed Ghoneim, confirmed that displaying this piece constitutes a distinctive addition to the visitors’ experience. An integrated team of Egyptian restorers and experts in the fields of antiquities, restoration and documentation participated in implementing the project. Executive Vice President for Archaeological Affairs Khaled Hassan described the fan as a rare piece of exceptional archaeological and artistic value. The fan consists of thirty ostrich feathers, fifteen white and fifteen brown, fixed in a central ivory part. Attached to the central part is an ivory handle designed in the shape of a papyrus flower and decorated with gold and violet glass. Khaled Hassan pointed out that the variety of materials reflects the ingenuity of the ancient Egyptian artist and the development of manufacturing techniques in the era of the Eighteenth Dynasty. The General Director of Restoration, Issa Zidan, stated that dealing with the fan posed a major scientific and technical challenge due to the different characteristics of the materials. The restoration process required developing a specialized plan that takes into account the nature of each material and its state of preservation, especially ostrich feathers. The fan is placed inside a display box equipped with an environmental control system that regulates temperature, humidity, and lighting, and uses nitrogen gas. The Grand Egyptian Museum, which has an area of ​​about five hundred thousand square meters near the Giza Pyramids, was opened to the public in November of the year two thousand and twenty-five. The King Tutankhamun Hall displays more than five thousand artifacts discovered in the king’s tomb in the Valley of the Kings in the year one thousand nine hundred and twenty-two."
    }
   }
  },
@@ -2885,12 +2885,12 @@
    "ts": 1797664719000,
    "cat": "سياسة",
    "country": "لبنان",
-   "score": 60.60012016666667,
+   "score": 60.41983994444445,
    "verifiedBy": [
     "الشرق الأوسط",
     "الأناضول"
    ],
-   "verifiedAt": 1797673562902,
+   "verifiedAt": 1797673857930,
    "matches": 3,
    "world": true,
    "realImg": "https://static.srpcdigital.com/styles/1200x600/public/2026-12/1917795_0.jpeg.webp?VersionId=FJXlZoQUA6MTrX80sND.PJCdMh6tCDBi",
@@ -2922,12 +2922,12 @@
    "ts": 1797663929000,
    "cat": "سياسة",
    "country": "إسرائيل",
-   "score": 60.117342388888886,
+   "score": 59.937062166666664,
    "verifiedBy": [
     "عربي21",
     "الأناضول"
    ],
-   "verifiedAt": 1797673562902,
+   "verifiedAt": 1797673857930,
    "matches": 2,
    "world": true,
    "realImg": "",
@@ -2959,12 +2959,12 @@
    "ts": 1797663753000,
    "cat": "سياسة",
    "country": "أمريكا",
-   "score": 60.00978683333333,
+   "score": 59.829506611111114,
    "verifiedBy": [
     "عربي21",
     "الشرق الأوسط"
    ],
-   "verifiedAt": 1797673562902,
+   "verifiedAt": 1797673857930,
    "matches": 2,
    "world": true,
    "realImg": "",
@@ -2996,12 +2996,12 @@
    "ts": 1797667452000,
    "cat": "عالمي",
    "country": "",
-   "score": 57.27028683333333,
+   "score": 57.09000661111111,
    "verifiedBy": [
     "CNN عربي",
     "الشرق الأوسط"
    ],
-   "verifiedAt": 1797673562902,
+   "verifiedAt": 1797673857931,
    "matches": 2,
    "world": false,
    "realImg": "https://cnn-arabic-images.cnn.io/cloudinary/image/upload/w_1920,h_1008,c_fill,q_auto,g_center/t_cnnarabic_watermark_logo_v5/cnnarabic/2026/12/19/images/353105.jpg",
@@ -3033,12 +3033,12 @@
    "ts": 1797666321000,
    "cat": "عربي",
    "country": "إسرائيل",
-   "score": 55.57912016666667,
+   "score": 55.39883994444445,
    "verifiedBy": [
     "القدس العربي",
     "الأناضول"
    ],
-   "verifiedAt": 1797673562902,
+   "verifiedAt": 1797673857931,
    "matches": 2,
    "world": true,
    "realImg": "https://www.alquds.co.uk/wp-content/uploads/2026/12/20260612-army-west-bank-reu.jpg",
@@ -3070,12 +3070,12 @@
    "ts": 1797643488000,
    "cat": "عربي",
    "country": "",
-   "score": 40.625620166666664,
+   "score": 40.44533994444444,
    "verifiedBy": [
     "الأناضول",
     "الشرق الأوسط"
    ],
-   "verifiedAt": 1797673562903,
+   "verifiedAt": 1797673857931,
    "matches": 2,
    "world": false,
    "realImg": "https://web-cdnprod.aa.com.tr/uploads/Contents/2026/12/19/thumbs_b_c_49811f794119f64b5f7b5f2cc111c876.jpg",
@@ -3091,6 +3091,80 @@
     "title": "The coalition announces that a power station in Jazan was subjected to a Houthi attack",
     "summary": "The Coalition to Support Legitimacy in Yemen announced that the electrical load distribution station in Al Madaya in the Jazan region was attacked by the terrorist Houthi militia, on Friday.",
     "body": "The Coalition to Support Legitimacy in Yemen announced on Friday that an electricity distribution station in the Jazan region, southwest of Saudi Arabia, was attacked by the Yemeni Houthi group. The coalition spokesman, Major General Turki Al-Maliki, said in a statement on the American “X” company platform: “The electrical load distribution station in Al-Madaya in the Jazan region was attacked by the terrorist Houthi militia.” The coalition did not clarify the nature of the attack, the extent of the damage resulting from it, or whether it resulted in human casualties. Earlier Friday, the Saudi Civil Defense announced that the danger had passed in the Jazan region, about 7 minutes after an early warning was issued, without revealing the nature of the danger. On Friday, the Houthi group announced the implementation of five military operations that it said targeted oil and electrical facilities and Saudi military sites, including a power station and an oil refinery in Jizan. The group did not specify whether the distribution station that the coalition announced was attacked was among the sites it targeted. On Wednesday, the coalition announced that a power plant in Jazan had been subjected to a Houthi attack, which the Saudi Ministry of Energy said led to the electrical service being affected for a limited number of subscribers without causing any human casualties. The coalition also announced, on Thursday, the interception and destruction of two ballistic missiles launched by the Houthis towards eastern Saudi Arabia. On December 5, the coalition announced the start of a “firm military response” operation against the Houthis, in response to their targeting of civilians and civilian objects in Saudi Arabia. These developments come in light of a military escalation that has been ongoing for months between the Houthis and Saudi Arabia, affecting civilian and oil installations and energy production sites. Since March 2015, Saudi Arabia has been leading a military coalition to support the internationally recognized Yemeni government, following the Houthis’ control of the capital, Sanaa, and other governorates in September 2014."
+   }
+  }
+ },
+ {
+  "id": "450e9f937d",
+  "title": "الزيدي: قرارنا كان ولا يزال عراقياً... وماضون في مكافحة الفساد",
+  "label": "سياسة، العراق",
+  "cat": "سياسة",
+  "ts": 1797673569000,
+  "s": {
+   "link": "https://aawsat.com/node/5354480",
+   "src": "الشرق الأوسط",
+   "lang": "ar",
+   "ts": 1797673569000,
+   "cat": "سياسة",
+   "country": "العراق",
+   "score": 65.82817327777778,
+   "verifiedBy": [
+    "الشرق الأوسط",
+    "الجزيرة نت"
+   ],
+   "verifiedAt": 1797673857930,
+   "matches": 2,
+   "world": true,
+   "realImg": "https://static.srpcdigital.com/styles/1200x600/public/2026-12/1917843.jpeg.webp?VersionId=8Vm99rtSmaUko6EX833xbgqYVCQNWSDL",
+   "realVideo": "",
+   "hasRealMedia": true,
+   "imgLicensed": false,
+   "ar": {
+    "title": "الزيدي: قرارنا كان ولا يزال عراقياً... وماضون في مكافحة الفساد",
+    "summary": "أكد رئيس الحكومة العراقي، على فالح الزيدي، اليوم (السبت)، أن الفساد يمثل أهم المخاطر المعطِّلة للتنمية لأنَّه يستنزف الموارد ويعرقل الاستثمار.",
+    "body": "أكد رئيس الحكومة العراقي، علي فالح الزيدي ، اليوم (السبت)، أن الفساد يمثل أهم المخاطر المعطِّلة للتنمية لأنَّه يستنزف الموارد ويعرقل الاستثمار ويعدم الفرص التي تخدم المواطنين.\nوقال الزيدي، في كلمة اليوم خلال حفل افتتاح الدورة الـ16 لمؤتمر «تيداكس بغداد 2026»، «إن الحكومة ملتزمة بكل ما يعزِّز ارتباطنا بالمستقبل عبر وسائل الاقتصاد المتجددة والأفكار الخلاقة التي تصنع الفرصة بدلاً من انتظارها».\nوأضاف: «ندرك عمق المشكلات التنموية، ونتبنى الحلول الجذرية التي تعالج نقاط الضعف في بيئة الاقتصاد، وتقلل من تأثير التحديات المباشرة التي تحيط بثروة العراق».\nوتابع: «اتخذنا قراراً لا رجعة فيه، وهو ألّا مكان للفاسدين بيننا، وماضون في مكافحة الفساد بقوة وثبات»، كاشفاً عن العمل على تعزيز الأمن وسيادة القانون، فلا ابتكار من دون بيئة آمنة، ولا استثمار من دون استقرار داخلي، ولا تقدُّم في الاقتصاد والتعليم والتكنولوجيا من دون دولة قادرة على فرض القانون، وحماية مؤسساتها.\nوشدَّد الزيدي على أن «سيادة العراق وقراره الوطني يمثِّلان ركيزةً أساسيةً لدى الحكومة، وأن قرارنا كان ولا يزال عراقياً، ينطلق من مصالح شعبنا، ويحفظ استقلال العراق، ويعزِّز مكانته، ويحمي مصالحه الوطنية العليا».\nوذكر أن «توجهنا إلى استحداث وزارة الاقتصاد الرقمي، إيماناً منا بأن البناء المؤسسي الصحيح سيوفِّر بيئةً مناسبةً لاحتضان الأفكار الواعدة، واستيعاب المتطلبات الرقمية للحداثة، وأن تقليل البطالة وتوفير التدريب المهني والمنصات الاقتصادية، مستهدفات ينبغي أن يشترك الجميع في تشكيلها والتأسيس لها».\nوأكد الزيدي أن «الحكومة عازمة على إرساء مستقبل أكثر استقراراً، ينطلق من حاضر لا يعتمد على الصدفة، ولا يستند إلى الأنساق التي تعتمد الاقتصاد الأحادي والريعي المعتمد على النفط».\nتأتي تصريحات الزيدي غداة زيارته منطقة جرف الصخر جنوب بغداد بعد مغادرة مسلحي «كتائب حزب الله» المنطقة التي ظلت منيعةً على حكومات سابقة لنحو عقدين.\nوقال رئيس الوزراء العراقي، في كلمة من داخل المنطقة، أمام حشد من العسكريين والمدنيين: «لا مكان للفصائل في العراق بعد اليوم (...) الجميع تحت مظلة الحشد الشعبي الذي يمتثل لأوامر القائد العام للقوات المسلحة»."
+   },
+   "en": {
+    "title": "Al-Zaidi: Our decision was and remains Iraqi... and we are continuing to fight corruption",
+    "summary": "Iraqi Prime Minister Ali Faleh al-Zaidi confirmed today (Saturday) that corruption represents the most important risk hindering development because it drains resources and hinders investment.",
+    "body": "The Iraqi Prime Minister, Ali Faleh Al-Zaidi, confirmed today (Saturday) that corruption represents the most important risk hindering development because it drains resources, hinders investment, and eliminates opportunities that serve citizens. Al-Zaidi said, in a speech today during the opening ceremony of the 16th session of the TEDAX Baghdad 2026 conference, “The government is committed to everything that strengthens our connection to the future through renewable economic means and creative ideas that create opportunity instead of waiting for it.” He added: “We are aware of the depth of development problems, and we adopt radical solutions that address weaknesses in the economic environment and reduce the impact of the direct challenges surrounding Iraq’s wealth.” He continued: “We have made an irreversible decision, which is that there is no place for the corrupt among us, and we will continue to fight corruption with strength and consistency,” revealing that we are working to strengthen security and the rule of law. There is no innovation without a safe environment, no investment without internal stability, and no progress in the economy, education, and technology without a state capable of enforcing the law and protecting its institutions. Al-Zaidi stressed that “Iraq’s sovereignty and national decision represent a fundamental pillar of the government, and that our decision was and remains Iraqi, stemming from the interests of our people, preserving Iraq’s independence, strengthening its position, and protecting its highest national interests.” He stated, “We decided to create the Ministry of Digital Economy, believing that the correct institutional structure will provide an appropriate environment to incubate promising ideas and accommodate the digital requirements of modernity, and that reducing unemployment and providing vocational training and economic platforms are goals that everyone should participate in shaping and establishing.” Al-Zaidi stressed that “the government is determined to establish a more stable future, starting from a present that does not depend on chance, and is not based on systems that rely on a unilateral and rentier economy dependent on oil.” Al-Zaidi's statements come the day after his visit to the Jurf al-Sakhar area, south of Baghdad, after the Hezbollah Brigades militants left the area, which remained impregnable to previous governments for nearly two decades. The Iraqi Prime Minister said, in a speech from inside the region, in front of a crowd of soldiers and civilians: “There is no place for factions in Iraq after today (...) Everyone is under the umbrella of the Popular Mobilization Forces, which complies with the orders of the Commander-in-Chief of the Armed Forces.”"
+   }
+  }
+ },
+ {
+  "id": "9d2af5a377",
+  "title": "تنظيم فعالية رياضية في غزة بمناسبة اليوم الوطني لدولة قطر",
+  "label": "عربي، قطر",
+  "cat": "عربي",
+  "ts": 1797672581000,
+  "s": {
+   "link": "https://alquds.com/ar/posts/529662-qatar-national-day-football-event-gaza",
+   "src": "القدس العربي دولي",
+   "lang": "ar",
+   "ts": 1797672581000,
+   "cat": "عربي",
+   "country": "قطر",
+   "score": 59.2243955,
+   "verifiedBy": [
+    "القدس العربي دولي",
+    "الجزيرة نت"
+   ],
+   "verifiedAt": 1797673857930,
+   "matches": 2,
+   "world": true,
+   "realImg": "https://cdn.alquds.com/uploads/7ea0a12dabd03b42eb14429f8c9a4120.jpg",
+   "realVideo": "",
+   "hasRealMedia": true,
+   "imgLicensed": false,
+   "ar": {
+    "title": "تنظيم فعالية رياضية في غزة بمناسبة اليوم الوطني لدولة قطر",
+    "summary": "نظمت اللجنة القطرية لإعادة إعمار غزة فعالية رياضية تضمنت مباراة كرة قدم للأطفال بمناسبة اليوم الوطني لدولة قطر.",
+    "body": "نظمت اللجنة القطرية لإعادة إعمار غزة فعالية رياضية في قطاع غزة احتفاء باليوم الوطني لدولة قطر. أقيمت الفعالية أمس الجمعة وشملت مباراة كرة قدم شارك فيها أطفال فلسطينيون.\nبثت اللجنة مشاهد من الفعالية عبر حسابها على وسائل التواصل الاجتماعي. أظهرت المشاهد المباراة وهي تجري على ملعب تحيط به مبان مدمرة وركام منازل.\nحضر الجمهور الفعالية ورفع المشاركون الأعلام الفلسطينية والقطرية. جاء تنظيم الحدث في سياق الاحتفالات السنوية باليوم الوطني القطري.\nتحيي دولة قطر ذكرى اليوم الوطني في الثامن عشر من ديسمبر من كل عام. يعود التاريخ إلى تولي الشيخ جاسم بن محمد بن ثاني الحكم عام 1878.\nتعكس الفعالية استمرار الأنشطة الرياضية رغم الظروف المحيطة في القطاع. شارك الأطفال في المباراة وسط أجواء جماهيرية."
+   },
+   "en": {
+    "title": "Organizing a sports event in Gaza on the occasion of the National Day of the State of Qatar",
+    "summary": "The Qatari Committee for the Reconstruction of Gaza organized a sports event that included a football match for children on the occasion of Qatar’s National Day.",
+    "body": "The Qatari Committee for the Reconstruction of Gaza organized a sports event in the Gaza Strip to celebrate the National Day of the State of Qatar. The event was held yesterday, Friday, and included a football match in which Palestinian children participated. The committee broadcast scenes from the event via its social media account. Scenes showed the match taking place on a stadium surrounded by destroyed buildings and rubble of houses. The public attended the event and the participants raised the Palestinian and Qatari flags. The event was organized in the context of the annual Qatari National Day celebrations. The State of Qatar commemorates National Day on the eighteenth of December every year. The history dates back to Sheikh Jassim bin Mohammed bin Thani assuming power in 1878. The event reflects the continuation of sporting activities despite the surrounding circumstances in the sector. Children participated in the match amidst a crowd."
    }
   }
  }
