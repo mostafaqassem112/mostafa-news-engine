@@ -331,7 +331,7 @@ for s in d["stories"]:
     _id = sid(s)
     story_card(s["cat"], s["cat"] + (("، " + s["country"]) if s.get("country") else ""),
                s["ar"]["title"], "/tmp/gen/site/assets/og/" + _id + ".png",
-               real_path="/tmp/gen/site/assets/real/%s.jpg" % _id,
+               real_path=("/tmp/gen/site/assets/real/%s.jpg" % _id) if (s.get("imgLicensed") or s.get("manual")) else None,
                seed=int(_id[:4], 16),
                ai_path="/tmp/gen/site/assets/ai/%s.jpg" % _id)
     n += 1
@@ -341,7 +341,7 @@ if os.path.exists("/tmp/gen/archive.json"):
     arch = json.load(open("/tmp/gen/archive.json", encoding="utf-8"))
     for a in arch:
         story_card(a["cat"], a["label"], a["title"], "/tmp/gen/site/assets/og/" + a["id"] + ".png",
-                   real_path="/tmp/gen/site/assets/real/%s.jpg" % a["id"],
+                   real_path=("/tmp/gen/site/assets/real/%s.jpg" % a["id"]) if ((a.get("s") or {}).get("imgLicensed") or (a.get("s") or {}).get("manual")) else None,
                    seed=int(a["id"][:4], 16),
                    ai_path="/tmp/gen/site/assets/ai/%s.jpg" % a["id"])
     print("archive cards:", len(arch))
