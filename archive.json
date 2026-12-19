@@ -1,17 +1,5 @@
 [
  {
-  "id": "f91700a7a2",
-  "title": "رئيس كوريا الجنوبية يبحث التعاون الاقتصادي والأمني مع ترامب",
-  "label": "اقتصاد",
-  "cat": "اقتصاد"
- },
- {
-  "id": "500a77c584",
-  "title": "ترمب: أود إقالة ليزا كوك من مجلس الاحتياطي الفيدرالي",
-  "label": "اقتصاد",
-  "cat": "اقتصاد"
- },
- {
   "id": "38830c0f59",
   "title": "حزب الله يتوعّد بتصعيد احتجاجاته في لبنان، ومجلس الأمن يعتمد قراراً ينظّم انسحاب اليونيفيل",
   "label": "سياسة، لبنان",
@@ -2229,11 +2217,11 @@
    "ts": 1797671337000,
    "cat": "عربي",
    "country": "",
-   "score": 64.1652641111111,
+   "score": 63.981499944444444,
    "verifiedBy": [
     "سكاي نيوز عربية"
    ],
-   "verifiedAt": 1797697256821,
+   "verifiedAt": 1797697556284,
    "matches": 1,
    "world": false,
    "realImg": "https://www.skynewsarabia.com/images/v1/2026/12/19/1912328/1200/630/1-1912328.jpg",
@@ -3204,11 +3192,11 @@
    "ts": 1797668160000,
    "cat": "تكنولوجيا",
    "country": "ألمانيا",
-   "score": 43.22376411111111,
+   "score": 43.039999944444446,
    "verifiedBy": [
     "DW عربية"
    ],
-   "verifiedAt": 1797697256822,
+   "verifiedAt": 1797697556285,
    "matches": 1,
    "world": true,
    "realImg": "",
@@ -3242,11 +3230,11 @@
    "ts": 1797669127000,
    "cat": "فن",
    "country": "فرنسا",
-   "score": 42.814708555555555,
+   "score": 42.63094438888889,
    "verifiedBy": [
     "France 24 English"
    ],
-   "verifiedAt": 1797697256822,
+   "verifiedAt": 1797697556285,
    "matches": 1,
    "world": true,
    "realImg": "",
@@ -3826,12 +3814,12 @@
    "ts": 1797678082000,
    "cat": "سياسة",
    "country": "أمريكا",
-   "score": 76.28720855555555,
+   "score": 76.10344438888889,
    "verifiedBy": [
     "Egypt Independent",
     "DW English"
    ],
-   "verifiedAt": 1797697256821,
+   "verifiedAt": 1797697556284,
    "matches": 2,
    "world": true,
    "realImg": "https://amayei.nyc3.digitaloceanspaces.com/2026/12/gettyimages-50839559_jpg.jpg",
@@ -3934,12 +3922,12 @@
   "title": "مصر تدين استهداف محطة توزيع الأحمال الكهربائية بمنطقة جازان بالسعودية",
   "label": "عربي، السعودية",
   "cat": "عربي",
-  "ts": 1797697252951,
+  "ts": 1797697553027,
   "s": {
    "link": "https://www.youm7.com/story/2026/12/19/مصر-تدين-استهداف-محطة-توزيع-الأحمال-الكهربائية-بمنطقة-جازان-بالسعودية/7660966",
    "src": "اليوم السابع",
    "lang": "ar",
-   "ts": 1797697252951,
+   "ts": 1797697553027,
    "cat": "عربي",
    "country": "السعودية",
    "score": 77,
@@ -3949,7 +3937,7 @@
     "الرؤية عمان",
     "الشرق الأوسط"
    ],
-   "verifiedAt": 1797697256821,
+   "verifiedAt": 1797697556284,
    "matches": 4,
    "world": true,
    "realImg": "https://img.youm7.com/xlarge/202604081218161816_418.jpg",
@@ -3964,7 +3952,7 @@
     "body": "أدانت جمهورية مصر العربية بأشد العبارات اليوم السبت استمرار الاعتداءات التي تستهدف أراضي المملكة العربية السعودية الشقيقة، وآخرها استهداف محطة توزيع الأحمال الكهربائية في منطقة جازان ، بما يمثل انتهاكاً صارخاً لسيادة المملكة وتهديداً لأمنها واستقرارها، فضلاً عما تشكله هذه الاعتداءات من خطر على المنشآت المدنية والاقتصادية وسلامة المدنيين، ومخالفة واضحة لقواعد القانون الدولي.\nوأكدت مصر - فى بيان صادر عن وزارة الخارجية والتعاون الدولي والمصريين بالخارج-تضامنها الكامل مع المملكة العربية السعودية الشقيقة، ووقوفها إلى جانبها في كل ما تتخذه من إجراءات لحماية أمنها وصون سيادتها وسلامة مواطنيها.\nوشددت على أن أمن المملكة جزء لا يتجزأ من الأمن القومي المصري وأمن واستقرار المنطقة.\nكما دعت إلى الوقف الفوري لهذه الاعتداءات، وتجنب استهداف المنشآت المدنية والبنية التحتية، وتغليب الحلول السياسية والمسارات الدبلوماسية بما يحول دون اتساع دائرة التوتر ويحفظ أمن المنطقة واستقرارها."
    },
    "en": {
-    "title": "Egypt condemns the targeting of the electrical load distribution station in the Jazan region in Saudi Arabia",
+    "title": "Egypt condemns the targeting of the electrical load distribution station in the Jizan region in Saudi Arabia",
     "summary": "The Arab Republic of Egypt condemned in the strongest terms today, Saturday, the continued attacks targeting the territory of the sister Kingdom of Saudi Arabia, the latest of which is targeting the load distribution station. Source: Al-Youm Al-Sabea Egypt condemns the targeting of the electrical load distribution station in the Jazan region in Saudi Arabia.",
     "body": "The Arab Republic of Egypt condemned in the strongest terms today, Saturday, the continued attacks targeting the territory of the sisterly Kingdom of Saudi Arabia, the latest of which was targeting the electrical load distribution station in the Jazan region, which represents a blatant violation of the Kingdom’s sovereignty and a threat to its security and stability, in addition to the danger these attacks pose to civil and economic facilities and the safety of civilians, and a clear violation of the rules of international law. Egypt affirmed - in a statement issued by the Ministry of Foreign Affairs, International Cooperation and Egyptians Abroad - its full solidarity with the sister Kingdom of Saudi Arabia, and its standing by its side in all the measures it takes to protect its security and preserve its sovereignty and the safety of its citizens. She stressed that the Kingdom's security is an integral part of Egyptian national security and the security and stability of the region. It also called for an immediate cessation of these attacks, avoiding targeting civilian facilities and infrastructure, and giving priority to political solutions and diplomatic paths in order to prevent the expansion of the circle of tension and preserve the security and stability of the region."
    }
@@ -3983,11 +3971,11 @@
    "ts": 1797679683000,
    "cat": "عالمي",
    "country": "",
-   "score": 68.26559744444444,
+   "score": 68.08183327777778,
    "verifiedBy": [
     "CNN عربي"
    ],
-   "verifiedAt": 1797697256821,
+   "verifiedAt": 1797697556284,
    "matches": 1,
    "world": false,
    "realImg": "https://media.cnn.com/api/v1/images/stellar/prod/353141.jpg?c=16x9&q=w_800,c_fill",
@@ -4097,11 +4085,11 @@
    "ts": 1797685927000,
    "cat": "سياسة",
    "country": "أمريكا",
-   "score": 62.08137522222222,
+   "score": 61.89761105555556,
    "verifiedBy": [
     "BBC عربي"
    ],
-   "verifiedAt": 1797697256821,
+   "verifiedAt": 1797697556284,
    "matches": 1,
    "world": true,
    "realImg": "https://ichef.bbci.co.uk/news/1200/branded_arabic/2170/live/269b5810-fba0-11f1-884f-fddda5f6509e.jpg",
@@ -4410,11 +4398,11 @@
    "ts": 1797684859000,
    "cat": "اقتصاد",
    "country": "إسرائيل",
-   "score": 57.42870855555555,
+   "score": 57.24494438888889,
    "verifiedBy": [
     "الأناضول"
    ],
-   "verifiedAt": 1797697256822,
+   "verifiedAt": 1797697556284,
    "matches": 1,
    "world": true,
    "realImg": "https://web-cdnprod.aa.com.tr/uploads/Contents/2026/12/19/thumbs_b_c_64d8ad176c767b2da8124639d0cadc53.jpg",
@@ -4643,12 +4631,12 @@
    "ts": 1797678030000,
    "cat": "اقتصاد",
    "country": "أمريكا",
-   "score": 55.62081166666667,
+   "score": 55.07166661111111,
    "verifiedBy": [
     "Euronews",
     "Al Jazeera English"
    ],
-   "verifiedAt": 1797696658242,
+   "verifiedAt": 1797697556285,
    "matches": 2,
    "world": true,
    "realImg": "https://images.euronews.com/articles/stories/10/04/17/51/1200x675_cmsv2_d28c902b-4a07-5f5a-8b5f-bf9c3a76a4f7-10041751.jpg",
@@ -4682,11 +4670,11 @@
    "ts": 1797679848000,
    "cat": "تكنولوجيا",
    "country": "",
-   "score": 53.36643077777778,
+   "score": 53.18266661111111,
    "verifiedBy": [
     "Al Jazeera English"
    ],
-   "verifiedAt": 1797697256822,
+   "verifiedAt": 1797697556285,
    "matches": 1,
    "world": false,
    "realImg": "https://www.aljazeera.com/wp-content/uploads/2026/11/AP26316465392119-1795493874.jpg?resize=1920%2C1440",
@@ -4702,8 +4690,8 @@
    },
    "ar": {
     "title": "لماذا يتقاتل العالم على رقائق الذكاء الاصطناعي؟",
-    "summary": "تقوم الحكومات بإيقاف شحنات رقائق الكمبيوتر المتقدمة عند الحدود.",
-    "body": "يمكن لشريحة كمبيوتر تعمل بالذكاء الاصطناعي (AI) أن تتناسب مع راحة يدك، لكن تدريب نموذج واحد للذكاء الاصطناعي قد يستغرق الآلاف منها. عندما قامت شركة التكنولوجيا الأمريكية Meta بتدريب أكبر نسخة من نموذج Llama 3.1 في عام 2024، استخدمت أكثر من 16000 شريحة معالجة تعمل بالذكاء الاصطناعي من تصنيع شركة Nvidia، شركة أشباه الموصلات الأكثر قيمة في العالم. وفي 15 ديسمبر، تم الكشف عن أن إنفيديا أبلغت العملاء الصينيين بأنها ستعلق شحنات العديد من شرائح الذكاء الاصطناعي الخاصة بها، بما في ذلك النماذج التي لا تزال واشنطن تسمح لها ببيعها للصين. لم يكن سبب الإيقاف المؤقت واضحًا، لكن إنفيديا وجدت نفسها في قلب فضيحة تتعلق بتهريب الرقائق إلى الصين في الأسابيع الأخيرة - وقد تم تسليط الضوء عليها من خلال مزاعم بأن رئيسها التنفيذي، جنسن هوانغ، كان على علاقة مع جاسوس صيني مشتبه به. إذن ما الذي يجعل هذه الرقائق ذات قيمة كبيرة، وما مدى السيطرة التي يمكن أن تمارسها الحكومات على من يمكنه استخدامها؟ عندما يقوم برنامج الدردشة الآلي بإنشاء رد، فإنه يقسم النص إلى وحدات صغيرة تسمى الرموز، والتي يمكن أن تكون كلمات أو أجزاء من الكلمات. للتنبؤ بالرمز المميز الذي سيأتي بعد ذلك، يقوم النموذج بإجراء العديد من الحسابات المشابهة باستخدام صفوف وأعمدة من الأرقام. يمكن لوحدة المعالجة المركزية للكمبيوتر (CPU) إجراء تلك الحسابات، لكن وحدة معالجة الرسومات (GPU)، المصممة في الأصل لرسم الصور على الشاشة، يمكنها تقسيم العمل بين العديد من وحدات المعالجة الأصغر التي تعمل في نفس الوقت. هذه هي رقائق الذكاء الاصطناعي المتقدمة. يستخدم المطورون هذه المعالجات لتدريب نماذج الذكاء الاصطناعي، وتعديلها عندما يتعلمون من الأمثلة. في كل مرة يطرح فيها المستخدم سؤالاً على نموذج الذكاء الاصطناعي المُدرب، فإنه يتطلب قوة حاسوبية مرة أخرى لتوليد الإجابة. وتعرف هذه المرحلة بالاستدلال. بالنسبة لشركة تدير برنامج دردشة آلي، فإن تكلفة الإجابة على سؤال واحد مهمة. حتى التوفير البسيط في كل استجابة يمكن أن يزيد عندما يستخدم ملايين الأشخاص الخدمة كل يوم. وهذا يمنح الشركات حافزًا لتصميم معالجات خصيصًا لخدماتها الخاصة. على سبيل المثال، طورت شركة جوجل وحدة المعالجة الموترية (TPU)، وهي شريحة مصممة للتعامل مع أنواع الحسابات المستخدمة في التعلم الآلي. يتضح الحجم المتزايد للإنفاق على الرقائق المتقدمة من حسابات نفيديا. وحققت أعمال مراكز البيانات الخاصة بها 107.6 مليار دولار في الأشهر الثلاثة المنتهية في أكتوبر 2026، ارتفاعًا من 51.2 مليار دولار في العام السابق و30.8 مليار دولار في نفس الفترة من عام 2024. وتشمل هذه الأرقام مبيعات معدات الشبكات التي تربط المعالجات في مراكز البيانات. وهي تغطي أعمال شركة واحدة فقط. في الوقت الحالي، لا تستطيع أي شركة بمفردها تصنيع شرائح الذكاء الاصطناعي المتقدمة. خذ بعين الاعتبار وحدة معالجة الرسوميات Blackwell من Nvidia. صممته الشركة الأمريكية، لكن شركة تصنيع أشباه الموصلات التايوانية (TSMC) تصنع قطعتي السيليكون اللتين تعملان معًا كمعالج واحد. وتحتوي فيما بينها على 208 مليار ترانزستور، وهي المفاتيح الصغيرة التي تجعل الحوسبة الرقمية ممكنة. يستخدم صانعو الرقائق الطباعة الحجرية فوق البنفسجية القصوى (EUV) - وهي عملية \"طباعة\" تعتمد على الضوء وطول موجي قصير للغاية - لنحت دوائر ترانزستور مجهرية على رقائق السيليكون لصنع هذه الرقائق المتقدمة. الشركة الهولندية ASML هي الشركة الوحيدة التي تصنع آلات الأشعة فوق البنفسجية هذه تجاريًا. تحتاج المعالجات أيضًا إلى تدفق مستمر للبيانات لإبقاء وحدات الحوسبة العديدة الخاصة بها مشغولة. تعد شركتا Samsung وSK Hynix من كوريا الجنوبية من بين الشركات التي توفر الذاكرة ذات النطاق الترددي العالي التي تجعل ذلك ممكنًا. قال كريس ميلر، المؤرخ في جامعة تافتس ومؤلف كتاب حرب الرقائق، في مقابلة مع مجلة Big Think: \"لا توجد منطقة واحدة اليوم يمكنها أن تصنع الرقائق المتطورة بمفردها\". إن الاعتماد على البلدان والمناطق الأخرى يمنح الحكومات نفوذاً على ما يمكن أن تنتجه البلدان الأخرى. يمكنهم تقييد بيع الرقائق الجاهزة وكذلك الأدوات اللازمة لتصنيعها. وفي أكتوبر 2022، فرضت واشنطن قيودا على الصادرات إلى الصين من المعالجات المتقدمة والمعدات المستخدمة في تصنيعها. وقالت إن بكين قد تستخدم هذه التكنولوجيا للتخطيط العسكري، أو تطوير أنظمة مستقلة وإجراء المراقبة"
+    "summary": "تقوم الحكومات بإيقاف شحنات رقائق الكمبيوتر المتقدمة على الحدود.",
+    "body": "يمكن لشريحة كمبيوتر تعمل بالذكاء الاصطناعي (AI) أن تتناسب مع راحة يدك، لكن تدريب نموذج واحد للذكاء الاصطناعي قد يستغرق الآلاف منها. عندما قامت شركة التكنولوجيا الأمريكية Meta بتدريب أكبر نسخة من نموذج Llama 3.1 في عام 2024، استخدمت أكثر من 16000 شريحة معالجة تعمل بالذكاء الاصطناعي من تصنيع شركة Nvidia، شركة أشباه الموصلات الأكثر قيمة في العالم. وفي 15 ديسمبر، تم الكشف عن أن إنفيديا أبلغت العملاء الصينيين بأنها ستعلق شحنات العديد من شرائح الذكاء الاصطناعي الخاصة بها، بما في ذلك النماذج التي لا تزال واشنطن تسمح لها ببيعها للصين. لم يكن سبب الإيقاف المؤقت واضحًا، لكن إنفيديا وجدت نفسها في قلب فضيحة تتعلق بتهريب الرقائق إلى الصين في الأسابيع الأخيرة - وقد تم تسليط الضوء عليها من خلال مزاعم بأن رئيسها التنفيذي، جنسن هوانغ، كان على علاقة مع جاسوس صيني مشتبه به. إذن ما الذي يجعل هذه الرقائق ذات قيمة كبيرة، وما مدى السيطرة التي يمكن أن تمارسها الحكومات على من يمكنه استخدامها؟ عندما يقوم برنامج الدردشة الآلي بإنشاء رد، فإنه يقسم النص إلى وحدات صغيرة تسمى الرموز، والتي يمكن أن تكون كلمات أو أجزاء من الكلمات. للتنبؤ بالرمز المميز الذي سيأتي بعد ذلك، يقوم النموذج بإجراء العديد من الحسابات المشابهة باستخدام صفوف وأعمدة من الأرقام. يمكن لوحدة المعالجة المركزية للكمبيوتر (CPU) إجراء تلك الحسابات، لكن وحدة معالجة الرسومات (GPU)، المصممة في الأصل لرسم الصور على الشاشة، يمكنها تقسيم العمل بين العديد من وحدات المعالجة الأصغر التي تعمل في نفس الوقت. هذه هي رقائق الذكاء الاصطناعي المتقدمة. يستخدم المطورون هذه المعالجات لتدريب نماذج الذكاء الاصطناعي، وتعديلها عندما يتعلمون من الأمثلة. في كل مرة يطرح فيها المستخدم سؤالاً على نموذج الذكاء الاصطناعي المُدرب، فإنه يتطلب قوة حاسوبية مرة أخرى لتوليد الإجابة. وتعرف هذه المرحلة بالاستدلال. بالنسبة لشركة تدير برنامج دردشة آلي، فإن تكلفة الإجابة على سؤال واحد مهمة. حتى التوفير البسيط في كل استجابة يمكن أن يزيد عندما يستخدم ملايين الأشخاص الخدمة كل يوم. وهذا يمنح الشركات حافزًا لتصميم معالجات خصيصًا لخدماتها الخاصة. على سبيل المثال، طورت شركة جوجل وحدة المعالجة الموترية (TPU)، وهي شريحة مصممة للتعامل مع أنواع الحسابات المستخدمة في التعلم الآلي. يتضح الحجم المتزايد للإنفاق على الرقائق المتقدمة من حسابات نفيديا. وحققت أعمال مراكز البيانات الخاصة بها 107.6 مليار دولار في الأشهر الثلاثة المنتهية في أكتوبر 2026، ارتفاعًا من 51.2 مليار دولار في العام السابق و30.8 مليار دولار في نفس الفترة من عام 2024. وتشمل هذه الأرقام مبيعات معدات الشبكات التي تربط المعالجات في مراكز البيانات. وهي تغطي أعمال شركة واحدة فقط. في الوقت الحالي، لا تستطيع أي شركة بمفردها تصنيع شرائح الذكاء الاصطناعي المتقدمة. خذ بعين الاعتبار وحدة معالجة الرسوميات Blackwell من Nvidia. صممته الشركة الأمريكية، لكن شركة تصنيع أشباه الموصلات التايوانية (TSMC) تصنع قطعتي السيليكون اللتين تعملان معًا كمعالج واحد. وتحتوي فيما بينها على 208 مليار ترانزستور، وهي المفاتيح الصغيرة التي تجعل الحوسبة الرقمية ممكنة. يستخدم صانعو الرقائق الطباعة الحجرية فوق البنفسجية القصوى (EUV) - وهي عملية \"طباعة\" تعتمد على الضوء وطول موجي قصير جدًا - لنحت دوائر ترانزستور مجهرية على رقائق السيليكون لصنع هذه الرقائق المتقدمة. الشركة الهولندية ASML هي الشركة الوحيدة التي تصنع آلات الأشعة فوق البنفسجية هذه تجاريًا. تحتاج المعالجات أيضًا إلى تدفق مستمر للبيانات لإبقاء وحدات الحوسبة العديدة الخاصة بها مشغولة. تعد شركتا Samsung وSK Hynix من كوريا الجنوبية من بين الشركات التي توفر الذاكرة ذات النطاق الترددي العالي التي تجعل ذلك ممكنًا. قال كريس ميلر، المؤرخ في جامعة تافتس ومؤلف كتاب حرب الرقائق، في مقابلة مع مجلة Big Think: \"لا توجد منطقة واحدة اليوم يمكنها أن تصنع الرقائق المتطورة بمفردها\". إن الاعتماد على البلدان والمناطق الأخرى يمنح الحكومات نفوذاً على ما يمكن أن تنتجه البلدان الأخرى. يمكنهم تقييد بيع الرقائق الجاهزة وكذلك الأدوات اللازمة لتصنيعها. وفي أكتوبر 2022، فرضت واشنطن قيودا على الصادرات إلى الصين من المعالجات المتقدمة والمعدات المستخدمة في تصنيعها. وقالت إن بكين قد تستخدم هذه التكنولوجيا للتخطيط العسكري، أو تطوير أنظمة مستقلة وإجراء المراقبة"
    }
   }
  },
@@ -4878,11 +4866,11 @@
    "ts": 1797682488000,
    "cat": "فن",
    "country": "الصين",
-   "score": 48.97976411111111,
+   "score": 48.795999944444446,
    "verifiedBy": [
     "الشرق الأوسط"
    ],
-   "verifiedAt": 1797697256822,
+   "verifiedAt": 1797697556285,
    "matches": 1,
    "world": true,
    "realImg": "https://static.srpcdigital.com/styles/1200x600/public/2026-12/1917954.jpeg.webp?VersionId=jF8kdmf243q7ZVAdHmDuAWzjrHKrc2_R",
@@ -4899,7 +4887,7 @@
    "en": {
     "title": "Canceling the pre-screening of the movie “Dione - Part Three” in China",
     "summary": "The preliminary showing of the third part of the movie “Dione” in China was canceled after it was scheduled for next week, according to what was announced today (Saturday) through the film’s official account on the Weibo platform.",
-    "body": "The preliminary showing of the third part of the film “Dion” in China was canceled after it was scheduled for next week, according to what was announced today (Saturday) through the film’s official account on the Weibo platform, amid controversy over one of the costumes worn by the film’s hero, Timothée Chalamet, which was inspired by a costume for the Dalai Lama. Beijing considers the spiritual leader of Tibet, the 91-year-old Buddhist monk - who lives in exile - a separatist, and denounces any contact with him by foreign governments. According to the specified date, the final part of the science fiction series, directed by Canadian director Denis Villeneuve, is scheduled to be shown in cinemas on the Chinese mainland on December 31, but the cancellation of the official preview raised doubts about its release in theaters on its scheduled date. The Hollywood Reporter reported that Beijing regulators informed local cinemas that a “red line” had been crossed regarding the film “Dione: Part III.” The magazine reported, citing unnamed sources, that the regulatory authorities' move was prompted by comments made by the film's costume designer, Jacqueline West, about one of the costumes worn by Chalamet, who plays the character Paul Atreides. West told W magazine in an interview published on December 11 that the outfit was “inspired by a design I saw the Dalai Lama wearing, but it was hand-sewn in Italy.” She added that Chalamet “loved” this heavy brown garment that resembled monk clothing, and quoted him as saying that when he put it on, he “came down with his body to the ground like a hermit in a yoga position.” Statements issued by several cinemas in Beijing and Shenzhen announced the cancellation of pre-screenings scheduled for the end of this week, but without specifying the reason. Most cinemas explained that they had received “notices” in this regard, and canceled screenings “for certain reasons,” according to what Agence France-Presse reported. The film's official account announced on the Chinese Weibo platform, on Saturday afternoon, the cancellation of the official preview screening, which was scheduled for Monday and Tuesday. The statement attributed the cancellation to “changes made to the organization of events.” The same official account announced that director Denis Villeneuve would visit Beijing on Monday and Tuesday to attend the preliminary screenings of the film. The film's release in cinemas has not been canceled yet. Tickets for the preliminary screenings scheduled for the end of next week, as well as the December 31 screenings, the official start date of the film, are still available for sale on Chinese platforms. Legendary Entertainment, whose subsidiary The Hollywood Reporter reported handled distribution in China, was not immediately available for comment when contacted by Agence France-Presse. The first and second parts of the “Dione” series achieved great commercial success in China. International screenings for the third part of the film adapted from Frank Herbert's classic science fiction books opened in Los Angeles on Wednesday. Critics' opinions on the two films varied, but together they are expected to generate revenues of up to $500 million in North America alone, according to estimates by The Box Office Company. Users of the Weibo platform expressed their disappointment, but at the same time expressed their support for the tough stance that the Chinese authorities seem to have taken. One of them said: “Will the efforts of the blameless film makers, fans and crew be in vain in this way?” Another user considered that “producing a film that will be shown around the world is very difficult, as each country has its own red lines,” adding, “However, I support the decision of the Film Censorship Board.” The process of obtaining approval to show foreign films in Chinese cinemas is sometimes difficult. Marvel was not able to return to the profitable Chinese cinema market until 2023, after a four-year absence, despite the widespread popularity of the work of this studio, which is owned by Disney. The Chinese Film Administration, affiliated with the Communist Party's Propaganda Department, did not provide any explanation for this absence. However, during that period, “Disney” refused to delete content related to same-sex relationships from “Marvel” films, including “Eternals” in 2021, and “Doctor Strange in the Multiverse of Sadness” in 2022. Taking into account sensitive issues in China is not limited to cinema, and is not limited to the Dalai Lama, but also includes other political and historical topics. In October, state television stopped broadcasting Spanish football league matches following statements made by French player Kylian Mbappe about former Chinese leader Mao Zedong. Mbappe, with whom Chinese brands canceled several partnerships, apologized for his statements, which he described as “unthought-out,” while the Spanish League expressed its “deep regret” for them."
+    "body": "The preliminary showing of the third part of the film “Dion” in China was canceled after it was scheduled for next week, according to what was announced today (Saturday) through the film’s official account on the Weibo platform, amid controversy over one of the costumes worn by the film’s hero, Timothée Chalamet, which was inspired by a costume for the Dalai Lama. Beijing considers the spiritual leader of Tibet, the 91-year-old Buddhist monk - who lives in exile - a separatist, and denounces any contact with him by foreign governments. According to the specified date, the final part of the science fiction series, directed by Canadian director Denis Villeneuve, is scheduled to be shown in cinemas on the Chinese mainland on December 31, but the cancellation of the official preview raised doubts about its release in theaters on its scheduled date. The Hollywood Reporter reported that Beijing regulators informed local cinemas that a “red line” had been crossed regarding the film “Dione: Part III.” The magazine reported, citing unnamed sources, that the regulatory authorities' move was prompted by comments made by the film's costume designer, Jacqueline West, about one of the costumes worn by Chalamet, who plays the character Paul Atreides. West told W magazine in an interview published on December 11 that the outfit was “inspired by a design I saw the Dalai Lama wearing, but it was hand-sewn in Italy.” She added that Chalamet “loved” this heavy brown garment that resembled monk clothing, and quoted him as saying that when he put it on, he “came down with his body to the ground like a hermit in a yoga position.” Statements issued by several cinemas in Beijing and Shenzhen announced the cancellation of pre-screenings scheduled for the end of this week, but without specifying the reason. Most cinemas explained that they had received “notices” in this regard, and canceled screenings “for certain reasons,” according to what Agence France-Presse reported. The film's official account announced on the Chinese Weibo platform, on Saturday afternoon, the cancellation of the official preview screening, which was scheduled for Monday and Tuesday. The statement attributed the cancellation to “changes made to the organization of events.” The same official account announced that director Denis Villeneuve would visit Beijing on Monday and Tuesday to attend the preliminary screenings of the film. The film's release in cinemas has not been canceled yet. Tickets for the preliminary screenings scheduled for the end of next week, as well as the December 31 screenings, the official start date of the film, are still available for sale on Chinese platforms. Legendary Entertainment, whose subsidiary The Hollywood Reporter reported handled distribution in China, was not immediately available for comment when contacted by Agence France-Presse. The first and second parts of the “Dione” series achieved great commercial success in China. International screenings for the third part of the film adapted from Frank Herbert's classic science fiction books opened in Los Angeles on Wednesday. Critics' opinions on the two films varied, but together they are expected to generate revenues of up to $500 million in North America alone, according to estimates by The Box Office Company. Users of the Weibo platform expressed their disappointment, but at the same time expressed their support for the tough stance that the Chinese authorities seem to have taken. One of them said: “Will the efforts of the blameless film makers, fans and crew be in vain in this way?” Another user considered that “producing a film that will be shown around the world is very difficult, as each country has its own red lines,” adding, “However, I support the decision of the Film Censorship Board.” The process of obtaining approval to show foreign films in Chinese cinemas is sometimes difficult. Marvel was not able to return to the profitable Chinese cinema market until 2023, after a four-year absence, despite the widespread popularity of the work of this studio, which is owned by Disney. The Chinese Film Administration, affiliated with the Communist Party's Propaganda Department, did not provide any explanation for this absence. However, during that period, “Disney” refused to delete content related to same-sex relationships from “Marvel” films, including “Eternals” in 2021, and “Doctor Strange in the Multiverse of Sadness” in 2022. Taking into account sensitive issues in China is not limited to cinema, and is not limited to the Dalai Lama, but also includes other political and historical topics. In October, state television stopped broadcasting Spanish football league matches following statements made by French player Kylian Mbappé about former Chinese leader Mao Zedong. Mbappe, with whom Chinese brands canceled several partnerships, apologized for his statements, which he described as “unthought-out,” while the Spanish League expressed its “deep regret” for them."
    }
   }
  },
@@ -4954,11 +4942,11 @@
    "ts": 1797676675000,
    "cat": "فن",
    "country": "الصين",
-   "score": 45.427375222222224,
+   "score": 45.243611055555554,
    "verifiedBy": [
     "فرانس 24 عربي"
    ],
-   "verifiedAt": 1797697256822,
+   "verifiedAt": 1797697556285,
    "matches": 1,
    "world": true,
    "realImg": "",
@@ -4992,11 +4980,11 @@
    "ts": 1797685123000,
    "cat": "رياضة",
    "country": "",
-   "score": 40.59004188888889,
+   "score": 40.40627772222222,
    "verifiedBy": [
     "Al Jazeera English"
    ],
-   "verifiedAt": 1797697256822,
+   "verifiedAt": 1797697556285,
    "matches": 1,
    "world": false,
    "realImg": "https://www.aljazeera.com/wp-content/uploads/2026/12/AFP__20250408__39KE9KA__v1__HighRes__CricketIndIplT20PunjabChennai-1797683501_589773-1797683786.jpg?resize=1200%2C630&amp;quality=80",
@@ -5012,7 +5000,7 @@
    },
    "ar": {
     "title": "يقول المدرب بونتينج إن خروج يانسن من الدوري الهندي الممتاز ترك فريق البنجاب كينغز \"في مأزق\".",
-    "summary": "أعلن الجنوب إفريقي يانسن قراره بالانسحاب من الدوري الهندي الممتاز أواخر الشهر الماضي على الرغم من احتفاظ البنجاب به.",
+    "summary": "أعلن الجنوب أفريقي يانسن قراره بالانسحاب من الدوري الهندي الممتاز أواخر الشهر الماضي على الرغم من احتفاظ البنجاب به.",
     "body": "قال ريكي بونتينج، المدير الفني لفريق بنجاب كينغز، إن لاعب جنوب إفريقيا متعدد المستويات ماركو يانسن قد ترك الامتياز \"في مأزق\" بالانسحاب من الدوري الهندي الممتاز (IPL). أعلن يانسن ⁠ اعتزاله من الدوري الهندي الممتاز في 30 نوفمبر على الرغم من احتفاظه به في ولاية البنجاب، واختار التخلي عن عقده الذي تبلغ قيمته 830 ألف دولار لتحقيق التوازن بين عبء العمل وإعطاء الأولوية لصحته العقلية وقضاء المزيد من الوقت في المنزل. البنجاب، الذي احتفظ بجانسن مقابل 70 مليون روبية هندية (760 ألف دولار)، ثم وقع مع لاعب البولينغ النيوزيلندي السريع ترينت بولت مقابل 52 مليون روبية هندية (560 ألف دولار) في المزاد المصغر هذا الشهر. قال كابتن أستراليا السابق بونتينج في تعليق تريبل إم، خلال الاختبار الثاني بين أستراليا ونيوزيلندا في أديلايد يوم السبت: \"كنا بحاجة إلى لاعب كرة جديد، مع الأخذ في الاعتبار أن ماركو يانسن تركنا في مأزق قليلاً\". وأضاف بونتينج أنه على الرغم من أنه لم يسمع من يانسن منذ قراره بالانسحاب، إلا أن الأسترالي تحدث إلى مدير أعماله \"عدة مرات\". \"هذا هو العام الأخير من دورة IPL هذه. ومن ثم اخترنا شخصًا مثل ترينت بولت. قال بونتينج: \"في بعض الأحيان، تتطلع فقط إلى الحصول على هذا العام عالي الجودة حقًا من اللاعب، وهذا هو بالضبط ما نحتاجه\". كان يانسن أول ثلاثة لاعبين ينسحبون من الدوري الهندي الممتاز على الرغم من احتفاظهم بامتيازاتهم، حيث اختار ميتشل مارش وليام ليفينغستون صفقات مربحة في الدوري الباكستاني الممتاز (PSL) هزت عالم الكريكيت. في وقت لاحق، حذر سكرتير غرفة تجارة وصناعة البحرين ‌ديفاجيت سايكيا من أن أبواب IPL وBCCI ستكون \"مغلقة إلى الأبد\" ‌ أمام الأفراد الذين انتهكوا عقود IPL الخاصة بهم. \"أعلم أنهم اجتمعوا جميعًا كمجموعة مع بنك الاعتماد والتجارة الدولي. أنت تخطط لعامك بأكمله حول هذا الموضوع. لقد انسحب معظم هؤلاء الأشخاص بعد الاحتفاظ بهم. ربما لا يكون بنك الاعتماد والتجارة الدولي سعيدًا بالمكان الذي يتجه إليه هؤلاء اللاعبون.\nيبدأ موسم 2027 من بطولة IPL، وهي بطولة الكريكيت الأكثر ربحًا في العالم، في 27 مارس، على أن تقام المباراة النهائية في 30 مايو."
    }
   }
@@ -5220,11 +5208,11 @@
    "ts": 1797595200000,
    "cat": "تكنولوجيا",
    "country": "",
-   "score": -2.3629025555555643,
+   "score": -2.546666722222227,
    "verifiedBy": [
     "UN News"
    ],
-   "verifiedAt": 1797697256823,
+   "verifiedAt": 1797697556286,
    "matches": 1,
    "world": false,
    "realImg": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/12/18-12-2026-UN-DESA-Internet-Governance-04.jpg/image770x420cropped.jpg",
@@ -5241,7 +5229,7 @@
    "ar": {
     "title": "اختتام منتدى حوكمة الإنترنت بالدعوة إلى الذكاء الاصطناعي الشامل والخاضع للمساءلة",
     "summary": "مع تحول الذكاء الاصطناعي للمشهد الرقمي في حين يظل مليارات الأشخاص غير متصلين بالإنترنت، اختتم منتدى إدارة الإنترنت في نيروبي يوم الجمعة بدعوات إلى اتباع نهج أكثر شمولاً ومسؤولية ومتمحورة حول الإنسان لإدارة التكنولوجيات الناشئة.",
-    "body": "مع تحول الذكاء الاصطناعي للمشهد الرقمي في حين يظل مليارات الأشخاص غير متصلين بالإنترنت، اختتم منتدى إدارة الإنترنت في نيروبي يوم الجمعة بدعوات إلى اتباع نهج أكثر شمولاً ومسؤولية ومتمحورة حول الإنسان لإدارة التكنولوجيات الناشئة. وجمع المنتدى السنوي الحادي والعشرون أكثر من 8000 مشارك، شخصيًا وعبر الإنترنت، من أكثر من 160 دولة لمدة خمسة أيام من المناقشات حول مستقبل الإنترنت والذكاء الاصطناعي. وفي اجتماعهم لأول مرة كمنتدى دائم للأمم المتحدة، شدد المشاركون من الحكومات والمجتمع المدني والقطاع الخاص والمجتمع التقني والمنظمات الدولية على ضرورة العمل الجماعي لضمان أن يستفيد الجميع من التقدم التكنولوجي. وقال السيد لي جونهوا، وكيل الأمين العام للأمم المتحدة للشؤون الاقتصادية والاجتماعية، \"لن يتم العثور على المقياس الحقيقي لنجاح نيروبي في هذه القاعة - بل سيظهر في ما سيحدث بعد ذلك\"، وحث المندوبين على نقل رؤى المنتدى مباشرة إلى عملية صنع القرار على المستوى الحكومي الدولي وتنفيذ الميثاق الرقمي العالمي. خلال حفل الافتتاح يوم الثلاثاء، حذر الأمين العام للأمم المتحدة أنطونيو جوتيريس من أن \"التكنولوجيات الحدودية تتقدم بسرعة هائلة، وتعيد تشكيل أسس الإنترنت\".\nومع وجود أكثر من ملياري شخص لا يزالون غير متصلين بالإنترنت، شدد على الفجوة الرقمية العميقة وشدد على الحاجة إلى تمثيل الشباب والبلدان النامية في تشكيل حواجز الذكاء الاصطناعي. وشدد السيد لي على أن الولاية الدائمة للمنتدى تأتي مصحوبة بمسؤولية تحقيق تقدم ملموس عبر الاتصال، والقدرة البشرية، والتمويل، والبنية التحتية العامة الرقمية. سلط ويليام كابوجو جيتو، أمين مجلس الوزراء الكيني للمعلومات والاتصالات والاقتصاد الرقمي، الضوء على أهمية عقد المنتدى في أفريقيا - مرحبًا بعودة المجتمع الرقمي العالمي إلى نيروبي بعد مرور 15 عامًا على استضافة كينيا لمنتدى حوكمة الإنترنت السادس. وأشار إلى أن \"إفريقيا وفرت المكان المناسب للحظتين حاسمتين في إدارة مجتمع المعلومات\". \"كينيا فخورة باستقبال الشعلة كأول مضيف لمنتدى حوكمة الإنترنت الدائم.\"\nلعب الشباب دورًا حاسمًا خلال منتدى حوكمة الإنترنت لعام 2026 في تضخيم أصواتهم ومطالبتهم بالتأثير الملموس على سلامة الذكاء الاصطناعي والحقوق الرقمية ومستقبل العمل. خلال المنتدى، انضم كبار صناع السياسات إلى ممثلي الشباب في القمة العالمية للشباب في جلسة تفاعلية بين الأجيال للاستماع إلى أولويات الشباب من مختلف المناطق وترجمتها إلى مقترحات ملموسة لإدراج الشباب بشكل أفضل في إدارة الذكاء الاصطناعي. وقالت فرناندا روخا سانشيز أومانيا، ممثلة الشباب من تشيلي: \"تشعر التكنولوجيا بالفعل أن هناك خطوات عديدة أمامنا. وبينما نناقش الذكاء الاصطناعي، لا يزال أحد الأشخاص في مجتمعاتنا غير قادر على الوصول، أو لديه إمكانية الوصول ولكن بدون اتصال ذي معنى\". \"إن إغلاق هذه المسافة يتطلب منا جميعًا. إن إدارة التكنولوجيا تبدأ بالروابط بين الناس. وقد تردد صدى هذه الدعوة أيضًا في مائدة مستديرة لوسائل الإعلام للشباب شارك فيها المحامي العالمي للأمم المتحدة للحوكمة الرقمية التي تركز على الإنسان جوزيف جوردون ليفيت، الذي تحدث مع الصحفيين الشباب حول ضرورة إبقاء الفاعلية البشرية في قلب المشهد التكنولوجي سريع التطور، وخاصة في الخطاب العام وإنشاء المحتوى ومشاركته. وبينما يعيد الذكاء الاصطناعي تشكيل كيفية إنشاء المحتوى واستهلاكه، كانت التحديات المتعلقة بحماية سلامة المعلومات في مثل هذه البيئة سريعة التطور هي القاسم المشترك طوال الأسبوع. وحذرت اللجنة العلمية الدولية المستقلة المعنية بالذكاء الاصطناعي التابعة للأمم المتحدة من الكيفية التي يساهم بها الذكاء الاصطناعي في التآكل التدريجي لسلامة المعلومات، مما يؤثر على ثقة الجمهور والتماسك الاجتماعي والاستدامة المالية للصحافة نفسها. وفي منتدى حوكمة الإنترنت، سلطت حلقات النقاش المخصصة الضوء على التهديدات والفرص التي يفرضها الذكاء الاصطناعي والحاجة إلى التركيز على الطرق العملية لحماية وتعزيز سلامة المعلومات. وإلى جانب مناقشات السياسات، ركز منتدى حوكمة الإنترنت 2026 تركيزًا قويًا على تعزيز التقارير المستقلة"
+    "body": "مع تحول الذكاء الاصطناعي للمشهد الرقمي في حين يظل مليارات الأشخاص غير متصلين بالإنترنت، اختتم منتدى إدارة الإنترنت في نيروبي يوم الجمعة بدعوات إلى اتباع نهج أكثر شمولاً ومسؤولية ومتمحورة حول الإنسان لإدارة التكنولوجيات الناشئة. وجمع المنتدى السنوي الحادي والعشرون أكثر من 8000 مشارك، شخصيًا وعبر الإنترنت، من أكثر من 160 دولة لمدة خمسة أيام من المناقشات حول مستقبل الإنترنت والذكاء الاصطناعي. وفي اجتماعهم لأول مرة كمنتدى دائم للأمم المتحدة، شدد المشاركون من الحكومات والمجتمع المدني والقطاع الخاص والمجتمع التقني والمنظمات الدولية على ضرورة العمل الجماعي لضمان أن يستفيد الجميع من التقدم التكنولوجي. وقال السيد لي جونهوا، وكيل الأمين العام للأمم المتحدة للشؤون الاقتصادية والاجتماعية، \"لن يتم العثور على المقياس الحقيقي لنجاح نيروبي في هذه القاعة - بل سيظهر في ما سيحدث بعد ذلك\"، وحث المندوبين على نقل رؤى المنتدى مباشرة إلى عملية صنع القرار على المستوى الحكومي الدولي وتنفيذ الميثاق الرقمي العالمي. خلال حفل الافتتاح يوم الثلاثاء، حذر الأمين العام للأمم المتحدة أنطونيو جوتيريس من أن \"التكنولوجيات الحدودية تتقدم بسرعة هائلة، وتعيد تشكيل أسس الإنترنت\".\nومع وجود أكثر من ملياري شخص لا يزالون غير متصلين بالإنترنت، شدد على الفجوة الرقمية العميقة وشدد على الحاجة إلى تمثيل الشباب والبلدان النامية في تشكيل حواجز الذكاء الاصطناعي. وشدد السيد لي على أن الولاية الدائمة للمنتدى تأتي مصحوبة بمسؤولية تحقيق تقدم ملموس عبر الاتصال، والقدرة البشرية، والتمويل، والبنية التحتية العامة الرقمية. سلط ويليام كابوجو جيتو، أمين مجلس الوزراء الكيني للمعلومات والاتصالات والاقتصاد الرقمي، الضوء على أهمية عقد المنتدى في أفريقيا - مرحبًا بعودة المجتمع الرقمي العالمي إلى نيروبي بعد مرور 15 عامًا على استضافة كينيا لمنتدى حوكمة الإنترنت السادس. وأشار إلى أن \"إفريقيا وفرت المكان المناسب للحظتين حاسمتين في إدارة مجتمع المعلومات\". \"كينيا فخورة باستقبال الشعلة كأول مضيف لمنتدى حوكمة الإنترنت الدائم.\"\nلعب الشباب دورًا حاسمًا خلال منتدى حوكمة الإنترنت لعام 2026 في تضخيم أصواتهم ومطالبتهم بالتأثير الملموس على سلامة الذكاء الاصطناعي والحقوق الرقمية ومستقبل العمل. خلال المنتدى، انضم كبار صناع السياسات إلى ممثلي الشباب في القمة العالمية للشباب في جلسة تفاعلية بين الأجيال للاستماع إلى أولويات الشباب من مختلف المناطق وترجمتها إلى مقترحات ملموسة لإدراج الشباب بشكل أفضل في إدارة الذكاء الاصطناعي. وقالت فرناندا روخا سانشيز أومانيا، ممثلة الشباب من تشيلي: \"تشعر التكنولوجيا بالفعل أن هناك خطوات عديدة أمامنا. وبينما نناقش الذكاء الاصطناعي، لا يزال أحد الأشخاص في مجتمعاتنا غير قادر على الوصول، أو لديه إمكانية الوصول ولكن بدون اتصال ذي معنى\". \"إن إغلاق هذه المسافة يتطلب منا جميعًا. إن إدارة التكنولوجيا تبدأ بالروابط بين الناس. وقد تردد صدى هذه الدعوة أيضًا في مائدة مستديرة لوسائل الإعلام للشباب شارك فيها المحامي العالمي للأمم المتحدة للحوكمة الرقمية التي تركز على الإنسان جوزيف جوردون ليفيت، الذي تحدث مع الصحفيين الشباب حول ضرورة إبقاء الفاعلية البشرية في قلب المشهد التكنولوجي سريع التطور، وخاصة في الخطاب العام وإنشاء المحتوى ومشاركته. وبينما يعيد الذكاء الاصطناعي تشكيل كيفية إنشاء المحتوى واستهلاكه، كانت التحديات المتعلقة بحماية سلامة المعلومات في مثل هذه البيئة سريعة التطور هي القاسم المشترك طوال الأسبوع. وحذرت اللجنة العلمية الدولية المستقلة المعنية بالذكاء الاصطناعي التابعة للأمم المتحدة من الكيفية التي يساهم بها الذكاء الاصطناعي في التآكل التدريجي لسلامة المعلومات، مما يؤثر على ثقة الجمهور والتماسك الاجتماعي والاستدامة المالية للصحافة نفسها. وفي منتدى حوكمة الإنترنت، سلطت حلقات النقاش المخصصة الضوء على التهديدات والفرص التي يفرضها الذكاء الاصطناعي والحاجة إلى التركيز على الطرق العملية لحماية وتعزيز سلامة المعلومات. إلى جانب مناقشات السياسات، ركز منتدى حوكمة الإنترنت 2026 تركيزًا قويًا على تعزيز التقارير المستقلة"
    }
   }
  },
@@ -5296,11 +5284,11 @@
    "ts": 1797687433000,
    "cat": "سياسة",
    "country": "",
-   "score": 61.00170855555555,
+   "score": 60.81794438888889,
    "verifiedBy": [
     "CNN عربي"
    ],
-   "verifiedAt": 1797697256821,
+   "verifiedAt": 1797697556284,
    "matches": 1,
    "world": false,
    "realImg": "https://cnn-arabic-images.cnn.io/cloudinary/image/upload/w_1920,h_1008,c_fill,q_auto,g_center/t_cnnarabic_watermark_logo_v5/cnnarabic/2026/12/19/images/353154.jpg",
@@ -5454,13 +5442,14 @@
    "ts": 1797688337000,
    "cat": "صحة",
    "country": "",
-   "score": 56.554153,
+   "score": 56.37038883333333,
    "verifiedBy": [
     "France 24 English",
+    "Euronews",
     "BBC World"
    ],
-   "verifiedAt": 1797697256822,
-   "matches": 3,
+   "verifiedAt": 1797697556284,
+   "matches": 4,
    "world": false,
    "realImg": "",
    "realVideo": "",
@@ -5470,13 +5459,13 @@
    "numbersRemoved": [],
    "en": {
     "title": "Luigi Mangione sentenced to 35 years in prison for killing health insurance CEO",
-    "summary": "Luigi Mangione was sentenced to more than 35 years in prison Friday for stalking and killing UnitedHealthcare CEO Brian Thompson, whose shooting rattled corporate America and tapped into the public’s anger over the U.S. health insurance industry.",
-    "body": "Luigi Mangione was sentenced to more than 35 years in prison Friday for stalking and killing UnitedHealthcare CEO Brian Thompson, whose shooting rattled corporate America and tapped into the public’s anger over the U.S. health insurance industry."
+    "summary": "On 4 December 2024, surveillance footage captured a masked gunman approaching UnitedHealthcare CEO Brian Thompson from behind in Midtown Manhattan and firing multiple times before fleeing the scene. Police arrested Mangione five days later in Pennsylvania.",
+    "body": "On 4 December 2024, surveillance footage captured a masked gunman approaching UnitedHealthcare CEO Brian Thompson from behind in Midtown Manhattan and firing multiple times before fleeing the scene. Police arrested Mangione five days later in Pennsylvania."
    },
    "ar": {
     "title": "الحكم على لويجي مانجيوني بالسجن لمدة 35 عامًا لقتله الرئيس التنفيذي للتأمين الصحي",
-    "summary": "حُكم على لويجي مانجيوني بالسجن لأكثر من 35 عامًا يوم الجمعة بتهمة مطاردة وقتل الرئيس التنفيذي لشركة UnitedHealthcare، بريان طومسون، الذي هز إطلاق النار عليه الشركات الأمريكية واستغل غضب الجمهور بشأن صناعة التأمين الصحي الأمريكية.",
-    "body": "حُكم على لويجي مانجيوني بالسجن لأكثر من 35 عامًا يوم الجمعة بتهمة مطاردة وقتل الرئيس التنفيذي لشركة UnitedHealthcare، بريان طومسون، الذي هز إطلاق النار عليه الشركات الأمريكية واستغل غضب الجمهور بشأن صناعة التأمين الصحي الأمريكية."
+    "summary": "في 4 ديسمبر 2024، أظهرت لقطات المراقبة مسلحًا ملثمًا يقترب من الرئيس التنفيذي لشركة UnitedHealthcare بريان طومسون من الخلف في وسط مانهاتن ويطلق النار عدة مرات قبل أن يفر من مكان الحادث. اعتقلت الشرطة مانجيوني بعد خمسة أيام في ولاية بنسلفانيا.",
+    "body": "في 4 ديسمبر 2024، أظهرت لقطات المراقبة مسلحًا ملثمًا يقترب من الرئيس التنفيذي لشركة UnitedHealthcare بريان طومسون من الخلف في وسط مانهاتن ويطلق النار عدة مرات قبل أن يفر من مكان الحادث. اعتقلت الشرطة مانجيوني بعد خمسة أيام في ولاية بنسلفانيا."
    }
   }
  },
@@ -5768,11 +5757,11 @@
    "ts": 1797688495000,
    "cat": "سياسة",
    "country": "فرنسا",
-   "score": 60.65070855555555,
+   "score": 60.46694438888889,
    "verifiedBy": [
     "فرانس 24 عربي"
    ],
-   "verifiedAt": 1797697256821,
+   "verifiedAt": 1797697556284,
    "matches": 3,
    "world": true,
    "realImg": "",
@@ -5847,11 +5836,11 @@
    "ts": 1797689010000,
    "cat": "صحة",
    "country": "",
-   "score": 56.965430777777776,
+   "score": 56.78166661111111,
    "verifiedBy": [
     "France 24 English"
    ],
-   "verifiedAt": 1797697256822,
+   "verifiedAt": 1797697556284,
    "matches": 1,
    "world": false,
    "realImg": "",
@@ -5962,11 +5951,11 @@
    "ts": 1797689615000,
    "cat": "سياسة",
    "country": "فرنسا",
-   "score": 64.33515299999999,
+   "score": 64.15138883333333,
    "verifiedBy": [
     "NYT World"
    ],
-   "verifiedAt": 1797697256821,
+   "verifiedAt": 1797697556284,
    "matches": 1,
    "world": true,
    "realImg": "",
@@ -6077,12 +6066,12 @@
    "ts": 1797689580000,
    "cat": "سياسة",
    "country": "روسيا",
-   "score": 61.31376411111111,
+   "score": 61.12999994444444,
    "verifiedBy": [
     "القدس العربي دولي",
     "سكاي نيوز عربية"
    ],
-   "verifiedAt": 1797697256821,
+   "verifiedAt": 1797697556284,
    "matches": 2,
    "world": true,
    "realImg": "https://cdn.alquds.com/uploads/e176f572422f4c7ad50805d96da33609.jpg",
@@ -6350,11 +6339,11 @@
    "ts": 1797678074000,
    "cat": "تكنولوجيا",
    "country": "",
-   "score": 49.282319666666666,
+   "score": 49.0985555,
    "verifiedBy": [
     "الجزيرة نت"
    ],
-   "verifiedAt": 1797697256822,
+   "verifiedAt": 1797697556285,
    "matches": 1,
    "world": false,
    "realImg": "https://www.aljazeera.net/wp-content/uploads/2026/12/slym-albabanyt-1-1797668497.jpg?resize=1800%2C1200&amp;quality=80",
@@ -6388,11 +6377,11 @@
    "ts": 1797690032000,
    "cat": "اقتصاد",
    "country": "أمريكا",
-   "score": 63.589986333333336,
+   "score": 63.406222166666666,
    "verifiedBy": [
     "France 24 English"
    ],
-   "verifiedAt": 1797697256821,
+   "verifiedAt": 1797697556284,
    "matches": 1,
    "world": true,
    "realImg": "",
@@ -6465,11 +6454,11 @@
    "ts": 1797691273000,
    "cat": "عالمي",
    "country": "",
-   "score": 76.34837522222222,
+   "score": 76.16461105555555,
    "verifiedBy": [
     "سكاي نيوز عربية"
    ],
-   "verifiedAt": 1797697256821,
+   "verifiedAt": 1797697556284,
    "matches": 1,
    "world": false,
    "realImg": "https://www.skynewsarabia.com/images/v1/2026/12/19/1912358/1200/630/1-1912358.jpg",
@@ -6503,13 +6492,14 @@
    "ts": 1797691820000,
    "cat": "سياسة",
    "country": "الهند",
-   "score": 82.682653,
+   "score": 82.49888883333333,
    "verifiedBy": [
     "Egyptian Gazette",
-    "Gulf News"
+    "Gulf News",
+    "Euronews"
    ],
-   "verifiedAt": 1797697256821,
-   "matches": 2,
+   "verifiedAt": 1797697556284,
+   "matches": 3,
    "world": true,
    "realImg": "https://egyptian-gazette.com/wp-content/uploads/2026/12/rfff.webp",
    "realVideo": "",
@@ -6620,12 +6610,12 @@
    "ts": 1797687060000,
    "cat": "سياسة",
    "country": "فرنسا",
-   "score": 81.77376411111112,
+   "score": 81.58999994444444,
    "verifiedBy": [
     "Egypt Independent",
     "France 24 English"
    ],
-   "verifiedAt": 1797697256821,
+   "verifiedAt": 1797697556284,
    "matches": 2,
    "world": true,
    "realImg": "https://amayei.nyc3.digitaloceanspaces.com/2026/12/2026-12-18t125353z-1939288043-rc2capavs5qh-rtrmadp-3-france-protest_jpg.jpg",
@@ -6737,11 +6727,11 @@
    "ts": 1797690774000,
    "cat": "سياسة",
    "country": "فرنسا",
-   "score": 62.04343077777778,
+   "score": 61.85966661111111,
    "verifiedBy": [
     "فرانس 24 عربي"
    ],
-   "verifiedAt": 1797697256821,
+   "verifiedAt": 1797697556284,
    "matches": 1,
    "world": true,
    "realImg": "",
@@ -6778,11 +6768,11 @@
    "ts": 1797678596000,
    "cat": "تكنولوجيا",
    "country": "",
-   "score": 49.60131966666667,
+   "score": 49.4175555,
    "verifiedBy": [
     "الجزيرة نت"
    ],
-   "verifiedAt": 1797697256822,
+   "verifiedAt": 1797697556285,
    "matches": 1,
    "world": false,
    "realImg": "https://www.aljazeera.net/wp-content/uploads/2026/12/syshsysh-1797674546.jpeg?resize=1920%2C1281&amp;quality=80",
@@ -6854,14 +6844,14 @@
    "ts": 1797697225000,
    "cat": "عالمي",
    "country": "روسيا",
-   "score": 63.985708555555554,
+   "score": 63.80194438888889,
    "verifiedBy": [
     "BBC World"
    ],
-   "verifiedAt": 1797697256821,
+   "verifiedAt": 1797697556284,
    "matches": 1,
    "world": true,
-   "realImg": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/8a30/live/55e22230-fbbd-11f1-b462-6bbda1ac84cb.jpg",
+   "realImg": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/0da7/live/b6d4dbf0-fbbd-11f1-9370-d5018922a27d.jpg",
    "realVideo": "",
    "hasRealMedia": true,
    "imgLicensed": false,
@@ -6869,13 +6859,13 @@
    "numbersRemoved": [],
    "en": {
     "title": "Romania accuses Russia of attacking three cargo ships in Nato country's waters",
-    "summary": "Russia is to blame for Friday's drone attacks on three cargo ships off the coast of Romania, the Nato country's president has said as concern grows across Europe over Russian hybrid attacks against countries backing Ukraine.",
-    "body": "Russia is to blame for Friday's drone attacks on three cargo ships off the coast of Romania, the Nato country's president has said as concern grows across Europe over Russian hybrid attacks against countries backing Ukraine.\nIn a statement, President Nicușor Dan said that, based on their flight paths, there \"is no doubt\" that the drones responsible were launched from Crimea, the Ukrainian peninsula Russia occupied in 2014.\nRussia - which launched a full-scale invasion of its neighbour in February 2022 - has denied targeting merchant shipping in the area.\nRomanian officials said Friday's attack on the cargo ships in the western Black Sea, close to the border with Ukraine, came in three waves - one in the morning and two more in the afternoon.\nAccording to reports, the Turkish captain of one of the ships is still missing at sea. The first engineer reported seeing him jump overboard, to escape a blaze.\nEighteen cargo ships have been struck in the past 10 weeks along the shipping route off the coasts of Romania and Bulgaria, both Nato member countries. The route is an important lifeline for Ukraine grain and other exports.\n\"All these incidents come within the context of Russia's war of aggression against Ukraine,\" Dan said.\n\"We cannot fail to observe and condemn the fact that the frequency of these events has been increasing significantly since the summer of this year,\" he added.\nThe Romanian secret service also said that this week alone they had foiled several Kremlin plots against weapons factories and military airbases.\nDan said Romania was in \"permanent contact\" with Nato at both political and military levels as it confronts these attacks in its waters.\nUkraine has repeatedly accused Moscow of attacking cargo ships in the region, while Russia has said it is targeting vessels delivering weapons and dual-use cargo to Ukrainian ports.\nEU president António Costa strongly condemned what he called \"Russian drone attacks targeting commercial vessels in Romania's territorial waters\".\nPosting on X, Costa said \"these reckless actions pose a serious threat to maritime security and freedom\".\nHe stressed that EU leaders had \"made clear that Russia must agree to safe passage for civilian vessels in the Black Sea\".\nOn Friday, foreign ministers from eight countries - including the UK, France and Germany - called for an immediate ceasefire against marine traffic in the Black Sea carrying grain exports and agreed to co-ordinate closely to ensure \"that vital agricultural products reach global markets\".\nThe Kremlin has previously rejected calls by European nations and the US for a naval ceasefire in the region, also blaming Ukraine for attacking Russian merchant ships there."
+    "summary": "Russia is to blame for Friday's drone attacks on three cargo ships off the coast of Romania, the Nato country's president has said amid growing concern across Europe over Russian attacks against countries backing Ukraine.",
+    "body": "Russia is to blame for Friday's drone attacks on three cargo ships off the coast of Romania, the Nato country's president has said amid growing concern across Europe over Russian attacks against countries backing Ukraine.\nIn a statement on Saturday, President Nicușor Dan said that, based on their flight paths, there \"is no doubt\" that the drones responsible were launched from Crimea, the Ukrainian peninsula Russia occupied in 2014.\nRussia - which launched a full-scale invasion of its neighbour in February 2022 - has denied targeting merchant shipping in the area.\nRomanian officials said Friday's attack on the cargo ships in the western Black Sea, close to the border with Ukraine, came in three waves - one in the morning and two more in the afternoon.\nAccording to reports, the Turkish captain of one of the ships is still missing at sea. The first engineer reported seeing him jump overboard, to escape a blaze.\nThe Black Sea is now the deadliest shipping route in the world, outstripping the risks seafarers face in the Strait of Hormuz, according to the Financial Times , external . The route is an important lifeline for Ukraine grain and other exports.\nDozens of sailors have been killed in the Black Sea and Sea of Azov this year , external , compared to 24 confirmed fatalities in the Strait, a report from the International Maritime Organization said in September.\nEighteen cargo ships have been struck in the past 10 weeks along the shipping route off the coasts of Romania and Bulgaria, both Nato member countries.\n\"All these incidents come within the context of Russia's war of aggression against Ukraine,\" Dan said.\n\"We cannot fail to observe and condemn the fact that the frequency of these events has been increasing significantly since the summer of this year,\" he added.\nLater on Saturday, a Romanian F-16 warplane shot down a drone in the country's airspace over the Black Sea, the defence ministry said. Romania, which shares a 614-km (381-mile) land border with Ukraine, began shooting down drones that entered its territory earlier this year.\nThe Romanian secret service also said that this week alone they had foiled several Kremlin plots against weapons factories and military airbases.\nDan said Romania was in \"permanent contact\" with Nato at both political and military levels as it confronts these attacks in its waters.\nUkraine has repeatedly accused Moscow of attacking cargo ships in the region, while Russia has said it is targeting vessels delivering weapons and dual-use cargo to Ukrainian ports.\nRussia has been accused of being behind a recent increase in sabotage attempts and cyber-attacks against defence-related and infrastructure facilities across Europe.\nIn September, a man appeared in court accused of planning to \"torch\" UK drone factories on behalf of Russia's intelligence services in an alleged sabotage plot.\nGermany blamed Russia for a drone attack at Leipzig's airport in August, and Estonia has also accused Moscow of being behind an attempted arson attack at a drone factory in November.\nEarlier this month UK Prime Minister Andy Burnham said it was \"almost certain\" that Russia had been behind a cyber-attack on Britain's energy sector in June.\nBritain has since sanctioned what is known as Centre 16, a Russian intelligence (FSB) unit which it believes was behind the attack.\nThe same FSB unit is believed by the UK and EU to have been behind an offensive cyber-operation against Poland's energy grid in December 2025.\nHad that attack been successful, it could have left some 500,000 Poles without electricity in the middle of winter, according to the UK government.\nHybrid warfare or hybrid attacks are loose terms which tend to describe non-military methods, for example cyberattacks, sabotage or misinformation, designed to exert pressure and destabilise an adversary.\nThese are quite often employed using proxies, but Russia always denies involvement in such attacks despite growing evidence to the contrary.\nEU president António Costa"
    },
    "ar": {
     "title": "تتهم رومانيا روسيا بمهاجمة ثلاث سفن شحن في مياه دولة الناتو",
-    "summary": "قال رئيس حلف شمال الأطلسي إن روسيا هي المسؤولة عن هجمات الطائرات بدون طيار التي وقعت يوم الجمعة على ثلاث سفن شحن قبالة سواحل رومانيا، مع تزايد القلق في جميع أنحاء أوروبا بشأن الهجمات الهجين الروسية ضد الدول التي تدعم أوكرانيا. وقال الرئيس ن",
-    "body": "قال رئيس حلف شمال الأطلسي إن روسيا هي المسؤولة عن هجمات الطائرات بدون طيار التي وقعت يوم الجمعة على ثلاث سفن شحن قبالة سواحل رومانيا، مع تزايد القلق في جميع أنحاء أوروبا بشأن الهجمات الهجين الروسية ضد الدول التي تدعم أوكرانيا. وقال الرئيس نيكور دان في بيان إنه بناءً على مسارات رحلاتها، \"ليس هناك شك\" في أن الطائرات بدون طيار المسؤولة انطلقت من شبه جزيرة القرم، شبه الجزيرة الأوكرانية التي احتلتها روسيا في عام 2014. ونفت روسيا - التي شنت غزوًا واسع النطاق لجارتها في فبراير 2022 - استهداف السفن التجارية في المنطقة. وقال مسؤولون رومانيون إن الهجوم الذي وقع يوم الجمعة على سفن الشحن في غرب البحر الأسود، بالقرب من الحدود مع أوكرانيا، جاء على ثلاث موجات - واحدة في الصباح واثنتان أخريان بعد الظهر. وبحسب التقارير، فإن القبطان التركي لإحدى السفن لا يزال مفقوداً في البحر. أفاد المهندس الأول أنه رآه يقفز من على متن السفينة هرباً من الحريق. وقد تعرضت 18 سفينة شحن للقصف في الأسابيع العشرة الماضية على طول طريق الشحن قبالة سواحل رومانيا وبلغاريا، وكلاهما عضوان في حلف شمال الأطلسي. ويعد هذا الطريق شريان حياة مهم لصادرات الحبوب الأوكرانية وغيرها من الصادرات. وقال دان: \"كل هذه الأحداث تأتي في سياق الحرب العدوانية الروسية على أوكرانيا\". وأضاف: \"لا يسعنا إلا أن نلاحظ وندين حقيقة أن وتيرة هذه الأحداث تتزايد بشكل ملحوظ منذ صيف هذا العام\". وقالت المخابرات الرومانية أيضًا إنها أحبطت هذا الأسبوع وحده العديد من مؤامرات الكرملين ضد مصانع الأسلحة والقواعد الجوية العسكرية. وقال دان إن رومانيا على \"اتصال دائم\" مع حلف شمال الأطلسي على المستويين السياسي والعسكري في إطار مواجهتها لهذه الهجمات في مياهها. واتهمت أوكرانيا موسكو مرارا بمهاجمة سفن الشحن في المنطقة، بينما قالت روسيا إنها تستهدف السفن التي تنقل الأسلحة والبضائع ذات الاستخدام المزدوج إلى الموانئ الأوكرانية. وأدان رئيس الاتحاد الأوروبي أنطونيو كوستا بشدة ما أسماه \"هجمات الطائرات الروسية بدون طيار التي تستهدف السفن التجارية في المياه الإقليمية لرومانيا\". وقال كوستا في تعليق له على موقع إكس إن \"هذه التصرفات المتهورة تشكل تهديدا خطيرا للأمن البحري والحرية\". وأكد أن زعماء الاتحاد الأوروبي \"أوضحوا أن روسيا يجب أن توافق على توفير ممر آمن للسفن المدنية في البحر الأسود\". ودعا وزراء خارجية ثماني دول، بما في ذلك المملكة المتحدة وفرنسا وألمانيا، يوم الجمعة، إلى وقف فوري لإطلاق النار ضد حركة المرور البحرية في البحر الأسود التي تحمل صادرات الحبوب، واتفقوا على التنسيق الوثيق لضمان \"وصول المنتجات الزراعية الحيوية إلى الأسواق العالمية\". ورفض الكرملين في السابق دعوات الدول الأوروبية والولايات المتحدة لوقف إطلاق النار البحري في المنطقة، وألقى باللوم أيضًا على أوكرانيا في مهاجمة السفن التجارية الروسية هناك."
+    "summary": "قال رئيس حلف شمال الأطلسي إن روسيا هي المسؤولة عن هجمات الطائرات بدون طيار التي وقعت يوم الجمعة على ثلاث سفن شحن قبالة سواحل رومانيا، وسط قلق متزايد في جميع أنحاء أوروبا بشأن الهجمات الروسية ضد الدول التي تدعم أوكرانيا. وقال الرئيس نيكور دا",
+    "body": "قال رئيس حلف شمال الأطلسي إن روسيا هي المسؤولة عن هجمات الطائرات بدون طيار التي وقعت يوم الجمعة على ثلاث سفن شحن قبالة سواحل رومانيا، وسط قلق متزايد في جميع أنحاء أوروبا بشأن الهجمات الروسية ضد الدول التي تدعم أوكرانيا. وقال الرئيس نيكور دان، في بيان يوم السبت، إنه بناءً على مسارات رحلاتها، \"ليس هناك شك\" في أن الطائرات بدون طيار المسؤولة انطلقت من شبه جزيرة القرم، شبه الجزيرة الأوكرانية التي احتلتها روسيا في عام 2014. ونفت روسيا - التي شنت غزوًا واسع النطاق لجارتها في فبراير 2022 - استهداف السفن التجارية في المنطقة. وقال مسؤولون رومانيون إن الهجوم الذي وقع يوم الجمعة على سفن الشحن في غرب البحر الأسود، بالقرب من الحدود مع أوكرانيا، جاء على ثلاث موجات - واحدة في الصباح واثنتان أخريان بعد الظهر. وبحسب التقارير، فإن القبطان التركي لإحدى السفن لا يزال مفقوداً في البحر. أفاد المهندس الأول أنه رآه يقفز من على متن السفينة هرباً من الحريق. يعد البحر الأسود الآن طريق الشحن الأكثر فتكًا في العالم، وهو ما يفوق المخاطر التي يواجهها البحارة في مضيق هرمز، وفقًا لصحيفة فايننشال تايمز الخارجية. ويعد هذا الطريق شريان حياة مهم لصادرات الحبوب الأوكرانية وغيرها من الصادرات. وقال تقرير صادر عن المنظمة البحرية الدولية في سبتمبر إن عشرات البحارة قتلوا في البحر الأسود وبحر آزوف هذا العام، مقارنة بـ 24 حالة وفاة مؤكدة في المضيق. وقد تعرضت 18 سفينة شحن للقصف في الأسابيع العشرة الماضية على طول طريق الشحن قبالة سواحل رومانيا وبلغاريا، وكلاهما عضوان في حلف شمال الأطلسي. وقال دان: \"كل هذه الأحداث تأتي في سياق الحرب العدوانية الروسية على أوكرانيا\". وأضاف: \"لا يسعنا إلا أن نلاحظ وندين حقيقة أن وتيرة هذه الأحداث تتزايد بشكل ملحوظ منذ صيف هذا العام\". وقالت وزارة الدفاع إن طائرة حربية رومانية من طراز إف-16 أسقطت في وقت لاحق من يوم السبت طائرة بدون طيار في المجال الجوي للبلاد فوق البحر الأسود. وبدأت رومانيا، التي تشترك في حدود برية طولها 614 كيلومترا (381 ميلا) مع أوكرانيا، في إسقاط طائرات بدون طيار دخلت أراضيها في وقت سابق من هذا العام. وقالت المخابرات الرومانية أيضًا إنها أحبطت هذا الأسبوع وحده العديد من مؤامرات الكرملين ضد مصانع الأسلحة والقواعد الجوية العسكرية. وقال دان إن رومانيا على \"اتصال دائم\" مع حلف شمال الأطلسي على المستويين السياسي والعسكري في إطار مواجهتها لهذه الهجمات في مياهها. واتهمت أوكرانيا موسكو مرارا بمهاجمة سفن الشحن في المنطقة، بينما قالت روسيا إنها تستهدف السفن التي تنقل الأسلحة والبضائع ذات الاستخدام المزدوج إلى الموانئ الأوكرانية. اتُهمت روسيا بالوقوف وراء الزيادة الأخيرة في محاولات التخريب والهجمات الإلكترونية ضد المنشآت المتعلقة بالدفاع والبنية التحتية في جميع أنحاء أوروبا. وفي سبتمبر/أيلول، مثل رجل أمام المحكمة متهماً بالتخطيط \"لإشعال النار\" في مصانع الطائرات بدون طيار في المملكة المتحدة نيابة عن أجهزة المخابرات الروسية في مؤامرة تخريبية مزعومة. وألقت ألمانيا باللوم على روسيا في هجوم بطائرات بدون طيار على مطار لايبزيغ في أغسطس، كما اتهمت إستونيا موسكو بالوقوف وراء محاولة إشعال حريق متعمد في مصنع للطائرات بدون طيار في نوفمبر. وفي وقت سابق من هذا الشهر، قال رئيس الوزراء البريطاني آندي بورنهام إنه \"من شبه المؤكد\" أن روسيا كانت وراء هجوم إلكتروني على قطاع الطاقة البريطاني في يونيو/حزيران. وفرضت بريطانيا منذ ذلك الحين عقوبات على ما يعرف بالمركز 16، وهو وحدة استخبارات روسية تعتقد أنها كانت وراء الهجوم. وتعتقد المملكة المتحدة والاتحاد الأوروبي أن نفس وحدة FSB كانت وراء عملية إلكترونية هجومية ضد شبكة الطاقة البولندية في ديسمبر 2025. ولو نجح هذا الهجوم، لكان قد ترك حوالي 500 ألف بولندي بدون كهرباء في منتصف الشتاء، وفقًا لحكومة المملكة المتحدة. الحرب الهجينة أو الهجمات الهجينة هي مصطلحات فضفاضة تميل إلى وصف الأساليب غير العسكرية، على سبيل المثال الهجمات الإلكترونية أو التخريب أو التضليل، المصممة لممارسة الضغط وزعزعة استقرار الخصم. وغالبًا ما يتم استخدام هذه الهجمات باستخدام وكلاء، لكن روسيا تنفي دائمًا تورطها في مثل هذه الهجمات على الرغم من تزايد الأدلة التي تشير إلى عكس ذلك. رئيس الاتحاد الأوروبي أنطونيو كوستا"
    }
   }
  },
@@ -6892,12 +6882,12 @@
    "ts": 1797692490000,
    "cat": "عربي",
    "country": "إسرائيل",
-   "score": 60.09209744444444,
+   "score": 59.90833327777778,
    "verifiedBy": [
     "BBC عربي",
     "سكاي نيوز عربية"
    ],
-   "verifiedAt": 1797697256821,
+   "verifiedAt": 1797697556284,
    "matches": 2,
    "world": true,
    "realImg": "https://ichef.bbci.co.uk/news/1200/branded_arabic/9d5e/live/15705780-fb77-11f1-8802-ffc1af17f91c.jpg",
@@ -7007,11 +6997,11 @@
    "ts": 1797693118000,
    "cat": "اقتصاد",
    "country": "إسرائيل",
-   "score": 67.47587522222221,
+   "score": 67.29211105555555,
    "verifiedBy": [
     "Al Jazeera English"
    ],
-   "verifiedAt": 1797697256821,
+   "verifiedAt": 1797697556284,
    "matches": 2,
    "world": true,
    "realImg": "https://www.aljazeera.com/wp-content/uploads/2026/12/wide-1797693059.jpg?resize=1920%2C1080&amp;quality=80",
@@ -7083,12 +7073,12 @@
    "ts": 1797693637000,
    "cat": "عربي",
    "country": "إيطاليا",
-   "score": 59.79304188888889,
+   "score": 59.609277722222224,
    "verifiedBy": [
     "سكاي نيوز عربية",
     "الشرق الأوسط"
    ],
-   "verifiedAt": 1797697256822,
+   "verifiedAt": 1797697556284,
    "matches": 3,
    "world": true,
    "realImg": "https://www.skynewsarabia.com/images/v2/2026/12/19/1912364/1200/630/1-1912364.jpg",
@@ -7163,11 +7153,11 @@
    "ts": 1797694219000,
    "cat": "فن",
    "country": "",
-   "score": 56.14870855555556,
+   "score": 55.96494438888889,
    "verifiedBy": [
     "الشرق الأوسط"
    ],
-   "verifiedAt": 1797697256822,
+   "verifiedAt": 1797697556284,
    "matches": 1,
    "world": false,
    "realImg": "https://static.srpcdigital.com/styles/1200x600/public/2026-12/1918203.jpeg.webp?VersionId=FkIImFPNxAgDsKt5P.xClYQi0EleUqIP",
@@ -7283,11 +7273,11 @@
    "ts": 1797694259000,
    "cat": "فن",
    "country": "",
-   "score": 56.173153,
+   "score": 55.98938883333334,
    "verifiedBy": [
     "الشرق الأوسط"
    ],
-   "verifiedAt": 1797697256822,
+   "verifiedAt": 1797697556284,
    "matches": 1,
    "world": false,
    "realImg": "https://static.srpcdigital.com/styles/1200x600/public/2026-12/1918076.jpeg.webp?VersionId=sBF5a90snq1x2Vz.7yXi8rzFHWRCgjex",
@@ -7323,11 +7313,11 @@
    "ts": 1797679426000,
    "cat": "اقتصاد",
    "country": "فرنسا",
-   "score": 57.20655516666667,
+   "score": 55.924777722222224,
    "verifiedBy": [
     "الجزيرة نت"
    ],
-   "verifiedAt": 1797695456602,
+   "verifiedAt": 1797697556284,
    "matches": 1,
    "world": true,
    "realImg": "https://www.aljazeera.net/wp-content/uploads/2026/12/reuters_6b15224c-1796547148.jpg?resize=1920%2C1440",
@@ -7364,11 +7354,11 @@
    "ts": 1797683046000,
    "cat": "عربي",
    "country": "",
-   "score": 70.32076411111112,
+   "score": 70.13699994444444,
    "verifiedBy": [
     "الجزيرة نت"
    ],
-   "verifiedAt": 1797697256821,
+   "verifiedAt": 1797697556284,
    "matches": 1,
    "world": false,
    "realImg": "https://www.aljazeera.net/wp-content/uploads/2026/12/d8d8-1797236410.jpg?resize=1920%2C1080&amp;quality=80",
@@ -7402,11 +7392,11 @@
    "ts": 1797694626000,
    "cat": "عالمي",
    "country": "بريطانيا",
-   "score": 61.39743077777778,
+   "score": 61.21366661111111,
    "verifiedBy": [
     "NYT World"
    ],
-   "verifiedAt": 1797697256821,
+   "verifiedAt": 1797697556284,
    "matches": 1,
    "world": true,
    "realImg": "",
@@ -7479,11 +7469,11 @@
    "ts": 1797694849000,
    "cat": "فن",
    "country": "",
-   "score": 56.533708555555556,
+   "score": 56.349944388888886,
    "verifiedBy": [
     "الشرق الأوسط"
    ],
-   "verifiedAt": 1797697256822,
+   "verifiedAt": 1797697556284,
    "matches": 1,
    "world": false,
    "realImg": "https://static.srpcdigital.com/styles/1200x600/public/2026-12/1918279.jpeg.webp?VersionId=M2b8.bbb2VatIvU1kRuDbs8A2e5jbX3V",
@@ -7517,13 +7507,14 @@
    "ts": 1797693570000,
    "cat": "سياسة",
    "country": "إسرائيل",
-   "score": 86.47424072222222,
+   "score": 85.56833327777778,
    "verifiedBy": [
     "Egypt Independent",
+    "Egyptian Gazette",
     "Al Jazeera English"
    ],
-   "verifiedAt": 1797696073476,
-   "matches": 3,
+   "verifiedAt": 1797697556283,
+   "matches": 4,
    "world": true,
    "realImg": "https://amayei.nyc3.digitaloceanspaces.com/2026/12/2026-12-19t121718z-1040867532-rc20bpahkhmu-rtrmadp-3-syria-security-israel-un-nepal_jpg.jpg",
    "realVideo": "",
@@ -7556,12 +7547,12 @@
    "ts": 1797695097000,
    "cat": "عالمي",
    "country": "اليمن",
-   "score": 61.68526411111111,
+   "score": 61.50149994444445,
    "verifiedBy": [
     "BBC عربي",
     "القدس العربي"
    ],
-   "verifiedAt": 1797697256821,
+   "verifiedAt": 1797697556284,
    "matches": 2,
    "world": true,
    "realImg": "https://ichef.bbci.co.uk/news/1200/branded_arabic/2d86/live/1c4df640-fbc0-11f1-9370-d5018922a27d.jpg",
@@ -7678,11 +7669,11 @@
    "ts": 1797690725000,
    "cat": "سياسة",
    "country": "السعودية",
-   "score": 79.01348633333333,
+   "score": 78.82972216666667,
    "verifiedBy": [
     "الأناضول"
    ],
-   "verifiedAt": 1797697256821,
+   "verifiedAt": 1797697556284,
    "matches": 1,
    "world": true,
    "realImg": "https://web-cdnprod.aa.com.tr/uploads/Contents/2026/12/19/thumbs_b_c_981c4c731ec0d7bccb53796713ed587c.jpg",
@@ -7716,12 +7707,12 @@
    "ts": 1797696060000,
    "cat": "سياسة",
    "country": "فرنسا",
-   "score": 65.27376411111112,
+   "score": 65.08999994444444,
    "verifiedBy": [
     "القدس العربي",
     "فرانس 24 عربي"
    ],
-   "verifiedAt": 1797697256821,
+   "verifiedAt": 1797697556284,
    "matches": 3,
    "world": true,
    "realImg": "https://www.alquds.co.uk/wp-content/uploads/2026/12/1-88.jpg",
@@ -7777,6 +7768,82 @@
     "title": "“Much better off.” Mike Waltz talks about the fate of the Cubans if America intervenes militarily",
     "summary": "Cubans \"would be much better off\" if the United States took military action in their country, incoming White House Press Secretary Mike Waltz said in an episode of a podcast scheduled to air Monday.",
     "body": "(CNN) - Cubans \"would be much better off\" if the United States took military action in their country, incoming White House Press Secretary Mike Waltz said in an episode of a podcast scheduled to air Monday. Waltz, who will leave his position as US ambassador to the United Nations to take over as White House spokesman on January 1, explained on the School of War podcast that the decision to take any action in Cuba “ultimately” rests with US President Donald Trump. He later added: “If the president decides to do this, the Cuban people,” like Venezuelans after the arrest of Nicolas Maduro earlier this year, “will be much better off.” Waltz noted that the US administration, in the meantime, “will continue to exert economic and diplomatic pressure, pushing the regime in the right direction that the Cuban people so desperately yearn for.” In this context, US Secretary of State Marco Rubio announced on Friday the imposition of sanctions on 5 people and 11 entities linked to Cuba. Waltz's statements come after CNN, citing three current US officials and a former official, all familiar with the discussions, revealed on Thursday that high-level military planning is underway to carry out a possible US operation in Cuba, while the objectives and timing of the operation remain unclear. On December 4, Trump announced the selection of Mike Waltz to take over the position of White House spokesman, which has remained vacant since the dismissal of Katie Zakaria in mid-October, about a week after she assumed the position to succeed Carolyn Levitt."
+   }
+  }
+ },
+ {
+  "id": "f3310ff69d",
+  "title": "أعلنت أوكرانيا أنها حددت هوية المشتبه به في تفجير سيارة مفخخة في كييف أسفرت عن مقتل جنرال كبير",
+  "label": "عالمي، أوكرانيا",
+  "cat": "عالمي",
+  "ts": 1797695999000,
+  "s": {
+   "link": "https://www.bbc.co.uk/news/articles/cm62p2r1109wo?at_medium=RSS&at_campaign=rss",
+   "src": "BBC World",
+   "lang": "en",
+   "ts": 1797695999000,
+   "cat": "عالمي",
+   "country": "أوكرانيا",
+   "score": 63.05272216666667,
+   "verifiedBy": [
+    "BBC World"
+   ],
+   "verifiedAt": 1797697556284,
+   "matches": 1,
+   "world": true,
+   "realImg": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/0990/live/75b8f320-fbba-11f1-8aa7-cd9aa2e3332e.jpg",
+   "realVideo": "",
+   "hasRealMedia": true,
+   "imgLicensed": false,
+   "singleSource": true,
+   "numbersRemoved": [],
+   "en": {
+    "title": "Ukraine says it has identified suspect in Kyiv car bomb that killed senior general",
+    "summary": "Ukraine says it has identified the suspect of a car bomb which killed a top general in the capital Kyiv last week.",
+    "body": "Ukraine says it has identified the suspect of a car bomb which killed a top general in the capital Kyiv last week.\nUkraine's security service SBU said he was a 66-year-old \"native of Russia\", who had taken the car to Kyiv before the attack and fled the country before the blast.\nThe attack, which killed two other senior military officials as well as the car's driver, was part of a Russian \"trap\", the SBU said.\n\"Since the perpetrator is hiding abroad, measures are under way to bring him to justice,\" the SBU said on Telegram. It has not released the man's name. Russia has not yet responded.\nAfter the car bomb on 11 December , the Ukrainian president said the suspect was a \"retired\" military officer with \"no connection to the war, but numerous ties to Russia\".\nBy the time of the attack, the man had already left Ukraine - first to Poland and then to Belarus, Volodymyr Zelensky said on Telegram at the time.\nBrig Gen Serhiy Sirchenko, Lt Col Bogdan Kalyniuk and Maj Viktor Romaniuk were the three military figures killed in the attack.\nThe Ukrainian security service is carrying out the investigation alongside the police and city prosecutors.\nThe suspect was a native of the Tomsk region of Russia, \"who resided in Myrnohrad, Donetsk region, and worked for Russian intelligence agencies\", the SBU said, without giving other details. Ukrainian media say he has Russian and Ukrainian citizenship.\nThe secret service said Moscow had created an elaborate trap comprising of personal invitations to a \"fictitious international forum dedicated to the defence industry\".\nThe senior servicemen were lured into the rigged car under the guise of being transferred to the event venue.\nThe vehicle had been fitted with an audio monitoring device and a GSM module so that Russian intelligence could track and detonate it remotely.\nEarlier this month, Ukrainian and Polish authorities said they had uncovered a sabotage network preparing a series of attacks against Ukrainian military personnel in Ukraine and the rest of Europe.\nIn Russia, several high-ranking military figures have been targeted in the past few years, although Ukraine's security services rarely admit involvement in attacks."
+   },
+   "ar": {
+    "title": "أعلنت أوكرانيا أنها حددت هوية المشتبه به في تفجير سيارة مفخخة في كييف أسفرت عن مقتل جنرال كبير",
+    "summary": "أعلنت أوكرانيا أنها حددت هوية المشتبه به في تفجير سيارة ملغومة أدى إلى مقتل جنرال كبير في العاصمة كييف الأسبوع الماضي. وقال جهاز الأمن الأوكراني (SBU) إن الرجل \"روسي الجنسية\" يبلغ من العمر 66 عامًا، وقد استقل السيارة إلى كييف قبل الهجوم وهر",
+    "body": "أعلنت أوكرانيا أنها حددت هوية المشتبه به في تفجير سيارة ملغومة أدى إلى مقتل جنرال كبير في العاصمة كييف الأسبوع الماضي. وقال جهاز الأمن الأوكراني (SBU) إن الرجل \"روسي الجنسية\" يبلغ من العمر 66 عامًا، وقد استقل السيارة إلى كييف قبل الهجوم وهرب من البلاد قبل الانفجار. وقال جهاز الأمن الأوكراني إن الهجوم، الذي أدى إلى مقتل اثنين آخرين من كبار المسؤولين العسكريين بالإضافة إلى سائق السيارة، كان جزءا من \"فخ\" روسي. وقال جهاز الأمن الأوكراني عبر تطبيق تيليغرام: \"بما أن مرتكب الجريمة يختبئ في الخارج، يجري اتخاذ الإجراءات لتقديمه إلى العدالة\". ولم يتم الكشف عن اسم الرجل. ولم ترد روسيا بعد. بعد انفجار السيارة المفخخة في 11 ديسمبر/كانون الأول، قال الرئيس الأوكراني إن المشتبه به ضابط عسكري \"متقاعد\" وليس له \"صلة بالحرب، ولكن له علاقات عديدة بروسيا\". وبحلول وقت الهجوم، كان الرجل قد غادر أوكرانيا بالفعل، أولاً إلى بولندا ثم إلى بيلاروسيا، حسبما قال فولوديمير زيلينسكي على تطبيق تيليجرام في ذلك الوقت. وكان العميد سيرهي سيرشينكو، واللفتنانت كولونيل بوجدان كالينيوك، والرائد فيكتور رومانيوك، هم الشخصيات العسكرية الثلاثة التي قُتلت في الهجوم. ويجري جهاز الأمن الأوكراني التحقيق جنبًا إلى جنب مع الشرطة والمدعين العامين في المدينة. وقال جهاز الأمن الأوكراني إن المشتبه به من مواليد منطقة تومسك في روسيا، \"وكان يقيم في ميرنوهراد بمنطقة دونيتسك، ويعمل لصالح وكالات الاستخبارات الروسية\"، دون تقديم تفاصيل أخرى. وتقول وسائل الإعلام الأوكرانية إنه يحمل الجنسيتين الروسية والأوكرانية. وقال جهاز المخابرات إن موسكو خلقت فخًا متقنًا يتكون من دعوات شخصية إلى \"منتدى دولي وهمي مخصص لصناعة الدفاع\". وتم استدراج كبار الجنود إلى السيارة المفخخة تحت ستار نقلهم إلى مكان الحدث. وكانت السيارة مزودة بجهاز مراقبة صوتي ووحدة GSM حتى تتمكن المخابرات الروسية من تعقبها وتفجيرها عن بعد. وفي وقت سابق من هذا الشهر، قالت السلطات الأوكرانية والبولندية إنها كشفت عن شبكة تخريبية تستعد لسلسلة من الهجمات ضد أفراد عسكريين أوكرانيين في أوكرانيا وبقية أوروبا. وفي روسيا، تم استهداف العديد من الشخصيات العسكرية رفيعة المستوى في السنوات القليلة الماضية، على الرغم من أن أجهزة الأمن الأوكرانية نادراً ما تعترف بالتورط في الهجمات."
+   }
+  }
+ },
+ {
+  "id": "9244da00b0",
+  "title": "اقتحام ملعب رادس يؤجل مواجهة الإفريقي ومولودية الجزائر",
+  "label": "رياضة، تونس",
+  "cat": "رياضة",
+  "ts": 1797697309000,
+  "s": {
+   "link": "https://www.skynewsarabia.com/sport/1912370-%D8%A7%D9%82%D8%AA%D8%AD%D8%A7%D9%85-%D9%85%D9%84%D8%B9%D8%A8-%D8%B1%D8%A7%D8%AF%D8%B3-%D9%8A%D8%A4%D8%AC%D9%84-%D9%85%D9%88%D8%A7%D8%AC%D9%87%D8%A9-%D8%A7%D9%84%D8%A5%D9%81%D8%B1%D9%8A%D9%82%D9%8A-%D9%88%D9%85%D9%88%D9%84%D9%88%D8%AF%D9%8A%D8%A9-%D8%A7%D9%84%D8%AC%D8%B2%D8%A7%D8%A6%D8%B1",
+   "src": "سكاي نيوز عربية",
+   "lang": "ar",
+   "ts": 1797697309000,
+   "cat": "رياضة",
+   "country": "تونس",
+   "score": 45.853277722222224,
+   "verifiedBy": [
+    "سكاي نيوز عربية"
+   ],
+   "verifiedAt": 1797697556285,
+   "matches": 1,
+   "world": true,
+   "realImg": "https://www.skynewsarabia.com/images/v1/2026/12/19/1912369/1200/630/1-1912369.jpeg",
+   "realVideo": "",
+   "hasRealMedia": true,
+   "imgLicensed": false,
+   "singleSource": true,
+   "numbersRemoved": [],
+   "ar": {
+    "title": "اقتحام ملعب رادس يؤجل مواجهة الإفريقي ومولودية الجزائر",
+    "summary": "أعلن الاتحاد الأفريقي لكرة القدم \"كاف\"، السبت، تأجيل انطلاق مباراة الإفريقي التونسي وضيفه مولودية الجزائر في دوري أبطال أفريقيا، لدواع أمنية، بعدما اقتحم آلاف المشجعين الجزائريين ملعب حمادي العقربي برادس، قبل ساعات من موعد اللقاء.",
+    "body": "أعلن الاتحاد الأفريقي لكرة القدم \"كاف\"، السبت، تأجيل انطلاق مباراة الإفريقي التونسي وضيفه مولودية الجزائر في دوري أبطال أفريقيا، لدواع أمنية، بعدما اقتحم آلاف المشجعين الجزائريين ملعب حمادي العقربي برادس، قبل ساعات من موعد اللقاء.\nوكان من المقرر أن تنطلق المباراة في الخامسة مساء بالتوقيت المحلي، ضمن الجولة الثالثة من منافسات المجموعة الثانية، قبل أن تثير الأحداث التي شهدها الملعب مخاوف بشأن سلامة الجماهير واللاعبين.\nوقال \" كاف \"، في بيان، إن قرار تأجيل انطلاق المباراة جاء \"لدواع تتعلق بالسلامة والأمن\"، مشددا على أن سلامة جميع الأطراف المعنية بكرة القدم تمثل أولوية قصوى لديه.\nوأظهرت مقاطع فيديو نشرتها وسائل إعلام تونسية دخول آلاف المشجعين الجزائريين إلى الملعب، قبل نحو 5 ساعات من موعد المباراة، دون الخضوع لإجراءات التفتيش أو إبراز تذاكر الدخول.\nواستقر نحو 8 آلاف مشجع جزائري في المدرجات الجنوبية، دون تدخل أمني في البداية، رغم أن الحصة المتفق عليها مع إدارة النادي تقتصر على 3 آلاف مشجع.\nودفعت السلطات التونسية لاحقا بتعزيزات أمنية كبيرة إلى داخل الملعب ومحيطه، في محاولة للسيطرة على الموقف.\nوقبل ساعتين من الموعد المحدد لانطلاق اللقاء، أرجأ المنظمون فتح أبواب الملعب، وطلبوا من لاعبي الفريقين البقاء في الفندق، فيما منعت جماهير الإفريقي من دخول المدرجات.\nوذكرت وسائل إعلام تونسية أن الأجهزة الأمنية طالبت جماهير مولودية الجزائر بمغادرة الملعب والخضوع لإجراءات التفتيش قبل السماح لها بالعودة، مع التمسك بالعدد المتفق عليه مسبقا.\nوتزامنت التطورات مع تقارير عن عقد اجتماع طارئ بين مسؤولي الاتحاد الأفريقي والجهات المعنية بالتنظيم لحسم مصير المباراة، وسط أنباء عن رفض الأجهزة الأمنية التونسية تحمل مسؤولية تأمين اللقاء في ظل دخول الجماهير دون تفتيش."
+   },
+   "en": {
+    "title": "The storming of Radès Stadium postpones the confrontation between Africain and Mouloudia Algiers",
+    "summary": "The Confederation of African Football (CAF) announced, on Saturday, the postponement of the start of the match between African Club of Tunisia and its guest Mouloudia Algiers in the African Champions League, for security reasons, after thousands of Algerian fans stormed the Hamadi Al-Aqrabi Stadium in Brades, hours before the match was scheduled to take place.",
+    "body": "The Confederation of African Football (CAF) announced, on Saturday, the postponement of the start of the match between African Club of Tunisia and its guest Mouloudia Algiers in the African Champions League, for security reasons, after thousands of Algerian fans stormed the Hamadi Al-Aqrabi Stadium in Brades, hours before the match was scheduled to take place. The match was scheduled to start at five in the evening local time, within the third round of the second group competitions, before the events that took place in the stadium raised concerns about the safety of the fans and players. CAF said in a statement that the decision to postpone the start of the match was made “for safety and security reasons,” stressing that the safety of all parties involved in football is its top priority. Video clips published by Tunisian media showed thousands of Algerian fans entering the stadium, about 5 hours before the match, without undergoing inspection procedures or presenting entry tickets. About 8,000 Algerian fans settled in the southern stands, without security intervention at first, even though the quota agreed upon with the club management was limited to 3,000 fans. The Tunisian authorities later sent large security reinforcements into the stadium and its surroundings, in an attempt to control the situation. Two hours before the scheduled start of the match, the organizers postponed opening the stadium doors, and asked the players of both teams to remain in the hotel, while African fans were prevented from entering the stands. Tunisian media reported that the security services asked Mouloudia Algiers fans to leave the stadium and undergo inspection procedures before allowing them to return, while adhering to the previously agreed-upon number. The developments coincided with reports of an emergency meeting between African Union officials and the parties concerned with the organization to resolve the fate of the match, amid reports that the Tunisian security services refused to bear responsibility for securing the match in light of the fans entering without inspection."
    }
   }
  }
