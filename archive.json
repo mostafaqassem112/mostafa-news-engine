@@ -1,83 +1,5 @@
 [
  {
-  "id": "cd95f5ac93",
-  "title": "اختبار مسار الأخبار اليدوية — هذا الخبر تجريبي وسيُحذف",
-  "label": "أخبار",
-  "cat": "أخبار",
-  "ts": 1797665160000,
-  "s": {
-   "link": "manual:test-manual-1",
-   "src": "الخبر دلوقتي",
-   "lang": "ar",
-   "ts": 1797665160000,
-   "cat": "أخبار",
-   "country": "",
-   "score": 999,
-   "manual": true,
-   "verifiedBy": [
-    "الخبر دلوقتي"
-   ],
-   "verifiedAt": 1797687890706,
-   "matches": 1,
-   "world": false,
-   "realImg": "",
-   "manualImage": "",
-   "realVideo": "",
-   "hasRealMedia": false,
-   "sourceName": "",
-   "sourceUrl": "",
-   "ar": {
-    "title": "اختبار مسار الأخبار اليدوية — هذا الخبر تجريبي وسيُحذف",
-    "summary": "خبر تجريبي قصير للتأكد من أن مسار الأخبار اليدوية يعمل من أوله لآخره: يظهر بكارت زي باقي الأخبار، وله صفحة بنفس الشكل، ولينك ثابت، ثم يُحذف بعد التحقق.",
-    "body": ""
-   },
-   "en": {
-    "title": "Manual news path test — temporary entry",
-    "summary": "A short test entry to verify the manual path end to end: card, story page and a stable link. Removed after verification.",
-    "body": ""
-   }
-  }
- },
- {
-  "id": "285ea30490",
-  "title": "غارة إسرائيلية تقتل شخصين في جنوب لبنان",
-  "label": "سياسة، إسرائيل",
-  "cat": "سياسة",
-  "ts": 1797686812000,
-  "s": {
-   "link": "https://egyptian-gazette.com/world/israeli-strike-kills-two-in-southern-lebanon/",
-   "src": "Egyptian Gazette",
-   "lang": "en",
-   "ts": 1797686812000,
-   "cat": "سياسة",
-   "country": "إسرائيل",
-   "score": 84.00903911111111,
-   "verifiedBy": [
-    "Egyptian Gazette",
-    "Arab News"
-   ],
-   "verifiedAt": 1797690073128,
-   "matches": 3,
-   "world": true,
-   "realImg": "https://egyptian-gazette.com/wp-content/uploads/2026/12/OIP-1.webp",
-   "realVideo": "",
-   "hasRealMedia": true,
-   "imgLicensed": false,
-   "singleSource": false,
-   "numbersRemoved": [],
-   "en": {
-    "title": "Israeli strike kills two in southern Lebanon",
-    "summary": "An Israeli strike killed two people in southern Lebanon, state media reported on Saturday, where Israel has intensified its strikes in recent days. A team from the Hezbollah-linked Islamic Health Committee “was able this morning to recover the bodies of two martyrs, following a strike carried out yesterday by an Israeli drone targeting a car,” [",
-    "body": "An Israeli strike killed two people in southern Lebanon, state media reported on Saturday, where Israel has intensified its strikes in recent days.\nA team from the Hezbollah-linked Islamic Health Committee “was able this morning to recover the bodies of two martyrs, following a strike carried out yesterday by an Israeli drone targeting a car,” the official National News Agency said.\nThe Israeli military told AFP it was “checking” the information on the strike.\nIsrael and Iran-backed armed group Hezbollah have fought two conflicts in recent years. The first began in 2023 against the backdrop of the Gaza war, and the second in March 2026 amid the US-Israeli war with Iran.\nFollowing a 2026 ground invasion, Israel has seized a large swathe of southern Lebanon, where it announced the establishment of a “security zone.”\nIsrael continues to demolish homes and infrastructure in the occupied areas on the grounds that it is dismantling Hezbollah’s military infrastructure.\nIn June the Lebanese government and Israel concluded a framework agreement under US auspices that requires Hezbollah be disarmed and Israel to gradually withdraw and cede territory back to the Lebanese army.\nSaturday’s strike is the first report in weeks of a fatal Israeli attack.\nIn early November, Lebanon’s health ministry reported that one person had been killed in an Israeli strike on a motorcycle in southern Lebanon.\nOn Monday, the Israeli army announced that it had “struck underground infrastructure used to store weapons” in the Bekaa region of eastern Lebanon.\nThe Egyptian Gazette is the oldest English-language daily newspaper in the Middle East. It was first published on January 26, 1880 and it is part of El Tahrir Printing and Publishing House.\nCopyrights for © Egyptian Gazette - Administered by Digital Transformation Management."
-   },
-   "ar": {
-    "title": "غارة إسرائيلية تقتل شخصين في جنوب لبنان",
-    "summary": "ذكرت وسائل إعلام رسمية، اليوم السبت، أن غارة إسرائيلية أسفرت عن مقتل شخصين في جنوب لبنان، حيث كثفت إسرائيل ضرباتها في الأيام الأخيرة. وتمكن فريق من لجنة الصحة الإسلامية المرتبطة بحزب الله، صباح اليوم، من انتشال جثتي شهيدين، إثر قصف نفذته أمس طائرة إسرائيلية بدون طيار استهدفت سيارة،",
-    "body": "ذكرت وسائل إعلام رسمية، اليوم السبت، أن غارة إسرائيلية أسفرت عن مقتل شخصين في جنوب لبنان، حيث كثفت إسرائيل ضرباتها في الأيام الأخيرة. وقالت الوكالة الوطنية للإعلام الرسمية إن فريقا من لجنة الصحة الإسلامية المرتبطة بحزب الله “تمكن صباح اليوم من انتشال جثتي شهيدين إثر قصف نفذته طائرة إسرائيلية مسيرة أمس استهدفت سيارة”. وقال الجيش الإسرائيلي لوكالة فرانس برس إنه “يتحقق” من المعلومات المتعلقة بالضربة. وخاضت إسرائيل وجماعة حزب الله المسلحة المدعومة من إيران صراعين في السنوات الأخيرة. الأولى بدأت عام 2023 على خلفية حرب غزة، والثانية في مارس/آذار 2026 وسط الحرب الأميركية الإسرائيلية مع إيران. في أعقاب الغزو البري عام 2026، استولت إسرائيل على مساحة كبيرة من جنوب لبنان، حيث أعلنت عن إنشاء “منطقة أمنية”.\nوتواصل إسرائيل هدم المنازل والبنية التحتية في المناطق المحتلة بحجة أنها تقوم بتفكيك البنية التحتية العسكرية لحزب الله. وفي يونيو/حزيران، توصلت الحكومة اللبنانية وإسرائيل إلى اتفاق إطاري تحت رعاية الولايات المتحدة يقضي بنزع سلاح حزب الله وانسحاب إسرائيل تدريجياً وتسليم الأراضي للجيش اللبناني. ضربة يوم السبت هي أول تقرير منذ أسابيع عن هجوم إسرائيلي قاتل. وفي أوائل نوفمبر/تشرين الثاني، أفادت وزارة الصحة اللبنانية بمقتل شخص في غارة إسرائيلية على دراجة نارية في جنوب لبنان. وأعلن الجيش الإسرائيلي، الإثنين، أنه \"قصف بنية تحتية تستخدم لتخزين الأسلحة\" في منطقة البقاع شرقي لبنان. تعد صحيفة إيجيبشيان جازيت أقدم صحيفة يومية تصدر باللغة الإنجليزية في الشرق الأوسط. تم نشره لأول مرة في 26 يناير 1880 وهو جزء من دار التحرير للطباعة والنشر. حقوق الطبع والنشر © للجريدة المصرية - تحت إدارة إدارة التحول الرقمي."
-   }
-  }
- },
- {
   "id": "e6d54977f3",
   "title": "مصر تدين الهجوم على منشأة الكهرباء السعودية في جازان",
   "label": "سياسة، السعودية",
@@ -173,12 +95,12 @@
    "ts": 1797678082000,
    "cat": "سياسة",
    "country": "أمريكا",
-   "score": 65.2850666111111,
+   "score": 65.09771644444444,
    "verifiedBy": [
     "Egypt Independent",
     "DW English"
    ],
-   "verifiedAt": 1797715256587,
+   "verifiedAt": 1797715564119,
    "matches": 2,
    "world": true,
    "realImg": "https://amayei.nyc3.digitaloceanspaces.com/2026/12/gettyimages-50839559_jpg.jpg",
@@ -558,11 +480,11 @@
    "ts": 1797683771000,
    "cat": "اقتصاد",
    "country": "اليابان",
-   "score": 48.76167772222222,
+   "score": 48.574327555555556,
    "verifiedBy": [
     "سكاي نيوز عربية"
    ],
-   "verifiedAt": 1797715256588,
+   "verifiedAt": 1797715564120,
    "matches": 1,
    "world": true,
    "realImg": "https://www.skynewsarabia.com/images/v1/2026/12/19/1912348/1200/630/1-1912348.JPG",
@@ -1224,11 +1146,11 @@
    "ts": 1797682488000,
    "cat": "فن",
    "country": "الصين",
-   "score": 37.97762216666666,
+   "score": 37.790272,
    "verifiedBy": [
     "الشرق الأوسط"
    ],
-   "verifiedAt": 1797715256588,
+   "verifiedAt": 1797715564121,
    "matches": 1,
    "world": true,
    "realImg": "https://static.srpcdigital.com/styles/1200x600/public/2026-12/1917954.jpeg.webp?VersionId=jF8kdmf243q7ZVAdHmDuAWzjrHKrc2_R",
@@ -1245,7 +1167,7 @@
    "en": {
     "title": "Canceling the pre-screening of the movie “Dione - Part Three” in China",
     "summary": "The preliminary showing of the third part of the movie “Dione” in China was canceled after it was scheduled for next week, according to what was announced today (Saturday) through the film’s official account on the Weibo platform.",
-    "body": "The preliminary showing of the third part of the film “Dion” in China was canceled after it was scheduled for next week, according to what was announced today (Saturday) through the film’s official account on the Weibo platform, amid controversy over one of the costumes worn by the film’s hero, Timothée Chalamet, which was inspired by a costume for the Dalai Lama. Beijing considers the spiritual leader of Tibet, the 91-year-old Buddhist monk - who lives in exile - a separatist, and denounces any contact with him by foreign governments. According to the specified date, the final part of the science fiction series, directed by Canadian director Denis Villeneuve, is scheduled to be shown in cinemas on the Chinese mainland on December 31, but the cancellation of the official preview raised doubts about its release in theaters on its scheduled date. The Hollywood Reporter reported that Beijing regulators informed local cinemas that a “red line” had been crossed regarding the film “Dione: Part III.” The magazine reported, citing unnamed sources, that the regulatory authorities' move was prompted by comments made by the film's costume designer, Jacqueline West, about one of the costumes worn by Chalamet, who plays the character Paul Atreides. West told W magazine in an interview published on December 11 that the outfit was “inspired by a design I saw the Dalai Lama wearing, but it was hand-sewn in Italy.” She added that Chalamet “loved” this heavy brown garment that resembled monk clothing, and quoted him as saying that when he put it on, he “came down with his body to the ground like a hermit in a yoga position.” Statements issued by several cinemas in Beijing and Shenzhen announced the cancellation of pre-screenings scheduled for the end of this week, but without specifying the reason. Most cinemas explained that they had received “notices” in this regard, and canceled screenings “for certain reasons,” according to what Agence France-Presse reported. The film's official account announced on the Chinese Weibo platform, on Saturday afternoon, the cancellation of the official preview screening, which was scheduled for Monday and Tuesday. The statement attributed the cancellation to “changes made to the organization of events.” The same official account announced that director Denis Villeneuve would visit Beijing on Monday and Tuesday to attend the preliminary screenings of the film. The film's release in cinemas has not been canceled yet. Tickets for the preliminary screenings scheduled for the end of next week, as well as the December 31 screenings, the official start date of the film, are still available for sale on Chinese platforms. Legendary Entertainment, whose subsidiary The Hollywood Reporter reported handled distribution in China, was not immediately available for comment when contacted by Agence France-Presse. The first and second parts of the “Dione” series achieved great commercial success in China. International screenings for the third part of the film adapted from Frank Herbert's classic science fiction books opened in Los Angeles on Wednesday. Critics' opinions on the two films varied, but together they are expected to generate revenues of up to $500 million in North America alone, according to estimates by The Box Office Company. Users of the Weibo platform expressed their disappointment, but at the same time expressed their support for the tough stance that the Chinese authorities seem to have taken. One of them said: “Will the efforts of the blameless film makers, fans and crew be in vain in this way?” Another user considered that “producing a film that will be shown around the world is very difficult, as each country has its own red lines,” adding, “However, I support the decision of the Film Censorship Board.” The process of obtaining approval to show foreign films in Chinese cinemas is sometimes difficult. Marvel was not able to return to the profitable Chinese cinema market until 2023, after a four-year absence, despite the widespread popularity of the work of this studio, which is owned by Disney. The Chinese Film Administration, affiliated with the Communist Party's Propaganda Department, did not provide any explanation for this absence. However, during that period, “Disney” refused to delete content related to same-sex relationships from “Marvel” films, including “Eternals” in 2021, and “Doctor Strange in the Multiverse of Sadness” in 2022. Taking into account sensitive issues in China is not limited to cinema, and is not limited to the Dalai Lama, but also includes other political and historical topics. In October, state television stopped broadcasting Spanish football league matches following statements made by French player Kylian Mbappe about former Chinese leader Mao Zedong. Mbappe, with whom Chinese brands canceled several partnerships, apologized for his statements, which he described as “unthought-out,” while the Spanish League expressed its “deep regret” for them."
+    "body": "The preliminary showing of the third part of the film “Dion” in China was canceled after it was scheduled for next week, according to what was announced today (Saturday) through the film’s official account on the Weibo platform, amid controversy over one of the costumes worn by the film’s hero, Timothée Chalamet, which was inspired by a costume for the Dalai Lama. Beijing considers the spiritual leader of Tibet, the 91-year-old Buddhist monk - who lives in exile - a separatist, and denounces any contact with him by foreign governments. According to the specified date, the final part of the science fiction series, directed by Canadian director Denis Villeneuve, is scheduled to be shown in cinemas on the Chinese mainland on December 31, but the cancellation of the official preview raised doubts about its release in theaters on its scheduled date. The Hollywood Reporter reported that Beijing regulators informed local cinemas that a “red line” had been crossed regarding the film “Dione: Part III.” The magazine reported, citing unnamed sources, that the regulatory authorities' move was prompted by comments made by the film's costume designer, Jacqueline West, about one of the costumes worn by Chalamet, who plays the character Paul Atreides. West told W magazine in an interview published on December 11 that the outfit was “inspired by a design I saw the Dalai Lama wearing, but it was hand-sewn in Italy.” She added that Chalamet “loved” this heavy brown garment that resembled monk clothing, and quoted him as saying that when he put it on, he “came down with his body to the ground like a hermit in a yoga position.” Statements issued by several cinemas in Beijing and Shenzhen announced the cancellation of pre-screenings scheduled for this weekend, but without specifying the reason. Most cinemas explained that they had received “notices” in this regard, and canceled screenings “for certain reasons,” according to what Agence France-Presse reported. The film's official account announced on the Chinese Weibo platform, on Saturday afternoon, the cancellation of the official preview screening, which was scheduled for Monday and Tuesday. The statement attributed the cancellation to “changes made to the organization of events.” The same official account announced that director Denis Villeneuve would visit Beijing on Monday and Tuesday to attend the preliminary screenings of the film. The film's release in cinemas has not been canceled yet. Tickets for the preliminary screenings scheduled for the end of next week, as well as the December 31 screenings, the official start date of the film, are still available for sale on Chinese platforms. Legendary Entertainment, whose subsidiary The Hollywood Reporter reported handled distribution in China, was not immediately available for comment when contacted by Agence France-Presse. The first and second parts of the “Dione” series achieved great commercial success in China. International screenings for the third part of the film adapted from Frank Herbert's classic science fiction books opened in Los Angeles on Wednesday. Critics' opinions on the two films varied, but together they are expected to generate revenues of up to $500 million in North America alone, according to estimates by The Box Office Company. Users of the Weibo platform expressed their disappointment, but at the same time expressed their support for the tough stance that the Chinese authorities seem to have taken. One of them said: “Will the efforts of the blameless film makers, fans and crew be in vain in this way?” Another user considered that “producing a film that will be shown around the world is very difficult, as each country has its own red lines,” adding, “However, I support the decision of the Film Censorship Board.” The process of obtaining approval to show foreign films in Chinese cinemas is sometimes difficult. Marvel was not able to return to the profitable Chinese cinema market until 2023, after a four-year absence, despite the widespread popularity of the work of this studio, which is owned by Disney. The Chinese Film Administration, affiliated with the Communist Party's Propaganda Department, did not provide any explanation for this absence. However, during that period, “Disney” refused to delete content related to same-sex relationships from “Marvel” films, including “Eternals” in 2021, and “Doctor Strange in the Multiverse of Sadness” in 2022. Taking into account sensitive issues in China is not limited to cinema, and is not limited to the Dalai Lama, but also includes other political and historical topics. In October, state television stopped broadcasting Spanish football league matches following statements made by French player Kylian Mbappé about former Chinese leader Mao Zedong. Mbappe, with whom Chinese brands canceled several partnerships, apologized for his statements, which he described as “unthought-out,” while the Spanish League expressed its “deep regret” for them."
    }
   }
  },
@@ -1300,11 +1222,11 @@
    "ts": 1797676675000,
    "cat": "فن",
    "country": "الصين",
-   "score": 34.42523327777778,
+   "score": 34.2378831111111,
    "verifiedBy": [
     "فرانس 24 عربي"
    ],
-   "verifiedAt": 1797715256588,
+   "verifiedAt": 1797715564121,
    "matches": 1,
    "world": true,
    "realImg": "",
@@ -1800,12 +1722,12 @@
    "ts": 1797688337000,
    "cat": "صحة",
    "country": "",
-   "score": 45.55201105555555,
+   "score": 45.36466088888889,
    "verifiedBy": [
     "France 24 English",
     "Euronews"
    ],
-   "verifiedAt": 1797715256588,
+   "verifiedAt": 1797715564120,
    "matches": 3,
    "world": false,
    "realImg": "",
@@ -2193,11 +2115,11 @@
    "ts": 1797689010000,
    "cat": "صحة",
    "country": "",
-   "score": 45.96328883333333,
+   "score": 45.77593866666666,
    "verifiedBy": [
     "France 24 English"
    ],
-   "verifiedAt": 1797715256588,
+   "verifiedAt": 1797715564120,
    "matches": 1,
    "world": false,
    "realImg": "",
@@ -2308,11 +2230,11 @@
    "ts": 1797708093000,
    "cat": "سياسة",
    "country": "فرنسا",
-   "score": 64.62512216666667,
+   "score": 64.437772,
    "verifiedBy": [
     "NYT World"
    ],
-   "verifiedAt": 1797715256587,
+   "verifiedAt": 1797715564120,
    "matches": 1,
    "world": true,
    "realImg": "",
@@ -2734,11 +2656,11 @@
    "ts": 1797690032000,
    "cat": "اقتصاد",
    "country": "أمريكا",
-   "score": 52.58784438888888,
+   "score": 52.40049422222222,
    "verifiedBy": [
     "France 24 English"
    ],
-   "verifiedAt": 1797715256587,
+   "verifiedAt": 1797715564120,
    "matches": 1,
    "world": true,
    "realImg": "",
@@ -2811,11 +2733,11 @@
    "ts": 1797691273000,
    "cat": "عالمي",
    "country": "",
-   "score": 65.34623327777777,
+   "score": 65.15888311111111,
    "verifiedBy": [
     "سكاي نيوز عربية"
    ],
-   "verifiedAt": 1797715256587,
+   "verifiedAt": 1797715564119,
    "matches": 1,
    "world": false,
    "realImg": "https://www.skynewsarabia.com/images/v1/2026/12/19/1912358/1200/630/1-1912358.jpg",
@@ -2967,12 +2889,12 @@
    "ts": 1797687060000,
    "cat": "سياسة",
    "country": "فرنسا",
-   "score": 70.77162216666667,
+   "score": 70.584272,
    "verifiedBy": [
     "Egypt Independent",
     "Gulf News"
    ],
-   "verifiedAt": 1797715256586,
+   "verifiedAt": 1797715564119,
    "matches": 2,
    "world": true,
    "realImg": "https://amayei.nyc3.digitaloceanspaces.com/2026/12/2026-12-18t125353z-1939288043-rc2capavs5qh-rtrmadp-3-france-protest_jpg.jpg",
@@ -3510,11 +3432,11 @@
    "ts": 1797694219000,
    "cat": "فن",
    "country": "",
-   "score": 45.14656661111111,
+   "score": 44.95921644444444,
    "verifiedBy": [
     "الشرق الأوسط"
    ],
-   "verifiedAt": 1797715256588,
+   "verifiedAt": 1797715564120,
    "matches": 1,
    "world": false,
    "realImg": "https://static.srpcdigital.com/styles/1200x600/public/2026-12/1918203.jpeg.webp?VersionId=FkIImFPNxAgDsKt5P.xClYQi0EleUqIP",
@@ -3588,12 +3510,12 @@
    "ts": 1797715033000,
    "cat": "عربي",
    "country": "إسرائيل",
-   "score": 59.86623327777778,
+   "score": 59.67888311111111,
    "verifiedBy": [
     "القدس العربي",
     "الأناضول"
    ],
-   "verifiedAt": 1797715256587,
+   "verifiedAt": 1797715564120,
    "matches": 2,
    "world": true,
    "realImg": "https://www.alquds.co.uk/wp-content/uploads/2026/12/4ipj-14.jpg",
@@ -3627,11 +3549,11 @@
    "ts": 1797694259000,
    "cat": "فن",
    "country": "",
-   "score": 45.17101105555555,
+   "score": 44.98366088888889,
    "verifiedBy": [
     "الشرق الأوسط"
    ],
-   "verifiedAt": 1797715256588,
+   "verifiedAt": 1797715564120,
    "matches": 1,
    "world": false,
    "realImg": "https://static.srpcdigital.com/styles/1200x600/public/2026-12/1918076.jpeg.webp?VersionId=sBF5a90snq1x2Vz.7yXi8rzFHWRCgjex",
@@ -3823,11 +3745,11 @@
    "ts": 1797694849000,
    "cat": "فن",
    "country": "",
-   "score": 45.53156661111111,
+   "score": 45.34421644444444,
    "verifiedBy": [
     "الشرق الأوسط"
    ],
-   "verifiedAt": 1797715256588,
+   "verifiedAt": 1797715564120,
    "matches": 1,
    "world": false,
    "realImg": "https://static.srpcdigital.com/styles/1200x600/public/2026-12/1918279.jpeg.webp?VersionId=M2b8.bbb2VatIvU1kRuDbs8A2e5jbX3V",
@@ -3861,13 +3783,13 @@
    "ts": 1797693570000,
    "cat": "سياسة",
    "country": "إسرائيل",
-   "score": 74.7499555,
+   "score": 74.56260533333332,
    "verifiedBy": [
     "Egypt Independent",
     "France 24 English",
     "Al Jazeera English"
    ],
-   "verifiedAt": 1797715256586,
+   "verifiedAt": 1797715564119,
    "matches": 3,
    "world": true,
    "realImg": "https://amayei.nyc3.digitaloceanspaces.com/2026/12/2026-12-19t121718z-1040867532-rc20bpahkhmu-rtrmadp-3-syria-security-israel-un-nepal_jpg.jpg",
@@ -4678,12 +4600,12 @@
   "title": "تنفيذ حكم الإعدام بحق منفذين هجوم كنيسة الكرك بالأردن اليوم",
   "label": "سياسة، الأردن",
   "cat": "سياسة",
-  "ts": 1797715253464,
+  "ts": 1797715559893,
   "s": {
    "link": "https://www.youm7.com/story/2026/12/19/تنفيذ-حكم-الإعدام-بحق-منفذين-هجوم-كنيسة-الكرك-بالأردن-اليوم/7661264",
    "src": "اليوم السابع",
    "lang": "ar",
-   "ts": 1797715253464,
+   "ts": 1797715559893,
    "cat": "سياسة",
    "country": "الأردن",
    "score": 65,
@@ -4691,7 +4613,7 @@
     "اليوم السابع",
     "الرؤية عمان"
    ],
-   "verifiedAt": 1797715256587,
+   "verifiedAt": 1797715564119,
    "matches": 2,
    "world": true,
    "realImg": "https://img.youm7.com/xlarge/202610230943514351_37.jpg",
@@ -4923,11 +4845,11 @@
    "ts": 1797700775000,
    "cat": "اقتصاد",
    "country": "السعودية",
-   "score": 61.15301105555555,
+   "score": 60.96566088888889,
    "verifiedBy": [
     "Al Jazeera English"
    ],
-   "verifiedAt": 1797715256587,
+   "verifiedAt": 1797715564120,
    "matches": 2,
    "world": true,
    "realImg": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1797700703.jpg?resize=1920%2C1080&amp;quality=80",
@@ -5003,11 +4925,11 @@
    "ts": 1797704273000,
    "cat": "سياسة",
    "country": "روسيا",
-   "score": 62.29067772222222,
+   "score": 62.10332755555555,
    "verifiedBy": [
     "NYT World"
    ],
-   "verifiedAt": 1797715256587,
+   "verifiedAt": 1797715564120,
    "matches": 1,
    "world": true,
    "realImg": "",
@@ -5119,11 +5041,11 @@
    "ts": 1797700944000,
    "cat": "اقتصاد",
    "country": "",
-   "score": 61.25628883333333,
+   "score": 61.06893866666667,
    "verifiedBy": [
     "Al Jazeera English"
    ],
-   "verifiedAt": 1797715256587,
+   "verifiedAt": 1797715564120,
    "matches": 1,
    "world": false,
    "realImg": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1797700858.jpg?resize=1200%2C675",
@@ -5139,8 +5061,8 @@
    },
    "ar": {
     "title": "انفجار في محطة وقود يؤدي إلى إصابة عدد من الأشخاص وتدمير سيارات في نيجيريا",
-    "summary": "اندلع انفجار وحريق في محطة وقود NIPCO في لاغوس يوم السبت، مما أدى إلى إصابة ثلاثة أشخاص وإلحاق أضرار بمركبات.",
-    "body": "اندلع انفجار وحريق في محطة وقود NIPCO في لاغوس يوم السبت، مما أدى إلى إصابة ثلاثة أشخاص وإلحاق أضرار بمركبات."
+    "summary": "اندلع انفجار وحريق في محطة وقود NIPCO في لاغوس يوم السبت، مما أدى إلى إصابة ثلاثة أشخاص وإلحاق أضرار بالمركبات.",
+    "body": "اندلع انفجار وحريق في محطة وقود NIPCO في لاغوس يوم السبت، مما أدى إلى إصابة ثلاثة أشخاص وإلحاق أضرار بالمركبات."
    }
   }
  },
@@ -5157,11 +5079,11 @@
    "ts": 1797702296000,
    "cat": "اقتصاد",
    "country": "روسيا",
-   "score": 61.08251105555556,
+   "score": 60.89516088888889,
    "verifiedBy": [
     "BBC عربي"
    ],
-   "verifiedAt": 1797715256587,
+   "verifiedAt": 1797715564120,
    "matches": 1,
    "world": true,
    "realImg": "https://ichef.bbci.co.uk/news/1200/branded_arabic/0da7/live/b6d4dbf0-fbbd-11f1-9370-d5018922a27d.jpg",
@@ -5578,12 +5500,12 @@
   "title": "مظاهرات فى فرنسا احتجاجاً على غلاء المعيشة ونشر ألف شرطى",
   "label": "سياسة، فرنسا",
   "cat": "سياسة",
-  "ts": 1797715253464,
+  "ts": 1797715559893,
   "s": {
    "link": "https://www.youm7.com/story/2026/12/19/مظاهرات-فى-فرنسا-احتجاجاً-على-غلاء-المعيشة-ونشر-70-ألف/7661214",
    "src": "اليوم السابع",
    "lang": "ar",
-   "ts": 1797715253464,
+   "ts": 1797715559893,
    "cat": "سياسة",
    "country": "فرنسا",
    "score": 65,
@@ -5591,7 +5513,7 @@
     "اليوم السابع",
     "القدس العربي دولي"
    ],
-   "verifiedAt": 1797715256587,
+   "verifiedAt": 1797715564119,
    "matches": 2,
    "world": true,
    "realImg": "https://img.youm7.com/xlarge/202611140634353435_429.jpg",
@@ -6440,12 +6362,12 @@
   "title": "نتنياهو يتوعد: سنواصل الاحتجاجات حتى إسقاط حكومة آيزنكوت",
   "label": "سياسة، إسرائيل",
   "cat": "سياسة",
-  "ts": 1797715253464,
+  "ts": 1797715559893,
   "s": {
    "link": "https://www.youm7.com/story/2026/12/19/نتنياهو-يتوعد-سنواصل-الاحتجاجات-حتى-إسقاط-حكومة-آيزنكوت/7661537",
    "src": "اليوم السابع",
    "lang": "ar",
-   "ts": 1797715253464,
+   "ts": 1797715559893,
    "cat": "سياسة",
    "country": "إسرائيل",
    "score": 65,
@@ -6454,7 +6376,7 @@
     "القدس العربي",
     "الأناضول"
    ],
-   "verifiedAt": 1797715256587,
+   "verifiedAt": 1797715564119,
    "matches": 3,
    "world": true,
    "realImg": "https://img.youm7.com/xlarge/20260626090837837_429.jpg",
@@ -6465,7 +6387,7 @@
    "numbersRemoved": [],
    "ar": {
     "title": "نتنياهو يتوعد: سنواصل الاحتجاجات حتى إسقاط حكومة آيزنكوت",
-    "summary": "“القدس العربي”: أغلق متظاهرون إسرائيليون مناهضون لحكومة رئيس الوزراء غادي آيزنكوت، مساء السبت، طريق أيالون الرئيسي في منطقة تل أبيب، بعد اختراق الحواجز، فيما دخل آخرون إلى منطقة سكك الحديد قرب محطة “هشالوم”، ما أدى إلى تعطيل حركة القطارات، وفق إعلام عبري. تل أبيب: أنصار نتنياهو ينزلون إلى مسالك \"أيالون\" باتجاه الجنوب https://t.co/aMh4TF1riC — موقع [",
+    "summary": "“القدس العربي”: أغلق متظاهرون إسرائيليون مناهضون لحكومة رئيس الوزراء غادي آيزنكوت، مساء السبت، طريق أيالون الرئيسي في منطقة تل أبيب، بعد اختراق الحواجز، فيما دخل آخرون إلى منطقة سكك الحديد قرب محطة “هشالوم”، ما أدى إلى تعطيل حركة القطارات، وفق إعلام عبري. تل أبيب: أنصار نتنياهو ينزلون إلى مسالك “أيالون” باتجاه الجنوب https://t.co/aMh4TF1riC — موقع [",
     "body": "أعلن رئيس الوزراء الإسرائيلى السابق، بنيامين نتنياهو ، اليوم السبت، استمرار الاحتجاجات المناهضة للحكومة الإسرائيلية الجديدة برئاسة غادي آيزنكوت، مؤكداً عزمه مواصلة التحركات الشعبية حتى إسقاط ما وصفها بـ حكومة الخداع ، ومحذراً من أن وجودنا في خطر مع داعمى الإرهاب .\nوتأتى تصريحات نتنياهو بالتزامن مع تصاعد موجة الاحتجاجات في عدة مناطق داخل إسرائيل، حيث أفادت هيئة البث الإسرائيلية بتنظيم مظاهرات معارضة لحكومة آيزنكوت فى شارع كابلان وسط تل أبيب، وكذلك فى مدينة إيلات.\nوفى سياق التوترات الميدانية المصاحبة لهذه التحركات، أقدم متظاهرون على حصار منزل كان يتواجد فيه رئيس الكنيست متان كهانا، ما استدعى تدخل قوات خاصة من الشرطة الإسرائيلية لإخراجه وتأمين مغادرته المكان، فى حادثة وصفها آيزنكوت بأنها بالغة الخطورة .\nويواصل نتنياهو وحزب الليكود تصعيد خطابهم ضد الائتلاف الحكومى الجديد الذي يضم أحزاباً من اليسار والوسط واليمين إلى جانب حزب يهدوت هتوراة الحريدى، حيث يتهمه نتنياهو بالاعتماد على جهات يصفها بـ الداعمة للإرهاب ، فى حين شدد آيزنكوت على دعم حق التظاهر السلمى وفق القانون مع رفض أى اعتداءات أو أعمال عنف تستهدف المواطنين أو رموز الدولة."
    },
    "en": {
@@ -6488,12 +6410,12 @@
    "ts": 1797708243000,
    "cat": "رياضة",
    "country": "تونس",
-   "score": 56.71678883333334,
+   "score": 56.529438666666664,
    "verifiedBy": [
     "الأناضول",
     "الشرق الأوسط"
    ],
-   "verifiedAt": 1797715256587,
+   "verifiedAt": 1797715564120,
    "matches": 2,
    "world": true,
    "realImg": "https://web-cdnprod.aa.com.tr/uploads/Contents/2026/12/19/thumbs_b_c_2147cdb083b0a2e11b07dd6bfe06870e.jpg",
@@ -6527,12 +6449,12 @@
    "ts": 1797709646000,
    "cat": "سياسة",
    "country": "",
-   "score": 82.57417772222223,
+   "score": 82.38682755555556,
    "verifiedBy": [
     "Egyptian Gazette",
     "Daily News Egypt"
    ],
-   "verifiedAt": 1797715256586,
+   "verifiedAt": 1797715564119,
    "matches": 2,
    "world": false,
    "realImg": "https://egyptian-gazette.com/wp-content/uploads/2026/12/pm-4.webp",
@@ -6883,12 +6805,12 @@
    "ts": 1797710616000,
    "cat": "سياسة",
    "country": "أمريكا",
-   "score": 83.1669555,
+   "score": 82.97960533333332,
    "verifiedBy": [
     "Egyptian Gazette",
     "Gulf News"
    ],
-   "verifiedAt": 1797715256586,
+   "verifiedAt": 1797715564119,
    "matches": 2,
    "world": true,
    "realImg": "https://egyptian-gazette.com/wp-content/uploads/2026/12/kll-1024x576.webp",
@@ -7234,11 +7156,11 @@
    "ts": 1797710702000,
    "cat": "سياسة",
    "country": "السعودية",
-   "score": 62.21951105555556,
+   "score": 62.03216088888889,
    "verifiedBy": [
     "الأناضول"
    ],
-   "verifiedAt": 1797715256587,
+   "verifiedAt": 1797715564120,
    "matches": 1,
    "world": true,
    "realImg": "https://web-cdnprod.aa.com.tr/uploads/Contents/2026/12/19/thumbs_b_c_cbee9cff1c309b6bb3fc061a90a268eb.jpg",
@@ -7272,11 +7194,11 @@
    "ts": 1797711529000,
    "cat": "عربي",
    "country": "الأردن",
-   "score": 59.724899944444445,
+   "score": 59.53754977777778,
    "verifiedBy": [
     "سكاي نيوز عربية"
    ],
-   "verifiedAt": 1797715256587,
+   "verifiedAt": 1797715564120,
    "matches": 1,
    "world": true,
    "realImg": "https://www.skynewsarabia.com/images/v1/2026/11/16/1905051/1200/630/1-1905051.jpeg",
@@ -7667,12 +7589,12 @@
    "ts": 1797709147000,
    "cat": "سياسة",
    "country": "فرنسا",
-   "score": 82.26923327777777,
+   "score": 82.08188311111111,
    "verifiedBy": [
     "Egyptian Gazette",
     "France 24 English"
    ],
-   "verifiedAt": 1797715256586,
+   "verifiedAt": 1797715564119,
    "matches": 2,
    "world": true,
    "realImg": "https://egyptian-gazette.com/wp-content/uploads/2026/12/lll-1024x683.webp",
@@ -7689,7 +7611,7 @@
    "ar": {
     "title": "حشود صغيرة تتحدى حظر الاحتجاج في فرنسا وسط 70 ألف شرطي",
     "summary": "نشرت السلطات الفرنسية 70 ألف شرطي وحظرت المظاهرات وفرقت حشودا صغيرة تجمعت في مراكز المدن يوم السبت بعد أن دعت النقابات العمالية والطلاب ونشطاء آخرين إلى احتجاجات جديدة على تكلفة المعيشة ومظالم أخرى. وفرضت الحكومة قيودا شاملة، مشيرة إلى مخاوف من أعمال العنف والنهب التي شابت الاحتجاجات السابقة. مسيرات [",
-    "body": "نشرت السلطات الفرنسية 70 ألف شرطي وحظرت المظاهرات وفرقت حشودا صغيرة تجمعت في مراكز المدن يوم السبت بعد أن دعت النقابات العمالية والطلاب ونشطاء آخرين إلى احتجاجات جديدة على تكلفة المعيشة ومظالم أخرى. وفرضت الحكومة قيودا شاملة، مشيرة إلى مخاوف من أعمال العنف والنهب التي شابت الاحتجاجات السابقة. وتم حظر المسيرات في المناطق المركزية في العديد من المدن الكبرى، بما في ذلك باريس. وتجمعت حشود صغيرة في تحدٍ للحظر، على الرغم من أن إجمالي المشاركة بدا أقل بكثير مما كان عليه خلال المظاهرات السابقة التي شهدتها البلاد. واستخدمت الشرطة الغاز المسيل للدموع لتفريق المتظاهرين في باريس ومرسيليا وليون وبوردو ورين ومونبلييه. وأحصت وزارة الداخلية 73 ألف متظاهر في أنحاء البلاد، بينهم 5500 في باريس، وقالت إن 370 شخصا اعتقلوا في أنحاء فرنسا. وقالت شرطة باريس إنها أجرت أكثر من 7000 عملية تفتيش واعتقلت 44 شخصا. وقال عمدة مرسيليا، بينوا بايان، على موقع X، إن \"عدة أفراد\" حاولوا \"نهب وتخريب الشركات\" بينما \"تم استهداف ضباط الشرطة البلدية ومركباتها من قبل مثيري الشغب\".\nوفي باريس، فرقت قوات الأمن مجموعات صغيرة من المتظاهرين الذين تجمعوا في عدة أحياء، بما في ذلك منطقة مونمارتر السياحية. وفرض الضباط غرامات على الأشخاص بسبب انتهاك حظر على مسيرة مخطط لها في ساحة الجمهورية، حيث اندلعت أعمال الشغب والنهب في 17 أكتوبر/تشرين الأول. وندد سيدو با، الناشط الشبابي وعضو حزب \"فرنسا غير المراعية\" اليساري المتشدد، بالوضع \"السخيف\". وقال: \"لكن هل تعلم؟ نحن نقبل ذلك، خاصة عندما فرضوا علينا غرامة وقالوا: \"أنت تتمتع بشعبية كبيرة\". وتجمع العشرات في وقت لاحق على طول قناة سان مارتن بعد مكالمة على وسائل التواصل الاجتماعي، وهم يهتفون \"الجميع يكرهون الشرطة\" أثناء سيرهم في الشوارع حاملين لافتات، وبعضهم يقرع الطبول والأبواق. وكان العديد منهم من الشباب الذين انضموا في السابق إلى احتجاجات المدارس الثانوية. تعد صحيفة إيجيبشيان جازيت أقدم صحيفة يومية تصدر باللغة الإنجليزية في الشرق الأوسط. تم نشره لأول مرة في 26 يناير 1880 وهو جزء من دار التحرير للطباعة والنشر. حقوق الطبع والنشر © للجريدة المصرية - تحت إدارة إدارة التحول الرقمي."
+    "body": "نشرت السلطات الفرنسية 70 ألف شرطي وحظرت المظاهرات وفرقت حشودا صغيرة تجمعت في مراكز المدن يوم السبت بعد أن دعت النقابات العمالية والطلاب ونشطاء آخرين إلى احتجاجات جديدة على تكلفة المعيشة ومظالم أخرى. وفرضت الحكومة قيودا شاملة، مشيرة إلى مخاوف من أعمال العنف والنهب التي شابت الاحتجاجات السابقة. وتم حظر المسيرات في المناطق المركزية في العديد من المدن الكبرى، بما في ذلك باريس. وتجمعت حشود صغيرة في تحدٍ للحظر، على الرغم من أن الإقبال الإجمالي بدا أقل بكثير مما كان عليه خلال المظاهرات السابقة على مستوى البلاد. واستخدمت الشرطة الغاز المسيل للدموع لتفريق المتظاهرين في باريس ومرسيليا وليون وبوردو ورين ومونبلييه. وأحصت وزارة الداخلية 73 ألف متظاهر في أنحاء البلاد، بينهم 5500 في باريس، وقالت إن 370 شخصا اعتقلوا في أنحاء فرنسا. وقالت شرطة باريس إنها أجرت أكثر من 7000 عملية تفتيش واعتقلت 44 شخصا. وقال عمدة مرسيليا، بينوا بايان، على موقع X، إن \"عدة أفراد\" حاولوا \"نهب وتخريب الشركات\" بينما \"تم استهداف ضباط الشرطة البلدية ومركباتها من قبل مثيري الشغب\".\nوفي باريس، فرقت قوات الأمن مجموعات صغيرة من المتظاهرين الذين تجمعوا في عدة أحياء، بما في ذلك منطقة مونمارتر السياحية. وفرض الضباط غرامات على الأشخاص بسبب انتهاك حظر على مسيرة مخطط لها في ساحة الجمهورية، حيث اندلعت أعمال الشغب والنهب في 17 أكتوبر/تشرين الأول. وندد سيدو با، الناشط الشبابي وعضو حزب \"فرنسا غير المراعية\" اليساري المتشدد، بالوضع \"السخيف\". وقال: \"لكن هل تعلم؟ نحن نقبل ذلك، خاصة عندما فرضوا علينا غرامة وقالوا: \"أنت تتمتع بشعبية كبيرة\". وتجمع العشرات في وقت لاحق على طول قناة سان مارتن بعد مكالمة على وسائل التواصل الاجتماعي، وهم يهتفون \"الجميع يكرهون الشرطة\" أثناء سيرهم في الشوارع حاملين لافتات، وبعضهم يقرع الطبول والأبواق. وكان العديد منهم من الشباب الذين انضموا في السابق إلى احتجاجات المدارس الثانوية. تعد صحيفة إيجيبشيان جازيت أقدم صحيفة يومية تصدر باللغة الإنجليزية في الشرق الأوسط. تم نشره لأول مرة في 26 يناير 1880 وهو جزء من دار التحرير للطباعة والنشر. حقوق الطبع والنشر © للجريدة المصرية - تحت إدارة إدارة التحول الرقمي."
    }
   }
  },
@@ -7737,7 +7659,7 @@
  },
  {
   "id": "f33d9cd5fe",
-  "title": "تعرض مشغل السكك الحديدية في إسبانيا لهجوم إلكتروني، مما أدى إلى تعريض البيانات الشخصية للخطر",
+  "title": "تعرضت شركة السكك الحديدية الإسبانية لهجوم إلكتروني، مما أدى إلى تعريض البيانات الشخصية للخطر",
   "label": "عالمي، إسبانيا",
   "cat": "عالمي",
   "ts": 1797711899000,
@@ -7748,11 +7670,11 @@
    "ts": 1797711899000,
    "cat": "عالمي",
    "country": "إسبانيا",
-   "score": 61.951011055555554,
+   "score": 61.763660888888886,
    "verifiedBy": [
     "Al Jazeera English"
    ],
-   "verifiedAt": 1797715256587,
+   "verifiedAt": 1797715564120,
    "matches": 1,
    "world": true,
    "realImg": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b26be42dbf5-1797701186.jpg?resize=1920%2C1440",
@@ -7767,7 +7689,7 @@
     "body": "The state-owned company confirmed on Saturday that it had detected what it described as “unauthorised access to certain corporate systems by a third party” at the start of the week. The cyberattack is believed to have begun on December 11.\n“From the moment of its detection, the planned response and containment procedures were immediately activated, limiting the detected access and deploying additional security measures,” Renfe said in a statement on its website.\nIt added that an “investigation is ongoing to determine the full extent of the incident”.\nRenfe said there was no evidence that credit card data was accessed during the cyberattack.\nThere has been a sharp rise in cyberattacks in Europe. Last month, refrigerators and freezers were targeted in hundreds of supermarkets across the continent, destroying large quantities of food.\nAn investigation by French officials concluded that Iran was behind the attack. Tehran denies responsibility.\nEarlier this week, the European Union imposed sanctions on an Iranian military cyberunit and its leaders over the attacks."
    },
    "ar": {
-    "title": "تعرض مشغل السكك الحديدية في إسبانيا لهجوم إلكتروني، مما أدى إلى تعريض البيانات الشخصية للخطر",
+    "title": "تعرضت شركة السكك الحديدية الإسبانية لهجوم إلكتروني، مما أدى إلى تعريض البيانات الشخصية للخطر",
     "summary": "وأكدت الشركة المملوكة للدولة يوم السبت أنها اكتشفت ما وصفته بـ “الوصول غير المصرح به إلى بعض أنظمة الشركة من قبل طرف ثالث” في بداية الأسبوع. ويُعتقد أن الهجوم الإلكتروني قد بدأ في 11 ديسمبر/كانون الأول. وقالت شركة Renfe في بيان على موقعها ا",
     "body": "وأكدت الشركة المملوكة للدولة يوم السبت أنها اكتشفت ما وصفته بـ “الوصول غير المصرح به إلى بعض أنظمة الشركة من قبل طرف ثالث” في بداية الأسبوع. ويُعتقد أن الهجوم الإلكتروني قد بدأ في 11 ديسمبر/كانون الأول. وقالت شركة Renfe في بيان على موقعها الإلكتروني: \"منذ لحظة اكتشافه، تم تفعيل إجراءات الاستجابة والاحتواء المخطط لها على الفور، مما حد من الوصول المكتشف ونشر تدابير أمنية إضافية\". وأضافت أن “التحقيق جار لتحديد المدى الكامل للحادث”. وقال رينفي إنه لا يوجد دليل على أنه تم الوصول إلى بيانات بطاقة الائتمان أثناء الهجوم السيبراني. كان هناك ارتفاع حاد في الهجمات الإلكترونية في أوروبا. وفي الشهر الماضي، تم استهداف الثلاجات والمجمدات في مئات المتاجر الكبرى في جميع أنحاء القارة، مما أدى إلى إتلاف كميات كبيرة من المواد الغذائية. وخلص تحقيق أجراه مسؤولون فرنسيون إلى أن إيران كانت وراء الهجوم. وتنفي طهران مسؤوليتها. وفي وقت سابق من هذا الأسبوع، فرض الاتحاد الأوروبي عقوبات على وحدة إلكترونية عسكرية إيرانية وقادتها بسبب الهجمات."
    }
@@ -7863,12 +7785,12 @@
    "ts": 1797712792000,
    "cat": "فن",
    "country": "",
-   "score": 75.49673327777778,
+   "score": 75.30938311111112,
    "verifiedBy": [
     "CNN عربي",
     "القدس العربي دولي"
    ],
-   "verifiedAt": 1797715256586,
+   "verifiedAt": 1797715564119,
    "matches": 2,
    "world": false,
    "realImg": "https://cnn-arabic-images.cnn.io/cloudinary/image/upload/w_1920,h_1008,c_fill,q_auto,g_center/t_cnnarabic_watermark_logo_v5/cnnarabic/2026/12/20/images/353165.jpg",
@@ -7902,11 +7824,11 @@
    "ts": 1797709560000,
    "cat": "سياسة",
    "country": "ألمانيا",
-   "score": 63.52162216666667,
+   "score": 63.334272,
    "verifiedBy": [
     "DW عربية"
    ],
-   "verifiedAt": 1797715256587,
+   "verifiedAt": 1797715564120,
    "matches": 1,
    "world": true,
    "realImg": "",
@@ -7940,11 +7862,11 @@
    "ts": 1797712697000,
    "cat": "عالمي",
    "country": "",
-   "score": 62.438677722222224,
+   "score": 62.251327555555555,
    "verifiedBy": [
     "BBC World"
    ],
-   "verifiedAt": 1797715256587,
+   "verifiedAt": 1797715564120,
    "matches": 1,
    "world": false,
    "realImg": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/7db4/live/870e45c0-fbe8-11f1-a108-ebdb8a0af33b.jpg",
@@ -7978,11 +7900,11 @@
    "ts": 1797713052000,
    "cat": "رياضة",
    "country": "",
-   "score": 43.65562216666667,
+   "score": 43.468272,
    "verifiedBy": [
     "CNN عربي"
    ],
-   "verifiedAt": 1797715256588,
+   "verifiedAt": 1797715564121,
    "matches": 1,
    "world": false,
    "realImg": "https://media.cnn.com/api/v1/images/stellar/prod/353164.jpg?c=16x9&q=w_800,c_fill",
@@ -8170,12 +8092,12 @@
    "ts": 1797713763000,
    "cat": "رياضة",
    "country": "",
-   "score": 43.09012216666667,
+   "score": 42.902772,
    "verifiedBy": [
     "القدس العربي دولي",
     "الشرق الأوسط"
    ],
-   "verifiedAt": 1797715256588,
+   "verifiedAt": 1797715564121,
    "matches": 2,
    "world": false,
    "realImg": "https://cdn.alquds.com/uploads/87059584000aecd8540ce2f83ec0645a.jpg",
@@ -8192,7 +8114,7 @@
    "en": {
     "title": "Jacobo scores two goals and leads Liverpool to victory over Tottenham",
     "summary": "Dutchman Cody Jacobo broke a long drought in the English Premier League to give his team Liverpool a costly victory over Tottenham Hotspur with a score of 2-1.",
-    "body": "Jacobo opened the scoring in the thirty-seventh minute, then added the second goal in the eighty-third minute, giving his team a two-to-one win. Jacobo raised his tally to three goals this season after an absence of scoring in the league since the draw with Newcastle United last August. Jacobo saved his team's goal from a second goal in the eighty-seventh minute when he cleared a shot by Tottenham player Omar Marmoush off the goal line before leaving the field. Liverpool raised its score with this victory to twenty-nine points, climbing to third place in the standings after stumbling in the previous two rounds. Tottenham continued its negative results outside its stadium, as it did not achieve any victory in the last four matches and had not won at Anfield since the year two thousand and eleven, keeping its score at twenty points in twelfth place."
+    "body": "Jacobo opened the scoring in the thirty-seventh minute, then added the second goal in the eighty-third minute, giving his team a two-to-one victory. Jacobo raised his tally to three goals this season after an absence of scoring in the league since the draw with Newcastle United last August. Jacobo saved his team's goal from a second goal in the eighty-seventh minute when he cleared a shot by Tottenham player Omar Marmoush off the goal line before leaving the field. Liverpool raised its score with this victory to twenty-nine points, climbing to third place in the standings after stumbling in the previous two rounds. Tottenham continued its negative results outside its stadium, as it did not achieve any victory in the last four matches and had not won at Anfield since the year two thousand and eleven, keeping its score at twenty points in twelfth place."
    }
   }
  },
@@ -8209,11 +8131,11 @@
    "ts": 1797668160000,
    "cat": "تكنولوجيا",
    "country": "ألمانيا",
-   "score": 32.22162216666666,
+   "score": 32.034272,
    "verifiedBy": [
     "DW عربية"
    ],
-   "verifiedAt": 1797715256588,
+   "verifiedAt": 1797715564121,
    "matches": 1,
    "world": true,
    "realImg": "",
@@ -8228,7 +8150,7 @@
     "body": "وبحسب ما أوردته شبكة التحرير الصحفي الألمانية (RND)، أمس الجمعة، استنادا إلى أحدث بيانات المكتب الاتحادي للشرطة الجنائية (BKA)، فإن عدد الإسلاميين المصنفين على أنهم أشخاص خطرون أمنيا يبلغ حاليا 411 شخصا. في المقابل، يبلغ عدد المصنفين ضمن اليمين المتطرف 67 شخصا، مقابل 18 شخصا من اليسار المتطرف.\nوشدد متحدث باسم المكتب الاتحادي للشرطة الجنائية ، في تصريح لشبكة التحرير الصحفي الألمانية، على أن \"عدد الأشخاص المصنفين خطرين أمنيا، بوصفه معيارا منفردا، لا يقدم مؤشرا على مستوى التهديد الأمني في كل مجال من مجالات التطرف\".\nويطلق وصف \"الأشخاص الخطرين أمنيا\" على المتطرفين الذين ترى السلطات أنهم قد يقدمون على ارتكاب أعمال عنف، مثل الهجمات الإرهابية. ويخضع هؤلاء لمراقبة المكتب الاتحادي لحماية الدستور ، أو أحد مكاتب حماية الدستور في الولايات الألمانية، ما لم يكونوا في السجن أو يقيموا خارج البلاد.\nوفي 19 ديسمبر/ كانون الأول 2016، قاد المتطرف الإسلاموي أنيس العامري شاحنة استولى عليها إلى داخل سوق عيد الميلاد في برلين، ما أسفر عن مقتل 12 شخصا. وتوفي ضحية آخر بعد سنوات متأثرا بإصاباته.\nومن المقرر أن تقرع أجراس كنيسة القيصر فيلهلم التذكارية في برلين 13 مرة، اليوم السبت (19 كانون الأول/ ديسمبر 2026)، عند الساعة الثامنة ودقيقتين مساء (20:02)، وهو التوقيت الذي وقع فيه الهجوم ، تخليدا لذكرى الضحايا الثلاثة عشر."
    },
    "en": {
-    "title": "By a large margin, Islamists top the list of those classified as security threats in Germany",
+    "title": "By a large margin... Islamists top the list of those classified as security threats in Germany",
     "summary": "Recent data from the German Criminal Police reveal that Islamists continue to top the list of people classified as security risks, with a large difference from right-wing and left-wing extremists, coinciding with the commemoration of the terrorist attack on the Christmas market in Berlin.",
     "body": "According to what the German Press Editorial Network (RND) reported yesterday, Friday, based on the latest data from the Federal Criminal Police Office (BKA), the number of Islamists classified as security dangerous persons currently stands at 411 people. On the other hand, the number of people classified as part of the extreme right is 67 people, compared to 18 people from the extreme left. A spokesman for the Federal Criminal Police Office stressed, in a statement to the German Press Editorial Network, that “the number of people classified as security risks, as a single criterion, does not provide an indication of the level of the security threat in each area of ​​extremism.” “Security-dangerous persons” are termed extremists whom the authorities believe may commit acts of violence, such as terrorist attacks. They are subject to supervision by the Federal Office for the Protection of the Constitution, or one of the offices for the protection of the Constitution in the German states, unless they are in prison or reside outside the country. On December 19, 2016, Islamist extremist Anis Al-Amri drove a seized truck into a Christmas market in Berlin, killing 12 people. Another victim died years later from his injuries. The bells of the Kaiser Wilhelm Memorial Church in Berlin are scheduled to ring 13 times today, Saturday (December 19, 2026), at eight and two minutes in the evening (20:02), the time when the attack occurred, in memory of the thirteen victims."
    }
@@ -8247,12 +8169,12 @@
    "ts": 1797714233000,
    "cat": "عربي",
    "country": "السعودية",
-   "score": 59.377344388888886,
+   "score": 59.189994222222225,
    "verifiedBy": [
     "عربي21",
     "الأناضول"
    ],
-   "verifiedAt": 1797715256587,
+   "verifiedAt": 1797715564120,
    "matches": 2,
    "world": true,
    "realImg": "",
@@ -8363,11 +8285,11 @@
    "ts": 1797713536000,
    "cat": "اقتصاد",
    "country": "إسرائيل",
-   "score": 68.95139994444445,
+   "score": 68.76404977777779,
    "verifiedBy": [
     "Al Jazeera English"
    ],
-   "verifiedAt": 1797715256587,
+   "verifiedAt": 1797715564119,
    "matches": 1,
    "world": true,
    "realImg": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1797713529.jpg?resize=1920%2C1080&amp;quality=80",
@@ -8403,11 +8325,11 @@
    "ts": 1797714509000,
    "cat": "عربي",
    "country": "الأردن",
-   "score": 62.54601105555555,
+   "score": 62.35866088888889,
    "verifiedBy": [
     "BBC عربي"
    ],
-   "verifiedAt": 1797715256587,
+   "verifiedAt": 1797715564120,
    "matches": 1,
    "world": true,
    "realImg": "https://ichef.bbci.co.uk/news/1200/branded_arabic/4c87/live/d304d940-fbec-11f1-8df5-59da3d46e817.jpg",
@@ -8424,7 +8346,7 @@
    "en": {
     "title": "“Your right has triumphed, Father”: Jordan intends to implement death sentences against 9 people convicted of “terrorist” cases tonight",
     "summary": "After years of attacks that left people dead in Jordan, the authorities carry out death sentences against nine people convicted of “terrorist cases.”",
-    "body": "The Jordanian authorities announced their intention to implement death sentences against those convicted of cases they described as \"terrorist\" in the coming hours, while local media reported that the sentences will be implemented against nine people who were convicted in cases witnessed by the Kingdom during the past years. Jordanian government spokesman Muhammad Al-Momani spoke on Saturday evening about the implementation of the death sentence against those convicted of “terrorist cases” within hours. Al-Momani, who is also the Jordanian Minister of Government Communications, said in statements to the semi-official “Al-Mamlaka” channel in Jordan, on Saturday evening, that the competent authorities had transferred the convicts to the place designated for carrying out death sentences, indicating that the concerned authorities would be responsible for informing their families and completing the burial procedures in accordance with the approved laws. Al-Momani stressed that \"the Jordanian state will not be lenient in dealing with the terrorist cases that the Kingdom witnessed,\" including the attack on the town of Hamoud in Karak Governorate, and the case of the killing of security man Jawad Al-Salaita in the capital, Amman. He added that the Jordanian judiciary issued its rulings in these cases, and that the rulings issued against the convicts were subject to the established legal and constitutional procedures. Jordanian media reported from unnamed sources that the authorities will implement death sentences against nine people convicted of terrorist cases, at eleven o’clock on Saturday evening, after the Court of Cassation, the highest judicial body in Jordan, ratifies the sentences issued against them. According to these means, the rulings include three people convicted of carrying out an attack that targeted a church in the town of Hamoud in the Karak Governorate, which resulted in the deaths of ten people, in addition to those convicted in the case of the killing of security man Jawad al-Salaita, and the cases of the Rukban attack and the Karak Castle cell, which date back to 2016. On October 23, 2026, the village of Hamoud in the Karak Governorate in southern Jordan witnessed an armed attack targeting participants in a funeral ceremony inside the church of St. Georgian Orthodox attack, which resulted in the death of ten people and the injury of dozens. The attack was carried out by three gunmen who opened fire on the mourners before they fled the scene. After a security pursuit that lasted about 60 hours, the Jordanian authorities announced the arrest of the three attackers. They said that they were from the same family and carried “takfiri ideas,” without proving their connection to a specific organization. The State Security Court later issued death sentences against them. On December 18, 2016, the city of Karak in southern Jordan witnessed an armed attack targeting patrols and security centers, before the attackers barricaded themselves inside the historic Karak Castle, one of the most prominent tourist destinations in the Kingdom. The attack resulted in the deaths of ten people, including seven security personnel, a Canadian tourist, and two Jordanian civilians, and dozens of injuries. On June 21, 2016, a suicide car bomb attack targeted a Jordanian military site near the Rukban Syrian refugee camp, on the kingdom’s northeastern border with Syria, killing six members of the Jordanian armed forces and security services and wounding 14 others. The Jordanian government accused the so-called \"Islamic State\" organization of being behind the attack, which prompted the authorities to declare the northern and northeastern border areas with Syria closed military zones, tighten security measures and prevent unauthorized crossing movement. These measures affected tens of thousands of Syrian refugees stranded near the border. The families of victims in the armed attack on the Hammoud Church in the Karak Governorate of Jordan expressed their relief at the implementation of death sentences against the convicts, stressing that achieving justice does not end their suffering from the loss of their loved ones. Yanal Al-Zariqat, the son of Maher Al-Zariqat, who was killed in the incident, said that the families of the victims have been waiting for this day since the attack, adding: “Today, the death sentence was carried out against those who robbed us of our loved ones, and the justice that we have been waiting for since that Friday was achieved.” He added: \"If the judiciary had sentenced them to death, then they had condemned our loved ones to lose in one moment the remainder of their lives, and they sentenced us to life imprisonment... to miss them in every moment of the remainder of our lives.\" Al-Zuraiqat sent a message to his late father, saying: “Oh, your right has not been lost,” calling for keeping the memory of the victims present and not stopping talking about them when the case ends. This page contains content from Facebook. Your consent is required before viewing any material as it may contain cookies and other technical tools. You may prefer to review Facebook's Cookie Policy and Privacy Policy before agreeing. To view the content, select Agree and Complete\nFor her part, Farah Al-Masarwa, daughter of Alaa Al-Masarwa, said: “Today, finally, the justice of heaven met with the justice of the earth, and our right was restored,” adding in a letter to her father: “Your right has triumphed, even if there remains pain in our hearts.”"
+    "body": "The Jordanian authorities announced their intention to implement death sentences against those convicted of cases they described as \"terrorist\" in the coming hours, while local media reported that the sentences will be implemented against nine people who were convicted in cases witnessed by the Kingdom during the past years. Jordanian government spokesman Muhammad Al-Momani spoke on Saturday evening about the implementation of the death sentence against those convicted of “terrorist cases” within hours. Al-Momani, who is also the Jordanian Minister of Government Communications, said in statements to the semi-official “Al-Mamlaka” channel in Jordan, on Saturday evening, that the competent authorities had transferred the convicts to the place designated for carrying out death sentences, indicating that the concerned authorities would be responsible for informing their families and completing the burial procedures in accordance with the approved laws. Al-Momani stressed that \"the Jordanian state will not be lenient in dealing with the terrorist cases that the Kingdom witnessed,\" including the attack on the town of Hamoud in Karak Governorate, and the case of the killing of security man Jawad Al-Salaita in the capital, Amman. He added that the Jordanian judiciary issued its rulings in these cases, and that the rulings issued against the convicts were subject to the established legal and constitutional procedures. Jordanian media reported from unnamed sources that the authorities will implement death sentences against nine people convicted of terrorist cases, at eleven o’clock on Saturday evening, after the Court of Cassation, the highest judicial body in Jordan, ratifies the sentences issued against them. According to these means, the rulings include three people convicted of carrying out an attack that targeted a church in the town of Hamoud in the Karak Governorate, which resulted in the deaths of ten people, in addition to those convicted in the case of the killing of security man Jawad al-Salaita, and the cases of the Rukban attack and the Karak Castle cell, which date back to 2016. On October 23, 2026, the village of Hamoud in the Karak Governorate in southern Jordan witnessed an armed attack targeting participants in a funeral ceremony inside the church of St. Georgian Orthodox attack, which resulted in the death of ten people and the injury of dozens. The attack was carried out by three gunmen who opened fire on the mourners before they fled the scene. After a security pursuit that lasted about 60 hours, the Jordanian authorities announced the arrest of the three attackers. They said that they were from the same family and carried “takfiri ideas,” without proving their connection to a specific organization. The State Security Court later issued death sentences against them. On December 18, 2016, the city of Karak in southern Jordan witnessed an armed attack targeting patrols and security centers, before the attackers barricaded themselves inside the historic Karak Castle, one of the most prominent tourist destinations in the Kingdom. The attack resulted in the deaths of ten people, including seven security personnel, a Canadian tourist, and two Jordanian civilians, and dozens of injuries. On June 21, 2016, a suicide car bomb attack targeted a Jordanian military site near the Rukban Syrian refugee camp, on the kingdom’s northeastern border with Syria, killing six members of the Jordanian armed forces and security services and wounding 14 others. The Jordanian government accused the so-called \"Islamic State\" organization of being behind the attack, which prompted the authorities to declare the northern and northeastern border areas with Syria closed military zones, tighten security measures and prevent unauthorized crossing movement. These measures affected tens of thousands of Syrian refugees stranded near the border. The families of victims in the armed attack on the Hammoud Church in the Karak Governorate of Jordan expressed their relief at the implementation of death sentences against the convicts, stressing that achieving justice does not end their suffering from the loss of their loved ones. Yanal Al-Zariqat, the son of Maher Al-Zariqat, who was killed in the incident, said that the families of the victims have been waiting for this day since the attack, adding: “Today, the death sentence was carried out against those who robbed us of our loved ones, and the justice that we have been waiting for since that Friday was achieved.” He added: \"If the judiciary had sentenced them to death, then they had condemned our loved ones to lose in one moment the remainder of their lives, and they sentenced us to life imprisonment... to miss them in every moment of the remainder of our lives.\" Al-Zuraiqat sent a message to his late father, saying: “Oh, your right has not been lost,” calling for keeping the memory of the victims present and not stopping talking about them when the case ends. This page contains content from Facebook. Your consent is required before viewing any material as it may contain cookies and other technical tools. You may prefer to review Facebook's Cookie Policy and Privacy Policy before consenting. To view the content, select Agree and Complete\nFor her part, Farah Al-Masarwa, daughter of Alaa Al-Masarwa, said: “Today, finally, the justice of heaven met with the justice of the earth, and our right was restored,” adding in a letter to her father: “Your right has triumphed, even if there remains pain in our hearts.”"
    }
   }
  },
@@ -8441,12 +8363,12 @@
    "ts": 1797714466000,
    "cat": "سياسة",
    "country": "إسرائيل",
-   "score": 85.51973327777777,
+   "score": 85.33238311111111,
    "verifiedBy": [
     "Egyptian Gazette",
     "France 24 English"
    ],
-   "verifiedAt": 1797715256586,
+   "verifiedAt": 1797715564119,
    "matches": 2,
    "world": true,
    "realImg": "https://egyptian-gazette.com/wp-content/uploads/2026/12/000_e32d8hm.webp",
@@ -8480,11 +8402,11 @@
    "ts": 1797715064000,
    "cat": "سياسة",
    "country": "السودان",
-   "score": 67.88517772222222,
+   "score": 67.69782755555556,
    "verifiedBy": [
     "France 24 English"
    ],
-   "verifiedAt": 1797715256587,
+   "verifiedAt": 1797715564119,
    "matches": 1,
    "world": true,
    "realImg": "",
@@ -8502,8 +8424,8 @@
    },
    "ar": {
     "title": "وتواجه نيجيريا انقطاعًا واسع النطاق للكهرباء",
-    "summary": "في نسخة الليلة، غرقت نيجيريا مرة أخرى في الظلام حيث أدى انهيار الشبكة الوطنية الثانية خلال ساعات فقط إلى ترك معظم أنحاء البلاد بدون كهرباء. كما أن الحرب والجفاف يدفعان السودان إلى أزمة غذائية أعمق، مما يجعل الملايين عرضة لخطر المجاعة. ومع اضطرارهم إلى الفرار من النيجر، يصل آلاف العرب البدو إلى نيجيريا",
-    "body": "في نسخة الليلة، غرقت نيجيريا مرة أخرى في الظلام حيث أدى انهيار الشبكة الوطنية الثانية خلال ساعات فقط إلى ترك معظم أنحاء البلاد بدون كهرباء. كما أن الحرب والجفاف يدفعان السودان إلى أزمة غذائية أعمق، مما يجعل الملايين عرضة لخطر المجاعة. ومع اضطرارهم إلى الفرار من النيجر، يصل آلاف العرب البدو إلى نيجيريا"
+    "summary": "في نسخة الليلة، غرقت نيجيريا مرة أخرى في الظلام حيث أدى انهيار الشبكة الوطنية الثانية خلال ساعات فقط إلى ترك معظم أنحاء البلاد بدون كهرباء. كما أن الحرب والجفاف يدفعان السودان إلى أزمة غذائية أعمق، مما يجعل الملايين عرضة لخطر المجاعة. وبعد إجبارهم على الفرار من النيجر، يصل آلاف العرب البدو إلى نيجيريا",
+    "body": "في نسخة الليلة، غرقت نيجيريا مرة أخرى في الظلام حيث أدى انهيار الشبكة الوطنية الثانية خلال ساعات فقط إلى ترك معظم أنحاء البلاد بدون كهرباء. كما أن الحرب والجفاف يدفعان السودان إلى أزمة غذائية أعمق، مما يجعل الملايين عرضة لخطر المجاعة. وبعد إجبارهم على الفرار من النيجر، يصل آلاف العرب البدو إلى نيجيريا"
    }
   }
  },
@@ -8520,12 +8442,12 @@
    "ts": 1797714960000,
    "cat": "عالمي",
    "country": "أمريكا",
-   "score": 61.821622166666664,
+   "score": 61.634272,
    "verifiedBy": [
     "سكاي نيوز عربية",
     "الجزيرة نت"
    ],
-   "verifiedAt": 1797715256587,
+   "verifiedAt": 1797715564120,
    "matches": 2,
    "world": true,
    "realImg": "https://www.skynewsarabia.com/images/v1/2026/12/20/1912393/1200/630/1-1912393.jpg",
@@ -8540,7 +8462,7 @@
     "body": "شدد رئيس كوبا ميغيل دياز كانيل، السبت، على أن بلاده لا تسعى إلى مواجهة عسكرية مع الولايات المتحدة، لكنه توعد أي جهة معتدية بـ\"الجحيم على الأرض\".\nوأدلى دياز كانيل بتصريحاته أمام النواب في اليوم الأخير من الدورة التشريعية في كوبا ، غداة تهديد الرئيس الأميركي دونالد ترامب بحدوث \"أمر بالغ الأهمية وإيجابي\" في هافانا خلال العامين المقبلين، وسط تكهنات تشير إلى احتمال قيام الولايات المتحدة بعمل عسكري في الجزيرة.\nوقال ترامب للصحفيين في فلوريدا الجمعة، ردا على سؤال حول احتمال إطاحة القيادة الكوبية، إن ذلك \"قد يحدث في وقت قريب\".\nوشدد دياز كانيل على أن \"كوبا لا تسعى إلى مواجهة مع الولايات المتحدة\"، مؤكدا أنها لا تزال \"مستعدة بصدق للبحث عن حلول لبعض خلافاتنا من خلال حوار جاد ومسؤول\".\nلكنه أكد أن بلاده كثفت استعداداتها تحسبا لهجوم أميركي محتمل، وهيأت \"مسرح العمليات لجعل أي غزو لأراضيها جحيما على الأرض بالنسبة إلى أي جهة معتدية\".\nومنذ يناير الماضي، شددت الولايات المتحدة عقوباتها الاقتصادية وفرضت حصارا نفطيا على الجزيرة، بعد إطاحتها الرئيس الفنزويلي نيكولاس مادورو.\nوتزايدت التكهنات بشأن احتمال شن الولايات المتحدة عملية مماثلة ضد كوبا، في ظل تقارير إعلامية تفيد بأن البيت الأبيض والجيش الأميركي يضعان خططا لتحرك محتمل."
    },
    "en": {
-    "title": "The President of Cuba responds to Trump and threatens \"hell on earth\"",
+    "title": "The President of Cuba responds to Trump and threatens \"hell on Earth\"",
     "summary": "Cuban President Miguel Díaz-Canel on Saturday threatened any aggressor with \"hell on earth.\" This statement came the day after hints from US President Donald Trump indicating the possibility of Washington carrying out military intervention on the island.",
     "body": "Cuban President Miguel Díaz-Canel stressed on Saturday that his country does not seek a military confrontation with the United States, but he threatened any aggressor with \"hell on earth.\" Diaz-Canel made his statements before representatives on the last day of the legislative session in Cuba, the day after US President Donald Trump threatened that “something very important and positive” would happen in Havana over the next two years, amid speculation indicating the possibility of the United States taking military action on the island. Trump told reporters in Florida on Friday, in response to a question about the possibility of the overthrow of the Cuban leadership, that it \"could happen soon.\" Diaz-Canel stressed that \"Cuba does not seek confrontation with the United States,\" stressing that it remains \"sincerely prepared to seek solutions to some of our differences through a serious and responsible dialogue.\" But he stressed that his country had intensified its preparations in anticipation of a possible American attack, and had prepared “the theater of operations to make any invasion of its territory a hell on earth for any aggressor.” Since last January, the United States has tightened its economic sanctions and imposed an oil blockade on the island, after it ousted Venezuelan President Nicolas Maduro. Speculation has increased about the possibility of the United States launching a similar operation against Cuba, in light of media reports that the White House and the US Army are making plans for possible action."
    }
@@ -8551,12 +8473,12 @@
   "title": "إجلاء رئيس الكنيست الإسرائيلى من منزله بعد قيام متظاهرين بحصاره",
   "label": "عربي، إسرائيل",
   "cat": "عربي",
-  "ts": 1797715253464,
+  "ts": 1797715559893,
   "s": {
    "link": "https://www.youm7.com/story/2026/12/19/إجلاء-رئيس-الكنيست-الإسرائيلى-من-منزله-بعد-قيام-متظاهرين-بحصاره/7661305",
    "src": "اليوم السابع",
    "lang": "ar",
-   "ts": 1797715253464,
+   "ts": 1797715559893,
    "cat": "عربي",
    "country": "إسرائيل",
    "score": 59,
@@ -8564,7 +8486,7 @@
     "اليوم السابع",
     "الأناضول"
    ],
-   "verifiedAt": 1797715256587,
+   "verifiedAt": 1797715564120,
    "matches": 2,
    "world": true,
    "realImg": "https://img.youm7.com/xlarge/202610210825202520_37.jpg",
@@ -8582,6 +8504,82 @@
     "title": "The Speaker of the Israeli Knesset was evacuated from his home after demonstrators besieged him",
     "summary": "Al-Arabiya channel reported that the Speaker of the Israeli Knesset was evacuated from his home today, Saturday, after hundreds of demonstrators besieged the house, in a sudden escalation of protest taking place in the Israeli internal arena. Source: Youm7: The Speaker of the Israeli Knesset was evacuated from his home after demonstrators besieged him",
     "body": "Al-Arabiya channel reported that the Speaker of the Israeli Knesset was evacuated from his home today, Saturday, after hundreds of demonstrators besieged the house, in a sudden escalation of protest taking place in the Israeli internal arena. In the first official comment on the incident, Israeli Prime Minister Gadi Eisenkot described the siege of the home of the Speaker of the Knesset as an extremely dangerous incident that cannot be accepted, stressing the government’s rejection of such moves that target state symbols and institutions."
+   }
+  }
+ },
+ {
+  "id": "3d9325cb42",
+  "title": "ما أهمية البحر الأسود في الصراع الأوكراني الروسي؟",
+  "label": "سياسة، روسيا",
+  "cat": "سياسة",
+  "ts": 1797715322000,
+  "s": {
+   "link": "https://www.france24.com/ar/%D9%81%D9%8A%D8%AF%D9%8A%D9%88/20261219-%D9%85%D8%A7-%D8%A3%D9%87%D9%85%D9%8A%D8%A9-%D8%A7%D9%84%D8%A8%D8%AD%D8%B1-%D8%A7%D9%84%D8%A3%D8%B3%D9%88%D8%AF-%D9%81%D9%8A-%D8%A7%D9%84%D8%B5%D8%B1%D8%A7%D8%B9-%D8%A7%D9%84%D8%A3%D9%88%D9%83%D8%B1%D8%A7%D9%86%D9%8A-%D8%A7%D9%84%D8%B1%D9%88%D8%B3%D9%8A",
+   "src": "فرانس 24 عربي",
+   "lang": "ar",
+   "ts": 1797715322000,
+   "cat": "سياسة",
+   "country": "روسيا",
+   "score": 65.85549422222222,
+   "verifiedBy": [
+    "فرانس 24 عربي"
+   ],
+   "verifiedAt": 1797715564119,
+   "matches": 1,
+   "world": true,
+   "realImg": "",
+   "realVideo": "",
+   "hasRealMedia": false,
+   "imgLicensed": false,
+   "singleSource": true,
+   "numbersRemoved": [],
+   "ar": {
+    "title": "ما أهمية البحر الأسود في الصراع الأوكراني الروسي؟",
+    "summary": "اتّهم الرئيس الروماني نيكوشور دان روسيا بأنها شنت الجمعة هجمات بطائرات مسيرة في البحر الأسود، أصابت ثلاث سفن تجارية، ما أدى إلى نشوب حريق على متن إحداها وفقدان قبطانها. التفاصيل في تقرير عبير الجوهري.",
+    "body": "اتّهم الرئيس الروماني نيكوشور دان روسيا بأنها شنت الجمعة هجمات بطائرات مسيرة في البحر الأسود، أصابت ثلاث سفن تجارية، ما أدى إلى نشوب حريق على متن إحداها وفقدان قبطانها. التفاصيل في تقرير عبير الجوهري."
+   },
+   "en": {
+    "title": "What is the importance of the Black Sea in the Ukrainian-Russian conflict?",
+    "summary": "Romanian President Nikosor Dan accused Russia of launching drone attacks in the Black Sea on Friday, hitting three commercial ships, leading to a fire on board one of them and the loss of its captain. Details in Abeer Al-Jawhari’s report.",
+    "body": "Romanian President Nikosor Dan accused Russia of launching drone attacks in the Black Sea on Friday, hitting three commercial ships, leading to a fire on board one of them and the loss of its captain. Details in Abeer Al-Jawhari’s report."
+   }
+  }
+ },
+ {
+  "id": "8e099e5ba3",
+  "title": "أمام اختبار الشارع، حكومة أيزنكوت تختار المقاربة الأمنية",
+  "label": "سياسة، إسرائيل",
+  "cat": "سياسة",
+  "ts": 1797714662000,
+  "s": {
+   "link": "https://www.france24.com/ar/%D9%81%D9%8A%D8%AF%D9%8A%D9%88/20261219-%D8%A3%D9%85%D8%A7%D9%85-%D8%A7%D8%AE%D8%AA%D8%A8%D8%A7%D8%B1-%D8%A7%D9%84%D8%B4%D8%A7%D8%B1%D8%B9-%D8%AD%D9%83%D9%88%D9%85%D8%A9-%D8%A3%D9%8A%D8%B2%D9%86%D9%83%D9%88%D8%AA-%D8%AA%D8%AE%D8%AA%D8%A7%D8%B1-%D8%A7%D9%84%D9%85%D9%82%D8%A7%D8%B1%D8%A8%D8%A9-%D8%A7%D9%84%D8%A3%D9%85%D9%86%D9%8A%D8%A9",
+   "src": "فرانس 24 عربي",
+   "lang": "ar",
+   "ts": 1797714662000,
+   "cat": "سياسة",
+   "country": "إسرائيل",
+   "score": 65.4521608888889,
+   "verifiedBy": [
+    "فرانس 24 عربي"
+   ],
+   "verifiedAt": 1797715564119,
+   "matches": 1,
+   "world": true,
+   "realImg": "",
+   "realVideo": "",
+   "hasRealMedia": false,
+   "imgLicensed": false,
+   "singleSource": true,
+   "numbersRemoved": [],
+   "ar": {
+    "title": "أمام اختبار الشارع، حكومة أيزنكوت تختار المقاربة الأمنية",
+    "summary": "تواجه حكومة غادي أيزنكوت اختبار الشارع الذي فرضه رئيس الوزراء السابق بنيامين نتانياهو والذي لا يخفي رغبته في إسقاط الحكومة الجديدة. وفي هذا السياق يمكن فهم التصعيد الاسرائيلي الأخير في الضفة الغربية وغزة. كما أن حسابات الداخل الاسرائيلي ستكون أيضا حاضرة في الزيارة الهامة التي سيقوم بها رئيس الوزراء الإسرائيلي إلى واشنطن الثلاثاء المقبل للقاء الرئيس الأمريكي دونالد ترامب.",
+    "body": "تواجه حكومة غادي أيزنكوت اختبار الشارع الذي فرضه رئيس الوزراء السابق بنيامين نتانياهو والذي لا يخفي رغبته في إسقاط الحكومة الجديدة. وفي هذا السياق يمكن فهم التصعيد الاسرائيلي الأخير في الضفة الغربية وغزة. كما أن حسابات الداخل الاسرائيلي ستكون أيضا حاضرة في الزيارة الهامة التي سيقوم بها رئيس الوزراء الإسرائيلي إلى واشنطن الثلاثاء المقبل للقاء الرئيس الأمريكي دونالد ترامب."
+   },
+   "en": {
+    "title": "Faced with the street test, the Eisenkot government chooses the security approach",
+    "summary": "Gadi Eisenkot's government is facing a street test imposed by former Prime Minister Benjamin Netanyahu, who does not hide his desire to topple the new government. In this context, the recent Israeli escalation in the West Bank and Gaza can be understood. Israeli internal calculations will also be present in the important visit that the Israeli Prime Minister will make to Washington next Tuesday to meet with US President Donald Trump.",
+    "body": "Gadi Eisenkot's government is facing a street test imposed by former Prime Minister Benjamin Netanyahu, who does not hide his desire to topple the new government. In this context, the recent Israeli escalation in the West Bank and Gaza can be understood. Israeli internal calculations will also be present in the important visit that the Israeli Prime Minister will make to Washington next Tuesday to meet with US President Donald Trump."
    }
   }
  }
