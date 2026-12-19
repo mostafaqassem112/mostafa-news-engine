@@ -59,6 +59,7 @@ jobs:
           node precheck.js --fix
           REBUILD_KEY="${{ secrets.REBUILD_KEY }}" python3 media.py
           node render.js
+          cp /tmp/gen/manual.json /tmp/gen/site/manual.json 2>/dev/null || echo '[]' > /tmp/gen/site/manual.json
           node pages.js
           python3 ogimg.py
           mkdir -p "$GITHUB_WORKSPACE/ai" && cp /tmp/gen/site/assets/ai/*.jpg "$GITHUB_WORKSPACE/ai/" 2>/dev/null || true
