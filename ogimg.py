@@ -1,9 +1,9 @@
 import json, os, hashlib
 from PIL import Image, ImageDraw, ImageFont
 
-KU_XB = "/usr/share/fonts/truetype/noto/NotoKufiArabic-ExtraBold.ttf"
-KU_M  = "/usr/share/fonts/truetype/noto/NotoKufiArabic-Medium.ttf"
-LAT   = "/usr/share/fonts/truetype/dejavu/DejaVuSans-Bold.ttf"
+KU_XB = os.environ.get("FONT_XB", "/usr/share/fonts/truetype/noto/NotoKufiArabic-ExtraBold.ttf")
+KU_M  = os.environ.get("FONT_M", "/usr/share/fonts/truetype/noto/NotoKufiArabic-Medium.ttf")
+LAT   = os.environ.get("FONT_LAT", "/usr/share/fonts/truetype/dejavu/DejaVuSans-Bold.ttf")
 
 COL = {"رياضة":"#0f766e","اقتصاد":"#b45309","تكنولوجيا":"#6d28d9","فن":"#be185d",
        "سياسة":"#1d4ed8","عربي":"#0e7490","عالمي":"#7c3aed","صحة":"#15803d","أخبار":"#475569"}
