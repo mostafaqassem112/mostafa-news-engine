@@ -92,11 +92,11 @@
    "ts": 1797682488000,
    "cat": "فن",
    "country": "الصين",
-   "score": 33.210361500000005,
+   "score": 32.98668627777778,
    "verifiedBy": [
     "الشرق الأوسط"
    ],
-   "verifiedAt": 1797723058238,
+   "verifiedAt": 1797723424562,
    "matches": 1,
    "world": true,
    "realImg": "https://static.srpcdigital.com/styles/1200x600/public/2026-12/1917954.jpeg.webp?VersionId=jF8kdmf243q7ZVAdHmDuAWzjrHKrc2_R",
@@ -668,29 +668,28 @@
    "ts": 1797688337000,
    "cat": "صحة",
    "country": "",
-   "score": 40.78475038888889,
+   "score": 40.56107516666667,
    "verifiedBy": [
-    "France 24 English",
-    "Euronews"
+    "France 24 English"
    ],
-   "verifiedAt": 1797723058237,
-   "matches": 3,
+   "verifiedAt": 1797723424562,
+   "matches": 2,
    "world": false,
    "realImg": "",
    "realVideo": "",
    "hasRealMedia": false,
    "imgLicensed": false,
-   "singleSource": false,
+   "singleSource": true,
    "numbersRemoved": [],
    "en": {
     "title": "Luigi Mangione sentenced to 35 years in prison for killing health insurance CEO",
-    "summary": "On 4 December 2024, surveillance footage captured a masked gunman approaching UnitedHealthcare CEO Brian Thompson from behind in Midtown Manhattan and firing multiple times before fleeing the scene. Police arrested Mangione five days later in Pennsylvania.",
-    "body": "On 4 December 2024, surveillance footage captured a masked gunman approaching UnitedHealthcare CEO Brian Thompson from behind in Midtown Manhattan and firing multiple times before fleeing the scene. Police arrested Mangione five days later in Pennsylvania."
+    "summary": "Luigi Mangione was sentenced to more than 35 years in prison Friday for stalking and killing UnitedHealthcare CEO Brian Thompson, whose shooting rattled corporate America and tapped into the public’s anger over the U.S. health insurance industry.",
+    "body": "Luigi Mangione was sentenced to more than 35 years in prison Friday for stalking and killing UnitedHealthcare CEO Brian Thompson, whose shooting rattled corporate America and tapped into the public’s anger over the U.S. health insurance industry."
    },
    "ar": {
     "title": "الحكم على لويجي مانجيوني بالسجن لمدة 35 عامًا لقتله الرئيس التنفيذي للتأمين الصحي",
-    "summary": "في 4 ديسمبر 2024، أظهرت لقطات المراقبة مسلحًا ملثمًا يقترب من الرئيس التنفيذي لشركة UnitedHealthcare بريان طومسون من الخلف في وسط مانهاتن ويطلق النار عدة مرات قبل أن يفر من مكان الحادث. اعتقلت الشرطة مانجيوني بعد خمسة أيام في ولاية بنسلفانيا.",
-    "body": "في 4 ديسمبر 2024، أظهرت لقطات المراقبة مسلحًا ملثمًا يقترب من الرئيس التنفيذي لشركة UnitedHealthcare بريان طومسون من الخلف في وسط مانهاتن ويطلق النار عدة مرات قبل أن يفر من مكان الحادث. اعتقلت الشرطة مانجيوني بعد خمسة أيام في ولاية بنسلفانيا."
+    "summary": "حُكم على لويجي مانجيوني بالسجن لأكثر من 35 عامًا يوم الجمعة بتهمة مطاردة وقتل الرئيس التنفيذي لشركة UnitedHealthcare، بريان طومسون، الذي هز إطلاق النار عليه الشركات الأمريكية واستغل غضب الجمهور بشأن صناعة التأمين الصحي الأمريكية.",
+    "body": "حُكم على لويجي مانجيوني بالسجن لأكثر من 35 عامًا يوم الجمعة بتهمة مطاردة وقتل الرئيس التنفيذي لشركة UnitedHealthcare، بريان طومسون، الذي هز إطلاق النار عليه الشركات الأمريكية واستغل غضب الجمهور بشأن صناعة التأمين الصحي الأمريكية."
    }
   }
  },
@@ -1061,11 +1060,11 @@
    "ts": 1797689010000,
    "cat": "صحة",
    "country": "",
-   "score": 41.196028166666665,
+   "score": 40.97235294444444,
    "verifiedBy": [
     "France 24 English"
    ],
-   "verifiedAt": 1797723058237,
+   "verifiedAt": 1797723424562,
    "matches": 1,
    "world": false,
    "realImg": "",
@@ -1176,11 +1175,11 @@
    "ts": 1797708093000,
    "cat": "سياسة",
    "country": "فرنسا",
-   "score": 59.8578615,
+   "score": 59.63418627777777,
    "verifiedBy": [
     "NYT World"
    ],
-   "verifiedAt": 1797723058236,
+   "verifiedAt": 1797723424561,
    "matches": 1,
    "world": true,
    "realImg": "",
@@ -1679,11 +1678,11 @@
    "ts": 1797691273000,
    "cat": "عالمي",
    "country": "",
-   "score": 60.57897261111111,
+   "score": 60.355297388888886,
    "verifiedBy": [
     "سكاي نيوز عربية"
    ],
-   "verifiedAt": 1797723058236,
+   "verifiedAt": 1797723424561,
    "matches": 1,
    "world": false,
    "realImg": "https://www.skynewsarabia.com/images/v1/2026/12/19/1912358/1200/630/1-1912358.jpg",
@@ -2378,11 +2377,11 @@
    "ts": 1797694219000,
    "cat": "فن",
    "country": "",
-   "score": 40.37930594444444,
+   "score": 40.15563072222222,
    "verifiedBy": [
     "الشرق الأوسط"
    ],
-   "verifiedAt": 1797723058237,
+   "verifiedAt": 1797723424562,
    "matches": 1,
    "world": false,
    "realImg": "https://static.srpcdigital.com/styles/1200x600/public/2026-12/1918203.jpeg.webp?VersionId=FkIImFPNxAgDsKt5P.xClYQi0EleUqIP",
@@ -2456,12 +2455,12 @@
    "ts": 1797715033000,
    "cat": "عربي",
    "country": "إسرائيل",
-   "score": 55.09897261111111,
+   "score": 54.87529738888889,
    "verifiedBy": [
     "القدس العربي",
     "الأناضول"
    ],
-   "verifiedAt": 1797723058236,
+   "verifiedAt": 1797723424561,
    "matches": 2,
    "world": true,
    "realImg": "https://www.alquds.co.uk/wp-content/uploads/2026/12/4ipj-14.jpg",
@@ -2495,11 +2494,11 @@
    "ts": 1797694259000,
    "cat": "فن",
    "country": "",
-   "score": 40.40375038888889,
+   "score": 40.18007516666667,
    "verifiedBy": [
     "الشرق الأوسط"
    ],
-   "verifiedAt": 1797723058237,
+   "verifiedAt": 1797723424562,
    "matches": 1,
    "world": false,
    "realImg": "https://static.srpcdigital.com/styles/1200x600/public/2026-12/1918076.jpeg.webp?VersionId=sBF5a90snq1x2Vz.7yXi8rzFHWRCgjex",
@@ -2691,11 +2690,11 @@
    "ts": 1797694849000,
    "cat": "فن",
    "country": "",
-   "score": 40.764305944444445,
+   "score": 40.54063072222222,
    "verifiedBy": [
     "الشرق الأوسط"
    ],
-   "verifiedAt": 1797723058237,
+   "verifiedAt": 1797723424562,
    "matches": 1,
    "world": false,
    "realImg": "https://static.srpcdigital.com/styles/1200x600/public/2026-12/1918279.jpeg.webp?VersionId=M2b8.bbb2VatIvU1kRuDbs8A2e5jbX3V",
@@ -2729,13 +2728,13 @@
    "ts": 1797693570000,
    "cat": "سياسة",
    "country": "إسرائيل",
-   "score": 69.98269483333334,
+   "score": 69.75901961111111,
    "verifiedBy": [
     "Egypt Independent",
     "France 24 English",
     "Al Jazeera English"
    ],
-   "verifiedAt": 1797723058236,
+   "verifiedAt": 1797723424560,
    "matches": 3,
    "world": true,
    "realImg": "https://amayei.nyc3.digitaloceanspaces.com/2026/12/2026-12-19t121718z-1040867532-rc20bpahkhmu-rtrmadp-3-syria-security-israel-un-nepal_jpg.jpg",
@@ -3546,12 +3545,12 @@
   "title": "تنفيذ حكم الإعدام بحق منفذين هجوم كنيسة الكرك بالأردن اليوم",
   "label": "سياسة، الأردن",
   "cat": "سياسة",
-  "ts": 1797723054452,
+  "ts": 1797723420764,
   "s": {
    "link": "https://www.youm7.com/story/2026/12/19/تنفيذ-حكم-الإعدام-بحق-منفذين-هجوم-كنيسة-الكرك-بالأردن-اليوم/7661264",
    "src": "اليوم السابع",
    "lang": "ar",
-   "ts": 1797723054452,
+   "ts": 1797723420764,
    "cat": "سياسة",
    "country": "الأردن",
    "score": 65,
@@ -3559,7 +3558,7 @@
     "اليوم السابع",
     "الرؤية عمان"
    ],
-   "verifiedAt": 1797723058236,
+   "verifiedAt": 1797723424560,
    "matches": 2,
    "world": true,
    "realImg": "https://img.youm7.com/xlarge/202610230943514351_37.jpg",
@@ -3791,11 +3790,11 @@
    "ts": 1797700775000,
    "cat": "اقتصاد",
    "country": "السعودية",
-   "score": 56.38575038888889,
+   "score": 56.16207516666667,
    "verifiedBy": [
     "Al Jazeera English"
    ],
-   "verifiedAt": 1797723058236,
+   "verifiedAt": 1797723424561,
    "matches": 2,
    "world": true,
    "realImg": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1797700703.jpg?resize=1920%2C1080&amp;quality=80",
@@ -3871,11 +3870,11 @@
    "ts": 1797704273000,
    "cat": "سياسة",
    "country": "روسيا",
-   "score": 57.523417055555555,
+   "score": 57.29974183333333,
    "verifiedBy": [
     "NYT World"
    ],
-   "verifiedAt": 1797723058236,
+   "verifiedAt": 1797723424561,
    "matches": 1,
    "world": true,
    "realImg": "",
@@ -3987,11 +3986,11 @@
    "ts": 1797700944000,
    "cat": "اقتصاد",
    "country": "",
-   "score": 56.489028166666664,
+   "score": 56.265352944444444,
    "verifiedBy": [
     "Al Jazeera English"
    ],
-   "verifiedAt": 1797723058236,
+   "verifiedAt": 1797723424561,
    "matches": 1,
    "world": false,
    "realImg": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1797700858.jpg?resize=1200%2C675",
@@ -4025,11 +4024,11 @@
    "ts": 1797702296000,
    "cat": "اقتصاد",
    "country": "روسيا",
-   "score": 56.315250388888884,
+   "score": 56.091575166666665,
    "verifiedBy": [
     "BBC عربي"
    ],
-   "verifiedAt": 1797723058236,
+   "verifiedAt": 1797723424561,
    "matches": 1,
    "world": true,
    "realImg": "https://ichef.bbci.co.uk/news/1200/branded_arabic/0da7/live/b6d4dbf0-fbbd-11f1-9370-d5018922a27d.jpg",
@@ -5309,12 +5308,12 @@
   "title": "نتنياهو يتوعد: سنواصل الاحتجاجات حتى إسقاط حكومة آيزنكوت",
   "label": "سياسة، إسرائيل",
   "cat": "سياسة",
-  "ts": 1797723054452,
+  "ts": 1797723420764,
   "s": {
    "link": "https://www.youm7.com/story/2026/12/19/نتنياهو-يتوعد-سنواصل-الاحتجاجات-حتى-إسقاط-حكومة-آيزنكوت/7661537",
    "src": "اليوم السابع",
    "lang": "ar",
-   "ts": 1797723054452,
+   "ts": 1797723420764,
    "cat": "سياسة",
    "country": "إسرائيل",
    "score": 65,
@@ -5324,7 +5323,7 @@
     "عربي21",
     "الأناضول"
    ],
-   "verifiedAt": 1797723058236,
+   "verifiedAt": 1797723424560,
    "matches": 4,
    "world": true,
    "realImg": "https://img.youm7.com/xlarge/20260626090837837_429.jpg",
@@ -5358,11 +5357,11 @@
    "ts": 1797708243000,
    "cat": "رياضة",
    "country": "تونس",
-   "score": 51.94952816666667,
+   "score": 51.72585294444444,
    "verifiedBy": [
     "الأناضول"
    ],
-   "verifiedAt": 1797723058237,
+   "verifiedAt": 1797723424561,
    "matches": 1,
    "world": true,
    "realImg": "https://web-cdnprod.aa.com.tr/uploads/Contents/2026/12/19/thumbs_b_c_2147cdb083b0a2e11b07dd6bfe06870e.jpg",
@@ -6141,11 +6140,11 @@
    "ts": 1797711529000,
    "cat": "عربي",
    "country": "الأردن",
-   "score": 54.95763927777778,
+   "score": 54.73396405555555,
    "verifiedBy": [
     "سكاي نيوز عربية"
    ],
-   "verifiedAt": 1797723058236,
+   "verifiedAt": 1797723424561,
    "matches": 1,
    "world": true,
    "realImg": "https://www.skynewsarabia.com/images/v1/2026/11/16/1905051/1200/630/1-1905051.jpeg",
@@ -6732,19 +6731,18 @@
    "ts": 1797712792000,
    "cat": "فن",
    "country": "",
-   "score": 70.7294726111111,
+   "score": 70.50579738888888,
    "verifiedBy": [
-    "CNN عربي",
-    "القدس العربي دولي"
+    "CNN عربي"
    ],
-   "verifiedAt": 1797723058236,
-   "matches": 2,
+   "verifiedAt": 1797723424560,
+   "matches": 1,
    "world": false,
    "realImg": "https://cnn-arabic-images.cnn.io/cloudinary/image/upload/w_1920,h_1008,c_fill,q_auto,g_center/t_cnnarabic_watermark_logo_v5/cnnarabic/2026/12/20/images/353165.jpg",
    "realVideo": "",
    "hasRealMedia": true,
    "imgLicensed": false,
-   "singleSource": false,
+   "singleSource": true,
    "numbersRemoved": [],
    "ar": {
     "title": "مصر.. نقابة المهن الموسيقية تكرم نجومها احتفالًا بمقرها الجديد",
@@ -6771,11 +6769,11 @@
    "ts": 1797709560000,
    "cat": "سياسة",
    "country": "ألمانيا",
-   "score": 58.7543615,
+   "score": 58.530686277777775,
    "verifiedBy": [
     "DW عربية"
    ],
-   "verifiedAt": 1797723058236,
+   "verifiedAt": 1797723424561,
    "matches": 1,
    "world": true,
    "realImg": "",
@@ -6809,11 +6807,11 @@
    "ts": 1797712697000,
    "cat": "عالمي",
    "country": "",
-   "score": 57.67141705555555,
+   "score": 57.44774183333333,
    "verifiedBy": [
     "BBC World"
    ],
-   "verifiedAt": 1797723058236,
+   "verifiedAt": 1797723424561,
    "matches": 1,
    "world": false,
    "realImg": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/7db4/live/870e45c0-fbe8-11f1-a108-ebdb8a0af33b.jpg",
@@ -6923,11 +6921,11 @@
    "ts": 1797712905000,
    "cat": "عربي",
    "country": "إيران",
-   "score": 53.798528166666664,
+   "score": 53.574852944444444,
    "verifiedBy": [
     "فرانس 24 عربي"
    ],
-   "verifiedAt": 1797723058236,
+   "verifiedAt": 1797723424561,
    "matches": 1,
    "world": true,
    "realImg": "",
@@ -7079,11 +7077,11 @@
    "ts": 1797668160000,
    "cat": "تكنولوجيا",
    "country": "ألمانيا",
-   "score": 27.454361499999997,
+   "score": 27.230686277777778,
    "verifiedBy": [
     "DW عربية"
    ],
-   "verifiedAt": 1797723058238,
+   "verifiedAt": 1797723424562,
    "matches": 1,
    "world": true,
    "realImg": "",
@@ -7117,12 +7115,12 @@
    "ts": 1797714233000,
    "cat": "عربي",
    "country": "السعودية",
-   "score": 54.61008372222222,
+   "score": 54.3864085,
    "verifiedBy": [
     "عربي21",
     "الأناضول"
    ],
-   "verifiedAt": 1797723058236,
+   "verifiedAt": 1797723424561,
    "matches": 2,
    "world": true,
    "realImg": "",
@@ -7233,11 +7231,11 @@
    "ts": 1797713536000,
    "cat": "اقتصاد",
    "country": "إسرائيل",
-   "score": 64.18413927777777,
+   "score": 63.960464055555555,
    "verifiedBy": [
     "Al Jazeera English"
    ],
-   "verifiedAt": 1797723058236,
+   "verifiedAt": 1797723424561,
    "matches": 1,
    "world": true,
    "realImg": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1797713529.jpg?resize=1920%2C1080&amp;quality=80",
@@ -7350,11 +7348,11 @@
    "ts": 1797715064000,
    "cat": "سياسة",
    "country": "السودان",
-   "score": 63.11791705555555,
+   "score": 62.89424183333333,
    "verifiedBy": [
     "France 24 English"
    ],
-   "verifiedAt": 1797723058236,
+   "verifiedAt": 1797723424561,
    "matches": 1,
    "world": true,
    "realImg": "",
@@ -7421,12 +7419,12 @@
   "title": "إجلاء رئيس الكنيست الإسرائيلى من منزله بعد قيام متظاهرين بحصاره",
   "label": "عربي، إسرائيل",
   "cat": "عربي",
-  "ts": 1797723054452,
+  "ts": 1797723420764,
   "s": {
    "link": "https://www.youm7.com/story/2026/12/19/إجلاء-رئيس-الكنيست-الإسرائيلى-من-منزله-بعد-قيام-متظاهرين-بحصاره/7661305",
    "src": "اليوم السابع",
    "lang": "ar",
-   "ts": 1797723054452,
+   "ts": 1797723420764,
    "cat": "عربي",
    "country": "إسرائيل",
    "score": 59,
@@ -7434,7 +7432,7 @@
     "اليوم السابع",
     "الأناضول"
    ],
-   "verifiedAt": 1797723058236,
+   "verifiedAt": 1797723424561,
    "matches": 2,
    "world": true,
    "realImg": "https://img.youm7.com/xlarge/202610210825202520_37.jpg",
@@ -7507,12 +7505,12 @@
    "ts": 1797715745000,
    "cat": "سياسة",
    "country": "إسرائيل",
-   "score": 61.53408372222222,
+   "score": 61.3104085,
    "verifiedBy": [
     "القدس العربي دولي",
     "القدس العربي"
    ],
-   "verifiedAt": 1797723058236,
+   "verifiedAt": 1797723424561,
    "matches": 2,
    "world": true,
    "realImg": "https://cdn.alquds.com/uploads/1f1cbcd38563752d162ce66f9b923340.jpg",
@@ -7546,12 +7544,12 @@
    "ts": 1797715595000,
    "cat": "اقتصاد",
    "country": "فرنسا",
-   "score": 61.44241705555555,
+   "score": 61.21874183333333,
    "verifiedBy": [
     "فرانس 24 عربي",
     "القدس العربي دولي"
    ],
-   "verifiedAt": 1797723058236,
+   "verifiedAt": 1797723424561,
    "matches": 2,
    "world": true,
    "realImg": "",
@@ -7585,11 +7583,11 @@
    "ts": 1797715322000,
    "cat": "سياسة",
    "country": "روسيا",
-   "score": 61.27558372222222,
+   "score": 61.051908499999996,
    "verifiedBy": [
     "فرانس 24 عربي"
    ],
-   "verifiedAt": 1797723058236,
+   "verifiedAt": 1797723424561,
    "matches": 1,
    "world": true,
    "realImg": "",
@@ -7623,11 +7621,11 @@
    "ts": 1797714662000,
    "cat": "سياسة",
    "country": "إسرائيل",
-   "score": 60.87225038888889,
+   "score": 60.64857516666667,
    "verifiedBy": [
     "فرانس 24 عربي"
    ],
-   "verifiedAt": 1797723058236,
+   "verifiedAt": 1797723424561,
    "matches": 1,
    "world": true,
    "realImg": "",
@@ -7661,12 +7659,12 @@
    "ts": 1797678082000,
    "cat": "سياسة",
    "country": "أمريكا",
-   "score": 60.51780594444444,
+   "score": 60.29413072222222,
    "verifiedBy": [
     "Egypt Independent",
     "DW English"
    ],
-   "verifiedAt": 1797723058236,
+   "verifiedAt": 1797723424561,
    "matches": 2,
    "world": true,
    "realImg": "https://amayei.nyc3.digitaloceanspaces.com/2026/12/gettyimages-50839559_jpg.jpg",
@@ -7700,12 +7698,12 @@
    "ts": 1797717398000,
    "cat": "عالمي",
    "country": "",
-   "score": 76.54425038888888,
+   "score": 76.32057516666666,
    "verifiedBy": [
     "سكاي نيوز عربية",
     "الشرق الأوسط"
    ],
-   "verifiedAt": 1797723058236,
+   "verifiedAt": 1797723424560,
    "matches": 2,
    "world": false,
    "realImg": "https://www.skynewsarabia.com/images/v1/2026/12/20/1912395/1200/630/1-1912395.jpg",
@@ -7901,12 +7899,12 @@
    "ts": 1797718386000,
    "cat": "سياسة",
    "country": "الأردن",
-   "score": 63.14802816666666,
+   "score": 62.92435294444444,
    "verifiedBy": [
     "عربي21",
     "BBC عربي"
    ],
-   "verifiedAt": 1797723058236,
+   "verifiedAt": 1797723424561,
    "matches": 2,
    "world": true,
    "realImg": "",
@@ -8061,11 +8059,11 @@
    "ts": 1797718296000,
    "cat": "رياضة",
    "country": "",
-   "score": 45.09302816666667,
+   "score": 44.869352944444444,
    "verifiedBy": [
     "Al Jazeera English"
    ],
-   "verifiedAt": 1797723058237,
+   "verifiedAt": 1797723424561,
    "matches": 1,
    "world": false,
    "realImg": "https://www.aljazeera.com/wp-content/uploads/2026/12/2026-12-13T143253Z_38712325_UP1EMCD14ERDK_RTRMADP_3_SOCCER-ENGLAND-ARS-BOU-1797714983.jpg?resize=1920%2C1440",
@@ -8180,13 +8178,13 @@
    "ts": 1797720477000,
    "cat": "اقتصاد",
    "country": "أمريكا",
-   "score": 67.4258615,
+   "score": 67.20218627777777,
    "verifiedBy": [
     "BBC عربي",
     "الرؤية عمان",
     "سكاي نيوز عربية"
    ],
-   "verifiedAt": 1797723058236,
+   "verifiedAt": 1797723424560,
    "matches": 3,
    "world": true,
    "realImg": "https://ichef.bbci.co.uk/news/1200/branded_arabic/1f24/live/26393c40-fbdf-11f1-8a11-ef5424b11305.jpg",
@@ -8220,11 +8218,11 @@
    "ts": 1797720120000,
    "cat": "سياسة",
    "country": "ألمانيا",
-   "score": 65.20769483333333,
+   "score": 64.98401961111111,
    "verifiedBy": [
     "DW عربية"
    ],
-   "verifiedAt": 1797723058236,
+   "verifiedAt": 1797723424560,
    "matches": 2,
    "world": true,
    "realImg": "",
@@ -8296,12 +8294,12 @@
    "ts": 1797721330000,
    "cat": "سياسة",
    "country": "",
-   "score": 64.94713927777778,
+   "score": 64.72346405555555,
    "verifiedBy": [
     "القدس العربي دولي",
     "الأناضول"
    ],
-   "verifiedAt": 1797723058236,
+   "verifiedAt": 1797723424561,
    "matches": 2,
    "world": false,
    "realImg": "https://cdn.alquds.com/uploads/f56deb98f345df5374e3f05d3d0a3397.jpg",
@@ -8338,11 +8336,11 @@
    "ts": 1797711454000,
    "cat": "سياسة",
    "country": "إسرائيل",
-   "score": 60.911805944444446,
+   "score": 60.68813072222222,
    "verifiedBy": [
     "France 24 English"
    ],
-   "verifiedAt": 1797723058236,
+   "verifiedAt": 1797723424561,
    "matches": 1,
    "world": true,
    "realImg": "",
@@ -8376,12 +8374,12 @@
    "ts": 1797721018000,
    "cat": "عالمي",
    "country": "",
-   "score": 58.756472611111114,
+   "score": 58.53279738888889,
    "verifiedBy": [
     "القدس العربي دولي",
     "الشرق الأوسط"
    ],
-   "verifiedAt": 1797723058236,
+   "verifiedAt": 1797723424561,
    "matches": 2,
    "world": false,
    "realImg": "https://cdn.alquds.com/uploads/19c7e7411a75cc555da6e98de1592567.jpg",
@@ -8492,12 +8490,12 @@
    "ts": 1797723000000,
    "cat": "فن",
    "country": "",
-   "score": 77.96769483333333,
+   "score": 77.74401961111111,
    "verifiedBy": [
     "Egyptian Gazette",
     "NYT World"
    ],
-   "verifiedAt": 1797723058236,
+   "verifiedAt": 1797723424560,
    "matches": 2,
    "world": false,
    "realImg": "https://egyptian-gazette.com/wp-content/uploads/2026/12/Professor-Mahmoud.webp",
@@ -8531,11 +8529,11 @@
    "ts": 1797721745000,
    "cat": "سياسة",
    "country": "الأردن",
-   "score": 66.20075038888889,
+   "score": 65.97707516666667,
    "verifiedBy": [
     "CNN عربي"
    ],
-   "verifiedAt": 1797723058236,
+   "verifiedAt": 1797723424560,
    "matches": 1,
    "world": true,
    "realImg": "https://media.cnn.com/api/v1/images/stellar/prod/353179.jpg?c=16x9&q=w_800,c_fill",
@@ -8569,11 +8567,11 @@
    "ts": 1797722656000,
    "cat": "رياضة",
    "country": "",
-   "score": 45.75747261111111,
+   "score": 45.533797388888885,
    "verifiedBy": [
     "سكاي نيوز عربية"
    ],
-   "verifiedAt": 1797723058237,
+   "verifiedAt": 1797723424561,
    "matches": 1,
    "world": false,
    "realImg": "https://www.skynewsarabia.com/images/v1/2026/12/20/1912400/1200/630/1-1912400.JPG",
