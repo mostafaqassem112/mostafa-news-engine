@@ -107,7 +107,7 @@ def copy_local(item):
 
 
 with ThreadPoolExecutor(max_workers=8) as ex:
-    real = list(ex.map(get_real, [(sid_of(s), s.get("realImg", "")) for s in uniq]))
+    real = list(ex.map(get_real, [(sid_of(s), (s.get("realImg", "") if s.get("imgLicensed") or s.get("manualImage") or s.get("manual") else "")) for s in uniq]))
     loc = list(ex.map(copy_local, [(sid_of(s), s.get("manualImage", "")) for s in uniq if s.get("manualImage")]))
 print("real: new", real.count(1), "| failed", -real.count(-1), "| cached", real.count(0))
 
