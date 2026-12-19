@@ -1,17 +1,5 @@
 [
  {
-  "id": "9f5c5316b2",
-  "title": "تداعيات حرب الشرق الأوسط: كيف هزّت أسعار النفط والتضخم العالمي في 2026؟",
-  "label": "اقتصاد",
-  "cat": "اقتصاد"
- },
- {
-  "id": "9f9d0fdf29",
-  "title": "بين المصالح الاقتصادية والتحديات الإقليمية، ماذا تكشف زيارة لابيد للإمارات؟",
-  "label": "اقتصاد، إسرائيل",
-  "cat": "اقتصاد"
- },
- {
   "id": "a8001aeca4",
   "title": "8 مواجهات حاسمة بالجولة 15 من دوري القسم الثاني «ب» لمجموعة الإسكندرية غداً (الترتيب والنقاط)",
   "label": "سياسة",
@@ -36,11 +24,11 @@
    "ts": 1797604943000,
    "cat": "فن",
    "country": "",
-   "score": 8.18918705555555,
+   "score": 8.008382499999996,
    "verifiedBy": [
     "الشرق الأوسط"
    ],
-   "verifiedAt": 1797686458000,
+   "verifiedAt": 1797686752791,
    "matches": 1,
    "world": false,
    "realImg": "https://static.srpcdigital.com/styles/1200x600/public/2026-12/1916988.png.webp?VersionId=RbjcUkRemZ2.edxZiFVFuJA1g4KOMuyx",
@@ -913,11 +901,11 @@
    "ts": 1797604399000,
    "cat": "تكنولوجيا",
    "country": "الصين",
-   "score": 9.856742611111109,
+   "score": 9.675938055555555,
    "verifiedBy": [
     "الشرق الأوسط"
    ],
-   "verifiedAt": 1797686458000,
+   "verifiedAt": 1797686752791,
    "matches": 2,
    "world": true,
    "realImg": "https://static.srpcdigital.com/styles/1200x600/public/2026-12/1916927.jpeg.webp?VersionId=E1y2bUUSRxlz2P175oyhwOtzO1t0TaUj",
@@ -934,7 +922,7 @@
    "en": {
     "title": "Huawei aims to ship more than two million artificial intelligence chips in 2027",
     "summary": "Three informed sources told Reuters that the Chinese company Huawei Technologies aims to double the volume of shipments of artificial intelligence chips in 2027.",
-    "body": "The Chinese company Huawei Technologies aims to double the volume of its shipments of artificial intelligence chips in 2027 to more than two million chips, according to three people familiar with the matter, as part of its efforts to grab a market share from its American competitor, Nvidia, in the second largest economy in the world. This goal, which was not previously disclosed, reflects the ambition of one of the most prominent Chinese technology companies to compete with “Nvidia”, whose processors have long formed a fundamental pillar of the global artificial intelligence boom, although “Huawei” is still unable to provide alternatives to the American company’s most advanced chips, according to “Reuters”. One of the sources said that Huawei informed its suppliers of this target as a guidance for planning purposes, and not a forecast of actual shipments. The company, which is based in Shenzhen, may fail to achieve this goal, given the shortage that China faces in high-bandwidth memory chips (HBM), which is a specialized type of memory that helps artificial intelligence processors quickly deal with huge amounts of data, as well as its limited capabilities to manufacture advanced chips. In December 2024, Washington tightened restrictions on the export of some advanced high-bandwidth memory products to China. Reuters reported in October that Chinese chip manufacturers have increasingly resorted to unofficial channels to obtain these chips, at prices that may be several times their usual levels. Another source familiar with the matter said that Huawei asked some of its customers to secure their needs for high-bandwidth memory chips themselves, so that the company could use them in manufacturing artificial intelligence chips, which reflects the extent of the restrictions it faces. The United States has imposed restrictions on China's access to NVIDIA's most advanced products since 2022, accelerating Beijing's efforts to develop local alternatives. NVIDIA has been quietly working to revive its business in China this year, by increasing sales of chips that comply with US export controls. However, this situation changed last month, following the revelation that MegaSpeed, one of Nvidia's clients, was subject to investigations by the American and Singaporean authorities regarding the possibility of smuggling advanced chips to China, and after Nvidia CEO Jensen Huang admitted to having a romantic relationship with a former MegaSpeed ​​executive. The latter, which is based in Singapore, confirmed last month that its commercial activities are legitimate and legal. In light of the tightening of American oversight, NVIDIA suspended shipments of a number of artificial intelligence chips that comply with export controls to China, which was witnessing increasing demand from Chinese customers, according to what Reuters reported earlier this week. The repercussions of the scandal led to the disruption of plans to launch new models of artificial intelligence among the most prominent Chinese developers, and provided an additional opportunity for Huawei, which has repeatedly succeeded in increasing its market share with US measures restricting Nvidia’s ability to meet the needs of Chinese customers. Eric Xu, Huawei's rotating president, said in a message posted on the company's internal employee forum last week that shipments of Ascend series artificial intelligence chips have witnessed rapid growth, exceeding one million units in 2026. Huawei's achievement of its 2027 goal depends on improving production and quality among its Chinese industrial partners, especially SMIC, the largest Chinese third-party chip manufacturer. The US restrictions have limited China's ability to obtain advanced chip manufacturing equipment and have led to tighter oversight of foreign factories serving Chinese chip design companies. Reuters reported last month that Taiwan Semiconductor Manufacturing Company (TSMC) and other leading advanced chip manufacturers had suspended production of some designs while they reviewed regulatory rules. Although this has enhanced the importance of local production, SMIC's artificial intelligence chip manufacturing operations also face challenges. Morgan Stanley said in a report published earlier this month that the company had achieved production rates of usable chips exceeding 40 percent for AI chip dies with an area of ​​about 400 square millimeters, equivalent to three to four times the area of ​​a typical processor for leading smartphones, which ranges between 100 and 120 square millimetres. The bank indicated that commercial production rates may decrease with the increase in the size of next-generation artificial intelligence chips, which limits actual production despite the expansion of local manufacturing capacity. And come"
+    "body": "The Chinese company Huawei Technologies aims to double the volume of its shipments of artificial intelligence chips in 2027 to more than two million chips, according to three people familiar with the matter, as part of its efforts to grab a market share from its American competitor, Nvidia, in the second largest economy in the world. This goal, which was not previously disclosed, reflects the ambition of one of the most prominent Chinese technology companies to compete with “Nvidia”, whose processors have long formed a fundamental pillar of the global artificial intelligence boom, although “Huawei” is still unable to provide alternatives to the American company’s most advanced chips, according to “Reuters”. One of the sources said that Huawei informed its suppliers of this target as a guidance for planning purposes, and not a forecast of actual shipments. The company, which is based in Shenzhen, may fail to achieve this goal, given the shortage that China faces in high-bandwidth memory chips (HBM), which is a specialized type of memory that helps artificial intelligence processors quickly deal with huge amounts of data, as well as its limited capabilities to manufacture advanced chips. In December 2024, Washington tightened restrictions on the export of some advanced high-bandwidth memory products to China. Reuters reported in October that Chinese chip manufacturers have increasingly resorted to unofficial channels to obtain these chips, at prices that may be several times their usual levels. Another source familiar with the matter said that Huawei asked some of its customers to secure their needs for high-bandwidth memory chips themselves, so that the company could use them in manufacturing artificial intelligence chips, which reflects the extent of the restrictions it faces. The United States has imposed restrictions on China's access to NVIDIA's most advanced products since 2022, accelerating Beijing's efforts to develop local alternatives. Nvidia has been quietly working to revive its business in China this year, by increasing sales of chips that comply with US export controls. However, this situation changed last month, following the revelation that MegaSpeed, one of Nvidia's clients, was subject to investigations by the American and Singaporean authorities regarding the possibility of smuggling advanced chips to China, and after Nvidia CEO Jensen Huang admitted to having a romantic relationship with a former MegaSpeed ​​executive. The latter, which is based in Singapore, confirmed last month that its commercial activities are legitimate and legal. In light of the tightening of American oversight, NVIDIA suspended shipments of a number of artificial intelligence chips that comply with export controls to China, which was witnessing increasing demand from Chinese customers, according to what Reuters reported earlier this week. The repercussions of the scandal led to the disruption of plans to launch new models of artificial intelligence among the most prominent Chinese developers, and provided an additional opportunity for Huawei, which has repeatedly succeeded in increasing its market share with US measures restricting Nvidia’s ability to meet the needs of Chinese customers. Eric Xu, Huawei's rotating president, said in a message posted on the company's internal employee forum last week that shipments of Ascend series artificial intelligence chips have witnessed rapid growth, exceeding one million units in 2026. Huawei's achievement of its 2027 goal depends on improving production and quality among its Chinese industrial partners, especially SMIC, the largest Chinese third-party chip manufacturer. The US restrictions have limited China's ability to obtain advanced chip manufacturing equipment and have led to tighter oversight of foreign factories serving Chinese chip design companies. Reuters reported last month that Taiwan Semiconductor Manufacturing Company (TSMC) and other leading advanced chip manufacturers had suspended production of some designs while they reviewed regulatory rules. Although this has enhanced the importance of local production, SMIC's artificial intelligence chip manufacturing operations also face challenges. Morgan Stanley said in a report published earlier this month that the company had achieved production rates of usable chips exceeding 40 percent for AI chip dies with an area of ​​about 400 square millimeters, equivalent to three to four times the area of ​​a typical processor for leading smartphones, which ranges between 100 and 120 square millimetres. The bank indicated that commercial production rates may decrease with the increase in the size of next-generation artificial intelligence chips, which limits actual production despite the expansion of local manufacturing capacity. And come"
    }
   }
  },
@@ -1980,7 +1968,7 @@
    "verifiedBy": [
     "الخبر دلوقتي"
    ],
-   "verifiedAt": 1797686466721,
+   "verifiedAt": 1797686758336,
    "matches": 1,
    "world": false,
    "realImg": "",
@@ -2762,12 +2750,12 @@
    "ts": 1797671543000,
    "cat": "عالمي",
    "country": "أمريكا",
-   "score": 69.88918705555555,
+   "score": 69.7083825,
    "verifiedBy": [
     "CNN عربي",
     "عربي21"
    ],
-   "verifiedAt": 1797686457998,
+   "verifiedAt": 1797686752789,
    "matches": 2,
    "world": true,
    "realImg": "https://cnn-arabic-images.cnn.io/cloudinary/image/upload/w_1920,h_1008,c_fill,q_auto,g_center/t_cnnarabic_watermark_logo_v5/cnnarabic/2026/12/19/images/353127.jpg",
@@ -3136,12 +3124,12 @@
    "ts": 1797674975000,
    "cat": "سياسة",
    "country": "أمريكا",
-   "score": 78.98652038888889,
+   "score": 78.80571583333332,
    "verifiedBy": [
     "Egyptian Gazette",
     "BBC World"
    ],
-   "verifiedAt": 1797686457998,
+   "verifiedAt": 1797686752789,
    "matches": 2,
    "world": true,
    "realImg": "https://egyptian-gazette.com/wp-content/uploads/2026/12/images-4-4.webp",
@@ -3213,12 +3201,12 @@
    "ts": 1797673731000,
    "cat": "سياسة",
    "country": "إسرائيل",
-   "score": 78.22629816666667,
+   "score": 78.04549361111111,
    "verifiedBy": [
     "Egyptian Gazette",
     "Al Jazeera English"
    ],
-   "verifiedAt": 1797686457998,
+   "verifiedAt": 1797686752789,
    "matches": 2,
    "world": true,
    "realImg": "https://egyptian-gazette.com/wp-content/uploads/2026/12/download-13.webp",
@@ -3294,11 +3282,11 @@
    "ts": 1797671337000,
    "cat": "عربي",
    "country": "",
-   "score": 70.76329816666666,
+   "score": 70.58249361111112,
    "verifiedBy": [
     "سكاي نيوز عربية"
    ],
-   "verifiedAt": 1797686457998,
+   "verifiedAt": 1797686752789,
    "matches": 1,
    "world": false,
    "realImg": "https://www.skynewsarabia.com/images/v1/2026/12/19/1912328/1200/630/1-1912328.jpg",
@@ -3917,11 +3905,11 @@
    "ts": 1797669995000,
    "cat": "رياضة",
    "country": "",
-   "score": 52.943187055555555,
+   "score": 52.7623825,
    "verifiedBy": [
     "CNN عربي"
    ],
-   "verifiedAt": 1797686457999,
+   "verifiedAt": 1797686752790,
    "matches": 1,
    "world": false,
    "realImg": "https://media.cnn.com/api/v1/images/stellar/prod/353124.jpg?c=16x9&q=w_800,c_fill",
@@ -4036,11 +4024,11 @@
    "ts": 1797668160000,
    "cat": "تكنولوجيا",
    "country": "ألمانيا",
-   "score": 49.82179816666667,
+   "score": 49.640993611111114,
    "verifiedBy": [
     "DW عربية"
    ],
-   "verifiedAt": 1797686457999,
+   "verifiedAt": 1797686752790,
    "matches": 1,
    "world": true,
    "realImg": "",
@@ -4074,11 +4062,11 @@
    "ts": 1797669127000,
    "cat": "فن",
    "country": "فرنسا",
-   "score": 49.41274261111111,
+   "score": 49.23193805555555,
    "verifiedBy": [
     "France 24 English"
    ],
-   "verifiedAt": 1797686457999,
+   "verifiedAt": 1797686752790,
    "matches": 1,
    "world": true,
    "realImg": "",
@@ -4348,11 +4336,11 @@
    "ts": 1797614120000,
    "cat": "تكنولوجيا",
    "country": "",
-   "score": 15.79735372222222,
+   "score": 15.616549166666665,
    "verifiedBy": [
     "الشرق الأوسط"
    ],
-   "verifiedAt": 1797686458000,
+   "verifiedAt": 1797686752791,
    "matches": 1,
    "world": false,
    "realImg": "https://static.srpcdigital.com/styles/1200x600/public/2026-12/1917141.jpeg.webp?VersionId=KvGuIXQWei9sjaUn5d538aH2uSlKXoWk",
@@ -4424,11 +4412,11 @@
    "ts": 1797595200000,
    "cat": "تكنولوجيا",
    "country": "",
-   "score": 4.235131499999994,
+   "score": 4.0543269444444405,
    "verifiedBy": [
     "UN News"
    ],
-   "verifiedAt": 1797686458000,
+   "verifiedAt": 1797686752791,
    "matches": 1,
    "world": false,
    "realImg": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/12/18-12-2026-UN-DESA-Internet-Governance-04.jpg/image770x420cropped.jpg",
@@ -4445,7 +4433,7 @@
    "ar": {
     "title": "اختتام منتدى حوكمة الإنترنت بالدعوة إلى الذكاء الاصطناعي الشامل والخاضع للمساءلة",
     "summary": "مع تحول الذكاء الاصطناعي للمشهد الرقمي في حين يظل مليارات الأشخاص غير متصلين بالإنترنت، اختتم منتدى إدارة الإنترنت في نيروبي يوم الجمعة بدعوات إلى اتباع نهج أكثر شمولاً ومسؤولية ومتمحورة حول الإنسان لإدارة التكنولوجيات الناشئة.",
-    "body": "مع تحول الذكاء الاصطناعي للمشهد الرقمي في حين يظل مليارات الأشخاص غير متصلين بالإنترنت، اختتم منتدى إدارة الإنترنت في نيروبي يوم الجمعة بدعوات إلى اتباع نهج أكثر شمولاً ومسؤولية ومتمحورة حول الإنسان لإدارة التكنولوجيات الناشئة. وجمع المنتدى السنوي الحادي والعشرون أكثر من 8000 مشارك، شخصيًا وعبر الإنترنت، من أكثر من 160 دولة لمدة خمسة أيام من المناقشات حول مستقبل الإنترنت والذكاء الاصطناعي. وفي اجتماعهم لأول مرة كمنتدى دائم للأمم المتحدة، شدد المشاركون من الحكومات والمجتمع المدني والقطاع الخاص والمجتمع التقني والمنظمات الدولية على ضرورة العمل الجماعي لضمان أن يستفيد الجميع من التقدم التكنولوجي. وقال السيد لي جونهوا، وكيل الأمين العام للأمم المتحدة للشؤون الاقتصادية والاجتماعية، \"لن يتم العثور على المقياس الحقيقي لنجاح نيروبي في هذه القاعة - بل سيظهر في ما سيحدث بعد ذلك\"، وحث المندوبين على نقل رؤى المنتدى مباشرة إلى عملية صنع القرار على المستوى الحكومي الدولي وتنفيذ الميثاق الرقمي العالمي. خلال حفل الافتتاح يوم الثلاثاء، حذر الأمين العام للأمم المتحدة أنطونيو جوتيريس من أن \"التكنولوجيات الحدودية تتقدم بسرعة هائلة، وتعيد تشكيل أسس الإنترنت\".\nومع وجود أكثر من ملياري شخص لا يزالون غير متصلين بالإنترنت، شدد على الفجوة الرقمية العميقة وشدد على الحاجة إلى تمثيل الشباب والبلدان النامية في تشكيل حواجز الذكاء الاصطناعي. وشدد السيد لي على أن الولاية الدائمة للمنتدى تأتي مصحوبة بمسؤولية تحقيق تقدم ملموس عبر الاتصال، والقدرة البشرية، والتمويل، والبنية التحتية العامة الرقمية. سلط ويليام كابوجو جيتو، أمين مجلس الوزراء الكيني للمعلومات والاتصالات والاقتصاد الرقمي، الضوء على أهمية عقد المنتدى في أفريقيا - مرحبًا بعودة المجتمع الرقمي العالمي إلى نيروبي بعد مرور 15 عامًا على استضافة كينيا لمنتدى حوكمة الإنترنت السادس. وأشار إلى أن \"إفريقيا وفرت المكان المناسب للحظتين حاسمتين في إدارة مجتمع المعلومات\". \"كينيا فخورة باستقبال الشعلة كأول مضيف لمنتدى حوكمة الإنترنت الدائم.\"\nلعب الشباب دورًا حاسمًا خلال منتدى حوكمة الإنترنت لعام 2026 في تضخيم أصواتهم ومطالبتهم بالتأثير الملموس على سلامة الذكاء الاصطناعي والحقوق الرقمية ومستقبل العمل. خلال المنتدى، انضم كبار صناع السياسات إلى ممثلي الشباب في القمة العالمية للشباب في جلسة تفاعلية بين الأجيال للاستماع إلى أولويات الشباب من مختلف المناطق وترجمتها إلى مقترحات ملموسة لإدراج الشباب بشكل أفضل في إدارة الذكاء الاصطناعي. وقالت فرناندا روخا سانشيز أومانيا، ممثلة الشباب من تشيلي: \"تشعر التكنولوجيا بالفعل أن هناك خطوات عديدة أمامنا. وبينما نناقش الذكاء الاصطناعي، لا يزال أحد الأشخاص في مجتمعاتنا غير قادر على الوصول، أو لديه إمكانية الوصول ولكن بدون اتصال ذي معنى\". \"إن إغلاق هذه المسافة يتطلب منا جميعًا. إن إدارة التكنولوجيا تبدأ بالروابط بين الناس. وقد تردد صدى هذه الدعوة أيضًا في مائدة مستديرة لوسائل الإعلام للشباب شارك فيها المحامي العالمي للأمم المتحدة للحوكمة الرقمية التي تركز على الإنسان جوزيف جوردون ليفيت، الذي تحدث مع الصحفيين الشباب حول ضرورة إبقاء الفاعلية البشرية في قلب المشهد التكنولوجي سريع التطور، وخاصة في الخطاب العام وإنشاء المحتوى ومشاركته. وبينما يعيد الذكاء الاصطناعي تشكيل كيفية إنشاء المحتوى واستهلاكه، كانت التحديات المتعلقة بحماية سلامة المعلومات في مثل هذه البيئة سريعة التطور هي القاسم المشترك طوال الأسبوع. وحذرت اللجنة العلمية الدولية المستقلة المعنية بالذكاء الاصطناعي التابعة للأمم المتحدة من الكيفية التي يساهم بها الذكاء الاصطناعي في التآكل التدريجي لسلامة المعلومات، مما يؤثر على ثقة الجمهور والتماسك الاجتماعي والاستدامة المالية للصحافة نفسها. وفي منتدى حوكمة الإنترنت، سلطت حلقات النقاش المخصصة الضوء على التهديدات والفرص التي يفرضها الذكاء الاصطناعي والحاجة إلى التركيز على الطرق العملية لحماية وتعزيز سلامة المعلومات. إلى جانب مناقشات السياسات، ركز منتدى حوكمة الإنترنت 2026 تركيزًا قويًا على تعزيز التقارير المستقلة"
+    "body": "مع تحول الذكاء الاصطناعي للمشهد الرقمي في حين يظل مليارات الأشخاص غير متصلين بالإنترنت، اختتم منتدى إدارة الإنترنت في نيروبي يوم الجمعة بدعوات إلى اتباع نهج أكثر شمولاً ومسؤولية ومتمحورة حول الإنسان لإدارة التكنولوجيات الناشئة. وجمع المنتدى السنوي الحادي والعشرون أكثر من 8000 مشارك، شخصيًا وعبر الإنترنت، من أكثر من 160 دولة لمدة خمسة أيام من المناقشات حول مستقبل الإنترنت والذكاء الاصطناعي. وفي اجتماعهم لأول مرة كمنتدى دائم للأمم المتحدة، شدد المشاركون من الحكومات والمجتمع المدني والقطاع الخاص والمجتمع التقني والمنظمات الدولية على ضرورة العمل الجماعي لضمان أن يستفيد الجميع من التقدم التكنولوجي. وقال السيد لي جونهوا، وكيل الأمين العام للأمم المتحدة للشؤون الاقتصادية والاجتماعية، \"لن يتم العثور على المقياس الحقيقي لنجاح نيروبي في هذه القاعة - بل سيظهر في ما سيحدث بعد ذلك\"، وحث المندوبين على نقل رؤى المنتدى مباشرة إلى عملية صنع القرار على المستوى الحكومي الدولي وتنفيذ الميثاق الرقمي العالمي. خلال حفل الافتتاح يوم الثلاثاء، حذر الأمين العام للأمم المتحدة أنطونيو جوتيريس من أن \"التكنولوجيات الحدودية تتقدم بسرعة هائلة، وتعيد تشكيل أسس الإنترنت\".\nومع وجود أكثر من ملياري شخص لا يزالون غير متصلين بالإنترنت، شدد على الفجوة الرقمية العميقة وشدد على الحاجة إلى تمثيل الشباب والبلدان النامية في تشكيل حواجز الذكاء الاصطناعي. وشدد السيد لي على أن الولاية الدائمة للمنتدى تأتي مصحوبة بمسؤولية تحقيق تقدم ملموس عبر الاتصال، والقدرة البشرية، والتمويل، والبنية التحتية العامة الرقمية. سلط ويليام كابوجو جيتو، أمين مجلس الوزراء الكيني للمعلومات والاتصالات والاقتصاد الرقمي، الضوء على أهمية عقد المنتدى في أفريقيا - مرحبًا بعودة المجتمع الرقمي العالمي إلى نيروبي بعد مرور 15 عامًا على استضافة كينيا لمنتدى حوكمة الإنترنت السادس. وأشار إلى أن \"إفريقيا وفرت المكان المناسب للحظتين حاسمتين في إدارة مجتمع المعلومات\". \"كينيا فخورة باستقبال الشعلة كأول مضيف لمنتدى حوكمة الإنترنت الدائم.\"\nلعب الشباب دورًا حاسمًا خلال منتدى حوكمة الإنترنت لعام 2026 في تضخيم أصواتهم ومطالبتهم بالتأثير الملموس على سلامة الذكاء الاصطناعي والحقوق الرقمية ومستقبل العمل. خلال المنتدى، انضم كبار صناع السياسات إلى ممثلي الشباب في القمة العالمية للشباب في جلسة تفاعلية بين الأجيال للاستماع إلى أولويات الشباب من مختلف المناطق وترجمتها إلى مقترحات ملموسة لإدراج الشباب بشكل أفضل في إدارة الذكاء الاصطناعي. وقالت فرناندا روخا سانشيز أومانيا، ممثلة الشباب من تشيلي: \"تشعر التكنولوجيا بالفعل أن هناك خطوات عديدة أمامنا. وبينما نناقش الذكاء الاصطناعي، لا يزال أحد الأشخاص في مجتمعاتنا غير قادر على الوصول، أو لديه إمكانية الوصول ولكن بدون اتصال ذي معنى\". \"إن إغلاق هذه المسافة يتطلب منا جميعًا. إن إدارة التكنولوجيا تبدأ بالروابط بين الناس. وقد تردد صدى هذه الدعوة أيضًا في مائدة مستديرة لوسائل الإعلام للشباب شارك فيها المحامي العالمي للأمم المتحدة للحوكمة الرقمية التي تركز على الإنسان جوزيف جوردون ليفيت، الذي تحدث مع الصحفيين الشباب حول ضرورة إبقاء الفاعلية البشرية في قلب المشهد التكنولوجي سريع التطور، وخاصة في الخطاب العام وإنشاء المحتوى ومشاركته. وبينما يعيد الذكاء الاصطناعي تشكيل كيفية إنشاء المحتوى واستهلاكه، كانت التحديات المتعلقة بحماية سلامة المعلومات في مثل هذه البيئة سريعة التطور هي القاسم المشترك طوال الأسبوع. وحذرت اللجنة العلمية الدولية المستقلة المعنية بالذكاء الاصطناعي التابعة للأمم المتحدة من الكيفية التي يساهم بها الذكاء الاصطناعي في التآكل التدريجي لسلامة المعلومات، مما يؤثر على ثقة الجمهور والتماسك الاجتماعي والاستدامة المالية للصحافة نفسها. وفي منتدى حوكمة الإنترنت، سلطت حلقات النقاش المخصصة الضوء على التهديدات والفرص التي يفرضها الذكاء الاصطناعي والحاجة إلى التركيز على الطرق العملية لحماية وتعزيز سلامة المعلومات. وإلى جانب مناقشات السياسات، ركز منتدى حوكمة الإنترنت 2026 تركيزًا قويًا على تعزيز التقارير المستقلة"
    }
   }
  },
@@ -4462,11 +4450,11 @@
    "ts": 1797595200000,
    "cat": "صحة",
    "country": "",
-   "score": 4.235131499999994,
+   "score": 4.0543269444444405,
    "verifiedBy": [
     "UN News"
    ],
-   "verifiedAt": 1797686458000,
+   "verifiedAt": 1797686752791,
    "matches": 1,
    "world": false,
    "realImg": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/12/18-12-2026_UNICEF_Afghanistan.jpg/image770x420cropped.jpg",
@@ -4614,11 +4602,11 @@
    "ts": 1797673416000,
    "cat": "اقتصاد",
    "country": "",
-   "score": 60.033798166666664,
+   "score": 59.85299361111111,
    "verifiedBy": [
     "France 24 English"
    ],
-   "verifiedAt": 1797686457999,
+   "verifiedAt": 1797686752789,
    "matches": 1,
    "world": false,
    "realImg": "",
@@ -4772,11 +4760,11 @@
    "ts": 1797675389000,
    "cat": "رياضة",
    "country": "فرنسا",
-   "score": 54.23952038888889,
+   "score": 54.05871583333334,
    "verifiedBy": [
     "الأناضول"
    ],
-   "verifiedAt": 1797686457999,
+   "verifiedAt": 1797686752790,
    "matches": 1,
    "world": true,
    "realImg": "https://web-cdnprod.aa.com.tr/uploads/Contents/2026/12/19/thumbs_b_c_1f9b7eb60db7dac344137da97d2e96c0.jpg",
@@ -4928,11 +4916,11 @@
    "ts": 1797676675000,
    "cat": "فن",
    "country": "الصين",
-   "score": 52.025409277777776,
+   "score": 51.84460472222222,
    "verifiedBy": [
     "فرانس 24 عربي"
    ],
-   "verifiedAt": 1797686457999,
+   "verifiedAt": 1797686752790,
    "matches": 1,
    "world": true,
    "realImg": "",
@@ -5081,12 +5069,12 @@
    "ts": 1797678030000,
    "cat": "اقتصاد",
    "country": "أمريكا",
-   "score": 61.853464833333334,
+   "score": 61.67266027777778,
    "verifiedBy": [
     "Euronews",
     "Al Jazeera English"
    ],
-   "verifiedAt": 1797686457999,
+   "verifiedAt": 1797686752789,
    "matches": 2,
    "world": true,
    "realImg": "https://images.euronews.com/articles/stories/10/04/17/51/1200x675_cmsv2_d28c902b-4a07-5f5a-8b5f-bf9c3a76a4f7-10041751.jpg",
@@ -5103,7 +5091,7 @@
    "ar": {
     "title": "ويهدد ترامب بسحب القوات الأمريكية من كوريا الجنوبية بسبب تكاليف التجارة والدفاع",
     "summary": "وقلل مسؤولون كوريون جنوبيون من احتمالية الانسحاب الوشيك بعد أن اتفق الرئيسان الأمريكي والكوري الجنوبي على مواصلة المحادثات بشأن التجارة والأمن، بما في ذلك الغواصات التي تعمل بالطاقة النووية.",
-    "body": "وهدد الرئيس الأمريكي دونالد ترامب بسحب القوات الأمريكية من كوريا الجنوبية ما لم تخفض سيول فائضها التجاري مع الولايات المتحدة وتساهم بشكل أكبر في تكلفة الحفاظ على القوات الأمريكية. وجاء هذا التحذير في الوقت الذي خاطب فيه ترامب وسائل الإعلام إلى جانب الرئيس الكوري الجنوبي لي جاي ميونغ في منتجعه مارالاغو في بالم بيتش بولاية فلوريدا يوم الجمعة. ومهاجمًا الموقف التجاري الملائم لكوريا الجنوبية، قال ترامب إن الولايات المتحدة قد تسحب قواتها من كوريا الجنوبية إذا لم يتم التوصل إلى اتفاق بين البلدين. لكنه أضاف أن البلدين يعملان على ترتيب لتمكين القوات الأمريكية من البقاء. وقال: \"نحن نعمل على صفقة ما حيث يبقى جيشنا ويكون الجميع سعداء\". وقال ترامب إن الولايات المتحدة تعاني من عجز تجاري قدره 90 مليار دولار (84.1 مليار يورو) مع كوريا الجنوبية، وإن نحو 45 ألف جندي أمريكي متمركزون في البلاد. ومع ذلك، يتمركز حوالي 28500 جندي أمريكي في كوريا الجنوبية ويلعبون دورًا أساسيًا في التحالف الدفاعي الذي تأسس بعد الحرب الكورية التي دارت رحاها بين عامي 1950 و1953. وبموجب اتفاقية التدابير الخاصة الحالية، ستدفع سيول حوالي 1.52 تريليون وون (1.1 مليار دولار) للمساعدة في تمويل القوات الأمريكية في عام 2026. وفقا لأرقام مكتب الإحصاء الأمريكي، بلغ العجز التجاري في السلع الأمريكية مع كوريا الجنوبية ما يقرب من 81.7 مليار دولار في الأشهر العشرة الأولى من عام 2026، وهو ما يتجاوز بالفعل 56.5 مليار دولار المسجلة لعام 2025 بأكمله. وأرجع المسؤولون الكوريون الجنوبيون الكثير من هذه الزيادة إلى صادرات أشباه الموصلات، والتي تعززت بسبب الطلب المتزايد من صناعة الذكاء الاصطناعي. وبعد اجتماعهما الذي استمر ساعتين تقريبا، قال مستشار الأمن القومي الكوري الجنوبي، وي سونج لاك، إن الولايات المتحدة ركزت على اتساع الخلل في الميزان التجاري وتكلفة تمركز القوات الأمريكية في كوريا الجنوبية. وفي وقت لاحق، قال مسؤول كبير في المكتب الرئاسي في كوريا الجنوبية إن تصريحات ترامب تهدف على ما يبدو إلى معالجة العجز التجاري وليس الإشارة إلى تغيير في سياسة الأمن الإقليمي، محذرا من المبالغة في تفسيرها. وخلال اجتماعهما، طرحت كوريا الجنوبية أيضًا إجراءات مختلفة للمساعدة في تخفيف المخاوف الأمريكية بشأن التجارة. وشمل ذلك الوفاء بالاستثمارات القائمة، وتشجيع المزيد من الاستثمارات من قبل الشركات الكورية الجنوبية في صناعة أشباه الموصلات، وزيادة واردات النفط والغاز الأمريكي. وبشكل منفصل، تحدث الجانبان عن المزيد من الواردات من الغاز الطبيعي المسال الأمريكي، لكن سيول أوضحت أن هذه ليست مرتبطة باستثمارات محتملة في مشروع للغاز الطبيعي المسال في ألاسكا - والذي تتم دراسته. وقبل الاجتماع، أكد لي التزام كوريا الجنوبية بتعزيز قدراتها الدفاعية وحدد هدفا طويل المدى يتمثل في زيادة الإنفاق الدفاعي إلى 3.5% من الناتج المحلي الإجمالي. وأكد عزم سيئول على الحفاظ على شراكة دفاعية قوية مع الولايات المتحدة. وبينما اتفق الزعيمان على مواصلة مناقشة التجارة والدفاع، لم يتم الإعلان عن اتفاق جديد بشأن أي من القضيتين. وعلى الرغم من الخلافات حول الدفاع والتجارة، قال مسؤولون كوريون جنوبيون إن الاجتماع ساعد في تنشيط المحادثات الأمنية بين البلدين. ودعا لي ترامب إلى تسريع المحادثات بشأن التعاون في كل من الغواصات التي تعمل بالطاقة النووية والطاقة النووية - بما في ذلك الأحكام المتعلقة بتوريد الوقود النووي وتأمين الحق في تخصيب اليورانيوم وإعادة معالجة الوقود النووي المستهلك للاستخدام المدني السلمي. وقد تم الاتفاق على مثل هذا التعاون في الماضي، لكن التقدم تعرقل. ووفقا لمسؤول رئاسي كبير في كوريا الجنوبية، اتفق الزعيمان على تكثيف المحادثات الأمنية، بينما تأمل سيول في ترتيب التبادلات بين الجانبين في أوائل عام 2027. وأضاف أنه مع ذلك، ستكون هناك حاجة إلى اتفاق منفصل آخر للمضي قدمًا في خطة سيول لتطوير غواصات تعمل بالطاقة النووية وتأمين الوقود النووي لها. كما أشارت سيول إلى التقدم المحرز نحو نقل السيطرة التشغيلية للقوات الكورية الجنوبية في زمن الحرب من واشنطن إلى سيول. ومرة أخرى، لم يتم تحديد إطار زمني محدد. أكد كلا الزعيمين التزامهما بالتعاون في بناء السفن - بما في ذلك السفن الحربية - مع إدراك أن هذا أمر مشترك"
+    "body": "وهدد الرئيس الأمريكي دونالد ترامب بسحب القوات الأمريكية من كوريا الجنوبية ما لم تخفض سيول فائضها التجاري مع الولايات المتحدة وتساهم بشكل أكبر في تكلفة الحفاظ على القوات الأمريكية. وجاء هذا التحذير في الوقت الذي خاطب فيه ترامب وسائل الإعلام إلى جانب الرئيس الكوري الجنوبي لي جاي ميونغ في منتجعه مارالاغو في بالم بيتش بولاية فلوريدا يوم الجمعة. ومهاجمًا الموقف التجاري الملائم لكوريا الجنوبية، قال ترامب إن الولايات المتحدة قد تسحب قواتها من كوريا الجنوبية إذا لم يتم التوصل إلى اتفاق بين البلدين. لكنه أضاف أن البلدين يعملان على ترتيب لتمكين القوات الأمريكية من البقاء. وقال: \"نحن نعمل على صفقة ما حيث يبقى جيشنا ويكون الجميع سعداء\". وقال ترامب إن الولايات المتحدة تعاني من عجز تجاري قدره 90 مليار دولار (84.1 مليار يورو) مع كوريا الجنوبية، وإن نحو 45 ألف جندي أمريكي متمركزون في البلاد. ومع ذلك، يتمركز حوالي 28500 جندي أمريكي في كوريا الجنوبية ويلعبون دورًا أساسيًا في التحالف الدفاعي الذي تأسس بعد الحرب الكورية التي دارت رحاها بين عامي 1950 و1953. وبموجب اتفاقية التدابير الخاصة الحالية، ستدفع سيول حوالي 1.52 تريليون وون (1.1 مليار دولار) للمساعدة في تمويل القوات الأمريكية في عام 2026. وفقا لأرقام مكتب الإحصاء الأمريكي، بلغ العجز التجاري في السلع الأمريكية مع كوريا الجنوبية ما يقرب من 81.7 مليار دولار في الأشهر العشرة الأولى من عام 2026، وهو ما يتجاوز بالفعل 56.5 مليار دولار المسجلة لعام 2025 بأكمله. وأرجع المسؤولون الكوريون الجنوبيون الكثير من هذه الزيادة إلى صادرات أشباه الموصلات، والتي تعززت بسبب الطلب المتزايد من صناعة الذكاء الاصطناعي. وبعد اجتماعهما الذي استمر ساعتين تقريبا، قال مستشار الأمن القومي الكوري الجنوبي، وي سونج لاك، إن الولايات المتحدة ركزت على اتساع الخلل في الميزان التجاري وتكلفة تمركز القوات الأمريكية في كوريا الجنوبية. وفي وقت لاحق، قال مسؤول كبير في المكتب الرئاسي في كوريا الجنوبية إن تصريحات ترامب تهدف على ما يبدو إلى معالجة العجز التجاري وليس الإشارة إلى تغيير في سياسة الأمن الإقليمي، محذرا من المبالغة في تفسيرها. وخلال اجتماعهما، طرحت كوريا الجنوبية أيضًا إجراءات مختلفة للمساعدة في تخفيف المخاوف الأمريكية بشأن التجارة. وشمل ذلك الوفاء بالاستثمارات القائمة، وتشجيع المزيد من الاستثمارات من قبل الشركات الكورية الجنوبية في صناعة أشباه الموصلات، وزيادة واردات النفط والغاز الأمريكي. وبشكل منفصل، تحدث الجانبان عن المزيد من الواردات من الغاز الطبيعي المسال الأمريكي، لكن سيول أوضحت أن هذه ليست مرتبطة باستثمارات محتملة في مشروع للغاز الطبيعي المسال في ألاسكا - والذي تتم دراسته. وقبل الاجتماع، أكد لي التزام كوريا الجنوبية بتعزيز قدراتها الدفاعية وحدد هدفا طويل المدى يتمثل في زيادة الإنفاق الدفاعي إلى 3.5% من الناتج المحلي الإجمالي. وأكد عزم سيئول على الحفاظ على شراكة دفاعية قوية مع الولايات المتحدة. وبينما اتفق الزعيمان على مواصلة مناقشة التجارة والدفاع، لم يتم الإعلان عن اتفاق جديد بشأن أي من القضيتين. وعلى الرغم من الخلافات حول الدفاع والتجارة، قال مسؤولون كوريون جنوبيون إن الاجتماع ساعد في تنشيط المحادثات الأمنية بين البلدين. ودعا لي ترامب إلى تسريع المحادثات بشأن التعاون في كل من الغواصات التي تعمل بالطاقة النووية والطاقة النووية - بما في ذلك الأحكام المتعلقة بتوريد الوقود النووي وتأمين الحق في تخصيب اليورانيوم وإعادة معالجة الوقود النووي المستهلك للاستخدام المدني السلمي. وقد تم الاتفاق على مثل هذا التعاون في الماضي، لكن التقدم تعرقل. ووفقا لمسؤول رئاسي كبير في كوريا الجنوبية، اتفق الزعيمان على تكثيف المحادثات الأمنية، بينما تأمل سيول في ترتيب التبادلات بين الجانبين في أوائل عام 2027. وأضاف أنه مع ذلك ستكون هناك حاجة إلى اتفاق منفصل آخر للمضي قدما في خطة سيول لتطوير غواصات تعمل بالطاقة النووية وتأمين الوقود النووي لها. كما أشارت سيول إلى التقدم المحرز نحو نقل السيطرة التشغيلية للقوات الكورية الجنوبية في زمن الحرب من واشنطن إلى سيول. ومرة أخرى، لم يتم تحديد إطار زمني محدد. أكد كلا الزعيمين التزامهما بالتعاون في بناء السفن - بما في ذلك السفن الحربية - مع إدراك أن هذا أمر مشترك"
    }
   }
  },
@@ -5160,11 +5148,11 @@
    "ts": 1797678484000,
    "cat": "اقتصاد",
    "country": "إسرائيل",
-   "score": 65.13090927777777,
+   "score": 64.95010472222222,
    "verifiedBy": [
     "Al Jazeera English"
    ],
-   "verifiedAt": 1797686457999,
+   "verifiedAt": 1797686752789,
    "matches": 2,
    "world": true,
    "realImg": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1797678475.jpg?resize=1920%2C1080&amp;quality=80",
@@ -5180,7 +5168,7 @@
    },
    "ar": {
     "title": "ما هو حجم \"العملية\" الإسرائيلية في الضفة الغربية المحتلة؟",
-    "summary": "شنت إسرائيل عملية عسكرية واسعة النطاق في أنحاء الضفة الغربية المحتلة، بحجة \"تهديدات أمنية\" مزعومة.",
+    "summary": "شنت إسرائيل عملية عسكرية واسعة النطاق في أنحاء الضفة الغربية المحتلة، بحجة وجود \"تهديدات أمنية\" مزعومة.",
     "body": "أطلقت إسرائيل عملية عسكرية واسعة النطاق في أنحاء الضفة الغربية المحتلة، ونشرت قوات إضافية وأغلقت أكثر من 50 نقطة تفتيش وعدة مداخل. المحلل السياسي كزافييه أبو عيد موجود في ضواحي رام الله، حيث القيود مفروضة، ويشرح حجم العملية."
    }
   }
@@ -5198,11 +5186,11 @@
    "ts": 1797678000000,
    "cat": "صحة",
    "country": "الهند",
-   "score": 58.8351315,
+   "score": 58.65432694444444,
    "verifiedBy": [
     "Al Jazeera English"
    ],
-   "verifiedAt": 1797686457999,
+   "verifiedAt": 1797686752790,
    "matches": 1,
    "world": true,
    "realImg": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1797592732.jpg?resize=1920%2C1080&amp;quality=80",
@@ -5276,12 +5264,12 @@
    "ts": 1797679683000,
    "cat": "عالمي",
    "country": "",
-   "score": 74.8636315,
+   "score": 74.68282694444444,
    "verifiedBy": [
     "CNN عربي",
     "القدس العربي دولي"
    ],
-   "verifiedAt": 1797686457998,
+   "verifiedAt": 1797686752789,
    "matches": 2,
    "world": false,
    "realImg": "https://media.cnn.com/api/v1/images/stellar/prod/353141.jpg?c=16x9&q=w_800,c_fill",
@@ -5587,12 +5575,12 @@
    "ts": 1797680940000,
    "cat": "اقتصاد",
    "country": "إيران",
-   "score": 62.63179816666667,
+   "score": 62.45099361111111,
    "verifiedBy": [
     "القدس العربي دولي",
     "الشرق الأوسط"
    ],
-   "verifiedAt": 1797686457999,
+   "verifiedAt": 1797686752789,
    "matches": 2,
    "world": true,
    "realImg": "https://cdn.alquds.com/uploads/ec4cde67b8a9bd2c5951d45ecaa3831e.jpg",
@@ -5626,13 +5614,13 @@
    "ts": 1797680933000,
    "cat": "سياسة",
    "country": "",
-   "score": 62.62752038888889,
+   "score": 62.446715833333336,
    "verifiedBy": [
     "القدس العربي دولي",
     "القدس العربي",
     "الشرق الأوسط"
    ],
-   "verifiedAt": 1797686457999,
+   "verifiedAt": 1797686752789,
    "matches": 3,
    "world": false,
    "realImg": "https://cdn.alquds.com/uploads/47b96c2e2969a33e9f3cbfba4a75a197.jpg",
@@ -5704,14 +5692,14 @@
    "ts": 1797683878000,
    "cat": "عالمي",
    "country": "الصين",
-   "score": 62.610373055555556,
+   "score": 62.24643805555556,
    "verifiedBy": [
     "BBC World"
    ],
-   "verifiedAt": 1797686158066,
+   "verifiedAt": 1797686752789,
    "matches": 1,
    "world": true,
-   "realImg": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/005e/live/55e3ba60-fb71-11f1-aa84-c5e0a8522751.jpg",
+   "realImg": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/4952/live/48a17c60-fbae-11f1-9e45-9b61e08bd868.jpg",
    "realVideo": "",
    "hasRealMedia": true,
    "imgLicensed": false,
@@ -5742,11 +5730,11 @@
    "ts": 1797679848000,
    "cat": "تكنولوجيا",
    "country": "",
-   "score": 59.96446483333333,
+   "score": 59.78366027777778,
    "verifiedBy": [
     "Al Jazeera English"
    ],
-   "verifiedAt": 1797686457999,
+   "verifiedAt": 1797686752789,
    "matches": 1,
    "world": false,
    "realImg": "https://www.aljazeera.com/wp-content/uploads/2026/11/AP26316465392119-1795493874.jpg?resize=1920%2C1440",
@@ -5763,7 +5751,7 @@
    "ar": {
     "title": "لماذا يتقاتل العالم على رقائق الذكاء الاصطناعي؟",
     "summary": "تقوم الحكومات بإيقاف شحنات رقائق الكمبيوتر المتقدمة عند الحدود.",
-    "body": "يمكن لشريحة كمبيوتر تعمل بالذكاء الاصطناعي (AI) أن تتناسب مع راحة يدك، لكن تدريب نموذج واحد للذكاء الاصطناعي قد يستغرق الآلاف منها. عندما قامت شركة التكنولوجيا الأمريكية Meta بتدريب أكبر نسخة من نموذج Llama 3.1 في عام 2024، استخدمت أكثر من 16000 شريحة معالجة تعمل بالذكاء الاصطناعي من تصنيع شركة Nvidia، شركة أشباه الموصلات الأكثر قيمة في العالم. وفي 15 ديسمبر، تم الكشف عن أن إنفيديا أبلغت العملاء الصينيين بأنها ستعلق شحنات العديد من شرائح الذكاء الاصطناعي الخاصة بها، بما في ذلك النماذج التي لا تزال واشنطن تسمح لها ببيعها للصين. لم يكن سبب الإيقاف المؤقت واضحًا، لكن إنفيديا وجدت نفسها في قلب فضيحة تتعلق بتهريب الرقائق إلى الصين في الأسابيع الأخيرة - وقد تم تسليط الضوء عليها من خلال مزاعم بأن رئيسها التنفيذي، جنسن هوانغ، كان على علاقة مع جاسوس صيني مشتبه به. إذن ما الذي يجعل هذه الرقائق ذات قيمة كبيرة، وما مدى السيطرة التي يمكن أن تمارسها الحكومات على من يمكنه استخدامها؟ عندما يقوم برنامج الدردشة الآلي بإنشاء رد، فإنه يقسم النص إلى وحدات صغيرة تسمى الرموز، والتي يمكن أن تكون كلمات أو أجزاء من الكلمات. للتنبؤ بالرمز المميز الذي سيأتي بعد ذلك، يقوم النموذج بإجراء العديد من الحسابات المشابهة باستخدام صفوف وأعمدة من الأرقام. يمكن لوحدة المعالجة المركزية للكمبيوتر (CPU) إجراء تلك الحسابات، لكن وحدة معالجة الرسومات (GPU)، المصممة في الأصل لرسم الصور على الشاشة، يمكنها تقسيم العمل بين العديد من وحدات المعالجة الأصغر التي تعمل في نفس الوقت. هذه هي رقائق الذكاء الاصطناعي المتقدمة. يستخدم المطورون هذه المعالجات لتدريب نماذج الذكاء الاصطناعي، وتعديلها عندما يتعلمون من الأمثلة. في كل مرة يطرح فيها المستخدم سؤالاً على نموذج الذكاء الاصطناعي المُدرب، فإنه يتطلب قوة حاسوبية مرة أخرى لتوليد الإجابة. وتعرف هذه المرحلة بالاستدلال. بالنسبة لشركة تدير برنامج دردشة آلي، فإن تكلفة الإجابة على سؤال واحد مهمة. حتى التوفير البسيط في كل استجابة يمكن أن يزيد عندما يستخدم ملايين الأشخاص الخدمة كل يوم. وهذا يعطي الشركات حافزًا لتصميم المعالجات خصيصًا لخدماتها الخاصة. على سبيل المثال، طورت شركة جوجل وحدة المعالجة الموترية (TPU)، وهي شريحة مصممة للتعامل مع أنواع الحسابات المستخدمة في التعلم الآلي. يتضح الحجم المتزايد للإنفاق على الرقائق المتقدمة من حسابات نفيديا. وحققت أعمال مراكز البيانات الخاصة بها 107.6 مليار دولار في الأشهر الثلاثة المنتهية في أكتوبر 2026، ارتفاعًا من 51.2 مليار دولار في العام السابق و30.8 مليار دولار في نفس الفترة من عام 2024. وتشمل هذه الأرقام مبيعات معدات الشبكات التي تربط المعالجات في مراكز البيانات. وهي تغطي أعمال شركة واحدة فقط. في الوقت الحالي، لا تستطيع أي شركة بمفردها تصنيع شرائح الذكاء الاصطناعي المتقدمة. خذ بعين الاعتبار وحدة معالجة الرسوميات Blackwell من Nvidia. صممته الشركة الأمريكية، لكن شركة تصنيع أشباه الموصلات التايوانية (TSMC) تصنع قطعتي السيليكون اللتين تعملان معًا كمعالج واحد. وتحتوي فيما بينها على 208 مليار ترانزستور، وهي المفاتيح الصغيرة التي تجعل الحوسبة الرقمية ممكنة. يستخدم صانعو الرقائق الطباعة الحجرية فوق البنفسجية القصوى (EUV) - وهي عملية \"طباعة\" تعتمد على الضوء وطول موجي قصير للغاية - لنحت دوائر ترانزستور مجهرية على رقائق السيليكون لصنع هذه الرقائق المتقدمة. الشركة الهولندية ASML هي الشركة الوحيدة التي تقوم بتصنيع آلات الأشعة فوق البنفسجية هذه تجاريًا. تحتاج المعالجات أيضًا إلى تدفق مستمر للبيانات لإبقاء وحدات الحوسبة العديدة الخاصة بها مشغولة. تعد شركتا Samsung وSK Hynix من كوريا الجنوبية من بين الشركات التي توفر الذاكرة ذات النطاق الترددي العالي التي تجعل ذلك ممكنًا. قال كريس ميلر، المؤرخ في جامعة تافتس ومؤلف كتاب حرب الرقائق، في مقابلة مع مجلة Big Think: \"لا توجد منطقة واحدة اليوم يمكنها أن تصنع الرقائق المتطورة بمفردها\". إن الاعتماد على البلدان والمناطق الأخرى يمنح الحكومات نفوذاً على ما يمكن أن تنتجه البلدان الأخرى. يمكنهم تقييد بيع الرقائق الجاهزة وكذلك الأدوات اللازمة لتصنيعها. وفي أكتوبر 2022، فرضت واشنطن قيودا على الصادرات إلى الصين من المعالجات المتقدمة والمعدات المستخدمة في تصنيعها. وقالت إن بكين قد تستخدم هذه التكنولوجيا للتخطيط العسكري، أو تطوير أنظمة مستقلة وإجراء المراقبة"
+    "body": "يمكن لشريحة كمبيوتر تعمل بالذكاء الاصطناعي (AI) أن تتناسب مع راحة يدك، لكن تدريب نموذج واحد للذكاء الاصطناعي قد يستغرق الآلاف منها. عندما قامت شركة التكنولوجيا الأمريكية Meta بتدريب أكبر نسخة من نموذج Llama 3.1 في عام 2024، استخدمت أكثر من 16000 شريحة معالجة تعمل بالذكاء الاصطناعي من تصنيع شركة Nvidia، شركة أشباه الموصلات الأكثر قيمة في العالم. وفي 15 ديسمبر، تم الكشف عن أن إنفيديا أبلغت العملاء الصينيين بأنها ستعلق شحنات العديد من شرائح الذكاء الاصطناعي الخاصة بها، بما في ذلك النماذج التي لا تزال واشنطن تسمح لها ببيعها للصين. لم يكن سبب الإيقاف المؤقت واضحًا، لكن إنفيديا وجدت نفسها في قلب فضيحة تتعلق بتهريب الرقائق إلى الصين في الأسابيع الأخيرة - وقد تم تسليط الضوء عليها من خلال مزاعم بأن رئيسها التنفيذي، جنسن هوانغ، كان على علاقة مع جاسوس صيني مشتبه به. إذن ما الذي يجعل هذه الرقائق ذات قيمة كبيرة، وما مدى السيطرة التي يمكن أن تمارسها الحكومات على من يمكنه استخدامها؟ عندما يقوم برنامج الدردشة الآلي بإنشاء رد، فإنه يقسم النص إلى وحدات صغيرة تسمى الرموز، والتي يمكن أن تكون كلمات أو أجزاء من الكلمات. للتنبؤ بالرمز المميز الذي سيأتي بعد ذلك، يقوم النموذج بإجراء العديد من الحسابات المشابهة باستخدام صفوف وأعمدة من الأرقام. يمكن لوحدة المعالجة المركزية للكمبيوتر (CPU) إجراء تلك الحسابات، لكن وحدة معالجة الرسومات (GPU)، المصممة في الأصل لرسم الصور على الشاشة، يمكنها تقسيم العمل بين العديد من وحدات المعالجة الأصغر التي تعمل في نفس الوقت. هذه هي رقائق الذكاء الاصطناعي المتقدمة. يستخدم المطورون هذه المعالجات لتدريب نماذج الذكاء الاصطناعي، وتعديلها عندما يتعلمون من الأمثلة. في كل مرة يطرح فيها المستخدم سؤالاً على نموذج الذكاء الاصطناعي المُدرب، فإنه يتطلب قوة حاسوبية مرة أخرى لتوليد الإجابة. وتعرف هذه المرحلة بالاستدلال. بالنسبة لشركة تدير برنامج دردشة آلي، فإن تكلفة الإجابة على سؤال واحد مهمة. حتى التوفير البسيط في كل استجابة يمكن أن يزيد عندما يستخدم ملايين الأشخاص الخدمة كل يوم. وهذا يعطي الشركات حافزًا لتصميم المعالجات خصيصًا لخدماتها الخاصة. على سبيل المثال، طورت شركة جوجل وحدة المعالجة الموترية (TPU)، وهي شريحة مصممة للتعامل مع أنواع الحسابات المستخدمة في التعلم الآلي. يتضح الحجم المتزايد للإنفاق على الرقائق المتقدمة من حسابات نفيديا. وحققت أعمال مراكز البيانات الخاصة بها 107.6 مليار دولار في الأشهر الثلاثة المنتهية في أكتوبر 2026، ارتفاعًا من 51.2 مليار دولار في العام السابق و30.8 مليار دولار في نفس الفترة من عام 2024. وتشمل هذه الأرقام مبيعات معدات الشبكات التي تربط المعالجات في مراكز البيانات. وهي تغطي أعمال شركة واحدة فقط. في الوقت الحالي، لا تستطيع أي شركة بمفردها تصنيع شرائح الذكاء الاصطناعي المتقدمة. خذ بعين الاعتبار وحدة معالجة الرسوميات Blackwell من Nvidia. صممته الشركة الأمريكية، لكن شركة تصنيع أشباه الموصلات التايوانية (TSMC) تصنع قطعتي السيليكون اللتين تعملان معًا كمعالج واحد. وتحتوي فيما بينها على 208 مليار ترانزستور، وهي المفاتيح الصغيرة التي تجعل الحوسبة الرقمية ممكنة. يستخدم صانعو الرقائق الطباعة الحجرية فوق البنفسجية القصوى (EUV) - وهي عملية \"طباعة\" تعتمد على الضوء وطول موجي قصير للغاية - لنحت دوائر ترانزستور مجهرية على رقائق السيليكون لصنع هذه الرقائق المتقدمة. الشركة الهولندية ASML هي الشركة الوحيدة التي تصنع آلات الأشعة فوق البنفسجية هذه تجاريًا. تحتاج المعالجات أيضًا إلى تدفق مستمر للبيانات لإبقاء وحدات الحوسبة العديدة الخاصة بها مشغولة. تعد شركتا Samsung وSK Hynix من كوريا الجنوبية من بين الشركات التي توفر الذاكرة ذات النطاق الترددي العالي التي تجعل ذلك ممكنًا. قال كريس ميلر، المؤرخ في جامعة تافتس ومؤلف كتاب حرب الرقائق، في مقابلة مع مجلة Big Think: \"لا توجد منطقة واحدة اليوم يمكنها أن تصنع الرقائق المتطورة بمفردها\". إن الاعتماد على البلدان والمناطق الأخرى يمنح الحكومات نفوذاً على ما يمكن أن تنتجه البلدان الأخرى. يمكنهم تقييد بيع الرقائق الجاهزة وكذلك الأدوات اللازمة لتصنيعها. وفي أكتوبر 2022، فرضت واشنطن قيودا على الصادرات إلى الصين من المعالجات المتقدمة والمعدات المستخدمة في تصنيعها. وقالت إن بكين قد تستخدم هذه التكنولوجيا للتخطيط العسكري، أو تطوير أنظمة مستقلة وإجراء المراقبة"
    }
   }
  },
@@ -5857,11 +5845,11 @@
    "ts": 1797680560000,
    "cat": "سياسة",
    "country": "فرنسا",
-   "score": 64.39957594444445,
+   "score": 64.21877138888888,
    "verifiedBy": [
     "France 24 English"
    ],
-   "verifiedAt": 1797686457999,
+   "verifiedAt": 1797686752789,
    "matches": 2,
    "world": true,
    "realImg": "",
@@ -5895,11 +5883,11 @@
    "ts": 1797678631000,
    "cat": "سياسة",
    "country": "روسيا",
-   "score": 63.22074261111111,
+   "score": 63.03993805555555,
    "verifiedBy": [
     "France 24 English"
    ],
-   "verifiedAt": 1797686457999,
+   "verifiedAt": 1797686752789,
    "matches": 1,
    "world": true,
    "realImg": "",
@@ -5933,12 +5921,12 @@
    "ts": 1797678082000,
    "cat": "سياسة",
    "country": "أمريكا",
-   "score": 82.88524261111111,
+   "score": 82.70443805555556,
    "verifiedBy": [
     "Egypt Independent",
     "DW English"
    ],
-   "verifiedAt": 1797686457998,
+   "verifiedAt": 1797686752789,
    "matches": 2,
    "world": true,
    "realImg": "https://amayei.nyc3.digitaloceanspaces.com/2026/12/gettyimages-50839559_jpg.jpg",
@@ -5955,7 +5943,7 @@
    "ar": {
     "title": "الكونجرس الأمريكي يبطل حق النقض الذي استخدمه ترامب على تشريع للإفراج عن ملفات إبستاين",
     "summary": "صوت أعضاء الكونجرس الأمريكي بأغلبية ساحقة على تجاوز الفيتو الذي مارسه الرئيس دونالد ترامب. وقد تم استخدام حق النقض لمنع التشريع الذي يهدف إلى زيادة الشفافية والكشف عن المزيد من الوثائق المتعلقة بالملياردير الراحل والمدان بارتكاب جرائم جنسية، جيفري إبستين. صوت ائتلاف واسع من الحزبين الجمهوري والديمقراطي على حد سواء",
-    "body": "صوت أعضاء الكونجرس الأمريكي بأغلبية ساحقة على تجاوز الفيتو الذي مارسه الرئيس دونالد ترامب. وقد تم استخدام حق النقض لمنع التشريع الذي يهدف إلى زيادة الشفافية والكشف عن المزيد من الوثائق المتعلقة بالملياردير الراحل والمدان بارتكاب جرائم جنسية، جيفري إبستين. وصوت ائتلاف واسع من الحزبين الجمهوري والديمقراطي على حد سواء لصالح إلغاء الفيتو الرئاسي. وفي مجلس النواب، صوت 415 عضوا ضد قرار ترامب، مقابل خمسة فقط لصالحه؛ وفي مجلس الشيوخ، رفض 98 عضوًا حق النقض، فيما عارض عضو واحد فقط التجاوز. وقد حصل هذا على أغلبية الثلثين اللازمة في كلا المجلسين اللازمة لإبطال حق النقض. رداً على ذلك، قال ترامب على منصة Truth Social إنه سيواصل ممارسة حق النقض بشكل متكرر في حالة إعادة تقديم التشريع. ومع ذلك، فإن الدستور الأمريكي لا يسمح للرئيس بعرقلة القانون بمجرد نجاح الكونجرس في تجاوز الفيتو الرئاسي. وأضاف الرئيس الأمريكي أن تدقيق الكونجرس في الأمر هو مضيعة للوقت، مشيرًا إلى أن المشرعين ووزارة العدل لديهم قضايا أكثر إلحاحًا تستحق اهتمامهم. وقالت وزارة العدل الأمريكية إنها نشرت أكثر من 3.5 مليون صفحة من الوثائق المتعلقة بإبستين. وأشارت إلى أنها تلتزم بالقانون الحالي، ولا تحذف إلا المواد التي تحتوي على معلومات محمية قانونًا أو بيانات من شأنها أن تكشف عن هويات الضحايا. وقالت نهى بكر أستاذ العلوم السياسية بالجامعة الأمريكية بالقاهرة، إن هذا التصويت سجل رقما قياسيا تاريخيا لعدد الأصوات في الكونجرس الأمريكي لصالح تجاوز الفيتو الرئاسي. وقالت إن هذا يدل على أن الأغلبية الساحقة من الجمهوريين اختارت الوقوف إلى جانب الديمقراطيين ضد الرئيس من حزبهم. وأشار بكر إلى أن التشريع الجديد يمنح الضحايا وأعضاء الكونجرس والمدعين العامين للدولة الحق في مقاضاة وزارة العدل لعدم امتثالها، مع تقييد أسباب رفض الكشف عن الوثائق. وأوضحت أن “الوضع كشف عن انقسام سياسي وتوتر دستوري، حيث نشهد انقساما نادرا داخل الحزب الجمهوري”. وقال بكر إن التصويت بأغلبية ساحقة في الكونجرس لتجاوز حق النقض يعكس قلق الحزبين الجمهوري والديمقراطي بشأن غضب الناخبين بشأن \"حماية النخب\" - حيث لا يجرؤ أحد على المخاطرة باتهامه بـ \"التستر على إبستين\" - على الرغم من أن المعركة القانونية لم تنته بعد ومن المتوقع أن تنتقل إلى المحاكم."
+    "body": "صوت أعضاء الكونجرس الأمريكي بأغلبية ساحقة على تجاوز الفيتو الذي مارسه الرئيس دونالد ترامب. وقد تم استخدام حق النقض لمنع التشريع الذي يهدف إلى زيادة الشفافية والكشف عن المزيد من الوثائق المتعلقة بالملياردير الراحل والمدان بارتكاب جرائم جنسية، جيفري إبستين. صوت ائتلاف واسع من الحزبين الجمهوري والديمقراطي على حد سواء لصالح إلغاء الفيتو الرئاسي. وفي مجلس النواب، صوت 415 عضوا ضد قرار ترامب، مقابل خمسة فقط لصالحه؛ وفي مجلس الشيوخ، رفض 98 عضوًا حق النقض، فيما عارض عضو واحد فقط التجاوز. وقد حصل هذا على أغلبية الثلثين اللازمة في كلا المجلسين اللازمة لإبطال حق النقض. رداً على ذلك، قال ترامب على منصة Truth Social إنه سيواصل ممارسة حق النقض بشكل متكرر في حالة إعادة تقديم التشريع. ومع ذلك، فإن الدستور الأمريكي لا يسمح للرئيس بعرقلة القانون بمجرد نجاح الكونجرس في تجاوز الفيتو الرئاسي. وأضاف الرئيس الأمريكي أن تدقيق الكونجرس في الأمر هو مضيعة للوقت، مشيرًا إلى أن المشرعين ووزارة العدل لديهم قضايا أكثر إلحاحًا تستحق اهتمامهم. وقالت وزارة العدل الأمريكية إنها نشرت أكثر من 3.5 مليون صفحة من الوثائق المتعلقة بإيبستين. وأشارت إلى أنها تلتزم بالقانون الحالي، ولا تحذف إلا المواد التي تحتوي على معلومات محمية قانونًا أو بيانات من شأنها أن تكشف عن هويات الضحايا. وقالت نهى بكر أستاذ العلوم السياسية بالجامعة الأمريكية بالقاهرة، إن هذا التصويت سجل رقما قياسيا تاريخيا لعدد الأصوات في الكونجرس الأمريكي لصالح تجاوز الفيتو الرئاسي. وقالت إن هذا يدل على أن الأغلبية الساحقة من الجمهوريين اختارت الوقوف إلى جانب الديمقراطيين ضد الرئيس من حزبهم. وأشار بكر إلى أن التشريع الجديد يمنح الضحايا وأعضاء الكونجرس والمدعين العامين للدولة الحق في مقاضاة وزارة العدل لعدم امتثالها، مع تقييد أسباب رفض الكشف عن الوثائق. وأوضحت أن “الوضع كشف عن انقسام سياسي وتوتر دستوري، حيث نشهد انقساما نادرا داخل الحزب الجمهوري”. وقال بكر إن التصويت بأغلبية ساحقة في الكونجرس لتجاوز حق النقض يعكس قلق الحزبين الجمهوري والديمقراطي بشأن غضب الناخبين بشأن \"حماية النخب\" - حيث لا يجرؤ أحد على المخاطرة باتهامه بـ \"التستر على إبستين\" - على الرغم من أن المعركة القانونية لم تنته بعد ومن المتوقع أن تنتقل إلى المحاكم."
    }
   }
  },
@@ -6050,11 +6038,11 @@
    "ts": 1797682488000,
    "cat": "فن",
    "country": "الصين",
-   "score": 55.57779816666667,
+   "score": 55.396993611111114,
    "verifiedBy": [
     "الشرق الأوسط"
    ],
-   "verifiedAt": 1797686457999,
+   "verifiedAt": 1797686752790,
    "matches": 1,
    "world": true,
    "realImg": "https://static.srpcdigital.com/styles/1200x600/public/2026-12/1917954.jpeg.webp?VersionId=jF8kdmf243q7ZVAdHmDuAWzjrHKrc2_R",
@@ -6069,9 +6057,9 @@
     "body": "أُلغي العرض التمهيدي للجزء الثالث من فيلم «ديون» في الصين بعدما كان مقرراً الأسبوع المقبل، وفق ما أُعلن اليوم (السبت) عبر الحساب الرسمي للفيلم في منصة «ويبو»، وسط جدل بشأن أحد الأزياء التي ارتداها بطل الفيلم تيموثي شالاميه، والمُستلهمة من زيّ للدالاي لاما.\nوتعتبر بكين الزعيم الروحي للتيبت، والراهب البوذي البالغ 91 عاماً -والذي يعيش في المنفى- انفصالياً، وتندد بأي تواصل معه من قبل حكومات أجنبية.\nومن المقرر بحسب الموعد المحدد عرض الجزء الأخير من سلسلة الخيال العلمي للمخرج الكندي دينيس فيلنوف، في دور السينما في البر الصيني الرئيس في 31 ديسمبر (كانون الأول) ، لكن إلغاء العرض التمهيدي الرسمي أثار شكوكاً بشأن طرحه في الصالات في موعده المحدد.\nوأوردت مجلة «هوليوود ريبورتر» أن جهات تنظيمية في بكين أبلغت دور السينما المحلية بأن «خطاً أحمر» قد تم تجاوزه فيما يتعلق بفيلم «ديون: الجزء الثالث».\nوذكرت المجلة نقلاً عن مصادر لم تسمّها أن تحرك الجهات التنظيمية جاء مدفوعاً بتعليقات أدلت بها مصممة أزياء الفيلم جاكلين ويست حول أحد الأزياء التي ارتداها شالاميه الذي يؤدي شخصية بول أتريديس.\nوقالت ويست لمجلة «دبليو» في مقابلة نُشرت في 11 ديسمبر (كانون الأول) إن هذا الزي «مستوحى من تصميم رأيت الدالاي لاما يرتديه، لكن تمت حياكته يدوياً في إيطاليا».\nأضافت أن شالاميه «أحبّ» هذا الزي البني الثقيل الذي يشبه ملابس الرهبان، ونقلت عنه قوله حين ارتداه إنه «هبط بجسده إلى الأرض مثل ناسك في وضعية يوغا».\nوأعلنت بيانات صادرة عن العديد من دور السينما في بكين وشنجن إلغاء العروض المسبقة المقررة نهاية هذا الأسبوع، ولكن من دون تحديد السبب. وأوضحت معظم دور السينما أنها تلقت «إشعارات» بهذا الشأن، وألغت العروض «لأسباب معينة»، وفق ما أفادت «وكالة الصحافة الفرنسية».\nوأعلن الحساب الرسمي للفيلم عبر منصة «ويبو» الصينية، بعد ظهر السبت، إلغاء العرض التمهيدي الرسمي الذي كان مقرراً الاثنين، والثلاثاء. وعزا البيان الإلغاء إلى «تعديلات طرأت على تنظيم الفعاليات».\nوكان الحساب الرسمي نفسه أعلن أن المخرج دينيس فيلنوف سيزور بكين الاثنين والثلاثاء لمواكبة العروض التمهيدية للفيلم. ولم يُلغَ طرح الفيلم في دور السينما حتى الآن.\nولا تزال تذاكر العروض التمهيدية المقررة نهاية الأسبوع المقبل، وكذلك عروض 31 ديسمبر، موعد بدء العرض الرسمي للفيلم، متاحة للبيع عبر المنصات الصينية.\nولم تكن شركة «ليجندري إنترتينمنت» التي ذكرت مجلة «هوليوود ريبورتر» أن إحدى الشركات التابعة لها تولت عملية التوزيع في الصين، متاحة للتعليق بشكل فوري عند تواصل «وكالة الصحافة الفرنسية» معها.\nوحقق الجزآن الأول والثاني من سلسلة «ديون» نجاحاً تجارياً كبيراً في الصين. وكانت العروض العالمية للجزء الثالث من الفيلم المقتبس من كتب الخيال العلمي الكلاسيكية لفرانك هيربرت افتتحت في لوس أنجليس الأربعاء.\nتباينت آراء النقاد بشأن الفيلمين، لكن من المتوقع أن يحققا معاً إيرادات تصل إلى 500 مليون دولار في أميركا الشمالية وحدها، وفق تقديرات شركة «ذا بوكس أوفيس كومباني».\nوأعرب مستخدمون لمنصة «ويبو» عن خيبة أملهم، لكنهم أبدوا في الوقت نفسه تأييدهم للموقف المتشدد الذي يبدو أن السلطات الصينية اتخذته. وقال أحدهم: «هل ستذهب جهود صنّاع الفيلم الذين لا ذنب لهم ومحبّيه وطاقم العمل سدى بهذه الطريقة؟». واعتبر مستخدم آخر أن «إنتاج فيلم يُعرض في أنحاء العالم أمر صعب جداً، إذ لكل بلد خطوطه الحمراء»، مضيفاً «مع ذلك، أؤيد قرار هيئة الرقابة على الأفلام».\nتتّسم عملية الحصول على موافقة لعرض الأفلام الأجنبية في دور السينما الصينية بصعوبة أحيانا. ولم تتمكن شركة «مارفل» من العودة إلى سوق السينما الصينية المربحة إلا في العام 2023، بعد غياب استمر أربع سنوات، رغم الشعبية الواسعة التي تحظى بها أعمال هذا الاستوديو المملوك لشركة «ديزني».\nولم تقدّم إدارة السينما الصينية التابعة لدائرة الدعاية في «الحزب الشيوعي» أي تفسير لهذا الغياب. لكن خلال تلك الفترة رفضت «ديزني» حذف المضامين المتعلقة بالعلاقات المثلية من أفلام «مارفل»، بينها «إيتيرنلز» سنة 2021، و«دكتور سترينج إن ذي مالتي يونيفرس أوف سادنس» عام 2022.\nولا تقتصر مراعاة القضايا الحساسة في الصين على السينما، وهي غير محصورة بالدالاي لاما، بل تشمل أيضاً مواضيع سياسية وتاريخية أخرى.\nفي أكتوبر (تشرين الأول) أوقف التلفزيون الرسمي بث مباريات الدوري الإسباني لكرة القدم عقب تصريحات أدلى بها اللاعب الفرنسي كيليان مبابي عن الزعيم الصيني السابق ماو تسي تونغ. واعتذر مبابي الذي ألغت ماركات صينية عدة شراكات معه عن تصريحاته التي وصفها بأنها «غير مدروسة»، فيما أعربت رابطة الدوري الإسباني عن «أسفها الشديد» لها."
    },
    "en": {
-    "title": "Canceling the pre-screening of the movie “Dione - Part Three” in China",
-    "summary": "The preliminary showing of the third part of the movie “Dione” in China was canceled after it was scheduled for next week, according to what was announced today (Saturday) through the film’s official account on the Weibo platform.",
-    "body": "The preliminary showing of the third part of the film “Dion” in China was canceled after it was scheduled for next week, according to what was announced today (Saturday) through the film’s official account on the Weibo platform, amid controversy over one of the costumes worn by the film’s hero, Timothée Chalamet, which was inspired by a costume for the Dalai Lama. Beijing considers the spiritual leader of Tibet, the 91-year-old Buddhist monk - who lives in exile - a separatist, and denounces any contact with him by foreign governments. According to the specified date, the final part of the science fiction series, directed by Canadian director Denis Villeneuve, is scheduled to be shown in cinemas on the Chinese mainland on December 31, but the cancellation of the official preview raised doubts about its release in theaters on its scheduled date. The Hollywood Reporter reported that Beijing regulators informed local cinemas that a “red line” had been crossed regarding the film “Dione: Part III.” The magazine reported, citing unnamed sources, that the regulatory authorities' move was prompted by comments made by the film's costume designer, Jacqueline West, about one of the costumes worn by Chalamet, who plays the character Paul Atreides. West told W magazine in an interview published on December 11 that the outfit was “inspired by a design I saw the Dalai Lama wearing, but it was hand-sewn in Italy.” She added that Chalamet “loved” this heavy brown garment that resembled monk clothing, and quoted him as saying that when he put it on, he “came down with his body to the ground like a hermit in a yoga position.” Statements issued by several cinemas in Beijing and Shenzhen announced the cancellation of pre-screenings scheduled for this weekend, but without specifying the reason. Most cinemas explained that they had received “notices” in this regard, and canceled screenings “for certain reasons,” according to what Agence France-Presse reported. The film's official account announced on the Chinese Weibo platform, on Saturday afternoon, the cancellation of the official preview screening, which was scheduled for Monday and Tuesday. The statement attributed the cancellation to “changes made to the organization of events.” The same official account announced that director Denis Villeneuve would visit Beijing on Monday and Tuesday to attend the preliminary screenings of the film. The film's release in cinemas has not been canceled yet. Tickets for the preliminary screenings scheduled for the end of next week, as well as the December 31 screenings, the official start date of the film, are still available for sale on Chinese platforms. Legendary Entertainment, whose subsidiary The Hollywood Reporter reported handled distribution in China, was not immediately available for comment when contacted by Agence France-Presse. The first and second parts of the “Dione” series achieved great commercial success in China. International screenings for the third part of the film adapted from Frank Herbert's classic science fiction books opened in Los Angeles on Wednesday. Critics' opinions on the two films varied, but together they are expected to generate revenues of up to $500 million in North America alone, according to estimates by The Box Office Company. Users of the Weibo platform expressed their disappointment, but at the same time expressed their support for the tough stance that the Chinese authorities seem to have taken. One of them said: “Will the efforts of the blameless film makers, fans and crew be in vain in this way?” Another user considered that “producing a film that will be shown around the world is very difficult, as each country has its own red lines,” adding, “However, I support the decision of the Film Censorship Board.” The process of obtaining approval to show foreign films in Chinese cinemas is sometimes difficult. Marvel was not able to return to the profitable Chinese cinema market until 2023, after a four-year absence, despite the widespread popularity of the work of this studio, which is owned by Disney. The Chinese Film Administration, affiliated with the Communist Party's Propaganda Department, did not provide any explanation for this absence. However, during that period, “Disney” refused to delete content related to same-sex relationships from “Marvel” films, including “Eternals” in 2021, and “Doctor Strange in the Multiverse of Sadness” in 2022. Taking into account sensitive issues in China is not limited to cinema, and is not limited to the Dalai Lama, but also includes other political and historical topics. In October, state television stopped broadcasting Spanish football league matches following statements made by French player Kylian Mbappé about former Chinese leader Mao Zedong. Mbappe, with whom Chinese brands canceled several partnerships, apologized for his statements, which he described as “unthought-out,” while the Spanish League expressed its “deep regret” for them."
+    "title": "إلغاء العرض التمهيدي لفيلم «ديون - الجزء الثالث» في الصين",
+    "summary": "The preliminary showing of the third part of the film “Dion” in China was canceled after it was scheduled for next week, according to what was announced today (Saturday) through the film’s official account on the Weibo platform, amid contro",
+    "body": "The preliminary showing of the third part of the film “Dion” in China was canceled after it was scheduled for next week, according to what was announced today (Saturday) through the film’s official account on the Weibo platform, amid controversy over one of the costumes worn by the film’s hero, Timothée Chalamet, which was inspired by a costume for the Dalai Lama. Beijing considers the spiritual leader of Tibet, the 91-year-old Buddhist monk - who lives in exile - a separatist, and denounces any contact with him by foreign governments. According to the specified date, the final part of the science fiction series, directed by Canadian director Denis Villeneuve, is scheduled to be shown in cinemas on the Chinese mainland on December 31, but the cancellation of the official preview raised doubts about its release in theaters on its scheduled date. The Hollywood Reporter reported that Beijing regulators informed local cinemas that a “red line” had been crossed regarding the film “Dione: Part III.” The magazine reported, citing unnamed sources, that the regulatory authorities' move was prompted by comments made by the film's costume designer, Jacqueline West, about one of the costumes worn by Chalamet, who plays the character Paul Atreides. West told W magazine in an interview published on December 11 that the outfit was “inspired by a design I saw the Dalai Lama wearing, but it was hand-sewn in Italy.” She added that Chalamet “loved” this heavy brown garment that resembled monk clothing, and quoted him as saying that when he put it on, he “came down with his body to the ground like a hermit in a yoga position.” Statements issued by several cinemas in Beijing and Shenzhen announced the cancellation of pre-screenings scheduled for the end of this week, but without specifying the reason. Most cinemas explained that they had received “notices” in this regard, and canceled screenings “for certain reasons,” according to what Agence France-Presse reported. The film's official account announced on the Chinese Weibo platform, on Saturday afternoon, the cancellation of the official preview screening, which was scheduled for Monday and Tuesday. The statement attributed the cancellation to “changes made to the organization of events.” The same official account announced that director Denis Villeneuve would visit Beijing on Monday and Tuesday to attend the preliminary screenings of the film. The film's release in cinemas has not been canceled yet. Tickets for the preliminary screenings scheduled for the end of next week, as well as the December 31 screenings, the official start date of the film, are still available for sale on Chinese platforms. Legendary Entertainment, whose subsidiary The Hollywood Reporter reported handled distribution in China, was not immediately available for comment when contacted by Agence France-Presse. The first and second parts of the “Dione” series achieved great commercial success in China. International screenings for the third part of the film adapted from Frank Herbert's classic science fiction books opened in Los Angeles on Wednesday. Critics' opinions on the two films varied, but together they are expected to generate revenues of up to $500 million in North America alone, according to estimates by The Box Office Company. Users of the Weibo platform expressed their disappointment, but at the same time expressed their support for the tough stance that the Chinese authorities seem to have taken. One of them said: “Will the efforts of the blameless film makers, fans and crew be in vain in this way?” Another user considered that “producing a film that will be shown around the world is very difficult, as each country has its own red lines,” adding, “However, I support the decision of the Film Censorship Board.” The process of obtaining approval to show foreign films in Chinese cinemas is sometimes difficult. Marvel was not able to return to the profitable Chinese cinema market until 2023, after a four-year absence, despite the widespread popularity of the work of this studio, which is owned by Disney. The Chinese Film Administration, affiliated with the Communist Party's Propaganda Department, did not provide any explanation for this absence. However, during that period, “Disney” refused to delete content related to same-sex relationships from “Marvel” films, including “Eternals” in 2021, and “Doctor Strange in the Multiverse of Sadness” in 2022. Taking into account sensitive issues in China is not limited to cinema, and is not limited to the Dalai Lama, but also includes other political and historical topics. In October, state television stopped broadcasting Spanish football league matches following statements made by French player Kylian Mbappé about former Chinese leader Mao Zedong. Mbappe, with whom Chinese brands canceled several partnerships, apologized for his statements, which he described as “unthought-out,” while the Spanish League expressed its “deep regret” for them."
    }
   }
  },
@@ -6088,13 +6076,13 @@
    "ts": 1797682330000,
    "cat": "سياسة",
    "country": "",
-   "score": 63.481242611111114,
+   "score": 63.30043805555555,
    "verifiedBy": [
     "القدس العربي دولي",
     "سكاي نيوز عربية",
     "BBC عربي"
    ],
-   "verifiedAt": 1797686457999,
+   "verifiedAt": 1797686752789,
    "matches": 3,
    "world": false,
    "realImg": "https://cdn.alquds.com/uploads/c809d7c97e2e171a30fcc41e0ce21b8e.jpg",
@@ -6206,11 +6194,11 @@
    "ts": 1797682860000,
    "cat": "عربي",
    "country": "ألمانيا",
-   "score": 58.8051315,
+   "score": 58.62432694444444,
    "verifiedBy": [
     "DW عربية"
    ],
-   "verifiedAt": 1797686457999,
+   "verifiedAt": 1797686752790,
    "matches": 1,
    "world": true,
    "realImg": "",
@@ -6227,7 +6215,7 @@
    "en": {
     "title": "Pro Azul warns against withdrawing protection from Syrian refugees in Germany",
     "summary": "Thousands of Syrians in Germany may find themselves facing an unknown future, with debate escalating regarding their return to their country, and the possibility of losing residence and work permits. The “Pro Azul” organization warns against withdrawing protection and residency from Syrian refugees.",
-    "body": "The human rights organization Pro Azul warned against withdrawing protection and safe residence status in Germany for refugees coming from Syria. Nora Pritzger, an official at Pro Azul, told the German Evangelical News Agency: “For the withdrawal of protection status to be justified, the situation in the country of origin must change fundamentally, and above all in the long term. This has not happened in Syria so far.” She added: \"Since the fall of the Assad regime in December 2024, Syria has witnessed widespread massacres and acts of violence. We repeatedly hear about women being kidnapped.\" She noted that women and minorities, such as LGBT people, are particularly vulnerable to oppression. According to the Mediendienst Integration media service specializing in integration issues, the number of Syrian men and women whose protection status granted to them was reviewed and withdrawn from them by the Federal Office for Migration and Refugees has increased significantly this year. According to these data, this included about 3,000 people during the period from January to September 2026. The German government intends to increase the number of processes for reviewing protection status and the possibility of withdrawing it. “The German government is currently discussing withdrawing not only people’s protection status, but also their residence permits,” Pritzger said. “This, in our view, is contrary to European law.” She explained that, after such a measure, many will eventually be forced to live in Germany with a “tolerant residence” (Duldung) status, and will often lose their work permits. Pritzger said that the German political debate regarding the return of Syrians raises a great state of uncertainty among the Syrian community in Germany. She added that minorities, especially Kurds, Druze, Alawites and Christians, are concerned. She indicated that the \"Pro Azul\" organization is in contact with people who regret their return to Syria, and that some of them have again fled the country to Europe. Pritzger criticized demands to return young, able-bodied Sunni men, in particular, to Syria. “Many men suffer from psychological trauma resulting from war,” she said. “This is not taken into account in the current discussion.” She added that the situation in the country may escalate again at any time, because the transitional government does not control all regions. “Forcible returns to Syria would be a disaster, because there is no infrastructure at all, and poverty is so widespread,” she warned. According to Pritzger, even Syrian men and women who hold German citizenship are feeling increasingly uncomfortable because of this debate. She explained that some of them, especially those with specialized competencies, are thinking about moving to another country. “They have built a life for themselves in Germany, and they are very disappointed in the current debate,” she said."
+    "body": "The human rights organization Pro Azul warned against withdrawing protection and safe residence status in Germany for refugees coming from Syria. Nora Pritzger, an official at Pro Azul, told the German Evangelical News Agency: “For the withdrawal of protection status to be justified, the situation in the country of origin must change fundamentally, and above all in the long term. This has not happened in Syria so far.” She added: \"Since the fall of the Assad regime in December 2024, Syria has witnessed widespread massacres and acts of violence. We repeatedly hear about women being kidnapped.\" She noted that women and minorities, such as LGBT people, are particularly vulnerable to oppression. According to the Mediendienst Integration media service specializing in integration issues, the number of Syrian men and women whose protection status granted to them was reviewed and withdrawn from them by the Federal Office for Migration and Refugees has increased significantly this year. According to these data, this included about 3,000 people during the period from January to September 2026. The German government intends to increase the number of processes for reviewing protection status and the possibility of withdrawing it. “The German government is currently discussing withdrawing not only people’s protection status, but also their residence permits,” Pritzger said. “This, in our view, is contrary to European law.”  She added that the situation in the country may escalate again at any time, because the transitional government does not control all regions. “Forcible returns to Syria would be a disaster, because there is no infrastructure at all, and poverty is so widespread,” she warned. According to Pritzger, even Syrian men and women who hold German citizenship are feeling increasingly uncomfortable because of this debate. She explained that some of them, especially those with specialized competencies, are thinking about moving to another country. “They have built a life for themselves in Germany, and they are very disappointed in the current debate,” she said."
    }
   }
  },
@@ -6244,11 +6232,11 @@
    "ts": 1797683402000,
    "cat": "عالمي",
    "country": "",
-   "score": 78.13635372222222,
+   "score": 77.95554916666666,
    "verifiedBy": [
     "سكاي نيوز عربية"
    ],
-   "verifiedAt": 1797686457998,
+   "verifiedAt": 1797686752789,
    "matches": 1,
    "world": false,
    "realImg": "https://www.skynewsarabia.com/images/v1/2026/12/19/1912344/1200/630/1-1912344.jpeg",
@@ -6320,11 +6308,11 @@
    "ts": 1797669512000,
    "cat": "عالمي",
    "country": "",
-   "score": 68.64802038888888,
+   "score": 68.46721583333334,
    "verifiedBy": [
     "CNN عربي"
    ],
-   "verifiedAt": 1797686457998,
+   "verifiedAt": 1797686752789,
    "matches": 1,
    "world": false,
    "realImg": "https://media.cnn.com/api/v1/images/stellar/prod/353122.jpg?c=16x9&q=w_800,c_fill",
@@ -6358,12 +6346,12 @@
    "ts": 1797683146000,
    "cat": "سياسة",
    "country": "",
-   "score": 63.97990927777778,
+   "score": 63.799104722222225,
    "verifiedBy": [
     "القدس العربي دولي",
     "القدس العربي"
    ],
-   "verifiedAt": 1797686457999,
+   "verifiedAt": 1797686752789,
    "matches": 2,
    "world": false,
    "realImg": "https://cdn.alquds.com/uploads/37a29ddb7030ad116217c02967e5a45a.jpg",
@@ -6397,11 +6385,11 @@
    "ts": 1797683771000,
    "cat": "اقتصاد",
    "country": "اليابان",
-   "score": 66.36185372222222,
+   "score": 66.18104916666667,
    "verifiedBy": [
     "سكاي نيوز عربية"
    ],
-   "verifiedAt": 1797686457998,
+   "verifiedAt": 1797686752789,
    "matches": 1,
    "world": true,
    "realImg": "https://www.skynewsarabia.com/images/v1/2026/12/19/1912348/1200/630/1-1912348.JPG",
@@ -6514,12 +6502,12 @@
    "ts": 1797684099000,
    "cat": "سياسة",
    "country": "",
-   "score": 84.56229816666666,
+   "score": 84.38149361111111,
    "verifiedBy": [
     "Egyptian Gazette",
     "France 24 English"
    ],
-   "verifiedAt": 1797686457998,
+   "verifiedAt": 1797686752789,
    "matches": 2,
    "world": false,
    "realImg": "https://egyptian-gazette.com/wp-content/uploads/2026/12/Protest-against-the-high-cost-of-living-and-austerity-in-France.webp",
@@ -6540,7 +6528,7 @@
    "ar": {
     "title": "المدن الفرنسية تكثف دفاعاتها تحسبا لاضطرابات جديدة",
     "summary": "أغلقت المتاجر في المدن الفرنسية من مرسيليا إلى باريس نوافذها قبل الاحتجاجات المتوقعة يوم السبت، مع نشر الحكومة والشرطة وسط مخاوف من أعمال العنف والنهب خلال واحدة من أكثر عطلات نهاية الأسبوع ازدحاما بالتسوق هذا العام. وظلت البلاد في حالة تأهب قصوى منذ أن صدمت مشاهد العنف في الشوارع في أكتوبر.",
-    "body": "أغلقت المتاجر في المدن الفرنسية من مرسيليا إلى باريس نوافذها قبل الاحتجاجات المتوقعة يوم السبت، حيث نشرت الحكومة 70 ألف شرطي وسط مخاوف من أعمال العنف والنهب خلال واحدة من أكثر عطلات نهاية الأسبوع ازدحاما بالتسوق هذا العام. وكانت البلاد في حالة تأهب قصوى منذ أن صدمت مشاهد العنف في الشوارع يوم 17 أكتوبر الأمة، مما أثار جدلا حول أوجه القصور في الشرطة وافتقارها إلى البصيرة. حظرت السلطات المظاهرات والتجمعات السياسية في أجزاء كبيرة من البلاد في نهاية هذا الأسبوع، لكن وزير الداخلية قال في وقت سابق من هذا الأسبوع إنه يستعد لمزيد من أعمال النهب بعد الدعوات عبر الإنترنت للنزول إلى الشوارع وتعطيل الحياة العامة مع اقتراب عطلة عيد الميلاد. واجتاحت الاحتجاجات التي قادها الطلاب جميع أنحاء فرنسا في سبتمبر/أيلول وأكتوبر/تشرين الأول، حيث طالب التلاميذ بتجديد المباني المدرسية وزيادة المعلمين وإصلاح الجامعات. وتوسعت المظاهرات في وقت لاحق إلى احتجاجات أوسع على تكلفة المعيشة، واجتذبت النقابات العمالية والناشطين السياسيين. وشاهد مراسل رويترز عمالا يعتلون نوافذ البنوك والمحلات الفاخرة في وسط باريس مساء الجمعة بينما عززت الشرطة الدوريات في جميع أنحاء المدينة. وحظرت الشرطة مسيرة احتجاجية كان من المقرر تنظيمها يوم السبت في باريس، لكنها سمحت بتجمع ثابت في شرق المدينة، بعيدا عن مناطق التسوق الرئيسية. وعرضت قناة BFM التلفزيونية صباح يوم السبت لقطات لعربات الشرطة المزودة بأضواء ساطعة أمام المتاجر الفاخرة المحصنة للعلامات التجارية بما في ذلك Boss وBulgari في شارع الشانزليزيه، أحد أشهر شوارع التسوق في العالم. وفي مرسيليا، حظرت الشرطة التجمعات حول مراكز التسوق ووسط المدينة. ويخشى المحللون والمديرون التنفيذيون من أن تؤدي المزيد من الاضطرابات إلى الإضرار بالأعمال خلال واحدة من أكثر عطلات نهاية الأسبوع للتسوق ازدحامًا هذا العام، حيث يعاني أصحاب الأعمال في جميع أنحاء فرنسا بالفعل من انخفاض في عدد الزوار الدوليين بعد انتشار صور الاضطرابات الأخيرة في جميع أنحاء العالم. تعد صحيفة إيجيبشيان جازيت أقدم صحيفة يومية تصدر باللغة الإنجليزية في الشرق الأوسط. تم نشره لأول مرة في 26 يناير 1880 وهو جزء من دار التحرير للطباعة والنشر. حقوق الطبع والنشر © للجريدة المصرية - تحت إدارة إدارة التحول الرقمي."
+    "body": "أغلقت المتاجر في المدن الفرنسية من مرسيليا إلى باريس نوافذها قبل الاحتجاجات المتوقعة يوم السبت، حيث نشرت الحكومة 70 ألف شرطي وسط مخاوف من أعمال العنف والنهب خلال واحدة من أكثر عطلات نهاية الأسبوع ازدحاما بالتسوق هذا العام. وكانت البلاد في حالة تأهب قصوى منذ أن صدمت مشاهد العنف في الشوارع يوم 17 أكتوبر الأمة، مما أثار جدلا حول أوجه القصور في الشرطة وافتقارها إلى البصيرة. حظرت السلطات المظاهرات والتجمعات السياسية في أجزاء كبيرة من البلاد في نهاية هذا الأسبوع، لكن وزير الداخلية قال في وقت سابق من هذا الأسبوع إنه يستعد لمزيد من أعمال النهب بعد الدعوات عبر الإنترنت للنزول إلى الشوارع وتعطيل الحياة العامة مع اقتراب عطلة عيد الميلاد. واجتاحت الاحتجاجات التي قادها الطلاب جميع أنحاء فرنسا في سبتمبر/أيلول وأكتوبر/تشرين الأول، حيث طالب التلاميذ بتجديد المباني المدرسية وزيادة المعلمين وإصلاح الجامعات. وتوسعت المظاهرات في وقت لاحق إلى احتجاجات أوسع على حساب المعيشة، واجتذبت النقابات العمالية والناشطين السياسيين. وشاهد مراسل رويترز عمالا يعتلون نوافذ البنوك والمحلات الفاخرة في وسط باريس مساء الجمعة بينما عززت الشرطة الدوريات في جميع أنحاء المدينة. وحظرت الشرطة مسيرة احتجاجية كان من المقرر تنظيمها يوم السبت في باريس، لكنها سمحت بتجمع ثابت في شرق المدينة، بعيدا عن مناطق التسوق الرئيسية. وعرضت قناة BFM التلفزيونية صباح يوم السبت لقطات لعربات الشرطة المزودة بأضواء ساطعة أمام المتاجر الفاخرة المحصنة للعلامات التجارية بما في ذلك Boss وBulgari في شارع الشانزليزيه، أحد أشهر شوارع التسوق في العالم. وفي مرسيليا، حظرت الشرطة التجمعات حول مراكز التسوق ووسط المدينة. ويخشى المحللون والمديرون التنفيذيون من أن تؤدي المزيد من الاضطرابات إلى الإضرار بالأعمال خلال واحدة من أكثر عطلات نهاية الأسبوع للتسوق ازدحامًا هذا العام، حيث يعاني أصحاب الأعمال في جميع أنحاء فرنسا بالفعل من انخفاض في عدد الزوار الدوليين بعد انتشار صور الاضطرابات الأخيرة في جميع أنحاء العالم. تعد صحيفة إيجيبشيان جازيت أقدم صحيفة يومية تصدر باللغة الإنجليزية في الشرق الأوسط. تم نشره لأول مرة في 26 يناير 1880 وهو جزء من دار التحرير للطباعة والنشر. حقوق الطبع والنشر © للجريدة المصرية - تحت إدارة إدارة التحول الرقمي."
    }
   }
  },
@@ -6753,11 +6741,11 @@
    "ts": 1797684859000,
    "cat": "اقتصاد",
    "country": "إسرائيل",
-   "score": 64.0267426111111,
+   "score": 63.84593805555556,
    "verifiedBy": [
     "الأناضول"
    ],
-   "verifiedAt": 1797686457999,
+   "verifiedAt": 1797686752789,
    "matches": 1,
    "world": true,
    "realImg": "https://web-cdnprod.aa.com.tr/uploads/Contents/2026/12/19/thumbs_b_c_64d8ad176c767b2da8124639d0cadc53.jpg",
@@ -6868,11 +6856,11 @@
    "ts": 1797683592000,
    "cat": "سياسة",
    "country": "فرنسا",
-   "score": 64.25246483333333,
+   "score": 64.07166027777778,
    "verifiedBy": [
     "فرانس 24 عربي"
    ],
-   "verifiedAt": 1797686457999,
+   "verifiedAt": 1797686752789,
    "matches": 1,
    "world": true,
    "realImg": "",
@@ -6980,12 +6968,12 @@
   "title": "مصر تدين استهداف محطة توزيع الأحمال الكهربائية بمنطقة جازان بالسعودية",
   "label": "عربي، السعودية",
   "cat": "عربي",
-  "ts": 1797686453505,
+  "ts": 1797686748749,
   "s": {
    "link": "https://www.youm7.com/story/2026/12/19/مصر-تدين-استهداف-محطة-توزيع-الأحمال-الكهربائية-بمنطقة-جازان-بالسعودية/7660966",
    "src": "اليوم السابع",
    "lang": "ar",
-   "ts": 1797686453505,
+   "ts": 1797686748749,
    "cat": "عربي",
    "country": "السعودية",
    "score": 77,
@@ -6993,7 +6981,7 @@
     "اليوم السابع",
     "الشرق الأوسط"
    ],
-   "verifiedAt": 1797686457998,
+   "verifiedAt": 1797686752789,
    "matches": 2,
    "world": true,
    "realImg": "https://img.youm7.com/xlarge/202604081218161816_418.jpg",
@@ -7065,11 +7053,11 @@
    "ts": 1797685951000,
    "cat": "عربي",
    "country": "إيران",
-   "score": 58.69407594444444,
+   "score": 58.51327138888889,
    "verifiedBy": [
     "الأناضول"
    ],
-   "verifiedAt": 1797686457999,
+   "verifiedAt": 1797686752790,
    "matches": 1,
    "world": true,
    "realImg": "https://web-cdnprod.aa.com.tr/uploads/Contents/2026/12/19/thumbs_b_c_626af0e41ba48e31ff62cd37a7ddde38.jpg",
@@ -7144,11 +7132,11 @@
    "ts": 1797685927000,
    "cat": "سياسة",
    "country": "أمريكا",
-   "score": 68.67940927777778,
+   "score": 68.49860472222223,
    "verifiedBy": [
     "BBC عربي"
    ],
-   "verifiedAt": 1797686457998,
+   "verifiedAt": 1797686752789,
    "matches": 1,
    "world": true,
    "realImg": "https://ichef.bbci.co.uk/news/1200/branded_arabic/2170/live/269b5810-fba0-11f1-884f-fddda5f6509e.jpg",
@@ -7182,12 +7170,12 @@
    "ts": 1797686177000,
    "cat": "سياسة",
    "country": "إسرائيل",
-   "score": 65.83218705555555,
+   "score": 65.6513825,
    "verifiedBy": [
     "القدس العربي",
     "الشرق الأوسط"
    ],
-   "verifiedAt": 1797686457999,
+   "verifiedAt": 1797686752789,
    "matches": 2,
    "world": true,
    "realImg": "https://www.alquds.co.uk/wp-content/uploads/2026/12/lebanon-damar-man-walking.jpg",
@@ -7202,8 +7190,8 @@
     "body": "بيروت (لبنان): استشهد شخصان بغارة من مسيرة إسرائيلية في جنوب لبنان، وفق ما أفادت الوكالة الوطنية للإعلام الرسمية السبت، فيما أعلن الجيش الإسرائيلي أنه استهدف عنصرين في حزب الله .\nوأوردت الوكالة الوطنية للإعلام الرسمية “تمكن فريق من الهيئة الصحية الإسلامية صباح اليوم من سحب جثمانَي شهيدين، جراء غارة شنتها مسيرة إسرائيلية امس مستهدفة سيارة كانا فيها على طريق الجرمق – العيشية”.\nمن جهته، قال الجيش الإسرائيلي في بيان إنه أغار على “عنصرين إرهابيين من حزب الله كانا يستقلان دراجة نارية بالقرب من المنطقة الأمنية”.\nوخاضت إسرائيل وحزب الله مواجهتين خلال الأعوام الأخيرة، بدأت الأولى في 2023 على خلفية الحرب في قطاع غزة، والثانية في آذار/مارس 2026 على خلفية الحرب في الشرق الأوسط. ونتيجة الحرب الأخيرة، احتلت الدولة العبرية أجزاء واسعة من جنوب لبنان، حيث أعلنت إقامة “منطقة أمنية”، وتواصل عمليات نسف المنازل والبنى التحتية بذريعة تفكيك البنى العسكرية للحزب.\nوأجرت الحكومة اللبنانية مفاوضات مباشرة مع إسرائيل برعاية أمريكية، أبرم بموجبها البلدان في حزيران/يونيو اتفاق إطار نصّ على نزع سلاح حزب الله وانسحاب الدولة العبرية تدريجيا من الأراضي التي تحتلها في جنوب لبنان، وانتشار الجيش اللبناني بدءا من مناطق “تجريبية”. ولم يحصل الانسحاب الى الآن سوى من بلدة واحدة.\nومطلع تشرين الثاني/نوفمبر، أفادت وزارة الصحة اللبنانية عن مقتل شخص جراء غارة اسرائيلية على دراجة نارية في جنوب لبنان.\nوأعلن الجيش الإسرائيلي الاثنين أنه هاجم مواقع تحت الأرض “تُستخدم لتخزين الوسائل القتالية التابعة لتنظيم حزب الله الإرهابي” في منطقة البقاع بشرق لبنان."
    },
    "en": {
-    "title": "Two martyrs in an Israeli raid in southern Lebanon",
-    "summary": "Beirut (Lebanon): Two people were killed in a raid from an Israeli march in southern Lebanon, according to what the official National News Agency reported on Saturday, while the Israeli army announced that it had targeted two members of Hezbollah. The official National News Agency reported, “This morning, a team from the Islamic Health Authority was able to retrieve the bodies of two martyrs, as a result of a raid launched by an Israeli march yesterday, targeting a car that [",
+    "title": "شهيدان بغارة إسرائيلية في جنوب لبنان",
+    "summary": "Beirut (Lebanon): Two people were killed in a raid from an Israeli march in southern Lebanon, according to what the official National News Agency reported on Saturday, while the Israeli army announced that it had targeted two members of Hez",
     "body": "Beirut (Lebanon): Two people were killed in a raid from an Israeli march in southern Lebanon, according to what the official National News Agency reported on Saturday, while the Israeli army announced that it had targeted two members of Hezbollah. The official National News Agency reported, “This morning, a team from the Islamic Health Authority was able to retrieve the bodies of two martyrs, as a result of a raid launched by an Israeli march yesterday, targeting a car they were in on the Al-Jarmak-Al-Aishiya road.” For its part, the Israeli army said in a statement that it raided “two Hezbollah terrorist members who were riding a motorcycle near the security zone.” Israel and Hezbollah have fought two confrontations in recent years, the first began in 2023 against the backdrop of the war in the Gaza Strip, and the second in March 2026 against the backdrop of the war in the Middle East. As a result of the recent war, the Hebrew state occupied large parts of southern Lebanon, where it declared the establishment of a “security zone,” and continues to blow up homes and infrastructure under the pretext of dismantling the party’s military structures. The Lebanese government conducted direct negotiations with Israel under American auspices, according to which the two countries concluded in June a framework agreement that stipulated the disarmament of Hezbollah, the gradual withdrawal of the Hebrew state from the lands it occupies in southern Lebanon, and the deployment of the Lebanese army, starting from “experimental” areas. So far, only one town has withdrawn. In early November, the Lebanese Ministry of Health reported that a person had been killed as a result of an Israeli raid on a motorcycle in southern Lebanon. The Israeli army announced on Monday that it had attacked underground sites “used to store weapons belonging to the Hezbollah terrorist organization” in the Bekaa region in eastern Lebanon."
    }
   }
@@ -7221,11 +7209,11 @@
    "ts": 1797685123000,
    "cat": "رياضة",
    "country": "",
-   "score": 47.18807594444444,
+   "score": 47.00727138888889,
    "verifiedBy": [
     "Al Jazeera English"
    ],
-   "verifiedAt": 1797686457999,
+   "verifiedAt": 1797686752790,
    "matches": 1,
    "world": false,
    "realImg": "https://www.aljazeera.com/wp-content/uploads/2026/12/AFP__20250408__39KE9KA__v1__HighRes__CricketIndIplT20PunjabChennai-1797683501_589773-1797683786.jpg?resize=1200%2C630&amp;quality=80",
@@ -7243,6 +7231,85 @@
     "title": "يقول المدرب بونتينج إن خروج يانسن من الدوري الهندي الممتاز ترك فريق البنجاب كينغز \"في مأزق\".",
     "summary": "أعلن الجنوب أفريقي يانسن قراره بالانسحاب من الدوري الهندي الممتاز أواخر الشهر الماضي على الرغم من احتفاظ البنجاب به.",
     "body": "قال ريكي بونتينج، المدير الفني لفريق بنجاب كينغز، إن لاعب جنوب إفريقيا متعدد المستويات ماركو يانسن قد ترك الامتياز \"في مأزق\" بالانسحاب من الدوري الهندي الممتاز (IPL). أعلن يانسن ⁠ اعتزاله من الدوري الهندي الممتاز في 30 نوفمبر على الرغم من احتفاظه به في ولاية البنجاب، واختار التخلي عن عقده الذي تبلغ قيمته 830 ألف دولار لتحقيق التوازن بين عبء العمل وإعطاء الأولوية لصحته العقلية وقضاء المزيد من الوقت في المنزل. البنجاب، الذي احتفظ بجانسن مقابل 70 مليون روبية هندية (760 ألف دولار)، ثم وقع مع لاعب البولينغ النيوزيلندي السريع ترينت بولت مقابل 52 مليون روبية هندية (560 ألف دولار) في المزاد المصغر هذا الشهر. قال كابتن أستراليا السابق بونتينج في تعليق تريبل إم، خلال الاختبار الثاني بين أستراليا ونيوزيلندا في أديلايد يوم السبت: \"كنا بحاجة إلى لاعب كرة جديد، مع الأخذ في الاعتبار أن ماركو يانسن تركنا في مأزق قليلاً\". وأضاف بونتينج أنه على الرغم من أنه لم يسمع من يانسن منذ قراره بالانسحاب، إلا أن الأسترالي تحدث إلى مدير أعماله \"عدة مرات\". \"هذا هو العام الأخير من دورة IPL هذه. ومن ثم اخترنا شخصًا مثل ترينت بولت. قال بونتينج: \"في بعض الأحيان، تتطلع فقط إلى الحصول على هذا العام عالي الجودة حقًا من اللاعب، وهذا هو بالضبط ما نحتاجه\". كان يانسن أول ثلاثة لاعبين ينسحبون من الدوري الهندي الممتاز على الرغم من احتفاظهم بامتيازاتهم، حيث اختار ميتشل مارش وليام ليفينغستون صفقات مربحة في الدوري الباكستاني الممتاز (PSL) هزت عالم الكريكيت. في وقت لاحق، حذر سكرتير غرفة تجارة وصناعة البحرين ‌ديفاجيت سايكيا من أن أبواب IPL وBCCI ستكون \"مغلقة إلى الأبد\" ‌ أمام الأفراد الذين انتهكوا عقود IPL الخاصة بهم. \"أعلم أنهم اجتمعوا جميعًا كمجموعة مع بنك الاعتماد والتجارة الدولي. أنت تخطط لعامك بأكمله حول هذا الموضوع. لقد انسحب معظم هؤلاء الأشخاص بعد الاحتفاظ بهم. ربما لا يكون بنك الاعتماد والتجارة الدولي سعيدًا بالمكان الذي يتجه إليه هؤلاء اللاعبون.\nيبدأ موسم 2027 من بطولة IPL، وهي بطولة الكريكيت الأكثر ربحًا في العالم، في 27 مارس، على أن تقام المباراة النهائية في 30 مايو."
+   }
+  }
+ },
+ {
+  "id": "e6d54977f3",
+  "title": "مصر تدين الهجوم على منشأة الكهرباء السعودية في جازان",
+  "label": "سياسة، السعودية",
+  "cat": "سياسة",
+  "ts": 1797686720000,
+  "s": {
+   "link": "https://egyptian-gazette.com/egypt/egypt-condemns-attack-on-saudi-power-facility-in-jazan/",
+   "src": "Egyptian Gazette",
+   "lang": "en",
+   "ts": 1797686720000,
+   "cat": "سياسة",
+   "country": "السعودية",
+   "score": 85.98321583333333,
+   "verifiedBy": [
+    "Egyptian Gazette",
+    "Gulf Times",
+    "Gulf News"
+   ],
+   "verifiedAt": 1797686752789,
+   "matches": 3,
+   "world": true,
+   "realImg": "https://egyptian-gazette.com/wp-content/uploads/2026/12/2026-12-17T145709Z_1112259970_RC28MNA5TD13_RTRMADP_3_IRAN-CRISIS-SAUDI-ECONOMY-1024x576.webp",
+   "realVideo": "",
+   "hasRealMedia": true,
+   "imgLicensed": false,
+   "singleSource": false,
+   "numbersRemoved": [],
+   "en": {
+    "title": "Egypt condemns attack on Saudi power facility in Jazan",
+    "summary": "Egypt has strongly condemned continued attacks on Saudi Arabia, including the latest attack targeting an electricity distribution station in the Jazan region. In a statement issued on Saturday, Egypt’s Foreign Ministry described the attacks as a flagrant violation of the Kingdom’s sovereignty and a threat to its security and stability. The ministry warned that such [",
+    "body": "FILE PHOTO: Large plume of black smoke rises from the fuel storage area at King Khalid International Airport, in Riyadh, Saudi Arabia, September 19, 2026. Picture taken with a mobile phone. REUTERS/Stringer/File Photo\nEgypt has strongly condemned continued attacks on Saudi Arabia, including the latest attack targeting an electricity distribution station in the Jazan region.\nIn a statement issued on Saturday, Egypt’s Foreign Ministry described the attacks as a flagrant violation of the Kingdom’s sovereignty and a threat to its security and stability.\nThe ministry warned that such attacks endanger civilian and economic facilities and put civilian lives at risk, in violation of international law.\nEgypt reaffirmed its full solidarity with Saudi Arabia and voiced support for all measures taken by the Kingdom to protect its security, safeguard its sovereignty and ensure the safety of its citizens.\nIt also stressed that Saudi Arabia’s security is an integral part of Egypt’s national security and regional stability.\nEgypt called for an immediate halt to the attacks, urging all parties to refrain from targeting civilian facilities and critical infrastructure.\nThe ministry also emphasised the importance of prioritising political solutions and diplomatic efforts to prevent further escalation and preserve regional security and stability.\nThe Egyptian Gazette is the oldest English-language daily newspaper in the Middle East. It was first published on January 26, 1880 and it is part of El Tahrir Printing and Publishing House.\nCopyrights for © Egyptian Gazette - Administered by Digital Transformation Management."
+   },
+   "ar": {
+    "title": "مصر تدين الهجوم على منشأة الكهرباء السعودية في جازان",
+    "summary": "أدانت مصر بشدة الهجمات المستمرة على المملكة العربية السعودية، بما في ذلك الهجوم الأخير الذي استهدف محطة توزيع الكهرباء في منطقة جازان. ووصفت وزارة الخارجية المصرية، في بيان لها، السبت، الهجمات بأنها انتهاك صارخ لسيادة المملكة وتهديد لأمنها واستقرارها. وحذرت الوزارة من أن مثل هذا [",
+    "body": "صورة الملف: عمود كبير من الدخان الأسود يتصاعد من منطقة تخزين الوقود في مطار الملك خالد الدولي، في الرياض، المملكة العربية السعودية، 19 سبتمبر 2026. تم التقاط الصورة بهاتف محمول. رويترز / سترينجر / صورة أرشيفية\nأدانت مصر بشدة الهجمات المستمرة على المملكة العربية السعودية، بما في ذلك الهجوم الأخير الذي استهدف محطة توزيع الكهرباء في منطقة جازان. ووصفت وزارة الخارجية المصرية، في بيان لها، السبت، الهجمات بأنها انتهاك صارخ لسيادة المملكة وتهديد لأمنها واستقرارها. وحذرت الوزارة من أن مثل هذه الهجمات تعرض المنشآت المدنية والاقتصادية للخطر وتعرض حياة المدنيين للخطر، في انتهاك للقانون الدولي. وأكدت مصر تضامنها الكامل مع المملكة العربية السعودية، ودعمها لكافة الإجراءات التي تتخذها المملكة لحماية أمنها وصون سيادتها وضمان سلامة مواطنيها. كما أكدت أن أمن المملكة العربية السعودية جزء لا يتجزأ من أمن مصر القومي واستقرار المنطقة. ودعت مصر إلى الوقف الفوري للهجمات، وحثت جميع الأطراف على الامتناع عن استهداف المنشآت المدنية والبنية التحتية الحيوية. كما أكدت الوزارة على أهمية إعطاء الأولوية للحلول السياسية والجهود الدبلوماسية لمنع المزيد من التصعيد والحفاظ على الأمن والاستقرار الإقليميين. تعد صحيفة إيجيبشيان جازيت أقدم صحيفة يومية تصدر باللغة الإنجليزية في الشرق الأوسط. تم نشره لأول مرة في 26 يناير 1880 وهو جزء من دار التحرير للطباعة والنشر. حقوق الطبع والنشر © للجريدة المصرية - تحت إدارة إدارة التحول الرقمي."
+   }
+  }
+ },
+ {
+  "id": "d604992f96",
+  "title": "الإمارات تدين بشدة استهداف الحوثيين محطة كهرباء بجازان",
+  "label": "عربي، السعودية",
+  "cat": "عربي",
+  "ts": 1797686487000,
+  "s": {
+   "link": "https://www.skynewsarabia.com/middle-east/1912350-%D8%A7%D9%84%D8%A5%D9%85%D8%A7%D8%B1%D8%A7%D8%AA-%D8%AA%D8%AF%D9%8A%D9%86-%D8%A8%D8%B4%D8%AF%D8%A9-%D8%A7%D8%B3%D8%AA%D9%87%D8%AF%D8%A7%D9%81-%D8%A7%D9%84%D8%AD%D9%88%D8%AB%D9%8A%D9%8A%D9%86-%D9%85%D8%AD%D8%B7%D8%A9-%D9%83%D9%87%D8%B1%D8%A8%D8%A7%D8%A1-%D8%A8%D8%AC%D8%A7%D8%B2%D8%A7%D9%86",
+   "src": "سكاي نيوز عربية",
+   "lang": "ar",
+   "ts": 1797686487000,
+   "cat": "عربي",
+   "country": "السعودية",
+   "score": 61.840826944444444,
+   "verifiedBy": [
+    "سكاي نيوز عربية",
+    "الأناضول"
+   ],
+   "verifiedAt": 1797686752789,
+   "matches": 2,
+   "world": true,
+   "realImg": "https://www.skynewsarabia.com/images/v1/2026/12/17/1911930/1200/630/1-1911930.jpg",
+   "realVideo": "",
+   "hasRealMedia": true,
+   "imgLicensed": false,
+   "singleSource": false,
+   "numbersRemoved": [],
+   "ar": {
+    "title": "الإمارات تدين بشدة استهداف الحوثيين محطة كهرباء بجازان",
+    "summary": "أدانت دولة الإمارات بأشد العبارات استهداف جماعة الحوثي محطة توزيع الأحمال الكهربائية في منطقة جازان، بالمملكة العربية السعودية.",
+    "body": "أدانت دولة الإمارات بأشد العبارات استهداف جماعة الحوثي محطة توزيع الأحمال الكهربائية في منطقة جازان، بالمملكة العربية السعودية.\nوشددت وزارة الخارجية الإماراتية ، في بيان لها، على أن هذا الاستهداف \"يمثل انتهاكاً صارخاً لسيادة المملكة العربية السعودية الشقيقة وتهديداً لأمنها واستقرارها\".\nوأكدت الوزارة تضامن دولة الإمارات الكامل مع المملكة العربية السعودية ودعمها في كل ما من شأنه حفظ أمنها واستقرارها.\nوفي وقت سابق قال المتحدث باسم وزارة الدفاع السعودية اللواء الركن تركي المالكي عبر منصة إكس أن جماعة الحوثي هاجمت محطة توزيع الأحمال الكهربائية في جازان جنوبي المملكة. وجاء هذا البيان ​بعد إنذار أصدره الدفاع المدني السعودي للتحذير من خطر ​محتمل في المدينة."
+   },
+   "en": {
+    "title": "The UAE strongly condemns the Houthis' targeting of a power station in Jizan",
+    "summary": "The UAE condemned in the strongest terms the Houthi group's targeting of the electrical load distribution station in the Jazan region, in the Kingdom of Saudi Arabia.",
+    "body": "The UAE condemned in the strongest terms the Houthi group's targeting of the electrical load distribution station in the Jazan region, in the Kingdom of Saudi Arabia. The UAE Ministry of Foreign Affairs stressed, in a statement, that this targeting “represents a blatant violation of the sovereignty of the sisterly Kingdom of Saudi Arabia and a threat to its security and stability.” The Ministry affirmed the UAE's full solidarity with the Kingdom of Saudi Arabia and its support in everything that would preserve its security and stability. Earlier, the spokesman for the Saudi Ministry of Defense, Major General Turki Al-Maliki, said on the X platform that the Houthi group attacked the electrical load distribution station in Jizan, in the south of the Kingdom. This statement came after an alert issued by the Saudi Civil Defense warning of a potential danger in the city."
    }
   }
  }
