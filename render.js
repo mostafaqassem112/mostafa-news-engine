@@ -71,6 +71,13 @@ h2 a{color:inherit;text-decoration:none}h2 a:hover{color:#c1272d}
 footer{color:#6b7486;font-size:12px;text-align:center;padding:18px 0 40px}
 .tag{display:inline-block;background:#eceff5;border-radius:999px;padding:4px 11px;font-weight:700;color:#4a5468;margin-bottom:6px}
 .empty{display:none;text-align:center;color:#7a8496;padding:30px 0;font-weight:600}
+.latest{background:#fff;border:1px solid #e6e9f0;border-radius:14px;padding:12px 14px;margin:14px 0 10px;box-shadow:0 2px 10px rgba(11,18,32,.05)}
+.latest .lhead{font:800 13px "Cairo";color:#c1272d;margin-bottom:8px}
+.latest a{display:flex;justify-content:space-between;gap:12px;align-items:baseline;padding:7px 0;border-top:1px dashed #eef1f6;text-decoration:none;color:#12182a}
+.latest a:first-of-type{border-top:0}
+.latest a b{font:700 14.5px "Cairo";line-height:1.5}
+.latest a span{font:700 12px "Cairo";color:#7a8496;white-space:nowrap}
+@media(max-width:560px){.latest a b{font-size:13.5px}}
 </style></head><body>
 <header><div class="hin"><div class="brand"><img src="assets/wordmark.png" alt="الخبر دلوقتي"></div>
 <div class="tools"><a class="btn" href="/today" style="text-decoration:none">ملخص اليوم</a><a class="btn" href="/archive" style="text-decoration:none">أرشيف</a><a class="btn" href="/world" style="text-decoration:none">أخبار العالم</a><button class="btn" id="langToggle">English</button><div class="gt"><select id="gtSel"><option value="">ترجمة لأي لغة</option></select></div></div></div>
@@ -78,6 +85,7 @@ footer{color:#6b7486;font-size:12px;text-align:center;padding:18px 0 40px}
 <main class="wrap">
 <h1 class="lead t" data-ar="أهم الأخبار الآن" data-en="Top stories now">أهم الأخبار الآن</h1>
 <p class="sub t" data-ar="${d.stories.length} خبر عربي وإنجليزي — مترجمة ومؤكدة، تحديث لحظة بلحظة." data-en="${d.stories.length} stories in Arabic and English — verified, updated around the clock.">${d.stories.length} خبر عربي وإنجليزي — مترجمة ومؤكدة، تحديث لحظة بلحظة.</p>
+<div class="latest"><div class="lhead">● أحدث الآن</div>${d.stories.slice().sort((a,b)=>b.ts-a.ts).slice(0,3).map(s=>`<a href="/s/${sid(s)}"><b>${esc(s.ar.title)}</b><span>${ago(s.ts)}</span></a>`).join("")}</div>
 <div class="searchbox"><input id="q" type="search" placeholder="ابحث في الأخبار (عربي أو إنجليزي)…" aria-label="بحث"></div>
 <div class="fchips" id="chips">${chips}</div>
 <div id="list">${d.stories.map(card).join("\n")}</div>
@@ -143,7 +151,14 @@ figure.hero img,figure.hero video{width:100%;border-radius:12px;display:block;ba
 figure.hero figcaption{font-size:11.5px;color:#8b95a7;margin-top:6px}
 .ai{display:inline-block;background:#111827;color:#fff;border-radius:5px;padding:1px 6px;font-size:10px;font-weight:800;margin-inline-end:6px;letter-spacing:.5px}
 .srcname{display:inline-block;margin-top:18px;background:#eef1f7;color:#41506b;padding:9px 16px;border-radius:999px;font-weight:700;font-size:13px}
-.back{display:inline-block;margin-top:16px;color:#1d4ed8;font-weight:700;text-decoration:none;font-size:13px}.crumbs{font-size:12.5px;color:#7a8496;font-weight:700;margin-bottom:8px}.crumbs a{color:#1d4ed8;text-decoration:none}nav.fn{display:flex;gap:14px;flex-wrap:wrap;margin-top:18px;padding-top:14px;border-top:1px dashed #e6e9f0;font-size:13px;font-weight:700}nav.fn a{color:#1d4ed8;text-decoration:none}</style></head><body>
+.back{display:inline-block;margin-top:16px;color:#1d4ed8;font-weight:700;text-decoration:none;font-size:13px}.crumbs{font-size:12.5px;color:#7a8496;font-weight:700;margin-bottom:8px}.crumbs a{color:#1d4ed8;text-decoration:none}nav.fn{display:flex;gap:14px;flex-wrap:wrap;margin-top:18px;padding-top:14px;border-top:1px dashed #e6e9f0;font-size:13px;font-weight:700}nav.fn a{color:#1d4ed8;text-decoration:none}.latest{background:#fff;border:1px solid #e6e9f0;border-radius:14px;padding:12px 14px;margin:14px 0 10px;box-shadow:0 2px 10px rgba(11,18,32,.05)}
+.latest .lhead{font:800 13px "Cairo";color:#c1272d;margin-bottom:8px}
+.latest a{display:flex;justify-content:space-between;gap:12px;align-items:baseline;padding:7px 0;border-top:1px dashed #eef1f6;text-decoration:none;color:#12182a}
+.latest a:first-of-type{border-top:0}
+.latest a b{font:700 14.5px "Cairo";line-height:1.5}
+.latest a span{font:700 12px "Cairo";color:#7a8496;white-space:nowrap}
+@media(max-width:560px){.latest a b{font-size:13.5px}}
+</style></head><body>
 <header><a href="/"><img src="/assets/wordmark.png" alt="الخبر دلوقتي"></a></header>
 <div class="wrap"><div class="card">
 <div class="crumbs"><a href="/">الرئيسية</a> › <a href="/c/${CATSLUG[s.cat]||"news"}">${esc(s.cat)}</a></div>
@@ -151,7 +166,7 @@ figure.hero figcaption{font-size:11.5px;color:#8b95a7;margin-top:6px}
 <h1>${esc(s.ar.title)}</h1>
 <div class="meta"><span>${esc(dt(s.ts))}</span></div>
 <div class="ver">✓ خبر مؤكد</div>
-<figure class="hero"><img src="${((s.imgLicensed||s.manual)&&fs.existsSync("/tmp/gen/site/assets/real/"+sid(s)+".jpg"))?("/assets/real/"+sid(s)+".jpg"):("/assets/og/"+sid(s)+".png")}" alt="${esc(s.ar.title)}"><figcaption>${fs.existsSync("/tmp/gen/site/assets/real/"+sid(s)+".jpg")?'<span class="ai">صورة من الحدث</span> صورة نشرها المصدر مع الخبر':(fs.existsSync("/tmp/gen/site/assets/ai/"+sid(s)+".jpg")?'<span class="ai">صورة مولّدة</span> صورة مولّدة بالذكاء الاصطناعي، مش صورة من الحدث':'<span class="ai">صورة</span> كارت الخبر')}</figcaption></figure>
+<figure class="hero"><img src="${fs.existsSync("/tmp/gen/site/assets/real/"+sid(s)+".jpg")?("/assets/real/"+sid(s)+".jpg"):("/assets/og/"+sid(s)+".png")}" alt="${esc(s.ar.title)}"><figcaption>${fs.existsSync("/tmp/gen/site/assets/real/"+sid(s)+".jpg")?'<span class="ai">صورة من الحدث</span> صورة نشرها المصدر مع الخبر':(fs.existsSync("/tmp/gen/site/assets/ai/"+sid(s)+".jpg")?'<span class="ai">صورة مولّدة</span> صورة مولّدة بالذكاء الاصطناعي، مش صورة من الحدث':'<span class="ai">صورة</span> كارت الخبر')}</figcaption></figure>
 ${s.ar.summary?`<p class="lede">${esc(s.ar.summary)}</p>`:""}
 ${(s.en.summary||"").trim()?`<div class="en"><h2 class="sec">English</h2><p>${esc(s.en.summary)}</p></div>`:""}
 <nav class="fn"><a href="/c/${CATSLUG[s.cat]||"news"}">المزيد في ${esc(s.cat)} ←</a><a href="/today">ملخص اليوم</a><a href="/archive">الأرشيف</a><a href="/">كل الأخبار</a></nav>
@@ -192,7 +207,14 @@ const legacyPage=a=>`<!doctype html><html lang="ar" dir="rtl"><head><meta charse
 <style>body{margin:0;background:#f5f6f9;font-family:"Cairo",sans-serif;color:#12182a;line-height:1.9}.wrap{max-width:760px;margin:0 auto;padding:18px}
 header{background:#0b1220;padding:10px 16px}header img{height:48px}.card{background:#fff;border-radius:16px;padding:22px 24px;margin-top:18px}
 h1{font-size:23px;line-height:1.5}.chip{background:#c1272d;color:#fff;border-radius:6px;padding:3px 9px;font-size:12px;font-weight:700}
-img.hero{width:100%;border-radius:12px;margin-top:14px}.back{display:inline-block;margin-top:16px;color:#1d4ed8;font-weight:700;text-decoration:none}</style></head><body>
+img.hero{width:100%;border-radius:12px;margin-top:14px}.back{display:inline-block;margin-top:16px;color:#1d4ed8;font-weight:700;text-decoration:none}.latest{background:#fff;border:1px solid #e6e9f0;border-radius:14px;padding:12px 14px;margin:14px 0 10px;box-shadow:0 2px 10px rgba(11,18,32,.05)}
+.latest .lhead{font:800 13px "Cairo";color:#c1272d;margin-bottom:8px}
+.latest a{display:flex;justify-content:space-between;gap:12px;align-items:baseline;padding:7px 0;border-top:1px dashed #eef1f6;text-decoration:none;color:#12182a}
+.latest a:first-of-type{border-top:0}
+.latest a b{font:700 14.5px "Cairo";line-height:1.5}
+.latest a span{font:700 12px "Cairo";color:#7a8496;white-space:nowrap}
+@media(max-width:560px){.latest a b{font-size:13.5px}}
+</style></head><body>
 <header><a href="/"><img src="/assets/wordmark.png" alt="الخبر دلوقتي"></a></header>
 <div class="wrap"><div class="card"><span class="chip">${esc(a.label||a.cat)}</span><h1>${esc(a.title)}</h1>
 <img class="hero" src="/assets/og/${a.id}.png" alt="رسم توضيحي">
