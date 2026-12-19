@@ -240,12 +240,12 @@
    "ts": 1797623277000,
    "cat": "اقتصاد",
    "country": "أمريكا",
-   "score": 72.542125,
+   "score": 72.435018,
    "verifiedBy": [
     "Egyptian Gazette",
     "Gulf News"
    ],
-   "verifiedAt": 1797663653765,
+   "verifiedAt": 1797663974344,
    "matches": 2,
    "world": true,
    "realImg": "https://egyptian-gazette.com/wp-content/uploads/2026/12/images-4-3.webp",
@@ -393,12 +393,12 @@
    "ts": 1797611331000,
    "cat": "عالمي",
    "country": "إيطاليا",
-   "score": 62.560125,
+   "score": 62.453018,
    "verifiedBy": [
     "سكاي نيوز عربية",
     "الشرق الأوسط"
    ],
-   "verifiedAt": 1797663653765,
+   "verifiedAt": 1797663974344,
    "matches": 2,
    "world": true,
    "realImg": "https://www.skynewsarabia.com/images/v1/2026/12/18/1912252/1200/630/1-1912252.jpg",
@@ -491,12 +491,12 @@
    "ts": 1797627709000,
    "cat": "سياسة",
    "country": "إسرائيل",
-   "score": 54.01945833333333,
+   "score": 53.91235133333333,
    "verifiedBy": [
     "فرانس 24 عربي",
     "سكاي نيوز عربية"
    ],
-   "verifiedAt": 1797663653765,
+   "verifiedAt": 1797663974345,
    "matches": 2,
    "world": true,
    "realImg": "",
@@ -540,12 +540,12 @@
    "ts": 1797628065000,
    "cat": "عربي",
    "country": "لبنان",
-   "score": 50.138125,
+   "score": 50.031018,
    "verifiedBy": [
     "سكاي نيوز عربية",
     "فرانس 24 عربي"
    ],
-   "verifiedAt": 1797663653765,
+   "verifiedAt": 1797663974345,
    "matches": 2,
    "world": true,
    "realImg": "https://www.skynewsarabia.com/images/v1/2026/12/19/1912281/1200/630/1-1912281.JPG",
@@ -583,12 +583,12 @@
    "ts": 1797567334000,
    "cat": "سياسة",
    "country": "أمريكا",
-   "score": 55.89445833333333,
+   "score": 55.78735133333333,
    "verifiedBy": [
     "Egypt Independent",
     "BBC Middle East"
    ],
-   "verifiedAt": 1797663653765,
+   "verifiedAt": 1797663974344,
    "matches": 2,
    "world": true,
    "realImg": "https://amayei.nyc3.digitaloceanspaces.com/2026/12/Gemini_Generated_Image_27bc197ca3d40a8c.jpeg",
@@ -626,26 +626,27 @@
    "ts": 1797629717000,
    "cat": "عربي",
    "country": "",
-   "score": 49.584241,
+   "score": 48.58168466666667,
    "verifiedBy": [
     "فرانس 24 عربي",
     "المصري اليوم"
    ],
-   "verifiedAt": 1797660966269,
+   "verifiedAt": 1797663974345,
    "matches": 2,
    "world": false,
    "realImg": "",
    "realVideo": "",
    "hasRealMedia": false,
+   "imgLicensed": false,
    "ar": {
     "title": "في اليوم العالمي للعربية: ما الصعوبات أمام تعليم اللغة لأبناء الأسر العربية في أوروبا؟",
     "summary": "أعلن مركز تطوير تعليم الطلاب الوافدين والأجانب بالأزهر الشريف، اليوم الجمعة، بدء الخطوات التنفيذية لإطلاق مبادرة «ألف سفير للعربية» تزامنًا مع الاحتفال باليوم العالمي للغة العربية؛",
     "body": "أعلن مركز تطوير تعليم الطلاب الوافدين والأجانب بالأزهر الشريف، اليوم الجمعة، بدء الخطوات التنفيذية لإطلاق مبادرة «ألف سفير للعربية» تزامنًا مع الاحتفال باليوم العالمي للغة العربية؛..."
    },
    "en": {
-    "title": "في اليوم العالمي للعربية: ما الصعوبات أمام تعليم اللغة لأبناء الأسر العربية في أوروبا؟",
-    "summary": "",
-    "body": ""
+    "title": "On World Arabic Day: What are the difficulties in teaching the language to children of Arab families in Europe?",
+    "summary": "The Center for the Development of Education for Expatriate and Foreign Students at Al-Azhar Al-Sharif announced today, Friday, the start of the executive steps to launch the “One Thousand Ambassadors for Arabic” initiative, coinciding with the celebration of International Arabic Language Day",
+    "body": "The Center for the Development of Education for Expatriate and Foreign Students at Al-Azhar Al-Sharif announced today, Friday, the start of the executive steps to launch the “One Thousand Ambassadors for Arabic” initiative, coinciding with the celebration of International Arabic Language Day..."
    }
   }
  },
@@ -662,12 +663,12 @@
    "ts": 1797619755000,
    "cat": "عالمي",
    "country": "ألمانيا",
-   "score": 48.368125,
+   "score": 48.261018,
    "verifiedBy": [
     "NYT World",
     "BBC World"
    ],
-   "verifiedAt": 1797663653765,
+   "verifiedAt": 1797663974345,
    "matches": 2,
    "world": true,
    "realImg": "",
@@ -699,12 +700,12 @@
    "ts": 1797610437000,
    "cat": "عربي",
    "country": "العراق",
-   "score": 42.262125,
+   "score": 42.155018,
    "verifiedBy": [
     "فرانس 24 عربي",
     "الشرق الأوسط"
    ],
-   "verifiedAt": 1797663653766,
+   "verifiedAt": 1797663974345,
    "matches": 2,
    "world": true,
    "realImg": "",
@@ -779,26 +780,27 @@
    "ts": 1797597863000,
    "cat": "سياسة",
    "country": "إيران",
-   "score": 47.966241,
+   "score": 46.963684666666666,
    "verifiedBy": [
     "المصري اليوم",
     "الشرق الأوسط"
    ],
-   "verifiedAt": 1797660966269,
+   "verifiedAt": 1797663974345,
    "matches": 2,
    "world": true,
    "realImg": "https://mediaaws-live.almasryalyoum.com/almasryalyoum/uploads/images/2026/12/18/2176670.webp",
    "realVideo": "",
    "hasRealMedia": true,
+   "imgLicensed": false,
    "ar": {
     "title": "مقتل شخصين وإصابة 10 في إطلاق نار قرب مسجد بإيران",
     "summary": "شهدت منطقة زيركوه الحدودية شرقي إيران حادثًا دامياً عقب صلاة الجمعة؛ إثر إطلاق نار قرب أحد المساجد، ما أودى بحياة شخصين وإصابة 10 آخرين.وأعلنت السلطات اعتقال المهاجم، مشيرة إلى أنه",
     "body": "شهدت منطقة زيركوه الحدودية شرقي إيران حادثًا دامياً عقب صلاة الجمعة اليوم؛ إثر إطلاق نار قرب أحد المساجد، ما أودى بحياة شخصين وإصابة 10 آخرين.\nوأعلنت السلطات اعتقال المهاجم، مشيرة إلى أنه يعاني من مشكلات نفسية، مع استبعاد وجود «دوافع إرهابية» وراء الحادث.\nوقال حاكم منطقة زيركوه، علي أميني، قوله إن حادث إطلاق النار الذي وقع عقب صلاة الجمعة اليوم أسفر عن إصابة 12 شخصا، توفي اثنان منهم في وقت لاحق. أخبار متعلقة ضحى بحياته في يوم عمله الأول لإنقاذ المصلين.. من هو ديفيد ألستون حارس أمن المركز الإسلامي في ميلووكي الأمريكية؟ الكشف عن هوية منفذ الهجوم على المركز الإسلامي في «ميلووكي» الأمريكية.. وردود فعل صادمة من زملائه «قادة الحزب الجمهوري يؤججون التعصب ضد المسلمين».. أول تعليق من ممداني على هجوم المركز الإسلامي\nوتقع منطقة زيركوه على الحدود مع أفغانستان، وشهدت الحادث بالقرب من أحد المساجد عقب انتهاء صلاة الجمعة اليوم.\nواستبعد حاكم المنطقة وجود دوافع إرهابية وراء إطلاق النار، موضحًا أن المشتبه به يعاني من مشكلات نفسية.\nوأكدت وكالة أنباء «إرنا» اعتقال مطلق النار وتسليمه إلى السلطات الأمنية لاتخاذ الإجراءات القانونية بحقه.\nوقلما تشهد إيران حوادث إطلاق نار جماعي، في ظل خضوع حيازة الأسلحة النارية لقوانين صارمة."
    },
    "en": {
-    "title": "مقتل شخصين وإصابة 10 في إطلاق نار قرب مسجد بإيران",
-    "summary": "",
-    "body": ""
+    "title": "Two people were killed and 10 injured in a shooting near a mosque in Iran",
+    "summary": "The border region of Zirkuh in eastern Iran witnessed a bloody incident after Friday prayers. Following a shooting near a mosque, which killed two people and injured 10 others. The authorities announced the arrest of the attacker, noting that",
+    "body": "The border region of Zirkuh in eastern Iran witnessed a bloody incident after Friday prayers today. Following a shooting near a mosque, two people were killed and 10 others were injured. The authorities announced the arrest of the attacker, noting that he suffers from psychological problems, while ruling out the presence of “terrorist motives” behind the incident. The governor of Zirkuh region, Ali Amini, said that the shooting incident that occurred after Friday prayers today resulted in the injury of 12 people, two of whom died later. Related news: He sacrificed his life on his first day of work to save worshippers.. Who is David Alston, the security guard of the Islamic Center in Milwaukee, USA? Revealing the identity of the perpetrator of the attack on the Islamic Center in Milwaukee, USA... and shocking reactions from his colleagues. “Republican Party leaders are fueling fanaticism against Muslims.” Mamdani's first comment on the Islamic Center attack\nThe Zirkoh region is located on the border with Afghanistan, and witnessed the accident near a mosque after the end of Friday prayers today. The region's governor ruled out the existence of terrorist motives behind the shooting, explaining that the suspect suffers from psychological problems. IRNA news agency confirmed that the shooter was arrested and handed over to the security authorities to take legal measures against him. Iran rarely witnesses mass shooting incidents, as the possession of firearms is subject to strict laws."
    }
   }
  },
@@ -839,12 +841,12 @@
    "ts": 1797602459000,
    "cat": "عربي",
    "country": "الإمارات",
-   "score": 39.60279166666667,
+   "score": 39.49568466666667,
    "verifiedBy": [
     "الشرق الأوسط",
     "سكاي نيوز عربية"
    ],
-   "verifiedAt": 1797663653766,
+   "verifiedAt": 1797663974345,
    "matches": 2,
    "world": true,
    "realImg": "https://static.srpcdigital.com/styles/1200x600/public/2026-12/1916999.jpeg.webp?VersionId=S2NEuR4RwrgcxIirxxrSsiwykJRsmUjs",
@@ -894,12 +896,12 @@
    "ts": 1797622302000,
    "cat": "سياسة",
    "country": "",
-   "score": 53.217124999999996,
+   "score": 53.110018,
    "verifiedBy": [
     "الجزيرة نت",
     "الشرق الأوسط"
    ],
-   "verifiedAt": 1797663653765,
+   "verifiedAt": 1797663974345,
    "matches": 2,
    "world": false,
    "realImg": "https://www.aljazeera.net/wp-content/uploads/2026/12/AP26324612330274-1796308802.jpg?resize=1920%2C1080&amp;quality=80",
@@ -914,7 +916,7 @@
    "en": {
     "title": "200 attacks have targeted commercial ships in Hormuz since the start of the war",
     "summary": "Commercial ships in the Strait of Hormuz region have been subjected to at least 200 attacks, confirmed by international bodies, since the outbreak of war in the Middle East, according to a census conducted by Agence France-Presse on Friday.",
-    "body": "Commercial ships in the Strait of Hormuz region have been subjected to at least 200 attacks, confirmed by international bodies since the outbreak of the American-Israeli war on Iran, according to a census conducted by Agence France-Presse on Friday. Two-thirds of the incidents targeted oil tankers, according to monitoring by the International Maritime Organization and the Joint Maritime Information Center, a security alliance that includes 47 countries. According to the International Maritime Organization, the attacks - which occurred since March 1, 2026 in the Gulf region, the Strait of Hormuz and the Gulf of Oman - resulted in the death of at least 27 sailors, the loss of five, and the injury of more than sixty others. Since the start of the US-Israeli war on its territory, Iran has been working to obstruct navigation in the Strait of Hormuz. In return, Washington seeks to \"stifle\" Iran economically by imposing a naval blockade on it. At least six ships sank during about 300 days of conflict, two of them as a result of American strikes. Two other ships were completely out of service, according to the Kepler platform, which specializes in tracking maritime navigation. In a statement to Agence France-Presse, Martin Kelly - from Orbital Risk Intelligence, a British-based maritime security company with clients in the Gulf region - explained that many shipowners prefer not to report attacks, fearing potential repercussions on “insurance costs, their reputation, or their relations with Iran.” Attacks on ships have intensified over the past two months. Analysts believe that Iran aims to show that it maintains its ability to obstruct maritime traffic, despite the operations of American warships to escort the tankers led by Washington in the Strait of Hormuz. In 2025, about 25% of the world's seaborne oil trade and 20% of the world's liquefied natural gas will pass through this route, according to the International Energy Agency."
+    "body": "Commercial ships in the Strait of Hormuz region have been subjected to at least 200 attacks, confirmed by international bodies since the outbreak of the American-Israeli war on Iran, according to a census conducted by Agence France-Presse on Friday. Two-thirds of the incidents targeted oil tankers, according to monitoring by the International Maritime Organization and the Joint Maritime Information Center, a security alliance that includes 47 countries. According to the International Maritime Organization, the attacks - which occurred since March 1, 2026 in the Gulf region, the Strait of Hormuz and the Gulf of Oman - resulted in the death of at least 27 sailors, the loss of five, and the injury of more than sixty others. Since the start of the US-Israeli war on its territory, Iran has been working to obstruct navigation in the Strait of Hormuz. In contrast, Washington seeks to \"stifle\" Iran economically by imposing a naval blockade on it. At least six ships sank during about 300 days of conflict, two of them as a result of American strikes. Two other ships were completely out of service, according to the Kepler platform, which specializes in tracking maritime navigation. In a statement to Agence France-Presse, Martin Kelly - from Orbital Risk Intelligence, a British-based maritime security company with clients in the Gulf region - explained that many shipowners prefer not to report attacks, fearing potential repercussions on “insurance costs, their reputation, or their relations with Iran.” Attacks on ships have intensified over the past two months. Analysts believe that Iran aims to show that it maintains its ability to obstruct maritime traffic, despite the operations of American warships to escort the tankers led by Washington in the Strait of Hormuz. In 2025, about 25% of the world's seaborne oil trade and 20% of the world's liquefied natural gas will pass through this route, according to the International Energy Agency."
    }
   }
  },
@@ -931,24 +933,25 @@
    "ts": 1797597046000,
    "cat": "رياضة",
    "country": "",
-   "score": 25.298942333333336,
+   "score": 24.69135133333333,
    "verifiedBy": [
     "المصري اليوم",
     "الشرق الأوسط"
    ],
-   "verifiedAt": 1797662152572,
+   "verifiedAt": 1797663974345,
    "matches": 2,
    "world": false,
    "realImg": "https://mediaaws-live.almasryalyoum.com/almasryalyoum/uploads/images/2026/12/18/2176611.webp",
    "realVideo": "",
    "hasRealMedia": true,
+   "imgLicensed": false,
    "ar": {
     "title": "مدرب مانشستر سيتي يفتح الباب لرحيل أي لاعب.. ويكشف موقف ريان شرقي",
     "summary": "فتح إنزو ماريسكا، مدرب مانشستر سيتي، الباب لرحيل أي لاعب عن الفريق، خلال الفترة المقبلة، وذلك خلال المؤتمر الصحفي الخاص بمواجهة هال سيتي، غدًا السبت بالدوري الإنجليزي.وقال ماريسكا",
     "body": "فتح إنزو ماريسكا، مدرب مانشستر سيتي، الباب لرحيل أي لاعب عن الفريق، خلال الفترة المقبلة، وذلك خلال المؤتمر الصحفي الخاص بمواجهة هال سيتي، غدًا السبت بالدوري الإنجليزي.\nوقال ماريسكا في المؤتمر الصحفي: \"إذا طرق لاعب بابي طالباً الرحيل، فسيكون الأمر أسهل بكثير بالنسبة لي وللاعب. من الطبيعي أن يقرروا الرحيل في يناير. حتى الآن لم يطرق أي منهم بابي\".\nوبشأن موقف ريان شرقي، لاعب الفريق، الذي يغيب عن المشاركة في الفترة الأخيرة، قال ماريسكا: \"لم يحدث شيء بخصوصه. كل لاعب مختلف، وعلينا أن نتعلم كيفية التعامل معهم جميعًا\". أخبار متعلقة تراجع جديد في قيمة عمر مرموش التسويقية بعد تجربة توتنهام خطوة نحو الإدانة؟.. خطأ بـ90 مليون إسترليني في حسابات مانشستر سيتي وسط تحقيقات مالية\nويتواجد مانشستر سيتي في وصافة جدول ترتيب الدوري الإنجليزي برصيد 28 نقطة، فيما يأتي هال سيتي في المركز السادس بعدما جمع 24 نقطة."
    },
    "en": {
-    "title": "Manchester City coach opens the door for any player to leave... and reveals Rayyan Sharqi’s position",
+    "title": "Manchester City coach opens the door for any player to leave... and reveals Rayan Sharqi’s position",
     "summary": "Enzo Maresca, coach of Manchester City, opened the door for any player to leave the team during the coming period, during the press conference regarding the match against Hull City, tomorrow, Saturday, in the English Premier League. Maresca said",
     "body": "Enzo Maresca, coach of Manchester City, opened the door for any player to leave the team during the coming period, during the press conference regarding the match against Hull City, tomorrow, Saturday, in the English Premier League. Maresca said in the press conference: “If a player knocks on my door asking to leave, it will be much easier for me and the player. It is normal for them to decide to leave in January. So far, none of them have knocked on my door.” Regarding the situation of Rayan Sharqi, the team’s player, who has been absent from participating recently, Maresca said: “Nothing has happened regarding him. Every player is different, and we must learn how to deal with all of them.” Related news: A new decline in Omar Marmoush’s marketing value after the Tottenham experience, a step towards condemnation?.. A £90 million error in Manchester City's accounts amid financial investigations\nManchester City is in second place in the English Premier League table with 28 points, while Hull City is in sixth place after collecting 24 points."
    }
@@ -967,12 +970,12 @@
    "ts": 1797604399000,
    "cat": "تكنولوجيا",
    "country": "الصين",
-   "score": 40.24945833333334,
+   "score": 40.14235133333334,
    "verifiedBy": [
     "الشرق الأوسط",
     "سكاي نيوز عربية"
    ],
-   "verifiedAt": 1797663653766,
+   "verifiedAt": 1797663974345,
    "matches": 3,
    "world": true,
    "realImg": "https://static.srpcdigital.com/styles/1200x600/public/2026-12/1916927.jpeg.webp?VersionId=E1y2bUUSRxlz2P175oyhwOtzO1t0TaUj",
@@ -987,7 +990,7 @@
    "en": {
     "title": "Huawei aims to ship more than two million artificial intelligence chips in 2027",
     "summary": "Reuters quoted three sources as saying that the Chinese company Huawei Technologies aims to double the volume of shipments of artificial intelligence chips in 2027 to reach more than two million chips, as part of its effort to seize market share from its American competitor Nvidia in the second largest economy in the world.",
-    "body": "The Chinese company Huawei Technologies aims to double the volume of its shipments of artificial intelligence chips in 2027 to more than two million chips, according to three people familiar with the matter, as part of its efforts to grab a market share from its American competitor, Nvidia, in the second largest economy in the world. This goal, which was not previously disclosed, reflects the ambition of one of the most prominent Chinese technology companies to compete with “Nvidia”, whose processors have long formed a fundamental pillar of the global artificial intelligence boom, although “Huawei” is still unable to provide alternatives to the American company’s most advanced chips, according to “Reuters”. One of the sources said that Huawei informed its suppliers of this target as a guidance for planning purposes, and not a forecast of actual shipments. The company, which is based in Shenzhen, may fail to achieve this goal, given the shortage that China faces in high-bandwidth memory chips (HBM), which is a specialized type of memory that helps artificial intelligence processors quickly deal with huge amounts of data, as well as its limited capabilities to manufacture advanced chips. In December 2024, Washington tightened restrictions on the export of some advanced high-bandwidth memory products to China. Reuters reported in October that Chinese chip manufacturers have increasingly resorted to unofficial channels to obtain these chips, at prices that may be several times their usual levels. Another source familiar with the matter said that Huawei asked some of its customers to secure their needs for high-bandwidth memory chips themselves, so that the company could use them in manufacturing artificial intelligence chips, which reflects the extent of the restrictions it faces. The United States has imposed restrictions on China's access to NVIDIA's most advanced products since 2022, accelerating Beijing's efforts to develop local alternatives. Nvidia has been quietly working to revive its business in China this year, by increasing sales of chips that comply with US export controls. However, this situation changed last month, following the revelation that MegaSpeed, one of Nvidia's clients, was subject to investigations by the American and Singaporean authorities regarding the possibility of smuggling advanced chips to China, and after Nvidia CEO Jensen Huang admitted to having a romantic relationship with a former MegaSpeed ​​executive. The latter, which is based in Singapore, confirmed last month that its commercial activities are legitimate and legal. In light of the tightening of American oversight, NVIDIA suspended shipments of a number of artificial intelligence chips that comply with export controls to China, which was witnessing increasing demand from Chinese customers, according to what Reuters reported earlier this week. The repercussions of the scandal led to the disruption of plans to launch new models of artificial intelligence among the most prominent Chinese developers, and provided an additional opportunity for Huawei, which has repeatedly succeeded in increasing its market share with US measures restricting Nvidia’s ability to meet the needs of Chinese customers. Eric Xu, Huawei's rotating president, said in a message posted on the company's internal employee forum last week that shipments of Ascend series artificial intelligence chips have witnessed rapid growth, exceeding one million units in 2026. Huawei's achievement of its 2027 goal depends on improving production and quality among its Chinese industrial partners, especially SMIC, the largest Chinese third-party chip manufacturer. The US restrictions have limited China's ability to obtain advanced chip manufacturing equipment and have led to tighter oversight of foreign factories serving Chinese chip design companies. Reuters reported last month that Taiwan Semiconductor Manufacturing Company (TSMC) and other leading advanced chip manufacturers had suspended production of some designs while they reviewed regulatory rules. Although this has enhanced the importance of local production, SMIC's artificial intelligence chip manufacturing operations also face challenges. Morgan Stanley said in a report published earlier this month that the company had achieved production rates of usable chips exceeding 40 percent for AI chip dies with an area of ​​about 400 square millimeters, equivalent to three to four times the area of ​​a typical processor for leading smartphones, which ranges between 100 and 120 square millimetres. The bank indicated that commercial production rates may decrease with the increase in the size of next-generation artificial intelligence chips, which limits actual production despite the expansion of local manufacturing capacity. And come"
+    "body": "The Chinese company Huawei Technologies aims to double the volume of its shipments of artificial intelligence chips in 2027 to more than two million chips, according to three people familiar with the matter, as part of its efforts to grab a market share from its American competitor, Nvidia, in the second largest economy in the world. This goal, which was not previously disclosed, reflects the ambition of one of the most prominent Chinese technology companies to compete with “Nvidia”, whose processors have long formed a fundamental pillar of the global artificial intelligence boom, although “Huawei” is still unable to provide alternatives to the American company’s most advanced chips, according to “Reuters”. One of the sources said that Huawei informed its suppliers of this target as a guidance for planning purposes, and not a forecast of actual shipments. The company, which is based in Shenzhen, may fail to achieve this goal, given the shortage that China faces in high-bandwidth memory chips (HBM), which is a specialized type of memory that helps artificial intelligence processors quickly deal with huge amounts of data, as well as its limited capabilities to manufacture advanced chips. In December 2024, Washington tightened restrictions on the export of some advanced high-bandwidth memory products to China. Reuters reported in October that Chinese chip manufacturers have increasingly resorted to unofficial channels to obtain these chips, at prices that may be several times their usual levels. Another source familiar with the matter said that Huawei asked some of its customers to secure their needs for high-bandwidth memory chips themselves, so that the company could use them in manufacturing artificial intelligence chips, which reflects the extent of the restrictions it faces. The United States has imposed restrictions on China's access to NVIDIA's most advanced products since 2022, accelerating Beijing's efforts to develop local alternatives. NVIDIA has been quietly working to revive its business in China this year, by increasing sales of chips that comply with US export controls. However, this situation changed last month, following the revelation that MegaSpeed, one of Nvidia's clients, was subject to investigations by the American and Singaporean authorities regarding the possibility of smuggling advanced chips to China, and after Nvidia CEO Jensen Huang admitted to having a romantic relationship with a former MegaSpeed ​​executive. The latter, which is based in Singapore, confirmed last month that its commercial activities are legitimate and legal. In light of the tightening of American oversight, NVIDIA suspended shipments of a number of artificial intelligence chips that comply with export controls to China, which was witnessing increasing demand from Chinese customers, according to what Reuters reported earlier this week. The repercussions of the scandal led to the disruption of plans to launch new models of artificial intelligence among the most prominent Chinese developers, and provided an additional opportunity for Huawei, which has repeatedly succeeded in increasing its market share with US measures restricting Nvidia’s ability to meet the needs of Chinese customers. Eric Xu, Huawei's rotating president, said in a message posted on the company's internal employee forum last week that shipments of Ascend series artificial intelligence chips have witnessed rapid growth, exceeding one million units in 2026. Huawei's achievement of its 2027 goal depends on improving production and quality among its Chinese industrial partners, especially SMIC, the largest Chinese third-party chip manufacturer. The US restrictions have limited China's ability to obtain advanced chip manufacturing equipment and have led to tighter oversight of foreign factories serving Chinese chip design companies. Reuters reported last month that Taiwan Semiconductor Manufacturing Company (TSMC) and other leading advanced chip manufacturers had suspended production of some designs while they reviewed regulatory rules. Although this has enhanced the importance of local production, SMIC's artificial intelligence chip manufacturing operations also face challenges. Morgan Stanley said in a report published earlier this month that the company had achieved production rates of usable chips exceeding 40 percent for AI chip dies with an area of ​​about 400 square millimeters, equivalent to three to four times the area of ​​a typical processor for leading smartphones, which ranges between 100 and 120 square millimetres. The bank indicated that commercial production rates may decrease with the increase in the size of next-generation artificial intelligence chips, which limits actual production despite the expansion of local manufacturing capacity. And come"
    }
   }
  },
@@ -1010,12 +1013,12 @@
    "ts": 1797640610000,
    "cat": "سياسة",
    "country": "",
-   "score": 61.31979166666667,
+   "score": 61.21268466666667,
    "verifiedBy": [
     "BBC عربي",
     "الجزيرة نت"
    ],
-   "verifiedAt": 1797663653765,
+   "verifiedAt": 1797663974344,
    "matches": 2,
    "world": false,
    "realImg": "https://ichef.bbci.co.uk/news/1200/branded_arabic/08a4/live/acbfd630-fb43-11f1-8634-8d483b29cc3a.jpg",
@@ -1089,13 +1092,13 @@
    "ts": 1797638085000,
    "cat": "عالمي",
    "country": "",
-   "score": 55.478125,
+   "score": 55.371018,
    "verifiedBy": [
     "Al Jazeera English",
     "DW English",
     "NYT World"
    ],
-   "verifiedAt": 1797663653765,
+   "verifiedAt": 1797663974345,
    "matches": 3,
    "world": false,
    "realImg": "https://www.aljazeera.com/wp-content/uploads/2026/12/reuters_6b253d92-1797602706.jpg?resize=1920%2C1440",
@@ -1127,14 +1130,13 @@
    "ts": 1797621420000,
    "cat": "سياسة",
    "country": "أمريكا",
-   "score": 53.923125,
+   "score": 53.816018,
    "verifiedBy": [
     "DW English",
-    "France 24 English",
-    "Euronews"
+    "France 24 English"
    ],
-   "verifiedAt": 1797663653765,
-   "matches": 6,
+   "verifiedAt": 1797663974345,
+   "matches": 4,
    "world": true,
    "realImg": "",
    "realVideo": "",
@@ -1245,12 +1247,12 @@
    "ts": 1797640620000,
    "cat": "رياضة",
    "country": "",
-   "score": 36.323125,
+   "score": 36.216018,
    "verifiedBy": [
     "القدس العربي دولي",
     "الجزيرة نت"
    ],
-   "verifiedAt": 1797663653766,
+   "verifiedAt": 1797663974345,
    "matches": 2,
    "world": false,
    "realImg": "https://cdn.alquds.com/uploads/9cb847907ce9d939fc67447e2cf48c70.jpg",
@@ -1282,12 +1284,12 @@
    "ts": 1797649823000,
    "cat": "عالمي",
    "country": "الصين",
-   "score": 59.390791666666665,
+   "score": 59.283684666666666,
    "verifiedBy": [
     "BBC World",
     "France 24 English"
    ],
-   "verifiedAt": 1797663653765,
+   "verifiedAt": 1797663974344,
    "matches": 2,
    "world": true,
    "realImg": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/afc7/live/e5009a90-fb55-11f1-8179-a9cbd7e1acc8.jpg",
@@ -1319,12 +1321,12 @@
    "ts": 1797643177000,
    "cat": "سياسة",
    "country": "",
-   "score": 59.17545833333333,
+   "score": 59.06835133333333,
    "verifiedBy": [
     "القدس العربي دولي",
     "الشرق الأوسط"
    ],
-   "verifiedAt": 1797663653765,
+   "verifiedAt": 1797663974344,
    "matches": 2,
    "world": false,
    "realImg": "https://cdn.alquds.com/uploads/fabec45fc06a55d43fa43dead2fb75be.jpg",
@@ -1356,12 +1358,12 @@
    "ts": 1797655061000,
    "cat": "عالمي",
    "country": "اليابان",
-   "score": 59.53941,
+   "score": 59.02968466666667,
    "verifiedBy": [
     "سكاي نيوز عربية",
     "الشرق الأوسط"
    ],
-   "verifiedAt": 1797662444885,
+   "verifiedAt": 1797663974344,
    "matches": 2,
    "world": true,
    "realImg": "https://www.skynewsarabia.com/images/v6/2023/03/16/1605499/1200/630/1-1605499.jpg",
@@ -1508,12 +1510,12 @@
    "ts": 1797583795000,
    "cat": "رياضة",
    "country": "أمريكا",
-   "score": 19.381458333333335,
+   "score": 19.274351333333335,
    "verifiedBy": [
     "سكاي نيوز عربية",
     "الشرق الأوسط"
    ],
-   "verifiedAt": 1797663653766,
+   "verifiedAt": 1797663974345,
    "matches": 2,
    "world": true,
    "realImg": "https://www.skynewsarabia.com/images/v1/2026/12/18/1912143/1200/630/1-1912143.JPG",
@@ -1545,13 +1547,13 @@
    "ts": 1797659808000,
    "cat": "سياسة",
    "country": "أمريكا",
-   "score": 64.71912499999999,
+   "score": 64.612018,
    "verifiedBy": [
     "القدس العربي دولي",
     "الجزيرة نت",
     "الشرق الأوسط"
    ],
-   "verifiedAt": 1797663653765,
+   "verifiedAt": 1797663974344,
    "matches": 3,
    "world": true,
    "realImg": "https://cdn.alquds.com/uploads/13389e5e7c713ae14afe7505c8a5acb2.jpg",
@@ -1583,13 +1585,13 @@
    "ts": 1797659580000,
    "cat": "عربي",
    "country": "",
-   "score": 57.643125,
+   "score": 57.536018,
    "verifiedBy": [
     "الرؤية عمان",
     "الشرق الأوسط",
     "القدس العربي دولي"
    ],
-   "verifiedAt": 1797663653765,
+   "verifiedAt": 1797663974344,
    "matches": 3,
    "world": false,
    "realImg": "https://alroya.om/thumb/830x506/uploads/images/2026/12/Omaoa.jpeg",
@@ -1658,13 +1660,13 @@
    "ts": 1797661497000,
    "cat": "اقتصاد",
    "country": "إسرائيل",
-   "score": 65.28212500000001,
+   "score": 65.175018,
    "verifiedBy": [
     "القدس العربي",
     "سكاي نيوز عربية",
     "القدس العربي دولي"
    ],
-   "verifiedAt": 1797663653765,
+   "verifiedAt": 1797663974344,
    "matches": 3,
    "world": true,
    "realImg": "https://www.alquds.co.uk/wp-content/uploads/2026/12/3ipj-14.jpg",
@@ -1903,6 +1905,43 @@
     "title": "Haavisto meetings.. Will the United Nations betray the will of the people of Sudan?",
     "summary": "Washington - “Al-Quds Al-Arabi”: US Senator Bernie Sanders warned on Friday against appointing Lana Nusseibeh, an Emirati diplomat, as the next Secretary-General of the United Nations. In a post on social media, Sanders, the independent senator from Vermont, promoted a video clip in which Alex Sadler, one of his foreign policy advisors, appeared, speaking about the role Nusseibeh played in covering up the UAE’s financing of the militia [",
     "body": "The meeting between the Personal Envoy of the United Nations Secretary-General to Sudan, Pekka Haavisto, and the Secretary-General of the Sudanese Islamic Movement (Brotherhood), Ali Karti, and the contacts he conducted with leaders of the dissolved National Congress Party led by Ibrahim Mahmoud, sparked a wave of political and popular objections. This meeting brought back to the forefront a very sensitive question: Is the United Nations paving the way for the return of the Sudanese Brotherhood to power through the international settlement to end the war? The danger of these meetings does not lie in the mere communication of the envoy with influential figures, but rather in the nature of those who chose to sit with them, and the timing of the communications, while Sudan is still paying the price of a war that elements linked to the former regime are accused of igniting and fueling, implicitly and explicitly, taking advantage of its alliance with the army to restore its influence within state institutions and the military and security services. The movements gain additional sensitivity in light of the United States’ designation of the Sudanese Muslim Brotherhood as a foreign terrorist organization in March 2026, and the associated sanctions and measures that affected the Islamic Movement, the Al-Baraa bin Malik Brigade, and their leaders. This makes international communication with Karti surrounded by political and legal complications that go beyond the limits of a diplomatic meeting. Ali Karti represents one of the most prominent leaders of the former regime. He served as Minister of Foreign Affairs during the era of Omar al-Bashir, and was one of the influential figures within the Islamic Movement and its party, the National Congress. After the fall of the regime in April 2019, his name returned to the forefront with the increasing influence of Islamists within state institutions, especially the military and security services, and increased talk about their role in the war. The importance of Karti's return to the international communications department increases given his organizational position and the US sanctions imposed on him since September 2023, against the backdrop of accusations of undermining the democratic transition and obstructing ceasefire efforts. He cannot be treated as just a former politician to be listened to among the list of Sudanese actors. He leads a movement that has ruled the country for three decades, and is accused of running the state violently, seeking to regain power through an alliance with the military establishment, and exploiting the war to rebuild its influence. According to the Sudanese Brotherhood Movement’s statement, Karti presented Haavisto with a letter based on Sudan’s unity, support for the armed forces, rejection of foreign interference, and a call for a comprehensive dialogue. But this raises questions about the contradiction between the demand for a dialogue that does not exclude anyone and the movement’s position on the civil forces that reject the return of Islamists, as well as its position on dismantling the former regime and holding those responsible for violations accountable. Comprehensive dialogue cannot become a means to bypass responsibility for the war, or a cover that allows a system that was overthrown by a popular revolution to return without reviewing its experience or holding its leaders accountable. The paradox also seems clear when Karti raises the slogan of independence of Sudanese decision-making and rejection of foreign interference, while seeking to open regional and international channels that give his movement recognition of its role in the post-war arrangements. Therefore, the question is not related to the UN envoy’s right to listen to Karti as much as it is related to the latter’s attempt to turn the meeting into a political and organizational gain, re-presenting the Islamic Movement as a natural party in the future of governance, going beyond its legacy and the position of large segments of Sudanese towards it. The Popular Congress Party, led by Ali Al-Hajj, announced its rejection of the UN envoy’s communication with the leaders of the dissolved National Congress and the Islamic Movement. The party's political secretary, Kamal Omar, told Sky News Arabia that the meeting of the UN Secretary-General's envoy with the National Congress \"contradicts the will of the Sudanese people,\" considering that the party's fall and dissolution means the end of its political legitimacy, and wondering about the motives for international communication with its leaders. He added that his party informed its representative in the Kigali meetings, organized by the international five-party mechanism, of its position, and coordinated with the “Resilience” forces to express its objection. In a separate statement, the Popular Congress warned that communicating with the leaders of the former regime may open the door to recycling them and granting them political legitimacy, thus undermining confidence in efforts to end the war and restore the civil path. These positions gain their importance because they were issued by a party that historically split from the Islamic Movement. What confirms that the rejection of the return of Karti and the leaders of the former regime is not limited to the civil and revolutionary forces, but rather extends to parties within the Islamic environment itself, and undermines the movement’s claim to represent the entire Islamic movement. At the popular level, the Sennar State Resistance Committees rejected any settlement that would give the Islamic Movement or the dissolved National Congress a role in determining the future of the country. She considered that Haavisto’s meeting with Karti represents a reward for a movement that ignited the war and undermined the December Revolution, and that opening channels of communication with her gives the symbols of the regime"
+   }
+  }
+ },
+ {
+  "id": "8de230229a",
+  "title": "مجلس السلام في غزة يدرس خطة لتفكيك الأونروا مقابل تنفيذ خطة ترمب",
+  "label": "عربي",
+  "cat": "عربي",
+  "ts": 1797663232000,
+  "s": {
+   "link": "https://alquds.com/ar/posts/529603-gaza-council-studies-unrwa-dismantling-plan",
+   "src": "القدس العربي دولي",
+   "lang": "ar",
+   "ts": 1797663232000,
+   "cat": "عربي",
+   "country": "",
+   "score": 59.753351333333335,
+   "verifiedBy": [
+    "القدس العربي دولي",
+    "الجزيرة نت"
+   ],
+   "verifiedAt": 1797663974344,
+   "matches": 2,
+   "world": false,
+   "realImg": "https://cdn.alquds.com/uploads/8bebf4f04974508571d28ea63f6cb2ab.jpg",
+   "realVideo": "",
+   "hasRealMedia": true,
+   "imgLicensed": false,
+   "ar": {
+    "title": "مجلس السلام في غزة يدرس خطة لتفكيك الأونروا مقابل تنفيذ خطة ترمب",
+    "summary": "قالت صحيفة يديعوت أحرونوت إن الخطة المطروحة تتضمن احتمال إصدار ترمب مرسوما رئاسيا يفرض عقوبات على الأونروا وموظفيها، بما قد يؤدي إلى تفكيك الوكالة.",
+    "body": "يدرس مجلس السلام في غزة خطة تهدف إلى تفكيك وكالة الأمم المتحدة لإغاثة وتشغيل اللاجئين الفلسطينيين الأونروا. تشمل الخطة احتمال إصدار مرسوم أمريكي بفرض عقوبات على الوكالة وموظفيها. وتوصف هذه الخطوة بأنها مكافأة لرئيس الوزراء الإسرائيلي غادي آيزنكوت للمضي في تنفيذ خطة الرئيس الأمريكي دونالد ترمب بشأن القطاع.\nتتضمن الخطة المطروحة منح مهلة زمنية طويلة قبل تطبيق أي عقوبات. تهدف المهلة إلى إتاحة الفرصة أمام جهة أخرى لتحل محل الأونروا في تقديم الخدمات التعليمية والإغاثية داخل غزة. وتخضع الجوانب القانونية للخطة للدراسة بما في ذلك مسألة الحصانة التي تتمتع بها الأمم المتحدة.\nقد تؤدي الخطة إلى المساس بحق الفلسطينيين المولودين في غزة في الاعتراف بهم لاجئين. تأتي هذه التطورات قبيل زيارة آيزنكوت المتوقعة إلى الولايات المتحدة الأسبوع المقبل. ومن المتوقع أن يعقد اللقاء الأول بينه وبين ترمب منذ توليه رئاسة الحكومة.\nتنظر واشنطن إلى التزام آيزنكوت بتقويض سلطة حركة المقاومة الإسلامية حماس خلال ثمانية عشر شهرا كورقة ضغط. تهدف هذه الورقة إلى دفع الحركة نحو اتفاق يتعلق بنزع سلاحها. وأكد مسؤول أمريكي ضرورة حصوله على تأكيد من آيزنكوت بشأن عزمه القضاء على الحركة إذا لم تتخل عن سلاحها.\nأكد مجلس السلام تمسكه بتنفيذ خطة ترمب بشأن غزة. واعتبر المجلس نزع سلاح حماس وإنهاء دورها في الحكم مطلبا أساسيا. في المقابل طالبت الحركة المجلس باتخاذ خطوات عملية لوقف عمليات القتل ورفع الحصار وإدخال المساعدات وبدء إعادة الإعمار.\nحذر المدير العام للمكتب الإعلامي الحكومي في غزة من مخطط يستهدف تصفية الأونروا ونقل مهامها إلى مجلس السلام. واعتبر أن هذه المساعي تستهدف قضية اللاجئين الفلسطينيين وحقهم في العودة. وأكد المفوض العام للأونروا بالإنابة استمرار الوكالة في أداء مهامها الإنسانية رغم الحظر المفروض.\nجددت الجمعية العامة للأمم المتحدة ولاية الأونروا لمدة ثلاث سنوات بتأييد مائة وواحد وخمسين دولة. وتأسست الوكالة عام 1949 لتقديم خدمات التعليم والصحة والإغاثة. وتخدم الوكالة نحو ستة ملايين لاجئ فلسطيني في غزة والضفة الغربية والأردن ولبنان وسوريا.\nتأتي هذه الخطط في سياق الضغوط المتزايدة على الوكالة الأممية. وتسعى الأطراف المعنية إلى إيجاد بدائل لتشغيل المدارس وتقديم الخدمات الإغاثية داخل القطاع. ويتابع المراقبون التطورات القانونية والسياسية المرتبطة بهذه المقترحات.\nيواصل المسؤولون الفلسطينيون التأكيد على أهمية استمرار دور الأونروا في حماية حقوق اللاجئين. ويشددون على ضرورة توفير التمويل اللازم لضمان استمرار عملها. وتظل قضية اللاجئين محورا أساسيا في أي ترتيبات مستقبلية تتعلق بالقطاع."
+   },
+   "en": {
+    "title": "The Gaza Peace Council is studying a plan to dismantle UNRWA in exchange for implementing Trump’s plan",
+    "summary": "Yedioth Ahronoth newspaper said that the proposed plan includes the possibility of Trump issuing a presidential decree imposing sanctions on UNRWA and its employees, which could lead to the dismantling of the agency.",
+    "body": "يدرس مجلس السلام في غزة خطة تهدف إلى تفكيك وكالة الأمم المتحدة لإغاثة وتشغيل اللاجئين الفلسطينيين الأونروا. The plan includes the possibility of issuing a US decree imposing sanctions on the agency and its employees. وتوصف هذه الخطوة بأنها مكافأة لرئيس الوزراء الإسرائيلي غادي آيزنكوت للمضي في تنفيذ خطة الرئيس الأمريكي دونالد ترمب بشأن القطاع. The proposed plan includes granting a long period of time before any sanctions are applied. تهدف المهلة إلى إتاحة الفرصة أمام جهة أخرى لتحل محل الأونروا في تقديم الخدمات التعليمية والإغاثية داخل غزة. The legal aspects of the plan are being studied, including the issue of UN immunity. قد تؤدي الخطة إلى المساس بحق الفلسطينيين المولودين في غزة في الاعتراف بهم لاجئين. تأتي هذه التطورات قبيل زيارة آيزنكوت المتوقعة إلى الولايات المتحدة الأسبوع المقبل. It is expected that the first meeting will be held between him and Trump since he assumed the presidency. تنظر واشنطن إلى التزام آيزنكوت بتقويض سلطة حركة المقاومة الإسلامية حماس خلال ثمانية عشر شهرا كورقة ضغط. This paper aims to push the movement towards an agreement on its disarmament. وأكد مسؤول أمريكي ضرورة حصوله على تأكيد من آيزنكوت بشأن عزمه القضاء على الحركة إذا لم تتخل عن سلاحها. The Peace Council confirmed its commitment to implementing Trump’s plan regarding Gaza. The Council considered disarming Hamas and ending its role in governance a basic demand. في المقابل طالبت الحركة المجلس باتخاذ خطوات عملية لوقف عمليات القتل ورفع الحصار وإدخال المساعدات وبدء إعادة الإعمار. حذر المدير العام للمكتب الإعلامي الحكومي في غزة من مخطط يستهدف تصفية الأونروا ونقل مهامها إلى مجلس السلام. He considered that these efforts target the issue of Palestinian refugees and their right to return. وأكد المفوض العام للأونروا بالإنابة استمرار الوكالة في أداء مهامها الإنسانية رغم الحظر المفروض. جددت الجمعية العامة للأمم المتحدة ولاية الأونروا لمدة ثلاث سنوات بتأييد مائة وواحد وخمسين دولة. The agency was established in 1949 to provide education, health and relief services. وتخدم الوكالة نحو ستة ملايين لاجئ فلسطيني في غزة والضفة الغربية والأردن ولبنان وسوريا. These plans come in the context of increasing pressure on the UN agency. وتسعى الأطراف المعنية إلى إيجاد بدائل لتشغيل المدارس وتقديم الخدمات الإغاثية داخل القطاع. Observers are monitoring the legal and political developments related to these proposals. يواصل المسؤولون الفلسطينيون التأكيد على أهمية استمرار دور الأونروا في حماية حقوق اللاجئين. They stress the need to provide the necessary funding to ensure its continued work. The refugee issue remains a fundamental focus in any future arrangements related to the sector."
    }
   }
  }
