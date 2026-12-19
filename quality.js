@@ -32,7 +32,7 @@ function fixSummary(s, k) {
 }
 function applyQuality(stories) {
   return stories
-    .filter(s => !ROUNDUP.test((s.ar && s.ar.title) || "") && !ROUNDUP.test((s.en && s.en.title) || ""))
+    .filter(s => s.manual || (!ROUNDUP.test((s.ar && s.ar.title) || "") && !ROUNDUP.test((s.en && s.en.title) || "")))
     .map(s => { fixSummary(s, "ar"); fixSummary(s, "en"); return s; });
 }
 module.exports = { applyQuality, overlap };
