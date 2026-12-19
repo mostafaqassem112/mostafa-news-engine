@@ -19,7 +19,7 @@ d.stories.forEach((s, i) => {
   if (!hasArabic) { flags.push("العنوان العربي مش عربي"); severe.push(1); }
   if (!body || body.length < 200) flags.push("نص الخبر قصير");
   if (flags.length) { bad++; console.log("#" + (i + 1), s.cat, "|", t.slice(0, 50), "→", flags.join(" + ")); }
-  if (severe.length) drop.add(s.link);
+  if (severe.length && !s.manual) drop.add(s.link);
 });
 console.log("checked", d.stories.length, "stories | flagged:", bad);
 if (fix && drop.size) {
