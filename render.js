@@ -3,7 +3,7 @@ const crypto=require("crypto");
 const d=JSON.parse(fs.readFileSync("/tmp/gen/feed.json","utf8"));
 const BASE="https://mostafa-news.pages.dev";
 const sid=s=>crypto.createHash("md5").update(s.link).digest("hex").slice(0,10);
-const og=(title,desc,path,img)=>`<meta property="og:type" content="article"><meta property="og:site_name" content="الخبر دلوقتي | NEWS NOW"><meta property="og:title" content="${esc(title)}"><meta property="og:description" content="${esc(desc)}"><meta property="og:image" content="${BASE}${img||"/assets/og.png"}"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:url" content="${BASE}${path}"><meta name="twitter:card" content="summary_large_image"><meta name="twitter:image" content="${BASE}${img||"/assets/og.png"}">`;
+const og=(title,desc,path,img)=>`<meta property="og:type" content="article"><meta property="og:site_name" content="الخبر دلوقتي | NEWS NOW"><meta property="og:locale" content="ar_EG"><meta property="og:title" content="${esc(title)}"><meta property="og:description" content="${esc(desc)}"><meta property="og:image" content="${BASE}${img||"/assets/og.png"}"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:url" content="${BASE}${path}"><meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="${esc(title)}"><meta name="twitter:description" content="${esc(desc)}"><meta name="twitter:image" content="${BASE}${img||"/assets/og.png"}">`;
 const esc=s=>String(s||"").replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/>/g,"&gt;").replace(/"/g,"&quot;");
 const ago=ts=>{const m=Math.round((Date.now()-ts)/60000);if(m<60)return m+" د";const h=Math.round(m/60);return h<24?h+" س":Math.round(h/24)+" ي";};
 const CATSLUG={"سياسة":"politics","اقتصاد":"business","عربي":"arab","عالمي":"world","رياضة":"sport","تكنولوجيا":"tech","صحة":"health","فن":"arts","أخبار":"news"};
@@ -122,7 +122,7 @@ const secLabel=primaryIsAr?"English translation":"النص الأصلي (English
 const trNote=primaryIsAr?"الترجمة الإنجليزية آلية.":"الترجمة العربية آلية من النص الإنجليزي، والنص الأصلي بالإنجليزي أسفل الصفحة.";
 return `<!doctype html><html lang="ar" dir="rtl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="robots" content="index,follow"><link rel="canonical" href="${BASE}/s/${sid(s)}"><script type="application/ld+json">${ldStory(s)}</script><title>${esc(s.ar.title)} | الخبر دلوقتي</title>
-${og(s.ar.title+" — "+s.en.title,(s.ar.summary||s.en.summary||"").slice(0,190),"/s/"+sid(s),"/assets/og/"+sid(s)+".png")}
+${og(s.ar.title,(s.ar.summary||s.en.summary||"").slice(0,190),"/s/"+sid(s),"/assets/og/"+sid(s)+".png")}
 <link rel="icon" href="/assets/logo-192.png"><link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;800&family=Inter:wght@400;600&display=swap" rel="stylesheet">
 <style>body{margin:0;background:#f5f6f9;font-family:"Cairo",sans-serif;color:#12182a;line-height:1.9}
 .wrap{max-width:760px;margin:0 auto;padding:18px}header{background:#0b1220;color:#fff;padding:10px 16px}header img{height:48px}
@@ -171,6 +171,9 @@ const worldHtml2=worldHtml
   .replace(/\/assets\/og\.png/g,"/assets/og-world.png")
   .replace(/<meta property="og:url" content="[^"]*">/,'<meta property="og:url" content="https://mostafa-news.pages.dev/world">')
   .replace(/<link rel="canonical" href="[^"]*">/,'<link rel="canonical" href="https://mostafa-news.pages.dev/world">')
+  .replace(/<meta property="og:title" content="[^"]*">/,'<meta property="og:title" content="أخبار العالم | الخبر دلوقتي">')
+  .replace(/<meta property="og:description" content="[^"]*">/,'<meta property="og:description" content="أخبار العالم مترجمة للعربي — الشحن والطاقة والمنطقة وأخبار تهم مصر.">')
+  .replace(/<meta name="twitter:title" content="[^"]*">/,'<meta name="twitter:title" content="أخبار العالم | الخبر دلوقتي">')
   .replace(/<title>[^<]*<\/title>/,'<title>أخبار العالم | الخبر دلوقتي</title>');
 fs.writeFileSync("/tmp/gen/site/world.html",worldHtml2);
 let posts="بوستات جاهزة للنشر، الخبر دلوقتي (NEWS NOW)\nآخر تحديث: "+upd+"\n"+"=".repeat(50)+"\n\n";
@@ -185,7 +188,7 @@ d.stories.forEach(s=>{const id=sid(s);const e={id,title:s.ar.title,label:s.cat+(
 arch=arch.slice(-220);
 fs.writeFileSync(archPath,JSON.stringify(arch,null,1));
 const legacyPage=a=>`<!doctype html><html lang="ar" dir="rtl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="robots" content="index,follow"><link rel="canonical" href="${BASE}/s/${a.id}"><title>${esc(a.title)} | الخبر دلوقتي</title>
+<meta name="robots" content="index,follow"><link rel="canonical" href="${BASE}/s/${a.id}"><meta property="og:type" content="article"><meta property="og:site_name" content="الخبر دلوقتي | NEWS NOW"><meta property="og:locale" content="ar_EG"><meta property="og:title" content="${esc(a.title)}"><meta property="og:description" content="${esc(a.title)} — خبر من أرشيف الخبر دلوقتي"><meta property="og:image" content="${BASE}/assets/og/${a.id}.png"><meta property="og:url" content="${BASE}/s/${a.id}"><meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="${esc(a.title)}"><meta name="twitter:image" content="${BASE}/assets/og/${a.id}.png"><title>${esc(a.title)} | الخبر دلوقتي</title>
 <link rel="icon" href="/assets/logo-192.png"><link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;800&display=swap" rel="stylesheet">
 <style>body{margin:0;background:#f5f6f9;font-family:"Cairo",sans-serif;color:#12182a;line-height:1.9}.wrap{max-width:760px;margin:0 auto;padding:18px}
 header{background:#0b1220;padding:10px 16px}header img{height:48px}.card{background:#fff;border-radius:16px;padding:22px 24px;margin-top:18px}
