@@ -1,42 +1,5 @@
 [
  {
-  "id": "d03f236ab0",
-  "title": "التحالف يقول الحوثيين هاجموا محطة كهرباء سعودية",
-  "label": "سياسة، السعودية",
-  "cat": "سياسة",
-  "ts": 1797620802000,
-  "s": {
-   "link": "https://egyptian-gazette.com/world/coalition-says-houthis-attacked-saudi-power-station/",
-   "src": "Egyptian Gazette",
-   "lang": "en",
-   "ts": 1797620802000,
-   "cat": "سياسة",
-   "country": "السعودية",
-   "score": 72.157302,
-   "verifiedBy": [
-    "Egyptian Gazette",
-    "Arab News"
-   ],
-   "verifiedAt": 1797662332856,
-   "matches": 2,
-   "world": true,
-   "realImg": "https://egyptian-gazette.com/wp-content/uploads/2026/06/Breaking-1.webp",
-   "realVideo": "",
-   "hasRealMedia": true,
-   "imgLicensed": false,
-   "en": {
-    "title": "Coalition says Houthis attacked Saudi power station",
-    "summary": "RIYADH: The Houthi militia in Yemen attacked an electricity distribution station in the southern Jazan region of Saudi Arabia on Friday, two days after a similar strike on a power-generation facility in the area. Maj. Gen. Turki Al-Maliki, spokesperson for the Coalition to Support Legitimacy in Yemen, said the latest attack targeted a facility in Al-Madaya. Saudi civil defense authorities later Saturday morning raised alarms for Najran and Jazan provinces warning of potential danger, but lifted",
-    "body": "A power distribution station in Saudi Arabia’s southern Jazan region was attacked by Yemen’s Houthi militia, a Saudi-led coalition said Friday.\nCoalition spokesman Major General Turki Al-Malki said the station was in Al-Madaya, the official Saudi Press Agency reported.\nThe Egyptian Gazette is the oldest English-language daily newspaper in the Middle East. It was first published on January 26, 1880 and it is part of El Tahrir Printing and Publishing House.\nCopyrights for © Egyptian Gazette - Administered by Digital Transformation Management."
-   },
-   "ar": {
-    "title": "التحالف يقول الحوثيين هاجموا محطة كهرباء سعودية",
-    "summary": "الرياض: هاجمت ميليشيا الحوثي في ​​اليمن محطة توزيع الكهرباء في منطقة جازان جنوب المملكة العربية السعودية يوم الجمعة، بعد يومين من هجوم مماثل على منشأة لتوليد الطاقة في المنطقة. وقال المتحدث باسم تحالف دعم الشرعية في اليمن، اللواء تركي المالكي، إن الهجوم الأخير استهدف منشأة في بلدة المدايا. سلطات الدفاع المدني السعودي لاحقا سا",
-    "body": "قال التحالف الذي تقوده السعودية يوم الجمعة إن محطة توزيع الكهرباء في منطقة جازان جنوب السعودية تعرضت لهجوم من قبل ميليشيات الحوثي اليمنية. وذكرت وكالة الأنباء السعودية الرسمية أن المتحدث باسم التحالف اللواء تركي المالكي قال إن المحطة موجودة في مدينة المدايا. تعد صحيفة إيجيبشيان جازيت أقدم صحيفة يومية تصدر باللغة الإنجليزية في الشرق الأوسط. تم نشره لأول مرة في 26 يناير 1880 وهو جزء من دار التحرير للطباعة والنشر. حقوق الطبع والنشر © للجريدة المصرية - تحت إدارة إدارة التحول الرقمي."
-   }
-  }
- },
- {
   "id": "0a0989ae16",
   "title": "مجلس ترامب للسلام يعلن اتفاقاً مع مصر لتشكيل قوة شرطة جديدة في غزة",
   "label": "عالمي",
@@ -1968,11 +1931,11 @@
    "ts": 1797671543000,
    "cat": "عالمي",
    "country": "أمريكا",
-   "score": 64.20327727777777,
+   "score": 64.01329627777778,
    "verifiedBy": [
     "CNN عربي"
    ],
-   "verifiedAt": 1797695760274,
+   "verifiedAt": 1797696073476,
    "matches": 1,
    "world": true,
    "realImg": "https://cnn-arabic-images.cnn.io/cloudinary/image/upload/w_1920,h_1008,c_fill,q_auto,g_center/t_cnnarabic_watermark_logo_v5/cnnarabic/2026/12/19/images/353127.jpg",
@@ -2346,11 +2309,11 @@
    "ts": 1797671337000,
    "cat": "عربي",
    "country": "",
-   "score": 65.07738838888889,
+   "score": 64.88740738888889,
    "verifiedBy": [
     "سكاي نيوز عربية"
    ],
-   "verifiedAt": 1797695760274,
+   "verifiedAt": 1797696073476,
    "matches": 1,
    "world": false,
    "realImg": "https://www.skynewsarabia.com/images/v1/2026/12/19/1912328/1200/630/1-1912328.jpg",
@@ -3321,11 +3284,11 @@
    "ts": 1797668160000,
    "cat": "تكنولوجيا",
    "country": "ألمانيا",
-   "score": 44.13588838888889,
+   "score": 43.945907388888884,
    "verifiedBy": [
     "DW عربية"
    ],
-   "verifiedAt": 1797695760275,
+   "verifiedAt": 1797696073477,
    "matches": 1,
    "world": true,
    "realImg": "",
@@ -3359,11 +3322,11 @@
    "ts": 1797669127000,
    "cat": "فن",
    "country": "فرنسا",
-   "score": 43.72683283333333,
+   "score": 43.53685183333333,
    "verifiedBy": [
     "France 24 English"
    ],
-   "verifiedAt": 1797695760275,
+   "verifiedAt": 1797696073477,
    "matches": 1,
    "world": true,
    "realImg": "",
@@ -3943,12 +3906,12 @@
    "ts": 1797678082000,
    "cat": "سياسة",
    "country": "أمريكا",
-   "score": 77.19933283333333,
+   "score": 77.00935183333334,
    "verifiedBy": [
     "Egypt Independent",
     "DW English"
    ],
-   "verifiedAt": 1797695760274,
+   "verifiedAt": 1797696073476,
    "matches": 2,
    "world": true,
    "realImg": "https://amayei.nyc3.digitaloceanspaces.com/2026/12/gettyimages-50839559_jpg.jpg",
@@ -3965,7 +3928,7 @@
    "ar": {
     "title": "الكونجرس الأمريكي يبطل حق النقض الذي استخدمه ترامب على تشريع للإفراج عن ملفات إبستاين",
     "summary": "صوت أعضاء الكونجرس الأمريكي بأغلبية ساحقة على تجاوز الفيتو الذي مارسه الرئيس دونالد ترامب. وقد تم استخدام حق النقض لمنع التشريع الذي يهدف إلى زيادة الشفافية والكشف عن المزيد من الوثائق المتعلقة بالملياردير الراحل والمدان بارتكاب جرائم جنسية، جيفري إبستين. صوت ائتلاف واسع من الحزبين الجمهوري والديمقراطي على حد سواء",
-    "body": "صوت أعضاء الكونجرس الأمريكي بأغلبية ساحقة على تجاوز الفيتو الذي مارسه الرئيس دونالد ترامب. وقد تم استخدام حق النقض لمنع التشريع الذي يهدف إلى زيادة الشفافية والكشف عن المزيد من الوثائق المتعلقة بالملياردير الراحل والمدان بارتكاب جرائم جنسية، جيفري إبستين. صوت ائتلاف واسع من الحزبين الجمهوري والديمقراطي على حد سواء لصالح إلغاء الفيتو الرئاسي. وفي مجلس النواب، صوت 415 عضوا ضد قرار ترامب، مقابل خمسة فقط لصالحه؛ وفي مجلس الشيوخ، رفض 98 عضوًا حق النقض، فيما عارض عضو واحد فقط التجاوز. وقد حصل هذا على أغلبية الثلثين اللازمة في كلا المجلسين اللازمة لإبطال حق النقض. رداً على ذلك، قال ترامب على منصة Truth Social إنه سيواصل ممارسة حق النقض بشكل متكرر في حالة إعادة تقديم التشريع. ومع ذلك، فإن الدستور الأمريكي لا يسمح للرئيس بعرقلة القانون بمجرد نجاح الكونجرس في تجاوز الفيتو الرئاسي. وأضاف الرئيس الأمريكي أن تدقيق الكونجرس في الأمر هو مضيعة للوقت، مشيرًا إلى أن المشرعين ووزارة العدل لديهم قضايا أكثر إلحاحًا تستحق اهتمامهم. وقالت وزارة العدل الأمريكية إنها نشرت أكثر من 3.5 مليون صفحة من الوثائق المتعلقة بإيبستين. وأشارت إلى أنها تلتزم بالقانون الحالي، ولا تحذف إلا المواد التي تحتوي على معلومات محمية قانونًا أو بيانات من شأنها أن تكشف عن هويات الضحايا. وقالت نهى بكر أستاذ العلوم السياسية بالجامعة الأمريكية بالقاهرة، إن هذا التصويت سجل رقما قياسيا تاريخيا لعدد الأصوات في الكونجرس الأمريكي لصالح تجاوز الفيتو الرئاسي. وقالت إن هذا يدل على أن الأغلبية الساحقة من الجمهوريين اختارت الوقوف إلى جانب الديمقراطيين ضد الرئيس من حزبهم. وأشار بكر إلى أن التشريع الجديد يمنح الضحايا وأعضاء الكونجرس والمدعين العامين للدولة الحق في مقاضاة وزارة العدل لعدم امتثالها، مع تقييد أسباب رفض الكشف عن الوثائق. وأوضحت أن “الوضع كشف عن انقسام سياسي وتوتر دستوري، حيث نشهد انقساما نادرا داخل الحزب الجمهوري”. وقال بكر إن التصويت بأغلبية ساحقة في الكونجرس لتجاوز حق النقض يعكس قلق الحزبين الجمهوري والديمقراطي بشأن غضب الناخبين بشأن \"حماية النخب\" - حيث لا يجرؤ أحد على المخاطرة باتهامه بـ \"التستر على إبستين\" - على الرغم من أن المعركة القانونية لم تنته بعد ومن المتوقع أن تنتقل إلى المحاكم."
+    "body": "صوت أعضاء الكونجرس الأمريكي بأغلبية ساحقة على تجاوز الفيتو الذي مارسه الرئيس دونالد ترامب. وقد تم استخدام حق النقض لمنع التشريع الذي يهدف إلى زيادة الشفافية والكشف عن المزيد من الوثائق المتعلقة بالملياردير الراحل والمدان بارتكاب جرائم جنسية، جيفري إبستين. وصوت ائتلاف واسع من الحزبين الجمهوري والديمقراطي على حد سواء لصالح إلغاء الفيتو الرئاسي. وفي مجلس النواب، صوت 415 عضوا ضد قرار ترامب، مقابل خمسة فقط لصالحه؛ وفي مجلس الشيوخ، رفض 98 عضوًا حق النقض، فيما عارض عضو واحد فقط التجاوز. وقد حصل هذا على أغلبية الثلثين اللازمة في كلا المجلسين اللازمة لإبطال حق النقض. رداً على ذلك، قال ترامب على منصة Truth Social إنه سيواصل ممارسة حق النقض بشكل متكرر في حالة إعادة تقديم التشريع. ومع ذلك، فإن الدستور الأمريكي لا يسمح للرئيس بعرقلة القانون بمجرد نجاح الكونجرس في تجاوز الفيتو الرئاسي. وأضاف الرئيس الأمريكي أن تدقيق الكونجرس في الأمر هو مضيعة للوقت، مشيرًا إلى أن المشرعين ووزارة العدل لديهم قضايا أكثر إلحاحًا تستحق اهتمامهم. وقالت وزارة العدل الأمريكية إنها نشرت أكثر من 3.5 مليون صفحة من الوثائق المتعلقة بإبستين. وأشارت إلى أنها تلتزم بالقانون الحالي، ولا تحذف إلا المواد التي تحتوي على معلومات محمية قانونًا أو بيانات من شأنها أن تكشف عن هويات الضحايا. وقالت نهى بكر أستاذ العلوم السياسية بالجامعة الأمريكية بالقاهرة، إن هذا التصويت سجل رقما قياسيا تاريخيا لعدد الأصوات في الكونجرس الأمريكي لصالح تجاوز الفيتو الرئاسي. وقالت إن هذا يدل على أن الأغلبية الساحقة من الجمهوريين اختارت الوقوف إلى جانب الديمقراطيين ضد الرئيس من حزبهم. وأشار بكر إلى أن التشريع الجديد يمنح الضحايا وأعضاء الكونجرس والمدعين العامين للدولة الحق في مقاضاة وزارة العدل لعدم امتثالها، مع تقييد أسباب رفض الكشف عن الوثائق. وأوضحت أن “الوضع كشف عن انقسام سياسي وتوتر دستوري، حيث نشهد انقساما نادرا داخل الحزب الجمهوري”. وقال بكر إن التصويت بأغلبية ساحقة في الكونجرس لتجاوز حق النقض يعكس قلق الحزبين الجمهوري والديمقراطي بشأن غضب الناخبين بشأن \"حماية النخب\" - حيث لا يجرؤ أحد على المخاطرة باتهامه بـ \"التستر على إبستين\" - على الرغم من أن المعركة القانونية لم تنته بعد ومن المتوقع أن تنتقل إلى المحاكم."
    }
   }
  },
@@ -4021,11 +3984,11 @@
    "ts": 1797683402000,
    "cat": "عالمي",
    "country": "",
-   "score": 72.45044394444444,
+   "score": 72.26046294444444,
    "verifiedBy": [
     "سكاي نيوز عربية"
    ],
-   "verifiedAt": 1797695760274,
+   "verifiedAt": 1797696073476,
    "matches": 1,
    "world": false,
    "realImg": "https://www.skynewsarabia.com/images/v1/2026/12/19/1912344/1200/630/1-1912344.jpeg",
@@ -4051,12 +4014,12 @@
   "title": "مصر تدين استهداف محطة توزيع الأحمال الكهربائية بمنطقة جازان بالسعودية",
   "label": "عربي، السعودية",
   "cat": "عربي",
-  "ts": 1797695757186,
+  "ts": 1797696067829,
   "s": {
    "link": "https://www.youm7.com/story/2026/12/19/مصر-تدين-استهداف-محطة-توزيع-الأحمال-الكهربائية-بمنطقة-جازان-بالسعودية/7660966",
    "src": "اليوم السابع",
    "lang": "ar",
-   "ts": 1797695757186,
+   "ts": 1797696067829,
    "cat": "عربي",
    "country": "السعودية",
    "score": 77,
@@ -4066,7 +4029,7 @@
     "الرؤية عمان",
     "الشرق الأوسط"
    ],
-   "verifiedAt": 1797695760274,
+   "verifiedAt": 1797696073476,
    "matches": 4,
    "world": true,
    "realImg": "https://img.youm7.com/xlarge/202604081218161816_418.jpg",
@@ -4100,11 +4063,11 @@
    "ts": 1797679683000,
    "cat": "عالمي",
    "country": "",
-   "score": 69.17772172222223,
+   "score": 68.98774072222221,
    "verifiedBy": [
     "CNN عربي"
    ],
-   "verifiedAt": 1797695760274,
+   "verifiedAt": 1797696073476,
    "matches": 1,
    "world": false,
    "realImg": "https://media.cnn.com/api/v1/images/stellar/prod/353141.jpg?c=16x9&q=w_800,c_fill",
@@ -4214,11 +4177,11 @@
    "ts": 1797685927000,
    "cat": "سياسة",
    "country": "أمريكا",
-   "score": 62.9934995,
+   "score": 62.803518499999996,
    "verifiedBy": [
     "BBC عربي"
    ],
-   "verifiedAt": 1797695760274,
+   "verifiedAt": 1797696073476,
    "matches": 1,
    "world": true,
    "realImg": "https://ichef.bbci.co.uk/news/1200/branded_arabic/2170/live/269b5810-fba0-11f1-884f-fddda5f6509e.jpg",
@@ -4527,11 +4490,11 @@
    "ts": 1797684859000,
    "cat": "اقتصاد",
    "country": "إسرائيل",
-   "score": 58.34083283333333,
+   "score": 58.150851833333334,
    "verifiedBy": [
     "الأناضول"
    ],
-   "verifiedAt": 1797695760274,
+   "verifiedAt": 1797696073477,
    "matches": 1,
    "world": true,
    "realImg": "https://web-cdnprod.aa.com.tr/uploads/Contents/2026/12/19/thumbs_b_c_64d8ad176c767b2da8124639d0cadc53.jpg",
@@ -4760,12 +4723,12 @@
    "ts": 1797678030000,
    "cat": "اقتصاد",
    "country": "أمريكا",
-   "score": 56.16755505555555,
+   "score": 55.97757405555555,
    "verifiedBy": [
     "Euronews",
     "Al Jazeera English"
    ],
-   "verifiedAt": 1797695760275,
+   "verifiedAt": 1797696073477,
    "matches": 2,
    "world": true,
    "realImg": "",
@@ -4799,11 +4762,11 @@
    "ts": 1797679848000,
    "cat": "تكنولوجيا",
    "country": "",
-   "score": 54.27855505555556,
+   "score": 54.088574055555554,
    "verifiedBy": [
     "Al Jazeera English"
    ],
-   "verifiedAt": 1797695760275,
+   "verifiedAt": 1797696073477,
    "matches": 1,
    "world": false,
    "realImg": "https://www.aljazeera.com/wp-content/uploads/2026/11/AP26316465392119-1795493874.jpg?resize=1920%2C1440",
@@ -4820,7 +4783,7 @@
    "ar": {
     "title": "لماذا يتقاتل العالم على رقائق الذكاء الاصطناعي؟",
     "summary": "تقوم الحكومات بإيقاف شحنات رقائق الكمبيوتر المتقدمة عند الحدود.",
-    "body": "يمكن لشريحة كمبيوتر تعمل بالذكاء الاصطناعي (AI) أن تتناسب مع راحة يدك، لكن تدريب نموذج واحد للذكاء الاصطناعي قد يستغرق الآلاف منها. عندما قامت شركة التكنولوجيا الأمريكية Meta بتدريب أكبر نسخة من نموذج Llama 3.1 في عام 2024، استخدمت أكثر من 16000 شريحة معالجة تعمل بالذكاء الاصطناعي من تصنيع شركة Nvidia، شركة أشباه الموصلات الأكثر قيمة في العالم. وفي 15 ديسمبر، تم الكشف عن أن إنفيديا أبلغت العملاء الصينيين بأنها ستعلق شحنات العديد من شرائح الذكاء الاصطناعي الخاصة بها، بما في ذلك النماذج التي لا تزال واشنطن تسمح لها ببيعها للصين. لم يكن سبب الإيقاف المؤقت واضحًا، لكن إنفيديا وجدت نفسها في قلب فضيحة تتعلق بتهريب الرقائق إلى الصين في الأسابيع الأخيرة - وقد تم تسليط الضوء عليها من خلال مزاعم بأن رئيسها التنفيذي، جنسن هوانغ، كان على علاقة مع جاسوس صيني مشتبه به. إذن ما الذي يجعل هذه الرقائق ذات قيمة كبيرة، وما مدى السيطرة التي يمكن أن تمارسها الحكومات على من يمكنه استخدامها؟ عندما يقوم برنامج الدردشة الآلي بإنشاء رد، فإنه يقسم النص إلى وحدات صغيرة تسمى الرموز، والتي يمكن أن تكون كلمات أو أجزاء من الكلمات. للتنبؤ بالرمز المميز الذي سيأتي بعد ذلك، يقوم النموذج بإجراء العديد من الحسابات المشابهة باستخدام صفوف وأعمدة من الأرقام. يمكن لوحدة المعالجة المركزية للكمبيوتر (CPU) إجراء تلك الحسابات، لكن وحدة معالجة الرسومات (GPU)، المصممة في الأصل لرسم الصور على الشاشة، يمكنها تقسيم العمل بين العديد من وحدات المعالجة الأصغر التي تعمل في نفس الوقت. هذه هي رقائق الذكاء الاصطناعي المتقدمة. يستخدم المطورون هذه المعالجات لتدريب نماذج الذكاء الاصطناعي، وتعديلها عندما يتعلمون من الأمثلة. في كل مرة يطرح فيها المستخدم سؤالاً على نموذج الذكاء الاصطناعي المُدرب، فإنه يتطلب قوة حاسوبية مرة أخرى لتوليد الإجابة. وتعرف هذه المرحلة بالاستدلال. بالنسبة لشركة تدير برنامج دردشة آلي، فإن تكلفة الإجابة على سؤال واحد مهمة. حتى التوفير البسيط في كل استجابة يمكن أن يزيد عندما يستخدم ملايين الأشخاص الخدمة كل يوم. وهذا يعطي الشركات حافزًا لتصميم المعالجات خصيصًا لخدماتها الخاصة. على سبيل المثال، طورت شركة جوجل وحدة المعالجة الموترية (TPU)، وهي شريحة مصممة للتعامل مع أنواع الحسابات المستخدمة في التعلم الآلي. يتضح الحجم المتزايد للإنفاق على الرقائق المتقدمة من حسابات نفيديا. وحققت أعمال مراكز البيانات الخاصة بها 107.6 مليار دولار في الأشهر الثلاثة المنتهية في أكتوبر 2026، ارتفاعًا من 51.2 مليار دولار في العام السابق و30.8 مليار دولار في نفس الفترة من عام 2024. وتشمل هذه الأرقام مبيعات معدات الشبكات التي تربط المعالجات في مراكز البيانات. وهي تغطي أعمال شركة واحدة فقط. في الوقت الحالي، لا تستطيع أي شركة بمفردها تصنيع شرائح الذكاء الاصطناعي المتقدمة. خذ بعين الاعتبار وحدة معالجة الرسوميات Blackwell من Nvidia. صممته الشركة الأمريكية، لكن شركة تصنيع أشباه الموصلات التايوانية (TSMC) تصنع قطعتي السيليكون اللتين تعملان معًا كمعالج واحد. وتحتوي فيما بينها على 208 مليار ترانزستور، وهي المفاتيح الصغيرة التي تجعل الحوسبة الرقمية ممكنة. يستخدم صانعو الرقائق الطباعة الحجرية فوق البنفسجية القصوى (EUV) - وهي عملية \"طباعة\" تعتمد على الضوء وطول موجي قصير للغاية - لنحت دوائر ترانزستور مجهرية على رقائق السيليكون لصنع هذه الرقائق المتقدمة. الشركة الهولندية ASML هي الشركة الوحيدة التي تصنع آلات الأشعة فوق البنفسجية هذه تجاريًا. تحتاج المعالجات أيضًا إلى تدفق مستمر للبيانات لإبقاء وحدات الحوسبة العديدة الخاصة بها مشغولة. تعد شركتا Samsung وSK Hynix من كوريا الجنوبية من بين الشركات التي توفر الذاكرة ذات النطاق الترددي العالي التي تجعل ذلك ممكنًا. قال كريس ميلر، المؤرخ في جامعة تافتس ومؤلف كتاب حرب الرقائق، في مقابلة مع مجلة Big Think: \"لا توجد منطقة واحدة اليوم يمكنها أن تصنع الرقائق المتطورة بمفردها\". إن الاعتماد على البلدان والمناطق الأخرى يمنح الحكومات نفوذاً على ما يمكن أن تنتجه البلدان الأخرى. يمكنهم تقييد بيع الرقائق الجاهزة وكذلك الأدوات اللازمة لتصنيعها. وفي أكتوبر 2022، فرضت واشنطن قيودا على الصادرات إلى الصين من المعالجات المتقدمة والمعدات المستخدمة في تصنيعها. وقالت إن بكين قد تستخدم هذه التكنولوجيا للتخطيط العسكري، أو تطوير أنظمة مستقلة وإجراء المراقبة"
+    "body": "يمكن لشريحة كمبيوتر تعمل بالذكاء الاصطناعي (AI) أن تتناسب مع راحة يدك، لكن تدريب نموذج واحد للذكاء الاصطناعي قد يستغرق الآلاف منها. عندما قامت شركة التكنولوجيا الأمريكية Meta بتدريب أكبر نسخة من نموذج Llama 3.1 في عام 2024، استخدمت أكثر من 16000 شريحة معالجة تعمل بالذكاء الاصطناعي من تصنيع شركة Nvidia، شركة أشباه الموصلات الأكثر قيمة في العالم. وفي 15 ديسمبر، تم الكشف عن أن إنفيديا أبلغت العملاء الصينيين بأنها ستعلق شحنات العديد من شرائح الذكاء الاصطناعي الخاصة بها، بما في ذلك النماذج التي لا تزال واشنطن تسمح لها ببيعها للصين. لم يكن سبب الإيقاف المؤقت واضحًا، لكن إنفيديا وجدت نفسها في قلب فضيحة تتعلق بتهريب الرقائق إلى الصين في الأسابيع الأخيرة - وقد تم تسليط الضوء عليها من خلال مزاعم بأن رئيسها التنفيذي، جنسن هوانغ، كان على علاقة مع جاسوس صيني مشتبه به. إذن ما الذي يجعل هذه الرقائق ذات قيمة كبيرة، وما مدى السيطرة التي يمكن أن تمارسها الحكومات على من يمكنه استخدامها؟ عندما يقوم برنامج الدردشة الآلي بإنشاء رد، فإنه يقسم النص إلى وحدات صغيرة تسمى الرموز، والتي يمكن أن تكون كلمات أو أجزاء من الكلمات. للتنبؤ بالرمز المميز الذي سيأتي بعد ذلك، يقوم النموذج بإجراء العديد من الحسابات المشابهة باستخدام صفوف وأعمدة من الأرقام. يمكن لوحدة المعالجة المركزية للكمبيوتر (CPU) إجراء تلك الحسابات، لكن وحدة معالجة الرسومات (GPU)، المصممة في الأصل لرسم الصور على الشاشة، يمكنها تقسيم العمل بين العديد من وحدات المعالجة الأصغر التي تعمل في نفس الوقت. هذه هي رقائق الذكاء الاصطناعي المتقدمة. يستخدم المطورون هذه المعالجات لتدريب نماذج الذكاء الاصطناعي، وتعديلها عندما يتعلمون من الأمثلة. في كل مرة يطرح فيها المستخدم سؤالاً على نموذج الذكاء الاصطناعي المُدرب، فإنه يتطلب قوة حاسوبية مرة أخرى لتوليد الإجابة. وتعرف هذه المرحلة بالاستدلال. بالنسبة لشركة تدير برنامج دردشة آلي، فإن تكلفة الإجابة على سؤال واحد مهمة. حتى التوفير البسيط في كل استجابة يمكن أن يزيد عندما يستخدم ملايين الأشخاص الخدمة كل يوم. وهذا يعطي الشركات حافزًا لتصميم المعالجات خصيصًا لخدماتها الخاصة. على سبيل المثال، طورت شركة جوجل وحدة المعالجة الموترية (TPU)، وهي شريحة مصممة للتعامل مع أنواع الحسابات المستخدمة في التعلم الآلي. يتضح الحجم المتزايد للإنفاق على الرقائق المتقدمة من حسابات نفيديا. وحققت أعمال مراكز البيانات الخاصة بها 107.6 مليار دولار في الأشهر الثلاثة المنتهية في أكتوبر 2026، ارتفاعًا من 51.2 مليار دولار في العام السابق و30.8 مليار دولار في نفس الفترة من عام 2024. وتشمل هذه الأرقام مبيعات معدات الشبكات التي تربط المعالجات في مراكز البيانات. وهي تغطي أعمال شركة واحدة فقط. في الوقت الحالي، لا تستطيع أي شركة بمفردها تصنيع شرائح الذكاء الاصطناعي المتقدمة. خذ بعين الاعتبار وحدة معالجة الرسوميات Blackwell من Nvidia. صممته الشركة الأمريكية، لكن شركة تصنيع أشباه الموصلات التايوانية (TSMC) تصنع قطعتي السيليكون اللتين تعملان معًا كمعالج واحد. وتحتوي فيما بينها على 208 مليار ترانزستور، وهي المفاتيح الصغيرة التي تجعل الحوسبة الرقمية ممكنة. يستخدم صانعو الرقائق الطباعة الحجرية فوق البنفسجية القصوى (EUV) - وهي عملية \"طباعة\" تعتمد على الضوء وطول موجي قصير للغاية - لنحت دوائر ترانزستور مجهرية على رقائق السيليكون لصنع هذه الرقائق المتقدمة. الشركة الهولندية ASML هي الشركة الوحيدة التي تقوم بتصنيع آلات الأشعة فوق البنفسجية هذه تجاريًا. تحتاج المعالجات أيضًا إلى تدفق مستمر للبيانات لإبقاء وحدات الحوسبة العديدة الخاصة بها مشغولة. تعد شركتا Samsung وSK Hynix من كوريا الجنوبية من بين الشركات التي توفر الذاكرة ذات النطاق الترددي العالي التي تجعل ذلك ممكنًا. قال كريس ميلر، المؤرخ في جامعة تافتس ومؤلف كتاب حرب الرقائق، في مقابلة مع مجلة Big Think: \"لا توجد منطقة واحدة اليوم يمكنها أن تصنع الرقائق المتطورة بمفردها\". إن الاعتماد على البلدان والمناطق الأخرى يمنح الحكومات نفوذاً على ما يمكن أن تنتجه البلدان الأخرى. يمكنهم تقييد بيع الرقائق الجاهزة وكذلك الأدوات اللازمة لتصنيعها. وفي أكتوبر 2022، فرضت واشنطن قيودا على الصادرات إلى الصين من المعالجات المتقدمة والمعدات المستخدمة في تصنيعها. وقالت إن بكين قد تستخدم هذه التكنولوجيا للتخطيط العسكري، أو تطوير أنظمة مستقلة وإجراء المراقبة"
    }
   }
  },
@@ -4995,11 +4958,11 @@
    "ts": 1797682488000,
    "cat": "فن",
    "country": "الصين",
-   "score": 49.89188838888889,
+   "score": 49.701907388888884,
    "verifiedBy": [
     "الشرق الأوسط"
    ],
-   "verifiedAt": 1797695760275,
+   "verifiedAt": 1797696073477,
    "matches": 1,
    "world": true,
    "realImg": "https://static.srpcdigital.com/styles/1200x600/public/2026-12/1917954.jpeg.webp?VersionId=jF8kdmf243q7ZVAdHmDuAWzjrHKrc2_R",
@@ -5016,7 +4979,7 @@
    "en": {
     "title": "Canceling the pre-screening of the movie “Dione - Part Three” in China",
     "summary": "The preliminary showing of the third part of the movie “Dione” in China was canceled after it was scheduled for next week, according to what was announced today (Saturday) through the film’s official account on the Weibo platform.",
-    "body": "The preliminary showing of the third part of the film “Dion” in China was canceled after it was scheduled for next week, according to what was announced today (Saturday) through the film’s official account on the Weibo platform, amid controversy over one of the costumes worn by the film’s hero, Timothée Chalamet, which was inspired by a costume for the Dalai Lama. Beijing considers the spiritual leader of Tibet, the 91-year-old Buddhist monk - who lives in exile - a separatist, and denounces any contact with him by foreign governments. According to the specified date, the final part of the science fiction series, directed by Canadian director Denis Villeneuve, is scheduled to be shown in cinemas on the Chinese mainland on December 31, but the cancellation of the official preview raised doubts about its release in theaters on its scheduled date. The Hollywood Reporter reported that Beijing regulators informed local cinemas that a “red line” had been crossed regarding the film “Dione: Part III.” The magazine reported, citing unnamed sources, that the regulatory authorities' move was prompted by comments made by the film's costume designer, Jacqueline West, about one of the costumes worn by Chalamet, who plays the character Paul Atreides. West told W magazine in an interview published on December 11 that the outfit was “inspired by a design I saw the Dalai Lama wearing, but it was hand-sewn in Italy.” She added that Chalamet “loved” this heavy brown garment that resembled monk clothing, and quoted him as saying that when he put it on, he “came down with his body to the ground like a hermit in a yoga position.” Statements issued by several cinemas in Beijing and Shenzhen announced the cancellation of pre-screenings scheduled for the end of this week, but without specifying the reason. Most cinemas explained that they had received “notices” in this regard, and canceled screenings “for certain reasons,” according to what Agence France-Presse reported. The film's official account announced on the Chinese Weibo platform, on Saturday afternoon, the cancellation of the official preview screening, which was scheduled for Monday and Tuesday. The statement attributed the cancellation to “changes made to the organization of events.” The same official account announced that director Denis Villeneuve would visit Beijing on Monday and Tuesday to attend the preliminary screenings of the film. The film's release in cinemas has not been canceled yet. Tickets for the preliminary screenings scheduled for the end of next week, as well as the December 31 screenings, the official start date of the film, are still available for sale on Chinese platforms. Legendary Entertainment, whose subsidiary The Hollywood Reporter reported handled distribution in China, was not immediately available for comment when contacted by Agence France-Presse. The first and second parts of the “Dione” series achieved great commercial success in China. International screenings for the third part of the film adapted from Frank Herbert's classic science fiction books opened in Los Angeles on Wednesday. Critics' opinions on the two films varied, but together they are expected to generate revenues of up to $500 million in North America alone, according to estimates by The Box Office Company. Users of the Weibo platform expressed their disappointment, but at the same time expressed their support for the tough stance that the Chinese authorities seem to have taken. One of them said: “Will the efforts of the blameless film makers, fans and crew be in vain in this way?” Another user considered that “producing a film that will be shown around the world is very difficult, as each country has its own red lines,” adding, “However, I support the decision of the Film Censorship Board.” The process of obtaining approval to show foreign films in Chinese cinemas is sometimes difficult. Marvel was not able to return to the profitable Chinese cinema market until 2023, after a four-year absence, despite the widespread popularity of the work of this studio, which is owned by Disney. The Chinese Film Administration, affiliated with the Communist Party's Propaganda Department, did not provide any explanation for this absence. However, during that period, “Disney” refused to delete content related to same-sex relationships from “Marvel” films, including “Eternals” in 2021, and “Doctor Strange in the Multiverse of Sadness” in 2022. Taking into account sensitive issues in China is not limited to cinema, and is not limited to the Dalai Lama, but also includes other political and historical topics. In October, state television stopped broadcasting Spanish football league matches following statements made by French player Kylian Mbappé about former Chinese leader Mao Zedong. Mbappe, with whom Chinese brands canceled several partnerships, apologized for his statements, which he described as “unthought-out,” while the Spanish League expressed its “deep regret” for them."
+    "body": "The preliminary showing of the third part of the film “Dion” in China was canceled after it was scheduled for next week, according to what was announced today (Saturday) through the film’s official account on the Weibo platform, amid controversy over one of the costumes worn by the film’s hero, Timothée Chalamet, which was inspired by a costume for the Dalai Lama. Beijing considers the spiritual leader of Tibet, the 91-year-old Buddhist monk - who lives in exile - a separatist, and denounces any contact with him by foreign governments. According to the specified date, the final part of the science fiction series, directed by Canadian director Denis Villeneuve, is scheduled to be shown in cinemas on the Chinese mainland on December 31, but the cancellation of the official preview raised doubts about its release in theaters on its scheduled date. The Hollywood Reporter reported that Beijing regulators informed local cinemas that a “red line” had been crossed regarding the film “Dione: Part III.” The magazine reported, citing unnamed sources, that the regulatory authorities' move was prompted by comments made by the film's costume designer, Jacqueline West, about one of the costumes worn by Chalamet, who plays the character Paul Atreides. West told W magazine in an interview published on December 11 that the outfit was “inspired by a design I saw the Dalai Lama wearing, but it was hand-sewn in Italy.” She added that Chalamet “loved” this heavy brown garment that resembled monk clothing, and quoted him as saying that when he put it on, he “came down with his body to the ground like a hermit in a yoga position.” Statements issued by several cinemas in Beijing and Shenzhen announced the cancellation of pre-screenings scheduled for this weekend, but without specifying the reason. Most cinemas explained that they had received “notices” in this regard, and canceled screenings “for certain reasons,” according to what Agence France-Presse reported. The film's official account announced on the Chinese Weibo platform, on Saturday afternoon, the cancellation of the official preview screening, which was scheduled for Monday and Tuesday. The statement attributed the cancellation to “changes made to the organization of events.” The same official account announced that director Denis Villeneuve would visit Beijing on Monday and Tuesday to attend the preliminary screenings of the film. The film's release in cinemas has not been canceled yet. Tickets for the preliminary screenings scheduled for the end of next week, as well as the December 31 screenings, the official start date of the film, are still available for sale on Chinese platforms. Legendary Entertainment, whose subsidiary The Hollywood Reporter reported handled distribution in China, was not immediately available for comment when contacted by Agence France-Presse. The first and second parts of the “Dione” series achieved great commercial success in China. International screenings for the third part of the film adapted from Frank Herbert's classic science fiction books opened in Los Angeles on Wednesday. Critics' opinions on the two films varied, but together they are expected to generate revenues of up to $500 million in North America alone, according to estimates by The Box Office Company. Users of the Weibo platform expressed their disappointment, but at the same time expressed their support for the tough stance that the Chinese authorities seem to have taken. One of them said: “Will the efforts of the blameless film makers, fans and crew be in vain in this way?” Another user considered that “producing a film that will be shown around the world is very difficult, as each country has its own red lines,” adding, “However, I support the decision of the Film Censorship Board.” The process of obtaining approval to show foreign films in Chinese cinemas is sometimes difficult. Marvel was not able to return to the profitable Chinese cinema market until 2023, after a four-year absence, despite the widespread popularity of the work of this studio, which is owned by Disney. The Chinese Film Administration, affiliated with the Communist Party's Propaganda Department, did not provide any explanation for this absence. However, during that period, “Disney” refused to delete content related to same-sex relationships from “Marvel” films, including “Eternals” in 2021, and “Doctor Strange in the Multiverse of Sadness” in 2022. Taking into account sensitive issues in China is not limited to cinema, and is not limited to the Dalai Lama, but also includes other political and historical topics. In October, state television stopped broadcasting Spanish football league matches following statements made by French player Kylian Mbappé about former Chinese leader Mao Zedong. Mbappe, with whom Chinese brands canceled several partnerships, apologized for his statements, which he described as “unthought-out,” while the Spanish League expressed its “deep regret” for them."
    }
   }
  },
@@ -5071,11 +5034,11 @@
    "ts": 1797676675000,
    "cat": "فن",
    "country": "الصين",
-   "score": 46.3394995,
+   "score": 46.1495185,
    "verifiedBy": [
     "فرانس 24 عربي"
    ],
-   "verifiedAt": 1797695760275,
+   "verifiedAt": 1797696073477,
    "matches": 1,
    "world": true,
    "realImg": "",
@@ -5109,11 +5072,11 @@
    "ts": 1797685123000,
    "cat": "رياضة",
    "country": "",
-   "score": 41.50216616666667,
+   "score": 41.312185166666666,
    "verifiedBy": [
     "Al Jazeera English"
    ],
-   "verifiedAt": 1797695760275,
+   "verifiedAt": 1797696073477,
    "matches": 1,
    "world": false,
    "realImg": "https://www.aljazeera.com/wp-content/uploads/2026/12/AFP__20250408__39KE9KA__v1__HighRes__CricketIndIplT20PunjabChennai-1797683501_589773-1797683786.jpg?resize=1200%2C630&amp;quality=80",
@@ -5337,11 +5300,11 @@
    "ts": 1797595200000,
    "cat": "تكنولوجيا",
    "country": "",
-   "score": -1.4507782777777862,
+   "score": -1.6407592777777893,
    "verifiedBy": [
     "UN News"
    ],
-   "verifiedAt": 1797695760276,
+   "verifiedAt": 1797696073478,
    "matches": 1,
    "world": false,
    "realImg": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/12/18-12-2026-UN-DESA-Internet-Governance-04.jpg/image770x420cropped.jpg",
@@ -5358,7 +5321,7 @@
    "ar": {
     "title": "اختتام منتدى حوكمة الإنترنت بالدعوة إلى الذكاء الاصطناعي الشامل والخاضع للمساءلة",
     "summary": "مع تحول الذكاء الاصطناعي للمشهد الرقمي في حين يظل مليارات الأشخاص غير متصلين بالإنترنت، اختتم منتدى إدارة الإنترنت في نيروبي يوم الجمعة بدعوات إلى اتباع نهج أكثر شمولاً ومسؤولية ومتمحورة حول الإنسان لإدارة التكنولوجيات الناشئة.",
-    "body": "مع تحول الذكاء الاصطناعي للمشهد الرقمي في حين يظل مليارات الأشخاص غير متصلين بالإنترنت، اختتم منتدى إدارة الإنترنت في نيروبي يوم الجمعة بدعوات إلى اتباع نهج أكثر شمولاً ومسؤولية ومتمحورة حول الإنسان لإدارة التكنولوجيات الناشئة. وجمع المنتدى السنوي الحادي والعشرون أكثر من 8000 مشارك، شخصيًا وعبر الإنترنت، من أكثر من 160 دولة لمدة خمسة أيام من المناقشات حول مستقبل الإنترنت والذكاء الاصطناعي. وفي اجتماعهم لأول مرة كمنتدى دائم للأمم المتحدة، شدد المشاركون من الحكومات والمجتمع المدني والقطاع الخاص والمجتمع التقني والمنظمات الدولية على ضرورة العمل الجماعي لضمان أن يستفيد الجميع من التقدم التكنولوجي. وقال السيد لي جونهوا، وكيل الأمين العام للأمم المتحدة للشؤون الاقتصادية والاجتماعية، \"لن يتم العثور على المقياس الحقيقي لنجاح نيروبي في هذه القاعة - بل سيظهر في ما سيحدث بعد ذلك\"، وحث المندوبين على نقل رؤى المنتدى مباشرة إلى عملية صنع القرار على المستوى الحكومي الدولي وتنفيذ الميثاق الرقمي العالمي. خلال حفل الافتتاح يوم الثلاثاء، حذر الأمين العام للأمم المتحدة أنطونيو جوتيريس من أن \"التكنولوجيات الحدودية تتقدم بسرعة هائلة، وتعيد تشكيل أسس الإنترنت\".\nومع وجود أكثر من ملياري شخص لا يزالون غير متصلين بالإنترنت، شدد على الفجوة الرقمية العميقة وشدد على الحاجة إلى تمثيل الشباب والبلدان النامية في تشكيل حواجز الذكاء الاصطناعي. وشدد السيد لي على أن الولاية الدائمة للمنتدى تأتي مصحوبة بمسؤولية تحقيق تقدم ملموس عبر الاتصال، والقدرة البشرية، والتمويل، والبنية التحتية العامة الرقمية. سلط ويليام كابوجو جيتو، أمين مجلس الوزراء الكيني للمعلومات والاتصالات والاقتصاد الرقمي، الضوء على أهمية عقد المنتدى في أفريقيا - مرحبًا بعودة المجتمع الرقمي العالمي إلى نيروبي بعد مرور 15 عامًا على استضافة كينيا لمنتدى حوكمة الإنترنت السادس. وأشار إلى أن \"إفريقيا وفرت المكان المناسب للحظتين حاسمتين في إدارة مجتمع المعلومات\". \"كينيا فخورة باستقبال الشعلة كأول مضيف لمنتدى حوكمة الإنترنت الدائم.\"\nلعب الشباب دورًا حاسمًا خلال منتدى حوكمة الإنترنت لعام 2026 في تضخيم أصواتهم ومطالبتهم بالتأثير الملموس على سلامة الذكاء الاصطناعي والحقوق الرقمية ومستقبل العمل. خلال المنتدى، انضم كبار صناع السياسات إلى ممثلي الشباب في القمة العالمية للشباب في جلسة تفاعلية بين الأجيال للاستماع إلى أولويات الشباب من مختلف المناطق وترجمتها إلى مقترحات ملموسة لإدراج الشباب بشكل أفضل في إدارة الذكاء الاصطناعي. وقالت فرناندا روخا سانشيز أومانيا، ممثلة الشباب من تشيلي: \"تشعر التكنولوجيا بالفعل أن هناك خطوات عديدة أمامنا. وبينما نناقش الذكاء الاصطناعي، لا يزال أحد الأشخاص في مجتمعاتنا غير قادر على الوصول، أو لديه إمكانية الوصول ولكن بدون اتصال ذي معنى\". \"إن إغلاق هذه المسافة يتطلب منا جميعًا. إن إدارة التكنولوجيا تبدأ بالروابط بين الناس. وقد تردد صدى هذه الدعوة أيضًا في مائدة مستديرة لوسائل الإعلام للشباب شارك فيها المحامي العالمي للأمم المتحدة للحوكمة الرقمية التي تركز على الإنسان جوزيف جوردون ليفيت، الذي تحدث مع الصحفيين الشباب حول ضرورة إبقاء الفاعلية البشرية في قلب المشهد التكنولوجي سريع التطور، وخاصة في الخطاب العام وإنشاء المحتوى ومشاركته. وبينما يعيد الذكاء الاصطناعي تشكيل كيفية إنشاء المحتوى واستهلاكه، كانت التحديات المتعلقة بحماية سلامة المعلومات في مثل هذه البيئة سريعة التطور هي القاسم المشترك طوال الأسبوع. وحذرت اللجنة العلمية الدولية المستقلة المعنية بالذكاء الاصطناعي التابعة للأمم المتحدة من الكيفية التي يساهم بها الذكاء الاصطناعي في التآكل التدريجي لسلامة المعلومات، مما يؤثر على ثقة الجمهور والتماسك الاجتماعي والاستدامة المالية للصحافة نفسها. وفي منتدى حوكمة الإنترنت، سلطت حلقات النقاش المخصصة الضوء على التهديدات والفرص التي يفرضها الذكاء الاصطناعي والحاجة إلى التركيز على الطرق العملية لحماية وتعزيز سلامة المعلومات. وإلى جانب مناقشات السياسات، ركز منتدى حوكمة الإنترنت 2026 تركيزًا قويًا على تعزيز التقارير المستقلة"
+    "body": "مع تحول الذكاء الاصطناعي للمشهد الرقمي في حين يظل مليارات الأشخاص غير متصلين بالإنترنت، اختتم منتدى إدارة الإنترنت في نيروبي يوم الجمعة بدعوات إلى اتباع نهج أكثر شمولاً ومسؤولية ومتمحورة حول الإنسان لإدارة التكنولوجيات الناشئة. وجمع المنتدى السنوي الحادي والعشرون أكثر من 8000 مشارك، شخصيًا وعبر الإنترنت، من أكثر من 160 دولة لمدة خمسة أيام من المناقشات حول مستقبل الإنترنت والذكاء الاصطناعي. وفي اجتماعهم لأول مرة كمنتدى دائم للأمم المتحدة، شدد المشاركون من الحكومات والمجتمع المدني والقطاع الخاص والمجتمع التقني والمنظمات الدولية على ضرورة العمل الجماعي لضمان أن يستفيد الجميع من التقدم التكنولوجي. وقال السيد لي جونهوا، وكيل الأمين العام للأمم المتحدة للشؤون الاقتصادية والاجتماعية، \"لن يتم العثور على المقياس الحقيقي لنجاح نيروبي في هذه القاعة - بل سيظهر في ما سيحدث بعد ذلك\"، وحث المندوبين على نقل رؤى المنتدى مباشرة إلى عملية صنع القرار على المستوى الحكومي الدولي وتنفيذ الميثاق الرقمي العالمي. خلال حفل الافتتاح يوم الثلاثاء، حذر الأمين العام للأمم المتحدة أنطونيو جوتيريس من أن \"التكنولوجيات الحدودية تتقدم بسرعة هائلة، وتعيد تشكيل أسس الإنترنت\".\nومع وجود أكثر من ملياري شخص لا يزالون غير متصلين بالإنترنت، شدد على الفجوة الرقمية العميقة وشدد على الحاجة إلى تمثيل الشباب والبلدان النامية في تشكيل حواجز الذكاء الاصطناعي. وشدد السيد لي على أن الولاية الدائمة للمنتدى تأتي مصحوبة بمسؤولية تحقيق تقدم ملموس عبر الاتصال، والقدرة البشرية، والتمويل، والبنية التحتية العامة الرقمية. سلط ويليام كابوجو جيتو، أمين مجلس الوزراء الكيني للمعلومات والاتصالات والاقتصاد الرقمي، الضوء على أهمية عقد المنتدى في أفريقيا - مرحبًا بعودة المجتمع الرقمي العالمي إلى نيروبي بعد مرور 15 عامًا على استضافة كينيا لمنتدى حوكمة الإنترنت السادس. وأشار إلى أن \"إفريقيا وفرت المكان المناسب للحظتين حاسمتين في إدارة مجتمع المعلومات\". \"كينيا فخورة باستقبال الشعلة كأول مضيف لمنتدى حوكمة الإنترنت الدائم.\"\nلعب الشباب دورًا حاسمًا خلال منتدى حوكمة الإنترنت لعام 2026 في تضخيم أصواتهم ومطالبتهم بالتأثير الملموس على سلامة الذكاء الاصطناعي والحقوق الرقمية ومستقبل العمل. خلال المنتدى، انضم كبار صناع السياسات إلى ممثلي الشباب في القمة العالمية للشباب في جلسة تفاعلية بين الأجيال للاستماع إلى أولويات الشباب من مختلف المناطق وترجمتها إلى مقترحات ملموسة لإدراج الشباب بشكل أفضل في إدارة الذكاء الاصطناعي. وقالت فرناندا روخا سانشيز أومانيا، ممثلة الشباب من تشيلي: \"تشعر التكنولوجيا بالفعل أن هناك خطوات عديدة أمامنا. وبينما نناقش الذكاء الاصطناعي، لا يزال أحد الأشخاص في مجتمعاتنا غير قادر على الوصول، أو لديه إمكانية الوصول ولكن بدون اتصال ذي معنى\". \"إن إغلاق هذه المسافة يتطلب منا جميعًا. إن إدارة التكنولوجيا تبدأ بالروابط بين الناس. وقد تردد صدى هذه الدعوة أيضًا في مائدة مستديرة لوسائل الإعلام للشباب شارك فيها المحامي العالمي للأمم المتحدة للحوكمة الرقمية التي تركز على الإنسان جوزيف جوردون ليفيت، الذي تحدث مع الصحفيين الشباب حول ضرورة إبقاء الفاعلية البشرية في قلب المشهد التكنولوجي سريع التطور، وخاصة في الخطاب العام وإنشاء المحتوى ومشاركته. وبينما يعيد الذكاء الاصطناعي تشكيل كيفية إنشاء المحتوى واستهلاكه، كانت التحديات المتعلقة بحماية سلامة المعلومات في مثل هذه البيئة سريعة التطور هي القاسم المشترك طوال الأسبوع. وحذرت اللجنة العلمية الدولية المستقلة المعنية بالذكاء الاصطناعي التابعة للأمم المتحدة من الكيفية التي يساهم بها الذكاء الاصطناعي في التآكل التدريجي لسلامة المعلومات، مما يؤثر على ثقة الجمهور والتماسك الاجتماعي والاستدامة المالية للصحافة نفسها. وفي منتدى حوكمة الإنترنت، سلطت حلقات النقاش المخصصة الضوء على التهديدات والفرص التي يفرضها الذكاء الاصطناعي والحاجة إلى التركيز على الطرق العملية لحماية وتعزيز سلامة المعلومات. إلى جانب مناقشات السياسات، ركز منتدى حوكمة الإنترنت 2026 تركيزًا قويًا على تعزيز التقارير المستقلة"
    }
   }
  },
@@ -5413,11 +5376,11 @@
    "ts": 1797687433000,
    "cat": "سياسة",
    "country": "",
-   "score": 61.91383283333333,
+   "score": 61.723851833333335,
    "verifiedBy": [
     "CNN عربي"
    ],
-   "verifiedAt": 1797695760274,
+   "verifiedAt": 1797696073476,
    "matches": 1,
    "world": false,
    "realImg": "https://cnn-arabic-images.cnn.io/cloudinary/image/upload/w_1920,h_1008,c_fill,q_auto,g_center/t_cnnarabic_watermark_logo_v5/cnnarabic/2026/12/19/images/353154.jpg",
@@ -5451,12 +5414,12 @@
    "ts": 1797688151000,
    "cat": "سياسة",
    "country": "",
-   "score": 61.35261061111111,
+   "score": 61.162629611111115,
    "verifiedBy": [
     "فرانس 24 عربي",
     "الشرق الأوسط"
    ],
-   "verifiedAt": 1797695760274,
+   "verifiedAt": 1797696073476,
    "matches": 3,
    "world": false,
    "realImg": "",
@@ -5493,14 +5456,14 @@
    "ts": 1797687959000,
    "cat": "سياسة",
    "country": "",
-   "score": 61.235277277777776,
+   "score": 61.04529627777778,
    "verifiedBy": [
     "القدس العربي دولي",
     "الشرق الأوسط",
     "CNN عربي",
     "القدس العربي"
    ],
-   "verifiedAt": 1797695760274,
+   "verifiedAt": 1797696073476,
    "matches": 5,
    "world": false,
    "realImg": "https://cdn.alquds.com/uploads/4e4f2b1d712ee06101405dc634acb8df.jpg",
@@ -5572,13 +5535,13 @@
    "ts": 1797688337000,
    "cat": "صحة",
    "country": "",
-   "score": 57.46627727777778,
+   "score": 57.276296277777774,
    "verifiedBy": [
     "France 24 English",
     "Euronews",
     "BBC World"
    ],
-   "verifiedAt": 1797695760274,
+   "verifiedAt": 1797696073477,
    "matches": 4,
    "world": false,
    "realImg": "",
@@ -5887,11 +5850,11 @@
    "ts": 1797688495000,
    "cat": "سياسة",
    "country": "فرنسا",
-   "score": 61.56283283333333,
+   "score": 61.372851833333335,
    "verifiedBy": [
     "فرانس 24 عربي"
    ],
-   "verifiedAt": 1797695760274,
+   "verifiedAt": 1797696073476,
    "matches": 3,
    "world": true,
    "realImg": "",
@@ -5966,11 +5929,11 @@
    "ts": 1797689010000,
    "cat": "صحة",
    "country": "",
-   "score": 57.877555055555554,
+   "score": 57.68757405555556,
    "verifiedBy": [
     "France 24 English"
    ],
-   "verifiedAt": 1797695760274,
+   "verifiedAt": 1797696073477,
    "matches": 1,
    "world": false,
    "realImg": "",
@@ -6081,11 +6044,11 @@
    "ts": 1797689615000,
    "cat": "سياسة",
    "country": "فرنسا",
-   "score": 65.24727727777778,
+   "score": 65.05729627777778,
    "verifiedBy": [
     "NYT World"
    ],
-   "verifiedAt": 1797695760274,
+   "verifiedAt": 1797696073476,
    "matches": 1,
    "world": true,
    "realImg": "",
@@ -6196,12 +6159,12 @@
    "ts": 1797689580000,
    "cat": "سياسة",
    "country": "روسيا",
-   "score": 62.22588838888889,
+   "score": 62.03590738888889,
    "verifiedBy": [
     "القدس العربي دولي",
     "سكاي نيوز عربية"
    ],
-   "verifiedAt": 1797695760274,
+   "verifiedAt": 1797696073476,
    "matches": 2,
    "world": true,
    "realImg": "https://cdn.alquds.com/uploads/e176f572422f4c7ad50805d96da33609.jpg",
@@ -6469,11 +6432,11 @@
    "ts": 1797678074000,
    "cat": "تكنولوجيا",
    "country": "",
-   "score": 50.194443944444444,
+   "score": 50.00446294444444,
    "verifiedBy": [
     "الجزيرة نت"
    ],
-   "verifiedAt": 1797695760275,
+   "verifiedAt": 1797696073477,
    "matches": 1,
    "world": false,
    "realImg": "https://www.aljazeera.net/wp-content/uploads/2026/12/slym-albabanyt-1-1797668497.jpg?resize=1800%2C1200&amp;quality=80",
@@ -6507,11 +6470,11 @@
    "ts": 1797690032000,
    "cat": "اقتصاد",
    "country": "أمريكا",
-   "score": 64.5021106111111,
+   "score": 64.31212961111112,
    "verifiedBy": [
     "France 24 English"
    ],
-   "verifiedAt": 1797695760274,
+   "verifiedAt": 1797696073476,
    "matches": 1,
    "world": true,
    "realImg": "",
@@ -6584,11 +6547,11 @@
    "ts": 1797691273000,
    "cat": "عالمي",
    "country": "",
-   "score": 77.26049950000001,
+   "score": 77.07051849999999,
    "verifiedBy": [
     "سكاي نيوز عربية"
    ],
-   "verifiedAt": 1797695760274,
+   "verifiedAt": 1797696073476,
    "matches": 1,
    "world": false,
    "realImg": "https://www.skynewsarabia.com/images/v1/2026/12/19/1912358/1200/630/1-1912358.jpg",
@@ -6611,7 +6574,7 @@
  },
  {
   "id": "e99a7191cd",
-  "title": "ارتفاع عدد القتلى في منجم للفحم في الهند إلى",
+  "title": "ارتفاع عدد ضحايا منجم الفحم في الهند إلى",
   "label": "سياسة، الهند",
   "cat": "سياسة",
   "ts": 1797691820000,
@@ -6622,13 +6585,13 @@
    "ts": 1797691820000,
    "cat": "سياسة",
    "country": "الهند",
-   "score": 83.59477727777778,
+   "score": 83.40479627777778,
    "verifiedBy": [
     "Egyptian Gazette",
     "Gulf News",
     "Euronews"
    ],
-   "verifiedAt": 1797695760274,
+   "verifiedAt": 1797696073476,
    "matches": 3,
    "world": true,
    "realImg": "https://egyptian-gazette.com/wp-content/uploads/2026/12/rfff.webp",
@@ -6645,7 +6608,7 @@
     "body": "Rescuers have ‌located eight more bodies underwater ​at a ​coal mine in eastern ⁠India, taking ​the death toll ​to 50, the chairman of Eastern Coalfields, ​a subsidiary ​of state-run Coal India, ‌told ⁠Reuters on Saturday.\nSearch operations are continuing to ​recover ​the ⁠bodies, while rescuers are ​also looking ​for ⁠eight more missing people, Satish ⁠Chandra ​Jha said.\nThe Egyptian Gazette is the oldest English-language daily newspaper in the Middle East. It was first published on January 26, 1880 and it is part of El Tahrir Printing and Publishing House.\nCopyrights for © Egyptian Gazette - Administered by Digital Transformation Management."
    },
    "ar": {
-    "title": "ارتفاع عدد القتلى في منجم للفحم في الهند إلى",
+    "title": "ارتفاع عدد ضحايا منجم الفحم في الهند إلى",
     "summary": "عثر رجال الإنقاذ على ثماني جثث أخرى تحت الماء في منجم للفحم بشرق الهند، مما رفع عدد القتلى إلى 100، حسبما قال رئيس شركة Eastern Coalfields، وهي شركة تابعة لشركة Coal India التي تديرها الدولة، لرويترز يوم السبت. وتستمر عمليات البحث لانتشال الجثث، بينما يبحث رجال الإنقاذ أيضًا عن ⁠ثمانية أشخاص آخرين في عداد المفقودين، ساتيش شاندرا.",
     "body": "عثر رجال الإنقاذ على ثماني جثث أخرى تحت الماء في منجم للفحم بشرق الهند، مما رفع عدد القتلى إلى 50، حسبما قال رئيس شركة Eastern Coalfields، وهي شركة تابعة لشركة Coal India التي تديرها الدولة، لرويترز يوم السبت. وقال ساتيش شاندرا جها إن عمليات البحث مستمرة لانتشال الجثث، بينما يبحث رجال الإنقاذ أيضًا عن ثمانية أشخاص آخرين في عداد المفقودين. تعد صحيفة إيجيبشيان جازيت أقدم صحيفة يومية تصدر باللغة الإنجليزية في الشرق الأوسط. تم نشره لأول مرة في 26 يناير 1880 وهو جزء من دار التحرير للطباعة والنشر. حقوق الطبع والنشر © للجريدة المصرية - تحت إدارة إدارة التحول الرقمي."
    }
@@ -6740,12 +6703,12 @@
    "ts": 1797687060000,
    "cat": "سياسة",
    "country": "فرنسا",
-   "score": 82.68588838888888,
+   "score": 82.4959073888889,
    "verifiedBy": [
     "Egypt Independent",
     "France 24 English"
    ],
-   "verifiedAt": 1797695760274,
+   "verifiedAt": 1797696073476,
    "matches": 2,
    "world": true,
    "realImg": "https://amayei.nyc3.digitaloceanspaces.com/2026/12/2026-12-18t125353z-1939288043-rc2capavs5qh-rtrmadp-3-france-protest_jpg.jpg",
@@ -6857,11 +6820,11 @@
    "ts": 1797690774000,
    "cat": "سياسة",
    "country": "فرنسا",
-   "score": 62.95555505555556,
+   "score": 62.765574055555554,
    "verifiedBy": [
     "فرانس 24 عربي"
    ],
-   "verifiedAt": 1797695760274,
+   "verifiedAt": 1797696073476,
    "matches": 1,
    "world": true,
    "realImg": "",
@@ -6898,11 +6861,11 @@
    "ts": 1797678596000,
    "cat": "تكنولوجيا",
    "country": "",
-   "score": 50.51344394444445,
+   "score": 50.323462944444444,
    "verifiedBy": [
     "الجزيرة نت"
    ],
-   "verifiedAt": 1797695760275,
+   "verifiedAt": 1797696073477,
    "matches": 1,
    "world": false,
    "realImg": "https://www.aljazeera.net/wp-content/uploads/2026/12/syshsysh-1797674546.jpeg?resize=1920%2C1281&amp;quality=80",
@@ -6974,11 +6937,11 @@
    "ts": 1797692705000,
    "cat": "عالمي",
    "country": "روسيا",
-   "score": 62.13561061111111,
+   "score": 61.94562961111111,
    "verifiedBy": [
     "BBC World"
    ],
-   "verifiedAt": 1797695760274,
+   "verifiedAt": 1797696073476,
    "matches": 1,
    "world": true,
    "realImg": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/8a30/live/55e22230-fbbd-11f1-b462-6bbda1ac84cb.jpg",
@@ -6995,7 +6958,7 @@
    "ar": {
     "title": "تتهم رومانيا روسيا بمهاجمة ثلاث سفن شحن في مياه دولة الناتو",
     "summary": "قال رئيس حلف شمال الأطلسي إن روسيا هي المسؤولة عن هجمات الطائرات بدون طيار التي وقعت يوم الجمعة على ثلاث سفن شحن قبالة سواحل رومانيا، مع تزايد القلق في جميع أنحاء أوروبا بشأن الهجمات الهجين الروسية ضد الدول التي تدعم أوكرانيا. وقال الرئيس ن",
-    "body": "قال رئيس حلف شمال الأطلسي إن روسيا هي المسؤولة عن هجمات الطائرات بدون طيار التي وقعت يوم الجمعة على ثلاث سفن شحن قبالة سواحل رومانيا، مع تزايد القلق في جميع أنحاء أوروبا بشأن الهجمات الهجين الروسية ضد الدول التي تدعم أوكرانيا. وقال الرئيس نيكور دان في بيان إنه بناءً على مسارات رحلاتها، \"ليس هناك شك\" في أن الطائرات بدون طيار المسؤولة انطلقت من شبه جزيرة القرم، شبه الجزيرة الأوكرانية التي احتلتها روسيا في عام 2014. ونفت روسيا - التي شنت غزوًا واسع النطاق لجارتها في فبراير 2022 - استهداف السفن التجارية في المنطقة. وقال مسؤولون رومانيون إن الهجوم الذي وقع يوم الجمعة على سفن الشحن في غرب البحر الأسود، بالقرب من الحدود مع أوكرانيا، جاء على ثلاث موجات - واحدة في الصباح واثنتان أخريان بعد الظهر. وبحسب التقارير، فإن القبطان التركي لإحدى السفن لا يزال مفقوداً في البحر. أفاد المهندس الأول أنه رآه يقفز من فوق السفينة هرباً من الحريق. وقد تعرضت 18 سفينة شحن للقصف في الأسابيع العشرة الماضية على طول طريق الشحن قبالة سواحل رومانيا وبلغاريا، وكلاهما عضوان في حلف شمال الأطلسي. ويعد هذا الطريق شريان حياة مهم لصادرات الحبوب الأوكرانية وغيرها من الصادرات. وقال دان: \"كل هذه الأحداث تأتي في سياق الحرب العدوانية الروسية على أوكرانيا\". وأضاف: \"لا يسعنا إلا أن نلاحظ وندين حقيقة أن وتيرة هذه الأحداث تتزايد بشكل ملحوظ منذ صيف هذا العام\". وقالت المخابرات الرومانية أيضًا إنها أحبطت هذا الأسبوع وحده العديد من مؤامرات الكرملين ضد مصانع الأسلحة والقواعد الجوية العسكرية. وقال دان إن رومانيا على \"اتصال دائم\" مع حلف شمال الأطلسي على المستويين السياسي والعسكري في إطار مواجهتها لهذه الهجمات في مياهها. واتهمت أوكرانيا موسكو مرارا بمهاجمة سفن الشحن في المنطقة، بينما قالت روسيا إنها تستهدف السفن التي تنقل الأسلحة والبضائع ذات الاستخدام المزدوج إلى الموانئ الأوكرانية. وأدان رئيس الاتحاد الأوروبي أنطونيو كوستا بشدة ما أسماه \"هجمات الطائرات الروسية بدون طيار التي تستهدف السفن التجارية في المياه الإقليمية لرومانيا\". وقال كوستا في تعليق له على موقع إكس إن \"هذه التصرفات المتهورة تشكل تهديدا خطيرا للأمن البحري والحرية\". وأكد أن زعماء الاتحاد الأوروبي \"أوضحوا أن روسيا يجب أن توافق على توفير ممر آمن للسفن المدنية في البحر الأسود\". ودعا وزراء خارجية ثماني دول، بما في ذلك المملكة المتحدة وفرنسا وألمانيا، يوم الجمعة، إلى وقف فوري لإطلاق النار ضد حركة المرور البحرية في البحر الأسود التي تحمل صادرات الحبوب، واتفقوا على التنسيق الوثيق لضمان \"وصول المنتجات الزراعية الحيوية إلى الأسواق العالمية\". ورفض الكرملين في السابق دعوات الدول الأوروبية والولايات المتحدة لوقف إطلاق النار البحري في المنطقة، وألقى باللوم أيضًا على أوكرانيا في مهاجمة السفن التجارية الروسية هناك."
+    "body": "قال رئيس حلف شمال الأطلسي إن روسيا هي المسؤولة عن هجمات الطائرات بدون طيار التي وقعت يوم الجمعة على ثلاث سفن شحن قبالة سواحل رومانيا، مع تزايد القلق في جميع أنحاء أوروبا بشأن الهجمات الهجين الروسية ضد الدول التي تدعم أوكرانيا. وقال الرئيس نيكور دان في بيان إنه بناءً على مسارات رحلاتها، \"ليس هناك شك\" في أن الطائرات بدون طيار المسؤولة انطلقت من شبه جزيرة القرم، شبه الجزيرة الأوكرانية التي احتلتها روسيا في عام 2014. ونفت روسيا - التي شنت غزوًا واسع النطاق لجارتها في فبراير 2022 - استهداف السفن التجارية في المنطقة. وقال مسؤولون رومانيون إن الهجوم الذي وقع يوم الجمعة على سفن الشحن في غرب البحر الأسود، بالقرب من الحدود مع أوكرانيا، جاء على ثلاث موجات - واحدة في الصباح واثنتان أخريان بعد الظهر. وبحسب التقارير، فإن القبطان التركي لإحدى السفن لا يزال مفقوداً في البحر. أفاد المهندس الأول أنه رآه يقفز من على متن السفينة هرباً من الحريق. وقد تعرضت 18 سفينة شحن للقصف في الأسابيع العشرة الماضية على طول طريق الشحن قبالة سواحل رومانيا وبلغاريا، وكلاهما عضوان في حلف شمال الأطلسي. ويعد هذا الطريق شريان حياة مهم لصادرات الحبوب الأوكرانية وغيرها من الصادرات. وقال دان: \"كل هذه الأحداث تأتي في سياق الحرب العدوانية الروسية على أوكرانيا\". وأضاف: \"لا يسعنا إلا أن نلاحظ وندين حقيقة أن وتيرة هذه الأحداث تتزايد بشكل ملحوظ منذ صيف هذا العام\". وقالت المخابرات الرومانية أيضًا إنها أحبطت هذا الأسبوع وحده العديد من مؤامرات الكرملين ضد مصانع الأسلحة والقواعد الجوية العسكرية. وقال دان إن رومانيا على \"اتصال دائم\" مع حلف شمال الأطلسي على المستويين السياسي والعسكري في إطار مواجهتها لهذه الهجمات في مياهها. واتهمت أوكرانيا موسكو مرارا بمهاجمة سفن الشحن في المنطقة، بينما قالت روسيا إنها تستهدف السفن التي تنقل الأسلحة والبضائع ذات الاستخدام المزدوج إلى الموانئ الأوكرانية. وأدان رئيس الاتحاد الأوروبي أنطونيو كوستا بشدة ما أسماه \"هجمات الطائرات الروسية بدون طيار التي تستهدف السفن التجارية في المياه الإقليمية لرومانيا\". وقال كوستا في تعليق له على موقع إكس إن \"هذه التصرفات المتهورة تشكل تهديدا خطيرا للأمن البحري والحرية\". وأكد أن زعماء الاتحاد الأوروبي \"أوضحوا أن روسيا يجب أن توافق على توفير ممر آمن للسفن المدنية في البحر الأسود\". ودعا وزراء خارجية ثماني دول، بما في ذلك المملكة المتحدة وفرنسا وألمانيا، يوم الجمعة، إلى وقف فوري لإطلاق النار ضد حركة المرور البحرية في البحر الأسود التي تحمل صادرات الحبوب، واتفقوا على التنسيق الوثيق لضمان \"وصول المنتجات الزراعية الحيوية إلى الأسواق العالمية\". ورفض الكرملين في السابق دعوات الدول الأوروبية والولايات المتحدة لوقف إطلاق النار البحري في المنطقة، وألقى باللوم أيضًا على أوكرانيا في مهاجمة السفن التجارية الروسية هناك."
    }
   }
  },
@@ -7012,12 +6975,12 @@
    "ts": 1797692490000,
    "cat": "عربي",
    "country": "إسرائيل",
-   "score": 61.00422172222222,
+   "score": 60.81424072222222,
    "verifiedBy": [
     "BBC عربي",
     "سكاي نيوز عربية"
    ],
-   "verifiedAt": 1797695760274,
+   "verifiedAt": 1797696073476,
    "matches": 2,
    "world": true,
    "realImg": "https://ichef.bbci.co.uk/news/1200/branded_arabic/9d5e/live/15705780-fb77-11f1-8802-ffc1af17f91c.jpg",
@@ -7127,11 +7090,11 @@
    "ts": 1797693118000,
    "cat": "اقتصاد",
    "country": "إسرائيل",
-   "score": 68.3879995,
+   "score": 68.19801849999999,
    "verifiedBy": [
     "Al Jazeera English"
    ],
-   "verifiedAt": 1797695760274,
+   "verifiedAt": 1797696073476,
    "matches": 2,
    "world": true,
    "realImg": "https://www.aljazeera.com/wp-content/uploads/2026/12/wide-1797693059.jpg?resize=1920%2C1080&amp;quality=80",
@@ -7203,12 +7166,12 @@
    "ts": 1797693637000,
    "cat": "عربي",
    "country": "إيطاليا",
-   "score": 60.705166166666665,
+   "score": 60.51518516666667,
    "verifiedBy": [
     "سكاي نيوز عربية",
     "الشرق الأوسط"
    ],
-   "verifiedAt": 1797695760274,
+   "verifiedAt": 1797696073476,
    "matches": 3,
    "world": true,
    "realImg": "https://www.skynewsarabia.com/images/v2/2026/12/19/1912364/1200/630/1-1912364.jpg",
@@ -7283,11 +7246,11 @@
    "ts": 1797694219000,
    "cat": "فن",
    "country": "",
-   "score": 57.060832833333336,
+   "score": 56.87085183333333,
    "verifiedBy": [
     "الشرق الأوسط"
    ],
-   "verifiedAt": 1797695760275,
+   "verifiedAt": 1797696073477,
    "matches": 1,
    "world": false,
    "realImg": "https://static.srpcdigital.com/styles/1200x600/public/2026-12/1918203.jpeg.webp?VersionId=FkIImFPNxAgDsKt5P.xClYQi0EleUqIP",
@@ -7403,11 +7366,11 @@
    "ts": 1797694259000,
    "cat": "فن",
    "country": "",
-   "score": 57.08527727777778,
+   "score": 56.895296277777774,
    "verifiedBy": [
     "الشرق الأوسط"
    ],
-   "verifiedAt": 1797695760275,
+   "verifiedAt": 1797696073477,
    "matches": 1,
    "world": false,
    "realImg": "https://static.srpcdigital.com/styles/1200x600/public/2026-12/1918076.jpeg.webp?VersionId=sBF5a90snq1x2Vz.7yXi8rzFHWRCgjex",
@@ -7484,11 +7447,11 @@
    "ts": 1797683046000,
    "cat": "عربي",
    "country": "",
-   "score": 71.23288838888888,
+   "score": 71.04290738888889,
    "verifiedBy": [
     "الجزيرة نت"
    ],
-   "verifiedAt": 1797695760274,
+   "verifiedAt": 1797696073476,
    "matches": 1,
    "world": false,
    "realImg": "https://www.aljazeera.net/wp-content/uploads/2026/12/d8d8-1797236410.jpg?resize=1920%2C1080&amp;quality=80",
@@ -7522,11 +7485,11 @@
    "ts": 1797694626000,
    "cat": "عالمي",
    "country": "بريطانيا",
-   "score": 62.309555055555556,
+   "score": 62.11957405555555,
    "verifiedBy": [
     "NYT World"
    ],
-   "verifiedAt": 1797695760274,
+   "verifiedAt": 1797696073476,
    "matches": 1,
    "world": true,
    "realImg": "",
@@ -7599,11 +7562,11 @@
    "ts": 1797694849000,
    "cat": "فن",
    "country": "",
-   "score": 57.445832833333334,
+   "score": 57.25585183333333,
    "verifiedBy": [
     "الشرق الأوسط"
    ],
-   "verifiedAt": 1797695760274,
+   "verifiedAt": 1797696073477,
    "matches": 1,
    "world": false,
    "realImg": "https://static.srpcdigital.com/styles/1200x600/public/2026-12/1918279.jpeg.webp?VersionId=M2b8.bbb2VatIvU1kRuDbs8A2e5jbX3V",
@@ -7637,13 +7600,13 @@
    "ts": 1797693570000,
    "cat": "سياسة",
    "country": "إسرائيل",
-   "score": 86.85011072222221,
+   "score": 86.47424072222222,
    "verifiedBy": [
     "Egypt Independent",
     "Al Jazeera English"
    ],
-   "verifiedAt": 1797695456600,
-   "matches": 2,
+   "verifiedAt": 1797696073476,
+   "matches": 3,
    "world": true,
    "realImg": "https://amayei.nyc3.digitaloceanspaces.com/2026/12/2026-12-19t121718z-1040867532-rc20bpahkhmu-rtrmadp-3-syria-security-israel-un-nepal_jpg.jpg",
    "realVideo": "",
@@ -7676,12 +7639,12 @@
    "ts": 1797695097000,
    "cat": "عالمي",
    "country": "اليمن",
-   "score": 62.59738838888889,
+   "score": 62.40740738888889,
    "verifiedBy": [
     "BBC عربي",
     "القدس العربي"
    ],
-   "verifiedAt": 1797695760274,
+   "verifiedAt": 1797696073476,
    "matches": 2,
    "world": true,
    "realImg": "https://ichef.bbci.co.uk/news/1200/branded_arabic/2d86/live/1c4df640-fbc0-11f1-9370-d5018922a27d.jpg",
@@ -7744,6 +7707,44 @@
     "title": "Al-Ahly leads the most valuable clubs in the Saudi Super Cup",
     "summary": "The total market value of the four clubs participating in the 2019 Saudi Super Cup in Kuwait is estimated at about .4 million euros (about .8 million dollars), led by Al-Ahly with a percentage of .1%, followed by Al-Qadisiyah, Al-Nasr and Al-Koloud.",
     "body": "The total market value of the four clubs participating in the Saudi Super Cup football tournament, whose competitions begin today, Saturday, in Kuwait, amounted to about 505.4 million euros (about 545.8 million dollars), at a time when Al-Ahly Saudi Arabia tops the list of clubs with the highest market value, occupying 39.1% of the total value of the participating teams. The thirteenth edition of the tournament, which will be held at Jaber Al-Ahmad International Stadium, will witness the participation of Al-Nasr, Al-Ahly, Al-Qadisiyah and Al-Koloud clubs, in a competition that brings together four clubs whose market values ​​and technical capabilities vary, according to the Saudi Al-Eqtisadiah newspaper on Saturday. The thirteenth edition of the 2026 Saudi Super Cup will be held in Kuwait at Jaber Al-Ahmad International Stadium from December 19 to 23, and the tournament begins today by facing Al-Ahly and Al-Qadisiyah. Al-Ahly topped the list of the four clubs in terms of market value with 197.8 million euros (about 213.6 million dollars), representing 39.1% of the total, followed by Al-Qadisiyah with a value of 152 million euros (about 164.2 million dollars), with a share of 30.1%. Al-Nasr came third with a market value of 137.8 million euros (about 148.8 million dollars), representing 27.3% of the clubs’ total value, while Al-Khuloud came in fourth place with 17.8 million euros (about 19.2 million dollars), or 3.5%. The Al-Ahly matches against Al-Qadisiyah and Al-Nasr against Al-Khuloud in the semi-finals put the technical capabilities of the four clubs to the test, with their different levels and varying offensive and defensive capabilities."
+   }
+  }
+ },
+ {
+  "id": "fe59429e7b",
+  "title": "تأخير انطلاق قمة الأفريقي ومولودية الجزائر في دوري أبطال أفريقيا",
+  "label": "رياضة، تونس",
+  "cat": "رياضة",
+  "ts": 1797684459000,
+  "s": {
+   "link": "https://www.aljazeera.net/sport/2026/12/19/%d8%aa%d8%a3%d8%ae%d9%8a%d8%b1-%d8%a7%d9%86%d8%b7%d9%84%d8%a7%d9%82-%d9%82%d9%85%d8%a9-%d8%a7%d9%84%d8%a3%d9%81%d8%b1%d9%8a%d9%82%d9%8a-%d9%88%d9%85%d9%88%d9%84%d9%88%d8%af%d9%8a%d8%a9?traffic_source=rss",
+   "src": "الجزيرة نت",
+   "lang": "ar",
+   "ts": 1797684459000,
+   "cat": "رياضة",
+   "country": "تونس",
+   "score": 37.90640738888889,
+   "verifiedBy": [
+    "الجزيرة نت"
+   ],
+   "verifiedAt": 1797696073477,
+   "matches": 2,
+   "world": true,
+   "realImg": "https://www.aljazeera.net/wp-content/uploads/2015/11/e32c8ea6-a672-418a-a2e3-927514f71f08.jpeg?resize=1200%2C675",
+   "realVideo": "",
+   "hasRealMedia": true,
+   "imgLicensed": false,
+   "singleSource": true,
+   "numbersRemoved": [],
+   "ar": {
+    "title": "تأخير انطلاق قمة الأفريقي ومولودية الجزائر في دوري أبطال أفريقيا",
+    "summary": "\"الكاف\" يؤخر انطلاق مباراة الأفريقي التونسي ومولودية الجزائر في دوري أبطال أفريقيا لكرة القدم لدواعٍ أمنية بعد اقتحام الجماهير ملعب حمادي العقربي برادس.",
+    "body": "أعلن ⁠⁠الاتحاد الأفريقي ⁠⁠لكرة القدم (الكاف) اليوم السبت تأخير انطلاق مباراة الأفريقي التونسي وضيفه مولودية الجزائر، رغم أن صاحب الأرض كان ⁠⁠قد أعلن إقامتها في موعدها المقرر بعدما اقتحمت جماهير الفريق الجزائري الملعب.\nوقال (الكاف) عبر موقعه إن المباراة \"تأجلت قليلا ⁠⁠بسبب مخاوف تتعلق بالسلامة والأمن\".\nوأضاف \"تظل سلامة وأمن جميع الأطراف المعنية بكرة القدم أولوية لدى الكاف\"، وذلك دون الكشف عن مزيد من التفاصيل.\nوكان الأفريقي قد أعلن أن المواجهة ستقام ‌‌في موعدها المحدد سلفا اليوم السبت.\nوقال النادي في بيان \"تؤكد الهيئة المديرة للنادي الأفريقي أنّ المباراة التي ستجمع نادينا بمولودية الجزائر، لحساب الجولة الثالثة من دور المجموعات لدوري أبطال أفريقيا، ستجرى في موعدها المحدّد\".\nوكانت جماهير مولودية الجزائر قد اقتحمت ملعب حمادي العقربي في رادس صباح اليوم ⁠⁠السبت، قبل استكمال انتشار الوحدات الأمنية.\nوقال ⁠⁠مصدر مقرب من الأفريقي لرويترز إن عدد الجماهير الجزائرية التي دخلت الملعب تجاوز 10 آلاف مشجع، رغم أن الاتفاق بين الناديين يقضي بمنح ⁠⁠جماهير مولودية الجزائر 3 آلاف تذكرة فقط.\nوأضاف المصدر أن عملية إخراج الجماهير ⁠⁠من الملعب بدأت تمهيدا لإخضاعها للتفتيش ⁠⁠والسماح بدخول العدد المتفق عليه، في إطار الترتيبات الأمنية الخاصة بالمباراة.\nوعلمت رويترز أن السلطات الأمنية سمحت للفريقين بمغادرة مقر إقامتهما والتوجه إلى الملعب، وسط ‌‌مساع لاحتواء الوضع وضمان إقامة المباراة في ظروف آمنة.\nوكان المصدر ذاته قد حذر من أن المباراة قد تُلغى وقد ‌‌يتعرض الفريق ‌‌الجزائري لعقوبات رياضية كبيرة إذا لم تلتزم جماهيره بالاتفاق المتعلق بعدد التذاكر."
+   },
+   "en": {
+    "title": "Delaying the start of the African Summit and Mouloudia Algiers in the African Champions League",
+    "summary": "CAF postpones the start of the match between African Club of Tunisia and Mouloudia Algiers in the African Champions League for security reasons after fans stormed Hammadi Al-Aqrabi Stadium in Brades.",
+    "body": "Today, Saturday, the Confederation of African Football (CAF) announced the delay of the start of the match between the African Club of Tunisia and its guest, Mouloudia Algiers, even though the home team had announced that it would be held on its scheduled date after fans of the Algerian team stormed the stadium. CAF said on its website that the match was “slightly postponed due to safety and security concerns.” He added, \"The safety and security of all parties involved in football remains a priority for CAF,\" without revealing further details. The African had announced that the confrontation would take place on its previously scheduled date, Saturday. The club said in a statement, “The managing body of the African Club confirms that the match that will bring our club together with Mouloudia Algiers, for the third round of the group stage of the African Champions League, will take place on its specified date.” Mouloudia Algiers fans stormed Hammadi Al-Aqrabi Stadium in Rades this Saturday morning, before the security units completed their deployment. A source close to the African told Reuters that the number of Algerian fans who entered the stadium exceeded 10,000 fans, despite the fact that the agreement between the two clubs stipulated that the Mouloudia Algiers fans be given only 3,000 tickets. The source added that the process of removing the fans from the stadium began in preparation for subjecting them to inspection and allowing the agreed-upon number to enter, within the framework of the security arrangements for the match. Reuters learned that the security authorities allowed the two teams to leave their residence and head to the stadium, amid efforts to contain the situation and ensure that the match was held in safe conditions. The same source had warned that the match might be canceled and the Algerian team might be exposed to major sporting penalties if its fans did not adhere to the agreement regarding the number of tickets."
    }
   }
  }
