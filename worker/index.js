@@ -42,7 +42,6 @@ async function genImage(env, prompt, seed) {
   const r = await env.AI.run("@cf/black-forest-labs/flux-1-schnell", {
     prompt: prompt.slice(0, 400),
     steps: 4,
-    seed: seed || 1,
   });
   const b64 = r.image;
   const bin = Uint8Array.from(atob(b64), c => c.charCodeAt(0));
