@@ -1,13 +1,1 @@
-[
- {
-  "id": "test-manual-1",
-  "title_ar": "اختبار مسار الأخبار اليدوية — هذا الخبر تجريبي وسيُحذف",
-  "summary_ar": "خبر تجريبي قصير للتأكد من أن مسار الأخبار اليدوية يعمل من أوله لآخره: يظهر بكارت زي باقي الأخبار، وله صفحة بنفس الشكل، ولينك ثابت، ثم يُحذف بعد التحقق.",
-  "title_en": "Manual news path test — temporary entry",
-  "summary_en": "A short test entry to verify the manual path end to end: card, story page and a stable link. Removed after verification.",
-  "cat": "أخبار",
-  "country": "",
-  "ts": "2026-12-19T09:26:00+02:00",
-  "image": ""
- }
-]
+[]
