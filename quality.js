@@ -22,6 +22,12 @@ function fixSummary(s, k) {
   if (sum && overlap(title, sum) === 0) {
     const first = String(o.body || "").split(/\n+/).find(x => x.trim().length > 40) || "";
     o.summary = (first && overlap(title, first) > 0) ? first.slice(0, 240) : "";
+    sum = o.summary;
+  }
+  // no usable feed description: fall back to the first real sentence of the article
+  if (!sum) {
+    const first = String(o.body || "").split(/\n+/).find(x => x.trim().length > 60) || "";
+    if (first) o.summary = first.trim().slice(0, 240);
   }
 }
 function applyQuality(stories) {
