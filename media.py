@@ -94,8 +94,21 @@ for s in stories:
     seen.add(i)
     uniq.append(s)
 
+def copy_local(item):
+    sid, path = item
+    out = os.path.join(REAL, sid + ".jpg")
+    if not path or os.path.exists(out):
+        return 0
+    try:
+        cover(open(path, "rb").read(), out)
+        return 1
+    except Exception:
+        return -1
+
+
 with ThreadPoolExecutor(max_workers=8) as ex:
     real = list(ex.map(get_real, [(sid_of(s), s.get("realImg", "")) for s in uniq]))
+    loc = list(ex.map(copy_local, [(sid_of(s), s.get("manualImage", "")) for s in uniq if s.get("manualImage")]))
 print("real: new", real.count(1), "| failed", -real.count(-1), "| cached", real.count(0))
 
 need = []
