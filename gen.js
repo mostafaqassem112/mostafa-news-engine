@@ -194,17 +194,27 @@ async function tr(text,from,to){
   }
   const verified=[], rejected=[];
   const RUMOR=/أنباء عن|تقارير عن|مصادر مطلعة|يُقال|يقال إن|شائعة|reportedly|rumou?r/i;
+  // tier-1 outlets: a single one of these is enough to publish (logged as single-source)
+  const TIER1=/^(BBC|الجزيرة|Al Jazeera|Reuters|AP$|Associated Press|AFP|France 24|فرانس 24|DW|CNN|NYT|New York Times|Euronews|UN News|الأناضول|Anadolu|Sky News|سكاي نيوز|الشرق الأوسط|عرب نيوز|Arab News)/i;
+  const stripNums=t=>String(t||"").replace(/[\u0660-\u0669]{2,}|[0-9]{2,}/g,"").replace(/\s{2,}/g," ").replace(/\s+([،.:؛])/g,"$1").trim();
   for(const c of clusters){
     const srcs=[...new Set(c.items.map(i=>i.src))];
     const base=c.rep.title+" "+(c.rep.summary||"");
     const nums=[...new Set(base.match(NUM)||[])];
     const missing=nums.filter(n=>!c.items.some(i=>i!==c.rep && (i.title+" "+(i.summary||"")).includes(n)));
-    if(srcs.length<2){ rejected.push({title:c.rep.title,src:c.rep.src,reason:"مصدر واحد بس",at:Date.now()}); continue; }
+    const tier1=TIER1.test(c.rep.src);
+    if(srcs.length<2 && !tier1){ rejected.push({title:c.rep.title,src:c.rep.src,reason:"مصدر واحد بس (مش طبقة أولى)",at:Date.now()}); continue; }
     if(RUMOR.test(c.rep.title)){ rejected.push({title:c.rep.title,src:c.rep.src,reason:"صيغة غير مؤكدة (أنباء/تقارير/شائعة)",at:Date.now()}); continue; }
-    if(missing.length){ rejected.push({title:c.rep.title,src:c.rep.src,reason:"أرقام غير مؤكدة: "+missing.slice(0,3).join(", "),at:Date.now()}); continue; }
     const longest=c.items.slice().sort((a,b)=>((b.summary||"").length-(a.summary||"").length))[0];
     c.rep.summary=longest.summary||c.rep.summary;
+    if(missing.length){
+      // do not drop a verified story over one number: publish it without the number
+      c.rep.title=stripNums(c.rep.title); c.rep.summary=stripNums(c.rep.summary);
+      c.rep.numbersRemoved=missing.slice(0,4);
+      if(!c.rep.title || c.rep.title.length<12){ rejected.push({title:base.slice(0,80),src:c.rep.src,reason:"العنوان كله أرقام غير مؤكدة",at:Date.now()}); continue; }
+    }
     c.rep.verifiedBy=srcs; c.rep.verifiedAt=Date.now(); c.rep.matches=c.items.length;
+    c.rep.singleSource=srcs.length<2;
     verified.push(c.rep);
   }
   verified.sort((a,b)=>b.score-a.score);
@@ -245,7 +255,7 @@ async function tr(text,from,to){
       body?trLong(body,it.lang,need):Promise.resolve("")
     ]);
     const md=medias[idx]||{};
-    const o={link:it.link,src:it.src,lang:it.lang,ts:it.ts,cat:it.cat,country:it.country,score:it.score,verifiedBy:it.verifiedBy||[it.src],verifiedAt:it.verifiedAt||Date.now(),matches:it.matches||1,world:!!it.country&&it.country!=="مصر",realImg:md.img||"",realVideo:md.video||"",hasRealMedia:!!(md.img||md.video),imgLicensed:!!licences[idx]};
+    const o={link:it.link,src:it.src,lang:it.lang,ts:it.ts,cat:it.cat,country:it.country,score:it.score,verifiedBy:it.verifiedBy||[it.src],verifiedAt:it.verifiedAt||Date.now(),matches:it.matches||1,world:!!it.country&&it.country!=="مصر",realImg:md.img||"",realVideo:md.video||"",hasRealMedia:!!(md.img||md.video),imgLicensed:!!licences[idx],singleSource:!!it.singleSource,numbersRemoved:it.numbersRemoved||[]};
     o[it.lang]={title:it.title,summary:it.summary,body};
     o[need]={title:t||it.title,summary:s||"",body:bt||""};
     return o;
