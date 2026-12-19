@@ -1,17 +1,5 @@
 [
  {
-  "id": "0fb2a2dbd4",
-  "title": "الزعيم الديمقراطي جيفريز يكشف النقاب عن جدول أعمال الـ 100 ساعة الأولى من الكونجرس الجديد",
-  "label": "صحة، إيران",
-  "cat": "صحة"
- },
- {
-  "id": "1ad4dfc527",
-  "title": "البرد، البرد، البرد",
-  "label": "تكنولوجيا",
-  "cat": "تكنولوجيا"
- },
- {
   "id": "1d8356c231",
   "title": "كتائب حزب الله العراقية تحذر الحكومة بعد مداهمة مقار لها، والزيدي في جرف النصر",
   "label": "سياسة، العراق",
@@ -162,11 +150,11 @@
    "ts": 1797604943000,
    "cat": "فن",
    "country": "",
-   "score": 9.84018011111111,
+   "score": 9.655496222222219,
    "verifiedBy": [
     "الشرق الأوسط"
    ],
-   "verifiedAt": 1797683757900,
+   "verifiedAt": 1797684058219,
    "matches": 1,
    "world": false,
    "realImg": "https://static.srpcdigital.com/styles/1200x600/public/2026-12/1916988.png.webp?VersionId=RbjcUkRemZ2.edxZiFVFuJA1g4KOMuyx",
@@ -2069,7 +2057,7 @@
    "verifiedBy": [
     "الخبر دلوقتي"
    ],
-   "verifiedAt": 1797683770530,
+   "verifiedAt": 1797684068870,
    "matches": 1,
    "world": false,
    "realImg": "",
@@ -2851,12 +2839,12 @@
    "ts": 1797671543000,
    "cat": "عالمي",
    "country": "أمريكا",
-   "score": 71.54018011111111,
+   "score": 71.35549622222223,
    "verifiedBy": [
     "CNN عربي",
     "عربي21"
    ],
-   "verifiedAt": 1797683757898,
+   "verifiedAt": 1797684058218,
    "matches": 2,
    "world": true,
    "realImg": "https://cnn-arabic-images.cnn.io/cloudinary/image/upload/w_1920,h_1008,c_fill,q_auto,g_center/t_cnnarabic_watermark_logo_v5/cnnarabic/2026/12/19/images/353127.jpg",
@@ -3225,12 +3213,12 @@
    "ts": 1797674975000,
    "cat": "سياسة",
    "country": "أمريكا",
-   "score": 80.63751344444444,
+   "score": 80.45282955555555,
    "verifiedBy": [
     "Egyptian Gazette",
     "BBC World"
    ],
-   "verifiedAt": 1797683757897,
+   "verifiedAt": 1797684058218,
    "matches": 2,
    "world": true,
    "realImg": "https://egyptian-gazette.com/wp-content/uploads/2026/12/images-4-4.webp",
@@ -3302,12 +3290,12 @@
    "ts": 1797673731000,
    "cat": "سياسة",
    "country": "إسرائيل",
-   "score": 79.87729122222223,
+   "score": 79.69260733333334,
    "verifiedBy": [
     "Egyptian Gazette",
     "Al Jazeera English"
    ],
-   "verifiedAt": 1797683757898,
+   "verifiedAt": 1797684058218,
    "matches": 2,
    "world": true,
    "realImg": "https://egyptian-gazette.com/wp-content/uploads/2026/12/download-13.webp",
@@ -3383,11 +3371,11 @@
    "ts": 1797671337000,
    "cat": "عربي",
    "country": "",
-   "score": 72.41429122222222,
+   "score": 72.22960733333333,
    "verifiedBy": [
     "سكاي نيوز عربية"
    ],
-   "verifiedAt": 1797683757898,
+   "verifiedAt": 1797684058218,
    "matches": 1,
    "world": false,
    "realImg": "https://www.skynewsarabia.com/images/v1/2026/12/19/1912328/1200/630/1-1912328.jpg",
@@ -3413,12 +3401,12 @@
   "title": "تعرف على مواعيد امتحانات الفصل الدراسى الأول / بمحافظة القاهرة",
   "label": "عربي",
   "cat": "عربي",
-  "ts": 1797683751200,
+  "ts": 1797684053976,
   "s": {
    "link": "https://www.youm7.com/story/2026/12/19/تعرف-على-مواعيد-امتحانات-الفصل-الدراسى-الأول-2026-2027-بمحافظة/7660608",
    "src": "اليوم السابع",
    "lang": "ar",
-   "ts": 1797683751200,
+   "ts": 1797684053976,
    "cat": "عربي",
    "country": "",
    "score": 77,
@@ -3426,7 +3414,7 @@
     "اليوم السابع",
     "NYT World"
    ],
-   "verifiedAt": 1797683757898,
+   "verifiedAt": 1797684058218,
    "matches": 2,
    "world": false,
    "realImg": "https://img.youm7.com/xlarge/202607250229512951_284.jpg",
@@ -3538,11 +3526,11 @@
    "ts": 1797667870000,
    "cat": "اقتصاد",
    "country": "",
-   "score": 60.295569,
+   "score": 60.11088511111111,
    "verifiedBy": [
     "Al Jazeera English"
    ],
-   "verifiedAt": 1797683757898,
+   "verifiedAt": 1797684058218,
    "matches": 1,
    "world": false,
    "realImg": "https://www.aljazeera.com/wp-content/uploads/2026/12/strabeey-1-1797171495-1797318846.jpeg?resize=1200%2C675",
@@ -4006,11 +3994,11 @@
    "ts": 1797669995000,
    "cat": "رياضة",
    "country": "",
-   "score": 54.594180111111115,
+   "score": 54.40949622222223,
    "verifiedBy": [
     "CNN عربي"
    ],
-   "verifiedAt": 1797683757898,
+   "verifiedAt": 1797684058218,
    "matches": 1,
    "world": false,
    "realImg": "https://media.cnn.com/api/v1/images/stellar/prod/353124.jpg?c=16x9&q=w_800,c_fill",
@@ -4125,11 +4113,11 @@
    "ts": 1797668160000,
    "cat": "تكنولوجيا",
    "country": "ألمانيا",
-   "score": 51.47279122222222,
+   "score": 51.28810733333333,
    "verifiedBy": [
     "DW عربية"
    ],
-   "verifiedAt": 1797683757899,
+   "verifiedAt": 1797684058218,
    "matches": 1,
    "world": true,
    "realImg": "",
@@ -4163,11 +4151,11 @@
    "ts": 1797669127000,
    "cat": "فن",
    "country": "فرنسا",
-   "score": 51.063735666666666,
+   "score": 50.879051777777775,
    "verifiedBy": [
     "France 24 English"
    ],
-   "verifiedAt": 1797683757899,
+   "verifiedAt": 1797684058218,
    "matches": 1,
    "world": true,
    "realImg": "",
@@ -4282,11 +4270,11 @@
    "ts": 1797665517000,
    "cat": "فن",
    "country": "تونس",
-   "score": 41.85762455555555,
+   "score": 41.67294066666666,
    "verifiedBy": [
     "الأناضول"
    ],
-   "verifiedAt": 1797683757899,
+   "verifiedAt": 1797684058218,
    "matches": 1,
    "world": true,
    "realImg": "https://web-cdnprod.aa.com.tr/uploads/Contents/2026/12/19/thumbs_b_c_525a14f70f67fe248cbd54220c083bd4.jpg",
@@ -4437,11 +4425,11 @@
    "ts": 1797614120000,
    "cat": "تكنولوجيا",
    "country": "",
-   "score": 17.448346777777772,
+   "score": 17.263662888888888,
    "verifiedBy": [
     "الشرق الأوسط"
    ],
-   "verifiedAt": 1797683757899,
+   "verifiedAt": 1797684058219,
    "matches": 1,
    "world": false,
    "realImg": "https://static.srpcdigital.com/styles/1200x600/public/2026-12/1917141.jpeg.webp?VersionId=KvGuIXQWei9sjaUn5d538aH2uSlKXoWk",
@@ -4513,11 +4501,11 @@
    "ts": 1797595200000,
    "cat": "تكنولوجيا",
    "country": "",
-   "score": 5.886124555555547,
+   "score": 5.701440666666663,
    "verifiedBy": [
     "UN News"
    ],
-   "verifiedAt": 1797683757900,
+   "verifiedAt": 1797684058219,
    "matches": 1,
    "world": false,
    "realImg": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/12/18-12-2026-UN-DESA-Internet-Governance-04.jpg/image770x420cropped.jpg",
@@ -4551,11 +4539,11 @@
    "ts": 1797595200000,
    "cat": "صحة",
    "country": "",
-   "score": 5.886124555555547,
+   "score": 5.701440666666663,
    "verifiedBy": [
     "UN News"
    ],
-   "verifiedAt": 1797683757900,
+   "verifiedAt": 1797684058219,
    "matches": 1,
    "world": false,
    "realImg": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/12/18-12-2026_UNICEF_Afghanistan.jpg/image770x420cropped.jpg",
@@ -4627,11 +4615,11 @@
    "ts": 1797675384000,
    "cat": "اقتصاد",
    "country": "العراق",
-   "score": 59.88745788888889,
+   "score": 59.702774,
    "verifiedBy": [
     "الأناضول"
    ],
-   "verifiedAt": 1797683757898,
+   "verifiedAt": 1797684058218,
    "matches": 1,
    "world": true,
    "realImg": "https://web-cdnprod.aa.com.tr/uploads/Contents/2026/12/19/thumbs_b_c_249077930c5a0b9f310eaf15bb0c25aa.jpg",
@@ -4703,11 +4691,11 @@
    "ts": 1797673416000,
    "cat": "اقتصاد",
    "country": "",
-   "score": 61.68479122222222,
+   "score": 61.50010733333333,
    "verifiedBy": [
     "France 24 English"
    ],
-   "verifiedAt": 1797683757898,
+   "verifiedAt": 1797684058218,
    "matches": 1,
    "world": false,
    "realImg": "",
@@ -4861,11 +4849,11 @@
    "ts": 1797675389000,
    "cat": "رياضة",
    "country": "فرنسا",
-   "score": 55.89051344444445,
+   "score": 55.70582955555555,
    "verifiedBy": [
     "الأناضول"
    ],
-   "verifiedAt": 1797683757898,
+   "verifiedAt": 1797684058218,
    "matches": 1,
    "world": true,
    "realImg": "https://web-cdnprod.aa.com.tr/uploads/Contents/2026/12/19/thumbs_b_c_1f9b7eb60db7dac344137da97d2e96c0.jpg",
@@ -4899,12 +4887,12 @@
    "ts": 1797676285000,
    "cat": "سياسة",
    "country": "إسرائيل",
-   "score": 61.438069,
+   "score": 61.25338511111111,
    "verifiedBy": [
     "فرانس 24 عربي",
     "سكاي نيوز عربية"
    ],
-   "verifiedAt": 1797683757898,
+   "verifiedAt": 1797684058218,
    "matches": 3,
    "world": true,
    "realImg": "",
@@ -5017,11 +5005,11 @@
    "ts": 1797676675000,
    "cat": "فن",
    "country": "الصين",
-   "score": 53.676402333333336,
+   "score": 53.491718444444444,
    "verifiedBy": [
     "فرانس 24 عربي"
    ],
-   "verifiedAt": 1797683757898,
+   "verifiedAt": 1797684058218,
    "matches": 1,
    "world": true,
    "realImg": "",
@@ -5055,12 +5043,12 @@
    "ts": 1797676870000,
    "cat": "سياسة",
    "country": "إسرائيل",
-   "score": 61.795569,
+   "score": 61.61088511111111,
    "verifiedBy": [
     "فرانس 24 عربي",
     "سكاي نيوز عربية"
    ],
-   "verifiedAt": 1797683757898,
+   "verifiedAt": 1797684058218,
    "matches": 2,
    "world": true,
    "realImg": "",
@@ -5249,11 +5237,11 @@
    "ts": 1797678484000,
    "cat": "اقتصاد",
    "country": "إسرائيل",
-   "score": 66.78190233333333,
+   "score": 66.59721844444445,
    "verifiedBy": [
     "Al Jazeera English"
    ],
-   "verifiedAt": 1797683757898,
+   "verifiedAt": 1797684058218,
    "matches": 2,
    "world": true,
    "realImg": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1797678475.jpg?resize=1920%2C1080&amp;quality=80",
@@ -5287,11 +5275,11 @@
    "ts": 1797678000000,
    "cat": "صحة",
    "country": "الهند",
-   "score": 60.486124555555556,
+   "score": 60.301440666666664,
    "verifiedBy": [
     "Al Jazeera English"
    ],
-   "verifiedAt": 1797683757898,
+   "verifiedAt": 1797684058218,
    "matches": 1,
    "world": true,
    "realImg": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1797592732.jpg?resize=1920%2C1080&amp;quality=80",
@@ -5365,12 +5353,12 @@
    "ts": 1797679683000,
    "cat": "عالمي",
    "country": "",
-   "score": 76.51462455555556,
+   "score": 76.32994066666666,
    "verifiedBy": [
     "CNN عربي",
     "القدس العربي دولي"
    ],
-   "verifiedAt": 1797683757898,
+   "verifiedAt": 1797684058218,
    "matches": 2,
    "world": false,
    "realImg": "https://media.cnn.com/api/v1/images/stellar/prod/353141.jpg?c=16x9&q=w_800,c_fill",
@@ -5523,11 +5511,11 @@
    "ts": 1797680432000,
    "cat": "سياسة",
    "country": "إسرائيل",
-   "score": 63.97234677777778,
+   "score": 63.78766288888889,
    "verifiedBy": [
     "فرانس 24 عربي"
    ],
-   "verifiedAt": 1797683757898,
+   "verifiedAt": 1797684058218,
    "matches": 1,
    "world": true,
    "realImg": "",
@@ -5561,11 +5549,11 @@
    "ts": 1797680847000,
    "cat": "عربي",
    "country": "إسرائيل",
-   "score": 60.225957888888885,
+   "score": 60.041274,
    "verifiedBy": [
     "سكاي نيوز عربية"
    ],
-   "verifiedAt": 1797683757898,
+   "verifiedAt": 1797684058218,
    "matches": 1,
    "world": true,
    "realImg": "https://www.skynewsarabia.com/images/v1/2026/12/19/1912340/1200/630/1-1912340.jpeg",
@@ -5638,11 +5626,11 @@
    "ts": 1797680927000,
    "cat": "رياضة",
    "country": "",
-   "score": 42.274846777777775,
+   "score": 42.09016288888889,
    "verifiedBy": [
     "الشرق الأوسط"
    ],
-   "verifiedAt": 1797683757899,
+   "verifiedAt": 1797684058218,
    "matches": 1,
    "world": false,
    "realImg": "https://static.srpcdigital.com/styles/1200x600/public/2026-12/1917890.jpeg.webp?VersionId=U.B9PIrfi7tolYNoQRpqgXOZPAx.oJfF",
@@ -5676,12 +5664,12 @@
    "ts": 1797680940000,
    "cat": "اقتصاد",
    "country": "إيران",
-   "score": 64.28279122222222,
+   "score": 64.09810733333333,
    "verifiedBy": [
     "القدس العربي دولي",
     "الشرق الأوسط"
    ],
-   "verifiedAt": 1797683757898,
+   "verifiedAt": 1797684058218,
    "matches": 2,
    "world": true,
    "realImg": "https://cdn.alquds.com/uploads/ec4cde67b8a9bd2c5951d45ecaa3831e.jpg",
@@ -5715,13 +5703,13 @@
    "ts": 1797680933000,
    "cat": "سياسة",
    "country": "",
-   "score": 64.27851344444444,
+   "score": 64.09382955555556,
    "verifiedBy": [
     "القدس العربي دولي",
     "القدس العربي",
     "الشرق الأوسط"
    ],
-   "verifiedAt": 1797683757898,
+   "verifiedAt": 1797684058218,
    "matches": 4,
    "world": false,
    "realImg": "https://cdn.alquds.com/uploads/47b96c2e2969a33e9f3cbfba4a75a197.jpg",
@@ -5785,19 +5773,19 @@
   "title": "تعتذر شركة Dune عن تعليقات مصمم الأزياء بعد إلغاء العرض الأول في الصين",
   "label": "عالمي، الصين",
   "cat": "عالمي",
-  "ts": 1797681310000,
+  "ts": 1797683878000,
   "s": {
    "link": "https://www.bbc.co.uk/news/articles/c6y80857zv9no?at_medium=RSS&at_campaign=rss",
    "src": "BBC World",
    "lang": "en",
-   "ts": 1797681310000,
+   "ts": 1797683878000,
    "cat": "عالمي",
    "country": "الصين",
-   "score": 62.50890233333333,
+   "score": 63.89355177777778,
    "verifiedBy": [
     "BBC World"
    ],
-   "verifiedAt": 1797683757898,
+   "verifiedAt": 1797684058218,
    "matches": 1,
    "world": true,
    "realImg": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/005e/live/55e3ba60-fb71-11f1-aa84-c5e0a8522751.jpg",
@@ -5809,12 +5797,12 @@
    "en": {
     "title": "Dune apologises for costume designer's comments after China premiere cancelled",
     "summary": "The Chinese distributor of Dune: Part Three has apologised for comments made by the film's costume designer, after the premiere in Beijing was cancelled.",
-    "body": "The Chinese distributor of Dune: Part Three has apologised for comments made by the film's costume designer, after the premiere in Beijing was cancelled.\nIn an interview published last week, Jacqueline West said an outfit worn by Timothée Chalamet had been inspired by the Dalai Lama, the exiled Tibetan leader condemned by Beijing as a separatist.\nLegendary East, which distributes the film, said it regretted the \"misunderstanding\" caused by an interview, adding that this was the designer's \"personal artistic interpretation\" and did not reflect the film's stance or content.\nCinemas in several Chinese cities have also pulled advance screenings, though tickets are still currently available for its official release date.\nLegendary East, a subsidiary of Legendary Entertainment, said it was \"actively communicating with relevant parties to finalise the follow-up arrangements as soon as possible and present this work to Chinese audiences\".\nThe company added it had \"always respected China's laws and regulations, cultural traditions and audience sentiments, and highly valued the Chinese market\" and that it would handle the matter \"with the utmost sincerity\".\nThe premiere and related events had been scheduled for Monday and Tuesday, with the film's team saying earlier that they had been cancelled \"due to adjustments to the arrangements\", without giving further details.\nThe film's director, Denis Villeneuve, had been due to fly to China to attend the premiere.\nChina's government is highly sensitive to any recognition of the Dalai Lama, who fled his Tibetan homeland in 1959 in fear of his life after Chinese troops crushed an uprising.\nNow living in Dharamshala in India, the Buddhist spiritual leader and Nobel Peace laureate has campaigned for more autonomy for Tibet, which Beijing considers an integral part of China.\nThe Hollywood Reporter said Chinese regulators instructed cinemas to pull screenings because a \"red line\" was crossed, citing unnamed sources that this related to comments made by West published in W magazine on 11 December.\nOnline ticket sales for preview screenings in Beijing stopped suddenly, with no sessions available in the capital.\nSeveral cinemas in Beijing, Shanghai and Shenzhen told the BBC all of this weekend's advance screenings for the film, which officially opens in China on 31 December, had been cancelled and tickets refunded.\nOne Beijing cinema said it had been told of the cancellation requirement on Friday night. None cited a reason.\nA hashtag about the cancelled screenings reportedly reached the top of Weibo's trending topics list on Friday before disappearing, suggesting it was blocked. In comments still visible on the site and seen by the BBC, fans of the franchise expressed shock.\n\"What do you mean Dune 3 is gone??\" wrote one Beijing resident on Weibo.\n\"Noooo, if you're going to take one, take Avengers 5 not Dune 3,\" said someone else from Zhejiang, referring to the latest Marvel movie which has been widely panned but opened in China this weekend.\nIn 2019, a trailer released for the forthcoming Top Gun: Maverick movie showed the titular character played by Tom Cruise wearing a bomber jacket which had been altered since the original film, to remove the Japanese and Taiwanese flag patches . The film was accused of pandering to China, but it did not gain a release there and when it was eventually screened in 2022 the jacket had the flags reinstated.\nIn 2021, John Cena, one of the stars of the latest Fast and Furious films, issued a lengthy apology to Chinese people - delivered in Mandarin in a social media video - after he referred to Taiwan as a country in an interview.\nChina's government claims Taiwan is a Chinese province, and frequently objects to any recognition of it as a sovereign state."
+    "body": "The Chinese distributor of Dune: Part Three has apologised for comments made by the film's costume designer, after the premiere in Beijing was cancelled.\nIn an interview published last week, Jacqueline West said an outfit worn by Timothée Chalamet had been inspired by the Dalai Lama, the exiled Tibetan leader condemned by Beijing as a separatist.\nLegendary East, which distributes the film, said it regretted the \"misunderstanding\" caused by an interview, adding that this was the designer's \"personal artistic interpretation\" and did not reflect the film's stance or content.\nCinemas in several Chinese cities have also pulled advance screenings, though tickets are still currently available for after the official release date.\nLegendary East, a subsidiary of Legendary Entertainment, said it was \"actively communicating with relevant parties to finalise the follow-up arrangements as soon as possible and present this work to Chinese audiences\".\nThe company added it had \"always respected China's laws and regulations, cultural traditions and audience sentiments, and highly valued the Chinese market\" and that it would handle the matter \"with the utmost sincerity\".\nThe premiere and related events had been scheduled for Monday and Tuesday, with the film's team saying earlier that they had been cancelled \"due to adjustments to the arrangements\", without giving further details.\nThe film's director, Denis Villeneuve, was due to fly to China to attend the premiere.\nChina's government is highly sensitive to any recognition of the Dalai Lama, who fled his Tibetan homeland in 1959 in fear of his life after Chinese troops crushed an uprising.\nNow living in Dharamshala in India, the Buddhist spiritual leader and Nobel Peace laureate has campaigned for more autonomy for Tibet, which Beijing considers an integral part of China.\nThe Hollywood Reporter said Chinese regulators instructed cinemas to pull screenings because a \"red line\" was crossed, citing unnamed sources that this related to comments made by West published in W magazine on 11 December.\nOnline ticket sales for preview screenings in Beijing stopped suddenly, with no sessions available in the capital.\nSeveral cinemas in Beijing, Shanghai and Shenzhen told the BBC all of this weekend's advance screenings for the film, which officially opens in China on 31 December, had been cancelled and tickets refunded.\nOne Beijing cinema said it had been told of the cancellation requirement on Friday night. None cited a reason.\nA hashtag about the cancelled screenings reportedly reached the top of Weibo's trending topics list on Friday before disappearing, suggesting it was blocked. In comments still visible on the site and seen by the BBC, fans of the franchise expressed shock.\n\"What do you mean Dune 3 is gone??\" wrote one Beijing resident on Weibo.\n\"Noooo, if you're going to take one, take Avengers 5 not Dune 3,\" said someone else from Zhejiang, referring to the latest Marvel movie which has been widely panned but opened in China this weekend.\nIn 2019, a trailer released for the forthcoming Top Gun: Maverick movie showed the titular character played by Tom Cruise wearing a bomber jacket which had been altered since the original film, to remove the Japanese and Taiwanese flag patches . The film was accused of pandering to China, but it did not gain a release there and when it was eventually screened in 2022 the jacket had the flags reinstated.\nIn 2021, John Cena, one of the stars of the latest Fast and Furious films, issued a lengthy apology to Chinese people - delivered in Mandarin in a social media video - after he referred to Taiwan as a country in an interview.\nChina's government claims Taiwan is a Chinese province, and frequently objects to any recognition of it as a sovereign state.\nIn 1997, the drama Seven Years in Tibet was barred for its positive portrayal of the Dalai Lama.\nDeadpool and the 2016 reboot of Ghostbusters were also banned - observers often cite concerns such as graphic violence and"
    },
    "ar": {
     "title": "تعتذر شركة Dune عن تعليقات مصمم الأزياء بعد إلغاء العرض الأول في الصين",
     "summary": "اعتذر الموزع الصيني لفيلم Dune: Part Three عن التعليقات التي أدلى بها مصمم أزياء الفيلم، بعد إلغاء العرض الأول في بكين. وفي مقابلة نشرت الأسبوع الماضي، قالت جاكلين ويست إن الزي الذي كان يرتديه تيموثي شالاميت مستوحى من الدالاي لاما، الزعيم ا",
-    "body": "اعتذر الموزع الصيني لفيلم Dune: Part Three عن التعليقات التي أدلى بها مصمم أزياء الفيلم، بعد إلغاء العرض الأول في بكين. وفي مقابلة نشرت الأسبوع الماضي، قالت جاكلين ويست إن الزي الذي كان يرتديه تيموثي شالاميت مستوحى من الدالاي لاما، الزعيم التبتي المنفي الذي أدانته بكين باعتباره انفصاليًا. وقالت شركة ليجنداري إيست، التي توزع الفيلم، إنها تأسف \"لسوء الفهم\" الناجم عن المقابلة، مضيفة أن هذا كان \"تفسيرًا فنيًا شخصيًا\" للمصمم ولا يعكس موقف الفيلم أو محتواه. كما قامت دور السينما في العديد من المدن الصينية بسحب العروض المسبقة، على الرغم من أن التذاكر لا تزال متاحة حاليًا لتاريخ الإصدار الرسمي. وقالت شركة Legendary East، وهي شركة تابعة لشركة Legendary Entertainment، إنها \"تتواصل بشكل نشط مع الأطراف المعنية لوضع اللمسات الأخيرة على ترتيبات المتابعة في أقرب وقت ممكن وتقديم هذا العمل للجمهور الصيني\". وأضافت الشركة أنها \"احترمت دائمًا القوانين واللوائح الصينية والتقاليد الثقافية ومشاعر الجمهور، وتقدر السوق الصينية تقديرًا كبيرًا\" وأنها ستتعامل مع الأمر \"بأقصى قدر من الإخلاص\". وكان من المقرر عرض العرض الأول والأحداث المرتبطة به يومي الاثنين والثلاثاء، حيث قال فريق الفيلم في وقت سابق إنه تم إلغاؤه \"بسبب تعديلات على الترتيبات\"، دون تقديم مزيد من التفاصيل. وكان من المقرر أن يسافر مخرج الفيلم دينيس فيلنوف إلى الصين لحضور العرض الأول. وتشعر الحكومة الصينية بحساسية شديدة تجاه أي اعتراف بالدالاي لاما الذي فر من موطنه في التبت عام 1959 خوفا على حياته بعد أن سحقت القوات الصينية انتفاضة. ويعيش الزعيم الروحي البوذي والحائز على جائزة نوبل للسلام الآن في دارامشالا بالهند، ويطالب بالمزيد من الحكم الذاتي للتبت، التي تعتبرها بكين جزءًا لا يتجزأ من الصين. قالت صحيفة هوليوود ريبورتر إن المنظمين الصينيين أصدروا تعليمات لدور السينما بسحب العروض بسبب تجاوز \"الخط الأحمر\"، نقلاً عن مصادر لم تسمها أن هذا يتعلق بالتعليقات التي أدلى بها ويست ونشرت في مجلة دبليو في 11 ديسمبر. توقفت مبيعات التذاكر عبر الإنترنت للعروض التمهيدية في بكين فجأة، مع عدم توفر جلسات في العاصمة. وقالت العديد من دور السينما في بكين وشانغهاي وشنتشن لبي بي سي إن جميع العروض المسبقة للفيلم في نهاية هذا الأسبوع، والذي سيفتتح رسميا في الصين في 31 ديسمبر/كانون الأول، قد تم إلغاؤها وتم استرداد التذاكر. وقالت إحدى دور السينما في بكين إنها أُبلغت بشرط الإلغاء ليلة الجمعة. ولم يذكر أي سبب. وبحسب ما ورد وصل وسم حول العروض الملغاة إلى أعلى قائمة الموضوعات الشائعة على موقع Weibo يوم الجمعة قبل أن يختفي، مما يشير إلى أنه تم حظره. وفي التعليقات التي لا تزال مرئية على الموقع واطلعت عليها بي بي سي، أعرب محبو السلسلة عن صدمتهم. \"ماذا تقصد ذهب الكثيب 3؟؟\" كتب أحد سكان بكين على موقع ويبو. قال شخص آخر من مقاطعة تشجيانغ: \"لا، إذا كنت ستأخذ واحدًا، خذ Avengers 5 وليس Dune 3\"، في إشارة إلى أحدث أفلام Marvel الذي تم انتقاده على نطاق واسع ولكن تم افتتاحه في الصين في نهاية هذا الأسبوع. في عام 2019، تم إصدار مقطع دعائي للفيلم القادم Top Gun: Maverick أظهر الشخصية المميزة التي لعبها توم كروز وهي ترتدي سترة منفوخة تم تغييرها منذ الفيلم الأصلي، لإزالة بقع العلم الياباني والتايواني. تم اتهام الفيلم بالاسترضاء للصين، لكنه لم يتم إصداره هناك، وعندما تم عرضه في النهاية في عام 2022، أعيدت الأعلام إلى السترة. في عام 2021، أصدر جون سينا، أحد نجوم أحدث أفلام Fast and Furious، اعتذارًا مطولًا للشعب الصيني - ألقاه بلغة الماندرين في مقطع فيديو على وسائل التواصل الاجتماعي - بعد أن أشار إلى تايوان كدولة في مقابلة. وتزعم الحكومة الصينية أن تايوان مقاطعة صينية، وكثيراً ما تعترض على أي اعتراف بها كدولة ذات سيادة."
+    "body": "اعتذر الموزع الصيني لفيلم Dune: Part Three عن التعليقات التي أدلى بها مصمم أزياء الفيلم، بعد إلغاء العرض الأول في بكين. وفي مقابلة نشرت الأسبوع الماضي، قالت جاكلين ويست إن الزي الذي كان يرتديه تيموثي شالاميت مستوحى من الدالاي لاما، الزعيم التبتي المنفي الذي أدانته بكين باعتباره انفصاليًا. وقالت شركة ليجنداري إيست، التي توزع الفيلم، إنها تأسف \"لسوء الفهم\" الناجم عن المقابلة، مضيفة أن هذا كان \"تفسيرًا فنيًا شخصيًا\" للمصمم ولا يعكس موقف الفيلم أو محتواه. كما قامت دور السينما في العديد من المدن الصينية بسحب العروض المسبقة، على الرغم من أن التذاكر لا تزال متاحة حاليًا بعد تاريخ الإصدار الرسمي. وقالت شركة Legendary East، وهي شركة تابعة لشركة Legendary Entertainment، إنها \"تتواصل بشكل نشط مع الأطراف المعنية لوضع اللمسات الأخيرة على ترتيبات المتابعة في أقرب وقت ممكن وتقديم هذا العمل للجمهور الصيني\". وأضافت الشركة أنها \"احترمت دائمًا القوانين واللوائح الصينية والتقاليد الثقافية ومشاعر الجمهور، وتقدر السوق الصينية تقديرًا كبيرًا\" وأنها ستتعامل مع الأمر \"بأقصى قدر من الإخلاص\". وكان من المقرر عرض العرض الأول والأحداث المرتبطة به يومي الاثنين والثلاثاء، حيث قال فريق الفيلم في وقت سابق إنه تم إلغاؤه \"بسبب تعديلات على الترتيبات\"، دون تقديم مزيد من التفاصيل. وكان من المقرر أن يسافر مخرج الفيلم دينيس فيلنوف إلى الصين لحضور العرض الأول. وتشعر الحكومة الصينية بحساسية شديدة تجاه أي اعتراف بالدالاي لاما الذي فر من موطنه في التبت عام 1959 خوفا على حياته بعد أن سحقت القوات الصينية انتفاضة. ويعيش الزعيم الروحي البوذي والحائز على جائزة نوبل للسلام الآن في دارامشالا بالهند، ويطالب بالمزيد من الحكم الذاتي للتبت، التي تعتبرها بكين جزءًا لا يتجزأ من الصين. قالت صحيفة هوليوود ريبورتر إن المنظمين الصينيين أصدروا تعليمات لدور السينما بسحب العروض بسبب تجاوز \"الخط الأحمر\"، نقلاً عن مصادر لم تسمها أن هذا يتعلق بالتعليقات التي أدلى بها ويست ونشرت في مجلة دبليو في 11 ديسمبر. توقفت مبيعات التذاكر عبر الإنترنت للعروض التمهيدية في بكين فجأة، مع عدم توفر جلسات في العاصمة. وقالت العديد من دور السينما في بكين وشانغهاي وشنتشن لبي بي سي إن جميع العروض المسبقة للفيلم في نهاية هذا الأسبوع، والذي سيفتتح رسميا في الصين في 31 ديسمبر/كانون الأول، قد تم إلغاؤها وتم استرداد التذاكر. وقالت إحدى دور السينما في بكين إنها أُبلغت بشرط الإلغاء ليلة الجمعة. ولم يذكر أي سبب. وبحسب ما ورد وصل وسم حول العروض الملغاة إلى أعلى قائمة الموضوعات الشائعة على موقع Weibo يوم الجمعة قبل أن يختفي، مما يشير إلى أنه تم حظره. وفي التعليقات التي لا تزال مرئية على الموقع واطلعت عليها بي بي سي، أعرب محبو السلسلة عن صدمتهم. \"ماذا تقصد ذهب الكثيب 3؟؟\" كتب أحد سكان بكين على موقع ويبو. قال شخص آخر من مقاطعة تشجيانغ: \"لا، إذا كنت ستأخذ واحدًا، خذ Avengers 5 وليس Dune 3\"، في إشارة إلى أحدث أفلام Marvel الذي تم انتقاده على نطاق واسع ولكن تم افتتاحه في الصين في نهاية هذا الأسبوع. في عام 2019، تم إصدار مقطع دعائي للفيلم القادم Top Gun: Maverick أظهر الشخصية المميزة التي لعبها توم كروز وهي ترتدي سترة منفوخة تم تغييرها منذ الفيلم الأصلي، لإزالة بقع العلم الياباني والتايواني. تم اتهام الفيلم بالاسترضاء للصين، لكنه لم يتم إصداره هناك، وعندما تم عرضه في النهاية في عام 2022، أعيدت الأعلام إلى السترة. في عام 2021، أصدر جون سينا، أحد نجوم أحدث أفلام Fast and Furious، اعتذارًا مطولًا للشعب الصيني - ألقاه بلغة الماندرين في مقطع فيديو على وسائل التواصل الاجتماعي - بعد أن أشار إلى تايوان كدولة في مقابلة. وتزعم الحكومة الصينية أن تايوان مقاطعة صينية، وكثيراً ما تعترض على أي اعتراف بها كدولة ذات سيادة. في عام 1997، تم منع عرض فيلم \"سبع سنوات في التبت\" بسبب تصويره الإيجابي للدالاي لاما. تم أيضًا حظر Deadpool وإعادة تشغيل Ghostbusters لعام 2016 - كثيرًا ما يشير المراقبون إلى مخاوف مثل العنف التصويري و"
    }
   }
  },
@@ -5831,11 +5819,11 @@
    "ts": 1797679848000,
    "cat": "تكنولوجيا",
    "country": "",
-   "score": 61.61545788888889,
+   "score": 61.430774,
    "verifiedBy": [
     "Al Jazeera English"
    ],
-   "verifiedAt": 1797683757898,
+   "verifiedAt": 1797684058218,
    "matches": 1,
    "world": false,
    "realImg": "https://www.aljazeera.com/wp-content/uploads/2026/11/AP26316465392119-1795493874.jpg?resize=1920%2C1440",
@@ -5946,11 +5934,11 @@
    "ts": 1797680560000,
    "cat": "سياسة",
    "country": "فرنسا",
-   "score": 66.050569,
+   "score": 65.86588511111111,
    "verifiedBy": [
     "France 24 English"
    ],
-   "verifiedAt": 1797683757898,
+   "verifiedAt": 1797684058218,
    "matches": 2,
    "world": true,
    "realImg": "",
@@ -5984,11 +5972,11 @@
    "ts": 1797678631000,
    "cat": "سياسة",
    "country": "روسيا",
-   "score": 64.87173566666667,
+   "score": 64.68705177777778,
    "verifiedBy": [
     "France 24 English"
    ],
-   "verifiedAt": 1797683757898,
+   "verifiedAt": 1797684058218,
    "matches": 1,
    "world": true,
    "realImg": "",
@@ -6101,11 +6089,11 @@
    "ts": 1797681300000,
    "cat": "عربي",
    "country": "",
-   "score": 59.50279122222222,
+   "score": 59.31810733333333,
    "verifiedBy": [
     "DW عربية"
    ],
-   "verifiedAt": 1797683757898,
+   "verifiedAt": 1797684058218,
    "matches": 1,
    "world": false,
    "realImg": "",
@@ -6139,11 +6127,11 @@
    "ts": 1797682488000,
    "cat": "فن",
    "country": "الصين",
-   "score": 57.22879122222222,
+   "score": 57.044107333333336,
    "verifiedBy": [
     "الشرق الأوسط"
    ],
-   "verifiedAt": 1797683757898,
+   "verifiedAt": 1797684058218,
    "matches": 1,
    "world": true,
    "realImg": "https://static.srpcdigital.com/styles/1200x600/public/2026-12/1917954.jpeg.webp?VersionId=jF8kdmf243q7ZVAdHmDuAWzjrHKrc2_R",
@@ -6177,13 +6165,13 @@
    "ts": 1797682330000,
    "cat": "سياسة",
    "country": "",
-   "score": 65.13223566666667,
+   "score": 64.94755177777778,
    "verifiedBy": [
     "القدس العربي دولي",
     "سكاي نيوز عربية",
     "BBC عربي"
    ],
-   "verifiedAt": 1797683757898,
+   "verifiedAt": 1797684058218,
    "matches": 3,
    "world": false,
    "realImg": "https://cdn.alquds.com/uploads/c809d7c97e2e171a30fcc41e0ce21b8e.jpg",
@@ -6295,11 +6283,11 @@
    "ts": 1797682860000,
    "cat": "عربي",
    "country": "ألمانيا",
-   "score": 60.456124555555554,
+   "score": 60.27144066666666,
    "verifiedBy": [
     "DW عربية"
    ],
-   "verifiedAt": 1797683757898,
+   "verifiedAt": 1797684058218,
    "matches": 1,
    "world": true,
    "realImg": "",
@@ -6333,11 +6321,11 @@
    "ts": 1797683402000,
    "cat": "عالمي",
    "country": "",
-   "score": 79.78734677777777,
+   "score": 79.60266288888889,
    "verifiedBy": [
     "سكاي نيوز عربية"
    ],
-   "verifiedAt": 1797683757898,
+   "verifiedAt": 1797684058218,
    "matches": 1,
    "world": false,
    "realImg": "https://www.skynewsarabia.com/images/v1/2026/12/19/1912344/1200/630/1-1912344.jpeg",
@@ -6371,11 +6359,11 @@
    "ts": 1797680059000,
    "cat": "سياسة",
    "country": "تركيا",
-   "score": 62.74440233333333,
+   "score": 62.55971844444444,
    "verifiedBy": [
     "الأناضول"
    ],
-   "verifiedAt": 1797683757898,
+   "verifiedAt": 1797684058218,
    "matches": 1,
    "world": true,
    "realImg": "https://web-cdnprod.aa.com.tr/uploads/Contents/2026/12/19/thumbs_b_c_84e548cbc4e6e5b942744ee3a630e19d.jpg",
@@ -6409,11 +6397,11 @@
    "ts": 1797669512000,
    "cat": "عالمي",
    "country": "",
-   "score": 70.29901344444444,
+   "score": 70.11432955555556,
    "verifiedBy": [
     "CNN عربي"
    ],
-   "verifiedAt": 1797683757898,
+   "verifiedAt": 1797684058218,
    "matches": 1,
    "world": false,
    "realImg": "https://media.cnn.com/api/v1/images/stellar/prod/353122.jpg?c=16x9&q=w_800,c_fill",
@@ -6447,12 +6435,12 @@
    "ts": 1797683146000,
    "cat": "سياسة",
    "country": "",
-   "score": 65.63090233333332,
+   "score": 65.44621844444444,
    "verifiedBy": [
     "القدس العربي دولي",
     "القدس العربي"
    ],
-   "verifiedAt": 1797683757898,
+   "verifiedAt": 1797684058218,
    "matches": 2,
    "world": false,
    "realImg": "https://cdn.alquds.com/uploads/37a29ddb7030ad116217c02967e5a45a.jpg",
@@ -6470,6 +6458,123 @@
     "title": "Hamas denounces Eisenkot's disregard for the ceasefire agreement",
     "summary": "Gaza: Hamas denounced what it described as Israeli Prime Minister Gadi Eisenkot’s “flagrant disregard for the obligations contained in the ceasefire agreement, after he confirmed that he would not withdraw his forces from Gaza in the “foreseeable future.” Hamas Political Bureau member Bassem Naim said, “The statements made by the new Zionist Prime Minister Gadi Eisenkot regarding Gaza and its immediate future reflect a disregard for [",
     "body": "The Hamas movement denounced Prime Minister Gadi Eisenkot's statements in which he confirmed the continued deployment of occupation forces in Gaza for a long period. The movement described these statements as a blatant disregard for the obligations of the ceasefire agreement. Hamas Political Bureau member Basem Naim said that Eisenkot's statements reflect a clear disregard for what was agreed upon within the framework of the Peace Council. He pointed out that these statements came after the Prime Minister confirmed that the forces would not be withdrawn in the foreseeable future. US President Donald Trump established the Peace Council to oversee the ceasefire agreement that entered into force in October 2025. The US President brokered this agreement, which aims to end the fighting. Eisenkot confirmed during a visit to the area bordering Gaza that the goals of the war have not yet been achieved. He vowed to destroy or disarm Hamas within a year and a half. The Prime Minister explained that the deployment of the occupation forces will continue for a long time because the declared goal of dismantling the military capabilities of Hamas and Islamic Jihad has not been achieved. He added that he does not see an end to this spread in the near future. The new government called for strengthening cooperation with the United States to implement Trump's peace plan in Gaza. Former Prime Minister Benjamin Netanyahu accused his successor of taking a softer stance towards the sector. Bassem Naeem called on the international community to oblige the government to implement the terms of the agreements, especially the road map. He stressed the need to bring in aid, begin reconstruction, open the crossings, and immediately withdraw to the east of the Yellow Line. Naim called on the Peace Council to oblige the occupation to allow the entry of the National Committee to administer Gaza and deploy an international force to achieve stability. He renewed his movement's commitment to everything that had been agreed upon, including the road map."
+   }
+  }
+ },
+ {
+  "id": "2ab4c6c19e",
+  "title": "اليابان تتأهب لحرب طويلة.. ما الذي تخشاه طوكيو؟",
+  "label": "اقتصاد، اليابان",
+  "cat": "اقتصاد",
+  "ts": 1797683771000,
+  "s": {
+   "link": "https://www.skynewsarabia.com/world/1912349-%D8%A7%D9%84%D9%8A%D8%A7%D8%A8%D8%A7%D9%86-%D8%AA%D8%AA%D8%A3%D9%87%D8%A8-%D9%84%D8%AD%D8%B1%D8%A8-%D8%B7%D9%88%D9%8A%D9%84%D8%A9-%D8%A7%D9%84%D8%B0%D9%8A-%D8%AA%D8%AE%D8%B4%D8%A7%D9%87-%D8%B7%D9%88%D9%83%D9%8A%D9%88",
+   "src": "سكاي نيوز عربية",
+   "lang": "ar",
+   "ts": 1797683771000,
+   "cat": "اقتصاد",
+   "country": "اليابان",
+   "score": 67.8281628888889,
+   "verifiedBy": [
+    "سكاي نيوز عربية"
+   ],
+   "verifiedAt": 1797684058218,
+   "matches": 1,
+   "world": true,
+   "realImg": "https://www.skynewsarabia.com/images/v1/2026/12/19/1912348/1200/630/1-1912348.JPG",
+   "realVideo": "",
+   "hasRealMedia": true,
+   "imgLicensed": false,
+   "singleSource": true,
+   "numbersRemoved": [
+    "411",
+    "54"
+   ],
+   "ar": {
+    "title": "اليابان تتأهب لحرب طويلة.. ما الذي تخشاه طوكيو؟",
+    "summary": "أقرت اليابان، الجمعة، تعديلات جذرية على استراتيجيتها للأمن القومي، تتضمن تخصيص مليار دولار للإنفاق الدفاعي خلال السنوات الخمس المقبلة، بزيادة نحو بالمئة مقارنة بالخطة الحالية، في إطار أكبر توسع عسكري تشهده البلاد منذ الحرب العالمية الثانية.",
+    "body": "أقرت اليابان، الجمعة، تعديلات جذرية على استراتيجيتها للأمن القومي، تتضمن تخصيص 411 مليار دولار للإنفاق الدفاعي خلال السنوات الخمس المقبلة، بزيادة نحو 54 بالمئة مقارنة بالخطة الحالية، في إطار أكبر توسع عسكري تشهده البلاد منذ الحرب العالمية الثانية.\nولم تعد الاستعدادات اليابانية تقتصر على تطوير الأسلحة وزيادة الإنفاق الدفاعي، بل تمتد إلى تهيئة القاعدة الصناعية المدنية للمساهمة في الإنتاج العسكري عند الضرورة، بما يضمن قدرة البلاد على الصمود إذا طال أمد أي مواجهة محتملة.\nوقالت الحكومة اليابانية إن استراتيجية الأمن القومي التي أقرتها عام 2022 لم تعد كافية لحماية المصالح الوطنية للبلاد، في ظل تغير موازين القوى واحتدام المنافسة الجيوسياسية.\nويعكس هذا التوجه تحولاً في التفكير الاستراتيجي الياباني، بعد عقود اعتمدت خلالها طوكيو على سياسة دفاعية مقيدة دستورياً، وعلى التحالف العسكري مع الولايات المتحدة.\nيمثل تنامي القدرات العسكرية الصينية أحد أبرز دوافع التوسع العسكري الياباني، خصوصاً في ظل التوترات حول تايوان والخلافات بين بكين وطوكيو بشأن جزر سينكاكو، التي تطلق عليها الصين اسم دياويو.\nووصفت الاستراتيجية الجديدة الصين بأنها \"أكبر تحد استراتيجي واجهته اليابان على الإطلاق في سعيها إلى ضمان السلام والأمن\".\nوتكتسب قضية تايوان أهمية خاصة بالنسبة إلى اليابان، نظراً لقربها من الجزر اليابانية الجنوبية الغربية، واحتمال امتداد تداعيات أي مواجهة عسكرية بشأنها إلى الأراضي اليابانية.\nكما تستضيف اليابان قواعد عسكرية أميركية يمكن أن تؤدي دوراً في أي مواجهة بين واشنطن وبكين، ما يزيد مخاوف طوكيو من تعرض أراضيها للخطر.\nوتهدد أي مواجهة واسعة أيضاً طرق الملاحة البحرية التي يعتمد عليها الاقتصاد الياباني لتأمين احتياجاته من الطاقة والمواد الخام.\nيشكل استمرار كوريا الشمالية في تطوير ترسانتها النووية والصاروخية تحدياً مباشراً لطوكيو، إذ سبق أن حلقت صواريخ كورية شمالية فوق الأراضي اليابانية، ما دفع السلطات إلى تعزيز منظومات الدفاع الصاروخي والإنذار المبكر.\nوتراقب اليابان التحركات العسكرية الروسية، في ظل استمرار الخلاف بين البلدين بشأن الجزر التي تسميها موسكو جزر الكوريل الجنوبية، وتطلق عليها طوكيو اسم \"الأراضي الشمالية\".\nويضيف تنامي التعاون العسكري بين روسيا والصين وكوريا الشمالية بعداً جديداً للمخاوف اليابانية، إذ تواجه طوكيو تحديات أمنية متزامنة من ثلاث دول تمتلك أسلحة نووية.\nتعكس الاستراتيجية اليابانية الجديدة تغيراً في تقييم طوكيو لقدرة الولايات المتحدة على ضمان الأمن الدولي، إذ اعتبرت الوثيقة أن واشنطن لم تعد قادرة على \"الحفاظ على النظام العالمي بمفردها\".\nولا يعني ذلك التخلي عن التحالف العسكري مع واشنطن، لكنه يعكس إدراكاً متزايداً لأهمية تعزيز القدرات الذاتية، وعدم الاعتماد بصورة كاملة على الدعم الخارجي.\nوتزداد أهمية هذه الحسابات في حال اندلاع مواجهات عسكرية متزامنة في مناطق مختلفة من العالم، بما قد يؤثر في قدرة الولايات المتحدة على تقديم الدعم السريع لحلفائها.\nفرض الدستور الياباني، الذي دخل حيز التنفيذ عام 1947، قيوداً على استخدام القوة العسكرية، ونصت مادته التاسعة على نبذ الحرب وسيلة لتسوية النزاعات الدولية.\nلكن التغيرات الإقليمية دفعت الحكومات اليابانية المتعاقبة إلى توسيع نطاق القدرات والمهام الموكلة إلى قوات الدفاع الذاتي.\nوشكلت استراتيجية عام 2022 نقطة تحول رئيسية، بعدما تبنت طوكيو امتلاك قدرات لتنفيذ ضربات مضادة ضد مصادر الهجوم، ضمن شروط ممارسة حق الدفاع عن النفس.\nورغم التوسع العسكري، أكدت الاستراتيجية الجديدة استمرار الالتزام بسياسة تقتصر على الدفاع، والإبقاء على المبادئ الثلاثة غير النووية، التي تنص على عدم إنتاج الأسلحة النووية أو امتلاكها أو السماح بإدخالها إلى البلاد.\nأظهرت الحرب الروسية الأوكرانية أن امتلاك منظومات قتالية متطورة لا يكفي لضمان استمرار العمليات العسكرية لفترات طويلة، في ظل الحاجة إلى المخزونات والإمدادات والقدرة الصناعية على تعويض الخسائر.\nكما أبرزت أهمية توظيف الذكاء الاصطناعي والأنظمة غير المأهولة، وهي تقنيات توليها الاستراتيجية اليابانية الجديدة اهتماماً متزايداً.\nوبالنسبة إلى اليابان، التي تعتمد على الاستيراد لتأمين جانب كبير من احتياجاتها من الطاقة والمواد الخام، فإن استمرار أي مواجهة قد يفرض تحديات تتجاوز القدرات القتالية المباشرة.\nتسعى اليابان إلى الاستفادة من قدراتها الصناعية المدنية المتقدمة، وتهيئة خطوط إنتاج يمكن توظيفها لتلبية الاحتياجات العسكرية عند الضرورة.\nوتمتلك البلاد قاعدة صناعية واسعة في مجالات السيارات والإلكترونيات والروبوتات والهندسة الدقيقة، تتوافر فيها خبرات وتقنيات يمكن توظيف بعضها في الصناعات الدفاعية.\nو"
+   },
+   "en": {
+    "title": "Japan is preparing for a long war.. What does Tokyo fear?",
+    "summary": "On Friday, Japan approved radical amendments to its national security strategy, including allocating one billion dollars for defense spending over the next five years, an increase of about percent compared to the current plan, as part of the largest military expansion the country has witnessed since World War II.",
+    "body": "On Friday, Japan approved radical amendments to its national security strategy, including allocating $411 billion for defense spending over the next five years, an increase of about 54 percent compared to the current plan, as part of the largest military expansion the country has witnessed since World War II. Japanese preparations are no longer limited to developing weapons and increasing defense spending, but rather extend to preparing the civilian industrial base to contribute to military production when necessary, ensuring the country's ability to withstand if any potential confrontation is prolonged. The Japanese government said that the national security strategy it approved in 2022 is no longer sufficient to protect the country's national interests, in light of the changing balance of power and the intensification of geopolitical competition. This trend reflects a shift in Japanese strategic thinking, after decades during which Tokyo relied on a constitutionally restricted defense policy and a military alliance with the United States. The growing Chinese military capabilities represent one of the most prominent drivers of Japanese military expansion, especially in light of the tensions over Taiwan and the disputes between Beijing and Tokyo over the Senkaku Islands, which China calls the Diaoyu. The new strategy described China as \"the greatest strategic challenge Japan has ever faced in its quest to ensure peace and security.\" The Taiwan issue is of special importance to Japan, given its proximity to the southwestern Japanese islands, and the possibility of the repercussions of any military confrontation regarding it extending to Japanese territory. Japan also hosts American military bases that could play a role in any confrontation between Washington and Beijing, which increases Tokyo's fears that its territory is at risk. Any large-scale confrontation also threatens the maritime shipping routes on which the Japanese economy depends to secure its needs for energy and raw materials. North Korea's continued development of its nuclear and missile arsenal constitutes a direct challenge to Tokyo, as North Korean missiles have previously flown over Japanese territory, prompting the authorities to strengthen missile defense and early warning systems. Japan is monitoring Russian military movements, in light of the continuing dispute between the two countries over the islands, which Moscow calls the South Kuril Islands, and which Tokyo calls the “Northern Territories.” Growing military cooperation between Russia, China, and North Korea adds a new dimension to Japanese concerns, as Tokyo faces simultaneous security challenges from three countries that possess nuclear weapons. The new Japanese strategy reflects a change in Tokyo's assessment of the United States' ability to ensure international security, as the document considered that Washington can no longer \"maintain the global order alone.\" This does not mean abandoning the military alliance with Washington, but it reflects a growing awareness of the importance of strengthening internal capabilities and not relying completely on external support. The importance of these calculations increases in the event of simultaneous military confrontations in different regions of the world, which may affect the ability of the United States to provide rapid support to its allies. The Japanese Constitution, which entered into force in 1947, imposed restrictions on the use of military force, and its ninth article stipulated the rejection of war as a means of settling international disputes. But regional changes prompted successive Japanese governments to expand the scope of the capabilities and missions assigned to the Self-Defense Forces. The 2022 strategy represented a major turning point, after Tokyo adopted the capabilities to carry out counter-strikes against sources of attack, under the conditions of exercising the right to self-defense. Despite the military expansion, the new strategy affirmed the continued commitment to a policy limited to defense, and the maintenance of the three non-nuclear principles, which stipulate not to produce or possess nuclear weapons or allow their introduction into the country. The Russian-Ukrainian war showed that possessing advanced combat systems is not enough to ensure the continuation of military operations for long periods, in light of the need for stocks, supplies, and industrial capacity to compensate for losses. It also highlighted the importance of employing artificial intelligence and unmanned systems, which are technologies that the new Japanese strategy pays increasing attention to. For Japan, which relies on imports to secure a large portion of its energy and raw materials needs, the continuation of any confrontation may impose challenges beyond direct combat capabilities. Japan seeks to take advantage of its advanced civilian industrial capabilities and create production lines that can be employed to meet military needs when necessary. The country has a wide industrial base in the fields of cars, electronics, robotics, and precision engineering, with expertise and technologies available, some of which can be employed in the defense industries. and"
+   }
+  }
+ },
+ {
+  "id": "eabe40e94c",
+  "title": "ألبانيا.. إرث عثماني في قلب أوروبا",
+  "label": "عالمي",
+  "cat": "عالمي",
+  "ts": 1797683760000,
+  "s": {
+   "link": "https://www.bbc.com/arabic/watch/cwn707k0xglno?at_medium=RSS&at_campaign=rss",
+   "src": "BBC عربي",
+   "lang": "ar",
+   "ts": 1797683760000,
+   "cat": "عالمي",
+   "country": "",
+   "score": 62.82144066666667,
+   "verifiedBy": [
+    "BBC عربي"
+   ],
+   "verifiedAt": 1797684058218,
+   "matches": 1,
+   "world": false,
+   "realImg": "https://ichef.bbci.co.uk/news/1200/branded_arabic/8d82/live/18b41000-fba7-11f1-83aa-1be806eb3ef7.jpg",
+   "realVideo": "",
+   "hasRealMedia": true,
+   "imgLicensed": false,
+   "singleSource": true,
+   "numbersRemoved": [],
+   "ar": {
+    "title": "ألبانيا.. إرث عثماني في قلب أوروبا",
+    "summary": "يحمل تاريخ ألبانيا إرثاً طويلًا من التحولات والصراعات التي رسمت ملامح البلاد عبر القرون.",
+    "body": "يحمل تاريخ ألبانيا إرثاً طويلًا من التحولات والصراعات التي رسمت ملامح البلاد عبر القرون.\nفكيف أصبحت ألبانيا، جزءاً من الإمبراطورية العثمانية؟ وكيف انتهى ذلك الحكم الذي امتد قروناً ليُطوى أحد أبرز فصول تاريخها؟"
+   },
+   "en": {
+    "title": "Albania...an Ottoman legacy in the heart of Europe",
+    "summary": "Albania's history carries a long legacy of transformations and conflicts that have shaped the country over the centuries.",
+    "body": "Albania's history carries a long legacy of transformations and conflicts that have shaped the country over the centuries. How did Albania become part of the Ottoman Empire? How did that rule that extended for centuries end, closing one of the most prominent chapters of its history?"
+   }
+  }
+ },
+ {
+  "id": "ff3e59a617",
+  "title": "النيجر: طرد المحاميد العرب يترك المستقبل غامضاً للجميع",
+  "label": "عالمي",
+  "cat": "عالمي",
+  "ts": 1797683640000,
+  "s": {
+   "link": "https://www.dw.com/en/niger-expulsion-of-mahamid-arabs-leaves-future-uncertain-for-all/a-80265914?maca=en-rss-en-world-4025-rdf",
+   "src": "DW English",
+   "lang": "en",
+   "ts": 1797683640000,
+   "cat": "عالمي",
+   "country": "",
+   "score": 61.74810733333333,
+   "verifiedBy": [
+    "DW English"
+   ],
+   "verifiedAt": 1797684058218,
+   "matches": 1,
+   "world": false,
+   "realImg": "",
+   "realVideo": "",
+   "hasRealMedia": false,
+   "imgLicensed": false,
+   "singleSource": true,
+   "numbersRemoved": [],
+   "en": {
+    "title": "Niger: Expulsion of Mahamid Arabs leaves future uncertain for all",
+    "summary": "The mass expulsion of the Mahamid Arabs from Niger has resulted in the displacement of thousands across Nigeria and Chad. In addition to questions about their identity and belonging, security concerns persists.",
+    "body": "For over 50 years, Zakariyah Ali had been considering the village of Birnin Kazoe in southern Niger as his true home — until Niger's military junta ordered his community to leave the landlocked country by the end of this year.\n\"Since the deadline was announced, authorities have begun arresting members of our community, with some being taken to undisclosed locations. In some cases, the houses of those arrested are subsequently demolished,\" Zakariyah told DW.\nThat community is the semi-nomadic tribe of Mahamid Arabs, who have effectively been pushed out of Niger en masse during the past week, and left to fend for themselves in neighboring countries.\nZakariyah continued sharing his account, highlighting that searches for and arrests of his community members continue, and that he has been informed of security forces scouring through the arid lands of southern Niger for more people to push across borders — chiefly into Nigeria.\nAccording to border officials, about 13,000 Mahamid Arabs have now entered Nigeria 's northeastern Yobe state, seeking protection and refuge. Meanwhile, another 2,000 are known to have crossed over into neighboring Chad .\nBoth regions are known for a high rate of insurgent attacks, especially those attributed to the Boko Haram terror group.\nThe United Nations meanwhile have warned that the mass expulsions could result in a humanitarian emergency across the restive region.\nAccording to multiple accounts, including Zakariyah's, authorities in Niger were reportedly told to confiscate identity documents and other papers from Mahamid Arabs, making it difficult now for officials in Nigeria and Chad to establish who exactly they're dealing with.\nAuthorities in Niger accuse the Mahamid Arab community of being involved in arms trafficking and supporting Islamists — however without producing actual proof to substantiate these allegations.\nDespite some members of the group having risen to senior positions in Niger, including the military, over the past 50 years, suspicion and discrimination prevails against the Mahamid Arab — especially in regions further removed from their usual areas of dwelling.\nThis would not be the first time that Nigerien authorities took aim at the semi-nomadic tribe; in 2006, under then-President Mamadou Tandja's leadership, the country raised similar allegations against the group, arguing that with their alleged involvement with jihadist movements, they posed a security threat.\nA similar expulsion directive was issued but soon after withdrawn — after neighboring countries intervened.\nBut this time around, relations between Niger and its neighbors feel far more distant; the ruling military junta in Niamey has sought a path of isolation rather than friendly relations with regional partners.\nThe Mahamid Arabs are a migratory group moving chiefly between Niger, Chad, and Sudan, known for a pastoral lifestyle across borders.\nThere are an estimated 150,000 Mahamid Arabs in the region, though estimates vary due to the roaming character of their culture.\nThis also makes it difficult for members of the group to obtain official papers; the majority are effectively stateless, with none of the regional states taking initiative to regularize the semi-nomadic community with its high rate of cross-border movement.\nNigerien authorities have therefore also accused the group of trying to obtain identity documents illegally.\nThe various accusations against Mahamid Arabs come on the heels of deteriorating security across the Sahel and beyond , and at a time when the military junta regimes in the region are notably struggling to contain violent extremism.\nAccording to the Global Terrorism Index, over half of all terrorism-related deaths now occur in Sahel states, with groups like Boko Haram , Islamic State (IS) and al-Qaeda affiliate JNIM (Jama'at Nusrat al-Islam wal-Muslimin) driving a major surge in violence.\nZakariyah believes that Mahamid Arabs are being conflated with those movements — and deliberately so, he"
+   },
+   "ar": {
+    "title": "النيجر: طرد المحاميد العرب يترك المستقبل غامضاً للجميع",
+    "summary": "وقد أدى الطرد الجماعي لعرب المحاميد من النيجر إلى نزوح الآلاف عبر نيجيريا وتشاد. وبالإضافة إلى الأسئلة المتعلقة بهويتهم وانتمائهم، لا تزال المخاوف الأمنية قائمة.",
+    "body": "لأكثر من 50 عاماً، كان زكريا علي يعتبر قرية بيرنين كازوي في جنوب النيجر موطنه الحقيقي - إلى أن أمر المجلس العسكري في النيجر مجتمعه بمغادرة البلد غير الساحلي بحلول نهاية هذا العام. وقال زكريا لـ DW: \"منذ الإعلان عن الموعد النهائي، بدأت السلطات في اعتقال أفراد من مجتمعنا، ونقل بعضهم إلى أماكن غير معلنة. وفي بعض الحالات، يتم هدم منازل المعتقلين لاحقًا\". هذا المجتمع هو قبيلة شبه بدوية من عرب المحاميد، الذين تم طردهم فعلياً من النيجر بشكل جماعي خلال الأسبوع الماضي، وتركوا ليتدبروا أمرهم في البلدان المجاورة. واصل زكريا مشاركة روايته، مسلطًا الضوء على أن عمليات البحث والاعتقال لأفراد مجتمعه مستمرة، وأنه تم إبلاغه بأن قوات الأمن تقوم بتمشيط الأراضي القاحلة في جنوب النيجر بحثًا عن المزيد من الأشخاص الذين يعبرون الحدود - بشكل رئيسي إلى نيجيريا. ووفقا لمسؤولي الحدود، دخل حوالي 13 ألف من عرب المحاميد إلى ولاية يوبي شمال شرق نيجيريا، بحثا عن الحماية واللجوء. وفي الوقت نفسه، من المعروف أن 2,000 آخرين عبروا الحدود إلى تشاد المجاورة. وتشتهر المنطقتان بارتفاع معدل هجمات المتمردين، خاصة تلك المنسوبة إلى جماعة بوكو حرام الإرهابية. وفي الوقت نفسه، حذرت الأمم المتحدة من أن عمليات الطرد الجماعي قد تؤدي إلى حالة طوارئ إنسانية في جميع أنحاء المنطقة المضطربة. ووفقاً لروايات متعددة، بما في ذلك رواية زكريا، فقد أُبلغت السلطات في النيجر بمصادرة وثائق الهوية والأوراق الأخرى من عرب المحاميد، مما يجعل من الصعب الآن على المسؤولين في نيجيريا وتشاد تحديد من يتعاملون معه بالضبط. وتتهم السلطات في النيجر مجتمع المحاميد العربي بالتورط في تهريب الأسلحة ودعم الإسلاميين - ولكن دون تقديم دليل فعلي لإثبات هذه الادعاءات. وعلى الرغم من صعود بعض أعضاء الجماعة إلى مناصب عليا في النيجر، بما في ذلك الجيش، على مدار الخمسين عامًا الماضية، إلا أن الشك والتمييز يسود ضد عرب المحاميد - خاصة في المناطق البعيدة عن مناطق سكنهم المعتادة. لن تكون هذه هي المرة الأولى التي تستهدف فيها السلطات النيجيرية القبيلة شبه البدوية؛ وفي عام 2006، تحت قيادة الرئيس مامادو تانجا، أثارت البلاد ادعاءات مماثلة ضد الجماعة، بحجة أنها تشكل تهديدًا أمنيًا، بتورطها المزعوم مع الحركات الجهادية. وتم إصدار توجيه طرد مماثل، ولكن تم سحبه بعد فترة وجيزة – بعد تدخل الدول المجاورة. ولكن هذه المرة، تبدو العلاقات بين النيجر وجيرانها أبعد بكثير؛ وقد سعى المجلس العسكري الحاكم في نيامي إلى اتباع طريق العزلة بدلاً من إقامة علاقات ودية مع الشركاء الإقليميين. عرب المحاميد هم مجموعة مهاجرة تتنقل بشكل رئيسي بين النيجر وتشاد والسودان، وتشتهر بأسلوب الحياة الرعوي عبر الحدود. هناك ما يقدر بنحو 150.000 من عرب المحاميد في المنطقة، على الرغم من اختلاف التقديرات بسبب طبيعة التجوال لثقافتهم. وهذا أيضًا يجعل من الصعب على أعضاء المجموعة الحصول على الأوراق الرسمية؛ الأغلبية هم من عديمي الجنسية فعليًا، مع عدم اتخاذ أي من الدول الإقليمية مبادرة لتنظيم مجتمع شبه الرحل مع ارتفاع معدل حركته عبر الحدود. ولذلك اتهمت السلطات النيجيرية المجموعة بمحاولة الحصول على وثائق هوية بشكل غير قانوني. وتأتي الاتهامات المختلفة ضد المحاميد العرب في أعقاب تدهور الوضع الأمني ​​في منطقة الساحل وخارجها، وفي وقت تكافح فيه أنظمة المجلس العسكري في المنطقة لاحتواء التطرف العنيف. وفقا لمؤشر الإرهاب العالمي، فإن أكثر من نصف الوفيات المرتبطة بالإرهاب تحدث الآن في دول الساحل، حيث تقود جماعات مثل بوكو حرام، وتنظيم الدولة الإسلامية، وجماعة نصرة الإسلام والمسلمين التابعة لتنظيم القاعدة، إلى موجة كبيرة من أعمال العنف. ويعتقد زكريا أن عرب المحاميد يتم الخلط بينهم وبين تلك الحركات، وهو ما يحدث عن عمد"
    }
   }
  }
