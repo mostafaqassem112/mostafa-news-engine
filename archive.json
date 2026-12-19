@@ -1,23 +1,5 @@
 [
  {
-  "id": "c7c89fed2b",
-  "title": "«هوليوود» تتألّق في 2026... انتعاش السينما وتحوّلات تعيد رسم صناعة الترفيه",
-  "label": "فن",
-  "cat": "فن"
- },
- {
-  "id": "d7211c6771",
-  "title": "اليوم العالمي للمهاجرين: رحلة.. وبعد؟",
-  "label": "سياسة",
-  "cat": "سياسة"
- },
- {
-  "id": "d752636246",
-  "title": "الحكومة الفرنسية تمرر الميزانية وتنجو من تصويت الثقة",
-  "label": "تكنولوجيا",
-  "cat": "تكنولوجيا"
- },
- {
   "id": "e9ba556998",
   "title": "مسيحيو سوريا.. بين مطرقة الاستهداف وشبح الاضطرار لمغادرة الوطن",
   "label": "عربي، ألمانيا",
@@ -2121,11 +2103,11 @@
    "ts": 1797671543000,
    "cat": "عالمي",
    "country": "أمريكا",
-   "score": 65.11708394444445,
+   "score": 64.93785911111111,
    "verifiedBy": [
     "CNN عربي"
    ],
-   "verifiedAt": 1797694264487,
+   "verifiedAt": 1797694560599,
    "matches": 1,
    "world": true,
    "realImg": "https://cnn-arabic-images.cnn.io/cloudinary/image/upload/w_1920,h_1008,c_fill,q_auto,g_center/t_cnnarabic_watermark_logo_v5/cnnarabic/2026/12/19/images/353127.jpg",
@@ -2499,11 +2481,11 @@
    "ts": 1797671337000,
    "cat": "عربي",
    "country": "",
-   "score": 65.99119505555555,
+   "score": 65.81197022222221,
    "verifiedBy": [
     "سكاي نيوز عربية"
    ],
-   "verifiedAt": 1797694264487,
+   "verifiedAt": 1797694560599,
    "matches": 1,
    "world": false,
    "realImg": "https://www.skynewsarabia.com/images/v1/2026/12/19/1912328/1200/630/1-1912328.jpg",
@@ -3474,11 +3456,11 @@
    "ts": 1797668160000,
    "cat": "تكنولوجيا",
    "country": "ألمانيا",
-   "score": 45.04969505555555,
+   "score": 44.870470222222224,
    "verifiedBy": [
     "DW عربية"
    ],
-   "verifiedAt": 1797694264488,
+   "verifiedAt": 1797694560601,
    "matches": 1,
    "world": true,
    "realImg": "",
@@ -3512,11 +3494,11 @@
    "ts": 1797669127000,
    "cat": "فن",
    "country": "فرنسا",
-   "score": 44.6406395,
+   "score": 44.46141466666667,
    "verifiedBy": [
     "France 24 English"
    ],
-   "verifiedAt": 1797694264488,
+   "verifiedAt": 1797694560601,
    "matches": 1,
    "world": true,
    "realImg": "",
@@ -4096,12 +4078,12 @@
    "ts": 1797678082000,
    "cat": "سياسة",
    "country": "أمريكا",
-   "score": 78.1131395,
+   "score": 77.93391466666667,
    "verifiedBy": [
     "Egypt Independent",
     "DW English"
    ],
-   "verifiedAt": 1797694264487,
+   "verifiedAt": 1797694560599,
    "matches": 2,
    "world": true,
    "realImg": "https://amayei.nyc3.digitaloceanspaces.com/2026/12/gettyimages-50839559_jpg.jpg",
@@ -4174,11 +4156,11 @@
    "ts": 1797683402000,
    "cat": "عالمي",
    "country": "",
-   "score": 73.36425061111112,
+   "score": 73.18502577777778,
    "verifiedBy": [
     "سكاي نيوز عربية"
    ],
-   "verifiedAt": 1797694264487,
+   "verifiedAt": 1797694560599,
    "matches": 1,
    "world": false,
    "realImg": "https://www.skynewsarabia.com/images/v1/2026/12/19/1912344/1200/630/1-1912344.jpeg",
@@ -4204,12 +4186,12 @@
   "title": "مصر تدين استهداف محطة توزيع الأحمال الكهربائية بمنطقة جازان بالسعودية",
   "label": "عربي، السعودية",
   "cat": "عربي",
-  "ts": 1797694261466,
+  "ts": 1797694555379,
   "s": {
    "link": "https://www.youm7.com/story/2026/12/19/مصر-تدين-استهداف-محطة-توزيع-الأحمال-الكهربائية-بمنطقة-جازان-بالسعودية/7660966",
    "src": "اليوم السابع",
    "lang": "ar",
-   "ts": 1797694261466,
+   "ts": 1797694555379,
    "cat": "عربي",
    "country": "السعودية",
    "score": 77,
@@ -4219,7 +4201,7 @@
     "الرؤية عمان",
     "الشرق الأوسط"
    ],
-   "verifiedAt": 1797694264487,
+   "verifiedAt": 1797694560599,
    "matches": 4,
    "world": true,
    "realImg": "https://img.youm7.com/xlarge/202604081218161816_418.jpg",
@@ -4253,11 +4235,11 @@
    "ts": 1797679683000,
    "cat": "عالمي",
    "country": "",
-   "score": 70.09152838888889,
+   "score": 69.91230355555555,
    "verifiedBy": [
     "CNN عربي"
    ],
-   "verifiedAt": 1797694264487,
+   "verifiedAt": 1797694560599,
    "matches": 1,
    "world": false,
    "realImg": "https://media.cnn.com/api/v1/images/stellar/prod/353141.jpg?c=16x9&q=w_800,c_fill",
@@ -4291,11 +4273,11 @@
    "ts": 1797686983000,
    "cat": "اقتصاد",
    "country": "إيران",
-   "score": 65.5526395,
+   "score": 65.37341466666666,
    "verifiedBy": [
     "Al Jazeera English"
    ],
-   "verifiedAt": 1797694264487,
+   "verifiedAt": 1797694560599,
    "matches": 1,
    "world": true,
    "realImg": "https://www.aljazeera.com/wp-content/uploads/2026/12/reuters_6b266467-1797678183.jpg?resize=1920%2C1440",
@@ -4367,11 +4349,11 @@
    "ts": 1797685927000,
    "cat": "سياسة",
    "country": "أمريكا",
-   "score": 63.907306166666665,
+   "score": 63.728081333333336,
    "verifiedBy": [
     "BBC عربي"
    ],
-   "verifiedAt": 1797694264487,
+   "verifiedAt": 1797694560599,
    "matches": 1,
    "world": true,
    "realImg": "https://ichef.bbci.co.uk/news/1200/branded_arabic/2170/live/269b5810-fba0-11f1-884f-fddda5f6509e.jpg",
@@ -4680,11 +4662,11 @@
    "ts": 1797684859000,
    "cat": "اقتصاد",
    "country": "إسرائيل",
-   "score": 59.254639499999996,
+   "score": 59.07541466666667,
    "verifiedBy": [
     "الأناضول"
    ],
-   "verifiedAt": 1797694264487,
+   "verifiedAt": 1797694560600,
    "matches": 1,
    "world": true,
    "realImg": "https://web-cdnprod.aa.com.tr/uploads/Contents/2026/12/19/thumbs_b_c_64d8ad176c767b2da8124639d0cadc53.jpg",
@@ -4952,11 +4934,11 @@
    "ts": 1797679848000,
    "cat": "تكنولوجيا",
    "country": "",
-   "score": 55.19236172222222,
+   "score": 55.01313688888889,
    "verifiedBy": [
     "Al Jazeera English"
    ],
-   "verifiedAt": 1797694264488,
+   "verifiedAt": 1797694560600,
    "matches": 1,
    "world": false,
    "realImg": "https://www.aljazeera.com/wp-content/uploads/2026/11/AP26316465392119-1795493874.jpg?resize=1920%2C1440",
@@ -5148,11 +5130,11 @@
    "ts": 1797682488000,
    "cat": "فن",
    "country": "الصين",
-   "score": 50.80569505555555,
+   "score": 50.626470222222224,
    "verifiedBy": [
     "الشرق الأوسط"
    ],
-   "verifiedAt": 1797694264488,
+   "verifiedAt": 1797694560600,
    "matches": 1,
    "world": true,
    "realImg": "https://static.srpcdigital.com/styles/1200x600/public/2026-12/1917954.jpeg.webp?VersionId=jF8kdmf243q7ZVAdHmDuAWzjrHKrc2_R",
@@ -5168,7 +5150,7 @@
    },
    "en": {
     "title": "Canceling the pre-screening of the movie “Dione - Part Three” in China",
-    "summary": "The preliminary showing of the third part of the film “Dion” in China was canceled after it was scheduled for next week, according to what was announced today (Saturday) through the film’s official account on the Weibo platform, amid contro",
+    "summary": "The preliminary showing of the third part of the movie “Dione” in China was canceled after it was scheduled for next week, according to what was announced today (Saturday) through the film’s official account on the Weibo platform.",
     "body": "The preliminary showing of the third part of the film “Dion” in China was canceled after it was scheduled for next week, according to what was announced today (Saturday) through the film’s official account on the Weibo platform, amid controversy over one of the costumes worn by the film’s hero, Timothée Chalamet, which was inspired by a costume for the Dalai Lama. Beijing considers the spiritual leader of Tibet, the 91-year-old Buddhist monk - who lives in exile - a separatist, and denounces any contact with him by foreign governments. According to the specified date, the final part of the science fiction series, directed by Canadian director Denis Villeneuve, is scheduled to be shown in cinemas on the Chinese mainland on December 31, but the cancellation of the official preview raised doubts about its release in theaters on its scheduled date. The Hollywood Reporter reported that Beijing regulators informed local cinemas that a “red line” had been crossed regarding the film “Dione: Part III.” The magazine reported, citing unnamed sources, that the regulatory authorities' move was prompted by comments made by the film's costume designer, Jacqueline West, about one of the costumes worn by Chalamet, who plays the character Paul Atreides. West told W magazine in an interview published on December 11 that the outfit was “inspired by a design I saw the Dalai Lama wearing, but it was hand-sewn in Italy.” She added that Chalamet “loved” this heavy brown garment that resembled monk clothing, and quoted him as saying that when he put it on, he “came down with his body to the ground like a hermit in a yoga position.” Statements issued by several cinemas in Beijing and Shenzhen announced the cancellation of pre-screenings scheduled for this weekend, but without specifying the reason. Most cinemas explained that they had received “notices” in this regard, and canceled screenings “for certain reasons,” according to what Agence France-Presse reported. The film's official account announced on the Chinese Weibo platform, on Saturday afternoon, the cancellation of the official preview screening, which was scheduled for Monday and Tuesday. The statement attributed the cancellation to “changes made to the organization of events.” The same official account announced that director Denis Villeneuve would visit Beijing on Monday and Tuesday to attend the preliminary screenings of the film. The film's release in cinemas has not been canceled yet. Tickets for the preliminary screenings scheduled for the end of next week, as well as the December 31 screenings, the official start date of the film, are still available for sale on Chinese platforms. Legendary Entertainment, whose subsidiary The Hollywood Reporter reported handled distribution in China, was not immediately available for comment when contacted by Agence France-Presse. The first and second parts of the “Dione” series achieved great commercial success in China. International screenings for the third part of the film adapted from Frank Herbert's classic science fiction books opened in Los Angeles on Wednesday. Critics' opinions on the two films varied, but together they are expected to generate revenues of up to $500 million in North America alone, according to estimates by The Box Office Company. Users of the Weibo platform expressed their disappointment, but at the same time expressed their support for the tough stance that the Chinese authorities seem to have taken. One of them said: “Will the efforts of the blameless film makers, fans and crew be in vain in this way?” Another user considered that “producing a film that will be shown around the world is very difficult, as each country has its own red lines,” adding, “However, I support the decision of the Film Censorship Board.” The process of obtaining approval to show foreign films in Chinese cinemas is sometimes difficult. Marvel was not able to return to the profitable Chinese cinema market until 2023, after a four-year absence, despite the widespread popularity of the work of this studio, which is owned by Disney. The Chinese Film Administration, affiliated with the Communist Party's Propaganda Department, did not provide any explanation for this absence. However, during that period, “Disney” refused to delete content related to same-sex relationships from “Marvel” films, including “Eternals” in 2021, and “Doctor Strange in the Multiverse of Sadness” in 2022. Taking into account sensitive issues in China is not limited to cinema, and is not limited to the Dalai Lama, but also includes other political and historical topics. In October, state television stopped broadcasting Spanish football league matches following statements made by French player Kylian Mbappé about former Chinese leader Mao Zedong. Mbappe, with whom Chinese brands canceled several partnerships, apologized for his statements, which he described as “unthought-out,” while the Spanish League expressed its “deep regret” for them."
    }
   }
@@ -5186,11 +5168,11 @@
    "ts": 1797675389000,
    "cat": "رياضة",
    "country": "فرنسا",
-   "score": 49.46741727777777,
+   "score": 49.288192444444434,
    "verifiedBy": [
     "الأناضول"
    ],
-   "verifiedAt": 1797694264488,
+   "verifiedAt": 1797694560600,
    "matches": 1,
    "world": true,
    "realImg": "https://web-cdnprod.aa.com.tr/uploads/Contents/2026/12/19/thumbs_b_c_1f9b7eb60db7dac344137da97d2e96c0.jpg",
@@ -5224,11 +5206,11 @@
    "ts": 1797676675000,
    "cat": "فن",
    "country": "الصين",
-   "score": 47.25330616666666,
+   "score": 47.07408133333333,
    "verifiedBy": [
     "فرانس 24 عربي"
    ],
-   "verifiedAt": 1797694264488,
+   "verifiedAt": 1797694560601,
    "matches": 1,
    "world": true,
    "realImg": "",
@@ -5262,11 +5244,11 @@
    "ts": 1797685123000,
    "cat": "رياضة",
    "country": "",
-   "score": 43.872804277777774,
+   "score": 42.236748,
    "verifiedBy": [
     "Al Jazeera English"
    ],
-   "verifiedAt": 1797691880478,
+   "verifiedAt": 1797694560601,
    "matches": 1,
    "world": false,
    "realImg": "https://www.aljazeera.com/wp-content/uploads/2026/12/AFP__20250408__39KE9KA__v1__HighRes__CricketIndIplT20PunjabChennai-1797683501_589773-1797683786.jpg?resize=1200%2C630&amp;quality=80",
@@ -5490,11 +5472,11 @@
    "ts": 1797595200000,
    "cat": "تكنولوجيا",
    "country": "",
-   "score": -0.5369716111111131,
+   "score": -0.7161964444444493,
    "verifiedBy": [
     "UN News"
    ],
-   "verifiedAt": 1797694264489,
+   "verifiedAt": 1797694560602,
    "matches": 1,
    "world": false,
    "realImg": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/12/18-12-2026-UN-DESA-Internet-Governance-04.jpg/image770x420cropped.jpg",
@@ -5566,11 +5548,11 @@
    "ts": 1797687433000,
    "cat": "سياسة",
    "country": "",
-   "score": 62.827639500000004,
+   "score": 62.64841466666667,
    "verifiedBy": [
     "CNN عربي"
    ],
-   "verifiedAt": 1797694264487,
+   "verifiedAt": 1797694560599,
    "matches": 1,
    "world": false,
    "realImg": "https://cnn-arabic-images.cnn.io/cloudinary/image/upload/w_1920,h_1008,c_fill,q_auto,g_center/t_cnnarabic_watermark_logo_v5/cnnarabic/2026/12/19/images/353154.jpg",
@@ -5604,12 +5586,12 @@
    "ts": 1797688151000,
    "cat": "سياسة",
    "country": "",
-   "score": 62.26641727777778,
+   "score": 62.08719244444444,
    "verifiedBy": [
     "فرانس 24 عربي",
     "الشرق الأوسط"
    ],
-   "verifiedAt": 1797694264487,
+   "verifiedAt": 1797694560599,
    "matches": 3,
    "world": false,
    "realImg": "",
@@ -5646,14 +5628,14 @@
    "ts": 1797687959000,
    "cat": "سياسة",
    "country": "",
-   "score": 62.14908394444444,
+   "score": 61.96985911111111,
    "verifiedBy": [
     "القدس العربي دولي",
     "الشرق الأوسط",
     "CNN عربي",
     "القدس العربي"
    ],
-   "verifiedAt": 1797694264487,
+   "verifiedAt": 1797694560599,
    "matches": 5,
    "world": false,
    "realImg": "https://cdn.alquds.com/uploads/4e4f2b1d712ee06101405dc634acb8df.jpg",
@@ -5725,13 +5707,13 @@
    "ts": 1797688337000,
    "cat": "صحة",
    "country": "",
-   "score": 58.38008394444444,
+   "score": 58.200859111111114,
    "verifiedBy": [
     "France 24 English",
     "Euronews",
     "BBC World"
    ],
-   "verifiedAt": 1797694264488,
+   "verifiedAt": 1797694560600,
    "matches": 4,
    "world": false,
    "realImg": "",
@@ -6000,13 +5982,13 @@
    "ts": 1797689000000,
    "cat": "اقتصاد",
    "country": "السعودية",
-   "score": 82.78525061111111,
+   "score": 82.60602577777777,
    "verifiedBy": [
     "Egyptian Gazette",
     "Gulf Times",
     "Gulf News"
    ],
-   "verifiedAt": 1797694264487,
+   "verifiedAt": 1797694560599,
    "matches": 3,
    "world": true,
    "realImg": "https://egyptian-gazette.com/wp-content/uploads/2026/12/Saudi-Arabia-2.webp",
@@ -6040,11 +6022,11 @@
    "ts": 1797688495000,
    "cat": "سياسة",
    "country": "فرنسا",
-   "score": 62.4766395,
+   "score": 62.29741466666667,
    "verifiedBy": [
     "فرانس 24 عربي"
    ],
-   "verifiedAt": 1797694264487,
+   "verifiedAt": 1797694560599,
    "matches": 3,
    "world": true,
    "realImg": "",
@@ -6119,11 +6101,11 @@
    "ts": 1797689010000,
    "cat": "صحة",
    "country": "",
-   "score": 58.79136172222222,
+   "score": 58.61213688888889,
    "verifiedBy": [
     "France 24 English"
    ],
-   "verifiedAt": 1797694264487,
+   "verifiedAt": 1797694560600,
    "matches": 1,
    "world": false,
    "realImg": "",
@@ -6234,11 +6216,11 @@
    "ts": 1797689615000,
    "cat": "سياسة",
    "country": "فرنسا",
-   "score": 66.16108394444444,
+   "score": 65.9818591111111,
    "verifiedBy": [
     "NYT World"
    ],
-   "verifiedAt": 1797694264487,
+   "verifiedAt": 1797694560599,
    "matches": 1,
    "world": true,
    "realImg": "",
@@ -6272,12 +6254,12 @@
    "ts": 1797689073000,
    "cat": "سياسة",
    "country": "السعودية",
-   "score": 61.82986172222222,
+   "score": 61.65063688888889,
    "verifiedBy": [
     "الأناضول",
     "سكاي نيوز عربية"
    ],
-   "verifiedAt": 1797694264487,
+   "verifiedAt": 1797694560599,
    "matches": 2,
    "world": true,
    "realImg": "https://web-cdnprod.aa.com.tr/uploads/Contents/2026/12/19/thumbs_b_c_6ba0d11b2d30f607ae2640491e70ee02.jpg",
@@ -6349,12 +6331,12 @@
    "ts": 1797689580000,
    "cat": "سياسة",
    "country": "روسيا",
-   "score": 63.139695055555556,
+   "score": 62.96047022222222,
    "verifiedBy": [
     "القدس العربي دولي",
     "سكاي نيوز عربية"
    ],
-   "verifiedAt": 1797694264487,
+   "verifiedAt": 1797694560599,
    "matches": 2,
    "world": true,
    "realImg": "https://cdn.alquds.com/uploads/e176f572422f4c7ad50805d96da33609.jpg",
@@ -6622,11 +6604,11 @@
    "ts": 1797678074000,
    "cat": "تكنولوجيا",
    "country": "",
-   "score": 51.10825061111111,
+   "score": 50.929025777777774,
    "verifiedBy": [
     "الجزيرة نت"
    ],
-   "verifiedAt": 1797694264488,
+   "verifiedAt": 1797694560600,
    "matches": 1,
    "world": false,
    "realImg": "https://www.aljazeera.net/wp-content/uploads/2026/12/slym-albabanyt-1-1797668497.jpg?resize=1800%2C1200&amp;quality=80",
@@ -6660,11 +6642,11 @@
    "ts": 1797690032000,
    "cat": "اقتصاد",
    "country": "أمريكا",
-   "score": 65.41591727777778,
+   "score": 65.23669244444444,
    "verifiedBy": [
     "France 24 English"
    ],
-   "verifiedAt": 1797694264487,
+   "verifiedAt": 1797694560599,
    "matches": 1,
    "world": true,
    "realImg": "",
@@ -6737,11 +6719,11 @@
    "ts": 1797691273000,
    "cat": "عالمي",
    "country": "",
-   "score": 78.17430616666667,
+   "score": 77.99508133333333,
    "verifiedBy": [
     "سكاي نيوز عربية"
    ],
-   "verifiedAt": 1797694264487,
+   "verifiedAt": 1797694560599,
    "matches": 1,
    "world": false,
    "realImg": "https://www.skynewsarabia.com/images/v1/2026/12/19/1912358/1200/630/1-1912358.jpg",
@@ -6775,13 +6757,13 @@
    "ts": 1797691820000,
    "cat": "سياسة",
    "country": "الهند",
-   "score": 84.50858394444444,
+   "score": 84.3293591111111,
    "verifiedBy": [
     "Egyptian Gazette",
     "Gulf News",
     "Euronews"
    ],
-   "verifiedAt": 1797694264487,
+   "verifiedAt": 1797694560599,
    "matches": 3,
    "world": true,
    "realImg": "https://egyptian-gazette.com/wp-content/uploads/2026/12/rfff.webp",
@@ -6893,12 +6875,12 @@
    "ts": 1797687060000,
    "cat": "سياسة",
    "country": "فرنسا",
-   "score": 83.78945972222222,
+   "score": 83.42047022222222,
    "verifiedBy": [
     "Egypt Independent",
     "France 24 English"
    ],
-   "verifiedAt": 1797693954513,
+   "verifiedAt": 1797694560599,
    "matches": 2,
    "world": true,
    "realImg": "https://amayei.nyc3.digitaloceanspaces.com/2026/12/2026-12-18t125353z-1939288043-rc2capavs5qh-rtrmadp-3-france-protest_jpg.jpg",
@@ -6932,11 +6914,11 @@
    "ts": 1797674464000,
    "cat": "اقتصاد",
    "country": "لبنان",
-   "score": 72.9021395,
+   "score": 72.72291466666667,
    "verifiedBy": [
     "الجزيرة نت"
    ],
-   "verifiedAt": 1797694264487,
+   "verifiedAt": 1797694560599,
    "matches": 1,
    "world": true,
    "realImg": "https://www.aljazeera.net/wp-content/uploads/2026/12/image-1797685139.jpg?resize=1920%2C1080&amp;quality=80",
@@ -7010,11 +6992,11 @@
    "ts": 1797690774000,
    "cat": "سياسة",
    "country": "فرنسا",
-   "score": 63.86936172222222,
+   "score": 63.69013688888889,
    "verifiedBy": [
     "فرانس 24 عربي"
    ],
-   "verifiedAt": 1797694264487,
+   "verifiedAt": 1797694560599,
    "matches": 1,
    "world": true,
    "realImg": "",
@@ -7051,11 +7033,11 @@
    "ts": 1797678596000,
    "cat": "تكنولوجيا",
    "country": "",
-   "score": 51.427250611111106,
+   "score": 51.24802577777778,
    "verifiedBy": [
     "الجزيرة نت"
    ],
-   "verifiedAt": 1797694264488,
+   "verifiedAt": 1797694560600,
    "matches": 1,
    "world": false,
    "realImg": "https://www.aljazeera.net/wp-content/uploads/2026/12/syshsysh-1797674546.jpeg?resize=1920%2C1281&amp;quality=80",
@@ -7127,11 +7109,11 @@
    "ts": 1797692705000,
    "cat": "عالمي",
    "country": "روسيا",
-   "score": 63.04941727777778,
+   "score": 62.87019244444444,
    "verifiedBy": [
     "BBC World"
    ],
-   "verifiedAt": 1797694264487,
+   "verifiedAt": 1797694560599,
    "matches": 1,
    "world": true,
    "realImg": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/8a30/live/55e22230-fbbd-11f1-b462-6bbda1ac84cb.jpg",
@@ -7165,12 +7147,12 @@
    "ts": 1797692490000,
    "cat": "عربي",
    "country": "إسرائيل",
-   "score": 61.918028388888885,
+   "score": 61.738803555555556,
    "verifiedBy": [
     "BBC عربي",
     "سكاي نيوز عربية"
    ],
-   "verifiedAt": 1797694264487,
+   "verifiedAt": 1797694560599,
    "matches": 2,
    "world": true,
    "realImg": "https://ichef.bbci.co.uk/news/1200/branded_arabic/9d5e/live/15705780-fb77-11f1-8802-ffc1af17f91c.jpg",
@@ -7318,11 +7300,11 @@
    "ts": 1797604943000,
    "cat": "فن",
    "country": "",
-   "score": 3.4170839444444425,
+   "score": 3.2378591111111064,
    "verifiedBy": [
     "الشرق الأوسط"
    ],
-   "verifiedAt": 1797694264489,
+   "verifiedAt": 1797694560601,
    "matches": 1,
    "world": false,
    "realImg": "https://static.srpcdigital.com/styles/1200x600/public/2026-12/1916988.png.webp?VersionId=RbjcUkRemZ2.edxZiFVFuJA1g4KOMuyx",
@@ -7356,12 +7338,12 @@
    "ts": 1797693637000,
    "cat": "عربي",
    "country": "إيطاليا",
-   "score": 61.61897283333333,
+   "score": 61.439748,
    "verifiedBy": [
     "سكاي نيوز عربية",
     "الشرق الأوسط"
    ],
-   "verifiedAt": 1797694264487,
+   "verifiedAt": 1797694560599,
    "matches": 3,
    "world": true,
    "realImg": "https://www.skynewsarabia.com/images/v2/2026/12/19/1912364/1200/630/1-1912364.jpg",
@@ -7436,11 +7418,11 @@
    "ts": 1797694219000,
    "cat": "فن",
    "country": "",
-   "score": 57.9746395,
+   "score": 57.795414666666666,
    "verifiedBy": [
     "الشرق الأوسط"
    ],
-   "verifiedAt": 1797694264488,
+   "verifiedAt": 1797694560600,
    "matches": 1,
    "world": false,
    "realImg": "https://static.srpcdigital.com/styles/1200x600/public/2026-12/1918203.jpeg.webp?VersionId=FkIImFPNxAgDsKt5P.xClYQi0EleUqIP",
@@ -7498,6 +7480,129 @@
     "title": "Buckingham: We are used to facing the big boys in front of their fans",
     "summary": "The Englishman Des Buckingham, coach of the Al-Khuloud team, confirmed that his team’s participation in the Saudi Super Cup represents a new challenge for the project that he has been leading for a month.",
     "body": "The Englishman Des Buckingham, coach of the Al-Khuloud team, confirmed that his team’s participation in the Saudi Super Cup represents a new challenge for the project that he has been leading for 16 months, pointing out that Al-Khuloud does not represent Al-Rass Governorate alone in the tournament, but rather the entire Al-Qassim region, promising the club’s fans to give everything they have in front of Al-Nassr. Buckingham said, during the press conference preceding the confrontation with Al-Nasr in the semi-finals of the Saudi Super Cup, held in Kuwait: “I would like to extend my thanks for the warm reception and hospitality. We previously played against Al-Nasr this season, and the match was full of goals. “I am happy to be here. We do not only represent Al-Rass, but we also represent the Qassim region.” He added: “Participating in the Super Cup represents a challenge for us, and we have in eternity a project whose goals include developing young players, as we have the youngest average age among the Saudi Professional League teams, which is something we are proud of.” Regarding the work he has done since assuming technical leadership of the team, Buckingham said: “When we look at the past 16 months since the beginning of my work with the team, we find that we have worked to build a clear identity for it. Our goal is to stay and perform well against the advanced teams. Our goal last season was to survive, and we succeeded in achieving it.” He continued: “I promise our fans that we will give everything we have, but we must remember that we are facing victory, and we hope that we will perform well and come out with a positive result tomorrow.” The English coach cited a number of players who represent the features of the Immortality Project, saying: “We have a project that I started with the team 16 months ago, and we have the youngest average age in the league, and we have examples of that, such as Abdulaziz Al-Eliwa, who was part of the project before he left the team, and Hamed Al-Shanqeeti who is currently with us. We also have experienced players, such as Shaqil.” Regarding Al-Khuloud’s ability to keep up with the big teams, Buckingham explained: “Against the distinguished teams in the league, we got a point against Al-Ittihad, another against Al-Hilal, and three points against Al-Ahly, and we must prepare well for such confrontations.” Regarding the expected crowd attendance to face Al-Nasr, he said: “We faced a similar situation against Al-Hilal in the King’s Cup final last season, and we realize that the majority of the fans who will attend tomorrow will be there to encourage Al-Nasr.” Buckingham refused to reveal the features of his technical plan to face Al-Nasr, concluding his speech by saying: “I will not talk about the details or secrets of tomorrow’s match, but what I can promise is that we will give everything we have.”"
+   }
+  }
+ },
+ {
+  "id": "3a002f3cb6",
+  "title": "استشهاد 5 فلسطينيين وحصيلة الإبادة في قطاع غزة ترتفع إلى ألفا و",
+  "label": "عربي، إسرائيل",
+  "cat": "عربي",
+  "ts": 1797692953000,
+  "s": {
+   "link": "https://www.alquds.co.uk/%d8%ba%d8%b2%d8%a9-%d8%a7%d8%b3%d8%aa%d8%b4%d9%87%d8%a7%d8%af-%d8%b2%d9%88%d8%ac%d9%8a%d9%86-%d9%88%d8%a7%d8%a8%d9%86%d8%aa%d9%87%d9%85%d8%a7-%d9%88%d8%a5%d8%b5%d8%a7%d8%a8%d8%a9-3-%d8%a8%d9%82/",
+   "src": "القدس العربي",
+   "lang": "ar",
+   "ts": 1797692953000,
+   "cat": "عربي",
+   "country": "إسرائيل",
+   "score": 59.021748,
+   "verifiedBy": [
+    "القدس العربي",
+    "الأناضول"
+   ],
+   "verifiedAt": 1797694560600,
+   "matches": 2,
+   "world": true,
+   "realImg": "https://www.alquds.co.uk/wp-content/uploads/2026/12/4ipj-14.jpg",
+   "realVideo": "",
+   "hasRealMedia": true,
+   "imgLicensed": false,
+   "singleSource": false,
+   "numbersRemoved": [
+    "10",
+    "2025"
+   ],
+   "ar": {
+    "title": "استشهاد 5 فلسطينيين وحصيلة الإبادة في قطاع غزة ترتفع إلى ألفا و",
+    "summary": "غزة- “القدس العربي” ووكالات: استشهد خمسة فلسطينيين، بينهم زوجان، وأصيب آخرون في هجمات إسرائيلية متفرقة على قطاع غزة اليوم السبت، حسب ما أفادت به مصادر طبية. جاء ذلك في إطار الخروقات اليومية لاتفاق وقف إطلاق النار الساري منذ تشرين الأول أكتوبر. وسط القطاع وفي أحدث الهجمات، استُشهد فلسطيني وأصيب آخرون جراء قصف مسيرة [",
+    "body": "غزة- “القدس العربي” ووكالات: استشهد خمسة فلسطينيين، بينهم زوجان، وأصيب آخرون في هجمات إسرائيلية متفرقة على قطاع غزة اليوم السبت، حسب ما أفادت به مصادر طبية.\nجاء ذلك في إطار الخروقات اليومية لاتفاق وقف إطلاق النار الساري منذ 10 تشرين الأول/ أكتوبر 2025.\nوفي أحدث الهجمات، استُشهد فلسطيني وأصيب آخرون جراء قصف مسيرة إسرائيلية تجمعا لمدنيين جنوب غربي مدينة دير البلح، وفق مصدر طبي بمستشفى شهداء الأقصى.\nكما أصيب فلسطيني برصاص الجيش الإسرائيلي في بلدة المصدر شرقي دير البلح، ونقل إلى المستشفى ذاته.\nوأفاد مصدر طبي بمستشفى شهداء الأقصى باستشهاد السيدة سها عبد الرحمن (43 عاما) وزوجها وابنتهما ألمى (14 عاما)، وإصابة شقيقها، جراء قصف جوي إسرائيلي استهدف منزلهم في مخيم المغازي وسط القطاع.\nوكانت مصادر طبية أفادت في وقت سابق باستشهاد الزوج، قبل أن تؤكد لاحقا تمكن الطواقم الطبية من إنعاشه بعدما توقف قلبه، مشيرة إلى أنه لا يزال في حالة صحية حرجة، قبل أن تعلن مرة أخرى عن استشهاده.\nوأكد شهود عيان أن حريقا اندلع في الشقة السكنية المستهدفة، وتمكنت طواقم الدفاع المدني من إخماده.\nآثار قصف الاحتلال شقة سكنية استشهد فيها 3 فلسطينيين بينهم أطفال في مخيم المغازي وسط قطاع غزة. pic.twitter.com/99hu3daQbA\nوفي بلدة بيت لاهيا، استُشهد الفلسطيني سعدي العطار (25 عاما) جراء قصف مدفعي إسرائيلي، ونقل جثمانه إلى مستشفى الشفاء غربي مدينة غزة.\nكما أصيب فلسطيني بجراح خطيرة جراء قصف مسيرة إسرائيلية حي النصر غربي مدينة غزة.\nوفي خان يونس، توفي الفلسطيني عبد الرؤوف علي السميري متأثرا بجراح أصيب بها جراء قصف إسرائيلي الليلة الماضية، استهدف تجمعا لمدنيين في بلدة القرارة شمالي المدينة.\nكما أصيب فلسطينيان بينهما سيدة برصاص الجيش الإسرائيلي في مناطق متفرقة بمدينة خان يونس.\nوقالت مصادر محلية وشهود عيان إن آليات عسكرية إسرائيلية أطلقت النار بكثافة باتجاه مناطق غربي المدينة وجنوبها وشرقها.\nفي السياق، أعلنت وزارة الصحة في قطاع غزة، السبت، ارتفاع حصيلة ضحايا الإبادة الجماعية الإسرائيلية المستمرة منذ تشرين الأول/ أكتوبر 2023 إلى 74 ألفا و933 شهيدا و176 ألفا و638 مصابا.\nوقالت الوزارة، في بيان، إن مستشفيات القطاع استقبلت خلال الساعات الـ48 الماضية جثامين 6 فلسطينيين، بينهم اثنان استشهدا متأثرين بجراحهما، فضلا عن 12 مصابا، جراء استمرار العدوان الإسرائيلي.\nورغم اتفاق وقف إطلاق النار الساري منذ 10 أكتوبر 2025، يواصل الجيش الإسرائيلي خروقاته بالقصف وإطلاق النار ونسف المباني.\nوأوضحت الوزارة أن حصيلة ضحايا الاعتداءات الإسرائيلية منذ سريان الاتفاق بلغت ألفا و794 شهيدا و6 آلاف و490 مصابا، كما أشارت إلى إضافة بيانات 19 شهيدا إلى الحصيلة التراكمية للإبادة، بعد استكمالها واعتمادها من لجنة “اعتماد الشهداء” الحكومية.\nوإلى جانب الضحايا، الذين يشكل الأطفال والنساء غالبيتهم، دمرت إسرائيل نحو 90 بالمئة من البنية التحتية في القطاع ، فيما قدرت الأمم المتحدة تكلفة إعادة الإعمار بنحو 71.4 مليار دولار."
+   },
+   "en": {
+    "title": "5 Palestinians were martyred and the toll of genocide in the Gaza Strip rises to 1,000",
+    "summary": "Gaza - “Al-Quds Al-Arabi” and agencies: Five Palestinians, including a couple, were martyred, and others were injured in separate Israeli attacks on the Gaza Strip today, Saturday, according to what medical sources reported. This came as part of the daily violations of the ceasefire agreement that has been in effect since October. In the middle of the Gaza Strip, in the most recent attacks, a Palestinian was martyred and others were injured as a result of the shelling of a march [",
+    "body": "Gaza - “Al-Quds Al-Arabi” and agencies: Five Palestinians, including a couple, were martyred, and others were injured in separate Israeli attacks on the Gaza Strip today, Saturday, according to what medical sources reported. This came within the framework of daily violations of the ceasefire agreement in force since October 10, 2025. In the most recent attacks, a Palestinian was martyred and others were injured as a result of an Israeli march bombing a gathering of civilians southwest of the city of Deir al-Balah, according to a medical source at Al-Aqsa Martyrs Hospital. A Palestinian was also injured by Israeli army gunfire in the town of Al-Masdar, east of Deir Al-Balah, and was transferred to the same hospital. A medical source at Al-Aqsa Martyrs Hospital reported that Mrs. Suha Abdel Rahman (43 years old), her husband, and their daughter Alma (14 years old), and the injury of her brother, as a result of an Israeli air strike that targeted their house in Al-Maghazi camp in the central Gaza Strip. Medical sources had previously reported the husband's martyrdom, before later confirming that medical teams were able to revive him after his heart stopped, indicating that he was still in critical health condition, before announcing again his martyrdom. Eyewitnesses confirmed that a fire broke out in the targeted residential apartment, and civil defense crews were able to extinguish it. The effects of the occupation bombing of a residential apartment in which 3 Palestinians, including children, were martyred in the Maghazi camp in the central Gaza Strip. pic.twitter.com/99hu3daQbA\nIn the town of Beit Lahia, Palestinian Saadi Al-Attar (25 years old) was martyred as a result of an Israeli artillery shelling, and his body was transferred to Al-Shifa Hospital, west of Gaza City. A Palestinian was also seriously injured as a result of an Israeli march bombing the Al-Nasr neighborhood, west of Gaza City. In Khan Yunis, Palestinian Abdul Raouf Ali Al-Sumairi died from wounds he sustained as a result of an Israeli bombing last night, targeting a gathering of civilians in the town of Al-Qarara, north of the city. Two Palestinians, including a woman, were also injured by Israeli army gunfire in various areas of Khan Yunis. Local sources and eyewitnesses said that Israeli military vehicles opened heavy fire towards areas west, south and east of the city. In this context, the Ministry of Health in the Gaza Strip announced, on Saturday, that the death toll from the ongoing Israeli genocide since October 2023 had risen to 74,933 martyrs and 176,638 injured. The Ministry said, in a statement, that Gaza Strip hospitals received during the past 48 hours the bodies of 6 Palestinians, including two who died of their wounds, in addition to 12 injured, as a result of the continued Israeli aggression. Despite the ceasefire agreement in force since October 10, 2025, the Israeli army continues its violations of bombing, shooting, and blowing up buildings. The Ministry explained that the death toll of the Israeli attacks since the agreement came into effect amounted to 1,794 martyrs and 6,490 injured. It also indicated that the data of 19 martyrs was added to the cumulative toll of the genocide, after it was completed and approved by the government “Martyrs Accreditation Committee.” In addition to the victims, the majority of whom are children and women, Israel destroyed about 90 percent of the infrastructure in the Strip, while the United Nations estimated the cost of reconstruction at about 71.4 billion dollars."
+   }
+  }
+ },
+ {
+  "id": "67310f880a",
+  "title": "«وهران السينمائي» يعوّل على استعادة الجمهور ببرنامج عربي ثري",
+  "label": "فن",
+  "cat": "فن",
+  "ts": 1797694259000,
+  "s": {
+   "link": "https://aawsat.com/node/5354595",
+   "src": "الشرق الأوسط",
+   "lang": "ar",
+   "ts": 1797694259000,
+   "cat": "فن",
+   "country": "",
+   "score": 57.819859111111114,
+   "verifiedBy": [
+    "الشرق الأوسط"
+   ],
+   "verifiedAt": 1797694560600,
+   "matches": 1,
+   "world": false,
+   "realImg": "https://static.srpcdigital.com/styles/1200x600/public/2026-12/1918076.jpeg.webp?VersionId=sBF5a90snq1x2Vz.7yXi8rzFHWRCgjex",
+   "realVideo": "",
+   "hasRealMedia": true,
+   "imgLicensed": false,
+   "singleSource": true,
+   "numbersRemoved": [
+    "14"
+   ],
+   "ar": {
+    "title": "«وهران السينمائي» يعوّل على استعادة الجمهور ببرنامج عربي ثري",
+    "summary": "يُعوّل «مهرجان وهران الدولي للفيلم العربي»، في دورته الـ، على برنامج عربي ثري بأحدث الأفلام لجذب الجمهور",
+    "body": "يُعوّل «مهرجان وهران الدولي للفيلم العربي»، في دورته الـ14، على برنامج عربي ثري بأحدث الأفلام لجذب الجمهور، إلى جانب إطلاق عدد من المبادرات، من بينها «سيني كافيه»، التي تتيح عرض الأفلام في ثمانية مقاهٍ بمدينة وهران.\nويجمع «وهران السينمائي» بين الاحتفاء بالإرث العريق للسينما الجزائرية، من خلال تكريم كبار صناع الأفلام، ودعم التجارب الطموحة لجيل جديد من المواهب الواعدة. وعدّ محافظ المهرجان، العربي لكحل، هذه الدورة مناسبة لتلاقي الأجيال السينمائية، وربط مسارات الرواد وسيرهم الإبداعية بإنجازات الجيل الجديد من صناع الأفلام، وفق ما جاء في كلمته خلال حفل الافتتاح.\nالمهرجان الذي يُقام تحت رعاية وزارة الثقافة الجزائرية، وإشراف والي وهران إبراهيم أوشان، افتُتحت فعالياته الجمعة بحضور لافت لصناع أفلام من مختلف الدول العربية، تجسيداً لشعار هذه الدورة «وهران... مرسى الحكايات العربية»، وتأكيداً لحرصه على تعزيز حضور الفيلم العربي وإبراز تنوعه في المشهد السينمائي الدولي.\nورغم غيابها عن حفل الافتتاح، أطلّت وزيرة الثقافة الجزائرية، مليكة بن دودة، عبر شريط مصور، رحّبت فيه بضيوف وهران، وأكدت أهمية السينما بوصفها فعلاً ثقافياً أصيلاً ومرآة تعكس رؤية المجتمع لذاته وللعالم. كما جددت تأكيد التزام الدولة بدعم السينما، بوصفها استثماراً حقيقياً في الإنسان وحقه في التعبير عن هويته وتطلعاته.\nوأهدى المهرجان دورته الحالية إلى روح المخرج الجزائري لمين مرباح، تقديراً لمسيرته في السينما والتلفزيون الجزائري، وإرثه السينمائي الذي يضم عدداً من الأفلام، من بينها «المنتصر» و«بني هندل» و«راضية».\nوشهد حفل تكريم الفائزين احتفاءً بأسماء جزائرية وعربية تركت بصمات بارزة في المشهد السينمائي، إذ شمل التكريم الفنان والمخرج الجزائري محمد حويدق، الرئيس الشرفي لهذه الدورة، تقديراً لمسيرته الفنية، إلى جانب الممثلتين الجزائريتين دوجة عشعاشي وفخرية خميس، والممثلة التونسية فاطمة بن سعيدان، والمخرج والمنتج اللبناني منير معاصري.\nوعدّ الناقد الجزائري توفيق حاكم مهرجان وهران حدثاً بالغ الأهمية للجمهور الجزائري، وإحدى الفرص النادرة لمشاهدة أفلام من العالم العربي، بل حتى أفلام جزائرية. وأضاف لـ«الشرق الأوسط» أن ذلك يرجع إلى أن موزعي الأفلام في دور العرض القليلة التي لا تزال تعمل باتوا يكتفون بعرض الإنتاجات التجارية الضخمة.\nوأكد أن المهرجان يتيح للجمهور فرصة التعرف على أحدث إنتاجات السينما العربية، واكتشاف أوجه الاختلاف بينها وبين الأفلام التي اعتادوا مشاهدتها عبر القنوات التلفزيونية أو المنصات الرقمية.\nوقالت نبيلة رزايق، المدير الفني للمهرجان، إن هناك تكريمات أُدرجت ضمن حفل الختام؛ حيت سيتم تكريم كل من الناقد السينمائي اللبناني محمد رضا، والممثل العماني إبراهيم الزدجالي، والمخرجين الجزائريين عبد اللطيف مراح والحَاج محمد فيطاس.\nوأضافت لـ«الشرق الأوسط» أن «هذه الدورة تُعوّل على عودة الجمهور لقاعات السينما مجدداً عبر برنامج ثري بالأفلام العربية والجزائرية، وهي فرصة لاكتشاف السينما العربية الجديدة ليكون (مهرجان وهران) ملتقى لصناع الأفلام الحقيقيين».\nوفي إطار اختيار السينما العمانية ضيف شرف هذه الدورة، لفت أيمن جميل النعماني، رئيس الوفد العماني بـ«مهرجان وهران» في كلمته إلى الروابط التاريخية والثقافية التي تجمع بين سلطنة عمان والجزائر، وتوافق مواقف الدولتين في قضايا سياسية عديدة، مثل القضية الفلسطينية.\nويعرض المهرجان 9 أفلام عمانية بين الروائي والوثائقي والقصير، من بينها «أصيل» و«ألبوم» للمخرج خالد الزدجالي، و«صورة العائلة» لقيصر سالم، و«رماد» لسليمان الخليلي وعزَال لفاطمة الهنائي، كما يُقدم الوفد العماني لمحة عن مسيرة السينما ببلاده تحت عنوان «السينما العمانية من البدايات إلى المعاصرة».\nواختُتم حفل الافتتاح بعرض الفيلم العُماني القصير الصامت «وقائع موت معلن» للمخرج هيثم سليمان، الذي قدّم من خلاله معالجة رمزية للقضية الفلسطينية وصمت المجتمع الدولي والقانون الدولي إزاء ما تشهده فلسطين من انتهاكات.\nويرى الناقد والمخرج الأردني محمد الرحاحلة أن فيلم الافتتاح يوظف جماليات السينما الصامتة، بوصفها اللغة السينمائية الأولى، لتفكيك بنية الصمت الدولي إزاء الجريمة المرتكبة بحق فلسطين، إذ يختزل واقعة قتل الزوج لزوجته أمام شاهد سلبي في استعارة بصرية مكثفة لقصور القانون الدولي وتخاذل المجتمع الإنساني.\nويلفت إلى أن الدلالة السينمائية تتسع منذ الاستهلال بصوت فيروز، ليربط السرد البصري الفلسطيني بالجريمة الموازية الممتدة إلى لبنان؛ حيث نجح المخرج في تحويل الصمت الدرامي إلى خطاب إنساني عابر للحدود، يُدين الحياد بوصفه تواطؤاً صريحاً.\nوتقام الدورة الـ14 بمشاركة 100 فيلم من 18 دولة، من بينها 61 فيلماً داخل المسابقات"
+   },
+   "en": {
+    "title": "“Oran Film Festival” is counting on winning back the audience with a rich Arabic program",
+    "summary": "In its 10th session, the Oran International Arab Film Festival relies on a rich Arab program with the latest films to attract the audience.",
+    "body": "In its 14th session, the “Oran International Arab Film Festival” is relying on a rich Arab program with the latest films to attract the audience, in addition to launching a number of initiatives, including “Cine Café”, which allows films to be shown in eight cafes in the city of Oran. “Oran Film Festival” combines celebrating the ancient legacy of Algerian cinema, by honoring great filmmakers, and supporting the ambitious experiences of a new generation of promising talents. The governor of the festival, Larbi Lakhal, considered this session an opportunity for the coming together of cinematic generations, and linking the paths and creative paths of the pioneers with the achievements of the new generation of filmmakers, according to what was stated in his speech during the opening ceremony. The festival, which is held under the auspices of the Algerian Ministry of Culture, and under the supervision of the Governor of Oran, Ibrahim Ochan, opened its activities on Friday with a remarkable presence of filmmakers from various Arab countries, embodying the slogan of this session, “Oran... the anchorage of Arab stories,” and confirming its keenness to enhance the presence of Arab film and highlight its diversity in the international cinematic scene. Despite her absence from the opening ceremony, the Algerian Minister of Culture, Malika Bendouda, appeared via a video, in which she welcomed the guests of Oran and stressed the importance of cinema as an authentic cultural act and a mirror that reflects society’s vision of itself and the world. It also reaffirmed the state's commitment to supporting cinema, as a true investment in people and their right to express their identity and aspirations. The festival dedicated its current session to the spirit of Algerian director Lamin Merbah, in appreciation of his career in Algerian cinema and television, and his cinematic legacy, which includes a number of films, including “The Victorious,” “Bani Handal,” and “Razia.” The ceremony honoring the winners witnessed a celebration of Algerian and Arab names that left a prominent mark on the cinematic scene, as the honor included the Algerian artist and director Mohamed Howaidaq, the honorary president of this session, in appreciation of his artistic career, along with the Algerian actresses Douja Achaachi and Fakhriya Khamis, the Tunisian actress Fatima Ben Saedane, and the Lebanese director and producer Mounir Maasri. Algerian critic Tawfiq Hakim considered the Oran Film Festival a very important event for the Algerian public, and one of the rare opportunities to watch films from the Arab world, and even Algerian films. He added to Asharq Al-Awsat that this is because film distributors in the few theaters that are still operating are now content with showing large commercial productions. He stressed that the festival provides the audience with the opportunity to learn about the latest productions of Arab cinema, and discover the differences between them and the films they are accustomed to watching on television channels or digital platforms. Nabila Razayek, the artistic director of the festival, said that there were honors included in the closing ceremony; The Lebanese film critic Mohamed Reda, the Omani actor Ibrahim Al Zadjali, and the Algerian directors Abdel Latif Merah and Hajj Mohamed Fitas will be honored. She added to Asharq Al-Awsat, “This session is counting on the audience’s return to cinema halls again through a rich program of Arab and Algerian films, and it is an opportunity to discover new Arab cinema, so that (the Oran Festival) will be a forum for real filmmakers.” In the context of choosing Omani cinema as the guest of honor for this session, Ayman Jamil Al-Numani, head of the Omani delegation to the “Oran Festival”, pointed out in his speech the historical and cultural ties that unite the Sultanate of Oman and Algeria, and the compatibility of the positions of the two countries on many political issues, such as the Palestinian issue. The festival displays 9 Omani films, including novels, documentaries and shorts, including “Aseel” and “Album” by director Khaled Al-Zadjali, “Family Portrait” by Qaisar Salem, “Ashes” by Suleiman Al-Khalili, and “Azzal” by Fatima Al-Hinai. The Omani delegation also presents a glimpse into the path of cinema in its country under the title “Omani Cinema from the Beginnings to the Contemporary.” The opening ceremony concluded with the screening of the short Omani silent film “Chronicles of a Death Announced” by director Haitham Suleiman, through which he presented a symbolic treatment of the Palestinian issue and the silence of the international community and international law regarding the violations witnessed in Palestine. Jordanian critic and director Muhammad Al-Rahahleh believes that the opening film employs the aesthetics of silent cinema, as the first cinematic language, to dismantle the structure of international silence regarding the crime committed against Palestine, as it reduces the incident of a husband killing his wife in front of a passive witness in an intense visual metaphor for the shortcomings of international law and the failure of the humanitarian community. He points out that the cinematic significance expands since the beginning with Fairouz’s voice, linking the Palestinian visual narrative to the parallel crime extending to Lebanon. The director succeeded in transforming dramatic silence into a humanitarian discourse that crosses borders, condemning neutrality as explicit complicity. The 14th session will be held with the participation of 100 films from 18 countries, including 61 films in competitions."
+   }
+  }
+ },
+ {
+  "id": "06a08fc168",
+  "title": "تباين قرارات الفائدة عالميا وفرنسا تخفض توقعات النمو مع تصاعد ضغوط الطاقة",
+  "label": "اقتصاد، فرنسا",
+  "cat": "اقتصاد",
+  "ts": 1797679426000,
+  "s": {
+   "link": "https://www.aljazeera.net/ebusiness/2026/12/19/%d8%aa%d8%a8%d8%a7%d9%8a%d9%86-%d9%82%d8%b1%d8%a7%d8%b1%d8%a7%d8%aa-%d8%a7%d9%84%d9%81%d8%a7%d8%a6%d8%af%d8%a9-%d8%b9%d8%a7%d9%84%d9%85%d9%8a%d8%a7-%d9%88%d9%81%d8%b1%d9%86%d8%b3%d8%a7?traffic_source=rss",
+   "src": "الجزيرة نت",
+   "lang": "ar",
+   "ts": 1797679426000,
+   "cat": "اقتصاد",
+   "country": "فرنسا",
+   "score": 57.755247999999995,
+   "verifiedBy": [
+    "الجزيرة نت"
+   ],
+   "verifiedAt": 1797694560600,
+   "matches": 1,
+   "world": true,
+   "realImg": "https://www.aljazeera.net/wp-content/uploads/2026/12/reuters_6b15224c-1796547148.jpg?resize=1920%2C1440",
+   "realVideo": "",
+   "hasRealMedia": true,
+   "imgLicensed": false,
+   "singleSource": true,
+   "numbersRemoved": [
+    "14",
+    "2026"
+   ],
+   "ar": {
+    "title": "تباين قرارات الفائدة عالميا وفرنسا تخفض توقعات النمو مع تصاعد ضغوط الطاقة",
+    "summary": "رفع بنك اليابان الفائدة إلى 1.5%، وثبتها المركزي الروسي عند %، فيما خفض بنك فرنسا توقعاته لنمو الاقتصاد عام إلى 0.2%، مع ارتفاع تكاليف الطاقة والاقتراض",
+    "body": "تباينت قرارات البنوك المركزية العالمية بشأن أسعار الفائدة ، مع استمرار الضغوط التضخمية الناجمة عن ارتفاع تكاليف الطاقة وتزايد المخاوف من تباطؤ النمو الاقتصادي ، في ظل تداعيات الحرب الأمريكية الإسرائيلية على إيران .\nورفع بنك اليابان، أمس الجمعة، سعر الفائدة الرئيسي إلى 1.5%، في ثالث زيادة خلال العام الجاري، فيما أبقى البنك المركزي الروسي الفائدة عند 14%، وخفض بنك فرنسا توقعاته لنمو اقتصاد البلاد خلال 2026.\nوتعكس هذه التطورات التحديات التي تواجه صناع السياسة النقدية في تحقيق التوازن بين احتواء التضخم والحفاظ على وتيرة النمو الاقتصادي.\nوقرر بنك اليابان رفع سعر الفائدة الرئيسي بمقدار 25 نقطة أساس، من 1.25% إلى نحو 1.5%، مواصلا الابتعاد عن سياسة الفائدة المنخفضة التي انتهجها لسنوات.\nوأوضح البنك، في بيان، أن القرار حظي بتأييد 7 أعضاء مقابل معارضة عضوين، فضّلا تثبيت الفائدة لتقييم التداعيات الاقتصادية للزيادات السابقة.\nوجاء القرار متوافقا إلى حد كبير مع توقعات الأسواق، بعدما أشارت عقود مبادلة أسعار الفائدة إلى احتمال يقارب 80% لرفعها بمقدار 25 نقطة أساس خلال ديسمبر/كانون الأول الجاري.\nوأبقى البنك الباب مفتوحا أمام مزيد من التشديد في السياسة النقدية خلال الفترة المقبلة.\nوفي موسكو ، قرر البنك المركزي الروسي الإبقاء على سعر الفائدة الرئيسي عند 14%، مع اشتداد الضغوط السعرية واستمرار ارتفاع توقعات التضخم.\nوقال البنك، في بيان، إن الاقتصاد الروسي يواصل النمو بوتيرة معتدلة خلال النصف الثاني من عام 2026، مشيرا إلى أن التضخم الأساسي لم يشهد تراجعا وظل يتراوح بين 5% و7% على أساس سنوي.\nوارتفع معدل التضخم السنوي في روسيا إلى 7.7% حتى 14 ديسمبر/كانون الأول الجاري، متجاوزا نطاق توقعات البنك للعام بأكمله، البالغ بين 7.1% و7.6%.\nويواجه الاقتصاد الروسي ضغوطا إضافية جراء الهجمات الأوكرانية بالطائرات المسيرة على مصافي النفط، إلى جانب تجاوز الإنفاق العسكري المستويات المخططة.\nوفي باريس ، خفض بنك فرنسا توقعاته لنمو ثاني أكبر اقتصاد في منطقة اليورو خلال العام الجاري إلى 0.2%، مقابل 0.4% في تقديراته السابقة الصادرة في سبتمبر/أيلول الماضي.\nوأرجع البنك خفض توقعاته إلى تجدد ارتفاع أسعار الطاقة وزيادة تكاليف الاقتراض واستمرار حالة عدم اليقين السياسي، مما يحد من وتيرة التعافي الاقتصادي.\nورجح البنك تسارع النمو الاقتصادي تدريجيا خلال السنوات المقبلة، وفق التقديرات التالية خلال الأعوام التالية:\nكما توقع ارتفاع التضخم إلى 2.9% خلال 2027، بفعل ارتفاع أسعار النفط والغاز المرتبط بالصراع في الشرق الأوسط ، مرجحا بلوغ معدل البطالة ذروته عند 8.4% خلال العام المقبل.\nوأشار البنك إلى احتمال بقاء علاوة المخاطر على السندات الفرنسية عند مستويات مرتفعة، مما قد ينعكس سلبا على الاستثمار.\nوتأتي هذه التطورات غداة رفع المركزي الأوروبي سعر الفائدة على الودائع بمقدار 25 نقطة أساس إلى 2.75%، في ثالث زيادة خلال العام الجاري، بهدف احتواء الضغوط التضخمية.\nفي المقابل، أبقى بنك إنجلترا سعر الفائدة الرئيسي عند 4%، خلافا لتوقعات الأسواق، ترقبا لبيانات التضخم وتطورات النشاط الاقتصادي.\nوتكتسب قرارات السياسة النقدية أهمية متزايدة مع ارتفاع أسعار الطاقة، نظرا إلى انعكاساتها المباشرة على تكاليف الإنتاج والنقل وأسعار السلع والخدمات.\nوتحاول البنوك المركزية احتواء التداعيات التضخمية لارتفاع أسعار الطاقة عبر زيادة تكاليف الاقتراض وكبح الطلب، في حين قد يؤدي الإفراط في التشديد النقدي إلى إضعاف الاستثمار وتباطؤ النمو وارتفاع معدلات البطالة."
+   },
+   "en": {
+    "title": "Rate decisions vary globally, and France lowers growth expectations as energy pressures escalate",
+    "summary": "The Bank of Japan raised the interest rate to 1.5%, and the Russian Central Bank fixed it at %, while the Bank of France lowered its forecast for economic growth in 2017 to 0.2%, with the rise in energy and borrowing costs.",
+    "body": "Global central banks' decisions on interest rates varied, with continued inflationary pressures resulting from rising energy costs and growing fears of a slowdown in economic growth, in light of the repercussions of the US-Israeli war on Iran. Yesterday, Friday, the Bank of Japan raised the key interest rate to 1.5%, the third increase this year, while the Russian Central Bank kept the interest rate at 14%, and the Bank of France lowered its expectations for the growth of the country’s economy during 2026. These developments reflect the challenges facing monetary policy makers in achieving a balance between containing inflation and maintaining the pace of economic growth. The Bank of Japan decided to raise the main interest rate by 25 basis points, from 1.25% to about 1.5%, continuing to move away from the low interest policy it has followed for years. The bank explained, in a statement, that the decision received the support of 7 members, while two members opposed it, who preferred to fix the interest rate to assess the economic repercussions of previous increases. The decision was largely in line with market expectations, after interest rate swap contracts indicated a nearly 80% probability of raising them by 25 basis points during this December. The bank kept the door open for further tightening of monetary policy during the coming period. In Moscow, the Russian Central Bank decided to keep the key interest rate at 14%, with price pressures intensifying and inflation expectations continuing to rise. The bank said, in a statement, that the Russian economy continues to grow at a moderate pace during the second half of 2026, noting that core inflation has not witnessed a decline and remains between 5% and 7% on an annual basis. The annual inflation rate in Russia rose to 7.7% as of December 14, exceeding the bank’s forecast range for the entire year, which amounts to between 7.1% and 7.6%. The Russian economy is facing additional pressure as a result of Ukrainian drone attacks on oil refineries, in addition to military spending exceeding planned levels. In Paris, the Bank of France lowered its forecast for the growth of the second largest economy in the euro zone during the current year to 0.2%, compared to 0.4% in its previous estimate issued last September. The bank attributed the lowering of its expectations to the renewed rise in energy prices, the increase in borrowing costs, and the continued state of political uncertainty, which limits the pace of economic recovery. The bank expects economic growth to gradually accelerate in the coming years, according to the following estimates during the following years:\nHe also expected inflation to rise to 2.9% during 2027, due to the rise in oil and gas prices related to the conflict in the Middle East, suggesting that the unemployment rate would reach its peak at 8.4% during the next year. The bank indicated that the risk premium on French bonds may remain at high levels, which may have a negative impact on investment. These developments come the day after the European Central Bank raised the interest rate on deposits by 25 basis points to 2.75%, the third increase this year, with the aim of containing inflationary pressures. On the other hand, the Bank of England kept the key interest rate at 4%, contrary to market expectations, in anticipation of inflation data and developments in economic activity. Monetary policy decisions gain increasing importance with the rise in energy prices, due to their direct repercussions on production and transportation costs and the prices of goods and services. Central banks are trying to contain the inflationary repercussions of rising energy prices by increasing borrowing costs and suppressing demand, while excessive monetary tightening may weaken investment, slow growth, and raise unemployment rates."
    }
   }
  }
