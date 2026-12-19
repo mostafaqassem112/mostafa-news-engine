@@ -196,7 +196,13 @@ async function tr(text,from,to){
   const RUMOR=/أنباء عن|تقارير عن|مصادر مطلعة|يُقال|يقال إن|شائعة|reportedly|rumou?r/i;
   // tier-1 outlets: a single one of these is enough to publish (logged as single-source)
   const TIER1=/^(BBC|الجزيرة|Al Jazeera|Reuters|AP$|Associated Press|AFP|France 24|فرانس 24|DW|CNN|NYT|New York Times|Euronews|UN News|الأناضول|Anadolu|Sky News|سكاي نيوز|الشرق الأوسط|عرب نيوز|Arab News)/i;
-  const stripNums=t=>String(t||"").replace(/[\u0660-\u0669]{2,}|[0-9]{2,}/g,"").replace(/\s{2,}/g," ").replace(/\s+([،.:؛])/g,"$1").trim();
+  const stripNums=t=>String(t||"")
+    .replace(/[\u0660-\u0669]{2,}|[0-9]{2,}/g,"")
+    .replace(/\s*[\/\\|]\s*/g," ")
+    .replace(/\s{2,}/g," ")
+    .replace(/\s+([،.:؛])/g,"$1")
+    .replace(/^[\s،.:؛\-]+|[\s،.:؛\-]+$/g,"")
+    .trim();
   for(const c of clusters){
     const srcs=[...new Set(c.items.map(i=>i.src))];
     const base=c.rep.title+" "+(c.rep.summary||"");
