@@ -173,8 +173,13 @@ def illustration(w, h, cat, acc, seed=0):
 logo = Image.open("/tmp/gen/site/assets/logo.png").convert("RGBA")
 
 
+FORCE = os.environ.get("FORCE_CARDS") == "1"
+
+
 def story_card(cat, chiplabel, title, out_path, real_path=None, seed=0, ai_path=None):
     """1200x630 story card. Real event photo when we have one, else a varied category illustration."""
+    if not FORCE and os.path.exists(out_path) and os.path.exists("/tmp/gen/site/assets/thumb/" + os.path.basename(out_path).replace(".png", ".jpg")):
+        return
     acc = COL.get(cat, "#475569")
     im = Image.new("RGB", (W, H), (11, 18, 32))
     dr = ImageDraw.Draw(im)
