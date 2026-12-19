@@ -17,7 +17,9 @@ d.stories.forEach((s, i) => {
   if (/…|\.\.\./.test(sm)) { flags.push("مقتطف مقطوع (…)"); severe.push(1); }
   if (sm && /[a-zA-Z]{3,}/.test(sm) && !/[a-zA-Z]{3,}/.test(t)) flags.push("حروف لاتينية في المقتطف");
   if (!hasArabic) { flags.push("العنوان العربي مش عربي"); severe.push(1); }
-  if (!body || body.length < 200) flags.push("نص الخبر قصير");
+  const CONTAM=/ذات صلة|أخبار ذات صلة|اقرأ أيض|قد يعجبك|سجل الآن|تسجيل الدخول|Sign up|Register|Related|Subscribe|prompt|Video content/i;
+  if (body && CONTAM.test(body)) { flags.push("نص الخبر فيه حشو/لينكات ذات صلة"); severe.push(1); }
+  if (body && body.split(/\n+/).length > 14) flags.push("نص الخبر طويل جدًا (احتمال حشو)");
   if (flags.length) { bad++; console.log("#" + (i + 1), s.cat, "|", t.slice(0, 50), "→", flags.join(" + ")); }
   if (severe.length && !s.manual) drop.add(s.link);
 });
