@@ -3,8 +3,8 @@ main = "index.js"
 compatibility_date = "2026-06-01"
 
 [triggers]
-crons = ["15 * * * *"]
+crons = ["*/5 * * * *"]
 
 [vars]
-REPO = "mostafaqassem112/mostafa-news-engine"
+REPO = "REPO_OWNER/mostafa-news-engine"
 BRANCH = "main"
