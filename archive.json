@@ -1,45 +1,5 @@
 [
  {
-  "id": "a8d9c86489",
-  "title": "بنجلاديش تنشر الآلاف من أفراد الأمن بعد مقتل المتظاهرين",
-  "label": "سياسة",
-  "cat": "سياسة",
-  "ts": 1797762500000,
-  "s": {
-   "link": "https://www.france24.com/en/bangladesh-deploys-thousands-of-security-personnel-after-protest-deaths",
-   "src": "France 24 English",
-   "lang": "en",
-   "ts": 1797762500000,
-   "cat": "سياسة",
-   "country": "",
-   "score": 64.4241193888889,
-   "verifiedBy": [
-    "France 24 English"
-   ],
-   "verifiedAt": 1797768358706,
-   "matches": 1,
-   "world": false,
-   "realImg": "",
-   "realVideo": "",
-   "hasRealMedia": false,
-   "imgLicensed": false,
-   "singleSource": true,
-   "breaking": true,
-   "breakingSince": 1797766559252,
-   "numbersRemoved": [],
-   "en": {
-    "title": "Bangladesh deploys thousands of security personnel after protest deaths",
-    "summary": "Bangladesh deployed thousands of security personnel Sunday after eight people were killed in clashes involving supporters of ousted prime minister Sheikh Hasina ahead of her possible return from exile.",
-    "body": "Bangladesh deployed thousands of security personnel Sunday after eight people were killed in clashes involving supporters of ousted prime minister Sheikh Hasina ahead of her possible return from exile."
-   },
-   "ar": {
-    "title": "بنجلاديش تنشر الآلاف من أفراد الأمن بعد مقتل المتظاهرين",
-    "summary": "نشرت بنجلاديش آلافا من أفراد الأمن اليوم الأحد بعد مقتل ثمانية أشخاص في اشتباكات شارك فيها أنصار رئيسة الوزراء المخلوعة الشيخة حسينة قبل عودتها المحتملة من المنفى.",
-    "body": "نشرت بنجلاديش آلافا من أفراد الأمن اليوم الأحد بعد مقتل ثمانية أشخاص في اشتباكات شارك فيها أنصار رئيسة الوزراء المخلوعة الشيخة حسينة قبل عودتها المحتملة من المنفى."
-   }
-  }
- },
- {
   "id": "92f71479f1",
   "title": "حزب الله يعقد مسيرة كبيرة في بيروت وسط توترات مع الحكومة اللبنانية",
   "label": "سياسة",
@@ -543,12 +503,12 @@
    "ts": 1797771416000,
    "cat": "سياسة",
    "country": "لبنان",
-   "score": 62.06891161111111,
+   "score": 61.88880616666667,
    "verifiedBy": [
     "BBC عربي",
     "فرانس 24 عربي"
    ],
-   "verifiedAt": 1797782767023,
+   "verifiedAt": 1797783060065,
    "matches": 3,
    "world": true,
    "realImg": "https://ichef.bbci.co.uk/news/1200/branded_arabic/53f3/live/20109d20-fc7c-11f1-a601-dfcf3c550564.jpg",
@@ -2059,12 +2019,12 @@
    "ts": 1797767981000,
    "cat": "اقتصاد",
    "country": "",
-   "score": 78.7064125,
+   "score": 77.78963949999999,
    "verifiedBy": [
     "المصري اليوم",
     "اليوم السابع"
    ],
-   "verifiedAt": 1797781559360,
+   "verifiedAt": 1797783060063,
    "matches": 3,
    "world": false,
    "realImg": "https://mediaaws-live.almasryalyoum.com/almasryalyoum/uploads/images/2026/12/20/2180445.webp",
@@ -2102,12 +2062,12 @@
    "ts": 1797765786000,
    "cat": "سياسة",
    "country": "",
-   "score": 77.36502361111111,
+   "score": 76.4482506111111,
    "verifiedBy": [
     "المصري اليوم",
     "الشرق الأوسط"
    ],
-   "verifiedAt": 1797781559360,
+   "verifiedAt": 1797783060063,
    "matches": 2,
    "world": false,
    "realImg": "https://mediaaws-live.almasryalyoum.com/almasryalyoum/uploads/images/2026/12/20/2180160.webp",
@@ -2143,12 +2103,12 @@
    "ts": 1797765358000,
    "cat": "سياسة",
    "country": "",
-   "score": 77.10346805555555,
+   "score": 76.18669505555556,
    "verifiedBy": [
     "المصري اليوم",
     "CNN عربي"
    ],
-   "verifiedAt": 1797781559360,
+   "verifiedAt": 1797783060063,
    "matches": 2,
    "world": false,
    "realImg": "https://mediaaws-live.almasryalyoum.com/almasryalyoum/uploads/images/2026/12/20/2180157.webp",
@@ -3955,11 +3915,11 @@
    "ts": 1797772283000,
    "cat": "سياسة",
    "country": "",
-   "score": 63.59874494444444,
+   "score": 63.4186395,
    "verifiedBy": [
     "BBC World"
    ],
-   "verifiedAt": 1797782767023,
+   "verifiedAt": 1797783060064,
    "matches": 1,
    "world": false,
    "realImg": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/6beb/live/2243b220-fc6e-11f1-857b-116d6e26972c.jpg",
@@ -3980,7 +3940,7 @@
    "ar": {
     "title": "تقول جزر المالديف إن لديها وثائق تثبت مطالبتها التاريخية بجزر تشاجوس",
     "summary": "وتنشر حكومتها وثائق يعود تاريخها إلى القرن التاسع عشر وتقول إنها تدعم هذا الادعاء التاريخي",
-    "body": "أصدرت جزر المالديف عددًا من الوثائق القديمة التي تقول إنها تظهر أن لديها مطالبة تاريخية بجزر تشاغوس، تسبق مطالبة موريشيوس. وكانت المملكة المتحدة قد خططت لتسليم السيادة على الأرخبيل إلى موريشيوس ودفع ما متوسطه 101 مليون جنيه إسترليني سنويًا لإعادة استئجار قاعدة عسكرية أمريكية بريطانية رئيسية. تم إيقاف الصفقة مؤقتًا بعد أن سحبت إدارة ترامب دعمها. وفي وقت سابق من هذا الأسبوع، قال رئيس وزراء موريشيوس إنه سيتم إجراء محادثات جديدة في العام الجديد. لكن جزر المالديف تقول الآن إن الوثائق، التي يعود تاريخ بعضها إلى القرن السادس عشر، تظهر أن الجزر كانت تابعة لها. وقالت المملكة المتحدة إن سيادة جزر تشاجوس هي \"مسألة تخص المملكة المتحدة وموريشيوس... وليس جزر المالديف\". تنبع مطالبة موريشيوس من احتفاظ المملكة المتحدة بالسيطرة على جزر تشاجوس - التي كانت تدار من موريشيوس عندما كانت مستعمرة بريطانية - بعد حصولها على الاستقلال في عام 1968. وقد حصلت موريشيوس على تعويض عن خسارة الجزر لكنها تقول إنها اضطرت للتخلي عنها بشكل غير قانوني. والآن تقول جزر المالديف، وهي أقرب إلى جزر تشاجوس من موريشيوس، إن لديها أدلة على أن مطالبتها بملكيتها تعود إلى أكثر من 500 عام. ومن بين الوثائق التي أنتجتها رسالة تعود إلى عام 1560 من السلطان حسن، المعروف أيضًا باسم دوم مانويل، الذي وصف نفسه فيها بأنه ملك جزر المالديف \"وجزر بولوباي السبع\" - وهو الاسم المرتبط بجزر تشاغوس. أشارت حكومة المالديف أيضًا إلى رواية تعود إلى أوائل القرن السابع عشر للمستكشف الفرنسي فرانسوا بيرارد دي لافال. كتب عن ملوك جزر المالديف المتعاقبين الذين أرسلوا سفنًا للبحث عن جزيرة تُعرف باسم Pollouoys. وقال إن الأرخبيل \"يقع عند خط عرض 10 درجات وراء خط الاستواء، أي حوالي 120 فرسخا من جزر المالديف\" - تقريبا حيث تقع جزر تشاجوس. كما لاحظت جزر المالديف رسالة من المستكشف ألفارو فرنانديز إلى الملك البرتغالي مانويل الأول في عام 1520، والتي تذكر مجموعة من سبع جزر تديرها جزر المالديف. وقالت الحكومة المالديفية إن هذه الرواية تتوافق مع الرواية اللاحقة التي قدمها السلطان حسن. وقال متحدث باسم حكومة جزر المالديف إنها تدعم \"إنهاء الاستعمار\" لكن نقل المملكة المتحدة المقترح إلى موريشيوس \"يتجاهل تاريخ الجزر وروابطها الثقافية والبحرية قبل الاستعمار\". وأضافوا: \"وبذلك، لا يمكنها أن تسمح للحدود التي رسمتها القوى الاستعمارية بأن تكون التاريخ الوحيد الذي يهم\". وقال متحدث باسم وزارة الخارجية البريطانية: \"نواصل التحدث مع نظرائنا في المالديف بشكل منتظم حول مجموعة من القضايا. \"ومع ذلك، فإن مسألة السيادة على أرخبيل تشاغوس هي مسألة تخص المملكة المتحدة وموريشيوس، ولهذا السبب أطلقت الحكومة السابقة مفاوضات مع موريشيوس حول هذه القضية في عام 2022، وليس مع جزر المالديف\".\nوتم الإعلان عن اتفاق لتسليم الجزر إلى موريشيوس في مايو من العام الماضي. وبموجب الشروط، ستدفع المملكة المتحدة لها مقابل استئجار الأرض التي تقع عليها قاعدة دييغو غارسيا العسكرية المشتركة. وتقول حكومة المملكة المتحدة إن الصفقة ضرورية لتجنب التحديات التي يفرضها القانون الدولي ولاستمرار تشغيل القاعدة العسكرية. ومع ذلك، فقد واجه الاتفاق معارضة سياسية شرسة في المملكة المتحدة ومن بعض سكان تشاغوس، الذين يعيش الكثير منهم في المملكة المتحدة بعد نزوحهم من الجزر لإفساح المجال أمام القاعدة العسكرية. إنهم ينظرون إلى الصفقة على أنها خيانة ويريدون رؤية احتفاظ المملكة المتحدة بالجزر حتى يتمكنوا من العودة يومًا ما. ما هي صفقة جزر تشاجوس البريطانية وماذا قال ترامب عنها؟"
+    "body": "أصدرت جزر المالديف عددًا من الوثائق القديمة التي تقول إنها تظهر أن لديها مطالبة تاريخية بجزر تشاغوس، تسبق مطالبة موريشيوس. وكانت المملكة المتحدة قد خططت لتسليم السيادة على الأرخبيل إلى موريشيوس ودفع ما متوسطه 101 مليون جنيه إسترليني سنويًا لإعادة استئجار قاعدة عسكرية أمريكية بريطانية رئيسية. تم إيقاف الصفقة مؤقتًا بعد أن سحبت إدارة ترامب دعمها. وفي وقت سابق من هذا الأسبوع، قال رئيس وزراء موريشيوس إنه سيتم إجراء محادثات جديدة في العام الجديد. لكن جزر المالديف تقول الآن إن الوثائق، التي يعود تاريخ بعضها إلى القرن السادس عشر، تظهر أن الجزر كانت تابعة لها. وقالت المملكة المتحدة إن سيادة جزر تشاجوس هي \"مسألة تخص المملكة المتحدة وموريشيوس... وليس جزر المالديف\". تنبع مطالبة موريشيوس من احتفاظ المملكة المتحدة بالسيطرة على جزر تشاجوس - التي كانت تدار من موريشيوس عندما كانت مستعمرة بريطانية - بعد حصولها على الاستقلال في عام 1968. وقد حصلت موريشيوس على تعويض عن خسارة الجزر لكنها تقول إنها اضطرت للتخلي عنها بشكل غير قانوني. والآن تقول جزر المالديف، وهي أقرب إلى جزر تشاجوس من موريشيوس، إن لديها أدلة على أن مطالبتها بملكيتها تعود إلى أكثر من 500 عام. ومن بين الوثائق التي أنتجتها رسالة تعود إلى عام 1560 من السلطان حسن، المعروف أيضًا باسم دوم مانويل، الذي وصف نفسه فيها بأنه ملك جزر المالديف \"وجزر بولوباي السبع\" - وهو الاسم المرتبط بجزر تشاغوس. أشارت الحكومة المالديفية أيضًا إلى رواية تعود إلى أوائل القرن السابع عشر للمستكشف الفرنسي فرانسوا بيرارد دي لافال. كتب عن ملوك جزر المالديف المتعاقبين الذين أرسلوا سفنًا للبحث عن جزيرة تُعرف باسم Pollouoys. وقال إن الأرخبيل \"يقع عند خط عرض 10 درجات وراء خط الاستواء، أي حوالي 120 فرسخا من جزر المالديف\" - تقريبا حيث تقع جزر تشاجوس. كما لاحظت جزر المالديف رسالة من المستكشف ألفارو فرنانديز إلى الملك البرتغالي مانويل الأول في عام 1520، والتي تذكر مجموعة من سبع جزر تديرها جزر المالديف. وقالت حكومة المالديف إن هذه الرواية تتوافق مع الرواية اللاحقة التي قدمها السلطان حسن. وقال متحدث باسم حكومة جزر المالديف إنها تدعم \"إنهاء الاستعمار\" لكن نقل المملكة المتحدة المقترح إلى موريشيوس \"يتجاهل تاريخ الجزر وروابطها الثقافية والبحرية قبل الاستعمار\". وأضافوا: \"وبذلك، لا يمكنها أن تسمح للحدود التي رسمتها القوى الاستعمارية بأن تكون التاريخ الوحيد الذي يهم\". وقال متحدث باسم وزارة الخارجية البريطانية: \"نواصل التحدث مع نظرائنا في المالديف بشكل منتظم حول مجموعة من القضايا. \"ومع ذلك، فإن مسألة السيادة على أرخبيل تشاغوس هي مسألة تخص المملكة المتحدة وموريشيوس، ولهذا السبب أطلقت الحكومة السابقة مفاوضات مع موريشيوس حول هذه القضية في عام 2022، وليس مع جزر المالديف\".\nوتم الإعلان عن اتفاق لتسليم الجزر إلى موريشيوس في مايو من العام الماضي. وبموجب الشروط، ستدفع المملكة المتحدة لها مقابل استئجار الأرض التي تقع عليها قاعدة دييغو غارسيا العسكرية المشتركة. وتقول حكومة المملكة المتحدة إن الصفقة ضرورية لتجنب التحديات التي يفرضها القانون الدولي ولاستمرار تشغيل القاعدة العسكرية. ومع ذلك، فقد واجه الاتفاق معارضة سياسية شرسة في المملكة المتحدة ومن بعض سكان تشاغوس، الذين يعيش الكثير منهم في المملكة المتحدة بعد نزوحهم من الجزر لإفساح المجال أمام القاعدة العسكرية. إنهم ينظرون إلى الصفقة على أنها خيانة ويريدون رؤية احتفاظ المملكة المتحدة بالجزر حتى يتمكنوا من العودة يومًا ما. ما هي صفقة جزر تشاجوس البريطانية وماذا قال ترامب عنها؟"
    }
   }
  },
@@ -4069,7 +4029,7 @@
  },
  {
   "id": "6e2c45477a",
-  "title": "بهجة عيد الميلاد في إندونيسيا تخفي مخاوف بشأن الحرية الدينية",
+  "title": "فرحة عيد الميلاد في إندونيسيا تخفي مخاوف بشأن الحرية الدينية",
   "label": "اقتصاد",
   "cat": "اقتصاد",
   "ts": 1797773628000,
@@ -4080,11 +4040,11 @@
    "ts": 1797773628000,
    "cat": "اقتصاد",
    "country": "",
-   "score": 62.42068938888889,
+   "score": 62.240583944444445,
    "verifiedBy": [
     "France 24 English"
    ],
-   "verifiedAt": 1797782767023,
+   "verifiedAt": 1797783060065,
    "matches": 1,
    "world": false,
    "realImg": "",
@@ -4101,7 +4061,7 @@
     "body": "Hijab-clad women sell tinsel and Santa hats for Christmas at a market in Jakarta -- a show of religious tolerance in the world's largest Muslim-majority country that critics say hides a painful reality."
    },
    "ar": {
-    "title": "بهجة عيد الميلاد في إندونيسيا تخفي مخاوف بشأن الحرية الدينية",
+    "title": "فرحة عيد الميلاد في إندونيسيا تخفي مخاوف بشأن الحرية الدينية",
     "summary": "تبيع نساء يرتدين الحجاب بهرجًا وقبعات سانتا لعيد الميلاد في أحد أسواق جاكرتا، وهو عرض للتسامح الديني في أكبر دولة ذات أغلبية مسلمة في العالم، والذي يقول منتقدون إنه يخفي واقعًا مؤلمًا.",
     "body": "تبيع نساء يرتدين الحجاب بهرجًا وقبعات سانتا لعيد الميلاد في أحد أسواق جاكرتا، وهو عرض للتسامح الديني في أكبر دولة ذات أغلبية مسلمة في العالم، والذي يقول منتقدون إنه يخفي واقعًا مؤلمًا."
    }
@@ -4120,11 +4080,11 @@
    "ts": 1797773538000,
    "cat": "سياسة",
    "country": "فرنسا",
-   "score": 62.36568938888889,
+   "score": 62.185583944444446,
    "verifiedBy": [
     "France 24 English"
    ],
-   "verifiedAt": 1797782767023,
+   "verifiedAt": 1797783060065,
    "matches": 2,
    "world": true,
    "realImg": "",
@@ -4203,12 +4163,12 @@
    "ts": 1797773489000,
    "cat": "اقتصاد",
    "country": "",
-   "score": 62.33574494444444,
+   "score": 62.1556395,
    "verifiedBy": [
     "سكاي نيوز عربية",
     "الجزيرة نت"
    ],
-   "verifiedAt": 1797782767023,
+   "verifiedAt": 1797783060065,
    "matches": 2,
    "world": false,
    "realImg": "https://www.skynewsarabia.com/images/v1/2026/12/20/1912461/1200/630/1-1912461.jpeg",
@@ -4229,7 +4189,7 @@
     "body": "توفي الأميركي جو سالفاتي، الذي أمضى 27 عاما في السجن بتهمة قتل لم يرتكبها، بعدما لفّق مكتب التحقيقات الفيدرالي (إف بي آي) أدلة ضده لحماية مخبرين مرتبطين بعصابات الجريمة المنظمة، قبل أن تكشف تحقيقات لاحقة تفاصيل القضية وتنتهي بحصوله على تعويض قدره 29 مليون دولار من الحكومة الأميركية، عن عمر ناهز 94 عاما.\nوكان سالفاتي، الذي أكد محاميه فيكتور جيه غارو أنه توفي في 28 نوفمبر بمدينة إيفريت بولاية ماساتشوستس، واحدا من 4 رجال اتهمهم مخبر تابع ل مكتب التحقيقات الفيدرالي زورا بالمشاركة في قتل إدوارد ديغان، وهو مجرم صغير كانت تربطه صلات بعصابات الجريمة المنظمة، في ولاية ماساتشوستس عام 1965.\nووفقا لتحقيقات لاحقة أجرتها وزارة العدل الأميركية و الكونغرس ، كان عملاء المكتب يعلمون أن الرجال الأربعة لم يشاركوا في الجريمة، لكنهم سمحوا بملاحقتهم قضائيا لحماية مخبريهم، وفي مقدمتهم جوزيف باربوزا جونيور، المعروف بلقب \"الحيوان\"، والذي كان من أبرز المتعاونين مع المكتب بفضل علاقاته بعالم الجريمة المنظمة، وفق صحيفة \"نيويورك تايمز\".\nوقُتل ديغان بوابل من الرصاص في أحد أزقة مدينة تشيلسي بولاية ماساتشوستس، في 12 مارس 1965، بعدما كان باربوزا وأحد أفراد العصابات قد طلبا من زعيم الجريمة المنظمة في نيو إنغلاند ريموند باترياركا الموافقة على قتله.\nوخلال محاكمة عام 1968، اتهم باربوزا سالفاتي والرجال الثلاثة الآخرين بالمشاركة في الجريمة، قبل أن يتراجع عن شهادته في إفادة خطية وقعها بعد عامين، لكن ذلك لم يغير مسار القضية آنذاك.\nوكان سالفاتي قد أمضى عامين من عقوبة السجن المؤبد الصادرة بحقه، قبل أن يقضي 27 عاما خلف القضبان، ولم يستعد حريته إلا في ربيع عام 1997، بعدما قرر حاكم ولاية ماساتشوستس ويليام ويلد تخفيف عقوبته والإفراج عنه بشروط.\nوفي عام 2001، ألغى قاض في ولاية ماساتشوستس إدانة سالفاتي، بعدما أدلى بشهادته أمام لجنة في الكونغرس بشأن تجاوزات مكتب التحقيقات الفيدرالي، كما تلقى اعتذارات من أعضاء في المجلس.\nوكشفت وثائق ظهرت لاحقا أن المكتب كان يمتلك معلومات تشير إلى تورط باربوزا في التخطيط للجريمة وتنفيذها، لكنه أخفى هذه الأدلة عن فريق الدفاع خلال المحاكمة.\nوفي قرارها، كتبت القاضية نانسي غيرتنر، من المحكمة الجزئية الأميركية في ماساتشوستس، أن \"سوء سلوك مكتب التحقيقات الفيدرالي كان السبب الوحيد وراء هذه الإدانة\"، مضيفة أن القضية تجاوزت الأخطاء المعتادة في نظام قضائي قابل للخطأ.\nوقالت القاضية إن المكتب كان يعلم أن شهادة باربوزا كاذبة، وأن إدانات المتهمين استندت إلى شهادة زور، وأن معلومات جوهرية تثبت براءتهم حُجبت، لكنه لم يتراجع عن موقفه.\nوفي عام 2007، أمر قاض اتحادي الحكومة الأميركية بدفع تعويضات إجمالية بلغت 101.8 مليون دولار لسالفاتي وبيتر ليموني وورثة رجلين آخرين أدينا ظلما في القضية وتوفيا داخل السجن، هما لويس غريكو وهنري تامليو.\nوحصل سالفاتي على 29 مليون دولار من إجمالي التعويضات، فيما كان الحكم يُعد آنذاك الأكبر من نوعه في قضية مسؤولية مدنية ضد الحكومة الاتحادية الأميركية.\nوبعد صدور حكم التعويضات عام 2007، قال سالفاتي لصحيفة \"بوسطن هيرالد\": \"المال لا يعيد إليك السنوات. لقد مضى ذلك الوقت ولن أستعيده أبدا. أبدا. كل ما يمكنني فعله هو محاولة الاستمتاع بما تبقى لنا من حياة\".\nوكان سالفاتي يعمل في تفريغ شحنات الأسماك من القوارب في حي نورث إند بمدينة بوسطن، إلى جانب قيادة شاحنة، عندما نشب خلاف بينه وبين باربوزا بسبب دين قيمته 400 دولار.\nوبحسب محاميه، كان الاقتراض بمبالغ صغيرة أمرا شائعا في الحي، حيث اعتاد مقرضو الأموال المحليون مساعدة السكان عند الحاجة. لكن عندما جاء رجال باربوزا لتحصيل الدين، وكانوا يحملون مضرب بيسبول، طلب منهم سالفاتي الابتعاد عنه، وهو موقف دفع ثمنه غاليا لاحقا."
    },
    "en": {
-    "title": "The death of an American who spent a year in prison despite the FBI knowing his innocence",
+    "title": "The death of an American who spent a year in prison despite the FBI knowing of his innocence",
     "summary": "American Joe Salvati, who spent a year in prison on charges of murder he did not commit, died after the FBI fabricated evidence against him to protect informants linked to organized crime gangs, before subsequent investigations revealed the details of the case and ended with him receiving compensation of one million dollars from the US government, at the age of one year.",
     "body": "American Joe Salvati, who spent 27 years in prison for a murder he did not commit, died after the FBI fabricated evidence against him to protect informants linked to organized crime gangs, before subsequent investigations revealed the details of the case and ended with him receiving compensation of $29 million from the US government, at the age of 94 years. Salvati, whose lawyer Victor J. Garrow confirmed he died on November 28 in Everett, Massachusetts, was one of four men falsely accused by an FBI informant of participating in the murder of Edward Deegan, a petty criminal with ties to organized crime, in Massachusetts in 1965. According to subsequent investigations conducted by the US Department of Justice and Congress, the office’s agents knew that the four men did not participate in the crime, but they allowed them to be prosecuted to protect their informants, led by Joseph Barboza Jr., known as “The Animal,” who was one of the most prominent collaborators with the office thanks to his ties to the world of organized crime, according to the New York Times. Deegan was killed in a hail of bullets in an alley in Chelsea, Massachusetts, on March 12, 1965, after Barboza and a gang member had asked New England organized crime leader Raymond Patriarca to agree to kill him. During the 1968 trial, Barboza accused Salvati and the three other men of participating in the crime, before he retracted his testimony in an affidavit he signed two years later, but that did not change the course of the case at the time. Salvati had served two years of his life sentence, before spending 27 years behind bars. He did not regain his freedom until the spring of 1997, after Massachusetts Governor William Weld decided to commute his sentence and release him on conditions. In 2001, a Massachusetts judge overturned Salvati's conviction after he testified before a congressional committee about FBI abuses and received apologies from members of the House. Documents that later emerged revealed that the office had information indicating Barboza's involvement in planning and carrying out the crime, but it concealed this evidence from the defense team during the trial. In her decision, Judge Nancy Gertner of the US District Court in Massachusetts wrote that “FBI misconduct was the sole reason for this conviction,” adding that the case went beyond the usual errors in a fallible judicial system. The judge said that the office knew that Barboza's testimony was false, that the defendants' convictions were based on false testimony, and that essential information proving their innocence was withheld, but it did not back down from its position. In 2007, a federal judge ordered the US government to pay a total of $101.8 million in compensation to Salvati, Peter Limone, and the heirs of two other men wrongfully convicted in the case who died in prison, Luis Greco and Henry Tamlio. Salvati received $29 million in total compensation, in what was then the largest ruling of its kind in a civil liability case against the US federal government. After the 2007 damages ruling, Salvati told the Boston Herald: \"Money doesn't give you years back. That time has passed and I will never get it back. Never. All I can do is try to enjoy what life we ​​have left.\" Salvati was working unloading fish shipments from boats in Boston's North End neighborhood, in addition to driving a truck, when a dispute broke out between him and Barboza over a $400 debt. According to his lawyer, borrowing small amounts was common in the neighborhood, as local moneylenders used to help residents when needed. But when Barboza's men came to collect the debt, carrying a baseball bat, Salvati told them to stay away from him, an attitude for which he later paid dearly."
    }
@@ -4290,11 +4250,11 @@
    "ts": 1797772731000,
    "cat": "اقتصاد",
    "country": "إيران",
-   "score": 60.87252272222222,
+   "score": 60.69241727777778,
    "verifiedBy": [
     "CNN عربي"
    ],
-   "verifiedAt": 1797782767023,
+   "verifiedAt": 1797783060065,
    "matches": 2,
    "world": true,
    "realImg": "https://cnn-arabic-images.cnn.io/cloudinary/image/upload/x_0,y_629,w_5992,h_3370,c_crop/w_1920,h_1008,c_fill,q_auto,g_center/t_cnnarabic_watermark_logo_v5/cnnarabic/2026/12/20/images/353228.jpg",
@@ -4410,11 +4370,11 @@
    "ts": 1797780230000,
    "cat": "سياسة",
    "country": "السعودية",
-   "score": 67.45524494444444,
+   "score": 67.2751395,
    "verifiedBy": [
     "BBC عربي"
    ],
-   "verifiedAt": 1797782767022,
+   "verifiedAt": 1797783060064,
    "matches": 1,
    "world": true,
    "realImg": "https://ichef.bbci.co.uk/news/1200/branded_arabic/2337/live/5a135110-fc73-11f1-a601-dfcf3c550564.jpg",
@@ -4450,11 +4410,11 @@
    "ts": 1797772901000,
    "cat": "تكنولوجيا",
    "country": "إيران",
-   "score": 55.97641161111111,
+   "score": 55.79630616666667,
    "verifiedBy": [
     "سكاي نيوز عربية"
    ],
-   "verifiedAt": 1797782767024,
+   "verifiedAt": 1797783060066,
    "matches": 1,
    "world": true,
    "realImg": "https://www.skynewsarabia.com/images/v1/2026/12/20/1912468/1200/630/1-1912468.jpeg",
@@ -5478,12 +5438,12 @@
    "ts": 1797772858000,
    "cat": "سياسة",
    "country": "أمريكا",
-   "score": 81.95013383333333,
+   "score": 81.77002838888889,
    "verifiedBy": [
     "Egypt Independent",
     "BBC World"
    ],
-   "verifiedAt": 1797782767021,
+   "verifiedAt": 1797783060063,
    "matches": 3,
    "world": true,
    "realImg": "https://amayei.nyc3.digitaloceanspaces.com/2026/12/serbia-loop-3-hp-20261220105505678.jpg",
@@ -5519,12 +5479,12 @@
    "ts": 1797776552000,
    "cat": "اقتصاد",
    "country": "العراق",
-   "score": 64.20757827777777,
+   "score": 64.02747283333333,
    "verifiedBy": [
     "سكاي نيوز عربية",
     "الأناضول"
    ],
-   "verifiedAt": 1797782767022,
+   "verifiedAt": 1797783060064,
    "matches": 2,
    "world": true,
    "realImg": "https://www.skynewsarabia.com/images/v2/2026/12/03/1908755/1200/630/1-1908755.jpg",
@@ -5962,12 +5922,12 @@
    "ts": 1797782389000,
    "cat": "سياسة",
    "country": "",
-   "score": 69.77463383333333,
+   "score": 69.59452838888889,
    "verifiedBy": [
     "BBC World",
     "NYT World"
    ],
-   "verifiedAt": 1797782767022,
+   "verifiedAt": 1797783060064,
    "matches": 3,
    "world": false,
    "realImg": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/b7b1/live/0cedb9d0-fc77-11f1-857b-116d6e26972c.jpg",
@@ -6003,11 +5963,11 @@
    "ts": 1797776883000,
    "cat": "سياسة",
    "country": "أمريكا",
-   "score": 64.40985605555557,
+   "score": 64.22975061111111,
    "verifiedBy": [
     "France 24 English"
    ],
-   "verifiedAt": 1797782767022,
+   "verifiedAt": 1797783060064,
    "matches": 2,
    "world": true,
    "realImg": "",
@@ -6248,11 +6208,11 @@
    "ts": 1797764594000,
    "cat": "تكنولوجيا",
    "country": "أستراليا",
-   "score": 49.89991161111111,
+   "score": 49.719806166666665,
    "verifiedBy": [
     "الجزيرة نت"
    ],
-   "verifiedAt": 1797782767025,
+   "verifiedAt": 1797783060068,
    "matches": 1,
    "world": true,
    "realImg": "https://www.aljazeera.net/wp-content/uploads/2026/12/29-1797750454.jpg?resize=1920%2C1440",
@@ -6657,12 +6617,12 @@
    "ts": 1797778479000,
    "cat": "سياسة",
    "country": "",
-   "score": 64.38518938888889,
+   "score": 64.20508394444445,
    "verifiedBy": [
     "CNN عربي",
     "سكاي نيوز عربية"
    ],
-   "verifiedAt": 1797782767022,
+   "verifiedAt": 1797783060064,
    "matches": 3,
    "world": false,
    "realImg": "https://media.cnn.com/api/v1/images/stellar/prod/cnnarabic-2026-12-20-images-353231.jpg?c=16x9&q=w_800,c_fill",
@@ -6780,12 +6740,12 @@
    "ts": 1797778818000,
    "cat": "سياسة",
    "country": "روسيا",
-   "score": 83.59235605555556,
+   "score": 83.41225061111112,
    "verifiedBy": [
     "Egyptian Gazette",
     "BBC World"
    ],
-   "verifiedAt": 1797782767021,
+   "verifiedAt": 1797783060062,
    "matches": 2,
    "world": true,
    "realImg": "https://egyptian-gazette.com/wp-content/uploads/2026/12/hggg.webp",
@@ -6821,11 +6781,11 @@
    "ts": 1797779281000,
    "cat": "عالمي",
    "country": "إيران",
-   "score": 61.063912611111114,
+   "score": 60.69519505555556,
    "verifiedBy": [
     "BBC عربي"
    ],
-   "verifiedAt": 1797782457591,
+   "verifiedAt": 1797783060065,
    "matches": 1,
    "world": true,
    "realImg": "https://ichef.bbci.co.uk/news/1200/branded_arabic/14e7/live/6f69ee30-fc81-11f1-a601-dfcf3c550564.jpg",
@@ -6834,7 +6794,7 @@
    "imgLicensed": false,
    "singleSource": true,
    "breaking": true,
-   "breakingSince": 1797778858902,
+   "breakingSince": 1797783060065,
    "numbersRemoved": [],
    "ar": {
     "title": "مقتل شخصين في انفجار بطهران، ووسائل إعلام إيرانية تصف الحادث بـ \"عملية اغتيال\"",
@@ -6905,12 +6865,12 @@
    "ts": 1797778935000,
    "cat": "عربي",
    "country": "تونس",
-   "score": 75.66385605555556,
+   "score": 75.4837506111111,
    "verifiedBy": [
     "فرانس 24 عربي",
     "سكاي نيوز عربية"
    ],
-   "verifiedAt": 1797782767022,
+   "verifiedAt": 1797783060063,
    "matches": 3,
    "world": true,
    "realImg": "",
@@ -7068,12 +7028,12 @@
    "ts": 1797779507000,
    "cat": "اقتصاد",
    "country": "",
-   "score": 64.01341161111111,
+   "score": 63.83330616666667,
    "verifiedBy": [
     "القدس العربي دولي",
     "الشرق الأوسط"
    ],
-   "verifiedAt": 1797782767022,
+   "verifiedAt": 1797783060064,
    "matches": 2,
    "world": false,
    "realImg": "https://cdn.alquds.com/uploads/07ac5fc7c5dfb25a63ee74047a454cff.jpg",
@@ -7109,31 +7069,32 @@
    "ts": 1797778997000,
    "cat": "عالمي",
    "country": "",
-   "score": 61.890357055555555,
+   "score": 61.5216395,
    "verifiedBy": [
-    "Al Jazeera English"
+    "Al Jazeera English",
+    "France 24 English"
    ],
-   "verifiedAt": 1797782457591,
-   "matches": 1,
+   "verifiedAt": 1797783060065,
+   "matches": 2,
    "world": false,
    "realImg": "https://www.aljazeera.com/wp-content/uploads/2026/12/clean-1797778967.jpg?resize=1920%2C1081&amp;quality=80",
    "realVideo": "",
    "hasRealMedia": true,
    "imgLicensed": false,
-   "singleSource": true,
-   "breaking": true,
-   "breakingSince": 1797782457591,
+   "singleSource": false,
+   "breaking": false,
+   "breakingSince": 0,
    "numbersRemoved": [
     "100"
    ],
    "en": {
     "title": "Rohingya ‘held for ransom’ on uninhabited Thai island",
-    "summary": "Over people from Bangladesh, Myanmar, and ethnic Rohingya, have been found on an uninhabited island in Thailand",
+    "summary": "Thai police are investigating possible human trafficking after discovering people from Bangladesh and Myanmar, among them members of the persecuted Rohingya minority, on an island near the tourist hotspot of Krabi. They were found after two men escaped a camp on another island where traffickers allegedly held people for ransom",
     "body": "More than 100 people from Bangladesh and Myanmar, including ethnic Rohingya, have been found on an uninhabited island near Thailand’s tourist hotspot of Krabi. Authorities believe they were being held for ransom and have launched an investigation into human trafficking."
    },
    "ar": {
     "title": "الروهينجا \"محتجزون للحصول على فدية\" في جزيرة تايلاندية غير مأهولة",
-    "summary": "تم العثور على أكثر من أشخاص من بنغلاديش وميانمار والروهينجا العرقية في جزيرة غير مأهولة في تايلاند",
+    "summary": "تحقق الشرطة التايلاندية في احتمال تهريب البشر بعد اكتشاف أشخاص من بنجلاديش وميانمار، من بينهم أفراد من أقلية الروهينجا المضطهدة، على جزيرة قريبة من منطقة كرابي السياحية. وتم العثور عليهم بعد أن هرب رجلان من معسكر في جزيرة أخرى حيث يُزعم أن المتجرين يحتجزون الأشخاص للحصول على فدية",
     "body": "تم العثور على أكثر من 100 شخص من بنجلاديش وميانمار، بما في ذلك عرقية الروهينجا، في جزيرة غير مأهولة بالقرب من منطقة كرابي السياحية في تايلاند. وتعتقد السلطات أنهما محتجزان للحصول على فدية، وفتحت تحقيقا في قضية الاتجار بالبشر."
    }
   }
@@ -7151,11 +7112,11 @@
    "ts": 1797778720000,
    "cat": "عالمي",
    "country": "إيران",
-   "score": 61.721079277777775,
+   "score": 61.35236172222222,
    "verifiedBy": [
     "Al Jazeera English"
    ],
-   "verifiedAt": 1797782457591,
+   "verifiedAt": 1797783060065,
    "matches": 1,
    "world": true,
    "realImg": "https://www.aljazeera.com/wp-content/uploads/2026/12/reuters-2026-12-19T102126Z_616490111_RC2WAPAJECW4_RTRMADP_3_IRAN-CRISIS-1797777379.jpg?resize=1920%2C1440",
@@ -7164,7 +7125,7 @@
    "imgLicensed": false,
    "singleSource": true,
    "breaking": true,
-   "breakingSince": 1797779759755,
+   "breakingSince": 1797783060065,
    "numbersRemoved": [],
    "en": {
     "title": "Explosion near Tehran kills two in suspected assassination",
@@ -7223,12 +7184,12 @@
   "title": "رئيس الوزراء يلتقي أعضاء البرلمان عن محافظة المنوفية",
   "label": "سياسة",
   "cat": "سياسة",
-  "ts": 1797781553660,
+  "ts": 1797783054072,
   "s": {
    "link": "https://www.youm7.com/story/2026/12/20/رئيس-الوزراء-يلتقي-أعضاء-البرلمان-عن-محافظة-المنوفية/7662496",
    "src": "اليوم السابع",
    "lang": "ar",
-   "ts": 1797781553660,
+   "ts": 1797783054072,
    "cat": "سياسة",
    "country": "",
    "score": 65,
@@ -7236,7 +7197,7 @@
     "اليوم السابع",
     "المصري اليوم"
    ],
-   "verifiedAt": 1797781559361,
+   "verifiedAt": 1797783060064,
    "matches": 3,
    "world": false,
    "realImg": "https://img.youm7.com/xlarge/202612200512341234_20659.jpg",
@@ -7272,11 +7233,11 @@
    "ts": 1797779737000,
    "cat": "سياسة",
    "country": "لبنان",
-   "score": 63.15396716666667,
+   "score": 62.973861722222225,
    "verifiedBy": [
     "الأناضول"
    ],
-   "verifiedAt": 1797782767023,
+   "verifiedAt": 1797783060064,
    "matches": 1,
    "world": true,
    "realImg": "https://web-cdnprod.aa.com.tr/uploads/Contents/2026/12/20/thumbs_b_c_73527e2f31fbd5dab42a57ef5d996a9c.jpg",
@@ -7293,7 +7254,7 @@
     "body": "قالت الرئاسة اللبنانية، الأحد، إن ما جاء في كلمة أمين عام \"حزب الله\" نعيم قاسم، يتضمن سلسلة من الاتهامات التي تفتقر إلى الدقة، ونفت وجود ضغوط أمريكية أو سعودية على الرئيس جوزاف عون.\nجاء ذلك وفق بيان للرئاسة، عقب كلمة متلفزة لقاسم، هاجم فيها الحكومة، وقال إن إحالة قضية المتفجرات للمجلس العدلي جاءت بناء على أوامر خارجية، وليس بناء على مصلحة البلاد.\nوادعى قاسم أن هناك ضغوطا أمريكية وسعودية على عون بشأن إحالة قضية المتفجرات في ضهر البيدر للمجلس العدلي.\nوانتقد قاسم مواقف عون ورئيس الحكومة نواف سلام، قائلا: \"موقف رئيسي الجمهورية والحكومة ليس موقف الدولة، أنتم لستم الدولة، والشعب خارج الدولة\".\nواتهم قاسم السلطة بارتكاب ما أسماه \"3 موبقات\"، قائلا إنها \"أولا انقلبت على العيش المشترك، ثانيا تنازلت عن السيادة، ثالثا جرّمت شعبها ومقاومتها\".\nوتعقيبا على ذلك، قالت الرئاسة إن ما ورد في كلمة قاسم، \"في معرض تناوله مواقف رئيس الجمهورية، تضمّن سلسلة من الاتهامات والادعاءات التي تفتقر إلى الدقة، ولا تعكس حقيقة مواقف رئيس الجمهورية ولا الأسس التي ينطلق منها في ممارسة مسؤولياته الوطنية والدستورية\".\nوأكدت أن \"رئيس الجمهورية لم يتصرّف يوماً بإيعاز من أي جهة خارجية، ولم يتلقَّ أوامر من أحد، ولا يحتاج إلى تبرير قراراته الوطنية أمام أي طرف، إذ إنّ مرجعيته الوحيدة هي الدستور اللبناني ومصلحة لبنان واللبنانيين\".\nوأوضحت الرئاسة أن \"الكلام عن ضغوط خارجية أو إملاءات سعودية أو أمريكية في ما يتصل بمواقف رئيس الجمهورية، فهو كلام عارٍ من الصحة، ولا يستند إلى أي وقائع، ويشكّل محاولة لتحميل المسؤولية الوطنية تفسيرات واتهامات لا أساس لها\".\nوقالت إن \"القرارات التي تتخذها الدولة اللبنانية ومؤسساتها الدستورية لا تستهدف طائفة أو مكوّناً أو شريحة من اللبنانيين، ولا يجوز تصوير تطبيق القانون وممارسة الدولة لمسؤولياتها على أنهما اعتداء على فئة من الشعب اللبناني\".\nكما لفتت الرئاسة إلى أن \"الدولة ليست في مواجهة شعبها، ورئيس الجمهورية ليس في مواجهة أي مكوّن وطني، بل إن مسؤوليته الأولى هي حماية جميع اللبنانيين وصون حقوقهم وكراماتهم وأمنهم\".\nوأشارت إلى أن \"التمسك ببناء دولة قادرة وعادلة، وبمرجعية المؤسسات الدستورية والعسكرية والأمنية، ليس تنازلاً عن السيادة ولا خدمة لمصلحة إسرائيل، بل هو جوهر السيادة والاستقلال\".\nوبشأن مواقف عون، قالت الرئاسة إنه \"لم يتنصّل يوماً من مسؤولياته في مواجهة الاعتداءات الإسرائيلية، بل يواصل اتصالاته ومواقفه ومبادراته\".\nوختمت بيانها بالقول إن عون \"رئيس لكل لبنان، وقراره نابع من قسمه الدستوري ومن مصلحة شعبه ووطنه، ولن يحيد عن هذه المسؤولية مهما اشتدّت الضغوط والاتهامات\".\nومنذ مطلع ديسمبر/ كانون الأول الجاري، ينظم مناصرون للحزب احتجاجات رفضا لقرار الحكومة إحالة قضية متفجرات ضهر البيدر إلى المجلس العدلي، تخللتها عمليات قطع طرق وإغلاق مدخل مطمر \"الكوستا برافا\" جنوبي بيروت، ما أدى إلى تراكم النفايات في شوارع العاصمة.\nوتعود القضية إلى 5 أكتوبر/ تشرين الأول الماضي، حين ضبطت السلطات اللبنانية شاحنة محملة بمتفجرات أقر \"حزب الله\" بملكيتها، قائلا إنها كانت مخصصة لمواجهة القوات الإسرائيلية جنوبي البلاد."
    },
    "en": {
-    "title": "The Lebanese presidency in response to Hezbollah’s accusation: There is no American or Saudi pressure on Aoun",
+    "title": "The Presidency of Lebanon in response to Hezbollah’s accusation: There is no American or Saudi pressure on Aoun",
     "summary": "A statement by the Lebanese presidency following a televised speech by Hezbollah Secretary General Naim Qassem in which he attacked the government",
     "body": "The Lebanese presidency said on Sunday that what was stated in the speech of Hezbollah Secretary General Naim Qassem included a series of accusations that lacked accuracy, and denied the presence of American or Saudi pressure on President Joseph Aoun. This came according to a presidential statement, following a televised speech by Qasim, in which he attacked the government and said that referring the explosives issue to the Judicial Council was based on external orders, and not based on the country’s interest. Qassem claimed that there is American and Saudi pressure on Aoun regarding referring the issue of explosives in Dahr al-Baydar to the Judicial Council. Qassem criticized the positions of Aoun and Prime Minister Nawaf Salam, saying: “The position of the presidents of the republic and the government is not the position of the state. You are not the state, and the people are outside the state.” Qasim accused the authority of committing what he called “three crimes,” saying that it “first turned against coexistence, secondly, it abdicated sovereignty, and thirdly, it criminalized its people and their resistance.” In response to this, the Presidency said that what was stated in Qasim’s speech, “in the course of addressing the positions of the President of the Republic, included a series of accusations and allegations that lack accuracy, and do not reflect the truth of the positions of the President of the Republic nor the foundations from which he proceeds in exercising his national and constitutional responsibilities.” She stressed that “the President of the Republic has never acted at the behest of any external party, nor has he received orders from anyone, nor does he need to justify his national decisions before any party, as his only reference is the Lebanese Constitution and the interest of Lebanon and the Lebanese.” The Presidency explained that “talk about external pressures or Saudi or American dictates regarding the positions of the President of the Republic is baseless, not based on any facts, and constitutes an attempt to place unfounded explanations and accusations on national responsibility.” She said, “The decisions taken by the Lebanese state and its constitutional institutions do not target a sect, component, or segment of the Lebanese, and it is not permissible to portray the application of the law and the state’s exercise of its responsibilities as an attack on a group of the Lebanese people.” The presidency also pointed out that \"the state is not facing its people, and the President of the Republic is not facing any national component. Rather, his first responsibility is to protect all Lebanese and preserve their rights, dignity and security.\" She pointed out that “adhering to building a capable and just state, with the reference of constitutional, military and security institutions, is neither a concession to sovereignty nor a service to Israel’s interests, but rather it is the essence of sovereignty and independence.” Regarding Aoun’s positions, the presidency said that he “has never shied away from his responsibilities in confronting the Israeli attacks, but rather continues his contacts, positions and initiatives.” She concluded her statement by saying that Aoun is “the president of all of Lebanon, and his decision stems from his constitutional oath and the interest of his people and his country, and he will not deviate from this responsibility no matter how intense the pressures and accusations become.” Since the beginning of this December, supporters of the party have been organizing protests in rejection of the government’s decision to refer the Dahr al-Baydar explosives case to the Judicial Council, which included blocking roads and closing the entrance to the Costa Brava landfill south of Beirut, which led to the accumulation of waste in the streets of the capital. The case dates back to October 5, when the Lebanese authorities seized a truck loaded with explosives, which Hezbollah acknowledged ownership of, saying it was intended to confront Israeli forces in the south of the country."
    }
@@ -7312,11 +7273,11 @@
    "ts": 1797778617000,
    "cat": "سياسة",
    "country": "سوريا",
-   "score": 62.46952272222222,
+   "score": 62.28941727777778,
    "verifiedBy": [
     "الأناضول"
    ],
-   "verifiedAt": 1797782767023,
+   "verifiedAt": 1797783060065,
    "matches": 1,
    "world": true,
    "realImg": "https://web-cdnprod.aa.com.tr/uploads/Contents/2026/12/20/thumbs_b_c_b2fb9404d8218a8058ba771b91bb3b4e.jpg",
@@ -7354,11 +7315,11 @@
    "ts": 1797779975000,
    "cat": "عربي",
    "country": "فرنسا",
-   "score": 60.29941161111111,
+   "score": 60.11930616666667,
    "verifiedBy": [
     "سكاي نيوز عربية"
    ],
-   "verifiedAt": 1797782767023,
+   "verifiedAt": 1797783060065,
    "matches": 1,
    "world": true,
    "realImg": "https://www.skynewsarabia.com/images/v1/2026/12/20/1912476/1200/630/1-1912476.jpg",
@@ -7475,7 +7436,7 @@
    "ts": 1797779299000,
    "cat": "سياسة",
    "country": "إسرائيل",
-   "score": 63.8863005,
+   "score": 63.706195055555554,
    "verifiedBy": [
     "Gulf News",
     "NYT World",
@@ -7483,7 +7444,7 @@
     "France 24 English",
     "Euronews"
    ],
-   "verifiedAt": 1797782767023,
+   "verifiedAt": 1797783060064,
    "matches": 5,
    "world": true,
    "realImg": "https://media.assettype.com/gulfnews%2F2026-12-20%2Fghqupks8%2Fnewsml_afp_com_20261219T233542Z_doc_e32l2hh.jpeg?w=1200&amp;ar=40%3A21&amp;auto=format%2Ccompress&amp;ogImage=true&amp;mode=crop&amp;enlarge=true&amp;overlay=false&amp;overlay_position=bottom&amp;overlay_width=100",
@@ -7501,8 +7462,8 @@
    },
    "ar": {
     "title": "رئيس الوزراء الإسرائيلي يتعهد بعدم الاستسلام بعد الاحتجاجات العنيفة المناهضة للحكومة",
-    "summary": "واشتبك نشطاء يمينيون ضد حكومة غادي آيزنكوت الجديدة مع الشرطة. منذ خسارته السلطة، حث بنيامين نتنياهو أنصاره على النزول إلى الشوارع.",
-    "body": "القدس: تعهد رئيس الوزراء الإسرائيلي غادي آيزنكوت يوم الأحد بأنه \"لن يستسلم\" بعد أن تحولت الاحتجاجات ضد حكومته في الليلة السابقة إلى أعمال عنف فوضوية. قالت السلطات الإسرائيلية، صباح الأحد، إنها اعتقلت 45 شخصا خلال احتجاجات يمينية في تل أبيب، حيث أصيب العشرات من ضباط الشرطة. وبحسب الشرطة، أصيب 43 من ضباطها في أعمال العنف، من بينهم 13 تم نقلهم إلى المستشفى. وقالت نجمة داود الحمراء، وهي منظمة الصليب الأحمر الإسرائيلي، إن موظفيها قاموا بإجلاء 34 جريحا، من بينهم تسعة من رجال الشرطة. ومن بين المصابين، بحسب نجمة داود الحمراء، \"رجل يبلغ من العمر 25 عاما يعاني من صدمة في الرأس ومراهقين يبلغان من العمر 17 عاما\" وجميعهم في حالة متوسطة. وأصيب الـ 31 الباقون بجروح طفيفة فقط. وقال آيزنكوت في كلمته أمام حكومته يوم الأحد \"لن نستسلم للعنف\" ودعا المعارضة إلى \"التصرف بمسؤولية\". وفي وقت سابق، ألقى وزير الأمن يائير جولان باللوم بشكل مباشر على زعيم المعارضة ورئيس الوزراء السابق بنيامين نتنياهو، الذي دعا إلى الاحتجاج، في أعمال العنف. وقال جولان على موقع X: \"نتنياهو يحرض على الكراهية ضد ضباط الشرطة الإسرائيلية ويعرض حياتهم للخطر\". وأضاف أن \"الشرطة ليست أعداء الشعب: إنهم الشعب\"، مضيفا أن نتنياهو \"يجب أن يشعر بالخجل\". وشكك نتنياهو، أطول رؤساء وزراء إسرائيل بقاء في السلطة والذي أطيح به من السلطة هذا الشهر، مرارا وتكرارا في شرعية الحكومة الجديدة بسبب دعمها من الأحزاب العربية ودعا أنصاره إلى معارضتها. وقال نتنياهو للحشد عبر الفيديو: “سنقاتل في الكنيست، في الشوارع، وفي كل مكان من أجل هويتنا ووجودنا ذاته”. \"سنتمسك بحق شعبنا\"\nووقعت الاشتباكات الرئيسية ليلة السبت حول التقاطع بين شارع كابلان وطريق أيالون السريع في وسط تل أبيب، المركز التجاري لإسرائيل. وبحسب الشرطة، فإن حشداً أغلق التقاطع ألقى \"الحجارة والقضبان الحديدية والحواجز على ضباط الشرطة والخيول، وأطلقوا عبوات نارية وأشعلوا النار في مركبات الشرطة وأشعلوا النيران\" مما تسبب في أضرار جسيمة. وردت قوات الأمن باستخدام خراطيم المياه، والقنابل الصوتية، والهراوات، ونظام صوتي للسيطرة على الحشود يُعرف باسم \"تزياكا\" (الصراخ). ودخل المتظاهرون خطوط السكك الحديدية بالقرب من محطة هاشالوم، مما أدى إلى تعليق الخدمات لأكثر من ساعتين. وهتف بعض المتظاهرين \"الموت للعرب\"، وختموا صور رئيس الوزراء الجديد غادي آيزنكوت وعضو الكنيست العربي الإسرائيلي منصور عباس ولوحوا بعلم جماعة \"كاخ\" المتطرفة، بحسب ما أفاد صحافيون من وكالة فرانس برس. وتجمعت حشود أيضا في منزل عباس، رئيس حزب الرام العربي الإسرائيلي الذي يدعم الحكومة، وفي القدس. ومساء السبت، نشر نتنياهو نفسه مقطع فيديو يبدو أنه تم بثه على الهواء مباشرة من مبنى بالقرب من الاحتجاج الرئيسي، ندد فيه بما أسماه \"حكومة يسارية تدعم الإرهاب\". ودعا أنصاره إلى الامتناع عن العنف، لكنه وصف جولان أيضًا بأنه فاشي، و\"وزير الديكتاتورية الداخلية\" واتهمه بالرغبة في \"تحويل الشرطة الإسرائيلية إلى الباسيج\"، وهي قوة شبه عسكرية في إيران تستخدم لقمع المعارضة."
+    "summary": "اشتبك نشطاء اليمين ضد حكومة غادي آيزنكوت الجديدة مع الشرطة. منذ خسارته السلطة، حث بنيامين نتنياهو أنصاره على النزول إلى الشوارع.",
+    "body": "القدس: تعهد رئيس الوزراء الإسرائيلي غادي آيزنكوت يوم الأحد بأنه \"لن يستسلم\" بعد أن تحولت الاحتجاجات ضد حكومته في الليلة السابقة إلى أعمال عنف فوضوية. قالت السلطات الإسرائيلية، صباح الأحد، إنها اعتقلت 45 شخصا خلال احتجاجات يمينية في تل أبيب، حيث أصيب العشرات من ضباط الشرطة. وبحسب الشرطة، أصيب 43 من ضباطها في أعمال العنف، من بينهم 13 تم نقلهم إلى المستشفى. وقالت نجمة داود الحمراء، وهي منظمة الصليب الأحمر الإسرائيلي، إن موظفيها قاموا بإجلاء 34 جريحا، من بينهم تسعة من رجال الشرطة. ومن بين المصابين، بحسب نجمة داود الحمراء، \"رجل يبلغ من العمر 25 عاما يعاني من صدمة في الرأس ومراهقين يبلغان من العمر 17 عاما\" وجميعهم الآن في حالة متوسطة. وأصيب الـ 31 الباقون بجروح طفيفة فقط. وقال آيزنكوت في كلمته أمام حكومته يوم الأحد \"لن نستسلم للعنف\" ودعا المعارضة إلى \"التصرف بمسؤولية\". وفي وقت سابق، ألقى وزير الأمن يائير جولان باللوم بشكل مباشر على زعيم المعارضة ورئيس الوزراء السابق بنيامين نتنياهو، الذي دعا إلى الاحتجاج، في أعمال العنف. وقال جولان على موقع X: \"نتنياهو يحرض على الكراهية ضد ضباط الشرطة الإسرائيلية ويعرض حياتهم للخطر\". وأضاف أن \"الشرطة ليست أعداء الشعب: إنهم الشعب\"، مضيفا أن نتنياهو \"يجب أن يشعر بالخجل\". وشكك نتنياهو، أطول رؤساء وزراء إسرائيل بقاء في السلطة والذي أطيح به من السلطة هذا الشهر، مرارا وتكرارا في شرعية الحكومة الجديدة بسبب دعمها من الأحزاب العربية ودعا أنصاره إلى معارضتها. وقال نتنياهو للحشد عبر الفيديو: “سنقاتل في الكنيست، في الشوارع، وفي كل مكان من أجل هويتنا ووجودنا ذاته”. \"سنتمسك بحق شعبنا\"\nووقعت الاشتباكات الرئيسية ليلة السبت حول التقاطع بين شارع كابلان وطريق أيالون السريع في وسط تل أبيب، المركز التجاري لإسرائيل. وبحسب الشرطة، فإن حشداً أغلق التقاطع ألقى \"الحجارة والقضبان الحديدية والحواجز على ضباط الشرطة والخيول، وأطلقوا عبوات نارية وأشعلوا النار في مركبات الشرطة وأشعلوا النيران\" مما تسبب في أضرار جسيمة. وردت قوات الأمن باستخدام خراطيم المياه، والقنابل الصوتية، والهراوات، ونظام صوتي للسيطرة على الحشود يُعرف باسم \"تزياكا\" (الصراخ). ودخل المتظاهرون خطوط السكك الحديدية بالقرب من محطة هاشالوم، مما أدى إلى تعليق الخدمات لأكثر من ساعتين. وهتف بعض المتظاهرين \"الموت للعرب\"، وختموا صور رئيس الوزراء الجديد غادي آيزنكوت وعضو الكنيست العربي الإسرائيلي منصور عباس ولوحوا بعلم جماعة \"كاخ\" المتطرفة، بحسب ما أفاد صحافيون من وكالة فرانس برس. وتجمعت حشود أيضا في منزل عباس، رئيس حزب الرام العربي الإسرائيلي الذي يدعم الحكومة، وفي القدس. ومساء السبت، نشر نتنياهو نفسه مقطع فيديو يبدو أنه تم بثه على الهواء مباشرة من مبنى بالقرب من الاحتجاج الرئيسي، ندد فيه بما أسماه \"حكومة يسارية تدعم الإرهاب\". ودعا أنصاره إلى الامتناع عن العنف، لكنه وصف جولان أيضًا بأنه فاشي، و\"وزير الديكتاتورية الداخلية\" واتهمه بالرغبة في \"تحويل الشرطة الإسرائيلية إلى الباسيج\"، وهي قوة شبه عسكرية في إيران تستخدم لقمع المعارضة."
    }
   }
  },
@@ -7519,11 +7480,11 @@
    "ts": 1797779763000,
    "cat": "سياسة",
    "country": "",
-   "score": 63.169856055555556,
+   "score": 62.98975061111111,
    "verifiedBy": [
     "الأناضول"
    ],
-   "verifiedAt": 1797782767023,
+   "verifiedAt": 1797783060064,
    "matches": 2,
    "world": false,
    "realImg": "https://web-cdnprod.aa.com.tr/uploads/Contents/2026/12/20/thumbs_b_c_dc1f327d7645b80a066834cf1f2e6b09.jpg",
@@ -7559,11 +7520,11 @@
    "ts": 1797780135000,
    "cat": "صحة",
    "country": "",
-   "score": 58.39718938888889,
+   "score": 58.21708394444445,
    "verifiedBy": [
     "الشرق الأوسط"
    ],
-   "verifiedAt": 1797782767023,
+   "verifiedAt": 1797783060065,
    "matches": 1,
    "world": false,
    "realImg": "https://static.srpcdigital.com/styles/1200x600/public/2026-12/1919120.jpeg.webp?VersionId=vq3zybr4j6egcjmfa.75HjSMWPd43V.T",
@@ -7724,12 +7685,12 @@
    "ts": 1797780553000,
    "cat": "سياسة",
    "country": "أمريكا",
-   "score": 68.65263383333334,
+   "score": 68.47252838888889,
    "verifiedBy": [
     "BBC World",
     "Al Jazeera English"
    ],
-   "verifiedAt": 1797782767022,
+   "verifiedAt": 1797783060064,
    "matches": 2,
    "world": true,
    "realImg": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/a0dc/live/052d4110-fc6e-11f1-83aa-1be806eb3ef7.jpg",
@@ -7807,11 +7768,11 @@
    "ts": 1797780399000,
    "cat": "صحة",
    "country": "",
-   "score": 61.55852272222222,
+   "score": 61.37841727777778,
    "verifiedBy": [
     "NYT World"
    ],
-   "verifiedAt": 1797782767023,
+   "verifiedAt": 1797783060065,
    "matches": 1,
    "world": false,
    "realImg": "",
@@ -8141,11 +8102,11 @@
    "ts": 1797780927000,
    "cat": "سياسة",
    "country": "فرنسا",
-   "score": 66.88118938888888,
+   "score": 66.70108394444443,
    "verifiedBy": [
     "France 24 English"
    ],
-   "verifiedAt": 1797782767022,
+   "verifiedAt": 1797783060064,
    "matches": 1,
    "world": true,
    "realImg": "",
@@ -8181,11 +8142,11 @@
    "ts": 1797780722000,
    "cat": "سياسة",
    "country": "لبنان",
-   "score": 64.75591161111112,
+   "score": 64.57580616666667,
    "verifiedBy": [
     "فرانس 24 عربي"
    ],
-   "verifiedAt": 1797782767022,
+   "verifiedAt": 1797783060064,
    "matches": 1,
    "world": true,
    "realImg": "",
@@ -8202,7 +8163,7 @@
     "body": "قُتل شخص على الأقلّ الأحد، بإطلاق نار من قبل مجهولين على متظاهرين عائدين من تجمّع حاشد لحزب الله في بيروت، وفق ما أفاد مصدر من الجيش اللبناني . وقال المصدر \"قُتل شخص على الأقل بإطلاق نار من قبل مجهولين على متظاهرين عائدين من تجمّع لحزب الله\"، بينما أعلن الجيش في بيان أنه أوقف مطلق النار في منطقة الكولا في بيروت. وهذه المرة الأولى التي يسجل فيها سقوط قتيل منذ بدء احتجاجات حزب الله ضدّ السلطات مطلع كانون الأول/ديسمبر."
    },
    "en": {
-    "title": "Hezbollah demonstrations: One dead and one wounded in shooting in the Al-Kula area",
+    "title": "Hezbollah demonstrations: One dead and wounded in shooting in the Kula area",
     "summary": "At least one person was killed on Sunday, when unknown assailants opened fire on demonstrators returning from a Hezbollah rally in Beirut, according to a Lebanese army source. The source said, “At least one person was killed by gunfire by unknown assailants at demonstrators returning from a Hezbollah gathering,” while the army announced in a statement that it had arrested the shooter in the Al-Kula area in Beirut. This is the first time that a casualty has been recorded since the start of Hezbollah's protests against the authorities in the beginning",
     "body": "At least one person was killed on Sunday, when unknown assailants opened fire on demonstrators returning from a Hezbollah rally in Beirut, according to a Lebanese army source. The source said, “At least one person was killed by gunfire by unknown assailants at demonstrators returning from a Hezbollah gathering,” while the army announced in a statement that it had arrested the shooter in the Al-Kula area in Beirut. This is the first time that a death has been recorded since the start of Hezbollah's protests against the authorities in early December."
    }
@@ -8261,11 +8222,11 @@
    "ts": 1797781239000,
    "cat": "عالمي",
    "country": "أمريكا",
-   "score": 63.07185605555556,
+   "score": 62.891750611111114,
    "verifiedBy": [
     "Al Jazeera English"
    ],
-   "verifiedAt": 1797782767023,
+   "verifiedAt": 1797783060064,
    "matches": 1,
    "world": true,
    "realImg": "https://www.aljazeera.com/wp-content/uploads/2026/12/reuters_6b27d99b-1797773723.jpg?resize=1920%2C1440",
@@ -8285,8 +8246,8 @@
    },
    "ar": {
     "title": "مجلس الشيوخ الأمريكي يلغي اختيار ترامب سفيرا لكولومبيا، ويعطل ترشيح السعودية",
-    "summary": "في أيامه الأخيرة، سمح مجلس الشيوخ الذي يسيطر عليه الجمهوريون لأكثر من مجرد ترشيحات ترامب",
-    "body": "في أحد إجراءاته الأخيرة تحت سيطرة الجمهوريين، أكد مجلس الشيوخ الأمريكي أكثر من 100 من مرشحي الرئيس دونالد ترامب، لكنه ترك العديد من المناصب الدبلوماسية الرئيسية شاغرة، مما أدى إلى تهميش النائب ويسلي هانت، الذي اختاره ترامب سفيرا إلى المملكة العربية السعودية، في حين رفض اختياره سفيرا إلى كولومبيا. وانشق سبعة من أعضاء مجلس الشيوخ الجمهوريين عن ترامب في وقت مبكر من يوم الأحد لرفض ترشيح نيت موريس سفيرا للولايات المتحدة في كولومبيا بأغلبية 44 صوتا مقابل 54 صوتا. وفي الوقت نفسه، ترك مجلس الشيوخ ترشيح ويسلي هانت سفيراً لدى المملكة العربية السعودية في طي النسيان، حيث تبدو آفاقه قاتمة بشكل متزايد في ظل مجلس الشيوخ الذي يسيطر عليه الديمقراطيون. وسيتعين على ترامب إعادة ترشيح هانت في يناير/كانون الثاني، حيث قد يواجه النائب الجمهوري عن ولاية تكساس جلسة استماع أخرى أمام لجنة العلاقات الخارجية بمجلس الشيوخ التي يسيطر عليها الديمقراطيون. وفي جلسة الاستماع التي عقدها في نوفمبر/تشرين الثاني، واجه هانت أسئلة واضحة بشأن تصريحاته السابقة حول الإسلام، بما في ذلك تأكيده على أن الدين يأمر بالتسلل إلى بلدان أخرى والاستيلاء عليها في نهاية المطاف. ويأتي ترشيحه في وقت حساس بشكل خاص بالنسبة للبعثة الأمريكية في الرياض، بعد سلسلة من الهجمات القاتلة التي شنها الحوثيون على المملكة. وفي وقت سابق من هذا الشهر، مهد مجلس الشيوخ الطريق أمام دخول اتفاقية تعاون نووي مدني مدتها 30 عاما مع الرياض حيز التنفيذ، على الرغم من اعتراضات الديمقراطيين. وفي حديثه للصحفيين خلال لقاء مع وزير الدفاع السعودي خالد بن سلمان على هامش قمة مجموعة العشرين الأسبوع الماضي، جدد ترامب الضغط على الرياض للانضمام إلى اتفاقيات إبراهيم. أثار موريس، وهو من مواطني ولاية كنتاكي، معارضة من داخل حزبه بسبب هجماته اللاذعة على زعيم الأقلية في مجلس الشيوخ ميتش ماكونيل خلال محاولته الفاشلة لشغل مقعد كنتاكي في مجلس الشيوخ، وكذلك تعليقاته على أعمال الشغب في الكابيتول في 6 يناير. شكك السناتور الجمهوري عن ولاية كارولينا الشمالية المنتهية ولايته، توم تيليس، الذي قاد الجهود الرامية إلى عرقلة الترشيح، في مدى ملاءمة موريس لمنصب دبلوماسي، مشيرًا إلى \"مزاجه السيئ\" و\"حكمه السيئ\". وفي بيان عقب التصويت، قال موريس إنه ممتن لترامب على الرغم من النتيجة، مضيفًا أنه يظل \"ملتزمًا بخدمة بلادنا\". ظل منصب سفير الولايات المتحدة لدى كولومبيا شاغرًا منذ رحيل فيليب إس جولدبيرج في يونيو 2022. ومن بين التعيينات الـ 24 على مستوى السفراء التي وافق عليها مجلس الشيوخ يوم الأحد، كان اختيار ترامب لمصر هو نيك أوبرهايدن؛ إندونيسيا، ويليام جرايسون؛ الكويت، دينو لافيرجيتا؛ هايتي، أوستن هولمز؛ الصومال، ديفين كينينجتون؛ وجيبوتي، جنيد منير. وفي جلسة الاستماع التي عقدها أوبرهايدن في مجلس الشيوخ بشأن هذا الدور، قال إنه \"ليس لديه أي وهم بشأن صعوبة هذه المهمة\" وأخبر مجلس الشيوخ أنه سيعمل على تنفيذ \"خطة الرئيس للسلام الشامل في غزة\". كما أكد مجلس الشيوخ على تعيين جوليا نشيوات، زوجة السكرتير الصحفي القادم للبيت الأبيض، مايك والتز، سفيرة متجولة لمنطقة القطب الشمالي. سبعة من السفراء الـ 21 الذين تم تأكيدهم يوم الأحد كانوا دبلوماسيين محترفين، وفقًا لتحليل سجلات تأكيد مجلس الشيوخ وبيانات من جمعية الخدمة الخارجية الأمريكية. في التصويت المبكر يوم الأحد، كانت أكبر الانتكاسات التي واجهها ترامب هي الرفض التام لموريس واختياره للجنة التجارة الفيدرالية، كريستوفر موفاريج. وتوقفت الترشيحات أيضًا لكاري ليك، القائم بأعمال الرئيس السابق للوكالة الأمريكية للإعلام العالمي (USAGM)، سفيرًا إلى جامايكا ودوج ماستريانو سفيرًا إلى سلوفاكيا. قبل أسابيع فقط، وجد مكتب محاسبة الحكومة الأمريكية أن USAGM تحت قيادة ليك قد انتهكت القانون من خلال خفض عدد الموظفين في عام 2025 دون موافقة مجلس الشيوخ. ومع ذلك، أكد مجلس الشيوخ أن نيكول سافير، المساهمة السابقة في قناة فوكس نيوز، هي الجراح العام، وهو الاختيار الثالث لترامب لهذا المنصب، إلى جانب بريان جونسون لرئاسة مكتب الحماية المالية للمستهلك وجوزيف ويرسكي لقيادة المركز الوطني لمكافحة الإرهاب."
+    "summary": "وفي أيامه الأخيرة، يسمح مجلس الشيوخ الذي يسيطر عليه الجمهوريون لأكثر من مجرد ترشيحات ترامب",
+    "body": "في أحد إجراءاته الأخيرة تحت سيطرة الجمهوريين، أكد مجلس الشيوخ الأمريكي أكثر من 100 من مرشحي الرئيس دونالد ترامب، لكنه ترك العديد من المناصب الدبلوماسية الرئيسية شاغرة، مما أدى إلى تهميش النائب ويسلي هانت، الذي اختاره ترامب سفيرا إلى المملكة العربية السعودية، في حين رفض اختياره سفيرا إلى كولومبيا. وانشق سبعة من أعضاء مجلس الشيوخ الجمهوريين عن ترامب في وقت مبكر من يوم الأحد لرفض ترشيح نيت موريس سفيرا للولايات المتحدة في كولومبيا بأغلبية 44 صوتا مقابل 54 صوتا. وفي الوقت نفسه، ترك مجلس الشيوخ ترشيح ويسلي هانت سفيراً لدى المملكة العربية السعودية في طي النسيان، حيث تبدو آفاقه قاتمة بشكل متزايد في ظل مجلس الشيوخ الذي يسيطر عليه الديمقراطيون. وسيتعين على ترامب إعادة ترشيح هانت في يناير/كانون الثاني، حيث قد يواجه النائب الجمهوري عن ولاية تكساس جلسة استماع أخرى أمام لجنة العلاقات الخارجية بمجلس الشيوخ التي يسيطر عليها الديمقراطيون. وفي جلسة الاستماع التي عقدها في نوفمبر/تشرين الثاني، واجه هانت أسئلة واضحة بشأن تصريحاته السابقة حول الإسلام، بما في ذلك تأكيده على أن الدين يأمر بالتسلل إلى بلدان أخرى والاستيلاء عليها في نهاية المطاف. ويأتي ترشيحه في وقت حساس بشكل خاص بالنسبة للبعثة الأمريكية في الرياض، بعد سلسلة من الهجمات القاتلة التي شنها الحوثيون على المملكة. وفي وقت سابق من هذا الشهر، مهد مجلس الشيوخ الطريق أمام دخول اتفاقية تعاون نووي مدني مدتها 30 عاما مع الرياض حيز التنفيذ، على الرغم من اعتراضات الديمقراطيين. وفي حديثه للصحفيين خلال لقاء مع وزير الدفاع السعودي خالد بن سلمان على هامش قمة مجموعة العشرين الأسبوع الماضي، جدد ترامب الضغط على الرياض للانضمام إلى اتفاقيات إبراهيم. أثار موريس، وهو من مواطني ولاية كنتاكي، معارضة من داخل حزبه بسبب هجماته اللاذعة على زعيم الأقلية في مجلس الشيوخ ميتش ماكونيل خلال محاولته الفاشلة لشغل مقعد كنتاكي في مجلس الشيوخ، وكذلك تعليقاته على أعمال الشغب في الكابيتول في 6 يناير. شكك السناتور الجمهوري عن ولاية كارولينا الشمالية المنتهية ولايته، توم تيليس، الذي قاد الجهود الرامية إلى عرقلة الترشيح، في مدى ملاءمة موريس لمنصب دبلوماسي، مشيرًا إلى \"مزاجه السيئ\" و\"حكمه السيئ\". وفي بيان عقب التصويت، قال موريس إنه ممتن لترامب على الرغم من النتيجة، مضيفًا أنه يظل \"ملتزمًا بخدمة بلادنا\". ظل منصب سفير الولايات المتحدة لدى كولومبيا شاغرًا منذ رحيل فيليب إس جولدبيرج في يونيو 2022. ومن بين التعيينات الـ 24 على مستوى السفراء التي وافق عليها مجلس الشيوخ يوم الأحد، كان اختيار ترامب لمصر هو نيك أوبرهايدن؛ إندونيسيا، ويليام جرايسون؛ الكويت، دينو لافيرجيتا؛ هايتي، أوستن هولمز؛ الصومال، ديفين كينينجتون؛ وجيبوتي، جنيد منير. وفي جلسة الاستماع التي عقدها أوبرهايدن في مجلس الشيوخ بشأن هذا الدور، قال إنه \"ليس لديه أي وهم بشأن صعوبة هذه المهمة\" وأخبر مجلس الشيوخ أنه سيعمل على تنفيذ \"خطة الرئيس للسلام الشامل في غزة\". كما أكد مجلس الشيوخ على تعيين جوليا نشيوات، زوجة السكرتير الصحفي الجديد للبيت الأبيض، مايك والتز، سفيرة متجولة لمنطقة القطب الشمالي. سبعة من السفراء الـ 21 الذين تم تأكيدهم يوم الأحد كانوا دبلوماسيين محترفين، وفقًا لتحليل سجلات تأكيد مجلس الشيوخ وبيانات من جمعية الخدمة الخارجية الأمريكية. في التصويت المبكر يوم الأحد، كانت أكبر الانتكاسات التي واجهها ترامب هي الرفض التام لموريس واختياره للجنة التجارة الفيدرالية، كريستوفر موفاريج. وتوقفت الترشيحات أيضًا لكاري ليك، القائم بأعمال الرئيس السابق للوكالة الأمريكية للإعلام العالمي (USAGM)، سفيرًا إلى جامايكا ودوج ماستريانو سفيرًا إلى سلوفاكيا. قبل أسابيع فقط، وجد مكتب محاسبة الحكومة الأمريكية أن USAGM تحت قيادة ليك قد انتهكت القانون من خلال خفض عدد الموظفين في عام 2025 دون موافقة مجلس الشيوخ. ومع ذلك، أكد مجلس الشيوخ أن نيكول سافير، المساهمة السابقة في قناة فوكس نيوز، هي الجراح العام، وهو الاختيار الثالث لترامب لهذا المنصب، إلى جانب بريان جونسون لرئاسة مكتب الحماية المالية للمستهلك وجوزيف ويرسكي لقيادة المركز الوطني لمكافحة الإرهاب."
    }
   }
  },
@@ -8303,11 +8264,11 @@
    "ts": 1797781092000,
    "cat": "فن",
    "country": "",
-   "score": 60.982022722222226,
+   "score": 60.801917277777775,
    "verifiedBy": [
     "Al Jazeera English"
    ],
-   "verifiedAt": 1797782767023,
+   "verifiedAt": 1797783060065,
    "matches": 1,
    "world": false,
    "realImg": "https://www.aljazeera.com/wp-content/uploads/2026/12/GettyImages-2310828661-1797778022_5b96d6-1797778353.jpg?resize=1200%2C630&amp;quality=80",
@@ -8429,11 +8390,11 @@
    "ts": 1797781418000,
    "cat": "رياضة",
    "country": "المغرب",
-   "score": 43.181244944444444,
+   "score": 43.0011395,
    "verifiedBy": [
     "فرانس 24 عربي"
    ],
-   "verifiedAt": 1797782767026,
+   "verifiedAt": 1797783060068,
    "matches": 1,
    "world": true,
    "realImg": "",
@@ -8469,11 +8430,11 @@
    "ts": 1797781263000,
    "cat": "رياضة",
    "country": "",
-   "score": 43.08652272222222,
+   "score": 42.90641727777778,
    "verifiedBy": [
     "الشرق الأوسط"
    ],
-   "verifiedAt": 1797782767026,
+   "verifiedAt": 1797783060068,
    "matches": 1,
    "world": false,
    "realImg": "https://static.srpcdigital.com/styles/1200x600/public/2026-12/1919147.jpeg.webp?VersionId=M9JynNbVsZG3RoGd.SneAeTlygPSqpfU",
@@ -8632,11 +8593,11 @@
    "ts": 1797781738000,
    "cat": "عربي",
    "country": "العراق",
-   "score": 58.3768005,
+   "score": 58.19669505555556,
    "verifiedBy": [
     "الأناضول"
    ],
-   "verifiedAt": 1797782767023,
+   "verifiedAt": 1797783060065,
    "matches": 1,
    "world": true,
    "realImg": "https://web-cdnprod.aa.com.tr/uploads/Contents/2026/12/20/thumbs_b_c_d3a6c0470765e04efe5e1e4cde31eb5f.jpg",
@@ -8672,11 +8633,11 @@
    "ts": 1797781735000,
    "cat": "رياضة",
    "country": "",
-   "score": 43.374967166666664,
+   "score": 43.19486172222222,
    "verifiedBy": [
     "الشرق الأوسط"
    ],
-   "verifiedAt": 1797782767026,
+   "verifiedAt": 1797783060068,
    "matches": 1,
    "world": false,
    "realImg": "https://static.srpcdigital.com/styles/1200x600/public/2026-12/1919196.jpeg.webp?VersionId=_71TMh4ekZZwwZMNbiLcyiVA2tUzxBO7",
@@ -8714,12 +8675,12 @@
    "ts": 1797779471000,
    "cat": "اقتصاد",
    "country": "روسيا",
-   "score": 63.99141161111111,
+   "score": 63.81130616666667,
    "verifiedBy": [
     "عربي21",
     "الشرق الأوسط"
    ],
-   "verifiedAt": 1797782767022,
+   "verifiedAt": 1797783060064,
    "matches": 2,
    "world": true,
    "realImg": "",
@@ -8760,12 +8721,12 @@
    "ts": 1797781666000,
    "cat": "عربي",
    "country": "",
-   "score": 59.3328005,
+   "score": 59.152695055555554,
    "verifiedBy": [
     "القدس العربي دولي",
     "الجزيرة نت"
    ],
-   "verifiedAt": 1797782767023,
+   "verifiedAt": 1797783060065,
    "matches": 2,
    "world": false,
    "realImg": "https://cdn.alquds.com/uploads/b52a3ba0acdf1617f7edcf0c200d141a.jpg",
@@ -8966,11 +8927,11 @@
    "ts": 1797782483000,
    "cat": "سياسة",
    "country": "أمريكا",
-   "score": 66.83207827777778,
+   "score": 66.65197283333333,
    "verifiedBy": [
     "Euronews"
    ],
-   "verifiedAt": 1797782767022,
+   "verifiedAt": 1797783060064,
    "matches": 1,
    "world": true,
    "realImg": "https://images.euronews.com/articles/stories/10/04/25/15/1200x675_cmsv2_9706b8fa-a1c1-5cd0-8e7a-1dcbcfb43cca-10042515.jpg",
@@ -9032,6 +8993,46 @@
     "title": "كشفت رويترز أن إسرائيل تمول ميليشيات فلسطينية في غزة لمحاربة حماس",
     "summary": "كشف تحقيق أجرته وكالة رويترز للأنباء أن إسرائيل زودت ميليشيات مناهضة لحماس في غزة بالأموال.",
     "body": "كشف تحقيق أجرته وكالة رويترز للأنباء أن إسرائيل زودت ميليشيات مناهضة لحماس في غزة بالأموال والمعلومات الاستخبارية والأسلحة والطائرات بدون طيار. ونشرت رويترز تقريرا مدعوما بـ 70 مقابلة مع مدنيين ومحللين وقادة."
+   }
+  }
+ },
+ {
+  "id": "8c12f841be",
+  "title": "سيماكان وتوني وغونزالفيس... أوروبا تطرق أبواب الأندية السعودية في «الميركاتو الشتوي»",
+  "label": "عربي، السعودية",
+  "cat": "عربي",
+  "ts": 1797782962000,
+  "s": {
+   "link": "https://aawsat.com/node/5354900",
+   "src": "الشرق الأوسط",
+   "lang": "ar",
+   "ts": 1797782962000,
+   "cat": "عربي",
+   "country": "السعودية",
+   "score": 59.944695055555556,
+   "verifiedBy": [
+    "الشرق الأوسط"
+   ],
+   "verifiedAt": 1797783060065,
+   "matches": 1,
+   "world": true,
+   "realImg": "https://aawsat.com/s3/files/styles/1200x600/public/2026-12/1919177.jpeg.webp",
+   "realVideo": "",
+   "hasRealMedia": true,
+   "imgLicensed": false,
+   "singleSource": true,
+   "breaking": true,
+   "breakingSince": 1797783060065,
+   "numbersRemoved": [],
+   "ar": {
+    "title": "سيماكان وتوني وغونزالفيس... أوروبا تطرق أبواب الأندية السعودية في «الميركاتو الشتوي»",
+    "summary": "بعدما اعتادت الأندية السعودية طرق أبواب نظيراتها الأوروبية لاستقطاب النجوم، يبدو أن سوق الانتقالات الشتوية المقبلة ستشهد تحركات في الاتجاه المعاكس.",
+    "body": "بعدما اعتادت الأندية السعودية طرق أبواب نظيراتها الأوروبية لاستقطاب النجوم، يبدو أن سوق الانتقالات الشتوية المقبلة ستشهد تحركات في الاتجاه المعاكس، مع تزايد اهتمام أندية إنجليزية وإيطالية وهولندية وفرنسية وإسبانية بالتعاقد مع لاعبين يرتبطون بأندية الدوري السعودي للمحترفين.\nويتصدر الفرنسي محمد سيماكان، مدافع النصر، قائمة الأسماء المطلوبة في أوروبا، بعدما كشفت شبكة «سكاي سبورتس» البريطانية عن اهتمام مانشستر يونايتد باستعارته مع خيار الشراء النهائي، فيما يفضل النصر، حسب الشبكة، إلزام النادي الإنجليزي بشرائه حال نجاحه في البقاء بالدوري الممتاز.\nوفي إيطاليا، كشفت صحيفة «لاغازيتا ديلو سبورت»، الأحد، عن اهتمام فيورنتينا بالتعاقد مع البولندي مارسين بولكا، حارس نيوم، ضمن مساعي النادي لإيجاد خليفة للإسباني ديفيد دي خيا.\nوكان موقع «توتو ميركاتو ويب» الإيطالي قد أشار، نقلاً عن شبكة «كانال سبورتوفي» البولندية، إلى دخول كومو أيضاً على خط المنافسة لاستقطاب الحارس البالغ 27 عاماً، الذي خاض عشر مباريات بالدوري السعودي هذا الموسم، استقبل خلالها تسعة أهداف، وحافظ على نظافة شباكه ثلاث مرات.\nوفي هولندا، أفاد موقع «ذا فوتبول غروب»، نقلاً عن الصحافي فيليبي سيلفا بشبكة «إي إس بي إن» البرازيلية، بأن آيندهوفن استفسر عن إمكانية التعاقد مع ماتيوس غونزالفيس، جناح الأهلي، الذي يحظى أيضاً باهتمام إنترناسيونال البرازيلي وباتشوكا المكسيكي.\nوامتدت المنافسة الأوروبية إلى البرازيلي كايو سيزار، لاعب الهلال المعار إلى كورينثيانز؛ إذ كشف موقع «غلوبو إسبورتي» البرازيلي عن تقديم أياكس الهولندي وإشبيلية الإسباني ورين الفرنسي وكلوب بروج البلجيكي وزينيت الروسي عروضاً لاستقطاب اللاعب، الذي سجّل عشرة أهداف وصنع ثلاثة في 39 مباراة مع الفريق البرازيلي.\nوفي فرنسا، كشف موقع «فوت ميركاتو» عن اهتمام مرسيليا بالتعاقد مع غايتان لابورد، مهاجم الدرعية، الذي شارك في أول جولتين بالدوري هذا الموسم قبل استبعاده بسبب حصة اللاعبين الأجانب، رغم مساهمته في صعود الفريق بتسجيل 28 هدفاً في 35 مباراة الموسم الماضي.\nوتعكس هذه التحركات وجهاً آخر للمشروع الكروي السعودي، الذي لم يعد مجرد وجهة لاستقطاب النجوم من أوروبا، بل بات سوقاً تراقبها الأندية الأوروبية بحثاً عن تعزيز صفوفها، وفرصة محتملة للأندية السعودية لتحقيق عوائد استثمارية من إعادة بيع محترفيها."
+   },
+   "en": {
+    "title": "Simakan, Toni and Gonçalves...Europe knocks on the doors of Saudi clubs in the “Winter Mercato”",
+    "summary": "After Saudi clubs became accustomed to knocking on the doors of their European counterparts to attract stars, it seems that the upcoming winter transfer market will witness movements in the opposite direction.",
+    "body": "After Saudi clubs became accustomed to knocking on the doors of their European counterparts to attract stars, it seems that the upcoming winter transfer market will witness movements in the opposite direction, with English, Italian, Dutch, French and Spanish clubs increasing interest in contracting players associated with Saudi Professional League clubs. Frenchman Mohamed Simakan, Al-Nasr’s defender, tops the list of wanted names in Europe, after the British Sky Sports network revealed Manchester United’s interest in loaning him with a final purchase option, while Al-Nasr, according to the network, prefers to oblige the English club to buy him if he succeeds in remaining in the Premier League. In Italy, the newspaper “Gazzetta dello Sport” revealed, on Sunday, Fiorentina’s interest in contracting with Polish Marcin Bulka, NEOM’s goalkeeper, as part of the club’s efforts to find a successor to Spaniard David de Gea. The Italian “Toto Mercato Web” website had indicated, citing the Polish “Kanal Sportovi” network, that Cuomo was also in the running to attract the 27-year-old goalkeeper, who played ten matches in the Saudi League this season, during which he conceded nine goals and kept three clean sheets. In the Netherlands, The Football Group website reported, citing journalist Felipe Silva of the Brazilian ESPN network, that PSV Eindhoven inquired about the possibility of contracting with Matheus Gonçalves, Al-Ahly’s winger, who is also receiving interest from the Brazilian Internacional and the Mexican Pachuca. The European competition extended to Brazilian Caio Cesar, the Al Hilal player loaned to Corinthians. The Brazilian “Globo Esporte” website revealed that Ajax of the Netherlands, Sevilla of Spain, Rennes of France, Club Brugge of Belgium and Zenit of Russia had submitted offers to attract the player, who scored ten goals and made three assists in 39 matches with the Brazilian team. In France, the website “Foot Mercato” revealed Marseille’s interest in signing Gaetan Laborde, the Diriyah striker, who participated in the first two rounds of the league this season before being excluded due to the quota of foreign players, despite his contribution to the team’s rise by scoring 28 goals in 35 matches last season. These moves reflect another facet of the Saudi football project, which is no longer just a destination for attracting stars from Europe, but has become a market monitored by European clubs in search of strengthening their ranks, and a potential opportunity for Saudi clubs to achieve investment returns from reselling their professionals."
    }
   }
  }
