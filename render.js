@@ -1,6 +1,8 @@
 const fs=require("fs");
 const crypto=require("crypto");
 const d=JSON.parse(fs.readFileSync("/tmp/gen/feed.json","utf8"));
+let videos=[];try{videos=JSON.parse(fs.readFileSync("/tmp/gen/videos.json","utf8"));}catch(e){}
+const vidBlock=videos.length?`<div class="vidbox">${videos.map(v=>`<div class="vidcard"><div class="vidhead"><span class="vidtag">فيديو</span><b>${esc(v.label||"نشرة")}</b><span class="viddate">${esc(v.date||"")}</span></div><video controls playsinline preload="metadata" poster="/assets/og.png" src="/video/${esc(v.file)}"></video><p class="vidnote">${esc(v.note||"ملخص أهم أخبار اليوم بصوت عربي وترجمة إنجليزية")}</p></div>`).join("")}</div>`:"";
 const BASE="https://mostafa-news.pages.dev";
 const sid=s=>crypto.createHash("md5").update(s.link).digest("hex").slice(0,10);
 const og=(title,desc,path,img)=>`<meta property="og:type" content="article"><meta property="og:site_name" content="الخبر دلوقتي | NEWS NOW"><meta property="og:locale" content="ar_EG"><meta property="og:title" content="${esc(title)}"><meta property="og:description" content="${esc(desc)}"><meta property="og:image" content="${BASE}${img||"/assets/og.png"}"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:url" content="${BASE}${path}"><meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="${esc(title)}"><meta name="twitter:description" content="${esc(desc)}"><meta name="twitter:image" content="${BASE}${img||"/assets/og.png"}">`;
@@ -54,6 +56,13 @@ button.btn{background:transparent;border:1px solid rgba(255,255,255,.35);color:#
 .brklist{display:flex;gap:14px;flex-wrap:wrap}
 .brklist a{color:#7f1d1d;font-weight:700;text-decoration:none;font-size:13px}
 .brknote{color:#9a5b5b;font-size:11.5px;font-weight:700}
+.vidbox{margin:0 0 14px}
+.vidcard{background:#0b1220;border-radius:14px;padding:14px 16px;color:#fff}
+.vidhead{display:flex;gap:10px;align-items:center;margin-bottom:10px;font:800 15px "Cairo"}
+.vidtag{background:#c1272d;color:#fff;border-radius:6px;padding:2px 9px;font-size:11.5px}
+.viddate{color:#9aa6bd;font-size:12px;font-weight:700}
+.vidcard video{width:100%;max-height:68vh;border-radius:10px;background:#000;display:block}
+.vidnote{color:#aeb8cc;font-size:12px;font-weight:700;margin:8px 0 0}
 .fchip{background:#fff;border:1px solid #e2e6ef;border-radius:999px;padding:6px 12px;font:700 12.5px "Cairo";color:#3d4759;cursor:pointer}
 .fchip b{color:#9aa3b2;font-weight:700}
 .fchip.on{background:var(--navy);color:#fff;border-color:var(--navy)}
@@ -94,6 +103,7 @@ footer{color:#6b7486;font-size:12px;text-align:center;padding:18px 0 40px}
 <div class="searchbox"><input id="q" type="search" placeholder="ابحث في الأخبار (عربي أو إنجليزي)…" aria-label="بحث"></div>
 <div class="fchips" id="chips">${chips}</div>
 ${d.stories.filter(s=>s.breaking).length?`<div class="brkbar"><span class="brktag">عاجل</span><div class="brklist">${d.stories.filter(s=>s.breaking).slice(0,4).map(s=>`<a href="/s/${sid(s)}">${esc(s.ar.title)}</a>`).join("")}</div><span class="brknote">بانتظار تأكيد مصدر تاني خلال ٦٠ دقيقة</span></div>`:''}
+${vidBlock}
 <div id="list">${d.stories.map(card).join("\n")}</div>
 <p class="empty" id="empty">مفيش نتائج للبحث ده.</p>
 </main>

@@ -51,6 +51,9 @@ jobs:
           if [ -d "$GITHUB_WORKSPACE/manual-media" ]; then cp -r "$GITHUB_WORKSPACE"/manual-media /tmp/gen/ 2>/dev/null || true; fi
           if [ -f "$GITHUB_WORKSPACE/archive.json" ]; then cp "$GITHUB_WORKSPACE/archive.json" /tmp/gen/; else echo '[]' > /tmp/gen/archive.json; fi
           if [ -f "$GITHUB_WORKSPACE/breaking.json" ]; then cp "$GITHUB_WORKSPACE/breaking.json" /tmp/gen/; else echo '{}' > /tmp/gen/breaking.json; fi
+          if [ -f "$GITHUB_WORKSPACE/videos.json" ]; then cp "$GITHUB_WORKSPACE/videos.json" /tmp/gen/; else echo '[]' > /tmp/gen/videos.json; fi
+          mkdir -p /tmp/gen/site/video
+          if [ -d "$GITHUB_WORKSPACE/video" ]; then cp "$GITHUB_WORKSPACE"/video/*.mp4 /tmp/gen/site/video/ 2>/dev/null || true; fi
           cd /tmp/gen
           mkdir -p /tmp/gen/site/assets/ai /tmp/gen/site/assets/real
           if [ -d "$GITHUB_WORKSPACE/ai" ]; then cp "$GITHUB_WORKSPACE"/ai/*.jpg /tmp/gen/site/assets/ai/ 2>/dev/null || true; fi
