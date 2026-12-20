@@ -2,7 +2,6 @@ const fs=require("fs");
 const crypto=require("crypto");
 const d=JSON.parse(fs.readFileSync("/tmp/gen/feed.json","utf8"));
 let videos=[];try{videos=JSON.parse(fs.readFileSync("/tmp/gen/videos.json","utf8"));}catch(e){}
-const vidBlock=videos.length?`<div class="vidbox">${videos.map(v=>`<div class="vidcard"><div class="vidhead"><span class="vidtag">فيديو</span><b>${esc(v.label||"نشرة")}</b><span class="viddate">${esc(v.date||"")}</span></div><video controls playsinline preload="metadata" poster="/assets/og.png" src="/video/${esc(v.file)}"></video><p class="vidnote">${esc(v.note||"ملخص أهم أخبار اليوم بصوت عربي وترجمة إنجليزية")}</p></div>`).join("")}</div>`:"";
 const BASE="https://mostafa-news.pages.dev";
 const sid=s=>crypto.createHash("md5").update(s.link).digest("hex").slice(0,10);
 const og=(title,desc,path,img)=>`<meta property="og:type" content="article"><meta property="og:site_name" content="الخبر دلوقتي | NEWS NOW"><meta property="og:locale" content="ar_EG"><meta property="og:title" content="${esc(title)}"><meta property="og:description" content="${esc(desc)}"><meta property="og:image" content="${BASE}${img||"/assets/og.png"}"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:url" content="${BASE}${path}"><meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="${esc(title)}"><meta name="twitter:description" content="${esc(desc)}"><meta name="twitter:image" content="${BASE}${img||"/assets/og.png"}">`;
@@ -10,6 +9,7 @@ const esc=s=>String(s||"").replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/>
 const ago=ts=>{const m=Math.round((Date.now()-ts)/60000);if(m<60)return m+" د";const h=Math.round(m/60);return h<24?h+" س":Math.round(h/24)+" ي";};
 const CATSLUG={"سياسة":"politics","اقتصاد":"business","عربي":"arab","عالمي":"world","رياضة":"sport","تكنولوجيا":"tech","صحة":"health","فن":"arts","أخبار":"news"};
 const CATC={"رياضة":"#0f766e","اقتصاد":"#b45309","تكنولوجيا":"#6d28d9","فن":"#be185d","سياسة":"#1d4ed8","عربي":"#0e7490","عالمي":"#7c3aed","صحة":"#15803d","أخبار":"#475569"};
+const vidBlock=videos.length?`<div class="vidbox">${videos.map(v=>`<div class="vidcard"><div class="vidhead"><span class="vidtag">فيديو</span><b>${esc(v.label||"نشرة")}</b><span class="viddate">${esc(v.date||"")}</span></div><video controls playsinline preload="metadata" poster="/assets/og.png" src="/video/${esc(v.file)}"></video><p class="vidnote">${esc(v.note||"ملخص أهم أخبار اليوم بصوت عربي وترجمة إنجليزية")}</p></div>`).join("")}</div>`:"";
 const card=s=>`<article class="card" data-cat="${esc(s.cat)}" data-q="${esc((s.ar.title+' '+s.ar.summary+' '+s.en.title+' '+s.en.summary).toLowerCase())}">
   <div class="body">
     <img class="thumb" src="assets/thumb/${sid(s)}.jpg" alt="" loading="lazy" width="132" height="72" onerror="this.style.display='none'">
