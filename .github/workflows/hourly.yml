@@ -31,9 +31,9 @@ jobs:
         run: |
           set -e
           pip install --quiet pillow fonttools
-          sudo apt-get update -qq
-          sudo apt-get install -y -qq fonts-dejavu-core
+          (sudo apt-get update -qq && sudo apt-get install -y -qq fonts-dejavu-core) || echo "apt unavailable, using the bundled latin font"
           mkdir -p /tmp/gen/fonts /tmp/gen/site/assets
+          cp "$GITHUB_WORKSPACE/fonts/DejaVuSans-Bold.ttf" /tmp/gen/fonts/lat.ttf
           curl -sSL -o /tmp/gen/fonts/xb.ttf "https://raw.githubusercontent.com/googlefonts/noto-fonts/main/hinted/ttf/NotoKufiArabic/NotoKufiArabic-ExtraBold.ttf"
           curl -sSL -o /tmp/gen/fonts/m.ttf "https://raw.githubusercontent.com/googlefonts/noto-fonts/main/hinted/ttf/NotoKufiArabic/NotoKufiArabic-Medium.ttf"
           for f in logo.png wordmark.png logo-192.png og.png; do
@@ -44,6 +44,7 @@ jobs:
         env:
           FONT_XB: /tmp/gen/fonts/xb.ttf
           FONT_M: /tmp/gen/fonts/m.ttf
+          FONT_LAT: /tmp/gen/fonts/lat.ttf
         run: |
           set -e
           cp "$GITHUB_WORKSPACE"/*.js "$GITHUB_WORKSPACE"/*.py "$GITHUB_WORKSPACE"/daily.json /tmp/gen/
