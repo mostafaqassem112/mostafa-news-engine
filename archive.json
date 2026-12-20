@@ -1,45 +1,5 @@
 [
  {
-  "id": "e25df6342e",
-  "title": "إعلام إيراني: انفجار طهران يودي بحياة شخصين ويرجح أنه محاولة اغتيال",
-  "label": "عربي، إيران",
-  "cat": "عربي",
-  "ts": 1797777075000,
-  "s": {
-   "link": "https://www.aa.com.tr/ar/%D8%AF%D9%88%D9%84%D9%8A/%D8%A5%D8%B9%D9%84%D8%A7%D9%85-%D8%A5%D9%8A%D8%B1%D8%A7%D9%86%D9%8A-%D8%A7%D9%86%D9%81%D8%AC%D8%A7%D8%B1-%D8%B7%D9%87%D8%B1%D8%A7%D9%86-%D9%8A%D9%88%D8%AF%D9%8A-%D8%A8%D8%AD%D9%8A%D8%A7%D8%A9-%D8%B4%D8%AE%D8%B5%D9%8A%D9%86-%D9%88%D9%8A%D8%B1%D8%AC%D8%AD-%D8%A3%D9%86%D9%87-%D9%85%D8%AD%D8%A7%D9%88%D9%84%D8%A9-%D8%A7%D8%BA%D8%AA%D9%8A%D8%A7%D9%84/4165239",
-   "src": "الأناضول",
-   "lang": "ar",
-   "ts": 1797777075000,
-   "cat": "عربي",
-   "country": "إيران",
-   "score": 58.09927233333333,
-   "verifiedBy": [
-    "الأناضول"
-   ],
-   "verifiedAt": 1797778554294,
-   "matches": 2,
-   "world": true,
-   "realImg": "https://web-cdnprod.aa.com.tr/uploads/Contents/2026/12/20/thumbs_b_c_d4971f3c16aa595226bfce6c04493469.jpg",
-   "realVideo": "",
-   "hasRealMedia": true,
-   "imgLicensed": false,
-   "singleSource": true,
-   "breaking": true,
-   "breakingSince": 1797777962795,
-   "numbersRemoved": [],
-   "ar": {
-    "title": "إعلام إيراني: انفجار طهران يودي بحياة شخصين ويرجح أنه محاولة اغتيال",
-    "summary": "وسط غياب توضيح رسمي لأسباب الانفجار.. فيما أفادت وكالة أنباء \"فارس\" بمقتل شخصين أحدهما مدير شركة تكنولوجيا خاصة",
-    "body": "أفادت وكالة \"تسنيم\" الإيرانية بأن الانفجار الذي وقع في العاصمة طهران وأسفر عن مقتل شخصين، يُشتبه في أنه حادث أمني نُفذ بغرض الاغتيال.\nوذكرت وكالة \"تسنيم\" (شبه رسمية) أن الانفجار وقع في سيارة من طراز \"نيسان\" بمنطقة صفادشت التابعة لقضاء ملارد، غربي طهران، وأسفر عن مقتل شخصين، مرجحة أن يكون الحادث محاولة اغتيال.\nوبحسب الوكالة، وقع الانفجار في سيارة \"نيسان\" زرقاء كانت تسير على الطريق الذي يسلكه خبير رفيع المستوى يعمل في شركة متخصصة في التقنيات المتقدمة، ما أدى إلى مقتله وسائقه.\nمن جانبه، قال رئيس إدارة الإطفاء في صفادشت، روح الله كاظمي، إن هويتي الشخصين اللذين لقيا حتفهما لم تُحددا بعد.\nوأشارت التقارير إلى أن التحقيقات لا تزال جارية لتحديد سبب الانفجار، وأن الحريق الذي اندلع في السيارة امتد إلى سيارة أخرى كانت متوقفة بالقرب منها.\nولم يصدر على الفور أي بيان رسمي بشأن أسباب الانفجار أو وجود صلة محتملة بينه وبين هجوم مدبر."
-   },
-   "en": {
-    "title": "Iranian media: Tehran explosion kills two people and is likely an assassination attempt",
-    "summary": "In the absence of an official explanation of the causes of the explosion, while the Fars News Agency reported that two people were killed, including the director of a private technology company",
-    "body": "The Iranian Tasnim news agency reported that the explosion that occurred in the capital, Tehran, killing two people, was suspected of being a security incident carried out for the purpose of assassination. Tasnim Agency (semi-official) reported that the explosion occurred in a Nissan car in the Safadasht area of ​​Mallard district, west of Tehran, and resulted in the death of two people, suggesting that the accident was an assassination attempt. According to the agency, the explosion occurred in a blue Nissan car that was driving on the road taken by a high-ranking expert working in a company specializing in advanced technologies, which led to the death of him and his driver. For his part, the head of the Safadasht Fire Department, Ruhollah Kazemi, said that the identities of the two people who died have not yet been determined. Reports indicated that investigations are still underway to determine the cause of the explosion, and that the fire that broke out in the car spread to another car that was parked nearby. No official statement was immediately issued regarding the causes of the explosion or a possible link between it and a planned attack."
-   }
-  }
- },
- {
   "id": "dacc514362",
   "title": "بعد عاما.. اليونيفيل تبدأ الانسحاب من جنوب لبنان وسط مخاوف أمنية",
   "label": "عربي، لبنان",
@@ -428,12 +388,12 @@
    "ts": 1797778935000,
    "cat": "عربي",
    "country": "تونس",
-   "score": 63.20053522222222,
+   "score": 62.835756277777776,
    "verifiedBy": [
     "فرانس 24 عربي",
     "سكاي نيوز عربية"
    ],
-   "verifiedAt": 1797803161618,
+   "verifiedAt": 1797803757709,
    "matches": 2,
    "world": true,
    "realImg": "",
@@ -5041,11 +5001,11 @@
    "ts": 1797789545000,
    "cat": "عربي",
    "country": "",
-   "score": 73.15814344444445,
+   "score": 69.31964516666667,
    "verifiedBy": [
     "الشرق الأوسط"
    ],
-   "verifiedAt": 1797797473674,
+   "verifiedAt": 1797803757708,
    "matches": 1,
    "world": false,
    "realImg": "https://static.srpcdigital.com/styles/1200x600/public/2026-12/1919266.jpeg.webp?VersionId=eEMPpVZ.OZpaysGzMKEUN9V7Dm8KfLif",
@@ -5054,7 +5014,7 @@
    "imgLicensed": false,
    "singleSource": true,
    "breaking": true,
-   "breakingSince": 1797797473674,
+   "breakingSince": 1797803757708,
    "numbersRemoved": [],
    "ar": {
     "title": "مصر للإعلان عن تفاصيل اكتشاف بئر دفن جديدة بسقارة",
@@ -5062,9 +5022,9 @@
     "body": "تستعد وزارة السياحة والآثار المصرية للإعلان عن كشف أثري جديد في منطقة سقارة بالجيزة خلال الساعات القليلة المقبلة، عبر مؤتمر صحافي برعاية وحضور الدكتور مصطفى مدبولي، رئيس مجلس الوزراء.\nوتفقد شريف فتحي وزير السياحة والآثار، صباح الأحد، أعمال الحفائر التي تنفذها البعثة الأثرية المصرية المشتركة بين المجلس الأعلى للآثار وجامعة مصر للعلوم والتكنولوجيا، بمنطقة آثار سقارة، والتي أسفرت عن الكشف عن بئر دفن جديدة تضم مجموعة متميزة من القطع الأثرية والأثاث الجنائزي، ومن المقرر الإعلان عن تفاصيل الكشف وما تضمه البئر من مقتنيات أثرية خلال مؤتمر صحافي عالمي يُعقد، صباح الاثنين.\nوخلال جولته، حرص الوزير، والدكتور هشام الليثي، الأمين العام للمجلس الأعلى للآثار، وعدد من قيادات المجلس، وبحضور الدكتور نهاد المحبوب نائب رئيس جامعة مصر للعلوم والتكنولوجيا والقائم بأعمال رئيس الجامعة، على النزول إلى بئر الدفن المكتشفة، لمعاينة الكشف والاطلاع على القطع الأثرية والأثاث الجنائزي التي أسفرت أعمال الحفائر عن العثور عليها داخله.\nوأكد فتحي أهمية هذا الكشف وما يحمله من قيمة أثرية وعلمية، بوصفه إضافة جديدة إلى سلسلة الاكتشافات الأثرية التي تشهدها منطقة سقارة الأثرية، والتي تعكس ما تزخر به من ثراء حضاري وكنوز أثرية لا تزال تكشف عن مزيد من أسرار الحضارة المصرية القديمة.\nوشهدت منطقة سقارة خلال السنوات الماضية اكتشافات أثرية عدة، وكانت مجلة «Archaeology Magazine» الأميركية، إحدى أبرز المجلات العالمية المتخصصة في علم الآثار، قد اختارت خلال الشهر الحالي اكتشاف مقبرتي «سابو» و«بتاح شبسس» بمنطقة آثار سقارة، ضمن قائمتها لأهم عشرة اكتشافات أثرية لعام 2026، بوصفه أحد أبرز الاكتشافات التي استحوذت على اهتمام الأوساط الأثرية العالمية خلال العام، كما تصدرت صورة موقع المقبرتين بسقارة غلاف عدد المجلة لشهري يناير وفبراير (كانون الثاني وشباط) 2027.\nوفي السياق نفسه، تصدرت صورة لأحد النقوش الجدارية التي تُجسّد ملامح «سابو» غلاف عدد مجلة «ناشونال جيوغرافيك» الصادر باللغة التشيكية لشهر ديسمبر 2026.\nوفي أكتوبر (تشرين الأول) الماضي، شهدت سقارة الكشف عن مقبرة منقوشة لشخص يُدعى «وني» حمل ألقاباً رفيعة من بينها «العمدة» و«سيد مدينة الكاب» ضمن أعمال حفائر البعثة الأثرية المصرية التابعة للمجلس الأعلى للآثار والعاملة بجبانة الملك مرنرع."
    },
    "en": {
-    "title": "مصر للإعلان عن تفاصيل اكتشاف بئر دفن جديدة بسقارة",
-    "summary": "",
-    "body": ""
+    "title": "Egypt announces details of the discovery of a new burial well in Saqqara",
+    "summary": "The Egyptian Ministry of Tourism and Antiquities is preparing to announce a new archaeological discovery in the Saqqara area in Giza within the next few hours.",
+    "body": "The Egyptian Ministry of Tourism and Antiquities is preparing to announce a new archaeological discovery in the Saqqara area in Giza during the next few hours, through a press conference sponsored and attended by Dr. Mostafa Madbouly, Prime Minister. On Sunday morning, Minister of Tourism and Antiquities Sherif Fathi inspected the excavation work carried out by the joint Egyptian archaeological mission between the Supreme Council of Antiquities and the Misr University of Science and Technology, in the Saqqara antiquities area, which resulted in the discovery of a new burial well containing a distinguished group of artifacts and funerary furniture. Details of the discovery and the archaeological collectibles contained in the well are scheduled to be announced during an international press conference held on Monday morning. During his tour, the Minister, Dr. Hisham Al-Laithi, Secretary General of the Supreme Council of Antiquities, and a number of the Council’s leaders, in the presence of Dr. Nihad Al-Mahboub, Vice President of the Misr University of Science and Technology and Acting President of the University, were keen to go down to the discovered burial well, to inspect the discovery and see the artifacts and funerary furniture that the excavation work resulted in finding inside it. Fathi stressed the importance of this discovery and the archaeological and scientific value it carries, as a new addition to the series of archaeological discoveries witnessed in the Saqqara archaeological region, which reflects the richness of civilization and archaeological treasures that continue to reveal more secrets of ancient Egyptian civilization. During the past years, the Saqqara region has witnessed several archaeological discoveries, and the American magazine “Archaeology Magazine”, one of the most prominent international magazines specialized in archaeology, chose this month the discovery of the tombs of “Sabo” and “Ptah Shepses” in the Saqqara antiquities area, in its list of the ten most important archaeological discoveries for the year 2026, as it is one of the most prominent discoveries that captured the attention of international archaeological circles during the year. A picture of the site of the two tombs in Saqqara topped the cover of the magazine’s monthly issue. January and February (January and February) 2027. In the same context, a picture of one of the wall inscriptions that embodies the features of “Sapo” topped the cover of the “National Geographic” magazine issue issued in the Czech language for the month of December 2026. Last October, Saqqara witnessed the unveiling of an inscribed tomb of a person called “Wani,” who held high-ranking titles, including “Mayor” and “Lord of the City of El-Cape,” as part of the excavations of the Egyptian archaeological mission affiliated with the Supreme Council of Antiquities, working in the cemetery of King Merenre."
    }
   }
  },
@@ -5081,12 +5041,12 @@
    "ts": 1797765786000,
    "cat": "سياسة",
    "country": "",
-   "score": 64.16503522222223,
+   "score": 63.80025627777778,
    "verifiedBy": [
     "المصري اليوم",
     "الشرق الأوسط"
    ],
-   "verifiedAt": 1797803161618,
+   "verifiedAt": 1797803757709,
    "matches": 2,
    "world": false,
    "realImg": "https://mediaaws-live.almasryalyoum.com/almasryalyoum/uploads/images/2026/12/20/2180160.webp",
@@ -5122,12 +5082,12 @@
    "ts": 1797765358000,
    "cat": "سياسة",
    "country": "",
-   "score": 63.90347966666667,
+   "score": 63.53870072222222,
    "verifiedBy": [
     "المصري اليوم",
     "CNN عربي"
    ],
-   "verifiedAt": 1797803161618,
+   "verifiedAt": 1797803757709,
    "matches": 2,
    "world": false,
    "realImg": "https://mediaaws-live.almasryalyoum.com/almasryalyoum/uploads/images/2026/12/20/2180157.webp",
@@ -5408,11 +5368,11 @@
    "ts": 1797790841000,
    "cat": "اقتصاد",
    "country": "لبنان",
-   "score": 79.4764241111111,
+   "score": 79.11164516666668,
    "verifiedBy": [
     "BBC عربي"
    ],
-   "verifiedAt": 1797803161617,
+   "verifiedAt": 1797803757708,
    "matches": 1,
    "world": true,
    "realImg": "https://ichef.bbci.co.uk/news/1200/branded_arabic/55c1/live/b60f0b20-fc92-11f1-8610-e764a7a3660d.png",
@@ -5696,11 +5656,11 @@
    "ts": 1797790114000,
    "cat": "تكنولوجيا",
    "country": "",
-   "score": 54.03214633333333,
+   "score": 53.66736738888889,
    "verifiedBy": [
     "سكاي نيوز عربية"
    ],
-   "verifiedAt": 1797803161620,
+   "verifiedAt": 1797803757710,
    "matches": 1,
    "world": false,
    "realImg": "https://www.skynewsarabia.com/images/v1/2014/12/29/713116/1200/630/1-713116.jpg",
@@ -5947,11 +5907,11 @@
    "ts": 1797792210000,
    "cat": "عربي",
    "country": "",
-   "score": 72.40947,
+   "score": 70.94825627777777,
    "verifiedBy": [
     "الشرق الأوسط"
    ],
-   "verifiedAt": 1797801369776,
+   "verifiedAt": 1797803757708,
    "matches": 1,
    "world": false,
    "realImg": "https://static.srpcdigital.com/styles/1200x600/public/2026-12/1919405.jpeg.webp?VersionId=uuONjOcmGlHtilQUoGMCnPhX7Xb.OqpV",
@@ -5960,7 +5920,7 @@
    "imgLicensed": false,
    "singleSource": true,
    "breaking": true,
-   "breakingSince": 1797801369776,
+   "breakingSince": 1797803757708,
    "numbersRemoved": [],
    "ar": {
     "title": "«خروج آمن»... للعرض التجاري في مصر بعد تتويجه بـ«الجونة» و«قرطاج»",
@@ -5987,11 +5947,11 @@
    "ts": 1797792090000,
    "cat": "عالمي",
    "country": "الصين",
-   "score": 57.70691672222222,
+   "score": 55.87492294444444,
    "verifiedBy": [
     "NYT World"
    ],
-   "verifiedAt": 1797800761041,
+   "verifiedAt": 1797803757710,
    "matches": 1,
    "world": true,
    "realImg": "",
@@ -6000,7 +5960,7 @@
    "imgLicensed": false,
    "singleSource": true,
    "breaking": true,
-   "breakingSince": 1797800761041,
+   "breakingSince": 1797803757710,
    "numbersRemoved": [],
    "en": {
     "title": "How Pride and Politics Contributed to Nepal’s Flood Catastrophe",
@@ -6109,11 +6069,11 @@
    "ts": 1797792292000,
    "cat": "فن",
    "country": "الإمارات",
-   "score": 51.36314633333333,
+   "score": 50.99836738888889,
    "verifiedBy": [
     "الشرق الأوسط"
    ],
-   "verifiedAt": 1797803161620,
+   "verifiedAt": 1797803757711,
    "matches": 1,
    "world": true,
    "realImg": "https://static.srpcdigital.com/styles/1200x600/public/2026-12/1919608.jpeg.webp?VersionId=Dejg9LIYx8wbspYlclfDME8DVzoODtdc",
@@ -6229,11 +6189,11 @@
    "ts": 1797792754000,
    "cat": "فن",
    "country": "",
-   "score": 51.64547966666667,
+   "score": 51.28070072222222,
    "verifiedBy": [
     "الشرق الأوسط"
    ],
-   "verifiedAt": 1797803161620,
+   "verifiedAt": 1797803757711,
    "matches": 1,
    "world": false,
    "realImg": "https://static.srpcdigital.com/styles/1200x600/public/2026-12/1919610.jpeg.webp?VersionId=q.Rda.t_JPYI1mHnw9WNGNwT4jcasyAz",
@@ -6638,11 +6598,11 @@
    "ts": 1797791864000,
    "cat": "اقتصاد",
    "country": "فرنسا",
-   "score": 63.10159077777778,
+   "score": 62.736811833333334,
    "verifiedBy": [
     "Al Jazeera English"
    ],
-   "verifiedAt": 1797803161618,
+   "verifiedAt": 1797803757709,
    "matches": 1,
    "world": true,
    "realImg": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b28116ad49a-1797788010.jpg?resize=1920%2C1440",
@@ -6680,12 +6640,12 @@
    "ts": 1797791129000,
    "cat": "سياسة",
    "country": "إسرائيل",
-   "score": 64.48635327777778,
+   "score": 62.287645166666664,
    "verifiedBy": [
     "Al Jazeera English",
     "NYT World"
    ],
-   "verifiedAt": 1797800158880,
+   "verifiedAt": 1797803757709,
    "matches": 2,
    "world": true,
    "realImg": "https://www.aljazeera.com/wp-content/uploads/2026/12/16_9-Thumbnail-1-1797791075.jpg?resize=1920%2C1080&amp;quality=80",
@@ -6723,11 +6683,11 @@
    "ts": 1797792908000,
    "cat": "سياسة",
    "country": "لبنان",
-   "score": 61.73959077777778,
+   "score": 61.37481183333333,
    "verifiedBy": [
     "سكاي نيوز عربية"
    ],
-   "verifiedAt": 1797803161618,
+   "verifiedAt": 1797803757709,
    "matches": 1,
    "world": true,
    "realImg": "https://www.skynewsarabia.com/images/v1/2026/12/20/1912496/1200/630/1-1912496.jpg",
@@ -6804,12 +6764,12 @@
    "ts": 1797795123000,
    "cat": "سياسة",
    "country": "العراق",
-   "score": 61.093201888888885,
+   "score": 60.728422944444446,
    "verifiedBy": [
     "القدس العربي دولي",
     "الأناضول"
    ],
-   "verifiedAt": 1797803161618,
+   "verifiedAt": 1797803757709,
    "matches": 2,
    "world": true,
    "realImg": "https://cdn.alquds.com/uploads/41570aa0d6a77b512d64dcac6e72fd55.jpg",
@@ -7177,12 +7137,12 @@
    "ts": 1797717600000,
    "cat": "اقتصاد",
    "country": "أمريكا",
-   "score": 33.71803522222222,
+   "score": 33.353256277777774,
    "verifiedBy": [
     "Enterprise",
     "OilPrice"
    ],
-   "verifiedAt": 1797803161622,
+   "verifiedAt": 1797803757712,
    "matches": 2,
    "world": true,
    "realImg": "https://i0.wp.com/ent.news/2026/12/1166.jpg?fit=%2C&ssl=1",
@@ -7223,12 +7183,12 @@
    "ts": 1797791230000,
    "cat": "سياسة",
    "country": "السعودية",
-   "score": 61.71414633333333,
+   "score": 61.349367388888886,
    "verifiedBy": [
     "BBC عربي",
     "فرانس 24 عربي"
    ],
-   "verifiedAt": 1797803161618,
+   "verifiedAt": 1797803757709,
    "matches": 2,
    "world": true,
    "realImg": "https://ichef.bbci.co.uk/news/1200/branded_arabic/2337/live/5a135110-fc73-11f1-a601-dfcf3c550564.jpg",
@@ -7427,11 +7387,11 @@
    "ts": 1797796802000,
    "cat": "رياضة",
    "country": "المغرب",
-   "score": 41.11925744444444,
+   "score": 40.7544785,
    "verifiedBy": [
     "CNN عربي"
    ],
-   "verifiedAt": 1797803161622,
+   "verifiedAt": 1797803757712,
    "matches": 1,
    "world": true,
    "realImg": "https://cnn-arabic-images.cnn.io/cloudinary/image/upload/x_0,y_0,w_5545,h_3119,c_crop/w_1920,h_1008,c_fill,q_auto,g_center/t_cnnarabic_watermark_logo_v5/cnnarabic/2026/12/20/images/353238.jpg",
@@ -7467,11 +7427,11 @@
    "ts": 1797796140000,
    "cat": "سياسة",
    "country": "",
-   "score": 62.71470188888889,
+   "score": 62.349922944444444,
    "verifiedBy": [
     "DW عربية"
    ],
-   "verifiedAt": 1797803161618,
+   "verifiedAt": 1797803757709,
    "matches": 1,
    "world": false,
    "realImg": "",
@@ -7507,11 +7467,11 @@
    "ts": 1797797138000,
    "cat": "سياسة",
    "country": "السعودية",
-   "score": 79.32459077777779,
+   "score": 78.95981183333333,
    "verifiedBy": [
     "الأناضول"
    ],
-   "verifiedAt": 1797803161617,
+   "verifiedAt": 1797803757708,
    "matches": 1,
    "world": true,
    "realImg": "https://web-cdnprod.aa.com.tr/uploads/Contents/2026/12/20/thumbs_b_c_db7ccd3eebeb5842ff656c68002253a1.jpg",
@@ -7587,13 +7547,13 @@
    "ts": 1797798268000,
    "cat": "سياسة",
    "country": "",
-   "score": 65.01514633333333,
+   "score": 64.6503673888889,
    "verifiedBy": [
     "سكاي نيوز عربية",
     "القدس العربي دولي",
     "CNN عربي"
    ],
-   "verifiedAt": 1797803161617,
+   "verifiedAt": 1797803757709,
    "matches": 3,
    "world": false,
    "realImg": "https://www.skynewsarabia.com/images/v1/2026/12/19/1912376/1200/630/1-1912376.jpg",
@@ -7669,12 +7629,12 @@
    "ts": 1797798246000,
    "cat": "سياسة",
    "country": "لبنان",
-   "score": 64.00170188888889,
+   "score": 63.63692294444444,
    "verifiedBy": [
     "CNN عربي",
     "سكاي نيوز عربية"
    ],
-   "verifiedAt": 1797803161618,
+   "verifiedAt": 1797803757709,
    "matches": 3,
    "world": true,
    "realImg": "https://media.cnn.com/api/v1/images/stellar/prod/353239.jpg?c=16x9&q=w_800,c_fill",
@@ -7751,12 +7711,12 @@
    "ts": 1797793721000,
    "cat": "سياسة",
    "country": "",
-   "score": 61.23642411111111,
+   "score": 60.87164516666667,
    "verifiedBy": [
     "Euronews",
     "Al Jazeera English"
    ],
-   "verifiedAt": 1797803161618,
+   "verifiedAt": 1797803757709,
    "matches": 2,
    "world": false,
    "realImg": "https://images.euronews.com/articles/stories/10/04/25/71/1200x675_cmsv2_ab28c842-3d01-519b-a676-0ffd6644ace7-10042571.jpg",
@@ -7838,12 +7798,12 @@
    "ts": 1797796620000,
    "cat": "رياضة",
    "country": "",
-   "score": 60.00803522222222,
+   "score": 59.64325627777778,
    "verifiedBy": [
     "Egyptian Gazette",
     "Al Jazeera English"
    ],
-   "verifiedAt": 1797803161618,
+   "verifiedAt": 1797803757709,
    "matches": 2,
    "world": false,
    "realImg": "https://egyptian-gazette.com/wp-content/uploads/2026/12/Arsenal.webp",
@@ -7921,11 +7881,11 @@
    "ts": 1797786435000,
    "cat": "اقتصاد",
    "country": "",
-   "score": 56.95795455555555,
+   "score": 56.41908961111111,
    "verifiedBy": [
     "الجزيرة نت"
    ],
-   "verifiedAt": 1797802873064,
+   "verifiedAt": 1797803757710,
    "matches": 1,
    "world": false,
    "realImg": "https://www.aljazeera.net/wp-content/uploads/2026/02/2026-02-2-1771719772.jpg?resize=1920%2C1440",
@@ -7934,7 +7894,7 @@
    "imgLicensed": false,
    "singleSource": true,
    "breaking": true,
-   "breakingSince": 1797802873064,
+   "breakingSince": 1797803757710,
    "numbersRemoved": [
     "45"
    ],
@@ -7944,9 +7904,9 @@
     "body": "يفرض المقرضون شروطا أكثر صرامة على شركة \" أوبن إيه آي \" (OpenAI)، المطورة لروبوت المحادثة \"شات جي بي تي\"، مع تزايد المخاوف بشأن جدارتها الائتمانية وقدرتها على الوفاء بالتزاماتها المالية، مما يزيد صعوبة تمويل توسعها في القدرات الحاسوبية.\nوكشفت صحيفة فايننشال تايمز البريطانية، نقلا عن مصادر مطلعة، أن الشركة تواجه مطالب متزايدة من المقرضين، خصوصا عند سعيها للحصول على قروض بضمان رقائق الذكاء الاصطناعي ، أحد أسرع أدوات التمويل نموا في القطاع.\nوتشمل الشروط الجديدة تقليص آجال القروض وتسريع سداد الديون، في ظل اتجاه المستثمرين إلى تدقيق الأوضاع المالية لكل شركة على حدة، مع توقعات بضخ تريليونات الدولارات في البنية التحتية للذكاء الاصطناعي خلال السنوات المقبلة.\nورجحت الصحيفة أن يؤدي تشديد معايير التمويل إلى اتساع الفجوة في معدلات النمو بين الشركات الرائدة في تطوير نماذج الذكاء الاصطناعي.\nوتخطط \"أوبن إيه آي\" لإنفاق 600 مليار دولار على الرقائق والقدرات الحاسوبية والبنية التحتية حتى عام 2030، في حين بلغت حيازاتها من النقد وما يعادله نحو 130 مليار دولار بنهاية سبتمبر/أيلول الماضي.\nوتتجه الشركة إلى تسجيل خسائر بنحو 45 مليار دولار خلال العام الجاري، مما يعزز اعتمادها على المقرضين ومستثمري رأس المال المغامر والشركاء الإستراتيجيين لتمويل نموها.\nوتفتقر الشركة إلى تصنيف ائتماني من وكالات التصنيف الكبرى، مما يحول دون لجوئها إلى سوق سندات الشركات لتمويل توسعها، ويدفعها إلى الاعتماد على أدوات اقتراض أعلى تكلفة، وفقا للصحيفة.\nوقال أحد المستثمرين لفايننشال تايمز إن الشركة مطالبة بإظهار تسارع واضح في نمو إيراداتها أو بيع جزء من قدراتها الحاسوبية للوفاء بالتزاماتها التعاقدية، مؤكدا أن الوضع الراهن لا يمكن أن يستمر.\nويحدد المقرضون شروط التمويل بضمان الرقائق استنادا إلى الجدارة الائتمانية للعميل النهائي المستخدم لهذه الرقائق، مع تزايد الشكوك بشأن قدرة \"أوبن إيه آي\" على الوفاء بالتزاماتها.\nوطالب مقرضون خلال مباحثات تمويلية حديثة مع الشركة بتقليص مدة بعض عقود التمويل إلى 3 سنوات، مقارنة بالمدة المعتادة البالغة 5 سنوات، رغبة في تسريع استرداد أموالهم، وفق أحد المصادر.\nكما طالبت شركات استثمار خاصة بسداد ديون \"أوبن إيه آي\" بالكامل بحلول موعد انتهاء عقود التأجير.\nوأشارت الصحيفة إلى أن تشدد المقرضين قد يحد من قدرة \"أوبن إيه آي\" على مواصلة توسيع قدراتها الحاسوبية وتمويل إنتاج رقائقها الخاصة.\nوسبق أن حصلت شركات ناشئة متخصصة في خدمات الحوسبة السحابية للذكاء الاصطناعي، مثل \"كور ويف\" (CoreWeave)، على قروض بضمان الرقائق استنادا إلى عقودها مع \"أوبن إيه آي\".\nورجح مصدر مطلع أن تحتاج هذه الشركات مستقبلا إلى دعم ائتماني من شركة إنفيديا لإتمام صفقات تمويل مماثلة.\nوطورت \"أوبن إيه آي\" بالتعاون مع شركة \"برودكوم\" (Broadcom) شريحة خاصة للذكاء الاصطناعي تحمل اسم \"هالابينيو\" (Jalapeño)، وتأمل البدء في استخدامها قريبا.\nووافقت \"برودكوم\" على تقديم ضمانات تغطي معظم التمويلات اللازمة لنشر هذه الرقائق، والمقدرة بعشرات المليارات من الدولارات، وفقا لمصادر الصحيفة.\nوتأتي هذه التطورات مع التوسع السريع في سوق الديون المضمونة بالرقائق، التي تجاوزت القيمة الإجمالية لصفقاتها 230 مليار دولار بحلول ديسمبر/كانون الأول الجاري.\nويرى محللون أن المخاوف المتزايدة بشأن هذه الديون تمتد إلى شركات أخرى في وادي السيليكون ، مع قلق المقرضين من تراجع قيمة الرقائق بمرور الوقت، مما قد يضعف قيمة الضمانات التي تستند إليها القروض.\nوتواجه \"أوبن إيه آي\" صعوبات أيضا في استقطاب استثمارات جديدة عبر بيع حصص في الشركة، بالتزامن مع تراجع أسهم التكنولوجيا ومضي منافستها \" أنثروبيك \" في طرح أسهمها للاكتتاب العام خلال نوفمبر/تشرين الثاني الماضي.\nولا تزال الشركة تسعى إلى استكمال جولة تمويلية بقيمة 20 مليار دولار، بعدما كانت تستهدف جمع 30 مليار دولار في سبتمبر/أيلول الماضي عند تقييم لا يقل عن 1.4 تريليون دولار، قبل خفض مستهدفها نتيجة محدودية إقبال المستثمرين عند ذلك التقييم.\nوأسهم الطرح العام الأولي لأنثروبيك في اتساع الفجوة التمويلية بين الشركتين اللتين تتنافسان منذ سنوات على التفوق التكنولوجي واستقطاب العملاء والمستثمرين، بعدما أرجأت \"أوبن إيه آي\" خطط إدراج أسهمها في البورصة، التي كانت مقررة خلال العام الجاري.\nوقال مسؤول تنفيذي بارز في قطاع الاستثمار الخاص، شارك في عدة صفقات كبرى لتمويل الذكاء الاصطناعي، إن أنثروبيك تواصل النمو وتتمتع بآفاق إيجابية رغم حاجتها إلى التمويل، في حين يزداد تأمين الائتمان لصالح \"أوبن إيه آي\" صعوبة، مما أدى إلى تباين الأوضاع التمويلية للشركتين."
    },
    "en": {
-    "title": "المقرضون يشددون شروط تمويل أوبن إيه آي مع تصاعد المخاوف بشأن جدارتها الائتمانية",
-    "summary": "",
-    "body": ""
+    "title": "Lenders tighten OpenAI's financing terms as concerns mount about its creditworthiness",
+    "summary": "Lenders are tightening OpenAI's financing conditions as concerns mount about its ability to repay its debts, with losses expected to reach $1 billion this year.",
+    "body": "Lenders are imposing tougher conditions on OpenAI, the developer of the GPT chatbot, as concerns grow about its creditworthiness and solvency, making it more difficult to finance its expansion of computing capabilities. The British Financial Times newspaper, citing informed sources, revealed that the company is facing increasing demands from lenders, especially when it seeks to obtain loans guaranteed by artificial intelligence chips, one of the fastest growing financing tools in the sector. The new conditions include reducing loan terms and accelerating debt repayment, in light of investors’ tendency to scrutinize the financial conditions of each company individually, with expectations of trillions of dollars being pumped into artificial intelligence infrastructure in the coming years. The newspaper suggested that tightening financing standards will lead to a widening gap in growth rates between leading companies in developing artificial intelligence models. OpenAI plans to spend $600 billion on chips, computing capabilities, and infrastructure until 2030, while its holdings of cash and its equivalent amounted to about $130 billion at the end of last September. The company is on track to record losses of about $45 billion this year, which increases its reliance on lenders, venture capital investors, and strategic partners to finance its growth. The company lacks a credit rating from major rating agencies, which prevents it from resorting to the corporate bond market to finance its expansion, and forces it to rely on more expensive borrowing tools, according to the newspaper. One of the investors told the Financial Times that the company is required to show a clear acceleration in the growth of its revenues or sell part of its computing capabilities to fulfill its contractual obligations, stressing that the current situation cannot continue. Lenders determine the terms of chip financing based on the creditworthiness of the end customer using these chips, with growing doubts about OpenAI's ability to meet its obligations. During recent financing discussions with the company, lenders demanded that the duration of some financing contracts be reduced to 3 years, compared to the usual period of 5 years, out of a desire to speed up the recovery of their money, according to one of the sources. It also demanded that private investment companies pay off OpenAI's debts in full by the end of the lease contracts. The newspaper pointed out that lenders' stringency may limit OpenAI's ability to continue expanding its computing capabilities and financing the production of its own chips. Startups specializing in cloud computing services for artificial intelligence, such as CoreWeave, have previously obtained loans guaranteed by chips based on their contracts with OpenAI. An informed source suggested that these companies will likely need credit support from NVIDIA in the future to complete similar financing deals. OpenAI, in cooperation with Broadcom, has developed a special chip for artificial intelligence called “Jalapeño,” and hopes to begin using it soon. Broadcom agreed to provide guarantees covering most of the financing needed to deploy these chips, estimated at tens of billions of dollars, according to the newspaper’s sources. These developments come with the rapid expansion of the chip-collateralized debt market, whose total value of deals exceeded $230 billion by this December. Analysts believe that growing concerns about these debts extend to other companies in Silicon Valley, with lenders concerned that the value of the chips will decline over time, which could weaken the value of the collateral on which the loans are based. OpenAI is also facing difficulties in attracting new investments by selling shares in the company, coinciding with the decline in technology stocks and the progress of its competitor, Anthropic, in offering its shares for public subscription last November. The company is still seeking to complete a financing round worth $20 billion, after aiming to raise $30 billion last September at a valuation of no less than $1.4 trillion, before lowering its target as a result of limited investor interest at that valuation. Anthropic's initial public offering contributed to the widening of the financing gap between the two companies, which have been competing for years for technological superiority and attracting customers and investors, after OpenAI postponed plans to list its shares on the stock exchange, which were scheduled during the current year. A prominent executive in the private investment sector, who participated in several major deals to finance artificial intelligence, said that Anthropic continues to grow and enjoys positive prospects despite its need for financing, while securing credit for OpenAI is becoming more difficult, which has led to a divergence in the financing situations of the two companies."
    }
   }
  },
@@ -7963,13 +7923,13 @@
    "ts": 1797797633000,
    "cat": "عالمي",
    "country": "",
-   "score": 56.62709077777778,
+   "score": 56.262311833333335,
    "verifiedBy": [
     "القدس العربي دولي",
     "الشرق الأوسط",
     "الرؤية عمان"
    ],
-   "verifiedAt": 1797803161619,
+   "verifiedAt": 1797803757710,
    "matches": 3,
    "world": false,
    "realImg": "https://cdn.alquds.com/uploads/127508e43c6250ce474dfdb1ff0189c0.jpg",
@@ -8045,11 +8005,11 @@
    "ts": 1797799393000,
    "cat": "سياسة",
    "country": "",
-   "score": 82.70264633333333,
+   "score": 82.3378673888889,
    "verifiedBy": [
     "CNN عربي"
    ],
-   "verifiedAt": 1797803161616,
+   "verifiedAt": 1797803757707,
    "matches": 1,
    "world": false,
    "realImg": "https://media.cnn.com/api/v1/images/stellar/prod/353241.jpg?c=16x9&q=w_800,c_fill",
@@ -8125,12 +8085,12 @@
    "ts": 1797799906000,
    "cat": "سياسة",
    "country": "",
-   "score": 81.01614633333332,
+   "score": 80.65136738888889,
    "verifiedBy": [
     "الأناضول",
     "اليوم السابع"
    ],
-   "verifiedAt": 1797803161617,
+   "verifiedAt": 1797803757708,
    "matches": 2,
    "world": false,
    "realImg": "https://web-cdnprod.aa.com.tr/uploads/Contents/2026/12/20/thumbs_b_c_9503d974b301a5e23d2fddd50a8a6d47.jpg",
@@ -8168,12 +8128,12 @@
    "ts": 1797772858000,
    "cat": "سياسة",
    "country": "أمريكا",
-   "score": 69.486813,
+   "score": 69.12203405555556,
    "verifiedBy": [
     "Egypt Independent",
     "BBC World"
    ],
-   "verifiedAt": 1797803161617,
+   "verifiedAt": 1797803757708,
    "matches": 3,
    "world": true,
    "realImg": "https://amayei.nyc3.digitaloceanspaces.com/2026/12/serbia-loop-3-hp-20261220105505678.jpg",
@@ -8209,12 +8169,12 @@
    "ts": 1797800284000,
    "cat": "سياسة",
    "country": "إسرائيل",
-   "score": 64.24714633333333,
+   "score": 63.88236738888889,
    "verifiedBy": [
     "القدس العربي دولي",
     "الأناضول"
    ],
-   "verifiedAt": 1797803161618,
+   "verifiedAt": 1797803757709,
    "matches": 2,
    "world": true,
    "realImg": "https://cdn.alquds.com/uploads/3d21f8574f7ca62d410936bd8e9dbd6e.jpg",
@@ -8250,11 +8210,11 @@
    "ts": 1797799202000,
    "cat": "عالمي",
    "country": "أمريكا",
-   "score": 61.58592411111111,
+   "score": 61.221145166666666,
    "verifiedBy": [
     "Al Jazeera English"
    ],
-   "verifiedAt": 1797803161618,
+   "verifiedAt": 1797803757709,
    "matches": 1,
    "world": true,
    "realImg": "https://www.aljazeera.com/wp-content/uploads/2026/08/2026-08-27T175305Z_46341437_RC257NAS5839_RTRMADP_3_USA-TRUMP-1787922176.jpg?resize=1920%2C1440",
@@ -8372,11 +8332,11 @@
    "ts": 1797788759000,
    "cat": "صحة",
    "country": "ألمانيا",
-   "score": 52.20409077777778,
+   "score": 51.83931183333333,
    "verifiedBy": [
     "الجزيرة نت"
    ],
-   "verifiedAt": 1797803161620,
+   "verifiedAt": 1797803757711,
    "matches": 1,
    "world": true,
    "realImg": "https://www.aljazeera.net/wp-content/uploads/2026/12/hospital-2-1797796921.jpeg?resize=1920%2C1080&amp;quality=80",
@@ -8389,7 +8349,7 @@
    "numbersRemoved": [],
    "ar": {
     "title": "\"أمان الأسرة لا يُساوَم\".. طبيب سوري يخشى رحيل الكفاءات إذا فاز \"البديل\" بألمانيا",
-    "summary": "على وقع تصاعد الخطاب المعادي للمهاجرين ودعوات الترحيل في ألمانيا، يلوح طبيب سوري بمغادرة ولاية ساكسونيا-أنهالت إذا فاز حزب \"البديل\"، محذرا من تضرر المرضى والمنظومة الصحية.",
+    "summary": "على وقع تصاعد الخطاب المعادي للمهاجرين ودعوات الترحيل في ألمانيا، يلوّح طبيب سوري بمغادرة ولاية ساكسونيا-أنهالت إذا فاز حزب \"البديل\"، محذرا من تضرر المرضى والمنظومة الصحية.",
     "body": "يحذر استشاري القلب السوري في ألمانيا أيمن اليوسف من تداعيات تصاعد الخطاب المعادي للمهاجرين على المنظومة الصحية، ملوِّحا بمغادرة ولاية ساكسونيا-أنهالت إذا فاز حزب \"البديل\"، وسط مخاوف من رحيل الكفاءات.\nوفي تقرير أعدته الصحفية شروق غنيم لمنصات الجزيرة الرقمية، أبدى اليوسف، الحاصل على الجنسية الألمانية منذ عام 2020، استعداده لمغادرة ولاية ساكسونيا-أنهالت إذا فاز حزب \"البديل من أجل ألمانيا\" ، في ظل تنامي الخطاب المناهض للمهاجرين ودعوات ترحيل السوريين والتشكيك في كفاءة الأطباء من أصول أجنبية.\nوقال اليوسف إن هذه الهواجس لا تقتصر عليه، بل تشمل زملاء يمتلكون خبرات تخصصية تحتاجها المستشفيات الألمانية، محذرا من أن خسارة تلك الكفاءات قد تنعكس سلبا على قدرة المنظومة الصحية على تلبية احتياجات المرضى.\nوبدأ اليوسف مسيرته في ألمانيا عام 2014 لاستكمال رحلته العلمية والمهنية دون طلب لجوء أو تلقي مساعدات حكومية، فبلغ أعلى مستوى في اللغة الألمانية خلال عام واحد بالتوازي مع معادلة شهادته الطبية وعمله طبيبا مساعدا.\nوفي عام 2020، نال اختصاص أمراض القلب والأوعية الدموية بمدينة مونستر، ثم انتقل للعمل طبيبا استشاريا متخصصا في قسطرة القلب وزراعة منظمات ضرباته وفحوصات \"الإيكو\" وسائر الإجراءات التشخيصية والعلاجية في مجاله.\nويرفض الاستشاري السوري التشكيك في مؤهلات الأطباء الأجانب، موضحا أن تلك الاتهامات تغفل حصول كثير منهم على تدريبهم واختصاصاتهم داخل ألمانيا نفسها، وخضوعهم لمعاييرها التعليمية والمهنية المعتمدة.\nكما يُفند مزاعم وجود عوائق لغوية تعوق تواصلهم مع المرضى، مستدلا بعمله المستقل منذ سنوات وتوليه شرح الحالات المرضية والإجراءات الطبية للمرضى دون أي مشكلات لغوية تمس أداءه.\nويستشهد بطبيعة عمله في التعامل مع حالات الاحتشاء الحاد لعضلة القلب، وما تتطلبه من تدخلات عاجلة تشمل القسطرة وتركيب الدعامات وزراعة منظمات ضربات القلب، ليؤكد أن معيار الكفاءة الحقيقي هو ما يقدمه الطبيب للمريض لا جنسيته أو أصوله.\nويشدد على أن \"المرضى هم الحكم الحقيقي على الطبيب، وليس الجهات السياسية التي تقرر ما إذا كان الطبيب الأجنبي يستحق العمل في ألمانيا أم لا\"، لافتا إلى عمله بكفاءة ضمن فرق ضمت أطباء ألمانا وآخرين من جنسيات متعددة، بينها تونس والمغرب وأذربيجان.\nورغم سنوات إقامته واستقراره المهني، يؤكد اليوسف أن قرار استمراره يرتبط أيضا بظروفه الشخصية والعائلية، وأنه غير مضطر للبقاء في ولاية لا توفر له ولأسرته الشعور بالأمان والاحترام.\nويشير إلى أن زوجته وابنته ترتديان الحجاب، ولا يمكنه تجاهل احتمال تعرضهما لمواقف عنصرية أو ممارسات تمييزية بسبب مظهرهما أو خلفيتهما، معتبرا أمان أسرته واحترامها أمرا لا يقبل المساومة، وأن تعرض أي منهما لذلك قد يدفعه لإعادة النظر في البقاء بالولاية.\nويلفت إلى امتلاكه، شأنه شأن كثير من زملائه، بدائل مهنية، سواء بالانتقال إلى ولايات ألمانية أخرى، أو العمل في دول الخليج وبلدان عربية تحتاج للخبرات الطبية التخصصية، معتبرا أن الأطباء من أصول مهاجرة ليسوا مضطرين للبقاء حيث لا تحظى كفاءاتهم بالتقدير.\nكما أعرب عن استيائه من دعوات بعض المنتمين لحزب \"البديل من أجل ألمانيا\" لترحيل السوريين والتعامل معهم كمجموعة واحدة غير مرغوب فيها دون مراعاة لسنوات عملهم واندماجهم.\nوذكّر بأن كثيرا من السوريين تعلموا اللغة والتحقوا بسوق العمل وباتوا يدفعون الضرائب ويسهمون كأطباء ومهندسين وعاملين في مجالات متعددة، معتبرا تصويرهم عبئا على الدولة تجاهلا لما قدموه للمجتمع الألماني.\nويتساءل اليوسف عن قدرة المؤسسات الصحية على تعويض هذه الكفاءات في ظل النقص ببعض التخصصات، مشيرا إلى أن بعض المرضى ينتظرون بالفعل ما بين 6 أشهر وعام للحصول على موعد لدى طبيب متخصص في أمراض القلب، وهي أزمة قد تتفاقم مع مغادرة الأطباء الأجانب.\nودعا زملاءه الأجانب إلى عدم التسرع في قرار المغادرة وانتظار ما ستكشف عنه التطورات السياسية المقبلة، مبينا أن كثيرا منهم يتبنون الموقف ذاته مع احتفاظ كل طبيب بحقه في البحث عن بيئة تحترم خبرته وتوفر لأسرته الأمان والاستقرار.\nواختتم حديثه بتحذير أصحاب الخطاب المعادي للأجانب من تداعيات استهداف الأطباء، مؤكدا أن الأطباء من أصول مهاجرة يسهمون في استمرار المنظومة الصحية الألمانية ولا يشكلون عبئا عليها، وأن المريض الألماني نفسه سيكون الخاسر الأكبر من رحيلهم."
    },
    "en": {
@@ -8533,11 +8493,11 @@
    "ts": 1797800755000,
    "cat": "عالمي",
    "country": "",
-   "score": 60.534979666666665,
+   "score": 60.17020072222222,
    "verifiedBy": [
     "سكاي نيوز عربية"
    ],
-   "verifiedAt": 1797803161618,
+   "verifiedAt": 1797803757709,
    "matches": 1,
    "world": false,
    "realImg": "https://www.skynewsarabia.com/images/v1/2026/12/20/1912455/1200/630/1-1912455.jpg",
@@ -8652,11 +8612,11 @@
    "ts": 1797789946000,
    "cat": "عربي",
    "country": "تونس",
-   "score": 70.92947966666667,
+   "score": 70.56470072222223,
    "verifiedBy": [
     "الجزيرة نت"
    ],
-   "verifiedAt": 1797803161617,
+   "verifiedAt": 1797803757708,
    "matches": 1,
    "world": true,
    "realImg": "https://www.aljazeera.net/wp-content/uploads/2026/01/safe-exit-1768497803.jpg?resize=1920%2C1440",
@@ -8692,11 +8652,11 @@
    "ts": 1797799936000,
    "cat": "سياسة",
    "country": "إسرائيل",
-   "score": 63.03447966666667,
+   "score": 62.669700722222224,
    "verifiedBy": [
     "الأناضول"
    ],
-   "verifiedAt": 1797803161618,
+   "verifiedAt": 1797803757709,
    "matches": 1,
    "world": true,
    "realImg": "https://web-cdnprod.aa.com.tr/uploads/Contents/2026/12/20/thumbs_b_c_6257f7eba7f0119335c340deb73a4e1a.jpg",
@@ -8734,12 +8694,12 @@
    "ts": 1797789428000,
    "cat": "سياسة",
    "country": "",
-   "score": 61.61292411111111,
+   "score": 61.24814516666667,
    "verifiedBy": [
     "BBC World",
     "NYT World"
    ],
-   "verifiedAt": 1797803161618,
+   "verifiedAt": 1797803757709,
    "matches": 4,
    "world": false,
    "realImg": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/b7b1/live/0cedb9d0-fc77-11f1-857b-116d6e26972c.jpg",
@@ -8775,11 +8735,11 @@
    "ts": 1797789660000,
    "cat": "تكنولوجيا",
    "country": "إيران",
-   "score": 27.75470188888889,
+   "score": 27.389922944444443,
    "verifiedBy": [
     "الجزيرة نت"
    ],
-   "verifiedAt": 1797803161623,
+   "verifiedAt": 1797803757713,
    "matches": 1,
    "world": true,
    "realImg": "https://www.aljazeera.net/wp-content/uploads/2026/12/reuters_6b111713-1796282131.jpg?resize=1920%2C1440",
@@ -8815,12 +8775,12 @@
    "ts": 1797801240000,
    "cat": "عربي",
    "country": "",
-   "score": 75.83136855555556,
+   "score": 75.46658961111112,
    "verifiedBy": [
     "اليوم السابع",
     "المصري اليوم"
    ],
-   "verifiedAt": 1797803161617,
+   "verifiedAt": 1797803757708,
    "matches": 3,
    "world": false,
    "realImg": "https://img.youm7.com/xlarge/202609291132433243_307.jpg",
@@ -8856,11 +8816,11 @@
    "ts": 1797801912000,
    "cat": "عربي",
    "country": "لبنان",
-   "score": 60.24203522222222,
+   "score": 59.877256277777775,
    "verifiedBy": [
     "CNN عربي"
    ],
-   "verifiedAt": 1797803161618,
+   "verifiedAt": 1797803757709,
    "matches": 1,
    "world": true,
    "realImg": "https://media.cnn.com/api/v1/images/stellar/prod/353242.jpg?c=16x9&q=w_800,c_fill",
@@ -8896,17 +8856,17 @@
    "ts": 1797802199000,
    "cat": "عربي",
    "country": "السعودية",
-   "score": 59.59151011111111,
+   "score": 59.052645166666665,
    "verifiedBy": [
     "عربي21",
     "الأناضول"
    ],
-   "verifiedAt": 1797802873063,
+   "verifiedAt": 1797803757709,
    "matches": 2,
    "world": true,
-   "realImg": "https://i.arabi21.com/arabi21/1200x630/320261494141128049139.jpg",
+   "realImg": "",
    "realVideo": "",
-   "hasRealMedia": true,
+   "hasRealMedia": false,
    "imgLicensed": false,
    "singleSource": false,
    "breaking": false,
@@ -8918,9 +8878,9 @@
     "body": "أعلن الدفاع المدني السعودي، مساء الأحد، زوال الخطر عن منطقة جازان جنوب غربي البلاد، بعد نحو 5 دقائق من إطلاق إنذار مبكر، هو الثاني الذي جرى رصده بالمنطقة اليوم."
    },
    "en": {
-    "title": "للمرة الثانية خلال ساعات.. السعودية تعلن زوال الخطر عن \"جازان\"",
-    "summary": "",
-    "body": ""
+    "title": "For the second time within hours... Saudi Arabia announces that the danger to “Jizan” has passed",
+    "summary": "On Sunday evening, the Saudi Civil Defense announced that the danger had passed in the Jazan region, southwest of the country, about 5 minutes after an early warning was issued, the second that was detected in the region today.",
+    "body": "On Sunday evening, the Saudi Civil Defense announced that the danger had passed in the Jazan region, southwest of the country, about 5 minutes after an early warning was issued, the second that was detected in the region today."
    }
   }
  },
@@ -8937,11 +8897,11 @@
    "ts": 1797801946000,
    "cat": "رياضة",
    "country": "",
-   "score": 46.262813,
+   "score": 45.898034055555556,
    "verifiedBy": [
     "BBC عربي"
    ],
-   "verifiedAt": 1797803161621,
+   "verifiedAt": 1797803757711,
    "matches": 4,
    "world": false,
    "realImg": "https://ichef.bbci.co.uk/news/1200/branded_arabic/83b1/live/9923f330-fcbb-11f1-95bb-413e7878ef9a.jpg",
@@ -8979,12 +8939,12 @@
    "ts": 1797799049000,
    "cat": "تكنولوجيا",
    "country": "أمريكا",
-   "score": 77.49242411111112,
+   "score": 77.12764516666667,
    "verifiedBy": [
     "Egyptian Gazette",
     "Euronews"
    ],
-   "verifiedAt": 1797803161617,
+   "verifiedAt": 1797803757708,
    "matches": 2,
    "world": true,
    "realImg": "https://egyptian-gazette.com/wp-content/uploads/2026/12/IMG_1696.webp",
@@ -9020,11 +8980,11 @@
    "ts": 1797799628000,
    "cat": "سياسة",
    "country": "",
-   "score": 67.84625744444445,
+   "score": 67.48147850000001,
    "verifiedBy": [
     "Al Jazeera English"
    ],
-   "verifiedAt": 1797803161617,
+   "verifiedAt": 1797803757708,
    "matches": 1,
    "world": false,
    "realImg": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1797799606.jpg?resize=1620%2C1080&amp;quality=80",
@@ -9044,6 +9004,48 @@
     "title": "بطريرك القدس اللاتيني يترأس قداس ما قبل عيد الميلاد في غزة وسط الحرب",
     "summary": "ترأس بطريرك القدس اللاتيني الكاردينال بيتسابالا قداس عيد الميلاد في غزة.",
     "body": "ترأس بطريرك القدس اللاتيني الكاردينال بيتسابالا قداس ما قبل عيد الميلاد في غزة، داعياً إلى تحرك دولي مع احتفال المجتمع المسيحي في القطاع بموسم الأعياد وسط الحرب والخسارة والتهجير."
+   }
+  }
+ },
+ {
+  "id": "0fcc45f8ad",
+  "title": "\"حزب الله\" يعلن مقتل أحد أنصاره وإصابة آخرين بإطلاق نار في بيروت",
+  "label": "سياسة",
+  "cat": "سياسة",
+  "ts": 1797797149000,
+  "s": {
+   "link": "https://www.aa.com.tr/ar/%D8%A7%D9%84%D8%AF%D9%88%D9%84-%D8%A7%D9%84%D8%B9%D8%B1%D8%A8%D9%8A%D8%A9/%D8%AD%D8%B2%D8%A8-%D8%A7%D9%84%D9%84%D9%87-%D9%8A%D8%B9%D9%84%D9%86-%D9%85%D9%82%D8%AA%D9%84-%D8%A3%D8%AD%D8%AF-%D8%A3%D9%86%D8%B5%D8%A7%D8%B1%D9%87-%D9%88%D8%A5%D8%B5%D8%A7%D8%A8%D8%A9-%D8%A2%D8%AE%D8%B1%D9%8A%D9%86-%D8%A8%D8%A5%D8%B7%D9%84%D8%A7%D9%82-%D9%86%D8%A7%D8%B1-%D9%81%D9%8A-%D8%A8%D9%8A%D8%B1%D9%88%D8%AA/4165406",
+   "src": "الأناضول",
+   "lang": "ar",
+   "ts": 1797797149000,
+   "cat": "سياسة",
+   "country": "",
+   "score": 60.966534055555556,
+   "verifiedBy": [
+    "الأناضول",
+    "الرؤية عمان",
+    "فرانس 24 عربي"
+   ],
+   "verifiedAt": 1797803757709,
+   "matches": 4,
+   "world": false,
+   "realImg": "https://web-cdnprod.aa.com.tr/uploads/Contents/2026/12/20/thumbs_b_c_9548f4faa23727a88d4c6447b9407a7b.jpg",
+   "realVideo": "",
+   "hasRealMedia": true,
+   "imgLicensed": false,
+   "singleSource": false,
+   "breaking": false,
+   "breakingSince": 0,
+   "numbersRemoved": [],
+   "ar": {
+    "title": "\"حزب الله\" يعلن مقتل أحد أنصاره وإصابة آخرين بإطلاق نار في بيروت",
+    "summary": "قال حزب الله الأحد إنه لن ينجر إلى \"الفتنة\" بعد مقتل متظاهر من مناصريه في إطلاق نار إثر تظاهرة حاشدة نظمها ضدّ السلطات في بيروت. وكان قد أوقف الجيش اللبناني، الأحد، شخصا أطلق النار على متظاهرين من أنصار حزب الله، وقال مصدر لوكالة الأنباء الفرنسية أن العملية أدت إلى سقوط قتيل واحد.",
+    "body": "أعلن \"حزب الله\"، الأحد، مقتل أحد مناصريه وإصابة آخرين جراء إطلاق نار على متظاهرين في العاصمة اللبنانية بيروت، داعيا إلى إحالة القضية للمجلس العدلي.\nجاء ذلك في بيان للحزب عقب مظاهرة حاشدة نظمها وسط بيروت، رفضا لقرار الحكومة إحالة قضية متفجرات ضهر البيدر إلى المجلس العدلي.\nوقال الحزب إن إطلاق النار على المتظاهرين أسفر عن مقتل حسن علي يوسف المقداد وسقوط \"عدد كبير من الجرحى\"، دون تحديد حصيلتهم.\nواتهم منفذي الاعتداء بالتحرك بـ\"تحريض داخلي\" وتمويل من جهات خارجية، لم يسمها.\nوأضاف: \"حزب الله لن ينجر إلى الفتنة، ولن يسمح للمجرمين والقتلة والمحرضين بأن يحققوا أهدافهم\".\nوطالب الحزب الجيش والقوى الأمنية بـ\"الإسراع في كشف ملابسات الجريمة وإلقاء القبض على جميع القتلة الذين أطلقوا النار وشاركوا في الاعتداءات\".\nواعتبر أن حرص أهالي العاصمة على الوحدة الوطنية سيُفشل محاولات إثارة الفتنة.\nوقال الحزب إن \"السلطة اللبنانية تتحمل كامل المسؤولية عما آلت إليه الأوضاع نتيجة سياساتها ومواقفها\".\nواتهم السلطة \"بتغليب رغبات الخارج ومصالحه على المصالح الوطنية\"، على حد تعبيره.\nوحذر الحزب من أن ما حدث \"يشكل إنذارا لهذه السلطة من خطورة ما يقود إليه نهجها ومسارها الاستسلامي والتحريضي، ويضعها أمام مسؤولياتها الوطنية\".\nودعا إلى إحالة قضية إطلاق النار إلى المجلس العدلي باعتبارها \"جريمة تمسّ بالسلم الأهلي وتهدد الوحدة الوطنية\".\nكما حمل الحزب المسؤولية لجهات سياسية وإعلامية اتهمها بمواصلة التحريض على مناصريه وبث خطاب الكراهية وتأجيج الانقسامات.\nوقال إن \"لبنان لن يكون إسرائيليا ولا أمريكيا، بل سيبقى وطنا سيدا حرا مستقلا مقاوما\".\nوفي وقت سابق الأحد، أعلن الجيش اللبناني توقيف مطلق النار في منطقة الكولا ببيروت.\nكما شدد رئيس الحكومة نواف سلام، في كلمة متلفزة، على أنه لا مبرر للاحتكام إلى السلاح بين أبناء الشعب الواحد، مؤكدا ضرورة معاقبة مطلقي النار، وداعيا إلى الوحدة لمنع الفتنة وتجنب إراقة مزيد من الدماء.\nوأعلن سلام إصابة أكثر من 150 عنصرا من الجيش والقوى الأمنية خلال الاحتجاجات التي ينظمها مناصرو \"حزب الله\" منذ مطلع ديسمبر/ كانون الأول الجاري.\nوتعود خلفية الاحتجاجات إلى 5 أكتوبر/ تشرين الأول الماضي، حين ضبطت السلطات اللبنانية شاحنة محملة بمتفجرات أقر \"حزب الله\" بملكيتها، قائلا إنها كانت مخصصة لمواجهة الجيش الإسرائيلي جنوبي البلاد.\nوفي 1 ديسمبر الجاري، قررت الحكومة إحالة القضية إلى المجلس العدلي، ووقع الرئيس جوزاف عون مرسوم الإحالة في 8 من الشهر ذاته، وسط مطالبة الحزب بإلغاء القرار والإفراج عن الموقوفين على ذمة القضية.\nوالمجلس العدلي أعلى هيئة قضائية جزائية استثنائية في لبنان، تُحال إليها بقرار من مجلس الوزراء القضايا المتعلقة خصوصا بالجرائم التي تمس أمن الدولة والسلم الأهلي.\nوتفاقم القضية الخلاف بين الحكومة اللبنانية و\"حزب الله\" بشأن حصر السلاح وقرار الحرب والسلم بيد الدولة."
+   },
+   "en": {
+    "title": "Hezbollah announces the killing of one of its supporters and the wounding of others in a shooting in Beirut",
+    "summary": "Hezbollah said on Sunday that it would not be drawn into \"sedition\" after a demonstrator among its supporters was killed in a shooting following a mass demonstration it organized against the authorities in Beirut. On Sunday, the Lebanese army arrested a person who opened fire on pro-Hezbollah demonstrators, and a source told the French news agency that the operation led to one person being killed.",
+    "body": "On Sunday, Hezbollah announced the killing of one of its supporters and the injury of others as a result of shooting at demonstrators in the Lebanese capital, Beirut, calling for the case to be referred to the Judicial Council. This came in a statement from the party following a massive demonstration organized in central Beirut, rejecting the government’s decision to refer the Dahr al-Baydar explosives case to the Judicial Council. The party said that shooting at the demonstrators resulted in the death of Hassan Ali Youssef Al-Miqdad and the fall of “a large number of wounded,” without specifying their toll. He accused the perpetrators of the attack of acting with \"internal incitement\" and funding from external parties, which he did not name. He added: \"Hezbollah will not be drawn into strife, and will not allow criminals, murderers and instigators to achieve their goals.\" The party called on the army and security forces to \"urgently uncover the circumstances of the crime and arrest all the killers who opened fire and participated in the attacks.\" He considered that the people of the capital's keenness on national unity would thwart attempts to stir up strife. The party said, \"The Lebanese authority bears full responsibility for what the situation turned into as a result of its policies and positions.\" He accused the authorities of \"giving priority to foreign desires and interests over national interests,\" as he put it. The party warned that what happened “constitutes a warning to this authority of the danger of what its approach and path of surrender and incitement lead to, and puts it before its national responsibilities.” He called for referring the shooting case to the Judicial Council as “a crime that violates civil peace and threatens national unity.” The party also held political and media entities responsible, accusing them of continuing to incite against its supporters, spreading hate speech, and fueling divisions. He said, \"Lebanon will neither be Israeli nor American, but will remain a sovereign, free, independent, resistant homeland.\" Earlier on Sunday, the Lebanese army announced the arrest of the shooter in the Al-Kula area of ​​Beirut. Prime Minister Nawaf Salam also stressed, in a televised speech, that there is no justification for resorting to weapons among one people, stressing the need to punish the shooters, and calling for unity to prevent strife and avoid further bloodshed. Salam announced that more than 150 members of the army and security forces were injured during the protests organized by Hezbollah supporters since the beginning of this December. The background of the protests goes back to last October 5, when the Lebanese authorities seized a truck loaded with explosives, the ownership of which Hezbollah acknowledged, saying it was intended to confront the Israeli army in the south of the country. On December 1, the government decided to refer the case to the Judicial Council, and President Joseph Aoun signed the referral decree on the 8th of the same month, amid the party’s demands to cancel the decision and release those detained in connection with the case. The Judicial Council is the highest exceptional criminal judicial body in Lebanon, to which cases related, in particular, to crimes affecting state security and civil peace, are referred by a decision of the Council of Ministers. The issue is exacerbated by the dispute between the Lebanese government and Hezbollah regarding the restriction of weapons and the decision of war and peace in the hands of the state."
    }
   }
  }
