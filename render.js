@@ -10,7 +10,7 @@ const CATSLUG={"سياسة":"politics","اقتصاد":"business","عربي":"ara
 const CATC={"رياضة":"#0f766e","اقتصاد":"#b45309","تكنولوجيا":"#6d28d9","فن":"#be185d","سياسة":"#1d4ed8","عربي":"#0e7490","عالمي":"#7c3aed","صحة":"#15803d","أخبار":"#475569"};
 const card=s=>`<article class="card" data-cat="${esc(s.cat)}" data-q="${esc((s.ar.title+' '+s.ar.summary+' '+s.en.title+' '+s.en.summary).toLowerCase())}">
   <div class="body">
-    <img class="thumb" src="assets/thumb/${sid(s)}.jpg" alt="" loading="lazy" width="132" height="72">
+    <img class="thumb" src="assets/thumb/${sid(s)}.jpg" alt="" loading="lazy" width="132" height="72" onerror="this.style.display='none'">
     <div class="meta">
       <span class="mark"><img src="assets/logo-192.png" alt=""></span>
       <span class="chip" style="--c:${CATC[s.cat]||"#475569"}">${esc(s.cat)}</span>
@@ -166,7 +166,7 @@ figure.hero figcaption{font-size:11.5px;color:#8b95a7;margin-top:6px}
 <h1>${esc(s.ar.title)}</h1>
 <div class="meta"><span>${esc(dt(s.ts))}</span></div>
 ${(s.verifiedBy&&s.verifiedBy.length>=2&&!s.singleSource)?'<div class="ver">✓ خبر مؤكد</div>':''}
-<figure class="hero"><img src="${fs.existsSync("/tmp/gen/site/assets/real/"+sid(s)+".jpg")?("/assets/real/"+sid(s)+".jpg"):("/assets/og/"+sid(s)+".png")}" alt="${esc(s.ar.title)}"><figcaption>${fs.existsSync("/tmp/gen/site/assets/real/"+sid(s)+".jpg")?'<span class="ai">صورة من الحدث</span> صورة نشرها المصدر مع الخبر':(fs.existsSync("/tmp/gen/site/assets/ai/"+sid(s)+".jpg")?'<span class="ai">صورة مولّدة</span> صورة مولّدة بالذكاء الاصطناعي، مش صورة من الحدث':'<span class="ai">صورة</span> كارت الخبر')}</figcaption></figure>
+<figure class="hero"><img src="${fs.existsSync("/tmp/gen/site/assets/real/"+sid(s)+".jpg")?("/assets/real/"+sid(s)+".jpg"):("/assets/og/"+sid(s)+".png")}" alt="${esc(s.ar.title)}" onerror="this.onerror=null;this.src='/assets/og/${sid(s)}.png'"><figcaption>${fs.existsSync("/tmp/gen/site/assets/real/"+sid(s)+".jpg")?'<span class="ai">صورة من الحدث</span> صورة نشرها المصدر مع الخبر':(fs.existsSync("/tmp/gen/site/assets/ai/"+sid(s)+".jpg")?'<span class="ai">صورة مولّدة</span> صورة مولّدة بالذكاء الاصطناعي، مش صورة من الحدث':'<span class="ai">صورة</span> كارت الخبر')}</figcaption></figure>
 ${s.ar.summary?`<p class="lede">${esc(s.ar.summary)}</p>`:""}
 ${(s.en.summary||"").trim()?`<div class="en"><h2 class="sec">English</h2><p>${esc(s.en.summary)}</p></div>`:""}
 <nav class="fn"><a href="/c/${CATSLUG[s.cat]||"news"}">المزيد في ${esc(s.cat)} ←</a><a href="/today">ملخص اليوم</a><a href="/archive">الأرشيف</a><a href="/">كل الأخبار</a></nav>
