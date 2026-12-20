@@ -1,46 +1,5 @@
 [
  {
-  "id": "6207f93e66",
-  "title": "مؤيدو حزب الله يحتشدون بأعداد كبيرة وسط العاصمة بيروت (شاهد)",
-  "label": "سياسة، لبنان",
-  "cat": "سياسة",
-  "ts": 1797765229000,
-  "s": {
-   "link": "https://arabi21.com/story/1809946/%D9%85%D8%A4%D9%8A%D8%AF%D9%88-%D8%AD%D8%B2%D8%A8-%D8%A7%D9%84%D9%84%D9%87-%D9%8A%D8%AD%D8%AA%D8%B4%D8%AF%D9%88%D9%86-%D8%A8%D8%A3%D8%B9%D8%AF%D8%A7%D8%AF-%D9%83%D8%A8%D9%8A%D8%B1%D8%A9-%D9%88%D8%B3%D8%B7-%D8%A7%D9%84%D8%B9%D8%A7%D8%B5%D9%85%D8%A9-%D8%A8%D9%8A%D8%B1%D9%88%D8%AA-%D8%B4%D8%A7%D9%87%D8%AF",
-   "src": "عربي21",
-   "lang": "ar",
-   "ts": 1797765229000,
-   "cat": "سياسة",
-   "country": "لبنان",
-   "score": 64.45742905555556,
-   "verifiedBy": [
-    "عربي21",
-    "الشرق الأوسط"
-   ],
-   "verifiedAt": 1797767760888,
-   "matches": 2,
-   "world": true,
-   "realImg": "",
-   "realVideo": "",
-   "hasRealMedia": false,
-   "imgLicensed": false,
-   "singleSource": false,
-   "breaking": false,
-   "breakingSince": 0,
-   "numbersRemoved": [],
-   "ar": {
-    "title": "مؤيدو حزب الله يحتشدون بأعداد كبيرة وسط العاصمة بيروت (شاهد)",
-    "summary": "احتشد الآلاف في وسط بيروت والطرق المؤدية إليه، في تظاهرة مناهضة للسلطات دعا إليها «حزب الله» يُتوقع أن تكون بمثابة عرض للقوة ولقاعدته الشعبية.",
-    "body": "احتشد الآلاف في وسط بيروت والطرق المؤدية إليه، في تظاهرة مناهضة للسلطات دعا إليها «حزب الله» يُتوقع أن تكون بمثابة عرض للقوة ولقاعدته الشعبية."
-   },
-   "en": {
-    "title": "Hezbollah supporters gather in large numbers in the center of the capital, Beirut (witness)",
-    "summary": "Thousands gathered in central Beirut and the roads leading to it, in an anti-authority demonstration called by Hezbollah, which is expected to be a show of strength and its popular base.",
-    "body": "Thousands gathered in central Beirut and the roads leading to it, in an anti-authority demonstration called by Hezbollah, which is expected to be a show of strength and its popular base."
-   }
-  }
- },
- {
   "id": "aabb1f496c",
   "title": "البرلمان الإيراني يوافق على تعيين حميد بوفارد وزيرا للنفط",
   "label": "سياسة، إيران",
@@ -1200,11 +1159,11 @@
    "ts": 1797766411000,
    "cat": "سياسة",
    "country": "",
-   "score": 73.16783105555555,
+   "score": 72.99705666666667,
    "verifiedBy": [
     "CNN عربي"
    ],
-   "verifiedAt": 1797785780417,
+   "verifiedAt": 1797786058990,
    "matches": 1,
    "world": false,
    "realImg": "https://media.cnn.com/api/v1/images/stellar/prod/353221.jpg?c=16x9&q=w_800,c_fill",
@@ -2685,7 +2644,7 @@
    "ts": 1797784474000,
    "cat": "سياسة",
    "country": "إسرائيل",
-   "score": 68.20633105555555,
+   "score": 68.03555666666666,
    "verifiedBy": [
     "NYT World",
     "Gulf News",
@@ -2693,7 +2652,7 @@
     "France 24 English",
     "Euronews"
    ],
-   "verifiedAt": 1797785780417,
+   "verifiedAt": 1797786058990,
    "matches": 5,
    "world": true,
    "realImg": "",
@@ -2729,11 +2688,11 @@
    "ts": 1797773628000,
    "cat": "اقتصاد",
    "country": "",
-   "score": 60.57821994444444,
+   "score": 60.407445555555555,
    "verifiedBy": [
     "France 24 English"
    ],
-   "verifiedAt": 1797785780418,
+   "verifiedAt": 1797786058991,
    "matches": 1,
    "world": false,
    "realImg": "",
@@ -2769,11 +2728,11 @@
    "ts": 1797773538000,
    "cat": "سياسة",
    "country": "فرنسا",
-   "score": 61.08568477777778,
+   "score": 60.352445555555555,
    "verifiedBy": [
     "France 24 English"
    ],
-   "verifiedAt": 1797784859804,
+   "verifiedAt": 1797786058991,
    "matches": 2,
    "world": true,
    "realImg": "",
@@ -2782,7 +2741,7 @@
    "imgLicensed": false,
    "singleSource": true,
    "breaking": true,
-   "breakingSince": 1797782767023,
+   "breakingSince": 1797786058991,
    "numbersRemoved": [
     "18"
    ],
@@ -2852,11 +2811,11 @@
    "ts": 1797773489000,
    "cat": "اقتصاد",
    "country": "",
-   "score": 60.493275499999996,
+   "score": 60.32250111111111,
    "verifiedBy": [
     "سكاي نيوز عربية"
    ],
-   "verifiedAt": 1797785780419,
+   "verifiedAt": 1797786058991,
    "matches": 1,
    "world": false,
    "realImg": "https://www.skynewsarabia.com/images/v1/2026/12/20/1912461/1200/630/1-1912461.jpeg",
@@ -2877,7 +2836,7 @@
     "body": "توفي الأميركي جو سالفاتي، الذي أمضى 27 عاما في السجن بتهمة قتل لم يرتكبها، بعدما لفّق مكتب التحقيقات الفيدرالي (إف بي آي) أدلة ضده لحماية مخبرين مرتبطين بعصابات الجريمة المنظمة، قبل أن تكشف تحقيقات لاحقة تفاصيل القضية وتنتهي بحصوله على تعويض قدره 29 مليون دولار من الحكومة الأميركية، عن عمر ناهز 94 عاما.\nوكان سالفاتي، الذي أكد محاميه فيكتور جيه غارو أنه توفي في 28 نوفمبر بمدينة إيفريت بولاية ماساتشوستس، واحدا من 4 رجال اتهمهم مخبر تابع ل مكتب التحقيقات الفيدرالي زورا بالمشاركة في قتل إدوارد ديغان، وهو مجرم صغير كانت تربطه صلات بعصابات الجريمة المنظمة، في ولاية ماساتشوستس عام 1965.\nووفقا لتحقيقات لاحقة أجرتها وزارة العدل الأميركية و الكونغرس ، كان عملاء المكتب يعلمون أن الرجال الأربعة لم يشاركوا في الجريمة، لكنهم سمحوا بملاحقتهم قضائيا لحماية مخبريهم، وفي مقدمتهم جوزيف باربوزا جونيور، المعروف بلقب \"الحيوان\"، والذي كان من أبرز المتعاونين مع المكتب بفضل علاقاته بعالم الجريمة المنظمة، وفق صحيفة \"نيويورك تايمز\".\nوقُتل ديغان بوابل من الرصاص في أحد أزقة مدينة تشيلسي بولاية ماساتشوستس، في 12 مارس 1965، بعدما كان باربوزا وأحد أفراد العصابات قد طلبا من زعيم الجريمة المنظمة في نيو إنغلاند ريموند باترياركا الموافقة على قتله.\nوخلال محاكمة عام 1968، اتهم باربوزا سالفاتي والرجال الثلاثة الآخرين بالمشاركة في الجريمة، قبل أن يتراجع عن شهادته في إفادة خطية وقعها بعد عامين، لكن ذلك لم يغير مسار القضية آنذاك.\nوكان سالفاتي قد أمضى عامين من عقوبة السجن المؤبد الصادرة بحقه، قبل أن يقضي 27 عاما خلف القضبان، ولم يستعد حريته إلا في ربيع عام 1997، بعدما قرر حاكم ولاية ماساتشوستس ويليام ويلد تخفيف عقوبته والإفراج عنه بشروط.\nوفي عام 2001، ألغى قاض في ولاية ماساتشوستس إدانة سالفاتي، بعدما أدلى بشهادته أمام لجنة في الكونغرس بشأن تجاوزات مكتب التحقيقات الفيدرالي، كما تلقى اعتذارات من أعضاء في المجلس.\nوكشفت وثائق ظهرت لاحقا أن المكتب كان يمتلك معلومات تشير إلى تورط باربوزا في التخطيط للجريمة وتنفيذها، لكنه أخفى هذه الأدلة عن فريق الدفاع خلال المحاكمة.\nوفي قرارها، كتبت القاضية نانسي غيرتنر، من المحكمة الجزئية الأميركية في ماساتشوستس، أن \"سوء سلوك مكتب التحقيقات الفيدرالي كان السبب الوحيد وراء هذه الإدانة\"، مضيفة أن القضية تجاوزت الأخطاء المعتادة في نظام قضائي قابل للخطأ.\nوقالت القاضية إن المكتب كان يعلم أن شهادة باربوزا كاذبة، وأن إدانات المتهمين استندت إلى شهادة زور، وأن معلومات جوهرية تثبت براءتهم حُجبت، لكنه لم يتراجع عن موقفه.\nوفي عام 2007، أمر قاض اتحادي الحكومة الأميركية بدفع تعويضات إجمالية بلغت 101.8 مليون دولار لسالفاتي وبيتر ليموني وورثة رجلين آخرين أدينا ظلما في القضية وتوفيا داخل السجن، هما لويس غريكو وهنري تامليو.\nوحصل سالفاتي على 29 مليون دولار من إجمالي التعويضات، فيما كان الحكم يُعد آنذاك الأكبر من نوعه في قضية مسؤولية مدنية ضد الحكومة الاتحادية الأميركية.\nوبعد صدور حكم التعويضات عام 2007، قال سالفاتي لصحيفة \"بوسطن هيرالد\": \"المال لا يعيد إليك السنوات. لقد مضى ذلك الوقت ولن أستعيده أبدا. أبدا. كل ما يمكنني فعله هو محاولة الاستمتاع بما تبقى لنا من حياة\".\nوكان سالفاتي يعمل في تفريغ شحنات الأسماك من القوارب في حي نورث إند بمدينة بوسطن، إلى جانب قيادة شاحنة، عندما نشب خلاف بينه وبين باربوزا بسبب دين قيمته 400 دولار.\nوبحسب محاميه، كان الاقتراض بمبالغ صغيرة أمرا شائعا في الحي، حيث اعتاد مقرضو الأموال المحليون مساعدة السكان عند الحاجة. لكن عندما جاء رجال باربوزا لتحصيل الدين، وكانوا يحملون مضرب بيسبول، طلب منهم سالفاتي الابتعاد عنه، وهو موقف دفع ثمنه غاليا لاحقا."
    },
    "en": {
-    "title": "The death of an American who spent a year in prison despite the FBI knowing his innocence",
+    "title": "The death of an American who spent a year in prison despite the FBI knowing of his innocence",
     "summary": "American Joe Salvati, who spent a year in prison on charges of murder he did not commit, died after the FBI fabricated evidence against him to protect informants linked to organized crime gangs, before subsequent investigations revealed the details of the case and ended with him receiving compensation of one million dollars from the US government, at the age of one year.",
     "body": "American Joe Salvati, who spent 27 years in prison for a murder he did not commit, died after the FBI fabricated evidence against him to protect informants linked to organized crime gangs, before subsequent investigations revealed the details of the case and ended with him receiving compensation of $29 million from the US government, at the age of 94 years. Salvati, whose lawyer Victor J. Garrow confirmed he died on November 28 in Everett, Massachusetts, was one of four men falsely accused by an FBI informant of participating in the murder of Edward Deegan, a petty criminal with ties to organized crime, in Massachusetts in 1965. According to subsequent investigations conducted by the US Department of Justice and Congress, the office’s agents knew that the four men did not participate in the crime, but they allowed them to be prosecuted to protect their informants, led by Joseph Barboza Jr., known as “The Animal,” who was one of the most prominent collaborators with the office thanks to his ties to the world of organized crime, according to the New York Times. Deegan was killed in a hail of bullets in an alley in Chelsea, Massachusetts, on March 12, 1965, after Barboza and a gang member had asked New England organized crime leader Raymond Patriarca to agree to kill him. During the 1968 trial, Barboza accused Salvati and the three other men of participating in the crime, before he retracted his testimony in an affidavit he signed two years later, but that did not change the course of the case at the time. Salvati had served two years of his life sentence, before spending 27 years behind bars. He did not regain his freedom until the spring of 1997, after Massachusetts Governor William Weld decided to commute his sentence and release him on conditions. In 2001, a Massachusetts judge overturned Salvati's conviction after he testified before a congressional committee about FBI abuses and received apologies from members of the House. Documents that later emerged revealed that the office had information indicating Barboza's involvement in planning and carrying out the crime, but it concealed this evidence from the defense team during the trial. In her decision, Judge Nancy Gertner of the US District Court in Massachusetts wrote that “FBI misconduct was the sole reason for this conviction,” adding that the case went beyond the usual errors in a fallible judicial system. The judge said that the office knew that Barboza's testimony was false, that the defendants' convictions were based on false testimony, and that essential information proving their innocence was withheld, but it did not back down from its position. In 2007, a federal judge ordered the US government to pay a total of $101.8 million in compensation to Salvati, Peter Limone, and the heirs of two other men wrongfully convicted in the case who died in prison, Luis Greco and Henry Tamlio. Salvati received $29 million in total compensation, in what was then the largest ruling of its kind in a civil liability case against the US federal government. After the 2007 damages ruling, Salvati told the Boston Herald: \"Money doesn't give you years back. That time has passed and I will never get it back. Never. All I can do is try to enjoy what life we ​​have left.\" Salvati was working unloading fish shipments from boats in Boston's North End neighborhood, in addition to driving a truck, when a dispute broke out between him and Barboza over a $400 debt. According to his lawyer, borrowing small amounts was common in the neighborhood, as local moneylenders used to help residents when needed. But when Barboza's men came to collect the debt, carrying a baseball bat, Salvati told them to stay away from him, an attitude for which he later paid dearly."
    }
@@ -4125,12 +4084,12 @@
    "ts": 1797772858000,
    "cat": "سياسة",
    "country": "أمريكا",
-   "score": 80.10766438888888,
+   "score": 79.93689,
    "verifiedBy": [
     "Egypt Independent",
     "BBC World"
    ],
-   "verifiedAt": 1797785780417,
+   "verifiedAt": 1797786058990,
    "matches": 3,
    "world": true,
    "realImg": "https://amayei.nyc3.digitaloceanspaces.com/2026/12/serbia-loop-3-hp-20261220105505678.jpg",
@@ -4166,12 +4125,12 @@
    "ts": 1797776552000,
    "cat": "اقتصاد",
    "country": "العراق",
-   "score": 62.36510883333333,
+   "score": 62.19433444444444,
    "verifiedBy": [
     "سكاي نيوز عربية",
     "الأناضول"
    ],
-   "verifiedAt": 1797785780418,
+   "verifiedAt": 1797786058991,
    "matches": 2,
    "world": true,
    "realImg": "https://www.skynewsarabia.com/images/v2/2026/12/03/1908755/1200/630/1-1908755.jpg",
@@ -4609,12 +4568,12 @@
    "ts": 1797782389000,
    "cat": "سياسة",
    "country": "",
-   "score": 67.93216438888888,
+   "score": 67.76139,
    "verifiedBy": [
     "BBC World",
     "NYT World"
    ],
-   "verifiedAt": 1797785780418,
+   "verifiedAt": 1797786058990,
    "matches": 4,
    "world": false,
    "realImg": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/b7b1/live/0cedb9d0-fc77-11f1-857b-116d6e26972c.jpg",
@@ -4650,11 +4609,11 @@
    "ts": 1797776883000,
    "cat": "سياسة",
    "country": "أمريكا",
-   "score": 62.56738661111111,
+   "score": 62.396612222222224,
    "verifiedBy": [
     "France 24 English"
    ],
-   "verifiedAt": 1797785780418,
+   "verifiedAt": 1797786058991,
    "matches": 2,
    "world": true,
    "realImg": "",
@@ -5304,12 +5263,12 @@
    "ts": 1797778479000,
    "cat": "سياسة",
    "country": "",
-   "score": 62.54271994444444,
+   "score": 62.371945555555556,
    "verifiedBy": [
     "CNN عربي",
     "سكاي نيوز عربية"
    ],
-   "verifiedAt": 1797785780418,
+   "verifiedAt": 1797786058991,
    "matches": 3,
    "world": false,
    "realImg": "https://media.cnn.com/api/v1/images/stellar/prod/cnnarabic-2026-12-20-images-353231.jpg?c=16x9&q=w_800,c_fill",
@@ -5427,13 +5386,14 @@
    "ts": 1797778818000,
    "cat": "سياسة",
    "country": "روسيا",
-   "score": 81.74988661111111,
+   "score": 81.57911222222222,
    "verifiedBy": [
     "Egyptian Gazette",
+    "NYT World",
     "BBC World"
    ],
-   "verifiedAt": 1797785780417,
-   "matches": 2,
+   "verifiedAt": 1797786058990,
+   "matches": 3,
    "world": true,
    "realImg": "https://egyptian-gazette.com/wp-content/uploads/2026/12/hggg.webp",
    "realVideo": "",
@@ -5552,12 +5512,12 @@
    "ts": 1797778935000,
    "cat": "عربي",
    "country": "تونس",
-   "score": 73.82138661111111,
+   "score": 73.65061222222222,
    "verifiedBy": [
     "فرانس 24 عربي",
     "سكاي نيوز عربية"
    ],
-   "verifiedAt": 1797785780417,
+   "verifiedAt": 1797786058990,
    "matches": 3,
    "world": true,
    "realImg": "",
@@ -5715,12 +5675,12 @@
    "ts": 1797779507000,
    "cat": "اقتصاد",
    "country": "",
-   "score": 62.17094216666666,
+   "score": 62.000167777777776,
    "verifiedBy": [
     "القدس العربي دولي",
     "الشرق الأوسط"
    ],
-   "verifiedAt": 1797785780418,
+   "verifiedAt": 1797786058991,
    "matches": 2,
    "world": false,
    "realImg": "https://cdn.alquds.com/uploads/07ac5fc7c5dfb25a63ee74047a454cff.jpg",
@@ -6167,11 +6127,11 @@
    "ts": 1797779763000,
    "cat": "سياسة",
    "country": "",
-   "score": 61.523974333333335,
+   "score": 61.15661222222222,
    "verifiedBy": [
     "الأناضول"
    ],
-   "verifiedAt": 1797785457978,
+   "verifiedAt": 1797786058991,
    "matches": 1,
    "world": false,
    "realImg": "https://web-cdnprod.aa.com.tr/uploads/Contents/2026/12/20/thumbs_b_c_dc1f327d7645b80a066834cf1f2e6b09.jpg",
@@ -6180,7 +6140,7 @@
    "imgLicensed": false,
    "singleSource": true,
    "breaking": true,
-   "breakingSince": 1797784575297,
+   "breakingSince": 1797786058991,
    "numbersRemoved": [],
    "ar": {
     "title": "احتجاجات حزب الله.. توقيف مطلق النار بـ\"الكولا\" وسلام يطلب كشف هويته",
@@ -6188,7 +6148,7 @@
     "body": "-رئيس الوزراء اللبناني قال إنه أجرى اتصالا بالنائب العام التمييزي وطلب منه الإسراع في التحقيق لتحديد هوية مُطلِق النار في منطقة الكولا، \"تمهيدا لإنزال أشدّ العقاب بكلّ مَن تثبت مسؤوليته، فلا أحد فوق القانون\"\nأعلن الجيش اللبناني، الأحد، توقيف مطلق النار في منطقة \"الكولا\" بالعاصمة بيروت، خلال احتجاجات حاشدة نظمها \"حزب الله\" رفضا لإحالة قضية متفجرات ضهر البيدر إلى المجلس العدلي، وذلك عقب مطالبة رئيس الحكومة نواف سلام بالإسراع في التحقيق للكشف عن هويته.\nوقال الجيش اللبناني، في بيان عبر حسابه على منصة شركة إكس الأمريكية: \"الجيش يوقف مطلق النار في منطقة الكولا - بيروت بعد تدخُّل الوحدات العسكرية للسيطرة على الوضع\".\nوفي وقت سابق الأحد، سُجل إطلاق نار باتجاه عدد من مناصري \"حزب الله\"، ما أدى إلى وقوع إصابات، خلال تظاهرة شارك فيها عشرات الآلاف من أنصار الحزب في بيروت، بحسب شهود عيان وإعلام محلي.\nوإثر ذلك قال سلام، في بيان، إنه أجرى اتصالا بالنائب العام التمييزي القاضي أحمد رامي الحاج، وطلب منه \"الإسراع في التحقيق لتحديد هوية مُطلِق النار في منطقة الكولا، تمهيدا لإنزال أشدّ العقاب بكلّ مَن تثبت مسؤوليته، فلا أحد فوق القانون\".\nوفي سياق متصل، أفادت الوكالة الوطنية للإعلام اللبنانية الرسمية بتسجيل إشكالات فردية متفرقة في مناطق قصقص وسليم سلام وكورنيش المزرعة والكولا، تخللها إطلاق نار.\nوأضافت الوكالة أن عناصر الجيش اللبناني تدخلت لتفريق الحشود، فيما اتُّخذت إجراءات أمنية استثنائية لإعادة الوضع إلى طبيعته.\nوجاءت هذه التطورات خلال احتجاجات نظمها \"حزب الله\" تحت شعار \"التحرك الشعبي دفاعا عن الوجود\"، أمام السراي الحكومي في ساحة رياض الصلح ومحيطها، وسط العاصمة بيروت.\nوفي كلمة متلفزة خاطب بها المحتجين، دعا الأمين العام للحزب نعيم قاسم إلى طرد السفير الأمريكي لدى بيروت ميشال عيسى، متهما إياه بالتحريض على الفتنة والسعي إلى مواجهة بين الجيش والشعب.\nكما أكد قاسم تمسك الحزب بمواصلة الاحتجاجات رفضا لإحالة قضية المتفجرات إلى المجلس العدلي، متوعدا بتحركات متعددة الأشكال والمواقيت، بعضها معلن وأخرى مفاجئة، دون برنامج مسبق أو سقف محدد حتى تحقيق أهداف الحزب.\nوشدد قاسم على أن الجيش اللبناني هو \"حامي البلد وهو من أهلنا ولا نريد أن نتصادم معه\"، مؤكدا أن الحزب لن ينجر إلى الفتنة.\nومنذ مطلع ديسمبر/ كانون الأول الجاري، ينظم مناصرون للحزب احتجاجات رفضا لقرار الحكومة إحالة قضية متفجرات ضهر البيدر إلى المجلس العدلي، تخللتها عمليات قطع طرق وإغلاق مدخل مطمر \"الكوستا برافا\" جنوبي بيروت، ما أدى إلى تراكم النفايات في شوارع العاصمة.\nوتعود القضية إلى 5 أكتوبر/ تشرين الأول الماضي، حين ضبطت السلطات اللبنانية شاحنة محملة بمتفجرات أقر \"حزب الله\" بملكيتها، قائلا إنها كانت مخصصة لمواجهة القوات الإسرائيلية جنوبي البلاد.\nوفي 1 ديسمبر الجاري، قررت الحكومة إحالة القضية إلى المجلس العدلي، ووقع الرئيس جوزاف عون مرسوم الإحالة في 8 من الشهر ذاته، وسط مطالبة الحزب بإلغاء القرار.\nفي المقابل، يتمسك عون وسلام بقرار الإحالة، إذ أكد الرئيس اللبناني عدم التراجع عنه، فيما شدد رئيس الحكومة على أن القرار استند إلى ادعاء قضائي وليس إلى اعتبارات سياسية، وأن حكومته لن تتراجع تحت الضغط والتهديد عن بسط سلطة الدولة على كامل الأراضي اللبنانية.\nوالمجلس العدلي أعلى محكمة جنائية استثنائية في لبنان، تختص بالنظر في الجرائم الخطيرة التي تمس أمن الدولة والسلم الأهلي.\nوتفاقم القضية الخلاف بين الحكومة و\"حزب الله\" بشأن حصر السلاح وقرار الحرب والسلم بيد الدولة."
    },
    "en": {
-    "title": "Hezbollah protests.. Arrest of the “Coke” shooter, and Salam asks to reveal his identity",
+    "title": "Hezbollah protests... The Coke shooter was arrested, and Salam asked to reveal his identity",
     "summary": "Earlier on Sunday, gunfire was recorded at a number of Hezbollah supporters, leading to injuries, during a demonstration in which tens of thousands of party supporters participated in Beirut, according to eyewitnesses and local media.",
     "body": "The Lebanese Prime Minister said that he contacted the Cassation Public Prosecutor and asked him to expedite the investigation to determine the identity of the shooter in the Kula area, “in preparation for imposing the most severe punishment on whoever is proven responsible, as no one is above the law.”\nThe Lebanese Army announced, on Sunday, the arrest of a shooter in the “Cola” area of the capital, Beirut, during mass protests organized by “Hezbollah” in refusal to refer the Dahr al-Baydar explosives case to the Judicial Council, following Prime Minister Nawaf Salam’s demand to expedite the investigation to reveal his identity. The Lebanese Army said, in a statement through its account on the American company Earlier on Sunday, gunfire was recorded at a number of Hezbollah supporters, leading to injuries, during a demonstration in which tens of thousands of party supporters participated in Beirut, according to eyewitnesses and local media. Subsequently, Salam said, in a statement, that he contacted the Cassation Public Prosecutor, Judge Ahmed Rami Al-Hajj, and asked him to “expedite the investigation to determine the identity of the shooter in the Al-Kula area, in preparation for imposing the most severe punishment on whoever is proven responsible, as no one is above the law.” In a related context, the official Lebanese National News Agency reported that separate individual disputes had been recorded in the areas of Qasqas, Salim Salam, Corniche Al-Mazraa, and Al-Kula, including gunfire. The agency added that members of the Lebanese army intervened to disperse the crowds, while exceptional security measures were taken to return the situation to normal. These developments came during protests organized by Hezbollah under the slogan “Popular Action in Defense of Existence,” in front of the Government Palace in Riad Solh Square and its environs, in the center of the capital, Beirut. In a televised speech addressing the protesters, the party’s Secretary-General Naim Qassem called for the expulsion of the American ambassador to Beirut, Michel Issa, accusing him of inciting sedition and seeking a confrontation between the army and the people. Qassem also affirmed the party’s commitment to continuing the protests in refusal to refer the explosives issue to the Judicial Council, vowing to take various forms and timings, some announced and others sudden, without a prior program or specific ceiling until the party’s goals are achieved. Qassem stressed that the Lebanese army is “the protector of the country and one of our people, and we do not want to clash with it,” stressing that the party will not be drawn into strife. Since the beginning of this December, supporters of the party have been organizing protests in rejection of the government’s decision to refer the Dahr al-Baydar explosives case to the Judicial Council, which included blocking roads and closing the entrance to the Costa Brava landfill south of Beirut, which led to the accumulation of waste in the streets of the capital. The case dates back to October 5, when the Lebanese authorities seized a truck loaded with explosives, which Hezbollah acknowledged ownership of, saying it was intended to confront Israeli forces in the south of the country. On December 1, the government decided to refer the case to the Judicial Council, and President Joseph Aoun signed the referral decree on the 8th of the same month, amid the party’s demand to cancel the decision. On the other hand, Aoun and Salam adhere to the referral decision, as the Lebanese President affirmed that they would not retract it, while the Prime Minister stressed that the decision was based on a judicial allegation and not on political considerations, and that his government would not retreat under pressure and threat from extending state authority over the entire Lebanese territory. The Judicial Council is the highest exceptional criminal court in Lebanon, with jurisdiction over serious crimes that affect state security and civil peace. The issue is exacerbated by the dispute between the government and Hezbollah regarding the restriction of weapons and the decision of war and peace in the hands of the state."
    }
@@ -6207,11 +6167,11 @@
    "ts": 1797780135000,
    "cat": "صحة",
    "country": "",
-   "score": 56.55471994444444,
+   "score": 56.383945555555556,
    "verifiedBy": [
     "الشرق الأوسط"
    ],
-   "verifiedAt": 1797785780419,
+   "verifiedAt": 1797786058992,
    "matches": 1,
    "world": false,
    "realImg": "https://static.srpcdigital.com/styles/1200x600/public/2026-12/1919120.jpeg.webp?VersionId=vq3zybr4j6egcjmfa.75HjSMWPd43V.T",
@@ -6361,7 +6321,7 @@
  },
  {
   "id": "aa51584cce",
-  "title": "يستدعي فانس المقاطعين لأنه يتم إطلاق صيحات الاستهجان عليه في مؤتمر المحافظين",
+  "title": "يستدعي فانس المقاطعين عندما يتم إطلاق صيحات الاستهجان عليه في مؤتمر المحافظين",
   "label": "سياسة، أمريكا",
   "cat": "سياسة",
   "ts": 1797780553000,
@@ -6372,11 +6332,11 @@
    "ts": 1797780553000,
    "cat": "سياسة",
    "country": "أمريكا",
-   "score": 66.8101643888889,
+   "score": 66.63938999999999,
    "verifiedBy": [
     "BBC World"
    ],
-   "verifiedAt": 1797785780418,
+   "verifiedAt": 1797786058991,
    "matches": 1,
    "world": true,
    "realImg": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/a0dc/live/052d4110-fc6e-11f1-83aa-1be806eb3ef7.jpg",
@@ -6395,7 +6355,7 @@
     "body": "US Vice-President JD Vance was booed and heckled repeatedly during remarks he made at a conservative conference in Arizona on Saturday.\n\"Now I know there are a lot of people out there who are frustrated,\" Vance said, acknowledging the dissenters in the crowd.\nHis speech was focused on setting a future vision for Republicans, who are dealing with the aftermath of massive losses in last month's midterm elections.\nVance is considered to be a top contender for the Republican nomination for president in 2028. This speech was seen by some as an audition to court Republican voters ahead of the election.\n\"I hear the few ankle-biters out there,\" he said as the protesters chanted their opposition to the war in Iran - a topic which has become the source of intense divisions in conservative politics since President Donald Trump launched the operation with Israel in February.\nAt one point, Vance invited one of the taunters to join him on stage, and when they did not, he responded: \"All of a sudden he lost his nerve when the vice-president invited him to speak his mind\".\n\"Here's my challenge to you,\" Vance said as taunters repeatedly interrupted. \"Rather than interrupt the speech that all these thousands of people came to hear, why don't you get your ass on up here and speak for yourself?\"\nThe protesters were later escorted out of the venue by security staff.\nVance was speaking at AmericaFest, put on by Turning Point USA, the organisation previously run by his close friend Charlie Kirk, who was shot and killed in 2025.\nKirk's wife Erika Kirk now runs the organisation, and at last year's conference she endorsed Vance for president.\nAt one point during his remarks, Vance referred to Charlie Kirk's practice of engaging in political debates with people he disagreed with: \"Let's have the debate, let's have the conversation.\"\nLast week, far-right commentator Nick Fuentes urged his followers to \"infiltrate\" the conference and boo the vice-president. Groypers, as Fuentes' followers are known, are a fringe group that espouse white nationalist and antisemitic beliefs.\nHowever, the Associated Press reports that the resistance towards Vance at the event was more widespread than just the contingent of hecklers who were escorted out of the venue. The BBC has contacted Turning Point USA spokesman Andrew Kolvet for comment.\nDuring the booing, Vance appeared frustrated at some points, but pressed on to pitch the future of the Republican Party, urging the audience to remain engaged.\nHe concluded his speech by telling those listening to \"save this country\".\n\"Every time the left tries to convince us that this is an evil nation, we remember the liberty to enjoy the things that make life worth living, ladies and gentlemen,\" Vance said. \"I will fight alongside you. You fight alongside me.\"\nVance's pitch to conservatives attending the conference comes as speculation grows about his plans for 2028. Vance has not yet said if he will run for president in the next election.\nHe and Secretary of State Marco Rubio are among the Trump administration officials' names floated as potential presidential contenders."
    },
    "ar": {
-    "title": "يستدعي فانس المقاطعين لأنه يتم إطلاق صيحات الاستهجان عليه في مؤتمر المحافظين",
+    "title": "يستدعي فانس المقاطعين عندما يتم إطلاق صيحات الاستهجان عليه في مؤتمر المحافظين",
     "summary": "تعرض نائب الرئيس الأمريكي جي دي فانس لصيحات الاستهجان والمضايقات مرارا وتكرارا خلال تصريحات أدلى بها في مؤتمر للمحافظين في ولاية أريزونا يوم السبت. قال فانس، معترفًا بوجود المنشقين في الحشد: \"أعرف الآن أن هناك الكثير من الأشخاص المحبطين\". و",
     "body": "تعرض نائب الرئيس الأمريكي جي دي فانس لصيحات الاستهجان والمضايقات مرارا وتكرارا خلال تصريحات أدلى بها في مؤتمر للمحافظين في ولاية أريزونا يوم السبت. قال فانس، معترفًا بوجود المنشقين في الحشد: \"أعرف الآن أن هناك الكثير من الأشخاص المحبطين\". وتركز حديثه على وضع رؤية مستقبلية للجمهوريين الذين يتعاملون مع تداعيات الخسائر الفادحة التي منيوا بها في الانتخابات النصفية التي جرت الشهر الماضي. يعتبر فانس من أبرز المنافسين على ترشيح الحزب الجمهوري لمنصب الرئيس في عام 2028. واعتبر البعض هذا الخطاب بمثابة اختبار لمحاكمة الناخبين الجمهوريين قبل الانتخابات. وقال بينما كان المتظاهرون يهتفون بمعارضتهم للحرب في إيران – وهو موضوع أصبح مصدر انقسامات شديدة في السياسة المحافظة منذ أن أطلق الرئيس دونالد ترامب العملية مع إسرائيل في فبراير: “أسمع القلة التي تعض الكاحل هناك”. في مرحلة ما، دعا فانس أحد المتهكمين للانضمام إليه على المسرح، وعندما لم يفعلوا، أجاب: \"فجأة فقد أعصابه عندما دعاه نائب الرئيس للتعبير عن رأيه\". قال فانس بينما قاطعه المتهكمون مرارًا وتكرارًا: \"هذا هو التحدي الذي أواجهه معك\". \"بدلاً من مقاطعة الخطاب الذي جاء لسماعه كل هؤلاء الآلاف من الناس، لماذا لا تصعد إلى هنا وتتحدث عن نفسك؟\"\nوفي وقت لاحق، قامت قوات الأمن بمرافقة المتظاهرين إلى خارج المكان. كان فانس يتحدث في AmericaFest، الذي نظمته منظمة Turning Point USA، وهي المنظمة التي كان يديرها في السابق صديقه المقرب تشارلي كيرك، الذي قُتل بالرصاص في عام 2025. وتدير إريكا كيرك، زوجة كيرك، المنظمة الآن، وفي مؤتمر العام الماضي أيدت فانس لمنصب الرئيس. في مرحلة ما خلال تصريحاته، أشار فانس إلى ممارسة تشارلي كيرك في الانخراط في مناظرات سياسية مع الأشخاص الذين اختلف معهم: \"دعونا نجري المناقشة، دعونا نجري المحادثة\".\nوفي الأسبوع الماضي، حث المعلق اليميني المتطرف نيك فوينتيس أتباعه على \"التسلل\" إلى المؤتمر وإطلاق صيحات الاستهجان على نائب الرئيس. جرويبرز، كما يُعرف أتباع فوينتيس، هم مجموعة هامشية تتبنى معتقدات قومية بيضاء ومعادية للسامية. ومع ذلك، ذكرت وكالة أسوشيتد برس أن المقاومة تجاه فانس في هذا الحدث كانت أكثر انتشارًا من مجرد مجموعة من المقاطعين الذين تم اصطحابهم خارج المكان. واتصلت بي بي سي بالمتحدث باسم مؤسسة \"تيرن بوينت يو إس إيه\" أندرو كولفيت للتعليق. أثناء إطلاق صيحات الاستهجان، بدا فانس محبطًا في بعض النقاط، لكنه ضغط للترويج لمستقبل الحزب الجمهوري، وحث الجمهور على الاستمرار في المشاركة. واختتم حديثه بقوله للمستمعين \"أنقذوا هذا البلد\". وقال فانس: \"في كل مرة يحاول اليسار إقناعنا بأن هذه أمة شريرة، نتذكر حرية الاستمتاع بالأشياء التي تجعل الحياة تستحق العيش، أيها السيدات والسادة\". \"سوف أقاتل بجانبك. أنت تقاتل بجانبي.\"\nويأتي عرض فانس للمحافظين الذين يحضرون المؤتمر مع تزايد التكهنات حول خططه لعام 2028. ولم يقل فانس بعد ما إذا كان سيرشح نفسه للرئاسة في الانتخابات المقبلة. هو ووزير الخارجية ماركو روبيو من بين أسماء مسؤولي إدارة ترامب التي تم طرحها كمتنافسين محتملين للرئاسة."
    }
@@ -6454,11 +6414,11 @@
    "ts": 1797780399000,
    "cat": "صحة",
    "country": "",
-   "score": 59.716053277777775,
+   "score": 59.54527888888889,
    "verifiedBy": [
     "NYT World"
    ],
-   "verifiedAt": 1797785780419,
+   "verifiedAt": 1797786058991,
    "matches": 1,
    "world": false,
    "realImg": "",
@@ -6788,11 +6748,11 @@
    "ts": 1797780927000,
    "cat": "سياسة",
    "country": "فرنسا",
-   "score": 65.03871994444444,
+   "score": 64.86794555555556,
    "verifiedBy": [
     "France 24 English"
    ],
-   "verifiedAt": 1797785780418,
+   "verifiedAt": 1797786058991,
    "matches": 1,
    "world": true,
    "realImg": "",
@@ -7197,11 +7157,11 @@
    "ts": 1797780307000,
    "cat": "سياسة",
    "country": "الهند",
-   "score": 66.86194916666668,
+   "score": 64.48905666666667,
    "verifiedBy": [
     "سكاي نيوز عربية"
    ],
-   "verifiedAt": 1797782181739,
+   "verifiedAt": 1797786058991,
    "matches": 1,
    "world": true,
    "realImg": "https://www.skynewsarabia.com/images/v1/2026/12/20/1912479/1200/630/1-1912479.JPG",
@@ -7210,7 +7170,7 @@
    "imgLicensed": false,
    "singleSource": true,
    "breaking": true,
-   "breakingSince": 1797781868401,
+   "breakingSince": 1797786058991,
    "numbersRemoved": [
     "50"
    ],
@@ -7220,9 +7180,9 @@
     "body": "نشرت بنغلادش آلاف العناصر من قوات الأمن، الأحد، عقب مقتل 8 أشخاص وإصابة أكثر من 50 آخرين في مواجهات مع أنصار رئيسة الوزراء المخلوعة الشيخة حسينة، وسط ترقب لعودتها المحتملة من المنفى في الهند.\nوتصاعدت التوترات في البلاد منذ إعلان حسينة ، البالغة 79 عاما، عزمها العودة خلال ديسمبر الجاري، رغم صدور حكم غيابي بإعدامها بتهمة ارتكاب جرائم ضد الإنسانية ، على خلفية قمع الانتفاضة الشعبية التي أطاحت بحكمها عام 2024.\nواندلعت المواجهات، السبت، بين أنصار حزب رابطة عوامي، الذي تتزعمه حسينة، وقوات الأمن في منطقتي غوبالغانج وماداريبور وسط البلاد.\nوأكد مسؤول الشرطة براتيوش كومار ماجومدار، في تصريحات لوكالة فرانس برس، ارتفاع حصيلة القتلى إلى 8، دون تقديم تفاصيل إضافية.\nوأعلن حزب رابطة عوامي المحظور، الذي مُنع من خوض الانتخابات هذا العام، تنظيم احتجاجات تستمر نحو أسبوع، تنديدا بسقوط القتلى، تشمل معقله في غوبالغانج.\nونددت حسينة، في بيان الأحد، بعمليات القتل، داعية أنصارها إلى إظهار \"الوحدة والعزيمة التي لا تلين\".\nوقالت: \"لن يجبرنا أي قدر من الترهيب أو الاضطهاد أو إراقة الدماء على التخلي عن مسؤوليتنا تجاه الشعب\".\nودعت المواطنين إلى الوقوف إلى جانب ناشطي حزبها، الذين قالت إنهم \"يضحون بأرواحهم دفاعا عن حقوقكم الديمقراطية\"، واصفة حكومة رئيس الوزراء طارق رحمن بأنها \"نظام قاتل\".\nفي المقابل، اتهم وزير الداخلية صلاح الدين أحمد أنصار حسينة بالتحريض على العنف وتوسيع نطاق هجمات الحرق المتعمد في أنحاء البلاد.\nوأقام متظاهرون غاضبون، الأحد، حواجز في الشوارع وأشعلوا النيران لقطع حركة السير على أحد المحاور الرئيسية في غوبالغانج، مسقط رأس حسينة وأحد أبرز معاقل حزبها.\nوأعلنت قوات حرس الحدود البنغلادشية نشر آلاف العناصر في المناطق المعرضة للاضطرابات.\nوطالبت منظمة \"أين أو ساليش كيندرا\" الحقوقية، ومقرها دكا، بإجراء تحقيق قضائي في استخدام الأسلحة النارية خلال المواجهات، والتحقق مما إذا كانت قوات الأمن قد بحثت عن بدائل أقل ضررا.\nوذكرت المنظمة أن 17 شخصا على الأقل قتلوا خلال نوفمبر الماضي في اشتباكات بين فصائل سياسية متنافسة.\nوفرت حسينة إلى الهند على متن مروحية في أغسطس 2024، عقب انتفاضة شعبية أنهت حكمها، قبل أن تحاكم غيابيا أمام محكمة خاصة قضت بإعدامها.\nوتقدر الأمم المتحدة أن ما يصل إلى 1400 شخص قتلوا خلال انتفاضة 2024، كثير منهم على أيدي قوات الأمن في عهد حكومة حسينة."
    },
    "en": {
-    "title": "عودة الشيخة حسينة المحتملة تستنفر الآلاف في بنغلادش",
-    "summary": "",
-    "body": ""
+    "title": "The possible return of Sheikh Hasina mobilizes thousands in Bangladesh",
+    "summary": "Bangladesh deployed thousands of members of the security forces on Sunday, after eight people were killed and more were injured in confrontations with supporters of ousted Prime Minister Sheikh Hasina, amid anticipation of her possible return from exile in India.",
+    "body": "Bangladesh deployed thousands of members of the security forces on Sunday, after eight people were killed and more than 50 others were injured in confrontations with supporters of ousted Prime Minister Sheikh Hasina, amid anticipation of her possible return from exile in India. Tensions have escalated in the country since Hasina, 79, announced her intention to return this December, despite the issuance of a death sentence in absentia on charges of crimes against humanity, against the backdrop of the suppression of the popular uprising that toppled her rule in 2024. Confrontations broke out on Saturday between supporters of the Awami League Party, which Hasina leads, and security forces in the Gopalganj and Madaripur regions in the center of the country. Police official Pratyush Kumar Majumdar, in statements to Agence France-Presse, confirmed that the death toll had risen to 8, without providing additional details. The banned Awami League party, which was banned from running in the elections this year, announced the organization of protests that will last about a week, denouncing the deaths, including its stronghold in Gopalganj. In a statement on Sunday, Hasina condemned the killings, calling on her supporters to show “unwavering unity and resolve.” “No amount of intimidation, persecution or bloodshed will force us to abandon our responsibility to the people,” she said. She called on citizens to stand by her party activists, who she said were \"sacrificing their lives in defense of your democratic rights,\" describing Prime Minister Tariq Rahman's government as a \"killer regime.\" On the other hand, Interior Minister Salahuddin Ahmed Ansar accused Hasina of inciting violence and expanding the scope of arson attacks across the country. On Sunday, angry demonstrators set up barricades in the streets and lit fires to cut off traffic on one of the main axes in Gopalganj, Hasina's birthplace and one of the most prominent strongholds of her party. The Bangladeshi Border Guard Forces announced the deployment of thousands of personnel in areas exposed to unrest. The Dhaka-based human rights organization \"Ain O Salish Kendra\" called for a judicial investigation into the use of firearms during the confrontations, and to verify whether the security forces had searched for less harmful alternatives. The organization reported that at least 17 people were killed last November in clashes between rival political factions. Hasina fled to India on board a helicopter in August 2024, following a popular uprising that ended her rule, before she was tried in absentia before a special court that sentenced her to death. The United Nations estimates that up to 1,400 people were killed during the 2024 uprising, many of them at the hands of security forces under Hasina's government."
    }
   }
  },
@@ -7361,13 +7321,13 @@
    "ts": 1797779471000,
    "cat": "اقتصاد",
    "country": "روسيا",
-   "score": 62.148942166666664,
+   "score": 61.97816777777778,
    "verifiedBy": [
     "عربي21",
     "الجزيرة نت",
     "الشرق الأوسط"
    ],
-   "verifiedAt": 1797785780418,
+   "verifiedAt": 1797786058991,
    "matches": 3,
    "world": true,
    "realImg": "",
@@ -7572,11 +7532,11 @@
    "ts": 1797783786000,
    "cat": "عالمي",
    "country": "",
-   "score": 61.78588661111111,
+   "score": 61.61511222222222,
    "verifiedBy": [
     "NYT World"
    ],
-   "verifiedAt": 1797785780418,
+   "verifiedAt": 1797786058991,
    "matches": 1,
    "world": false,
    "realImg": "",
@@ -7614,11 +7574,11 @@
    "ts": 1797782483000,
    "cat": "سياسة",
    "country": "أمريكا",
-   "score": 64.98960883333334,
+   "score": 64.81883444444443,
    "verifiedBy": [
     "Euronews"
    ],
-   "verifiedAt": 1797785780418,
+   "verifiedAt": 1797786058991,
    "matches": 1,
    "world": true,
    "realImg": "https://images.euronews.com/articles/stories/10/04/25/15/1200x675_cmsv2_9706b8fa-a1c1-5cd0-8e7a-1dcbcfb43cca-10042515.jpg",
@@ -7819,12 +7779,12 @@
    "ts": 1797782869000,
    "cat": "رياضة",
    "country": "المغرب",
-   "score": 60.22549772222223,
+   "score": 60.05472333333333,
    "verifiedBy": [
     "القدس العربي دولي",
     "الجزيرة نت"
    ],
-   "verifiedAt": 1797785780419,
+   "verifiedAt": 1797786058991,
    "matches": 2,
    "world": true,
    "realImg": "https://cdn.alquds.com/uploads/3d54dd79a72bbdbbff2e72ac1820af5f.jpg",
@@ -7985,11 +7945,11 @@
    "ts": 1797783474000,
    "cat": "عالمي",
    "country": "إسرائيل",
-   "score": 62.595219944444445,
+   "score": 62.42444555555556,
    "verifiedBy": [
     "Al Jazeera English"
    ],
-   "verifiedAt": 1797785780418,
+   "verifiedAt": 1797786058991,
    "matches": 1,
    "world": true,
    "realImg": "https://www.aljazeera.com/wp-content/uploads/2026/12/reuters_6b27aea7-1797762727.jpg?resize=1920%2C1440",
@@ -8025,11 +7985,11 @@
    "ts": 1797782529000,
    "cat": "عالمي",
    "country": "إسرائيل",
-   "score": 62.017719944444444,
+   "score": 61.84694555555556,
    "verifiedBy": [
     "Al Jazeera English"
    ],
-   "verifiedAt": 1797785780418,
+   "verifiedAt": 1797786058991,
    "matches": 2,
    "world": true,
    "realImg": "https://www.aljazeera.com/wp-content/uploads/2026/12/2026-12-02T075226Z_947804697_RC2IZOAYMVO4_RTRMADP_3_ISRAEL-PALESTINIANS-GAZA-1796218498.jpg?resize=1920%2C1440",
@@ -8065,12 +8025,12 @@
    "ts": 1797782881000,
    "cat": "تكنولوجيا",
    "country": "",
-   "score": 58.23283105555556,
+   "score": 58.06205666666666,
    "verifiedBy": [
     "القدس العربي دولي",
     "الرؤية عمان"
    ],
-   "verifiedAt": 1797785780419,
+   "verifiedAt": 1797786058992,
    "matches": 2,
    "world": false,
    "realImg": "https://cdn.alquds.com/uploads/6c44cbba2533be2890d36361a55c9572.jpg",
@@ -8148,11 +8108,11 @@
    "ts": 1797783375000,
    "cat": "فن",
    "country": "",
-   "score": 56.53471994444445,
+   "score": 56.36394555555555,
    "verifiedBy": [
     "الشرق الأوسط"
    ],
-   "verifiedAt": 1797785780419,
+   "verifiedAt": 1797786058992,
    "matches": 1,
    "world": false,
    "realImg": "https://static.srpcdigital.com/styles/1200x600/public/2026-12/1918970.jpeg.webp?VersionId=VAZl8MTa7Mg_bQyc55FOHET.xCfQ2Q9h",
@@ -8234,11 +8194,11 @@
    "ts": 1797783034000,
    "cat": "سياسة",
    "country": "لبنان",
-   "score": 66.32633105555556,
+   "score": 66.15555666666667,
    "verifiedBy": [
     "سكاي نيوز عربية"
    ],
-   "verifiedAt": 1797785780418,
+   "verifiedAt": 1797786058991,
    "matches": 1,
    "world": true,
    "realImg": "https://www.skynewsarabia.com/images/v1/2026/12/20/1912483/1200/630/1-1912483.jpg",
@@ -8255,7 +8215,7 @@
     "body": "على وقع تصعيد سياسي متبادل بين الرئاسة اللبنانية وحزب الله، شهدت العاصمة بيروت، الأحد، مواجهات وإطلاق نار أسفرا عن سقوط قتيلين وعدد من الجرحى، عقب انتهاء تجمع احتجاجي نظمه الحزب وسط العاصمة، وسط مخاوف من اتساع رقعة المواجهات وتهديد السلم الأهلي.\nوامتدت التوترات الأمنية إلى مناطق الكولا والطريق الجديدة وقصقص ورأس النبع والسوديكو، فيما تدخل الجيش اللبناني لاحتواء الموقف وأعلن توقيف مطلق النار في منطقة الكولا، بالتزامن مع تحرك قضائي لكشف ملابسات الأحداث.\nونقلت وكالة رويترز عن مسؤولين أمنيين ارتفاع حصيلة القتلى إلى شخصين، بعدما توفيت امرأة متأثرة بجروح خطرة أصيبت بها خلال إطلاق النار.\nوجاءت المواجهات بعد ساعات من كلمة للأمين العام لحزب الله نعيم قاسم، لوح خلالها بمواصلة التحركات الاحتجاجية دون سقف محدد، قبل أن ترد الرئاسة اللبنانية ببيان رفضت فيه اتهاماته وحذرت من خطاب \"التخوين والتهديد\".\nوبحسب معلومات ميدانية حصل عليها موقع \"سكاي نيوز عربية\"، بدأت التوترات مع مرور مجموعات من المشاركين في التجمع الاحتجاجي، يحملون أعلاما إيرانية ورايات حزب الله، ويرددون هتافات وعبارات مسيئة إلى رئيس الحكومة نواف سلام.\nوفي منطقة الكولا، إحدى النقاط الحساسة في العاصمة، نظرا لموقعها الذي يربط عددا من الأحياء البيروتية ويشكل مدخلا إلى الطريق الجديدة، أثارت الهتافات غضب عدد من الشبان، قبل أن تتطور الأمور إلى مواجهات ورشق متبادل بالحجارة.\nوسمع دوي إطلاق نار كثيف في محيط المنطقة، وسط حالة من الخوف بين السكان، فيما انتشرت القوى الأمنية في مناطق قريبة من السراي الحكومي، وتعالت مطالب الأهالي بتعزيز الإجراءات الأمنية لحماية الأحياء السكنية.\nوبينما تتواصل التحقيقات لتحديد المسؤوليات عن إطلاق النار، تتزايد مخاوف سكان العاصمة من تكرار المواجهات، في ظل تمسك حزب الله بمواصلة تحركاته الاحتجاجية وإصرار السلطات اللبنانية على المضي في قراراتها المتعلقة بحصرية السلاح وسيادة الدولة.\nوفي منطقة قصقص، أصيب 4 أشخاص، بينهم عنصر في قوى الأمن الداخلي، خلال مواجهات بين عدد من شبان الطريق الجديدة ومناصرين لحزب الله أثناء مرورهم في المنطقة.\nونقل المصابون إلى مستشفى المقاصد لتلقي العلاج، بينهم شخص أصيب بطعنة سكين في فخذه الأيمن، واثنان أصيبا بجروح في الرأس نتيجة الرشق بالحجارة، فيما أصيب المعاون أول مصطفى كلش، من فصيلة الطريق الجديدة، بجروح في الجبين والرأس.\nوأعلن الجيش اللبناني توقيف مطلق النار في منطقة الكولا، عقب تدخل وحداته العسكرية للسيطرة على الوضع واحتواء التوتر.\nوباشر مفوض الحكومة لدى المحكمة العسكرية، القاضي كلود غانم، تحقيقا في واقعة إطلاق النار لكشف ملابساتها وتحديد المسؤوليات.\nمن جانبه، طلب رئيس الحكومة نواف سلام من النائب العام التمييزي الإسراع في التحقيقات لتحديد هوية مطلقي النار، تمهيدا لإنزال العقوبات بحق كل من تثبت مسؤوليته عن الأحداث.\nوسبقت المواجهات كلمة ألقاها نعيم قاسم ، عبر شاشة عملاقة أمام أنصاره المحتشدين في ساحة رياض الصلح، أكد خلالها استمرار التحركات الاحتجاجية حتى تحقيق أهدافها، مشددا على أنها لن تكون مقيدة بحدود أو سقف محدد.\nواتهم قاسم السلطات اللبنانية باتخاذ قرارات مسيسة تحت ضغوط أميركية وسعودية، كما دعا إلى طرد السفير الأميركي لدى لبنان ميشال عيسى.\nويطالب الحزب الحكومة بالتراجع عن قرارها الصادر في الثاني من مارس الماضي، والقاضي بحظر أنشطته العسكرية والأمنية وحصر عمله بالمجال السياسي، فضلا عن التراجع عن إحالة قضية متفجرات \"ضهر البيدر\" إلى المجلس العدلي.\nوفي رد على تصريحات قاسم، أكدت الرئاسة اللبنانية أن الرئيس جوزاف عون \"لم يتصرف يوما بإيعاز من أي جهة خارجية، ولم يتلق أوامر من أحد\"، وأن مرجعيته الوحيدة هي الدستور ومصلحة لبنان واللبنانيين.\nووصفت الحديث عن إملاءات سعودية أو أميركية بأنه \"عار من الصحة\"، مشددة على أن قرارات الدولة لا تستهدف طائفة أو مكونا من مكونات الشعب اللبناني.\nوحذرت الرئاسة من أن تجنب الفتنة يقتضي الامتناع عن استخدام خطاب التخوين والتهديد، وعن إطلاق مواقف تعمق الانقسامات وتضعف مؤسسات الدولة.\nوأكدت أن \" لبنان لا يبنى بالتشكيك بمؤسساته، ولا تصان سيادته بتكريس ازدواجية القرار\"، مجددة التمسك بأن تكون الدولة وحدها صاحبة قرار الحرب والسلم.\nوفي حديث لموقع \"سكاي نيوز عربية\"، دعا رئيس جمعية بيروت للتنمية الاجتماعية أحمد هاشمية شبان العاصمة إلى الالتزام بتوجيهات الجيش والقوى الأمنية وعدم الانجرار إلى المواجهات.\nواعتبر هاشمية أن ما شهدته بعض المناطق ناجم عن إشكالات فردية في ظل حالة التوتر لدى الطرفين، محذرا من محاولات ما وصفه بـ\"الطابور الخامس\" استغلال الأجواء المشحونة لإشعال الفتنة.\nوأشاد بأداء الجيش والقوى الأمنية في التعامل مع الأحداث، مؤكدا "
    },
    "en": {
-    "title": "Lebanon: Hezbollah escalation, army mobilization, and presidential warnings",
+    "title": "Lebanon.. Hezbollah escalation, army mobilization, and presidential warnings",
     "summary": "In the wake of a mutual political escalation between the Lebanese presidency and Hezbollah, the capital, Beirut, witnessed, on Sunday, confrontations and gunfire that resulted in two deaths and a number of injuries, following the end of a protest gathering organized by the party in the center of the capital, amid fears of expanding confrontations and threatening civil peace.",
     "body": "In the wake of a mutual political escalation between the Lebanese presidency and Hezbollah, the capital, Beirut, witnessed, on Sunday, confrontations and gunfire that resulted in two deaths and a number of injuries, following the end of a protest gathering organized by the party in the center of the capital, amid fears of expanding confrontations and threatening civil peace. Security tensions extended to the areas of Al-Kula, Al-Tariq Al-Jadidah, Qasqas, Ras Al-Nabaa, and Sodeco, while the Lebanese army intervened to contain the situation and announced the arrest of the shooter in the Al-Kula area, in conjunction with a judicial move to uncover the circumstances of the events. Reuters quoted security officials as saying that the death toll had risen to two people, after a woman died of serious injuries she sustained during the shooting. The confrontations came hours after a speech by Hezbollah Secretary-General Naim Qassem, during which he threatened to continue the protest movements without a specific ceiling, before the Lebanese presidency responded with a statement rejecting his accusations and warning against “treason and threat” speech. According to field information obtained by Sky News Arabia, tensions began with the passage of groups of participants in the protest gathering, carrying Iranian flags and Hezbollah flags, and chanting slogans and insulting phrases to Prime Minister Nawaf Salam. In the Al-Kula area, one of the sensitive points in the capital, due to its location that connects a number of Beirut neighborhoods and constitutes an entrance to the new road, the chants angered a number of young men, before things developed into confrontations and mutual throwing of stones. Heavy gunfire was heard in the vicinity of the area, amid a state of fear among the residents, while security forces deployed in areas close to the government palace, and residents’ demands became louder to strengthen security measures to protect residential neighborhoods. While investigations continue to determine those responsible for the shooting, the fears of residents of the capital about repeated confrontations are increasing, in light of Hezbollah’s insistence on continuing its protest movements and the Lebanese authorities’ insistence on continuing with their decisions related to arms exclusivity and state sovereignty. In the Qasqas area, 4 people were injured, including a member of the Internal Security Forces, during confrontations between a number of young men from the new road and Hezbollah supporters as they passed through the area. The injured were transferred to Al-Maqasid Hospital to receive treatment, including one person who sustained a knife stab wound to his right thigh, and two who sustained injuries to the head as a result of stone-throwing, while First Assistant Mustafa Kalash, from the New Tariq Platoon, sustained injuries to the forehead and head. The Lebanese Army announced the arrest of the shooter in the Al-Kula area, after its military units intervened to control the situation and contain the tension. The government commissioner to the military court, Judge Claude Ghanem, launched an investigation into the shooting incident to uncover its circumstances and determine responsibilities. For his part, Prime Minister Nawaf Salam asked the Cassation Public Prosecutor to expedite investigations to determine the identity of the shooters, in preparation for imposing penalties on anyone proven responsible for the events. The confrontations were preceded by a speech delivered by Naeem Qassem, via a giant screen, in front of his supporters gathered in Riad Solh Square, during which he stressed the continuation of the protest movements until their goals are achieved, stressing that they will not be restricted by specific limits or ceiling. Qassem accused the Lebanese authorities of taking politicized decisions under American and Saudi pressure, and also called for the expulsion of the American ambassador to Lebanon, Michel Issa. The party calls on the government to retract its decision issued on March 2, which prohibits its military and security activities and limits its work to the political field, as well as to retract the referral of the “Dahr al-Baydar” explosives case to the Judicial Council. In response to Qasim’s statements, the Lebanese presidency confirmed that President Joseph Aoun “never acted at the behest of any external party, nor did he receive orders from anyone,” and that his only reference is the constitution and the interest of Lebanon and the Lebanese. She described talk about Saudi or American dictates as “unfounded,” stressing that the state’s decisions do not target a sect or component of the Lebanese people. The presidency warned that avoiding strife requires refraining from using treasonous and threatening rhetoric, and from launching positions that deepen divisions and weaken state institutions. She stressed that “Lebanon is not built by questioning its institutions, and its sovereignty cannot be preserved by duplicity of decisions,” reiterating the insistence that the state alone be the decision-maker for war and peace. Speaking to Sky News Arabia, the head of the Beirut Society for Social Development, Ahmed Hashmieh, called on the youth of the capital to adhere to the directives of the army and security forces and not be drawn into confrontations. Hashemi considered that what some areas witnessed was the result of individual problems in light of the state of tension on both sides, warning against attempts by what he described as the “fifth column” to exploit the charged atmosphere to ignite strife. He praised the performance of the army and security forces in dealing with the incidents, stressing"
    }
@@ -8274,11 +8234,11 @@
    "ts": 1797782580000,
    "cat": "عربي",
    "country": "ألمانيا",
-   "score": 59.04888661111111,
+   "score": 58.87811222222222,
    "verifiedBy": [
     "DW عربية"
    ],
-   "verifiedAt": 1797785780419,
+   "verifiedAt": 1797786058992,
    "matches": 1,
    "world": true,
    "realImg": "",
@@ -8314,12 +8274,12 @@
    "ts": 1797783357000,
    "cat": "سياسة",
    "country": "لبنان",
-   "score": 67.52371994444445,
+   "score": 67.35294555555555,
    "verifiedBy": [
     "BBC عربي",
     "فرانس 24 عربي"
    ],
-   "verifiedAt": 1797785780418,
+   "verifiedAt": 1797786058990,
    "matches": 2,
    "world": true,
    "realImg": "https://ichef.bbci.co.uk/news/1200/branded_arabic/53f3/live/20109d20-fc7c-11f1-a601-dfcf3c550564.jpg",
@@ -8355,12 +8315,12 @@
    "ts": 1797783176000,
    "cat": "سياسة",
    "country": "ألمانيا",
-   "score": 64.41310883333333,
+   "score": 64.24233444444445,
    "verifiedBy": [
     "القدس العربي دولي",
     "الشرق الأوسط"
    ],
-   "verifiedAt": 1797785780418,
+   "verifiedAt": 1797786058991,
    "matches": 2,
    "world": true,
    "realImg": "https://cdn.alquds.com/uploads/417357732ea2382addd74169978b21ff.jpg",
@@ -8476,11 +8436,11 @@
    "ts": 1797784400000,
    "cat": "رياضة",
    "country": "إيران",
-   "score": 56.16110883333333,
+   "score": 55.99033444444444,
    "verifiedBy": [
     "الأناضول"
    ],
-   "verifiedAt": 1797785780419,
+   "verifiedAt": 1797786058992,
    "matches": 1,
    "world": true,
    "realImg": "https://web-cdnprod.aa.com.tr/uploads/Contents/2026/12/20/thumbs_b_c_578b2d9d400d45acee5e50b61524b839.jpg",
@@ -8557,11 +8517,11 @@
    "ts": 1797784529000,
    "cat": "سياسة",
    "country": "لبنان",
-   "score": 64.23994216666667,
+   "score": 64.06916777777778,
    "verifiedBy": [
     "الأناضول"
    ],
-   "verifiedAt": 1797785780418,
+   "verifiedAt": 1797786058991,
    "matches": 1,
    "world": true,
    "realImg": "https://web-cdnprod.aa.com.tr/uploads/Contents/2026/12/20/thumbs_b_c_762932841d1424353bc1a3e8b1b3e3c6.jpg",
@@ -8637,11 +8597,11 @@
    "ts": 1797772857000,
    "cat": "فن",
    "country": "لبنان",
-   "score": 51.10705327777778,
+   "score": 50.936278888888886,
    "verifiedBy": [
     "الجزيرة نت"
    ],
-   "verifiedAt": 1797785780420,
+   "verifiedAt": 1797786058993,
    "matches": 1,
    "world": true,
    "realImg": "https://www.aljazeera.net/wp-content/uploads/2026/12/afp-1797783323.jpg?resize=1920%2C1280&amp;quality=80",
@@ -8677,11 +8637,11 @@
    "ts": 1797784858000,
    "cat": "عربي",
    "country": "",
-   "score": 77.44099772222222,
+   "score": 77.27022333333333,
    "verifiedBy": [
     "الشرق الأوسط"
    ],
-   "verifiedAt": 1797785780417,
+   "verifiedAt": 1797786058990,
    "matches": 1,
    "world": false,
    "realImg": "https://static.srpcdigital.com/styles/1200x600/public/2026-12/1919294.jpeg.webp?VersionId=FvuG_26ZNdWkNsjgBdtKqCOBtr5uCDXE",
@@ -8711,12 +8671,12 @@
   "title": "رئيس الوزراء يزور غدا منطقة سقارة لتفقد أعمال أحد الاكتشافات الأثرية الجديدة",
   "label": "سياسة",
   "cat": "سياسة",
-  "ts": 1797785774809,
+  "ts": 1797786054247,
   "s": {
    "link": "https://www.youm7.com/story/2026/12/20/رئيس-الوزراء-يزور-غدا-منطقة-سقارة-لتفقد-أعمال-أحد-الاكتشافات/7662574",
    "src": "اليوم السابع",
    "lang": "ar",
-   "ts": 1797785774809,
+   "ts": 1797786054247,
    "cat": "سياسة",
    "country": "",
    "score": 65,
@@ -8724,7 +8684,7 @@
     "اليوم السابع",
     "الرؤية عمان"
    ],
-   "verifiedAt": 1797785780418,
+   "verifiedAt": 1797786058991,
    "matches": 2,
    "world": false,
    "realImg": "https://img.youm7.com/xlarge/202611290432303230_211.jpg",
@@ -8800,13 +8760,13 @@
    "ts": 1797784787000,
    "cat": "عالمي",
    "country": "الأردن",
-   "score": 63.39760883333334,
+   "score": 63.22683444444444,
    "verifiedBy": [
     "Al Jazeera English",
     "Euronews",
     "Gulf News"
    ],
-   "verifiedAt": 1797785780418,
+   "verifiedAt": 1797786058991,
    "matches": 3,
    "world": true,
    "realImg": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1797784692.jpg?resize=1920%2C1080&amp;quality=80",
@@ -8842,13 +8802,13 @@
    "ts": 1797785486000,
    "cat": "سياسة",
    "country": "إيران",
-   "score": 65.8247755,
+   "score": 65.65400111111111,
    "verifiedBy": [
     "فرانس 24 عربي",
     "الشرق الأوسط",
     "القدس العربي دولي"
    ],
-   "verifiedAt": 1797785780418,
+   "verifiedAt": 1797786058991,
    "matches": 3,
    "world": true,
    "realImg": "",
@@ -8884,11 +8844,11 @@
    "ts": 1797784759000,
    "cat": "سياسة",
    "country": "",
-   "score": 65.38049772222223,
+   "score": 65.20972333333333,
    "verifiedBy": [
     "فرانس 24 عربي"
    ],
-   "verifiedAt": 1797785780418,
+   "verifiedAt": 1797786058991,
    "matches": 2,
    "world": false,
    "realImg": "",
@@ -8903,13 +8863,13 @@
    ],
    "ar": {
     "title": "حزب الله: أكثر من ألف شخص شاركوا في مظاهرة وسط بيروت",
-    "summary": "أوقف الجيش اللبناني، الأحد، شخصا أطلق النار على متظاهرين من أنصار حزب الله، فيما قال مصدر لوكالة الأنباء الفرنسية إن العملية أدت إلى سقوط قتيل واحد. ونظم الحزب الشيعي تجمعا حاشدا الأول من نوعه قرب مقر رئاسة الحكومة في بيروت. وفي كلمة مسجلة له أثناء هذه المظاهرة، أعلن الأمين العام لحزب الله نعيم قاسم، أنه \"لا حدود ولا سقف\" لتحركات الحزب ضد السلطات احتجاجا على قراراتها نزع سلاحه. وطالب قاسم بـ\"طرد\" السفير الأمريكي",
-    "body": "أوقف الجيش اللبناني، الأحد، شخصا أطلق النار على متظاهرين من أنصار حزب الله، فيما قال مصدر لوكالة الأنباء الفرنسية إن العملية أدت إلى سقوط قتيل واحد. ونظم الحزب الشيعي تجمعا حاشدا الأول من نوعه قرب مقر رئاسة الحكومة في بيروت. وفي كلمة مسجلة له أثناء هذه المظاهرة، أعلن الأمين العام لحزب الله نعيم قاسم، أنه \"لا حدود ولا سقف\" لتحركات الحزب ضد السلطات احتجاجا على قراراتها نزع سلاحه. وطالب قاسم بـ\"طرد\" السفير الأمريكي"
+    "summary": "أوقف الجيش اللبناني، الأحد، شخصا أطلق النار على متظاهرين من أنصار حزب الله، فيما قال مصدر لوكالة الأنباء الفرنسية إن العملية أدت إلى سقوط قتيل واحد. ونظم الحزب المدعوم من إيران تجمعا حاشدا الأول من نوعه قرب مقر رئاسة الحكومة في بيروت. وفي كلمة مسجلة له أثناء هذه المظاهرة، أعلن الأمين العام لحزب الله نعيم قاسم، أنه \"لا حدود ولا سقف\" لتحركات الحزب ضد السلطات احتجاجا على قراراتها نزع سلاحه. وطالب قاسم بـ\"طرد\" السفير الأمريكي",
+    "body": "أوقف الجيش اللبناني، الأحد، شخصا أطلق النار على متظاهرين من أنصار حزب الله، فيما قال مصدر لوكالة الأنباء الفرنسية إن العملية أدت إلى سقوط قتيل واحد. ونظم الحزب المدعوم من إيران تجمعا حاشدا الأول من نوعه قرب مقر رئاسة الحكومة في بيروت. وفي كلمة مسجلة له أثناء هذه المظاهرة، أعلن الأمين العام لحزب الله نعيم قاسم، أنه \"لا حدود ولا سقف\" لتحركات الحزب ضد السلطات احتجاجا على قراراتها نزع سلاحه. وطالب قاسم بـ\"طرد\" السفير الأمريكي"
    },
    "en": {
     "title": "Hezbollah: More than a thousand people participated in a demonstration in central Beirut",
-    "summary": "On Sunday, the Lebanese army arrested a person who opened fire on pro-Hezbollah demonstrators, while a source told the French news agency that the operation led to one person being killed. The Shiite Party organized the first mass gathering of its kind near the Prime Minister's Office in Beirut. In a recorded speech during this demonstration, Hezbollah Secretary-General Naim Qassem declared that there were “no limits or ceiling” to the party’s movements against the authorities in protest against their decisions to disarm it. Qasim demanded \"expulsion\"",
-    "body": "On Sunday, the Lebanese army arrested a person who opened fire on pro-Hezbollah demonstrators, while a source told the French news agency that the operation led to one person being killed. The Shiite Party organized the first mass gathering of its kind near the Prime Minister's Office in Beirut. In a recorded speech during this demonstration, Hezbollah Secretary-General Naim Qassem declared that there were “no limits or ceiling” to the party’s movements against the authorities in protest against their decisions to disarm it. Qasim demanded the \"expulsion\" of the American ambassador"
+    "summary": "On Sunday, the Lebanese army arrested a person who opened fire on pro-Hezbollah demonstrators, while a source told the French news agency that the operation led to one person being killed. The Iranian-backed party organized the first mass gathering of its kind near the Prime Minister’s Office in Beirut. In a recorded speech during this demonstration, Hezbollah Secretary-General Naim Qassem declared that there were “no limits or ceiling” to the party’s movements against the authorities in protest against their decisions to disarm it. He demanded harshly",
+    "body": "On Sunday, the Lebanese army arrested a person who opened fire on pro-Hezbollah demonstrators, while a source told the French news agency that the operation led to one person being killed. The Iranian-backed party organized the first mass gathering of its kind near the Prime Minister’s Office in Beirut. In a recorded speech during this demonstration, Hezbollah Secretary-General Naim Qassem declared that there were “no limits or ceiling” to the party’s movements against the authorities in protest against their decisions to disarm it. Qasim demanded the \"expulsion\" of the American ambassador"
    }
   }
  },
@@ -8926,12 +8886,12 @@
    "ts": 1797785519000,
    "cat": "عربي",
    "country": "فرنسا",
-   "score": 59.84494216666667,
+   "score": 59.674167777777775,
    "verifiedBy": [
     "فرانس 24 عربي",
     "الشرق الأوسط"
    ],
-   "verifiedAt": 1797785780419,
+   "verifiedAt": 1797786058991,
    "matches": 3,
    "world": true,
    "realImg": "",
@@ -8967,11 +8927,11 @@
    "ts": 1797785442000,
    "cat": "عربي",
    "country": "تركيا",
-   "score": 58.79788661111111,
+   "score": 58.62711222222222,
    "verifiedBy": [
     "الأناضول"
    ],
-   "verifiedAt": 1797785780419,
+   "verifiedAt": 1797786058992,
    "matches": 1,
    "world": true,
    "realImg": "https://web-cdnprod.aa.com.tr/uploads/Contents/2026/12/20/thumbs_b_c_c69092fbcd6b018025609c14a11de5d5.jpg",
@@ -9009,14 +8969,14 @@
    "ts": 1797785704000,
    "cat": "رياضة",
    "country": "",
-   "score": 43.957997722222224,
+   "score": 43.78722333333333,
    "verifiedBy": [
     "الشرق الأوسط"
    ],
-   "verifiedAt": 1797785780421,
+   "verifiedAt": 1797786058994,
    "matches": 1,
    "world": false,
-   "realImg": "https://aawsat.com/s3/files/styles/1200x600/public/2026-12/1919409.jpeg.webp",
+   "realImg": "https://static.srpcdigital.com/styles/1200x600/public/2026-12/1919409.jpeg.webp?VersionId=6VwEXRN4pBAGm97e7lYhsqF5yb6oQgUD",
    "realVideo": "",
    "hasRealMedia": true,
    "imgLicensed": false,
@@ -9033,6 +8993,47 @@
     "title": "Leach: Al-Ittihad is one of the best clubs in the league... and I have full confidence in the youth players",
     "summary": "German Thomas Leitch, coach of the Al-Shabab team, affirmed his confidence in his players’ ability to achieve a positive result against Al-Ittihad, describing his competitor as one of the best clubs in the Saudi Professional League.",
     "body": "German Thomas Leach, coach of the Al-Shabab team, affirmed his confidence in his players’ ability to achieve a positive result against Al-Ittihad, describing his competitor as one of the best clubs in the Saudi Professional League, and pointing to his team’s aspirations to end the year 2026 in a distinguished manner. Leach said, during the press conference preceding the confrontation with Al-Ittihad: “This is our last match in 2026, and we look forward to providing a good performance and ending the year with a positive result.” Regarding the transformation that occurred in the youth levels compared to last season, the German coach explained: “I do not have a sufficient idea about the youth situation last season before taking the job, but before contracting I made sure to analyze a number of the team’s matches.” Leach touched on his preparations for the confrontation, saying: “We prepared well to confront Al-Ittihad, as it is one of the best clubs in the Saudi League, and we worked on analyzing its strengths and weaknesses.” The youth coach pointed out that he attended the recent confrontation between Al-Ittihad and Riyadh, indicating that the conditions of numerical shortage that the match witnessed made it difficult to judge it accurately. He added: “The challenge is great, but I have full confidence in the players and their ability to achieve a positive result. “The morale within the team is high, which was evident in the recent matches, as well as within the locker room.” Regarding his technical options, Leach said: “I need all the players. Every player is important to me, and there are about 22 or 23 players who have previously participated mainly.” The Al-Shabab coach concluded his speech by sending a message to the fans of his team, saying: “We thank Al-Shabab fans for their support, especially in the last matches, and we promise them to present a good match and end the year 2026 with a positive result.”"
+   }
+  }
+ },
+ {
+  "id": "0f53f60ff5",
+  "title": "استهداف ناقلتي نفط بطائرة بدون طيار في موانئ البصرة العراقية",
+  "label": "اقتصاد، العراق",
+  "cat": "اقتصاد",
+  "ts": 1797784099000,
+  "s": {
+   "link": "https://egyptian-gazette.com/world/2-oil-tankers-struck-by-drone-at-iraqs-basra-ports/",
+   "src": "Egyptian Gazette",
+   "lang": "en",
+   "ts": 1797784099000,
+   "cat": "اقتصاد",
+   "country": "العراق",
+   "score": 84.80639,
+   "verifiedBy": [
+    "Egyptian Gazette",
+    "gCaptain"
+   ],
+   "verifiedAt": 1797786058989,
+   "matches": 2,
+   "world": true,
+   "realImg": "https://egyptian-gazette.com/wp-content/uploads/2026/12/tanker.webp",
+   "realVideo": "",
+   "hasRealMedia": true,
+   "imgLicensed": false,
+   "singleSource": false,
+   "breaking": false,
+   "breakingSince": 0,
+   "numbersRemoved": [],
+   "en": {
+    "title": "2 oil tankers struck by drone at Iraq’s Basra ports",
+    "summary": "Two oil tankers were struck by a drone in the ship-to-ship loading area at ​Iraq’s Basra ports, security and port ‌sources said on Sunday. An unidentified drone hit the SHT2, a Marshall Islands-flagged tanker, in Iraqi territorial ​waters, striking its funnel and causing ​it to fall into the sea, the ⁠media office of Iraq’s commander-in-chief [",
+    "body": "Two oil tankers were struck by a drone in the ship-to-ship loading area at ​Iraq’s Basra ports, security and port ‌sources said on Sunday.\nAn unidentified drone hit the SHT2, a Marshall Islands-flagged tanker, in Iraqi territorial ​waters, striking its funnel and causing ​it to fall into the sea, the ⁠media office of Iraq’s commander-in-chief of ​the armed forces said.\nThe United Kingdom Maritime Trade Operations (UKMTO) ​agency said on Sunday that an unknown projectile struck ‌a ⁠tanker about 22.5 nautical miles south of Al Faw, Iraq, causing damage to the vessel.\nIt was not immediately clear if ​UKMTO was referring ​to ⁠the attack on the SHT2 or a separate incident.\nA third party ​reported receiving a distress call from ​the ⁠tanker, UKMTO said, adding that no casualties had been reported.\nAuthorities were investigating the ⁠incident, and ​vessels were advised to ​transit with caution.\nThe Egyptian Gazette is the oldest English-language daily newspaper in the Middle East. It was first published on January 26, 1880 and it is part of El Tahrir Printing and Publishing House.\nCopyrights for © Egyptian Gazette - Administered by Digital Transformation Management."
+   },
+   "ar": {
+    "title": "استهداف ناقلتي نفط بطائرة بدون طيار في موانئ البصرة العراقية",
+    "summary": "قالت مصادر أمنية وموانئ، اليوم الأحد، إن ناقلتي نفط هاجمتهما طائرة بدون طيار في منطقة التحميل من سفينة إلى سفينة في موانئ البصرة العراقية. ضربت طائرة بدون طيار مجهولة الناقلة SHT2، وهي ناقلة نفط ترفع علم جزر مارشال، في المياه الإقليمية العراقية، مما أدى إلى ضرب قمعها وتسبب في سقوطها في البحر، حسبما أفاد المكتب الإعلامي للقائد الأعلى للقوات المسلحة العراقية.",
+    "body": "قالت مصادر أمنية وموانئ، اليوم الأحد، إن ناقلتي نفط هاجمتهما طائرة بدون طيار في منطقة التحميل من سفينة إلى سفينة في موانئ البصرة العراقية. قال المكتب الإعلامي للقائد العام للقوات المسلحة العراقية، إن طائرة بدون طيار مجهولة الهوية أصابت ناقلة النفط التي ترفع علم جزر مارشال، في المياه الإقليمية العراقية، مما أدى إلى سقوطها في البحر. قالت وكالة عمليات التجارة البحرية البريطانية (UKMTO)، يوم الأحد، إن مقذوفًا مجهولًا أصاب ناقلة نفط على بعد حوالي 22.5 ميلًا بحريًا جنوب الفاو بالعراق، مما تسبب في أضرار للسفينة. ولم يكن من الواضح على الفور ما إذا كانت UKMTO تشير إلى الهجوم على SHT2 أو إلى حادث منفصل. وقالت UKMTO إن طرفًا ثالثًا أبلغ عن تلقي نداء استغاثة من الناقلة، مضيفة أنه لم يتم الإبلاغ عن وقوع إصابات. وكانت السلطات تحقق في الحادث، ونُصحت السفن بالعبور بحذر. تعد صحيفة إيجيبشيان جازيت أقدم صحيفة يومية تصدر باللغة الإنجليزية في الشرق الأوسط. تم نشره لأول مرة في 26 يناير 1880 وهو جزء من دار التحرير للطباعة والنشر. حقوق الطبع والنشر © للجريدة المصرية - تحت إدارة إدارة التحول الرقمي."
    }
   }
  }
