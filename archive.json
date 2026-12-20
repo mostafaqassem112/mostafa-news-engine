@@ -1,43 +1,5 @@
 [
  {
-  "id": "20aab25732",
-  "title": "هل وصف ترامب تايوان بأنها جزء من الصين؟ شاهد ما قاله وكيف ردّت تايبيه",
-  "label": "سياسة، الصين",
-  "cat": "سياسة",
-  "ts": 1797706250000,
-  "s": {
-   "link": "https://arabic.cnn.com/world/video/2026/12/19/v207358-did-trump-say-taiwan-was-part-of-china-digvid",
-   "src": "CNN عربي",
-   "lang": "ar",
-   "ts": 1797706250000,
-   "cat": "سياسة",
-   "country": "الصين",
-   "score": 58.01540105555556,
-   "verifiedBy": [
-    "CNN عربي"
-   ],
-   "verifiedAt": 1797720957505,
-   "matches": 1,
-   "world": true,
-   "realImg": "https://media.cnn.com/api/v1/images/stellar/prod/cnnarabic-2026-12-19-images-353161.jpg?c=16x9&q=w_800,c_fill",
-   "realVideo": "",
-   "hasRealMedia": true,
-   "imgLicensed": false,
-   "singleSource": true,
-   "numbersRemoved": [],
-   "ar": {
-    "title": "هل وصف ترامب تايوان بأنها جزء من الصين؟ شاهد ما قاله وكيف ردّت تايبيه",
-    "summary": "بدا أن الرئيس الأمريكي، دونالد ترامب، قد خلط بين تايوان والصين أثناء مناقشة صادرات رقائق الذكاء الاصطناعي، مما دفع وزارة الخارجية التايوانية إلى إصدار بيان تحذيري جاء فيه: “تايوان هي تايوان. وما يحمل شعار ‘صنع في تايوان’ قد ‘صنع في تايوان’“. يشرح ويل ريبلي، مراسل شبكة CNN، التداعيات الدبلوماسية والدور المحوري الذي تلعبه تايوان في ثورة الذكاء الاصطناعي العالمية.",
-    "body": "Video Ad Feedback هل وصف ترامب تايوان بأنها جزء من الصين؟ شاهد ما قاله وكيف ردّت تايبيه نُشر 19 ديسمبر 2026 Copy link شارك Post to X Post to Facebook بريد إلكتروني تم نسخ الرابط بدا أن الرئيس الأمريكي، دونالد ترامب، قد خلط بين تايوان والصين أثناء مناقشة صادرات رقائق الذكاء الاصطناعي، مما دفع وزارة الخارجية التايوانية إلى إصدار بيان تحذيري جاء فيه: “تايوان هي تايوان. وما يحمل شعار ‘صنع في تايوان’ قد ‘صنع في تايوان’“. يشرح ويل ريبلي، مراسل شبكة CNN، التداعيات الدبلوماسية والدور المحوري الذي تلعبه تايوان في ثورة الذكاء الاصطناعي العالمية."
-   },
-   "en": {
-    "title": "Did Trump describe Taiwan as part of China? See what he said and how Taipei responded",
-    "summary": "US President Donald Trump appeared to confuse Taiwan with China while discussing AI chip exports, prompting Taiwan's Foreign Ministry to issue a warning statement saying: \"Taiwan is Taiwan. What is labeled 'Made in Taiwan' is 'Made in Taiwan'.\" CNN's Will Ripley explains the diplomatic ramifications and Taiwan's pivotal role in the global AI revolution.",
-    "body": "Video Ad Feedback Did Trump describe Taiwan as part of China? See what he said and how Taipei responded Published December 19, 2026 Copy link Share Post to CNN's Will Ripley explains the diplomatic ramifications and Taiwan's pivotal role in the global AI revolution."
-   }
-  }
- },
- {
   "id": "c9b092abd9",
   "title": "التحالف يعلن \"التعامل\" مع 3 سفن ويحذر من دخول موانئ اليمن دون تصريح",
   "label": "عربي، اليمن",
@@ -596,11 +558,11 @@
    "ts": 1797708243000,
    "cat": "رياضة",
    "country": "تونس",
-   "score": 33.98383622222222,
+   "score": 33.800267,
    "verifiedBy": [
     "الأناضول"
    ],
-   "verifiedAt": 1797752457088,
+   "verifiedAt": 1797752758339,
    "matches": 1,
    "world": true,
    "realImg": "https://web-cdnprod.aa.com.tr/uploads/Contents/2026/12/19/thumbs_b_c_2147cdb083b0a2e11b07dd6bfe06870e.jpg",
@@ -1970,11 +1932,11 @@
    "ts": 1797712792000,
    "cat": "فن",
    "country": "",
-   "score": 52.76378066666666,
+   "score": 52.580211444444444,
    "verifiedBy": [
     "CNN عربي"
    ],
-   "verifiedAt": 1797752457087,
+   "verifiedAt": 1797752758338,
    "matches": 1,
    "world": false,
    "realImg": "https://cnn-arabic-images.cnn.io/cloudinary/image/upload/w_1920,h_1008,c_fill,q_auto,g_center/t_cnnarabic_watermark_logo_v5/cnnarabic/2026/12/20/images/353165.jpg",
@@ -2316,11 +2278,11 @@
    "ts": 1797668160000,
    "cat": "تكنولوجيا",
    "country": "ألمانيا",
-   "score": 9.488669555555553,
+   "score": 9.305100333333336,
    "verifiedBy": [
     "DW عربية"
    ],
-   "verifiedAt": 1797752457089,
+   "verifiedAt": 1797752758339,
    "matches": 1,
    "world": true,
    "realImg": "",
@@ -2786,11 +2748,11 @@
    "ts": 1797715595000,
    "cat": "اقتصاد",
    "country": "فرنسا",
-   "score": 43.47672511111111,
+   "score": 43.29315588888889,
    "verifiedBy": [
     "فرانس 24 عربي"
    ],
-   "verifiedAt": 1797752457087,
+   "verifiedAt": 1797752758338,
    "matches": 1,
    "world": true,
    "realImg": "",
@@ -3419,12 +3381,12 @@
    "ts": 1797720477000,
    "cat": "اقتصاد",
    "country": "أمريكا",
-   "score": 49.46016955555555,
+   "score": 49.276600333333334,
    "verifiedBy": [
     "BBC عربي",
     "الرؤية عمان"
    ],
-   "verifiedAt": 1797752457087,
+   "verifiedAt": 1797752758338,
    "matches": 2,
    "world": true,
    "realImg": "https://ichef.bbci.co.uk/news/1200/branded_arabic/1f24/live/26393c40-fbdf-11f1-8a11-ef5424b11305.jpg",
@@ -3730,12 +3692,12 @@
    "ts": 1797723000000,
    "cat": "فن",
    "country": "",
-   "score": 60.00200288888889,
+   "score": 59.818433666666664,
    "verifiedBy": [
     "Egyptian Gazette",
     "NYT World"
    ],
-   "verifiedAt": 1797752457087,
+   "verifiedAt": 1797752758338,
    "matches": 2,
    "world": false,
    "realImg": "https://egyptian-gazette.com/wp-content/uploads/2026/12/Professor-Mahmoud.webp",
@@ -4045,11 +4007,11 @@
    "ts": 1797711999000,
    "cat": "رياضة",
    "country": "",
-   "score": 37.279169555555555,
+   "score": 37.09560033333333,
    "verifiedBy": [
     "الشرق الأوسط"
    ],
-   "verifiedAt": 1797752457088,
+   "verifiedAt": 1797752758339,
    "matches": 1,
    "world": false,
    "realImg": "https://static.srpcdigital.com/styles/1200x600/public/2026-12/1918635.jpeg.webp?VersionId=Ex3.e0QPlfNdG8JSnanVJSlVjnsJdurG",
@@ -4316,12 +4278,12 @@
    "ts": 1797725629000,
    "cat": "سياسة",
    "country": "أمريكا",
-   "score": 69.608614,
+   "score": 69.42504477777777,
    "verifiedBy": [
     "Egyptian Gazette",
     "BBC World"
    ],
-   "verifiedAt": 1797752457086,
+   "verifiedAt": 1797752758338,
    "matches": 2,
    "world": true,
    "realImg": "https://egyptian-gazette.com/wp-content/uploads/2026/12/images-30.webp",
@@ -4888,12 +4850,12 @@
   "title": "مواعيد القطارات على خط أسوان / القاهرة والعكس.. اليوم الأحد 20/ 12/ 2026",
   "label": "عربي",
   "cat": "عربي",
-  "ts": 1797752453293,
+  "ts": 1797752755342,
   "s": {
    "link": "https://www.youm7.com/story/2026/12/20/مواعيد-القطارات-على-خط-أسوان-القاهرة-والعكس-اليوم-الأحد-20/7660647",
    "src": "اليوم السابع",
    "lang": "ar",
-   "ts": 1797752453293,
+   "ts": 1797752755342,
    "cat": "عربي",
    "country": "",
    "score": 77,
@@ -4901,7 +4863,7 @@
     "اليوم السابع",
     "NYT World"
    ],
-   "verifiedAt": 1797752457086,
+   "verifiedAt": 1797752758338,
    "matches": 3,
    "world": false,
    "realImg": "https://img.youm7.com/xlarge/20261209020838838_493.jpg",
@@ -4935,11 +4897,11 @@
    "ts": 1797730869000,
    "cat": "رياضة",
    "country": "إيران",
-   "score": 34.81083622222222,
+   "score": 34.627266999999996,
    "verifiedBy": [
     "Al Jazeera English"
    ],
-   "verifiedAt": 1797752457088,
+   "verifiedAt": 1797752758339,
    "matches": 1,
    "world": true,
    "realImg": "https://www.aljazeera.com/wp-content/uploads/2026/12/Screenshot-2026-12-20-at-01.37.24-1797730747.png?resize=1200%2C675",
@@ -4975,11 +4937,11 @@
    "ts": 1797689010000,
    "cat": "صحة",
    "country": "",
-   "score": 23.230336222222213,
+   "score": 23.046766999999996,
    "verifiedBy": [
     "France 24 English"
    ],
-   "verifiedAt": 1797752457088,
+   "verifiedAt": 1797752758339,
    "matches": 1,
    "world": false,
    "realImg": "",
@@ -5487,12 +5449,12 @@
    "ts": 1797717600000,
    "cat": "اقتصاد",
    "country": "أمريكا",
-   "score": 64.70200288888888,
+   "score": 64.51843366666667,
    "verifiedBy": [
     "Enterprise",
     "OilPrice"
    ],
-   "verifiedAt": 1797752457087,
+   "verifiedAt": 1797752758338,
    "matches": 2,
    "world": true,
    "realImg": "https://i0.wp.com/ent.news/2026/12/1166.jpg?fit=%2C&ssl=1",
@@ -5610,11 +5572,11 @@
    "ts": 1797738070000,
    "cat": "تكنولوجيا",
    "country": "",
-   "score": 55.21144733333333,
+   "score": 55.02787811111111,
    "verifiedBy": [
     "Al Jazeera English"
    ],
-   "verifiedAt": 1797752457087,
+   "verifiedAt": 1797752758338,
    "matches": 1,
    "world": false,
    "realImg": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1797738034.jpg?resize=1920%2C1080&amp;quality=80",
@@ -5648,11 +5610,11 @@
    "ts": 1797726516000,
    "cat": "اقتصاد",
    "country": "تركيا",
-   "score": 51.15066955555555,
+   "score": 50.967100333333335,
    "verifiedBy": [
     "الجزيرة نت"
    ],
-   "verifiedAt": 1797752457087,
+   "verifiedAt": 1797752758338,
    "matches": 1,
    "world": true,
    "realImg": "https://www.aljazeera.net/wp-content/uploads/2024/02/doc-34j66zk-1707817055.jpg?resize=1920%2C1440",
@@ -5767,12 +5729,12 @@
    "ts": 1797745721000,
    "cat": "سياسة",
    "country": "إسرائيل",
-   "score": 65.88705844444445,
+   "score": 65.70348922222223,
    "verifiedBy": [
     "BBC World",
     "Al Jazeera English"
    ],
-   "verifiedAt": 1797752457086,
+   "verifiedAt": 1797752758338,
    "matches": 3,
    "world": true,
    "realImg": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/9f49/live/02e01730-fc36-11f1-a04b-0790bf298aef.jpg",
@@ -5846,11 +5808,11 @@
    "ts": 1797740512000,
    "cat": "عربي",
    "country": "تونس",
-   "score": 72.70378066666666,
+   "score": 72.52021144444444,
    "verifiedBy": [
     "سكاي نيوز عربية"
    ],
-   "verifiedAt": 1797752457086,
+   "verifiedAt": 1797752758338,
    "matches": 1,
    "world": true,
    "realImg": "https://www.skynewsarabia.com/images/v1/2026/12/20/1912415/1200/630/1-1912415.jpg",
@@ -6238,11 +6200,11 @@
    "ts": 1797740107000,
    "cat": "سياسة",
    "country": "أمريكا",
-   "score": 62.456280666666665,
+   "score": 62.27271144444444,
    "verifiedBy": [
     "BBC World"
    ],
-   "verifiedAt": 1797752457087,
+   "verifiedAt": 1797752758338,
    "matches": 1,
    "world": true,
    "realImg": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/f7a9/live/c1b48f10-fc13-11f1-b5bf-2ffb2826065f.jpg",
@@ -6434,11 +6396,11 @@
    "ts": 1797745431000,
    "cat": "سياسة",
    "country": "روسيا",
-   "score": 63.70983622222222,
+   "score": 63.526267,
    "verifiedBy": [
     "France 24 English"
    ],
-   "verifiedAt": 1797752457087,
+   "verifiedAt": 1797752758338,
    "matches": 1,
    "world": true,
    "realImg": "",
@@ -6633,11 +6595,11 @@
    "ts": 1797746557000,
    "cat": "عالمي",
    "country": "",
-   "score": 75.39794733333333,
+   "score": 75.2143781111111,
    "verifiedBy": [
     "CNN عربي"
    ],
-   "verifiedAt": 1797752457086,
+   "verifiedAt": 1797752758338,
    "matches": 1,
    "world": false,
    "realImg": "https://media.cnn.com/api/v1/images/stellar/prod/353187.jpg?c=16x9&q=w_800,c_fill",
@@ -6714,11 +6676,11 @@
    "ts": 1797745655000,
    "cat": "اقتصاد",
    "country": "روسيا",
-   "score": 63.84672511111111,
+   "score": 63.66315588888889,
    "verifiedBy": [
     "سكاي نيوز عربية"
    ],
-   "verifiedAt": 1797752457087,
+   "verifiedAt": 1797752758338,
    "matches": 1,
    "world": true,
    "realImg": "https://www.skynewsarabia.com/images/v1/2026/10/29/1901386/1200/630/1-1901386.jpg",
@@ -6752,13 +6714,13 @@
    "ts": 1797746295000,
    "cat": "سياسة",
    "country": "اليمن",
-   "score": 62.23783622222222,
+   "score": 62.054267,
    "verifiedBy": [
     "القدس العربي",
     "الأناضول",
     "الشرق الأوسط"
    ],
-   "verifiedAt": 1797752457087,
+   "verifiedAt": 1797752758338,
    "matches": 3,
    "world": true,
    "realImg": "https://www.alquds.co.uk/wp-content/uploads/2026/12/2-81.jpg",
@@ -6832,11 +6794,11 @@
    "ts": 1797745495000,
    "cat": "فن",
    "country": "الهند",
-   "score": 57.748947333333334,
+   "score": 57.56537811111111,
    "verifiedBy": [
     "Al Jazeera English"
    ],
-   "verifiedAt": 1797752457087,
+   "verifiedAt": 1797752758338,
    "matches": 1,
    "world": true,
    "realImg": "https://www.aljazeera.com/wp-content/uploads/2026/12/AFP__20261219__E2ZV8FD__v1__HighRes__CricketIndSriOdi-1797743796_11355f-1797744380.jpg?resize=1200%2C630&amp;quality=80",
@@ -6909,11 +6871,11 @@
    "ts": 1797746531000,
    "cat": "فن",
    "country": "أمريكا",
-   "score": 55.382058444444446,
+   "score": 55.19848922222222,
    "verifiedBy": [
     "CNN عربي"
    ],
-   "verifiedAt": 1797752457087,
+   "verifiedAt": 1797752758338,
    "matches": 1,
    "world": true,
    "realImg": "https://media.cnn.com/api/v1/images/stellar/prod/353180.jpg?c=16x9&q=w_800,c_fill",
@@ -6988,11 +6950,11 @@
    "ts": 1797692885000,
    "cat": "تكنولوجيا",
    "country": "اليمن",
-   "score": 41.59839177777777,
+   "score": 41.41482255555555,
    "verifiedBy": [
     "الشرق الأوسط"
    ],
-   "verifiedAt": 1797752457087,
+   "verifiedAt": 1797752758338,
    "matches": 1,
    "world": true,
    "realImg": "https://static.srpcdigital.com/styles/1200x600/public/2026-12/1918139.jpeg.webp?VersionId=FJWCiiRpht.0sRl7iTH615LJwp_EmTpI",
@@ -7026,11 +6988,11 @@
    "ts": 1797711761000,
    "cat": "صحة",
    "country": "",
-   "score": 35.133725111111104,
+   "score": 34.95015588888889,
    "verifiedBy": [
     "الشرق الأوسط"
    ],
-   "verifiedAt": 1797752457088,
+   "verifiedAt": 1797752758339,
    "matches": 1,
    "world": false,
    "realImg": "https://static.srpcdigital.com/styles/1200x600/public/2026-12/1918593.jpeg.webp?VersionId=2B.XRKYZqYP9ZOdpUAPJcbBsn2iA45sG",
@@ -7056,12 +7018,12 @@
   "title": "الطقس اليوم.. ارتفاع بالحرارة وشبورة صباحا والصغرى بالقاهرة درجات",
   "label": "عربي",
   "cat": "عربي",
-  "ts": 1797752453293,
+  "ts": 1797752755342,
   "s": {
    "link": "https://www.youm7.com/story/2026/12/20/الطقس-اليوم-ارتفاع-بالحرارة-وشبورة-صباحا-والصغرى-بالقاهرة-10-درجات/7660961",
    "src": "اليوم السابع",
    "lang": "ar",
-   "ts": 1797752453293,
+   "ts": 1797752755342,
    "cat": "عربي",
    "country": "",
    "score": 77,
@@ -7069,7 +7031,7 @@
     "اليوم السابع",
     "الرؤية عمان"
    ],
-   "verifiedAt": 1797752457086,
+   "verifiedAt": 1797752758338,
    "matches": 3,
    "world": false,
    "realImg": "https://img.youm7.com/xlarge/202608211254195419_380.jpg",
@@ -7105,12 +7067,12 @@
    "ts": 1797743975000,
    "cat": "سياسة",
    "country": "أمريكا",
-   "score": 62.82005844444444,
+   "score": 62.636489222222224,
    "verifiedBy": [
     "France 24 English",
     "BBC World"
    ],
-   "verifiedAt": 1797752457087,
+   "verifiedAt": 1797752758338,
    "matches": 2,
    "world": true,
    "realImg": "",
@@ -7230,11 +7192,11 @@
    "ts": 1797744817000,
    "cat": "سياسة",
    "country": "",
-   "score": 81.334614,
+   "score": 81.15104477777777,
    "verifiedBy": [
     "سكاي نيوز عربية"
    ],
-   "verifiedAt": 1797752457086,
+   "verifiedAt": 1797752758337,
    "matches": 1,
    "world": false,
    "realImg": "https://www.skynewsarabia.com/images/v1/2026/09/22/1893756/1200/630/1-1893756.jpg",
@@ -7617,11 +7579,11 @@
    "ts": 1797737496000,
    "cat": "عربي",
    "country": "",
-   "score": 69.86066955555555,
+   "score": 69.67710033333333,
    "verifiedBy": [
     "الجزيرة نت"
    ],
-   "verifiedAt": 1797752457086,
+   "verifiedAt": 1797752758338,
    "matches": 1,
    "world": false,
    "realImg": "https://www.aljazeera.net/wp-content/uploads/2026/12/getty_6b277545be-1797748037.jpg?resize=1920%2C1440",
@@ -7657,11 +7619,11 @@
    "ts": 1797749119000,
    "cat": "سياسة",
    "country": "روسيا",
-   "score": 65.963614,
+   "score": 65.78004477777777,
    "verifiedBy": [
     "France 24 English"
    ],
-   "verifiedAt": 1797752457086,
+   "verifiedAt": 1797752758338,
    "matches": 1,
    "world": true,
    "realImg": "",
@@ -7777,28 +7739,27 @@
    "ts": 1797750202000,
    "cat": "سياسة",
    "country": "إسرائيل",
-   "score": 65.62544733333334,
+   "score": 65.44187811111111,
    "verifiedBy": [
-    "CNN عربي",
-    "اليوم السابع"
+    "CNN عربي"
    ],
-   "verifiedAt": 1797752457086,
-   "matches": 2,
+   "verifiedAt": 1797752758338,
+   "matches": 1,
    "world": true,
    "realImg": "https://media.cnn.com/api/v1/images/stellar/prod/cnnarabic-2026-12-20-images-353194.jpg?c=16x9&q=w_800,c_fill",
    "realVideo": "",
    "hasRealMedia": true,
    "imgLicensed": false,
-   "singleSource": false,
+   "singleSource": true,
    "numbersRemoved": [],
    "ar": {
     "title": "بعد فقدانه السلطة.. نتنياهو ينقل حملته ضد حكومة آيزنكوت الجديدة إلى شوارع إسرائيل",
-    "summary": "أعلن رئيس الوزراء الإسرائيلى السابق، بنيامين نتنياهو، اليوم السبت، استمرار الاحتجاجات المناهضة للحكومة الإسرائيلية الجديدة برئاسة غادي آيزنكوت المصدر:اليوم السابع نتنياهو يتوعد: سنواصل الاحتجاجات حتى إسقاط حكومة آيزنكوت",
+    "summary": "بعد أيام من فقدانه السلطة، نقل رئيس الوزراء الإسرائيلي السابق، بنيامين نتنياهو، معركته ضد الحكومة التي أطاحت بحكومته إلى الشوارع في البلاد.",
     "body": "Video Ad Feedback بعد فقدانه السلطة.. نتنياهو ينقل حملته ضد حكومة آيزنكوت الجديدة إلى شوارع إسرائيل نُشر 20 ديسمبر 2026 Copy link شارك Post to X Post to Facebook بريد إلكتروني تم نسخ الرابط بعد أيام من فقدانه السلطة، نقل رئيس الوزراء الإسرائيلي السابق، بنيامين نتنياهو، معركته ضد الحكومة التي أطاحت بحكومته إلى الشوارع في البلاد."
    },
    "en": {
     "title": "After losing power, Netanyahu takes his campaign against the new Eisenkot government to the streets of Israel",
-    "summary": "Former Israeli Prime Minister Benjamin Netanyahu announced today, Saturday, the continuation of protests against the new Israeli government headed by Gadi Eisenkot. Source: Youm7 Netanyahu vows: We will continue the protests until the overthrow of the Eisenkot government.",
+    "summary": "Days after losing power, former Israeli Prime Minister Benjamin Netanyahu took his fight against the government that overthrew his government to the streets of the country.",
     "body": "Video Ad Feedback After losing power.. Netanyahu takes his campaign against the new Eisenkot government to the streets of Israel Published December 20, 2026 Copy link Share Post to"
    }
   }
@@ -7856,12 +7817,12 @@
    "ts": 1797749922000,
    "cat": "سياسة",
    "country": "السعودية",
-   "score": 60.454336222222224,
+   "score": 60.270767,
    "verifiedBy": [
     "Gulf News",
     "Gulf Times"
    ],
-   "verifiedAt": 1797752457087,
+   "verifiedAt": 1797752758338,
    "matches": 2,
    "world": true,
    "realImg": "https://media.assettype.com/gulfnews%2F2026-01-12%2Ffqzlt8ll%2Fgulfnewsimport20200514Jeddah-skyline-Saudi-Arabia172126911ablarge.avif?w=1200&amp;ar=40%3A21&amp;auto=format%2Ccompress&amp;ogImage=true&amp;mode=crop&amp;enlarge=true&amp;overlay=false&amp;overlay_position=bottom&amp;overlay_width=100",
@@ -7936,11 +7897,11 @@
    "ts": 1797749994000,
    "cat": "عالمي",
    "country": "",
-   "score": 62.49833622222222,
+   "score": 62.314767,
    "verifiedBy": [
     "Al Jazeera English"
    ],
-   "verifiedAt": 1797752457087,
+   "verifiedAt": 1797752758338,
    "matches": 1,
    "world": false,
    "realImg": "https://www.aljazeera.com/wp-content/uploads/2026/12/AFP__20261219__E32B2V8__v1__HighRes__FblEspLigaBarcelonaRealSociedad-1797748186.jpg?resize=1920%2C1440",
@@ -8017,11 +7978,11 @@
    "ts": 1797702296000,
    "cat": "اقتصاد",
    "country": "روسيا",
-   "score": 38.34955844444444,
+   "score": 38.16598922222222,
    "verifiedBy": [
     "BBC عربي"
    ],
-   "verifiedAt": 1797752457087,
+   "verifiedAt": 1797752758339,
    "matches": 1,
    "world": true,
    "realImg": "https://ichef.bbci.co.uk/news/1200/branded_arabic/0da7/live/b6d4dbf0-fbbd-11f1-9370-d5018922a27d.jpg",
@@ -8055,11 +8016,11 @@
    "ts": 1797751016000,
    "cat": "عالمي",
    "country": "",
-   "score": 62.12289177777778,
+   "score": 61.939322555555556,
    "verifiedBy": [
     "BBC عربي"
    ],
-   "verifiedAt": 1797752457087,
+   "verifiedAt": 1797752758338,
    "matches": 1,
    "world": false,
    "realImg": "https://ichef.bbci.co.uk/news/1200/branded_arabic/0ff2/live/4a7ea830-fbab-11f1-9e45-9b61e08bd868.jpg",
@@ -8133,12 +8094,12 @@
    "ts": 1797751242000,
    "cat": "سياسة",
    "country": "السعودية",
-   "score": 65.2610028888889,
+   "score": 65.07743366666666,
    "verifiedBy": [
     "عربي21",
     "الرؤية عمان"
    ],
-   "verifiedAt": 1797752457086,
+   "verifiedAt": 1797752758338,
    "matches": 2,
    "world": true,
    "realImg": "",
@@ -8291,11 +8252,11 @@
    "ts": 1797751607000,
    "cat": "فن",
    "country": "",
-   "score": 56.48405844444444,
+   "score": 56.300489222222225,
    "verifiedBy": [
     "الأناضول"
    ],
-   "verifiedAt": 1797752457087,
+   "verifiedAt": 1797752758338,
    "matches": 1,
    "world": false,
    "realImg": "https://web-cdnprod.aa.com.tr/uploads/Contents/2026/12/20/thumbs_b_c_6b82ae9544fd9d40a13407203ccb08da.jpg",
@@ -8511,7 +8472,7 @@
  },
  {
   "id": "d63f5f38d6",
-  "title": "الأردن ينفذ حكم الإعدام بحق تسعة مدانين في قضايا إرهاب من بينهم منفذو الهجوم على كنيسة الكرك",
+  "title": "الأردن ينفذ حكم الإعدام بحق تسعة أشخاص متهمين في قضايا إرهاب بينهم منفذو هجوم كنيسة الكرك",
   "label": "سياسة، الأردن",
   "cat": "سياسة",
   "ts": 1797749013000,
@@ -8522,7 +8483,7 @@
    "ts": 1797749013000,
    "cat": "سياسة",
    "country": "الأردن",
-   "score": 63.89883622222222,
+   "score": 63.715267,
    "verifiedBy": [
     "فرانس 24 عربي",
     "CNN عربي",
@@ -8532,7 +8493,7 @@
     "سكاي نيوز عربية",
     "الشرق الأوسط"
    ],
-   "verifiedAt": 1797752457087,
+   "verifiedAt": 1797752758338,
    "matches": 7,
    "world": true,
    "realImg": "",
@@ -8544,12 +8505,12 @@
     "15"
    ],
    "ar": {
-    "title": "الأردن ينفذ حكم الإعدام بحق تسعة مدانين في قضايا إرهاب من بينهم منفذو الهجوم على كنيسة الكرك",
+    "title": "الأردن ينفذ حكم الإعدام بحق تسعة أشخاص متهمين في قضايا إرهاب بينهم منفذو هجوم كنيسة الكرك",
     "summary": "عمان: نفذت السلطات الأردنية فجر الأحد أحكام الإعدام شنقا بحق تسعة مدانين بقضايا إرهاب، شملت منفذي الهجوم الدامي غير المسبوق على كنيسة الكرك ومدانين بقتل عناصر أمنية، في أكبر عملية إعدام منذ عام، بحسب ما أفاد وزير الاتصال الناطق الرسمي باسم الحكومة محمد المومني. وقال المومني في بيان إنه تم “تنفيذ أحكام الإعدام شنقاً [",
     "body": "عمان: نفذت السلطات الأردنية فجر الأحد أحكام الإعدام شنقا بحق تسعة مدانين بقضايا إرهاب، شملت منفذي الهجوم الدامي غير المسبوق على كنيسة الكرك ومدانين بقتل عناصر أمنية، في أكبر عملية إعدام منذ عام، بحسب ما أفاد وزير الاتصال الناطق الرسمي باسم الحكومة محمد المومني. وقال المومني في بيان إنه تم “تنفيذ أحكام الإعدام شنقاً […]"
    },
    "en": {
-    "title": "Jordan carries out the death sentence against nine convicts in terrorism cases, including the perpetrators of the attack on the Karak Church",
+    "title": "Jordan carries out the death sentence against nine people accused in terrorism cases, including the perpetrators of the Karak Church attack",
     "summary": "Amman: The Jordanian authorities carried out death sentences by hanging on Sunday morning against nine people convicted of terrorism cases, including the perpetrators of the unprecedented bloody attack on the Karak Church and those convicted of killing security personnel, in the largest execution in a year, according to what the Minister of Communications and official government spokesman, Muhammad Al-Momani, said. Al-Momani said in a statement that “the death sentences were carried out by hanging [",
     "body": "Amman: The Jordanian authorities carried out death sentences by hanging on Sunday morning against nine people convicted of terrorism cases, including the perpetrators of the unprecedented bloody attack on the Karak Church and those convicted of killing security personnel, in the largest execution in a year, according to what the Minister of Communications and official government spokesman, Muhammad Al-Momani, said. Al-Momani said in a statement that “the death sentences were carried out by hanging […]"
    }
@@ -8568,11 +8529,11 @@
    "ts": 1797752175000,
    "cat": "عالمي",
    "country": "الهند",
-   "score": 61.831169555555554,
+   "score": 61.64760033333334,
    "verifiedBy": [
     "سكاي نيوز عربية"
    ],
-   "verifiedAt": 1797752457087,
+   "verifiedAt": 1797752758338,
    "matches": 1,
    "world": true,
    "realImg": "https://www.skynewsarabia.com/images/v1/2026/12/20/1912429/1200/630/1-1912429.JPG",
@@ -8608,11 +8569,11 @@
    "ts": 1797740318000,
    "cat": "تكنولوجيا",
    "country": "",
-   "score": 53.58522511111111,
+   "score": 53.40165588888889,
    "verifiedBy": [
     "الجزيرة نت"
    ],
-   "verifiedAt": 1797752457087,
+   "verifiedAt": 1797752758338,
    "matches": 1,
    "world": false,
    "realImg": "https://www.aljazeera.net/wp-content/uploads/2026/11/der-1-1795696037.jpeg?resize=1920%2C1440",
@@ -8632,6 +8593,44 @@
     "title": "How does Der Spiegel use AI to predict subscription cancellations?",
     "summary": "German magazine Der Spiegel has developed a machine learning model that predicts the probability of canceling digital subscriptions, and has identified a segment whose risk of leaving increases to %, compared to a general average of 4%.",
     "body": "At a time when media organizations are competing to attract new subscribers, the German magazine Der Spiegel is turning to using machine learning to analyze the behavior of its digital audience and predict which subscribers are most likely to cancel their subscriptions, in an attempt to improve reader retention rates and reduce revenue losses. The experience reflects a shift in managing digital subscriptions from relying on general campaigns and promotions to targeting specific segments according to their likelihood of leaving, based on subscription data, interaction, and reading behavior. In a report published by One-Ifra, Alexander Held explained: Head of Data Science at Der Spiegel, how to develop a predictive model that estimates the likelihood of subscribers leaving within the next two months. He explained that the goal is not to predict every cancellation, but rather to identify a group in which the probability of departure is significantly higher compared to the average subscriber, allowing audience retention efforts to be directed to them. The model is based on analyzing full-price digital subscriptions, using three main types of data, including subscription history, engagement levels, and reading behavior across different devices. Subscription data includes the duration of the relationship with the organization, payment method, previous price increases, and the number of trial periods and canceled subscriptions. Interaction data includes indicators of user activity during different time periods, while behavioral data measures the number of articles read to the end, the depth of scrolling within pages, the number of visits and days of activity. The results showed that the duration of the current subscription represents the most influential factor in predicting departure, with a 19.3% importance of variables, followed by the depth of scrolling within articles with a percentage of 7.6%. The total duration of previous and current paid subscriptions was 6.7%, then the number of scrolling times during the visit was 4.8%. What is interesting is that the internal interaction index used by the magazine did not appear among the five most influential factors, which indicates that continuing the financial relationship and reading articles in depth is more indicative of loyalty than some traditional interaction measures. The magazine developed a machine-learning model, then tested it using time-phased data, training in an earlier period, calibrating the results in a later period, and then testing its ability to predict future departures. The model achieved a score of 0.82 on a measure used to evaluate the ability to distinguish between participants who leave and those who stay. The result means that when choosing a subscriber who canceled his subscription and another who continued, the model gives the quitter a higher risk score in 82% of the comparisons, compared to 50% for random guessing. After classifying subscribers according to risk levels, the magazine identified a segment of approximately 10,000 subscriptions, with an expected cancellation probability of 15% or more. The data showed that the actual departure rate within this segment was about 28%, compared to a general average of approximately 4%, i.e. an increase of up to seven times. Although this group represents only 5.3% of signups, it includes about 35.8% of total departures. The results also showed that forecasting is more accurate in some low-risk segments, and less accurate in segments that witness the highest cancellation rates, which calls for caution when using estimates to make marketing decisions. These differences indicate the importance of the first subscription stage in building a sustainable relationship with the reader, and the necessity of developing early procedures to enhance the new subscriber’s connection to the content. Der Spiegel is managing data preparation, model training and evaluation across a unified platform, with a plan to integrate the results into a new customer data management system. This will allow teams to build precise segments and execute campaigns targeted to subscribers who are at risk of abandoning, rather than randomly offering retention offers to all readers. The magazine has already begun testing the use of the results in actual campaigns, with the next stage examining the impact of these interventions on reducing cancellations. The experiment is part of a broader project to estimate the future value of each subscriber, based on the expected revenues and the likely duration of his subscription. Der Spiegel's experience reveals that the value of data in media organizations is not limited to knowing which articles are most read, but rather extends to understanding the long-term relationship between the audience and the organization. But the success of the model in identifying subscribers who are vulnerable to leaving does not necessarily mean that the campaigns will be successful in retaining them, which makes practical testing of the results the crucial step to evaluate the economic feasibility of this type of artificial intelligence application."
+   }
+  }
+ },
+ {
+  "id": "07c4a65928",
+  "title": "هجوم أوكراني جديد على جسر القرم وتعليق حركة المرور",
+  "label": "سياسة، روسيا",
+  "cat": "سياسة",
+  "ts": 1797741562000,
+  "s": {
+   "link": "https://www.aljazeera.net/news/2026/12/20/%d9%87%d8%ac%d9%88%d9%85-%d8%a3%d9%88%d9%83%d8%b1%d8%a7%d9%86%d9%8a-%d8%ac%d8%af%d9%8a%d8%af-%d8%b9%d9%84%d9%89-%d8%ac%d8%b3%d8%b1-%d8%a7%d9%84%d9%82%d8%b1%d9%85?traffic_source=rss",
+   "src": "الجزيرة نت",
+   "lang": "ar",
+   "ts": 1797741562000,
+   "cat": "سياسة",
+   "country": "روسيا",
+   "score": 60.16187811111111,
+   "verifiedBy": [
+    "الجزيرة نت"
+   ],
+   "verifiedAt": 1797752758338,
+   "matches": 1,
+   "world": true,
+   "realImg": "https://www.aljazeera.net/wp-content/uploads/2026/12/CRIMEA-2-1797749446.jpg?resize=1920%2C1440",
+   "realVideo": "",
+   "hasRealMedia": true,
+   "imgLicensed": false,
+   "singleSource": true,
+   "numbersRemoved": [],
+   "ar": {
+    "title": "هجوم أوكراني جديد على جسر القرم وتعليق حركة المرور",
+    "summary": "قال مسؤول روسي إن أوكرانيا شنت هجوما جديدا بالصواريخ والمسيّرات على الجسر الذي يربط شبه جزيرة القرم بروسيا، ما أدى إلى تعليق حركة القطارات عليه.",
+    "body": "شنت أوكرانيا هجوما جديدا بصواريخ ومسيرات على الجسر الذي يربط شبه جزيرة القرم بروسيا، مما أدى إلى تعليق حركة القطارات عليه، وفق ما أفاد به مسؤول روسي اليوم الأحد.\nوقال سيرغي أكسيونوف، المسؤول المعين من موسكو لإدارة شبه الجزيرة التي ضمّتها عام 2014: \"هاجم العدو مجددا جسر القرم . وفي المجموع، أطلق العدو أكثر من 200 طائرة مسيّرة وصاروخ\".\nوسبق أن تعرض الجسر، الذي يستخدم لعبور السيارات والقطارات بين شبه الجزيرة وروسيا ، لهجمات عدة أحدثها أمس الأول الجمعة، وكانت هجمات أخرى استهدفت الجسر الشهر الماضي أدت لتوقف حركة المركبات عبره، مع الإبقاء على حركة القطارات.\nففي نوفمبر/تشرين الثاني، أدت 3 ضربات أوكرانية استهدفت الجسر خلال أسبوع واحد إلى تدمير الجزء المخصص لعبور المركبات.\nويُنظر إلى هذا الجسر باعتباره رمزا لحكم الرئيس الروسي فلاديمير بوتين ولضم روسيا لشبه الجزيرة الأوكرانية، فضلا عن أنه يمثّل طريق إمداد رئيسا للمنطقة.\nوتشنّ روسيا منذ نحو 5 سنوات هجوما عسكريا واسعا على أوكرانيا، وقد أعلنت ضمّ 4 مناطق في شرق البلاد وجنوبها، بعدما ضمّت شبه جزيرة القرم إلى أراضيها في عام 2014.\nوصعّدت روسيا وأوكرانيا في الشهور الأخيرة ضرباتهما البعيدة المدى التي تستهدف مواقع مدنية، كالمصانع والمصافي، وذلك تزامنا مع مساعي الولايات المتحدة إلى تحقيق تقدم في المحادثات الرامية إلى إنهاء الحرب.\nومنذ عودته إلى البيت الأبيض في يناير/كانون الثاني 2025، يسعى الرئيس الأمريكي دونالد ترمب إلى لعب دور الوسيط في هذا النزاع الذي يُعدّ الأكثر دموية في أوروبا منذ الحرب العالمية الثانية ، لكن جهوده لم تسفر حتى الآن عن أي تقدم.\nواتفقت روسيا وأوكرانيا على 3 هدن قصيرة تشمل أعياد الميلاد ورأس السنة وعيد الميلاد الأرثوذكسي، وذلك في الفترات من 24 إلى 26 ديسمبر/كانون الأول، ومن 31 منه إلى 2 يناير/كانون الثاني، ثم من 6 إلى 8 يناير/كانون الثاني."
+   },
+   "en": {
+    "title": "A new Ukrainian attack on the Crimean Bridge and the suspension of traffic",
+    "summary": "A Russian official said that Ukraine launched a new attack with missiles and drones on the bridge linking the Crimean Peninsula to Russia, which led to the suspension of train traffic on it.",
+    "body": "Ukraine launched a new attack with missiles and drones on the bridge linking the Crimean Peninsula to Russia, which led to the suspension of train traffic on it, according to a Russian official said on Sunday. Sergei Aksyonov, the official appointed by Moscow to administer the peninsula, which it annexed in 2014, said: “The enemy again attacked the Crimean Bridge. In total, the enemy launched more than 200 drones and missiles.” The bridge, which is used to cross cars and trains between the peninsula and Russia, has previously been subjected to several attacks, the most recent of which was yesterday, Friday. Other attacks targeted the bridge last month, which led to the cessation of vehicle movement across it, while maintaining the movement of trains. In November, three Ukrainian strikes targeted the bridge within one week, destroying the section designated for vehicle crossing. This bridge is seen as a symbol of the rule of Russian President Vladimir Putin and Russia's annexation of the Ukrainian Peninsula, as well as representing a major supply route for the region. For about 5 years, Russia has launched a massive military attack on Ukraine, and it announced the annexation of 4 regions in the east and south of the country, after it annexed the Crimean Peninsula to its territory in 2014. In recent months, Russia and Ukraine have escalated their long-range strikes targeting civilian sites, such as factories and refineries, coinciding with the United States’ efforts to achieve progress in the talks aimed at ending the war. Since his return to the White House in January 2025, US President Donald Trump has been seeking to play the role of mediator in this conflict, which is the bloodiest in Europe since World War II, but his efforts have not yet resulted in any progress. Russia and Ukraine agreed to 3 short truces, including Christmas, New Year, and Orthodox Christmas, in the periods from December 24 to 26, from December 31 to January 2, and then from January 6 to 8."
    }
   }
  }
