@@ -1,43 +1,5 @@
 [
  {
-  "id": "6246219201",
-  "title": "فرنسا، المحاصرة بالاحتجاجات والأزمة المالية، تحصل على ميزانية عام الانتخابات",
-  "label": "سياسة، فرنسا",
-  "cat": "سياسة",
-  "ts": 1797708093000,
-  "s": {
-   "link": "https://www.nytimes.com/2026/12/19/world/europe/france-budget-protests-crisis.html",
-   "src": "NYT World",
-   "lang": "en",
-   "ts": 1797708093000,
-   "cat": "سياسة",
-   "country": "فرنسا",
-   "score": 57.29252338888889,
-   "verifiedBy": [
-    "NYT World"
-   ],
-   "verifiedAt": 1797727257949,
-   "matches": 1,
-   "world": true,
-   "realImg": "",
-   "realVideo": "",
-   "hasRealMedia": false,
-   "imgLicensed": false,
-   "singleSource": true,
-   "numbersRemoved": [],
-   "en": {
-    "title": "France, Besieged by Protests and Fiscal Crisis, Gets an Election-Year Budget",
-    "summary": "Prime Minister Sébastien Lecornu survived several no-confidence votes on Friday to ensure the budget’s passage. On Saturday, thousands turned out to protest, amid a heavy police presence.",
-    "body": "Prime Minister Sébastien Lecornu survived several no-confidence votes on Friday to ensure the budget’s passage. On Saturday, thousands turned out to protest, amid a heavy police presence."
-   },
-   "ar": {
-    "title": "فرنسا، المحاصرة بالاحتجاجات والأزمة المالية، تحصل على ميزانية عام الانتخابات",
-    "summary": "ونجا رئيس الوزراء سيباستيان ليكورنو من عدة تصويتات بحجب الثقة يوم الجمعة لضمان إقرار الميزانية. وخرج الآلاف، السبت، للاحتجاج وسط تواجد مكثف للشرطة.",
-    "body": "ونجا رئيس الوزراء سيباستيان ليكورنو من عدة تصويتات بحجب الثقة يوم الجمعة لضمان إقرار الميزانية. وخرج الآلاف، السبت، للاحتجاج وسط تواجد مكثف للشرطة."
-   }
-  }
- },
- {
   "id": "b1cb4b9d05",
   "title": "الحوثي تتحدث عن استهداف 3 محطات كهرباء بجازان السعودية",
   "label": "سياسة، السعودية",
@@ -438,11 +400,11 @@
    "ts": 1797690032000,
    "cat": "اقتصاد",
    "country": "أمريكا",
-   "score": 41.955435055555554,
+   "score": 41.770206055555555,
    "verifiedBy": [
     "France 24 English"
    ],
-   "verifiedAt": 1797732658008,
+   "verifiedAt": 1797732958196,
    "matches": 1,
    "world": true,
    "realImg": "",
@@ -1214,11 +1176,11 @@
    "ts": 1797694219000,
    "cat": "فن",
    "country": "",
-   "score": 34.51415727777778,
+   "score": 34.32892827777778,
    "verifiedBy": [
     "الشرق الأوسط"
    ],
-   "verifiedAt": 1797732658008,
+   "verifiedAt": 1797732958196,
    "matches": 1,
    "world": false,
    "realImg": "https://static.srpcdigital.com/styles/1200x600/public/2026-12/1918203.jpeg.webp?VersionId=FkIImFPNxAgDsKt5P.xClYQi0EleUqIP",
@@ -1292,12 +1254,12 @@
    "ts": 1797715033000,
    "cat": "عربي",
    "country": "إسرائيل",
-   "score": 49.233823944444445,
+   "score": 49.048594944444446,
    "verifiedBy": [
     "القدس العربي",
     "الأناضول"
    ],
-   "verifiedAt": 1797732658007,
+   "verifiedAt": 1797732958195,
    "matches": 2,
    "world": true,
    "realImg": "https://www.alquds.co.uk/wp-content/uploads/2026/12/4ipj-14.jpg",
@@ -1331,11 +1293,11 @@
    "ts": 1797694259000,
    "cat": "فن",
    "country": "",
-   "score": 34.538601722222225,
+   "score": 34.35337272222222,
    "verifiedBy": [
     "الشرق الأوسط"
    ],
-   "verifiedAt": 1797732658008,
+   "verifiedAt": 1797732958196,
    "matches": 1,
    "world": false,
    "realImg": "https://static.srpcdigital.com/styles/1200x600/public/2026-12/1918076.jpeg.webp?VersionId=sBF5a90snq1x2Vz.7yXi8rzFHWRCgjex",
@@ -1527,11 +1489,11 @@
    "ts": 1797694849000,
    "cat": "فن",
    "country": "",
-   "score": 34.899157277777775,
+   "score": 34.713928277777775,
    "verifiedBy": [
     "الشرق الأوسط"
    ],
-   "verifiedAt": 1797732658008,
+   "verifiedAt": 1797732958196,
    "matches": 1,
    "world": false,
    "realImg": "https://static.srpcdigital.com/styles/1200x600/public/2026-12/1918279.jpeg.webp?VersionId=M2b8.bbb2VatIvU1kRuDbs8A2e5jbX3V",
@@ -1565,12 +1527,12 @@
    "ts": 1797693570000,
    "cat": "سياسة",
    "country": "إسرائيل",
-   "score": 64.11754616666667,
+   "score": 63.932317166666664,
    "verifiedBy": [
     "Egypt Independent",
     "France 24 English"
    ],
-   "verifiedAt": 1797732658007,
+   "verifiedAt": 1797732958195,
    "matches": 2,
    "world": true,
    "realImg": "https://amayei.nyc3.digitaloceanspaces.com/2026/12/2026-12-19t121718z-1040867532-rc20bpahkhmu-rtrmadp-3-syria-security-israel-un-nepal_jpg.jpg",
@@ -2860,11 +2822,11 @@
    "ts": 1797702296000,
    "cat": "اقتصاد",
    "country": "روسيا",
-   "score": 50.45010172222222,
+   "score": 50.26487272222222,
    "verifiedBy": [
     "BBC عربي"
    ],
-   "verifiedAt": 1797732658007,
+   "verifiedAt": 1797732958195,
    "matches": 1,
    "world": true,
    "realImg": "https://ichef.bbci.co.uk/news/1200/branded_arabic/0da7/live/b6d4dbf0-fbbd-11f1-9370-d5018922a27d.jpg",
@@ -4144,12 +4106,12 @@
   "title": "نتنياهو يتوعد: سنواصل الاحتجاجات حتى إسقاط حكومة آيزنكوت",
   "label": "سياسة، إسرائيل",
   "cat": "سياسة",
-  "ts": 1797732654240,
+  "ts": 1797732956396,
   "s": {
    "link": "https://www.youm7.com/story/2026/12/19/نتنياهو-يتوعد-سنواصل-الاحتجاجات-حتى-إسقاط-حكومة-آيزنكوت/7661537",
    "src": "اليوم السابع",
    "lang": "ar",
-   "ts": 1797732654240,
+   "ts": 1797732956396,
    "cat": "سياسة",
    "country": "إسرائيل",
    "score": 65,
@@ -4160,7 +4122,7 @@
     "عربي21",
     "الأناضول"
    ],
-   "verifiedAt": 1797732658007,
+   "verifiedAt": 1797732958195,
    "matches": 5,
    "world": true,
    "realImg": "https://img.youm7.com/xlarge/20260626090837837_429.jpg",
@@ -4194,11 +4156,11 @@
    "ts": 1797708243000,
    "cat": "رياضة",
    "country": "تونس",
-   "score": 46.0843795,
+   "score": 45.8991505,
    "verifiedBy": [
     "الأناضول"
    ],
-   "verifiedAt": 1797732658007,
+   "verifiedAt": 1797732958195,
    "matches": 1,
    "world": true,
    "realImg": "https://web-cdnprod.aa.com.tr/uploads/Contents/2026/12/19/thumbs_b_c_2147cdb083b0a2e11b07dd6bfe06870e.jpg",
@@ -5568,11 +5530,11 @@
    "ts": 1797712792000,
    "cat": "فن",
    "country": "",
-   "score": 64.86432394444444,
+   "score": 64.67909494444444,
    "verifiedBy": [
     "CNN عربي"
    ],
-   "verifiedAt": 1797732658007,
+   "verifiedAt": 1797732958195,
    "matches": 1,
    "world": false,
    "realImg": "https://cnn-arabic-images.cnn.io/cloudinary/image/upload/w_1920,h_1008,c_fill,q_auto,g_center/t_cnnarabic_watermark_logo_v5/cnnarabic/2026/12/20/images/353165.jpg",
@@ -5914,11 +5876,11 @@
    "ts": 1797668160000,
    "cat": "تكنولوجيا",
    "country": "ألمانيا",
-   "score": 21.589212833333335,
+   "score": 21.403983833333328,
    "verifiedBy": [
     "DW عربية"
    ],
-   "verifiedAt": 1797732658008,
+   "verifiedAt": 1797732958197,
    "matches": 1,
    "world": true,
    "realImg": "",
@@ -6068,11 +6030,11 @@
    "ts": 1797713536000,
    "cat": "اقتصاد",
    "country": "إسرائيل",
-   "score": 58.31899061111111,
+   "score": 58.13376161111111,
    "verifiedBy": [
     "Al Jazeera English"
    ],
-   "verifiedAt": 1797732658007,
+   "verifiedAt": 1797732958195,
    "matches": 1,
    "world": true,
    "realImg": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1797713529.jpg?resize=1920%2C1080&amp;quality=80",
@@ -6256,12 +6218,12 @@
   "title": "إجلاء رئيس الكنيست الإسرائيلى من منزله بعد قيام متظاهرين بحصاره",
   "label": "عربي، إسرائيل",
   "cat": "عربي",
-  "ts": 1797732654241,
+  "ts": 1797732956396,
   "s": {
    "link": "https://www.youm7.com/story/2026/12/19/إجلاء-رئيس-الكنيست-الإسرائيلى-من-منزله-بعد-قيام-متظاهرين-بحصاره/7661305",
    "src": "اليوم السابع",
    "lang": "ar",
-   "ts": 1797732654241,
+   "ts": 1797732956396,
    "cat": "عربي",
    "country": "إسرائيل",
    "score": 59,
@@ -6269,7 +6231,7 @@
     "اليوم السابع",
     "الأناضول"
    ],
-   "verifiedAt": 1797732658007,
+   "verifiedAt": 1797732958195,
    "matches": 2,
    "world": true,
    "realImg": "https://img.youm7.com/xlarge/202610210825202520_37.jpg",
@@ -6381,11 +6343,11 @@
    "ts": 1797715595000,
    "cat": "اقتصاد",
    "country": "فرنسا",
-   "score": 55.57726838888889,
+   "score": 55.39203938888889,
    "verifiedBy": [
     "فرانس 24 عربي"
    ],
-   "verifiedAt": 1797732658007,
+   "verifiedAt": 1797732958195,
    "matches": 1,
    "world": true,
    "realImg": "",
@@ -6534,12 +6496,12 @@
    "ts": 1797717398000,
    "cat": "عالمي",
    "country": "",
-   "score": 70.67910172222221,
+   "score": 70.49387272222222,
    "verifiedBy": [
     "سكاي نيوز عربية",
     "الشرق الأوسط"
    ],
-   "verifiedAt": 1797732658007,
+   "verifiedAt": 1797732958194,
    "matches": 2,
    "world": false,
    "realImg": "https://www.skynewsarabia.com/images/v1/2026/12/20/1912395/1200/630/1-1912395.jpg",
@@ -6735,12 +6697,12 @@
    "ts": 1797718386000,
    "cat": "سياسة",
    "country": "الأردن",
-   "score": 57.2828795,
+   "score": 57.0976505,
    "verifiedBy": [
     "عربي21",
     "BBC عربي"
    ],
-   "verifiedAt": 1797732658007,
+   "verifiedAt": 1797732958195,
    "matches": 2,
    "world": true,
    "realImg": "",
@@ -7014,13 +6976,13 @@
    "ts": 1797720477000,
    "cat": "اقتصاد",
    "country": "أمريكا",
-   "score": 61.56071283333333,
+   "score": 61.375483833333334,
    "verifiedBy": [
     "BBC عربي",
     "الرؤية عمان",
     "سكاي نيوز عربية"
    ],
-   "verifiedAt": 1797732658007,
+   "verifiedAt": 1797732958195,
    "matches": 3,
    "world": true,
    "realImg": "https://ichef.bbci.co.uk/news/1200/branded_arabic/1f24/live/26393c40-fbdf-11f1-8a11-ef5424b11305.jpg",
@@ -7054,11 +7016,11 @@
    "ts": 1797720120000,
    "cat": "سياسة",
    "country": "ألمانيا",
-   "score": 59.342546166666665,
+   "score": 59.157317166666665,
    "verifiedBy": [
     "DW عربية"
    ],
-   "verifiedAt": 1797732658007,
+   "verifiedAt": 1797732958195,
    "matches": 2,
    "world": true,
    "realImg": "",
@@ -7130,12 +7092,12 @@
    "ts": 1797721330000,
    "cat": "سياسة",
    "country": "",
-   "score": 59.08199061111111,
+   "score": 58.89676161111111,
    "verifiedBy": [
     "القدس العربي دولي",
     "الأناضول"
    ],
-   "verifiedAt": 1797732658007,
+   "verifiedAt": 1797732958195,
    "matches": 2,
    "world": false,
    "realImg": "https://cdn.alquds.com/uploads/f56deb98f345df5374e3f05d3d0a3397.jpg",
@@ -7288,11 +7250,11 @@
    "ts": 1797721929000,
    "cat": "سياسة",
    "country": "",
-   "score": 61.448046166666664,
+   "score": 61.262817166666665,
    "verifiedBy": [
     "سكاي نيوز عربية"
    ],
-   "verifiedAt": 1797732658007,
+   "verifiedAt": 1797732958195,
    "matches": 1,
    "world": false,
    "realImg": "https://www.skynewsarabia.com/images/v1/2026/12/20/1912398/1200/630/1-1912398.JPG",
@@ -7326,12 +7288,12 @@
    "ts": 1797723000000,
    "cat": "فن",
    "country": "",
-   "score": 72.10254616666666,
+   "score": 71.91731716666666,
    "verifiedBy": [
     "Egyptian Gazette",
     "NYT World"
    ],
-   "verifiedAt": 1797732658007,
+   "verifiedAt": 1797732958194,
    "matches": 2,
    "world": false,
    "realImg": "https://egyptian-gazette.com/wp-content/uploads/2026/12/Professor-Mahmoud.webp",
@@ -7365,11 +7327,11 @@
    "ts": 1797721745000,
    "cat": "سياسة",
    "country": "الأردن",
-   "score": 60.33560172222222,
+   "score": 60.15037272222222,
    "verifiedBy": [
     "CNN عربي"
    ],
-   "verifiedAt": 1797732658007,
+   "verifiedAt": 1797732958195,
    "matches": 1,
    "world": true,
    "realImg": "https://media.cnn.com/api/v1/images/stellar/prod/353179.jpg?c=16x9&q=w_800,c_fill",
@@ -7562,12 +7524,12 @@
    "ts": 1797724925000,
    "cat": "سياسة",
    "country": "",
-   "score": 61.27893505555556,
+   "score": 61.09370605555556,
    "verifiedBy": [
     "القدس العربي دولي",
     "الشرق الأوسط"
    ],
-   "verifiedAt": 1797732658007,
+   "verifiedAt": 1797732958195,
    "matches": 2,
    "world": false,
    "realImg": "https://cdn.alquds.com/uploads/1f45f23067947b8df4bcc8979eda4004.jpg",
@@ -7641,11 +7603,11 @@
    "ts": 1797711999000,
    "cat": "رياضة",
    "country": "",
-   "score": 49.37971283333333,
+   "score": 49.19448383333332,
    "verifiedBy": [
     "الشرق الأوسط"
    ],
-   "verifiedAt": 1797732658007,
+   "verifiedAt": 1797732958195,
    "matches": 1,
    "world": false,
    "realImg": "https://static.srpcdigital.com/styles/1200x600/public/2026-12/1918635.jpeg.webp?VersionId=Ex3.e0QPlfNdG8JSnanVJSlVjnsJdurG",
@@ -7718,11 +7680,11 @@
    "ts": 1797724106000,
    "cat": "اقتصاد",
    "country": "",
-   "score": 64.77843505555555,
+   "score": 64.59320605555556,
    "verifiedBy": [
     "Al Jazeera English"
    ],
-   "verifiedAt": 1797732658007,
+   "verifiedAt": 1797732958195,
    "matches": 1,
    "world": false,
    "realImg": "https://www.aljazeera.com/wp-content/uploads/2026/12/ap_6b27076227c4f-1797719906.jpg?resize=1920%2C1440",
@@ -7912,12 +7874,12 @@
    "ts": 1797725629000,
    "cat": "سياسة",
    "country": "أمريكا",
-   "score": 81.70915727777778,
+   "score": 81.52392827777777,
    "verifiedBy": [
     "Egyptian Gazette",
     "BBC World"
    ],
-   "verifiedAt": 1797732658006,
+   "verifiedAt": 1797732958194,
    "matches": 2,
    "world": true,
    "realImg": "https://egyptian-gazette.com/wp-content/uploads/2026/12/images-30.webp",
@@ -7992,11 +7954,11 @@
    "ts": 1797714665000,
    "cat": "سياسة",
    "country": "",
-   "score": 56.008935055555554,
+   "score": 55.823706055555554,
    "verifiedBy": [
     "الجزيرة نت"
    ],
-   "verifiedAt": 1797732658007,
+   "verifiedAt": 1797732958195,
    "matches": 1,
    "world": false,
    "realImg": "https://www.aljazeera.net/wp-content/uploads/2025/03/GettyImages-2197495524-1741088832.jpg?resize=1920%2C1440",
@@ -8030,11 +7992,11 @@
    "ts": 1797728861000,
    "cat": "سياسة",
    "country": "",
-   "score": 66.68426838888888,
+   "score": 66.49903938888889,
    "verifiedBy": [
     "NYT World"
    ],
-   "verifiedAt": 1797732658007,
+   "verifiedAt": 1797732958194,
    "matches": 1,
    "world": false,
    "realImg": "",
@@ -8108,11 +8070,11 @@
    "ts": 1797727784000,
    "cat": "عالمي",
    "country": "",
-   "score": 61.02610172222222,
+   "score": 60.84087272222222,
    "verifiedBy": [
     "BBC World"
    ],
-   "verifiedAt": 1797732658007,
+   "verifiedAt": 1797732958195,
    "matches": 1,
    "world": false,
    "realImg": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/5a72/live/442608a0-faf9-11f1-857b-116d6e26972c.png",
@@ -8146,12 +8108,12 @@
    "ts": 1797688337000,
    "cat": "صحة",
    "country": "",
-   "score": 34.91960172222222,
+   "score": 34.73437272222222,
    "verifiedBy": [
     "France 24 English",
     "Euronews"
    ],
-   "verifiedAt": 1797732658008,
+   "verifiedAt": 1797732958196,
    "matches": 2,
    "world": false,
    "realImg": "",
@@ -8185,11 +8147,11 @@
    "ts": 1797721016000,
    "cat": "سياسة",
    "country": "فرنسا",
-   "score": 60.89010172222222,
+   "score": 60.70487272222222,
    "verifiedBy": [
     "France 24 English"
    ],
-   "verifiedAt": 1797732658007,
+   "verifiedAt": 1797732958195,
    "matches": 1,
    "world": true,
    "realImg": "",
@@ -8301,11 +8263,11 @@
    "ts": 1797729327000,
    "cat": "عالمي",
    "country": "",
-   "score": 61.969046166666665,
+   "score": 61.783817166666665,
    "verifiedBy": [
     "BBC World"
    ],
-   "verifiedAt": 1797732658007,
+   "verifiedAt": 1797732958195,
    "matches": 1,
    "world": false,
    "realImg": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/b5ad/live/fe104e00-f492-11f1-95e4-7551c3b45a6e.jpg",
@@ -8339,11 +8301,11 @@
    "ts": 1797730216000,
    "cat": "عالمي",
    "country": "",
-   "score": 60.51232394444445,
+   "score": 60.32709494444445,
    "verifiedBy": [
     "سكاي نيوز عربية"
    ],
-   "verifiedAt": 1797732658007,
+   "verifiedAt": 1797732958195,
    "matches": 1,
    "world": false,
    "realImg": "https://www.skynewsarabia.com/images/v1/2026/12/20/1912410/1200/630/1-1912410.jpg",
@@ -8377,12 +8339,12 @@
    "ts": 1797725446000,
    "cat": "سياسة",
    "country": "",
-   "score": 63.59732394444444,
+   "score": 63.41209494444445,
    "verifiedBy": [
     "سكاي نيوز عربية",
     "الشرق الأوسط"
    ],
-   "verifiedAt": 1797732658007,
+   "verifiedAt": 1797732958195,
    "matches": 2,
    "world": false,
    "realImg": "https://www.skynewsarabia.com/images/v1/2026/12/20/1912402/1200/630/1-1912402.JPG",
@@ -8416,11 +8378,11 @@
    "ts": 1797719489000,
    "cat": "عربي",
    "country": "ألمانيا",
-   "score": 52.956935055555554,
+   "score": 52.771706055555555,
    "verifiedBy": [
     "الجزيرة نت"
    ],
-   "verifiedAt": 1797732658007,
+   "verifiedAt": 1797732958195,
    "matches": 1,
    "world": true,
    "realImg": "https://www.aljazeera.net/wp-content/uploads/2026/05/getty_69f5b5dbe0-1777710555.jpg?resize=1920%2C1440",
@@ -8454,11 +8416,11 @@
    "ts": 1797719485000,
    "cat": "عربي",
    "country": "",
-   "score": 52.95449061111111,
+   "score": 52.76926161111111,
    "verifiedBy": [
     "الجزيرة نت"
    ],
-   "verifiedAt": 1797732658007,
+   "verifiedAt": 1797732958195,
    "matches": 1,
    "world": false,
    "realImg": "https://www.aljazeera.net/wp-content/uploads/2026/04/ap_69e971868f558-1776906630.jpg?resize=1920%2C1440",
@@ -8484,12 +8446,12 @@
   "title": "مواعيد القطارات على خط أسوان / القاهرة والعكس.. اليوم الأحد 20/ 12/ 2026",
   "label": "عربي",
   "cat": "عربي",
-  "ts": 1797732654240,
+  "ts": 1797732956396,
   "s": {
    "link": "https://www.youm7.com/story/2026/12/20/مواعيد-القطارات-على-خط-أسوان-القاهرة-والعكس-اليوم-الأحد-20/7660647",
    "src": "اليوم السابع",
    "lang": "ar",
-   "ts": 1797732654240,
+   "ts": 1797732956396,
    "cat": "عربي",
    "country": "",
    "score": 77,
@@ -8498,7 +8460,7 @@
     "الرؤية عمان",
     "NYT World"
    ],
-   "verifiedAt": 1797732658007,
+   "verifiedAt": 1797732958194,
    "matches": 4,
    "world": false,
    "realImg": "https://img.youm7.com/xlarge/20261209020838838_493.jpg",
@@ -8532,11 +8494,11 @@
    "ts": 1797730869000,
    "cat": "رياضة",
    "country": "إيران",
-   "score": 46.9113795,
+   "score": 46.7261505,
    "verifiedBy": [
     "Al Jazeera English"
    ],
-   "verifiedAt": 1797732658007,
+   "verifiedAt": 1797732958195,
    "matches": 1,
    "world": true,
    "realImg": "https://www.aljazeera.com/wp-content/uploads/2026/12/Screenshot-2026-12-20-at-01.37.24-1797730747.png?resize=1200%2C675",
@@ -8572,11 +8534,11 @@
    "ts": 1797689010000,
    "cat": "صحة",
    "country": "",
-   "score": 35.330879499999995,
+   "score": 35.1456505,
    "verifiedBy": [
     "France 24 English"
    ],
-   "verifiedAt": 1797732658008,
+   "verifiedAt": 1797732958196,
    "matches": 1,
    "world": false,
    "realImg": "",
@@ -8594,6 +8556,45 @@
     "title": "الحرب في غزة: الأسر النازحة تواجه الفيضانات وخطر الإصابة بالأمراض",
     "summary": "لعدة أسابيع، تسببت الأمطار الغزيرة في حدوث فيضانات في جميع أنحاء قطاع غزة، حيث الوضع الإنساني حرج بالفعل. ويعيش أكثر من مليون فلسطيني حاليًا في الخيام، مما يجعلهم عرضة بشكل خاص للظروف المناخية القاسية وتأثيرها على البنية التحتية والصحة.",
     "body": "لعدة أسابيع، تسببت الأمطار الغزيرة في حدوث فيضانات في جميع أنحاء قطاع غزة، حيث الوضع الإنساني حرج بالفعل. ويعيش أكثر من مليون فلسطيني حاليًا في الخيام، مما يجعلهم عرضة بشكل خاص للظروف المناخية القاسية وتأثيرها على البنية التحتية والصحة."
+   }
+  }
+ },
+ {
+  "id": "ff75dab6ae",
+  "title": "حزب الله يصعّد في الشارع اللبناني.. هل تتراجع الحكومة عن قراراتها؟",
+  "label": "سياسة، لبنان",
+  "cat": "سياسة",
+  "ts": 1797732738000,
+  "s": {
+   "link": "https://alquds.com/ar/posts/529910-hezbollah-protests-lebanese-government-decision",
+   "src": "القدس العربي دولي",
+   "lang": "ar",
+   "ts": 1797732738000,
+   "cat": "سياسة",
+   "country": "لبنان",
+   "score": 65.86831716666666,
+   "verifiedBy": [
+    "القدس العربي دولي",
+    "الشرق الأوسط"
+   ],
+   "verifiedAt": 1797732958195,
+   "matches": 2,
+   "world": true,
+   "realImg": "https://cdn.alquds.com/uploads/54bcc7f9925278fe65e682cf09927629.jpg",
+   "realVideo": "",
+   "hasRealMedia": true,
+   "imgLicensed": false,
+   "singleSource": false,
+   "numbersRemoved": [],
+   "ar": {
+    "title": "حزب الله يصعّد في الشارع اللبناني.. هل تتراجع الحكومة عن قراراتها؟",
+    "summary": "حين أشعل «حزب الله» شرارة التحركات الشعبية في الأول من ديسمبر (كانون الأول) الحالي، رفضاً لقرار الحكومة اللبنانية بإحالة ملف «متفجرات ضهر البيدر» إلى المجلس العدلي، فإنه أراد بذلك أن يختبر مجدداً ورقة الشارع وقدرته على تغيير قرار الحكومة.",
+    "body": "يتصاعد التوتر السياسي في لبنان بين حزب الله والحكومة على خلفية قضية متفجرات ضهر البيدر. وتأتي هذه التطورات في وقت يواجه فيه البلد تحديات أمنية مستمرة في الجنوب.\nينظم مناصرون لحزب الله احتجاجات واسعة في العاصمة بيروت رفضا لقرار الحكومة إحالة القضية إلى المجلس العدلي. ومن المتوقع أن تشهد ساحة رياض الصلح تظاهرة مركزية يوم الأحد.\nتتضمن التظاهرة المرتقبة كلمة للأمين العام للحزب نعيم قاسم. ويترقب المراقبون الرسائل التي سيوجهها في خطابه بشأن الموقف من الحكومة.\nتعود قضية متفجرات ضهر البيدر إلى الخامس من أكتوبر الماضي عندما ضبطت السلطات شاحنة محملة بالمتفجرات. وقد أقر حزب الله بملكيتها وأوضح أنها كانت مخصصة لمواجهة قوات الاحتلال في الجنوب.\nقررت الحكومة اللبنانية في الأول من ديسمبر إحالة القضية إلى المجلس العدلي. ووقع الرئيس جوزيف عون مرسوم الإحالة في الثامن من الشهر نفسه.\nأثار قرار الإحالة اعتراض حزب الله الذي طالب بإلغائه. ويأتي ذلك وسط استمرار الاعتداءات الإسرائيلية على جنوب لبنان واحتلال أجزاء من أراضيه.\nأوضحت مصادر أن حزب الله يسعى من خلال الاحتجاجات إلى توجيه رسالة بأن الرهان على ضعفه غير واقعي. وأشارت إلى أن الحزب وضع خطة للتحرك في الشارع على المدى الطويل.\nاعتمد الحزب تكتيكات جديدة في إدارة احتجاجاته تجنبا للمواجهة مع الجيش اللبناني. ويهدف ذلك إلى إظهار حجم قاعدته الشعبية بشكل مباشر.\nرأت مصادر أن حزب الله يراهن على فشل العهد والحكومة لدفعها إلى التراجع عن قراراتها. ويأتي ذلك في سياق مواجهة سياسية مستمرة.\nانتقل حزب الله من موقع الدفاع إلى الهجوم مستفيدا من الظروف الراهنة. وتهدف تحركاته إلى تأخير النقاشات الداخلية حول سلاحه.\nيتكامل الحراك الذي يقوده الحزب مع التطورات في دول أخرى في المنطقة. ويربط بين هذه الملفات في حساباته السياسية.\nأكدت مصادر أن بعض الأوساط اللبنانية تطرح انتهاء دور حزب الله. لكنها استبعدت إمكانية انتهاء أي قوة سياسية بهذه السهولة.\nاستبعدت مصادر تراجع الحكومة عن قراراتها تحت ضغط الشارع. وأشارت إلى أن رئيس الحكومة يستند إلى دعم عربي ودولي في موقفه.\nرأت مصادر أن التوجه نحو حصر السلاح بيد الدولة كان واضحا منذ انتخاب الرئيس جوزيف عون. ويأتي ذلك بعد إقرار البيان الوزاري للحكومة.\nاتخذت الحكومة سلسلة قرارات في اتجاه حصر السلاح بيد مؤسسات الدولة. ويحاول حزب الله رفع الكلفة السياسية والأمنية لتنفيذ هذه القرارات.\nيدرك حزب الله صعوبة إجبار الحكومة على التراجع عن قراراتها. ويراهن على مواصلة الضغط عبر الشارع بالتوازي مع التطورات الإقليمية."
+   },
+   "en": {
+    "title": "Hezbollah is escalating in the Lebanese street.. Will the government retract its decisions?",
+    "summary": "When Hezbollah sparked popular movements on December 1, rejecting the Lebanese government’s decision to refer the “Dahr al-Baydar explosives” file to the Judicial Council, it wanted to once again test the street’s power and its ability to change the government’s decision.",
+    "body": "Political tension is escalating in Lebanon between Hezbollah and the government against the backdrop of the Dahr al-Baydar explosives issue. These developments come at a time when the country faces ongoing security challenges in the south. Hezbollah supporters are organizing large protests in the capital, Beirut, in rejection of the government’s decision to refer the case to the Judicial Council. Riad Solh Square is expected to witness a central demonstration on Sunday. The upcoming demonstration includes a speech by the party's Secretary-General, Naeem Qassem. Observers are awaiting the messages he will send in his speech regarding the position on the government. The Dahr El-Baidar explosives case dates back to last October 5, when the authorities seized a truck loaded with explosives. Hezbollah acknowledged its ownership and explained that it was intended to confront the occupation forces in the south. On December 1, the Lebanese government decided to refer the case to the Judicial Council. President Joseph Aoun signed the referral decree on the eighth of the same month. The referral decision raised objection from Hezbollah, which demanded its cancellation. This comes amid the continued Israeli attacks on southern Lebanon and the occupation of parts of its lands. Sources explained that Hezbollah seeks through the protests to send a message that betting on its weakness is unrealistic. She indicated that the party has drawn up a plan to move in the street in the long term. The party adopted new tactics in managing its protests to avoid confrontation with the Lebanese army. This aims to directly demonstrate the size of his popular base. Sources believed that Hezbollah is betting on the failure of the Covenant and the government to push it to retract its decisions. This comes in the context of an ongoing political confrontation. Hezbollah moved from a position of defense to attack, taking advantage of the current circumstances. His moves aim to delay internal discussions about his weapons. The party-led movement complements developments in other countries in the region. He links these files in his political calculations. Sources confirmed that some Lebanese circles are proposing the end of Hezbollah's role. But she ruled out the possibility of any political power ending so easily. Sources ruled out that the government would back down from its decisions under street pressure. She indicated that the Prime Minister relies on Arab and international support for his position. Sources believed that the trend towards confining weapons to the state has been clear since the election of President Joseph Aoun. This comes after the approval of the government's ministerial statement. The government took a series of decisions to limit weapons to state institutions. Hezbollah is trying to raise the political and security costs of implementing these decisions. Hezbollah realizes the difficulty of forcing the government to reverse its decisions. He is betting on continuing the pressure across the street in parallel with regional developments."
    }
   }
  }
