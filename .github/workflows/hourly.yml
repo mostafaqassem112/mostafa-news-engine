@@ -50,6 +50,7 @@ jobs:
           if [ -f "$GITHUB_WORKSPACE/manual.json" ]; then cp "$GITHUB_WORKSPACE/manual.json" /tmp/gen/; else echo '[]' > /tmp/gen/manual.json; fi
           if [ -d "$GITHUB_WORKSPACE/manual-media" ]; then cp -r "$GITHUB_WORKSPACE"/manual-media /tmp/gen/ 2>/dev/null || true; fi
           if [ -f "$GITHUB_WORKSPACE/archive.json" ]; then cp "$GITHUB_WORKSPACE/archive.json" /tmp/gen/; else echo '[]' > /tmp/gen/archive.json; fi
+          if [ -f "$GITHUB_WORKSPACE/breaking.json" ]; then cp "$GITHUB_WORKSPACE/breaking.json" /tmp/gen/; else echo '{}' > /tmp/gen/breaking.json; fi
           cd /tmp/gen
           mkdir -p /tmp/gen/site/assets/ai /tmp/gen/site/assets/real
           if [ -d "$GITHUB_WORKSPACE/ai" ]; then cp "$GITHUB_WORKSPACE"/ai/*.jpg /tmp/gen/site/assets/ai/ 2>/dev/null || true; fi
@@ -69,6 +70,7 @@ jobs:
           cd /tmp/gen/site
           zip -qr /tmp/gen/site-auto.zip .
           cp /tmp/gen/archive.json "$GITHUB_WORKSPACE/archive.json"
+          cp /tmp/gen/breaking.json "$GITHUB_WORKSPACE/breaking.json" 2>/dev/null || true
           echo "stories: $(python3 -c 'import json;print(len(json.load(open("/tmp/gen/feed.json"))["stories"]))')"
 
       - name: deploy to cloudflare pages
@@ -82,7 +84,7 @@ jobs:
         run: |
           git config user.name "news-bot"
           git config user.email "news-bot@users.noreply.github.com"
-          git add archive.json ai real 2>/dev/null || true
+          git add archive.json breaking.json ai real 2>/dev/null || true
           if git diff --cached --quiet; then echo "nothing to save"; exit 0; fi
           git commit -m "state $(date -u +%FT%TZ)" || true
           for i in 1 2 3 4; do

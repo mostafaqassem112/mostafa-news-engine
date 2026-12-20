@@ -197,6 +197,10 @@ async function tr(text,from,to){
     if(best&&bestS>=0.42&&shared(it.title,best.rep.title)>=2) best.items.push(it); else clusters.push({rep:it,items:[it]});
   }
   const verified=[], rejected=[];
+  // single-source tier-1 items run only as BREAKING, and only for 60 minutes
+  const BREAK_FILE="/tmp/gen/breaking.json";
+  let breakState={}; try{breakState=JSON.parse(fs.readFileSync(BREAK_FILE,"utf8"));}catch(e){}
+  const BREAK_MS=60*60*1000;
   // a headline must never end on a dangling connector ("... انفجار منجم إلى")
   const DANGLING=/^(إلى|الى|من|في|فى|على|عن|مع|بعد|قبل|حتى|أن|إن|و|أو|ثم|كما|منذ|خلال|بين|ضد|لدى|نحو|عند|حول|دون|حسب|وفق|إثر|وسط|جراء|بسبب|لـ)$/;
   const tidyTitle=t=>{let w=String(t||"").replace(/\s+/g," ").trim();
@@ -221,7 +225,12 @@ async function tr(text,from,to){
     const nums=[...new Set(base.match(NUM)||[])];
     const missing=nums.filter(n=>!strong.some(i=>(i.title+" "+(i.summary||"")).includes(n)));
     const tier1=TIER1.test(c.rep.src);
-    if(srcs.length<2 && !tier1){ rejected.push({title:c.rep.title,src:c.rep.src,reason:"مصدر واحد بس (مش طبقة أولى)",at:Date.now()}); continue; }
+    if(srcs.length<2){
+      if(!tier1){ rejected.push({title:c.rep.title,src:c.rep.src,reason:"مصدر واحد بس (مش طبقة أولى)",at:Date.now()}); continue; }
+      const since=Number(breakState[c.rep.link])||Date.now();
+      if(Date.now()-since>BREAK_MS){ rejected.push({title:c.rep.title,src:c.rep.src,reason:"عاجل من غير تأكيد مصدر تاني خلال ٦٠ دقيقة",at:Date.now()}); continue; }
+      c.rep.breaking=true; c.rep.breakingSince=since;
+    }
     if(RUMOR.test(c.rep.title)){ rejected.push({title:c.rep.title,src:c.rep.src,reason:"صيغة غير مؤكدة (أنباء/تقارير/شائعة)",at:Date.now()}); continue; }
     const longest=c.items.slice().sort((a,b)=>((b.summary||"").length-(a.summary||"").length))[0];
     c.rep.summary=longest.summary||c.rep.summary;
@@ -275,13 +284,15 @@ async function tr(text,from,to){
       body?trLong(body,it.lang,need):Promise.resolve("")
     ]);
     const md=medias[idx]||{};
-    const o={link:it.link,src:it.src,lang:it.lang,ts:it.ts,cat:it.cat,country:it.country,score:it.score,verifiedBy:it.verifiedBy||[it.src],verifiedAt:it.verifiedAt||Date.now(),matches:it.matches||1,world:!!it.country&&it.country!=="مصر",realImg:md.img||"",realVideo:md.video||"",hasRealMedia:!!(md.img||md.video),imgLicensed:!!licences[idx],singleSource:!!it.singleSource,numbersRemoved:it.numbersRemoved||[]};
+    const o={link:it.link,src:it.src,lang:it.lang,ts:it.ts,cat:it.cat,country:it.country,score:it.score,verifiedBy:it.verifiedBy||[it.src],verifiedAt:it.verifiedAt||Date.now(),matches:it.matches||1,world:!!it.country&&it.country!=="مصر",realImg:md.img||"",realVideo:md.video||"",hasRealMedia:!!(md.img||md.video),imgLicensed:!!licences[idx],singleSource:!!it.singleSource,breaking:!!it.breaking,breakingSince:it.breakingSince||0,numbersRemoved:it.numbersRemoved||[]};
     o[it.lang]={title:it.title,summary:it.summary,body};
     o[need]={title:t||it.title,summary:s||"",body:bt||""};
     return o;
   }));
   const keep=new Set(withMedia.map(([it])=>it.link));
   const storiesOut=applyQuality(stories.filter(s=>keep.has(s.link)));
+  const breakOut={}; storiesOut.forEach(s=>{ if(s.breaking) breakOut[s.link]=s.breakingSince||Date.now(); });
+  try{ fs.writeFileSync(BREAK_FILE, JSON.stringify(breakOut,null,1)); }catch(e){}
   fs.writeFileSync("/tmp/gen/feed.json",JSON.stringify({updated:Date.now(),sources:FEEDS.length,stories:storiesOut},null,1));
   const byCat={}; storiesOut.forEach(s=>byCat[s.cat]=(byCat[s.cat]||0)+1);
   console.log("sources:",FEEDS.length,"stories:",storiesOut.length,JSON.stringify(byCat));

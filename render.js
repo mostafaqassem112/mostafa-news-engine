@@ -49,6 +49,11 @@ button.btn{background:transparent;border:1px solid rgba(255,255,255,.35);color:#
 .searchbox input{flex:1;padding:12px 16px;border-radius:12px;border:1px solid #dde2ec;font:600 15px "Cairo",sans-serif;background:#fff;outline:none}
 .searchbox input:focus{border-color:#c1272d}
 .fchips{display:flex;gap:7px;flex-wrap:wrap;margin:0 0 14px}
+.brkbar{display:flex;gap:10px;align-items:center;flex-wrap:wrap;background:#fff1f2;border:1px solid #fecdd3;border-radius:12px;padding:10px 14px;margin:0 0 12px}
+.brktag{background:#c1272d;color:#fff;border-radius:6px;padding:2px 10px;font:800 12px "Cairo";letter-spacing:.5px}
+.brklist{display:flex;gap:14px;flex-wrap:wrap}
+.brklist a{color:#7f1d1d;font-weight:700;text-decoration:none;font-size:13px}
+.brknote{color:#9a5b5b;font-size:11.5px;font-weight:700}
 .fchip{background:#fff;border:1px solid #e2e6ef;border-radius:999px;padding:6px 12px;font:700 12.5px "Cairo";color:#3d4759;cursor:pointer}
 .fchip b{color:#9aa3b2;font-weight:700}
 .fchip.on{background:var(--navy);color:#fff;border-color:var(--navy)}
@@ -88,6 +93,7 @@ footer{color:#6b7486;font-size:12px;text-align:center;padding:18px 0 40px}
 <div class="latest"><div class="lhead">● أحدث الآن</div>${d.stories.slice().sort((a,b)=>b.ts-a.ts).slice(0,3).map(s=>`<a href="/s/${sid(s)}"><b>${esc(s.ar.title)}</b><span>${ago(s.ts)}</span></a>`).join("")}</div>
 <div class="searchbox"><input id="q" type="search" placeholder="ابحث في الأخبار (عربي أو إنجليزي)…" aria-label="بحث"></div>
 <div class="fchips" id="chips">${chips}</div>
+${d.stories.filter(s=>s.breaking).length?`<div class="brkbar"><span class="brktag">عاجل</span><div class="brklist">${d.stories.filter(s=>s.breaking).slice(0,4).map(s=>`<a href="/s/${sid(s)}">${esc(s.ar.title)}</a>`).join("")}</div><span class="brknote">بانتظار تأكيد مصدر تاني خلال ٦٠ دقيقة</span></div>`:''}
 <div id="list">${d.stories.map(card).join("\n")}</div>
 <p class="empty" id="empty">مفيش نتائج للبحث ده.</p>
 </main>
@@ -146,6 +152,7 @@ h2.sec{font-size:14px;color:#5b6577;margin:26px 0 10px;padding-top:16px;border-t
 .en{direction:ltr;text-align:left;font-family:Inter,"Cairo",sans-serif}
 .en p{font-size:15px}
 .ver{display:inline-block;background:#ecfdf3;color:#166534;border:1px solid #bbf7d0;border-radius:999px;padding:3px 10px;font-size:11.5px;font-weight:700;margin-bottom:6px}
+.brk{display:inline-block;background:#fee2e2;color:#991b1b;border:1px solid #fecaca;border-radius:999px;padding:3px 10px;font-size:11.5px;font-weight:700;margin-bottom:6px}
 figure.hero{margin:14px 0 6px}
 figure.hero img,figure.hero video{width:100%;border-radius:12px;display:block;background:#e9edf4}
 figure.hero figcaption{font-size:11.5px;color:#8b95a7;margin-top:6px}
@@ -165,7 +172,7 @@ figure.hero figcaption{font-size:11.5px;color:#8b95a7;margin-top:6px}
 <span class="chip">${esc(s.cat)}${s.country?"، "+esc(s.country):""}</span>
 <h1>${esc(s.ar.title)}</h1>
 <div class="meta"><span>${esc(dt(s.ts))}</span></div>
-${(s.verifiedBy&&s.verifiedBy.length>=2&&!s.singleSource)?'<div class="ver">✓ خبر مؤكد</div>':''}
+${(s.verifiedBy&&s.verifiedBy.length>=2&&!s.singleSource)?'<div class="ver">✓ خبر مؤكد</div>':(s.breaking?'<div class="brk">عاجل — بانتظار تأكيد مصدر تاني خلال ٦٠ دقيقة</div>':'')}
 <figure class="hero"><img src="${fs.existsSync("/tmp/gen/site/assets/real/"+sid(s)+".jpg")?("/assets/real/"+sid(s)+".jpg"):("/assets/og/"+sid(s)+".png")}" alt="${esc(s.ar.title)}" onerror="this.onerror=null;this.src='/assets/og/${sid(s)}.png'"><figcaption>${fs.existsSync("/tmp/gen/site/assets/real/"+sid(s)+".jpg")?'<span class="ai">صورة من الحدث</span> صورة نشرها المصدر مع الخبر':(fs.existsSync("/tmp/gen/site/assets/ai/"+sid(s)+".jpg")?'<span class="ai">صورة مولّدة</span> صورة مولّدة بالذكاء الاصطناعي، مش صورة من الحدث':'<span class="ai">صورة</span> كارت الخبر')}</figcaption></figure>
 ${s.ar.summary?`<p class="lede">${esc(s.ar.summary)}</p>`:""}
 ${(s.en.summary||"").trim()?`<div class="en"><h2 class="sec">English</h2><p>${esc(s.en.summary)}</p></div>`:""}
