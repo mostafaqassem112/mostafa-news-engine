@@ -55,6 +55,28 @@ const JUNK=["بالفيديو","بالصور","مباشر","حصاد","فيدي�
 const strip=s=>(s||"").replace(/<[^>]*>/g," ").replace(/&nbsp;/g," ").replace(/&amp;/g,"&").replace(/&quot;/g,'"').replace(/&#39;/g,"'").replace(/&lt;/g,"<").replace(/&gt;/g,">").replace(/&#(\d+);/g,(m,n)=>String.fromCharCode(+n)).replace(/&#x([0-9a-f]+);/gi,(m,h)=>String.fromCharCode(parseInt(h,16))).replace(/&[a-z]+;/g," ").replace(/\s+/g," ").trim();
 const cdata=s=>!s?"":strip(s.replace(/<!\[CDATA\[|\]\]>/g,""));
 const pick=(re,s)=>{const m=s.match(re);return m?m[1]:"";};
+// Arabic-language feeds (اليوم السابع) write dates like "الأحد، 20 ديسمبر 2026 07:59 م" — Date.parse can't read them.
+const AR_MON={يناير:0,فبراير:1,مارس:2,أبريل:3,ابريل:3,إبريل:3,مايو:4,يونيو:5,يوليو:6,أغسطس:7,اغسطس:7,سبتمبر:8,أكتوبر:9,اكتوبر:9,نوفمبر:10,ديسمبر:11};
+const cairoToUTC=(y,mo,d,h,mi)=>{
+  const want=Date.UTC(y,mo,d,h,mi); let guess=want;
+  const fmt=new Intl.DateTimeFormat("en-US",{timeZone:"Africa/Cairo",hour12:false,year:"numeric",month:"2-digit",day:"2-digit",hour:"2-digit",minute:"2-digit"});
+  for(let i=0;i<2;i++){
+    const parts=fmt.formatToParts(new Date(guess));
+    const g=t=>Number((parts.find(p=>p.type===t)||{}).value);
+    const seen=Date.UTC(g("year"),g("month")-1,g("day"),g("hour")%24,g("minute"));
+    guess+=(want-seen);
+  }
+  return guess;
+};
+const arToMs=str=>{
+  let s=String(str||"").replace(/[\u0660-\u0669]/g,c=>String(c.charCodeAt(0)-0x0660)).replace(/[\u06F0-\u06F9]/g,c=>String(c.charCodeAt(0)-0x06F0));
+  const m=s.match(/(\d{1,2})\s+([^\s،,\d]+)\s+(\d{4})/); if(!m) return NaN;
+  const mo=AR_MON[m[2].trim()]; if(mo===undefined) return NaN;
+  const t=s.match(/(\d{1,2}):(\d{2})/); let h=t?Number(t[1]):0, mi=t?Number(t[2]):0;
+  if(/(^|\s)م\s*$/.test(s)&&h<12) h+=12;
+  if(/(^|\s)ص\s*$/.test(s)&&h===12) h=0;
+  return cairoToUTC(Number(m[3]),mo,Number(m[1]),h,mi);
+};
 function parse(xml,f){
   const out=[]; const parts=xml.split(/<item[\s>]/).slice(1);
   for(const raw of parts){
@@ -63,7 +85,7 @@ function parse(xml,f){
     let link=cdata(pick(/<link>([\s\S]*?)<\/link>/,it))||(it.match(/<link[^>]*href="([^"]+)"/)||[])[1]||"";
     const desc=cdata(pick(/<description>([\s\S]*?)<\/description>/,it));
     const d=pick(/<pubDate>([\s\S]*?)<\/pubDate>/,it)||pick(/<dc:date>([\s\S]*?)<\/dc:date>/,it);
-    const t=d?Date.parse(d):NaN;
+    let t=d?Date.parse(d):NaN; if(isNaN(t)&&d) t=arToMs(d);
     if(!title||!link) continue;
     out.push({title,link,summary:desc,ts:isNaN(t)?Date.now():t,src:f.name,lang:f.lang,w:f.w,defcat:f.cat});
   }
