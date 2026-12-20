@@ -184,15 +184,25 @@ async function tr(text,from,to){
   uniq.sort((a,b)=>b.score-a.score);
   // ---------- verification: 2+ independent sources ----------
   const NUM=/[0-9\u0660-\u0669]{2,}/g;
-  const tokset=t=>new Set((t||"").toLowerCase().replace(/[^\p{L}\p{N} ]/gu," ").split(/\s+/).filter(w=>w.length>3));
-  const sim=(a,b)=>{const A=tokset(a),B=tokset(b);let i=0;A.forEach(x=>{if(B.has(x))i++});return i/Math.max(1,Math.min(A.size,B.size));};
+  // pure numbers (years, counts) never count as a shared word: "2026 in Pictures" must not
+  // look like a match for an Arabic headline that happens to carry the date.
+  const tokset=t=>new Set((t||"").toLowerCase().replace(/[^\p{L}\p{N} ]/gu," ").split(/\s+/).filter(w=>w.length>3&&!/^\d+$/.test(w)));
+  const shared=(a,b)=>{const A=tokset(a),B=tokset(b);let n=0;A.forEach(x=>{if(B.has(x))n++});return n;};
+  const sim=(a,b)=>{const A=tokset(a),B=tokset(b);return shared(a,b)/Math.max(1,Math.min(A.size,B.size));};
   const clusters=[];
   for(const it of uniq){
     let best=null,bestS=0;
     for(const c of clusters){ const sc=sim(it.title,c.rep.title); if(sc>bestS){bestS=sc;best=c;} }
-    if(best&&bestS>=0.42) best.items.push(it); else clusters.push({rep:it,items:[it]});
+    // two shared content words are the floor for "same event": one shared word is noise.
+    if(best&&bestS>=0.42&&shared(it.title,best.rep.title)>=2) best.items.push(it); else clusters.push({rep:it,items:[it]});
   }
   const verified=[], rejected=[];
+  // a headline must never end on a dangling connector ("... انفجار منجم إلى")
+  const DANGLING=/^(إلى|الى|من|في|فى|على|عن|مع|بعد|قبل|حتى|أن|إن|و|أو|ثم|كما|منذ|خلال|بين|ضد|لدى|نحو|عند|حول|دون|حسب|وفق|إثر|وسط|جراء|بسبب|لـ)$/;
+  const tidyTitle=t=>{let w=String(t||"").replace(/\s+/g," ").trim();
+    let parts=w.split(" ");
+    while(parts.length&&(DANGLING.test(parts[parts.length-1])||/^[،.:؛\-\/]+$/.test(parts[parts.length-1]))) parts.pop();
+    return parts.join(" ").replace(/\s+([،.:؛])/g,"$1").replace(/[\s،.:؛\-\/]+$/,"").trim();};
   const RUMOR=/أنباء عن|تقارير عن|مصادر مطلعة|يُقال|يقال إن|شائعة|reportedly|rumou?r/i;
   // tier-1 outlets: a single one of these is enough to publish (logged as single-source)
   const TIER1=/^(BBC|الجزيرة|Al Jazeera|Reuters|AP$|Associated Press|AFP|France 24|فرانس 24|DW|CNN|NYT|New York Times|Euronews|UN News|الأناضول|Anadolu|Sky News|سكاي نيوز|الشرق الأوسط|عرب نيوز|Arab News)/i;
@@ -204,10 +214,12 @@ async function tr(text,from,to){
     .replace(/^[\s،.:؛\-]+|[\s،.:؛\-]+$/g,"")
     .trim();
   for(const c of clusters){
-    const srcs=[...new Set(c.items.map(i=>i.src))];
+    // a source only corroborates when its headline is strongly similar to ours, not merely clustered.
+    const strong=c.items.filter(i=>i!==c.rep&&sim(i.title,c.rep.title)>=0.5&&shared(i.title,c.rep.title)>=2);
+    const srcs=[...new Set([c.rep.src].concat(strong.map(i=>i.src)))];
     const base=c.rep.title+" "+(c.rep.summary||"");
     const nums=[...new Set(base.match(NUM)||[])];
-    const missing=nums.filter(n=>!c.items.some(i=>i!==c.rep && (i.title+" "+(i.summary||"")).includes(n)));
+    const missing=nums.filter(n=>!strong.some(i=>(i.title+" "+(i.summary||"")).includes(n)));
     const tier1=TIER1.test(c.rep.src);
     if(srcs.length<2 && !tier1){ rejected.push({title:c.rep.title,src:c.rep.src,reason:"مصدر واحد بس (مش طبقة أولى)",at:Date.now()}); continue; }
     if(RUMOR.test(c.rep.title)){ rejected.push({title:c.rep.title,src:c.rep.src,reason:"صيغة غير مؤكدة (أنباء/تقارير/شائعة)",at:Date.now()}); continue; }
@@ -217,8 +229,10 @@ async function tr(text,from,to){
       // do not drop a verified story over one number: publish it without the number
       c.rep.title=stripNums(c.rep.title); c.rep.summary=stripNums(c.rep.summary);
       c.rep.numbersRemoved=missing.slice(0,4);
-      if(!c.rep.title || c.rep.title.length<12){ rejected.push({title:base.slice(0,80),src:c.rep.src,reason:"العنوان كله أرقام غير مؤكدة",at:Date.now()}); continue; }
+      c.rep.title=tidyTitle(c.rep.title);
+      if(!c.rep.title || c.rep.title.length<12 || c.rep.title.split(" ").length<3){ rejected.push({title:base.slice(0,80),src:c.rep.src,reason:"العنوان كله أرقام غير مؤكدة",at:Date.now()}); continue; }
     }
+    c.rep.title=tidyTitle(c.rep.title);
     c.rep.verifiedBy=srcs; c.rep.verifiedAt=Date.now(); c.rep.matches=c.items.length;
     c.rep.singleSource=srcs.length<2;
     verified.push(c.rep);

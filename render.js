@@ -165,7 +165,7 @@ figure.hero figcaption{font-size:11.5px;color:#8b95a7;margin-top:6px}
 <span class="chip">${esc(s.cat)}${s.country?"، "+esc(s.country):""}</span>
 <h1>${esc(s.ar.title)}</h1>
 <div class="meta"><span>${esc(dt(s.ts))}</span></div>
-<div class="ver">✓ خبر مؤكد</div>
+${(s.verifiedBy&&s.verifiedBy.length>=2&&!s.singleSource)?'<div class="ver">✓ خبر مؤكد</div>':''}
 <figure class="hero"><img src="${fs.existsSync("/tmp/gen/site/assets/real/"+sid(s)+".jpg")?("/assets/real/"+sid(s)+".jpg"):("/assets/og/"+sid(s)+".png")}" alt="${esc(s.ar.title)}"><figcaption>${fs.existsSync("/tmp/gen/site/assets/real/"+sid(s)+".jpg")?'<span class="ai">صورة من الحدث</span> صورة نشرها المصدر مع الخبر':(fs.existsSync("/tmp/gen/site/assets/ai/"+sid(s)+".jpg")?'<span class="ai">صورة مولّدة</span> صورة مولّدة بالذكاء الاصطناعي، مش صورة من الحدث':'<span class="ai">صورة</span> كارت الخبر')}</figcaption></figure>
 ${s.ar.summary?`<p class="lede">${esc(s.ar.summary)}</p>`:""}
 ${(s.en.summary||"").trim()?`<div class="en"><h2 class="sec">English</h2><p>${esc(s.en.summary)}</p></div>`:""}
