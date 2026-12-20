@@ -1,43 +1,5 @@
 [
  {
-  "id": "6f9d632c44",
-  "title": "لقطات تُظهر لويجي مانجيوني في موقع الجريمة قبل أيام من مقتل رئيس شركة بنيويورك",
-  "label": "سياسة",
-  "cat": "سياسة",
-  "ts": 1797687433000,
-  "s": {
-   "link": "https://arabic.cnn.com/world/video/2026/12/19/v207350-mangione-moments-before-and-after-ceos-killing-cctv-vrtc",
-   "src": "CNN عربي",
-   "lang": "ar",
-   "ts": 1797687433000,
-   "cat": "سياسة",
-   "country": "",
-   "score": 60.08421933333333,
-   "verifiedBy": [
-    "CNN عربي"
-   ],
-   "verifiedAt": 1797698756413,
-   "matches": 1,
-   "world": false,
-   "realImg": "https://cnn-arabic-images.cnn.io/cloudinary/image/upload/w_1920,h_1008,c_fill,q_auto,g_center/t_cnnarabic_watermark_logo_v5/cnnarabic/2026/12/19/images/353154.jpg",
-   "realVideo": "",
-   "hasRealMedia": true,
-   "imgLicensed": false,
-   "singleSource": true,
-   "numbersRemoved": [],
-   "ar": {
-    "title": "لقطات تُظهر لويجي مانجيوني في موقع الجريمة قبل أيام من مقتل رئيس شركة بنيويورك",
-    "summary": "نشرت السلطات الأمريكية، الجمعة، مقاطع فيديو من كاميرات مراقبة تُظهر تحركات لويجي مانجيوني في الأيام التي سبقت مقتل برايان طومسون، الرئيس التنفيذي لشركة \"يونايتد هيلث كير\"، وفي يوم وقوع الجريمة. وكانت المقاطع قد قُدّمت للقاضي، لكنها لم تُعرض داخل قاعة المحكمة خلال جلسة النطق بالحكم.",
-    "body": "نشرت السلطات الأمريكية، الجمعة، مقاطع فيديو من كاميرات مراقبة تُظهر تحركات لويجي مانجيوني في الأيام التي سبقت مقتل برايان طومسون، الرئيس التنفيذي لشركة \"يونايتد هيلث كير\"، وفي يوم وقوع الجريمة. وكانت المقاطع قد قُدّمت للقاضي، لكنها لم تُعرض داخل قاعة المحكمة خلال جلسة النطق بالحكم.\nوقضت محكمة فيدرالية في مدينة نيويورك الأمريكية، الجمعة، بسجن مانجيوني لمدة تزيد قليلًا على 35 عامًا، إثر إدانته بتهم فيدرالية تتعلق بمقتل طومسون."
-   },
-   "en": {
-    "title": "Footage shows Luigi Mangione at the crime scene days before the New York company boss was killed",
-    "summary": "On Friday, US authorities published video clips from surveillance cameras showing the movements of Luigi Mangione in the days before the killing of Brian Thompson, CEO of United Healthcare, and on the day of the crime. The clips were presented to the judge, but were not shown inside the courtroom during the sentencing hearing.",
-    "body": "On Friday, US authorities published video clips from surveillance cameras showing the movements of Luigi Mangione in the days before the killing of Brian Thompson, CEO of United Healthcare, and on the day of the crime. The clips were presented to the judge, but were not shown inside the courtroom during the sentencing hearing. On Friday, a federal court in New York City sentenced Mangione to prison for a little more than 35 years, following his conviction on federal charges related to Thompson's murder."
-   }
-  }
- },
- {
   "id": "3ab3033aaa",
   "title": "هايتي: الأمم المتحدة تحذر من تفاقم العنف في البلاد وتطالب بفتح ممر إنساني",
   "label": "سياسة",
@@ -170,12 +132,12 @@
    "ts": 1797688337000,
    "cat": "صحة",
    "country": "",
-   "score": 38.551667888888886,
+   "score": 38.38907933333333,
    "verifiedBy": [
     "France 24 English",
     "Euronews"
    ],
-   "verifiedAt": 1797726711506,
+   "verifiedAt": 1797726982075,
    "matches": 3,
    "world": false,
    "realImg": "",
@@ -563,11 +525,11 @@
    "ts": 1797689010000,
    "cat": "صحة",
    "country": "",
-   "score": 38.96294566666666,
+   "score": 38.80035711111111,
    "verifiedBy": [
     "France 24 English"
    ],
-   "verifiedAt": 1797726711506,
+   "verifiedAt": 1797726982075,
    "matches": 1,
    "world": false,
    "realImg": "",
@@ -678,11 +640,11 @@
    "ts": 1797708093000,
    "cat": "سياسة",
    "country": "فرنسا",
-   "score": 57.624779,
+   "score": 57.462190444444445,
    "verifiedBy": [
     "NYT World"
    ],
-   "verifiedAt": 1797726711505,
+   "verifiedAt": 1797726982075,
    "matches": 1,
    "world": true,
    "realImg": "",
@@ -1104,11 +1066,11 @@
    "ts": 1797690032000,
    "cat": "اقتصاد",
    "country": "أمريكا",
-   "score": 45.587501222222215,
+   "score": 45.424912666666664,
    "verifiedBy": [
     "France 24 English"
    ],
-   "verifiedAt": 1797726711506,
+   "verifiedAt": 1797726982075,
    "matches": 1,
    "world": true,
    "realImg": "",
@@ -1880,11 +1842,11 @@
    "ts": 1797694219000,
    "cat": "فن",
    "country": "",
-   "score": 38.146223444444445,
+   "score": 37.983634888888886,
    "verifiedBy": [
     "الشرق الأوسط"
    ],
-   "verifiedAt": 1797726711506,
+   "verifiedAt": 1797726982075,
    "matches": 1,
    "world": false,
    "realImg": "https://static.srpcdigital.com/styles/1200x600/public/2026-12/1918203.jpeg.webp?VersionId=FkIImFPNxAgDsKt5P.xClYQi0EleUqIP",
@@ -1958,12 +1920,12 @@
    "ts": 1797715033000,
    "cat": "عربي",
    "country": "إسرائيل",
-   "score": 52.86589011111111,
+   "score": 52.703301555555555,
    "verifiedBy": [
     "القدس العربي",
     "الأناضول"
    ],
-   "verifiedAt": 1797726711506,
+   "verifiedAt": 1797726982075,
    "matches": 2,
    "world": true,
    "realImg": "https://www.alquds.co.uk/wp-content/uploads/2026/12/4ipj-14.jpg",
@@ -1997,11 +1959,11 @@
    "ts": 1797694259000,
    "cat": "فن",
    "country": "",
-   "score": 38.170667888888886,
+   "score": 38.00807933333333,
    "verifiedBy": [
     "الشرق الأوسط"
    ],
-   "verifiedAt": 1797726711506,
+   "verifiedAt": 1797726982075,
    "matches": 1,
    "world": false,
    "realImg": "https://static.srpcdigital.com/styles/1200x600/public/2026-12/1918076.jpeg.webp?VersionId=sBF5a90snq1x2Vz.7yXi8rzFHWRCgjex",
@@ -2193,11 +2155,11 @@
    "ts": 1797694849000,
    "cat": "فن",
    "country": "",
-   "score": 38.53122344444444,
+   "score": 38.36863488888889,
    "verifiedBy": [
     "الشرق الأوسط"
    ],
-   "verifiedAt": 1797726711506,
+   "verifiedAt": 1797726982075,
    "matches": 1,
    "world": false,
    "realImg": "https://static.srpcdigital.com/styles/1200x600/public/2026-12/1918279.jpeg.webp?VersionId=M2b8.bbb2VatIvU1kRuDbs8A2e5jbX3V",
@@ -2231,12 +2193,12 @@
    "ts": 1797693570000,
    "cat": "سياسة",
    "country": "إسرائيل",
-   "score": 67.74961233333333,
+   "score": 67.58702377777777,
    "verifiedBy": [
     "Egypt Independent",
     "France 24 English"
    ],
-   "verifiedAt": 1797726711505,
+   "verifiedAt": 1797726982074,
    "matches": 2,
    "world": true,
    "realImg": "https://amayei.nyc3.digitaloceanspaces.com/2026/12/2026-12-19t121718z-1040867532-rc20bpahkhmu-rtrmadp-3-syria-security-israel-un-nepal_jpg.jpg",
@@ -3526,11 +3488,11 @@
    "ts": 1797702296000,
    "cat": "اقتصاد",
    "country": "روسيا",
-   "score": 54.08216788888889,
+   "score": 53.91957933333333,
    "verifiedBy": [
     "BBC عربي"
    ],
-   "verifiedAt": 1797726711505,
+   "verifiedAt": 1797726982075,
    "matches": 1,
    "world": true,
    "realImg": "https://ichef.bbci.co.uk/news/1200/branded_arabic/0da7/live/b6d4dbf0-fbbd-11f1-9370-d5018922a27d.jpg",
@@ -4810,12 +4772,12 @@
   "title": "نتنياهو يتوعد: سنواصل الاحتجاجات حتى إسقاط حكومة آيزنكوت",
   "label": "سياسة، إسرائيل",
   "cat": "سياسة",
-  "ts": 1797726708659,
+  "ts": 1797726980755,
   "s": {
    "link": "https://www.youm7.com/story/2026/12/19/نتنياهو-يتوعد-سنواصل-الاحتجاجات-حتى-إسقاط-حكومة-آيزنكوت/7661537",
    "src": "اليوم السابع",
    "lang": "ar",
-   "ts": 1797726708659,
+   "ts": 1797726980755,
    "cat": "سياسة",
    "country": "إسرائيل",
    "score": 65,
@@ -4825,7 +4787,7 @@
     "عربي21",
     "الأناضول"
    ],
-   "verifiedAt": 1797726711505,
+   "verifiedAt": 1797726982074,
    "matches": 4,
    "world": true,
    "realImg": "https://img.youm7.com/xlarge/20260626090837837_429.jpg",
@@ -4859,11 +4821,11 @@
    "ts": 1797708243000,
    "cat": "رياضة",
    "country": "تونس",
-   "score": 49.71644566666666,
+   "score": 49.553857111111114,
    "verifiedBy": [
     "الأناضول"
    ],
-   "verifiedAt": 1797726711506,
+   "verifiedAt": 1797726982075,
    "matches": 1,
    "world": true,
    "realImg": "https://web-cdnprod.aa.com.tr/uploads/Contents/2026/12/19/thumbs_b_c_2147cdb083b0a2e11b07dd6bfe06870e.jpg",
@@ -5642,11 +5604,11 @@
    "ts": 1797711529000,
    "cat": "عربي",
    "country": "الأردن",
-   "score": 52.72455677777778,
+   "score": 52.56196822222222,
    "verifiedBy": [
     "سكاي نيوز عربية"
    ],
-   "verifiedAt": 1797726711506,
+   "verifiedAt": 1797726982075,
    "matches": 1,
    "world": true,
    "realImg": "https://www.skynewsarabia.com/images/v1/2026/11/16/1905051/1200/630/1-1905051.jpeg",
@@ -6233,11 +6195,11 @@
    "ts": 1797712792000,
    "cat": "فن",
    "country": "",
-   "score": 68.49639011111111,
+   "score": 68.33380155555555,
    "verifiedBy": [
     "CNN عربي"
    ],
-   "verifiedAt": 1797726711505,
+   "verifiedAt": 1797726982074,
    "matches": 1,
    "world": false,
    "realImg": "https://cnn-arabic-images.cnn.io/cloudinary/image/upload/w_1920,h_1008,c_fill,q_auto,g_center/t_cnnarabic_watermark_logo_v5/cnnarabic/2026/12/20/images/353165.jpg",
@@ -6579,11 +6541,11 @@
    "ts": 1797668160000,
    "cat": "تكنولوجيا",
    "country": "ألمانيا",
-   "score": 25.221278999999996,
+   "score": 25.058690444444437,
    "verifiedBy": [
     "DW عربية"
    ],
-   "verifiedAt": 1797726711507,
+   "verifiedAt": 1797726982076,
    "matches": 1,
    "world": true,
    "realImg": "",
@@ -6617,17 +6579,17 @@
    "ts": 1797714233000,
    "cat": "عربي",
    "country": "السعودية",
-   "score": 52.37700122222222,
+   "score": 52.21441266666667,
    "verifiedBy": [
     "عربي21",
     "الأناضول"
    ],
-   "verifiedAt": 1797726711506,
+   "verifiedAt": 1797726982075,
    "matches": 2,
    "world": true,
-   "realImg": "",
+   "realImg": "https://i.arabi21.com/arabi21/1200x630/10202617191634740012111.jpg",
    "realVideo": "",
-   "hasRealMedia": false,
+   "hasRealMedia": true,
    "imgLicensed": false,
    "singleSource": false,
    "numbersRemoved": [],
@@ -6733,11 +6695,11 @@
    "ts": 1797713536000,
    "cat": "اقتصاد",
    "country": "إسرائيل",
-   "score": 62.70280533333333,
+   "score": 61.78846822222222,
    "verifiedBy": [
     "Al Jazeera English"
    ],
-   "verifiedAt": 1797725480046,
+   "verifiedAt": 1797726982075,
    "matches": 1,
    "world": true,
    "realImg": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1797713529.jpg?resize=1920%2C1080&amp;quality=80",
@@ -6850,11 +6812,11 @@
    "ts": 1797715064000,
    "cat": "سياسة",
    "country": "السودان",
-   "score": 60.88483455555556,
+   "score": 60.722246,
    "verifiedBy": [
     "France 24 English"
    ],
-   "verifiedAt": 1797726711505,
+   "verifiedAt": 1797726982075,
    "matches": 1,
    "world": true,
    "realImg": "",
@@ -6921,12 +6883,12 @@
   "title": "إجلاء رئيس الكنيست الإسرائيلى من منزله بعد قيام متظاهرين بحصاره",
   "label": "عربي، إسرائيل",
   "cat": "عربي",
-  "ts": 1797726708659,
+  "ts": 1797726980755,
   "s": {
    "link": "https://www.youm7.com/story/2026/12/19/إجلاء-رئيس-الكنيست-الإسرائيلى-من-منزله-بعد-قيام-متظاهرين-بحصاره/7661305",
    "src": "اليوم السابع",
    "lang": "ar",
-   "ts": 1797726708659,
+   "ts": 1797726980755,
    "cat": "عربي",
    "country": "إسرائيل",
    "score": 59,
@@ -6934,7 +6896,7 @@
     "اليوم السابع",
     "الأناضول"
    ],
-   "verifiedAt": 1797726711505,
+   "verifiedAt": 1797726982075,
    "matches": 2,
    "world": true,
    "realImg": "https://img.youm7.com/xlarge/202610210825202520_37.jpg",
@@ -7046,11 +7008,11 @@
    "ts": 1797715595000,
    "cat": "اقتصاد",
    "country": "فرنسا",
-   "score": 59.20933455555556,
+   "score": 59.046746,
    "verifiedBy": [
     "فرانس 24 عربي"
    ],
-   "verifiedAt": 1797726711505,
+   "verifiedAt": 1797726982075,
    "matches": 1,
    "world": true,
    "realImg": "",
@@ -7084,11 +7046,11 @@
    "ts": 1797715322000,
    "cat": "سياسة",
    "country": "روسيا",
-   "score": 59.04250122222222,
+   "score": 58.87991266666667,
    "verifiedBy": [
     "فرانس 24 عربي"
    ],
-   "verifiedAt": 1797726711505,
+   "verifiedAt": 1797726982075,
    "matches": 1,
    "world": true,
    "realImg": "",
@@ -7122,11 +7084,11 @@
    "ts": 1797714662000,
    "cat": "سياسة",
    "country": "إسرائيل",
-   "score": 58.63916788888889,
+   "score": 58.47657933333333,
    "verifiedBy": [
     "فرانس 24 عربي"
    ],
-   "verifiedAt": 1797726711505,
+   "verifiedAt": 1797726982075,
    "matches": 1,
    "world": true,
    "realImg": "",
@@ -7160,12 +7122,12 @@
    "ts": 1797678082000,
    "cat": "سياسة",
    "country": "أمريكا",
-   "score": 58.28472344444444,
+   "score": 58.12213488888888,
    "verifiedBy": [
     "Egypt Independent",
     "DW English"
    ],
-   "verifiedAt": 1797726711505,
+   "verifiedAt": 1797726982075,
    "matches": 2,
    "world": true,
    "realImg": "https://amayei.nyc3.digitaloceanspaces.com/2026/12/gettyimages-50839559_jpg.jpg",
@@ -7199,12 +7161,12 @@
    "ts": 1797717398000,
    "cat": "عالمي",
    "country": "",
-   "score": 74.31116788888889,
+   "score": 74.14857933333333,
    "verifiedBy": [
     "سكاي نيوز عربية",
     "الشرق الأوسط"
    ],
-   "verifiedAt": 1797726711505,
+   "verifiedAt": 1797726982074,
    "matches": 2,
    "world": false,
    "realImg": "https://www.skynewsarabia.com/images/v1/2026/12/20/1912395/1200/630/1-1912395.jpg",
@@ -7400,17 +7362,17 @@
    "ts": 1797718386000,
    "cat": "سياسة",
    "country": "الأردن",
-   "score": 60.91494566666667,
+   "score": 60.75235711111111,
    "verifiedBy": [
     "عربي21",
     "BBC عربي"
    ],
-   "verifiedAt": 1797726711505,
+   "verifiedAt": 1797726982075,
    "matches": 2,
    "world": true,
-   "realImg": "",
+   "realImg": "https://i.arabi21.com/arabi21/1200x630/10202623205719639770503.jpg",
    "realVideo": "",
-   "hasRealMedia": false,
+   "hasRealMedia": true,
    "imgLicensed": false,
    "singleSource": false,
    "numbersRemoved": [],
@@ -7679,13 +7641,13 @@
    "ts": 1797720477000,
    "cat": "اقتصاد",
    "country": "أمريكا",
-   "score": 65.192779,
+   "score": 65.03019044444444,
    "verifiedBy": [
     "BBC عربي",
     "الرؤية عمان",
     "سكاي نيوز عربية"
    ],
-   "verifiedAt": 1797726711505,
+   "verifiedAt": 1797726982074,
    "matches": 3,
    "world": true,
    "realImg": "https://ichef.bbci.co.uk/news/1200/branded_arabic/1f24/live/26393c40-fbdf-11f1-8a11-ef5424b11305.jpg",
@@ -7719,11 +7681,11 @@
    "ts": 1797720120000,
    "cat": "سياسة",
    "country": "ألمانيا",
-   "score": 62.97461233333333,
+   "score": 62.812023777777775,
    "verifiedBy": [
     "DW عربية"
    ],
-   "verifiedAt": 1797726711505,
+   "verifiedAt": 1797726982075,
    "matches": 2,
    "world": true,
    "realImg": "",
@@ -7795,12 +7757,12 @@
    "ts": 1797721330000,
    "cat": "سياسة",
    "country": "",
-   "score": 62.71405677777778,
+   "score": 62.55146822222222,
    "verifiedBy": [
     "القدس العربي دولي",
     "الأناضول"
    ],
-   "verifiedAt": 1797726711505,
+   "verifiedAt": 1797726982075,
    "matches": 2,
    "world": false,
    "realImg": "https://cdn.alquds.com/uploads/f56deb98f345df5374e3f05d3d0a3397.jpg",
@@ -7875,12 +7837,12 @@
    "ts": 1797721018000,
    "cat": "عالمي",
    "country": "",
-   "score": 57.474271055555555,
+   "score": 56.360801555555554,
    "verifiedBy": [
     "القدس العربي دولي",
     "الشرق الأوسط"
    ],
-   "verifiedAt": 1797725157547,
+   "verifiedAt": 1797726982075,
    "matches": 2,
    "world": false,
    "realImg": "https://cdn.alquds.com/uploads/19c7e7411a75cc555da6e98de1592567.jpg",
@@ -7991,12 +7953,12 @@
    "ts": 1797723000000,
    "cat": "فن",
    "country": "",
-   "score": 75.73461233333333,
+   "score": 75.57202377777779,
    "verifiedBy": [
     "Egyptian Gazette",
     "NYT World"
    ],
-   "verifiedAt": 1797726711505,
+   "verifiedAt": 1797726982074,
    "matches": 2,
    "world": false,
    "realImg": "https://egyptian-gazette.com/wp-content/uploads/2026/12/Professor-Mahmoud.webp",
@@ -8030,11 +7992,11 @@
    "ts": 1797721745000,
    "cat": "سياسة",
    "country": "الأردن",
-   "score": 63.96766788888889,
+   "score": 63.80507933333333,
    "verifiedBy": [
     "CNN عربي"
    ],
-   "verifiedAt": 1797726711505,
+   "verifiedAt": 1797726982075,
    "matches": 1,
    "world": true,
    "realImg": "https://media.cnn.com/api/v1/images/stellar/prod/353179.jpg?c=16x9&q=w_800,c_fill",
@@ -8068,11 +8030,11 @@
    "ts": 1797722656000,
    "cat": "رياضة",
    "country": "",
-   "score": 43.52439011111111,
+   "score": 43.36180155555556,
    "verifiedBy": [
     "سكاي نيوز عربية"
    ],
-   "verifiedAt": 1797726711506,
+   "verifiedAt": 1797726982075,
    "matches": 1,
    "world": false,
    "realImg": "https://www.skynewsarabia.com/images/v1/2026/12/20/1912400/1200/630/1-1912400.JPG",
@@ -8177,12 +8139,12 @@
   "title": "مواعيد قطارات القاهرة - الإسكندرية والعكس اليوم الأحد",
   "label": "عربي",
   "cat": "عربي",
-  "ts": 1797726708659,
+  "ts": 1797726980755,
   "s": {
    "link": "https://www.youm7.com/story/2026/12/20/مواعيد-قطارات-القاهرة-الإسكندرية-والعكس-اليوم-الأحد-20-12-2026/7660710",
    "src": "اليوم السابع",
    "lang": "ar",
-   "ts": 1797726708659,
+   "ts": 1797726980755,
    "cat": "عربي",
    "country": "",
    "score": 77,
@@ -8191,7 +8153,7 @@
     "الرؤية عمان",
     "NYT World"
    ],
-   "verifiedAt": 1797726711505,
+   "verifiedAt": 1797726982074,
    "matches": 3,
    "world": false,
    "realImg": "https://img.youm7.com/xlarge/20240222032103213.jpg",
@@ -8227,12 +8189,12 @@
    "ts": 1797724925000,
    "cat": "سياسة",
    "country": "",
-   "score": 64.91100122222223,
+   "score": 64.74841266666667,
    "verifiedBy": [
     "القدس العربي دولي",
     "الشرق الأوسط"
    ],
-   "verifiedAt": 1797726711505,
+   "verifiedAt": 1797726982074,
    "matches": 2,
    "world": false,
    "realImg": "https://cdn.alquds.com/uploads/1f45f23067947b8df4bcc8979eda4004.jpg",
@@ -8266,11 +8228,11 @@
    "ts": 1797713001000,
    "cat": "سياسة",
    "country": "",
-   "score": 58.62411233333333,
+   "score": 58.46152377777778,
    "verifiedBy": [
     "الجزيرة نت"
    ],
-   "verifiedAt": 1797726711505,
+   "verifiedAt": 1797726982075,
    "matches": 1,
    "world": false,
    "realImg": "https://www.aljazeera.net/wp-content/uploads/2026/05/ap_69fb5894dd4a8-1778079892.jpg?resize=1920%2C1440",
@@ -8306,11 +8268,11 @@
    "ts": 1797711999000,
    "cat": "رياضة",
    "country": "",
-   "score": 53.01177899999999,
+   "score": 52.849190444444446,
    "verifiedBy": [
     "الشرق الأوسط"
    ],
-   "verifiedAt": 1797726711506,
+   "verifiedAt": 1797726982075,
    "matches": 1,
    "world": false,
    "realImg": "https://static.srpcdigital.com/styles/1200x600/public/2026-12/1918635.jpeg.webp?VersionId=Ex3.e0QPlfNdG8JSnanVJSlVjnsJdurG",
@@ -8383,11 +8345,11 @@
    "ts": 1797724106000,
    "cat": "اقتصاد",
    "country": "",
-   "score": 68.41050122222222,
+   "score": 68.24791266666666,
    "verifiedBy": [
     "Al Jazeera English"
    ],
-   "verifiedAt": 1797726711505,
+   "verifiedAt": 1797726982074,
    "matches": 1,
    "world": false,
    "realImg": "https://www.aljazeera.com/wp-content/uploads/2026/12/ap_6b27076227c4f-1797719906.jpg?resize=1920%2C1440",
@@ -8421,11 +8383,11 @@
    "ts": 1797723990000,
    "cat": "عالمي",
    "country": "",
-   "score": 62.339612333333335,
+   "score": 62.17702377777778,
    "verifiedBy": [
     "Al Jazeera English"
    ],
-   "verifiedAt": 1797726711505,
+   "verifiedAt": 1797726982075,
    "matches": 1,
    "world": false,
    "realImg": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b26f40fa4aa-1797714959.jpg?resize=1920%2C1440",
@@ -8461,11 +8423,11 @@
    "ts": 1797723872000,
    "cat": "عالمي",
    "country": "أمريكا",
-   "score": 62.26750122222222,
+   "score": 62.104912666666664,
    "verifiedBy": [
     "Al Jazeera English"
    ],
-   "verifiedAt": 1797726711505,
+   "verifiedAt": 1797726982075,
    "matches": 1,
    "world": true,
    "realImg": "https://www.aljazeera.com/wp-content/uploads/2026/01/2026-01-12T180253Z_460060072_RC2PZIA6MVX7_RTRMADP_3_IRAN-ECONOMY-PROTESTS-1768300088.jpg?resize=1920%2C1440",
@@ -8577,12 +8539,12 @@
    "ts": 1797725629000,
    "cat": "سياسة",
    "country": "أمريكا",
-   "score": 85.34122344444444,
+   "score": 85.1786348888889,
    "verifiedBy": [
     "Egyptian Gazette",
     "BBC World"
    ],
-   "verifiedAt": 1797726711505,
+   "verifiedAt": 1797726982074,
    "matches": 2,
    "world": true,
    "realImg": "https://egyptian-gazette.com/wp-content/uploads/2026/12/images-30.webp",
@@ -8600,6 +8562,47 @@
     "title": "ميلانيا ترامب تنتقد \"أكاذيب نائب الحزب الجمهوري التي لا أساس لها\" بشأن إبستين",
     "summary": "في هجوم غير معتاد على شخصية عامة من قبل السيدة الأولى للولايات المتحدة، انتقدت ميلانيا ترامب نائبا جمهوريا يوم السبت لتلميحه، دون دليل، إلى أن ملفات جيفري إبستين تحتوي على معلومات محرجة عنها. وكتبت ميلانيا ترامب: \"لقد كان بياني بشأن هذه القضية علنيًا منذ أشهر. اقرأيه. تعلمي أن تقولي الحقيقة\".",
     "body": "في هجوم غير معتاد على شخصية عامة من قبل السيدة الأولى للولايات المتحدة، انتقدت ميلانيا ترامب نائبا جمهوريا يوم السبت لتلميحه، دون دليل، إلى أن ملفات جيفري إبستين تحتوي على معلومات محرجة عنها. وكتبت ميلانيا ترامب على موقع X بعد تعليقات أدلى بها النائب الأمريكي توماس ماسي من كنتاكي: \"بياني بشأن هذه القضية كان علنيا منذ أشهر. اقرأوه. تعلموا أن تقولوا الحقيقة\". \"لديك ملايين الصفحات تحت تصرفك. اقتبس فقرة واحدة تثبت وجهة نظرك عني إذا كنت تقف بالفعل وراء أكاذيبك التي لا أساس لها من الصحة.\nأثار إحجام الرئيس الأمريكي دونالد ترامب عن الكشف عن المزيد من الوثائق المتعلقة بالممول المنبوذ ومرتكب الجرائم الجنسية إبستاين، تكهنات حول ما تحتويه الملفات التي لم يتم توزيعها علنا بعد. صوت كل أعضاء الكونجرس تقريبًا هذا الأسبوع لصالح تجاوز حق النقض الذي استخدمه ترامب على إجراء يتطلب الكشف عن ملفات إضافية. وقال ترامب منذ ذلك الحين إنه سيطعن في التشريع أمام المحكمة، مما يضعه على خلاف مع الأغلبية الساحقة من الديمقراطيين والجمهوريين الذين يفضلون الكشف الكامل. ولم يرد مكتب ماسي على الفور على طلب للتعليق على تصريحات السيدة الأولى. تحدث ماسي، وهو مؤيد لترامب ثم تحول إلى عدو واشتبك مع الرئيس بشأن ملفات إبستين، عن السيدة الأولى وإبستين خلال مقابلة نُشرت يوم الجمعة. وقال ماسي للمذيع المحافظ ثيو فون: \"أعتقد أن هناك شيئًا محرجًا حقًا لميلانيا، وترامب لا يريد كشف ذلك\". دفعت الادعاءات غير المثبتة بشأن إبستين ميلانيا ترامب في وقت سابق من هذا العام إلى مخاطبة مجموعة من الصحفيين مباشرة - وهي واحدة من المرات القليلة التي فعلت فيها ذلك - من خلال مؤتمر صحفي في أبريل. خلال هذا الحدث القصير، أنكرت التكهنات عبر الإنترنت بأن إبستين قد عرّفها على دونالد ترامب، قائلة إنها التقت دونالد ترامب في حفل بمدينة نيويورك في عام 1998، قبل عامين من لقاء إبستين في حدث آخر حضرته مع زوجها الحالي. وكان لهذا المؤتمر الصحفي تأثير في إحياء قضية كانت قد تراجعت إلى حد كبير عن العناوين الرئيسية وسط الحرب الأمريكية الإسرائيلية ضد إيران. سيتقاعد ماسي في أقل من أسبوعين بعد خسارته إعادة انتخابه أمام منافس أساسي مدعوم من ترامب. الرئيس ترامب، الذي كان صديقًا لإبستين سابقًا والذي قال إنه قطع العلاقات مع الممول في أوائل العقد الأول من القرن الحادي والعشرين، هو من بين العديد من المشاهير - المشاهير والسياسيين والمثقفين - الذين وردت أسماؤهم في الملفات التي تم إصدارها حتى الآن. انتحر إبستين في عام 2019 في زنزانة سجن في مانهاتن أثناء انتظار المحاكمة بتهم إساءة المعاملة. تعد صحيفة إيجيبشيان جازيت أقدم صحيفة يومية تصدر باللغة الإنجليزية في الشرق الأوسط. تم نشره لأول مرة في 26 يناير 1880 وهو جزء من دار التحرير للطباعة والنشر. حقوق الطبع والنشر © للجريدة المصرية - تحت إدارة إدارة التحول الرقمي."
+   }
+  }
+ },
+ {
+  "id": "fc6ce6b0c5",
+  "title": "زلزال بقوة 5.7 درجة يضرب محافظة شرقي تركيا",
+  "label": "عالمي، تركيا",
+  "cat": "عالمي",
+  "ts": 1797726866000,
+  "s": {
+   "link": "https://www.skynewsarabia.com/world/1912406-%D8%B2%D9%84%D8%B2%D8%A7%D9%84-%D8%A8%D9%82%D9%88%D8%A9-5-7-%D8%AF%D8%B1%D8%AC%D8%A9-%D9%8A%D8%B6%D8%B1%D8%A8-%D9%85%D8%AD%D8%A7%D9%81%D8%B8%D8%A9-%D8%B4%D8%B1%D9%82%D9%8A-%D8%AA%D8%B1%D9%83%D9%8A%D8%A7",
+   "src": "سكاي نيوز عربية",
+   "lang": "ar",
+   "ts": 1797726866000,
+   "cat": "عالمي",
+   "country": "تركيا",
+   "score": 61.93457933333333,
+   "verifiedBy": [
+    "سكاي نيوز عربية",
+    "عربي21",
+    "القدس العربي دولي",
+    "الجزيرة نت"
+   ],
+   "verifiedAt": 1797726982075,
+   "matches": 5,
+   "world": true,
+   "realImg": "https://www.skynewsarabia.com/images/v1/2026/12/20/1912405/1200/630/1-1912405.jpg",
+   "realVideo": "",
+   "hasRealMedia": true,
+   "imgLicensed": false,
+   "singleSource": false,
+   "numbersRemoved": [],
+   "ar": {
+    "title": "زلزال بقوة 5.7 درجة يضرب محافظة شرقي تركيا",
+    "summary": "ضرب زلزال قوي قبالة السواحل اليابانية، بلغت قوته 7.4 درجة، منطقة قريبة من جزيرة هوكايدو الرئيسية شمالي البلاد، يوم الجمعة، لكن وكالة الأرصاد الجوية اليابانية أكدت عدم وجود خطر من حدوث موجات تسونامي.",
+    "body": "ضرب زلزال بلغت قوته 5.7 درجة محافظة فان شرقي تركيا، في الساعات الأولى من صباح الأحد، وفقا لإدارة الكوارث والطوارئ المحلية.\nوأفادت وسائل إعلام أن مركز الزلزال كان في منطقة مرادية على عمق 10 كيلومترات.\nوأفادت قناة \"إن تي في\" التركية أن فرق البحث والإنقاذ بدأت عمليات واسعة النطاق في المنطقة المتضررة، بينما لا تزال الأوضاع قيد المراقبة."
+   },
+   "en": {
+    "title": "A 5.7-magnitude earthquake strikes the eastern province of Türkiye",
+    "summary": "A strong earthquake off the coast of Japan, with a magnitude of 7.4, struck an area near the main island of Hokkaido in the north of the country, on Friday, but the Japanese Meteorological Agency confirmed that there was no danger of a tsunami.",
+    "body": "A 5.7-magnitude earthquake struck Van Province, eastern Türkiye, in the early hours of Sunday morning, according to the local Disaster and Emergency Management Department. Media reported that the epicenter of the earthquake was in the Maradiye area, at a depth of 10 kilometers. The Turkish NTV channel reported that search and rescue teams began large-scale operations in the affected area, while the situation is still being monitored."
    }
   }
  }
