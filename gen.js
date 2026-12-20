@@ -203,6 +203,8 @@ async function tr(text,from,to){
   const BREAK_MS=60*60*1000;
   // "عاجل" is for hard news only: an incident, a decision or an official statement.
   // Questions, features and explainers never go in the breaking strip.
+  // "شائعات / يعلق على / نفى / أنكر" هي خبر لين مش حادث أو قرار أو تصريح حاسم — مايدخلوش عاجل
+  const SOFT=/(^|\s)شائعات|(^|\s)شائعة|يعلق على|(^|\s)علق على|(^|\s)نف[ىي](\s|$)|(^|\s)نفت(\s|$)|(^|\s)ينفي|(^|\s)أنكر|(^|\s)أنكرت/i;
   const FEATURE=/[؟?]|ما الذي|ماذا |لماذا|كيف |هل |حقيقة |تعرف على|أبرز |حكاية|قصة |بالصور|فيديو|صور |نصائح|دليلك|كل ما تريد/i;
   const BREAK_MAX_AGE=6*60*60*1000;
   // a headline must never end on a dangling connector ("... انفجار منجم إلى")
@@ -231,8 +233,8 @@ async function tr(text,from,to){
     const tier1=TIER1.test(c.rep.src);
     if(srcs.length<2){
       if(!tier1){ rejected.push({title:c.rep.title,src:c.rep.src,reason:"مصدر واحد بس (مش طبقة أولى)",at:Date.now()}); continue; }
-      if(FEATURE.test(c.rep.title) || (Date.now()-(c.rep.ts||Date.now()))>BREAK_MAX_AGE){
-        rejected.push({title:c.rep.title,src:c.rep.src,reason:"مش خبر عاجل (سؤال/موضوع فضول أو أقدم من ٦ ساعات)",at:Date.now()}); continue;
+      if(FEATURE.test(c.rep.title) || SOFT.test(c.rep.title) || (Date.now()-(c.rep.ts||Date.now()))>BREAK_MAX_AGE){
+        rejected.push({title:c.rep.title,src:c.rep.src,reason:"مش خبر عاجل (سؤال/فضول/شائعات/نفي أو أقدم من ٦ ساعات)",at:Date.now()}); continue;
       }
       const since=Number(breakState[c.rep.link])||Date.now();
       if(Date.now()-since>BREAK_MS){ rejected.push({title:c.rep.title,src:c.rep.src,reason:"عاجل من غير تأكيد مصدر تاني خلال ٦٠ دقيقة",at:Date.now()}); continue; }
