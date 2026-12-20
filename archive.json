@@ -1,43 +1,5 @@
 [
  {
-  "id": "72be73ab25",
-  "title": "في كوبا، يتسارع محرك الطاقة الشمسية في مواجهة الحصار النفطي الأمريكي",
-  "label": "اقتصاد، أمريكا",
-  "cat": "اقتصاد",
-  "ts": 1797690032000,
-  "s": {
-   "link": "https://www.france24.com/en/in-cuba-solar-power-drive-accelerates-in-face-of-us-oil-blockade",
-   "src": "France 24 English",
-   "lang": "en",
-   "ts": 1797690032000,
-   "cat": "اقتصاد",
-   "country": "أمريكا",
-   "score": 39.92144888888889,
-   "verifiedBy": [
-    "France 24 English"
-   ],
-   "verifiedAt": 1797735987285,
-   "matches": 1,
-   "world": true,
-   "realImg": "",
-   "realVideo": "",
-   "hasRealMedia": false,
-   "imgLicensed": false,
-   "singleSource": true,
-   "numbersRemoved": [],
-   "en": {
-    "title": "In Cuba, solar power drive accelerates in face of US oil blockade",
-    "summary": "The sun has become a lifeline in Cuba, where the transition to solar energy has been jumpstarted as the crisis-wracked Communist-run island tries to cope with the oil blockade imposed by Washington.",
-    "body": "The sun has become a lifeline in Cuba, where the transition to solar energy has been jumpstarted as the crisis-wracked Communist-run island tries to cope with the oil blockade imposed by Washington."
-   },
-   "ar": {
-    "title": "في كوبا، يتسارع محرك الطاقة الشمسية في مواجهة الحصار النفطي الأمريكي",
-    "summary": "أصبحت الشمس شريان الحياة في كوبا، حيث بدأ التحول إلى الطاقة الشمسية في الوقت الذي تحاول فيه الجزيرة التي يديرها الشيوعيون والتي مزقتها الأزمة التغلب على الحصار النفطي الذي تفرضه واشنطن.",
-    "body": "أصبحت الشمس شريان الحياة في كوبا، حيث بدأ التحول إلى الطاقة الشمسية في الوقت الذي تحاول فيه الجزيرة التي يديرها الشيوعيون والتي مزقتها الأزمة التغلب على الحصار النفطي الذي تفرضه واشنطن."
-   }
-  }
- },
- {
   "id": "308bab56cd",
   "title": "هل العربية عرق أم لغة؟",
   "label": "عربي",
@@ -788,11 +750,11 @@
    "ts": 1797694219000,
    "cat": "فن",
    "country": "",
-   "score": 32.480171111111105,
+   "score": 32.31053277777778,
    "verifiedBy": [
     "الشرق الأوسط"
    ],
-   "verifiedAt": 1797735987286,
+   "verifiedAt": 1797736261252,
    "matches": 1,
    "world": false,
    "realImg": "https://static.srpcdigital.com/styles/1200x600/public/2026-12/1918203.jpeg.webp?VersionId=FkIImFPNxAgDsKt5P.xClYQi0EleUqIP",
@@ -905,11 +867,11 @@
    "ts": 1797694259000,
    "cat": "فن",
    "country": "",
-   "score": 32.50461555555555,
+   "score": 32.33497722222222,
    "verifiedBy": [
     "الشرق الأوسط"
    ],
-   "verifiedAt": 1797735987286,
+   "verifiedAt": 1797736261252,
    "matches": 1,
    "world": false,
    "realImg": "https://static.srpcdigital.com/styles/1200x600/public/2026-12/1918076.jpeg.webp?VersionId=sBF5a90snq1x2Vz.7yXi8rzFHWRCgjex",
@@ -1101,11 +1063,11 @@
    "ts": 1797694849000,
    "cat": "فن",
    "country": "",
-   "score": 32.86517111111111,
+   "score": 32.69553277777778,
    "verifiedBy": [
     "الشرق الأوسط"
    ],
-   "verifiedAt": 1797735987286,
+   "verifiedAt": 1797736261252,
    "matches": 1,
    "world": false,
    "realImg": "https://static.srpcdigital.com/styles/1200x600/public/2026-12/1918279.jpeg.webp?VersionId=M2b8.bbb2VatIvU1kRuDbs8A2e5jbX3V",
@@ -1139,12 +1101,12 @@
    "ts": 1797693570000,
    "cat": "سياسة",
    "country": "إسرائيل",
-   "score": 62.08355999999999,
+   "score": 61.91392166666667,
    "verifiedBy": [
     "Egypt Independent",
     "France 24 English"
    ],
-   "verifiedAt": 1797735987285,
+   "verifiedAt": 1797736261250,
    "matches": 2,
    "world": true,
    "realImg": "https://amayei.nyc3.digitaloceanspaces.com/2026/12/2026-12-19t121718z-1040867532-rc20bpahkhmu-rtrmadp-3-syria-security-israel-un-nepal_jpg.jpg",
@@ -2434,11 +2396,11 @@
    "ts": 1797702296000,
    "cat": "اقتصاد",
    "country": "روسيا",
-   "score": 48.41611555555555,
+   "score": 48.246477222222225,
    "verifiedBy": [
     "BBC عربي"
    ],
-   "verifiedAt": 1797735987285,
+   "verifiedAt": 1797736261251,
    "matches": 1,
    "world": true,
    "realImg": "https://ichef.bbci.co.uk/news/1200/branded_arabic/0da7/live/b6d4dbf0-fbbd-11f1-9370-d5018922a27d.jpg",
@@ -3718,12 +3680,12 @@
   "title": "نتنياهو يتوعد: سنواصل الاحتجاجات حتى إسقاط حكومة آيزنكوت",
   "label": "سياسة، إسرائيل",
   "cat": "سياسة",
-  "ts": 1797735986067,
+  "ts": 1797736257735,
   "s": {
    "link": "https://www.youm7.com/story/2026/12/19/نتنياهو-يتوعد-سنواصل-الاحتجاجات-حتى-إسقاط-حكومة-آيزنكوت/7661537",
    "src": "اليوم السابع",
    "lang": "ar",
-   "ts": 1797735986067,
+   "ts": 1797736257735,
    "cat": "سياسة",
    "country": "إسرائيل",
    "score": 65,
@@ -3733,7 +3695,7 @@
     "القدس العربي",
     "الأناضول"
    ],
-   "verifiedAt": 1797735987285,
+   "verifiedAt": 1797736261250,
    "matches": 4,
    "world": true,
    "realImg": "https://img.youm7.com/xlarge/20260626090837837_429.jpg",
@@ -3767,11 +3729,11 @@
    "ts": 1797708243000,
    "cat": "رياضة",
    "country": "تونس",
-   "score": 44.05039333333333,
+   "score": 43.88075499999999,
    "verifiedBy": [
     "الأناضول"
    ],
-   "verifiedAt": 1797735987285,
+   "verifiedAt": 1797736261251,
    "matches": 1,
    "world": true,
    "realImg": "https://web-cdnprod.aa.com.tr/uploads/Contents/2026/12/19/thumbs_b_c_2147cdb083b0a2e11b07dd6bfe06870e.jpg",
@@ -5141,11 +5103,11 @@
    "ts": 1797712792000,
    "cat": "فن",
    "country": "",
-   "score": 62.83033777777777,
+   "score": 62.66069944444445,
    "verifiedBy": [
     "CNN عربي"
    ],
-   "verifiedAt": 1797735987285,
+   "verifiedAt": 1797736261250,
    "matches": 1,
    "world": false,
    "realImg": "https://cnn-arabic-images.cnn.io/cloudinary/image/upload/w_1920,h_1008,c_fill,q_auto,g_center/t_cnnarabic_watermark_logo_v5/cnnarabic/2026/12/20/images/353165.jpg",
@@ -5487,11 +5449,11 @@
    "ts": 1797668160000,
    "cat": "تكنولوجيا",
    "country": "ألمانيا",
-   "score": 19.555226666666663,
+   "score": 19.38558833333333,
    "verifiedBy": [
     "DW عربية"
    ],
-   "verifiedAt": 1797735987286,
+   "verifiedAt": 1797736261252,
    "matches": 1,
    "world": true,
    "realImg": "",
@@ -5641,11 +5603,11 @@
    "ts": 1797713536000,
    "cat": "اقتصاد",
    "country": "إسرائيل",
-   "score": 56.285004444444446,
+   "score": 56.115366111111115,
    "verifiedBy": [
     "Al Jazeera English"
    ],
-   "verifiedAt": 1797735987285,
+   "verifiedAt": 1797736261250,
    "matches": 1,
    "world": true,
    "realImg": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1797713529.jpg?resize=1920%2C1080&amp;quality=80",
@@ -5829,12 +5791,12 @@
   "title": "إجلاء رئيس الكنيست الإسرائيلى من منزله بعد قيام متظاهرين بحصاره",
   "label": "عربي، إسرائيل",
   "cat": "عربي",
-  "ts": 1797735986067,
+  "ts": 1797736257735,
   "s": {
    "link": "https://www.youm7.com/story/2026/12/19/إجلاء-رئيس-الكنيست-الإسرائيلى-من-منزله-بعد-قيام-متظاهرين-بحصاره/7661305",
    "src": "اليوم السابع",
    "lang": "ar",
-   "ts": 1797735986067,
+   "ts": 1797736257735,
    "cat": "عربي",
    "country": "إسرائيل",
    "score": 59,
@@ -5842,7 +5804,7 @@
     "اليوم السابع",
     "الأناضول"
    ],
-   "verifiedAt": 1797735987285,
+   "verifiedAt": 1797736261250,
    "matches": 2,
    "world": true,
    "realImg": "https://img.youm7.com/xlarge/202610210825202520_37.jpg",
@@ -5954,11 +5916,11 @@
    "ts": 1797715595000,
    "cat": "اقتصاد",
    "country": "فرنسا",
-   "score": 53.54328222222222,
+   "score": 53.373643888888886,
    "verifiedBy": [
     "فرانس 24 عربي"
    ],
-   "verifiedAt": 1797735987285,
+   "verifiedAt": 1797736261250,
    "matches": 1,
    "world": true,
    "realImg": "",
@@ -6107,12 +6069,12 @@
    "ts": 1797717398000,
    "cat": "عالمي",
    "country": "",
-   "score": 68.64511555555555,
+   "score": 68.47547722222222,
    "verifiedBy": [
     "سكاي نيوز عربية",
     "الشرق الأوسط"
    ],
-   "verifiedAt": 1797735987284,
+   "verifiedAt": 1797736261250,
    "matches": 2,
    "world": false,
    "realImg": "https://www.skynewsarabia.com/images/v1/2026/12/20/1912395/1200/630/1-1912395.jpg",
@@ -6308,12 +6270,12 @@
    "ts": 1797718386000,
    "cat": "سياسة",
    "country": "الأردن",
-   "score": 55.248893333333335,
+   "score": 55.079255,
    "verifiedBy": [
     "عربي21",
     "BBC عربي"
    ],
-   "verifiedAt": 1797735987285,
+   "verifiedAt": 1797736261250,
    "matches": 2,
    "world": true,
    "realImg": "https://i.arabi21.com/arabi21/1200x630/10202623205719639770503.jpg",
@@ -6587,13 +6549,13 @@
    "ts": 1797720477000,
    "cat": "اقتصاد",
    "country": "أمريكا",
-   "score": 59.52672666666666,
+   "score": 59.35708833333333,
    "verifiedBy": [
     "BBC عربي",
     "الرؤية عمان",
     "سكاي نيوز عربية"
    ],
-   "verifiedAt": 1797735987285,
+   "verifiedAt": 1797736261250,
    "matches": 3,
    "world": true,
    "realImg": "https://ichef.bbci.co.uk/news/1200/branded_arabic/1f24/live/26393c40-fbdf-11f1-8a11-ef5424b11305.jpg",
@@ -6627,11 +6589,11 @@
    "ts": 1797720120000,
    "cat": "سياسة",
    "country": "ألمانيا",
-   "score": 57.30856,
+   "score": 57.13892166666667,
    "verifiedBy": [
     "DW عربية"
    ],
-   "verifiedAt": 1797735987285,
+   "verifiedAt": 1797736261250,
    "matches": 2,
    "world": true,
    "realImg": "",
@@ -6703,12 +6665,12 @@
    "ts": 1797721330000,
    "cat": "سياسة",
    "country": "",
-   "score": 57.048004444444445,
+   "score": 56.87836611111111,
    "verifiedBy": [
     "القدس العربي دولي",
     "الأناضول"
    ],
-   "verifiedAt": 1797735987285,
+   "verifiedAt": 1797736261250,
    "matches": 2,
    "world": false,
    "realImg": "https://cdn.alquds.com/uploads/f56deb98f345df5374e3f05d3d0a3397.jpg",
@@ -6899,12 +6861,12 @@
    "ts": 1797723000000,
    "cat": "فن",
    "country": "",
-   "score": 70.06855999999999,
+   "score": 69.89892166666667,
    "verifiedBy": [
     "Egyptian Gazette",
     "NYT World"
    ],
-   "verifiedAt": 1797735987284,
+   "verifiedAt": 1797736261250,
    "matches": 2,
    "world": false,
    "realImg": "https://egyptian-gazette.com/wp-content/uploads/2026/12/Professor-Mahmoud.webp",
@@ -6938,11 +6900,11 @@
    "ts": 1797721745000,
    "cat": "سياسة",
    "country": "الأردن",
-   "score": 58.30161555555556,
+   "score": 58.13197722222222,
    "verifiedBy": [
     "CNN عربي"
    ],
-   "verifiedAt": 1797735987285,
+   "verifiedAt": 1797736261250,
    "matches": 1,
    "world": true,
    "realImg": "https://media.cnn.com/api/v1/images/stellar/prod/353179.jpg?c=16x9&q=w_800,c_fill",
@@ -7135,12 +7097,12 @@
    "ts": 1797724925000,
    "cat": "سياسة",
    "country": "",
-   "score": 59.244948888888885,
+   "score": 59.07531055555555,
    "verifiedBy": [
     "القدس العربي دولي",
     "الشرق الأوسط"
    ],
-   "verifiedAt": 1797735987285,
+   "verifiedAt": 1797736261250,
    "matches": 2,
    "world": false,
    "realImg": "https://cdn.alquds.com/uploads/1f45f23067947b8df4bcc8979eda4004.jpg",
@@ -7214,11 +7176,11 @@
    "ts": 1797711999000,
    "cat": "رياضة",
    "country": "",
-   "score": 47.345726666666664,
+   "score": 47.17608833333333,
    "verifiedBy": [
     "الشرق الأوسط"
    ],
-   "verifiedAt": 1797735987285,
+   "verifiedAt": 1797736261251,
    "matches": 1,
    "world": false,
    "realImg": "https://static.srpcdigital.com/styles/1200x600/public/2026-12/1918635.jpeg.webp?VersionId=Ex3.e0QPlfNdG8JSnanVJSlVjnsJdurG",
@@ -7291,11 +7253,11 @@
    "ts": 1797724106000,
    "cat": "اقتصاد",
    "country": "",
-   "score": 62.74444888888889,
+   "score": 62.57481055555556,
    "verifiedBy": [
     "Al Jazeera English"
    ],
-   "verifiedAt": 1797735987285,
+   "verifiedAt": 1797736261250,
    "matches": 1,
    "world": false,
    "realImg": "https://www.aljazeera.com/wp-content/uploads/2026/12/ap_6b27076227c4f-1797719906.jpg?resize=1920%2C1440",
@@ -7485,12 +7447,12 @@
    "ts": 1797725629000,
    "cat": "سياسة",
    "country": "أمريكا",
-   "score": 79.67517111111111,
+   "score": 79.50553277777777,
    "verifiedBy": [
     "Egyptian Gazette",
     "BBC World"
    ],
-   "verifiedAt": 1797735987284,
+   "verifiedAt": 1797736261250,
    "matches": 2,
    "world": true,
    "realImg": "https://egyptian-gazette.com/wp-content/uploads/2026/12/images-30.webp",
@@ -7603,11 +7565,11 @@
    "ts": 1797728861000,
    "cat": "سياسة",
    "country": "",
-   "score": 64.65028222222222,
+   "score": 64.48064388888889,
    "verifiedBy": [
     "NYT World"
    ],
-   "verifiedAt": 1797735987285,
+   "verifiedAt": 1797736261250,
    "matches": 1,
    "world": false,
    "realImg": "",
@@ -7681,11 +7643,11 @@
    "ts": 1797727784000,
    "cat": "عالمي",
    "country": "",
-   "score": 58.99211555555556,
+   "score": 58.82247722222222,
    "verifiedBy": [
     "BBC World"
    ],
-   "verifiedAt": 1797735987285,
+   "verifiedAt": 1797736261250,
    "matches": 1,
    "world": false,
    "realImg": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/5a72/live/442608a0-faf9-11f1-857b-116d6e26972c.png",
@@ -7719,12 +7681,12 @@
    "ts": 1797688337000,
    "cat": "صحة",
    "country": "",
-   "score": 32.88561555555555,
+   "score": 32.71597722222222,
    "verifiedBy": [
     "France 24 English",
     "Euronews"
    ],
-   "verifiedAt": 1797735987286,
+   "verifiedAt": 1797736261252,
    "matches": 2,
    "world": false,
    "realImg": "",
@@ -7758,11 +7720,11 @@
    "ts": 1797721016000,
    "cat": "سياسة",
    "country": "فرنسا",
-   "score": 58.856115555555554,
+   "score": 58.68647722222222,
    "verifiedBy": [
     "France 24 English"
    ],
-   "verifiedAt": 1797735987285,
+   "verifiedAt": 1797736261250,
    "matches": 1,
    "world": true,
    "realImg": "",
@@ -7874,11 +7836,11 @@
    "ts": 1797729327000,
    "cat": "عالمي",
    "country": "",
-   "score": 59.93506,
+   "score": 59.76542166666667,
    "verifiedBy": [
     "BBC World"
    ],
-   "verifiedAt": 1797735987285,
+   "verifiedAt": 1797736261250,
    "matches": 1,
    "world": false,
    "realImg": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/b5ad/live/fe104e00-f492-11f1-95e4-7551c3b45a6e.jpg",
@@ -7950,12 +7912,12 @@
    "ts": 1797725446000,
    "cat": "سياسة",
    "country": "",
-   "score": 61.563337777777775,
+   "score": 61.393699444444444,
    "verifiedBy": [
     "سكاي نيوز عربية",
     "الشرق الأوسط"
    ],
-   "verifiedAt": 1797735987285,
+   "verifiedAt": 1797736261250,
    "matches": 2,
    "world": false,
    "realImg": "https://www.skynewsarabia.com/images/v1/2026/12/20/1912402/1200/630/1-1912402.JPG",
@@ -7989,11 +7951,11 @@
    "ts": 1797719489000,
    "cat": "عربي",
    "country": "ألمانيا",
-   "score": 50.92294888888889,
+   "score": 50.75331055555556,
    "verifiedBy": [
     "الجزيرة نت"
    ],
-   "verifiedAt": 1797735987285,
+   "verifiedAt": 1797736261251,
    "matches": 1,
    "world": true,
    "realImg": "https://www.aljazeera.net/wp-content/uploads/2026/05/getty_69f5b5dbe0-1777710555.jpg?resize=1920%2C1440",
@@ -8057,12 +8019,12 @@
   "title": "مواعيد القطارات على خط أسوان / القاهرة والعكس.. اليوم الأحد 20/ 12/ 2026",
   "label": "عربي",
   "cat": "عربي",
-  "ts": 1797735986067,
+  "ts": 1797736257735,
   "s": {
    "link": "https://www.youm7.com/story/2026/12/20/مواعيد-القطارات-على-خط-أسوان-القاهرة-والعكس-اليوم-الأحد-20/7660647",
    "src": "اليوم السابع",
    "lang": "ar",
-   "ts": 1797735986067,
+   "ts": 1797736257735,
    "cat": "عربي",
    "country": "",
    "score": 77,
@@ -8071,7 +8033,7 @@
     "الرؤية عمان",
     "NYT World"
    ],
-   "verifiedAt": 1797735987284,
+   "verifiedAt": 1797736261250,
    "matches": 4,
    "world": false,
    "realImg": "https://img.youm7.com/xlarge/20261209020838838_493.jpg",
@@ -8105,11 +8067,11 @@
    "ts": 1797730869000,
    "cat": "رياضة",
    "country": "إيران",
-   "score": 44.87739333333333,
+   "score": 44.707755,
    "verifiedBy": [
     "Al Jazeera English"
    ],
-   "verifiedAt": 1797735987285,
+   "verifiedAt": 1797736261251,
    "matches": 1,
    "world": true,
    "realImg": "https://www.aljazeera.com/wp-content/uploads/2026/12/Screenshot-2026-12-20-at-01.37.24-1797730747.png?resize=1200%2C675",
@@ -8145,11 +8107,11 @@
    "ts": 1797689010000,
    "cat": "صحة",
    "country": "",
-   "score": 33.29689333333333,
+   "score": 33.127255,
    "verifiedBy": [
     "France 24 English"
    ],
-   "verifiedAt": 1797735987286,
+   "verifiedAt": 1797736261252,
    "matches": 1,
    "world": false,
    "realImg": "",
@@ -8183,12 +8145,12 @@
    "ts": 1797732738000,
    "cat": "سياسة",
    "country": "لبنان",
-   "score": 64.01956,
+   "score": 63.84992166666667,
    "verifiedBy": [
     "القدس العربي دولي",
     "الشرق الأوسط"
    ],
-   "verifiedAt": 1797735987285,
+   "verifiedAt": 1797736261250,
    "matches": 2,
    "world": true,
    "realImg": "https://cdn.alquds.com/uploads/54bcc7f9925278fe65e682cf09927629.jpg",
@@ -8222,11 +8184,11 @@
    "ts": 1797733676000,
    "cat": "سياسة",
    "country": "لبنان",
-   "score": 66.59278222222221,
+   "score": 66.42314388888889,
    "verifiedBy": [
     "سكاي نيوز عربية"
    ],
-   "verifiedAt": 1797735987285,
+   "verifiedAt": 1797736261250,
    "matches": 1,
    "world": true,
    "realImg": "https://www.skynewsarabia.com/images/v1/2026/12/20/1912411/1200/630/1-1912411.jpg",
@@ -8260,11 +8222,11 @@
    "ts": 1797721850000,
    "cat": "عربي",
    "country": "",
-   "score": 52.36578222222222,
+   "score": 52.196143888888884,
    "verifiedBy": [
     "الجزيرة نت"
    ],
-   "verifiedAt": 1797735987285,
+   "verifiedAt": 1797736261251,
    "matches": 1,
    "world": false,
    "realImg": "https://www.aljazeera.net/wp-content/uploads/2026/12/afp_6b2728cfb36b-1797728463.jpg?resize=1920%2C1440",
@@ -8459,12 +8421,12 @@
    "ts": 1797734418000,
    "cat": "عربي",
    "country": "",
-   "score": 59.04622666666667,
+   "score": 58.87658833333333,
    "verifiedBy": [
     "عربي21",
     "القدس العربي دولي"
    ],
-   "verifiedAt": 1797735987285,
+   "verifiedAt": 1797736261250,
    "matches": 2,
    "world": false,
    "realImg": "https://i.arabi21.com/arabi21/1200x630/620265174219808777892.jpg",
@@ -8500,12 +8462,12 @@
    "ts": 1797723641000,
    "cat": "سياسة",
    "country": "",
-   "score": 59.46028222222222,
+   "score": 59.29064388888889,
    "verifiedBy": [
     "الجزيرة نت",
     "الشرق الأوسط"
    ],
-   "verifiedAt": 1797735987285,
+   "verifiedAt": 1797736261250,
    "matches": 3,
    "world": false,
    "realImg": "https://www.aljazeera.net/wp-content/uploads/2026/04/afp_69e1bb2435ee-1776401188.jpg?resize=1920%2C1440",
@@ -8539,11 +8501,11 @@
    "ts": 1797734843000,
    "cat": "سياسة",
    "country": "أمريكا",
-   "score": 69.50635605555556,
+   "score": 69.13631055555555,
    "verifiedBy": [
     "Al Jazeera English"
    ],
-   "verifiedAt": 1797735655375,
+   "verifiedAt": 1797736261250,
    "matches": 1,
    "world": true,
    "realImg": "https://www.aljazeera.com/wp-content/uploads/2026/06/AFP__20180920__19A31O__v1__MidRes__SafricaDefenceEconomy-1780576551.jpg?resize=1800%2C1200&amp;quality=80",
@@ -8577,12 +8539,12 @@
    "ts": 1797734349000,
    "cat": "سياسة",
    "country": "إيران",
-   "score": 67.00406000000001,
+   "score": 66.83442166666666,
    "verifiedBy": [
     "gCaptain",
     "Gulf News"
    ],
-   "verifiedAt": 1797735987285,
+   "verifiedAt": 1797736261250,
    "matches": 2,
    "world": true,
    "realImg": "https://gcaptain.com/wp-content/uploads/2026/07/2026-07-23T181804Z_1693800061_RC2TJMAPQRRY_RTRMADP_3_YEMEN-SHIPPING-ADEN-800x521.jpg",
@@ -8602,6 +8564,45 @@
     "title": "الحوثيون في اليمن يهددون الموانئ السعودية بعد عملية رأس عيسى",
     "summary": "ديسمبر (رويترز) - هدد الحوثيون المتحالفون مع إيران في اليمن بضرب موانئ سعودية على البحر الأحمر يوم السبت بعد أن استهدفت قوات تقودها السعودية ميناء رأس عيسى اليمني. وقال التحالف الذي تقوده السعودية إنه اتخذ إجراءات ضد ثلاثة",
     "body": "سفينة قبالة ميناء عدن، حيث ظلت حركة المرور ثابتة بعد أن قال الحوثيون المتحالفون مع إيران إن قواتهم نفذت هجمات صاروخية وطائرات مسيرة على ناقلات النفط السعودية، في عدن، اليمن، 23 يوليو، 2026. رويترز / سترينجر\n19 ديسمبر كانون الأول (رويترز) - هدد الحوثيون المتحالفون مع إيران في اليمن بضرب موانئ سعودية على البحر الأحمر يوم السبت بعد أن استهدفت قوات تقودها السعودية ميناء رأس عيسى اليمني. وقال التحالف الذي تقوده السعودية إنه اتخذ إجراءات ضد ثلاث سفن اتهمها بتهريب ونقل موارد حيوية إلى الميناء الذي يسيطر عليه الحوثيون، قائلا إن السفن دخلت وبقيت في المياه الإقليمية اليمنية دون تصاريح وتجاوزت آلية التفتيش والتحقق التابعة للأمم المتحدة. وقال المتحدث العسكري للحوثيين، يحيى سريع، في بيان: \"نحذر جميع الموظفين والعاملين ومن يتواجد في محيط هذه الموانئ بإخلائها فوراً والابتعاد عنها، كما نحث جميع شركات الشحن على إخلاء سفنها من هذه الموانئ فوراً\". اشتد القتال بين المملكة العربية السعودية والحوثيين منذ أن استولت الجماعة على مناطق استراتيجية على طول ساحل البحر الأحمر اليمني في سبتمبر/أيلول، وتقدمت نحو مضيق باب المندب، وهو طريق شحن عالمي رئيسي لمنتجي النفط الخليجيين على الجانب الآخر من شبه الجزيرة العربية من مضيق هرمز. انغمس في بحر من المحتوى المنسق من خلال بريدنا الإلكتروني \"Dispatch\" الأسبوعي. إحاطتك البحرية الشخصية في انتظارك! بقلم جوليان لي 29 نوفمبر 2026 (بلومبرج) – يبدو أن ثلاث ناقلات نفط تقوم بتحميل الخام في منشآت التصدير الرئيسية للمملكة العربية السعودية داخل الخليج العربي، في إشارة إلى احتمال ضبط النشاط. وافقت مجموعة CMA CGM على استثمار مبلغ أولي قدره 434 مليون دولار لتطوير محطة حاويات جديدة في ميناء جدة الإسلامي بالمملكة العربية السعودية، مما يضيف... أخبار أساسية إلى جانب أفضل محتوى بحري يتم الحصول عليه من جميع أنحاء العالم."
+   }
+  }
+ },
+ {
+  "id": "f6a2a54637",
+  "title": "لأول مرة في التاريخ.. تركيب جهاز لتنظيم ضربات قلب شمبانزي",
+  "label": "عالمي",
+  "cat": "عالمي",
+  "ts": 1797735978000,
+  "s": {
+   "link": "https://www.skynewsarabia.com/technology/1912414-%D9%84%D8%A3%D9%88%D9%84-%D9%85%D8%B1%D8%A9-%D8%A7%D9%84%D8%AA%D8%A7%D8%B1%D9%8A%D8%AE-%D8%AA%D8%B1%D9%83%D9%8A%D8%A8-%D8%AC%D9%87%D8%A7%D8%B2-%D9%84%D8%AA%D9%86%D8%B8%D9%8A%D9%85-%D8%B6%D8%B1%D8%A8%D8%A7%D8%AA-%D9%82%D9%84%D8%A8-%D8%B4%D9%85%D8%A8%D8%A7%D9%86%D8%B2%D9%8A",
+   "src": "سكاي نيوز عربية",
+   "lang": "ar",
+   "ts": 1797735978000,
+   "cat": "عالمي",
+   "country": "",
+   "score": 61.829921666666664,
+   "verifiedBy": [
+    "سكاي نيوز عربية",
+    "CNN عربي"
+   ],
+   "verifiedAt": 1797736261250,
+   "matches": 3,
+   "world": false,
+   "realImg": "https://www.skynewsarabia.com/images/v1/2026/12/20/1912413/1200/630/1-1912413.jpg",
+   "realVideo": "",
+   "hasRealMedia": true,
+   "imgLicensed": false,
+   "singleSource": false,
+   "numbersRemoved": [],
+   "ar": {
+    "title": "لأول مرة في التاريخ.. تركيب جهاز لتنظيم ضربات قلب شمبانزي",
+    "summary": "نجح فريق طبي في زراعة جهاز لتنظيم ضربات القلب لشمبانزي يبلغ من العمر 35 عاما، يعيش في محمية بولاية فلوريدا الأميركية، بعد إصابته باضطراب قلبي هدد حياته، في عملية تعد الأولى من نوعها عالميا لشمبانزي.",
+    "body": "أصبح \"روجر\" الذي يبلغ من العمر 35 عاما ويعيش في محمية بولاية فلوريدا، أول شمبانزي في التاريخ يخضع لعملية تركيب جهاز لتنظيم ضربات القلب.\nوأجري هذا التدخل الطبي المنقذ للحياة تحت إشراف فريق يضم أطباء بشريين وبيطريين، بفضل تكنولوجيا طبية حديثة، وجهود فريق رعاية متفان.\nيشار إلى أن بلوغ سن الخامسة والثلاثين يعني أن \"روجر\" يصنف ضمن فئة الشمبانزي المتقدمة في العمر.\nويرى الفريق المعالج أن ما حدث عمل رائد قد يمهد الطريق لمساعدة حيوانات أخرى، حسب شبكة \"سي إن إن\" الإخبارية الأميركية.\nوأظهر فحص روتيني في وقت سابق من العام الجاري تباطؤا ملحوظا في معدل ضربات قلب \"روجر\"، لتتبين إصابته باضطراب في النبض، وكان الحل العلاجي الوحيد لهذه الحالة هو تركيب جهاز تنظيم ضربات القلب.\nوتقول الدكتورة ليزا لويس مديرة الخدمات البيطرية في منظمة \"أنقذوا الشمبانزي\": \"لم تكن تظهر عليه أي أعراض سريرية . ولولا تدريب فريق الرعاية والسلوك على المشاركة في الإجراءات الطبية والسماح لنا بأخذ قراءات لتخطيط القلب، مع يقظة الفريق البيطري الذي يراقب حالته باستمرار ويكتشف أي تغيير على الفور، لما تمكنا من رصد هذه المشكلة\".\nويشير الخبراء إلى أن أجهزة تنظيم ضربات القلب التقليدية، التي تزرع تحت جلد الصدر وتتصل بأسلاك تصل إلى القلب لتنظيم عمله عبر نبضات كهربائية صغيرة، تفرض تحديات عند استخدامها مع حيوانات الشمبانزي، إذ إن أنشطتها التي تتسم بالحركة القوية والعنيفة أحيانا، إلى جانب سلوكيات المجموعة، تزيد من احتمالية تحرك الجهاز من مكانه.\nلكن قبل بضع سنوات، طورت شركة التكنولوجيا الطبية \"ميدترونيك\" جهازا لتنظيم ضربات القلب يزرع مباشرة داخل البطين الأيمن للقلب، واستخدم هذا الجهاز بشكل روتيني مع البشر، بينما تبرعت الشركة المنتجة بواحد منه لمساعدة \"روجر\".\nوتعد أمراض القلب خطرا صحيا كبيرا يواجه حيوانات الشمبانزي في المحميات، لا سيما مع تقدمها في العمر، وغالبا ما تكون هذه الأمراض غير مصحوبة بأي أعراض واضحة.\nوتقول الدكتورة مارييتا دانفورث مديرة مشروع \"قلب القردة العليا\" في حديقة حيوان ديترويت، التي وفرت أطباء قلب بشريين وبيطريين وخبراء آخرين لتنسيق الرعاية الطبية لـ\"روجر\": \"حتى في تسعينيات القرن الماضي، كان هناك إدراك أن أمراض القلب تمثل مشكلة صحية رئيسية للقردة العليا تماما كما هو الحال لدى البشر\".\nوأضافت: \"لكن على عكس البشر ، لا تستطيع هذه الحيوانات التعبير عن أعراضها أو إيصال ما تشعر به، فكيف يمكنك أن تطلب من أحدها مد ذراعه لقياس ضغط الدم أو الخضوع لتخطيط القلب؟\".\nوتابعت دانفورث: \"كانت العلامات الأولى تظهر غالبا في صورة وفاة مفاجئة ، وهو ما يعني بطبيعة الحال أن الوقت قد فات تماما\".\nويقول دان ماثيوز مدير المشاريع الخاصة في منظمة \"أنقذوا الشمبانزي\": \"روجر شمبانزي كان يستخدم سابقا في المختبرات، ووزنه نحو 63.5 كيلوغراما، ويصل طوله إلى قرابة 122 سنتيمترا. إنه شمبانزي متوسط ​​الحجم لكنه يتميز برأس كبير\"."
+   },
+   "en": {
+    "title": "For the first time in history.. a device was installed to regulate the heart of a chimpanzee",
+    "summary": "A medical team succeeded in implanting a pacemaker to a 35-year-old chimpanzee living in a reserve in the US state of Florida, after he suffered from a heart disorder that threatened his life, in an operation that is the first of its kind in the world for a chimpanzee.",
+    "body": "Roger, who is 35 years old and lives in a sanctuary in Florida, became the first chimpanzee in history to undergo a pacemaker installation. This life-saving medical intervention was carried out under the supervision of a team including human doctors and veterinarians, thanks to modern medical technology and the efforts of a dedicated care team. It is noteworthy that reaching the age of thirty-five means that “Roger” is classified as an advanced-age chimpanzee. The treating team believes that what happened is pioneering work that may pave the way to help other animals, according to the American CNN news network. A routine examination earlier this year showed a noticeable slowdown in Roger's heart rate, revealing that he had an irregular heartbeat, and the only treatment solution for this condition was to install a pacemaker. Dr. Lisa Lewis, Director of Veterinary Services at Save the Chimpanzees, says: “He was not showing any clinical symptoms. If the care and behavior team had not been trained to participate in medical procedures and allowed us to take ECG readings, with the vigilance of the veterinary team constantly monitoring his condition and detecting any change immediately, we would not have been able to detect this problem.” Experts point out that traditional pacemakers, which are implanted under the skin of the chest and connected to wires that reach the heart to regulate its work through small electrical pulses, pose challenges when used with chimpanzees, as their activities, which are characterized by strong and sometimes violent movement, in addition to group behavior, increase the possibility of the device moving from its place. But a few years ago, the medical technology company Medtronic developed a pacemaker device that is implanted directly inside the right ventricle of the heart. This device is routinely used in humans, while the producing company donated one of it to help Roger. Heart disease is a major health risk facing chimpanzees in reserves, especially as they age, and these diseases are often not accompanied by any obvious symptoms. “Even in the 1990s, there was a realization that heart disease was a major health problem for great apes just as it is for humans,” said Dr. Marietta Danforth, director of the Great Ape Heart Project at the Detroit Zoo, which provided human cardiologists, veterinarians and other experts to coordinate Roger's medical care. She added: “But unlike humans, these animals cannot express their symptoms or communicate what they feel, so how can you ask one of them to extend his arm to measure his blood pressure or undergo an ECG?” \"The first signs were often sudden death, which naturally meant it was too late,\" Danforth continued. Dan Matthews, director of special projects at Save the Chimpanzees, says: “Roger was a chimpanzee previously used in laboratories. He weighs about 63.5 kilograms and is approximately 122 centimeters tall. He is a medium-sized chimpanzee, but he has a large head.”"
    }
   }
  }
