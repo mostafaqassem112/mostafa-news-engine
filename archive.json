@@ -1,43 +1,5 @@
 [
  {
-  "id": "a9095d9ed8",
-  "title": "تقول المحكمة العليا الكندية إن التوقف العشوائي لحركة المرور يشكل تمييزًا عنصريًا",
-  "label": "سياسة",
-  "cat": "سياسة",
-  "ts": 1797728861000,
-  "s": {
-   "link": "https://www.nytimes.com/2026/12/19/world/canada/canada-supreme-court-traffic-stops-unconstitutional.html",
-   "src": "NYT World",
-   "lang": "en",
-   "ts": 1797728861000,
-   "cat": "سياسة",
-   "country": "",
-   "score": 57.70060872222222,
-   "verifiedBy": [
-    "NYT World"
-   ],
-   "verifiedAt": 1797747355769,
-   "matches": 1,
-   "world": false,
-   "realImg": "",
-   "realVideo": "",
-   "hasRealMedia": false,
-   "imgLicensed": false,
-   "singleSource": true,
-   "numbersRemoved": [],
-   "en": {
-    "title": "Canadian Supreme Court Says Random Traffic Stops Constitute Racial Discrimination",
-    "summary": "The court’s ruling, which overturned a nearly four-decade precedent, could have broad implications across the country.",
-    "body": "The court’s ruling, which overturned a nearly four-decade precedent, could have broad implications across the country."
-   },
-   "ar": {
-    "title": "تقول المحكمة العليا الكندية إن التوقف العشوائي لحركة المرور يشكل تمييزًا عنصريًا",
-    "summary": "ومن الممكن أن يكون لحكم المحكمة، الذي أبطل سابقة دامت ما يقرب من أربعة عقود، آثار واسعة النطاق في جميع أنحاء البلاد.",
-    "body": "ومن الممكن أن يكون لحكم المحكمة، الذي أبطل سابقة دامت ما يقرب من أربعة عقود، آثار واسعة النطاق في جميع أنحاء البلاد."
-   }
-  }
- },
- {
   "id": "e6bceac796",
   "title": "اشتباه بضلوع روسيا في انفجارات صربيا المدمرة",
   "label": "عالمي، روسيا",
@@ -1032,12 +994,12 @@
    "ts": 1797717600000,
    "cat": "اقتصاد",
    "country": "أمريكا",
-   "score": 56.82635794444444,
+   "score": 56.68298211111111,
    "verifiedBy": [
     "Enterprise",
     "OilPrice"
    ],
-   "verifiedAt": 1797765348502,
+   "verifiedAt": 1797765580960,
    "matches": 2,
    "world": true,
    "realImg": "https://i0.wp.com/ent.news/2026/12/1166.jpg?fit=%2C&ssl=1",
@@ -1157,11 +1119,11 @@
    "ts": 1797738070000,
    "cat": "تكنولوجيا",
    "country": "",
-   "score": 47.69473238888889,
+   "score": 47.192426555555556,
    "verifiedBy": [
     "Al Jazeera English"
    ],
-   "verifiedAt": 1797764758560,
+   "verifiedAt": 1797765580961,
    "matches": 1,
    "world": false,
    "realImg": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1797738034.jpg?resize=1920%2C1080&amp;quality=80",
@@ -1170,7 +1132,7 @@
    "imgLicensed": false,
    "singleSource": true,
    "breaking": true,
-   "breakingSince": 1797761161436,
+   "breakingSince": 1797765580961,
    "numbersRemoved": [],
    "en": {
     "title": "Thief robs Brazilian reporter live on air",
@@ -1316,12 +1278,12 @@
    "ts": 1797765262000,
    "cat": "سياسة",
    "country": "إسرائيل",
-   "score": 69.95313572222221,
+   "score": 69.80975988888889,
    "verifiedBy": [
     "BBC World",
     "France 24 English"
    ],
-   "verifiedAt": 1797765348500,
+   "verifiedAt": 1797765580958,
    "matches": 3,
    "world": true,
    "realImg": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/142f/live/e27483b0-fc61-11f1-857b-116d6e26972c.jpg",
@@ -2192,11 +2154,11 @@
    "ts": 1797746557000,
    "cat": "عالمي",
    "country": "",
-   "score": 67.52230238888889,
+   "score": 67.37892655555555,
    "verifiedBy": [
     "CNN عربي"
    ],
-   "verifiedAt": 1797765348501,
+   "verifiedAt": 1797765580958,
    "matches": 1,
    "world": false,
    "realImg": "https://media.cnn.com/api/v1/images/stellar/prod/353187.jpg?c=16x9&q=w_800,c_fill",
@@ -2275,11 +2237,11 @@
    "ts": 1797745655000,
    "cat": "اقتصاد",
    "country": "روسيا",
-   "score": 55.97108016666667,
+   "score": 55.82770433333333,
    "verifiedBy": [
     "سكاي نيوز عربية"
    ],
-   "verifiedAt": 1797765348502,
+   "verifiedAt": 1797765580960,
    "matches": 1,
    "world": true,
    "realImg": "https://www.skynewsarabia.com/images/v1/2026/10/29/1901386/1200/630/1-1901386.jpg",
@@ -2397,11 +2359,11 @@
    "ts": 1797745495000,
    "cat": "فن",
    "country": "الهند",
-   "score": 50.23223238888889,
+   "score": 49.72992655555555,
    "verifiedBy": [
     "Al Jazeera English"
    ],
-   "verifiedAt": 1797764758559,
+   "verifiedAt": 1797765580961,
    "matches": 1,
    "world": true,
    "realImg": "https://www.aljazeera.com/wp-content/uploads/2026/12/AFP__20261219__E2ZV8FD__v1__HighRes__CricketIndSriOdi-1797743796_11355f-1797744380.jpg?resize=1200%2C630&amp;quality=80",
@@ -2410,7 +2372,7 @@
    "imgLicensed": false,
    "singleSource": true,
    "breaking": true,
-   "breakingSince": 1797761161435,
+   "breakingSince": 1797765580961,
    "numbersRemoved": [],
    "en": {
     "title": "Virat Kohli, Shubman Gill tons guide India to ODI series win over Sri Lanka",
@@ -2476,11 +2438,11 @@
    "ts": 1797746531000,
    "cat": "فن",
    "country": "أمريكا",
-   "score": 47.865343499999994,
+   "score": 47.36303766666666,
    "verifiedBy": [
     "CNN عربي"
    ],
-   "verifiedAt": 1797764758560,
+   "verifiedAt": 1797765580961,
    "matches": 1,
    "world": true,
    "realImg": "https://media.cnn.com/api/v1/images/stellar/prod/353180.jpg?c=16x9&q=w_800,c_fill",
@@ -2489,7 +2451,7 @@
    "imgLicensed": false,
    "singleSource": true,
    "breaking": true,
-   "breakingSince": 1797761161436,
+   "breakingSince": 1797765580961,
    "numbersRemoved": [],
    "ar": {
     "title": "هوليوود تستعيد حيويتها.. \"Dunesday\" يشعل شباك التذاكر",
@@ -2499,7 +2461,7 @@
    "en": {
     "title": "Hollywood regains its vitality.. “Dunesday” ignites the box office",
     "summary": "The weekend that witnessed the release of the films \"Avengers: Doomsday\" and the third part of the film \"Dune\", in an event called \"Dunesday\", achieved record numbers in cinemas in North America.",
-    "body": "Copy link Share Post to As for the movie “Dune,” it is on track to achieve about $80 million in North America. Industry analysts indicate that total ticket sales will make this weekend the highest-grossing weekend in box office history. These record numbers usually come with some reservations, as cinema owners continue to upgrade their facilities and raise ticket prices, but the industry already has plenty of reasons to celebrate at the moment. This year witnessed a strong and impressive return to the box office. Hollywood is on track to exceed $10 billion in domestic revenues in 2026, an achievement achieved for the first time since the “Covid-19” pandemic changed moviegoing patterns. This number is likely to be reached in the days leading up to Christmas, and the Dunesday event plays a major role in that. In fact, the predictions that emerged during Covid-19 about the end of the moviegoing experience in cinemas were far premature. Adam Aron, CEO of AMC, the largest movie theater chain in America, made this point in a post on the X platform earlier this week. Aaron quipped: “How many times over the past seven years have you heard the absolute nonsense that movie theaters are dead?” Thus confirming that he has the final say in this controversy. Cinema operators have hired additional crews and provided larger quantities of food and beverages in preparation for the double launch of “Doomsday,” produced by Marvel and distributed by Disney, and “Dune,” distributed by Warner Bros., which is owned by Skydance, the parent company of CNN. Many movie theaters reported selling out of tickets for Thursday and Friday showings. “Dunesday” “lives up to our very high expectations,” Aaron wrote on the X platform on Friday. “Moviegoers have waited a long time to see these two films, as evidenced by this unprecedented level of demand,” Regal CEO Eduardo Acuña said in a statement. The movie \"Dune\" received acclaim from critics and audiences alike, while the movie \"Doomsday\" was harshly criticized by many critics, some of whom even described it as the worst Marvel movie ever. As of Saturday, the movie “Doomsday” had received a disappointing rating of 40% on Rotten Tomatoes, based on critics’ opinions, while its rating among the audience reached 84%, which is a much lower percentage than that achieved by the movie “Avengers: Endgame” in 2019, which reached 96%. These negative reviews could affect box office revenue in the coming weeks, if fans decide not to watch \"Doomsday\" for a second or third time. However, thanks to advance ticket sales and an enthusiastic fan base, theaters witnessed a huge turnout on Friday, with Disney announcing $105 million in ticket sales on that day alone, a record for box office revenues. The film has already grossed more than $350 million in markets outside North America, making it on track to surpass $600 million in total revenue at the global box office."
+    "body": "Copy link Share Post to As for the movie \"Dune,\" it is on track to achieve about $80 million in North America. Industry analysts indicate that total ticket sales will make this weekend the highest-grossing weekend in box office history. These record numbers usually come with some reservations, as cinema owners continue to upgrade their facilities and raise ticket prices, but the industry already has plenty of reasons to celebrate at the moment. This year witnessed a strong and impressive return to the box office. Hollywood is on track to exceed $10 billion in domestic revenues in 2026, an achievement achieved for the first time since the “Covid-19” pandemic changed moviegoing patterns. This number is likely to be reached in the days leading up to Christmas, and the Dunesday event plays a major role in that. In fact, the predictions that emerged during Covid-19 about the end of the moviegoing experience in cinemas were far premature. Adam Aron, CEO of AMC, the largest movie theater chain in America, made this point in a post on the X platform earlier this week. Aaron quipped: “How many times over the past seven years have you heard the absolute nonsense that movie theaters are dead?” Thus confirming that he has the final say in this controversy. Cinema operators have hired additional crews and provided larger quantities of food and beverages in preparation for the double launch of “Doomsday,” produced by Marvel and distributed by Disney, and “Dune,” distributed by Warner Bros., which is owned by Skydance, the parent company of CNN. Many movie theaters reported selling out of tickets for Thursday and Friday showings. “Dunesday” “lives up to our very high expectations,” Aaron wrote on the X platform on Friday. “Moviegoers have waited a long time to see these two films, as evidenced by this unprecedented level of demand,” Regal CEO Eduardo Acuña said in a statement. The movie \"Dune\" received acclaim from critics and audiences alike, while the movie \"Doomsday\" was harshly criticized by many critics, some of whom even described it as the worst Marvel movie ever. As of Saturday, the movie “Doomsday” had received a disappointing rating of 40% on Rotten Tomatoes, based on critics’ opinions, while its rating among the audience reached 84%, which is a much lower percentage than that achieved by the movie “Avengers: Endgame” in 2019, which reached 96%. These negative reviews could affect box office revenue in the coming weeks, if fans decide not to watch \"Doomsday\" for a second or third time. However, thanks to advance ticket sales and an enthusiastic fan base, theaters witnessed a huge turnout on Friday, with Disney announcing $105 million in ticket sales on that day alone, a record for box office revenues. The film has already grossed more than $350 million in markets outside North America, making it on track to surpass $600 million in total revenue at the global box office."
    }
   }
  },
@@ -2557,11 +2519,11 @@
    "ts": 1797692885000,
    "cat": "تكنولوجيا",
    "country": "اليمن",
-   "score": 34.08167683333333,
+   "score": 33.579370999999995,
    "verifiedBy": [
     "الشرق الأوسط"
    ],
-   "verifiedAt": 1797764758560,
+   "verifiedAt": 1797765580962,
    "matches": 1,
    "world": true,
    "realImg": "https://static.srpcdigital.com/styles/1200x600/public/2026-12/1918139.jpeg.webp?VersionId=FJWCiiRpht.0sRl7iTH615LJwp_EmTpI",
@@ -2570,7 +2532,7 @@
    "imgLicensed": false,
    "singleSource": true,
    "breaking": true,
-   "breakingSince": 1797761161436,
+   "breakingSince": 1797765580962,
    "numbersRemoved": [],
    "ar": {
     "title": "«أرض اللواء» نموذج لتعايش مهاجرين عرب وأفارقة في مصر",
@@ -3876,11 +3838,11 @@
    "ts": 1797751607000,
    "cat": "فن",
    "country": "",
-   "score": 48.9673435,
+   "score": 48.46503766666667,
    "verifiedBy": [
     "الأناضول"
    ],
-   "verifiedAt": 1797764758560,
+   "verifiedAt": 1797765580961,
    "matches": 1,
    "world": false,
    "realImg": "https://web-cdnprod.aa.com.tr/uploads/Contents/2026/12/20/thumbs_b_c_6b82ae9544fd9d40a13407203ccb08da.jpg",
@@ -3889,7 +3851,7 @@
    "imgLicensed": false,
    "singleSource": true,
    "breaking": true,
-   "breakingSince": 1797761161435,
+   "breakingSince": 1797765580961,
    "numbersRemoved": [],
    "ar": {
     "title": "\"أمنحها صوتا\".. فنان نيجيري يرسم بالنفايات البلاستيكية رسالة بيئية",
@@ -4524,11 +4486,11 @@
    "ts": 1797753524000,
    "cat": "فن",
    "country": "لبنان",
-   "score": 52.1388435,
+   "score": 51.63653766666667,
    "verifiedBy": [
     "CNN عربي"
    ],
-   "verifiedAt": 1797764758559,
+   "verifiedAt": 1797765580961,
    "matches": 1,
    "world": true,
    "realImg": "https://cnn-arabic-images.cnn.io/cloudinary/image/upload/w_1500,h_788,c_fill,q_auto,g_center/t_cnnarabic_watermark_logo_v5/cnnarabic/2026/12/03/images/351700.jpg",
@@ -4537,7 +4499,7 @@
    "imgLicensed": false,
    "singleSource": true,
    "breaking": true,
-   "breakingSince": 1797761161435,
+   "breakingSince": 1797765580961,
    "numbersRemoved": [],
    "ar": {
     "title": "\"مَن يرسم صورتنا؟\".. فنانة لبنانية تواجه تحيّز خوارزميات الذكاء الاصطناعي تجاه الشرق الأوسط",
@@ -4602,11 +4564,11 @@
    "ts": 1797753605000,
    "cat": "فن",
    "country": "السعودية",
-   "score": 51.1883435,
+   "score": 50.686037666666664,
    "verifiedBy": [
     "الشرق الأوسط"
    ],
-   "verifiedAt": 1797764758559,
+   "verifiedAt": 1797765580961,
    "matches": 1,
    "world": true,
    "realImg": "https://static.srpcdigital.com/styles/1200x600/public/2026-12/1917848.jpeg.webp?VersionId=_pGlHCO_VCryAHmTyZMiLgterw0zK0vp",
@@ -4615,7 +4577,7 @@
    "imgLicensed": false,
    "singleSource": true,
    "breaking": true,
-   "breakingSince": 1797761161435,
+   "breakingSince": 1797765580961,
    "numbersRemoved": [],
    "ar": {
     "title": "جهاد عبده: السينما السورية تستعيد فرصتها",
@@ -4642,11 +4604,11 @@
    "ts": 1797761675000,
    "cat": "سياسة",
    "country": "",
-   "score": 66.76108016666666,
+   "score": 66.61770433333334,
    "verifiedBy": [
     "BBC عربي"
    ],
-   "verifiedAt": 1797765348501,
+   "verifiedAt": 1797765580958,
    "matches": 1,
    "world": false,
    "realImg": "https://ichef.bbci.co.uk/news/1200/branded_arabic/9f49/live/02e01730-fc36-11f1-a04b-0790bf298aef.jpg",
@@ -5285,12 +5247,12 @@
    "ts": 1797755103000,
    "cat": "فن",
    "country": "",
-   "score": 70.74485794444445,
+   "score": 70.60148211111111,
    "verifiedBy": [
     "CNN عربي",
     "سكاي نيوز عربية"
    ],
-   "verifiedAt": 1797765348500,
+   "verifiedAt": 1797765580958,
    "matches": 2,
    "world": false,
    "realImg": "https://cnn-arabic-images.cnn.io/cloudinary/image/upload/w_1920,h_1008,c_fill,q_auto,g_center/t_cnnarabic_watermark_logo_v5/cnnarabic/2026/12/20/images/353197.jpg",
@@ -5368,13 +5330,13 @@
    "ts": 1797755738000,
    "cat": "سياسة",
    "country": "السعودية",
-   "score": 61.1329135,
+   "score": 60.98953766666666,
    "verifiedBy": [
     "Euronews",
     "gCaptain",
     "Gulf News"
    ],
-   "verifiedAt": 1797765348501,
+   "verifiedAt": 1797765580959,
    "matches": 3,
    "world": true,
    "realImg": "https://images.euronews.com/articles/stories/10/04/22/01/1200x675_cmsv2_76e531ff-8ec1-533f-ab1b-4d9d85e3efca-10042201.jpg",
@@ -6280,11 +6242,11 @@
    "ts": 1797759996000,
    "cat": "اقتصاد",
    "country": "فرنسا",
-   "score": 62.735024611111115,
+   "score": 62.59164877777778,
    "verifiedBy": [
     "فرانس 24 عربي"
    ],
-   "verifiedAt": 1797765348501,
+   "verifiedAt": 1797765580959,
    "matches": 1,
    "world": true,
    "realImg": "",
@@ -6401,11 +6363,11 @@
    "ts": 1797760354000,
    "cat": "تكنولوجيا",
    "country": "الصين",
-   "score": 32.31273238888889,
+   "score": 31.81042655555556,
    "verifiedBy": [
     "الشرق الأوسط"
    ],
-   "verifiedAt": 1797764758560,
+   "verifiedAt": 1797765580962,
    "matches": 1,
    "world": true,
    "realImg": "https://static.srpcdigital.com/styles/1200x600/public/2026-12/1918796.png.webp?VersionId=zVuulU3OSGzQAbJBc2QHQ4n4TG2r_sUm",
@@ -6414,7 +6376,7 @@
    "imgLicensed": false,
    "singleSource": true,
    "breaking": true,
-   "breakingSince": 1797762657498,
+   "breakingSince": 1797765580962,
    "numbersRemoved": [
     "800"
    ],
@@ -6443,12 +6405,12 @@
    "ts": 1797759342000,
    "cat": "سياسة",
    "country": "إسرائيل",
-   "score": 84.33535794444444,
+   "score": 84.19198211111112,
    "verifiedBy": [
     "Egypt Independent",
     "NYT World"
    ],
-   "verifiedAt": 1797765348500,
+   "verifiedAt": 1797765580957,
    "matches": 2,
    "world": true,
    "realImg": "https://amayei.nyc3.digitaloceanspaces.com/2026/12/UnG3xlnn-2021-03-14t113905z-1797150798-rc2zam9edw7i-rtrmadp-3-israel-election_jpg.jpg",
@@ -6727,11 +6689,11 @@
    "ts": 1797760572000,
    "cat": "رياضة",
    "country": "السودان",
-   "score": 43.08702461111111,
+   "score": 42.943648777777774,
    "verifiedBy": [
     "سكاي نيوز عربية"
    ],
-   "verifiedAt": 1797765348503,
+   "verifiedAt": 1797765580962,
    "matches": 1,
    "world": true,
    "realImg": "https://www.skynewsarabia.com/images/v1/2026/12/20/1912449/1200/630/1-1912449.png",
@@ -7259,11 +7221,11 @@
    "ts": 1797761849000,
    "cat": "رياضة",
    "country": "",
-   "score": 42.2263435,
+   "score": 41.72403766666667,
    "verifiedBy": [
     "الشرق الأوسط"
    ],
-   "verifiedAt": 1797764758560,
+   "verifiedAt": 1797765580962,
    "matches": 1,
    "world": false,
    "realImg": "https://static.srpcdigital.com/styles/1200x600/public/2026-12/1918789.jpeg.webp?VersionId=N9cC53i0MeYM4VS_pRGD7T6Gc6zJey1c",
@@ -7272,7 +7234,7 @@
    "imgLicensed": false,
    "singleSource": true,
    "breaking": true,
-   "breakingSince": 1797761865143,
+   "breakingSince": 1797765580962,
    "numbersRemoved": [],
    "ar": {
     "title": "الهلال يتمسك بواتكينز وسط اهتمام 4 أندية إنجليزية",
@@ -7299,12 +7261,12 @@
    "ts": 1797761860000,
    "cat": "سياسة",
    "country": "",
-   "score": 83.87413572222222,
+   "score": 83.73075988888888,
    "verifiedBy": [
     "Egyptian Gazette",
     "Daily News Egypt"
    ],
-   "verifiedAt": 1797765348500,
+   "verifiedAt": 1797765580958,
    "matches": 3,
    "world": false,
    "realImg": "https://egyptian-gazette.com/wp-content/uploads/2026/12/pmmmm.webp",
@@ -7424,11 +7386,11 @@
    "ts": 1797668160000,
    "cat": "تكنولوجيا",
    "country": "ألمانيا",
-   "score": 1.6130246111111077,
+   "score": 1.4696487777777776,
    "verifiedBy": [
     "DW عربية"
    ],
-   "verifiedAt": 1797765348506,
+   "verifiedAt": 1797765580964,
    "matches": 1,
    "world": true,
    "realImg": "",
@@ -7464,11 +7426,11 @@
    "ts": 1797762500000,
    "cat": "سياسة",
    "country": "",
-   "score": 66.26524683333334,
+   "score": 66.121871,
    "verifiedBy": [
     "France 24 English"
    ],
-   "verifiedAt": 1797765348501,
+   "verifiedAt": 1797765580958,
    "matches": 1,
    "world": false,
    "realImg": "",
@@ -7872,11 +7834,11 @@
    "ts": 1797763102000,
    "cat": "عالمي",
    "country": "الهند",
-   "score": 62.63313572222222,
+   "score": 62.48975988888889,
    "verifiedBy": [
     "Al Jazeera English"
    ],
-   "verifiedAt": 1797765348501,
+   "verifiedAt": 1797765580959,
    "matches": 1,
    "world": true,
    "realImg": "https://www.aljazeera.com/wp-content/uploads/2026/12/2025-05-14T171719Z_64379619_RC2CHEAZV0V3_RTRMADP_3_INDIA-PAKISTAN-1797760240.jpg?resize=1920%2C1440",
@@ -7912,11 +7874,11 @@
    "ts": 1797763410000,
    "cat": "عربي",
    "country": "لبنان",
-   "score": 60.82135794444444,
+   "score": 60.67798211111111,
    "verifiedBy": [
     "سكاي نيوز عربية"
    ],
-   "verifiedAt": 1797765348501,
+   "verifiedAt": 1797765580959,
    "matches": 1,
    "world": true,
    "realImg": "https://www.skynewsarabia.com/images/v1/2026/12/20/1912453/1200/630/1-1912453.jpg",
@@ -7952,11 +7914,11 @@
    "ts": 1797683771000,
    "cat": "اقتصاد",
    "country": "اليابان",
-   "score": 18.512010166666663,
+   "score": 18.00970433333333,
    "verifiedBy": [
     "سكاي نيوز عربية"
    ],
-   "verifiedAt": 1797764758561,
+   "verifiedAt": 1797765580963,
    "matches": 1,
    "world": true,
    "realImg": "https://www.skynewsarabia.com/images/v1/2026/12/19/1912348/1200/630/1-1912348.JPG",
@@ -7965,7 +7927,7 @@
    "imgLicensed": false,
    "singleSource": true,
    "breaking": true,
-   "breakingSince": 1797762657499,
+   "breakingSince": 1797765580963,
    "numbersRemoved": [
     "411",
     "54"
@@ -7995,13 +7957,13 @@
    "ts": 1797763736000,
    "cat": "سياسة",
    "country": "لبنان",
-   "score": 68.02058016666666,
+   "score": 67.87720433333334,
    "verifiedBy": [
     "BBC عربي",
     "فرانس 24 عربي",
     "الشرق الأوسط"
    ],
-   "verifiedAt": 1797765348500,
+   "verifiedAt": 1797765580958,
    "matches": 4,
    "world": true,
    "realImg": "https://ichef.bbci.co.uk/news/1200/branded_arabic/5b71/live/5e11c220-fc63-11f1-9b7d-31c378021d73.jpg",
@@ -8079,11 +8041,11 @@
    "ts": 1797763351000,
    "cat": "عربي",
    "country": "أوكرانيا",
-   "score": 58.78530238888889,
+   "score": 58.64192655555556,
    "verifiedBy": [
     "فرانس 24 عربي"
    ],
-   "verifiedAt": 1797765348502,
+   "verifiedAt": 1797765580959,
    "matches": 1,
    "world": true,
    "realImg": "",
@@ -8119,12 +8081,12 @@
    "ts": 1797763052000,
    "cat": "عربي",
    "country": "إسرائيل",
-   "score": 58.60258016666667,
+   "score": 58.45920433333333,
    "verifiedBy": [
     "فرانس 24 عربي",
     "الشرق الأوسط"
    ],
-   "verifiedAt": 1797765348502,
+   "verifiedAt": 1797765580960,
    "matches": 4,
    "world": true,
    "realImg": "",
@@ -8162,12 +8124,12 @@
    "ts": 1797762678000,
    "cat": "عربي",
    "country": "روسيا",
-   "score": 58.37402461111111,
+   "score": 58.23064877777778,
    "verifiedBy": [
     "فرانس 24 عربي",
     "سكاي نيوز عربية"
    ],
-   "verifiedAt": 1797765348502,
+   "verifiedAt": 1797765580960,
    "matches": 2,
    "world": true,
    "realImg": "",
@@ -8205,11 +8167,11 @@
    "ts": 1797720477000,
    "cat": "اقتصاد",
    "country": "أمريكا",
-   "score": 41.94345461111111,
+   "score": 41.44114877777778,
    "verifiedBy": [
     "BBC عربي"
    ],
-   "verifiedAt": 1797764758560,
+   "verifiedAt": 1797765580962,
    "matches": 2,
    "world": true,
    "realImg": "https://ichef.bbci.co.uk/news/1200/branded_arabic/1f24/live/26393c40-fbdf-11f1-8a11-ef5424b11305.jpg",
@@ -8218,7 +8180,7 @@
    "imgLicensed": false,
    "singleSource": true,
    "breaking": true,
-   "breakingSince": 1797761865143,
+   "breakingSince": 1797765580962,
    "numbersRemoved": [],
    "ar": {
     "title": "انتقادات لإدارة ترامب بسبب خطة لشحن أسلحة بقيمة 6 مليارات دولار إلى إسرائيل",
@@ -8228,7 +8190,7 @@
    "en": {
     "title": "Criticism of the Trump administration over a plan to ship weapons worth $6 billion to Israel",
     "summary": "Capitals - Agencies The New York Times reported on Friday, citing documents from the State Department, that the Trump administration has moved to move forward with sending offensive weapons to Israel worth approximately seven billion dollars, despite",
-    "body": "The administration of US President Donald Trump was criticized by Congress after announcing a multi-billion-dollar arms shipment to Israel. The US State Department has confirmed to the BBC that the US will sell weapons worth $7.8bn (£6.1bn) to four countries, including Israel. The other three countries are the United Arab Emirates, El Salvador and Georgia, according to US media. The State Department said the weapons would replenish stockpiles that Israel has used in military operations against Hamas, Hezbollah and other adversaries. Senator Jeanne Shaheen and Representative Gregory Meeks, both Democrats, condemned the deal. But despite lawmakers' objection, the president can ship the weapons anyway. Senator Shaheen of New Hampshire, who leads Democrats on the Senate Foreign Relations Committee, said the State Department ignored her concerns about what she described as a $6 billion arms shipment to Israel. “Waiting for the end of this Congress to override its longstanding restrictions on these sales is the antithesis of transparency,” she said in a statement. Congress is preparing to recess for the holiday season, making it difficult to block the arms shipment via any legislative objection. Meeks, the ranking Democrat on the US House Foreign Affairs Committee, expressed concern that these weapons would be used to violate international law in Lebanon and Gaza. He also claimed that the UAE is arming paramilitary fighters in the Sudanese civil war. The New York State House of Representatives member said: “I feel very angry because the Trump administration is once again bypassing Congressional review to pass billions of dollars in deals that include bombs with large warheads to Israel, and several shipments of light weapons to the UAE.” “Of course, Trump and Rubio are using the holiday season to surreptitiously pass deadly bombs while keeping Congress in the dark.” The State Department said Congress was fully consulted about the arms sale, in accordance with the law. This comes as President Trump prepares to receive new Israeli Prime Minister Gadi Eisenkot at the Mar-a-Lago resort in Florida next Tuesday. The shipment bound for Israel includes 40,000 bombs, each weighing 2,000 pounds, and 20,000 bunker-busting warheads, according to the New York Times. Kentucky Republican Representative Thomas Massie, whose term is expiring, called on the United States to stop sending such weapons, writing on the X platform that this shipment would be “sufficient to complete the destruction of every school, home and hospital in Gaza.” The US State Department must notify Congress of some arms sales, allowing lawmakers to impose an informal hold on any deal. But the president can move forward if he declares that an emergency requires the sale to be completed immediately. To block arms transfers, a joint resolution of a two-thirds majority in both the House and Senate is required, a majority sufficient to override a presidential veto. However, Congress has never succeeded in blocking a proposed US arms deal through a joint resolution of disapproval, according to the Congressional Research Service (CRS), a nonpartisan research body. We used artificial intelligence to help translate this article, which was originally written in English. A BBC journalist reviewed this translation before it was published. More about how we use AI."
+    "body": "The administration of US President Donald Trump was criticized by Congress after announcing a multi-billion-dollar arms shipment to Israel. The US State Department has confirmed to the BBC that the US will sell weapons worth $7.8bn (£6.1bn) to four countries, including Israel. The other three countries are the United Arab Emirates, El Salvador and Georgia, according to US media. The State Department said the weapons would replenish stockpiles that Israel has used in military operations against Hamas, Hezbollah and other adversaries. Senator Jeanne Shaheen and Representative Gregory Meeks, both Democrats, condemned the deal. But despite lawmakers' objection, the president can ship the weapons anyway. Senator Shaheen of New Hampshire, who leads Democrats on the Senate Foreign Relations Committee, said the State Department ignored her concerns about what she described as a $6 billion arms shipment to Israel. “Waiting for the end of this Congress to override its longstanding restrictions on these sales is the antithesis of transparency,” she said in a statement. Congress is preparing to recess for the holiday season, making it difficult to block the arms shipment via any legislative objection. Meeks, the ranking Democrat on the US House Foreign Affairs Committee, expressed concern that these weapons would be used to violate international law in Lebanon and Gaza. He also claimed that the UAE is arming paramilitary fighters in the Sudanese civil war. The New York State House of Representatives member said: “I feel very angry because the Trump administration is once again bypassing Congressional review to pass billions of dollars in deals that include bombs with large warheads to Israel, and several shipments of light weapons to the UAE.” “Of course, Trump and Rubio are using the holiday season to surreptitiously pass deadly bombs while keeping Congress in the dark.” The State Department said Congress was fully consulted about the arms sale, in accordance with the law. This comes as President Trump prepares to receive new Israeli Prime Minister Gadi Eisenkot at the Mar-a-Lago resort in Florida next Tuesday. The shipment bound for Israel includes 40,000 bombs, each weighing 2,000 pounds, and 20,000 bunker-busting warheads, according to the New York Times. Kentucky Republican Representative Thomas Massie, whose term is expiring, called on the United States to stop sending such weapons, writing on the X platform that this shipment would be “sufficient to complete the destruction of every school, home and hospital in Gaza.” The US State Department must notify Congress of some arms sales, allowing lawmakers to impose an informal hold on any deal. But the president can move forward if he declares that an emergency requires the sale to be completed immediately. To block arms transfers, a joint resolution of a two-thirds majority in both the House and Senate is required, a majority sufficient to override a presidential veto. However, Congress has never succeeded in blocking a proposed US arms deal through a joint resolution of disapproval, according to the Congressional Research Service (CRS), a nonpartisan research body. We used artificial intelligence to help translate this article, which was originally written in English. A BBC journalist reviewed this translation before publication. More about how we use AI."
    }
   }
  },
@@ -8285,12 +8247,12 @@
    "ts": 1797764427000,
    "cat": "سياسة",
    "country": "",
-   "score": 67.44285794444444,
+   "score": 67.2994821111111,
    "verifiedBy": [
     "France 24 English",
     "Gulf News"
    ],
-   "verifiedAt": 1797765348501,
+   "verifiedAt": 1797765580958,
    "matches": 2,
    "world": false,
    "realImg": "",
@@ -8328,13 +8290,13 @@
    "ts": 1797764162000,
    "cat": "سياسة",
    "country": "",
-   "score": 66.2809135,
+   "score": 66.13753766666667,
    "verifiedBy": [
     "Euronews",
     "Al Jazeera English",
     "BBC World"
    ],
-   "verifiedAt": 1797765348501,
+   "verifiedAt": 1797765580958,
    "matches": 4,
    "world": false,
    "realImg": "https://images.euronews.com/articles/stories/10/04/22/73/1200x675_cmsv2_264a9eb4-064c-5cc3-83ee-4d1e560e866d-10042273.jpg",
@@ -8370,13 +8332,13 @@
    "ts": 1797764021000,
    "cat": "اقتصاد",
    "country": "إيران",
-   "score": 64.19474683333334,
+   "score": 64.051371,
    "verifiedBy": [
     "الأناضول",
     "عربي21",
     "الشرق الأوسط"
    ],
-   "verifiedAt": 1797765348501,
+   "verifiedAt": 1797765580959,
    "matches": 3,
    "world": true,
    "realImg": "https://web-cdnprod.aa.com.tr/uploads/Contents/2026/12/20/thumbs_b_c_9b68c9f0feb587e960784941ffb6b6ea.jpg",
@@ -8412,12 +8374,12 @@
    "ts": 1797764112000,
    "cat": "عربي",
    "country": "",
-   "score": 59.250357944444445,
+   "score": 59.10698211111111,
    "verifiedBy": [
     "القدس العربي دولي",
     "الجزيرة نت"
    ],
-   "verifiedAt": 1797765348502,
+   "verifiedAt": 1797765580959,
    "matches": 2,
    "world": false,
    "realImg": "https://cdn.alquds.com/uploads/d9fb1be6c99e200d72022fbd016a6045.jpg",
@@ -8493,11 +8455,11 @@
    "ts": 1797764032000,
    "cat": "سياسة",
    "country": "إيران",
-   "score": 64.20146905555555,
+   "score": 64.05809322222223,
    "verifiedBy": [
     "الأناضول"
    ],
-   "verifiedAt": 1797765348501,
+   "verifiedAt": 1797765580959,
    "matches": 1,
    "world": true,
    "realImg": "https://web-cdnprod.aa.com.tr/uploads/Contents/2026/12/20/thumbs_b_c_5514134460c251c414506fb5cef22110.jpg",
@@ -8536,11 +8498,11 @@
    "ts": 1797764012000,
    "cat": "سياسة",
    "country": "الأردن",
-   "score": 64.18924683333333,
+   "score": 64.045871,
    "verifiedBy": [
     "الأناضول"
    ],
-   "verifiedAt": 1797765348501,
+   "verifiedAt": 1797765580959,
    "matches": 1,
    "world": true,
    "realImg": "https://web-cdnprod.aa.com.tr/uploads/Contents/2026/12/20/thumbs_b_c_0e55591491f171479178d6e7b5f7d6b9.jpg",
@@ -8576,11 +8538,11 @@
    "ts": 1797764242000,
    "cat": "عالمي",
    "country": "الأردن",
-   "score": 63.329802388888886,
+   "score": 63.186426555555556,
    "verifiedBy": [
     "BBC World"
    ],
-   "verifiedAt": 1797765348501,
+   "verifiedAt": 1797765580959,
    "matches": 1,
    "world": true,
    "realImg": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/8316/live/0ba106a0-fc58-11f1-857b-116d6e26972c.jpg",
@@ -8600,291 +8562,6 @@
     "title": "الأردن يعدم ثلاثة رجال بتهمة إطلاق النار على كنيسة",
     "summary": "أعدمت السلطات الأردنية ثلاثة رجال لقيامهم بإطلاق نار جماعي مميت على كنيسة. وأدى الهجوم الذي وقع في 23 أكتوبر/تشرين الأول إلى مقتل 10 أشخاص وإصابة العشرات الذين كانوا يحضرون جنازة مسيحية في كنيسة للروم الأرثوذكس في محافظة الكرك. وفر الجناة ا",
     "body": "أعدمت السلطات الأردنية ثلاثة رجال لقيامهم بإطلاق نار جماعي مميت على كنيسة. وأدى الهجوم الذي وقع في 23 أكتوبر/تشرين الأول إلى مقتل 10 أشخاص وإصابة العشرات الذين كانوا يحضرون جنازة مسيحية في كنيسة للروم الأرثوذكس في محافظة الكرك. وفر الجناة الثلاثة - شقيقان أردنيان وصهرهم - من مكان الحادث لكن تم القبض عليهم بعد ثلاثة أيام. وقد أدينوا وحكم عليهم بالإعدام شنقا الشهر الماضي. وقال المتحدث باسم الحكومة الأردنية محمد المومني إنه تم إعدامهم فجر الأحد إلى جانب ستة آخرين أدينوا أيضا بارتكاب \"جرائم إرهابية\" في قضايا منفصلة، ​​مما يجعلها أكبر عملية إعدام جماعي في البلاد منذ ما يقرب من عقد من الزمن. وأُدين أفراد الأسرة الثلاثة، الذين ذكرهم المومني في حسابه X، بارتكاب \"أعمال إرهابية\" وحيازة أسلحة و\"الترويج لأفكار منظمة إرهابية\" و\"التآمر لارتكاب أعمال إرهابية\". وأظهرت لقطات كاميرات المراقبة من يوم الهجوم ثلاثة رجال يحملون أسلحة يقتربون ويطلقون النار على كنيسة القديس جاورجيوس في قرية الحمود. وأظهر مقطع فيديو ثان قتلى وجرحى ملقيين على الأرض وسط مشاهد فوضوية في الكنيسة. وقال رجل كان في الكنيسة لبي بي سي عربي إن الهجوم استمر حوالي 15 دقيقة. وفر الرجال الثلاثة من مكان إطلاق النار وتم العثور عليهم لاحقا داخل منزل مهجور في محافظة الكرك جنوب العاصمة عمان. رفضوا الاستسلام وفتحوا النار على قوات الأمن، التي ردت بإطلاق النار وأصابت الثلاثة جميعاً، حسبما قالت مديرية الأمن العام في ذلك الوقت. ولم يصب أي من أفراد الأمن في تبادل إطلاق النار. الكرك هي موطن لمجتمع مسيحي كبير في المملكة ذات الأغلبية المسلمة. ولا يزال من غير الواضح لماذا اختار المهاجمون استهداف تلك الكنيسة بالتحديد. بعد وقت قصير من الهجوم، كتب العاهل الأردني الملك عبد الله الثاني على موقع X: \"الهجوم الإرهابي على الكرك سيقابل بأقسى عمليات الانتقام. وأضاف \"من يوهمون أنفسهم أنهم قادرون على تقسيم الأردنيين برصاصاتهم ليس لديهم فرصة في مواجهة وحدتنا\".\nوفي الأسبوع التالي لإطلاق النار، ضرب الأردن ما قال جيشه إنها \"منظمات إرهابية\" في سوريا ردا على الهجوم على الكنيسة. وقال مسؤولو صحة سوريون لوسائل الإعلام الرسمية إن خمسة أشخاص، بينهم نساء وأطفال ورجل مسن، قتلوا في الغارة على قرية في محافظة درعا الجنوبية. وقال الأردن إن طائراته المقاتلة قتلت وأصابت \"عدة إرهابيين\" دون تقديم مزيد من التفاصيل. وقال الأردن إنه نسق مع الحكومة السورية، لكن سوريا قالت إنه لم يتم إخطارها مسبقا. وقال المتحدث باسم الحكومة الأردنية إن أحكام الإعدام التي نفذت يوم الأحد بحق تسعة أفراد كانت في خمس قضايا منفصلة. إنها أكبر عملية إعدام جماعي منذ مارس 2017 عندما تم إعدام 15 شخصًا. وكان من بين الذين أُعدموا أيضًا رجل أُدين لتورطه في هجوم بسيارة مفخخة عام 2016 بالقرب من الحدود الأردنية مع سوريا. وأدى الهجوم الذي وقع بالقرب من مخيم مؤقت للاجئين في الركبان إلى مقتل سبعة من أفراد القوات المسلحة الأردنية. وقال المومني إن العديد من أفراد عائلات الضحايا الذين قُتلوا على يد المدانين حضروا عمليات الإعدام بإذن من الحكومة الأردنية. وتنفذ أحكام الإعدام في الأردن شنقاً. وسبق أن لاحظت المملكة حظرا غير رسمي على عمليات الإعدام من عام 2006 إلى عام 2014، وتوقفا آخر من عام 2017 حتى يونيو من هذا العام."
-   }
-  }
- },
- {
-  "id": "57a3d70b9d",
-  "title": "أطلق جي دي فانس صيحات الاستهجان والمضايقات في مؤتمر المحافظين في أريزونا",
-  "label": "سياسة، أمريكا",
-  "cat": "سياسة",
-  "ts": 1797762886000,
-  "s": {
-   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/20/jd-vance-booed-and-heckled-at-conservative-conference-in-arizona?traffic_source=rss",
-   "src": "Al Jazeera English",
-   "lang": "en",
-   "ts": 1797762886000,
-   "cat": "سياسة",
-   "country": "أمريكا",
-   "score": 68.50113572222222,
-   "verifiedBy": [
-    "Al Jazeera English",
-    "BBC World"
-   ],
-   "verifiedAt": 1797765348500,
-   "matches": 2,
-   "world": true,
-   "realImg": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1797762880.jpg?resize=1918%2C1080&amp;quality=80",
-   "realVideo": "",
-   "hasRealMedia": true,
-   "imgLicensed": false,
-   "singleSource": false,
-   "breaking": false,
-   "breakingSince": 0,
-   "numbersRemoved": [],
-   "en": {
-    "title": "JD Vance booed and heckled at conservative conference in Arizona",
-    "summary": "US Vice President JD Vance was heckled at the conservative ‘AmericaFest’ conference in Arizona, organised by the late Charlie Kirk’s Turning Point USA. Vance challenged one protester to debate face-to-face over the Trump administration’s fo",
-    "body": "US Vice President JD Vance was heckled at the conservative ‘AmericaFest’ conference in Arizona, organised by the late Charlie Kirk’s Turning Point USA. Vance challenged one protester to debate face-to-face over the Trump administration’s foreign policy."
-   },
-   "ar": {
-    "title": "أطلق جي دي فانس صيحات الاستهجان والمضايقات في مؤتمر المحافظين في أريزونا",
-    "summary": "تعرض نائب الرئيس الأمريكي جيه دي فانس للمضايقات في مؤتمر \"AmericaFest\" المحافظ في ولاية أريزونا، والذي نظمته منظمة Turning Point USA للراحل تشارلي كيرك. تحدى فانس أحد المتظاهرين للمناقشة وجهاً لوجه حول السياسة الخارجية لإدارة ترامب.",
-    "body": "تعرض نائب الرئيس الأمريكي جيه دي فانس للمضايقات في مؤتمر \"AmericaFest\" المحافظ في ولاية أريزونا، والذي نظمته منظمة Turning Point USA للراحل تشارلي كيرك. تحدى فانس أحد المتظاهرين للمناقشة وجهاً لوجه حول السياسة الخارجية لإدارة ترامب."
-   }
-  }
- },
- {
-  "id": "6207f93e66",
-  "title": "مؤيدو حزب الله يحتشدون بأعداد كبيرة وسط العاصمة بيروت (شاهد)",
-  "label": "سياسة، لبنان",
-  "cat": "سياسة",
-  "ts": 1797765229000,
-  "s": {
-   "link": "https://arabi21.com/story/1809946/%D9%85%D8%A4%D9%8A%D8%AF%D9%88-%D8%AD%D8%B2%D8%A8-%D8%A7%D9%84%D9%84%D9%87-%D9%8A%D8%AD%D8%AA%D8%B4%D8%AF%D9%88%D9%86-%D8%A8%D8%A3%D8%B9%D8%AF%D8%A7%D8%AF-%D9%83%D8%A8%D9%8A%D8%B1%D8%A9-%D9%88%D8%B3%D8%B7-%D8%A7%D9%84%D8%B9%D8%A7%D8%B5%D9%85%D8%A9-%D8%A8%D9%8A%D8%B1%D9%88%D8%AA-%D8%B4%D8%A7%D9%87%D8%AF",
-   "src": "عربي21",
-   "lang": "ar",
-   "ts": 1797765229000,
-   "cat": "سياسة",
-   "country": "لبنان",
-   "score": 65.93296905555556,
-   "verifiedBy": [
-    "عربي21",
-    "الشرق الأوسط"
-   ],
-   "verifiedAt": 1797765348501,
-   "matches": 2,
-   "world": true,
-   "realImg": "",
-   "realVideo": "",
-   "hasRealMedia": false,
-   "imgLicensed": false,
-   "singleSource": false,
-   "breaking": false,
-   "breakingSince": 0,
-   "numbersRemoved": [],
-   "ar": {
-    "title": "مؤيدو حزب الله يحتشدون بأعداد كبيرة وسط العاصمة بيروت (شاهد)",
-    "summary": "بدأ مناصرو «حزب الله» من البقاع والجنوب في التوافد إلى بيروت للمشاركة في التجمع الاحتجاجي في ساحة رياض الصلح، وسط إجراءات أمنية مشددة.",
-    "body": "بدأ مناصرو «حزب الله» من البقاع والجنوب في التوافد إلى بيروت للمشاركة في التجمع الاحتجاجي في ساحة رياض الصلح، وسط إجراءات أمنية مشددة."
-   },
-   "en": {
-    "title": "Hezbollah supporters gather in large numbers in the center of the capital, Beirut (witness)",
-    "summary": "Hezbollah supporters from the Bekaa and the south began arriving in Beirut to participate in the protest rally in Riad Solh Square, amid tight security measures.",
-    "body": "Hezbollah supporters from the Bekaa and the south began arriving in Beirut to participate in the protest rally in Riad Solh Square, amid tight security measures."
-   }
-  }
- },
- {
-  "id": "f415fff072",
-  "title": "التحالف الذي تقوده السعودية يقول إن طائرة مسيرة تابعة للحوثيين قصفت منشأة غاز في جدة",
-  "label": "اقتصاد، السعودية",
-  "cat": "اقتصاد",
-  "ts": 1797758673000,
-  "s": {
-   "link": "https://www.aljazeera.com/news/2026/12/20/saudi-led-coalition-says-houthi-drone-hits-jeddah-gas-facility?traffic_source=rss",
-   "src": "Al Jazeera English",
-   "lang": "en",
-   "ts": 1797758673000,
-   "cat": "اقتصاد",
-   "country": "السعودية",
-   "score": 65.92652461111112,
-   "verifiedBy": [
-    "Al Jazeera English",
-    "Gulf News"
-   ],
-   "verifiedAt": 1797765348501,
-   "matches": 2,
-   "world": true,
-   "realImg": "https://www.aljazeera.com/wp-content/uploads/2026/12/2026-12-09T091644Z_863798629_RC264PAES8MB_RTRMADP_3_IRAN-CRISIS-SAUDI-YEMEN-1797754792.jpg?resize=1920%2C1319",
-   "realVideo": "",
-   "hasRealMedia": true,
-   "imgLicensed": false,
-   "singleSource": false,
-   "breaking": false,
-   "breakingSince": 0,
-   "numbersRemoved": [],
-   "en": {
-    "title": "Saudi-led coalition says Houthi drone hits Jeddah gas facility",
-    "summary": "Khazeen gas company attacked hours after Houthis warned they would target Saudi Red Sea ports.",
-    "body": "The Saudi-led coalition fighting against Yemen’s Houthis says the armed group has launched an attack on a liquefied petroleum gas facility in Saudi Arabia’s Red Sea city of Jeddah.\nThe attack on Sunday came hours after the Iran-aligned Houthis warned they would target Saudi Red Sea ports in response to coalition strikes on Ras Isa port, the main entry point for fuel into Houthi-controlled areas of Yemen.\nThe coalition said on Saturday that it had targeted three vessels it accused of smuggling supplies to Ras Isa.\n“The Khazeen gas company in Jeddah was attacked by a drone launched by the Houthi terrorist militia. Authorities are immediately responding to the incident,” coalition spokesperson Turki al-Malki said on X.\n“The Houthi terrorist militia’s systematic attacks against civilians and civilian infrastructure will be met with a firm response,” he said.\nOn Friday, Saudi Arabia said a Houthi attack ⁠on an electricity distribution station in Jazan province, which sits on Yemen’s northwestern border, caused a fire and briefly disrupted power supplies.\nMeanwhile in Yemen, forces loyal to the country’s internationally recognised government reported 20 air strikes on Houthi positions and vehicles across the western governorate of Taiz , including two strikes on a security camp east of Taiz city and four west of it. The raids coincided with clashes on the al-Arish and Watir fronts in Jabal Sabr.\nTaiz’s Siege Affairs Office separately reported four civilians, including children, were killed and seven injured by Houthi shelling and sniping in villages near Jabal Sabr mountain and some neighbourhoods of Taiz.\nThe Houthis and Riyadh, which backs Yemen’s internationally recognised government, have escalated strikes since a four-year truce collapsed in July. Since then, the Houthis have taken control of much of Yemen’s Red Sea coast and encircled Taiz, deepening a humanitarian crisis.\nThey also have launched regular strikes on Saudi tankers, energy facilities and airports and have hit skyscrapers in the capital, Riyadh.\nThe coalition has responded by carrying out air strikes on Houthi-held areas. The Houthis seized Yemen’s capital, Sanaa, and other parts of the country in 2014, and the Saudi-led coalition intervened in 2015 in support of the internationally recognised government."
-   },
-   "ar": {
-    "title": "التحالف الذي تقوده السعودية يقول إن طائرة مسيرة تابعة للحوثيين قصفت منشأة غاز في جدة",
-    "summary": "وتعرضت شركة غاز الخازن للهجوم بعد ساعات من تحذير الحوثيين من أنهم سيستهدفون موانئ البحر الأحمر السعودية.",
-    "body": "قال التحالف الذي تقوده السعودية ضد الحوثيين في اليمن إن الجماعة المسلحة شنت هجوما على منشأة لغاز البترول المسال في مدينة جدة السعودية على البحر الأحمر. وجاء الهجوم الذي وقع يوم الأحد بعد ساعات من تحذير الحوثيين المتحالفين مع إيران من أنهم سيستهدفون موانئ سعودية على البحر الأحمر ردا على ضربات التحالف على ميناء رأس عيسى، نقطة الدخول الرئيسية للوقود إلى المناطق التي يسيطر عليها الحوثيون في اليمن. وقال التحالف يوم السبت إنه استهدف ثلاث سفن اتهمها بتهريب الإمدادات إلى رأس عيسى. \"تعرضت شركة الخازن للغاز بجدة لهجوم بطائرة بدون طيار أطلقتها مليشيا الحوثي الإرهابية. وقال المتحدث باسم التحالف تركي المالكي إن السلطات تستجيب على الفور للحادث. وأضاف أن \"الهجمات المنهجية التي تشنها ميليشيا الحوثي الإرهابية ضد المدنيين والبنية التحتية المدنية سيتم الرد عليها برد حازم\". وقالت المملكة العربية السعودية يوم الجمعة إن هجوم الحوثيين ⁠ على محطة توزيع الكهرباء في محافظة جازان، التي تقع على الحدود الشمالية الغربية لليمن، تسبب في نشوب حريق وتعطل إمدادات الطاقة لفترة وجيزة. وفي الوقت نفسه، في اليمن، أبلغت القوات الموالية للحكومة المعترف بها دولياً عن تنفيذ 20 غارة جوية على مواقع ومركبات الحوثيين في جميع أنحاء محافظة تعز الغربية، بما في ذلك غارتان على معسكر أمني شرق مدينة تعز وأربع غارات غربها. وتزامنت الغارات مع اشتباكات على جبهتي العريش والوتر في جبل صبر. وأفاد مكتب شؤون الحصار في تعز، بشكل منفصل، بمقتل أربعة مدنيين، بينهم أطفال، وإصابة سبعة آخرين جراء القصف والقنص الحوثيين في قرى قريبة من جبل صبر وبعض أحياء تعز. وصعد الحوثيون والرياض، الذين يدعمون الحكومة اليمنية المعترف بها دوليا، ضرباتهم منذ انهيار هدنة استمرت أربع سنوات في يوليو/تموز. ومنذ ذلك الحين، سيطر الحوثيون على جزء كبير من ساحل اليمن على البحر الأحمر وحاصروا تعز، مما أدى إلى تفاقم الأزمة الإنسانية. كما شنوا ضربات منتظمة على ناقلات النفط السعودية ومنشآت الطاقة والمطارات، وضربوا ناطحات السحاب في العاصمة الرياض. ورد التحالف بشن ضربات جوية على المناطق التي يسيطر عليها الحوثيون. استولى الحوثيون على العاصمة اليمنية صنعاء وأجزاء أخرى من البلاد في عام 2014، وتدخل التحالف الذي تقوده السعودية في عام 2015 لدعم الحكومة المعترف بها دوليا."
-   }
-  }
- },
- {
-  "id": "b34ac834d0",
-  "title": "على الخريطة.. مواقع هجمات إيران على السفن في مضيق هرمز وخارجه",
-  "label": "اقتصاد، إيران",
-  "cat": "اقتصاد",
-  "ts": 1797760993000,
-  "s": {
-   "link": "https://arabic.cnn.com/middle-east/article/2026/12/20/iran-widens-attacks-dec26-infographic",
-   "src": "CNN عربي",
-   "lang": "ar",
-   "ts": 1797760993000,
-   "cat": "اقتصاد",
-   "country": "إيران",
-   "score": 64.34430238888889,
-   "verifiedBy": [
-    "CNN عربي"
-   ],
-   "verifiedAt": 1797765348501,
-   "matches": 2,
-   "world": true,
-   "realImg": "https://cnn-arabic-images.cnn.io/cloudinary/image/upload/x_0,y_216,w_5847,h_3289,c_crop/w_1920,h_1008,c_fill,q_auto,g_center/t_cnnarabic_watermark_logo_v5/cnnarabic/2026/12/20/images/353213.jpg",
-   "realVideo": "",
-   "hasRealMedia": true,
-   "imgLicensed": false,
-   "singleSource": true,
-   "breaking": true,
-   "breakingSince": 1797765348501,
-   "numbersRemoved": [],
-   "ar": {
-    "title": "على الخريطة.. مواقع هجمات إيران على السفن في مضيق هرمز وخارجه",
-    "summary": "اتهم بقائي الولايات المتحدة و\"إسرائيل\" بالمسؤولية عن انعدام الأمن في الخليج ومضيق هرمز، معتبراً أن العدوان العسكري على إيران، بمشاركة وتعاون أطراف أوروبية، هو السبب الرئيسي للتوتر",
-    "body": "( CNN )-- تُوسِّع إيران نطاق هجماتها بالطائرات المُسيَّرة والصواريخ وتزيد من حدتها خارج منطقة الخليج، مما يهدد بعكس مسار الزيادة الأخيرة في كميات النفط الخام التي تعبر مضيق هرمز.\nوقد وسّعت إيران نطاق المناطق التي تستهدف فيها السفن، لتطال الآن المياه المزدحمة قبالة سلطنة عمان وميناء الفجيرة الإماراتي، الواقعين خارج منطقة الخليج.\nونتيجة لذلك، أصبح مشغلو السفن أكثر حذراً بشأن الاستمرار في هذا الأسلوب -الذي كان أصلاً وسيلة معقدة وشاقة لنقل النفط إلى الأسواق العالمية- حسبما ذكر عدد من المحللين في تصريحات لشبكة CNN .\nوحتى الآن، لم يكن لهذه الهجمات سوى تأثير محدود على أسعار النفط؛ إذ جرى تداول عقود خام برنت عند مستوى يقارب 90 دولاراً للبرميل بعد ظهر الجمعة -وهو ارتفاع بنحو 6% خلال الأسبوع، لكنه لا يزال أقل بكثير من مستويات تجاوزت 100 دولار سُجلت في أوائل نوفمبر.\nومع ذلك، يكشف هذا التصعيد عن تحول في استراتيجية إيران؛ إذ تسعى لاستعادة نفوذها من خلال ممارسة ضغوط جديدة على سوق الطاقة، دون الانزلاق إلى صراع شامل.\nوقد يكون حصاد شهر ديسمبر أكبر من ذلك؛ ففي الفترة الممتدة تقريباً بين 2 و17 ديسمبر، نُسبت 21 هجوماً على الأقل إلى إيران، وفقاً لمصادر في قطاع الشحن. وقد تعرضت العديد من السفن ضمن “أسطول النقل البديل” للهجوم أكثر من مرة؛ وكان أحدثها ناقلة النفط “أسيرز“، التي أصيبت بمقذوف، الاثنين."
-   },
-   "en": {
-    "title": "On the map: the locations of Iran's attacks on ships in and outside the Strait of Hormuz",
-    "summary": "Baghaei accused the United States and \"Israel\" of being responsible for the insecurity in the Gulf and the Strait of Hormuz, considering that the military aggression against Iran, with the participation and cooperation of European parties, is the main cause of tension.",
-    "body": "( CNN ) -- Iran is expanding the scope and intensity of its drone and missile attacks beyond the Gulf region, threatening to reverse the recent increase in the volumes of crude oil crossing the Strait of Hormuz. Iran has expanded the scope of the areas in which it targets ships, to now include the crowded waters off the Sultanate of Oman and the UAE port of Fujairah, which are located outside the Gulf region. As a result, ship operators have become more cautious about continuing this method - which was already a complex and arduous way to transport oil to global markets - a number of analysts said in statements to CNN. So far, these attacks have had only a limited impact on oil prices; Brent crude futures were trading at around $90 a barrel on Friday afternoon – an increase of about 6% over the week, but still well below the levels of more than $100 recorded in early November. However, this escalation reveals a shift in Iran's strategy; It seeks to regain its influence by exerting new pressure on the energy market, without sliding into an all-out conflict. The December harvest may be greater than that; Between approximately December 2 and December 17, at least 21 attacks were attributed to Iran, according to sources in the shipping industry. Many ships within the “alternative transport fleet” were attacked more than once; The most recent was the oil tanker “Acers,” which was hit by a projectile on Monday."
-   }
-  }
- },
- {
-  "id": "8dd4f7a29e",
-  "title": "نيوزيلندا تتطلع إلى تحقيق النصر في مواجهة الجفاف في الاختبار الثاني ضد أستراليا",
-  "label": "عالمي",
-  "cat": "عالمي",
-  "ts": 1797764365000,
-  "s": {
-   "link": "https://www.aljazeera.com/sports/2026/12/20/new-zealand-eye-drought-breaking-victory-in-second-test-against-australia?traffic_source=rss",
-   "src": "Al Jazeera English",
-   "lang": "en",
-   "ts": 1797764365000,
-   "cat": "عالمي",
-   "country": "",
-   "score": 63.404969055555554,
-   "verifiedBy": [
-    "Al Jazeera English"
-   ],
-   "verifiedAt": 1797765348501,
-   "matches": 1,
-   "world": false,
-   "realImg": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b279bc10338-1797757889.jpg?resize=1920%2C1440",
-   "realVideo": "",
-   "hasRealMedia": true,
-   "imgLicensed": false,
-   "singleSource": true,
-   "breaking": true,
-   "breakingSince": 1797765348501,
-   "numbersRemoved": [
-    "351"
-   ],
-   "en": {
-    "title": "New Zealand eye drought-breaking victory in second Test against Australia",
-    "summary": "Australia would need to complete a record chase of in the fourth innings to snatch an improbable win",
-    "body": "Injury-hit Australia need 342 runs for victory over New Zealand on day five of the second Test after half-centuries from Devon Conway and Glenn Phillips put the Black Caps in the box seat.\nNew Zealand declared their second innings closed at 329 for eight late on day four, ensuring Australia would need to complete a record chase of 351 in the fourth innings to snatch an improbable win.\nAustralia’s openers survived three overs to finish on nine for no loss at stumps, with Travis Head two not out and injury-hampered Matt Renshaw on six.\nBut the visitors may never have a better chance to break their long drought against their trans-Tasman Sea rivals and claim a first Test win over them in 15 years.\nThe highest successful run chase at Adelaide Oval is 315 for six by Australia against England in 1902, but no team has reeled in more than West Indies’ 239 for five for victory against Australia since 1982.\nWith home wicketkeeper Alex Carey nursing a finger injury and teammate Mitchell Starc having suffered a suspected hamstring strain, it will take a brave effort for the hosts to shut out New Zealand for a whole day, let alone push for the win.\nAustralia denied New Zealand on day five in the drawn first Test on a tame Perth wicket, but Black Caps batter Phillips said he was encouraged by the amount of movement in the Adelaide Oval pitch.\nPart-time spinner Renshaw was turning the ball sharply out of the dust against New Zealand’s batters late on day four.\nAfter a day of stifling heat, there was clear exhaustion for the quicks, with Starc out of service since late in the first session.\nStarc earlier followed Carey off the ground, the wicketkeeper having been struck with a ball that left him with a sore ring finger on his left hand. Josh Inglis took the gloves for most of the day.\nRenshaw was also in the wars, hobbling between deliveries late in the day and finishing New Zealand’s second innings off the field.\nNew Zealand opener Conway scored 86, his second fifty of the test after 61 in the first innings, while number seven Phillips contributed 65, anchoring an 86-run partnership for the seventh wicket with tailender Nathan Smith.\nAfter taking a five-wicket haul in the first innings and scoring 47 with the bat, Smith scored 38 in the second innings to continue a brilliant test.\nBut his captain Tom Latham will hope for another big haul on day five from Smith, the de facto leader of a raw pace attack.\nHome paceman Michael Neser struck early to remove Latham for 16, and Scott Boland dismissed number three Henry Nicholls for 23, giving Australia some hope of rattling through the Black Caps batters.\nBut Conway survived to build partnerships with Rachin Ravindra (29) and Daryl Mitchell (21) before Phillips took over to punish a weary Australian attack in the heat."
-   },
-   "ar": {
-    "title": "نيوزيلندا تتطلع إلى تحقيق النصر في مواجهة الجفاف في الاختبار الثاني ضد أستراليا",
-    "summary": "ستحتاج أستراليا إلى إكمال مطاردة قياسية في الأدوار الرابعة لانتزاع فوز غير محتمل",
-    "body": "تحتاج أستراليا المتضررة من الإصابات إلى 342 نقطة للفوز على نيوزيلندا في اليوم الخامس من الاختبار الثاني بعد نصف قرن من وضع ديفون كونواي وجلين فيليبس القبعات السوداء في مقعد الصندوق. أعلنت نيوزيلندا أن أدوارها الثانية أغلقت عند 329 لمدة ثمانية في وقت متأخر من اليوم الرابع، مما يضمن أن أستراليا ستحتاج إلى إكمال مطاردة قياسية قدرها 351 في الجولات الرابعة لانتزاع فوز غير محتمل. نجت الافتتاحيات الأسترالية من ثلاث مرات لتنتهي عند تسعة دون خسارة في جذوع الأشجار، مع عدم خروج ترافيس هيد مرتين ومات رينشو الذي أعاقته الإصابة في ستة. لكن قد لا تتاح للزوار أبدًا فرصة أفضل لكسر الجفاف الطويل ضد منافسيهم عبر بحر تسمان والمطالبة بأول فوز تجريبي عليهم منذ 15 عامًا. أعلى مطاردة ناجحة في Adelaide Oval هي 315 مقابل ستة من أستراليا ضد إنجلترا في عام 1902، لكن لم يحقق أي فريق أكثر من 239 من جزر الهند الغربية مقابل خمسة للفوز على أستراليا منذ عام 1982. مع إصابة حارس الويكيت أليكس كاري بإصابة في إصبعه وتعرض زميله ميتشل ستارك لشد في أوتار الركبة، سيتطلب الأمر جهدًا شجاعًا من المضيفين لإقصاء نيوزيلندا ليوم كامل، ناهيك عن الضغط من أجل الفوز. حرمت أستراليا نيوزيلندا في اليوم الخامس في الاختبار الأول الذي تم سحبه على بوابة صغيرة مروضة في بيرث ، لكن فيليبس ضارب بلاك كابس قال إنه شجعه مقدار الحركة في ملعب أديلايد البيضاوي. كان اللاعب الدوار رينشو بدوام جزئي يوجه الكرة بشكل حاد من الغبار ضد الضاربين النيوزيلنديين في وقت متأخر من اليوم الرابع. بعد يوم من الحرارة الخانقة، كان هناك إرهاق واضح للسريعين، مع خروج ستارك من الخدمة منذ وقت متأخر من الجلسة الأولى. تبع ستارك في وقت سابق كاري بعيدًا عن الأرض، حيث أصيب حارس الويكيت بكرة تركته بإصبع خاتم مؤلم في يده اليسرى. أخذ جوش إنجليس القفازات معظم اليوم. كان رينشو أيضًا في الحروب، حيث كان يتعثر بين عمليات التسليم في وقت متأخر من اليوم وينهي الجولة الثانية لنيوزيلندا خارج الملعب. سجل كونواي الافتتاحي لنيوزيلندا 86 نقطة، وهو ثاني خمسين له من الاختبار بعد 61 في الأدوار الأولى، بينما ساهم فيليبس رقم سبعة بـ 65 نقطة، مما أدى إلى ترسيخ شراكة مدتها 86 نقطة للويكيت السابع مع الخياط ناثان سميث. بعد أخذ مسافة خمس ويكيت في الأدوار الأولى وسجل 47 نقطة بالمضرب، سجل سميث 38 نقطة في الجولة الثانية لمواصلة الاختبار الرائع. لكن قائده توم لاثام يأمل في الحصول على كمية كبيرة أخرى في اليوم الخامس من سميث، القائد الفعلي للهجوم السريع. سجل رجل السلام المحلي مايكل نيسر هدفًا مبكرًا لإزالة لاثام مقابل 16، وطرد سكوت بولاند اللاعب الثالث هنري نيكولز مقابل 23، مما أعطى أستراليا بعض الأمل في التغلب على ضاربي بلاك كابس. لكن كونواي نجا من بناء شراكات مع راشين رافيندرا (29) وداريل ميتشل (21) قبل أن يتولى فيليبس المسؤولية لمعاقبة الهجوم الأسترالي المرهق في الحرارة."
-   }
-  }
- },
- {
-  "id": "5d6a67e736",
-  "title": "من حظر المراهنات إلى مواجهة ترامب.. كيف يخطط الديمقراطيون لتغيير قواعد الكونغرس؟",
-  "label": "عالمي",
-  "cat": "عالمي",
-  "ts": 1797765298000,
-  "s": {
-   "link": "https://arabic.cnn.com/world/article/2026/12/20/democrats-plan-major-changes-congress-operates-take-power",
-   "src": "CNN عربي",
-   "lang": "ar",
-   "ts": 1797765298000,
-   "cat": "عالمي",
-   "country": "",
-   "score": 60.97513572222222,
-   "verifiedBy": [
-    "CNN عربي"
-   ],
-   "verifiedAt": 1797765348501,
-   "matches": 1,
-   "world": false,
-   "realImg": "https://media.cnn.com/api/v1/images/stellar/prod/353220.jpg?c=16x9&q=w_800,c_fill",
-   "realVideo": "",
-   "hasRealMedia": true,
-   "imgLicensed": false,
-   "singleSource": true,
-   "breaking": true,
-   "breakingSince": 1797765348501,
-   "numbersRemoved": [],
-   "ar": {
-    "title": "من حظر المراهنات إلى مواجهة ترامب.. كيف يخطط الديمقراطيون لتغيير قواعد الكونغرس؟",
-    "summary": "بعد 4 سنوات من فقدان الأغلبية، يستعد الديمقراطيون في مجلس النواب الأمريكي لإعادة تشكيل آلية عمل الكونغرس، في مسعى لتحديث مؤسسة يرون أنها بحاجة إلى التغيير منذ أمد بعيد.",
-    "body": "وفي 3 يناير/كانون الثاني 2027، أول أيام انعقاد الكونغرس الجديد، سيصوّت مجلس النواب على إقرار مجموعة من القواعد التي ستنظم عمله على مدى العامين المقبلين.\nوستتضمن القواعد الجديدة، للمرة الأولى، حظر المراهنة في أسواق التنبؤات على أعضاء المجلس وموظفيهم. كما ستشدد الإجراءات الرامية إلى مكافحة سوء السلوك الجنسي، بما في ذلك حظر العلاقات العاطفية بين أعضاء المجلس والموظفين، وفرض عقوبات جديدة على الأعضاء الذين ينتهكون القواعد المتعلقة بالتحرش الجنسي أو سوء السلوك الجنسي.\nولن يُسمح لأعضاء الكونغرس الذين سبق طردهم منه بدخول قاعة مجلس النواب بعد الآن.\nوستحقق هذه الخطوة أيضًا هدفًا طالما سعى إليه العديد من أعضاء مجلس النواب، يتمثل في السماح للآباء والأمهات الجدد بالتصويت عن بُعد، ما سيتيح لهم قضاء بعض الوقت بعيدًا عن واشنطن لرعاية أطفالهم الرضّع دون تفويت عمليات التصويت.\nوعلى الصعيد الإجرائي، تسعى القواعد الجديدة إلى تعزيز قدرة الديمقراطيين على مواجهة إدارة الرئيس الأمريكي دونالد ترامب بطريقتين رئيسيتين.\nفمن شأنها إلغاء الامتيازات الإجرائية الخاصة التي كانت تتمتع بها مقترحات الرئيس لخفض الإنفاق في الميزانية، والمعروفة باسم \"إلغاء الاعتمادات المالية\"، والتي كانت تضمن طرحها للتصويت على نحو معجّل في جلسات المجلس.\nكما تسعى إلى \"الحفاظ على سلطة الكونغرس في إنفاذ مذكرات الاستدعاء\"، وفقًا لبيان صادر عن النائب جيم ماكغفرن، الذي سيتولى رئاسة لجنة القواعد في الكونغرس الجديد، في خطوة قانونية تهدف إلى تحصين صلاحيات مجلس النواب حال الطعن فيها أمام القضاء.\nوفي المجمل، تعكس حزمة القواعد، التي لم يُنشر نصها بعد، استعداد الديمقراطيين لإدارة الكونغرس بطريقة تختلف عن نهج الأغلبية الجمهورية.\nوتحقق الحزمة أيضًا مكاسب مهمة للديمقراطيين الذين سعوا على مدى أسابيع إلى إقناع زعيم الديمقراطيين في مجلس النواب، حكيم جيفريز، وفريقه القيادي، بإدراج تعديلات محددة على قواعد المجلس.\nوتمثل خطط إعادة العمل بالتصويت بالوكالة على نطاق محدود انتصارًا كبيرًا لمجموعة من المشرعين من الحزبين، كادت العام الماضي أن تفرض إجراء تصويت في جلسة عامة لتعديل قواعد مجلس النواب، بما يسمح للأعضاء بالتصويت عن بُعد لمدة تصل إلى 12 أسبوعًا بعد أن تضع عضوات المجلس أو شريكات أعضائه مواليدهن.\nوقالت النائب عن ولاية كولورادو، بريتاني بيترسن، التي قادت الجهود المشتركة بين الحزبين وتحدثت مع قيادات الحزب الديمقراطي بشأن حزمة القواعد، إن \"هذا مثال على أمر تظن أنه يحظى بدعم كبير، وأننا سنتمكن بالتأكيد من إنجازه، وها نحن هنا بعد مرور سنوات\".\nوأضافت، في حديث لشبكة CNN هذا الشهر، أن \"هذه المؤسسة لم تُصمَّم مع مراعاة احتياجات الشباب والنساء والآباء والأمهات\".\nورغم أن قيادات الحزب أبدت، على مدى أسابيع، تأييدها للتصويت بالوكالة للآباء والأمهات الجدد، سواء علنًا أو في الأحاديث الخاصة، فقد أُثيرت تساؤلات بشأن إمكانية توسيع نطاق هذا الإجراء.\nفقد ضغط بعض الديمقراطيين بقوة على قيادات الحزب، على سبيل المثال، للسماح أيضًا للأعضاء الذين يواجهون مشكلات صحية تخصهم أو تخص أفراد أسرهم بالتصويت عن بُعد لعدد من الأيام.\nوكان الديمقراطيون يدرسون أيضًا الإشكاليات القانونية المحتملة المحيطة بالتصويت عن بُعد، إذ قضت محكمة استئناف فيدرالية، الشهر الماضي، بأن الأصوات المُدلى بها بالوكالة لا تُحتسب ضمن النصاب الذي يشترط الدستور توافره لمباشرة الكونغرس أعماله.\nوأخذ ماكغفرن، الذي شارك في صياغة حزمة القواعد، حكم محكمة الاستئناف الفيدرالية للدائرة الخامسة في الاعتبار لدى دراسته المقترحات المختلفة بشأن التصويت بالوكالة، وفقًا لمصدر مطلع على الأمر.\nوفي غضون ذلك، يأتي التشديد المرتقب للإجراءات الرامية إلى مكافحة التجاوزات الجنسية في أعقاب جهود بذلها مشرعون من الحزبين لإصلاح قواعد المجلس، بعد سلسلة من اتهامات سوء السلوك الجنسي التي هزت أروقة الكونغرس وطالت أعضاء من كلا الحزبين العام الماضي.\nوشكّلت النائب الديمقراطية تيريزا ليجر فرنانديز والنائب الجمهورية كات كاماك مجموعة عمل في أعقاب تلك الفضائح لاقتراح إصلاحات.\nوبينما تحظر القواعد الحالية لمجلس النواب على الأعضاء إقامة علاقات عاطفية مع موظفيهم، فإن القواعد الجديدة التي يقترحها الديمقراطيون ستوسّع نطاق الحظر ليشمل جميع موظفي المجلس.\nوستعيد حزمة القواعد أيضًا إنشاء مكتب التنوع والشمول، وفقًا للمصدر المطلع على الخطط، في انتصار لقادة 3 تكتلات نيابية مؤثرة تمثل الأعضاء السود والمنحدرين من أصول لاتينية والأمريكيين المنحدرين من أصول آسيوية ومن جزر المحيط الهادئ، وحلفاءهم.\nوكان هؤلاء المشرعون قد حثوا جيفريز، في رسالة، على إعادة إنشاء المكتب الذي أوقف الجمهوريون تمويله قبل أن يلغوه لاحقًا.\n\"سنشهد أم"
-   },
-   "en": {
-    "title": "From banning betting to confronting Trump.. How do Democrats plan to change the rules of Congress?",
-    "summary": "After 4 years of losing the majority, Democrats in the US House of Representatives are preparing to reshape the working mechanism of Congress, in an effort to modernize an institution that they believe has been in need of change for a long time.",
-    "body": "On January 3, 2027, the first day of the new Congress, the House of Representatives will vote to approve a set of rules that will regulate its work over the next two years. The new rules will include, for the first time, a ban on betting in prediction markets for council members and their employees. It will also tighten measures to combat sexual misconduct, including prohibiting romantic relationships between board members and staff, and imposing new penalties on members who violate rules related to sexual harassment or sexual misconduct. Members of Congress who were previously expelled from it will no longer be allowed to enter the House of Representatives hall. The move would also achieve a long-sought goal of many House members: allowing new parents to vote remotely, allowing them to spend time away from Washington to care for their infants without missing votes. On the procedural level, the new rules seek to strengthen Democrats' ability to confront the administration of US President Donald Trump in two main ways. It would revoke special procedural privileges for the president's budget spending reduction proposals, known as “repeal appropriations,” which would have ensured they were put to an expedited vote in Council sessions. It also seeks to \"preserve Congress's authority to enforce subpoenas,\" according to a statement issued by Representative Jim McGovern, who will chair the Rules Committee in the new Congress, in a legal step aimed at fortifying the powers of the House of Representatives if they are challenged in court. Overall, the package of rules, the text of which has not yet been published, reflects the Democrats’ willingness to run Congress in a way that differs from the approach of the Republican majority. The package also delivers important gains for Democrats, who have sought for weeks to persuade House Democratic Leader Hakeem Jeffries and his leadership team to include specific amendments to the House's rules. The plans to reinstate proxy voting on a limited scale represent a major victory for a bipartisan group of lawmakers that last year nearly forced a plenary vote to amend House rules, allowing members to vote remotely for up to 12 weeks after female members or their partners give birth. “This is an example of something that you think has a lot of support, that we will certainly be able to get done, and here we are years later,” said Colorado Rep. Brittany Petersen, who led the bipartisan effort and spoke with Democratic Party leaders about the rules package. Speaking to CNN this month, she added, \"This institution was not designed with the needs of young people, women, and parents in mind.\" Although party leaders have, for weeks, expressed their support for proxy voting for new parents, both publicly and in private, questions have been raised about the possibility of expanding the measure. Some Democrats have pushed hard for party leadership, for example, to also allow members with health issues of their own or those of their family members to vote remotely for a number of days. Democrats were also considering potential legal issues surrounding remote voting, as a federal appeals court ruled last month that votes cast by proxy do not count toward the quorum that the Constitution requires for Congress to conduct its work. McGovern, who co-wrote the rules package, took the ruling of the Federal Court of Appeals for the Fifth Circuit into account as he considered various proposals on proxy voting, according to a source familiar with the matter. Meanwhile, the expected tightening of measures to combat sexual abuse follows efforts by lawmakers from both parties to reform the House's rules, after a series of sexual misconduct accusations that rocked the corridors of Congress and affected members of both parties last year. Democratic Rep. Teresa Leger Fernandez and Republican Rep. Cat Cammack formed a working group in the wake of those scandals to propose reforms. While current House rules prohibit members from having romantic relationships with their staff, the new rules proposed by Democrats would expand the ban to include all House employees. The rules package would also reestablish the Office of Diversity and Inclusion, according to the source familiar with the plans, in a victory for leaders of three influential caucuses representing Black, Hispanic, Asian American and Pacific Islander members, and their allies. These lawmakers had urged Jeffries, in a letter, to reestablish the office that Republicans had stopped funding before later abolishing it. “We will see um"
-   }
-  }
- },
- {
-  "id": "67411d33d2",
-  "title": "رغم النقص.. رافينيا يقود برشلونة لعبور سوسيداد",
-  "label": "رياضة",
-  "cat": "رياضة",
-  "ts": 1797722656000,
-  "s": {
-   "link": "https://www.skynewsarabia.com/sport/1912401-%D8%B1%D8%BA%D9%85-%D8%A7%D9%84%D9%86%D9%82%D8%B5-%D8%B1%D8%A7%D9%81%D9%8A%D9%86%D9%8A%D8%A7-%D9%8A%D9%82%D9%88%D8%AF-%D8%A8%D8%B1%D8%B4%D9%84%D9%88%D9%86%D8%A9-%D9%84%D8%B9%D8%A8%D9%88%D8%B1-%D8%B3%D9%88%D8%B3%D9%8A%D8%AF%D8%A7%D8%AF",
-   "src": "سكاي نيوز عربية",
-   "lang": "ar",
-   "ts": 1797722656000,
-   "cat": "رياضة",
-   "country": "",
-   "score": 19.916135722222222,
-   "verifiedBy": [
-    "سكاي نيوز عربية"
-   ],
-   "verifiedAt": 1797765348504,
-   "matches": 1,
-   "world": false,
-   "realImg": "https://www.skynewsarabia.com/images/v1/2026/12/20/1912400/1200/630/1-1912400.JPG",
-   "realVideo": "",
-   "hasRealMedia": true,
-   "imgLicensed": false,
-   "singleSource": true,
-   "breaking": true,
-   "breakingSince": 1797765348504,
-   "numbersRemoved": [],
-   "ar": {
-    "title": "رغم النقص.. رافينيا يقود برشلونة لعبور سوسيداد",
-    "summary": "سجل رافينيا مهاجم برشلونة هدفين في بداية قوية لفريقه المنقوص، ليفوز 3-صفر على ضيفه ريال سوسيداد في الدوري الإسباني، السبت.",
-    "body": "وتجاوز الفريق الكتالوني طرد لاعبه جيرارد ⁠مارتين في الشوط الأول، ليوسع الفارق في صدارة الدوري إلى 11 نقطة.\nوأضاف جواو كانسيلو الهدف الثالث بتسديدة قوية بعد الاستراحة، مؤكدا فوز برشلونة الـ17 في ‌18 مباراة بالدوري، ويدخل عطلة الأعياد برصيد 51 نقطة.\nوحقق حامل اللقب بهذا الفوز انتصاره رقم 12 ‌تواليا في جميع ‌المسابقات، في أفضل سلسلة نتائج للفريق تحت قيادة المدير الفني الألماني هانز فليك.\nورفع رافينيا رصيده بهدفي السبت إلى 24 هدفا في الدوري، موسعا الفارق في صدارة الترتيب إلى 9 أهداف عن ‌كيليان مبابي نجم ريال مدريد، أقرب منافسيه."
-   },
-   "en": {
-    "title": "Despite the shortage...Rafinha leads Barcelona to cross Sociedad",
-    "summary": "Barcelona striker Rafinha scored two goals in a strong start for his deficient team, winning 3-0 at home to Real Sociedad in the Spanish League, on Saturday.",
-    "body": "The Catalan team overcame the expulsion of its player Gerard Martin in the first half, expanding the gap at the top of the league to 11 points. Joao Cancelo added the third goal with a powerful shot after the break, confirming Barcelona's 17th victory in 18 league matches, and entering the holiday break with 51 points. With this victory, the defending champion achieved his 12th successive victory in all competitions, in the best series of results for the team under the leadership of German coach Hansi Flick. Rafinha raised his tally with Saturday's goals to 24 goals in the league, expanding the gap at the top of the standings to 9 goals over Real Madrid star Kylian Mbappe, his closest competitor."
    }
   }
  },
@@ -9023,11 +8700,11 @@
    "ts": 1797764365000,
    "cat": "عالمي",
    "country": "",
-   "score": 63.578234944444446,
+   "score": 63.261593222222224,
    "verifiedBy": [
     "Al Jazeera English"
    ],
-   "verifiedAt": 1797765062647,
+   "verifiedAt": 1797765580959,
    "matches": 1,
    "world": false,
    "realImg": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b279bc10338-1797757889.jpg?resize=1920%2C1440",
@@ -9089,6 +8766,128 @@
     "title": "Despite the shortage...Rafinha leads Barcelona to cross Sociedad",
     "summary": "Barcelona striker Rafinha scored two goals in a strong start for his deficient team, winning 3-0 at home to Real Sociedad in the Spanish League, on Saturday.",
     "body": "The Catalan team overcame the expulsion of its player Gerard Martin in the first half, expanding the gap at the top of the league to 11 points. Joao Cancelo added the third goal with a powerful shot after the break, confirming Barcelona's 17th victory in 18 league matches, and entering the holiday break with 51 points. With this victory, the defending champion achieved his 12th successive victory in all competitions, in the best series of results for the team under the leadership of German coach Hansi Flick. Rafinha raised his tally with Saturday's goals to 24 goals in the league, expanding the gap at the top of the standings to 9 goals over Real Madrid star Kylian Mbappe, his closest competitor."
+   }
+  }
+ },
+ {
+  "id": "6207f93e66",
+  "title": "مؤيدو حزب الله يحتشدون بأعداد كبيرة وسط العاصمة بيروت (شاهد)",
+  "label": "سياسة، لبنان",
+  "cat": "سياسة",
+  "ts": 1797765229000,
+  "s": {
+   "link": "https://arabi21.com/story/1809946/%D9%85%D8%A4%D9%8A%D8%AF%D9%88-%D8%AD%D8%B2%D8%A8-%D8%A7%D9%84%D9%84%D9%87-%D9%8A%D8%AD%D8%AA%D8%B4%D8%AF%D9%88%D9%86-%D8%A8%D8%A3%D8%B9%D8%AF%D8%A7%D8%AF-%D9%83%D8%A8%D9%8A%D8%B1%D8%A9-%D9%88%D8%B3%D8%B7-%D8%A7%D9%84%D8%B9%D8%A7%D8%B5%D9%85%D8%A9-%D8%A8%D9%8A%D8%B1%D9%88%D8%AA-%D8%B4%D8%A7%D9%87%D8%AF",
+   "src": "عربي21",
+   "lang": "ar",
+   "ts": 1797765229000,
+   "cat": "سياسة",
+   "country": "لبنان",
+   "score": 65.78959322222222,
+   "verifiedBy": [
+    "عربي21",
+    "الشرق الأوسط"
+   ],
+   "verifiedAt": 1797765580958,
+   "matches": 2,
+   "world": true,
+   "realImg": "",
+   "realVideo": "",
+   "hasRealMedia": false,
+   "imgLicensed": false,
+   "singleSource": false,
+   "breaking": false,
+   "breakingSince": 0,
+   "numbersRemoved": [],
+   "ar": {
+    "title": "مؤيدو حزب الله يحتشدون بأعداد كبيرة وسط العاصمة بيروت (شاهد)",
+    "summary": "بدأ مناصرو «حزب الله» من البقاع والجنوب في التوافد إلى بيروت للمشاركة في التجمع الاحتجاجي في ساحة رياض الصلح، وسط إجراءات أمنية مشددة.",
+    "body": "بدأ مناصرو «حزب الله» من البقاع والجنوب في التوافد إلى بيروت للمشاركة في التجمع الاحتجاجي في ساحة رياض الصلح، وسط إجراءات أمنية مشددة."
+   },
+   "en": {
+    "title": "Hezbollah supporters gather in large numbers in the center of the capital, Beirut (witness)",
+    "summary": "Hezbollah supporters from the Bekaa and the south began arriving in Beirut to participate in the protest rally in Riad Solh Square, amid tight security measures.",
+    "body": "Hezbollah supporters from the Bekaa and the south began arriving in Beirut to participate in the protest rally in Riad Solh Square, amid tight security measures."
+   }
+  }
+ },
+ {
+  "id": "aabb1f496c",
+  "title": "البرلمان الإيراني يوافق على تعيين حميد بوفارد وزيرا للنفط",
+  "label": "سياسة، إيران",
+  "cat": "سياسة",
+  "ts": 1797759776000,
+  "s": {
+   "link": "https://alquds.com/ar/posts/530021-iran-parliament-approves-oil-minister",
+   "src": "القدس العربي دولي",
+   "lang": "ar",
+   "ts": 1797759776000,
+   "cat": "سياسة",
+   "country": "إيران",
+   "score": 62.45720433333333,
+   "verifiedBy": [
+    "القدس العربي دولي",
+    "الجزيرة نت"
+   ],
+   "verifiedAt": 1797765580959,
+   "matches": 2,
+   "world": true,
+   "realImg": "https://cdn.alquds.com/uploads/e8b29cb33e4389a3f385a20e7a1a1c56.jpg",
+   "realVideo": "",
+   "hasRealMedia": true,
+   "imgLicensed": false,
+   "singleSource": false,
+   "breaking": false,
+   "breakingSince": 0,
+   "numbersRemoved": [],
+   "ar": {
+    "title": "البرلمان الإيراني يوافق على تعيين حميد بوفارد وزيرا للنفط",
+    "summary": "أقر البرلمان الإيراني تعيين حميد بوفارد وزيرا للنفط، وسط تراجع الإنتاج والصادرات جراء الحرب والحصار الأمريكي، فيما أعلن الرئيس مسعود بزشكيان مساعي بلاده لإيجاد مسارات بديلة لتصدير النفط.",
+    "body": "وافق البرلمان الإيراني على تعيين حميد بوفارد وزيرا للنفط بعد أن شغل المنصب بالوكالة منذ استقالة سلفه في أكتوبر الماضي. وكان بوفارد يتولى قبل ذلك منصب الرئيس التنفيذي لشركة النفط الوطنية الإيرانية.\nأفادت مصادر بأن التعيين جاء خلال جلسة حضرها الرئيس مسعود بزشكيان الذي أكد على أهمية الحفاظ على القدرات التصديرية للبلاد. وتواجه إيران تحديات ناتجة عن الحصار البحري الأمريكي الذي أثر على صادراتها النفطية.\nأشار الوزير الجديد أمام البرلمان إلى خطة لاستعادة أكثر من ثمانين بالمئة من الطاقة الإنتاجية المفقودة خلال الثماني والأربعين ساعة المقبلة. وأوضح أن هذه الجهود تأتي في ظل الأضرار التي لحقت بالبنية التحتية منذ بداية الحرب مع الولايات المتحدة.\nأضاف الرئيس الإيراني أن طهران تعمل على تطوير طرق بديلة لتصدير النفط وتكريره محليا لضمان استمرار العمليات حتى في حال استمرار القيود على التصدير البحري. وشدد على أن هذه الإجراءات ستسمح بالحفاظ على الإنتاج رغم الضغوط الخارجية."
+   },
+   "en": {
+    "title": "The Iranian Parliament approves the appointment of Hamid Bouvard as Minister of Oil",
+    "summary": "The Iranian Parliament approved the appointment of Hamid Bouvard as Minister of Oil, amid a decline in production and exports as a result of the war and the American blockade, while President Masoud Pezeshkian announced his country’s efforts to find alternative paths to export oil.",
+    "body": "The Iranian Parliament approved the appointment of Hamid Bouvard as Minister of Oil after he held the acting position since the resignation of his predecessor last October. Before that, Bouffard held the position of CEO of the National Iranian Oil Company. Sources reported that the appointment came during a session attended by President Masoud Pezeshkian, who stressed the importance of maintaining the country's export capabilities. Iran faces challenges resulting from the US naval blockade, which has affected its oil exports. The new minister indicated before Parliament a plan to restore more than eighty percent of the lost production capacity within the next forty-eight hours. He explained that these efforts come in light of the damage to infrastructure since the beginning of the war with the United States. The Iranian President added that Tehran is working to develop alternative methods for exporting oil and refining it locally to ensure the continuation of operations even if restrictions on maritime export continue. He stressed that these measures will allow production to be maintained despite external pressures."
+   }
+  }
+ },
+ {
+  "id": "2aa9e6e8e2",
+  "title": "من أقارب القمح البري.. هل عثر العلماء على حصن رغيف الخبز الأخير؟",
+  "label": "صحة",
+  "cat": "صحة",
+  "ts": 1797753402000,
+  "s": {
+   "link": "https://www.aljazeera.net/science/2026/12/20/%d9%85%d9%86-%d8%a3%d9%82%d8%a7%d8%b1%d8%a8-%d8%a7%d9%84%d9%82%d9%85%d8%ad-%d8%a7%d9%84%d8%a8%d8%b1%d9%8a-%d9%87%d9%84-%d8%b9%d8%ab%d8%b1-%d8%a7%d9%84%d8%b9%d9%84%d9%85%d8%a7%d8%a1?traffic_source=rss",
+   "src": "الجزيرة نت",
+   "lang": "ar",
+   "ts": 1797753402000,
+   "cat": "صحة",
+   "country": "",
+   "score": 53.561982111111114,
+   "verifiedBy": [
+    "الجزيرة نت"
+   ],
+   "verifiedAt": 1797765580961,
+   "matches": 1,
+   "world": false,
+   "realImg": "https://www.aljazeera.net/wp-content/uploads/2026/10/getty_6abed70b36-1790891787.jpg?resize=1920%2C1440",
+   "realVideo": "",
+   "hasRealMedia": true,
+   "imgLicensed": true,
+   "singleSource": true,
+   "breaking": true,
+   "breakingSince": 1797765580961,
+   "numbersRemoved": [],
+   "ar": {
+    "title": "من أقارب القمح البري.. هل عثر العلماء على حصن رغيف الخبز الأخير؟",
+    "summary": "نجحت دراسة أمريكية جديدة في تحديد جين وراثي يوجد في أحد أقارب القمح البري، يمكنه منح النبات مقاومة واسعة النطاق لصدأ الساق، وهو مرض فطري يتربص برغيف الخبز عالميا.",
+    "body": "نجحت دراسة أمريكية جديدة في تحديد جين وراثي يوجد في أحد أقارب القمح البري، يمكنه منح النبات مقاومة واسعة النطاق لصدأ الساق، وهو مرض فطري يتربص برغيف الخبز عالميا.\nويعد صدأ الساق من أخطر الأمراض التي تصيب القمح، ويسببه الفطر المعروف علميا باسم \"البوشينيا\" والذي يهاجم سيقان وأوراق النبات منتجا بثرات فطرية قد تؤدي إلى إضعاف النبات وتقليل إنتاجيته.\nوتكمن المشكلة في ظهور سلالات فطرية جديدة أكثر قدرة على إصابة أصناف القمح التي كانت مقاومة سابقا، مثل السلالة المعروفة باسم \"يوغ 99\". لذلك يبحث العلماء عن جينات مقاومة جديدة، خصوصا لدى أقارب القمح البري، التي احتفظت بتنوع وراثي قد يكون اختفى من أصناف القمح المزروعة بفعل الانتخاب الزراعي.\nوخلال رحلة بحث عن تلك الجينات، عثر باحثون من مركز موارد وراثة القمح بجامعة ولاية كانساس الأمريكية على مصدر للمقاومة يوجد في \"إيجلوبس سبلتويديز\" وهو نبات بري قريب من القمح له أهمية خاصة، لأنه يرتبط تطوريا بأحد المكونات الوراثية للقمح الحديث.\nوخلال الدراسة المنشورة بدورية \"نيتشر غينتكس\" قال الباحثون إنهم تمكنوا من تتبع جينين معروفين بمقاومة صدأ الساق، هما \"إس آر-39″ و\"إس آر-32\" ثم حددوا الجين المسؤول عنهما وكشفوا آلية عمله.\nوالمفاجأة أنهم توصلوا إلى أن \"إس آر-39″ و\"إس آر-32\" ليسا جينين مستقلين تماما، بل هما نسختان وراثيتان مختلفتان من الجين نفسه الذي أطلقوا عليه اسم \"بي كيه سي إل-1\".\nولاختبار فاعلية هذا الجين، عرض الباحثون نباتات القمح لـ143 عزلة مختلفة من فطر صدأ الساق، وأظهرت النتائج أن الجينين وفرا مقاومة ضد جميع العزلات تقريبا، بما فيها عزلات من سلالة \"يوغ-99\" شديدة الضراوة.\nوالأكثر إثارة أنهم كشفوا آلية عمل الجين، حيث وجدوا أنه ينتج بروتينا يجمع وظيفتين، وهما نشاط إنزيمي يساعد في نقل الإشارات، ونطاق شبيه بعامل نسخ ينظم عمل الجينات. وبعد الإصابة، يتراكم البروتين داخل نواة الخلية، ويرتبط بتنشيط مسارات دفاع تعتمد على حمض \"الساليسيليك\".\nويقول الباحثون إن الاكتشاف يفتح بابا جديدا أمام مربي القمح للاستفادة من هذا السلاح الوراثي في تطوير أصناف أكثر مقاومة للأمراض.\nلكنهم يشددون على أن الطريق لم ينته بعد، فما زالت هناك حاجة لاختبار فاعليته في الحقول، والتأكد من ملاءمته للأصناف التجارية دون التأثير في إنتاجيتها."
+   },
+   "en": {
+    "title": "A relative of wild wheat.. Have scientists found the last fortress of a loaf of bread?",
+    "summary": "A new American study has succeeded in identifying a genetic gene found in a relative of wild wheat that can give the plant widespread resistance to stem rust, a fungal disease that lurks in bread loaves globally.",
+    "body": "A new American study has succeeded in identifying a genetic gene found in a relative of wild wheat that can give the plant widespread resistance to stem rust, a fungal disease that lurks in bread loaves globally. Stem rust is one of the most dangerous diseases that afflict wheat. It is caused by the fungus scientifically known as “Pauchinia,” which attacks the stems and leaves of the plant, producing fungal pustules that may weaken the plant and reduce its productivity. The problem lies in the emergence of new fungal strains that are more capable of infecting previously resistant wheat varieties, such as the strain known as “Yog 99.” Therefore, scientists are searching for new resistance genes, especially in relatives of wild wheat, which have retained genetic diversity that may have disappeared from cultivated wheat varieties due to agricultural selection. During a search for these genes, researchers from the Wheat Genetics Resource Center at Kansas State University in the United States found a source of resistance found in Aeglobus spletoides, a wild plant close to wheat that is of special importance, because it is evolutionarily related to one of the genetic components of modern wheat. During the study published in the journal Nature Genetics, the researchers said that they were able to trace two genes known for resistance to stem rust, namely “SR-39” and “SR-32”, then identified the gene responsible for them and revealed its mechanism of action. Surprisingly, they found that “SR-39” and “SR-32” are not completely independent genes, but rather two different genetic versions of the same gene, which they called “B”. KCL-1”. To test the effectiveness of this gene, the researchers exposed wheat plants to 143 different isolates of the stem rust fungus, and the results showed that the two genes provided resistance against almost all isolates, including isolates of the highly virulent “YOG-99” strain. What is most exciting is that they revealed the mechanism of action of the gene, as they found that it produces a protein that combines two functions: an enzymatic activity that helps in transmitting signals, and a transcription factor-like domain that regulates the work of genes. After infection, the protein accumulates within the cell nucleus and is associated with the activation of salicylic acid-dependent defense pathways. The researchers say that the discovery opens a new door for wheat breeders to benefit from this genetic weapon in developing varieties that are more resistant to diseases. But they stress that the road is not over yet, as there is still a need to test its effectiveness in the fields, and to ensure its suitability for commercial varieties without affecting their productivity."
    }
   }
  }
