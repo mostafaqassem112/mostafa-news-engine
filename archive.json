@@ -1,126 +1,5 @@
 [
  {
-  "id": "bf72545523",
-  "title": "فتاة إيرانية عمرها عام تقتحم الملعب لتعانق لاعبها المفضل",
-  "label": "رياضة، إيران",
-  "cat": "رياضة",
-  "ts": 1797730869000,
-  "s": {
-   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/20/13-year-old-iranian-girl-invades-pitch-to-hug-favourite-player?traffic_source=rss",
-   "src": "Al Jazeera English",
-   "lang": "en",
-   "ts": 1797730869000,
-   "cat": "رياضة",
-   "country": "إيران",
-   "score": 28.76139172222222,
-   "verifiedBy": [
-    "Al Jazeera English"
-   ],
-   "verifiedAt": 1797762361001,
-   "matches": 1,
-   "world": true,
-   "realImg": "https://www.aljazeera.com/wp-content/uploads/2026/12/Screenshot-2026-12-20-at-01.37.24-1797730747.png?resize=1200%2C675",
-   "realVideo": "",
-   "hasRealMedia": true,
-   "imgLicensed": false,
-   "singleSource": true,
-   "breaking": true,
-   "breakingSince": 1797762361001,
-   "numbersRemoved": [
-    "13"
-   ],
-   "en": {
-    "title": "year old Iranian girl invades pitch to hug favourite player",
-    "summary": "Crowds have cheered a -year-old Iranian girl who ran onto a football pitch to hug her favourite player",
-    "body": "Crowds have cheered a 13-year-old Iranian girl who ran onto a football pitch to hug her favourite player, Esteghlal’s Albanian winger Jasir Asani. Women fought for more than four decades for the right to attend football matches in Iran and are now allowed entry in a limited capacity."
-   },
-   "ar": {
-    "title": "فتاة إيرانية عمرها عام تقتحم الملعب لتعانق لاعبها المفضل",
-    "summary": "هتفت الحشود لفتاة إيرانية تبلغ من العمر 16 عاما، ركضت إلى ملعب كرة القدم لتعانق لاعبها المفضل",
-    "body": "هتفت الحشود لفتاة إيرانية تبلغ من العمر 13 عامًا، ركضت إلى ملعب كرة القدم لتعانق لاعبها المفضل، جناح الاستقلال الألباني جاسر أساني. ناضلت النساء لأكثر من أربعة عقود من أجل حقهن في حضور مباريات كرة القدم في إيران، ويُسمح لهن الآن بالدخول بقدر محدود."
-   }
-  }
- },
- {
-  "id": "2756c189a6",
-  "title": "الحرب في غزة: الأسر النازحة تواجه الفيضانات وخطر الإصابة بالأمراض",
-  "label": "صحة",
-  "cat": "صحة",
-  "ts": 1797689010000,
-  "s": {
-   "link": "https://www.france24.com/en/displaced-families-face-flooding-and-risk-of-disease-in-gaza",
-   "src": "France 24 English",
-   "lang": "en",
-   "ts": 1797689010000,
-   "cat": "صحة",
-   "country": "",
-   "score": 17.727979166666657,
-   "verifiedBy": [
-    "France 24 English"
-   ],
-   "verifiedAt": 1797761465572,
-   "matches": 1,
-   "world": false,
-   "realImg": "",
-   "realVideo": "",
-   "hasRealMedia": false,
-   "imgLicensed": false,
-   "singleSource": true,
-   "breaking": true,
-   "breakingSince": 1797759955199,
-   "numbersRemoved": [],
-   "en": {
-    "title": "War in Gaza: Displaced families face flooding and risk of disease",
-    "summary": "For several weeks, heavy rainfall has caused flooding across the Gaza Strip, where the humanitarian situation is already critical. More than one million Palestinians are currently living in tents, leaving them particularly vulnerable to the harsh weather conditions and their impact on infrastructure and health.",
-    "body": "For several weeks, heavy rainfall has caused flooding across the Gaza Strip, where the humanitarian situation is already critical. More than one million Palestinians are currently living in tents, leaving them particularly vulnerable to the harsh weather conditions and their impact on infrastructure and health."
-   },
-   "ar": {
-    "title": "الحرب في غزة: الأسر النازحة تواجه الفيضانات وخطر الإصابة بالأمراض",
-    "summary": "لعدة أسابيع، تسببت الأمطار الغزيرة في حدوث فيضانات في جميع أنحاء قطاع غزة، حيث الوضع الإنساني حرج بالفعل. ويعيش أكثر من مليون فلسطيني حاليًا في الخيام، مما يجعلهم عرضة بشكل خاص للظروف المناخية القاسية وتأثيرها على البنية التحتية والصحة.",
-    "body": "لعدة أسابيع، تسببت الأمطار الغزيرة في حدوث فيضانات في جميع أنحاء قطاع غزة، حيث الوضع الإنساني حرج بالفعل. ويعيش أكثر من مليون فلسطيني حاليًا في الخيام، مما يجعلهم عرضة بشكل خاص للظروف المناخية القاسية وتأثيرها على البنية التحتية والصحة."
-   }
-  }
- },
- {
-  "id": "ff75dab6ae",
-  "title": "حزب الله يصعّد في الشارع اللبناني.. هل تتراجع الحكومة عن قراراتها؟",
-  "label": "سياسة، لبنان",
-  "cat": "سياسة",
-  "ts": 1797732738000,
-  "s": {
-   "link": "https://alquds.com/ar/posts/529910-hezbollah-protests-lebanese-government-decision",
-   "src": "القدس العربي دولي",
-   "lang": "ar",
-   "ts": 1797732738000,
-   "cat": "سياسة",
-   "country": "لبنان",
-   "score": 57.72132055555556,
-   "verifiedBy": [
-    "القدس العربي دولي",
-    "الشرق الأوسط"
-   ],
-   "verifiedAt": 1797746289790,
-   "matches": 2,
-   "world": true,
-   "realImg": "https://cdn.alquds.com/uploads/54bcc7f9925278fe65e682cf09927629.jpg",
-   "realVideo": "",
-   "hasRealMedia": true,
-   "imgLicensed": false,
-   "singleSource": false,
-   "numbersRemoved": [],
-   "ar": {
-    "title": "حزب الله يصعّد في الشارع اللبناني.. هل تتراجع الحكومة عن قراراتها؟",
-    "summary": "حين أشعل «حزب الله» شرارة التحركات الشعبية في الأول من ديسمبر (كانون الأول) الحالي، رفضاً لقرار الحكومة اللبنانية بإحالة ملف «متفجرات ضهر البيدر» إلى المجلس العدلي، فإنه أراد بذلك أن يختبر مجدداً ورقة الشارع وقدرته على تغيير قرار الحكومة.",
-    "body": "يتصاعد التوتر السياسي في لبنان بين حزب الله والحكومة على خلفية قضية متفجرات ضهر البيدر. وتأتي هذه التطورات في وقت يواجه فيه البلد تحديات أمنية مستمرة في الجنوب.\nينظم مناصرون لحزب الله احتجاجات واسعة في العاصمة بيروت رفضا لقرار الحكومة إحالة القضية إلى المجلس العدلي. ومن المتوقع أن تشهد ساحة رياض الصلح تظاهرة مركزية يوم الأحد.\nتتضمن التظاهرة المرتقبة كلمة للأمين العام للحزب نعيم قاسم. ويترقب المراقبون الرسائل التي سيوجهها في خطابه بشأن الموقف من الحكومة.\nتعود قضية متفجرات ضهر البيدر إلى الخامس من أكتوبر الماضي عندما ضبطت السلطات شاحنة محملة بالمتفجرات. وقد أقر حزب الله بملكيتها وأوضح أنها كانت مخصصة لمواجهة قوات الاحتلال في الجنوب.\nقررت الحكومة اللبنانية في الأول من ديسمبر إحالة القضية إلى المجلس العدلي. ووقع الرئيس جوزيف عون مرسوم الإحالة في الثامن من الشهر نفسه.\nأثار قرار الإحالة اعتراض حزب الله الذي طالب بإلغائه. ويأتي ذلك وسط استمرار الاعتداءات الإسرائيلية على جنوب لبنان واحتلال أجزاء من أراضيه.\nأوضحت مصادر أن حزب الله يسعى من خلال الاحتجاجات إلى توجيه رسالة بأن الرهان على ضعفه غير واقعي. وأشارت إلى أن الحزب وضع خطة للتحرك في الشارع على المدى الطويل.\nاعتمد الحزب تكتيكات جديدة في إدارة احتجاجاته تجنبا للمواجهة مع الجيش اللبناني. ويهدف ذلك إلى إظهار حجم قاعدته الشعبية بشكل مباشر.\nرأت مصادر أن حزب الله يراهن على فشل العهد والحكومة لدفعها إلى التراجع عن قراراتها. ويأتي ذلك في سياق مواجهة سياسية مستمرة.\nانتقل حزب الله من موقع الدفاع إلى الهجوم مستفيدا من الظروف الراهنة. وتهدف تحركاته إلى تأخير النقاشات الداخلية حول سلاحه.\nيتكامل الحراك الذي يقوده الحزب مع التطورات في دول أخرى في المنطقة. ويربط بين هذه الملفات في حساباته السياسية.\nأكدت مصادر أن بعض الأوساط اللبنانية تطرح انتهاء دور حزب الله. لكنها استبعدت إمكانية انتهاء أي قوة سياسية بهذه السهولة.\nاستبعدت مصادر تراجع الحكومة عن قراراتها تحت ضغط الشارع. وأشارت إلى أن رئيس الحكومة يستند إلى دعم عربي ودولي في موقفه.\nرأت مصادر أن التوجه نحو حصر السلاح بيد الدولة كان واضحا منذ انتخاب الرئيس جوزيف عون. ويأتي ذلك بعد إقرار البيان الوزاري للحكومة.\nاتخذت الحكومة سلسلة قرارات في اتجاه حصر السلاح بيد مؤسسات الدولة. ويحاول حزب الله رفع الكلفة السياسية والأمنية لتنفيذ هذه القرارات.\nيدرك حزب الله صعوبة إجبار الحكومة على التراجع عن قراراتها. ويراهن على مواصلة الضغط عبر الشارع بالتوازي مع التطورات الإقليمية."
-   },
-   "en": {
-    "title": "Hezbollah is escalating in the Lebanese street.. Will the government retract its decisions?",
-    "summary": "When Hezbollah sparked popular movements on December 1, rejecting the Lebanese government’s decision to refer the “Dahr al-Baydar explosives” file to the Judicial Council, it wanted to once again test the street’s power and its ability to change the government’s decision.",
-    "body": "Political tension is escalating in Lebanon between Hezbollah and the government against the backdrop of the Dahr al-Baydar explosives issue. These developments come at a time when the country faces ongoing security challenges in the south. Hezbollah supporters are organizing large protests in the capital, Beirut, in rejection of the government’s decision to refer the case to the Judicial Council. Riad Solh Square is expected to witness a central demonstration on Sunday. The upcoming demonstration includes a speech by the party's Secretary-General, Naeem Qassem. Observers are awaiting the messages he will send in his speech regarding the position on the government. The Dahr El-Baidar explosives case dates back to last October 5, when the authorities seized a truck loaded with explosives. Hezbollah acknowledged its ownership and explained that it was intended to confront the occupation forces in the south. On December 1, the Lebanese government decided to refer the case to the Judicial Council. President Joseph Aoun signed the referral decree on the eighth of the same month. The referral decision raised objection from Hezbollah, which demanded its cancellation. This comes amid the continued Israeli attacks on southern Lebanon and the occupation of parts of its lands. Sources explained that Hezbollah seeks through the protests to send a message that betting on its weakness is unrealistic. She indicated that the party has drawn up a plan to move in the street in the long term. The party adopted new tactics in managing its protests to avoid confrontation with the Lebanese army. This aims to directly demonstrate the size of his popular base. Sources believed that Hezbollah is betting on the failure of the Covenant and the government to push it to retract its decisions. This comes in the context of an ongoing political confrontation. Hezbollah moved from a position of defense to attack, taking advantage of the current circumstances. His moves aim to delay internal discussions about his weapons. The party-led movement complements developments in other countries in the region. He links these files in his political calculations. Sources confirmed that some Lebanese circles are proposing the end of Hezbollah's role. But she ruled out the possibility of any political power ending so easily. Sources ruled out that the government would back down from its decisions under street pressure. She indicated that the Prime Minister relies on Arab and international support for his position. Sources believed that the trend towards confining weapons to the state has been clear since the election of President Joseph Aoun. This comes after the approval of the government's ministerial statement. The government took a series of decisions to limit weapons to state institutions. Hezbollah is trying to raise the political and security costs of implementing these decisions. Hezbollah realizes the difficulty of forcing the government to reverse its decisions. He is betting on continuing the pressure across the street in parallel with regional developments."
-   }
-  }
- },
- {
   "id": "f3d71d914a",
   "title": "وزير الإعلام اللبناني: الجيش حريص على تجنب إراقة الدماء",
   "label": "سياسة، لبنان",
@@ -568,12 +447,12 @@
    "ts": 1797717600000,
    "cat": "اقتصاد",
    "country": "أمريكا",
-   "score": 55.72176972222222,
+   "score": 55.350817944444444,
    "verifiedBy": [
     "Enterprise",
     "OilPrice"
    ],
-   "verifiedAt": 1797767152288,
+   "verifiedAt": 1797767760890,
    "matches": 2,
    "world": true,
    "realImg": "https://i0.wp.com/ent.news/2026/12/1166.jpg?fit=%2C&ssl=1",
@@ -693,11 +572,11 @@
    "ts": 1797738070000,
    "cat": "تكنولوجيا",
    "country": "",
-   "score": 46.23121416666667,
+   "score": 45.860262388888884,
    "verifiedBy": [
     "Al Jazeera English"
    ],
-   "verifiedAt": 1797767152289,
+   "verifiedAt": 1797767760892,
    "matches": 1,
    "world": false,
    "realImg": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1797738034.jpg?resize=1920%2C1080&amp;quality=80",
@@ -852,12 +731,12 @@
    "ts": 1797765262000,
    "cat": "سياسة",
    "country": "إسرائيل",
-   "score": 68.8485475,
+   "score": 68.47759572222222,
    "verifiedBy": [
     "BBC World",
     "France 24 English"
    ],
-   "verifiedAt": 1797767152286,
+   "verifiedAt": 1797767760887,
    "matches": 3,
    "world": true,
    "realImg": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/142f/live/e27483b0-fc61-11f1-857b-116d6e26972c.jpg",
@@ -1728,11 +1607,11 @@
    "ts": 1797746557000,
    "cat": "عالمي",
    "country": "",
-   "score": 66.41771416666667,
+   "score": 66.04676238888888,
    "verifiedBy": [
     "CNN عربي"
    ],
-   "verifiedAt": 1797767152286,
+   "verifiedAt": 1797767760888,
    "matches": 1,
    "world": false,
    "realImg": "https://media.cnn.com/api/v1/images/stellar/prod/353187.jpg?c=16x9&q=w_800,c_fill",
@@ -1811,11 +1690,11 @@
    "ts": 1797745655000,
    "cat": "اقتصاد",
    "country": "روسيا",
-   "score": 54.86649194444445,
+   "score": 54.495540166666665,
    "verifiedBy": [
     "سكاي نيوز عربية"
    ],
-   "verifiedAt": 1797767152288,
+   "verifiedAt": 1797767760891,
    "matches": 1,
    "world": true,
    "realImg": "https://www.skynewsarabia.com/images/v1/2026/10/29/1901386/1200/630/1-1901386.jpg",
@@ -1933,11 +1812,11 @@
    "ts": 1797745495000,
    "cat": "فن",
    "country": "الهند",
-   "score": 48.76871416666667,
+   "score": 48.397762388888886,
    "verifiedBy": [
     "Al Jazeera English"
    ],
-   "verifiedAt": 1797767152289,
+   "verifiedAt": 1797767760892,
    "matches": 1,
    "world": true,
    "realImg": "https://www.aljazeera.com/wp-content/uploads/2026/12/AFP__20261219__E2ZV8FD__v1__HighRes__CricketIndSriOdi-1797743796_11355f-1797744380.jpg?resize=1200%2C630&amp;quality=80",
@@ -2012,11 +1891,11 @@
    "ts": 1797746531000,
    "cat": "فن",
    "country": "أمريكا",
-   "score": 46.401825277777775,
+   "score": 46.0308735,
    "verifiedBy": [
     "CNN عربي"
    ],
-   "verifiedAt": 1797767152289,
+   "verifiedAt": 1797767760892,
    "matches": 1,
    "world": true,
    "realImg": "https://media.cnn.com/api/v1/images/stellar/prod/353180.jpg?c=16x9&q=w_800,c_fill",
@@ -2035,7 +1914,7 @@
    "en": {
     "title": "Hollywood regains its vitality.. “Dunesday” ignites the box office",
     "summary": "The weekend that witnessed the release of the films \"Avengers: Doomsday\" and the third part of the film \"Dune\", in an event called \"Dunesday\", achieved record numbers in cinemas in North America.",
-    "body": "Copy link Share Post to As for the movie “Dune,” it is on track to achieve about $80 million in North America. Industry analysts indicate that total ticket sales will make this weekend the highest-grossing weekend in box office history. These record numbers usually come with some reservations, as cinema owners continue to upgrade their facilities and raise ticket prices, but the industry already has plenty of reasons to celebrate at the moment. This year witnessed a strong and impressive return to the box office. Hollywood is on track to exceed $10 billion in domestic revenues in 2026, an achievement achieved for the first time since the “Covid-19” pandemic changed moviegoing patterns. This number is likely to be reached in the days leading up to Christmas, and the Dunesday event plays a major role in that. In fact, the predictions that emerged during Covid-19 about the end of the moviegoing experience in cinemas were far premature. Adam Aron, CEO of AMC, the largest movie theater chain in America, made this point in a post on the X platform earlier this week. Aaron quipped: “How many times over the past seven years have you heard the absolute nonsense that movie theaters are dead?” Thus confirming that he has the final say in this controversy. Cinema operators have hired additional crews and provided larger quantities of food and beverages in preparation for the double launch of “Doomsday,” produced by Marvel and distributed by Disney, and “Dune,” distributed by Warner Bros., which is owned by Skydance, the parent company of CNN. Many movie theaters reported selling out of tickets for Thursday and Friday showings. “Dunesday” “lives up to our very high expectations,” Aaron wrote on the X platform on Friday. “Moviegoers have waited a long time to see these two films, as evidenced by this unprecedented level of demand,” Regal CEO Eduardo Acuña said in a statement. The movie \"Dune\" received acclaim from critics and audiences alike, while the movie \"Doomsday\" was harshly criticized by many critics, some of whom even described it as the worst Marvel movie ever. As of Saturday, the movie “Doomsday” had received a disappointing rating of 40% on Rotten Tomatoes, based on critics’ opinions, while its rating among the audience reached 84%, which is a much lower percentage than that achieved by the movie “Avengers: Endgame” in 2019, which reached 96%. These negative reviews could affect box office revenue in the coming weeks, if fans decide not to watch \"Doomsday\" for a second or third time. However, thanks to advance ticket sales and an enthusiastic fan base, theaters witnessed a huge turnout on Friday, with Disney announcing $105 million in ticket sales on that day alone, a record for box office revenues. The film has already grossed more than $350 million in markets outside North America, making it on track to surpass $600 million in total revenue at the global box office."
+    "body": "Copy link Share Post to As for the movie \"Dune,\" it is on track to achieve about $80 million in North America. Industry analysts indicate that total ticket sales will make this weekend the highest-grossing weekend in box office history. These record numbers usually come with some reservations, as cinema owners continue to upgrade their facilities and raise ticket prices, but the industry already has plenty of reasons to celebrate at the moment. This year witnessed a strong and impressive return to the box office. Hollywood is on track to exceed $10 billion in domestic revenues in 2026, an achievement achieved for the first time since the “Covid-19” pandemic changed moviegoing patterns. This number is likely to be reached in the days leading up to Christmas, and the Dunesday event plays a major role in that. In fact, the predictions that emerged during Covid-19 about the end of the moviegoing experience in cinemas were far premature. Adam Aron, CEO of AMC, the largest movie theater chain in America, made this point in a post on the X platform earlier this week. Aaron quipped: “How many times over the past seven years have you heard the absolute nonsense that movie theaters are dead?” Thus confirming that he has the final say in this controversy. Cinema operators have hired additional crews and provided larger quantities of food and beverages in preparation for the double launch of “Doomsday,” produced by Marvel and distributed by Disney, and “Dune,” distributed by Warner Bros., which is owned by Skydance, the parent company of CNN. Many movie theaters reported selling out of tickets for Thursday and Friday showings. “Dunesday” “lives up to our very high expectations,” Aaron wrote on the X platform on Friday. “Moviegoers have waited a long time to see these two films, as evidenced by this unprecedented level of demand,” Regal CEO Eduardo Acuña said in a statement. The movie \"Dune\" received acclaim from critics and audiences alike, while the movie \"Doomsday\" was harshly criticized by many critics, some of whom even described it as the worst Marvel movie ever. As of Saturday, the movie “Doomsday” had received a disappointing rating of 40% on Rotten Tomatoes, based on critics’ opinions, while its rating among the audience reached 84%, which is a much lower percentage than that achieved by the movie “Avengers: Endgame” in 2019, which reached 96%. These negative reviews could affect box office revenue in the coming weeks, if fans decide not to watch \"Doomsday\" for a second or third time. However, thanks to advance ticket sales and an enthusiastic fan base, theaters witnessed a huge turnout on Friday, with Disney announcing $105 million in ticket sales on that day alone, a record for box office revenues. The film has already grossed more than $350 million in markets outside North America, making it on track to surpass $600 million in total revenue at the global box office."
    }
   }
  },
@@ -2093,11 +1972,11 @@
    "ts": 1797692885000,
    "cat": "تكنولوجيا",
    "country": "اليمن",
-   "score": 32.618158611111106,
+   "score": 32.24720683333333,
    "verifiedBy": [
     "الشرق الأوسط"
    ],
-   "verifiedAt": 1797767152290,
+   "verifiedAt": 1797767760893,
    "matches": 1,
    "world": true,
    "realImg": "https://static.srpcdigital.com/styles/1200x600/public/2026-12/1918139.jpeg.webp?VersionId=FJWCiiRpht.0sRl7iTH615LJwp_EmTpI",
@@ -2339,11 +2218,11 @@
    "ts": 1797744817000,
    "cat": "سياسة",
    "country": "",
-   "score": 72.8881375,
+   "score": 71.98342905555555,
    "verifiedBy": [
     "سكاي نيوز عربية"
    ],
-   "verifiedAt": 1797766277798,
+   "verifiedAt": 1797767760887,
    "matches": 1,
    "world": false,
    "realImg": "https://www.skynewsarabia.com/images/v1/2026/09/22/1893756/1200/630/1-1893756.jpg",
@@ -2352,7 +2231,7 @@
    "imgLicensed": false,
    "singleSource": true,
    "breaking": true,
-   "breakingSince": 1797766277798,
+   "breakingSince": 1797767760887,
    "numbersRemoved": [],
    "ar": {
     "title": "عقوبات ترامب تهدد بشل عمل الجنائية الدولية",
@@ -2360,9 +2239,9 @@
     "body": "تسابق المحكمة الجنائية الدولية الزمن للتوصل إلى اتفاق مع الأوروبيين يضمن استمرار معاملاتها المصرفية، قبل انتهاء مهلة مؤقتة منحتها إدارة الرئيس الأميركي دونالد ترامب في السابع من أبريل المقبل، وسط مخاوف من تعطل التحقيقات والمحاكمات وإجراءات تعويض ضحايا جرائم الحرب والجرائم ضد الإنسانية.\nوكشفت صحيفة \"إلباييس\" الإسبانية، السبت، عن مفاوضات تجريها المحكمة لتأمين حساب مصرفي في أوروبا ، يتيح لها تلقي مساهمات الدول الأعضاء ودفع رواتب موظفيها ومستحقات المؤسسات المتعاونة معها .\nوتواجه المحكمة، التي تضم 125 دولة عضواً، تحدياً غير مسبوق منذ تأسيسها، بعدما انتقلت العقوبات الأميركية من استهداف القضاة والمدعين العامين إلى استهداف المؤسسة القضائية نفسها، بما يهدد قدرتها على الوفاء بالتزاماتها المالية والإدارية، رغم استمرار اختصاصها القانوني .\nبدأت إدارة ترامب فرض عقوبات جديدة على مسؤولي المحكمة في فبراير 2025، عقب إصدارها مذكرتي اعتقال بحق رئيس الوزراء الإسرائيلي السابق بنيامين نتنياهو ووزير دفاعه السابق يوآف غالانت في نوفمبر 2024، على خلفية اتهامات بارتكاب جرائم حرب وجرائم ضد الإنسانية في غزة .\nوتقول واشنطن إن المحكمة لا تملك صلاحية ملاحقة مسؤولين أميركيين أو إسرائيليين، نظراً إلى أن الولايات المتحدة و إسرائيل ليستا طرفين في نظام روما الأساسي المؤسس للمحكمة .\nفي المقابل، تؤكد المحكمة أن عدم انضمام الولايات المتحدة وإسرائيل إلى نظام روما الأساسي لا يحول دون ملاحقة مواطنيهما بشأن جرائم تدخل في اختصاصها وارتُكبت على أراضي دولة طرف في النظام، وهو الأساس القانوني الذي تستند إليه المحكمة في ممارسة اختصاصها في الأراضي الفلسطينية، بعد انضمام فلسطين إلى النظام عام 2015 .\nوفي التاسع من أكتوبر 2026، صعدت واشنطن إجراءاتها بإدراج المحكمة نفسها على قائمة العقوبات الأميركية، بعدما كانت قد استهدفت 13 من قضاتها ومدعيها العامين، وفق بيان للمحكمة.\nبالتزامن مع فرض العقوبات على المحكمة، أصدرت وزارة الخزانة الأميركية ترخيصاً مؤقتاً يسمح باستمرار بعض المعاملات المالية الضرورية لتشغيلها لمدة 180 يوماً، تنتهي في السابع من أبريل 2027 .\nويشمل الترخيص تلقي مساهمات الدول الأعضاء، وصرف الرواتب، وسداد تكاليف التأمين الصحي والإيجارات والخدمات الأساسية .\nلكن انتهاء هذه المهلة، ما لم تمددها واشنطن أو يتم التوصل إلى ترتيبات بديلة، قد يعرض جانباً كبيراً من المعاملات المالية للمحكمة للتعطيل .\nوتقول الإدارة الأميركية إن المهلة تستهدف منح الدول الأعضاء فرصة لمعالجة اعتراضات واشنطن على عمل المحكمة من خلال المسارات القانونية والدبلوماسية .\nولا تكمن المشكلة الرئيسية في نقص التمويل الذي توفره الدول الأعضاء، وإنما في قدرة المحكمة على تلقي الأموال والتصرف فيها .\nفقد أقرت جمعية الدول الأطراف في نظام روما الأساسي ميزانية للمحكمة لعام 2027 تبلغ 198.2 مليون يورو، تتضمن 1011 وظيفة .\nلكن المصارف الأوروبية التي تتعامل مع المحكمة تواجه مخاطر مرتبطة بالعقوبات الأميركية، خصوصاً بسبب ارتباطها بالنظام المالي الأميركي وحاجتها إلى الاحتفاظ بإمكانية إجراء المعاملات بالدولار .\nكما أن المؤسسات غير الأميركية التي تقدم خدمات للمحكمة قد تواجه مخاطر إدراجها على قوائم العقوبات، وهو ما يدفع بعضها إلى تجنب التعامل معها .\nولا تقتصر التداعيات المحتملة للعقوبات على القضايا المتعلقة بإسرائيل، وإنما تمتد إلى ملفات أخرى، بينها السودان وأوكرانيا والفلبين وفنزويلا.\nويثير تعطل المعاملات المصرفية مخاوف بشأن قدرة المحكمة على تنفيذ إجراءات التعويض، فضلاً عن تمويل جمع الأدلة وتوفير الحماية للشهود والتعاون مع المنظمات الحقوقية العاملة في مناطق النزاعات .\nكما حذر مسؤولو المحكمة من احتمال توقف بعض المنظمات المحلية عن التعاون معها خشية التعرض للعقوبات الأميركية .\nوخلال حفل تسلم المحكمة جائزة \"ساخاروف\" لحرية الفكر من البرلمان الأوروبي ، الثلاثاء الماضي، كشف النائب الأول لرئيس المحكمة، القاضي روزاريو سالفاتوري أيتالا، عن مقترحين لمواجهة العقوبات :\nوأوضح أيتالا أن 90 بالمئة من المعاملات المالية للمحكمة تجري داخل الاتحاد الأوروبي ، لكنها تظل معرضة للتأثر بقرارات أميركية .\nوأشار إلى أن المحكمة بدأت بالفعل الانتقال إلى حلول تكنولوجية أوروبية، وإعادة تنظيم معاملاتها المصرفية، وتأمين التغطية الصحية لموظفيها، لكنها بلغت حدود ما تستطيع تنفيذه بمفردها .\nورغم إعلان الاتحاد الأوروبي استعداده لاتخاذ التدابير اللازمة لحماية المحكمة، فإن التوصل إلى ترتيبات مصرفية وقانونية فعالة سيختبر مدى قدرة الأوروبيين على حماية مؤسسات العدالة الدولية من الضغوط الأميركية .\nفالعقوبات لا تلغي الأحكام القضائية أو مذكرات الاعتقال الصادرة عن المحكمة، لكنها قد ت"
    },
    "en": {
-    "title": "عقوبات ترامب تهدد بشل عمل الجنائية الدولية",
-    "summary": "",
-    "body": ""
+    "title": "Trump's sanctions threaten to paralyze the work of the International Criminal Court",
+    "summary": "The International Criminal Court is racing against time to reach an agreement with the Europeans that guarantees the continuation of its banking transactions, before the expiration of a temporary deadline granted by the administration of US President Donald Trump on April 7, amid fears that investigations, trials, and compensation procedures for victims of war crimes and crimes against humanity will be disrupted.",
+    "body": "The International Criminal Court is racing against time to reach an agreement with the Europeans that guarantees the continuation of its banking transactions, before the expiration of a temporary deadline granted by the administration of US President Donald Trump on April 7, amid fears that investigations, trials, and compensation procedures for victims of war crimes and crimes against humanity will be disrupted. On Saturday, the Spanish newspaper El Pais revealed negotiations being conducted by the court to secure a bank account in Europe, allowing it to receive contributions from member states and pay the salaries of its employees and the dues of institutions cooperating with it. The court, which includes 125 member states, faces an unprecedented challenge since its founding, after US sanctions moved from targeting judges and prosecutors to targeting the judicial institution itself, threatening its ability to fulfill its financial and administrative obligations, despite the continuation of its legal jurisdiction. The Trump administration began imposing new sanctions on court officials in February 2025, following its issuance of two arrest warrants against former Israeli Prime Minister Benjamin Netanyahu and his former Defense Minister Yoav Galant in November 2024, on charges of committing war crimes and crimes against humanity in Gaza. Washington says that the court does not have the authority to prosecute American or Israeli officials, given that the United States and Israel are not parties to the Rome Statute establishing the court. On the other hand, the court affirms that the failure of the United States and Israel to join the Rome Statute does not prevent them from prosecuting their citizens for crimes that fall within its jurisdiction and were committed on the territory of a state party to the system, which is the legal basis on which the court relies in exercising its jurisdiction in the Palestinian territories, after Palestine joined the system in 2015. On October 9, 2026, Washington escalated its measures by including the court itself on the US sanctions list, after it had targeted 13 of its judges and prosecutors, according to a court statement. In conjunction with the imposition of sanctions on the court, the US Treasury issued a temporary license allowing the continuation of some financial transactions necessary for its operation for a period of 180 days, ending on April 7, 2027. The license includes receiving contributions from member states, disbursing salaries, and paying the costs of health insurance, rent, and basic services. But the expiration of this deadline, unless Washington extends it or alternative arrangements are reached, may expose a large part of the court’s financial transactions to disruption. The US administration says that the deadline aims to give member states an opportunity to address Washington's objections to the work of the court through legal and diplomatic paths. The main problem does not lie in the lack of funding provided by Member States, but rather in the Court's ability to receive and dispose of funds. The Assembly of States Parties to the Rome Statute approved a budget for the Court for the year 2027 amounting to 198.2 million euros, which includes 1,011 positions. But European banks that deal with the court face risks associated with US sanctions, especially because of their connection to the American financial system and their need to maintain the ability to conduct transactions in dollars. Also, non-American institutions that provide services to the court may face the risk of being included on sanctions lists, which prompts some to avoid dealing with them. The potential repercussions of the sanctions are not limited to issues related to Israel, but rather extend to other files, including Sudan, Ukraine, the Philippines, and Venezuela. The disruption of banking transactions raises concerns about the court’s ability to implement compensation procedures, as well as finance the collection of evidence, provide protection for witnesses, and cooperate with human rights organizations working in conflict areas. Court officials also warned that some local organizations might stop cooperating with it for fear of being exposed to US sanctions. During the ceremony of the court receiving the Sakharov Prize for Freedom of Thought from the European Parliament last Tuesday, the first vice-president of the court, Judge Rosario Salvatore Aitala, revealed two proposals to confront the sanctions:\nAitala explained that 90 percent of the court’s financial transactions take place within the European Union, but they remain vulnerable to American decisions. He pointed out that the court has already begun to move to European technological solutions, reorganize its banking transactions, and secure health coverage for its employees, but it has reached the limits of what it can implement on its own. Although the European Union announced its readiness to take the necessary measures to protect the court, reaching effective banking and legal arrangements will test the extent of the Europeans' ability to protect international justice institutions from American pressure. Penalties do not cancel judicial rulings or arrest warrants issued by the court, but they may"
    }
   }
  },
@@ -3412,11 +3291,11 @@
    "ts": 1797751607000,
    "cat": "فن",
    "country": "",
-   "score": 47.50382527777778,
+   "score": 47.1328735,
    "verifiedBy": [
     "الأناضول"
    ],
-   "verifiedAt": 1797767152289,
+   "verifiedAt": 1797767760892,
    "matches": 1,
    "world": false,
    "realImg": "https://web-cdnprod.aa.com.tr/uploads/Contents/2026/12/20/thumbs_b_c_6b82ae9544fd9d40a13407203ccb08da.jpg",
@@ -4060,11 +3939,11 @@
    "ts": 1797753524000,
    "cat": "فن",
    "country": "لبنان",
-   "score": 50.67532527777777,
+   "score": 50.3043735,
    "verifiedBy": [
     "CNN عربي"
    ],
-   "verifiedAt": 1797767152289,
+   "verifiedAt": 1797767760892,
    "matches": 1,
    "world": true,
    "realImg": "https://cnn-arabic-images.cnn.io/cloudinary/image/upload/w_1500,h_788,c_fill,q_auto,g_center/t_cnnarabic_watermark_logo_v5/cnnarabic/2026/12/03/images/351700.jpg",
@@ -4138,11 +4017,11 @@
    "ts": 1797753605000,
    "cat": "فن",
    "country": "السعودية",
-   "score": 49.724825277777775,
+   "score": 49.3538735,
    "verifiedBy": [
     "الشرق الأوسط"
    ],
-   "verifiedAt": 1797767152289,
+   "verifiedAt": 1797767760892,
    "matches": 1,
    "world": true,
    "realImg": "https://static.srpcdigital.com/styles/1200x600/public/2026-12/1917848.jpeg.webp?VersionId=_pGlHCO_VCryAHmTyZMiLgterw0zK0vp",
@@ -4178,11 +4057,11 @@
    "ts": 1797761675000,
    "cat": "سياسة",
    "country": "",
-   "score": 65.65649194444444,
+   "score": 65.28554016666666,
    "verifiedBy": [
     "BBC عربي"
    ],
-   "verifiedAt": 1797767152286,
+   "verifiedAt": 1797767760888,
    "matches": 1,
    "world": false,
    "realImg": "https://ichef.bbci.co.uk/news/1200/branded_arabic/9f49/live/02e01730-fc36-11f1-a04b-0790bf298aef.jpg",
@@ -4821,12 +4700,12 @@
    "ts": 1797755103000,
    "cat": "فن",
    "country": "",
-   "score": 69.64026972222223,
+   "score": 69.26931794444445,
    "verifiedBy": [
     "CNN عربي",
     "سكاي نيوز عربية"
    ],
-   "verifiedAt": 1797767152286,
+   "verifiedAt": 1797767760887,
    "matches": 2,
    "world": false,
    "realImg": "https://cnn-arabic-images.cnn.io/cloudinary/image/upload/w_1920,h_1008,c_fill,q_auto,g_center/t_cnnarabic_watermark_logo_v5/cnnarabic/2026/12/20/images/353197.jpg",
@@ -5816,11 +5695,11 @@
    "ts": 1797759996000,
    "cat": "اقتصاد",
    "country": "فرنسا",
-   "score": 61.63043638888889,
+   "score": 61.25948461111111,
    "verifiedBy": [
     "فرانس 24 عربي"
    ],
-   "verifiedAt": 1797767152287,
+   "verifiedAt": 1797767760889,
    "matches": 1,
    "world": true,
    "realImg": "",
@@ -5979,12 +5858,12 @@
    "ts": 1797759342000,
    "cat": "سياسة",
    "country": "إسرائيل",
-   "score": 83.23076972222222,
+   "score": 82.85981794444444,
    "verifiedBy": [
     "Egypt Independent",
     "NYT World"
    ],
-   "verifiedAt": 1797767152286,
+   "verifiedAt": 1797767760887,
    "matches": 2,
    "world": true,
    "realImg": "https://amayei.nyc3.digitaloceanspaces.com/2026/12/UnG3xlnn-2021-03-14t113905z-1797150798-rc2zam9edw7i-rtrmadp-3-israel-election_jpg.jpg",
@@ -6005,7 +5884,7 @@
    "ar": {
     "title": "خارج منصبه، يخرج نتنياهو بالحملة ضد حكومة آيزنكوت الجديدة إلى الشوارع",
     "summary": "تل أبيب، إسرائيل – بعد أيام قليلة من خسارته السلطة، خرج بنيامين نتنياهو معركته ضد الحكومة التي حلت محله إلى الشوارع. انتشرت قوات الشرطة بكثافة في أنحاء تل أبيب ليلة السبت مع تجمع حشود كبيرة في مظاهرة يمينية ضد حكومة رئيس الوزراء غادي آيزنكوت الجديدة. ويأتي التجمع بعد أسبوع من",
-    "body": "ويقود المظاهرة حزب الليكود المعارض بزعامة نتنياهو وجماعات وأحزاب يمينية متحالفة معه تحت عنوان “القتال من أجل وطننا – دولة يهودية”. هذا هو الأسبوع الثاني على التوالي الذي تتجمع فيه الاحتجاجات عند تقاطع كابلان-بيغن في تل أبيب، وهو موقع رمزي - كان قلب الاحتجاجات الليبرالية الجماهيرية ضد الإصلاح القضائي الذي أجراه نتنياهو في عام 2023، ومظاهرات عائلات الرهائن خلال الحرب في غزة. والآن، نتنياهو هو الذي يدعو الحشود إلى كابلان. “لقد بدأنا للتو”، كتب على X بعد مظاهرة الأسبوع الماضي، بعد يومين من أداء حكومة آيزنكوت اليمين الدستورية. وكان نتنياهو قد قام بحملة لنزع الشرعية عن الائتلاف الجديد لعدة أسابيع قبل أداء اليمين، وهاجم اعتماده على الحزبين العربيين، حزب رام والقائمة المشتركة، ووصفه بأنه “كارثة وطنية”، وحث أنصاره على النزول إلى الشوارع. وتزامنت الحملة مع موجة من أعمال العنف في الشوارع، والتي استهدف معظمها المواطنين العرب. انتهت مسيرة في 12 ديسمبر/كانون الأول باشتباكات، بعد أن أغلق المتظاهرون طريق أيالون السريع الرئيسي وكافحت الشرطة لساعات لاستعادة النظام. وحدثت مشاهد مماثلة في تل أبيب مساء السبت، حيث قام متظاهرون يمينيون بإغلاق طريق أيالون السريع، وفقا لبيان صادر عن الشرطة الإسرائيلية، الذي أضاف أن المتظاهرين شوهدوا “يرشقون الحجارة على الضباط، ويطلقون الألعاب النارية، ويشعلون النيران على الطريق”.\nوذكرت الشرطة في وقت لاحق أنه تم اعتقال 11 من \"مثيري الشغب\" وإصابة 10 ضباط. وأظهر مقطع فيديو نشرته خدمة الشرطة المتظاهرين وهم يلقون المنصات الخشبية وزجاجات المياه وغيرها من الحطام على الطريق السريع، بينما قامت سلطات إنفاذ القانون بإطفاء حريق مشتعل في الطريق. وقالت خدمة الطوارئ ماجن دافيد أدوم الإسرائيلية، إنها أجلت 18 شخصًا إلى المستشفيات المحلية، من بينهم خمسة من ضباط الشرطة. أفاد نظام السكك الحديدية الوطني الإسرائيلي أنه تم تعليق خدمات القطارات بعد أن \"دخل الناس منطقة السكة خلافا للتعليمات بالقرب من محطة تل أبيب هاشالوم\".\nوفي الأسابيع الأخيرة، انتشرت المظاهرات في جميع أنحاء البلاد إلى القدس، وبئر السبع، ونهاريا وكريات آتا في الشمال، مما أدى إلى إغلاق الطرق والتقاطعات الرئيسية، وإثارة الاشتباكات. واستخدمت الشرطة خراطيم المياه والقنابل الصوتية لتفريق الحشود. وقد التقطت الكاميرا الكثير من أعمال العنف، التي استهدفت المواطنين العرب الذين تم القبض عليهم بالقرب من الاحتجاجات: فقد تعرض السائقون للهجوم في سياراتهم، وتعرض سائق الحافلة للضرب واحتاج إلى علاج طبي، وهتفت الحشود بشعارات عنصرية مثل \"الموت للعرب\" و\"لتحترق قريتك\". كما تعرض الصحفيون للهجوم. وقالت منظمة مراسلون بلا حدود إن ثمانية على الأقل تعرضوا للتهديد والاعتداء من قبل المتظاهرين خلال أسبوع واحد. وبحسب صحيفة \"هآرتس\"، فقد تم اعتقال 97 شخصًا منذ يوم السبت الماضي، وتم إطلاق سراح معظمهم. صورة بدون طيار لمتظاهرين يمينيين يحتجون ضد حكومة رئيس الوزراء الإسرائيلي الجديد غادي آيزنكوت في تل أبيب، إسرائيل، في 19 ديسمبر. إيلان روزنبرغ - رويترز\nوأدان نتنياهو العنف لأول مرة يوم الخميس، قائلا إنه “يجب أن يتوقف فورا”. وفي مقطع فيديو يوم الجمعة، حث فيه أنصاره على الخروج يوم السبت، طلب “عدم التصرف بعنف” وقال إنه سينضم إليهم. لقد قدم نفس الوعد قبل المسيرات السابقة، لكنه لم يفي به مطلقًا، وأرسل رسائل فيديو من بعيد، معللاً ذلك بمخاوف أمنية. وقال يوم السبت، في رسالة فيديو أخرى، إن الاحتجاجات ستستمر حتى “إسقاط حكومة الاحتيال”، واصفا إياها بأنها “خطر على وجودنا ذاته”.\nوقد ظهر حلفاؤه شخصياً. وخاطب إيتامار بن غفير، زعيم حزب “عوتسما يهوديت” اليميني المتطرف، الحشود عند تقاطعات الطرق الرئيسية. “سنحضر كابلان إليكم في كل مدينة وفي كل تقاطع طرق في إسرائيل”، وعد في بئر السبع يوم الخميس. شارك بن جفير مقطع فيديو لنفسه على وسائل التواصل الاجتماعي يوم السبت بعد رشه بمدفع مياه خلال احتجاج في تل أبيب، محاطًا بالشرطة. وقال آيزنكوت يوم الجمعة إن حكومته “لن تقف مكتوفة الأيدي في مواجهة حملة مطاردة عنيفة ضد المواطنين العرب”. وحذر من أن “محاولات التضييق على إسرائيل"
+    "body": "ويقود المظاهرة حزب الليكود المعارض بزعامة نتنياهو وجماعات وأحزاب يمينية متحالفة معه تحت عنوان “القتال من أجل وطننا – دولة يهودية”. هذا هو الأسبوع الثاني على التوالي الذي تتجمع فيه الاحتجاجات عند تقاطع كابلان-بيغن في تل أبيب، وهو موقع رمزي - كان قلب الاحتجاجات الليبرالية الجماهيرية ضد الإصلاح القضائي الذي أجراه نتنياهو في عام 2023، ومظاهرات عائلات الرهائن خلال الحرب في غزة. والآن، نتنياهو هو الذي يدعو الحشود إلى كابلان. “لقد بدأنا للتو”، كتب على X بعد مظاهرة الأسبوع الماضي، بعد يومين من أداء حكومة آيزنكوت اليمين الدستورية. وكان نتنياهو قد قام بحملة لنزع الشرعية عن الائتلاف الجديد لعدة أسابيع قبل أداء اليمين، وهاجم اعتماده على الحزبين العربيين، حزب رام والقائمة المشتركة، ووصفه بأنه “كارثة وطنية”، وحث أنصاره على النزول إلى الشوارع. وتزامنت الحملة مع موجة من أعمال العنف في الشوارع، والتي استهدف معظمها المواطنين العرب. انتهت مسيرة في 12 ديسمبر/كانون الأول باشتباكات، بعد أن أغلق المتظاهرون طريق أيالون السريع الرئيسي وكافحت الشرطة لساعات لاستعادة النظام. وحدثت مشاهد مماثلة في تل أبيب مساء السبت، حيث قام متظاهرون يمينيون بإغلاق طريق أيالون السريع، وفقا لبيان صادر عن الشرطة الإسرائيلية، الذي أضاف أن المتظاهرين شوهدوا “يرشقون الحجارة على الضباط، ويطلقون الألعاب النارية، ويشعلون النيران على الطريق”.\nوذكرت الشرطة في وقت لاحق أنه تم اعتقال 11 من \"مثيري الشغب\" وإصابة 10 ضباط. وأظهر مقطع فيديو نشرته خدمة الشرطة المتظاهرين وهم يلقون المنصات الخشبية وزجاجات المياه وغيرها من الحطام على الطريق السريع، بينما قامت سلطات إنفاذ القانون بإطفاء حريق مشتعل في الطريق. وقالت خدمة الطوارئ ماجن دافيد أدوم الإسرائيلية، إنها أجلت 18 شخصًا إلى المستشفيات المحلية، من بينهم خمسة من ضباط الشرطة. أفاد نظام السكك الحديدية الوطني الإسرائيلي أنه تم تعليق خدمات القطارات بعد أن \"دخل الناس منطقة السكة خلافا للتعليمات بالقرب من محطة تل أبيب هاشالوم\".\nوفي الأسابيع الأخيرة، انتشرت المظاهرات في جميع أنحاء البلاد إلى القدس، وبئر السبع، ونهاريا وكريات آتا في الشمال، مما أدى إلى إغلاق الطرق والتقاطعات الرئيسية، وإثارة الاشتباكات. واستخدمت الشرطة خراطيم المياه والقنابل الصوتية لتفريق الحشود. وقد التقطت الكاميرا الكثير من أعمال العنف، التي استهدفت المواطنين العرب الذين تم القبض عليهم بالقرب من الاحتجاجات: فقد تعرض السائقون للهجوم في سياراتهم، وتعرض سائق الحافلة للضرب واحتاج إلى علاج طبي، وهتفت الحشود بشعارات عنصرية مثل \"الموت للعرب\" و\"لتحترق قريتك\". كما تعرض الصحفيون للهجوم. وقالت منظمة مراسلون بلا حدود إن ثمانية على الأقل تعرضوا للتهديد والاعتداء من قبل المتظاهرين خلال أسبوع واحد. وبحسب صحيفة \"هآرتس\"، فقد تم اعتقال 97 شخصًا منذ يوم السبت الماضي، وتم إطلاق سراح معظمهم. صورة بدون طيار لمتظاهرين يمينيين يحتجون ضد حكومة رئيس الوزراء الإسرائيلي الجديد غادي آيزنكوت في تل أبيب، إسرائيل، في 19 ديسمبر. إيلان روزنبرغ - رويترز\nوأدان نتنياهو العنف لأول مرة يوم الخميس، قائلا إنه “يجب أن يتوقف فورا”. وفي مقطع فيديو يوم الجمعة، حث فيه أنصاره على الخروج يوم السبت، طلب “عدم التصرف بعنف” وقال إنه سينضم إليهم. لقد قدم نفس الوعد قبل المسيرات السابقة، لكنه لم يفي به مطلقًا، وأرسل رسائل فيديو من بعيد، معللاً ذلك بمخاوف أمنية. وقال يوم السبت، في رسالة فيديو أخرى، إن الاحتجاجات ستستمر حتى “إسقاط حكومة الاحتيال”، واصفا إياها بأنها “خطر على وجودنا ذاته”.\nوقد ظهر حلفاؤه شخصيا. وخاطب إيتامار بن غفير، زعيم حزب “عوتسما يهوديت” اليميني المتطرف، الحشود عند تقاطعات الطرق الرئيسية. “سنحضر كابلان إليكم في كل مدينة وفي كل تقاطع طرق في إسرائيل”، وعد في بئر السبع يوم الخميس. شارك بن جفير مقطع فيديو لنفسه على وسائل التواصل الاجتماعي يوم السبت بعد رشه بمدفع مياه خلال احتجاج في تل أبيب، محاطًا بالشرطة. وقال آيزنكوت يوم الجمعة إن حكومته “لن تقف مكتوفة الأيدي في مواجهة حملة مطاردة عنيفة ضد المواطنين العرب”. وحذر من أن “محاولات التضييق على إسرائيل"
    }
   }
  },
@@ -6263,11 +6142,11 @@
    "ts": 1797760572000,
    "cat": "رياضة",
    "country": "السودان",
-   "score": 41.982436388888885,
+   "score": 41.61148461111111,
    "verifiedBy": [
     "سكاي نيوز عربية"
    ],
-   "verifiedAt": 1797767152289,
+   "verifiedAt": 1797767760892,
    "matches": 1,
    "world": true,
    "realImg": "https://www.skynewsarabia.com/images/v1/2026/12/20/1912449/1200/630/1-1912449.png",
@@ -6795,11 +6674,11 @@
    "ts": 1797761849000,
    "cat": "رياضة",
    "country": "",
-   "score": 40.76282527777778,
+   "score": 40.3918735,
    "verifiedBy": [
     "الشرق الأوسط"
    ],
-   "verifiedAt": 1797767152289,
+   "verifiedAt": 1797767760892,
    "matches": 1,
    "world": false,
    "realImg": "https://static.srpcdigital.com/styles/1200x600/public/2026-12/1918789.jpeg.webp?VersionId=N9cC53i0MeYM4VS_pRGD7T6Gc6zJey1c",
@@ -6835,12 +6714,12 @@
    "ts": 1797761860000,
    "cat": "سياسة",
    "country": "",
-   "score": 82.7695475,
+   "score": 82.39859572222223,
    "verifiedBy": [
     "Egyptian Gazette",
     "Daily News Egypt"
    ],
-   "verifiedAt": 1797767152286,
+   "verifiedAt": 1797767760887,
    "matches": 2,
    "world": false,
    "realImg": "https://egyptian-gazette.com/wp-content/uploads/2026/12/pmmmm.webp",
@@ -6960,11 +6839,11 @@
    "ts": 1797668160000,
    "cat": "تكنولوجيا",
    "country": "ألمانيا",
-   "score": 0.5084363888888888,
+   "score": 0.13748461111111254,
    "verifiedBy": [
     "DW عربية"
    ],
-   "verifiedAt": 1797767152292,
+   "verifiedAt": 1797767760895,
    "matches": 1,
    "world": true,
    "realImg": "",
@@ -6981,7 +6860,7 @@
     "body": "وبحسب ما أوردته شبكة التحرير الصحفي الألمانية (RND)، أمس الجمعة، استنادا إلى أحدث بيانات المكتب الاتحادي للشرطة الجنائية (BKA)، فإن عدد الإسلاميين المصنفين على أنهم أشخاص خطرون أمنيا يبلغ حاليا 411 شخصا. في المقابل، يبلغ عدد المصنفين ضمن اليمين المتطرف 67 شخصا، مقابل 18 شخصا من اليسار المتطرف.\nوشدد متحدث باسم المكتب الاتحادي للشرطة الجنائية ، في تصريح لشبكة التحرير الصحفي الألمانية، على أن \"عدد الأشخاص المصنفين خطرين أمنيا، بوصفه معيارا منفردا، لا يقدم مؤشرا على مستوى التهديد الأمني في كل مجال من مجالات التطرف\".\nويطلق وصف \"الأشخاص الخطرين أمنيا\" على المتطرفين الذين ترى السلطات أنهم قد يقدمون على ارتكاب أعمال عنف، مثل الهجمات الإرهابية. ويخضع هؤلاء لمراقبة المكتب الاتحادي لحماية الدستور ، أو أحد مكاتب حماية الدستور في الولايات الألمانية، ما لم يكونوا في السجن أو يقيموا خارج البلاد.\nوفي 19 ديسمبر/ كانون الأول 2016، قاد المتطرف الإسلاموي أنيس العامري شاحنة استولى عليها إلى داخل سوق عيد الميلاد في برلين، ما أسفر عن مقتل 12 شخصا. وتوفي ضحية آخر بعد سنوات متأثرا بإصاباته.\nومن المقرر أن تقرع أجراس كنيسة القيصر فيلهلم التذكارية في برلين 13 مرة، اليوم السبت (19 كانون الأول/ ديسمبر 2026)، عند الساعة الثامنة ودقيقتين مساء (20:02)، وهو التوقيت الذي وقع فيه الهجوم ، تخليدا لذكرى الضحايا الثلاثة عشر."
    },
    "en": {
-    "title": "By a large margin... Islamists top the list of those classified as security threats in Germany",
+    "title": "By a large margin, Islamists top the list of those classified as security threats in Germany",
     "summary": "Recent data from the German Criminal Police reveal that Islamists continue to top the list of people classified as security risks, with a large difference from right-wing and left-wing extremists, coinciding with the commemoration of the terrorist attack on the Christmas market in Berlin.",
     "body": "According to what the German Press Editorial Network (RND) reported yesterday, Friday, based on the latest data from the Federal Criminal Police Office (BKA), the number of Islamists classified as security dangerous persons currently stands at 411 people. On the other hand, the number of people classified as part of the extreme right is 67 people, compared to 18 people from the extreme left. A spokesman for the Federal Criminal Police Office stressed, in a statement to the German Press Editorial Network, that “the number of people classified as security risks, as a single criterion, does not provide an indication of the level of the security threat in each area of ​​extremism.” “Security-dangerous persons” are termed extremists whom the authorities believe may commit acts of violence, such as terrorist attacks. They are subject to supervision by the Federal Office for the Protection of the Constitution, or one of the offices for the protection of the Constitution in the German states, unless they are in prison or reside outside the country. On December 19, 2016, Islamist extremist Anis Al-Amri drove a seized truck into a Christmas market in Berlin, killing 12 people. Another victim died years later from his injuries. The bells of the Kaiser Wilhelm Memorial Church in Berlin are scheduled to ring 13 times today, Saturday (December 19, 2026), at eight and two minutes in the evening (20:02), the time when the attack occurred, in memory of the thirteen victims."
    }
@@ -7000,11 +6879,11 @@
    "ts": 1797762500000,
    "cat": "سياسة",
    "country": "",
-   "score": 65.1606586111111,
+   "score": 64.78970683333333,
    "verifiedBy": [
     "France 24 English"
    ],
-   "verifiedAt": 1797767152286,
+   "verifiedAt": 1797767760888,
    "matches": 1,
    "world": false,
    "realImg": "",
@@ -7080,11 +6959,11 @@
    "ts": 1797761696000,
    "cat": "سياسة",
    "country": "روسيا",
-   "score": 66.69883444444444,
+   "score": 64.2983735,
    "verifiedBy": [
     "France 24 English"
    ],
-   "verifiedAt": 1797763831430,
+   "verifiedAt": 1797767760888,
    "matches": 2,
    "world": true,
    "realImg": "",
@@ -7093,7 +6972,7 @@
    "imgLicensed": false,
    "singleSource": true,
    "breaking": true,
-   "breakingSince": 1797762657495,
+   "breakingSince": 1797767760888,
    "numbersRemoved": [
     "19"
    ],
@@ -7531,14 +7410,14 @@
    "ts": 1797763736000,
    "cat": "سياسة",
    "country": "لبنان",
-   "score": 66.91599194444444,
+   "score": 66.54504016666667,
    "verifiedBy": [
     "BBC عربي",
     "فرانس 24 عربي",
     "الجزيرة نت",
     "الشرق الأوسط"
    ],
-   "verifiedAt": 1797767152286,
+   "verifiedAt": 1797767760888,
    "matches": 5,
    "world": true,
    "realImg": "https://ichef.bbci.co.uk/news/1200/branded_arabic/5b71/live/5e11c220-fc63-11f1-9b7d-31c378021d73.jpg",
@@ -7742,11 +7621,11 @@
    "ts": 1797720477000,
    "cat": "اقتصاد",
    "country": "أمريكا",
-   "score": 40.47993638888889,
+   "score": 40.10898461111111,
    "verifiedBy": [
     "BBC عربي"
    ],
-   "verifiedAt": 1797767152289,
+   "verifiedAt": 1797767760892,
    "matches": 2,
    "world": true,
    "realImg": "https://ichef.bbci.co.uk/news/1200/branded_arabic/1f24/live/26393c40-fbdf-11f1-8a11-ef5424b11305.jpg",
@@ -7822,12 +7701,12 @@
    "ts": 1797764427000,
    "cat": "سياسة",
    "country": "",
-   "score": 66.33826972222222,
+   "score": 65.96731794444445,
    "verifiedBy": [
     "France 24 English",
     "Gulf News"
    ],
-   "verifiedAt": 1797767152286,
+   "verifiedAt": 1797767760888,
    "matches": 2,
    "world": false,
    "realImg": "",
@@ -7865,18 +7744,18 @@
    "ts": 1797764162000,
    "cat": "سياسة",
    "country": "",
-   "score": 65.17632527777778,
+   "score": 64.8053735,
    "verifiedBy": [
     "Euronews",
     "Al Jazeera English",
     "BBC World"
    ],
-   "verifiedAt": 1797767152286,
+   "verifiedAt": 1797767760888,
    "matches": 4,
    "world": false,
-   "realImg": "",
+   "realImg": "https://images.euronews.com/articles/stories/10/04/22/73/1200x675_cmsv2_264a9eb4-064c-5cc3-83ee-4d1e560e866d-10042273.jpg",
    "realVideo": "",
-   "hasRealMedia": false,
+   "hasRealMedia": true,
    "imgLicensed": false,
    "singleSource": false,
    "breaking": false,
@@ -7885,12 +7764,12 @@
    "en": {
     "title": "Australia's home affairs department hit by cyberattack",
     "summary": "Home Affairs Minister Tony Burke issued a stark warning earlier this month about the growing potential for artificial intelligence to be exploited in cyberattacks after hackers targeted Australian supermarket chain Woolworths.",
-    "body": "Home Affairs Minister Tony Burke issued a stark warning earlier this month about the growing potential for artificial intelligence to be exploited in cyberattacks after hackers targeted Australian supermarket chain Woolworths."
+    "body": "Australia's home affairs department said on Sunday that a \"cyber incident\" was impacting its online services, the latest in a wave of hacking attacks to have hit organisations around the world.\n\"The Department of Home Affairs is responding to a cyber incident involving a public-facing system that supports a discrete business function and is not part of its core operational systems,\" a notice on its website reads.\nIt said it had \"identified and contained the incident through its own monitoring\" but that \"some online forms and portals\" had been taken offline as investigations are carried out.\nThe home department deals with everything from immigration and border security to citizenship and cultural programmes.\nHome Affairs Minister Tony Burke issued a stark warning earlier this month about the growing potential for artificial intelligence to be exploited in cyberattacks after hackers targeted Australian supermarket chain Woolworths.\nAI is \"finding vulnerabilities that are already there,\" he said. \"With teams of computer hackers, it used to take them two and a half years to do what now takes 31 minutes because artificial intelligence will find the vulnerability and start to be able to exploit it.\"\nHe added that while it was positive for organisations to have technology that allowed them to be able to identify vulnerabilities and take measures to address them, it was \"deeply problematic for criminal gangs to have that capability.\"\nWoolworths shut down its online shopping site following the hack, which has hampered its ability to get fresh food and groceries into stores across Australia. The Australian government has urged people not to panic buy.\nWoolworths CEO Amanda Bardwell said the company had taken the \"very difficult but necessary step\" to suspend its online retail services \"as a precaution to ensure security.\""
    },
    "ar": {
     "title": "وزارة الشؤون الداخلية الأسترالية تتعرض لهجوم إلكتروني",
     "summary": "أصدر وزير الشؤون الداخلية توني بيرك تحذيرًا صارخًا في وقت سابق من هذا الشهر بشأن الإمكانات المتزايدة لاستغلال الذكاء الاصطناعي في الهجمات الإلكترونية بعد أن استهدف المتسللون سلسلة المتاجر الأسترالية Woolworths.",
-    "body": "أصدر وزير الشؤون الداخلية توني بيرك تحذيرًا صارخًا في وقت سابق من هذا الشهر بشأن الإمكانات المتزايدة لاستغلال الذكاء الاصطناعي في الهجمات الإلكترونية بعد أن استهدف المتسللون سلسلة المتاجر الأسترالية Woolworths."
+    "body": "قالت وزارة الشؤون الداخلية الأسترالية، اليوم الأحد، إن \"حادثا إلكترونيا\" أثر على خدماتها عبر الإنترنت، وهو الأحدث ضمن موجة من هجمات القرصنة التي ضربت مؤسسات في جميع أنحاء العالم. وجاء في إشعار على موقعها على الإنترنت: \"تستجيب وزارة الشؤون الداخلية لحادث سيبراني يتعلق بنظام يواجه الجمهور ويدعم وظيفة عمل منفصلة وليس جزءًا من أنظمتها التشغيلية الأساسية\". وقالت إنها \"حددت الحادث واحتوته من خلال مراقبتها الخاصة\" لكن \"بعض النماذج والبوابات الإلكترونية\" تم حذفها من الإنترنت أثناء إجراء التحقيقات. تتعامل وزارة الداخلية مع كل شيء بدءًا من الهجرة وأمن الحدود وحتى المواطنة والبرامج الثقافية. أصدر وزير الشؤون الداخلية توني بيرك تحذيرًا صارخًا في وقت سابق من هذا الشهر بشأن الإمكانات المتزايدة لاستغلال الذكاء الاصطناعي في الهجمات الإلكترونية بعد أن استهدف المتسللون سلسلة المتاجر الأسترالية Woolworths. وقال إن الذكاء الاصطناعي \"يبحث عن نقاط الضعف الموجودة بالفعل\". \"مع فرق قراصنة الكمبيوتر، كان الأمر يستغرق عامين ونصف للقيام بما يستغرق الآن 31 دقيقة، لأن الذكاء الاصطناعي سيكتشف الثغرة الأمنية ويبدأ في استغلالها\".\nوأضاف أنه في حين أنه من الإيجابي أن تمتلك المنظمات التكنولوجيا التي تسمح لها بالقدرة على تحديد نقاط الضعف واتخاذ التدابير لمعالجتها، إلا أنه \"كان من الصعب للغاية أن تمتلك العصابات الإجرامية هذه القدرة\".\nأغلقت Woolworths موقع التسوق عبر الإنترنت الخاص بها بعد الاختراق، مما أعاق قدرتها على الحصول على المواد الغذائية الطازجة والبقالة إلى المتاجر في جميع أنحاء أستراليا. وحثت الحكومة الأسترالية الناس على عدم الذعر عند الشراء. وقالت أماندا باردويل، الرئيس التنفيذي لشركة Woolworths، إن الشركة اتخذت \"الخطوة الصعبة للغاية ولكنها ضرورية\" لتعليق خدمات البيع بالتجزئة عبر الإنترنت \"كإجراء احترازي لضمان الأمن\"."
    }
   }
  },
@@ -7907,13 +7786,13 @@
    "ts": 1797764021000,
    "cat": "اقتصاد",
    "country": "إيران",
-   "score": 63.09015861111111,
+   "score": 62.71920683333333,
    "verifiedBy": [
     "الأناضول",
     "عربي21",
     "الشرق الأوسط"
    ],
-   "verifiedAt": 1797767152287,
+   "verifiedAt": 1797767760888,
    "matches": 3,
    "world": true,
    "realImg": "https://web-cdnprod.aa.com.tr/uploads/Contents/2026/12/20/thumbs_b_c_9b68c9f0feb587e960784941ffb6b6ea.jpg",
@@ -7949,12 +7828,12 @@
    "ts": 1797764112000,
    "cat": "عربي",
    "country": "",
-   "score": 58.14576972222222,
+   "score": 57.77481794444444,
    "verifiedBy": [
     "القدس العربي دولي",
     "الجزيرة نت"
    ],
-   "verifiedAt": 1797767152287,
+   "verifiedAt": 1797767760890,
    "matches": 2,
    "world": false,
    "realImg": "https://cdn.alquds.com/uploads/d9fb1be6c99e200d72022fbd016a6045.jpg",
@@ -8113,11 +7992,11 @@
    "ts": 1797766345000,
    "cat": "عالمي",
    "country": "الأردن",
-   "score": 63.510380833333336,
+   "score": 63.13942905555555,
    "verifiedBy": [
     "BBC World"
    ],
-   "verifiedAt": 1797767152286,
+   "verifiedAt": 1797767760888,
    "matches": 1,
    "world": true,
    "realImg": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/8316/live/0ba106a0-fc58-11f1-857b-116d6e26972c.jpg",
@@ -8136,7 +8015,7 @@
    "ar": {
     "title": "الأردن يعدم ثلاثة رجال بتهمة إطلاق النار على كنيسة",
     "summary": "أعدمت السلطات الأردنية ثلاثة رجال لقيامهم بإطلاق نار جماعي مميت على كنيسة. وأدى الهجوم الذي وقع في 23 أكتوبر/تشرين الأول إلى مقتل 10 أشخاص وإصابة العشرات الذين كانوا يحضرون جنازة مسيحية في كنيسة للروم الأرثوذكس في محافظة الكرك. وفر الجناة ا",
-    "body": "أعدمت السلطات الأردنية ثلاثة رجال لقيامهم بإطلاق نار جماعي مميت على كنيسة. وأدى الهجوم الذي وقع في 23 أكتوبر/تشرين الأول إلى مقتل 10 أشخاص وإصابة العشرات الذين كانوا يحضرون جنازة مسيحية في كنيسة للروم الأرثوذكس في محافظة الكرك. وفر الجناة الثلاثة - شقيقان أردنيان وصهرهم - من مكان الحادث لكن تم القبض عليهم بعد ثلاثة أيام. وقد أدينوا وحكم عليهم بالإعدام شنقا الشهر الماضي. وقال المتحدث باسم الحكومة الأردنية محمد المومني إنه تم إعدامهم فجر الأحد إلى جانب ستة آخرين أدينوا أيضا بارتكاب \"جرائم إرهابية\" في قضايا منفصلة، ​​مما يجعلها أكبر عملية إعدام جماعي في البلاد منذ ما يقرب من عقد من الزمن. وأُدين أفراد الأسرة الثلاثة، الذين ذكرهم المومني في حسابه X، بارتكاب \"أعمال إرهابية\" وحيازة أسلحة و\"الترويج لأفكار منظمة إرهابية\" و\"التآمر لارتكاب أعمال إرهابية\". وأظهرت لقطات كاميرات المراقبة من يوم الهجوم ثلاثة رجال يحملون أسلحة يقتربون ويطلقون النار على كنيسة القديس جاورجيوس في قرية الحمود. وأظهر مقطع فيديو ثان قتلى وجرحى ملقيين على الأرض وسط مشاهد فوضوية في الكنيسة. وقال رجل كان في الكنيسة لبي بي سي عربي إن الهجوم استمر حوالي 15 دقيقة. وفر الرجال الثلاثة من مكان إطلاق النار وتم العثور عليهم لاحقا داخل منزل مهجور في محافظة الكرك جنوب العاصمة عمان. رفضوا الاستسلام وفتحوا النار على قوات الأمن، التي ردت بإطلاق النار وأصابت الثلاثة جميعاً، حسبما قالت مديرية الأمن العام في ذلك الوقت. ولم يصب أي من أفراد الأمن في تبادل إطلاق النار. الكرك هي موطن لمجتمع مسيحي كبير في المملكة ذات الأغلبية المسلمة. ولا يزال من غير الواضح لماذا اختار المهاجمون استهداف تلك الكنيسة بالتحديد. بعد وقت قصير من الهجوم، كتب العاهل الأردني الملك عبد الله الثاني على موقع X: \"الهجوم الإرهابي على الكرك سيقابل بأقسى عمليات الانتقام. وأضاف \"من يوهمون أنفسهم أنهم قادرون على تقسيم الأردنيين برصاصاتهم ليس لديهم فرصة في مواجهة وحدتنا\".\nوفي الأسبوع التالي لإطلاق النار، ضرب الأردن ما قال جيشه إنها \"منظمات إرهابية\" في سوريا ردا على الهجوم على الكنيسة. وقال مسؤولو صحة سوريون لوسائل الإعلام الرسمية إن خمسة أشخاص، بينهم نساء وأطفال ورجل مسن، قتلوا في الغارة على قرية في محافظة درعا الجنوبية. وقال الأردن إن طائراته المقاتلة قتلت وأصابت \"عدة إرهابيين\" دون تقديم مزيد من التفاصيل. وقال الأردن إنه نسق مع الحكومة السورية، لكن سوريا قالت إنه لم يتم إخطارها مسبقا. وقال المتحدث باسم الحكومة الأردنية إن عمليات الإعدام التي نفذت يوم الأحد لتسعة أفراد كانت في خمس قضايا منفصلة. إنها أكبر عملية إعدام جماعي منذ مارس 2017 عندما تم إعدام 15 شخصًا. وكان من بين الذين أُعدموا أيضًا رجل أُدين لتورطه في هجوم بسيارة مفخخة عام 2016 بالقرب من الحدود الأردنية مع سوريا. وأدى الهجوم الذي وقع بالقرب من مخيم مؤقت للاجئين في الركبان إلى مقتل سبعة من أفراد القوات المسلحة الأردنية. وقال المومني إن العديد من أفراد عائلات الضحايا الذين قُتلوا على يد المدانين حضروا عمليات الإعدام بإذن من الحكومة الأردنية. وتنفذ أحكام الإعدام في الأردن شنقاً. وسبق أن لاحظت المملكة حظرا غير رسمي على عمليات الإعدام من عام 2006 إلى عام 2014، وتوقفا آخر من عام 2017 حتى يونيو من هذا العام. وأدان الاتحاد الأوروبي عمليات الشنق ووصفها بأنها \"مؤسفة للغاية\" ودعا الأردن إلى إعادة وقف تنفيذ أحكام الإعدام كخطوة أولى نحو إلغاء عقوبة الإعدام تماما. وقالت مسؤولة السياسة الخارجية بالاتحاد الأوروبي كاجا كالاس والمفوضة الأوروبية للمساواة الحاجة لحبيب والمفوضة الأوروبية للبحر الأبيض المتوسط ​​دوبرافكا شويكا في بيان مشترك: \"يجب أن يواجه المسؤولون عن الإرهاب العدالة. ولكن حتى أبشع الجرائم لا يمكن أن تبرر عقوبة الإعدام\"."
+    "body": "أعدمت السلطات الأردنية ثلاثة رجال لقيامهم بإطلاق نار جماعي مميت على كنيسة. وأدى الهجوم الذي وقع في 23 أكتوبر/تشرين الأول إلى مقتل 10 أشخاص وإصابة العشرات الذين كانوا يحضرون جنازة مسيحية في كنيسة للروم الأرثوذكس في محافظة الكرك. وفر الجناة الثلاثة - شقيقان أردنيان وصهرهم - من مكان الحادث لكن تم القبض عليهم بعد ثلاثة أيام. وقد أدينوا وحكم عليهم بالإعدام شنقا الشهر الماضي. وقال المتحدث باسم الحكومة الأردنية محمد المومني إنه تم إعدامهم فجر الأحد إلى جانب ستة آخرين أدينوا أيضا بارتكاب \"جرائم إرهابية\" في قضايا منفصلة، ​​مما يجعلها أكبر عملية إعدام جماعي في البلاد منذ ما يقرب من عقد من الزمن. وأُدين أفراد الأسرة الثلاثة، الذين ذكرهم المومني في حسابه X، بارتكاب \"أعمال إرهابية\" وحيازة أسلحة و\"الترويج لأفكار منظمة إرهابية\" و\"التآمر لارتكاب أعمال إرهابية\". وأظهرت لقطات كاميرات المراقبة من يوم الهجوم ثلاثة رجال يحملون أسلحة يقتربون ويطلقون النار على كنيسة القديس جاورجيوس في قرية الحمود. وأظهر مقطع فيديو ثان قتلى وجرحى ملقيين على الأرض وسط مشاهد فوضوية في الكنيسة. وقال رجل كان في الكنيسة لبي بي سي عربي إن الهجوم استمر حوالي 15 دقيقة. وفر الرجال الثلاثة من مكان إطلاق النار وتم العثور عليهم لاحقا داخل منزل مهجور في محافظة الكرك جنوب العاصمة عمان. رفضوا الاستسلام وفتحوا النار على قوات الأمن، التي ردت بإطلاق النار وأصابت الثلاثة جميعاً، حسبما قالت مديرية الأمن العام في ذلك الوقت. ولم يصب أي من أفراد الأمن في تبادل إطلاق النار. الكرك هي موطن لمجتمع مسيحي كبير في المملكة ذات الأغلبية المسلمة. ولا يزال من غير الواضح لماذا اختار المهاجمون استهداف تلك الكنيسة بالتحديد. بعد وقت قصير من الهجوم، كتب العاهل الأردني الملك عبد الله الثاني على موقع X: \"الهجوم الإرهابي على الكرك سيقابل بأقسى عمليات الانتقام. وأضاف \"من يوهمون أنفسهم أنهم قادرون على تقسيم الأردنيين برصاصاتهم ليس لديهم فرصة في مواجهة وحدتنا\".\nوفي الأسبوع التالي لإطلاق النار، ضرب الأردن ما قال جيشه إنها \"منظمات إرهابية\" في سوريا ردا على الهجوم على الكنيسة. وقال مسؤولو صحة سوريون لوسائل الإعلام الرسمية إن خمسة أشخاص، بينهم نساء وأطفال ورجل مسن، قتلوا في الغارة على قرية في محافظة درعا الجنوبية. وقال الأردن إن طائراته المقاتلة قتلت وأصابت \"عدة إرهابيين\" دون تقديم مزيد من التفاصيل. وقال الأردن إنه نسق مع الحكومة السورية، لكن سوريا قالت إنه لم يتم إخطارها مسبقا. وقال المتحدث باسم الحكومة الأردنية إن أحكام الإعدام التي نفذت يوم الأحد بحق تسعة أفراد كانت في خمس قضايا منفصلة. إنها أكبر عملية إعدام جماعي منذ مارس 2017 عندما تم إعدام 15 شخصًا. وكان من بين الذين أُعدموا أيضاً رجل أدين لتورطه في هجوم بسيارة مفخخة عام 2016 بالقرب من الحدود الأردنية مع سوريا. وأدى الهجوم الذي وقع بالقرب من مخيم مؤقت للاجئين في الركبان إلى مقتل سبعة من أفراد القوات المسلحة الأردنية. وقال المومني إن العديد من أفراد عائلات الضحايا الذين قُتلوا على يد المدانين حضروا عمليات الإعدام بإذن من الحكومة الأردنية. وتنفذ أحكام الإعدام في الأردن شنقاً. وسبق أن لاحظت المملكة حظرا غير رسمي على عمليات الإعدام من عام 2006 إلى عام 2014، وتوقفا آخر من عام 2017 حتى يونيو من هذا العام. وأدان الاتحاد الأوروبي عمليات الشنق ووصفها بأنها \"مؤسفة للغاية\" ودعا الأردن إلى إعادة وقف تنفيذ أحكام الإعدام كخطوة أولى نحو إلغاء عقوبة الإعدام تماما. وقالت مسؤولة السياسة الخارجية بالاتحاد الأوروبي كاجا كالاس والمفوضة الأوروبية للمساواة الحاجة لحبيب والمفوضة الأوروبية للبحر الأبيض المتوسط ​​دوبرافكا شويكا في بيان مشترك: \"يجب أن يواجه المسؤولون عن الإرهاب العدالة. ولكن حتى أبشع الجرائم لا يمكن أن تبرر عقوبة الإعدام\"."
    }
   }
  },
@@ -8275,11 +8154,11 @@
    "ts": 1797764365000,
    "cat": "عالمي",
    "country": "",
-   "score": 62.300380833333335,
+   "score": 61.92942905555555,
    "verifiedBy": [
     "Al Jazeera English"
    ],
-   "verifiedAt": 1797767152287,
+   "verifiedAt": 1797767760889,
    "matches": 1,
    "world": false,
    "realImg": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b279bc10338-1797757889.jpg?resize=1920%2C1440",
@@ -8357,12 +8236,12 @@
    "ts": 1797765229000,
    "cat": "سياسة",
    "country": "لبنان",
-   "score": 64.82838083333334,
+   "score": 64.45742905555556,
    "verifiedBy": [
     "عربي21",
     "الشرق الأوسط"
    ],
-   "verifiedAt": 1797767152286,
+   "verifiedAt": 1797767760888,
    "matches": 2,
    "world": true,
    "realImg": "",
@@ -8375,13 +8254,13 @@
    "numbersRemoved": [],
    "ar": {
     "title": "مؤيدو حزب الله يحتشدون بأعداد كبيرة وسط العاصمة بيروت (شاهد)",
-    "summary": "بدأ مناصرو «حزب الله» من البقاع والجنوب في التوافد إلى بيروت للمشاركة في التجمع الاحتجاجي في ساحة رياض الصلح، وسط إجراءات أمنية مشددة.",
-    "body": "بدأ مناصرو «حزب الله» من البقاع والجنوب في التوافد إلى بيروت للمشاركة في التجمع الاحتجاجي في ساحة رياض الصلح، وسط إجراءات أمنية مشددة."
+    "summary": "احتشد الآلاف في وسط بيروت والطرق المؤدية إليه، في تظاهرة مناهضة للسلطات دعا إليها «حزب الله» يُتوقع أن تكون بمثابة عرض للقوة ولقاعدته الشعبية.",
+    "body": "احتشد الآلاف في وسط بيروت والطرق المؤدية إليه، في تظاهرة مناهضة للسلطات دعا إليها «حزب الله» يُتوقع أن تكون بمثابة عرض للقوة ولقاعدته الشعبية."
    },
    "en": {
     "title": "Hezbollah supporters gather in large numbers in the center of the capital, Beirut (witness)",
-    "summary": "Hezbollah supporters from the Bekaa and the south began arriving in Beirut to participate in the protest rally in Riad Solh Square, amid tight security measures.",
-    "body": "Hezbollah supporters from the Bekaa and the south began arriving in Beirut to participate in the protest rally in Riad Solh Square, amid tight security measures."
+    "summary": "Thousands gathered in central Beirut and the roads leading to it, in an anti-authority demonstration called by Hezbollah, which is expected to be a show of strength and its popular base.",
+    "body": "Thousands gathered in central Beirut and the roads leading to it, in an anti-authority demonstration called by Hezbollah, which is expected to be a show of strength and its popular base."
    }
   }
  },
@@ -8439,11 +8318,11 @@
    "ts": 1797753402000,
    "cat": "صحة",
    "country": "",
-   "score": 52.600769722222225,
+   "score": 52.22981794444444,
    "verifiedBy": [
     "الجزيرة نت"
    ],
-   "verifiedAt": 1797767152289,
+   "verifiedAt": 1797767760891,
    "matches": 1,
    "world": false,
    "realImg": "https://www.aljazeera.net/wp-content/uploads/2026/10/getty_6abed70b36-1790891787.jpg?resize=1920%2C1440",
@@ -8519,12 +8398,12 @@
    "ts": 1797765861000,
    "cat": "عربي",
    "country": "",
-   "score": 59.21460305555556,
+   "score": 58.84365127777778,
    "verifiedBy": [
     "عربي21",
     "الأناضول"
    ],
-   "verifiedAt": 1797767152287,
+   "verifiedAt": 1797767760889,
    "matches": 3,
    "world": false,
    "realImg": "",
@@ -8562,11 +8441,11 @@
    "ts": 1797766070000,
    "cat": "سياسة",
    "country": "",
-   "score": 67.87608194444445,
+   "score": 66.9713735,
    "verifiedBy": [
     "سكاي نيوز عربية"
    ],
-   "verifiedAt": 1797766277798,
+   "verifiedAt": 1797767760888,
    "matches": 1,
    "world": false,
    "realImg": "https://www.skynewsarabia.com/images/v1/2026/12/20/1912459/1200/630/1-1912459.JPG",
@@ -8575,7 +8454,7 @@
    "imgLicensed": false,
    "singleSource": true,
    "breaking": true,
-   "breakingSince": 1797766277798,
+   "breakingSince": 1797767760888,
    "numbersRemoved": [],
    "ar": {
     "title": "صيحات استهجان تقاطع فانس.. والرد تحد علني",
@@ -8583,9 +8462,9 @@
     "body": "قاطعت صيحات استهجان كلمة لنائب الرئيس الأميركي جاي دي فانس، السبت، خلال مؤتمر للمحافظين، استعرض فيه رؤيته السياسية لمستقبل الحزب الجمهوري، الساعي إلى تجاوز هزيمته في انتخابات التجديد النصفي الشهر الماضي.\nوفوجئ فانس بصيحات الاستهجان خلال مخاطبته مؤتمر \"أميركا فيست 2026\"، الذي نظمته حركة \"تورنينغ بوينت يو إس إيه\" الشبابية اليمينية، التي أسسها الناشط المحافظ تشارلي كيرك ، الذي اغتيل العام الماضي.\nورد نائب الرئيس الأميركي على المحتجين قائلا: \"أدرك أن هناك أشخاصا يتمنون لو حققنا تقدما أكبر في السنتين الأخيرتين، وأرى بعضا منهم يطلقون هتافات الآن\".\nودعا فانس المعترضين إلى الصعود إلى المنصة والتعبير عن آرائهم، قائلا: \"بدلا من مقاطعة الخطاب الذي أتى هؤلاء الحاضرون بالآلاف لسماعه، لماذا لا تأتون إلى هنا وتقولون ما لديكم؟\".\nوحين لم تلق دعوته أي استجابة، علق ساخرا على أحد المحتجين: \"فجأة فقد أعصابه حين دعاه نائب الرئيس إلى قول ما يدور في ذهنه\".\nوتأتي الواقعة في وقت تتزايد فيه التكهنات بشأن استعداد فانس لخوض الانتخابات الرئاسية الأميركية المقررة عام 2028.\nوتناول فانس، المتحدر من ولاية أوهايو، في خطاباته الأخيرة عددا من القضايا، أبرزها السياسات الاقتصادية الأميركية، في تحرك ينظر إليه باعتباره تمهيدا لخوض الانتخابات التمهيدية للحزب الجمهوري.\nورغم أن فانس، البالغ 42 عاما، لم يعلن ترشحه رسميا، فإنه يعد، إلى جانب وزير الخارجية ماركو روبيو ، من أبرز الأسماء المطروحة لخلافة الرئيس دونالد ترامب.\nوكان ترامب قد دعا، الخميس، فانس وروبيو إلى خوض الانتخابات الرئاسية المقبلة معا، دون تحديد أيهما ينبغي أن يترشح لمنصب الرئيس أو نائبه.\nوتكبد الجمهوريون هزيمة قاسية في انتخابات التجديد النصفي التي جرت في نوفمبر الماضي، مما أثار تساؤلات بشأن مدى تفضيل الناخبين مرشحا من خارج إدارة ترامب."
    },
    "en": {
-    "title": "صيحات استهجان تقاطع فانس.. والرد تحد علني",
-    "summary": "",
-    "body": ""
+    "title": "Vance is interrupted by boos... and the response is a public challenge",
+    "summary": "Booing interrupted a speech by US Vice President Jay Dee Vance, on Saturday, during a conservative conference, in which he presented his political vision for the future of the Republican Party, which seeks to overcome its defeat in the midterm elections last month.",
+    "body": "Booing interrupted a speech by US Vice President Jay Dee Vance, on Saturday, during a conservative conference, in which he presented his political vision for the future of the Republican Party, which seeks to overcome its defeat in the midterm elections last month. Vance was surprised by boos during his address at the \"America Fest 2026\" conference, organized by the right-wing youth movement Turning Point USA, which was founded by conservative activist Charlie Kirk, who was assassinated last year. The US Vice President responded to the protesters, saying: “I realize that there are people who wish we had achieved greater progress in the last two years, and I see some of them shouting slogans now.” Vance called on the objectors to come to the podium and express their opinions, saying: “Instead of interrupting the speech that these attendees came in the thousands to hear, why don’t you come here and say what you have?” When his call received no response, he commented sarcastically about one of the protesters: “Suddenly, he lost his temper when the Vice President invited him to say what was on his mind.” The incident comes at a time when speculation is increasing about Vance's readiness to run in the US presidential elections scheduled for 2028. Vance, who is from Ohio, addressed a number of issues in his recent speeches, most notably American economic policies, in a move seen as a prelude to running in the Republican Party primary elections. Although Vance, 42, has not officially announced his candidacy, he is considered, along with Secretary of State Marco Rubio, one of the most prominent names proposed to succeed President Donald Trump. On Thursday, Trump called on Vance and Rubio to run in the upcoming presidential elections together, without specifying which of them should run for president or vice president. The Republicans suffered a severe defeat in the midterm elections that took place last November, which raised questions about the extent to which voters preferred a candidate from outside the Trump administration."
    }
   }
  },
@@ -8602,12 +8481,12 @@
    "ts": 1797766192000,
    "cat": "عربي",
    "country": "",
-   "score": 59.41688083333333,
+   "score": 59.045929055555554,
    "verifiedBy": [
     "القدس العربي",
     "الرؤية عمان"
    ],
-   "verifiedAt": 1797767152287,
+   "verifiedAt": 1797767760889,
    "matches": 2,
    "world": false,
    "realImg": "https://www.alquds.co.uk/wp-content/uploads/2026/12/Untitled-1-54-730x438-1-730x438-1.jpg",
@@ -8726,11 +8605,11 @@
    "ts": 1797765763000,
    "cat": "عالمي",
    "country": "لبنان",
-   "score": 63.154714166666665,
+   "score": 62.78376238888889,
    "verifiedBy": [
     "Al Jazeera English"
    ],
-   "verifiedAt": 1797767152286,
+   "verifiedAt": 1797767760888,
    "matches": 1,
    "world": true,
    "realImg": "https://www.aljazeera.com/wp-content/uploads/2026/12/reuters_6b279525-1797756197.jpg?resize=1920%2C1440",
@@ -8749,7 +8628,7 @@
    "ar": {
     "title": "أضعفت ولكن لم تنته؟ لبنان يتصارع مع مستقبل حزب الله",
     "summary": "ويقول المؤيدون إن حزب الله ملأ فراغ الدولة، لكن المنتقدين يقولون إن الجماعة قوضت جهود الدولة.",
-    "body": "بيروت، لبنان – لسنوات، كانت جماعة حزب الله المدعومة من إيران هي أقوى جهة عسكرية وسياسية في لبنان. لكن بعد ثلاث سنوات من الحرب التي شنتها إسرائيل على لبنان، واجهت الحكومة اللبنانية في بيروت تحديا لأهمية الجماعة، بدعم من القوى الإقليمية والولايات المتحدة. على الأرض، يدور هذا الصراع بين أنصار حزب الله، الذين يرون أنه ملأ الفراغ الذي خلفته الدولة ووفر لهم الأمن والكرامة؛ ومنتقدوها، الذين يقولون إن الجماعة تصرفت بشكل أحادي لسنوات دون إجماع وطني وقوضت الجهود المبذولة لبناء دولة لجميع مواطنيها. وقالت آية جعفر، من سكان العباسية بجنوب لبنان، لقناة الجزيرة: “منذ البداية، لم تكن الدولة قادرة على توفير أشياء معينة”. تأسس حزب الله، وهو ميليشيا شيعية تطورت إلى حزب سياسي له أعضاء في البرلمان، في عام 1982، بعد ثلاث سنوات من الثورة الإسلامية في إيران. لقد قام الجيش الإسرائيلي بغزو لبنان في الأصل عام 1978 ثم مرة أخرى عام 1982، في ذروة الحرب الأهلية في لبنان (1975-1990)، بدعوى ملاحقة المقاتلين الفلسطينيين العاملين في جنوب لبنان. وصلت القوات الإسرائيلية إلى بيروت الغربية، حيث فرضت حصارًا لمدة شهرين مع حلفائها اللبنانيين، حتى وافقت منظمة التحرير الفلسطينية على المغادرة إلى تونس. وبحلول نهاية العملية العسكرية عام 1982، كانت إسرائيل قد قتلت أكثر من 17 ألف شخص في لبنان. ثم انسحب الجيش الإسرائيلي إلى الجنوب واحتل المنطقة لمدة 18 عامًا أخرى. وفي عام 2000، تم تحرير الجنوب على يد حزب الله. وبعد ست سنوات، خاض حزب الله حرباً أخرى مع إسرائيل، وانتهت بما اعتبر على نطاق واسع بالتعادل، على الرغم من أن لبنان تكبد أضراراً غير متناسبة فيما أصبح يشكل أساس \"عقيدة الضاحية\" التي أقرها رئيس الوزراء الإسرائيلي الجديد غادي آيزنكوت. ومع ذلك، سيكون ذلك ذروة شعبية حزب الله الإقليمية والوطنية. وبعد ذلك بعامين، وفي ما أصبح يعرف بأحداث 7 مايو/أيار، نشر حزب الله مقاتليه في الشوارع وخاض معارك ضد الميليشيات السنية والدرزية بعد أن استهدفت الحكومة شبكة الاتصالات التابعة له. قال فيصل عيتاني، المحلل السياسي اللبناني والأستاذ المساعد لسياسة الشرق الأوسط في جامعة جورج تاون، لقناة الجزيرة: “رأى السنة أحداث مايو 2008 بمثابة انتهاك لمساحتهم وشرفهم”. \"وهذا يؤكد المواقف التي تراكمت منذ الدور المتصور لحزب الله في قتل البطل السني [ورئيس الوزراء اللبناني السابق] رفيق الحريري، لذلك لم يكن هذا في الغالب جديدًا\".\nووجدت محكمة خاصة تابعة للأمم المتحدة تم تشكيلها للتحقيق في اغتيال الحريري عام 2005 بسيارة مفخخة، أن أربعة من أعضاء حزب الله مسؤولون عن تنسيق وتنفيذ الهجوم. ونفى حزب الله باستمرار أي دور له في الحادث. ومع ذلك، أدت معارك 7 مايو/أيار إلى تصلب المواقف الطائفية تجاه حزب الله، بحسب محللين. وقال عيتاني: “لكن كان هناك فصيل من السنة، تغير رأيه بالفعل بسبب الأحداث، وهو الفصيل الذي دعم مقاومة حزب الله ضد إسرائيل وحق الاحتفاظ بميليشيا مهما كانت المظالم الطائفية”. \"بالنسبة لهؤلاء السنة، كان شهر مايو/أيار 2008 بمثابة تحدي لمواقفهم، وخاصة أولئك الذين اعتقدوا أن حزب الله لن يستخدم سلاحه أبداً ضد اللبنانيين. وبالتالي، فقد أدى تصلب المواقف الحالية بالنسبة لمعظمهم، وظهور مظالم جديدة للآخرين\".\nوتقاتلت إسرائيل وحزب الله بمستويات متفاوتة الشدة منذ أكتوبر/تشرين الأول 2023. وفي نوفمبر/تشرين الثاني 2024، اتفق الطرفان على وقف إطلاق النار. ففي الشهرين الماضيين، قُتل آلاف اللبنانيين، وشُرد أكثر من مليون، واغتيل الكثير من كبار قادة حزب الله، بما في ذلك الزعيم حسن نصر الله. وبعد فترة وجيزة، فر الحليف الأساسي لحزب الله في سوريا، الرئيس بشار الأسد، إلى روسيا هرباً من هجوم خاطف للمعارضة. وصلت إلى السلطة في دمشق حكومة جديدة اعتبرت حزب الله خصماً. في مارس 2026، أطلق حزب الله ستة صواريخ على إسرائيل ردا على مقتله"
+    "body": "بيروت، لبنان – لسنوات، كانت جماعة حزب الله المدعومة من إيران هي أقوى جهة عسكرية وسياسية في لبنان. لكن بعد ثلاث سنوات من الحرب التي شنتها إسرائيل على لبنان، واجهت الحكومة اللبنانية في بيروت تحديا لأهمية الجماعة، بدعم من القوى الإقليمية والولايات المتحدة. على الأرض، يدور هذا الصراع بين أنصار حزب الله، الذين يرون أنه ملأ الفراغ الذي خلفته الدولة ووفر لهم الأمن والكرامة؛ ومنتقدوها، الذين يقولون إن الجماعة تصرفت بشكل أحادي لسنوات دون إجماع وطني وقوضت الجهود المبذولة لبناء دولة لجميع مواطنيها. وقالت آية جعفر، من سكان العباسية بجنوب لبنان، لقناة الجزيرة: “منذ البداية، لم تكن الدولة قادرة على توفير أشياء معينة”. تأسس حزب الله، وهو ميليشيا شيعية تطورت إلى حزب سياسي له أعضاء في البرلمان، في عام 1982، بعد ثلاث سنوات من الثورة الإسلامية في إيران. لقد قام الجيش الإسرائيلي بغزو لبنان في الأصل عام 1978 ثم مرة أخرى عام 1982، في ذروة الحرب الأهلية في لبنان (1975-1990)، بدعوى ملاحقة المقاتلين الفلسطينيين العاملين في جنوب لبنان. وصلت القوات الإسرائيلية إلى بيروت الغربية، حيث فرضت حصارًا لمدة شهرين مع حلفائها اللبنانيين، حتى وافقت منظمة التحرير الفلسطينية على المغادرة إلى تونس. وبحلول نهاية العملية العسكرية عام 1982، كانت إسرائيل قد قتلت أكثر من 17 ألف شخص في لبنان. ثم انسحب الجيش الإسرائيلي إلى الجنوب واحتل المنطقة لمدة 18 عامًا أخرى. وفي عام 2000، تم تحرير الجنوب على يد حزب الله. وبعد ست سنوات، خاض حزب الله حرباً أخرى مع إسرائيل، وانتهت بما اعتبر على نطاق واسع بالتعادل، على الرغم من أن لبنان تكبد أضراراً غير متناسبة فيما أصبح يشكل أساس \"عقيدة الضاحية\" التي أقرها رئيس الوزراء الإسرائيلي الجديد غادي آيزنكوت. ومع ذلك، سيكون ذلك ذروة شعبية حزب الله الإقليمية والوطنية. وبعد ذلك بعامين، وفي ما أصبح يعرف بأحداث 7 مايو/أيار، نشر حزب الله مقاتليه في الشوارع وخاض معارك ضد الميليشيات السنية والدرزية بعد أن استهدفت الحكومة شبكة الاتصالات التابعة له. قال فيصل عيتاني، المحلل السياسي اللبناني والأستاذ المساعد لسياسة الشرق الأوسط في جامعة جورج تاون، لقناة الجزيرة: “رأى السنة أحداث مايو 2008 بمثابة انتهاك لمساحتهم وشرفهم”. \"وهذا يؤكد المواقف التي تراكمت منذ الدور المتصور لحزب الله في قتل البطل السني [ورئيس الوزراء اللبناني السابق] رفيق الحريري، لذلك لم يكن هذا في الغالب جديدًا\".\nووجدت محكمة خاصة تابعة للأمم المتحدة تم تشكيلها للتحقيق في اغتيال الحريري عام 2005 بسيارة مفخخة، أن أربعة من أعضاء حزب الله مسؤولون عن تنسيق وتنفيذ الهجوم. ونفى حزب الله باستمرار أي دور له في الحادث. ومع ذلك، أدت معارك 7 مايو/أيار إلى تصلب المواقف الطائفية تجاه حزب الله، بحسب محللين. وقال عيتاني: “لكن كان هناك فصيل من السنة، تغير رأيه بالفعل بسبب الأحداث، وهو الفصيل الذي دعم مقاومة حزب الله ضد إسرائيل وحق الاحتفاظ بميليشيا مهما كانت المظالم الطائفية”. \"بالنسبة لهؤلاء السنة، كان شهر مايو/أيار 2008 بمثابة تحدي لمواقفهم، وخاصة أولئك الذين اعتقدوا أن حزب الله لن يستخدم سلاحه أبداً ضد اللبنانيين. وبالتالي، فقد أدى تصلب المواقف الحالية بالنسبة لمعظمهم، وظهور مظالم جديدة للآخرين\".\nوتقاتلت إسرائيل وحزب الله بمستويات متفاوتة الشدة منذ أكتوبر/تشرين الأول 2023. وفي نوفمبر/تشرين الثاني 2024، اتفق الجانبان على وقف إطلاق النار. ففي الشهرين الماضيين، قُتل آلاف اللبنانيين، وشرد أكثر من مليون، واغتيل الكثير من كبار قادة حزب الله، بما في ذلك الزعيم حسن نصر الله. وبعد فترة وجيزة، فر الحليف الأساسي لحزب الله في سوريا، الرئيس بشار الأسد، إلى روسيا هرباً من هجوم خاطف للمعارضة. وصلت إلى السلطة في دمشق حكومة جديدة اعتبرت حزب الله خصماً. في مارس 2026، أطلق حزب الله ستة صواريخ على إسرائيل ردا على مقتله"
    }
   }
  },
@@ -8766,12 +8645,12 @@
    "ts": 1797766456000,
    "cat": "سياسة",
    "country": "إيران",
-   "score": 68.57821416666667,
+   "score": 68.20726238888889,
    "verifiedBy": [
     "NYT World",
     "France 24 English"
    ],
-   "verifiedAt": 1797767152286,
+   "verifiedAt": 1797767760887,
    "matches": 4,
    "world": true,
    "realImg": "",
@@ -8807,12 +8686,12 @@
    "ts": 1797766689000,
    "cat": "سياسة",
    "country": "إيران",
-   "score": 65.72060305555556,
+   "score": 65.34965127777778,
    "verifiedBy": [
     "فرانس 24 عربي",
     "الشرق الأوسط"
    ],
-   "verifiedAt": 1797767152286,
+   "verifiedAt": 1797767760888,
    "matches": 2,
    "world": true,
    "realImg": "",
@@ -8888,11 +8767,11 @@
    "ts": 1797766266000,
    "cat": "عربي",
    "country": "إسرائيل",
-   "score": 58.46210305555555,
+   "score": 58.091151277777776,
    "verifiedBy": [
     "الأناضول"
    ],
-   "verifiedAt": 1797767152287,
+   "verifiedAt": 1797767760889,
    "matches": 1,
    "world": true,
    "realImg": "https://web-cdnprod.aa.com.tr/uploads/Contents/2026/12/20/thumbs_b_c_bf5ba6d2813ddca6b835789a91643c8a.jpg",
@@ -8915,6 +8794,127 @@
     "title": "5 percent increase in the number of psychiatric patients in Israel following the annihilation of Gaza",
     "summary": "More than a million people in Israel received prescriptions for antidepressant and anti-anxiety medications during",
     "body": "The Hebrew newspaper Maariv reported on Sunday that the number of people receiving psychological treatment in Israel has increased by 85.5 percent since the outbreak of the war on the Gaza Strip. This came according to data provided by the Clalit, Maccabi, and Meuhedet health funds (representing health insurance), according to the newspaper. Since October 2023, Israel, with American support, has been committing genocide in Gaza, leaving 74,933 dead and 176,638 Palestinians injured, most of them children and women, in addition to the destruction of about 90 percent of the Strip’s infrastructure. The data showed that the number of recipients of psychological treatment at the three patient funds increased from 67,217 in 2022 (before the start of the genocide in Gaza) to 124,703 in 2025, a rate of 85.5 percent. Among these statistics, the number of minors who received prescriptions for antidepressants and anxiety increased from 14,278 in 2022 to 23,995 in 2025, by 68 percent since the outbreak of war.\nThe number of people who received prescriptions for anti-depression and anxiety medications during 2025 exceeded one million, according to the same source. The number of people receiving psychological treatment from psychologists in the south also increased by 83 percent. Sharp increases were also recorded in northern Israel, reaching 74 percent in the number of people receiving treatment with psychologists. According to the Hebrew economic website Calcalist, there is no similar data available regarding private treatment outside the three health funds. However, according to the State Comptroller’s report for the year 2025, 42 percent of those who requested treatment after October 7, 2023 went to therapists from the private sector, compared to 38 percent who went to therapists affiliated with health funds, according to the same source. The newspaper explained at the time that the demand for psychological treatment continues to rise, in exchange for an additional effort to increase the number of therapists in order to provide the response."
+   }
+  }
+ },
+ {
+  "id": "8be6980bf0",
+  "title": "النفط بعد حرب إيران.. من حصد المكاسب ومن دفع الفاتورة؟",
+  "label": "اقتصاد، إيران",
+  "cat": "اقتصاد",
+  "ts": 1797754911000,
+  "s": {
+   "link": "https://www.aljazeera.net/ebusiness/2026/12/20/%d8%a7%d9%84%d9%86%d9%81%d8%b7-%d8%a8%d8%b9%d8%af-%d8%ad%d8%b1%d8%a8-%d8%a5%d9%8a%d8%b1%d8%a7%d9%86-%d9%85%d9%86-%d8%ad%d8%b5%d8%af-%d8%a7%d9%84%d9%85%d9%83%d8%a7%d8%b3%d8%a8-%d9%88%d9%85%d9%86?traffic_source=rss",
+   "src": "الجزيرة نت",
+   "lang": "ar",
+   "ts": 1797754911000,
+   "cat": "اقتصاد",
+   "country": "إيران",
+   "score": 77.15198461111112,
+   "verifiedBy": [
+    "الجزيرة نت",
+    "الأناضول"
+   ],
+   "verifiedAt": 1797767760887,
+   "matches": 2,
+   "world": true,
+   "realImg": "https://www.aljazeera.net/wp-content/uploads/2026/11/reuters_6af42519-1794385177.jpg?resize=1920%2C1440",
+   "realVideo": "",
+   "hasRealMedia": true,
+   "imgLicensed": false,
+   "singleSource": false,
+   "breaking": false,
+   "breakingSince": 0,
+   "numbersRemoved": [],
+   "ar": {
+    "title": "النفط بعد حرب إيران.. من حصد المكاسب ومن دفع الفاتورة؟",
+    "summary": "أعادت أزمة الطاقة بعد حرب إيران رسم خريطة الرابحين والخاسرين عربيا؛ فتعطل مضيق هرمز قلّص صادرات الخليج، بينما استفادت الجزائر وتعثرت ليبيا، وتضررت مصر والسودان، وامتدت الكلفة للتأمين والطيران.",
+    "body": "لم تخرج الدول من أزمة الطاقة التي أعقبت حرب إيران بالمكاسب والخسائر ذاتها؛ فبينما أتاحت الأسعار المرتفعة فرصة لزيادة إيرادات بعض المنتجين، لم تتمكن دول أخرى من الاستفادة منها بسبب تعطل الصادرات وتراجع الكميات المتاحة للبيع.\nفي المقابل، برزت دول تملك مسارات بديلة وموانئ خارج مناطق التوتر، وشركات استفادت من زيادة الطلب على خدمات النقل والتخزين والخدمات اللوجيستية، بينما تحمّلت الاقتصادات المستوردة للطاقة فاتورة أعلى للوقود والإنتاج، وامتدت التداعيات لتشمل قطاعات الطيران والتأمين والتجارة.\nوكانت المنطقة العربية من أبرز الساحات التي كشفت بوضوح تفاوت هذه النتائج؛ ففي حين واجهت دول الخليج تحدي تعطل مسارات التصدير رغم إنتاجها الضخم، استفادت الجزائر من قفزة الأسعار، بينما قيّدت الاضطرابات الداخلية مكاسب ليبيا ، وعانت دول مستوردة مثل مصر والسودان ضغوطا متزايدة على موازناتها وإمداداتها.\nكان الخليج في قلب اضطراب سوق الطاقة، بحكم موقعه في خريطة إنتاج النفط والغاز واعتماد جانب كبير من صادراته على مضيق هرمز .\nووفق وكالة الطاقة الدولية ، تراجعت صادرات النفط الخليجية إلى الأسواق العالمية في نوفمبر/تشرين الثاني 2026 إلى نحو 17.8 مليون برميل يوميا، بانخفاض 28% عن مستويات ما قبل الحرب.\nوفي الفترة نفسها، بلغت الشحنات عبر المسارات التي تتجاوز المضيق نحو 6 ملايين برميل يوميا، مما يعكس أهمية البدائل المتاحة، لكنها لم تكن كافية لمنع تراجع الصادرات الخليجية بصورة كاملة.\nوفي حديثه للجزيرة نت، يحذر الخبير الاقتصادي عامر الشوبكي من الاعتقاد بأن ارتفاع أسعار النفط والغاز يعني بالضرورة زيادة إيرادات الدول المصدرة؛ فالدولة لا تحصل على قيمة النفط الموجود في باطن الأرض، وإنما على قيمة الكميات التي تستطيع إنتاجها وتسليمها إلى المشترين.\nويشير الشوبكي إلى أن تراجع الصادرات الخليجية بنحو 28% يعني أن الأسعار تحتاج إلى الارتفاع بنحو 39% لمجرد تعويض أثر انخفاض الكميات على قيمة المبيعات، بافتراض ثبات العوامل الأخرى، وقبل احتساب تكاليف الشحن والتأمين.\nوتكشف هذه المعادلة أن مكاسب المنتجين لا تتحدد بسعر البرميل وحده، بل بحجم الصادرات الفعلية وتكاليف إيصالها إلى الأسواق.\nويضيف الشوبكي أن السعودية اضطرت إلى تقديم خصومات كبيرة على بعض شحناتها للحفاظ على المشترين وتعويض جانب من أعباء النقل والتأمين، في وقت تزامن فيه تراجع الكميات المصدرة مع ارتفاع الأسعار، قبل أن تبدأ بعض التدفقات في التعافي بالتزامن مع انخفاض الأسعار عن مستويات الذروة.\nويرى الشوبكي أن سلطنة عُمان كانت من بين الدول الأكثر استفادة نسبيا بفضل موقعها وموانئها المطلة على بحر العرب وخليج عُمان، بعيدا عن الاعتماد الكامل على مضيق هرمز، كما استفادت السعودية والإمارات من امتلاكهما مسارات بديلة لتصدير النفط.\nوأوضح أن قطر تملك مقومات تساعدها على تجاوز جانب من هذه التداعيات، في مقدمتها الاحتياطيات المالية والأصول السيادية والمراكز المالية، فضلا عن قدرتها على التكيف مع المتغيرات.\nوأشار في هذا السياق إلى أهمية الاستثمارات الخارجية لشركة \" قطر للطاقة \"، ومن بينها مشروع \"غولدن باس\" في الولايات المتحدة ، بوصفه جزءا من توجه أوسع لتنويع الوجود الجغرافي للأصول والإنتاج، وتقليل الاعتماد على منطقة واحدة في تأمين إمدادات الغاز والوصول إلى الأسواق.\nوبينما واجهت الكويت والبحرين تعرضا أكبر لاضطراب الملاحة، يضع الشوبكي العراق ضمن أكثر الدول تعرضا للضغوط المالية؛ نظرا لاعتماد إيراداته الحكومية بدرجة كبيرة على صادرات النفط، التي يمر معظمها عبر مضيق هرمز، في ظل محدودية البدائل التصديرية المتاحة، وهو ما يجعله أكثر تأثرا بأي تعطيل لحركة الملاحة عبر المضيق.\nعلى الجانب الآخر من المنطقة، أتاحت اضطرابات الإمدادات الخليجية فرصة لبعض المنتجين في شمال أفريقيا، وفي مقدمتهم الجزائر، التي استفادت من ارتفاع أسعار النفط والغاز ومن ارتباطها بشبكة إمدادات تصل إلى الأسواق الأوروبية.\nلكن هذه المكاسب لم تأتِ بالضرورة نتيجة زيادة مماثلة في الإنتاج أو الصادرات؛ إذ يوضح الأستاذ الجامعي والخبير الاقتصادي الجزائري مراد كواشي، في حديثه للجزيرة نت، أن استفادة بلاده من الأزمة جاءت أساسا من تحسن الأسعار، وليس من طفرة كبيرة في حجم الإنتاج، مشيرا إلى أن إنتاج الجزائر النفطي يدور حول مليون برميل يوميا.\nوتعكس البيانات جانبا من هذه المكاسب؛ إذ بلغت صادرات الجزائر من المحروقات 37.5 مليار دولار في الفترة من يوليو/تموز إلى سبتمبر/أيلول 2026، بالتزامن مع ارتفاع سعر الخام الجزائري بنسبة 37% مقارنة بالفترة نفسها من العام السابق، وهو ما أتاح للجزائر تمويل مشروعات منجمية ومشروعات لتحلية المياه، بحسب كواشي.\nوفي قطاع الغاز، أوضح كواشي أن إنتاج الجزائر يدور حول 100 مليار متر مكعب"
+   },
+   "en": {
+    "title": "Oil after the Iran war.. Who reaped the gains and who paid the bill?",
+    "summary": "The energy crisis after the Iran war redrew the map of Arab winners and losers. The disruption of the Strait of Hormuz reduced Gulf exports, while Algeria benefited, Libya faltered, Egypt and Sudan were harmed, and the cost extended to insurance and aviation.",
+    "body": "Countries did not emerge from the energy crisis that followed the Iran War with the same gains and losses. While high prices provided an opportunity to increase the revenues of some producers, other countries were unable to benefit from it due to the disruption of exports and the decline in quantities available for sale. On the other hand, countries emerged with alternative routes and ports outside areas of tension, and companies that benefited from the increased demand for transportation, storage, and logistical services, while energy-importing economies bore a higher bill for fuel and production, and the repercussions extended to include the aviation, insurance, and trade sectors. The Arab region was one of the most prominent arenas that clearly revealed the disparity of these results. While the Gulf countries faced the challenge of disrupting export routes despite their huge production, Algeria benefited from the jump in prices, while internal unrest restricted Libya’s gains, and importing countries such as Egypt and Sudan suffered increasing pressure on their budgets and supplies. The Gulf was at the heart of the energy market turmoil, by virtue of its location on the map of oil and gas production and the dependence of a large part of its exports on the Strait of Hormuz. According to the International Energy Agency, Gulf oil exports to global markets declined in November 2026 to about 17.8 million barrels per day, a 28% decrease from pre-war levels. In the same period, shipments through routes that bypass the Strait amounted to about 6 million barrels per day, which reflects the importance of available alternatives, but they were not sufficient to prevent a complete decline in Gulf exports. Speaking to Al Jazeera Net, economic expert Amer Al-Shoubaki warns against believing that rising oil and gas prices necessarily means increasing the revenues of exporting countries. The state does not get the value of the oil found in the ground, but rather the value of the quantities it can produce and deliver to buyers. Al-Shoubaki points out that the decline in Gulf exports by about 28% means that prices need to rise by about 39% just to compensate for the impact of the decrease in quantities on the value of sales, assuming other factors remain constant, and before calculating shipping and insurance costs. This equation reveals that producers’ gains are not determined by the price of a barrel alone, but rather by the volume of actual exports and the costs of delivering them to the markets. Al-Shoubaki adds that Saudi Arabia was forced to offer significant discounts on some of its shipments to keep buyers and compensate for part of the transportation and insurance burdens, at a time when the decline in exported quantities coincided with an increase in prices, before some flows began to recover in conjunction with the decline in prices from peak levels. Al-Shubaki believes that the Sultanate of Oman was among the countries that benefited the most relatively, thanks to its location and ports overlooking the Arabian Sea and the Gulf of Oman, away from complete dependence on the Strait of Hormuz. Saudi Arabia and the UAE also benefited from having alternative routes to export oil. He explained that Qatar has the capabilities to help it overcome some of these repercussions, most notably its financial reserves, sovereign assets, and financial centers, as well as its ability to adapt to changes. In this context, he pointed to the importance of Qatar Energy's foreign investments, including the Golden Pass project in the United States, as part of a broader trend to diversify the geographical presence of assets and production, and reduce dependence on one region to secure gas supplies and access to markets. While Kuwait and Bahrain faced greater exposure to navigation disruption, Al-Shubaki places Iraq among the countries most exposed to financial pressure. Given that its government revenues are largely dependent on oil exports, most of which pass through the Strait of Hormuz, in light of the limited export alternatives available, which makes it more affected by any disruption to shipping traffic through the Strait. On the other side of the region, Gulf supply disruptions provided an opportunity for some North African producers, led by Algeria, which benefited from high oil and gas prices and from its connection to a supply network reaching European markets. But these gains did not necessarily result from a corresponding increase in production or exports; Algerian university professor and economic expert Mourad Kouachi explains, in his interview with Al Jazeera Net, that his country’s benefit from the crisis came mainly from improved prices, and not from a major boom in the volume of production, noting that Algeria’s oil production revolves around one million barrels per day. The data reflects some of these gains; Algeria's hydrocarbon exports amounted to $37.5 billion in the period from July to September 2026, coinciding with the rise in the price of Algerian crude by 37% compared to the same period of the previous year, which allowed Algeria to finance mining projects and water desalination projects, according to Kouachi. In the gas sector, Kouachi explained that Algeria’s production is about 100 billion cubic metres"
+   }
+  }
+ },
+ {
+  "id": "64c3f99136",
+  "title": "إعلام إيراني: قتلى جراء انفجار مركبتين غربي طهران",
+  "label": "عربي، إيران",
+  "cat": "عربي",
+  "ts": 1797767059000,
+  "s": {
+   "link": "https://www.aa.com.tr/ar/%D8%AF%D9%88%D9%84%D9%8A/%D8%A5%D8%B9%D9%84%D8%A7%D9%85-%D8%A5%D9%8A%D8%B1%D8%A7%D9%86%D9%8A-%D9%82%D8%AA%D9%84%D9%89-%D8%AC%D8%B1%D8%A7%D8%A1-%D8%A7%D9%86%D9%81%D8%AC%D8%A7%D8%B1-%D9%85%D8%B1%D9%83%D8%A8%D8%AA%D9%8A%D9%86-%D8%BA%D8%B1%D8%A8%D9%8A-%D8%B7%D9%87%D8%B1%D8%A7%D9%86/4165111",
+   "src": "الأناضول",
+   "lang": "ar",
+   "ts": 1797767059000,
+   "cat": "عربي",
+   "country": "إيران",
+   "score": 58.57576238888889,
+   "verifiedBy": [
+    "الأناضول"
+   ],
+   "verifiedAt": 1797767760889,
+   "matches": 1,
+   "world": true,
+   "realImg": "https://web-cdnprod.aa.com.tr/uploads/Contents/2026/12/20/thumbs_b_c_d2eada9b2bf2fbc590831a94442a5228.jpg",
+   "realVideo": "",
+   "hasRealMedia": true,
+   "imgLicensed": false,
+   "singleSource": true,
+   "breaking": true,
+   "breakingSince": 1797767760889,
+   "numbersRemoved": [],
+   "ar": {
+    "title": "إعلام إيراني: قتلى جراء انفجار مركبتين غربي طهران",
+    "summary": "إعلام محلي أفاد بمقتل خبيرين يعملان في شركة تكنولوجيا، وسط غياب توضيح رسمي لأسباب الانفجار المزدوج..",
+    "body": "أفادت وسائل إعلام إيرانية، الأحد، بسقوط قتلى جراء انفجار مركبتين بمنطقة صفادشت التابعة لقضاء ملارد غربي العاصمة طهران.\nوذكرت وكالة أنباء \"مهر\" الإيرانية شبه الرسمية أن الانفجارين وقعا في سيارة وشاحنة صغيرة، وأسفرا عن سقوط قتلى.\nوقال رئيس جهاز الإطفاء في صفادشت روح الله كاظمي، إن هويات القتلى لم تُحدد بعد.\nفيما أفادت وسائل إعلام إيرانية بمقتل خبيرين يعملان في شركة تكنولوجيا جراء الانفجار المزدوج.\nولم يصدر حتى الآن بيان رسمي بشأن أسباب الانفجارين أو ارتباطهما بهجوم محتمل."
+   },
+   "en": {
+    "title": "Iranian media: Two dead as a result of two vehicle explosions west of Tehran",
+    "summary": "Local media reported the killing of two experts working in a technology company, amid the absence of an official explanation of the causes of the double explosion.",
+    "body": "Iranian media reported, on Sunday, that there were deaths as a result of two vehicle explosions in the Safadasht area of ​​Mallard district, west of the capital, Tehran. The semi-official Iranian Mehr News Agency reported that the two explosions occurred in a car and a small truck, resulting in deaths. The head of the fire service in Safadesht, Ruhollah Kazemi, said that the identities of the dead have not yet been determined. Meanwhile, Iranian media reported that two experts working in a technology company were killed as a result of the double explosion. No official statement has yet been issued regarding the causes of the two explosions or their connection to a possible attack."
+   }
+  }
+ },
+ {
+  "id": "715b30651f",
+  "title": "البدري: هدفنا لقب الكونفيدرالية لا مجرد التأهل",
+  "label": "رياضة",
+  "cat": "رياضة",
+  "ts": 1797767390000,
+  "s": {
+   "link": "https://aawsat.com/node/5354836",
+   "src": "الشرق الأوسط",
+   "lang": "ar",
+   "ts": 1797767390000,
+   "cat": "رياضة",
+   "country": "",
+   "score": 43.77804016666666,
+   "verifiedBy": [
+    "الشرق الأوسط"
+   ],
+   "verifiedAt": 1797767760892,
+   "matches": 1,
+   "world": false,
+   "realImg": "https://static.srpcdigital.com/styles/1200x600/public/2026-12/1918882.jpeg.webp?VersionId=pQ4B0p3K.DVbXKsgxLdGDMT88piT.98i",
+   "realVideo": "",
+   "hasRealMedia": true,
+   "imgLicensed": false,
+   "singleSource": true,
+   "breaking": true,
+   "breakingSince": 1797767760892,
+   "numbersRemoved": [],
+   "ar": {
+    "title": "البدري: هدفنا لقب الكونفيدرالية لا مجرد التأهل",
+    "summary": "قال حسام البدري، مدرب أهلي طرابلس، إن فريقه لم يحسم بعد تأهله لدور الثمانية في كأس الكونفيدرالية الأفريقية لكرة القدم.",
+    "body": "قال حسام البدري مدرب أهلي طرابلس، إن فريقه لم يحسم بعد تأهله لدور الثمانية في كأس الكونفيدرالية ​الأفريقية لكرة القدم، رغم فوزه الكبير 5-صفر على مضيفه ديربان سيتي الجنوب أفريقي، بالجولة الثالثة أمس (السبت). وأشار إلى أن هدف الفريق الليبي الفوز باللقب.\nوعلى ملعب طرابلس الدولي؛ حيث أقيمت مباراة الذهاب، وستقام عليه أيضاً مباراة العودة بين الفريقين، بموجب اتفاق بينهما وموافقة الاتحاد الأفريقي (الكاف)، حقق أهلي طرابلس انتصاره الثالث ‌على التوالي، ‌ليتصدر المجموعة الثانية بتسع نقاط، ​متقدماً ‌بفارق ⁠3 ​نقاط عن ⁠الجيش الملكي المغربي، و6 عن عزام التنزاني، بينما ظل ديربان في ذيل الترتيب من دون نقاط، بعد تلقيه الهزيمة الثالثة على التوالي.\nوسيستضيف أهلي طرابلس الفريق الجنوب أفريقي الشهر المقبل في الجولة الرابعة ضمن دور الستة عشر. وقال البدري في مؤتمر صحافي عقب ⁠المباراة: «الجولة الثالثة مهمة للغاية، لكن لم نحسم ‌تأهلنا بعد لدور الثمانية. ‌أشكر اللاعبين والجماهير العظيمة التي تدفعنا ​دائماً للأمام... وكذلك ‌الإدارة... تتبقى لنا 3 مباريات بتسع نقاط، ولم ‌نحسم شيء بعد، والمنافسة لا تزال مستمرة، وهدفنا اللقب؛ لكن يجب أن نحسم التأهل وصدارة المجموعة في البداية».\nوأضاف المدرب المصري: «سنخوض المباراة المقبلة على ملعبنا، وستقربنا كثيراً من التأهل، وسنعود ‌للدوري المحلي، وبعده للمنافسة الأفريقية مرة أخرى».\nوافتتح أهلي طرابلس الأهداف في الدقيقة 12 ⁠عن طريق ⁠محمد المنير من ركلة جزاء، ثم أضاف فيستون مايلي القادم من الكونغو الديمقراطية الهدف الثاني في الدقيقة 28، إثر تمريرة من حمدو الهوني. وفي غضون 5 دقائق قُرب نهاية المباراة أضاف أهلي طرابلس 3 أهداف عبر جان كلود جيروموجيشا بعد تمريرة من الجناح الجنوب أفريقي فاجري لاكاي. وأضاف البديل عز الدين المريمي الهدف الرابع قبل أن يختتم الهوني الخماسية في الدقيقة 86.\nوقد تكون مواجهات ​الإياب الشهر المقبل ​حاسمة، لا سيما المباراة التي سيستضيف فيها عزام فريق الجيش الملكي في تنزانيا."
+   },
+   "en": {
+    "title": "Al-Badri: Our goal is the Confederation title, not just qualification",
+    "summary": "Hossam El-Badry, coach of Al-Ahly Tripoli, said that his team has not yet decided whether it will qualify for the quarter-finals of the African Confederation Cup.",
+    "body": "Al-Ahly Tripoli coach Hossam El-Badry said that his team has not yet decided on its qualification for the quarter-finals of the African Confederation Cup, despite its great 5-0 victory over its host Durban City, South Africa, in the third round yesterday (Saturday). He pointed out that the Libyan team's goal is to win the title. And at Tripoli International Stadium; The first-leg match was held, and the return match between the two teams will also be held, according to an agreement between them and the approval of the African Union (CAF). Al-Ahly Tripoli achieved its third victory in a row, topping the second group with nine points, 3 points ahead of the Royal Moroccan Army, and 6 ahead of Azzam of Tanzania, while Durban remained at the bottom of the standings without points, after suffering the third defeat in a row. Al-Ahly Tripoli will host the South African team next month in the fourth round of the round of 16. Al-Badri said in a press conference after the match: “The third round is very important, but we have not yet decided our qualification for the quarter-finals. I thank the players and the great fans who always push us forward... as well as the management... We have 3 matches remaining with nine points, and we have not decided anything yet, and the competition is still continuing, and our goal is the title; But we must secure qualification and lead the group first.” The Egyptian coach added: “We will play the next match in our home stadium, and it will bring us very close to qualifying, and we will return to the local league, and after that to the African competition again.” Al-Ahly Tripoli opened the scoring in the 12th minute through Mohamed Al-Munir from a penalty kick, then Fiston Miley, who came from the Democratic Republic of the Congo, added the second goal in the 28th minute, following a pass from Hamdo Al-Huni. Within 5 minutes towards the end of the match, Al-Ahly Tripoli added 3 goals through Jean-Claude Gerumugisha, after a pass from the South African winger, Fajri Lakay. Substitute Ezz Al-Din Al-Marimi added the fourth goal before Al-Huni completed the rout in the 86th minute. The return matches next month could be decisive, especially the match in which Azzam will host the Royal Army team in Tanzania."
    }
   }
  }
