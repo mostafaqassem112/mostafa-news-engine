@@ -102,7 +102,7 @@ footer{color:#6b7486;font-size:12px;text-align:center;padding:18px 0 40px}
 <div class="latest"><div class="lhead">● أحدث الآن</div>${d.stories.slice().sort((a,b)=>b.ts-a.ts).slice(0,3).map(s=>`<a href="/s/${sid(s)}"><b>${esc(s.ar.title)}</b><span>${ago(s.ts)}</span></a>`).join("")}</div>
 <div class="searchbox"><input id="q" type="search" placeholder="ابحث في الأخبار (عربي أو إنجليزي)…" aria-label="بحث"></div>
 <div class="fchips" id="chips">${chips}</div>
-${d.stories.filter(s=>s.breaking).length?`<div class="brkbar"><span class="brktag">عاجل</span><div class="brklist">${d.stories.filter(s=>s.breaking).slice(0,4).map(s=>`<a href="/s/${sid(s)}">${esc(s.ar.title)}</a>`).join("")}</div><span class="brknote">بانتظار تأكيد مصدر تاني خلال ٦٠ دقيقة</span></div>`:''}
+${d.stories.filter(s=>s.breaking).length?`<div class="brkbar"><span class="brktag">عاجل</span><div class="brklist">${d.stories.filter(s=>s.breaking).sort((a,b)=>((b.verifiedBy||[]).length-(a.verifiedBy||[]).length)).slice(0,4).map(s=>`<a href="/s/${sid(s)}">${esc(s.ar.title)}</a>`).join("")}</div><span class="brknote">بانتظار تأكيد مصدر تاني خلال ٦٠ دقيقة</span></div>`:''}
 ${vidBlock}
 <div id="list">${d.stories.map(card).join("\n")}</div>
 <p class="empty" id="empty">مفيش نتائج للبحث ده.</p>
