@@ -37,7 +37,7 @@ for (const m of list) {
   added.push({
     link, src: "الخبر دلوقتي", lang: "ar", ts: isNaN(ts) ? Date.now() : ts,
     cat: m.cat || m.category || "أخبار", country: m.country || "", score: 999, manual: true,
-    verifiedBy: sourceName ? [sourceName] : ["الخبر دلوقتي"], verifiedAt: Date.now(), matches: 1,
+    verifiedBy: (Array.isArray(m.sources) && m.sources.length ? m.sources.map(String) : (sourceName ? [sourceName] : ["الخبر دلوقتي"])), verifiedAt: Date.now(), matches: (Array.isArray(m.sources) && m.sources.length) || 1,
     world: !!(m.country && m.country !== "مصر"),
     realImg: /^https?:/i.test(img) ? img : "",
     manualImage: /^file:/i.test(img) ? img.slice(5) : "",
