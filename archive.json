@@ -1,46 +1,5 @@
 [
  {
-  "id": "7fd15786ef",
-  "title": "بولونيا يقلب تأخره إلى فوز على فيورنتينا في الدوري الإيطالي",
-  "label": "رياضة",
-  "cat": "رياضة",
-  "ts": 1797783162000,
-  "s": {
-   "link": "https://alquds.com/ar/posts/530183-bologna-beats-fiorentina-serie-a",
-   "src": "القدس العربي دولي",
-   "lang": "ar",
-   "ts": 1797783162000,
-   "cat": "رياضة",
-   "country": "",
-   "score": 43.40133905555555,
-   "verifiedBy": [
-    "القدس العربي دولي",
-    "الشرق الأوسط"
-   ],
-   "verifiedAt": 1797784153304,
-   "matches": 3,
-   "world": false,
-   "realImg": "https://cdn.alquds.com/uploads/e5522fa6e2fe2d708fb39e2366ae5c8e.jpg",
-   "realVideo": "",
-   "hasRealMedia": true,
-   "imgLicensed": false,
-   "singleSource": false,
-   "breaking": false,
-   "breakingSince": 0,
-   "numbersRemoved": [],
-   "ar": {
-    "title": "بولونيا يقلب تأخره إلى فوز على فيورنتينا في الدوري الإيطالي",
-    "summary": "حقق بولونيا فوزاً ثميناً على مضيّفه فيورنتينا 3 - 1، بعدما قلب تأخره بهدف انتصاراً ثميناً، الأحد، في المرحلة الـ16 من الدوري الإيطالي لكرة القدم.",
-    "body": "حقق بولونيا فوزاً مهماً على فيورنتينا بنتيجة ثلاثة أهداف مقابل هدف واحد في المرحلة السادسة عشرة من الدوري الإيطالي. جاء الفوز بعدما تمكن الفريق الضيف من قلب تأخره بهدف إلى انتصار في المباراة التي أقيمت على ملعب الخصم.\nتعقدت مهمة فيورنتينا بعد طرد لاعبها كريست إناو أولاي في الدقيقة الرابعة والخمسين إثر حصوله على الإنذار الثاني. ومنح روبرتو بيكولي التقدم لبولونيا من ركلة جزاء في الدقيقة السابعة والسبعين قبل أن يختتم ينس أودغارد الثلاثية في الدقيقة التسعين.\nرفع هذا الفوز رصيد بولونيا إلى خمس وعشرين نقطة في المركز الثامن بينما توقف رصيد فيورنتينا عند اثنتي عشرة نقطة في المركز السابع عشر من جدول الترتيب."
-   },
-   "en": {
-    "title": "Bologna comes from behind to win over Fiorentina in the Italian League",
-    "summary": "Bologna achieved a valuable victory over its host Fiorentina 3-1, after overturning a goal deficit with a valuable victory, on Sunday, in the 16th stage of the Italian Football League.",
-    "body": "Bologna achieved an important victory over Fiorentina with a score of three goals to one in the sixteenth stage of the Italian League. The victory came after the visiting team managed to overturn a goal deficit to win in the match that was held at the opponent's stadium. Fiorentina's mission was complicated after its player, Christ Enaw Olay, was sent off in the fifty-fourth minute after receiving a second warning. Roberto Piccoli gave Bologna the lead with a penalty kick in the seventy-seventh minute, before Jens Odegaard completed the hat-trick in the ninetieth minute. This victory raised Bologna's score to twenty-five points in eighth place, while Fiorentina's score stopped at twelve points in seventeenth place in the table."
-   }
-  }
- },
- {
   "id": "551b5f3109",
   "title": "أوكرانيا: حفلات الموسيقى الإلكترونية تلقى رواجا واسعا في زمن الحرب",
   "label": "سياسة، أوكرانيا",
@@ -624,13 +583,13 @@
    "ts": 1797784360000,
    "cat": "عربي",
    "country": "أمريكا",
-   "score": 55.70115933333334,
+   "score": 55.517222222222216,
    "verifiedBy": [
     "الشرق الأوسط",
     "عربي21",
     "BBC عربي"
    ],
-   "verifiedAt": 1797820854940,
+   "verifiedAt": 1797821158570,
    "matches": 3,
    "world": true,
    "realImg": "https://static.srpcdigital.com/styles/1200x600/public/2026-12/1919198.png.webp?VersionId=hJk0ceJQFJdPm6OiDku7wLUWrPVYwkcW",
@@ -4413,12 +4372,12 @@
    "ts": 1797717600000,
    "cat": "اقتصاد",
    "country": "أمريكا",
-   "score": 22.903381555555555,
+   "score": 22.71944444444444,
    "verifiedBy": [
     "Enterprise",
     "OilPrice"
    ],
-   "verifiedAt": 1797820854942,
+   "verifiedAt": 1797821158572,
    "matches": 2,
    "world": true,
    "realImg": "https://i0.wp.com/ent.news/2026/12/1166.jpg?fit=%2C&ssl=1",
@@ -4904,12 +4863,12 @@
    "ts": 1797798246000,
    "cat": "سياسة",
    "country": "لبنان",
-   "score": 53.187048222222224,
+   "score": 53.00311111111111,
    "verifiedBy": [
     "CNN عربي",
     "سكاي نيوز عربية"
    ],
-   "verifiedAt": 1797820854940,
+   "verifiedAt": 1797821158570,
    "matches": 3,
    "world": true,
    "realImg": "https://media.cnn.com/api/v1/images/stellar/prod/353239.jpg?c=16x9&q=w_800,c_fill",
@@ -4986,12 +4945,12 @@
    "ts": 1797793721000,
    "cat": "سياسة",
    "country": "",
-   "score": 50.42177044444445,
+   "score": 50.23783333333333,
    "verifiedBy": [
     "Euronews",
     "Al Jazeera English"
    ],
-   "verifiedAt": 1797820854940,
+   "verifiedAt": 1797821158570,
    "matches": 2,
    "world": false,
    "realImg": "https://images.euronews.com/articles/stories/10/04/25/71/1200x675_cmsv2_ab28c842-3d01-519b-a676-0ffd6644ace7-10042571.jpg",
@@ -5073,12 +5032,12 @@
    "ts": 1797796620000,
    "cat": "رياضة",
    "country": "",
-   "score": 49.19338155555556,
+   "score": 49.00944444444444,
    "verifiedBy": [
     "Egyptian Gazette",
     "Al Jazeera English"
    ],
-   "verifiedAt": 1797820854940,
+   "verifiedAt": 1797821158570,
    "matches": 2,
    "world": false,
    "realImg": "https://egyptian-gazette.com/wp-content/uploads/2026/12/Arsenal.webp",
@@ -5360,13 +5319,13 @@
    "ts": 1797799906000,
    "cat": "سياسة",
    "country": "",
-   "score": 70.20149266666667,
+   "score": 70.01755555555556,
    "verifiedBy": [
     "الأناضول",
     "المصري اليوم",
     "اليوم السابع"
    ],
-   "verifiedAt": 1797820854938,
+   "verifiedAt": 1797821158569,
    "matches": 3,
    "world": false,
    "realImg": "https://web-cdnprod.aa.com.tr/uploads/Contents/2026/12/20/thumbs_b_c_9503d974b301a5e23d2fddd50a8a6d47.jpg",
@@ -5402,12 +5361,12 @@
    "ts": 1797772858000,
    "cat": "سياسة",
    "country": "أمريكا",
-   "score": 58.67215933333333,
+   "score": 58.48822222222222,
    "verifiedBy": [
     "Egypt Independent",
     "BBC World"
    ],
-   "verifiedAt": 1797820854939,
+   "verifiedAt": 1797821158569,
    "matches": 3,
    "world": true,
    "realImg": "https://amayei.nyc3.digitaloceanspaces.com/2026/12/serbia-loop-3-hp-20261220105505678.jpg",
@@ -5443,12 +5402,12 @@
    "ts": 1797800284000,
    "cat": "سياسة",
    "country": "إسرائيل",
-   "score": 53.43249266666667,
+   "score": 53.248555555555555,
    "verifiedBy": [
     "القدس العربي دولي",
     "الأناضول"
    ],
-   "verifiedAt": 1797820854940,
+   "verifiedAt": 1797821158570,
    "matches": 2,
    "world": true,
    "realImg": "https://cdn.alquds.com/uploads/3d21f8574f7ca62d410936bd8e9dbd6e.jpg",
@@ -5926,11 +5885,11 @@
    "ts": 1797799936000,
    "cat": "سياسة",
    "country": "إسرائيل",
-   "score": 52.219826,
+   "score": 52.03588888888889,
    "verifiedBy": [
     "الأناضول"
    ],
-   "verifiedAt": 1797820854940,
+   "verifiedAt": 1797821158570,
    "matches": 1,
    "world": true,
    "realImg": "https://web-cdnprod.aa.com.tr/uploads/Contents/2026/12/20/thumbs_b_c_6257f7eba7f0119335c340deb73a4e1a.jpg",
@@ -5968,12 +5927,12 @@
    "ts": 1797789428000,
    "cat": "سياسة",
    "country": "",
-   "score": 50.79827044444444,
+   "score": 50.614333333333335,
    "verifiedBy": [
     "BBC World",
     "NYT World"
    ],
-   "verifiedAt": 1797820854940,
+   "verifiedAt": 1797821158570,
    "matches": 4,
    "world": false,
    "realImg": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/b7b1/live/0cedb9d0-fc77-11f1-857b-116d6e26972c.jpg",
@@ -6171,12 +6130,12 @@
    "ts": 1797801946000,
    "cat": "رياضة",
    "country": "",
-   "score": 35.44815933333334,
+   "score": 35.26422222222222,
    "verifiedBy": [
     "BBC عربي",
     "الشرق الأوسط"
    ],
-   "verifiedAt": 1797820854941,
+   "verifiedAt": 1797821158571,
    "matches": 3,
    "world": false,
    "realImg": "https://ichef.bbci.co.uk/news/1200/branded_arabic/83b1/live/9923f330-fcbb-11f1-95bb-413e7878ef9a.jpg",
@@ -6214,13 +6173,13 @@
    "ts": 1797799049000,
    "cat": "تكنولوجيا",
    "country": "أمريكا",
-   "score": 66.67777044444443,
+   "score": 66.49383333333333,
    "verifiedBy": [
     "Egyptian Gazette",
     "Al Jazeera English",
     "Euronews"
    ],
-   "verifiedAt": 1797820854939,
+   "verifiedAt": 1797821158569,
    "matches": 3,
    "world": true,
    "realImg": "https://egyptian-gazette.com/wp-content/uploads/2026/12/IMG_1696.webp",
@@ -6296,12 +6255,12 @@
    "ts": 1797797149000,
    "cat": "سياسة",
    "country": "",
-   "score": 50.51665933333333,
+   "score": 50.332722222222216,
    "verifiedBy": [
     "الأناضول",
     "الرؤية عمان"
    ],
-   "verifiedAt": 1797820854940,
+   "verifiedAt": 1797821158570,
    "matches": 3,
    "world": false,
    "realImg": "https://web-cdnprod.aa.com.tr/uploads/Contents/2026/12/20/thumbs_b_c_9548f4faa23727a88d4c6447b9407a7b.jpg",
@@ -6337,12 +6296,12 @@
    "ts": 1797804046000,
    "cat": "اقتصاد",
    "country": "إيران",
-   "score": 55.73149266666667,
+   "score": 55.547555555555554,
    "verifiedBy": [
     "Hellenic Shipping News",
     "gCaptain"
    ],
-   "verifiedAt": 1797820854940,
+   "verifiedAt": 1797821158570,
    "matches": 2,
    "world": true,
    "realImg": "",
@@ -6499,11 +6458,11 @@
    "ts": 1797804485000,
    "cat": "عالمي",
    "country": "",
-   "score": 69.99977044444444,
+   "score": 69.81583333333333,
    "verifiedBy": [
     "سكاي نيوز عربية"
    ],
-   "verifiedAt": 1797820854939,
+   "verifiedAt": 1797821158569,
    "matches": 1,
    "world": false,
    "realImg": "https://www.skynewsarabia.com/images/v1/2026/12/20/1912485/1200/630/1-1912485.jpeg",
@@ -6539,11 +6498,11 @@
    "ts": 1797804386000,
    "cat": "عالمي",
    "country": "",
-   "score": 50.939270444444446,
+   "score": 50.75533333333333,
    "verifiedBy": [
     "Euronews"
    ],
-   "verifiedAt": 1797820854940,
+   "verifiedAt": 1797821158570,
    "matches": 1,
    "world": false,
    "realImg": "https://images.euronews.com/articles/stories/10/04/26/82/1200x675_cmsv2_8ad526f3-39a9-5684-980e-f78870fb563a-10042682.jpg",
@@ -6621,12 +6580,12 @@
    "ts": 1797804034000,
    "cat": "اقتصاد",
    "country": "",
-   "score": 55.72415933333333,
+   "score": 55.54022222222222,
    "verifiedBy": [
     "Hellenic Shipping News",
     "Splash247"
    ],
-   "verifiedAt": 1797820854940,
+   "verifiedAt": 1797821158570,
    "matches": 2,
    "world": false,
    "realImg": "",
@@ -6702,13 +6661,13 @@
    "ts": 1797805155000,
    "cat": "عالمي",
    "country": "أوكرانيا",
-   "score": 54.40921488888889,
+   "score": 54.22527777777778,
    "verifiedBy": [
     "BBC World",
     "DW English",
     "NYT World"
    ],
-   "verifiedAt": 1797820854940,
+   "verifiedAt": 1797821158570,
    "matches": 3,
    "world": true,
    "realImg": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/13db/live/5e29ad90-fc7c-11f1-a601-dfcf3c550564.jpg",
@@ -6866,12 +6825,12 @@
    "ts": 1797778935000,
    "cat": "عربي",
    "country": "تونس",
-   "score": 52.38588155555556,
+   "score": 52.201944444444436,
    "verifiedBy": [
     "فرانس 24 عربي",
     "سكاي نيوز عربية"
    ],
-   "verifiedAt": 1797820854940,
+   "verifiedAt": 1797821158570,
    "matches": 2,
    "world": true,
    "realImg": "",
@@ -6907,14 +6866,14 @@
    "ts": 1797805141000,
    "cat": "عالمي",
    "country": "",
-   "score": 50.58177738888889,
+   "score": 50.216722222222224,
    "verifiedBy": [
     "القدس العربي دولي",
     "الشرق الأوسط",
     "القدس العربي",
     "عربي21"
    ],
-   "verifiedAt": 1797820561488,
+   "verifiedAt": 1797821158570,
    "matches": 4,
    "world": false,
    "realImg": "https://cdn.alquds.com/uploads/3ae768f424a35668bcd72b21384fce3f.jpg",
@@ -6931,9 +6890,9 @@
     "body": "أحرز النجم الفرنسي كيليان مبابي هدفين وقدم تمريرة حاسمة لزميله الإنجليزي جود بيلينغهام، ليقود ريال مدريد إلى الفوز 3-0 على مضيفه ديبورتيفو لاكورونيا في المرحلة السابعة عشرة من الدوري الإسباني.\nاحتفل مبابي بعيد ميلاده الثامن والعشرين بهذا الأداء، إذ افتتح التسجيل من ركلة جزاء في الدقيقة 21، وعزز النتيجة بالهدف الثاني في الدقيقة 66، ثم مهد للهدف الثالث الذي أحرزه بيلينغهام في الدقيقة 78.\nرفع ريال مدريد رصيده إلى 43 نقطة في المركز الثاني خلف برشلونة، بينما توقف رصيد ديبورتيفو لاكورونيا عند 19 نقطة في المركز الثالث عشر."
    },
    "en": {
-    "title": "مبابي يقود ريال مدريد للفوز بثلاثية على ديبورتيفو لاكورونيا",
-    "summary": "",
-    "body": ""
+    "title": "Mbappe leads Real Madrid to a three-time win over Deportivo La Coruna",
+    "summary": "Madrid: Real Madrid maintained the eight-point gap separating it from Barcelona, ​​the leader of the Spanish League, before the winter break, after Kylian Mbappé led it with a double to win over host Deportivo La Coruna with a score of 3-0, today, Sunday. Coach Jose Mourinho's team raised its score to 43 points, five points ahead of third-placed Atletico Madrid, which beat [",
+    "body": "French star Kylian Mbappé scored two goals and provided an assist to his English teammate Jude Bellingham, to lead Real Madrid to a 3-0 victory over host Deportivo La Coruña in the seventeenth stage of the Spanish League. Mbappe celebrated his 28th birthday with this performance, as he opened the scoring with a penalty kick in the 21st minute, strengthened the score with the second goal in the 66th minute, and then paved the way for the third goal scored by Bellingham in the 78th minute. Real Madrid raised its score to 43 points in second place behind Barcelona, ​​while Deportivo La Coruna's score stopped at 19 points in thirteenth place."
    }
   }
  },
@@ -7236,11 +7195,11 @@
    "ts": 1797808184000,
    "cat": "سياسة",
    "country": "أمريكا",
-   "score": 60.62547472222222,
+   "score": 60.07633333333333,
    "verifiedBy": [
     "سكاي نيوز عربية"
    ],
-   "verifiedAt": 1797820257535,
+   "verifiedAt": 1797821158569,
    "matches": 1,
    "world": true,
    "realImg": "https://www.skynewsarabia.com/images/v1/2026/12/21/1912502/1200/630/1-1912502.jpg",
@@ -7249,7 +7208,7 @@
    "imgLicensed": false,
    "singleSource": true,
    "breaking": true,
-   "breakingSince": 1797818153804,
+   "breakingSince": 1797821158569,
    "numbersRemoved": [],
    "ar": {
     "title": "قيادي ديمقراطي يطالب ترامب باستشارة الكونغرس قبل ضرب كوبا",
@@ -7318,11 +7277,11 @@
    "ts": 1797806450000,
    "cat": "عربي",
    "country": "تونس",
-   "score": 51.20060377777778,
+   "score": 51.016666666666666,
    "verifiedBy": [
     "فرانس 24 عربي"
    ],
-   "verifiedAt": 1797820854940,
+   "verifiedAt": 1797821158570,
    "matches": 2,
    "world": true,
    "realImg": "",
@@ -7441,11 +7400,11 @@
    "ts": 1797809016000,
    "cat": "رياضة",
    "country": "",
-   "score": 37.76871488888889,
+   "score": 37.584777777777774,
    "verifiedBy": [
     "CNN عربي"
    ],
-   "verifiedAt": 1797820854941,
+   "verifiedAt": 1797821158571,
    "matches": 1,
    "world": false,
    "realImg": "https://media.cnn.com/api/v1/images/stellar/prod/353245.jpg?c=16x9&q=w_800,c_fill",
@@ -7481,12 +7440,12 @@
    "ts": 1797809765000,
    "cat": "سياسة",
    "country": "لبنان",
-   "score": 59.40755516666667,
+   "score": 59.0425,
    "verifiedBy": [
     "فرانس 24 عربي",
     "الجزيرة نت"
    ],
-   "verifiedAt": 1797820561487,
+   "verifiedAt": 1797821158569,
    "matches": 3,
    "world": true,
    "realImg": "",
@@ -7503,9 +7462,9 @@
     "body": "يتوجه الرئيس الفرنسي إيمانويل ماكرون الاثنين إلى لبنان لقضاء عيد الميلاد الأخير في عهده الرئاسي مع الجنود الفرنسيين العاملين ضمن قوة الأمم المتحدة المؤقتة في لبنان (يونيفيل)، قبل أيام من بدء انسحابها التدريجي، وفي ظل تصاعد التوتر بين حزب الله والسلطات اللبنانية بشأن نزع سلاحه."
    },
    "en": {
-    "title": "ماكرون يزور لبنان لقضاء عيد الميلاد مع الجنود الفرنسيين في قوة اليونيفيل قبيل انتهاء ولايتها",
-    "summary": "",
-    "body": ""
+    "title": "Macron visits Lebanon to spend Christmas with French soldiers in UNIFIL before the end of its mandate",
+    "summary": "French President Emmanuel Macron will head to Lebanon on Monday to spend the last Christmas of his presidential term with French soldiers working within the United Nations Interim Force in Lebanon (UNIFIL), days before the start of its gradual withdrawal, and in light of escalating tension between Hezbollah and the Lebanese authorities regarding its disarmament.",
+    "body": "French President Emmanuel Macron will head to Lebanon on Monday to spend the last Christmas of his presidential term with French soldiers working within the United Nations Interim Force in Lebanon (UNIFIL), days before the start of its gradual withdrawal, and in light of escalating tension between Hezbollah and the Lebanese authorities regarding its disarmament."
    }
   }
  },
@@ -7522,12 +7481,12 @@
    "ts": 1797809964000,
    "cat": "عالمي",
    "country": "إيران",
-   "score": 56.34804822222222,
+   "score": 56.16411111111111,
    "verifiedBy": [
     "NYT World",
     "BBC World"
    ],
-   "verifiedAt": 1797820854939,
+   "verifiedAt": 1797821158570,
    "matches": 2,
    "world": true,
    "realImg": "",
@@ -7645,12 +7604,12 @@
    "ts": 1797810597000,
    "cat": "سياسة",
    "country": "السعودية",
-   "score": 59.73488155555555,
+   "score": 59.55094444444445,
    "verifiedBy": [
     "القدس العربي دولي",
     "القدس العربي"
    ],
-   "verifiedAt": 1797820854939,
+   "verifiedAt": 1797821158569,
    "matches": 4,
    "world": true,
    "realImg": "https://cdn.alquds.com/uploads/0b347c5c603730b3f36a0dfeee99c9f8.jpg",
@@ -7686,12 +7645,12 @@
    "ts": 1797810525000,
    "cat": "سياسة",
    "country": "ليبيا",
-   "score": 59.690881555555556,
+   "score": 59.50694444444444,
    "verifiedBy": [
     "القدس العربي دولي",
     "الجزيرة نت"
    ],
-   "verifiedAt": 1797820854939,
+   "verifiedAt": 1797821158569,
    "matches": 2,
    "world": true,
    "realImg": "https://cdn.alquds.com/uploads/4fad71108d27a0fa7b9ce79fae88654a.jpg",
@@ -7767,13 +7726,13 @@
    "ts": 1797811105000,
    "cat": "فن",
    "country": "لبنان",
-   "score": 55.045326,
+   "score": 54.86138888888889,
    "verifiedBy": [
     "BBC عربي",
     "CNN عربي",
     "فرانس 24 عربي"
    ],
-   "verifiedAt": 1797820854940,
+   "verifiedAt": 1797821158570,
    "matches": 3,
    "world": true,
    "realImg": "https://ichef.bbci.co.uk/news/1200/branded_arabic/3f25/live/e0f2ee50-fcc5-11f1-a541-bda136e04dec.jpg",
@@ -7849,11 +7808,11 @@
    "ts": 1797813389000,
    "cat": "عربي",
    "country": "",
-   "score": 57.441103777777776,
+   "score": 57.25716666666666,
    "verifiedBy": [
     "سكاي نيوز عربية"
    ],
-   "verifiedAt": 1797820854939,
+   "verifiedAt": 1797821158569,
    "matches": 1,
    "world": false,
    "realImg": "https://www.skynewsarabia.com/images/v1/2026/12/21/1912506/1200/630/1-1912506.jpg",
@@ -7929,11 +7888,11 @@
    "ts": 1797813617000,
    "cat": "عربي",
    "country": "إيران",
-   "score": 55.58043711111111,
+   "score": 55.3965,
    "verifiedBy": [
     "فرانس 24 عربي"
    ],
-   "verifiedAt": 1797820854940,
+   "verifiedAt": 1797821158570,
    "matches": 1,
    "world": true,
    "realImg": "",
@@ -7969,11 +7928,11 @@
    "ts": 1797799993000,
    "cat": "سياسة",
    "country": "فرنسا",
-   "score": 55.254659333333336,
+   "score": 55.07072222222222,
    "verifiedBy": [
     "France 24 English"
    ],
-   "verifiedAt": 1797820854940,
+   "verifiedAt": 1797821158570,
    "matches": 1,
    "world": true,
    "realImg": "",
@@ -8012,11 +7971,11 @@
    "ts": 1797802104000,
    "cat": "سياسة",
    "country": "",
-   "score": 54.54471488888889,
+   "score": 54.36077777777778,
    "verifiedBy": [
     "الشرق الأوسط"
    ],
-   "verifiedAt": 1797820854940,
+   "verifiedAt": 1797821158570,
    "matches": 1,
    "world": false,
    "realImg": "https://static.srpcdigital.com/styles/1200x600/public/2026-12/1919690.jpeg.webp?VersionId=Me0jYJY15HA2PHCLLYNe0C2oBmsQbzpI",
@@ -8052,11 +8011,11 @@
    "ts": 1797804880000,
    "cat": "عربي",
    "country": "",
-   "score": 54.45022194444444,
+   "score": 50.05722222222222,
    "verifiedBy": [
     "الشرق الأوسط"
    ],
-   "verifiedAt": 1797813969275,
+   "verifiedAt": 1797821158570,
    "matches": 1,
    "world": false,
    "realImg": "https://static.srpcdigital.com/styles/1200x600/public/2026-12/1919694.jpeg.webp?VersionId=CXjFpHuq4X58WLCBSM11ifsfIk6XSmIa",
@@ -8065,7 +8024,7 @@
    "imgLicensed": false,
    "singleSource": true,
    "breaking": true,
-   "breakingSince": 1797813969275,
+   "breakingSince": 1797821158570,
    "numbersRemoved": [],
    "ar": {
     "title": "معسكرات داخلية وخارجية تجهز أخضر اليد للمهمة المونديالية",
@@ -8132,11 +8091,11 @@
    "ts": 1797813467000,
    "cat": "سياسة",
    "country": "ليبيا",
-   "score": 65.48877044444444,
+   "score": 65.30483333333333,
    "verifiedBy": [
     "Al Jazeera English"
    ],
-   "verifiedAt": 1797820854939,
+   "verifiedAt": 1797821158569,
    "matches": 1,
    "world": true,
    "realImg": "https://www.aljazeera.com/wp-content/uploads/2026/12/reuters_6b2865cc-1797809612.jpg?resize=1920%2C1440",
@@ -8172,11 +8131,11 @@
    "ts": 1797802893000,
    "cat": "سياسة",
    "country": "إيران",
-   "score": 56.026881555555555,
+   "score": 55.84294444444444,
    "verifiedBy": [
     "الجزيرة نت"
    ],
-   "verifiedAt": 1797820854939,
+   "verifiedAt": 1797821158570,
    "matches": 1,
    "world": true,
    "realImg": "https://www.aljazeera.net/wp-content/uploads/2026/12/4a75sd45a8s4d-1796106822.jpg?resize=1920%2C1280&amp;quality=80",
@@ -8195,7 +8154,7 @@
    "en": {
     "title": "Eisenkot seeks to build trust with Trump, and Lieberman holds the keys to the government",
     "summary": "The new Israeli Prime Minister, Gadi Eisenkot, seeks to rebuild confidence with Washington and contain the Iran and Gaza crises, but the survival of his coalition formation is threatened by disagreements over Haredi recruitment and the budget, and pressure from Netanyahu.",
-    "body": "After the removal of Benjamin Netanyahu through an unusual coalition that brought together disparate forces, the new Israeli Prime Minister Gadi Eisenkot seeks to restore trust with Washington and open regional paths, but the survival of his government depends on thorny internal settlements, most notably the conscription law and the budget in the next stage. According to a report published by Axios, signed by journalist Barak Ravid, Eisenkot intends to inform US President Donald Trump - during the upcoming meeting on Tuesday in Florida - that he will be frank with him, and will not make promises that he cannot implement. The report quotes an Israeli official as saying that Eisenkot wants to build confidence with the American administration. This comes - according to Axios - amid Trump and his advisors’ dissatisfaction with Netanyahu, whom they believe has exaggerated the results of the war on Iran and has not fulfilled pledges regarding Gaza and regional files. American officials believe that the leadership change may open a window for diplomatic moves in the coming months. Eisenkot wants to restore Washington's communication channels to various state institutions, after they were concentrated in Netanyahu's office. As for Iran, it places preventing it from possessing a nuclear capability as a top priority, without confirming the results of military action. Options include dismantling nuclear capabilities, removing materials, and imposing censorship. Axios explains that Eisenkot wants a joint strategy with Washington that defines the meaning of victory over Iran and ways to achieve it. In the Gaza Strip, he is expected to confirm his commitment to quickly implement Trump's 20-point plan. The report adds that Eisenkot may resort to military action if the military capabilities of the Islamic Resistance Movement (Hamas) cannot be dismantled through the plan. In the West Bank, he intends to limit settlers’ attacks on Palestinians and prevent the economic collapse of the Palestinian Authority, but these pledges collide with the complexities of the field and the political restrictions within the coalition. In an analysis published by The Atlantic magazine, Israeli journalist Amir Tibon explains the role of Defense Minister Avigdor Lieberman in opening the way for Eisenkot. After the October 27 elections, Netanyahu's camp declined to 53 seats, the opposition Jewish parties won 48, while the Arab parties won 19 seats. In the midst of the movement to form a government, Tibon says that Lieberman proposed courting the Haredi parties, despite his previous campaign against exempting religious institute students from military service. The understanding allowed the opposition seats to be combined with the support of part of the United Torah Judaism party, without introducing Arab parties into the government. Five representatives from the party voted in favor of the government, strengthening its chances of passing and weakening Netanyahu's narrative that it depends exclusively on the Arabs. But the agreement did not end the differences. The government is required to approve the budget by May, otherwise new elections will be held automatically. The United Torah Judaism Party links its support for the budget to the approval of a recruitment law that guarantees special arrangements for the Haredim, while Lieberman is in charge of managing the file. The Atlantic report stops at the paradox that Lieberman - who resigned from his position in 2018 in protest against Netanyahu’s policy towards the Hamas movement - has become concerned with the success of diplomacy and reducing the military fronts, in light of the human resources crisis that the army is witnessing. Tibon believes that the survival of the Eisenkot government depends on settling the conscription file, Washington’s regional efforts in the Gaza Strip and Syria, and the expansion of the Abraham Accords. Meanwhile, Netanyahu continues to mobilize his supporters against the new government, and the report speaks of racist chants and attacks on the police during protests, and it puts Eisenkot’s government before two concomitant tests: building a different relationship with Washington, and maintaining a coalition that may fall at the first major financial or legislative entitlement."
+    "body": "After the removal of Benjamin Netanyahu through an unusual coalition that brought together disparate forces, the new Israeli Prime Minister Gadi Eisenkot seeks to restore trust with Washington and open regional paths, but the survival of his government depends on thorny internal settlements, most notably the conscription law and the budget in the next stage. According to a report published by Axios, signed by journalist Barak Ravid, Eisenkot intends to inform US President Donald Trump - during the upcoming meeting on Tuesday in Florida - that he will be frank with him, and will not make promises that he cannot implement. The report quotes an Israeli official as saying that Eisenkot wants to build confidence with the American administration. This comes - according to Axios - amid Trump and his advisors’ dissatisfaction with Netanyahu, whom they believe has exaggerated the results of the war on Iran and has not fulfilled pledges regarding Gaza and regional issues. American officials believe that the leadership change may open a window for diplomatic moves in the coming months. Eisenkot wants to restore Washington's communication channels to various state institutions, after they were concentrated in Netanyahu's office. As for Iran, it places preventing it from possessing a nuclear capability as a top priority, without confirming the results of military action. Options include dismantling nuclear capabilities, removing materials, and imposing censorship. Axios explains that Eisenkot wants a joint strategy with Washington that defines the meaning of victory over Iran and ways to achieve it. In the Gaza Strip, he is expected to confirm his commitment to quickly implement Trump's 20-point plan. The report adds that Eisenkot may resort to military action if the military capabilities of the Islamic Resistance Movement (Hamas) cannot be dismantled through the plan. In the West Bank, he intends to limit settlers’ attacks on Palestinians and prevent the economic collapse of the Palestinian Authority, but these pledges collide with the complexities of the field and the political restrictions within the coalition. In an analysis published by The Atlantic magazine, Israeli journalist Amir Tibon explains the role of Defense Minister Avigdor Lieberman in opening the way for Eisenkot. After the October 27 elections, Netanyahu's camp declined to 53 seats, the opposition Jewish parties won 48, while the Arab parties won 19 seats. In the midst of the movement to form a government, Tibon says that Lieberman proposed courting the Haredi parties, despite his previous campaign against exempting religious institute students from military service. The understanding allowed the opposition seats to be combined with the support of part of the United Torah Judaism party, without introducing Arab parties into the government. Five representatives from the party voted in favor of the government, strengthening its chances of passing and weakening Netanyahu's narrative that it depends exclusively on the Arabs. But the agreement did not end the differences. The government is required to approve the budget by May, otherwise new elections will be held automatically. The United Torah Judaism Party links its support for the budget to the approval of a recruitment law that guarantees special arrangements for the Haredim, while Lieberman is in charge of managing the file. The Atlantic report stops at the paradox that Lieberman - who resigned from his position in 2018 in protest against Netanyahu’s policy towards the Hamas movement - has become concerned with the success of diplomacy and reducing the military fronts, in light of the human resources crisis that the army is witnessing. Tibon believes that the survival of the Eisenkot government depends on settling the conscription file, Washington’s regional efforts in the Gaza Strip and Syria, and the expansion of the Abraham Accords. Meanwhile, Netanyahu continues to mobilize his supporters against the new government, and the report speaks of racist chants and attacks on the police during protests, and it puts Eisenkot’s government before two concomitant tests: building a different relationship with Washington, and maintaining a coalition that may fall at the first major financial or legislative entitlement."
    }
   }
  },
@@ -8212,12 +8171,12 @@
    "ts": 1797814392000,
    "cat": "عالمي",
    "country": "",
-   "score": 77.05404822222222,
+   "score": 76.87011111111111,
    "verifiedBy": [
     "BBC عربي",
     "اليوم السابع"
    ],
-   "verifiedAt": 1797820854938,
+   "verifiedAt": 1797821158568,
    "matches": 2,
    "world": false,
    "realImg": "https://ichef.bbci.co.uk/news/1200/branded_arabic/efda/live/102b68f0-fcd5-11f1-aca6-7f63fe280827.jpg",
@@ -8253,12 +8212,12 @@
    "ts": 1797797621000,
    "cat": "سياسة",
    "country": "",
-   "score": 72.80510377777777,
+   "score": 72.62116666666667,
    "verifiedBy": [
     "المصري اليوم",
     "اليوم السابع"
    ],
-   "verifiedAt": 1797820854938,
+   "verifiedAt": 1797821158568,
    "matches": 2,
    "world": false,
    "realImg": "https://mediaaws-live.almasryalyoum.com/almasryalyoum/uploads/images/2026/12/20/2181702.webp",
@@ -8294,12 +8253,12 @@
    "ts": 1797787296000,
    "cat": "سياسة",
    "country": "",
-   "score": 66.49538155555555,
+   "score": 66.31144444444445,
    "verifiedBy": [
     "المصري اليوم",
     "الرؤية عمان"
    ],
-   "verifiedAt": 1797820854939,
+   "verifiedAt": 1797821158569,
    "matches": 2,
    "world": false,
    "realImg": "https://mediaaws-live.almasryalyoum.com/almasryalyoum/uploads/images/2026/12/20/2181343.webp",
@@ -8588,12 +8547,12 @@
    "ts": 1797815997000,
    "cat": "عالمي",
    "country": "أمريكا",
-   "score": 61.03488155555556,
+   "score": 60.850944444444444,
    "verifiedBy": [
     "Al Jazeera English",
     "France 24 English"
    ],
-   "verifiedAt": 1797820854939,
+   "verifiedAt": 1797821158569,
    "matches": 2,
    "world": true,
    "realImg": "https://www.aljazeera.com/wp-content/uploads/2026/12/reuters_6b287605-1797813765.jpg?resize=1920%2C1440",
@@ -8920,12 +8879,12 @@
    "ts": 1797819855000,
    "cat": "تكنولوجيا",
    "country": "",
-   "score": 59.392548222222224,
+   "score": 59.20861111111111,
    "verifiedBy": [
     "القدس العربي",
     "القدس العربي دولي"
    ],
-   "verifiedAt": 1797820854939,
+   "verifiedAt": 1797821158569,
    "matches": 2,
    "world": false,
    "realImg": "https://www.alquds.co.uk/wp-content/uploads/2026/12/Shehabeee-730x438-1.jpg",
@@ -8961,11 +8920,11 @@
    "ts": 1797799901000,
    "cat": "سياسة",
    "country": "إسرائيل",
-   "score": 52.19843711111111,
+   "score": 52.0145,
    "verifiedBy": [
     "الأناضول"
    ],
-   "verifiedAt": 1797820854940,
+   "verifiedAt": 1797821158570,
    "matches": 1,
    "world": true,
    "realImg": "https://web-cdnprod.aa.com.tr/uploads/Contents/2026/12/20/thumbs_b_c_16903efc3cf23426f56e395b9719a536.jpg",
@@ -9001,13 +8960,13 @@
    "ts": 1797820401000,
    "cat": "سياسة",
    "country": "",
-   "score": 67.72621488888889,
+   "score": 67.54227777777777,
    "verifiedBy": [
     "سكاي نيوز عربية",
     "القدس العربي",
     "الشرق الأوسط"
    ],
-   "verifiedAt": 1797820854939,
+   "verifiedAt": 1797821158569,
    "matches": 3,
    "world": false,
    "realImg": "https://www.skynewsarabia.com/images/v1/2026/12/21/1912508/1200/630/1-1912508.jpg",
@@ -9027,6 +8986,46 @@
     "title": "\"Trump's Cemetery\"... The US President attacks his Republican critics",
     "summary": "Washington: US President Donald Trump on Sunday publicly expressed his anger toward fellow Republicans who had previously opposed him, describing a group of former and outgoing lawmakers as being in “Trump’s graveyard,” in a post on his Truth Social platform. Trump accused most of the 17 Republicans named in the post of voting to impeach him in 2021, following the attack that [",
     "body": "US President Donald Trump, on Sunday, publicly expressed his anger at a number of his Republican colleagues who had previously opposed him, describing a group of former and outgoing lawmakers as being in “Trump’s graveyard,” in a post on his “Truth Social” platform. Trump accused most of the 17 Republicans whose names were mentioned in the post of voting in favor of his impeachment in 2021, following the attack launched by his supporters on the US Capitol building on January 6 of that year. Trump's supporters stormed the Congress building as it was preparing to certify the victory of Democratic candidate Joe Biden in the presidential elections, after Trump promoted allegations of electoral fraud. After returning to the White House in January 2025, Trump pardoned more than a thousand people convicted of their involvement in the attack. It is not clear why Trump is re-igniting this dispute at the present time, but he accused the names on the list of not putting the United States first, or of abandoning support for his “Make America Great Again” movement. The list also included outgoing Congressman Thomas Massie, who voted against impeachment measures in 2021, but has since become one of Trump's most prominent critics, and has also helped lead legislative efforts related to the investigation into the case of Jeffrey Epstein, convicted of committing sex crimes. These developments come at a time when divisions are increasing within the Republican Party, after the losses it suffered in the midterm elections, as the Democrats are scheduled to take control of both chambers of Congress next January."
+   }
+  }
+ },
+ {
+  "id": "45b9550636",
+  "title": "التحالف بقيادة السعودية ينشر فيديو لاعتراض الصواريخ الحوثية",
+  "label": "عالمي، السعودية",
+  "cat": "عالمي",
+  "ts": 1797819907000,
+  "s": {
+   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/21/saudi-led-coalition-releases-video-of-houthi-missile-interceptions?traffic_source=rss",
+   "src": "Al Jazeera English",
+   "lang": "en",
+   "ts": 1797819907000,
+   "cat": "عالمي",
+   "country": "السعودية",
+   "score": 63.24038888888889,
+   "verifiedBy": [
+    "Al Jazeera English"
+   ],
+   "verifiedAt": 1797821158569,
+   "matches": 1,
+   "world": true,
+   "realImg": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1797819872.jpg?resize=1920%2C1080&amp;quality=80",
+   "realVideo": "",
+   "hasRealMedia": true,
+   "imgLicensed": false,
+   "singleSource": true,
+   "breaking": true,
+   "breakingSince": 1797821158569,
+   "numbersRemoved": [],
+   "en": {
+    "title": "Saudi-led coalition releases video of Houthi missile interceptions",
+    "summary": "The Saudi-led coalition released footage it says shows the interception of a missile and a drone launched by Houthis.",
+    "body": "The Saudi-led coalition released footage it says shows the interception of a missile and a drone launched by Yemen’s Houthis towards Riyadh on December 19. Fighting between the two sides resumed in July, ending a period of relative calm following a 2022 UN-brokered truce."
+   },
+   "ar": {
+    "title": "التحالف بقيادة السعودية ينشر فيديو لاعتراض الصواريخ الحوثية",
+    "summary": "ونشر التحالف الذي تقوده السعودية لقطات قال إنها تظهر اعتراض صاروخ وطائرة مسيرة أطلقهما الحوثيون.",
+    "body": "أصدر التحالف الذي تقوده السعودية لقطات قال إنها تظهر اعتراض صاروخ وطائرة بدون طيار أطلقها الحوثيون اليمنيون باتجاه الرياض في 19 ديسمبر / كانون الأول. واستؤنف القتال بين الجانبين في يوليو / تموز، منهيا فترة من الهدوء النسبي بعد هدنة توسطت فيها الأمم المتحدة عام 2022."
    }
   }
  }
