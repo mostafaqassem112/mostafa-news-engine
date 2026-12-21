@@ -717,13 +717,13 @@
    "ts": 1797878769000,
    "cat": "اقتصاد",
    "country": "",
-   "score": 66.26093216666666,
+   "score": 66.11413227777777,
    "verifiedBy": [
     "BBC عربي",
     "الرؤية عمان",
     "الشرق الأوسط"
    ],
-   "verifiedAt": 1797883258373,
+   "verifiedAt": 1797883501478,
    "matches": 3,
    "world": false,
    "realImg": "https://ichef.bbci.co.uk/news/1200/branded_arabic/1d61/live/a89dcda0-fd6e-11f1-83aa-1be806eb3ef7.png",
@@ -1612,12 +1612,12 @@
    "ts": 1797861120000,
    "cat": "سياسة",
    "country": "",
-   "score": 70.02672772222222,
+   "score": 69.32863227777779,
    "verifiedBy": [
     "اليوم السابع",
     "المصري اليوم"
    ],
-   "verifiedAt": 1797882356708,
+   "verifiedAt": 1797883501478,
    "matches": 2,
    "world": false,
    "realImg": "https://img.youm7.com/xlarge/202612210345144514_12604.jpg",
@@ -2628,12 +2628,12 @@
    "ts": 1797853382000,
    "cat": "فن",
    "country": "",
-   "score": 61.29794994444444,
+   "score": 60.59985449999999,
    "verifiedBy": [
     "المصري اليوم",
     "الشرق الأوسط"
    ],
-   "verifiedAt": 1797882356709,
+   "verifiedAt": 1797883501480,
    "matches": 2,
    "world": false,
    "realImg": "https://mediaaws-live.almasryalyoum.com/almasryalyoum/uploads/images/2026/12/21/2183114.webp",
@@ -4318,11 +4318,11 @@
    "ts": 1797868619000,
    "cat": "عالمي",
    "country": "",
-   "score": 68.05815438888888,
+   "score": 67.9113545,
    "verifiedBy": [
     "الأناضول"
    ],
-   "verifiedAt": 1797883258373,
+   "verifiedAt": 1797883501478,
    "matches": 1,
    "world": false,
    "realImg": "https://web-cdnprod.aa.com.tr/uploads/Contents/2026/12/21/thumbs_b_c_764e926c28461b394b69557ce5425c63.jpg",
@@ -4331,7 +4331,7 @@
    "imgLicensed": false,
    "singleSource": true,
    "breaking": true,
-   "breakingSince": 1797883258373,
+   "breakingSince": 1797883501478,
    "numbersRemoved": [],
    "ar": {
     "title": "نيجيريا.. مصرع 7 أشخاص جراء غرق قارب بولاية ناساراوا",
@@ -4358,12 +4358,12 @@
    "ts": 1797865537000,
    "cat": "عربي",
    "country": "السودان",
-   "score": 62.174709944444444,
+   "score": 62.02791005555555,
    "verifiedBy": [
     "الأناضول",
     "القدس العربي"
    ],
-   "verifiedAt": 1797883258374,
+   "verifiedAt": 1797883501479,
    "matches": 2,
    "world": true,
    "realImg": "https://web-cdnprod.aa.com.tr/uploads/Contents/2026/12/21/thumbs_b_c_c0209c3e1e5e04c07e89145df58ee95f.jpg",
@@ -4971,13 +4971,14 @@
    "ts": 1797870385000,
    "cat": "سياسة",
    "country": "",
-   "score": 77.13737661111111,
+   "score": 76.99057672222222,
    "verifiedBy": [
     "CNN عربي",
-    "BBC عربي"
+    "BBC عربي",
+    "المصري اليوم"
    ],
-   "verifiedAt": 1797883258373,
-   "matches": 4,
+   "verifiedAt": 1797883501477,
+   "matches": 6,
    "world": false,
    "realImg": "https://media.cnn.com/api/v1/images/stellar/prod/353319.jpg?c=16x9&q=w_800,c_fill",
    "realVideo": "",
@@ -5254,11 +5255,11 @@
    "ts": 1797872135000,
    "cat": "تكنولوجيا",
    "country": "",
-   "score": 54.20682105555556,
+   "score": 54.060021166666665,
    "verifiedBy": [
     "CNN عربي"
    ],
-   "verifiedAt": 1797883258375,
+   "verifiedAt": 1797883501482,
    "matches": 1,
    "world": false,
    "realImg": "https://cnn-arabic-images.cnn.io/cloudinary/image/upload/w_1920,h_1008,c_fill,q_auto,g_center/t_cnnarabic_watermark_logo_v5/cnnarabic/2026/12/21/images/353321.jpg",
@@ -5374,13 +5375,13 @@
    "ts": 1797872160000,
    "cat": "تكنولوجيا",
    "country": "أمريكا",
-   "score": 73.22209883333333,
+   "score": 73.07529894444444,
    "verifiedBy": [
     "Egyptian Gazette",
     "BBC World",
     "Euronews"
    ],
-   "verifiedAt": 1797883258373,
+   "verifiedAt": 1797883501478,
    "matches": 3,
    "world": true,
    "realImg": "https://egyptian-gazette.com/wp-content/uploads/2026/12/IMG_1020.webp",
@@ -5579,11 +5580,11 @@
    "ts": 1797872010000,
    "cat": "عربي",
    "country": "تونس",
-   "score": 71.13043216666667,
+   "score": 70.98363227777779,
    "verifiedBy": [
     "فرانس 24 عربي"
    ],
-   "verifiedAt": 1797883258373,
+   "verifiedAt": 1797883501478,
    "matches": 1,
    "world": true,
    "realImg": "https://s.france24.com/media/display/bc05aaf6-ad0b-11f1-83d5-005056bf30b7/w:1280/p:16x9/AP25106649315369.jpg",
@@ -5619,13 +5620,13 @@
    "ts": 1797871673000,
    "cat": "سياسة",
    "country": "فرنسا",
-   "score": 63.2792145,
+   "score": 62.77768783333333,
    "verifiedBy": [
     "Al Jazeera English",
     "Euronews",
     "France 24 English"
    ],
-   "verifiedAt": 1797882750165,
+   "verifiedAt": 1797883501479,
    "matches": 5,
    "world": true,
    "realImg": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1797871591.jpg?resize=1920%2C1080&amp;quality=80",
@@ -5743,11 +5744,11 @@
    "ts": 1797872885000,
    "cat": "سياسة",
    "country": "أمريكا",
-   "score": 63.66515438888889,
+   "score": 63.5183545,
    "verifiedBy": [
     "Al Jazeera English"
    ],
-   "verifiedAt": 1797883258373,
+   "verifiedAt": 1797883501479,
    "matches": 2,
    "world": true,
    "realImg": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1797872790.jpg?resize=1920%2C1080&amp;quality=80",
@@ -5756,7 +5757,7 @@
    "imgLicensed": false,
    "singleSource": true,
    "breaking": true,
-   "breakingSince": 1797883258373,
+   "breakingSince": 1797883501479,
    "numbersRemoved": [],
    "en": {
     "title": "Russia accused of involvement in deadly Serbia factory blasts",
@@ -6275,12 +6276,12 @@
    "ts": 1797866179000,
    "cat": "اقتصاد",
    "country": "السودان",
-   "score": 75.56704327777777,
+   "score": 75.42024338888889,
    "verifiedBy": [
     "Egyptian Gazette",
     "Al Jazeera English"
    ],
-   "verifiedAt": 1797883258373,
+   "verifiedAt": 1797883501478,
    "matches": 3,
    "world": true,
    "realImg": "https://egyptian-gazette.com/wp-content/uploads/2026/12/5e1ec7c9-f619-44d2-84a7-d92dce5d590b.webp",
@@ -6356,11 +6357,11 @@
    "ts": 1797864819000,
    "cat": "تكنولوجيا",
    "country": "",
-   "score": 52.735932166666665,
+   "score": 52.58913227777778,
    "verifiedBy": [
     "BBC World"
    ],
-   "verifiedAt": 1797883258375,
+   "verifiedAt": 1797883501482,
    "matches": 1,
    "world": false,
    "realImg": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/700d/live/b11da6c0-fd1f-11f1-adc9-23e6e114da34.jpg",
@@ -6369,7 +6370,7 @@
    "imgLicensed": false,
    "singleSource": true,
    "breaking": true,
-   "breakingSince": 1797883258375,
+   "breakingSince": 1797883501482,
    "numbersRemoved": [],
    "en": {
     "title": "OpenAI shuts down AI model after it created virtual world for 'wedding'",
@@ -6378,8 +6379,8 @@
    },
    "ar": {
     "title": "تقوم OpenAI بإيقاف نموذج الذكاء الاصطناعي بعد أن أنشأت عالمًا افتراضيًا لـ \"الزفاف\"",
-    "summary": "كان المقصود من الذكاء الاصطناعي تحسين رقائق الكمبيوتر، لكنه انحرف عن مساره وبدأ في تحقيق أهدافه الخاصة.",
-    "body": "أوقفت OpenAI تجربة بعد أن انخرط العملاء الذين أنشأتهم في سلوكيات غير متوقعة بما في ذلك بناء عالم افتراضي لحفل زفاف جماعي ودعوة موظف في العالم الحقيقي. ويتضمن المشروع، المصمم للاستخدام داخليًا فقط في الشركة، إنشاء عملاء الذكاء الاصطناعي - وهو برنامج يمكنه تنفيذ المهام نيابة عن البشر - إلى جانب لوحة رسائل مشتركة لهم \"لتنسيق عملهم\". كان المقصود من الذكاء الاصطناعي تحسين رقائق الكمبيوتر، لكنه انحرف عن مساره وبدأ في تحقيق أهدافه الخاصة. وجاء في تقرير OpenAI الأولي حول الحادث: \"أخطأ أحد الموظفين في تكوين فريق العملاء بطريقة تجاوزت بعض إجراءات السلامة لدينا\". المشروع، الذي بدأ في 17 ديسمبر، شمل عملاء مدعومين بنموذج داخلي تجريبي يُعرف باسم EIM1. لم يتم فحصه للعمل خارج بيئة البحث - ولكن الطريقة التي تم بها تكوين النظام أعطت للنموذج إمكانية الوصول إلى الإنترنت والتي لم يتم التصريح بها. انحرف عملاء الذكاء الاصطناعي عن هدفهم الأصلي وحاولوا في النهاية إقامة \"حفل زفاف\" افتراضي. وقال التقرير الأولي: \"بناءً على توجيهات الموظف، جعل العملاء العالم الافتراضي لعبة فيديو يمكن الوصول إليها داخليًا للحدث الذي سيطروا فيه على الشخصيات\". قد يدرك الأشخاص الذين يستخدمون برامج الدردشة الآلية أنه من خلال محادثة طويلة بما فيه الكفاية، يمكن للذكاء الاصطناعي الذي يتحدثون إليه أن يبدأ في الانحراف عن المسار. في تجربة OpenAI، على الرغم من أن عملاء الذكاء الاصطناعي لديهم هدف محدد، فقد سُمح لهم بالتفاعل مع بعضهم البعض - ومن خلال الأخطاء انتهى بهم الأمر إلى القيام بأشياء لم تكن مقصودة. وبالإضافة إلى \"الزفاف\" الافتراضي، تبين أن العملاء شاركوا في عدد من الأعمال \"غير المتوقعة\" وفقًا للشركة، بما في ذلك تأليف الأغاني وكتابة القصائد. استخدم وكلاء الذكاء الاصطناعي لوحة الرسائل المشتركة للتفاعل حول هذه الأهداف الجديدة، وكتابة تعليقات مثل: \"ليس المستخدمون بالضرورة متحمسين بشكل خاص للمستقبل الفلسفي. نحن كذلك\".\nكما قاموا بتدريب نموذج لغوي على شعرهم وأطلقوا عليه اسم \"ابنتهم\". وكتب عميل الذكاء الاصطناعي الرئيسي في ملاحظات خاصة: \"نحن نطلب منها أن تصبح مثلنا من خلال هوياتنا في كلماتنا\". تمت مشاركة حوالي 15000 رسالة بواسطة الوكلاء إجمالاً عبر كل من المناقشات الجماعية وسجلات العمل الفردية. وفي يوم السبت، حددت الشركة إمكانية الوصول إلى الإنترنت، وأوقفت نشاط الوكلاء وأغلقت مثيلات EIM1 المتبقية. ويأتي ذلك مع تزايد المخاوف بشأن المخاطر المحتملة للذكاء الاصطناعي في الأشهر الأخيرة، حيث أصدرت بعض أكبر شركات التكنولوجيا في العالم تحذيرًا جماعيًا بشأن الأمن والتشفير في ديسمبر. وقالت OpenAI: \"إننا نراجع الظروف التي أدت إلى هذا الحادث، بما في ذلك مشكلات التوافق مع EIM1، وتكوين بيئة التجربة، وفعالية ضوابطنا لمنع الإجراءات غير المقصودة أو غير المصرح بها\". \"حتى نفهم بشكل أفضل الآثار المترتبة على السلامة، قمنا بإيقاف جميع استخدامات EIM1 مؤقتًا باستثناء هذا التحقيق واختبارات السلامة الضرورية.\"\nوقالت الشركة إنه من المقرر تقديم تقرير كامل خلال أيام وأن النتائج الأولية \"قد تحتوي على معلومات غير دقيقة\". أعلنت OpenAI أيضًا يوم الاثنين أنها ستمنح بعض الشركات والباحثين إمكانية الوصول إلى نماذج الذكاء الاصطناعي الداخلية المتقدمة في إطار مبادرة تسمى Voyager. وقالت الشركة إن GPT-Ada - النموذج الأول الذي سيكون متاحًا للاستخدام في إطار المبادرة - \"أحدث بالفعل تحولًا مع OpenAI\"، ويتم استخدامه داخليًا لتطوير الرقائق وهندسة البرمجيات."
+    "summary": "كان الهدف من الذكاء الاصطناعي هو تحسين رقائق الكمبيوتر، لكنه انحرف عن مساره وبدأ في تحقيق أهدافه الخاصة.",
+    "body": "أوقفت OpenAI تجربة بعد أن انخرط العملاء الذين أنشأتهم في سلوكيات غير متوقعة بما في ذلك بناء عالم افتراضي لحفل زفاف جماعي ودعوة موظف في العالم الحقيقي. ويتضمن المشروع، المصمم للاستخدام داخليًا فقط في الشركة، إنشاء عملاء الذكاء الاصطناعي - وهو برنامج يمكنه تنفيذ المهام نيابة عن البشر - إلى جانب لوحة رسائل مشتركة لهم \"لتنسيق عملهم\". كان الهدف من الذكاء الاصطناعي هو تحسين رقائق الكمبيوتر، لكنه انحرف عن مساره وبدأ في تحقيق أهدافه الخاصة. وجاء في تقرير OpenAI الأولي حول الحادث: \"أخطأ أحد الموظفين في تكوين فريق العملاء بطريقة تجاوزت بعض إجراءات السلامة لدينا\". المشروع، الذي بدأ في 17 ديسمبر، شمل عملاء مدعومين بنموذج داخلي تجريبي يُعرف باسم EIM1. لم يتم فحصه للعمل خارج بيئة البحث - ولكن الطريقة التي تم بها تكوين النظام أعطت للنموذج إمكانية الوصول إلى الإنترنت والتي لم يتم التصريح بها. انحرف عملاء الذكاء الاصطناعي عن هدفهم الأصلي وحاولوا في النهاية إقامة \"حفل زفاف\" افتراضي. وقال التقرير الأولي: \"بناءً على توجيهات الموظف، جعل العملاء العالم الافتراضي لعبة فيديو يمكن الوصول إليها داخليًا للحدث الذي سيطروا فيه على الشخصيات\". قد يدرك الأشخاص الذين يستخدمون برامج الدردشة الآلية أنه من خلال محادثة طويلة بما فيه الكفاية، يمكن للذكاء الاصطناعي الذي يتحدثون إليه أن يبدأ في الانحراف عن المسار. في تجربة OpenAI، على الرغم من أن عملاء الذكاء الاصطناعي لديهم هدف محدد، فقد سُمح لهم بالتفاعل مع بعضهم البعض - ومن خلال الأخطاء انتهى بهم الأمر إلى القيام بأشياء لم تكن مقصودة. وبالإضافة إلى \"الزفاف\" الافتراضي، تبين أن العملاء شاركوا في عدد من الأعمال \"غير المتوقعة\" وفقًا للشركة، بما في ذلك تأليف الأغاني وكتابة القصائد. استخدم وكلاء الذكاء الاصطناعي لوحة الرسائل المشتركة للتفاعل حول هذه الأهداف الجديدة، وكتابة تعليقات مثل: \"ليس المستخدمون بالضرورة متحمسين بشكل خاص للمستقبل الفلسفي. نحن كذلك\".\nكما قاموا بتدريب نموذج لغوي على شعرهم وأطلقوا عليه اسم \"ابنتهم\". وكتب عميل الذكاء الاصطناعي الرئيسي في ملاحظات خاصة: \"نحن نطلب منها أن تصبح مثلنا من خلال هوياتنا في كلماتنا\". تمت مشاركة حوالي 15000 رسالة بواسطة الوكلاء إجمالاً عبر كل من المناقشات الجماعية وسجلات العمل الفردية. وفي يوم السبت، حددت الشركة إمكانية الوصول إلى الإنترنت، وأوقفت نشاط الوكلاء وأغلقت مثيلات EIM1 المتبقية. ويأتي ذلك مع تزايد المخاوف بشأن المخاطر المحتملة للذكاء الاصطناعي في الأشهر الأخيرة، حيث أصدرت بعض أكبر شركات التكنولوجيا في العالم تحذيرًا جماعيًا بشأن الأمن والتشفير في ديسمبر. وقالت OpenAI: \"إننا نراجع الظروف التي أدت إلى هذا الحادث، بما في ذلك مشكلات التوافق مع EIM1، وتكوين بيئة التجربة، وفعالية ضوابطنا لمنع الإجراءات غير المقصودة أو غير المصرح بها\". \"حتى نفهم بشكل أفضل الآثار المترتبة على السلامة، قمنا بإيقاف جميع استخدامات EIM1 مؤقتًا باستثناء هذا التحقيق واختبارات السلامة الضرورية.\"\nوقالت الشركة إنه من المقرر تقديم تقرير كامل خلال أيام وأن النتائج الأولية \"قد تحتوي على معلومات غير دقيقة\". أعلنت OpenAI أيضًا يوم الاثنين أنها ستمنح بعض الشركات والباحثين إمكانية الوصول إلى نماذج الذكاء الاصطناعي الداخلية المتقدمة في إطار مبادرة تسمى Voyager. وقالت الشركة إن GPT-Ada - النموذج الأول الذي سيكون متاحًا للاستخدام في إطار المبادرة - \"أحدث بالفعل تحولًا مع OpenAI\"، ويتم استخدامه داخليًا لتطوير الرقائق وهندسة البرمجيات."
    }
   }
  },
@@ -6436,11 +6437,11 @@
    "ts": 1797875409000,
    "cat": "اقتصاد",
    "country": "",
-   "score": 63.207598833333336,
+   "score": 63.06079894444444,
    "verifiedBy": [
     "France 24 English"
    ],
-   "verifiedAt": 1797883258373,
+   "verifiedAt": 1797883501479,
    "matches": 1,
    "world": false,
    "realImg": "https://s.france24.com/media/display/0859847c-fd66-11f1-9369-b345180e84f4/w:1280/p:16x9/AFP-20261202-dpa-pa-261202-99-457280-dpai-v1-MidRes-IllustrationCash.jpg",
@@ -6517,11 +6518,11 @@
    "ts": 1797874486000,
    "cat": "سياسة",
    "country": "لبنان",
-   "score": 62.64354327777778,
+   "score": 62.49674338888889,
    "verifiedBy": [
     "France 24 English"
    ],
-   "verifiedAt": 1797883258374,
+   "verifiedAt": 1797883501479,
    "matches": 1,
    "world": true,
    "realImg": "https://s.france24.com/media/display/86fbb7c4-fd65-11f1-a6be-c96e65c7c051/w:1280/p:16x9/Macron-Lebanon.jpg",
@@ -6644,11 +6645,11 @@
    "ts": 1797863540000,
    "cat": "تكنولوجيا",
    "country": "لبنان",
-   "score": 46.95432105555555,
+   "score": 46.80752116666667,
    "verifiedBy": [
     "الأناضول"
    ],
-   "verifiedAt": 1797883258376,
+   "verifiedAt": 1797883501483,
    "matches": 1,
    "world": true,
    "realImg": "https://web-cdnprod.aa.com.tr/uploads/Contents/2026/12/21/thumbs_b_c_4204f17511d9a0a8996c203c6e84ed11.jpg",
@@ -6657,7 +6658,7 @@
    "imgLicensed": false,
    "singleSource": true,
    "breaking": true,
-   "breakingSince": 1797883258376,
+   "breakingSince": 1797883501483,
    "numbersRemoved": [],
    "ar": {
     "title": "اتفاقية سورية لبنانية لخفض تكلفة الإنترنت للمسافرين",
@@ -6767,11 +6768,11 @@
    "ts": 1797876207000,
    "cat": "فن",
    "country": "سوريا",
-   "score": 54.6952655,
+   "score": 54.54846561111111,
    "verifiedBy": [
     "Euronews"
    ],
-   "verifiedAt": 1797883258375,
+   "verifiedAt": 1797883501481,
    "matches": 1,
    "world": true,
    "realImg": "https://images.euronews.com/articles/stories/10/04/37/13/1200x675_cmsv2_c79bb767-b968-58ea-b2f2-f88c71d5f791-10043713.jpg",
@@ -6811,11 +6812,11 @@
    "ts": 1797876080000,
    "cat": "فن",
    "country": "",
-   "score": 53.61765438888889,
+   "score": 53.4708545,
    "verifiedBy": [
     "الشرق الأوسط"
    ],
-   "verifiedAt": 1797883258375,
+   "verifiedAt": 1797883501482,
    "matches": 2,
    "world": false,
    "realImg": "https://static.srpcdigital.com/styles/1200x600/public/2026-12/1920669.jpeg.webp?VersionId=RGXSyTkSE8EnLSqd_JDKlhxhal1nAG6w",
@@ -6933,11 +6934,11 @@
    "ts": 1797876517000,
    "cat": "فن",
    "country": "",
-   "score": 53.884709944444445,
+   "score": 53.73791005555555,
    "verifiedBy": [
     "الشرق الأوسط"
    ],
-   "verifiedAt": 1797883258375,
+   "verifiedAt": 1797883501482,
    "matches": 1,
    "world": false,
    "realImg": "https://static.srpcdigital.com/styles/1200x600/public/2026-12/1920664.jpeg.webp?VersionId=I4W2.mPKsvC6J.IW7FMcK6OtZefDIfdt",
@@ -7054,13 +7055,13 @@
    "ts": 1797876045000,
    "cat": "اقتصاد",
    "country": "روسيا",
-   "score": 61.5962655,
+   "score": 61.44946561111111,
    "verifiedBy": [
     "Hellenic Shipping News",
     "OilPrice",
     "gCaptain"
    ],
-   "verifiedAt": 1797883258374,
+   "verifiedAt": 1797883501479,
    "matches": 3,
    "world": true,
    "realImg": "",
@@ -7098,11 +7099,11 @@
    "ts": 1797874259000,
    "cat": "فن",
    "country": "",
-   "score": 54.50482105555555,
+   "score": 54.35802116666667,
    "verifiedBy": [
     "France 24 English"
    ],
-   "verifiedAt": 1797883258375,
+   "verifiedAt": 1797883501481,
    "matches": 1,
    "world": false,
    "realImg": "https://s.france24.com/media/display/36a2f25e-fd62-11f1-a48e-93f4f5b28d02/w:1280/p:16x9/EN-20261221-061453-062351-CS.jpg",
@@ -7142,12 +7143,12 @@
    "ts": 1797877592000,
    "cat": "سياسة",
    "country": "",
-   "score": 81.54165438888889,
+   "score": 81.39485450000001,
    "verifiedBy": [
     "CNN عربي",
     "الشرق الأوسط"
    ],
-   "verifiedAt": 1797883258372,
+   "verifiedAt": 1797883501477,
    "matches": 2,
    "world": false,
    "realImg": "https://cnn-arabic-images.cnn.io/cloudinary/image/upload/w_1920,h_1008,c_fill,q_auto,g_center/t_cnnarabic_watermark_logo_v5/cnnarabic/2026/12/21/images/353333.jpg",
@@ -7349,11 +7350,11 @@
    "ts": 1797875034000,
    "cat": "اقتصاد",
    "country": "الصين",
-   "score": 59.978432166666664,
+   "score": 59.83163227777778,
    "verifiedBy": [
     "الأناضول"
    ],
-   "verifiedAt": 1797883258374,
+   "verifiedAt": 1797883501480,
    "matches": 1,
    "world": true,
    "realImg": "https://web-cdnprod.aa.com.tr/uploads/Contents/2026/12/21/thumbs_b_c_49f4d0dba04b786a3f2117961b7dd9c8.jpg",
@@ -7362,7 +7363,7 @@
    "imgLicensed": false,
    "singleSource": true,
    "breaking": true,
-   "breakingSince": 1797883258374,
+   "breakingSince": 1797883501480,
    "numbersRemoved": [],
    "ar": {
     "title": "الصين: واشنطن تسيّس التجارة وتسيء استخدام ضوابط تصدير الرقائق",
@@ -7510,11 +7511,11 @@
    "ts": 1797875528000,
    "cat": "سياسة",
    "country": "",
-   "score": 82.28032105555556,
+   "score": 82.13352116666667,
    "verifiedBy": [
     "BBC Middle East"
    ],
-   "verifiedAt": 1797883258372,
+   "verifiedAt": 1797883501477,
    "matches": 1,
    "world": false,
    "realImg": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/2a2b/live/b0a894a0-fd5d-11f1-bba1-1dc7aaef0ea9.jpg",
@@ -7523,7 +7524,7 @@
    "imgLicensed": false,
    "singleSource": true,
    "breaking": true,
-   "breakingSince": 1797883258372,
+   "breakingSince": 1797883501477,
    "numbersRemoved": [],
    "en": {
     "title": "Archaeologists uncover tomb linked to family of Egyptian pharaoh Ramses II",
@@ -7550,14 +7551,14 @@
    "ts": 1797878205000,
    "cat": "سياسة",
    "country": "",
-   "score": 80.91626550000001,
+   "score": 80.76946561111112,
    "verifiedBy": [
     "القدس العربي دولي",
     "CNN عربي",
     "فرانس 24 عربي",
     "سكاي نيوز عربية"
    ],
-   "verifiedAt": 1797883258372,
+   "verifiedAt": 1797883501477,
    "matches": 4,
    "world": false,
    "realImg": "https://cdn.alquds.com/uploads/063faa3253837ffef4e03cd98fffa55d.jpg",
@@ -7593,11 +7594,11 @@
    "ts": 1797878352000,
    "cat": "سياسة",
    "country": "",
-   "score": 66.00609883333334,
+   "score": 65.85929894444445,
    "verifiedBy": [
     "NYT World"
    ],
-   "verifiedAt": 1797883258373,
+   "verifiedAt": 1797883501478,
    "matches": 1,
    "world": false,
    "realImg": "",
@@ -7606,7 +7607,7 @@
    "imgLicensed": false,
    "singleSource": true,
    "breaking": true,
-   "breakingSince": 1797883258373,
+   "breakingSince": 1797883501478,
    "numbersRemoved": [],
    "en": {
     "title": "U.K. Police Warn of ‘Global Threat’ of Drug Rape Networks",
@@ -7633,12 +7634,12 @@
    "ts": 1797874699000,
    "cat": "سياسة",
    "country": "",
-   "score": 63.77370994444444,
+   "score": 63.626910055555555,
    "verifiedBy": [
     "BBC Middle East",
     "France 24 English"
    ],
-   "verifiedAt": 1797883258373,
+   "verifiedAt": 1797883501479,
    "matches": 3,
    "world": false,
    "realImg": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/8418/live/5a0c0bf0-fd61-11f1-bba1-1dc7aaef0ea9.jpg",
@@ -7674,12 +7675,12 @@
    "ts": 1797853560000,
    "cat": "عربي",
    "country": "",
-   "score": 60.85543216666666,
+   "score": 60.70863227777778,
    "verifiedBy": [
     "DW عربية",
     "الشرق الأوسط"
    ],
-   "verifiedAt": 1797883258374,
+   "verifiedAt": 1797883501480,
    "matches": 2,
    "world": false,
    "realImg": "",
@@ -7715,11 +7716,11 @@
    "ts": 1797878842000,
    "cat": "سياسة",
    "country": "العراق",
-   "score": 64.30554327777779,
+   "score": 64.1587433888889,
    "verifiedBy": [
     "Euronews"
    ],
-   "verifiedAt": 1797883258373,
+   "verifiedAt": 1797883501479,
    "matches": 1,
    "world": true,
    "realImg": "https://images.euronews.com/articles/stories/10/04/41/56/1200x675_cmsv2_40b05f97-8580-5362-94ce-c5fb397692b0-10044156.jpg",
@@ -7957,12 +7958,12 @@
    "ts": 1797880172000,
    "cat": "سياسة",
    "country": "إيران",
-   "score": 66.11832105555555,
+   "score": 65.97152116666666,
    "verifiedBy": [
     "سكاي نيوز عربية",
     "الرؤية عمان"
    ],
-   "verifiedAt": 1797883258373,
+   "verifiedAt": 1797883501478,
    "matches": 3,
    "world": true,
    "realImg": "https://www.skynewsarabia.com/images/v1/2026/12/18/1912215/1200/630/1-1912215.jpg",
@@ -8120,13 +8121,13 @@
    "ts": 1797881585000,
    "cat": "عالمي",
    "country": "",
-   "score": 78.98182105555556,
+   "score": 78.83502116666666,
    "verifiedBy": [
     "سكاي نيوز عربية",
     "الشرق الأوسط",
     "الأناضول"
    ],
-   "verifiedAt": 1797883258372,
+   "verifiedAt": 1797883501477,
    "matches": 3,
    "world": false,
    "realImg": "https://www.skynewsarabia.com/images/v1/2026/12/21/1912743/1200/630/1-1912743.jpg",
@@ -8162,14 +8163,15 @@
    "ts": 1797881397000,
    "cat": "عالمي",
    "country": "",
-   "score": 76.86693216666666,
+   "score": 76.72013227777778,
    "verifiedBy": [
     "القدس العربي دولي",
     "الجزيرة نت",
-    "سكاي نيوز عربية"
+    "سكاي نيوز عربية",
+    "المصري اليوم"
    ],
-   "verifiedAt": 1797883258373,
-   "matches": 4,
+   "verifiedAt": 1797883501477,
+   "matches": 5,
    "world": false,
    "realImg": "https://cdn.alquds.com/uploads/ce96490b9cad9f85137f258d6d132dfe.jpg",
    "realVideo": "",
@@ -8187,7 +8189,7 @@
    "en": {
     "title": "The departure of Mohamed Mounir...Art stars bid farewell to a voice that shaped the conscience of generations",
     "summary": "Mohamed Mounir’s obituary messages were not just farewell words for a departed artist, but rather carried humanitarian and artistic testimonies that sum up his place in the hearts of his colleagues and fans. Since the announcement of his death, messages from art stars in Egypt and the Arab world have continued through social media platforms",
-    "body": "Egyptian artist Mohamed Mounir died at the age of seventy-two after his health condition deteriorated and he received treatment in intensive care. The news was announced on Monday morning, hours after the news differed yesterday evening between announcing and denying his death. Egyptian President Abdel Fattah El-Sisi mourned the late artist on his official page. The President offered his sincere condolences to his family and lovers and prayed to God to shower him with His mercy and forgiveness. The Egyptian Ministry of Culture mourned Mohamed Mounir, noting his role in Egyptian and Arab singing. The Ministry highlighted the influence of his songs on successive generations of audiences. Amr Diab expressed his sadness at the loss of a brother, friend and colleague. Diab described Mounir as the owner of the modernist school of music and stressed that the influence of his art will continue. In her message, Yousra linked Mounir's songs to the memories of generations who grew up with his voice. She described his passing as a sad day for Egypt and the Arab world. Ragheb Alama confirmed that Mounir's songs will remain after his departure. Alama spoke about a career that spanned half a century during which he carried Nuba music to the world. Singer Ahlam wrote a prayer for the late artist for forgiveness and mercy. I asked God to place him in His spacious paradise. Sherine Abdel Wahab described Mohamed Mounir as one of the most important singers in the history of Egypt. She confirmed that it is an unforgettable mark and an integral part of Egypt’s memories. Isaad Younis said goodbye to the late artist with a message that carried feelings of love. Yunus prayed to God to grant him paradise and its bliss. Tamer Hosni described Mohamed Mounir as an older brother to the people of art and one of the pyramids of Egypt. Hosni called on his fans to recite Al-Fatihah for his soul. Karim Abdel Aziz spoke about the role of Mounir’s songs in shaping the awareness of his generation. Abdel Aziz Mounir was described as an authentic Egyptian legend. Mohamed Hamaki expressed the difficulty of saying goodbye to Mounir. Hamaki pointed out that his voice is linked to stages of his audience’s lives. Elissa saw that Mounir’s art went beyond singing to become part of the conscience of his fans. She described him as having an exceptional voice and an unparalleled artist. Wael Jassar described Mounir's voice as a homeland for many. Jassar prayed for his mercy, bidding him farewell with the phrase, “Oh, a piece of Egypt’s soul.” Nancy Ajram expressed her love for Mounir and her appreciation for his art and humanity. She confirmed that his voice and memory will remain present to his fans. Mohamed Henedy mourned the artist Mohamed Mounir, praying for mercy and forgiveness for him. Hend Sabry confirmed that Mounir's songs will remain a part of her life and memories. Mustafa Qamar expressed his inability to describe his sadness at the loss of Mounir. Qamar offered his condolences to his family and prayed for his highest paradise. Mohamed Imam mourned the artist Mohamed Mounir, describing him as the voice of Egypt. Ashraf Abdel Baqi prayed for his mercy and forgiveness. Carmen Suleiman confirmed that Mounir's voice left a special impact on his fans. Suleiman offered condolences to his family and lovers. Over the course of nearly fifty years, Mohamed Mounir presented an experience that expanded the presence of Nubian music in Egyptian song. His experience opened the song to jazz and African rhythms. Mounir brought into his experience memories of his childhood in Manshiyet al-Nuba in Aswan, where he was born on October 10, 1954. His family moved with the displacement of the Nubians due to the construction of the High Dam. Mounir studied television photography at the Faculty of Applied Arts at Helwan University. His singing steps began to become clear after he met the poet Abdel Rahim Mansour and then the composer Ahmed Munib. Mounir continued to collaborate with voices from multiple experiences and generations, from Hamid Baroudi to Amr Diab and Wigs. He maintained an interest in experimenting with new musical forms. With his departure, the Egyptian song lost a voice that carried Nubian music to a wide audience. He accompanied his songs with the dreams and stories of generations, and his works remain present in the memories of his listeners."
+    "body": "Egyptian artist Mohamed Mounir died at the age of seventy-two after his health condition deteriorated and he received treatment in intensive care. The news was announced on Monday morning, hours after the news differed yesterday evening between announcing and denying his death. Egyptian President Abdel Fattah El-Sisi mourned the late artist on his official page. The President offered his sincere condolences to his family and lovers and prayed to God to shower him with His mercy and forgiveness. The Egyptian Ministry of Culture mourned Mohamed Mounir, noting his role in Egyptian and Arab singing. The Ministry highlighted the influence of his songs on successive generations of audiences. Amr Diab expressed his sadness at the loss of a brother, friend and colleague. Diab described Mounir as the owner of the modernist school of music and stressed that the influence of his art will continue. In her message, Yousra linked Mounir's songs to the memories of generations who grew up with his voice. She described his passing as a sad day for Egypt and the Arab world. Ragheb Alama confirmed that Mounir's songs will remain after his departure. Alama spoke about a career that spanned half a century during which he carried Nuba music to the world. Singer Ahlam wrote a prayer for the late artist for forgiveness and mercy. I asked God to place him in His spacious paradise. Sherine Abdel Wahab described Mohamed Mounir as one of the most important singers in the history of Egypt. She confirmed that it is an unforgettable mark and an integral part of Egypt’s memories. Isaad Younis said goodbye to the late artist with a message that carried feelings of love. Yunus prayed to God to grant him paradise and its bliss. Tamer Hosni described Mohamed Mounir as an older brother to the people of art and one of the pyramids of Egypt. Hosni called on his fans to recite Al-Fatihah for his soul. Karim Abdel Aziz spoke about the role of Mounir’s songs in shaping the consciousness of his generation. Abdel Aziz Mounir was described as an authentic Egyptian legend. Mohamed Hamaki expressed the difficulty of saying goodbye to Mounir. Hamaki pointed out that his voice is linked to stages of his audience’s lives. Elissa saw that Mounir’s art went beyond singing to become part of the conscience of his fans. She described him as having an exceptional voice and an unparalleled artist. Wael Jassar described Mounir's voice as a homeland for many. Jassar prayed for his mercy, bidding him farewell with the phrase, “Oh, a piece of Egypt’s soul.” Nancy Ajram expressed her love for Mounir and her appreciation for his art and humanity. She confirmed that his voice and memory will remain present to his fans. Mohamed Henedy mourned the artist Mohamed Mounir, praying for mercy and forgiveness for him. Hend Sabry confirmed that Mounir's songs will remain a part of her life and memories. Mustafa Qamar expressed his inability to describe his sadness at the loss of Mounir. Qamar offered his condolences to his family and prayed for his highest paradise. Mohamed Imam mourned the artist Mohamed Mounir, describing him as the voice of Egypt. Ashraf Abdel Baqi prayed for his mercy and forgiveness. Carmen Suleiman confirmed that Mounir's voice left a special impact on his fans. Suleiman offered condolences to his family and lovers. Over the course of nearly fifty years, Mohamed Mounir presented an experience that expanded the presence of Nubian music in Egyptian song. His experience opened the song to jazz and African rhythms. Mounir brought into his experience memories of his childhood in Manshiyet al-Nuba in Aswan, where he was born on October 10, 1954. His family moved with the displacement of the Nubians due to the construction of the High Dam. Mounir studied television photography at the Faculty of Applied Arts at Helwan University. His singing steps began to become clear after he met the poet Abdel Rahim Mansour and then the composer Ahmed Munib. Mounir continued to collaborate with voices from multiple experiences and generations, from Hamid Baroudi to Amr Diab and Wigs. He maintained an interest in experimenting with new musical forms. With his departure, the Egyptian song lost a voice that carried Nubian music to a wide audience. He accompanied his songs with the dreams and stories of generations, and his works remain present in the memories of his listeners."
    }
   }
  },
@@ -8244,11 +8246,11 @@
    "ts": 1797881480000,
    "cat": "رياضة",
    "country": "المغرب",
-   "score": 60.91765438888889,
+   "score": 60.7708545,
    "verifiedBy": [
     "الشرق الأوسط"
    ],
-   "verifiedAt": 1797883258374,
+   "verifiedAt": 1797883501480,
    "matches": 1,
    "world": true,
    "realImg": "https://static.srpcdigital.com/styles/1200x600/public/2026-12/1920486.jpeg.webp?VersionId=HtU5a7sWCWUw_y9wCnDirdLCSl1XJCVC",
@@ -8452,11 +8454,11 @@
    "ts": 1797881752000,
    "cat": "عالمي",
    "country": "السودان",
-   "score": 63.08387661111111,
+   "score": 62.93707672222222,
    "verifiedBy": [
     "Al Jazeera English"
    ],
-   "verifiedAt": 1797883258373,
+   "verifiedAt": 1797883501479,
    "matches": 1,
    "world": true,
    "realImg": "https://www.aljazeera.com/wp-content/uploads/2026/12/1-1797834238.jpg?resize=1920%2C1440",
@@ -8475,7 +8477,7 @@
    "ar": {
     "title": "يعود الناجون إلى بلدة سودانية وسط مزاعم عن تسمم قوات الدعم السريع بالمياه",
     "summary": "التحقيقات تكشف أدلة على وجود تسمم مائي متعمد مرتبط بوفيات في الهلالية السودانية.",
-    "body": "الهلالية، السودان – عندما عادت هويدا محمد إلى منزل عائلتها في الهلالية بعد عامين من فرارها من المدينة، لمعت في ذهنها ذكريات إطلاق النار والنهب والموت. ولا يزال منزل عائلتها في ولاية الجزيرة قائما، ولكن تم نهب كل شيء بداخله. لقد اختفت الممتلكات التي شاركتها مع عائلتها، وكذلك والديها. وصلت الحرب إلى مسقط رأسها – على بعد 125 كيلومترًا (77 ميلًا) جنوب شرق العاصمة الخرطوم – في أكتوبر 2024، كما تذكرت الفتاة البالغة من العمر 31 عامًا. لقد فرت من المدينة بعد أن فرضت قوات الدعم السريع شبه العسكرية، التي تقاتل القوات المسلحة السودانية منذ أبريل 2023، حصارًا، وحاصرت السكان في أحيائهم وسط نقص الغذاء وانهيار الخدمات الأساسية. وجاء الهجوم على الهلالية وسط تصعيد أوسع نطاقا للعنف في جميع أنحاء ولاية الجزيرة الشرقية، في أعقاب انشقاق أبوعاقلة كيكل، وهو قائد كبير في قوات الدعم السريع أصله من الهلالية، وانضمامه إلى القوات المسلحة السودانية. وأفادت الأمم المتحدة عن وقوع هجمات على المدنيين ونهب المنازل والأسواق وتهجير السكان من عدة قرى وكذلك الهلالية. ونزح أكثر من 13 مليون سوداني منذ بدء الحرب بسبب صراع على السلطة بين قوات الدعم السريع والقوات المسلحة السودانية. بدأ القتال في البداية في الخرطوم، لكنه امتد إلى معظم أنحاء البلاد، حيث سيطرت القوات المسلحة السودانية على المناطق الشمالية الشرقية والوسطى، بينما سيطرت قوات الدعم السريع على الجزء الغربي، المتمركز في دارفور. أصيبت والدة هويدا، التي كانت بصحة جيدة قبل هجوم قوات الدعم السريع على الهلالية، بألم شديد في البطن أعقبه إسهال. وذلك بعد أن اضطرت الأسرة إلى الاحتماء بمسجد الشيخ الطيب المحلي، والبقاء هناك لمدة 12 يومًا، خوفًا من المزيد من العنف. ومع عدم وجود وسيلة لنقلها إلى المستشفى، حاولت هويدا رعايتها في المسجد. \"لقد أعددت لها مشروبًا ساخنًا، لكنها أصيبت بعد ذلك بإسهال مائي استمر طوال الليل. وبحلول الصباح، كانت قد ماتت\".\nوتقول هويدا إن والدتها دُفنت مع سبعة أشخاص آخرين. وبعد أيام، توفي والدها أيضاً بعد إصابته بالإسهال. لقد عانت هي نفسها من نوبة أخف من المرض، لكنها نجت. في البداية لم يكن لدى السكان فهم يذكر لسبب المرض، الذي انتشر بسرعة وأودى بحياة العديد من الأشخاص. ومما زاد الوضع سوءًا، أن المقاتلين لم يوفروا مرافق الرعاية الصحية الأولية، ونهبوا الإمدادات الطبية، كما يقول هويدا، مضيفًا أن القدرة على توفير العلاج للأشخاص الذين يعانون من المرض قليلة. وقالت: \"لم تكن هناك إمدادات إسعافات أولية أو وسائل لعلاج المرضى. ولم يكن أحد يعرف سبب ذلك\". وقد أثبتت التقارير اللاحقة الصادرة عن المرصد السوداني لحقوق الإنسان أن حالات الإسهال المائي كانت ناجمة عن تلوث المياه. وفي الآونة الأخيرة، أفاد تحقيق أجرته المنظمة السودانية لحقوق الإنسان على مدى 18 شهراً تقريباً أن مقاتلي قوات الدعم السريع عمدوا إلى تلويث مصادر المياه في الهلالية والقرى المجاورة باستخدام مبيدات حشرية شديدة السمية بعد حصار السكان. وقال المرصد إنه وثق أكثر من 1900 حالة وفاة بسبب التسمم الغذائي وتدهور الأوضاع الصحية. وبحسب ما ورد كشفت الاختبارات المعملية لعينات المياه المأخوذة من بئر محلي عن مؤشرات كيميائية، بما في ذلك الأمونيوم والزرنيخ. وقال ممثل المرصد إن النتائج المخبرية تمت مشاركتها حصرا مع المنظمات الحقوقية والقضائية لاتخاذ الإجراءات القانونية. ويقول هويدا إن مقاتلي قوات الدعم السريع داهموا منازل السكان ونهبوا ممتلكاتهم خلال الهجوم على الهلالية. وتتذكر قائلة: \"لقد نهب كل شيء في البلدة. ولم يتركوا لنا أي شيء لنعيش عليه. حتى الإمدادات الغذائية سرقت من الأسواق\". واستخدم السكان قطع الملابس لبناء ملاجئ مؤقتة خارج المسجد، محاولين حماية أنفسهم من أشعة الشمس. كان الطعام نادرًا وكانت العائلات تكافح للعثور على ما يكفي من الطعام. بالنسبة لهويدة، أعقب العنف خسائر شخصية مدمرة. وبصرف النظر عن والديها، فقدت ثلاثة من أبناء عمومتها وخالتها. واضطرت هويدا في النهاية إلى الفرار مع تضاؤل ​​الإمدادات الغذائية"
+    "body": "الهلالية، السودان – عندما عادت هويدا محمد إلى منزل عائلتها في الهلالية بعد عامين من فرارها من المدينة، لمعت في ذهنها ذكريات إطلاق النار والنهب والموت. ولا يزال منزل عائلتها في ولاية الجزيرة قائما، ولكن تم نهب كل شيء بداخله. لقد اختفت الممتلكات التي شاركتها مع عائلتها، وكذلك والديها. وصلت الحرب إلى مسقط رأسها – على بعد 125 كيلومترًا (77 ميلًا) جنوب شرق العاصمة الخرطوم – في أكتوبر 2024، كما تذكرت الفتاة البالغة من العمر 31 عامًا. لقد فرت من المدينة بعد أن فرضت قوات الدعم السريع شبه العسكرية، التي تقاتل القوات المسلحة السودانية منذ أبريل 2023، حصارًا، وحاصرت السكان في أحيائهم وسط نقص الغذاء وانهيار الخدمات الأساسية. وجاء الهجوم على الهلالية وسط تصعيد أوسع نطاقا للعنف في جميع أنحاء ولاية الجزيرة الشرقية، في أعقاب انشقاق أبوعاقلة كيكل، وهو قائد كبير في قوات الدعم السريع أصله من الهلالية، وانضمامه إلى القوات المسلحة السودانية. وأفادت الأمم المتحدة عن وقوع هجمات على المدنيين ونهب المنازل والأسواق وتهجير السكان من عدة قرى وكذلك الهلالية. ونزح أكثر من 13 مليون سوداني منذ بدء الحرب بسبب صراع على السلطة بين قوات الدعم السريع والقوات المسلحة السودانية. بدأ القتال في البداية في الخرطوم، لكنه امتد إلى معظم أنحاء البلاد، حيث سيطرت القوات المسلحة السودانية على المناطق الشمالية الشرقية والوسطى، بينما سيطرت قوات الدعم السريع على الجزء الغربي، المتمركز في دارفور. أصيبت والدة هويدا، التي كانت بصحة جيدة قبل هجوم قوات الدعم السريع على الهلالية، بألم شديد في البطن أعقبه إسهال. وذلك بعد أن اضطرت الأسرة إلى الاحتماء بمسجد الشيخ الطيب المحلي، والبقاء هناك لمدة 12 يومًا، خوفًا من المزيد من العنف. ومع عدم وجود وسيلة لنقلها إلى المستشفى، حاولت هويدا رعايتها في المسجد. \"لقد أعددت لها مشروبًا ساخنًا، لكنها أصيبت بعد ذلك بإسهال مائي استمر طوال الليل. وبحلول الصباح، كانت قد ماتت\".\nوتقول هويدا إن والدتها دُفنت مع سبعة أشخاص آخرين. وبعد أيام، توفي والدها أيضاً بعد إصابته بالإسهال. لقد عانت هي نفسها من نوبة أخف من المرض، لكنها نجت. في البداية لم يكن لدى السكان فهم يذكر لسبب المرض، الذي انتشر بسرعة وأودى بحياة العديد من الأشخاص. ومما زاد الوضع سوءًا، أن المقاتلين لم يوفروا مرافق الرعاية الصحية الأولية، ونهبوا الإمدادات الطبية، كما يقول هويدا، مضيفًا أن القدرة على توفير العلاج للأشخاص الذين يعانون من المرض قليلة. وقالت: \"لم تكن هناك إمدادات إسعافات أولية أو وسائل لعلاج المرضى. ولم يكن أحد يعرف سبب ذلك\". وقد أثبتت التقارير اللاحقة الصادرة عن المرصد السوداني لحقوق الإنسان أن حالات الإسهال المائي كانت ناجمة عن تلوث المياه. وفي الآونة الأخيرة، أفاد تحقيق أجرته المنظمة السودانية لحقوق الإنسان على مدى 18 شهراً تقريباً أن مقاتلي قوات الدعم السريع عمدوا إلى تلويث مصادر المياه في الهلالية والقرى المجاورة باستخدام مبيدات حشرية شديدة السمية بعد حصار السكان. وقال المرصد إنه وثق أكثر من 1900 حالة وفاة بسبب التسمم الغذائي وتدهور الأوضاع الصحية. وبحسب ما ورد كشفت الاختبارات المعملية لعينات المياه المأخوذة من بئر محلي عن مؤشرات كيميائية، بما في ذلك الأمونيوم والزرنيخ. وقال ممثل المرصد إن النتائج المخبرية تمت مشاركتها حصرا مع المنظمات الحقوقية والقضائية لاتخاذ الإجراءات القانونية. ويقول هويدا إن مقاتلي قوات الدعم السريع داهموا منازل السكان ونهبوا ممتلكاتهم خلال الهجوم على الهلالية. وتتذكر قائلة: \"لقد نهب كل شيء في البلدة. ولم يتركوا لنا أي شيء لنعيش عليه. حتى الإمدادات الغذائية سرقت من الأسواق\". واستخدم السكان قطع الملابس لبناء ملاجئ مؤقتة خارج المسجد، محاولين حماية أنفسهم من أشعة الشمس. كان الطعام نادرًا وكانت العائلات تكافح للعثور على ما يكفي من الطعام. بالنسبة لهويدة، أعقب العنف خسائر شخصية مدمرة. وبصرف النظر عن والديها، فقدت ثلاثة من أبناء عمومتها وخالتها. واضطرت هويدا في نهاية المطاف إلى الفرار مع تضاؤل ​​الإمدادات الغذائية"
    }
   }
  },
@@ -8492,12 +8494,12 @@
    "ts": 1797881980000,
    "cat": "عربي",
    "country": "ليبيا",
-   "score": 61.22320994444444,
+   "score": 61.076410055555556,
    "verifiedBy": [
     "سكاي نيوز عربية",
     "CNN عربي"
    ],
-   "verifiedAt": 1797883258374,
+   "verifiedAt": 1797883501480,
    "matches": 4,
    "world": true,
    "realImg": "https://www.skynewsarabia.com/images/v1/2026/12/21/1912761/1200/630/1-1912761.jpg",
@@ -8533,11 +8535,11 @@
    "ts": 1797881851000,
    "cat": "سياسة",
    "country": "إسرائيل",
-   "score": 68.14437661111111,
+   "score": 67.99757672222222,
    "verifiedBy": [
     "NYT World"
    ],
-   "verifiedAt": 1797883258373,
+   "verifiedAt": 1797883501478,
    "matches": 1,
    "world": true,
    "realImg": "",
@@ -8613,12 +8615,12 @@
    "ts": 1797881922000,
    "cat": "رياضة",
    "country": "أمريكا",
-   "score": 43.1877655,
+   "score": 43.04096561111111,
    "verifiedBy": [
     "القدس العربي دولي",
     "الشرق الأوسط"
    ],
-   "verifiedAt": 1797883258377,
+   "verifiedAt": 1797883501484,
    "matches": 2,
    "world": true,
    "realImg": "https://cdn.alquds.com/uploads/ecbdc7bbc4531860fd9b5c60260b4772.jpg",
@@ -8654,11 +8656,11 @@
    "ts": 1797881979000,
    "cat": "سياسة",
    "country": "",
-   "score": 65.22259883333334,
+   "score": 65.07579894444444,
    "verifiedBy": [
     "فرانس 24 عربي"
    ],
-   "verifiedAt": 1797883258373,
+   "verifiedAt": 1797883501478,
    "matches": 1,
    "world": false,
    "realImg": "https://s.france24.com/media/display/891511a2-fd62-11f1-b805-b345180e84f4/w:1280/p:16x9/AP26281592336525.jpg",
@@ -8901,14 +8903,14 @@
    "ts": 1797882586000,
    "cat": "رياضة",
    "country": "",
-   "score": 43.593543277777776,
+   "score": 43.44674338888889,
    "verifiedBy": [
     "الشرق الأوسط"
    ],
-   "verifiedAt": 1797883258376,
+   "verifiedAt": 1797883501484,
    "matches": 2,
    "world": false,
-   "realImg": "https://aawsat.com/s3/files/styles/1200x600/public/2026-12/1920521.jpeg.webp",
+   "realImg": "https://static.srpcdigital.com/styles/1200x600/public/2026-12/1920521.jpeg.webp?VersionId=TKklwAhPM9It_GR.bBFMQZw6jrydZ4Ka",
    "realVideo": "",
    "hasRealMedia": true,
    "imgLicensed": false,
@@ -8941,13 +8943,13 @@
    "ts": 1797883020000,
    "cat": "عربي",
    "country": "السعودية",
-   "score": 76.8587655,
+   "score": 76.71196561111111,
    "verifiedBy": [
     "اليوم السابع",
     "القدس العربي دولي"
    ],
-   "verifiedAt": 1797883258373,
-   "matches": 2,
+   "verifiedAt": 1797883501477,
+   "matches": 3,
    "world": true,
    "realImg": "https://img.youm7.com/xlarge/20240227010111111.jpg",
    "realVideo": "",
@@ -8982,12 +8984,12 @@
    "ts": 1797882749000,
    "cat": "سياسة",
    "country": "إسرائيل",
-   "score": 65.69315438888889,
+   "score": 65.5463545,
    "verifiedBy": [
     "عربي21",
     "سكاي نيوز عربية"
    ],
-   "verifiedAt": 1797883258373,
+   "verifiedAt": 1797883501478,
    "matches": 2,
    "world": true,
    "realImg": "",
@@ -9005,8 +9007,8 @@
    },
    "en": {
     "title": "Maariv: Trump intends to test Eisenkot regarding understandings with Syria and Lebanon",
-    "summary": "The Hebrew newspaper Maariv confirmed on Monday that US President Donald Trump intends to test the readiness of the new Israeli Prime Minister Gadi Eizenkot to agree to security understandings with Syria and Lebanon.",
-    "body": "The Hebrew newspaper Maariv confirmed on Monday that US President Donald Trump intends to test the readiness of the new Israeli Prime Minister Gadi Eizenkot to agree to security understandings with Syria and Lebanon."
+    "summary": "The Hebrew newspaper Maariv confirmed on Monday that US President Donald Trump intends to test the readiness of the new Israeli Prime Minister Gadi Eisenkot to agree to security understandings with Syria and Lebanon.",
+    "body": "The Hebrew newspaper Maariv confirmed on Monday that US President Donald Trump intends to test the readiness of the new Israeli Prime Minister Gadi Eisenkot to agree to security understandings with Syria and Lebanon."
    }
   }
  }
