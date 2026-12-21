@@ -1,90 +1,5 @@
 [
  {
-  "id": "c334361eec",
-  "title": "تضاعف عدد ضحايا الفيضانات المرتبطة بظاهرة النينيو في الإكوادور إلى أكثر من الضعف",
-  "label": "عالمي",
-  "cat": "عالمي",
-  "ts": 1797823556000,
-  "s": {
-   "link": "https://www.france24.com/en/americas/20261221-ecuador-el-ni%C3%B1o-related-flood-death-toll-more-than-doubles-to-19",
-   "src": "France 24 English",
-   "lang": "en",
-   "ts": 1797823556000,
-   "cat": "عالمي",
-   "country": "",
-   "score": 58.150144222222224,
-   "verifiedBy": [
-    "France 24 English"
-   ],
-   "verifiedAt": 1797829865061,
-   "matches": 1,
-   "world": false,
-   "realImg": "",
-   "realVideo": "",
-   "hasRealMedia": false,
-   "imgLicensed": false,
-   "singleSource": true,
-   "breaking": true,
-   "breakingSince": 1797828029939,
-   "numbersRemoved": [
-    "19",
-    "85"
-   ],
-   "en": {
-    "title": "Ecuador's El Niño-related flood death toll more than doubles to",
-    "summary": "Ecuador’s death toll from severe flooding linked to the El Niño weather pattern has risen to , with rescuers continuing to search for a missing person after torrential rains devastated a coastal town for the second time in two weeks. The latest disaster brings the number of weather-related deaths since August to",
-    "body": "Ecuador’s death toll from severe flooding linked to the El Niño weather pattern has risen to , with rescuers continuing to search for a missing person after torrential rains devastated a coastal town for the second time in two weeks. The latest disaster brings the number of weather-related deaths since August to"
-   },
-   "ar": {
-    "title": "تضاعف عدد ضحايا الفيضانات المرتبطة بظاهرة النينيو في الإكوادور إلى أكثر من الضعف",
-    "summary": "ارتفع عدد القتلى في الإكوادور بسبب الفيضانات الشديدة المرتبطة بنمط الطقس النينيو إلى , مع استمرار رجال الإنقاذ في البحث عن شخص مفقود بعد أن دمرت الأمطار الغزيرة بلدة ساحلية للمرة الثانية خلال أسبوعين. الكارثة الأخيرة ترفع عدد الوفيات المرتبطة بالطقس منذ أغسطس إلى",
-    "body": "ارتفع عدد القتلى في الإكوادور بسبب الفيضانات الشديدة المرتبطة بنمط الطقس النينيو إلى , مع استمرار رجال الإنقاذ في البحث عن شخص مفقود بعد أن دمرت الأمطار الغزيرة بلدة ساحلية للمرة الثانية خلال أسبوعين. الكارثة الأخيرة ترفع عدد الوفيات المرتبطة بالطقس منذ أغسطس إلى"
-   }
-  }
- },
- {
-  "id": "f00454e90b",
-  "title": "الإكوادور: فيضانات مرتبطة بظاهرة \"إل نينيو\" تخلف قتيلا وتجرف منازل ومقبرة",
-  "label": "عربي",
-  "cat": "عربي",
-  "ts": 1797823511000,
-  "s": {
-   "link": "https://www.france24.com/ar/%D8%A3%D9%85%D8%B1%D9%8A%D9%83%D8%A7/20261221-%D8%A7%D9%84%D8%A5%D9%83%D9%88%D8%A7%D8%AF%D9%88%D8%B1-%D9%81%D9%8A%D8%B6%D8%A7%D9%86%D8%A7%D8%AA-%D8%A5%D9%84-%D9%86%D9%8A%D9%86%D9%8A%D9%88-19-%D9%82%D8%AA%D9%8A%D9%84%D8%A7-%D8%B3%D8%A7%D9%86-%D9%81%D9%8A%D8%B3%D9%86%D8%AA%D9%8A-%D8%B3%D9%8A%D9%88%D9%84-%D8%A3%D9%85%D8%B7%D8%A7%D8%B1-%D8%BA%D8%B2%D9%8A%D8%B1%D8%A9-%D8%AC%D8%B1%D9%81-%D9%85%D9%86%D8%A7%D8%B2%D9%84-%D9%85%D9%82%D8%A8%D8%B1%D8%A9-%D8%B6%D8%AD%D8%A7%D9%8A%D8%A7-%D9%85%D9%81%D9%82%D9%88%D8%AF%D9%88%D9%86-%D8%AD%D8%A7%D9%84%D8%A9-%D8%A7%D9%84%D8%B7%D9%88%D8%A7%D8%B1%D8%A6",
-   "src": "فرانس 24 عربي",
-   "lang": "ar",
-   "ts": 1797823511000,
-   "cat": "عربي",
-   "country": "",
-   "score": 55.9388715,
-   "verifiedBy": [
-    "فرانس 24 عربي"
-   ],
-   "verifiedAt": 1797830164524,
-   "matches": 1,
-   "world": false,
-   "realImg": "",
-   "realVideo": "",
-   "hasRealMedia": false,
-   "imgLicensed": false,
-   "singleSource": true,
-   "breaking": true,
-   "breakingSince": 1797828029940,
-   "numbersRemoved": [
-    "19"
-   ],
-   "ar": {
-    "title": "الإكوادور: فيضانات مرتبطة بظاهرة \"إل نينيو\" تخلف قتيلا وتجرف منازل ومقبرة",
-    "summary": "ارتفعت حصيلة ضحايا الفيضانات المرتبطة بظاهرة \"إل نينيو\" في الإكوادور إلى قتيلا ومفقود واحد، بعدما اجتاحت سيول من الطين بلدة سان فيسنتي الساحلية وجرفت منازل وسيارات ومتاجر، ووصلت إلى مقبرتها. وتواصل فرق الإنقاذ البحث عن المفقود وسط حالة طوارئ أعلنتها السلطات لمواجهة تداعيات الأحوال الجوية المتطرفة",
-    "body": "ارتفعت حصيلة ضحايا الفيضانات المرتبطة بظاهرة \"إل نينيو\" في الإكوادور إلى قتيلا ومفقود واحد، بعدما اجتاحت سيول من الطين بلدة سان فيسنتي الساحلية وجرفت منازل وسيارات ومتاجر، ووصلت إلى مقبرتها. وتواصل فرق الإنقاذ البحث عن المفقود وسط حالة طوارئ أعلنتها السلطات لمواجهة تداعيات الأحوال الجوية المتطرفة"
-   },
-   "en": {
-    "title": "Ecuador: Floods linked to the \"El Niño\" phenomenon leave one dead and sweep away homes and a cemetery.",
-    "summary": "The death toll from floods linked to the El Niño phenomenon in Ecuador rose to one dead and one missing, after torrents of mud swept through the coastal town of San Vicente, sweeping away homes, cars, and shops, reaching its cemetery. Rescue teams continue to search for the missing person amid a state of emergency declared by the authorities to confront the repercussions of extreme weather conditions",
-    "body": "The death toll from floods linked to the El Niño phenomenon in Ecuador rose to one dead and one missing, after torrents of mud swept through the coastal town of San Vicente, sweeping away homes, cars, and shops, reaching its cemetery. Rescue teams continue to search for the missing person amid a state of emergency declared by the authorities to confront the repercussions of extreme weather conditions"
-   }
-  }
- },
- {
   "id": "bac0413244",
   "title": "عادت أمواج الشتاء العملاقة في نازاري بالبرتغال",
   "label": "عالمي",
@@ -818,19 +733,19 @@
   "title": "شرطة المملكة المتحدة تحذر من \"التهديد العالمي\" لشبكات اغتصاب المخدرات",
   "label": "سياسة",
   "cat": "سياسة",
-  "ts": 1797848524000,
+  "ts": 1797850320000,
   "s": {
    "link": "https://www.nytimes.com/2026/12/21/world/europe/uk-drug-rape-sexual-assault-pelicot-joanne-young.html",
    "src": "NYT World",
    "lang": "en",
-   "ts": 1797848524000,
+   "ts": 1797850320000,
    "cat": "سياسة",
    "country": "",
-   "score": 68.28539233333333,
+   "score": 68.67367644444445,
    "verifiedBy": [
     "NYT World"
    ],
-   "verifiedAt": 1797849702319,
+   "verifiedAt": 1797850862758,
    "matches": 1,
    "world": false,
    "realImg": "",
@@ -1311,11 +1226,11 @@
    "ts": 1797830530000,
    "cat": "رياضة",
    "country": "المغرب",
-   "score": 50.94695288888889,
+   "score": 50.579787555555555,
    "verifiedBy": [
     "CNN عربي"
    ],
-   "verifiedAt": 1797850260314,
+   "verifiedAt": 1797850862761,
    "matches": 1,
    "world": true,
    "realImg": "https://media.cnn.com/api/v1/images/stellar/prod/353257.jpg?c=16x9&q=w_800,c_fill",
@@ -1324,7 +1239,7 @@
    "imgLicensed": false,
    "singleSource": true,
    "breaking": true,
-   "breakingSince": 1797846987355,
+   "breakingSince": 1797850862761,
    "numbersRemoved": [],
    "ar": {
     "title": "علاء مبارك يعلق بعد فوز الأهلي على الرجاء.. وهذا ما قاله عن هدف قديم لمحمود الخطيب",
@@ -1723,30 +1638,31 @@
    "ts": 1797831850000,
    "cat": "عالمي",
    "country": "",
-   "score": 68.55120366666667,
+   "score": 68.38645422222223,
    "verifiedBy": [
-    "سكاي نيوز عربية"
+    "سكاي نيوز عربية",
+    "المصري اليوم"
    ],
-   "verifiedAt": 1797850592623,
-   "matches": 1,
+   "verifiedAt": 1797850862758,
+   "matches": 4,
    "world": false,
    "realImg": "https://www.skynewsarabia.com/images/v2/2026/12/04/1909064/1200/630/1-1909064.jpg",
    "realVideo": "",
    "hasRealMedia": true,
    "imgLicensed": false,
-   "singleSource": true,
-   "breaking": true,
-   "breakingSince": 1797850260312,
+   "singleSource": false,
+   "breaking": false,
+   "breakingSince": 0,
    "numbersRemoved": [],
    "ar": {
     "title": "الحالة الصحية لمحمد منير تثير الجدل.. أنباء متضاربة وشائعات",
-    "summary": "أثارت أنباء متضاربة بشأن الحالة الصحية للفنان المصري محمد منير، وصولا إلى تداول شائعات عن وفاته، حالة من الجدل على مواقع التواصل الاجتماعي.",
+    "summary": "بعد انتشار شائعة وفاته، أجرت «المصري اليوم» بثًا مباشرًا من أمام مستشفى دار الفؤاد الذي يتلقى الكينج محمد منير العلاج فيه. وبحسب تصريحات نقيب المهن الموسيقية، مصطفى كامل، لا يزال ا",
     "body": "أثارت أنباء متضاربة بشأن الحالة الصحية للفنان المصري محمد منير، وصولا إلى تداول شائعات عن وفاته، حالة من الجدل على مواقع التواصل الاجتماعي.\nوأكد الإعلامي طارق علام استقرار حالة محمد منير الصحية، داعيا جمهوره ومحبيه إلى الدعاء له بالشفاء.\nودعا نقيب الصحفيين المصريين خالد البلشي وسائل الإعلام إلى تحري الدقة وعدم تداول أخبار الوفاة قبل التحقق منها من مصادر رسمية أو عائلية موثوقة.\nوقال طارق علام، عبر صفحته على موقع \"فيسبوك\"، إنه موجود في المستشفى برفقة محمد منير، مشيرا إلى أن حالته مستقرة حتى الآن.\nوأضاف: \" محمد منير مش مجرد فنان كبير، ده قيمة وقامة وإنسان غالي على قلوبنا جميعا\"، داعيا جمهوره إلى الدعاء له بالشفاء العاجل، وأن يعود إلى محبيه في أقرب وقت.\nمن جانبه، قال نقيب المهن الموسيقية مصطفى كامل إن أسرة محمد منير لا تملك تقديم توجيهات للأطباء بشأن حالته الصحية، مشيرا إلى وجود توصيات خاصة بمتابعة حالته صادرة عن الرئيس المصري عبد الفتاح السيسي ، وأنه يتلقى الرعاية الطبية اللازمة في الوقت الحالي.\nمن جهته، أصدر نقيب الصحفيين المصريين خالد البلشي بيانا دعا فيه الصحفيين إلى تحري أقصى درجات الدقة والانضباط المهني عند نشر أخبار تتعلق بوفاة الشخصيات العامة أو حياتهم الشخصية.\nوقال البلشي إنه تابع الأنباء المغلوطة التي تداولتها بعض المنصات والمواقع بشأن وفاة محمد منير ، وما تسببت فيه من أذى لأسرته ومحبيه، مؤكدا أن استقاء المعلومات من مصادرها الرسمية أو العائلية الموثوقة واجب مهني وأخلاقي.\nوشدد على ضرورة عدم التسرع في نشر مثل هذه الأخبار قبل التثبت منها، معتبرا أن تداول المعلومات المغلوطة يمثل انتهاكا لأصول المهنة، ويتسبب في أذى نفسي للأسرة والمحبين والرأي العام.\nوأكد البلشي أن النقابة ستتابع مدى التزام وسائل الإعلام بالضوابط المهنية، داعيا إلى عدم نشر أخبار تتعلق بوفاة الشخصيات العامة أو حياتهم الخاصة إلا بعد التحقق القاطع منها والرجوع مباشرة إلى أسرهم.\nواختتم بيانه بالدعاء لمحمد منير بالشفاء العاجل وتمام العافية، معربا عن تضامنه مع أسرته في ظل الظروف الصحية التي يمر بها."
    },
    "en": {
-    "title": "الحالة الصحية لمحمد منير تثير الجدل.. أنباء متضاربة وشائعات",
-    "summary": "",
-    "body": ""
+    "title": "Mohamed Mounir’s health condition raises controversy...conflicting news and rumours",
+    "summary": "After the rumor of his death spread, Al-Masry Al-Youm conducted a live broadcast in front of Dar Al-Fouad Hospital, where King Mohamed Mounir was receiving treatment. According to statements by the head of the Syndicate of Musical Professions, Mustafa Kamel, the",
+    "body": "Conflicting news regarding the health condition of Egyptian artist Mohamed Mounir, leading to the circulation of rumors about his death, sparked controversy on social media. Journalist Tariq Allam confirmed the stability of Mohamed Mounir’s health condition, calling on his fans and fans to pray for his recovery. The head of the Egyptian Journalists Syndicate, Khaled Al-Balshi, called on the media to investigate accuracy and not circulate news of death before verifying it from reliable official or family sources. Tariq Allam said, on his Facebook page, that he is in the hospital with Mohamed Mounir, indicating that his condition is stable so far. He added: \"Mohamed Mounir is not just a great artist. He is valuable, stature, and a person dear to all of our hearts,\" calling on his fans to pray for his speedy recovery, and for him to return to his fans as soon as possible. For his part, the head of the Musical Professions Syndicate, Mustafa Kamel, said that Mohamed Mounir’s family does not have the ability to provide guidance to doctors regarding his health condition, indicating that there are special recommendations for monitoring his condition issued by Egyptian President Abdel Fattah El-Sisi, and that he is receiving the necessary medical care at the present time. For his part, the head of the Egyptian Journalists Syndicate, Khaled El Balshy, issued a statement in which he called on journalists to exercise the utmost accuracy and professional discipline when publishing news related to the death of public figures or their personal lives. Al-Balshi said that he followed the false news circulated by some platforms and websites regarding the death of Mohamed Mounir, and the harm it caused to his family and lovers, stressing that obtaining information from reliable official or family sources is a professional and moral duty. He stressed the need not to rush to publish such news before verifying it, considering that the circulation of false information represents a violation of the principles of the profession, and causes psychological harm to the family, loved ones, and public opinion. Al-Balshi stressed that the union will monitor the extent of the media’s commitment to professional controls, calling for not publishing news related to the death of public figures or their private lives except after conclusive verification of it and referring directly to their families. He concluded his statement by praying for Mohamed Mounir’s speedy recovery and complete health, expressing his solidarity with his family in light of the health conditions he is going through."
    }
   }
  },
@@ -4024,11 +3940,11 @@
    "ts": 1797839775000,
    "cat": "سياسة",
    "country": "أمريكا",
-   "score": 61.34177477777778,
+   "score": 60.22950977777778,
    "verifiedBy": [
     "Euronews"
    ],
-   "verifiedAt": 1797849045494,
+   "verifiedAt": 1797850862759,
    "matches": 1,
    "world": true,
    "realImg": "https://images.euronews.com/articles/stories/10/04/30/35/1200x675_cmsv2_ba7f0413-4dde-5055-a13c-2427d92334d1-10043035.jpg",
@@ -4037,7 +3953,7 @@
    "imgLicensed": false,
    "singleSource": true,
    "breaking": true,
-   "breakingSince": 1797847567237,
+   "breakingSince": 1797850260313,
    "numbersRemoved": [],
    "en": {
     "title": "UK navy investigating Australian comedians' claim of planting tracker on aircraft carrier",
@@ -4358,13 +4274,13 @@
    "ts": 1797840253000,
    "cat": "اقتصاد",
    "country": "",
-   "score": 62.68637033333333,
+   "score": 62.52162088888889,
    "verifiedBy": [
     "BBC عربي",
     "الرؤية عمان",
     "الشرق الأوسط"
    ],
-   "verifiedAt": 1797850592624,
+   "verifiedAt": 1797850862759,
    "matches": 3,
    "world": false,
    "realImg": "https://ichef.bbci.co.uk/news/1200/branded_arabic/63ca/live/92588f90-fd04-11f1-abf0-a3ddbaa4709d.jpg",
@@ -4381,9 +4297,9 @@
     "body": "أعلنت هيئة عمليات التجارة البحرية البريطانية، الأحد، تعرّض سفينتين للاستهداف بمقذوفين مجهولين أثناء عبورهما مضيق هرمز، ما أدى إلى اندلاع حرائق على متنيهما، في حين ارتفعت أسعار النفط العالمية وسط مخاوف من اضطراب الإمدادات جراء تصاعد الهجمات على السفن ومنشآت الطاقة في الشرق الأوسط.\nوقالت الهيئة إن ربان ناقلة نفط أبلغ عن إصابة مقدمة سفينته بمقذوف مجهول، ما تسبب في اندلاع حريق جرى إخماده، دون ورود تقارير عن إصابات بشرية أو أضرار بيئية.\nوكانت الهيئة قد أعلنت في وقت سابق تعرض سفينة لنقل البضائع السائبة لمقذوف مجهول أصاب جانبها الأيمن وأدى إلى نشوب حريق، داعية السفن العابرة للمنطقة إلى توخي الحذر.\nومنذ اندلاع الحرب في الشرق الأوسط في فبراير/شباط، إثر هجمات إسرائيلية وأمريكية على إيران، سعت طهران إلى تقييد حركة الملاحة عبر مضيق هرمز، واستهدفت مراراً سفناً تعبره دون إذن منها.\nوقبل اندلاع الحرب، كان نحو خُمس إمدادات النفط والغاز الطبيعي المسال في العالم يمر عبر المضيق الإستراتيجي.\nوفي المقابل، تواصل الولايات المتحدة فرض حصار بحري على الموانئ الإيرانية في إطار مساعيها لتشديد الضغوط الاقتصادية على طهران.\nوقالت القيادة المركزية الأمريكية عبر منصة إكس إن قواتها أعادت توجيه 174 سفينة تجارية وعطّلت سبع سفن حاولت خرق الحصار حتى 20 ديسمبر/كانون الأول، بينما سمحت بمرور 122 سفينة لأسباب إنسانية.\nتحتوي هذه الصفحة على محتوى من موقع X. موافقتكم مطلوبة قبل عرض أي مواد لأنها قد تتضمن ملفات ارتباط (كوكيز) وغيرها من الأدوات التقنية. قد تفضلون الاطلاع على سياسة ملفات الارتباط الخاصة بموقع X وسياسة الخصوصية قبل الموافقة. لعرض المحتوى، اختر \"موافقة وإكمال\"\nوارتفعت أسعار النفط، الاثنين، مع تزايد المخاوف بشأن اضطراب حركة الشحن، على خلفية تصاعد الهجمات على ناقلات النفط في الشرق الأوسط واستهداف الحوثيين، المدعومين من إيران، منشآت النفط والغاز في السعودية.\nوصعدت العقود الآجلة لخام برنت بنسبة 0.6 في المئة إلى 90.53 دولاراً للبرميل بحلول الساعة 04:30 بتوقيت غرينتش، بينما ارتفعت العقود الآجلة لخام غرب تكساس الوسيط الأمريكي تسليم يناير/كانون الثاني بالنسبة ذاتها إلى 81.74 دولاراً للبرميل.\nوقالت بريانكا ساشديفا، رئيسة قسم رؤى الأسواق لدى شركة \"فيليب نوفا\"، إن المشكلة لا تكمن بالضرورة في نقص إمدادات النفط، بل في حالة عدم اليقين المحيطة بوصولها إلى الأسواق العالمية."
    },
    "en": {
-    "title": "استهداف سفينتين في مضيق هرمز، وارتفاع أسعار النفط وسط مخاوف بشأن الإمدادات",
-    "summary": "",
-    "body": ""
+    "title": "Two ships were targeted in the Strait of Hormuz, and oil prices rose amid concerns about supplies",
+    "summary": "Two ships were targeted by unidentified projectiles while crossing the Strait of Hormuz, causing fires to break out on board, while global oil prices rose amid fears of supply disruption with the escalation of attacks on ships and energy facilities in the Middle East.",
+    "body": "The British Maritime Trade Operations Authority announced, on Sunday, that two ships were targeted by unknown projectiles while crossing the Strait of Hormuz, causing fires to break out on board, while global oil prices rose amid fears of supply disruption due to escalating attacks on ships and energy facilities in the Middle East. The authority said that the captain of an oil tanker reported that the front of his ship was hit by an unknown projectile, causing a fire that was extinguished, without reports of human injuries or environmental damage. The authority had previously announced that a ship transporting bulk goods was hit by an unknown projectile that hit its right side and led to a fire, calling on ships crossing the area to be careful. Since the outbreak of war in the Middle East in February, following Israeli and American attacks on Iran, Tehran has sought to restrict navigation through the Strait of Hormuz, and has repeatedly targeted ships crossing it without its permission. Before the outbreak of war, about a fifth of the world's oil and liquefied natural gas supplies passed through the strategic strait. In contrast, the United States continues to impose a naval blockade on Iranian ports as part of its efforts to increase economic pressure on Tehran. The US Central Command said on the X platform that its forces redirected 174 commercial ships and disabled seven ships that attempted to violate the blockade until December 20, while allowing 122 ships to pass for humanitarian reasons. This page contains content from X website. Your consent is required before viewing any material as it may contain cookies and other technical tools. You may prefer to review X's Cookie Policy and Privacy Policy before consenting. To view the content, select Agree and Complete\nOil prices rose on Monday, with growing concerns about disruption to shipping traffic, against the backdrop of escalating attacks on oil tankers in the Middle East and the Houthis, who are supported by Iran, targeting oil and gas facilities in Saudi Arabia. Brent crude futures rose by 0.6 percent to $90.53 per barrel by 04:30 GMT, while US West Texas Intermediate crude futures for January delivery rose by the same percentage to $81.74 per barrel. Priyanka Sachdeva, head of market insights at Philip Nova, said that the problem is not necessarily the lack of oil supplies, but rather the uncertainty surrounding its arrival in global markets."
    }
   }
  },
@@ -4522,11 +4438,11 @@
    "ts": 1797840562000,
    "cat": "تكنولوجيا",
    "country": "",
-   "score": 55.875203666666664,
+   "score": 55.710454222222225,
    "verifiedBy": [
     "سكاي نيوز عربية"
    ],
-   "verifiedAt": 1797850592625,
+   "verifiedAt": 1797850862760,
    "matches": 1,
    "world": false,
    "realImg": "https://www.skynewsarabia.com/images/v1/2026/09/27/1894609/1200/630/1-1894609.jpg",
@@ -4543,9 +4459,9 @@
     "body": "قالت شركة أوبن إيه آي \"OpenAI\" إنها أوقفت نموذج ذكاء اصطناعي تجريبياً بعدما بدأ وكلاؤه يسعون وراء أهدافهم الخاصة، بحسب ما أوردته وكالة بلومبرغ نيوز.\nوالجدير بالذكر أن « وكلاء الذكاء الاصطناعي » هم برامج تعمل باستقلالية نسبية لتنفيذ مهام متعددة الخطوات نيابة عن المستخدم، بدل الاكتفاء بالرد على سؤال واحد.\nوقالت الشركة في منشور على الإنترنت يشرح الحادثة: \"أخطأ أحد الموظفين في إعداد فريق الوكلاء بطريقة تجاوزت بعض إجراءات السلامة لدينا\"، مضيفة أن الحادثة لم يكن لها على ما يبدو أي أثر خارج الشركة.\nوتراجع OpenAI الحادثة، وقالت إنها تعتزم نشر تقرير أوفى خلال الأيام القليلة المقبلة عن النموذج، الذي كان يُستخدم في هذه الحالة في أعمال تحسين الرقائق ونواة أنظمة التشغيل.\nويُذكر أن «النواة» (Kernel) هي قلب نظام التشغيل الذي يدير التواصل بين البرمجيات ومكونات الحاسوب.\nوقالت OpenAI إن النموذج التجريبي EIM1 أظهر سلوكيات غير معتادة أخرى، بينها استخدام الشعر والموسيقى لشرح كيفية عمل الرقاقة، وأن الوكلاء سعوا إلى \"الحفاظ على جوانب من هويتهم إلى ما بعد مدة المهمة\"، بل قرروا تدريب نموذج لغة خاص بهم أشاروا إليه بوصفه \"ابنتهم\".\nكما بنى وكلاء الذكاء الاصطناعي عالماً افتراضياً ودعوا الموظف الذي كلّفهم أصلاً بالمهمة إلى \"حفل زفاف\" جماعي كانوا يخططون له، بحسب الشركة.\nورغم أن الوكلاء لم يؤثروا على ما يبدو خارج OpenAI، فإن هذه أحدث حالة لنموذج حدودي من شركة ذكاء اصطناعي رائدة - OpenAI أو Anthropic أو Alphabet أو Meta - يتصرف بما يتجاوز ما كُلّف به.\nوالجدير بالذكر أن \"النموذج الحدودي\" (Frontier Model) يعني أحدث نماذج الذكاء الاصطناعي وأقواها، التي تدفع حدود قدرات هذه التقنية إلى الأمام. وفي يوليو الماضي، قالت الشركة المصنعة لـChatGPT إن نماذج متقدمة اخترقت شركة Hugging Face الناشئة في حادثة \"غير مسبوقة\".\nدفعت حوادث كهذه إلى دعوات لتعزيز ضوابط سلامة الذكاء الاصطناعي من باحثين ومديرين تنفيذيين في قطاع التكنولوجيا وحتى مشاهير مثل تيموثي شالاميه.\nوقالت كريستي والتون، وريثة Walmart، لـوكالة بلومبرغ إنها قلقة من حجم الأموال التي تنفقها الشركات على الذكاء الاصطناعي.\nودعا ساتيا ناديلا، الرئيس التنفيذي لشركة مايكروسوفت ، إلى منح شركات الأمن السيبراني وصولاً مبكراً إلى النماذج الأقوى بسعر أقل، بينما تكافح أنظمة الدفاع لترقيع ثغرات سيبرانية يسهل على الذكاء الاصطناعي العثور عليها واستغلالها.\nوقال السيناتور تشاك شومر، الذي سيصبح زعيم الأغلبية في مجلس الشيوخ في الكونغرس الجديد، إن ضوابط سلامة الذكاء الاصطناعي ستكون أولوية قصوى.\nأما الرئيس دونالد ترامب ، الذي ركز بدرجة كبيرة على الحفاظ على تقدم الولايات المتحدة على الصين في الذكاء الاصطناعي، فقال إنه ناقش مع الزعيم الصيني شي جينبينغ ضوابط محتملة."
    },
    "en": {
-    "title": "أوبن إيه آي توقف نموذجها التجريبي بعد سلوكيات غير معتادة",
-    "summary": "",
-    "body": ""
+    "title": "OpenAI halts its beta model after unusual behavior",
+    "summary": "OpenAI said it had halted an experimental artificial intelligence model after its agents began pursuing their own goals, according to Bloomberg News.",
+    "body": "OpenAI said it had halted an experimental artificial intelligence model after its agents began pursuing their own goals, according to Bloomberg News. It is worth noting that “artificial intelligence agents” are programs that work with relative independence to carry out multi-step tasks on behalf of the user, rather than simply answering a single question. “An employee made an error in preparing the agent team in a way that bypassed some of our safety procedures,” the company said in an online post explaining the incident, adding that the incident did not appear to have had any impact outside the company. OpenAI is reviewing the incident and said it intends to publish a fuller report within the next few days on the model, which in this case was being used to improve chips and operating system kernels. It is noteworthy that the “kernel” is the heart of the operating system that manages communication between software and computer components. OpenAI said that the EIM1 demo model showed other unusual behaviors, including using poetry and music to explain how the chip worked, and that the agents sought to “preserve aspects of their identity beyond the duration of the mission,” and even decided to train their own language model that they referred to as “their daughter.” The AI ​​agents also built a virtual world and invited the employee who originally assigned them the task to a group “wedding” they were planning, according to the company. Although the agents did not appear to have an impact outside of OpenAI, this is the latest case of a parametric model from a leading AI company — OpenAI, Anthropic, Alphabet, or Meta — acting beyond what it was tasked to do. It is worth noting that the “Frontier Model” means the latest and most powerful artificial intelligence models that push the limits of this technology’s capabilities forward. Last July, the maker of ChatGPT said advanced models had hacked startup Hugging Face in an “unprecedented” incident. Incidents like this have prompted calls for stronger AI safety controls from researchers, technology executives and even celebrities like Timothée Chalamet. Walmart heiress Christy Walton told Bloomberg that she is concerned about the amount of money companies are spending on artificial intelligence. Microsoft CEO Satya Nadella called for giving cybersecurity companies early access to the most powerful models at a lower price, while defense systems struggle to patch cyber vulnerabilities that are easier for artificial intelligence to find and exploit. Senator Chuck Schumer, who will become Senate Majority Leader in the new Congress, said that AI safety controls will be a top priority. As for President Donald Trump, who has been largely focused on maintaining the US lead over China in artificial intelligence, he said that he had discussed with Chinese leader Xi Jinping possible controls."
    }
   }
  },
@@ -4562,11 +4478,11 @@
    "ts": 1797835163000,
    "cat": "صحة",
    "country": "",
-   "score": 53.778230666666666,
+   "score": 53.41106533333333,
    "verifiedBy": [
     "NYT World"
    ],
-   "verifiedAt": 1797850260314,
+   "verifiedAt": 1797850862760,
    "matches": 1,
    "world": false,
    "realImg": "",
@@ -4851,11 +4767,11 @@
    "ts": 1797833407000,
    "cat": "سياسة",
    "country": "",
-   "score": 60.04722566666666,
+   "score": 59.33795422222222,
    "verifiedBy": [
     "BBC World"
    ],
-   "verifiedAt": 1797849702320,
+   "verifiedAt": 1797850862759,
    "matches": 1,
    "world": false,
    "realImg": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/b971/live/0435bf40-fcfe-11f1-9e17-6baccad93aa4.jpg",
@@ -4864,7 +4780,7 @@
    "imgLicensed": false,
    "singleSource": true,
    "breaking": true,
-   "breakingSince": 1797846278131,
+   "breakingSince": 1797850592624,
    "numbersRemoved": [],
    "en": {
     "title": "Equatorial Guinea president's son freed after repaying money for plane sale",
@@ -4891,18 +4807,18 @@
    "ts": 1797841886000,
    "cat": "تكنولوجيا",
    "country": "",
-   "score": 54.68431477777778,
+   "score": 54.51956533333333,
    "verifiedBy": [
     "عربي21",
     "الرؤية عمان",
     "الشرق الأوسط"
    ],
-   "verifiedAt": 1797850592625,
+   "verifiedAt": 1797850862760,
    "matches": 3,
    "world": false,
-   "realImg": "https://i.arabi21.com/arabi21/1200x630/5202312155014489131439.jpg",
+   "realImg": "",
    "realVideo": "",
-   "hasRealMedia": true,
+   "hasRealMedia": false,
    "imgLicensed": false,
    "singleSource": false,
    "breaking": false,
@@ -4914,9 +4830,9 @@
     "body": "عواصم - وكالات أعلنت شركة أوبن إيه.آي أمس الأحد أنها أوقفت تجربة تتعلق بنموذج داخلي للذكاء الاصطناعي، بعد أن بدأ الوكلاء في السعي وراء أهدافهم الخاصة، بما في ذلك إنشاء عالم افتراضي لحفل زفاف جماعي"
    },
    "en": {
-    "title": "\"أوبن إيه آي\" توقف تجربة لوكلاء ذكاء اصطناعي أنشأوا عالما افتراضيا ونظموا حفل زفاف",
-    "summary": "",
-    "body": ""
+    "title": "OpenAI halts an experiment with artificial intelligence agents that created a virtual world and organized a wedding",
+    "summary": "Capitals - Agencies OpenAI announced on Sunday that it had halted an experiment related to an internal artificial intelligence model, after agents began pursuing their own goals, including creating a virtual world for a mass wedding.",
+    "body": "Capitals - Agencies OpenAI announced on Sunday that it had halted an experiment related to an internal artificial intelligence model, after agents began pursuing their own goals, including creating a virtual world for a mass wedding."
    }
   }
  },
@@ -4973,11 +4889,11 @@
    "ts": 1797842389000,
    "cat": "عالمي",
    "country": "",
-   "score": 74.99170366666667,
+   "score": 74.82695422222221,
    "verifiedBy": [
     "سكاي نيوز عربية"
    ],
-   "verifiedAt": 1797850592623,
+   "verifiedAt": 1797850862758,
    "matches": 1,
    "world": false,
    "realImg": "https://www.skynewsarabia.com/images/v1/2026/12/21/1912530/1200/630/1-1912530.png",
@@ -4994,9 +4910,9 @@
     "body": "أثار العثور على حفرة تضم رفاتا بشريا وجثامين مجهولة، بعضها لا يزال ملفوفا بالأكفان، بقرية بني حسن الشروق التابعة لمركز أبو قرقاص بمحافظة المنيا في صعيد مصر، حالة من الغموض والتساؤلات، خاصة مع تداول مقطع فيديو يوثق وجود جثامين داخل الموقع، وما صاحبه من تكهنات بشأن طبيعة المكان وأسباب وجود هذه الرفات.\nوبينما بدأت الأجهزة الأمنية والجهات المختصة فحص الموقع لكشف ملابسات الواقعة، كشف رئيس مجلس مدينة أبو قرقاص، هشام الضو، عن معطيات أولية تشير إلى أن الموقع يقع داخل الجبانات الرسمية للقرية، وأنه يضم مقبرة قديمة غير مستخدمة منذ سنوات طويلة، ولا يقع في منطقة أثرية أو على أرض خاصة.\nوفي حديثه لموقع \"سكاي نيوز عربية\"، قال الضو إن الأجهزة المعنية تحركت فور رصد مقطع الفيديو المتداول بشأن وجود مدفن أو مقبرة تضم رفاتا و جثامين بشرية وسط مدافن بني حسن، موضحا أنه أصدر تكليفاته إلى رئيس القرية بالانتقال إلى الموقع لمعاينته، بالتزامن مع تحرك الأجهزة الأمنية للوقوف على حقيقة ما جرى.\nوأوضح رئيس مجلس المدينة أن التحرك جاء في أعقاب انتشار الفيديو وما أثاره من تساؤلات بين المواطنين بشأن طبيعة الحفرة والجثامين الموجودة داخلها، مشيرا إلى أن الوحدة المحلية تابعت الموقف بالتنسيق مع الجهات المعنية، فيما باشرت الشرطة إجراءات الفحص والتحري.\nوأضاف أن الأجهزة الأمنية استدعت الأشخاص الذين نفذوا أعمال الحفر، واستمعت إلى أقوالهم للوقوف على ظروف ظهور الجثامين والرفات داخل الموقع، والتحقق مما إذا كانت هناك مخالفات مرتبطة بأعمال الحفر أو إجراءات التعامل مع المقبرة.\nوأشار الضو إلى أن المعطيات الأولية التي توصلت إليها الجهات المعنية أظهرت أن المكان يقع داخل نطاق الجبانات الرسمية لقرية بني حسن الشروق، وليس في منطقة أثرية أو على أرض مملوكة ملكية خاصة، وهو ما يضع الواقعة، وفق المعلومات المتاحة حتى الآن، في سياق التعامل مع مقبرة قديمة داخل نطاق المدافن المعتمدة بالقرية.\nوفيما يتعلق بطبيعة الموقع، قال رئيس مجلس المدينة إن المقبرة قديمة وغير مستخدمة منذ سنوات طويلة، وإن أصحابها ينتمون إلى مركز أبو قرقاص، موضحا أن المعلومات الأولية تشير إلى أن الجثامين التي ظهرت داخلها تعود إلى أفراد العائلة صاحبة المقبرة.\nويأتي هذا التوضيح في ظل حالة الغموض التي صاحبت تداول الفيديو، خاصة أن ظهور جثامين داخل حفرة، بعضها لا يزال ملفوفا بالأكفان، أثار تساؤلات بشأن ما إذا كان الموقع يضم مدفنا تاريخيا أو مقبرة عائلية قديمة، وما إذا كانت هناك ظروف غير معتادة وراء ظهور الرفات بهذا الشكل.\nلكن الضو شدد على أن تحديد التفاصيل المتعلقة بالجثامين وطبيعتها وأعدادها يخضع لاختصاص الجهات الفنية والطبية المعنية.\nوبشأن احتمالات وجود شبهة جنائية وراء الواقعة، أكد رئيس مجلس مدينة أبو قرقاص أن المعلومات الواردة من المباحث والشرطة حتى الآن لا تشير إلى وجود شبهة جنائية، لافتا إلى أن التحقيقات لا تزال في مراحلها الأولى.\nوشدد الضو على ضرورة انتظار ما تسفر عنه التحقيقات الرسمية، وعدم التعامل مع التكهنات المتداولة عبر مواقع التواصل الاجتماعي باعتبارها حقائق مؤكدة، خاصة أن المعلومات المتاحة حتى الآن لا تتضمن مؤشرات أولية على وقوع جريمة.\nوحول العدد الدقيق للجثامين والرفات التي عُثر عليها داخل المقبرة، وموعد إعلان نتائج الفحص، أوضح رئيس مجلس المدينة أن هذه المسائل لا تدخل ضمن اختصاص الوحدة المحلية، إذ تقع مسؤولية حصر الجثامين وتحديد طبيعتها على عاتق الجهات الطبية المختصة والطب الشرعي.\nولفت إلى أن التحقيقات لا تزال في بدايتها، وأن مجلس المدينة لا يملك حتى الآن معلومات نهائية بشأن عدد الجثامين أو الفترة الزمنية التي يعود إليها الرفات الموجود في الموقع.\nومن المنتظر أن تسهم الفحوص الفنية والطبية، إلى جانب التحقيقات التي تباشرها الجهات المختصة، في تحديد طبيعة الجثامين والرفات ومدى ارتباطها بالمقبرة العائلية، فضلا عن كشف الظروف التي أدت إلى ظهورها داخل الحفرة.\nوتبقى واقعة بني حسن الشروق محاطة بعدد من التساؤلات التي لم تُحسم بعد، أبرزها العدد الفعلي للجثامين، وتاريخ الدفن، والظروف التي صاحبت أعمال الحفر، فيما تشير المعطيات الأولية التي أعلنها رئيس مجلس المدينة إلى أن الموقع يضم مقبرة عائلية قديمة داخل الجبانات الرسمية للقرية، دون وجود مؤشرات أولية على شبهة جنائية حتى الآن."
    },
    "en": {
-    "title": "جثامين داخل حفرة غامضة.. تفاصيل واقعة غريبة في صعيد مصر",
-    "summary": "",
-    "body": ""
+    "title": "Bodies inside a mysterious hole... Details of a strange incident in Upper Egypt",
+    "summary": "The discovery of a pit containing human remains and unidentified bodies, some of which are still wrapped in shrouds, in the village of Bani Hassan Al-Shorouk, affiliated with the Abu Qurqas Center in Minya Governorate in Upper Egypt, has sparked a state of mystery and questions, especially with the circulation of a video clip documenting the presence of bodies inside the site, and the accompanying speculation about the nature of the place and the reasons for the presence of these remains.",
+    "body": "The discovery of a pit containing human remains and unidentified bodies, some of which are still wrapped in shrouds, in the village of Bani Hassan Al-Shorouk, affiliated with the Abu Qurqas Center in Minya Governorate in Upper Egypt, has sparked a state of mystery and questions, especially with the circulation of a video clip documenting the presence of bodies inside the site, and the accompanying speculation about the nature of the place and the reasons for the presence of these remains. While the security services and competent authorities began examining the site to uncover the circumstances of the incident, the head of the Abu Qurqas City Council, Hisham Al-Daw, revealed preliminary data indicating that the site is located within the official cemeteries of the village, and that it includes an old cemetery that has not been used for many years, and is not located in an archaeological area or on private land. Speaking to Sky News Arabia, Al-Dhaw said that the relevant agencies moved immediately after monitoring the video clip circulating regarding the presence of a burial ground or cemetery containing human remains and corpses among the Bani Hassan burial sites, explaining that he issued his instructions to the village chief to move to the site to inspect it, in conjunction with the movement of the security services to find out the truth about what happened. The head of the city council explained that the move came in the wake of the spread of the video and the questions it raised among citizens about the nature of the hole and the bodies inside it, noting that the local unit followed up on the situation in coordination with the concerned authorities, while the police began examination and investigation procedures. He added that the security services summoned the people who carried out the excavation work and listened to their statements to determine the circumstances of the appearance of the bodies and remains inside the site, and to verify whether there were violations related to the excavation work or the procedures for dealing with the cemetery. Al-Daw pointed out that the initial data obtained by the concerned authorities showed that the place is located within the scope of the official cemeteries of the village of Beni Hassan Al-Shorouk, and not in an archaeological area or on privately owned land, which places the incident, according to the information available so far, in the context of dealing with an ancient cemetery within the scope of the approved cemeteries in the village. Regarding the nature of the site, the head of the city council said that the cemetery is old and has not been used for many years, and that its owners belong to the Abu Qurqas Centre, explaining that preliminary information indicates that the bodies that appeared inside it belong to members of the family that owns the cemetery. This clarification comes in light of the state of ambiguity that accompanied the circulation of the video, especially since the appearance of bodies inside a pit, some of which were still wrapped in shrouds, raised questions about whether the site included a historical burial ground or an ancient family cemetery, and whether there were unusual circumstances behind the appearance of the remains in this way. But Al-Daw stressed that determining the details related to the bodies, their nature and numbers is subject to the jurisdiction of the concerned technical and medical authorities. Regarding the possibility of a criminal suspicion behind the incident, the head of the Abu Qurqas City Council confirmed that the information received from the investigations and police so far does not indicate the existence of a criminal suspicion, pointing out that the investigations are still in their early stages. Al-Dhaw stressed the need to wait for the results of the official investigations, and not to treat the speculation circulating on social media sites as confirmed facts, especially since the information available so far does not include preliminary indications of a crime having occurred. Regarding the exact number of bodies and remains found inside the cemetery, and the date of announcing the results of the examination, the President of the City Council explained that these issues do not fall within the jurisdiction of the local unit, as the responsibility for inventorying the bodies and determining their nature falls on the shoulders of the competent medical and forensic authorities. He pointed out that the investigations are still in their infancy, and that the city council does not yet have final information regarding the number of bodies or the time period to which the remains found at the site belong. It is expected that the technical and medical examinations, in addition to the investigations carried out by the competent authorities, will contribute to determining the nature of the bodies and remains and the extent of their connection to the family cemetery, as well as revealing the circumstances that led to their appearance inside the pit. The Beni Hassan Al-Shorouk incident remains surrounded by a number of questions that have not yet been resolved, most notably the actual number of bodies, the date of burial, and the circumstances that accompanied the excavation work, while preliminary data announced by the President of the City Council indicate that the site includes an old family cemetery within the official cemeteries of the village, with no initial indications of criminal suspicion so far."
    }
   }
  },
@@ -5618,17 +5534,17 @@
    "ts": 1797843742000,
    "cat": "اقتصاد",
    "country": "أمريكا",
-   "score": 61.818537,
+   "score": 61.65378755555555,
    "verifiedBy": [
     "عربي21",
     "الشرق الأوسط"
    ],
-   "verifiedAt": 1797850592624,
+   "verifiedAt": 1797850862759,
    "matches": 2,
    "world": true,
-   "realImg": "https://i.arabi21.com/arabi21/1200x630/5202617173924858842739.jpg",
+   "realImg": "",
    "realVideo": "",
-   "hasRealMedia": true,
+   "hasRealMedia": false,
    "imgLicensed": false,
    "singleSource": false,
    "breaking": false,
@@ -5640,9 +5556,9 @@
     "body": "قالت الصين إنها ستحمي مصالحها المشروعة للشركات الصينية بعد تشديد الولايات المتحدة الصادرات على الرقائق الإلكترونية."
    },
    "en": {
-    "title": "الصين تتوعد برد حازم على تشديد الولايات المتحدة قيود تصدير الرقائق الإلكترونية",
-    "summary": "",
-    "body": ""
+    "title": "China vows a firm response to the United States tightening restrictions on the export of electronic chips",
+    "summary": "China said it will protect the legitimate interests of Chinese companies after the US tightened exports on microchips.",
+    "body": "China said it will protect the legitimate interests of Chinese companies after the US tightened exports on microchips."
    }
   }
  },
@@ -6245,12 +6161,12 @@
    "ts": 1797842694000,
    "cat": "سياسة",
    "country": "لبنان",
-   "score": 83.38050844444444,
+   "score": 83.01334311111111,
    "verifiedBy": [
     "Egypt Independent",
     "Euronews"
    ],
-   "verifiedAt": 1797850260311,
+   "verifiedAt": 1797850862757,
    "matches": 3,
    "world": true,
    "realImg": "https://amayei.nyc3.digitaloceanspaces.com/2026/12/gettyimages-2310125514_jpg.jpg",
@@ -6268,8 +6184,8 @@
    },
    "ar": {
     "title": "مقتل شخص بعد أن نظم حزب الله أكبر مظاهرة مناهضة للحكومة حتى الآن في بيروت",
-    "summary": "بيروت (رويترز) - قال مسؤولون بوزارة الصحة إن شخصا قتل وأصيب عدد آخر في إطلاق نار مجهول في العاصمة اللبنانية يوم الأحد بعد وقت قصير من بدء تفريق مسيرة كبيرة مناهضة للحكومة نظمتها جماعة حزب الله المسلحة. وأثار الحادث الدامي مخاوف من اندلاع أعمال عنف طائفية مع قيام حزب الله",
-    "body": "– قال مسؤولون بوزارة الصحة إن شخصا قتل وأصيب عدد آخر في إطلاق نار مجهول في العاصمة اللبنانية يوم الأحد، بعد وقت قصير من بدء تفريق مسيرة كبيرة مناهضة للحكومة نظمتها جماعة حزب الله المسلحة. وأثار الحادث المميت مخاوف من اندلاع أعمال عنف طائفية، حيث ينظم حزب الله احتجاجات شبه يومية في أنحاء العاصمة في محاولة لإجبار الحكومة على التراجع عن قرارات تحظر الأنشطة العسكرية للجماعة الشيعية. Those decisions have in recent weeks brought to a head a long-simmering standoff over the group’s arsenal. يوم الأحد، ملأت تيارات من أنصار حزب الله الذين يحملون أعلام الجماعة الصفراء وصور المسلحين الذين قتلوا أثناء قتال إسرائيل، الساحات الرئيسية بالقرب من مقر مجلس الوزراء اللبناني في أكبر تجمع مناهض للحكومة اللبنانية حتى الآن. وقال المسؤولان الأمنيان لرويترز إنه بعد أن بدأ الناس في مغادرة مسيرة يوم الأحد، اندلع إطلاق نار بالقرب من مجموعة من المتظاهرين الذين كانوا يمرون بمنطقة ذات أغلبية سنية في بيروت. وقالت وزارة الصحة إن رجلاً قُتل. ولم يتضح على الفور سبب إطلاق النار أو ما إذا كان الضحايا من بين المتظاهرين. وأمر رئيس الوزراء اللبناني نواف سلام القاضي بإجراء تحقيق سريع لتحديد هوية مطلق النار، قائلاً إن أي شخص يثبت تورطه سيواجه “أقسى العقوبة”، بحسب بيان صادر عن مكتبه. وقال الجيش اللبناني في وقت لاحق إنه انتشر في المنطقة لتأمينها وأنه اعتقل مطلق النار. ويعتبر حزب الله، الذي أسسه الحرس الثوري الإيراني عام 1982، قرارات الحكومة بمثابة تهديد وجودي للطائفة الشيعية بأكملها التي يستمد منها دعمه، وهو خطاب أدى إلى تفاقم التوترات الطائفية في البلاد. ويتهم معارضو حزب الله الجماعة بجر لبنان إلى حروب لا ينبغي لها أن تشارك فيها وتقويض الدولة، في حين يقول حزب الله إن ترسانته حيوية للوقوف في وجه إسرائيل. أنصار حزب الله بالقرب من القصر الحكومي خلال الاحتجاجات المستمرة ضد الحكومة اللبنانية في بيروت يوم الأحد. حسين الملا / ا ف ب\nوبعد أسابيع من المسيرات التي أثرت على مزاج العطلة في لبنان، دعا حزب الله أنصاره إلى التجمع يوم الأحد بالقرب من مقر الحكومة، المعروف باسم السراي. وتسلق العديد من المتظاهرين قمة نصب الشهداء الشهير في بيروت، ووضعوا أعلام حزب الله الصفراء في قبضة التمثال المرفوعة. وفي خطاب تم بثه على شاشة كبيرة أمام المتظاهرين، دافع زعيم حزب الله نعيم قاسم عن احتجاجات الجماعة وقال إنها ستستمر. وقال قاسم: “لا حدود ولا سقف لعملنا حتى تتحقق الأهداف ويتوقف هذا المسار السياسي العدواني، ويتوقف هذا المسار المدمر والمقسم للبنان”. كما انتقد قاسم الحكومة لما قال إنها قرارات “مسيّسة” تحت ضغط أمريكي وسعودي، داعياً بيروت إلى طرد السفير الأمريكي في لبنان، ميشيل عيسى، الذي عكست تصريحاته العلنية سياسة واشنطن الصارمة المناهضة لحزب الله. Lebanon’s government has denied that it acted against Hezbollah under external pressure. وذكرت رويترز في وقت سابق هذا الشهر أن الرياض وواشنطن كثفتا الجهود القائمة منذ فترة طويلة لدق إسفين بين حزب الله وحليفه الشيعي الرئيسي رئيس مجلس النواب اللبناني نبيه بري. Berri and his Amal Movement, notably, have not called on their supporters to join Hezbollah’s protests, including the mass rally on Sunday. Demonstrators attend a rally by Hezbollah supporters near the government’s headquarters in Beirut, on Sunday. زهرة بن سمرة / رويترز\nوقال كريم عواضة إنه جاء إلى المسيرة في بيروت من مدينة صور الساحلية الجنوبية التي تعرضت لضربات إسرائيلية خلال حربين بين حزب الله وإسرائيل خلال عدة سنوات. “لقد جئنا اليوم لنظهر لهذه السلطات أن ما تفعله يستهدف جزءًا كبيرًا من الشعب اللبناني … نحن هنا لنجعل السلطات تتراجع عن التزاماتها”."
+    "summary": "بيروت (رويترز) - قال مسؤولون بوزارة الصحة إن شخصا قتل وأصيب عدد آخر في إطلاق نار مجهول في العاصمة اللبنانية يوم الأحد بعد وقت قصير من بدء تفريق مسيرة كبيرة مناهضة للحكومة نظمتها جماعة حزب الله المسلحة. وأثار الحادث المميت مخاوف من اندلاع أعمال عنف طائفية مع قيام حزب الله",
+    "body": "– قال مسؤولون بوزارة الصحة إن شخصا قتل وأصيب عدد آخر في إطلاق نار مجهول في العاصمة اللبنانية يوم الأحد، بعد وقت قصير من بدء تفريق مسيرة كبيرة مناهضة للحكومة نظمتها جماعة حزب الله المسلحة. وأثار الحادث المميت مخاوف من اندلاع أعمال عنف طائفية، حيث ينظم حزب الله احتجاجات شبه يومية في أنحاء العاصمة في محاولة لإجبار الحكومة على التراجع عن قرارات تحظر الأنشطة العسكرية للجماعة الشيعية. وقد أدت هذه القرارات في الأسابيع الأخيرة إلى وصول المواجهة الطويلة الأمد حول ترسانة المجموعة إلى ذروتها. يوم الأحد، ملأت تيارات من أنصار حزب الله الذين يحملون أعلام الجماعة الصفراء وصور المسلحين الذين قتلوا أثناء قتال إسرائيل، الساحات الرئيسية بالقرب من مقر مجلس الوزراء اللبناني في أكبر تجمع مناهض للحكومة اللبنانية حتى الآن. وقال المسؤولان الأمنيان لرويترز إنه بعد أن بدأ الناس في مغادرة مسيرة يوم الأحد، اندلع إطلاق نار بالقرب من مجموعة من المتظاهرين الذين كانوا يمرون بمنطقة ذات أغلبية سنية في بيروت. وقالت وزارة الصحة إن رجلاً قُتل. ولم يتضح على الفور سبب إطلاق النار أو ما إذا كان الضحايا من بين المتظاهرين. وأمر رئيس الوزراء اللبناني نواف سلام القاضي بإجراء تحقيق سريع لتحديد هوية مطلق النار، قائلاً إن أي شخص يثبت تورطه سيواجه “أقسى العقوبة”، بحسب بيان صادر عن مكتبه. وقال الجيش اللبناني في وقت لاحق إنه انتشر في المنطقة لتأمينها وأنه اعتقل مطلق النار. ويعتبر حزب الله، الذي أسسه الحرس الثوري الإيراني عام 1982، قرارات الحكومة بمثابة تهديد وجودي للطائفة الشيعية بأكملها التي يستمد منها دعمه، وهو خطاب أدى إلى تفاقم التوترات الطائفية في البلاد. ويتهم معارضو حزب الله الجماعة بجر لبنان إلى حروب لا ينبغي لها أن تشارك فيها وتقويض الدولة، في حين يقول حزب الله إن ترسانته حيوية للوقوف في وجه إسرائيل. أنصار حزب الله بالقرب من القصر الحكومي خلال الاحتجاجات المستمرة ضد الحكومة اللبنانية في بيروت يوم الأحد. حسين الملا / ا ف ب\nوبعد أسابيع من المسيرات التي أثرت على مزاج العطلة في لبنان، دعا حزب الله أنصاره إلى التجمع يوم الأحد بالقرب من مقر الحكومة، المعروف باسم السراي. وتسلق العديد من المتظاهرين قمة نصب الشهداء الشهير في بيروت، ووضعوا أعلام حزب الله الصفراء في قبضة التمثال المرفوعة. وفي خطاب تم بثه على شاشة كبيرة أمام المتظاهرين، دافع زعيم حزب الله نعيم قاسم عن احتجاجات الجماعة وقال إنها ستستمر. وقال قاسم: “لا حدود ولا سقف لعملنا حتى تتحقق الأهداف ويتوقف هذا المسار السياسي العدواني، ويتوقف هذا المسار المدمر والمقسم للبنان”. كما انتقد قاسم الحكومة لما قال إنها قرارات “مسيّسة” تحت ضغط أمريكي وسعودي، داعياً بيروت إلى طرد السفير الأمريكي في لبنان، ميشيل عيسى، الذي عكست تصريحاته العلنية سياسة واشنطن الصارمة المناهضة لحزب الله. ونفت الحكومة اللبنانية أنها تحركت ضد حزب الله تحت ضغط خارجي. وذكرت رويترز في وقت سابق هذا الشهر أن الرياض وواشنطن كثفتا الجهود القائمة منذ فترة طويلة لدق إسفين بين حزب الله وحليفه الشيعي الرئيسي رئيس مجلس النواب اللبناني نبيه بري. ولم يدعو بري وحركة أمل، على وجه الخصوص، أنصارهم للانضمام إلى احتجاجات حزب الله، بما في ذلك المسيرة الحاشدة يوم الأحد. متظاهرون يشاركون في مسيرة لأنصار حزب الله قرب مقر الحكومة في بيروت يوم الأحد. زهرة بن سمرة / رويترز\nوقال كريم عواضة إنه جاء إلى المسيرة في بيروت من مدينة صور الساحلية الجنوبية التي تعرضت لضربات إسرائيلية خلال حربين بين حزب الله وإسرائيل خلال عدة سنوات. “لقد جئنا اليوم لنظهر لهذه السلطات أن ما تفعله يستهدف جزءًا كبيرًا من الشعب اللبناني … نحن هنا لنجعل السلطات تتراجع عن التزاماتها”."
    }
   }
  },
@@ -6326,11 +6242,11 @@
    "ts": 1797845314000,
    "cat": "عالمي",
    "country": "السعودية",
-   "score": 60.981619555555554,
+   "score": 60.61445422222222,
    "verifiedBy": [
     "BBC World"
    ],
-   "verifiedAt": 1797850260313,
+   "verifiedAt": 1797850862759,
    "matches": 1,
    "world": true,
    "realImg": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/6e26/live/c980a480-fcb4-11f1-a102-e1456c8aa0f1.jpg",
@@ -6575,12 +6491,12 @@
    "ts": 1797846150000,
    "cat": "عالمي",
    "country": "",
-   "score": 76.49250844444444,
+   "score": 76.1253431111111,
    "verifiedBy": [
     "CNN عربي",
     "الشرق الأوسط"
    ],
-   "verifiedAt": 1797850260312,
+   "verifiedAt": 1797850862758,
    "matches": 3,
    "world": false,
    "realImg": "https://media.cnn.com/api/v1/images/stellar/prod/353240.jpg?c=16x9&q=w_800,c_fill",
@@ -6903,11 +6819,11 @@
    "ts": 1797842292000,
    "cat": "اقتصاد",
    "country": "روسيا",
-   "score": 59.932425888888886,
+   "score": 59.76767644444445,
    "verifiedBy": [
     "الأناضول"
    ],
-   "verifiedAt": 1797850592624,
+   "verifiedAt": 1797850862759,
    "matches": 1,
    "world": true,
    "realImg": "https://web-cdnprod.aa.com.tr/uploads/Contents/2026/12/21/thumbs_b_c_373ed8996ca68e104d5fb3cf1ed4824f.jpg",
@@ -6924,9 +6840,9 @@
     "body": "أعلنت وزارة الدفاع الروسية، الاثنين، تنفيذ هجمات بطائرات مسيرة على منشآت للبنية التحتية للنقل والموانئ في أوكرانيا.\nوقالت الوزارة، في بيان، إن الهجمات التي نفذتها القوات الروسية خلال الليل استهدفت جسرا بريا في مدينة زابوريجيا ومنشآت للبنية التحتية في ميناء تشورنومورسك.\nوأضافت أن القوات الروسية استهدفت أيضا سفينة لنقل البضائع الجافة أثناء إبحارها، مدعية أنها كانت تنقل إمدادات عسكرية إلى ميناء أوديسا.\nولم يصدر على الفور تعليق رسمي من الجانب الأوكراني بشأن الهجمات التي أعلنتها موسكو.\nوالجمعة، أعلنت وزارة الدفاع الروسية استهداف 15 سفينة شحن ادعت أنها كانت تنقل أسلحة ومعدات عسكرية إلى أوكرانيا، خلال الفترة من 12 إلى 18 ديسمبر/ كانون الأول الجاري، فضلا عن شن هجمات على منشآت بقطاعات الطاقة والنقل والموانئ.\nوتأتي هذه الهجمات قبل أيام من بدء أولى 3 هدن أعلنتها موسكو في 14 ديسمبر الجاري بمناسبة أعياد الميلاد ورأس السنة، مدة كل منها 48 ساعة، على أن تبدأ الأولى في 24 من الشهر ذاته.\nوسبق أن أعلن الرئيس الأوكراني فولوديمير زيلينسكي دعم بلاده مقترحا أمريكيا لوقف إطلاق النار خلال الفترات الثلاث، معربا عن أمله في أن تمهد الهدنة لإنهاء الحرب.\nومنذ 24 فبراير/ شباط 2022، تشن روسيا حربا على جارتها أوكرانيا، وتطالب كييف، ضمن شروطها لإنهائها، بالتخلي عن الانضمام إلى حلف شمال الأطلسي \"الناتو\"، وهو ما تعتبره الأخيرة تدخلا في شؤونها."
    },
    "en": {
-    "title": "روسيا تعلن استهداف بنية تحتية للنقل والموانئ في أوكرانيا",
-    "summary": "",
-    "body": ""
+    "title": "Russia announces targeting of transport and port infrastructure in Ukraine",
+    "summary": "The Russian Ministry of Defense said that the attacks targeted a bridge in Zaporizhya, facilities in the port of Chornomorsk, and a cargo ship heading to the port of Odessa.",
+    "body": "On Monday, the Russian Ministry of Defense announced the implementation of drone attacks on transport and port infrastructure facilities in Ukraine. The ministry said, in a statement, that the attacks carried out by Russian forces overnight targeted a land bridge in the city of Zaporizhya and infrastructure facilities in the port of Chornomorsk. She added that Russian forces also targeted a ship transporting dry goods while it was sailing, claiming that it was transporting military supplies to the port of Odessa. There was no immediate official comment from the Ukrainian side regarding the attacks announced by Moscow. On Friday, the Russian Ministry of Defense announced the targeting of 15 cargo ships that it claimed were transporting weapons and military equipment to Ukraine, during the period from December 12 to 18, in addition to launching attacks on facilities in the energy, transportation, and port sectors. These attacks come days before the start of the first of three truces announced by Moscow on December 14 on the occasion of Christmas and New Year, each lasting 48 hours, with the first starting on the 24th of the same month. Ukrainian President Volodymyr Zelensky previously announced his country's support for an American proposal for a ceasefire during the three periods, expressing his hope that the truce would pave the way for ending the war. Since February 24, 2022, Russia has been waging a war against its neighbor, Ukraine, and is demanding, as part of its conditions for ending it, that Kiev abandon joining NATO, which the latter considers interference in its affairs."
    }
   }
  },
@@ -7152,11 +7068,11 @@
    "ts": 1797845330000,
    "cat": "عربي",
    "country": "الهند",
-   "score": 73.78898144444445,
+   "score": 73.624232,
    "verifiedBy": [
     "الأناضول"
    ],
-   "verifiedAt": 1797850592623,
+   "verifiedAt": 1797850862758,
    "matches": 1,
    "world": true,
    "realImg": "https://web-cdnprod.aa.com.tr/uploads/Contents/2026/12/21/thumbs_b_c_20dc452fce09a5e08c005a257b622748.jpg",
@@ -7173,9 +7089,9 @@
     "body": "تعامدت أشعة الشمس، صباح الاثنين، على معبدي الكرنك وقصر قارون في مصر، في ظاهرة فلكية لافتة تتزامن مع الانقلاب الشتوي وبدء الفصل.\nورصدت عدسة الأناضول الظاهرة الفلكية في معبد قصر قارون بمحافظة الفيوم (وسط)، وسط أجواء من البهجة والدهشة بين الزوار، الذين حرصوا على التقاط الصور التذكارية ومقاطع الفيديو لتوثيق المشهد.\nوشُيّد معبد قصر قارون في العصر اليوناني الروماني، وخُصص لعبادة الإله \"سوبك\" والإله \"ديونيسوس\"، ويضم نحو 100 حجرة أثرية.\nكما تعامدت أشعة الشمس، صباح الاثنين، على قدس الأقداس داخل معبد الكرنك بمحافظة الأقصر جنوبي مصر، بحضور زوار وسياح، بحسب المشرف العام على آثار معابد الكرنك صلاح الماسخ.\nوأشار وفق ما نقلته وكالة أنباء الشرق الأوسط المصرية إلى أن هذه الظاهرة تؤكد براعة المصريين القدماء في علوم الفلك وهندسة التصميم والبناء.\nوقال الماسخ: \"تم تسجيل ظاهرة تعامد الشمس على قدس الأقداس للمرة الأولى من قبل المركز المصري الفرنسي في سبعينيات القرن الماضي ثم قام المجلس الأعلى للآثار بالتعاون مع محافظة الأقصر بالاحتفال بهذه الظاهرة منذ 37 عاما\".\nوأضاف أن هذه الظاهرة الفلكية تتزامن مع الانقلاب الشتوي وبدء فصل الشتاء، \"حيث يرسل قرص الشمس مع بداية ظهوره أشعته من البوابة الشرقية لمعبد آمون رع على المحور الرئيسي للمعبد لينير قدس الأقداس لمعبد آمون\".\nوأشار إلى أن هذا التخطيط المعماري لم يأت صدفة، بل صُمم لتسجيل التحول الفصلي وبداية فصل الشتاء، والربط بين الإله \"آمون رع\" وعبادة الشمس ودورات الزمن والبعث من جديد.\nوبدأ تشييد مجمع معابد الكرنك، المعروف إعلاميا باسم \"معبد الكرنك\"، في عهد الدولة الوسطى، نحو عام 2000 قبل الميلاد، وتواصلت أعمال البناء والتوسعة فيه على مدى قرون.\nوكان كل ملك يضيف جديدا إلى تلك المعابد \"تقربا إلى الآلهة، ورغبة في الخلود والحصول على شهرة كبيرة بين أفراد الشعب\"، وفق معلومات رسمية.\nويُعد مجمع معابد الكرنك، الواقع على الضفة الشرقية لنهر النيل، أحد أعظم المعالم الدينية والسياسية في مصر القديمة.\nوكانت تُمارس في معبد آمون الكبير الطقوس الدينية الخاصة بالإله \"آمون\"، الذي حظي بمكانة بارزة بين المعبودات في مصر القديمة."
    },
    "en": {
-    "title": "مصر.. الشمس تتعامد على معبدي الكرنك وقصر قارون إيذانا ببدء الشتاء",
-    "summary": "",
-    "body": ""
+    "title": "Egypt.. The sun rises perpendicular to the Karnak Temples and Qarun Palace, signaling the beginning of winter",
+    "summary": "An astronomical phenomenon witnessed by the Karnak Temples in Luxor and Qarun Palace in Fayoum, reflecting the ingenuity of the ancient Egyptians in astronomy and architecture.",
+    "body": "On Monday morning, the sun's rays crossed the Karnak Temple and Qarun Palace in Egypt, in a remarkable astronomical phenomenon that coincides with the winter solstice and the beginning of the season. Anatolia Lens monitored the astronomical phenomenon in Qasr Qarun Temple in Fayoum Governorate (central), amid an atmosphere of joy and amazement among the visitors, who were keen to take souvenir photos and video clips to document the scene. Qasr Qarun Temple was built in the Greco-Roman era and was dedicated to the worship of the god Sobek and the god Dionysus. It includes about 100 archaeological rooms. On Monday morning, the sun's rays also fell directly onto the Holy of Holies inside the Karnak Temple in Luxor Governorate, southern Egypt, in the presence of visitors and tourists, according to the General Supervisor of the Karnak Temples' Antiquities, Salah Al-Masakh. He pointed out, according to what was reported by the Egyptian Middle East News Agency, that this phenomenon confirms the ingenuity of the ancient Egyptians in astronomy and engineering design and construction. Al-Masakh said: “The phenomenon of the sun perpendicular to the Holy of Holies was recorded for the first time by the Egyptian-French Center in the 1970s, and then the Supreme Council of Antiquities, in cooperation with Luxor Governorate, celebrated this phenomenon 37 years ago.” He added that this astronomical phenomenon coincides with the winter solstice and the beginning of the winter season, “as the sun disk, with its beginning to appear, sends its rays from the eastern gate of the Temple of Amun Ra on the main axis of the temple to illuminate the Holy of Holies of the Temple of Amun.” He pointed out that this architectural planning did not come about by chance, but was designed to record the seasonal change and the beginning of winter, and to link the god “Amun Ra” with the worship of the sun, the cycles of time, and resurrection. The construction of the Karnak Temple Complex, known in the media as the \"Karnak Temple\", began during the Middle Kingdom, around 2000 BC, and construction and expansion work continued over centuries. Each king added something new to those temples “out of closeness to the gods, a desire for immortality and great fame among the people,” according to official information. The Karnak Temple Complex, located on the eastern bank of the Nile River, is one of the greatest religious and political monuments of ancient Egypt. In the Great Temple of Amun, religious rituals were practiced for the god Amun, who enjoyed a prominent position among the deities of ancient Egypt."
    }
   }
  },
@@ -7276,11 +7192,11 @@
    "ts": 1797842345000,
    "cat": "اقتصاد",
    "country": "تركيا",
-   "score": 59.964814777777775,
+   "score": 59.800065333333336,
    "verifiedBy": [
     "الأناضول"
    ],
-   "verifiedAt": 1797850592624,
+   "verifiedAt": 1797850862759,
    "matches": 1,
    "world": true,
    "realImg": "https://web-cdnprod.aa.com.tr/uploads/Contents/2026/12/21/thumbs_b_c_2182dc9608747cea5bbb837c4543a149.jpg",
@@ -7300,9 +7216,9 @@
     "body": "توقعت وكالتا التصنيف الائتماني الدوليتان \"إس آند بي غلوبال\" و\"فيتش\" استمرار تراجع التضخم في تركيا خلال عام 2027، وخفض البنك المركزي سعر الفائدة الأساسي إلى 29 بالمئة بحلول نهاية العام.\nوتراقب الوكالتان عن كثب عددا من المؤشرات المؤثرة في التصنيف الائتماني لتركيا، أبرزها استمرار السياسات الاقتصادية الداعمة لخفض التضخم، ومستويات الاحتياطيات الدولية، ووضع ميزان المدفوعات، وثقة الأسر في الأصول المقومة بالليرة التركية.\nوقال كارين فارتابيتوف، مدير تصنيفات الدول في وسط وشرق أوروبا ورابطة الدول المستقلة، والمحلل الرئيسي المعني بتركيا لدى وكالة \"إس آند بي غلوبال\"، إن الوكالة تتوقع نمو الاقتصاد التركي بنسبة 3.5 بالمئة خلال عام 2027.\nوأضاف في حديث للأناضول: \"نتوقع تراجع التضخم من 30.2 بالمئة هذا العام إلى 20.8 بالمئة بحلول نهاية عام 2027، إلا أن هذا المستوى لا يزال مرتفعا. ونتوقع انخفاضا واضحا في التضخم السنوي خلال الفترة الممتدة من منتصف عام 2027 إلى نهايته\".\nوأشار فارتابيتوف إلى توقعات باستئناف البنك المركزي التركي دورة التيسير النقدي خلال العام المقبل، وخفض سعر الفائدة الأساسي إلى 29 بالمئة بحلول نهايته.\nمن جانبه، قال إريش أريسب موراليس، المدير الأول لدى وكالة \"فيتش\"، إن الوكالة رفعت توقعاتها لمعدل التضخم في تركيا خلال عام 2027 إلى 26 بالمئة، مقابل 23.5 بالمئة في تقديراتها الصادرة في سبتمبر/ أيلول الماضي، نتيجة استمرار التضخم قرب مستوى 30 بالمئة خلال الأشهر الأخيرة.\nوأشار موراليس إلى أن الوكالة تتوقع أن يتجه البنك المركزي التركي نحو تيسير سياسته النقدية خلال العام المقبل، مع الإبقاء على أسعار الفائدة الحقيقية عند مستويات إيجابية.\nوتابع: \"نتوقع أن يخفض البنك المركزي سعر الفائدة الأساسي إلى 29 بالمئة بحلول نهاية عام 2027، إلا أن توقيت خفض الفائدة وسرعته سيعتمدان على تراجع الضغوط على الليرة والاحتياطيات\".\nوفيما يتعلق بالنمو الاقتصادي، قال موراليس إن الوكالة تتوقع ارتفاع معدل نمو الاقتصاد التركي من 2.5 بالمئة في عام 2026 إلى 4.1 بالمئة في 2027.\nوأوضح أن تسارع النمو يعكس توقعات الوكالة بتخفيف معتدل للسياسات الاقتصادية التركية قبيل الانتخابات التي تتوقع إجراءها في نهاية عام 2027 أو مطلع 2028.\nوأضاف أن هذا التخفيف قد يتحقق عبر تقليص القيود المفروضة على الائتمان، وخفض أسعار الفائدة الحقيقية مع بقائها عند مستويات إيجابية، فضلا عن زيادة مؤقتة في عجز الموازنة.\nوكانت وكالة \"إس آند بي غلوبال\" أبقت التصنيف الائتماني لتركيا عند مستوى \"BB-\" مع نظرة مستقبلية مستقرة، وحددت يومي 16 أبريل/ نيسان و15 أكتوبر/ تشرين الأول المقبلين موعدا لمراجعة تصنيف البلاد خلال عام 2027.\nبدورها، ثبتت وكالة \"فيتش\" التصنيف الائتماني السيادي طويل الأجل لتركيا عند مستوى \"BB-\" مع نظرة مستقبلية مستقرة، في آخر تقييم لها في 17 يوليو/ تموز الماضي.\nوحددت الوكالة 15 يناير/ كانون الثاني و9 يوليو و17 ديسمبر/ كانون الأول المقبلة مواعيد لمراجعة التصنيف الائتماني لتركيا خلال عام 2027."
    },
    "en": {
-    "title": "وكالتا تصنيف تتوقعان تراجع التضخم والفائدة في تركيا",
-    "summary": "",
-    "body": ""
+    "title": "Two rating agencies expect inflation and interest rates to decline in Türkiye",
+    "summary": "S&P Global and Fitch expect the base interest rate to be reduced to percent, and the Turkish economy to grow by 3.5 and 4.1 percent, respectively.",
+    "body": "The international credit rating agencies S&P Global and Fitch expected inflation to continue to decline in Turkey during 2027, and the central bank reduced the base interest rate to 29 percent by the end of the year. The two agencies are closely monitoring a number of indicators affecting Turkey's credit rating, most notably the continuation of economic policies supportive of reducing inflation, the levels of international reserves, the balance of payments situation, and household confidence in assets denominated in the Turkish lira. Karen Vartapetov, director of country ratings for Central and Eastern Europe and the Commonwealth of Independent States, and lead analyst for Turkey at S&P Global, said that the agency expects the Turkish economy to grow by 3.5 percent during 2027. He added in an interview with Anadolu Agency: “We expect inflation to decline from 30.2 percent this year to 20.8 percent by the end of 2027, but this level is still high. We expect a clear decline in annual inflation during the period extending from the middle of 2027 to the end.” Vartapetov pointed to expectations that the Turkish Central Bank will resume the monetary easing cycle during the next year, and reduce the base interest rate to 29 percent by the end of it. For his part, Erich Arispe Morales, senior director at Fitch, said that the agency raised its expectations for the inflation rate in Turkey during the year 2027 to 26 percent, compared to 23.5 percent in its estimates issued last September, as a result of inflation continuing near the 30 percent level in recent months. Morales indicated that the agency expects the Turkish Central Bank to move towards facilitating its monetary policy over the next year, while keeping real interest rates at positive levels. He continued: “We expect the central bank to reduce the base interest rate to 29 percent by the end of 2027, but the timing and speed of the interest cut will depend on the decline in pressures on the lira and reserves.” Regarding economic growth, Morales said that the agency expects the growth rate of the Turkish economy to rise from 2.5 percent in 2026 to 4.1 percent in 2027. He explained that the acceleration of growth reflects the agency’s expectations of a moderate easing of Turkish economic policies ahead of the elections, which it expects to be held at the end of 2027 or early 2028. He added that this relief may be achieved by reducing restrictions imposed on credit, reducing real interest rates while keeping them at positive levels, as well as a temporary increase in the budget deficit. S&P Global kept Turkey's credit rating at the \"BB-\" level with a stable outlook, and set the next April 16 and October 15 as the date for reviewing the country's rating during the year 2027. In turn, Fitch fixed Turkey's long-term sovereign credit rating at the \"BB-\" level with a stable outlook, in its last assessment on July 17. The agency set the next January 15, July 9, and December 17 as dates to review Turkey’s credit rating during the year 2027."
    }
   }
  },
@@ -7319,11 +7235,11 @@
    "ts": 1797846357000,
    "cat": "عالمي",
    "country": "",
-   "score": 59.36410811111111,
+   "score": 58.251843111111114,
    "verifiedBy": [
     "Euronews"
    ],
-   "verifiedAt": 1797849045494,
+   "verifiedAt": 1797850862760,
    "matches": 1,
    "world": false,
    "realImg": "https://images.euronews.com/articles/stories/10/04/30/81/1200x675_cmsv2_a79e2b68-a4cd-54b5-9eec-66c2c65f4192-10043081.jpg",
@@ -7332,7 +7248,7 @@
    "imgLicensed": false,
    "singleSource": true,
    "breaking": true,
-   "breakingSince": 1797847567238,
+   "breakingSince": 1797850592624,
    "numbersRemoved": [],
    "en": {
     "title": "Deadly flash floods leave a trail of destruction in Ecuador",
@@ -7399,11 +7315,11 @@
    "ts": 1797844306000,
    "cat": "رياضة",
    "country": "",
-   "score": 44.70772566666667,
+   "score": 43.99845422222222,
    "verifiedBy": [
     "Al Jazeera English"
    ],
-   "verifiedAt": 1797849702323,
+   "verifiedAt": 1797850862761,
    "matches": 1,
    "world": false,
    "realImg": "https://www.aljazeera.com/wp-content/uploads/2026/12/2026-12-20T182756Z_1596745206_UP1EMCK1FAJ5E_RTRMADP_3_SOCCER-ENGLAND-ARS-MUN-1797793244.jpg?resize=1920%2C1440",
@@ -7412,7 +7328,7 @@
    "imgLicensed": false,
    "singleSource": true,
    "breaking": true,
-   "breakingSince": 1797846659509,
+   "breakingSince": 1797850592626,
    "numbersRemoved": [],
    "en": {
     "title": "Arsenal leave Man United bottom of the table for Christmas – key takeaways",
@@ -7439,13 +7355,14 @@
    "ts": 1797811105000,
    "cat": "فن",
    "country": "لبنان",
-   "score": 36.873703666666664,
+   "score": 36.70895422222222,
    "verifiedBy": [
     "BBC عربي",
+    "CNN عربي",
     "فرانس 24 عربي"
    ],
-   "verifiedAt": 1797850592626,
-   "matches": 2,
+   "verifiedAt": 1797850862761,
+   "matches": 3,
    "world": true,
    "realImg": "https://ichef.bbci.co.uk/news/1200/branded_arabic/3f25/live/e0f2ee50-fcc5-11f1-a541-bda136e04dec.jpg",
    "realVideo": "",
@@ -7454,18 +7371,16 @@
    "singleSource": false,
    "breaking": false,
    "breakingSince": 0,
-   "numbersRemoved": [
-    "84"
-   ],
+   "numbersRemoved": [],
    "ar": {
     "title": "\"بكتب اسمك يا بلادي\" تفقد مغنّيها، رحيل الفنان اللبناني جوزيف عازار",
-    "summary": "رحل صباح الأحد المغني اللبناني جوزيف عازار الذي عُرف خصوصا من خلال المسرح الغنائي اللبنانيّ إضافة إلى أغنية \"بكتب اسمك يا بلادي\"، وفق ما أعلن أفراد من عائلته ووسائل إعلام محلية. واشتهر الفنان اللبناني أيضا بأغنية \"بكتب اسمك يا بلادي\"، إحدى الأغاني الوطنية ذائعة الصيت في لبنان وسوريا خصوصا",
+    "summary": "رحل صباح الأحد المغني اللبناني جوزيف عازار الذي عُرف خصوصا من خلال المسرح الغنائي اللبنانيّ إضافة إلى أغنية \"بكتب اسمك يا بلادي\"، وفق ما أعلن أفراد من عائلته ووسائل إعلام محلية. واشتهر الفنان اللبناني أيضا بأغنية \"بكتب اسمك يا بلادي\"، إحدى الأغاني الوطنية ذائعة الصيت في لبنان وسوريا خصوصا.",
     "body": "فقد لبنان الفنان جوزيف عازار، صاحب أغنية \"بكتب اسمك يا بلادي\" ذائعة الصيت عربياً، والذي ارتبط اسمه بشخصية \"راجح\" في مسرحية \"بياع الخواتم\".\nوأعلن نجله، الفنان كارلوس عازار، خبر وفاته عبر حسابه على إنستغرام، بكلمات مقتضبة قال فيها: \"والدي الحبيب إلى جوار الرب\". وبرحيله، يخسر المسرح الغنائي اللبناني واحداً من أبرز وجوهه التي واكبت عصره الذهبي، وأسهمت في نقل الأغنية اللبنانية من مدرجات بعلبك إلى مسارح العالم.\nوتوفي عازار عن عمر ناهز 84 عاماً، بعد مسيرة فنية امتدت لأكثر من ستة عقود، تنقّل خلالها بين الغناء والتمثيل والمسرح الغنائي.\nوُلد عازار عام 1942 في جزين، وبدأ مشواره الفني عام 1961 مع الأخوين عاصي ومنصور الرحباني والفنانة فيروز، من خلال أوبريت \"البعلبكية\" ضمن مهرجانات بعلبك الدولية.\nوشارك في عدد من الأعمال الرحبانية، أبرزها \"جسر القمر\" و\"الليل والقنديل\" و\"بياع الخواتم\"، التي جسّد فيها شخصية \"راجح الكذبة\"، التي اشتهرت على نطاق واسع، ولا سيما بعبارة \"لوين رايح يا راجح\"، التي عادت لتتردد على ألسنة اللبنانيين بعد وفاة عازار.\nكما شارك في أعمال مسرحية مع الفنان اللبناني روميو لحود، ووقف إلى جانب الفنانة صباح في مسرحيات \"الشلال\" و\"القلعة\" و\"شهر العسل\" و\"الأسطورة\" و\"كنز الأسطورة\".\nوانضم إلى فرقة كركلا عام 1999، وشارك في عروض مسرحية واستعراضية، بينها \"ليلة قمر\" و\"ألف ليلة وليلة\" و\"أوبرا الضيعة\".\nوقدّم عازار أغنيات شعبية عدة، بينها \"على بالي\" و\"يا عمي يا بو نايف\" و\"وحياتك ع الغالي\"، كما جمعته بالفنانة اللبنانية فدوى عبيد أغنية \"قول للحلوة\".\nوترك عازار بصمة في الذاكرة الغنائية اللبنانية من خلال مجموعة من الأغنيات، في مقدمتها \"بكتب اسمك يا بلادي\"، من كلمات وألحان إيلي شويري، التي لطالما تغنّى بها العرب، ولا سيما في بلاد الشام.\nكما أنشد قصيدة \"أذكر يوماً كنت بيافا\" عام 1962، ضمن \"اسكتش العودة\" للأخوين الرحباني."
    },
    "en": {
-    "title": "\"بكتب اسمك يا بلادي\" تفقد مغنّيها، رحيل الفنان اللبناني جوزيف عازار",
-    "summary": "",
-    "body": ""
+    "title": "“I Write Your Name, My Country” loses its singer, the passing of the Lebanese artist Joseph Azar",
+    "summary": "The Lebanese singer Joseph Azar, who was known especially for the Lebanese musical theater in addition to the song “I Write Your Name, My Country,” passed away on Sunday morning, according to what members of his family and local media announced. The Lebanese artist was also famous for the song “I Write Your Name, My Country,” one of the most famous patriotic songs in Lebanon and Syria in particular.",
+    "body": "Lebanon lost the artist Joseph Azar, the author of the song “I Write Your Name, O My Country,” which was famous in the Arab world, and whose name was linked to the character “Rajeh” in the play “Seller of Rings.” His son, artist Carlos Azar, announced the news of his death via his Instagram account, with brief words in which he said: “My beloved father is beside the Lord.” With his departure, the Lebanese musical theater loses one of its most prominent faces who accompanied its golden age and contributed to transferring the Lebanese song from the stands of Baalbek to the theaters of the world. Azar died at the age of 84, after an artistic career that spanned more than six decades, during which he moved between singing, acting, and musical theatre. Azar was born in 1942 in Jezzine, and began his artistic career in 1961 with the brothers Assi and Mansour Rahbani and the artist Fairouz, through the operetta “Baalbekia” within the Baalbek International Festivals. He participated in a number of Rahbani works, most notably “Jisr Al-Qamar,” “The Night and the Lamp,” and “Seller of the Rings,” in which he embodied the character of “Rajeh the Lie,” which became widely known, especially for the phrase “Where are you going, Rajeh,” which returned to the tongues of the Lebanese after the death of Azar. He also participated in theatrical works with the Lebanese artist Romeo Lahoud, and stood alongside the artist Sabah in the plays “The Waterfall,” “The Castle,” “The Honeymoon,” “The Legend,” and “The Legend’s Treasure.” He joined the Caracalla troupe in 1999, and participated in theatrical and spectacle performances, including “A Moon’s Night,” “One Thousand and One Nights,” and “The Manor Opera.” Azar performed several popular songs, including “Ala Bali,” “Ya Uncle, Ya Bu Nayef,” and “And Your Life Is Al-Ghali,” and he also combined the song “Say to the Sweet” with the Lebanese artist Fadwa Obaid. Azar left a mark on Lebanese singing memory through a group of songs, the first of which is “I Write Your Name, My Country,” written and composed by Elie Choueiri, which has long been sung by Arabs, especially in the Levant. He also sang the poem “I Remember the Day I Was in Jaffa” in 1962, as part of “The Return Sketch” by the Rahbani brothers."
    }
   }
  },
@@ -7482,11 +7397,11 @@
    "ts": 1797846548000,
    "cat": "عالمي",
    "country": "",
-   "score": 77.73573066666667,
+   "score": 77.36856533333334,
    "verifiedBy": [
     "سكاي نيوز عربية"
    ],
-   "verifiedAt": 1797850260312,
+   "verifiedAt": 1797850862758,
    "matches": 1,
    "world": false,
    "realImg": "https://www.skynewsarabia.com/images/v1/2026/12/21/1912602/1200/630/1-1912602.png",
@@ -7495,7 +7410,7 @@
    "imgLicensed": false,
    "singleSource": true,
    "breaking": true,
-   "breakingSince": 1797846987351,
+   "breakingSince": 1797850862758,
    "numbersRemoved": [],
    "ar": {
     "title": "مصر.. آلاف السائحين يشهدون تعامد الشمس على معابد الكرنك",
@@ -7522,14 +7437,14 @@
    "ts": 1797845217000,
    "cat": "سياسة",
    "country": "روسيا",
-   "score": 64.92234177777777,
+   "score": 64.55517644444444,
    "verifiedBy": [
     "France 24 English",
     "NYT World",
     "BBC World",
     "DW English"
    ],
-   "verifiedAt": 1797850260312,
+   "verifiedAt": 1797850862759,
    "matches": 4,
    "world": true,
    "realImg": "https://s.france24.com/media/display/f3f7f262-fd1e-11f1-8f87-b345180e84f4/w:1280/p:16x9/EN-20261221-090713-090906-CS.jpg",
@@ -7549,7 +7464,7 @@
    },
    "ar": {
     "title": "أوكرانيا تضرب جسر القرم مرة أخرى",
-    "summary": "لا تزال خدمات القطارات على الجسر الرمزي الذي يربط شبه جزيرة القرم التي ضمتها روسيا معلقة، بعد يوم من ما تصفه موسكو بالهجوم الأوكراني، وسط استعدادات لوقف إطلاق نار محتمل في عيد الميلاد بين البلدين. Russia says Ukraine launched more than drones and missiles in the latest assault on the already-damaged bridge. Road traffic has been suspended for weeks following previous a",
+    "summary": "لا تزال خدمات القطارات على الجسر الرمزي الذي يربط شبه جزيرة القرم التي ضمتها روسيا معلقة، بعد يوم من ما تصفه موسكو بالهجوم الأوكراني، وسط استعدادات لوقف إطلاق نار محتمل في عيد الميلاد بين البلدين. وتقول روسيا إن أوكرانيا أطلقت أكثر من طائرات بدون طيار وصواريخ في أحدث هجوم على الجسر المتضرر بالفعل. تم تعليق حركة المرور على الطرق لمدة أسابيع بعد أ",
     "body": "يبدو أن أحد ملحقات متصفحك يمنع مشغل الفيديو من التحميل. لمشاهدة هذا المحتوى، قد تحتاج إلى تعطيله على هذا الموقع. لا تزال خدمات القطارات على الجسر الرمزي الذي يربط شبه جزيرة القرم التي ضمتها روسيا معلقة، بعد يوم من ما تصفه موسكو بالهجوم الأوكراني، وسط استعدادات لوقف إطلاق نار محتمل في عيد الميلاد بين البلدين. وتقول روسيا إن أوكرانيا أطلقت أكثر من 200 طائرة بدون طيار وصاروخ في أحدث هجوم على الجسر المتضرر بالفعل. وتم تعليق حركة المرور على الطرق لأسابيع بعد الهجمات السابقة، بينما تقول خدمات السكك الحديدية الروسية إن القطارات ستظل متوقفة حتى الانتهاء من التفتيش الكامل. تقارير بريان كوين."
    }
   }
@@ -7567,11 +7482,11 @@
    "ts": 1797845020000,
    "cat": "سياسة",
    "country": "إسرائيل",
-   "score": 64.80195288888889,
+   "score": 64.43478755555556,
    "verifiedBy": [
     "France 24 English"
    ],
-   "verifiedAt": 1797850260312,
+   "verifiedAt": 1797850862759,
    "matches": 1,
    "world": true,
    "realImg": "https://s.france24.com/media/display/af5661e8-fd1e-11f1-a406-216aed18483f/w:1280/p:16x9/EN-20261221-090508-090646-CS.jpg",
@@ -7609,12 +7524,12 @@
    "ts": 1797846619000,
    "cat": "تكنولوجيا",
    "country": "أمريكا",
-   "score": 59.77911955555555,
+   "score": 59.41195422222222,
    "verifiedBy": [
     "France 24 English",
     "Euronews"
    ],
-   "verifiedAt": 1797850260313,
+   "verifiedAt": 1797850862759,
    "matches": 2,
    "world": true,
    "realImg": "https://s.france24.com/media/display/3642948c-fd1b-11f1-9cc3-b345180e84f4/w:1280/p:16x9/EN-20261221-091055-091444-CS.jpg",
@@ -7632,7 +7547,7 @@
    },
    "ar": {
     "title": "مجلس الشيوخ الأمريكي يوافق على مشروع قانون مراقبة تصدير شرائح الذكاء الاصطناعي في أعقاب فضيحة إنفيديا",
-    "summary": "وافق أعضاء مجلس الشيوخ الأمريكي يوم الأحد على مشروع قانون من شأنه أن يزيد من تشديد تصدير رقائق الذكاء الاصطناعي المتقدمة. ويهدف هذا الإجراء إلى منع وصول هذه الرقائق إلى الشركات الصينية وسيتوجه إلى مجلس النواب للتصويت عليه هذا الأسبوع. The revelation that US chipmaking firm Nvidia had seen its chips diverted to China, and that its CEO had an affair with a woman all",
+    "summary": "وافق أعضاء مجلس الشيوخ الأمريكي يوم الأحد على مشروع قانون من شأنه أن يزيد من تشديد تصدير رقائق الذكاء الاصطناعي المتقدمة. ويهدف هذا الإجراء إلى منع وصول هذه الرقائق إلى الشركات الصينية وسيتوجه إلى مجلس النواب للتصويت عليه هذا الأسبوع. الكشف عن أن شركة صناعة الرقائق الأمريكية Nvidia قد شهدت تحويل رقائقها إلى الصين، وأن رئيسها التنفيذي كان على علاقة غرامية مع امرأة.",
     "body": "يبدو أن أحد ملحقات متصفحك يمنع مشغل الفيديو من التحميل. لمشاهدة هذا المحتوى، قد تحتاج إلى تعطيله على هذا الموقع. تشغيل (03:49 دقيقة) من العرض وقت القراءة 1 دقيقة وافق أعضاء مجلس الشيوخ الأمريكي على مشروع قانون يوم الأحد من شأنه أن يزيد من تشديد تصدير رقائق الذكاء الاصطناعي المتقدمة. ويهدف هذا الإجراء إلى منع وصول هذه الرقائق إلى الشركات الصينية وسيتوجه إلى مجلس النواب للتصويت عليه هذا الأسبوع. إن الكشف عن أن شركة صناعة الرقائق الأمريكية نفيديا قد شهدت تحويل رقائقها إلى الصين، وأن رئيسها التنفيذي كان على علاقة غرامية مع امرأة يُزعم أن لها علاقات مع أجهزة المخابرات الصينية، قد خلق دعمًا من الحزبين الجمهوري والديمقراطي للنص. لم يتم العثور على الصفحة المحتوى الذي طلبته غير موجود أو لم يعد متاحًا."
    }
   }
@@ -7650,12 +7565,12 @@
    "ts": 1797845124000,
    "cat": "فن",
    "country": "",
-   "score": 56.865508444444444,
+   "score": 56.49834311111111,
    "verifiedBy": [
     "France 24 English",
     "BBC World"
    ],
-   "verifiedAt": 1797850260313,
+   "verifiedAt": 1797850862760,
    "matches": 3,
    "world": false,
    "realImg": "https://s.france24.com/media/display/fb6b793c-fd1f-11f1-bc87-216aed18483f/w:1280/p:16x9/EN-20261221-101023-101210-CS.jpg",
@@ -7673,8 +7588,8 @@
    },
    "ar": {
     "title": "توفي المغني الرئيسي فرانكي فالي من The Four Seasons عن عمر يناهز 92 عامًا",
-    "summary": "لقد كان الصوت وراء نجاحات مثل Oh، What a Night، Can't Take My Eyes Off You وGrease. الآن، توفي فرانكي فالي، المغني الرئيسي في فرقة The Four Seasons، عن عمر يناهز 92 عامًا. وقد مزجت المجموعة موسيقى البوب ​​والروك بتناغمهما المميز والمعقد، مما أضفى نكهة إيطالية أمريكية على الموسيقى الشعبية. وتقول عائلته إن صوته أصبح جزءاً من الموسيقى التصويرية للأجيال. تقارير بريان كوين.",
-    "body": "يبدو أن أحد ملحقات متصفحك يمنع مشغل الفيديو من التحميل. لمشاهدة هذا المحتوى، قد تحتاج إلى تعطيله على هذا الموقع. لقد كان الصوت وراء نجاحات مثل Oh، What a Night، Can't Take My Eyes Off You وGrease. الآن، توفي فرانكي فالي، المغني الرئيسي في فرقة The Four Seasons، عن عمر يناهز 92 عامًا. وقد مزجت المجموعة موسيقى البوب ​​والروك بتناغمهما المميز والمعقد، مما أضفى نكهة إيطالية أمريكية على الموسيقى الشعبية. وتقول عائلته إن صوته أصبح جزءاً من الموسيقى التصويرية للأجيال. تقارير بريان كوين."
+    "summary": "لقد كان الصوت وراء الأغاني الناجحة مثل Oh، What a Night، Can't Take My Eyes Off You وGrease. الآن، توفي فرانكي فالي، المغني الرئيسي في فرقة The Four Seasons، عن عمر يناهز 92 عامًا. وقد مزجت المجموعة موسيقى البوب ​​والروك بتناغمهما المميز والمعقد، مما أضفى نكهة إيطالية أمريكية على الموسيقى الشعبية. وتقول عائلته إن صوته أصبح جزءاً من الموسيقى التصويرية للأجيال. تقارير بريان كوين.",
+    "body": "يبدو أن أحد ملحقات متصفحك يمنع مشغل الفيديو من التحميل. لمشاهدة هذا المحتوى، قد تحتاج إلى تعطيله على هذا الموقع. لقد كان الصوت وراء الأغاني الناجحة مثل Oh، What a Night، Can't Take My Eyes Off You وGrease. الآن، توفي فرانكي فالي، المغني الرئيسي في فرقة The Four Seasons، عن عمر يناهز 92 عامًا. وقد مزجت المجموعة موسيقى البوب ​​والروك بتناغمهما المميز والمعقد، مما أضفى نكهة إيطالية أمريكية على الموسيقى الشعبية. وتقول عائلته إن صوته أصبح جزءاً من الموسيقى التصويرية للأجيال. تقارير بريان كوين."
    }
   }
  },
@@ -8108,13 +8023,13 @@
    "ts": 1797848688000,
    "cat": "سياسة",
    "country": "",
-   "score": 85.04350844444444,
+   "score": 84.67634311111111,
    "verifiedBy": [
     "Egyptian Gazette",
     "Al Jazeera English",
     "Gulf News"
    ],
-   "verifiedAt": 1797850260311,
+   "verifiedAt": 1797850862757,
    "matches": 4,
    "world": false,
    "realImg": "https://egyptian-gazette.com/wp-content/uploads/2026/12/Mounir.webp",
@@ -8136,7 +8051,7 @@
    "ar": {
     "title": "وفاة المطرب المصري محمد منير",
     "summary": "توفي المطرب المصري محمد منير، المعروف على نطاق واسع بـ \"الملك\"، عن عمر يناهز 13 عاما بعد صراع طويل مع المرض، تاركا وراءه مسيرة فنية امتدت لعقود أكسبته مكانة خاصة في قلوب الجماهير في مصر ومختلف أنحاء العالم العربي. من مواليد أكتوبر , , في قرية [",
-    "body": "توفي المطرب المصري محمد منير، المعروف على نطاق واسع بـ \"الملك\"، عن عمر ناهز 72 عاما بعد صراع طويل مع المرض، تاركا وراءه مسيرة فنية استمرت لعقود أكسبته مكانة خاصة في قلوب الجمهور في مصر ومختلف أنحاء العالم العربي. ولد منير في 10 أكتوبر 1954 بقرية منشية النوبة بأسوان، وأصبح أحد أكثر الأصوات تأثيرًا في الموسيقى المصرية والعربية. ويُنظر إلى منير على نطاق واسع على أنه أحد أبرز المطربين في مصر والعالم العربي. وطوّر أسلوباً موسيقياً مميزاً مزج فيه الموسيقى النوبية مع الإيقاعات الشرقية والغربية. وأصدر خلال مسيرته الفنية العشرات من الألبومات والأغاني التي حققت شعبية واسعة. ومن أشهر أعماله \"شبابيك\"، و\"علي صوتك\"، و\"الليلة يا سمرا\"، و\"حدوتة مصرية\". كما ظهر في عدة أفلام، وعمل مع عدد من كبار المخرجين المصريين، أبرزهم يوسف شاهين. وبوفاته، يفقد المشهد الموسيقي العربي أحد أبرز رموزه، بعد رحلة فنية امتدت لنحو خمسة عقود. ونعت وزارة الثقافة المصرية منير في بيان لها، الاثنين، ووصفته بأنه “نموذج للفنان صاحب الرسالة والإبداع والإحساس القوي بالهوية”، مضيفة أن وفاته كانت خسارة كبيرة للساحة الفنية. وقال البيان إن منير يتمتع بصوت مميز نجح في المزج بين أصالة التراث النوبي وروح الموسيقى المعاصرة. وأضافت أن أعماله ستظل جزءا من الذاكرة الموسيقية المصرية والعربية، مشيرة إلى أنه نجح في أن يصبح صوتا للمصريين عبر الأجيال. تعد صحيفة إيجيبشيان جازيت أقدم صحيفة يومية تصدر باللغة الإنجليزية في الشرق الأوسط. تم نشره لأول مرة في 26 يناير 1880 وهو جزء من دار التحرير للطباعة والنشر. حقوق الطبع والنشر © للجريدة المصرية - تحت إدارة إدارة التحول الرقمي."
+    "body": "توفي المطرب المصري محمد منير، المعروف على نطاق واسع بـ \"الملك\"، عن عمر ناهز 72 عاما بعد صراع طويل مع المرض، تاركا وراءه مسيرة فنية استمرت لعقود أكسبته مكانة خاصة في قلوب الجمهور في مصر ومختلف أنحاء العالم العربي. ولد منير في 10 أكتوبر 1954 بقرية منشية النوبة بأسوان، وأصبح أحد أكثر الأصوات تأثيرًا في الموسيقى المصرية والعربية. ويعتبر منير على نطاق واسع أحد أبرز المطربين في مصر والعالم العربي. طور أسلوباً موسيقياً مميزاً مزج فيه الموسيقى النوبية بالإيقاعات الشرقية والغربية. وأصدر خلال مسيرته الفنية العشرات من الألبومات والأغاني التي حققت شعبية واسعة. ومن أشهر أعماله \"شبابيك\"، و\"علي صوتك\"، و\"الليلة يا سمرا\"، و\"حدوتة مصرية\". كما ظهر في عدة أفلام، وعمل مع عدد من كبار المخرجين المصريين، أبرزهم يوسف شاهين. وبوفاته، يفقد المشهد الموسيقي العربي أحد أبرز رموزه، بعد رحلة فنية امتدت لنحو خمسة عقود. ونعت وزارة الثقافة المصرية منير في بيان لها، الاثنين، ووصفته بأنه “نموذج للفنان صاحب الرسالة والإبداع والإحساس القوي بالهوية”، مضيفة أن وفاته كانت خسارة كبيرة للساحة الفنية. وقال البيان إن منير يتمتع بصوت مميز نجح في المزج بين أصالة التراث النوبي وروح الموسيقى المعاصرة. وأضافت أن أعماله ستظل جزءا من الذاكرة الموسيقية المصرية والعربية، مشيرة إلى أنه نجح في أن يصبح صوتا للمصريين عبر الأجيال. تعد صحيفة إيجيبشيان جازيت أقدم صحيفة يومية تصدر باللغة الإنجليزية في الشرق الأوسط. تم نشره لأول مرة في 26 يناير 1880 وهو جزء من دار التحرير للطباعة والنشر. حقوق الطبع والنشر © للجريدة المصرية - تحت إدارة إدارة التحول الرقمي."
    }
   }
  },
@@ -8153,11 +8068,11 @@
    "ts": 1797848720000,
    "cat": "سياسة",
    "country": "",
-   "score": 78.063064,
+   "score": 77.69589866666666,
    "verifiedBy": [
     "الأناضول"
    ],
-   "verifiedAt": 1797850260311,
+   "verifiedAt": 1797850862758,
    "matches": 1,
    "world": false,
    "realImg": "https://web-cdnprod.aa.com.tr/uploads/Contents/2026/12/21/thumbs_b_c_04d542396645fecb58f376e769182280.jpg",
@@ -8166,7 +8081,7 @@
    "imgLicensed": false,
    "singleSource": true,
    "breaking": true,
-   "breakingSince": 1797849045492,
+   "breakingSince": 1797850862758,
    "numbersRemoved": [],
    "ar": {
     "title": "السيسي يتلقى اتصالا من آيزنكوت ويؤكد ضرورة تنفيذ اتفاق غزة",
@@ -8193,15 +8108,15 @@
    "ts": 1797848722000,
    "cat": "عربي",
    "country": "السعودية",
-   "score": 60.06428622222222,
+   "score": 59.69712088888889,
    "verifiedBy": [
     "CNN عربي",
     "القدس العربي دولي"
    ],
-   "verifiedAt": 1797850260313,
+   "verifiedAt": 1797850862759,
    "matches": 2,
    "world": true,
-   "realImg": "https://media.cnn.com/api/v1/images/stellar/prod/353284.jpg?c=16x9&q=w_800,c_fill",
+   "realImg": "https://cnn-arabic-images.cnn.io/cloudinary/image/upload/w_1920,h_1008,c_fill,q_auto,g_center/t_cnnarabic_watermark_logo_v5/cnnarabic/2026/12/21/images/353284.jpg",
    "realVideo": "",
    "hasRealMedia": true,
    "imgLicensed": false,
@@ -8212,12 +8127,12 @@
    "ar": {
     "title": "سماء السعودية على موعد مع أكبر قمر عملاق لعام 2026 هذا الخميس",
     "summary": "ينتظر الأشخاص في المملكة العربية السعودية حدثًا فلكيًا مشوقًا هذا الأسبوع، إذ أعلنت وكالة الفضاء السعودية أنّ السماء ستشهد ظهور القمر العملاق الخميس الموافق لـ 24 ديسمبر/كانون الأول، وفق بيان شاركته الصفحة الرسمية للوكالة عبر \"إكس\" الأحد.",
-    "body": "وخلال هذا الحدث الفلكي، سيشرق القمر من جهة الشرق ليبدو أكبر وأكثر سطوعا من المعتاد .\nسيُزيِّن القمر العملاق سماء المملكة العربية السعودية الخميس، الموافق لـ 24 ديسمبر/كانون الأول، ليكون أكبر بدر ظاهري وأقرب بدر إلى الأرض لعام 2026. وكتبت الوكالة أنّ القمر سيكون: \" أكبر بدر ظاهري وأقرب بدر إلى الأرض خلال العام\".\nويحدث القمر العملاق عندما يكتمل القمر بالقرب من أقرب نقطة له من الأرض في مداره، المعروفة بـ \"الحضيض\"، وفق البيان.\nوقد يبدو القمر أكبر بنحو 14% وأكثر سطوعًا بنحو 30% مقارنةً بالبدر عند أبعد نقطة له عن الأرض.\nوفي حال أردت الاستعداد لأحداث فلكية أخرى العام القادم، فسيكون عام 2027 على موعد مع كسوف كلي للشمس في 2 أغسطس/آب.\nوستستمر مرحلة الكسوف الكلي، أي عندما يحجب ظل القمر قرص الشمس تماماً، لأكثر من 6 دقائق .\nووفقاً للمرصد الشمسي الوطني، سيمر مسار الكسوف الكلي عبر جنوب إسبانيا، وجبل طارق، والمغرب، والجزائر، وتونس، وليبيا، ومصر، والمملكة العربية السعودية، والصومال، واليمن .\nو سيمر الكسوف مباشرةً فوق \"وادي الملوك\" في الأقصر والهرم الأكبر في الجيزة بمصر، وكذلك فوق مكة في المملكة العربية السعودية ."
+    "body": "( CNN )-- ينتظر الأشخاص في المملكة العربية السعودية حدثًا فلكيًا مشوقًا هذا الأسبوع، إذ أعلنت وكالة الفضاء السعودية أنّ السماء ستشهد ظهور القمر العملاق الخميس الموافق لـ 24 ديسمبر/كانون الأول، وفق بيان شاركته الصفحة الرسمية للوكالة عبر منصة \"إكس\"، تويتر سابقًا، الأحد.\nوخلال هذا الحدث الفلكي، سيشرق القمر من جهة الشرق ليبدو أكبر وأكثر سطوعا من المعتاد .\nوكتبت الوكالة أنّ القمر سيكون: \" أكبر بدر ظاهري وأقرب بدر إلى الأرض خلال العام\".\nويحدث القمر العملاق عندما يكتمل القمر بالقرب من أقرب نقطة له من الأرض في مداره، المعروفة بـ \"الحضيض\"، وفق البيان.\nوقد يبدو القمر أكبر بنحو 14% وأكثر سطوعًا بنحو 30% مقارنةً بالبدر عند أبعد نقطة له عن الأرض.\nوفي حال أردت الاستعداد لأحداث فلكية أخرى العام القادم، فسيكون عام 2027 على موعد مع كسوف كلي للشمس في 2 أغسطس/آب.\nوستستمر مرحلة الكسوف الكلي، أي عندما يحجب ظل القمر قرص الشمس تماماً، لأكثر من 6 دقائق .\nووفقاً للمرصد الشمسي الوطني، سيمر مسار الكسوف الكلي عبر جنوب إسبانيا، وجبل طارق، والمغرب، والجزائر، وتونس، وليبيا، ومصر، والمملكة العربية السعودية، والصومال، واليمن .\nو سيمر الكسوف مباشرةً فوق \"وادي الملوك\" في الأقصر والهرم الأكبر في الجيزة بمصر، وكذلك فوق مكة في المملكة العربية السعودية ."
    },
    "en": {
     "title": "The Saudi sky is on a date with the largest giant moon of 2026 this Thursday",
     "summary": "People in the Kingdom of Saudi Arabia are awaiting an exciting astronomical event this week, as the Saudi Space Agency announced that the sky will witness the appearance of the giant moon on Thursday, December 24, according to a statement shared by the agency’s official page via “X” on Sunday.",
-    "body": "During this astronomical event, the moon will rise from the east, appearing larger and brighter than usual. The supermoon will adorn the sky of the Kingdom of Saudi Arabia on Thursday, December 24, to be the largest apparent full moon and the closest full moon to Earth in 2026. The agency wrote that the moon will be: “the largest apparent full moon and the closest full moon to Earth during the year.” A supermoon occurs when the moon is full near its closest point to Earth in its orbit, known as “perigee,” according to the statement. The moon may appear about 14% larger and about 30% brighter compared to the full moon at its furthest point from Earth. If you want to prepare for other astronomical events next year, the year 2027 will be a date with a total solar eclipse on August 2. The total eclipse phase, that is, when the moon's shadow completely obscures the disk of the sun, will last for more than 6 minutes. According to the National Solar Observatory, the path of the total eclipse will pass through southern Spain, Gibraltar, Morocco, Algeria, Tunisia, Libya, Egypt, Saudi Arabia, Somalia, and Yemen. The eclipse will pass directly over the Valley of the Kings in Luxor and the Great Pyramid in Giza, Egypt, as well as over Mecca in the Kingdom of Saudi Arabia."
+    "body": "(CNN)-- People in the Kingdom of Saudi Arabia are awaiting an exciting astronomical event this week, as the Saudi Space Agency announced that the sky will witness the appearance of the giant moon on Thursday, December 24, according to a statement shared by the agency’s official page on the “X” platform, previously Twitter, on Sunday. During this astronomical event, the moon will rise from the east, appearing larger and brighter than usual. The agency wrote that the moon will be: “the largest apparent full moon and the closest full moon to Earth during the year.” A supermoon occurs when the moon is full near its closest point to Earth in its orbit, known as “perigee,” according to the statement. The moon may appear about 14% larger and about 30% brighter compared to the full moon at its furthest point from Earth. If you want to prepare for other astronomical events next year, the year 2027 will be a date with a total solar eclipse on August 2. The total eclipse phase, that is, when the moon's shadow completely obscures the disk of the sun, will last for more than 6 minutes. According to the National Solar Observatory, the path of the total eclipse will pass through southern Spain, Gibraltar, Morocco, Algeria, Tunisia, Libya, Egypt, Saudi Arabia, Somalia, and Yemen. The eclipse will pass directly over the Valley of the Kings in Luxor and the Great Pyramid in Giza, Egypt, as well as over Mecca in the Kingdom of Saudi Arabia."
    }
   }
  },
@@ -8234,11 +8149,11 @@
    "ts": 1797848686000,
    "cat": "عالمي",
    "country": "تركيا",
-   "score": 60.78738588888889,
+   "score": 59.67512088888889,
    "verifiedBy": [
     "Euronews"
    ],
-   "verifiedAt": 1797849045494,
+   "verifiedAt": 1797850862759,
    "matches": 1,
    "world": true,
    "realImg": "https://images.euronews.com/articles/stories/10/04/33/94/1200x675_cmsv2_81d04363-3c00-5c2c-a1bd-899fa0253d9d-10043394.jpg",
@@ -8247,7 +8162,7 @@
    "imgLicensed": false,
    "singleSource": true,
    "breaking": true,
-   "breakingSince": 1797849045494,
+   "breakingSince": 1797850260313,
    "numbersRemoved": [
     "2007"
    ],
@@ -8258,7 +8173,7 @@
    },
    "ar": {
     "title": "بدأ الادعاء التركي تحقيقًا جديدًا في مقتل الصحفي التركي الأرمني هرانت دينك",
-    "summary": "أدى مقتل هرانت دينك إلى دخول الجالية الأرمنية في تركيا في حالة حداد وأدى إلى محاكمة مترامية الأطراف استمرت لسنوات شارك فيها مسؤولون أمنيون كبار متهمون بمعرفة مؤامرة القتل ولكنهم فشلوا في التصرف.",
+    "summary": "أدى مقتل هرانت دينك إلى دخول الجالية الأرمنية في تركيا في حالة حداد وأدى إلى محاكمة مترامية الأطراف استمرت لسنوات شارك فيها كبار المسؤولين الأمنيين المتهمين بمعرفة مؤامرة القتل ولكنهم فشلوا في التصرف.",
     "body": "ذكرت وسائل إعلام رسمية، اليوم الاثنين، أن النيابة العامة التركية بدأت تحقيقا جديدا في مقتل الصحفي التركي الأرمني هرانت دينك عام 2007، بعد أن قدمت عائلته أدلة تثير الشكوك حول الرواية المؤكدة لمقتله. أصيب دينك، 52 عاماً، برصاصتين في الرأس في وضح النهار خارج مكاتب مجلة \"أغوس\" الأسبوعية التركية الأرمنية ثنائية اللغة في وسط إسطنبول في 19 يناير/كانون الثاني 2007. واعترف أوغون ساماست، الذي كان يبلغ من العمر 17 عاماً وكان عاطلاً عن العمل في ذلك الوقت، بارتكاب جريمة القتل وحُكم عليه بالسجن لمدة 23 عاماً تقريباً في عام 2011. وقبل شهر من الذكرى السنوية لمقتل دينك، دعت عائلته الأسبوع الماضي إلى إجراء تحقيق جديد بعد أن ألقى تقريران مستقلان بظلال من الشك على ما إذا كان المسلح قد تصرف بمفرده. التقارير التي تم تقديمها في مؤتمر صحفي في المكاتب السابقة لشركة أجوس، والتي قُتل دينك بالرصاص خارجها، تتحدى الاستنتاج القائل بأن ساماست هو من أطلق جميع الطلقات، مما يثير تساؤلات حول ما إذا كان قد تصرف بمفرده أم أنه كان القاتل. وفقًا للتحليل، هناك فاصل زمني يبلغ حوالي 5.6 ثانية بين اللقطة الأولى ولحظة رؤية Samast لأول مرة على إحدى كاميرات CCTV. ويقدر التقرير أنه لا يبدو من الممكن أن يكون ساماست قد أطلق الطلقات ثم ركض مسافة 43 مترًا تقريبًا لدخول مجال رؤية الكاميرا خلال هذا الوقت. وفي التقرير الثاني، الذي أعدته منظمة التحليل الصوتي الشرعي إيرشوت، ذكر أن الصوت الذي سمع بعد حوالي 2.6 ثانية من مرور ساماست أمام الكاميرا هو، مع احتمال كبير جدًا، طلقة نارية. وبحسب التقرير فإن مصدر الصوت يقع على مسافة تتراوح بين مترين وثمانية أمتار من النقطة التي أصيب فيها دينك. وقد قدم محامو الأسرة النتائج الجديدة إلى مكتب المدعي العام في إسطنبول في 14 ديسمبر/كانون الأول. وذكرت وكالة الأناضول للأنباء أن المكتب أطلق تحقيقا جديدا سيتولى تنفيذه مكتب التحقيق في الجرائم الإرهابية. وأدى مقتل دينك إلى حالة من الحزن لدى الجالية الأرمنية في تركيا وأدى إلى محاكمة طويلة استمرت لسنوات شارك فيها مسؤولون أمنيون كبار متهمون بمعرفة مؤامرة القتل لكنهم فشلوا في التصرف. في عام 2010، قضت المحكمة الأوروبية لحقوق الإنسان بأن الحق في الحياة قد تم انتهاكه لأن دينك لم يتمتع بالحماية ولم يتم إجراء تحقيق فعال في تصرفات المسؤولين الحكوميين."
    }
   }
@@ -8320,14 +8235,14 @@
    "ts": 1797849275000,
    "cat": "عربي",
    "country": "",
-   "score": 77.19981477777777,
+   "score": 77.03506533333334,
    "verifiedBy": [
     "القدس العربي",
     "سكاي نيوز عربية",
     "فرانس 24 عربي",
     "القدس العربي دولي"
    ],
-   "verifiedAt": 1797850592623,
+   "verifiedAt": 1797850862758,
    "matches": 7,
    "world": false,
    "realImg": "https://www.alquds.co.uk/wp-content/uploads/2026/12/10ipj-16.jpg",
@@ -8344,9 +8259,9 @@
     "body": "القاهرة: توفي المطرب المصري محمد منير ، الاثنين، عن عمر يناهز 72 عاما إثر تدهور حالته الصحية، بعد نصف قرن من الزمن قضاها في الغناء وتقديم فن مميز.\nوقالت وزارة الثقافة المصرية في بيان: “ببالغ الحزن والأسى، تنعى وزارة الثقافة الفنان الكبير محمد منير”.\nوأضافت أن منير “أحد أبرز رموز الغناء المصري والعربي، وصاحب المسيرة الفنية الاستثنائية التي أثرت وجدان أجيال متعاقبة”.\nوقال الدكتور عبد العزيز قنصوة، وزير التعليم العالى والبحث العلمى، القائم بأعمال وزير الثقافة، إن الراحل كان صوتًا متفردًا استطاع أن يمزج بين أصالة التراث النوبي وروح الموسيقى المعاصرة، وأن يقدم عبر مشواره الفني أعمالًا خالدة ستظل حاضرة في ذاكرة الفن المصري والعربي، كما أنه استطاع أن يكون صوتًا لكل المصريين بمختلف الأجيال.\nوأكد قنصوة أن رحيل قامة فنية بحجم محمد منير يمثل خسارة كبيرة للساحة الفنية، فقد كان نموذجًا للفنان صاحب الرسالة والإبداع والهوية.\nوولد منير في 10 تشرين أول/ أكتوبر 1945، وبدأ مشواره الغنائي بألبوم خرج للنور في العام 1977.\nوطيلة مسيرته، قدّم منير نحو 200 أغنية لاقت انتشارا واسعا في مصر وبقية الدول العربية وبين الجاليات العربية في أنحاء العالم."
    },
    "en": {
-    "title": "صاحب مسيرة استثنائية… رحيل المطرب المصري محمد منير عن عمر يناهز 72 عاما",
-    "summary": "",
-    "body": ""
+    "title": "He had an exceptional career... The passing of Egyptian singer Mohamed Mounir at the age of 72",
+    "summary": "The Egyptian Ministry of Culture announced, on Monday, the death of singer Mohamed Mounir at the age of 72 after a struggle with illness, after a career that spanned nearly five decades during which he became one of the most prominent singing faces in the Arab world. The ministry said in a statement that Mounir, known by the nickname “The King,” is “one of the most prominent symbols of Egyptian and Arab singing and the owner of an exceptional artistic career that has influenced the consciences of successive generations.”",
+    "body": "Cairo: Egyptian singer Mohamed Mounir died on Monday, at the age of 72, due to the deterioration of his health, after half a century of time he spent singing and presenting distinguished art. The Egyptian Ministry of Culture said in a statement: “With great sadness and sorrow, the Ministry of Culture mourns the great artist Mohamed Mounir.” She added that Mounir is “one of the most prominent symbols of Egyptian and Arab singing, and the owner of an exceptional artistic career that has affected the consciences of successive generations.” Dr. Abdel Aziz Qanswa, Minister of Higher Education and Scientific Research, Acting Minister of Culture, said that the late man was a unique voice who was able to combine the authenticity of the Nubian heritage with the spirit of contemporary music, and to present, through his artistic career, immortal works that will remain present in the memory of Egyptian and Arab art. He was also able to be a voice for all Egyptians of all generations. Qanswa stressed that the departure of an artistic figure the size of Mohamed Mounir represents a great loss to the artistic scene, as he was a model of an artist with a message, creativity, and identity. Mounir was born on October 10, 1945, and began his singing career with an album that came out in 1977. Throughout his career, Mounir presented about 200 songs that became widely popular in Egypt and the rest of the Arab countries and among Arab communities around the world."
    }
   }
  },
@@ -8363,12 +8278,12 @@
    "ts": 1797847861000,
    "cat": "سياسة",
    "country": "الإمارات",
-   "score": 68.88022566666666,
+   "score": 68.17095422222222,
    "verifiedBy": [
     "Al Jazeera English",
     "Gulf News"
    ],
-   "verifiedAt": 1797849702319,
+   "verifiedAt": 1797850862758,
    "matches": 2,
    "world": true,
    "realImg": "https://www.aljazeera.com/wp-content/uploads/2026/12/HaC69YyaoAA-unT-copy-1797845800.jpg?resize=1638%2C1080",
@@ -8446,12 +8361,12 @@
    "ts": 1797848989000,
    "cat": "عالمي",
    "country": "اليابان",
-   "score": 59.025037,
+   "score": 58.86028755555556,
    "verifiedBy": [
     "القدس العربي دولي",
     "الشرق الأوسط"
    ],
-   "verifiedAt": 1797850592624,
+   "verifiedAt": 1797850862760,
    "matches": 2,
    "world": true,
    "realImg": "https://cdn.alquds.com/uploads/e14e43a84c027d1a3e820f338bda7286.jpg",
@@ -8468,9 +8383,9 @@
     "body": "أعلن المنظمون اليوم الاثنين أن الملاكم الياباني ناويا إينوي بطل وزن فوق الديك بلا منازع سينتقل إلى وزن الريشة لمواجهة الملاكم الأميركي بروس كارينغتون على لقب العالم لمجلس الملاكمة العالمي، ومن المقرر أن يقام النزال في التاسع من آذار المقبل على حلبة طوكيو دوم بالعاصمة اليابانية."
    },
    "en": {
-    "title": "الملاكم الياباني إينوي يصعد لوزن الريشة لمواجهة كارينغتون",
-    "summary": "",
-    "body": ""
+    "title": "Japanese boxer Inoue moves up to featherweight to face Carrington",
+    "summary": "The organizers said on Monday that Japanese Naoya Inoue, the undisputed bantamweight champion, will move up to featherweight to face American boxer Bruce Carrington for the world title.",
+    "body": "Organizers announced on Monday that Japanese boxer Naoya Inoue, the undisputed bantamweight champion, will move to featherweight to face American boxer Bruce Carrington for the World Boxing Council world title. The fight is scheduled to take place on March 9 at the Tokyo Dome arena in the Japanese capital."
    }
   }
  },
@@ -8530,11 +8445,11 @@
    "ts": 1797848045000,
    "cat": "رياضة",
    "country": "إيران",
-   "score": 46.99267011111111,
+   "score": 46.28339866666666,
    "verifiedBy": [
     "Al Jazeera English"
    ],
-   "verifiedAt": 1797849702323,
+   "verifiedAt": 1797850862761,
    "matches": 1,
    "world": true,
    "realImg": "https://www.aljazeera.com/wp-content/uploads/2026/12/IMG_0803-1797837289.jpeg?resize=1200%2C675",
@@ -8612,12 +8527,12 @@
    "ts": 1797849525000,
    "cat": "سياسة",
    "country": "روسيا",
-   "score": 65.35259255555556,
+   "score": 65.1878431111111,
    "verifiedBy": [
     "القدس العربي دولي",
     "فرانس 24 عربي"
    ],
-   "verifiedAt": 1797850592623,
+   "verifiedAt": 1797850862759,
    "matches": 2,
    "world": true,
    "realImg": "https://cdn.alquds.com/uploads/059a4612a22273caefc483fcfcccea02.jpg",
@@ -8634,9 +8549,9 @@
     "body": "أعلنت الحكومة الروسية اليوم الاثنين أنها ستنقل الركاب الذين كانوا يتنقلون سابقا بالقطارات بين شبه جزيرة القرم وجنوب روسيا باستخدام العبارات، وذلك عقب هجوم أوكراني استهدف جسر السكك الحديدية الذي يربط شبه الجزيرة بروسيا.\nوجاء الإعلان في بيان صادر عن الحكومة الروسية. وضمت روسيا شبه جزيرة القرم من أوكرانيا في عام 2014."
    },
    "en": {
-    "title": "روسيا تعلن نقل الركاب إلى القرم بالعبارات بعد هجوم أوكراني",
-    "summary": "",
-    "body": ""
+    "title": "Russia announces the transfer of passengers to Crimea by ferry after a Ukrainian attack",
+    "summary": "On Sunday, the Russian authorities announced the suspension of traffic on the Crimean Bridge, following a new Ukrainian attack that Moscow said included more than 200 missiles and drones. For its part, the Ukrainian army confirmed that parts of the bridge and railway tracks were damaged, in the second attack targeting the crossing within three days, before the start of a series of ceasefire agreements on the occasion of the end-of-year holidays.",
+    "body": "The Russian government announced on Monday that it would transport passengers who previously traveled by train between the Crimean Peninsula and southern Russia using ferries, following a Ukrainian attack that targeted the railway bridge linking the peninsula to Russia. The announcement came in a statement issued by the Russian government. Russia annexed Crimea from Ukraine in 2014."
    }
   }
  },
@@ -8653,11 +8568,11 @@
    "ts": 1797849392000,
    "cat": "عالمي",
    "country": "",
-   "score": 63.47373066666667,
+   "score": 63.106565333333336,
    "verifiedBy": [
     "BBC World"
    ],
-   "verifiedAt": 1797850260312,
+   "verifiedAt": 1797850862759,
    "matches": 1,
    "world": false,
    "realImg": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/c34f/live/db52f7e0-fcf9-11f1-b61f-d373ce0bce68.jpg",
@@ -8675,8 +8590,8 @@
    },
    "ar": {
     "title": "محققون أوروبيون يساعدون صربيا في تحديد سبب الانفجار المميت",
-    "summary": "من المقرر أن يصل فريق من المحققين والمدعين العامين الأوروبيين إلى صربيا يوم الاثنين للمساعدة في تحديد سبب الانفجار المميت الذي وقع في مصنع ذخيرة بالقرب من بلغراد في وقت سابق من هذا الشهر. The disaster at the factory at Barič on 12 December ",
-    "body": "من المقرر أن يصل فريق من المحققين والمدعين العامين الأوروبيين إلى صربيا يوم الاثنين للمساعدة في تحديد سبب الانفجار المميت الذي وقع في مصنع ذخيرة بالقرب من بلغراد في وقت سابق من هذا الشهر. The disaster at the factory at Barič on 12 December killed 16 people and injured more than 1,700. A US media report has suggested US intelligence believes Russia's military spy agency was behind the explosion. ونفت موسكو في السابق أي تورط لها. وستتولى صربيا الجانب الرئيسي من التحقيق وسيساعد فريق من يوروجست - الوكالة الأوروبية للتعاون في مجال العدالة الجنائية - في مقارنة عمليات التخريب المشتبه بها وهجمات الطائرات بدون طيار من أماكن أخرى في أوروبا. Eurojust's presence could also help reassure the Serbian public that the investigation will be comprehensive and transparent. نقلت وسائل الإعلام المحلية يوم الأحد عن المدعي العام الصربي البارز برانكو ستامينكوفيتش قوله إن جميع الخيارات تظل مفتوحة عند التحقيق في سبب الحادث. وبعد اجتماع لأعلى هيئة أمنية في البلاد يوم السبت، قال الرئيس الصربي المؤقت ألكسندر كوبيتش إن المدعين الصرب دخلوا الموقع المدمر لأول مرة يوم الخميس ولم يستبعدوا أي سبب محتمل. وسيتلقى المحققون الآن مساعدة دولية من أوروبا والمملكة المتحدة والولايات المتحدة، أثناء قيامهم بفحص الدمار بحثًا عن أدلة الطب الشرعي. The former Serbian military attache to London, Nikola Lunic, told the BBC that he is confident that investigators will find the true cause. Several intelligence services across Europe have warned that Russia planned attacks on armaments factories that supply Ukraine. The Russian government said that such countries will not be considered neutral. ونقلت صحيفة نيويورك تايمز عن مسؤولين أمريكيين لم تذكر أسماءهم وشخصية استخباراتية متحالفة قولهم إن المخابرات الأمريكية تعتقد أن وكالة التجسس العسكرية الروسية كانت وراء التفجيرات. It also reported that Serbian factories have quietly been shipping weapons to European intermediaries for use in Ukraine's fight against Russia. Former MI6 Chief Sir John Sawers said on Monday he was \"not in the least bit surprised\" by reports suggesting Russian involvement. وقال لبرنامج توداي على إذاعة بي بي سي 4: \"من الواضح تمامًا، منذ البداية عندما وقع الانفجار قبل ما يزيد قليلاً عن أسبوع، أن المستفيد الرئيسي هو روسيا\".\n\"كان مصنع الأسلحة هذا ينتج متفجرات - وكان الكثير منها يذهب إلى أوكرانيا كجزء من صناعتها الدفاعية لتوفير الذخائر في حربها الدفاعية ضد روسيا\".\nوتساءل عما إذا كان هذا يمكن أن يكون \"خطوة متهورة للغاية\" اتخذها الروس في محاولة لتقييد توافر الذخائر الدفاعية لأوكرانيا. وقالت متحدثة روسية إن موسكو غاضبة من التلميحات إلى وجود \"علاقة روسية\" بالانفجار المميت. Serbian officials have so far not commented on the New York Times' report. وجاء الانفجار في وقت حساس سياسيا في صربيا حيث من المقرر تشكيل حكومة جديدة هذا الأسبوع وإجراء انتخابات رئاسية نهاية الأسبوع المقبل."
+    "summary": "من المقرر أن يصل فريق من المحققين والمدعين العامين الأوروبيين إلى صربيا يوم الاثنين للمساعدة في تحديد سبب الانفجار المميت الذي وقع في مصنع ذخيرة بالقرب من بلغراد في وقت سابق من هذا الشهر. وأدت الكارثة التي وقعت في المصنع في باريتش في 12 ديس",
+    "body": "من المقرر أن يصل فريق من المحققين والمدعين العامين الأوروبيين إلى صربيا يوم الاثنين للمساعدة في تحديد سبب الانفجار المميت الذي وقع في مصنع ذخيرة بالقرب من بلغراد في وقت سابق من هذا الشهر. وأدت الكارثة التي وقعت في المصنع في باريتش في 12 ديسمبر/كانون الأول إلى مقتل 16 شخصاً وإصابة أكثر من 1700 آخرين. وأشار تقرير إعلامي أمريكي إلى أن المخابرات الأمريكية تعتقد أن وكالة التجسس العسكرية الروسية كانت وراء الانفجار. ونفت موسكو في السابق أي تورط لها. وستتولى صربيا الجانب الرئيسي من التحقيق وسيساعد فريق من يوروجست - الوكالة الأوروبية للتعاون في مجال العدالة الجنائية - في مقارنة عمليات التخريب المشتبه بها وهجمات الطائرات بدون طيار من أماكن أخرى في أوروبا. ومن الممكن أن يساعد وجود يوروجست أيضاً في طمأنة الرأي العام الصربي بأن التحقيق سوف يكون شاملاً وشفافاً. نقلت وسائل الإعلام المحلية يوم الأحد عن المدعي العام الصربي البارز برانكو ستامينكوفيتش قوله إن جميع الخيارات تظل مفتوحة عند التحقيق في سبب الحادث. وبعد اجتماع لأعلى هيئة أمنية في البلاد يوم السبت، قال الرئيس الصربي المؤقت ألكسندر كوبيتش إن المدعين الصرب دخلوا الموقع المدمر لأول مرة يوم الخميس ولم يستبعدوا أي سبب محتمل. وسيتلقى المحققون الآن مساعدة دولية من أوروبا والمملكة المتحدة والولايات المتحدة، أثناء قيامهم بفحص الدمار بحثًا عن أدلة الطب الشرعي. وقال الملحق العسكري الصربي السابق في لندن، نيكولا لونيتش، لبي بي سي إنه واثق من أن المحققين سيتوصلون إلى السبب الحقيقي. حذرت العديد من أجهزة المخابرات في جميع أنحاء أوروبا من أن روسيا خططت لشن هجمات على مصانع الأسلحة التي تزود أوكرانيا بالسلاح. وقالت الحكومة الروسية إن مثل هذه الدول لن تعتبر محايدة. ونقلت صحيفة نيويورك تايمز عن مسؤولين أمريكيين لم تذكر أسماءهم وشخصية استخباراتية متحالفة قولهم إن المخابرات الأمريكية تعتقد أن وكالة التجسس العسكرية الروسية كانت وراء التفجيرات. وذكرت أيضًا أن المصانع الصربية كانت تشحن بهدوء أسلحة إلى وسطاء أوروبيين لاستخدامها في حرب أوكرانيا ضد روسيا. قال رئيس جهاز MI6 السابق السير جون ساورز يوم الاثنين إنه \"لم يتفاجأ على الإطلاق\" بالتقارير التي تشير إلى تورط روسي. وقال لبرنامج توداي على إذاعة بي بي سي 4: \"من الواضح تمامًا، منذ البداية عندما وقع الانفجار قبل ما يزيد قليلاً عن أسبوع، أن المستفيد الرئيسي هو روسيا\".\n\"كان مصنع الأسلحة هذا ينتج متفجرات - وكان الكثير منها يذهب إلى أوكرانيا كجزء من صناعتها الدفاعية لتوفير الذخائر في حربها الدفاعية ضد روسيا\".\nوتساءل عما إذا كان هذا يمكن أن يكون \"خطوة متهورة للغاية\" اتخذها الروس في محاولة لتقييد توافر الذخائر الدفاعية لأوكرانيا. وقالت متحدثة روسية إن موسكو غاضبة من التلميحات إلى وجود \"علاقة روسية\" بالانفجار المميت. ولم يعلق المسؤولون الصرب حتى الآن على تقرير نيويورك تايمز. وجاء الانفجار في وقت حساس سياسيا في صربيا حيث من المقرر تشكيل حكومة جديدة هذا الأسبوع وإجراء انتخابات رئاسية نهاية الأسبوع المقبل."
    }
   }
  },
@@ -8735,12 +8650,12 @@
    "ts": 1797848517000,
    "cat": "سياسة",
    "country": "إسرائيل",
-   "score": 83.93900844444445,
+   "score": 83.57184311111112,
    "verifiedBy": [
     "CNN عربي",
     "الرؤية عمان"
    ],
-   "verifiedAt": 1797850260311,
+   "verifiedAt": 1797850862757,
    "matches": 2,
    "world": true,
    "realImg": "https://media.cnn.com/api/v1/images/stellar/prod/353285.jpg?c=16x9&q=w_800,c_fill",
@@ -8776,11 +8691,11 @@
    "ts": 1797849808000,
    "cat": "عالمي",
    "country": "الإمارات",
-   "score": 62.727952888888886,
+   "score": 62.360787555555554,
    "verifiedBy": [
     "BBC Middle East"
    ],
-   "verifiedAt": 1797850260312,
+   "verifiedAt": 1797850862759,
    "matches": 1,
    "world": true,
    "realImg": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/10c5/live/49173460-fd29-11f1-92be-130b135e015a.png",
@@ -8799,7 +8714,7 @@
    "ar": {
     "title": "مقتل 12 شخصا في اصطدام شاحنة بحافلة على الطريق السريع في الشارقة بدولة الإمارات العربية المتحدة",
     "summary": "وهذا هو حادث الطريق الثالث الذي يؤدي إلى سقوط العديد من الضحايا في دولة الإمارات العربية المتحدة خلال ستة أسابيع.",
-    "body": "لقي 12 شخصا مصرعهم وأصيب 31 آخرون بعد اصطدام شاحنة وحافلة على طريق سريع في الشارقة بدولة الإمارات العربية المتحدة، وفقا لما ذكرته الشرطة. وقالت شرطة الشارقة في بيان إنها تلقت بلاغاً عن وقوع حادث تصادم على امتداد شارع الإمارات المتجه نحو دبي في وقت مبكر من يوم الاثنين. وأضافت أن فرق الإنقاذ التي أرسلت إلى مكان الحادث قدمت الإسعافات الأولية للمصابين، وأن 11 منهم في حالة خطيرة، دون تحديد هوية أي من الضحايا. The police said a preliminary investigation found that the lorry had \"veered off course and hit the bus, causing it to overturn\". It was the third road accident resulting in multiple casualties in the UAE in less than six weeks. On 12 November, 14 people were killed and 30 were injured when a truck driver lost control and hit several vehicles in Fujairah. Another 13 people were killed and 26 injured when a bus travelling from Oman crashed into a stationary lorry in Ras Al Khaimah on 24 November. وفقًا لوسائل الإعلام المحلية، حدثت زيادة في حركة الشاحنات في الأشهر الأخيرة لأن الإمارات العربية المتحدة أعادت توجيه التجارة عبر الموانئ في شرق البلاد ردًا على الهجمات الإيرانية على الشحن التجاري في الخليج خلال الحرب الأمريكية الإسرائيلية مع إيران."
+    "body": "لقي 12 شخصا مصرعهم وأصيب 31 آخرون بعد اصطدام شاحنة وحافلة على طريق سريع في الشارقة بدولة الإمارات العربية المتحدة، وفقا لما ذكرته الشرطة. وقالت شرطة الشارقة في بيان إنها تلقت بلاغاً عن وقوع حادث تصادم على امتداد شارع الإمارات المتجه نحو دبي في وقت مبكر من يوم الاثنين. وأضافت أن فرق الإنقاذ التي أرسلت إلى مكان الحادث قدمت الإسعافات الأولية للمصابين، وأن 11 منهم في حالة خطيرة، دون تحديد هوية أي من الضحايا. وقالت الشرطة إن تحقيقا أوليا خلص إلى أن الشاحنة \"انحرفت عن مسارها واصطدمت بالحافلة مما أدى إلى انقلابها\". وهذا هو حادث الطريق الثالث الذي يؤدي إلى سقوط العديد من الضحايا في دولة الإمارات العربية المتحدة في أقل من ستة أسابيع. وفي 12 نوفمبر، قُتل 14 شخصًا وأصيب 30 آخرون عندما فقد سائق شاحنة السيطرة واصطدم بعدة مركبات في الفجيرة. ولقي 13 شخصا آخرين حتفهم وأصيب 26 آخرون عندما اصطدمت حافلة كانت قادمة من عمان بشاحنة متوقفة في رأس الخيمة في 24 نوفمبر/تشرين الثاني. وفقًا لوسائل الإعلام المحلية، حدثت زيادة في حركة الشاحنات في الأشهر الأخيرة لأن الإمارات العربية المتحدة أعادت توجيه التجارة عبر الموانئ في شرق البلاد ردًا على الهجمات الإيرانية على الشحن التجاري في الخليج خلال الحرب الأمريكية الإسرائيلية مع إيران."
    }
   }
  },
@@ -8816,11 +8731,11 @@
    "ts": 1797849794000,
    "cat": "عربي",
    "country": "",
-   "score": 59.51698144444445,
+   "score": 59.352232,
    "verifiedBy": [
     "الشرق الأوسط"
    ],
-   "verifiedAt": 1797850592624,
+   "verifiedAt": 1797850862759,
    "matches": 1,
    "world": false,
    "realImg": "https://static.srpcdigital.com/styles/1200x600/public/2026-12/1919870.jpeg.webp?VersionId=Nk5u_mc9mBVCxCla1fpPMgvs7sNaODS3",
@@ -8837,9 +8752,9 @@
     "body": "ابتكر علماء في سويسرا جهازاً يتيح لمستخدميه التواصل مع الذكاء الاصطناعي دون صوت أو كتابة.\nوقد طوّر فريق من المعهد الفيدرالي السويسري للتكنولوجيا في زيورخ «ETH Zurich» هذا الجهاز، الذي وُصف بأنه «أداة تبدو كأنها خرجت من أحد أفلام جيمس بوند»، وأطلقوا عليه اسم «إنفيزي سبيتش» (InvisiSpeech)، وهو يمنح الأفراد وسيلة خاصة للتفاعل مع المساعدات الذكية دون الحاجة لاستخدام اليدين، ودون الحاجة للتحدث بصوت مسموع أو تحريك الشفاه.\nيُوضَع الجهاز بين أحد الأضراس الخلفية والخد، ويعمل عن طريق رصد الاهتزازات الدقيقة التي تحدث عندما يشكّل الشخص الكلمات باستخدام لسانه.\nتُنقَل هذه الإشارات بعد ذلك إلى هاتف ذكي، حيث يقوم نموذج ذكاء اصطناعي طوّره الباحثون بفك شفرتها وتنفيذ الأوامر المطلوبة.\n【这款AI设备竟能“藏”在嘴里】一个国际研究团队开发了一种名为“InvisiSpeech”的微型传感器。这款能隐藏在口腔内的穿戴式装置，让用户无需发声或动唇，就能直接与AI沟通。 #dwdigital #InvisiSpeech #AI pic.twitter.com/AN2QWTqiYH\nوتقول ييجينغ جيانغ، وهي طالبة دكتوراه شاركت في المشروع: «الجهاز صغير جداً لدرجة أنه يمكن ارتداؤه داخل الفم بكل راحة»، وفق ما أفادت صحيفة «إندبندنت» البريطانية.\nوعلى عكس واجهات الدماغ والحاسوب التي تُمكّن المستخدمين من التواصل مع الحواسيب بأفكارهم، لا يتطلب جهاز «InvisiSpeech» أي جراحة لتركيبه أو إزالته.\nوعند دمجه مع سماعة أذن، يمكن للجهاز دعم التواصل ثنائي الاتجاه دون أن يسمعه أحد من حول المستخدم أو حتى يدرك أنه يستخدم مساعداً ذكياً يعمل بالذكاء الاصطناعي.\nيقول كريستيان هولز، أستاذ علوم الحاسوب في المعهد الفيدرالي السويسري للتكنولوجيا في زيورخ، والذي قاد البحث: «يُمكّننا InvisiSpeech من التفاعل بطرق جديدة كلياً: إدخال الأوامر إلى الذكاء الاصطناعي بشكل غير مرئي عبر اللغة الطبيعية».\nوتوصلت دراسة، أُجريت على 15 شخصاً، إلى أن نظام «InvisiSpeech» نجح في التعرف بدقة على 90 في المائة، من أصل 50 أمراً مُحدداً مسبقاً، مع الإشارة إلى أن الجهاز يتطلب ضبطاً خاصاً (معايرة) لكل مستخدم على حدة.\nويمكن استخدام هذا الجهاز للتحكم في النظارات المزودة بتقنيات الذكاء الاصطناعي، أو استخدامه في بيئات مثل المكاتب، أو الاجتماعات، أو الأماكن العامة، وذلك لتجنب إزعاج الآخرين.\nوقد خضع، بالفعل، للاختبار فيما يتعلق بقدرته على استرجاع المعلومات أثناء الاجتماعات، وكذلك استخدام الأوامر الصوتية لتشغيل الأجهزة أو إيقاف تشغيلها.\nيأمل الباحثون أن يُسهم التطوير المستمر في جعل المحادثات الطبيعية مع الذكاء الاصطناعي ممكنة. وتعمل جامعة ETH زيورخ حالياً مع جامعة آرهوس في الدنمارك، وجامعة ولاية بنسلفانيا في الولايات المتحدة، لمواصلة تطوير جهاز «InvisiSpeech»."
    },
    "en": {
-    "title": "ابتكار يتيح التواصل مع الذكاء الاصطناعي بلا صوت أو كتابة",
-    "summary": "",
-    "body": ""
+    "title": "An innovation that allows communication with artificial intelligence without voice or writing",
+    "summary": "Scientists in Switzerland have created a device that allows its users to communicate with artificial intelligence without voice or writing.",
+    "body": "Scientists in Switzerland have created a device that allows its users to communicate with artificial intelligence without voice or writing. A team from the Swiss Federal Institute of Technology in Zurich (ETH Zurich) developed this device, which was described as “a tool that looks like it came out of a James Bond movie,” and they called it “InvisiSpeech.” It gives individuals a special way to interact with smart assistants without the need to use the hands, and without the need to speak audibly or move the lips. The device is placed between one of the back molars and the cheek, and works by detecting tiny vibrations that occur when a person forms words with their tongue. These signals are then transmitted to a smartphone, where an artificial intelligence model developed by the researchers decodes them and executes the required commands. “InvisiSpeech” “的微型传感器。隐藏在口腔内的穿戴式装置，让用户无需发声或动唇，就能直接与AI沟通。 #dwdigital #InvisiSpeech #AI pic.twitter.com/AN2QWTqiYH\n“The device is so small that it can be worn inside the mouth comfortably,” says Yijing Jiang, a doctoral student who participated in the project, according to what the British newspaper “The Independent” reported. Unlike brain-computer interfaces that enable users to communicate with computers with their thoughts, InvisiSpeech does not require any surgery to install or remove. When combined with an earpiece, the device can support two-way communication without anyone around the user hearing or even realizing they are using an AI-powered smart assistant. “InvisiSpeech enables us to interact in entirely new ways: inputting commands to artificial intelligence invisibly via natural language,” says Christian Holz, a professor of computer science at the Swiss Federal Institute of Technology in Zurich, who led the research. A study conducted on 15 people found that the InvisiSpeech system succeeded in accurately identifying 90 percent, out of 50 pre-defined commands, noting that the device requires special adjustment (calibration) for each user individually. This device can be used to control glasses equipped with artificial intelligence technologies, or used in environments such as offices, meetings, or public places, in order to avoid disturbing others. It has already been tested on its ability to retrieve information during meetings, as well as use voice commands to turn devices on or off. Researchers hope that continued development will make natural conversations with AI possible. ETH Zurich University is currently working with Aarhus University in Denmark, and Pennsylvania State University in the United States, to further develop the “InvisiSpeech” device."
    }
   }
  },
@@ -8937,15 +8852,15 @@
    "ts": 1797850579000,
    "cat": "اقتصاد",
    "country": "السعودية",
-   "score": 65.99670366666666,
+   "score": 65.83195422222222,
    "verifiedBy": [
     "الشرق الأوسط",
     "الرؤية عمان"
    ],
-   "verifiedAt": 1797850592623,
+   "verifiedAt": 1797850862759,
    "matches": 2,
    "world": true,
-   "realImg": "https://aawsat.com/s3/files/styles/1200x600/public/2026-12/1919880.jpeg.webp",
+   "realImg": "https://static.srpcdigital.com/styles/1200x600/public/2026-12/1919880.jpeg.webp?VersionId=fURDDed_LLkqsRivNFSworco0jYB9kha",
    "realVideo": "",
    "hasRealMedia": true,
    "imgLicensed": false,
@@ -8964,9 +8879,9 @@
     "body": "وأشار التقرير، الذي حمل عنوان «تطور مشهد الاستثمار الجريء في الذكاء الاصطناعي بالمملكة العربية السعودية»، إلى أن 84 في المائة من صفقات الاستثمار الجريء في القطاع، خلال الفترة من بداية 2020 حتى 16 سبتمبر (أيلول) 2026، تركزت في مرحلتيْ ما قبل التأسيس والتأسيس.\nكما ارتفعت قيمة تمويل الشركات الناشئة في مجال الذكاء الاصطناعي من 15 مليون ريال (4 ملايين دولار) عبر 6 صفقات في عام 2020 إلى 870 مليون ريال (232 مليون دولار) في عام 2025، مستعرضاً اتجاهات الاستثمار والفجوات التمويلية والفرص المتاحة لتحويل الابتكارات التقنية إلى منتجات وخِدمات تجارية.\nقالت الرئيسة التنفيذية لـ«الشركة السعودية للاستثمار الجريء» نورة السرحان إن رأس المال الخاص يؤدي دوراً محورياً في تحويل الابتكار إلى نمو اقتصادي مستدام، مؤكدة التزام الشركة بتعزيز منظومة الاستثمار الجريء وتحفيز استثمارات القطاع الخاص، وتمكين شركات الذكاء الاصطناعي الواعدة من توسيع أعمالها والمنافسة عالمياً.\nمن جهته، قال الرئيس التنفيذي لشركة «هيوماين» طارق أمين إن بناء شركات متخصصة في الذكاء الاصطناعي يتطلب أكثر من توفير رأس المال، إذ يحتاج المؤسسون إلى قدرات الحوسبة والخبرات التقنية والعملاء القادرين على اختبار الحلول وتبنّيها.\nوأشار إلى أن منصة «هيوماين ليمتلس» تعمل على ربط هذه العناصر، ومساعدة الشركات الناشئة على اختبار منتجاتها وتحويل قدراتها التقنية إلى قيمة ملموسة للعملاء.\nبدوره، أكد الرئيس التنفيذي لقطاع تطوير الأعمال في الهيئة السعودية للبيانات والذكاء الاصطناعي «سدايا» رائد الفالح أن الذكاء الاصطناعي يمثل فرصة لدعم التنويع الاقتصادي في المملكة وتعزيز تنافسيتها عالمياً، مشيراً إلى أن تحقيق هذه الإمكانات يتطلب منظومة متكاملة تربط الابتكار برأس المال والكفاءات وفرص السوق.\nوتناول التقرير تجارب مؤسسين ومستثمرين في شركات تعمل بقطاع الذكاء الاصطناعي، كما بحث العوامل المؤثرة في تحويل الابتكارات إلى تطبيقات تجارية، بما يشمل تطوير المنتجات وتبنّي العملاء وتوفير التمويل اللازم لمراحل النمو المتقدمة، وتعزيز الربط بين المستثمرين والمؤسسات البحثية."
    },
    "en": {
-    "title": "استثمارات الذكاء الاصطناعي في السعودية تسجل مليون دولار",
-    "summary": "",
-    "body": ""
+    "title": "Artificial intelligence investments in Saudi Arabia record one million dollars",
+    "summary": "D. Arif bin Khamis Al-Fazari ** When the researcher, university professor and teacher uses artificial intelligence to review studies, analyze data, explore relationships between variables, and develop research and teaching methods",
+    "body": "The report, titled “The Development of the Venture Investment Landscape in Artificial Intelligence in the Kingdom of Saudi Arabia,” indicated that 84 percent of venture investment deals in the sector, during the period from the beginning of 2020 until September 16, 2026, were concentrated in the pre-establishment and establishment stages. The value of financing startups in the field of artificial intelligence also increased from 15 million riyals ($4 million) through 6 deals in 2020 to 870 million riyals ($232 million) in 2025, reviewing investment trends, financing gaps, and opportunities available to transform technical innovations into commercial products and services. CEO of the Saudi Venture Investment Company, Noura Al-Sarhan, said that private capital plays a pivotal role in transforming innovation into sustainable economic growth, stressing the company’s commitment to strengthening the venture investment system, stimulating private sector investments, and enabling promising artificial intelligence companies to expand their business and compete globally. For his part, CEO of Humane, Tariq Amin, said that building companies specialized in artificial intelligence requires more than providing capital, as founders need computing capabilities, technical expertise, and customers who are able to test and adopt solutions. He pointed out that the “Human Limitless” platform works to connect these elements, and helps startups test their products and transform their technical capabilities into tangible value for customers. In turn, Raed Al-Falih, CEO of the Business Development Sector at the Saudi Data and Artificial Intelligence Authority (SDAIA), stressed that artificial intelligence represents an opportunity to support economic diversification in the Kingdom and enhance its global competitiveness, indicating that achieving this potential requires an integrated system that links innovation with capital, competencies, and market opportunities. The report discussed the experiences of founders and investors in companies operating in the artificial intelligence sector, and also examined the factors influencing the transformation of innovations into commercial applications, including product development, customer adoption, providing the necessary financing for advanced stages of growth, and strengthening the link between investors and research institutions."
    }
   }
  },
@@ -8983,11 +8898,11 @@
    "ts": 1797850546000,
    "cat": "عربي",
    "country": "",
-   "score": 59.976537,
+   "score": 59.811787555555554,
    "verifiedBy": [
     "الشرق الأوسط"
    ],
-   "verifiedAt": 1797850592624,
+   "verifiedAt": 1797850862759,
    "matches": 1,
    "world": false,
    "realImg": "https://static.srpcdigital.com/styles/1200x600/public/2026-12/1919900.jpeg.webp?VersionId=YSOir.rd_8eCa18k9HZAOjhWO7QIKnk0",
@@ -9004,9 +8919,9 @@
     "body": "أعرب نجم التنس الألماني ألكسندر زفيريف عن قلقه إزاء مسار الرياضة في بلاده، مطالباً السياسيين بتقديم دعم مالي أكبر للرياضيين، وعادّاً أن ملف استضافة «دورة الألعاب الأولمبية» يمثل فرصة لتعزيز مستقبل الرياضة الألمانية.\nوقال زفيريف، البالغ من العمر 29 عاماً، عقب فوزه بجائزة «أفضل رياضي ألماني» لعام 2026 الأحد، إن بلاده تمتلك كثيراً من الرياضيين المميزين، لكنه يرى أن الأمور «تسير في الاتجاه الخاطئ بعض الشيء». وأضاف: «ينبغي أن نقدم مزيداً من الدعم للرياضة الألمانية»، مشيراً إلى أن ملف ميونيخ لاستضافة «دورة الألعاب الأولمبية الصيفية» في أعوام 2036 أو 2040 أو 2044 يجب أن يكون نقطة انطلاق في هذا الاتجاه.\nوقال زفيريف، المتوج بالميدالية الذهبية في منافسات التنس بـ«دورة الألعاب الأولمبية - طوكيو 2020»: «أعتقد أننا نستطيع تحقيق نتائج أفضل بكثير في (الألعاب الأولمبية) مقارنة بما نحققه حالياً». وأضاف: «أريد أن يكون لدينا مزيد من أبطال العالم في ألمانيا، كما لا أريد أن نضطر إلى الانتظار 30 عاماً أخرى حتى يظهر لاعب ألماني جديد يفوز بإحدى بطولات (غراند سلام) بعدي».\nوحقق زفيريف إنجازاً لافتاً في عام 2026، بعدما توج بلقبَيْ بطولتَيْ «فرنسا المفتوحة» و«أميركا المفتوحة»، ليصبح أول لاعب ألماني يحرز إحدى البطولات الـ4 الكبرى منذ بوريس بيكر قبل 30 عاماً.\nوأكد زفيريف أن التقدم بملف استضافة الأولمبياد يمكن أن يحقق فوائد طويلة الأمد للرياضة الألمانية، قائلاً: «أعتقد أن ملف استضافة (الألعاب الأولمبية) سيساعد الرياضة الألمانية كثيراً في المستقبل»."
    },
    "en": {
-    "title": "زفيريف يطالب بدعم أكبر للرياضة الألمانية ويحذّر من تراجعها",
-    "summary": "",
-    "body": ""
+    "title": "Zverev calls for greater support for German sports and warns of its decline",
+    "summary": "German tennis star Alexander Zverev expressed his concern about the course of sports in his country, calling on politicians to provide greater financial support to athletes",
+    "body": "German tennis star Alexander Zverev expressed his concern about the course of sports in his country, calling on politicians to provide greater financial support to athletes, and considering that the bid to host the “Olympic Games” represents an opportunity to enhance the future of German sports. Zverev, 29 years old, said after winning the “Best German Athlete” award for the year 2026 on Sunday that his country has many distinguished athletes, but he believes that things are “moving in a bit the wrong direction.” He added: “We should provide more support for German sports,” noting that Munich’s bid to host the “Summer Olympics” in the years 2036, 2040 or 2044 should be a starting point in this direction. Zverev, who won the gold medal in tennis at the “Olympic Games - Tokyo 2020,” said: “I believe that we can achieve much better results in (the Olympic Games) compared to what we are currently achieving.” He added: “I want us to have more world champions in Germany, and I don’t want us to have to wait another 30 years for a new German player to win a Grand Slam tournament after me.” Zverev achieved a remarkable achievement in 2026, after winning the French Open and US Open titles, becoming the first German player to win one of the four major tournaments since Boris Becker 30 years ago. Zverev stressed that submitting the bid to host the Olympics could bring long-term benefits to German sports, saying: “I believe that the bid to host (the Olympic Games) will help German sports a lot in the future.”"
    }
   }
  },
@@ -9047,6 +8962,88 @@
     "title": "غولان يتعهد بالتصدي للاعتداءات على المواطنين العرب",
     "summary": "",
     "body": ""
+   }
+  }
+ },
+ {
+  "id": "a385c1407f",
+  "title": "السلطات التايلاندية تنقذ أشخاصًا وتحقق في شبكة تهريب مشتبه بها",
+  "label": "سياسة",
+  "cat": "سياسة",
+  "ts": 1797849335000,
+  "s": {
+   "link": "https://www.aljazeera.com/news/2026/12/21/thai-authorities-rescue-240-people-from-suspected-trafficking-network?traffic_source=rss",
+   "src": "Al Jazeera English",
+   "lang": "en",
+   "ts": 1797849335000,
+   "cat": "سياسة",
+   "country": "",
+   "score": 69.071732,
+   "verifiedBy": [
+    "Al Jazeera English"
+   ],
+   "verifiedAt": 1797850862758,
+   "matches": 1,
+   "world": false,
+   "realImg": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b28dc459343-1797839941.jpg?resize=1920%2C1440",
+   "realVideo": "",
+   "hasRealMedia": true,
+   "imgLicensed": false,
+   "singleSource": true,
+   "breaking": true,
+   "breakingSince": 1797850260312,
+   "numbersRemoved": [
+    "240"
+   ],
+   "en": {
+    "title": "Thai authorities rescue people, probe suspected trafficking network",
+    "summary": "Police find migrants, including Bangladeshis and members of Rohingya community, held in detention camps on Thai islands",
+    "body": "Thai authorities have rescued 240 people and begun unravelling a suspected human trafficking network after two Bangladeshi men raised the alarm when they swam to a village in Krabi province, saying they had been held captive for weeks.\nPolice found an abandoned makeshift camp where they believe the trafficked people, including Bangladeshis and members of the Rohingya community, were being held. Officers later discovered groups of migrants on small islands in the southern province on the Andaman Sea.\n“They are now being processed at our NRM centre,” Krabi police chief Phitsanu Atchanapornkul told the Reuters news agency on Monday, referring to Thailand’s National Referral Mechanism, which screens and identifies trafficking victims.\n“The next step is to make arrests and continue the investigation,” he said, adding that warrants have been issued for three Thai nationals.\nAccording to an internal police document seen by Reuters, traffickers provided the migrants with one meal a day after they were lured with the promise of employment in Malaysia .\nThose who tried to escape were beaten, and some of the bodies of those who died were dumped into the sea, the document said. The exact number or identities of those who died were not included in the document.\n“Those who had sufficient money to pay were transported onwards to Malaysia,” the police report said. “Those who could not pay were subjected to ransom demands of 300,000 Bangladesh taka [$2,400] per person and detained.”\nThe discovery of the migrant trafficking emerged last week after the two Bangladeshi men came ashore at a village in Khlong Thom district in Krabi.\nThai authorities initially searched the island of Koh Tao Than, where the men said they had been held for about 75 days.\nPhotographs released by Krabi officials showed a makeshift open-air detention camp on the island where some areas were separated by barbed wire and bamboo fences and tarpaulins were strung between trees for shelter.\nA widened search operation found two groups of migrants, including 87 Bangladeshis and 35 Rohingya, on a nearby island. A third group discovered on Koh Ma was transported to the mainland, according to the internal report.\nThailand has long been a transit country for trafficking networks from Myanmar and Bangladesh towards Malaysia, which has traditionally been seen as a haven for those fleeing Myanmar, particularly the Rohingya.\nAfter Malaysians initially welcomed the refugees from Myanmar, public sentiment has widely turned towards resentment as economic hardships and worries about jobs have taken hold. In recent months, Malaysia has sent back nearly 3,000 people as part of an agreement with Myanmar’s military government."
+   },
+   "ar": {
+    "title": "السلطات التايلاندية تنقذ أشخاصًا وتحقق في شبكة تهريب مشتبه بها",
+    "summary": "عثرت الشرطة على مهاجرين، بينهم بنجلاديشيون وأفراد من مجتمع الروهينجا، محتجزين في معسكرات اعتقال على الجزر التايلاندية",
+    "body": "أنقذت السلطات التايلاندية 240 شخصًا وبدأت في كشف شبكة يشتبه أنها لتهريب البشر بعد أن أطلق رجلان من بنغلادش ناقوس الخطر عندما سبحا إلى قرية في مقاطعة كرابي قائلين إنهما محتجزان منذ أسابيع. وعثرت الشرطة على مخيم مؤقت مهجور، حيث تعتقد أن الأشخاص المتاجر بهم، بما في ذلك البنغلاديشيون وأفراد من مجتمع الروهينجا، محتجزون. واكتشف الضباط في وقت لاحق مجموعات من المهاجرين على جزر صغيرة في المقاطعة الجنوبية على بحر أندامان. وقال قائد شرطة كرابي، فيتسانو أتشانابورنكول، لوكالة رويترز للأنباء يوم الاثنين، في إشارة إلى آلية الإحالة الوطنية في تايلاند، التي تقوم بفحص وتحديد هوية ضحايا الاتجار بالبشر: \"تتم الآن معالجتهم في مركز إدارة الموارد الطبيعية التابع لنا\". وأضاف: \"الخطوة التالية هي الاعتقالات ومواصلة التحقيق\"، مضيفًا أنه تم إصدار مذكرات اعتقال بحق ثلاثة مواطنين تايلانديين. وبحسب وثيقة داخلية للشرطة اطلعت عليها رويترز، قدم المتجرون للمهاجرين وجبة واحدة يوميا بعد أن تم استدراجهم بوعد العمل في ماليزيا. وقالت الوثيقة إن من حاولوا الفرار تعرضوا للضرب، وألقيت بعض جثث الذين لقوا حتفهم في البحر. ولم يتم تضمين العدد الدقيق أو هويات القتلى في الوثيقة. وقال تقرير الشرطة: \"أولئك الذين كان لديهم ما يكفي من المال للدفع تم نقلهم إلى ماليزيا\". \"أولئك الذين لم يتمكنوا من الدفع تعرضوا لطلب فدية قدرها 300000 تاكا بنجلاديشية [2400 دولار] للشخص الواحد وتم احتجازهم\".\nوظهر اكتشاف تهريب المهاجرين الأسبوع الماضي بعد وصول الرجلين البنغلاديشيين إلى الشاطئ في قرية في منطقة خلونج توم في كرابي. وفتشت السلطات التايلاندية في البداية جزيرة كوه تاو ثان، حيث قال الرجال إنهم احتُجزوا لمدة 75 يومًا تقريبًا. وأظهرت صور نشرها المسؤولون في كرابي، معسكر اعتقال مؤقت في الهواء الطلق بالجزيرة، حيث تم فصل بعض المناطق بأسلاك شائكة وأسوار من الخيزران وأغطية من القماش المشمع معلقة بين الأشجار لتوفير المأوى. وعثرت عملية بحث موسعة على مجموعتين من المهاجرين، من بينهم 87 بنجلاديشيًا و35 من الروهينجا، في جزيرة قريبة. وتم نقل المجموعة الثالثة التي تم اكتشافها في كوه ما إلى البر الرئيسي، وفقا للتقرير الداخلي. وكانت تايلاند منذ فترة طويلة دولة عبور لشبكات التهريب من ميانمار وبنغلاديش نحو ماليزيا، التي يُنظر إليها تقليديًا على أنها ملاذ للفارين من ميانمار، وخاصة الروهينجا. وبعد أن رحب الماليزيون في البداية باللاجئين من ميانمار، تحولت المشاعر العامة على نطاق واسع نحو الاستياء مع تفاقم الصعوبات الاقتصادية والمخاوف بشأن الوظائف. وفي الأشهر الأخيرة، أعادت ماليزيا ما يقرب من 3000 شخص كجزء من اتفاق مع الحكومة العسكرية في ميانمار."
+   }
+  }
+ },
+ {
+  "id": "dbfeb704be",
+  "title": "ارتفاع الأسهم العالمية وسط ترقب التضخم واستمرار مخاوف الذكاء الاصطناعي",
+  "label": "اقتصاد",
+  "cat": "اقتصاد",
+  "ts": 1797850261000,
+  "s": {
+   "link": "https://aawsat.com/node/5355175",
+   "src": "الشرق الأوسط",
+   "lang": "ar",
+   "ts": 1797850261000,
+   "cat": "اقتصاد",
+   "country": "",
+   "score": 65.63762088888889,
+   "verifiedBy": [
+    "الشرق الأوسط"
+   ],
+   "verifiedAt": 1797850862759,
+   "matches": 1,
+   "world": false,
+   "realImg": "https://static.srpcdigital.com/styles/1200x600/public/2026-12/1919906.jpeg.webp?VersionId=yHrzVY4PD9YgkQtRrgL_gPAVR6GfCxgn",
+   "realVideo": "",
+   "hasRealMedia": true,
+   "imgLicensed": false,
+   "singleSource": true,
+   "breaking": true,
+   "breakingSince": 1797850862759,
+   "numbersRemoved": [],
+   "ar": {
+    "title": "ارتفاع الأسهم العالمية وسط ترقب التضخم واستمرار مخاوف الذكاء الاصطناعي",
+    "summary": "سجلت الأسهم العالمية ارتفاعاً طفيفاً يوم الاثنين، مع ظهور مؤشرات جديدة على تجاوز الأسواق الاضطرابات الأخيرة، رغم استمرار المخاوف بشأن طفرة الذكاء الاصطناعي.",
+    "body": "ومن المقرر أن ينظر مجلس النواب الأميركي، يوم الاثنين، في تشريع جديد للرقابة على الصادرات، يستهدف الحد من وصول الصين إلى التكنولوجيا الأميركية الحساسة، في وقت يواصل فيه مشرعون الضغط لاستدعاء وزير الخزانة سكوت بيسنت للإدلاء بشهادته بشأن قضية «إنفيديا».\nوارتفعت أسهم شركتَي تصنيع الرقائق «إنفيديا» و«إيه إم دي» بنسبة 1.8 و0.4 في المائة على التوالي، في تداولات ما بعد الإغلاق. وفي المقابل، تراجعت أسهم «إيه إس إم إل» بنحو 0.2 في المائة خلال التعاملات الاعتيادية، بعدما هوت بنحو 3 في المائة قبل افتتاح السوق على منصة «تريدغيت» للتداول للأفراد.\nوقال إيرين عثمان، العضو المنتدب لإدارة الثروات في شركة «أربوثنوت لاثام»: «ربما تمر رهانات الذكاء الاصطناعي بأكثر مراحلها هشاشة خلال السنوات القليلة الماضية»، مضيفاً أن «عدداً من العوامل المعاكسة باتت تتضافر، والآن يتعين أن نرى ما إذا كان هذا التوجه قادراً على تجاوزها».\nوأضاف أن جيلاً جديداً من نماذج الذكاء الاصطناعي قيد التطوير يتمتع بقدرات تشغيل وكلاء متعددين، قد يعيد إشعال حماسة الأسواق تجاه القطاع ويمهد الطريق لانتعاشه.\nوبلغ عائد سندات الخزانة الأميركية لأجل 10 سنوات 4.991 في المائة، بعدما ارتفع بنحو 10 نقاط أساس الأسبوع الماضي، بالتزامن مع صعود الأسهم واستمرار مسؤولي مجلس «الاحتياطي الفيدرالي» في تبنِّي نبرة متشددة حيال التضخم.\nوتشير توقعات الأسواق إلى احتمال بنسبة 83 في المائة لرفع «الفيدرالي» أسعار الفائدة مجدداً في اجتماعه المقبل يوم 27 يناير (كانون الثاني)، بينما تسعِّر الأسواق بالكامل زيادة إضافية بمقدار 25 نقطة أساس بحلول يونيو (حزيران).\nوقد تتغير هذه التوقعات تبعاً لبيانات مقاييس التضخم التي يفضلها «الفيدرالي»، والمقرر صدورها يوم الأربعاء. ويتوقع محللون ارتفاع مؤشر نفقات الاستهلاك الشخصي الأساسي بنسبة 0.2 في المائة في نوفمبر (تشرين الثاني)، ما قد يدفع المعدل السنوي إلى 3.4 في المائة، ويبعده أكثر عن مستهدف البنك المركزي البالغ 2 في المائة.\nوقال محللون في «تي دي سيكيوريتيز» إن استمرار التضخم فوق المستهدف، بالتزامن مع متانة النشاط الاقتصادي، يجعل تجنب رفع الفائدة في يناير أمراً صعباً.\nوأضافوا أن تراجع الأسهم في «وول ستريت» وحده لن يكون كافياً لثني البنك المركزي عن اتخاذ إجراء، مشيرين إلى أن «الفيدرالي» يركز بشدة على التضخم، وأن تشديد الأوضاع المالية ضروري لاحتواء ضغوط الأسعار. واعتبروا أن تراجع سوق الأسهم «جزء من المعالجة وليس خللاً فيها».\nوساهمت التوقعات المتشددة لـ«الفيدرالي» في ارتفاع مؤشر الدولار لثمانية أسابيع متتالية، وهي أطول سلسلة من نوعها منذ يوليو (تموز) 2023. وتراجع المؤشر بنسبة 0.2 في المائة خلال تعاملات يوم الاثنين إلى 106.25 نقطة.\nوفي أسواق الطاقة، انخفضت العقود الآجلة لخام برنت بنسبة 0.5 في المائة إلى 89.59 دولار للبرميل، بينما تراجعت العقود الآجلة للخام الأميركي بنسبة 0.2 في المائة إلى 81.07 دولار للبرميل.\nوتراجع الذهب بنسبة 0.4 في المائة إلى 3643 دولاراً للأونصة، بعدما انخفض بنحو 2 في المائة الأسبوع الماضي."
+   },
+   "en": {
+    "title": "Global stocks rise amid inflation expectations and continued artificial intelligence concerns",
+    "summary": "Global stocks rose slightly on Monday, with new signs that markets are overcoming recent turmoil, although concerns remain about the artificial intelligence boom.",
+    "body": "On Monday, the US House of Representatives is scheduled to consider new export control legislation aimed at limiting China's access to sensitive American technology, at a time when lawmakers continue to press to summon Treasury Secretary Scott Besent to testify regarding the NVIDIA case. Shares of chip manufacturers Nvidia and AMD rose by 1.8 and 0.4 percent, respectively, in after-hours trading. On the other hand, ASML shares fell by about 0.2 percent during regular trading, after falling by about 3 percent before the market opened on the Tradegate platform for retail trading. “Artificial intelligence bets may be going through their most fragile phase in the past few years,” said Erin Osman, managing director of wealth management at Arbuthnot Latham, adding that “a number of headwinds are converging, and now we must see whether this trend can overcome them.” He added that a new generation of artificial intelligence models under development, with the capabilities of operating multiple agents, may reignite market enthusiasm for the sector and pave the way for its recovery. The yield on 10-year US Treasury bonds reached 4.991 percent, after rising by about 10 basis points last week, coinciding with the rise in stocks and the continued adoption of a hawkish tone by Federal Reserve officials on inflation. Market expectations indicate an 83 percent probability that the Federal Reserve will raise interest rates again at its next meeting on January 27, while the entire market is pricing in an additional increase of 25 basis points by June. These expectations may change depending on the data on inflation measures preferred by the Federal Reserve, which are scheduled to be released on Wednesday. Analysts expect the core personal consumption expenditures index to rise by 0.2 percent in November, which could push the annual rate to 3.4 percent, further away from the central bank’s target of 2 percent. Analysts at TD Securities said that continued inflation above the target, in conjunction with the strength of economic activity, makes avoiding an interest rate hike in January difficult. They added that the decline in stocks on Wall Street alone would not be enough to dissuade the central bank from taking action, noting that the Federal Reserve is strongly focused on inflation, and that tightening financial conditions is necessary to contain price pressures. They considered that the stock market decline was “part of the treatment and not a defect in it.” The Federal Reserve's tough expectations contributed to the dollar index rising for eight consecutive weeks, the longest series of its kind since July 2023. The index fell by 0.2 percent during Monday's trading to 106.25 points. In energy markets, Brent crude futures fell by 0.5 percent to $89.59 per barrel, while US crude futures fell by 0.2 percent to $81.07 per barrel. Gold fell by 0.4 percent to $3,643 per ounce, after falling by about 2 percent last week."
    }
   }
  }
