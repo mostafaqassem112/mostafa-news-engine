@@ -1,5 +1,48 @@
 [
  {
+  "id": "d11dc81ed7",
+  "title": "تعاون بين \"إنفيديا\" و\"إسرائيل\" لإنشاء مركز أبحاث للذكاء الاصطناعي",
+  "label": "عربي، إسرائيل",
+  "cat": "عربي",
+  "ts": 1797796514000,
+  "s": {
+   "link": "https://arabi21.com/story/1810070/%D8%AA%D8%B9%D8%A7%D9%88%D9%86-%D8%A8%D9%8A%D9%86-%D8%A5%D9%86%D9%81%D9%8A%D8%AF%D9%8A%D8%A7-%D9%88-%D8%A5%D8%B3%D8%B1%D8%A7%D8%A6%D9%8A%D9%84-%D9%84%D8%A5%D9%86%D8%B4%D8%A7%D8%A1-%D9%85%D8%B1%D9%83%D8%B2-%D8%A3%D8%A8%D8%AD%D8%A7%D8%AB-%D9%84%D9%84%D8%B0%D9%83%D8%A7%D8%A1-%D8%A7%D9%84%D8%A7%D8%B5%D8%B7%D9%86%D8%A7%D8%B9%D9%8A",
+   "src": "عربي21",
+   "lang": "ar",
+   "ts": 1797796514000,
+   "cat": "عربي",
+   "country": "إسرائيل",
+   "score": 57.77718661111111,
+   "verifiedBy": [
+    "عربي21",
+    "القدس العربي دولي"
+   ],
+   "verifiedAt": 1797800158881,
+   "matches": 2,
+   "world": true,
+   "realImg": "",
+   "realVideo": "",
+   "hasRealMedia": false,
+   "imgLicensed": false,
+   "singleSource": false,
+   "breaking": false,
+   "breakingSince": 0,
+   "numbersRemoved": [
+    "69"
+   ],
+   "ar": {
+    "title": "تعاون بين \"إنفيديا\" و\"إسرائيل\" لإنشاء مركز أبحاث للذكاء الاصطناعي",
+    "summary": "مركز شيبا الطبي يتعاون مع \"إنفيديا\" لإنشاء مركز أبحاث للذكاء الاصطناعي في سديروت جنوب \"إسرائيل\" بمنحة نحو مليون شيقل لتعزيز الطب الوقائي",
+    "body": "مركز شيبا الطبي يتعاون مع \"إنفيديا\" لإنشاء مركز أبحاث للذكاء الاصطناعي في سديروت جنوب \"إسرائيل\" بمنحة نحو مليون شيقل لتعزيز الطب الوقائي"
+   },
+   "en": {
+    "title": "Cooperation between “Nvidia” and “Israel” to establish an artificial intelligence research center",
+    "summary": "Sheba Medical Center cooperates with “NVIDIA” to establish an artificial intelligence research center in Sderot, southern “Israel”, with a grant of about one million shekels to enhance preventive medicine.",
+    "body": "Sheba Medical Center cooperates with “NVIDIA” to establish an artificial intelligence research center in Sderot, southern “Israel”, with a grant of about one million shekels to enhance preventive medicine."
+   }
+  }
+ },
+ {
   "id": "3263d95f8a",
   "title": "هُتافات صاخبة ولافتة عملاقة.. هكذا دعم جمهور الأهلي محمود الخطيب في مباراة الرجاء",
   "label": "رياضة، المغرب",
@@ -463,11 +506,11 @@
    "ts": 1797835163000,
    "cat": "صحة",
    "country": "",
-   "score": 60.376581888888886,
+   "score": 60.191659666666666,
    "verifiedBy": [
     "NYT World"
    ],
-   "verifiedAt": 1797839465521,
+   "verifiedAt": 1797839764150,
    "matches": 1,
    "world": false,
    "realImg": "",
@@ -476,7 +519,7 @@
    "imgLicensed": false,
    "singleSource": true,
    "breaking": true,
-   "breakingSince": 1797839465521,
+   "breakingSince": 1797839764150,
    "numbersRemoved": [
     "17"
    ],
@@ -1563,13 +1606,13 @@
    "ts": 1797799049000,
    "cat": "تكنولوجيا",
    "country": "أمريكا",
-   "score": 55.306915222222216,
+   "score": 55.121993,
    "verifiedBy": [
     "Egyptian Gazette",
     "Al Jazeera English",
     "Euronews"
    ],
-   "verifiedAt": 1797839465522,
+   "verifiedAt": 1797839764151,
    "matches": 3,
    "world": true,
    "realImg": "https://egyptian-gazette.com/wp-content/uploads/2026/12/IMG_1696.webp",
@@ -1686,12 +1729,12 @@
    "ts": 1797804046000,
    "cat": "اقتصاد",
    "country": "إيران",
-   "score": 44.542432,
+   "score": 44.17571522222222,
    "verifiedBy": [
     "Hellenic Shipping News",
     "gCaptain"
    ],
-   "verifiedAt": 1797839165699,
+   "verifiedAt": 1797839764152,
    "matches": 2,
    "world": true,
    "realImg": "",
@@ -2051,13 +2094,13 @@
    "ts": 1797834754000,
    "cat": "عالمي",
    "country": "أوكرانيا",
-   "score": 61.12663744444444,
+   "score": 60.94171522222222,
    "verifiedBy": [
     "BBC World",
     "NYT World",
     "DW English"
    ],
-   "verifiedAt": 1797839465521,
+   "verifiedAt": 1797839764150,
    "matches": 3,
    "world": true,
    "realImg": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/13db/live/5e29ad90-fc7c-11f1-a601-dfcf3c550564.jpg",
@@ -3115,13 +3158,13 @@
    "ts": 1797811105000,
    "cat": "فن",
    "country": "لبنان",
-   "score": 43.67447077777778,
+   "score": 43.48954855555556,
    "verifiedBy": [
     "BBC عربي",
     "CNN عربي",
     "فرانس 24 عربي"
    ],
-   "verifiedAt": 1797839465524,
+   "verifiedAt": 1797839764152,
    "matches": 3,
    "world": true,
    "realImg": "https://ichef.bbci.co.uk/news/1200/branded_arabic/3f25/live/e0f2ee50-fcc5-11f1-a541-bda136e04dec.jpg",
@@ -4961,11 +5004,11 @@
    "ts": 1797822205000,
    "cat": "تكنولوجيا",
    "country": "",
-   "score": 53.45780411111111,
+   "score": 53.27288188888889,
    "verifiedBy": [
     "Al Jazeera English"
    ],
-   "verifiedAt": 1797839465523,
+   "verifiedAt": 1797839764151,
    "matches": 1,
    "world": false,
    "realImg": "https://www.aljazeera.com/wp-content/uploads/2026/12/2026-09-17T234520Z_515101396_RC29LNAQ3R8L_RTRMADP_3_TECH-AI-1797812755_b09c73-1797813090.jpg?resize=1200%2C630&amp;quality=80",
@@ -5001,11 +5044,11 @@
    "ts": 1797822925000,
    "cat": "سياسة",
    "country": "إيران",
-   "score": 58.07959866666667,
+   "score": 57.71288188888889,
    "verifiedBy": [
     "France 24 English"
    ],
-   "verifiedAt": 1797839165698,
+   "verifiedAt": 1797839764151,
    "matches": 2,
    "world": true,
    "realImg": "https://s.france24.com/media/display/d180c5ae-fcdf-11f1-af5e-dda51d11c6f2/w:1280/p:16x9/AP26351431558436.jpg",
@@ -5288,11 +5331,11 @@
    "ts": 1797829017000,
    "cat": "سياسة",
    "country": "",
-   "score": 63.620693,
+   "score": 63.435770777777776,
    "verifiedBy": [
     "BBC World"
    ],
-   "verifiedAt": 1797839465521,
+   "verifiedAt": 1797839764150,
    "matches": 1,
    "world": false,
    "realImg": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/ae69/live/3dafae70-fce5-11f1-8113-0d52b88a7e4f.jpg",
@@ -5301,7 +5344,7 @@
    "imgLicensed": false,
    "singleSource": true,
    "breaking": true,
-   "breakingSince": 1797839465521,
+   "breakingSince": 1797839764150,
    "numbersRemoved": [
     "240"
    ],
@@ -5533,12 +5576,12 @@
    "ts": 1797827869000,
    "cat": "سياسة",
    "country": "إسرائيل",
-   "score": 59.919137444444445,
+   "score": 59.73421522222222,
    "verifiedBy": [
     "Euronews",
     "NYT World"
    ],
-   "verifiedAt": 1797839465521,
+   "verifiedAt": 1797839764150,
    "matches": 2,
    "world": true,
    "realImg": "https://images.euronews.com/articles/stories/10/04/27/84/1200x675_cmsv2_40a9aa57-da77-51ca-a125-3a18be750319-10042784.jpg",
@@ -5655,11 +5698,11 @@
    "ts": 1797828925000,
    "cat": "عالمي",
    "country": "",
-   "score": 72.56447077777779,
+   "score": 72.37954855555556,
    "verifiedBy": [
     "CNN عربي"
    ],
-   "verifiedAt": 1797839465520,
+   "verifiedAt": 1797839764149,
    "matches": 1,
    "world": false,
    "realImg": "https://media.cnn.com/api/v1/images/stellar/prod/353255.jpg?c=16x9&q=w_800,c_fill",
@@ -5695,11 +5738,11 @@
    "ts": 1797827658000,
    "cat": "سياسة",
    "country": "",
-   "score": 62.790193,
+   "score": 62.605270777777775,
    "verifiedBy": [
     "Al Jazeera English"
    ],
-   "verifiedAt": 1797839465521,
+   "verifiedAt": 1797839764150,
    "matches": 1,
    "world": false,
    "realImg": "https://www.aljazeera.com/wp-content/uploads/2026/12/2023-09-04T051254Z_1416057861_RC2G13ADI4O2_RTRMADP_3_MALAYSIA-POLITICS-1797825081.jpg?resize=1920%2C1440",
@@ -5815,11 +5858,11 @@
    "ts": 1797829018000,
    "cat": "تكنولوجيا",
    "country": "",
-   "score": 54.62130411111111,
+   "score": 54.43638188888889,
    "verifiedBy": [
     "Euronews"
    ],
-   "verifiedAt": 1797839465522,
+   "verifiedAt": 1797839764151,
    "matches": 1,
    "world": false,
    "realImg": "https://images.euronews.com/articles/stories/10/04/28/26/1200x675_cmsv2_9dd94db7-a389-5127-a6a1-5477031baacb-10042826.jpg",
@@ -5828,7 +5871,7 @@
    "imgLicensed": false,
    "singleSource": true,
    "breaking": true,
-   "breakingSince": 1797839465522,
+   "breakingSince": 1797839764151,
    "numbersRemoved": [],
    "en": {
     "title": "OpenAI says it cut off an experimental AI model which prioritised self-selected goals over assignments",
@@ -5855,11 +5898,11 @@
    "ts": 1797829269000,
    "cat": "سياسة",
    "country": "",
-   "score": 62.774693,
+   "score": 62.58977077777778,
    "verifiedBy": [
     "NYT World"
    ],
-   "verifiedAt": 1797839465521,
+   "verifiedAt": 1797839764150,
    "matches": 1,
    "world": false,
    "realImg": "",
@@ -6340,11 +6383,11 @@
    "ts": 1797830530000,
    "cat": "رياضة",
    "country": "المغرب",
-   "score": 57.54530411111111,
+   "score": 57.360381888888895,
    "verifiedBy": [
     "CNN عربي"
    ],
-   "verifiedAt": 1797839465522,
+   "verifiedAt": 1797839764151,
    "matches": 1,
    "world": true,
    "realImg": "https://media.cnn.com/api/v1/images/stellar/prod/353257.jpg?c=16x9&q=w_800,c_fill",
@@ -6461,12 +6504,12 @@
    "ts": 1797830925000,
    "cat": "سياسة",
    "country": "أمريكا",
-   "score": 61.786693,
+   "score": 61.60177077777778,
    "verifiedBy": [
     "CNN عربي",
     "الشرق الأوسط"
    ],
-   "verifiedAt": 1797839465521,
+   "verifiedAt": 1797839764150,
    "matches": 2,
    "world": true,
    "realImg": "https://cnn-arabic-images.cnn.io/cloudinary/image/upload/w_1920,h_1008,c_fill,q_auto,g_center/t_cnnarabic_watermark_logo_v5/cnnarabic/2026/12/21/images/353256.jpg",
@@ -6542,12 +6585,12 @@
    "ts": 1797831180000,
    "cat": "سياسة",
    "country": "",
-   "score": 59.94252633333333,
+   "score": 59.75760411111111,
    "verifiedBy": [
     "الرؤية عمان",
     "الشرق الأوسط"
    ],
-   "verifiedAt": 1797839465521,
+   "verifiedAt": 1797839764150,
    "matches": 2,
    "world": false,
    "realImg": "https://alroya.om/thumb/830x506/uploads/images/2026/12/pcVaz.webp",
@@ -6752,11 +6795,11 @@
    "ts": 1797831850000,
    "cat": "عالمي",
    "country": "",
-   "score": 75.35197077777778,
+   "score": 75.16704855555555,
    "verifiedBy": [
     "سكاي نيوز عربية"
    ],
-   "verifiedAt": 1797839465519,
+   "verifiedAt": 1797839764149,
    "matches": 1,
    "world": false,
    "realImg": "https://www.skynewsarabia.com/images/v1/2026/12/04/1909064/1200/630/1-1909064.jpg",
@@ -6792,13 +6835,13 @@
    "ts": 1797831780000,
    "cat": "سياسة",
    "country": "السعودية",
-   "score": 60.309193,
+   "score": 60.124270777777774,
    "verifiedBy": [
     "الرؤية عمان",
     "الشرق الأوسط",
     "CNN عربي"
    ],
-   "verifiedAt": 1797839465521,
+   "verifiedAt": 1797839764150,
    "matches": 3,
    "world": true,
    "realImg": "https://alroya.om/thumb/830x506/uploads//images/2026/12/SOA9v.jpeg",
@@ -7000,11 +7043,11 @@
    "ts": 1797832240000,
    "cat": "تكنولوجيا",
    "country": "",
-   "score": 55.59030411111111,
+   "score": 55.40538188888889,
    "verifiedBy": [
     "الشرق الأوسط"
    ],
-   "verifiedAt": 1797839465522,
+   "verifiedAt": 1797839764151,
    "matches": 1,
    "world": false,
    "realImg": "https://static.srpcdigital.com/styles/1200x600/public/2026-12/1919772.jpeg.webp?VersionId=q7qosKTVCndUHVvASsva.7gif9_0FWe_",
@@ -7040,11 +7083,11 @@
    "ts": 1797832278000,
    "cat": "رياضة",
    "country": "",
-   "score": 41.61352633333333,
+   "score": 41.42860411111111,
    "verifiedBy": [
     "سكاي نيوز عربية"
    ],
-   "verifiedAt": 1797839465524,
+   "verifiedAt": 1797839764152,
    "matches": 2,
    "world": false,
    "realImg": "https://www.skynewsarabia.com/images/v1/2026/12/14/1911003/1200/630/1-1911003.JPG",
@@ -7329,11 +7372,11 @@
    "ts": 1797833498000,
    "cat": "عالمي",
    "country": "روسيا",
-   "score": 58.35908188888889,
+   "score": 58.17415966666667,
    "verifiedBy": [
     "France 24 English"
    ],
-   "verifiedAt": 1797839465522,
+   "verifiedAt": 1797839764151,
    "matches": 1,
    "world": true,
    "realImg": "https://s.france24.com/media/display/060006fa-f47a-11f1-9406-f11af202405b/w:1280/p:16x9/20261017-132801362-iOS.jpg",
@@ -7661,12 +7704,12 @@
    "ts": 1797834093000,
    "cat": "سياسة",
    "country": "روسيا",
-   "score": 62.722693,
+   "score": 62.53777077777778,
    "verifiedBy": [
     "القدس العربي",
     "فرانس 24 عربي"
    ],
-   "verifiedAt": 1797839465521,
+   "verifiedAt": 1797839764150,
    "matches": 2,
    "world": true,
    "realImg": "https://www.alquds.co.uk/wp-content/uploads/2026/12/5ipj-17.jpg",
@@ -7704,11 +7747,11 @@
    "ts": 1797834280000,
    "cat": "عالمي",
    "country": "الهند",
-   "score": 60.83697077777778,
+   "score": 60.65204855555555,
    "verifiedBy": [
     "BBC World"
    ],
-   "verifiedAt": 1797839465521,
+   "verifiedAt": 1797839764150,
    "matches": 2,
    "world": true,
    "realImg": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/b191/live/21fbdad0-fd0a-11f1-83aa-1be806eb3ef7.jpg",
@@ -7784,11 +7827,11 @@
    "ts": 1797833749000,
    "cat": "عالمي",
    "country": "",
-   "score": 60.51247077777778,
+   "score": 60.32754855555555,
    "verifiedBy": [
     "Al Jazeera English"
    ],
-   "verifiedAt": 1797839465521,
+   "verifiedAt": 1797839764150,
    "matches": 1,
    "world": false,
    "realImg": "https://www.aljazeera.com/wp-content/uploads/2021/12/AP21307440657867.jpg?resize=1920%2C1440",
@@ -7985,11 +8028,11 @@
    "ts": 1797835181000,
    "cat": "سياسة",
    "country": "",
-   "score": 67.38758188888889,
+   "score": 67.20265966666668,
    "verifiedBy": [
     "Al Jazeera English"
    ],
-   "verifiedAt": 1797839465520,
+   "verifiedAt": 1797839764150,
    "matches": 1,
    "world": false,
    "realImg": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1797835168.jpg?resize=1920%2C1080&amp;quality=80",
@@ -8190,11 +8233,11 @@
    "ts": 1797824880000,
    "cat": "اقتصاد",
    "country": "",
-   "score": 58.09252633333333,
+   "score": 57.90760411111111,
    "verifiedBy": [
     "الجزيرة نت"
    ],
-   "verifiedAt": 1797839465522,
+   "verifiedAt": 1797839764151,
    "matches": 1,
    "world": false,
    "realImg": "https://www.aljazeera.net/wp-content/uploads/2026/08/sdf2323-1787130243.jpg?resize=1920%2C1280&amp;quality=80",
@@ -8273,12 +8316,12 @@
    "ts": 1797836700000,
    "cat": "عالمي",
    "country": "",
-   "score": 58.31585966666667,
+   "score": 58.13093744444444,
    "verifiedBy": [
     "القدس العربي دولي",
     "الرؤية عمان"
    ],
-   "verifiedAt": 1797839465522,
+   "verifiedAt": 1797839764151,
    "matches": 2,
    "world": false,
    "realImg": "https://cdn.alquds.com/uploads/4da66b4583cd11e79bbfaaca275733fa.jpg",
@@ -8314,12 +8357,12 @@
    "ts": 1797836264000,
    "cat": "اقتصاد",
    "country": "إيران",
-   "score": 63.04941522222222,
+   "score": 62.864493,
    "verifiedBy": [
     "الأناضول",
     "الرؤية عمان"
    ],
-   "verifiedAt": 1797839465521,
+   "verifiedAt": 1797839764150,
    "matches": 5,
    "world": true,
    "realImg": "https://web-cdnprod.aa.com.tr/uploads/Contents/2026/12/21/thumbs_b_c_2b79fdba3c634f42876b55191db40bc6.jpg",
@@ -8355,11 +8398,11 @@
    "ts": 1797837719000,
    "cat": "اقتصاد",
    "country": "الإمارات",
-   "score": 66.93858188888889,
+   "score": 66.75365966666666,
    "verifiedBy": [
     "سكاي نيوز عربية"
    ],
-   "verifiedAt": 1797839465520,
+   "verifiedAt": 1797839764150,
    "matches": 1,
    "world": true,
    "realImg": "https://www.skynewsarabia.com/images/v1/2026/12/21/1912569/1200/630/1-1912569.JPG",
@@ -8440,12 +8483,12 @@
    "ts": 1797837646000,
    "cat": "رياضة",
    "country": "",
-   "score": 42.89397077777778,
+   "score": 42.709048555555555,
    "verifiedBy": [
     "القدس العربي دولي",
     "الجزيرة نت"
    ],
-   "verifiedAt": 1797839465524,
+   "verifiedAt": 1797839764152,
    "matches": 2,
    "world": false,
    "realImg": "https://cdn.alquds.com/uploads/2afa1450f96b7fca24581b7bcbe87aa3.jpg",
@@ -8481,11 +8524,11 @@
    "ts": 1797838123000,
    "cat": "سياسة",
    "country": "روسيا",
-   "score": 66.18547077777778,
+   "score": 66.00054855555555,
    "verifiedBy": [
     "CNN عربي"
    ],
-   "verifiedAt": 1797839465520,
+   "verifiedAt": 1797839764150,
    "matches": 1,
    "world": true,
    "realImg": "https://media.cnn.com/api/v1/images/stellar/prod/cnnarabic-2026-12-21-images-353259.jpg?c=16x9&q=w_800,c_fill",
@@ -8521,11 +8564,11 @@
    "ts": 1797838092000,
    "cat": "سياسة",
    "country": "",
-   "score": 65.16652633333334,
+   "score": 64.98160411111111,
    "verifiedBy": [
     "فرانس 24 عربي"
    ],
-   "verifiedAt": 1797839465520,
+   "verifiedAt": 1797839764150,
    "matches": 1,
    "world": false,
    "realImg": "https://s.france24.com/media/display/4c0e8bea-b98c-11f1-b4e2-555a0aff87a4/w:1280/p:16x9/4e2d1dc7f9426fda8d1bef2951e1d6536a17df80.jpg",
@@ -8561,11 +8604,11 @@
    "ts": 1797838347000,
    "cat": "عربي",
    "country": "",
-   "score": 59.322359666666664,
+   "score": 59.137437444444444,
    "verifiedBy": [
     "الشرق الأوسط"
    ],
-   "verifiedAt": 1797839465521,
+   "verifiedAt": 1797839764150,
    "matches": 1,
    "world": false,
    "realImg": "https://static.srpcdigital.com/styles/1200x600/public/2026-12/1919795.jpeg.webp?VersionId=YF.32BlwLv7FytJNnIuRuZ_NEKWiagDx",
@@ -8601,11 +8644,11 @@
    "ts": 1797838342000,
    "cat": "عربي",
    "country": "",
-   "score": 59.31930411111111,
+   "score": 59.13438188888889,
    "verifiedBy": [
     "الشرق الأوسط"
    ],
-   "verifiedAt": 1797839465521,
+   "verifiedAt": 1797839764150,
    "matches": 1,
    "world": false,
    "realImg": "https://static.srpcdigital.com/styles/1200x600/public/2026-12/1919796.jpeg.webp?VersionId=B5mTQlWb9R7UkPIrb8pDgijTTfMXPcwp",
@@ -8681,11 +8724,11 @@
    "ts": 1797838582000,
    "cat": "اقتصاد",
    "country": "",
-   "score": 65.46597077777778,
+   "score": 65.28104855555556,
    "verifiedBy": [
     "الشرق الأوسط"
    ],
-   "verifiedAt": 1797839465520,
+   "verifiedAt": 1797839764150,
    "matches": 1,
    "world": false,
    "realImg": "https://static.srpcdigital.com/styles/1200x600/public/2026-12/1919801.jpeg.webp?VersionId=Ul3sCTIl_Am.Nf7HDt1L9_ahrLtZLlcB",
@@ -8723,11 +8766,11 @@
    "ts": 1797838434000,
    "cat": "عربي",
    "country": "إسرائيل",
-   "score": 58.37552633333333,
+   "score": 58.190604111111114,
    "verifiedBy": [
     "الأناضول"
    ],
-   "verifiedAt": 1797839465522,
+   "verifiedAt": 1797839764151,
    "matches": 1,
    "world": true,
    "realImg": "https://web-cdnprod.aa.com.tr/uploads/Contents/2026/12/21/thumbs_b_c_442ef22cb4f65679eb5e1da024f6c412.jpg",
@@ -8763,11 +8806,11 @@
    "ts": 1797838428000,
    "cat": "عربي",
    "country": "إسرائيل",
-   "score": 58.371859666666666,
+   "score": 58.186937444444446,
    "verifiedBy": [
     "الأناضول"
    ],
-   "verifiedAt": 1797839465522,
+   "verifiedAt": 1797839764151,
    "matches": 1,
    "world": true,
    "realImg": "https://web-cdnprod.aa.com.tr/uploads/Contents/2026/12/21/thumbs_b_c_0175bbbf91c0642bc0ad290c02c51b36.jpg",
@@ -8805,12 +8848,12 @@
    "ts": 1797838905000,
    "cat": "سياسة",
    "country": "الأردن",
-   "score": 67.66335966666666,
+   "score": 67.47843744444444,
    "verifiedBy": [
     "France 24 English",
     "Euronews"
    ],
-   "verifiedAt": 1797839465520,
+   "verifiedAt": 1797839764150,
    "matches": 2,
    "world": true,
    "realImg": "https://s.france24.com/media/display/0a35b9f2-fd0f-11f1-9bfc-dda51d11c6f2/w:1280/p:16x9/2026-12-20T035736Z-1352446793-RC29OOA2HRWT-RTRMADP-3-JORDAN-CHURCH-ATTACK-EXECUTION.jpg",
@@ -8849,12 +8892,12 @@
    "ts": 1797833253000,
    "cat": "فن",
    "country": "",
-   "score": 56.209359666666664,
+   "score": 56.024437444444445,
    "verifiedBy": [
     "France 24 English",
     "Gulf News"
    ],
-   "verifiedAt": 1797839465522,
+   "verifiedAt": 1797839764151,
    "matches": 2,
    "world": false,
    "realImg": "https://s.france24.com/media/display/61690776-fcfe-11f1-a004-c96e65c7c051/w:1280/p:16x9/684b2995dc1cd94059e974629bcb513e184734f0.jpg",
@@ -8880,46 +8923,6 @@
   }
  },
  {
-  "id": "7694f41479",
-  "title": "إسرائيل.. وزير دفاع أسبق يدعو لاعتقال نتنياهو بتهمة التحريض",
-  "label": "سياسة، إسرائيل",
-  "cat": "سياسة",
-  "ts": 1797839338000,
-  "s": {
-   "link": "https://www.aa.com.tr/ar/%D8%A5%D8%B3%D8%B1%D8%A7%D8%A6%D9%8A%D9%84/%D8%A5%D8%B3%D8%B1%D8%A7%D8%A6%D9%8A%D9%84-%D9%88%D8%B2%D9%8A%D8%B1-%D8%AF%D9%81%D8%A7%D8%B9-%D8%A3%D8%B3%D8%A8%D9%82-%D9%8A%D8%AF%D8%B9%D9%88-%D9%84%D8%A7%D8%B9%D8%AA%D9%82%D8%A7%D9%84-%D9%86%D8%AA%D9%86%D9%8A%D8%A7%D9%87%D9%88-%D8%A8%D8%AA%D9%87%D9%85%D8%A9-%D8%A7%D9%84%D8%AA%D8%AD%D8%B1%D9%8A%D8%B6/4165602",
-   "src": "الأناضول",
-   "lang": "ar",
-   "ts": 1797839338000,
-   "cat": "سياسة",
-   "country": "إسرائيل",
-   "score": 64.92797077777777,
-   "verifiedBy": [
-    "الأناضول"
-   ],
-   "verifiedAt": 1797839465520,
-   "matches": 1,
-   "world": true,
-   "realImg": "https://web-cdnprod.aa.com.tr/uploads/Contents/2026/12/21/thumbs_b_c_eed8f4342c8f8cee5d07b291c9b9fa1b.jpg",
-   "realVideo": "",
-   "hasRealMedia": true,
-   "imgLicensed": false,
-   "singleSource": true,
-   "breaking": true,
-   "breakingSince": 1797839465520,
-   "numbersRemoved": [],
-   "ar": {
-    "title": "إسرائيل.. وزير دفاع أسبق يدعو لاعتقال نتنياهو بتهمة التحريض",
-    "summary": "موشيه يعلون حذّر من اغتيال سياسي محتمل، واتهم نتنياهو بالتحريض ضد وزير الأمن الداخلي والعرب واليساريين",
-    "body": "دعا وزير الدفاع الإسرائيلي الأسبق موشيه يعلون، الاثنين، إلى اعتقال زعيم المعارضة بنيامين نتنياهو بتهمة التحريض، محذرا من اغتيال سياسي محتمل إثر تصاعد الاعتداءات على المواطنين العرب والتهديدات ضد وزير الأمن الداخلي يائير غولان.\nجاء ذلك بتدوينة نشرها يعلون عبر منصة شركة \"إكس\" الأمريكية، على خلفية الاحتجاجات العنيفة التي ينظمها أنصار نتنياهو (رئيس الوزراء السابق) ضد حكومة غادي آيزنكوت.\nوحذر يعلون، مخاطبا وزراء الحكومة والنائب العام، من أن التحريض المتصاعد قد يقود إلى اغتيال سياسي.\nوأشار إلى أن غولان يعد المستهدف الرئيسي بالتهديدات، محذرا من احتمال تعرض شخص آخر للاعتداء.\nوأضاف مشيرا إلى نتنياهو: \"في مساء السبت، وقف المحرض الرئيسي مجددا على إحدى الشرفات، محرضا بشكل صريح على الكراهية ضد اللواء يائير غولان، وكذلك ضد العرب (الفلسطينيين) واليساريين، الذين يصفهم بداعمي الإرهاب، أينما وُجدوا\".\nوشدد يعلون على أنه لم يعد هناك متسع للنقاش في ظل تصاعد التهديدات ووقوع اعتداءات غوغائية ضد العرب.\nوأشار إلى أنه \"يجب استبدال رئيس جهاز الأمن العام (الشاباك) ديفيد زيني، فورا، وهو الذي لا يزال يعجز عن رؤية وجود إرهاب يهودي\".\nوأضاف: \"علاوة على ذلك، يجب اعتقال المحرضين، بدءا بزعيم المعارضة\"، في إشارة إلى نتنياهو.\nوتشهد إسرائيل منذ نحو أسبوع احتجاجات لأنصار نتنياهو رفضا لحكومة آيزنكوت، التي نالت ثقة الكنيست (البرلمان) في 10 ديسمبر/ كانون الأول الجاري بدعم من أحزاب عربية.\nوتخللت الاحتجاجات اعتداءات جسدية على مواطنين عرب وتحطيم مركبات وهتافات تحرض على قتلهم.\nولم تقتصر التهديدات على المواطنين العرب، بل طالت غولان نفسه، وفق ما أوردته صحيفة \"تايمز أوف إسرائيل\"، السبت، عقب مظاهرة مناهضة له.\nورغم تصاعد الاعتداءات، توعد نتنياهو، السبت، بمواصلة المظاهرات حتى إسقاط حكومة آيزنكوت، وذلك في كلمة بثت خلال احتجاج لأنصاره في تل أبيب شهد إغلاق طرق ومواجهات مع الشرطة.\nويعارض نتنياهو وأحزاب اليمين الداعمة له اعتماد الحكومة الجديدة على أصوات نواب عرب، رغم عدم مشاركة الأحزاب العربية في الائتلاف الحكومي.\nويشكل المواطنون العرب نحو 20 بالمئة من سكان إسرائيل، وساهمت مشاركتهم في الانتخابات البرلمانية التي جرت في 27 أكتوبر/ تشرين الأول الماضي في إنهاء حكم نتنياهو وتشكيل الحكومة الجديدة.\nوتولى يعلون، القيادي السابق في حزب \"الليكود\" الذي يتزعمه نتنياهو، حقيبة الدفاع بين عامي 2013 و2016، بعدما شغل منصب رئيس أركان الجيش الإسرائيلي بين يوليو/ تموز 2002 ويونيو/ حزيران 2005."
-   },
-   "en": {
-    "title": "Israel.. A former defense minister calls for the arrest of Netanyahu on charges of incitement",
-    "summary": "Moshe Ya'alon warned of a possible political assassination, and accused Netanyahu of incitement against the Minister of Internal Security, Arabs, and leftists.",
-    "body": "Former Israeli Defense Minister Moshe Ya'alon called on Monday for the arrest of opposition leader Benjamin Netanyahu on charges of incitement, warning of a possible political assassination following the escalation of attacks on Arab citizens and threats against Internal Security Minister Yair Golan. This came in a blog post published by Ya’alon on the American company “X” platform, against the backdrop of the violent protests organized by supporters of Netanyahu (the former prime minister) against the government of Gadi Eisenkot. Addressing government ministers and the Attorney General, Ya'alon warned that the escalating incitement could lead to political assassination. He pointed out that Golan is the main target of threats, warning that another person may be attacked. He added, referring to Netanyahu: “On Saturday evening, the main instigator stood again on one of the balconies, explicitly inciting hatred against Major General Yair Golan, as well as against (Palestinian) Arabs and leftists, whom he describes as supporters of terrorism, wherever they are.” Ya'alon stressed that there is no longer room for discussion in light of the escalation of threats and the occurrence of mob attacks against Arabs. He pointed out that \"the head of the General Security Service (Shin Bet), David Zinni, must be replaced immediately, as he is still unable to see the existence of Jewish terrorism.\" He added: “Moreover, the instigators must be arrested, starting with the opposition leader,” referring to Netanyahu. For about a week, Israel has been witnessing protests by Netanyahu supporters in rejection of the Eisenkot government, which won the confidence of the Knesset (Parliament) on December 10, with the support of Arab parties. The protests included physical attacks on Arab citizens, smashing vehicles, and chants inciting their killing. The threats were not limited to Arab citizens, but also extended to Golan himself, according to what the Times of Israel reported on Saturday, following an anti-golan demonstration. Despite the escalation of attacks, Netanyahu vowed, on Saturday, to continue the demonstrations until the overthrow of the Eisenkot government, in a speech broadcast during a protest by his supporters in Tel Aviv that witnessed road closures and confrontations with the police. Netanyahu and the right-wing parties supporting him oppose the new government's reliance on the votes of Arab representatives, despite the Arab parties not participating in the government coalition. Arab citizens constitute about 20 percent of Israel's population, and their participation in the parliamentary elections that took place on October 27 contributed to ending Netanyahu's rule and forming the new government. Yaalon, a former leader in Netanyahu's Likud Party, held the defense portfolio between 2013 and 2016, after serving as Chief of Staff of the Israeli Army between July 2002 and June 2005."
-   }
-  }
- },
- {
   "id": "4f4368dfda",
   "title": "استهداف محطة غاز في جدة، والتحالف يتوعد بـ\"رد حازم\"",
   "label": "سياسة، السعودية",
@@ -8932,11 +8935,11 @@
    "ts": 1797829135000,
    "cat": "سياسة",
    "country": "السعودية",
-   "score": 62.69280411111111,
+   "score": 62.50788188888889,
    "verifiedBy": [
     "BBC عربي"
    ],
-   "verifiedAt": 1797839465521,
+   "verifiedAt": 1797839764150,
    "matches": 1,
    "world": true,
    "realImg": "https://ichef.bbci.co.uk/news/1200/branded_arabic/2337/live/5a135110-fc73-11f1-a601-dfcf3c550564.jpg",
@@ -8960,48 +8963,42 @@
   }
  },
  {
-  "id": "d28ebc0a6a",
-  "title": "النفط يصعد متأثرا بمخاوف مرتبطة بالإمدادات وسط استمرار الهجمات في الشرق الأوسط",
-  "label": "اقتصاد، إيران",
-  "cat": "اقتصاد",
-  "ts": 1797830538000,
+  "id": "7823dd11a9",
+  "title": "سيناريو النهاية المحتملة.. \"عملاق أحمر\" يراقب الأرض",
+  "label": "عالمي",
+  "cat": "عالمي",
+  "ts": 1797838917000,
   "s": {
-   "link": "https://www.alquds.co.uk/%d8%a7%d9%84%d9%86%d9%81%d8%b7-%d9%8a%d8%b5%d8%b9%d8%af-%d9%85%d8%aa%d8%a3%d8%ab%d8%b1%d8%a7-%d8%a8%d9%85%d8%ae%d8%a7%d9%88%d9%81-%d9%85%d8%b1%d8%aa%d8%a8%d8%b7%d8%a9-%d8%a8%d8%a7%d9%84%d8%a5%d9%85/",
-   "src": "القدس العربي",
+   "link": "https://www.skynewsarabia.com/technology/1912557-%D8%B3%D9%8A%D9%86%D8%A7%D8%B1%D9%8A%D9%88-%D8%A7%D9%84%D9%86%D9%87%D8%A7%D9%8A%D8%A9-%D8%A7%D9%84%D9%85%D8%AD%D8%AA%D9%85%D9%84%D8%A9-%D8%B9%D9%85%D9%84%D8%A7%D9%82-%D8%A3%D8%AD%D9%85%D8%B1-%D9%8A%D8%B1%D8%A7%D9%82%D8%A8-%D8%A7%D9%84%D8%A3%D8%B1%D8%B6",
+   "src": "سكاي نيوز عربية",
    "lang": "ar",
-   "ts": 1797830538000,
-   "cat": "اقتصاد",
-   "country": "إيران",
-   "score": 60.550193,
+   "ts": 1797838917000,
+   "cat": "عالمي",
+   "country": "",
+   "score": 61.48577077777778,
    "verifiedBy": [
-    "القدس العربي",
-    "الجزيرة نت"
+    "سكاي نيوز عربية"
    ],
-   "verifiedAt": 1797839465521,
-   "matches": 2,
-   "world": true,
-   "realImg": "https://www.alquds.co.uk/wp-content/uploads/2026/12/2ipj-15.jpg",
+   "verifiedAt": 1797839764150,
+   "matches": 1,
+   "world": false,
+   "realImg": "https://www.skynewsarabia.com/images/v1/2026/12/21/1912556/1200/630/1-1912556.jpg",
    "realVideo": "",
    "hasRealMedia": true,
    "imgLicensed": false,
-   "singleSource": false,
-   "breaking": false,
-   "breakingSince": 0,
-   "numbersRemoved": [
-    "01",
-    "16",
-    "48",
-    "53"
-   ],
+   "singleSource": true,
+   "breaking": true,
+   "breakingSince": 1797839764150,
+   "numbersRemoved": [],
    "ar": {
-    "title": "النفط يصعد متأثرا بمخاوف مرتبطة بالإمدادات وسط استمرار الهجمات في الشرق الأوسط",
-    "summary": "بيرث: ارتفعت أسعار النفط في بداية تعاملات الاثنين وسط مخاوف مستمرة بشأن الهجمات التي تشنها إيران والحوثيون في اليمن على منشآت النفط والغاز وناقلات النفط. وبحلول الساعة ‌: بتوقيت غرينتش، ارتفعت العقود الآجلة لخام برنت سنتا أو 0. بالمئة إلى. دولار للبرميل. وزادت العقود الآجلة لخام غرب تكساس الوسيط لشهر شباط فبراير [",
-    "body": "بيرث: ارتفعت أسعار النفط في بداية تعاملات الاثنين وسط مخاوف مستمرة بشأن الهجمات التي تشنها إيران والحوثيون في اليمن على منشآت النفط والغاز وناقلات النفط.\nوبحلول الساعة ‌01:16 بتوقيت غرينتش، ارتفعت العقود الآجلة لخام برنت 48 سنتا أو 0.53 بالمئة إلى 90.50 دولار للبرميل. وزادت العقود الآجلة لخام غرب تكساس الوسيط لشهر شباط/ فبراير 50 سنتا أو 0.62 بالمئة إلى 81.19 دولار وينتهي عقد خام غرب تكساس الوسيط لشهر كانون الثاني/ يناير، الذي لم يشهد سوى تداول محدود، الاثنين.\nوقال موكيش ساهديف، كبير محللي النفط في إكس أناليستس “لا تزال عمليات المغادرة من مضيق هرمز متقلبة وأقل من المستويات الجيدة التي لوحظت في أكتوبر ونوفمبر”.\nوأضاف “تتصاعد الهجمات التي يشنها الحوثيون في البحر الأحمر، وفي مضيق هرمز، وكذلك في أوكرانيا وروسيا. كما ‌أن انخفاض مخزونات النفط الخام الأمريكية يساهم بشكل أكبر في عودة الاتجاه الصعودي” للأسعار.\nواشتد القتال بين السعودية والحوثيين منذ ‌أن سيطرت الجماعة على مناطق استراتيجية على طول ساحل البحر الأحمر في اليمن في سبتمبر أيلول، متقدمة نحو مضيق باب المندب، وهو ممر شحن عالمي رئيسي لمنتجي النفط في ‌الخليج على الجانب الآخر من شبه الجزيرة العربية من مضيق هرمز.\nوتعرض جنوب السعودية لهجمات متكررة بالصواريخ والطائرات المسيرة من قبل الحوثيين على المنشآت العسكرية والبنية التحتية للطاقة، بما في ذلك مصفاة جازان، التي تبلغ طاقتها 400 ألف برميل من النفط الخام يوميا.\nوقال غولدمان ساكس يوم الجمعة إن ارتفاع تكاليف الشحن من المرجح أن يستمر حتى يتم حل الصراع في الشرق الأوسط، مشيرا إلى عمليات النقل من سفينة إلى أخرى، والحصار المفروض على أسطول ناقلات النفط الإيرانية، والمخاطر المستمرة التي تتعرض لها السفن التي تعبر مضيق هرمز ."
+    "title": "سيناريو النهاية المحتملة.. \"عملاق أحمر\" يراقب الأرض",
+    "summary": "كشف رئيس المركز العلمي والتعليمي بمعهد أبحاث الفضاء التابع لأكاديمية العلوم الروسية، أندريه سادوفسكي، عن الوقت الذي قد تصبح فيه الأرض غير صالحة للسكن.",
+    "body": "كشف رئيس المركز العلمي والتعليمي بمعهد أبحاث الفضاء التابع لأكاديمية العلوم الروسية، أندريه سادوفسكي، عن الوقت الذي قد تصبح فيه الأرض غير صالحة للسكن.\nوأفاد سادوفسكي بأن علماء في معهد أبحاث الفضاء التابع لأكاديمية العلوم الروسية، توقعوا أن تتحول الشمس بعد نحو 4.5 مليار سنة إلى عملاق أحمر، وتحرق الكواكب الأقرب إليها، بما فيها الأرض.\nوقال سادوفسكي، في تصريحات لوكالة \"ريا نوفوستي\": \"بعد نحو 4.5 مليار سنة، ستتحول الشمس إلى عملاق أحمر، وستتمدد إلى ما وراء مدار الأرض، وعندها ستحرق كوكبنا حتما\".\nوأضاف: \"نظرا إلى ارتفاع درجة حرارة الشمس تدريجيا مع مرور الوقت، فمن المحتمل أن تصبح درجات الحرارة على الأرض، بعد بضع مئات الملايين من السنين، مرتفعة إلى حد لا يسمح باستمرار الحياة\".\nووفقا لنظرية تطور النجوم، ستتحول الشمس بعد مرحلة العملاق الأحمر إلى قزم أبيض، وهو النواة التي بردت وانكمشت لنجم كان ساطعا في السابق، بحسب سادوفسكي.\nجدير بالذكر أن الأقزام البيضاء تتشكل في المراحل الأخيرة من تطور النجوم التي تصل كتلتها إلى عشرة أضعاف كتلة الشمس، بعد نفاد الوقود اللازم لتفاعلات الاندماج النووي الحراري."
    },
    "en": {
-    "title": "Oil rises due to supply concerns amid continuing attacks in the Middle East",
-    "summary": "Perth: Oil prices rose in early trading on Monday amid continuing concerns about attacks launched by Iran and the Houthis in Yemen on oil and gas facilities and oil tankers. By: GMT, Brent crude futures rose 1 cent, or 0.0 percent. Dollar per barrel. West Texas Intermediate crude futures for February increased [",
-    "body": "Perth: Oil prices rose in early trading on Monday amid continuing concerns about attacks launched by Iran and the Houthis in Yemen on oil and gas facilities and oil tankers. By 01:16 GMT, Brent crude futures rose 48 cents, or 0.53 percent, to $90.50 per barrel. West Texas Intermediate crude futures for February increased 50 cents, or 0.62 percent, to $81.19, and the January West Texas Intermediate crude contract, which witnessed only limited trading, expires on Monday. “Departures from the Strait of Hormuz remain volatile and below the good levels observed in October and November,” said Mukesh Sahdev, senior oil analyst at XAnalysts. He added, \"Attacks launched by the Houthis are escalating in the Red Sea, in the Strait of Hormuz, as well as in Ukraine and Russia. The decline in US crude oil inventories is also contributing more to the return of the upward trend\" in prices. Fighting between Saudi Arabia and the Houthis has intensified since the group took control of strategic areas along Yemen's Red Sea coast in September, advancing toward the Bab al-Mandab Strait, a major global shipping lane for Gulf oil producers on the other side of the Arabian Peninsula from the Strait of Hormuz. Southern Saudi Arabia has been subjected to repeated missile and drone attacks by the Houthis on military installations and energy infrastructure, including the Jazan refinery, which has a capacity of 400,000 barrels of crude oil per day. Goldman Sachs said on Friday that rising shipping costs are likely to continue until the conflict in the Middle East is resolved, citing ship-to-ship transfers, the blockade of Iran's oil tanker fleet, and the continuing risks to ships crossing the Strait of Hormuz."
+    "title": "Possible ending scenario: a “red giant” watching the Earth",
+    "summary": "The head of the Scientific and Educational Center of the Space Research Institute of the Russian Academy of Sciences, Andrei Sadovsky, revealed the time when the Earth may become uninhabitable.",
+    "body": "The head of the Scientific and Educational Center of the Space Research Institute of the Russian Academy of Sciences, Andrei Sadovsky, revealed the time when the Earth may become uninhabitable. Sadovsky reported that scientists at the Space Research Institute of the Russian Academy of Sciences expected that after about 4.5 billion years, the sun would turn into a red giant and burn the planets closest to it, including Earth. Sadowski said, in statements to RIA Novosti: “After about 4.5 billion years, the Sun will turn into a red giant, and will expand beyond the Earth’s orbit, and then it will inevitably burn our planet.” He added: \"Given that the temperature of the Sun gradually increases over time, it is possible that temperatures on Earth, after a few hundred million years, will become so high that life will not be allowed to continue.\" According to the theory of stellar evolution, after the red giant stage, the Sun will turn into a white dwarf, which is the core that has cooled and shrunk for a star that was previously bright, according to Sadowski. It is worth noting that white dwarfs are formed in the final stages of the evolution of stars whose mass reaches ten times the mass of the Sun, after the fuel needed for thermonuclear fusion reactions runs out."
    }
   }
  }
