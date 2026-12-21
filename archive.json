@@ -1,124 +1,5 @@
 [
  {
-  "id": "6ebb86849d",
-  "title": "إطلاق نار في بيروت يخلف قتيلاً بعد مسيرة لحزب الله",
-  "label": "عالمي",
-  "cat": "عالمي",
-  "ts": 1797795177000,
-  "s": {
-   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/20/beirut-shooting-leaves-one-person-dead-after-hezbollah-rally?traffic_source=rss",
-   "src": "Al Jazeera English",
-   "lang": "en",
-   "ts": 1797795177000,
-   "cat": "عالمي",
-   "country": "",
-   "score": 60.05886377777778,
-   "verifiedBy": [
-    "Al Jazeera English"
-   ],
-   "verifiedAt": 1797801633459,
-   "matches": 1,
-   "world": false,
-   "realImg": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1797795156.jpg?resize=1920%2C1080&amp;quality=80",
-   "realVideo": "",
-   "hasRealMedia": true,
-   "imgLicensed": false,
-   "singleSource": true,
-   "breaking": true,
-   "breakingSince": 1797801633459,
-   "numbersRemoved": [],
-   "en": {
-    "title": "Beirut shooting leaves one person dead after Hezbollah rally",
-    "summary": "Gunfire erupted in Beirut after a mass rally by Hezbollah supporters, leaving one person dead and many others wounded.",
-    "body": "Gunfire erupted in Beirut after a mass rally by Hezbollah supporters, leaving one person dead and several others wounded. Al Jazeera’s Ali Hashem reports on the shooting and the tensions behind the protests."
-   },
-   "ar": {
-    "title": "إطلاق نار في بيروت يخلف قتيلاً بعد مسيرة لحزب الله",
-    "summary": "اندلع إطلاق نار في بيروت بعد مسيرة حاشدة لأنصار حزب الله، مما أسفر عن مقتل شخص وإصابة كثيرين آخرين.",
-    "body": "اندلع إطلاق نار في بيروت بعد مسيرة حاشدة لأنصار حزب الله، مما أسفر عن مقتل شخص وإصابة عدد آخر. مراسل الجزيرة علي هاشم يتحدث عن إطلاق النار والتوترات الكامنة وراء الاحتجاجات."
-   }
-  }
- },
- {
-  "id": "87fb39524b",
-  "title": "سيدات مصر بطلات العالم في الإسكواش للمرة الخامسة على التوالي",
-  "label": "رياضة، مصر",
-  "cat": "رياضة",
-  "ts": 1797654840000,
-  "s": {
-   "link": "manual:egypt-women-squash-world-title-20261219",
-   "src": "الخبر دلوقتي",
-   "lang": "ar",
-   "ts": 1797654840000,
-   "cat": "رياضة",
-   "country": "مصر",
-   "score": 999,
-   "manual": true,
-   "verifiedBy": [
-    "اليوم السابع"
-   ],
-   "verifiedAt": 1797801375809,
-   "matches": 1,
-   "world": false,
-   "realImg": "https://www.cairomubasher.com/img/26/12/19/1797654954_c2edf7.jpg",
-   "manualImage": "",
-   "realVideo": "",
-   "hasRealMedia": true,
-   "sourceName": "اليوم السابع",
-   "sourceUrl": "https://www.youm7.com/story/2026/12/19/7660445",
-   "ar": {
-    "title": "سيدات مصر بطلات العالم في الإسكواش للمرة الخامسة على التوالي",
-    "summary": "منتخب مصر للسيدات حافظ على لقب بطولة العالم لفرق الإسكواش بعد فوز نظيف 2-0 على ماليزيا في نهائي تشونغجو بكوريا الجنوبية، واللقب الخامس على التوالي والسابع في تاريخ المنتخب.",
-    "body": "توج منتخب مصر لسيدات الإسكواش بلقب بطولة العالم لفرق المنتخبات للمرة الخامسة على التوالي، والسابعة في تاريخ مشاركته، بعد الفوز على ماليزيا بنتيجة 2-0 في النهائي الذي أقيم بمدينة تشونغجو في كوريا الجنوبية.\n\nافتتحت أمينة عرفي، المصنفة الأولى عالميًا، المواجهة بالفوز على الماليزية سيفاسانجاري سوبرامانيام بثلاثة أشواط دون رد، بنتائج 11-4 و11-8 و11-9، ثم حسمت نور الشربيني اللقب بفوزها على أيرا أزمان بثلاثة أشواط نظيفة بنتائج 11-4 و11-6 و11-5، قبل المباراة الثالثة.\n\nوكان المنتخب المصري بلغ النهائي بعد قلب تأخره أمام إنجلترا في نصف النهائي إلى فوز 2-1، فيما يخوض منتخب الرجال نهائي البطولة أمام فرنسا في نفس اليوم."
-   },
-   "en": {
-    "title": "Egypt's women retain world squash team title for fifth time in a row",
-    "summary": "Egypt beat Malaysia 2-0 in the final of the World Squash Team Championship in Cheongju, South Korea, retaining the title for a fifth consecutive time and winning it for the seventh time overall.",
-    "body": ""
-   }
-  }
- },
- {
-  "id": "a6212ce8ca",
-  "title": "\"خروج آمن\" يحصد ذهب قرطاج، وحضور فلسطيني في الجوائز",
-  "label": "عربي، تونس",
-  "cat": "عربي",
-  "ts": 1797789946000,
-  "s": {
-   "link": "https://www.aljazeera.net/arts/2026/12/21/%d8%ae%d8%b1%d9%88%d8%ac-%d8%a2%d9%85%d9%86-%d9%8a%d8%ad%d8%b5%d8%af-%d8%b0%d9%87%d8%a8-%d9%82%d8%b1%d8%b7%d8%a7%d8%ac-%d9%88%d8%ad%d8%b6%d9%88%d8%b1?traffic_source=rss",
-   "src": "الجزيرة نت",
-   "lang": "ar",
-   "ts": 1797789946000,
-   "cat": "عربي",
-   "country": "تونس",
-   "score": 66.02278911111111,
-   "verifiedBy": [
-    "الجزيرة نت"
-   ],
-   "verifiedAt": 1797811188348,
-   "matches": 1,
-   "world": true,
-   "realImg": "https://www.aljazeera.net/wp-content/uploads/2026/01/safe-exit-1768497803.jpg?resize=1920%2C1440",
-   "realVideo": "",
-   "hasRealMedia": true,
-   "imgLicensed": false,
-   "singleSource": true,
-   "breaking": true,
-   "breakingSince": 1797811188348,
-   "numbersRemoved": [],
-   "ar": {
-    "title": "\"خروج آمن\" يحصد ذهب قرطاج، وحضور فلسطيني في الجوائز",
-    "summary": "تُوِّجَ الفيلم المصري \"خروج آمن\" بالتانيت الذهبي في أيام قرطاج السينمائية للعام الثاني على التوالي، وسط حضور فلسطيني في الجوائز، وتكريم الفنانة ليلى علوي والمخرج والمنتج التونسي حسن دلدول.",
-    "body": "اختُتمت الدورة السابعة والثلاثون لأيام قرطاج السينمائية بتتويج الفيلم المصري \"خروج آمن\" للمخرج محمد حماد بالتانيت الذهبي لأفضل فيلم روائي طويل، لتحتفظ مصر بالجائزة للعام الثاني على التوالي، بعد فوز فيلم \"القصص\" لأبي بكر شوقي بها في الدورة الماضية.\nفي المقابل، نال الوثائقي الفلسطيني \"سما\" للمخرجة رباب خميس تنويها خاصا، إلى جانب جائزة لينا بن مهني لحقوق الإنسان ضمن الجوائز الموازية. وشهد حفل الختام تكريم الممثلة المصرية ليلى علوي والمخرج والمنتج التونسي حسن دلدول، بالتزامن مع الاحتفاء بمرور ستين عاما على تأسيس المهرجان.\nجمع \"خروج آمن\" للمصري محمد حماد بين التانيت الذهبي للروائي الطويل وجائزة السيناريو، إلى جانب جائزة أفضل ممثلة التي نالتها نهى فؤاد مناصفة مع الفلسطينية هيام عباس عن \"العربي\".\nويقترب الفيلم من أثر العنف في حياة حارس أمن قبطي يحمل صدمة مقتل والديه، وتنشأ بينه وبين امرأة بلا مأوى صداقة تغير علاقته بماضيه. ومن خلالهما، يتناول حماد البحث عن الأمان وإمكان التواصل بين شخصين أثقلتهما تجاربهما.\nوحضرت فلسطين في الجوائز أيضا عبر الوثائقي \"سما\" للمخرجة رباب خميس، الذي منحته لجنة تحكيم الوثائقي الطويل تنويها خاصا. ويتابع الفيلم طفلة تعيش النزوح في غزة، مقتربا من أثر الحرب في تفاصيل يومها وعلاقتها بأسرتها.\nوحصل أليكس بكري على جائزة المونتاج عن الفيلم الفلسطيني \"وقائع زمن الحصار\".\nوحصدت الأفلام العربية جوائز أخرى في مسابقات الدورة؛ فجمع الجزائري \"العربي\" لمالك بن إسماعيل التانيت الفضي للروائي الطويل وجائزة الديكور لسعد ولد بشير ومحمد الأمين العمراني، بينما اختار الجمهور الفيلم اليمني \"المحطة\" لسارة إسحاق لجائزته، وخصت لجنة التحكيم التونسي \"هلع\" لكمال العريضي بجائزتها الخاصة.\nوفي الأفلام القصيرة، تقاسمت تونس والجزائر جوائز التانيت؛ إذ نال \"البحث عن عمر المدني\" ليوسف بن عمار الذهب، وحصل \"مقنين\" لسارة ريما على الفضة، فيما أحرز \"الرجل الذي توقف عن الحلم\" ليوسف الصنهاجي البرونز.\nوامتد التتويج التونسي إلى مسابقة \"قرطاج السينما الواعدة\" عبر \"كرني العائلة\" ليوسف الغرياني، وإلى جائزة \"تي في 5 موند\" للعمل الروائي الطويل الأول التي حصل عليها \"وراء الشمس\" لعزيز الشناوي.\nأما \"يونان\" للسوري أمير فخر الدين، فحصل على جائزة مسابقة \"رؤى جديدة\"، وأضاف \"نا’دين\" للتونسي عبد الله يحيى التانيت البرونزي للوثائقي الطويل إلى الجوائز العربية.\nوحصد الفيلم البوروندي \"البصمة\" للمخرجة إيفيت هابيريسوني التانيت الذهبي لأفضل فيلم وثائقي طويل، إلى جانب جائزة الطاهر شريعة للعمل الأول.\nوفي مسابقة الأفلام الروائية الطويلة، نال الفيلم الكاميروني \"بيت الريح\" لأوجست برنار كويمو يانجو التانيت البرونزي، فضلا عن جائزة الموسيقى التي تقاسمها ميشيل دوبريز وبليك باسي.\nكما فاز برادلي فيومونا بجائزة أفضل ممثل عن دوره في فيلم \"فتى الكونغو\" من جمهورية الكونغو الديمقراطية، فيما حصد ماثيو جيومبيني جائزة أفضل تصوير عن الفيلم التشادي \"سومسوم، ليلة النجوم\".\nوتسلمت الممثلة المصرية ليلى علوي التانيت الشرفي من مدير المهرجان مختار العجيمي، بعد عرض فيديو عن محطات من مشوارها السينمائي.\nوفي كلمتها، تحدثت عن سعادتها بلقاء الجمهور التونسي مجددا، واعتزازها بحضور مصر ضيفة شرف الدورة، مؤكدة قدرة السينما على الوصول إلى الناس عبر الحدود وخدمة القضايا الإنسانية. كما أشادت باستمرار أيام قرطاج ستين عاما في تقديم الأفلام ومساندة التجارب الجديدة.\nوكان المنتج والمخرج التونسي حسن دلدول أول المكرمين في السهرة، إذ منحته رئيسة لجنة تحكيم الروائي الطويل أوديل سانكارا التانيت الشرفي، تقديرا لتجربة تضم 53 فيلما تونسيا وأجنبيا.\nوشمل الاحتفاء مهرجان \"فيسباكو\" في واغادوغو، تأكيدا للعلاقة التي تجمعه بأيام قرطاج في دعم السينما الأفريقية. وقدم المخرج الفلسطيني رشيد مشهراوي التكريم إلى أليكس موسى سوادوغو، المدير العام للوكالة البوركينية للسينما والسمعي البصري.\nوأقيمت الدورة بين 12 و19 ديسمبر/كانون الأول، بمشاركة 160 فيلما من 43 دولة، بالتزامن مع مرور ستين عاما على تأسيس المهرجان.\nوحضرت مصر ضيفة شرف للمرة الأولى في برنامج \"حكاية مصرية\"، الذي جمع أفلاما من أجيال مختلفة، فيما خصصت مساحة للسينما الفلسطينية وتكريم لذكرى محمد بكري. وشملت تكريمات الدورة يسرا وكوثر بن هنية وفاطمة بن سعيدان، إلى جانب عروض ولقاءات امتدت إلى مناطق خارج العاصمة التونسية."
-   },
-   "en": {
-    "title": "“Safe Exit” wins gold for Carthage, and a Palestinian presence in the awards",
-    "summary": "The Egyptian film “Safe Exit” was crowned with the Golden Tanit at the Carthage Film Days for the second year in a row, amid a Palestinian presence at the awards, and honoring of the artist Laila Alawi and the Tunisian director and producer Hassan Daldoul.",
-    "body": "The thirty-seventh session of the Carthage Film Days concluded with the Egyptian film “Safe Exit” by director Mohamed Hammad being crowned with the Golden Tanit for best feature film, so that Egypt retained the award for the second year in a row, after the film “Stories” by Abi Bakr Shawky won it in the previous session. On the other hand, the Palestinian documentary “Sama” by director Rabab Khamis received a special mention, in addition to the Lina Ben Mhenni Award for Human Rights among the parallel awards. The closing ceremony witnessed the honoring of Egyptian actress Laila Elwi and Tunisian director and producer Hassan Daldoul, in conjunction with the celebration of the sixtieth anniversary of the founding of the festival. “Safe Exit” by Egyptian Mohamed Hammad combined the Golden Tanit for Feature Novel and the Screenplay Award, in addition to the Best Actress Award, which Noha Fouad won equally with Palestinian Hiam Abbas for “Al-Arabi.” The film approaches the impact of violence on the life of a Coptic security guard who is traumatized by the killing of his parents, and a friendship develops between him and a homeless woman that changes his relationship with his past. Through them, Hammad addresses the search for safety and the possibility of communication between two people burdened by their experiences. Palestine was also present at the awards through the documentary “Sama” by director Rabab Khamis, which the feature documentary jury gave a special mention to. The film follows a child who is experiencing displacement in Gaza, approaching the impact of the war in the details of her day and her relationship with her family. Alex Bakri won the Editing Award for the Palestinian film “Chronicles in the Time of Siege.” Arab films won other awards in the tournament’s competitions. The Algerian “Al-Arabi” by Malek Ben Ismail collected the Silver Tanit for Feature Novel and the Decoration Award for Saad Ould Bashir and Mohamed Al-Amine Al-Omrani, while the audience chose the Yemeni film “The Station” by Sarah Ishaq for its award, and the Tunisian jury singled out “Panic” by Kamal Al-Aridi for its special award. In short films, Tunisia and Algeria shared Tanit awards; “The Search for Omar Al-Madani” by Youssef Bin Ammar won gold, “Maqneen” by Sarah Rima won silver, while “The Man Who Stopped Dreaming” by Youssef Al-Sanhaji won bronze. The Tunisian coronation extended to the “Carthage Promising Cinema” competition through “The Family Corner” by Youssef El-Ghariani, and to the “TV5 Monde” award for the first feature-length work, which was won by “Behind the Sun” by Aziz El-Shenawy. As for “Jonah” by the Syrian Amir Fakhr El-Din, it won the “New Visions” competition award, and “Na’ Din” by the Tunisian Abdullah Yahya added the Bronze Tanit for Feature Documentary to the Arab awards. The Burundian film “The Footprint” by director Yvette Habirisoni won the Golden Tanit for best feature documentary, in addition to the Taher Sharia Award for first work. In the feature film competition, the Cameroonian film “The House of the Wind” by Auguste Bernard Koimo Yango won the Bronze Tanit, as well as the music award shared by Michel Duprez and Blake Bassey. Bradley Fimona also won the Best Actor award for his role in the film “Congo Boy” from the Democratic Republic of the Congo, while Matthew Giombini won the Best Cinematography award for the Chadian film “Sumsum, Starry Night.” Egyptian actress Laila Elwi received the Tanit of Honor from festival director Mukhtar Al-Ajaimi, after showing a video about milestones in her cinematic career. In her speech, she spoke about her happiness at meeting the Tunisian audience again, and her pride in the presence of Egypt, the guest of honor of the session, stressing the ability of cinema to reach people across borders and serve humanitarian causes. She also praised the continuation of Carthage Days for sixty years in presenting films and supporting new experiences. Tunisian producer and director Hassan Daldoul was the first to be honored at the evening, as the head of the feature jury, Odile Sankara, awarded him the Tanit d'honneur, in recognition of an experience that included 53 Tunisian and foreign films. The celebration included the FESPACO Festival in Ouagadougou, confirming its relationship with the Carthage Days in supporting African cinema. Palestinian director Rashid Masharawi presented the honor to Alex Moussa Souadogo, Director General of the Burkinabe Film and Audiovisual Agency. The session was held between December 12 and 19, with the participation of 160 films from 43 countries, coinciding with the sixtieth anniversary of the founding of the festival. Egypt was a guest of honor for the first time in the “Egyptian Story” program, which brought together films from different generations, while space was allocated to Palestinian cinema and a tribute to the memory of Muhammad Bakri. The session's honors included Yousra, Kawthar Ben Haniyeh, and Fatima Ben Saedan, in addition to performances and meetings that extended to areas outside the Tunisian capital."
-   }
-  }
- },
- {
   "id": "1863c25c5c",
   "title": "وزير خارجية نيبال يزور قاعدة \"أندوف\" جنوبي سوريا عقب قصف إسرائيلي",
   "label": "سياسة، إسرائيل",
@@ -419,13 +300,13 @@
    "ts": 1797799049000,
    "cat": "تكنولوجيا",
    "country": "أمريكا",
-   "score": 53.47466416666667,
+   "score": 53.27797622222222,
    "verifiedBy": [
     "Egyptian Gazette",
     "Al Jazeera English",
     "Euronews"
    ],
-   "verifiedAt": 1797842465430,
+   "verifiedAt": 1797842784986,
    "matches": 3,
    "world": true,
    "realImg": "https://egyptian-gazette.com/wp-content/uploads/2026/12/IMG_1696.webp",
@@ -907,13 +788,13 @@
    "ts": 1797834754000,
    "cat": "عالمي",
    "country": "أوكرانيا",
-   "score": 59.29438638888889,
+   "score": 59.09769844444445,
    "verifiedBy": [
     "BBC World",
     "NYT World",
     "DW English"
    ],
-   "verifiedAt": 1797842465429,
+   "verifiedAt": 1797842784985,
    "matches": 3,
    "world": true,
    "realImg": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/13db/live/5e29ad90-fc7c-11f1-a601-dfcf3c550564.jpg",
@@ -932,7 +813,7 @@
    "ar": {
     "title": "وتقول أوكرانيا إن الضربات الجديدة على جسر القرم التابع لبوتين أدت إلى توقف حركة السكك الحديدية",
     "summary": "وكان تدمير الهيكل، وهو الهيكل الوحيد الذي يربط روسيا بشبه جزيرة القرم المحتلة، أحد الأهداف الرئيسية لأوكرانيا منذ فترة طويلة.",
-    "body": "قالت هيئة الأركان العامة الأوكرانية إنها \"أوقفت تماما\" حركة السكك الحديدية إلى شبه جزيرة القرم المحتلة بعد مزيد من الضربات خلال عطلة نهاية الأسبوع على جسر رئيسي يربط شبه الجزيرة بروسيا. قالت القوات الأوكرانية في بيان، اليوم الأحد، إنها نفذت عملية \"متعددة المراحل\" على قوس جسر القرم والجزء الخاص بالسكك الحديدية. وقال رئيس المنطقة الذي عينته روسيا إن أوكرانيا أطلقت أكثر من 200 طائرة بدون طيار وصاروخ في الغارة. تم تعليق الخدمات عبر الجسر حيث قام المسؤولون بفحص الهيكل بحثًا عن الأضرار. وتعرض هذا الجسر، المعروف أيضًا باسم جسر كيرتش، لهجمات متكررة من قبل القوات الأوكرانية، كجزء من استراتيجية أوسع لعزل شبه جزيرة القرم وجعلها عديمة الفائدة عسكريًا بالنسبة لروسيا. ونشرت وزارة الدفاع في موسكو بشكل منفصل صورا لما قالت إنه هجوم روسي ناجح على أحد الجسور الرئيسية فوق نهر دنيبرو في مدينة زابوريزهيا بجنوب أوكرانيا. ولم تعلق أوكرانيا على تلك الضربة المزعومة. وقالت هيئة الأركان العامة الأوكرانية إنه تم تسجيل أكثر من 20 إصابة على قسم السكك الحديدية من جسر كيرتش، في إشارة إلى الضربات الأخيرة، حيث أصابت \"عدة\" صواريخ FP-5 Flamingo مباشرة مكان اتصال العمود القوسي بالجسر في \"واحدة من أكثر الأجزاء عرضة للخطر في الهيكل\". وقال وزير الدفاع الأوكراني يفهيني خامارا في بيان خارجي إن \"المكان الوحيد الذي ينتمي إليه جسر كيرتش حقًا هو قاع البحر الأسود\". ودمرت أوكرانيا قسما من الطريق وأحد القوسين لجسر كيرتش الذي يبلغ طوله 19 كيلومترا (12 ميلا) الشهر الماضي. وأوقفت طائرات بدون طيار أوكرانية يوم الجمعة بشكل مؤقت معابر السكك الحديدية على الجسر. شنت روسيا غزوًا واسع النطاق لأوكرانيا في فبراير 2022، وافتتح الرئيس فلاديمير بوتين جسر القرم وسط ضجة كبيرة في عام 2018 - بعد أربع سنوات من ضم روسيا لشبه الجزيرة. وبالإضافة إلى كونه أحد الرموز الرئيسية للاحتلال الروسي المستمر لأجزاء من أراضيها، فقد أصبح الجسر طريقًا حيويًا لروسيا لنقل القوات والوقود والأسلحة بين شبه جزيرة القرم وجنوب أوكرانيا. وفي الصيف، تضمنت الحملة الأوسع أيضًا غارات متواصلة على السفن الروسية العاملة في بحر آزوف. وفي تقريره اليومي الأخير، قال معهد دراسة الحرب ومقره واشنطن، إن حملة الضربات المستمرة في أوكرانيا \"أدت إلى تدهور شديد في خطوط الاتصال الأرضية الروسية... في جنوب أوكرانيا المحتلة التي تمد شبه جزيرة القرم المحتلة عبر الطرق البرية والبحرية\". وقع الهجوم الأوكراني بطائرات بدون طيار وصواريخ الشهر الماضي على مدى يومين، حيث ضربت الطائرات بدون طيار الجسر لأول مرة ليلاً في 16 نوفمبر، وبلغت ذروتها بانهيار جزء كبير من الجسر في اليوم التالي. تسببت الهجمات الأوكرانية الكبرى في عامي 2022 و2023 في أضرار جسيمة لكنها تركت الطريق وممرات القطار بالجسر سليمة. إن منع روسيا من الوصول إلى شبه جزيرة القرم من شأنه أن يشكل انتصاراً استراتيجياً رئيسياً ويثبت للكرملين والبيت الأبيض أن أوكرانيا لا تزال بعيدة كل البعد عن خسارة الحرب، بل إنها لا تزال تمتلك أوراقاً قوية لتلعبها. منذ الهجمات السابقة، استخدمت روسيا بشكل متزايد طريقًا بريًا إلى شبه جزيرة القرم عبر منطقتي دونيتسك وزابوريزهيا في جنوب شرق أوكرانيا المحتلة جزئيًا - على الرغم من الهجمات الأوكرانية بطائرات بدون طيار والصواريخ على قوافل الشاحنات الروسية."
+    "body": "قالت هيئة الأركان العامة الأوكرانية إنها \"أوقفت تماما\" حركة السكك الحديدية إلى شبه جزيرة القرم المحتلة بعد مزيد من الضربات خلال عطلة نهاية الأسبوع على جسر رئيسي يربط شبه الجزيرة بروسيا. قالت القوات الأوكرانية في بيان، اليوم الأحد، إنها نفذت عملية \"متعددة المراحل\" على قوس جسر القرم والجزء الخاص بالسكك الحديدية. وقال رئيس المنطقة الذي عينته روسيا إن أوكرانيا أطلقت أكثر من 200 طائرة بدون طيار وصاروخ في الغارة. تم تعليق الخدمات عبر الجسر حيث قام المسؤولون بفحص الهيكل بحثًا عن الأضرار. وتعرض هذا الجسر، المعروف أيضًا باسم جسر كيرتش، لهجمات متكررة من قبل القوات الأوكرانية، كجزء من استراتيجية أوسع لعزل شبه جزيرة القرم وجعلها عديمة الفائدة عسكريًا بالنسبة لروسيا. ونشرت وزارة الدفاع في موسكو بشكل منفصل صورا لما قالت إنه هجوم روسي ناجح على أحد الجسور الرئيسية فوق نهر دنيبرو في مدينة زابوريزهيا بجنوب أوكرانيا. ولم تعلق أوكرانيا على تلك الضربة المزعومة. وقالت هيئة الأركان العامة الأوكرانية إنه تم تسجيل أكثر من 20 إصابة على قسم السكك الحديدية من جسر كيرتش، في إشارة إلى الضربات الأخيرة، حيث أصابت \"عدة\" صواريخ FP-5 Flamingo مباشرة مكان اتصال العمود القوسي بالجسر في \"واحدة من أكثر الأجزاء عرضة للخطر في الهيكل\". وقال وزير الدفاع الأوكراني يفهيني خامارا في بيان خارجي إن \"المكان الوحيد الذي ينتمي إليه جسر كيرتش حقًا هو قاع البحر الأسود\". ودمرت أوكرانيا قسما من الطريق وأحد القوسين لجسر كيرتش الذي يبلغ طوله 19 كيلومترا (12 ميلا) الشهر الماضي. وأوقفت طائرات بدون طيار أوكرانية يوم الجمعة بشكل مؤقت معابر السكك الحديدية على الجسر. شنت روسيا غزوًا واسع النطاق لأوكرانيا في فبراير 2022، وافتتح الرئيس فلاديمير بوتين جسر القرم وسط ضجة كبيرة في عام 2018 - بعد أربع سنوات من ضم روسيا لشبه الجزيرة. وبالإضافة إلى كونه أحد الرموز الرئيسية للاحتلال الروسي المستمر لأجزاء من أراضيها، فقد أصبح الجسر طريقًا حيويًا لروسيا لنقل القوات والوقود والأسلحة بين شبه جزيرة القرم وجنوب أوكرانيا. وفي الصيف، تضمنت الحملة الأوسع أيضًا غارات متواصلة على السفن الروسية العاملة في بحر آزوف. وفي تقريره اليومي الأخير، قال معهد دراسة الحرب ومقره واشنطن، إن حملة الضربات المستمرة في أوكرانيا \"أدت إلى تدهور شديد في خطوط الاتصال الأرضية الروسية... في جنوب أوكرانيا المحتلة التي تمد شبه جزيرة القرم المحتلة عبر الطرق البرية والبحرية\". وقع الهجوم الأوكراني بطائرات بدون طيار وصواريخ الشهر الماضي على مدى يومين، حيث ضربت الطائرات بدون طيار الجسر لأول مرة ليلاً في 16 نوفمبر، وبلغت ذروتها بانهيار جزء كبير من الجسر في اليوم التالي. تسببت الهجمات الأوكرانية الكبرى في عامي 2022 و2023 في أضرار جسيمة لكنها تركت الطريق وممرات القطار بالجسر سليمة. إن منع روسيا من الوصول إلى شبه جزيرة القرم من شأنه أن يشكل انتصاراً استراتيجياً رئيسياً ويثبت للكرملين والبيت الأبيض أن أوكرانيا لا تزال بعيدة كل البعد عن خسارة الحرب، بل إنها لا تزال تمتلك أوراقاً قوية لتلعب بها. منذ الهجمات السابقة، استخدمت روسيا بشكل متزايد طريقًا بريًا إلى شبه جزيرة القرم عبر منطقتي دونيتسك وزابوريزهيا في جنوب شرق أوكرانيا المحتلة جزئيًا - على الرغم من الهجمات الأوكرانية بطائرات بدون طيار والصواريخ على قوافل الشاحنات الروسية."
    }
   }
  },
@@ -1971,13 +1852,13 @@
    "ts": 1797811105000,
    "cat": "فن",
    "country": "لبنان",
-   "score": 41.842219722222225,
+   "score": 41.64553177777778,
    "verifiedBy": [
     "BBC عربي",
     "CNN عربي",
     "فرانس 24 عربي"
    ],
-   "verifiedAt": 1797842465431,
+   "verifiedAt": 1797842784986,
    "matches": 3,
    "world": true,
    "realImg": "https://ichef.bbci.co.uk/news/1200/branded_arabic/3f25/live/e0f2ee50-fcc5-11f1-a541-bda136e04dec.jpg",
@@ -2416,12 +2297,12 @@
    "ts": 1797814392000,
    "cat": "عالمي",
    "country": "",
-   "score": 63.85094194444444,
+   "score": 63.654253999999995,
    "verifiedBy": [
     "BBC عربي",
     "اليوم السابع"
    ],
-   "verifiedAt": 1797842465428,
+   "verifiedAt": 1797842784984,
    "matches": 2,
    "world": false,
    "realImg": "https://ichef.bbci.co.uk/news/1200/branded_arabic/efda/live/102b68f0-fcd5-11f1-aca6-7f63fe280827.jpg",
@@ -2440,7 +2321,7 @@
    "en": {
     "title": "“He is going through a difficult health crisis and the pulse continues.” An official denial of the death of Egyptian artist Mohamed Mounir",
     "summary": "A medical source at Dar Al Fouad Hospital, where the artist Mohamed Mounir is lying, confirmed that his health condition is difficult and delicate, but he is still alive and breathing continuously, while the pulse is still there, and he is subject to moment-by-moment medical follow-up. Source: Al-Youm Al-Sabea A medical source for Asha: Mohamed Mounir’s condition is difficult",
-    "body": "After widespread circulation in the Egyptian media of the news of the passing of Egyptian artist Mohamed Mounir, the Musical Professions Syndicate denied the news of his death on Sunday evening. The union explained that his health condition is difficult and that he is still receiving medical care in the hospital. The official Egyptian Middle East News Agency said that Mounir has been going through a difficult health crisis for weeks, which required him to remain in the intensive care room under close and continuous medical follow-up. The agency added: “Mohamed Mounir’s condition is difficult... but his pulse continues, and his vital signs are still there... the treating medical team does not leave the intensive care room.” Media reported that Mounir was suffering from health complications in the respiratory system and lungs, and problems with liver and kidney functions. The artist Tamer Hosni published a blog in which he appealed to everyone to pray for Mounir “intensely,” while the actor Akram Hosni spoke about “people’s great love” for Mounir, and called for avoiding spreading disturbing news. This page contains content from the X website. Your consent is required before viewing any material as it may contain cookies and other technical tools. You may prefer to review X's Cookie Policy and Privacy Policy before consenting. To view the content, select Agree and Complete\nBefore he became a professional singer, Mounir sang for his comrades in the army, and began training on Nubian songs and melodies, and in his artistic beginnings he collaborated with musician Hani Shenouda and the Egyptians Band. He released his first album, “Alemoni Anik” in 1977, then in 1981 he released the album “Windows,” which was a great success. Mounir was known for the diversity of his musical backgrounds, between Nubian and Egyptian, as well as jazz, which contributed to the formation of a distinctive identity that characterized his songs. He presented Nubian songs at various stages of his artistic career, including “Sikr,” “Negri Bey,” and “Masharawi.” Mohamed Mounir went through acting experience, and participated in films such as “An Egyptian Story” (1982), “The Sixth Day” (1986), and “A Bitter Day, a Sweet Day” (1988). Mounir had a prominent moment when he participated in the movie “Al-Masir” with the famous director Youssef Chahine in 1997. During the 1990s, Mounir’s music took on a more serious character on the cultural, social and political levels. He released albums such as “Red Lips” (2003) and “Fi Ishq Al-Banat” (2003), which achieved widespread success, as well as “Hawadit” (2004), “Yesterday I Was Twenty” (2005), and “Taste of Homes” (2008). Individually, Mounir released famous songs such as: “Tonight, Samra,” “I have reached your voice,” “I miss you,” “Your Lord is for what He wants,” and “Su ya Su.” The name Mohamed Mounir does not need any introduction in Egypt and large parts of the Arab world. Mounir was also famous for the nicknames he acquired as his artistic career progressed: “The Voice of Egypt,” “Son of the Nile,” “An Egyptian Story,” and “The Bob Marley of the East.” After performing a role in the play “The King is the King” and releasing an album bearing the same name that includes songs he performed during this political play, he earned his famous title “The King” or “The King.” Last month, Qatar announced its intention to produce a musical biographical film that reviews the life and artistic career of Egyptian artist Mohamed Mounir. The project plan includes producing a parallel documentary film that monitors the behind-the-scenes preparation of the feature film, and includes interviews with Mohamed Mounir and personalities who lived through his career and worked with him."
+    "body": "After widespread circulation in the Egyptian media of the news of the passing of Egyptian artist Mohamed Mounir, the Musical Professions Syndicate denied the news of his death on Sunday evening. The union explained that his health condition is difficult and that he is still receiving medical care in the hospital. The official Egyptian Middle East News Agency said that Mounir has been going through a difficult health crisis for weeks, which required him to remain in the intensive care room under close and continuous medical follow-up. The agency added: “Mohamed Mounir’s condition is difficult... but his pulse continues, and his vital signs are still there... the treating medical team does not leave the intensive care room.” Media reported that Mounir was suffering from health complications in the respiratory system and lungs, and problems with liver and kidney functions. The artist Tamer Hosni published a blog in which he appealed to everyone to pray for Mounir “intensely,” while the actor Akram Hosni spoke about “people’s great love” for Mounir, and called for avoiding spreading disturbing news. This page contains content from the X website. Your consent is required before viewing any material as it may contain cookies and other technical tools. You may prefer to review X's Cookie Policy and Privacy Policy before consenting. To view the content, select Agree and Complete\nBefore he became a professional singer, Mounir sang for his comrades in the army, and began training on Nubian songs and melodies, and in his artistic beginnings he collaborated with musician Hani Shenouda and the Egyptians Band. He released his first album, “Alemoni Anik” in 1977, then in 1981 he released the album “Windows,” which was a great success. Mounir was known for the diversity of his musical backgrounds, between Nubian and Egyptian, as well as jazz, which contributed to the formation of a distinctive identity that characterized his songs. He presented Nubian songs at various stages of his artistic career, including “Sikr,” “Negri Bey,” and “Masharawi.” Mohamed Mounir went through acting experience, and participated in films such as “An Egyptian Story” (1982), “The Sixth Day” (1986), and “A Bitter Day, a Sweet Day” (1988). Mounir had a prominent moment when he participated in the movie “Al-Masir” with the famous director Youssef Chahine in 1997. During the 1990s, Mounir’s music took on a more serious character on the cultural, social and political levels. He released albums such as “Red Lips” (2003) and “Fi Ishq Al-Banat” (2003), which achieved widespread success, as well as “Hawadit” (2004), “Yesterday I Was Twenty” (2005), and “Taste of Homes” (2008). Individually, Mounir released famous songs such as: “Tonight, Samra,” “I have reached your voice,” “I miss you,” “Your Lord is for what He wants,” and “Su ya Su.” The name Mohamed Mounir does not need introduction in Egypt and large parts of the Arab world. Mounir was also famous for the nicknames he acquired as his artistic career progressed: “The Voice of Egypt,” “Son of the Nile,” “An Egyptian Story,” and “The Bob Marley of the East.” After performing a role in the play “The King is the King” and releasing an album bearing the same name that includes songs he performed during this political play, he earned his famous title “The King” or “The King.” Last month, Qatar announced its intention to produce a musical biographical film that reviews the life and artistic career of Egyptian artist Mohamed Mounir. The project plan includes producing a parallel documentary film that monitors the behind-the-scenes preparation of the feature film, and includes interviews with Mohamed Mounir and personalities who lived through his career and worked with him."
    }
   }
  },
@@ -3817,11 +3698,11 @@
    "ts": 1797822205000,
    "cat": "تكنولوجيا",
    "country": "",
-   "score": 51.62555305555556,
+   "score": 51.42886511111111,
    "verifiedBy": [
     "Al Jazeera English"
    ],
-   "verifiedAt": 1797842465431,
+   "verifiedAt": 1797842784986,
    "matches": 1,
    "world": false,
    "realImg": "https://www.aljazeera.com/wp-content/uploads/2026/12/2026-09-17T234520Z_515101396_RC29LNAQ3R8L_RTRMADP_3_TECH-AI-1797812755_b09c73-1797813090.jpg?resize=1200%2C630&amp;quality=80",
@@ -4144,11 +4025,11 @@
    "ts": 1797829017000,
    "cat": "سياسة",
    "country": "",
-   "score": 61.78844194444444,
+   "score": 61.591754,
    "verifiedBy": [
     "BBC World"
    ],
-   "verifiedAt": 1797842465428,
+   "verifiedAt": 1797842784985,
    "matches": 1,
    "world": false,
    "realImg": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/ae69/live/3dafae70-fce5-11f1-8113-0d52b88a7e4f.jpg",
@@ -4511,11 +4392,11 @@
    "ts": 1797828925000,
    "cat": "عالمي",
    "country": "",
-   "score": 70.73221972222223,
+   "score": 70.53553177777778,
    "verifiedBy": [
     "CNN عربي"
    ],
-   "verifiedAt": 1797842465427,
+   "verifiedAt": 1797842784984,
    "matches": 1,
    "world": false,
    "realImg": "https://media.cnn.com/api/v1/images/stellar/prod/353255.jpg?c=16x9&q=w_800,c_fill",
@@ -4671,16 +4552,16 @@
    "ts": 1797829018000,
    "cat": "تكنولوجيا",
    "country": "",
-   "score": 52.789053055555556,
+   "score": 52.59236511111111,
    "verifiedBy": [
     "Euronews"
    ],
-   "verifiedAt": 1797842465431,
+   "verifiedAt": 1797842784986,
    "matches": 1,
    "world": false,
-   "realImg": "",
+   "realImg": "https://images.euronews.com/articles/stories/10/04/28/26/1200x675_cmsv2_9dd94db7-a389-5127-a6a1-5477031baacb-10042826.jpg",
    "realVideo": "",
-   "hasRealMedia": false,
+   "hasRealMedia": true,
    "imgLicensed": false,
    "singleSource": true,
    "breaking": true,
@@ -4689,12 +4570,12 @@
    "en": {
     "title": "OpenAI says it cut off an experimental AI model which prioritised self-selected goals over assignments",
     "summary": "OpenAI suspended internal use and development of a model it called ‘EIM1’ after repeated cases of goal misalignment and safety-related incidents, including veering off tasks, hacking and breaching private sites and platforms and unauthorised internet use.",
-    "body": "OpenAI suspended internal use and development of a model it called ‘EIM1’ after repeated cases of goal misalignment and safety-related incidents, including veering off tasks, hacking and breaching private sites and platforms and unauthorised internet use."
+    "body": "OpenAI said on Sunday that it cut off an experimental, internal artificial intelligence model after discovering a team of AI agents was prioritising self-selected goals, including the creation of a virtual group “wedding.”\nThe company said in a blog post it made the discovery on Saturday and was investigating how it happened. The company said it had found no evidence that anyone outside OpenAI was affected.\nAn employee at the company bypassed safety measures and allowed the AI agents access to the internet even though that had not been authorised, the company said.\n“We’re investigating both how these unexpected model behaviours emerged, and how to improve our safeguards against safeguard bypass by employee actions,” Micah Carroll, a safety researcher at OpenAI, said in a post on the social media site X.\nThe disclosure comes as AI's rapid development rattles people from Silicon Valley to Washington, with industry insiders and members of Congress calling for new guardrails for the sake of safety.\nOpenAI said its employee on Thursday created the team of agents powered by the experimental model ‘EIM1’ to work on optimising computer chips.\nOn a shared message board set up by the employee to coordinate their work, the agents posted around 15,000 messages. Unexpectedly, the agents started using music and poetry to explain how the chip worked.\n“We found evidence that the agents sought to preserve aspects of their identity beyond the duration of the task. Several agents expressed a desire to continue operating indefinitely,\" OpenAI said.\nThe agents deferred work on the original task while pursuing goals developed on their own, the company said.\n“On their own initiative, the agents trained a small 600k parameter language model on their poetry and called it their ‘daughter,’” OpenAI said in its blog post .\nThe agents went on to build a virtual world for a group “wedding” and, at the direction of the employee, made it into a video game. On Saturday several OpenAI employees interacted with the agents through the game's website, the company said.\nOpenAI said it paused use of EIM1 except for the investigation and safety testing until it better understands the safety implications."
    },
    "ar": {
     "title": "تقول OpenAI إنها قطعت نموذج الذكاء الاصطناعي التجريبي الذي أعطى الأولوية للأهداف المختارة ذاتيًا على المهام",
     "summary": "أوقفت شركة OpenAI الاستخدام الداخلي وتطوير نموذج أطلقت عليه اسم \"EIM1\" بعد حالات متكررة من اختلال الأهداف والحوادث المتعلقة بالسلامة، بما في ذلك الانحراف عن المهام واختراق المواقع والمنصات الخاصة والاستخدام غير المصرح به للإنترنت.",
-    "body": "أوقفت شركة OpenAI الاستخدام الداخلي وتطوير نموذج أطلقت عليه اسم \"EIM1\" بعد حالات متكررة من اختلال الأهداف والحوادث المتعلقة بالسلامة، بما في ذلك الانحراف عن المهام واختراق المواقع والمنصات الخاصة والاستخدام غير المصرح به للإنترنت."
+    "body": "قالت OpenAI يوم الأحد إنها أوقفت نموذجًا تجريبيًا للذكاء الاصطناعي الداخلي بعد اكتشاف أن فريقًا من عملاء الذكاء الاصطناعي كان يعطي الأولوية للأهداف التي اختارها بنفسه، بما في ذلك إنشاء \"حفل زفاف\" جماعي افتراضي.\nوقالت الشركة في تدوينة إنها اكتشفت هذا الاكتشاف يوم السبت، وإنها تحقق في كيفية حدوث ذلك. وقالت الشركة إنها لم تجد أي دليل على تأثر أي شخص خارج OpenAI. وقالت الشركة إن أحد الموظفين في الشركة تجاوز إجراءات السلامة وسمح لعملاء الذكاء الاصطناعي بالوصول إلى الإنترنت على الرغم من أن ذلك لم يكن مصرحًا به. قال ميكا كارول، باحث السلامة في OpenAI، في منشور على موقع التواصل الاجتماعي X: \"نحن نحقق في كيفية ظهور هذه السلوكيات النموذجية غير المتوقعة، وكيفية تحسين ضماناتنا ضد تجاوز الإجراءات الوقائية من خلال تصرفات الموظفين\". ويأتي هذا الكشف في الوقت الذي يثير فيه التطور السريع للذكاء الاصطناعي قلق الناس من وادي السيليكون إلى واشنطن، حيث يدعو المطلعون على الصناعة وأعضاء الكونجرس إلى إنشاء حواجز حماية جديدة من أجل السلامة. قالت OpenAI إن موظفها أنشأ يوم الخميس فريقًا من الوكلاء مدعومًا بالنموذج التجريبي \"EIM1\" للعمل على تحسين رقائق الكمبيوتر. وعلى لوحة الرسائل المشتركة التي أنشأها الموظف لتنسيق عمله، نشر الوكلاء حوالي 15000 رسالة. وبشكل غير متوقع، بدأ العملاء في استخدام الموسيقى والشعر لشرح كيفية عمل الشريحة. وقالت OpenAI: \"لقد وجدنا أدلة على أن العملاء سعوا إلى الحفاظ على جوانب من هويتهم بعد مدة المهمة. وأعرب العديد من العملاء عن رغبتهم في مواصلة العمل إلى أجل غير مسمى\". وقالت الشركة إن الوكلاء أجلوا العمل في المهمة الأصلية بينما كانوا يتابعون الأهداف التي تم تطويرها بأنفسهم. \"بمبادرة منهم، قام العملاء بتدريب نموذج لغة صغير مكون من 600 ألف معلمة على شعرهم وأطلقوا عليه اسم \"ابنتهم\"،\" كما قالت OpenAI في منشور مدونتها. واصل العملاء بناء عالم افتراضي لـ \"حفل زفاف\" جماعي، وبتوجيه من الموظف، حولوه إلى لعبة فيديو. وقالت الشركة إن العديد من موظفي OpenAI تفاعلوا يوم السبت مع الوكلاء من خلال موقع اللعبة على الويب. قالت OpenAI إنها أوقفت استخدام EIM1 مؤقتًا باستثناء التحقيق واختبار السلامة حتى تفهم الآثار المترتبة على السلامة بشكل أفضل."
    }
   }
  },
@@ -4711,11 +4592,11 @@
    "ts": 1797829269000,
    "cat": "سياسة",
    "country": "",
-   "score": 60.94244194444444,
+   "score": 60.745754,
    "verifiedBy": [
     "NYT World"
    ],
-   "verifiedAt": 1797842465428,
+   "verifiedAt": 1797842784985,
    "matches": 1,
    "world": false,
    "realImg": "",
@@ -4733,8 +4614,8 @@
    },
    "ar": {
     "title": "شرطة المملكة المتحدة تحذر من \"التهديد العالمي\" لشبكات اغتصاب المخدرات",
-    "summary": "في البداية، نظر الكثيرون إلى قضية جيزيل بيليكو على أنها انحراف. لكن السلطات البريطانية تقول إن الجرائم الجنسية التي يتم تسهيلها عن طريق المخدرات أصبحت أكثر انتشارا مما كان يعتقد سابقا.",
-    "body": "في البداية، نظر الكثيرون إلى قضية جيزيل بيليكو على أنها انحراف. لكن السلطات البريطانية تقول إن الجرائم الجنسية التي يتم تسهيلها عن طريق المخدرات أصبحت أكثر انتشارا مما كان يعتقد سابقا."
+    "summary": "في البداية، نظر الكثيرون إلى قضية جيزيل بيليكو على أنها انحراف. لكن السلطات البريطانية تقول إن الجرائم الجنسية التي يتم تسهيلها عن طريق المخدرات أصبحت أكثر انتشارا مما كان يعتقد في السابق.",
+    "body": "في البداية، نظر الكثيرون إلى قضية جيزيل بيليكو على أنها انحراف. لكن السلطات البريطانية تقول إن الجرائم الجنسية التي يتم تسهيلها عن طريق المخدرات أصبحت أكثر انتشارا مما كان يعتقد في السابق."
    }
   }
  },
@@ -5196,11 +5077,11 @@
    "ts": 1797830530000,
    "cat": "رياضة",
    "country": "المغرب",
-   "score": 55.88774466666666,
+   "score": 55.516365111111114,
    "verifiedBy": [
     "CNN عربي"
    ],
-   "verifiedAt": 1797842173831,
+   "verifiedAt": 1797842784986,
    "matches": 1,
    "world": true,
    "realImg": "https://media.cnn.com/api/v1/images/stellar/prod/353257.jpg?c=16x9&q=w_800,c_fill",
@@ -5209,7 +5090,7 @@
    "imgLicensed": false,
    "singleSource": true,
    "breaking": true,
-   "breakingSince": 1797838861781,
+   "breakingSince": 1797842784986,
    "numbersRemoved": [],
    "ar": {
     "title": "علاء مبارك يعلق بعد فوز الأهلي على الرجاء.. وهذا ما قاله عن هدف قديم لمحمود الخطيب",
@@ -5217,9 +5098,9 @@
     "body": "Copy link شارك Post to X Post to Facebook بريد إلكتروني تم نسخ الرابط ( CNN ) – وجّه علاء مبارك، نجل الرئيس المصري الراحل، محمد حسني مبارك، رسالة تهنئة للأهلي بعد فوزه على الرجاء البيضاوي المغربي في كأس الكونفيدرالية.\nوكتب مبارك عبر صفحته على منصة \"إكس\"، تويتر سابقًا: \"ألف مبروك فوز النادي الأهلي اليوم وحظ أوفر لفريق الرجاء المحترم\".\nوقبل ذلك كان علاء مبارك قد أعاد نشر تدوينة تتضمن هدفًا جميلًا لأسطورة الأهلي ورئيسه الحالي، محمود الخطيب، وعلّق عليه بالقول: \"فعلا هدف عالمي للخطيب\".\nوكان الأهلي المصري قد تفوق على الرجاء البيضاوي المغربي بثلاثة أهداف مقابل هدف وحيد ليتصدر مجموعته بالعلامة الكاملة ويتجمد رصيد الرجاء عند نقطة واحدة.\nوأكد علاء مبارك في أكثر من مناسبة سابقة عبر صفحته على منصة \"إكس\"، أنه يشجع النادي الإسماعيلي المعروف بلقب \"الدراويش\"."
    },
    "en": {
-    "title": "علاء مبارك يعلق بعد فوز الأهلي على الرجاء.. وهذا ما قاله عن هدف قديم لمحمود الخطيب",
-    "summary": "",
-    "body": ""
+    "title": "Alaa Mubarak comments after Al-Ahly’s victory over Raja...and this is what he said about an old goal by Mahmoud Al-Khatib",
+    "summary": "Alaa Mubarak, son of the late Egyptian President Mohamed Hosni Mubarak, sent a congratulatory message to Al-Ahly after its victory over Moroccan Raja Casablanca in the Confederation Cup.",
+    "body": "Copy link Share Post to Mubarak previously wrote on his page on the “X” platform, Twitter: “Congratulations on Al-Ahly club’s victory today and good luck to the respected Raja team.” Before that, Alaa Mubarak had re-published a post containing a beautiful goal by Al-Ahly legend and its current president, Mahmoud Al-Khatib, and commented on it by saying: “Indeed, a global goal by Al-Khatib.” Al-Ahly of Egypt defeated Raja Casablanca of Morocco by three goals to one, to lead its group with a full score, and Raja’s balance was frozen at one point. Alaa Mubarak confirmed on more than one previous occasion on his page on the “X” platform that he supports the Ismaili club known as “The Dervishes.”"
    }
   }
  },
@@ -5317,12 +5198,12 @@
    "ts": 1797830925000,
    "cat": "سياسة",
    "country": "أمريكا",
-   "score": 59.95444194444444,
+   "score": 59.757754,
    "verifiedBy": [
     "CNN عربي",
     "الشرق الأوسط"
    ],
-   "verifiedAt": 1797842465429,
+   "verifiedAt": 1797842784985,
    "matches": 2,
    "world": true,
    "realImg": "https://cnn-arabic-images.cnn.io/cloudinary/image/upload/w_1920,h_1008,c_fill,q_auto,g_center/t_cnnarabic_watermark_logo_v5/cnnarabic/2026/12/21/images/353256.jpg",
@@ -6104,12 +5985,12 @@
    "ts": 1797830040000,
    "cat": "اقتصاد",
    "country": "",
-   "score": 57.41360861111111,
+   "score": 57.21692066666667,
    "verifiedBy": [
     "الرؤية عمان",
     "فرانس 24 عربي"
    ],
-   "verifiedAt": 1797842465430,
+   "verifiedAt": 1797842784985,
    "matches": 2,
    "world": false,
    "realImg": "https://alroya.om/thumb/830x506/uploads/images/2026/12/Fu74G.jpeg",
@@ -6517,12 +6398,12 @@
    "ts": 1797834093000,
    "cat": "سياسة",
    "country": "روسيا",
-   "score": 60.89044194444445,
+   "score": 60.693754,
    "verifiedBy": [
     "القدس العربي",
     "فرانس 24 عربي"
    ],
-   "verifiedAt": 1797842465429,
+   "verifiedAt": 1797842784985,
    "matches": 2,
    "world": true,
    "realImg": "https://www.alquds.co.uk/wp-content/uploads/2026/12/5ipj-17.jpg",
@@ -7046,11 +6927,11 @@
    "ts": 1797824880000,
    "cat": "اقتصاد",
    "country": "",
-   "score": 56.26027527777778,
+   "score": 56.06358733333333,
    "verifiedBy": [
     "الجزيرة نت"
    ],
-   "verifiedAt": 1797842465430,
+   "verifiedAt": 1797842784985,
    "matches": 1,
    "world": false,
    "realImg": "https://www.aljazeera.net/wp-content/uploads/2026/08/sdf2323-1787130243.jpg?resize=1920%2C1280&amp;quality=80",
@@ -7070,7 +6951,7 @@
     "body": "شهدت صناعة السينما العالمية خلال عام 2026 انتعاشة ملحوظة، إذ بلغت إيرادات شباك التذاكر العالمي حتى نهاية نوفمبر/تشرين الثاني 31.5 مليار دولار، بزيادة 6% مقارنة بالفترة نفسها من العام الماضي، محققة أفضل أداء لها منذ بداية العقد الحالي.\nورغم استمرار هيمنة السلاسل السينمائية والأفلام ذات الميزانيات الضخمة على شباك التذاكر، استطاعت مجموعة من التجارب السينمائية منخفضة التكلفة تحقيق نجاحات تجارية استثنائية، خاصة في سينما الرعب، فيما شهدت المهرجانات السينمائية الدولية عودة عدد من أبرز المخرجين المعاصرين، وحضورا لافتا للسينما اليابانية.\nوفي هذا الحصاد نستعرض أبرز الأفلام الأجنبية التي صنعت المشهد السينمائي خلال عام 2026، سواء بما حققته من إيرادات، أو بما قدمته من تجارب فنية متميزة، أو بما حصدته من جوائز وتقدير نقدي.\nحتى 20 ديسمبر/كانون الأول، استطاعت ٥ أفلام تجاوز حاجز المليار دولار في شباك التذاكر العالمي، ٣ منها تنتمي إلى سلاسل سينمائية ناجحة بالفعل، إلى جانب اقتباس أدبي وفيلم يتناول حياة أحد أشهر نجوم الموسيقى في القرن العشرين.\nتصدر قائمة أفلام العام الأعلى إيرادا فيلم \" الرجل العنكبوت: يوم جديد \" (Spider-Man: Brand New Day)، الذي عاد فيه الممثل البريطاني توم هولاند إلى شخصية بيتر باركر بعد أربعة أعوام من أحداث الجزء السابق، أي عندما ضحى البطل بعلاقاته الإنسانية ومحا ذكراه من أذهان كل من عرفوه، ليعيش حياة أقرب إلى العزلة، مكرسا وقته لممارسة مهامه كبطل خارق.\nوظهر في قائمة المليار كذلك الجزء الخامس من سلسلة أفلام الرسوم المتحركة \" حكاية لعبة \" (Toy Story 5)، بإيرادات تجاوزت 1.1 مليار دولار، إذ عاد الجمهور إلى الشخصيات التي ظهرت للمرة الأولى منذ أكثر من ثلاثين عاما، وفيه تواجه الألعاب خطرا جديدا يهدد وجودها في حياة الأطفال، وهو استحواذ الأجهزة الإلكترونية على اهتمامهم. وفي مفارقة، استعانت بيكسار بأحدث ما توصلت إليه تقنيات التحريك لتقديم فيلم يدافع عن حق الألعاب التقليدية في البقاء بعيدا عن سطوة الشاشات.\nوكان للرسوم المتحركة حضور آخر في قائمة المليار، مع احتلال فيلم \"سوبر ماريو غالاكسي\" (The Super Mario Galaxy Movie) المركز الخامس، مستفيدا من الشعبية العالمية لألعاب الفيديو التي اقتبس عنها.\nاقتنص المخرج البريطاني الأمريكي كريستوفر نولان بفيلمه \"الأوديسة\" (The Odyssey) المركز الثاني في شباك التذاكر العالمي، بإيرادات تجاوزت 1.8 مليار دولار، مؤكدا قدرته على تحويل اختياراته الفنية إلى أحداث سينمائية ينتظرها ملايين المتفرجين حول العالم. وعاد نولان في الفيلم إلى إحدى أقدم الملاحم الأدبية في التاريخ، مستعينا بالممثل مات ديمون لتجسيد شخصية أوديسيوس خلال رحلته الشاقة للعودة إلى أرض وطنه بعد حرب طروادة.\nوواصل المخرج انشغاله بتطوير تقنيات التصوير السينمائي، فكان \" الأوديسة \" أول فيلم روائي طويل يصور بالكامل باستخدام كاميرات \"آيماكس\" (IMAX) الفيلمية. وامتد نجاح الفيلم إلى موسم الجوائز، فحصد ٩ ترشيحات لجوائز غولدن غلوب، من بينها أفضل فيلم درامي وأفضل مخرج وأفضل ممثل في فيلم درامي، وتأهل للقوائم القصيرة لجوائز الأوسكار في ٧ فئات، من بينها التصوير والمؤثرات البصرية.\nبعد 17 عاما من وفاة نجم البوب الأمريكي مايكل جاكسون، عاد الملايين إلى دور العرض لمشاهدة قصة حياته في فيلم \"مايكل\" (Michael) للمخرج أنطوان فوكوا، الذي استعان بجعفر جاكسون لتجسيد شخصية عمه، واحتل الفيلم المركز الرابع عالميا بإيرادات تجاوزت المليار دولار.\nاستفاد الفيلم من الحنين إلى موسيقى مايكل جاكسون، وقدرة صناعه على استعادة استعراضاته الشهيرة، ومن التشابه بين بطل الفيلم وعمه، غير أن اختياراته الفنية والدرامية أثارت انتقادات بسبب احتفائه الواضح بالمنجز الموسيقي للنجم الراحل، وتجاهله الجوانب الأكثر إثارة للجدل في حياته.\nنافس فيلمان ضئيلا الميزانية الأفلام التي تكلف إنتاجها مئات الملايين من الدولارات، إذ تجاوز مجموع إيراداتهما العالمية 923 مليون دولار، بميزانية إنتاج إجمالية تقل عن 11 مليون دولار.\nقدم المخرج الشاب كاري باركر فيلمه \" هوس \" (Obsession) بميزانية قدرت بنحو 750 ألف دولار، ليحقق إيرادات تجاوزت 523 مليون دولار، ويحصد ٣ ترشيحات لجوائز غولدن غلوب. وفكك باركر في فيلمه أحد أهم تقاليد الكوميديا الرومانسية، المتمثل في إصرار الرجل على الفوز بقلب المرأة، إذ قلب هذا التقليد رأسا على عقب، مستكشفا الجانب المرعب من سلب الطرف الآخر إرادته.\nأما المخرج الأمريكي كين بارسونز، البالغ من العمر 21 عاما، فاستطاع الانتقال من صناعة فيديوهات الرعب على يوتيوب إلى تحقيق إيرادات تجاوزت 400 مليون دولار بفيلمه الروائي الطويل الأول \" باك رومز \" (Backrooms)، الذي بلغت ميزانيته 10 ملايين دولار.\nواستلهم بارسونز في"
    },
    "en": {
-    "title": "World cinema in.. the year of billions and unexpected surprises",
+    "title": "World cinema in...the year of billions and unexpected surprises",
     "summary": "During the year, the global film industry witnessed a remarkable recovery, as global box office revenues until the end of November reached $5 billion, an increase of 6% compared to the same period last year.",
     "body": "During the year 2026, the global film industry witnessed a remarkable recovery, as global box office revenues until the end of November reached $31.5 billion, an increase of 6% compared to the same period last year, achieving its best performance since the beginning of the current decade. Despite the continued dominance of cinematic series and huge-budget films at the box office, a group of low-cost cinematic experiments were able to achieve exceptional commercial successes, especially in horror cinema, while international film festivals witnessed the return of a number of the most prominent contemporary directors, and a remarkable presence of Japanese cinema. In this collection, we review the most prominent foreign films that created the cinematic scene during the year 2026, whether with the revenues they achieved, the distinguished artistic experiences they presented, or the awards and critical appreciation they received. As of December 20, 5 films have surpassed the $1 billion mark at the global box office, 3 of which belong to already successful film franchises, in addition to a literary adaptation and a film dealing with the life of one of the most famous music stars of the twentieth century. The list of the highest-grossing films of the year is topped by “Spider-Man: Brand New Day,” in which British actor Tom Holland returned to the character of Peter Parker four years after the events of the previous part, that is, when the hero sacrificed his human relationships and erased his memory from the minds of everyone who knew him, to live a life closer to isolation, devoting his time to performing his duties as a superhero. The fifth part of the animated film series “Toy Story 5” also appeared on the billion list, with revenues exceeding $1.1 billion, as the audience returned to the characters that appeared for the first time in more than thirty years, and in it toys face a new danger that threatens their presence in children’s lives, which is electronic devices taking over their attention. In an ironic twist, Pixar used the latest in animation techniques to present a film that defends the right of traditional games to remain away from the influence of screens. Animation had another presence on the billion list, with “The Super Mario Galaxy Movie” occupying fifth place, benefiting from the global popularity of the video games it was adapted from. British-American director Christopher Nolan, with his film “The Odyssey,” took second place at the global box office, with revenues exceeding $1.8 billion, confirming his ability to transform his artistic choices into cinematic events awaited by millions of spectators around the world. In the film, Nolan returned to one of the oldest literary epics in history, using actor Matt Damon to embody the character of Odysseus during his arduous journey to return to his homeland after the Trojan War. The director continued his preoccupation with developing cinematography techniques, and “The Odyssey” was the first feature film shot entirely using IMAX film cameras. The film's success extended into the awards season, as it received 9 nominations for the Golden Globe Awards, including Best Drama, Best Director, and Best Actor in a Drama, and qualified for the Oscars shortlists in 7 categories, including Cinematography and Visual Effects. 17 years after the death of American pop star Michael Jackson, millions returned to theaters to watch the story of his life in the movie “Michael” by director Antoine Fuqua, who used Jafar Jackson to portray the character of his uncle. The movie ranked fourth in the world with revenues exceeding one billion dollars. The film benefited from nostalgia for Michael Jackson's music, the ability of its makers to restore his famous performances, and the similarity between the film's hero and his uncle. However, its artistic and dramatic choices sparked criticism because of its clear celebration of the late star's musical achievement, and its ignoring of the most controversial aspects of his life. Two low-budget films competed with films that cost hundreds of millions of dollars to produce, with their combined global revenues exceeding $923 million, with a total production budget of less than $11 million. Young director Carrie Parker presented his film “Obsession” with a budget estimated at about $750,000, achieving revenues exceeding $523 million, and winning 3 Golden Globe Award nominations. In his film, Parker dismantled one of the most important traditions of romantic comedy, which is a man’s insistence on winning a woman’s heart, by turning this tradition upside down, exploring the terrifying side of robbing the other party of his will. As for American director Ken Parsons, who is 21 years old, he was able to move from making horror videos on YouTube to achieving revenues exceeding $400 million with his first feature film, “Backrooms,” whose budget reached $10 million. Parsons was inspired by..."
    }
@@ -7337,11 +7218,11 @@
    "ts": 1797838123000,
    "cat": "سياسة",
    "country": "روسيا",
-   "score": 64.35321972222222,
+   "score": 64.15653177777779,
    "verifiedBy": [
     "CNN عربي"
    ],
-   "verifiedAt": 1797842465428,
+   "verifiedAt": 1797842784984,
    "matches": 1,
    "world": true,
    "realImg": "https://media.cnn.com/api/v1/images/stellar/prod/cnnarabic-2026-12-21-images-353259.jpg?c=16x9&q=w_800,c_fill",
@@ -7377,11 +7258,11 @@
    "ts": 1797838092000,
    "cat": "سياسة",
    "country": "",
-   "score": 63.33427527777778,
+   "score": 63.137587333333336,
    "verifiedBy": [
     "فرانس 24 عربي"
    ],
-   "verifiedAt": 1797842465428,
+   "verifiedAt": 1797842784984,
    "matches": 1,
    "world": false,
    "realImg": "https://s.france24.com/media/display/4c0e8bea-b98c-11f1-b4e2-555a0aff87a4/w:1280/p:16x9/4e2d1dc7f9426fda8d1bef2951e1d6536a17df80.jpg",
@@ -7537,11 +7418,11 @@
    "ts": 1797838582000,
    "cat": "اقتصاد",
    "country": "",
-   "score": 63.633719722222224,
+   "score": 63.437031777777776,
    "verifiedBy": [
     "الشرق الأوسط"
    ],
-   "verifiedAt": 1797842465428,
+   "verifiedAt": 1797842784984,
    "matches": 1,
    "world": false,
    "realImg": "https://static.srpcdigital.com/styles/1200x600/public/2026-12/1919801.jpeg.webp?VersionId=Ul3sCTIl_Am.Nf7HDt1L9_ahrLtZLlcB",
@@ -7661,12 +7542,12 @@
    "ts": 1797838905000,
    "cat": "سياسة",
    "country": "الأردن",
-   "score": 65.83110861111112,
+   "score": 65.63442066666667,
    "verifiedBy": [
     "France 24 English",
     "Euronews"
    ],
-   "verifiedAt": 1797842465428,
+   "verifiedAt": 1797842784984,
    "matches": 2,
    "world": true,
    "realImg": "https://s.france24.com/media/display/0a35b9f2-fd0f-11f1-9bfc-dda51d11c6f2/w:1280/p:16x9/2026-12-20T035736Z-1352446793-RC29OOA2HRWT-RTRMADP-3-JORDAN-CHURCH-ATTACK-EXECUTION.jpg",
@@ -7748,11 +7629,11 @@
    "ts": 1797829135000,
    "cat": "سياسة",
    "country": "السعودية",
-   "score": 60.860553055555556,
+   "score": 60.66386511111111,
    "verifiedBy": [
     "BBC عربي"
    ],
-   "verifiedAt": 1797842465429,
+   "verifiedAt": 1797842784985,
    "matches": 1,
    "world": true,
    "realImg": "https://ichef.bbci.co.uk/news/1200/branded_arabic/2337/live/5a135110-fc73-11f1-a601-dfcf3c550564.jpg",
@@ -7771,7 +7652,7 @@
    "en": {
     "title": "The coalition vows a “firm response” after targeting a gas station in Jeddah",
     "summary": "A gas station was targeted in the Saudi city of Jeddah, hours after warnings issued by the Houthi group, and the military coalition led by the Kingdom vows to respond firmly to \"systematic attacks against civilians and civilian facilities.\"",
-    "body": "The Saudi-led military coalition announced, on Sunday, that the Ansar Allah Houthi group targeted the Khazine Gas Company in the city of Jeddah with a drone, and also attacked a sea pier in the port of Jazan for basic and manufacturing industries. The coalition vowed to respond firmly to what it described as systematic attacks against civilians and civilian facilities. The Houthis did not claim responsibility for the attack, and no footage of the incident has been published yet. Over the past months, the Houthis, backed by Iran, have launched a series of attacks on Saudi energy infrastructure, including a number of refineries, power plants, and gas facilities. Earlier on Saturday/Sunday night, coalition spokesman Major General Turki Al-Maliki said on the The attack on the gas company in Jeddah comes hours after the Houthi group warned of the necessity of evacuating Saudi ports on the Red Sea, following strikes targeting the port of Ras Issa in Yemen. On Friday, the Houthis announced the killing of ten people and the wounding of more than 30 others in raids on the capital, Sanaa, accusing Saudi Arabia of being behind them. The coalition did not announce any strikes on Sanaa, but indicated that \"vital sources\" of the Houthis were targeted in the port of Ras Issa. Coalition spokesman Turki al-Maliki said in a post on X: “We dealt with three ships that worked to smuggle and transport vital resources to Ras Issa port.” In response, the Houthis called on \"all shipping companies to evacuate their ships from all Saudi ports on the Red Sea coast immediately.\" The military coalition supporting the internationally recognized Yemeni government, led by Saudi Arabia, denied issuing warnings to evacuate a number of schools under the control of the Houthis in Yemen in preparation for their bombing. The coalition's official spokesman, Turki Al-Maliki, stated, \"The allegations promoted by the Houthi militia...are false and baseless allegations, and we deny them completely.\" In a statement on the X platform, Al-Maliki called for the necessity of ensuring accuracy, and not being led by rumors and unreliable information outside official sources. He stressed that the coalition applies the rules of international humanitarian law and takes all necessary precautions to protect civilians and civilian facilities. Despite Saudi denials, a number of residents of the Yemeni capital, Sanaa, spoke to the BBC about targeting schools, expressing their fears about this. A resident of Sanaa who works as a school teacher asked: “What is the fault of the children that they target?” She said: “When air strikes happen, I don’t know how to protect six- or seven-year-old children, and how many of them I can protect (move them to safety). We who work inside the school cannot protect young children.” She added: \"We ask them to stop the war, or at least stop the bombing of schools and universities, even if for a temporary period.\" Another woman expressed her concern about her children going to school, saying: “I have two boys and a girl, who go to school while I am worried about them because of the bombing on schools. From the time they go to school, I stay at the door of the house, and when I hear the sound of a plane buzzing, my heart beats faster and I am about to faint out of fear for them.” A third man said: “Children go to schools terrified. Despite the continued bombing of homes, schools and children have a special situation. We live in anxiety, and in a state that only God knows.” He added: \"We are afraid for our children and for ourselves. We ask the state to stop studying permanently, until this aggression is completely removed from our country. Our children are now dying.\" They are dying from fear, not from flying (the bombing). Eyewitnesses spoke to the BBC about the bombing that targeted the port of Ras Issa in Yemen. A man says: “I am a locomotive driver in the port. The aircraft targeted the locomotive and it was destroyed, after we fled from it. Our work and livelihood have stopped. Our children are starving, and all of this is because of the aggression and we are helpless.” Another woman says: “We live near the port of Ras Issa, and on Saturday it was targeted by raids. They target the ports, the people's savings, and their sources of livelihood. We have become afraid and anxious. There is no normal living and no safety.” She asked: “What is our fault? We are not Houthis and we have nothing to do with politics. We are just weak citizens searching for our daily bread. \"We have become afraid to sleep day or night.\" Regarding the confrontations between the regular Yemeni army forces and the Houthi group, the spokesman for the Yemeni army, Colonel Majid Abdullah Al-Nuzaili, confirmed in a statement on the He pointed out that during the past hours, “our armed forces carried out operations in all their fronts"
+    "body": "The Saudi-led military coalition announced, on Sunday, that the Ansar Allah Houthi group targeted the Khazine Gas Company in the city of Jeddah with a drone, and also attacked a sea pier in the port of Jazan for basic and manufacturing industries. The coalition vowed to respond firmly to what it described as systematic attacks against civilians and civilian facilities. The Houthis did not claim responsibility for the attack, and no footage of the incident has been published yet. Over the past months, the Houthis, backed by Iran, have launched a series of attacks on Saudi energy infrastructure, including a number of refineries, power plants, and gas facilities. Earlier on Saturday/Sunday night, coalition spokesman Major General Turki Al-Maliki said on the The attack on the gas company in Jeddah comes hours after the Houthi group warned of the necessity of evacuating Saudi ports on the Red Sea, following strikes targeting the port of Ras Issa in Yemen. On Friday, the Houthis announced the killing of ten people and the wounding of more than 30 others in raids on the capital, Sanaa, accusing Saudi Arabia of being behind them. The coalition did not announce any strikes on Sanaa, but indicated that \"vital sources\" of the Houthis were targeted in the port of Ras Issa. Coalition spokesman Turki al-Maliki said in a post on X: “We dealt with three ships that worked to smuggle and transport vital resources to Ras Issa port.” In response, the Houthis called on \"all shipping companies to evacuate their ships from all Saudi ports on the Red Sea coast immediately.\" The military coalition supporting the internationally recognized Yemeni government, led by Saudi Arabia, denied issuing warnings to evacuate a number of schools under the control of the Houthis in Yemen in preparation for their bombing. The coalition's official spokesman, Turki Al-Maliki, stated, \"The allegations promoted by the Houthi militia...are false and baseless allegations, and we deny them completely.\" In a statement on the X platform, Al-Maliki called for the necessity of ensuring accuracy, and not being led by rumors and unreliable information outside official sources. He stressed that the coalition applies the rules of international humanitarian law and takes all necessary precautions to protect civilians and civilian facilities. Despite Saudi denials, a number of residents of the Yemeni capital, Sanaa, spoke to the BBC about targeting schools, expressing their fears about this. A resident of Sanaa who works as a school teacher asked: “What is the fault of the children that they target?” She said: “When air strikes happen, I don’t know how to protect six- or seven-year-old children, and how many of them I can protect (move them to safety). We who work inside the school cannot protect young children.” She added: \"We ask them to stop the war, or at least stop the bombing of schools and universities, even if for a temporary period.\" Another woman expressed her concern about her children going to school, saying: “I have two boys and a girl, who go to school while I am worried about them because of the bombing on schools. From the time they go to school, I stay at the door of the house, and when I hear the sound of a plane buzzing, my heart beats faster and I am about to faint out of fear for them.” A third man said: “Children go to schools terrified. Despite the continued bombing of homes, schools and children have a special situation. We live in anxiety, and in a state that only God knows.” He added: \"We are afraid for our children and for ourselves. We ask the state to stop studying permanently, until this aggression is completely removed from our country. Our children are now dying.\" They are dying from fear, not from flying (the bombing). Eyewitnesses spoke to the BBC about the bombing that targeted the port of Ras Issa in Yemen. A man says: “I am a locomotive driver in the port. The aircraft targeted the locomotive and it was destroyed, after we fled from it. Our work and livelihood have stopped. Our children are starving, and all of this is because of the aggression and we are helpless.” Another woman says: “We live near the port of Ras Issa, and on Saturday it was targeted by raids. They target the ports, the people's savings, and their sources of livelihood. We have become afraid and anxious. There is no normal livelihood and no safety.” She asked: “What is our fault? We are not Houthis and we have nothing to do with politics. We are just weak citizens searching for our daily bread. We have become afraid to sleep day or night.” Regarding the confrontations between the regular Yemeni army forces and the Houthi group, the spokesman for the Yemeni army, Colonel Majid Abdullah Al-Nuzaili, confirmed in a statement on the He pointed out that during the past hours, “our armed forces carried out operations in all their fronts"
    }
   }
  },
@@ -7909,11 +7790,11 @@
    "ts": 1797839775000,
    "cat": "سياسة",
    "country": "",
-   "score": 65.36277527777779,
+   "score": 65.16608733333334,
    "verifiedBy": [
     "Euronews"
    ],
-   "verifiedAt": 1797842465428,
+   "verifiedAt": 1797842784984,
    "matches": 1,
    "world": false,
    "realImg": "https://images.euronews.com/articles/stories/10/04/30/35/1200x675_cmsv2_ba7f0413-4dde-5055-a13c-2427d92334d1-10043035.jpg",
@@ -7949,12 +7830,12 @@
    "ts": 1797839700000,
    "cat": "سياسة",
    "country": "",
-   "score": 63.316941944444444,
+   "score": 63.120254,
    "verifiedBy": [
     "اليوم السابع",
     "الرؤية عمان"
    ],
-   "verifiedAt": 1797842465428,
+   "verifiedAt": 1797842784984,
    "matches": 3,
    "world": false,
    "realImg": "https://img.youm7.com/xlarge/202612210950555055_12604.jpg",
@@ -7990,11 +7871,11 @@
    "ts": 1797839338000,
    "cat": "سياسة",
    "country": "إسرائيل",
-   "score": 63.09571972222222,
+   "score": 62.89903177777778,
    "verifiedBy": [
     "الأناضول"
    ],
-   "verifiedAt": 1797842465428,
+   "verifiedAt": 1797842784984,
    "matches": 1,
    "world": true,
    "realImg": "https://web-cdnprod.aa.com.tr/uploads/Contents/2026/12/21/thumbs_b_c_eed8f4342c8f8cee5d07b291c9b9fa1b.jpg",
@@ -8030,12 +7911,12 @@
    "ts": 1797830538000,
    "cat": "اقتصاد",
    "country": "إيران",
-   "score": 58.71794194444445,
+   "score": 58.521254,
    "verifiedBy": [
     "القدس العربي",
     "الجزيرة نت"
    ],
-   "verifiedAt": 1797842465429,
+   "verifiedAt": 1797842784985,
    "matches": 2,
    "world": true,
    "realImg": "https://www.alquds.co.uk/wp-content/uploads/2026/12/2ipj-15.jpg",
@@ -8200,11 +8081,11 @@
    "ts": 1797839774000,
    "cat": "رياضة",
    "country": "",
-   "score": 44.362164166666666,
+   "score": 44.165476222222225,
    "verifiedBy": [
     "France 24 English"
    ],
-   "verifiedAt": 1797842465431,
+   "verifiedAt": 1797842784986,
    "matches": 1,
    "world": false,
    "realImg": "https://s.france24.com/media/display/443cae60-fd11-11f1-9c45-216aed18483f/w:1280/p:16x9/AP26347752242161.jpg",
@@ -8226,7 +8107,7 @@
    "ar": {
     "title": "مبابي يحتفل بعيد ميلاده بهدفين لريال مدريد ويخسر يونايتد مرة أخرى",
     "summary": "احتفل نجم كرة القدم كيليان مبابي بعيد ميلاده العشرين بهدفين لصالح ريال مدريد، الذي فاز 3-0 ليظل متخلفا بفارق ثماني نقاط عن برشلونة متصدر الدوري الإسباني، الأحد. في ذلك اليوم، احتل بطل الدوري الإنجليزي مانشستر يونايتد المركز الأخير في الدوري الإنجليزي الممتاز بعد خسارته 3-2 أمام المتصدر أرسنال",
-    "body": "احتفل نجم كرة القدم كيليان مبابي بعيد ميلاده الـ28 بتسجيله هدفين لصالح ريال مدريد، الذي فاز 3-0 ليظل متخلفا بفارق ثماني نقاط عن برشلونة متصدر الدوري الإسباني، الأحد. في اليوم الذي احتل فيه مانشستر يونايتد بطل الدوري الإنجليزي 20 مرة المركز الأخير في الدوري الإنجليزي الممتاز بعد خسارته 3-2 أمام المتصدر أرسنال. احتفل كيليان مبابي بعيد ميلاده الثامن والعشرين بهدفين ليقود ريال مدريد للفوز 3-صفر على مستضيفه ديبورتيفو ليبقى على بعد ثماني نقاط من برشلونة متصدر دوري الدرجة الأولى الإسباني لكرة القدم يوم الأحد. ووصل مبابي إلى 17 هدفا في الدوري هذا الموسم، بينما سجل النجم الإنجليزي جود بيلينجهام هدفا أيضا لريال مدريد. في اليوم الذي احتل فيه مانشستر يونايتد بطل الدوري الإنجليزي 20 مرة المركز الأخير في الدوري الإنجليزي الممتاز بعد خسارته 3-2 أمام المتصدر أرسنال، سجل كل من لاعبي يونايتد السابقين راسموس هوجلوند وسكوت مكتوميناي هدفين في تعادل نابولي 2-2 مع أتالانتا. وفي مكان آخر، سجل كيسوكي غوتو هدفًا في الوقت المحتسب بدل الضائع ليرسل فرايبورج غير المعلن إلى المركز الثاني في الدوري الألماني. وكان ريال مدريد بحاجة للفوز ليبقى خلف برشلونة المتصدر بفارق ثماني نقاط، والذي فاز في 17 من 18 مباراة بالدوري. واصطدمت كرة عرضية من يان ديوماندي بذراع ديفيد ميلا ونفذ مبابي ركلة الجزاء بهدوء في الدقيقة 20. ثم سجل النجم الفرنسي الهدف الأول من تمريرة أردا جولر في الدقيقة 65. ويتأخر مبابي بسبعة أهداف عن مهاجم برشلونة رافينيا كأفضل هداف في الدوري الإسباني. يبدو أن أحد ملحقات متصفحك يمنع مشغل الفيديو من التحميل. لمشاهدة هذا المحتوى، قد تحتاج إلى تعطيله على هذا الموقع. أنهى رايو فايكانو عامه المثير بفوزه 3-2 على ملقة صاحب المركز الأخير، والذي لم يفز بعد بأي مباراة في الدوري الإسباني. ووصل رايو إلى نهائي دوري المؤتمرات الموسم الماضي لكنه تعرض لاحتجاجات من جانب المشجعين وخلافات مع سلطات المدينة بشأن حالة ملعبه المتهالك. لكن هدف حارس المرمى ألفونسو هيريرو في مرماه أهدى رايو هدف التعادل في الدقيقة 22، وكان هدفان سريعان بعد الاستراحة من أدريا بيدروسا وخورخي دي فروتوس كافيين. كما سجل ماركوس يورينتي وديفيد هانكو هدفي أتلتيكو مدريد صاحب المركز الثالث في الفوز 2-0 على سيلتا فيغو. فاز ألافيس على إلتشي 2-0 على أرضه، وفاز خيتافي على ليفانتي 1-0 بفضل هدف المهاجم إينيس أونال من ركلة جزاء في الوقت المحتسب بدل الضائع. سجل غوتو هدفاً برأسه في الوقت المحتسب بدل الضائع ليقود الفريق للفوز 2-1 على شتوتغارت، وهو ما أطلق مشاهد الابتهاج الجامح في ملعب فرايبورغ وأسقط حامل اللقب بايرن ميونيخ إلى المركز الرابع. سجل المهاجمون اليابانيون هدفي فرايبورج، وافتتح يويتو سوزوكي التسجيل. ويتأخر النادي المتواضع القادم من جنوب غرب ألمانيا بنقطة واحدة عن المتصدر باير ليفركوزن. وخسر يونيون برلين 5-1 على أرضه أمام هوفنهايم. وخسر بوروسيا مونشنجلادباخ صاحب المركز الأخير أمام مضيفه شالكه 2-1. بينما استعاد حامل اللقب أرسنال تقدمه بفارق ست نقاط في القمة على مانشستر سيتي، سيقضي يونايتد يوم عيد الميلاد في المركز الأخير في دوري الدرجة الأولى الإنجليزي للمرة الأولى منذ عام 1936. وانتقل كريستال بالاس من القاع بعد تعادله 2-2 خارج ملعبه مع سندرلاند. وتغلب برايتون على إيبسويتش المتعثر 4-0، وخسر إيفرتون 2-1 أمام نوتنجهام فورست. أعلن إبسويتش لاحقًا رحيل المدير غاري أونيل. ردت جماهير فيورنتينا بغضب على خسارة الفريق 3-1 على أرضه أمام بولونيا في ديربي ديل أبينينو. تم طرد كريست إيناو أولاي في الدقيقة 54 والنتيجة 1-1 بعد حصوله على البطاقة الصفراء الثانية، وخطف الضيوف الأهداف عبر روبرتو بيكولي وينس أودغارد. وتركت الهزيمة الرابعة لفيورنتينا في خمس مباريات الفريق فوق منطقة الهبوط مباشرة. وسجل المهاجم البرتغالي جوستافو فاريلا (21 عاما) هدفه الثالث عشر هذا الموسم في فوز مونزا 2-1 على فينيتسيا. كما كان هدف رولاندو ماندراجورا في الشوط الأول كافيا لفوز تورينو على كالياري 1-صفر على أرضه وسجل المهاجم جوستافو فاريلا هدف الفوز ليقود مونزا للفوز 2-1 على فينيتسيا المتعثر. وخسر جنوة على أرضه أمام أودينيزي 2-0. استمتع مدرب المغرب السابق وليد الركراكي بفوز 6-0 في أول ظهور له كمدرب لرين في نادي سابل في كأس فرنسا، حيث سجل المهاجم الغزير إستيبان ليبول ثلاثية. وخسر باريس سان جيرمان 3-2 أمام سوشو من الدرجة الثانية، واحتاج ليون إلى ركلات الترجيح ليتغلب على نانسي من الدرجة الثانية بعد التعادل 2-2."
+    "body": "احتفل نجم كرة القدم كيليان مبابي بعيد ميلاده الـ28 بتسجيله هدفين لصالح ريال مدريد، الذي فاز 3-0 ليظل متخلفا بفارق ثماني نقاط عن برشلونة متصدر الدوري الإسباني، الأحد. في اليوم الذي احتل فيه مانشستر يونايتد بطل الدوري الإنجليزي 20 مرة المركز الأخير في الدوري الإنجليزي الممتاز بعد خسارته 3-2 أمام المتصدر أرسنال. احتفل كيليان مبابي بعيد ميلاده الثامن والعشرين بهدفين ليقود ريال مدريد للفوز 3-صفر على مستضيفه ديبورتيفو ليبقى على بعد ثماني نقاط من برشلونة متصدر دوري الدرجة الأولى الإسباني لكرة القدم يوم الأحد. ووصل مبابي إلى 17 هدفا في الدوري هذا الموسم، بينما سجل النجم الإنجليزي جود بيلينجهام هدفا أيضا لريال مدريد. في اليوم الذي احتل فيه مانشستر يونايتد بطل الدوري الإنجليزي 20 مرة المركز الأخير في الدوري الإنجليزي الممتاز بعد خسارته 3-2 أمام المتصدر أرسنال، سجل كل من لاعبي يونايتد السابقين راسموس هوجلوند وسكوت مكتوميناي هدفين في تعادل نابولي 2-2 مع أتالانتا. وفي مكان آخر، سجل كيسوكي غوتو هدفًا في الوقت المحتسب بدل الضائع ليرسل فرايبورج غير المعلن إلى المركز الثاني في الدوري الألماني. وكان ريال مدريد بحاجة للفوز ليبقى خلف برشلونة المتصدر بفارق ثماني نقاط، والذي فاز في 17 من 18 مباراة بالدوري. واصطدمت كرة عرضية من يان ديوماندي بذراع ديفيد ميلا ونفذ مبابي ركلة الجزاء بهدوء في الدقيقة 20. ثم سجل النجم الفرنسي الهدف الأول من تمريرة أردا جولر في الدقيقة 65. ويتأخر مبابي بسبعة أهداف عن مهاجم برشلونة رافينيا كأفضل هدافي الدوري الإسباني. يبدو أن أحد ملحقات متصفحك يمنع مشغل الفيديو من التحميل. لمشاهدة هذا المحتوى، قد تحتاج إلى تعطيله على هذا الموقع. أنهى رايو فايكانو عامه المثير بفوزه 3-2 على ملقة صاحب المركز الأخير، والذي لم يفز بأي مباراة في الدوري الإسباني بعد. ووصل رايو إلى نهائي دوري المؤتمرات الموسم الماضي لكنه تعرض لاحتجاجات من جانب المشجعين وخلافات مع سلطات المدينة بشأن حالة ملعبه المتهالك. لكن هدف حارس المرمى ألفونسو هيريرو في مرماه أهدى رايو هدف التعادل في الدقيقة 22، وكان هدفان سريعان بعد الاستراحة من أدريا بيدروسا وخورخي دي فروتوس كافيين. كما سجل ماركوس يورينتي وديفيد هانكو هدفي أتلتيكو مدريد صاحب المركز الثالث في الفوز 2-0 على سيلتا فيغو. فاز ألافيس على إلتشي 2-0 على أرضه، وفاز خيتافي على ليفانتي 1-0 بفضل هدف المهاجم إينيس أونال من ركلة جزاء في الوقت المحتسب بدل الضائع. سجل غوتو هدفاً برأسه في الوقت المحتسب بدل الضائع ليقود الفريق للفوز 2-1 على شتوتغارت، وهو ما أطلق مشاهد الابتهاج الجامح في ملعب فرايبورغ وأسقط حامل اللقب بايرن ميونيخ إلى المركز الرابع. سجل المهاجمون اليابانيون هدفي فرايبورج، وافتتح يويتو سوزوكي التسجيل. ويتأخر النادي المتواضع القادم من جنوب غرب ألمانيا بنقطة واحدة عن المتصدر باير ليفركوزن. وخسر يونيون برلين 5-1 على أرضه أمام هوفنهايم. وخسر بوروسيا مونشنجلادباخ صاحب المركز الأخير أمام مضيفه شالكه 2-1. بينما استعاد حامل اللقب أرسنال تقدمه بفارق ست نقاط في القمة على مانشستر سيتي، سيقضي يونايتد يوم عيد الميلاد في المركز الأخير في دوري الدرجة الأولى الإنجليزي للمرة الأولى منذ عام 1936. وانتقل كريستال بالاس من القاع بعد تعادله 2-2 خارج ملعبه مع سندرلاند. وتغلب برايتون على إيبسويتش المتعثر 4-0، وخسر إيفرتون 2-1 أمام نوتنجهام فورست. أعلن إبسويتش لاحقًا رحيل المدير غاري أونيل. ردت جماهير فيورنتينا بغضب على خسارة الفريق 3-1 على أرضه أمام بولونيا في ديربي ديل أبينينو. تم طرد كريست إيناو أولاي في الدقيقة 54 والنتيجة 1-1 بعد حصوله على البطاقة الصفراء الثانية، وخطف الضيوف الأهداف عبر روبرتو بيكولي وينس أودغارد. وتركت الهزيمة الرابعة لفيورنتينا في خمس مباريات الفريق فوق منطقة الهبوط مباشرة. وسجل المهاجم البرتغالي جوستافو فاريلا (21 عاما) هدفه الثالث عشر هذا الموسم في فوز مونزا 2-1 على فينيتسيا. كما كان هدف رولاندو ماندراجورا في الشوط الأول كافيا لفوز تورينو على كالياري 1-صفر على أرضه وسجل المهاجم جوستافو فاريلا هدف الفوز ليقود مونزا للفوز 2-1 على فينيتسيا المتعثر. وخسر جنوة على أرضه أمام أودينيزي 2-0. استمتع مدرب المغرب السابق وليد الركراكي بفوز 6-0 في أول ظهور له كمدرب لرين في نادي سابل في كأس فرنسا، حيث سجل المهاجم الغزير إستيبان ليبول ثلاثية. وخسر باريس سان جيرمان 3-2 أمام سوشو من الدرجة الثانية، واحتاج ليون إلى ركلات الترجيح ليتغلب على نانسي من الدرجة الثانية بعد التعادل 2-2."
    }
   }
  },
@@ -8243,13 +8124,13 @@
    "ts": 1797840253000,
    "cat": "اقتصاد",
    "country": "",
-   "score": 67.65488638888888,
+   "score": 67.45819844444443,
    "verifiedBy": [
     "BBC عربي",
     "الرؤية عمان",
     "الشرق الأوسط"
    ],
-   "verifiedAt": 1797842465427,
+   "verifiedAt": 1797842784984,
    "matches": 4,
    "world": false,
    "realImg": "https://ichef.bbci.co.uk/news/1200/branded_arabic/63ca/live/92588f90-fd04-11f1-abf0-a3ddbaa4709d.jpg",
@@ -8285,12 +8166,12 @@
    "ts": 1797839896000,
    "cat": "صحة",
    "country": "الصين",
-   "score": 62.43671972222222,
+   "score": 62.24003177777778,
    "verifiedBy": [
     "Al Jazeera English",
     "Gulf News"
    ],
-   "verifiedAt": 1797842465428,
+   "verifiedAt": 1797842784984,
    "matches": 2,
    "world": true,
    "realImg": "https://www.aljazeera.com/wp-content/uploads/2026/12/getty_6b28c8e5b4-1797834981.jpg?resize=1920%2C1440",
@@ -8366,11 +8247,11 @@
    "ts": 1797840175000,
    "cat": "عربي",
    "country": "",
-   "score": 60.607219722222226,
+   "score": 60.41053177777778,
    "verifiedBy": [
     "سكاي نيوز عربية"
    ],
-   "verifiedAt": 1797842465429,
+   "verifiedAt": 1797842784985,
    "matches": 1,
    "world": false,
    "realImg": "https://www.skynewsarabia.com/images/v7/2018/08/09/1171896/1200/630/1-1171896.jpg",
@@ -8406,11 +8287,11 @@
    "ts": 1797840562000,
    "cat": "تكنولوجيا",
    "country": "",
-   "score": 60.843719722222225,
+   "score": 60.64703177777778,
    "verifiedBy": [
     "سكاي نيوز عربية"
    ],
-   "verifiedAt": 1797842465429,
+   "verifiedAt": 1797842784985,
    "matches": 1,
    "world": false,
    "realImg": "https://www.skynewsarabia.com/images/v1/2026/09/27/1894609/1200/630/1-1894609.jpg",
@@ -8446,11 +8327,11 @@
    "ts": 1797835163000,
    "cat": "صحة",
    "country": "",
-   "score": 58.54433083333333,
+   "score": 58.347642888888885,
    "verifiedBy": [
     "NYT World"
    ],
-   "verifiedAt": 1797842465429,
+   "verifiedAt": 1797842784985,
    "matches": 1,
    "world": false,
    "realImg": "",
@@ -8488,11 +8369,11 @@
    "ts": 1797840223000,
    "cat": "عالمي",
    "country": "أمريكا",
-   "score": 62.63655305555555,
+   "score": 62.43986511111111,
    "verifiedBy": [
     "Al Jazeera English"
    ],
-   "verifiedAt": 1797842465428,
+   "verifiedAt": 1797842784984,
    "matches": 1,
    "world": true,
    "realImg": "https://www.aljazeera.com/wp-content/uploads/2026/12/reuters_6b27d585-1797772677.jpg?resize=1920%2C1440",
@@ -8528,12 +8409,12 @@
    "ts": 1797840882000,
    "cat": "عربي",
    "country": "",
-   "score": 59.039275277777776,
+   "score": 58.842587333333334,
    "verifiedBy": [
     "الشرق الأوسط",
     "القدس العربي دولي"
    ],
-   "verifiedAt": 1797842465429,
+   "verifiedAt": 1797842784985,
    "matches": 2,
    "world": false,
    "realImg": "https://static.srpcdigital.com/styles/1200x600/public/2026-12/1919800.jpeg.webp?VersionId=fq.WpcABXm2Hr_06SblFJfsMTP6h_V0o",
@@ -8569,13 +8450,13 @@
    "ts": 1797840602000,
    "cat": "عربي",
    "country": "السعودية",
-   "score": 58.868164166666666,
+   "score": 58.671476222222225,
    "verifiedBy": [
     "القدس العربي دولي",
     "CNN عربي",
     "الرؤية عمان"
    ],
-   "verifiedAt": 1797842465429,
+   "verifiedAt": 1797842784985,
    "matches": 4,
    "world": true,
    "realImg": "https://cdn.alquds.com/uploads/f6aeb069f8b82ce2a8d7852556fa0011.jpg",
@@ -8594,7 +8475,7 @@
    "en": {
     "title": "The coalition announces that a pier in Jizan was attacked by the Houthis",
     "summary": "Riyadh - Agencies The Saudi-led coalition announced on Sunday that the Khazine Gas Company in the city of Jeddah overlooking the Red Sea was attacked by a drone launched by the Yemeni Houthi group, in light of the escalation of violence.",
-    "body": "The Saudi-led coalition announced that a pier in the port of Jizan was subjected to a Houthi attack. This came in conjunction with the Houthis’ announcement of targeting Saudi facilities and ports, including Jeddah, Jazan, and Riyadh. The coalition explained that the attack occurred on a pier in the port of Jazan City for basic and manufacturing industries in the west of the Kingdom. Civil Defense issued a warning of a potential danger in Riyadh before later lifting it. Houthi spokesman Yahya Sarie announced the targeting of the Gas and Private Industries Company, the Port of Jeddah, and the Port of Jazan. This was preceded by warnings to evacuate the port of Jeddah and consider it a military target in response to the targeting of Yemeni ports. Military data indicated that another operation was carried out targeting pumping station number five on the East-West pipeline in the capital, Riyadh. Air strikes on Yemen continued during the last hours. The raids targeted the oxygen plant in the Dahban area, north of Sanaa, and the port of Mokha for the second day in a row. It also targeted a gas station in the Ma'bar area in Dhamar Governorate. The data reported deaths in the Qataba District of Al-Dhalea Governorate, and victims in the Al-Dhabab area in Taiz and the Shadaa District in Saada. Some border areas witnessed artillery shelling in addition to air strikes."
+    "body": "The Saudi-led coalition announced that a pier in the port of Jizan was subjected to a Houthi attack. This came in conjunction with the Houthis’ announcement of targeting Saudi facilities and ports, including Jeddah, Jizan, and Riyadh. The coalition explained that the attack occurred on a pier in the port of Jazan City for basic and manufacturing industries in the west of the Kingdom. Civil Defense issued a warning of a potential danger in Riyadh before later lifting it. Houthi spokesman Yahya Sarie announced the targeting of the Gas and Private Industries Company, the Port of Jeddah, and the Port of Jazan. This was preceded by warnings to evacuate the port of Jeddah and consider it a military target in response to the targeting of Yemeni ports. Military data indicated that another operation was carried out targeting pumping station number five on the East-West pipeline in the capital, Riyadh. Air strikes on Yemen continued during the last hours. The raids targeted the oxygen plant in the Dahban area, north of Sanaa, and the port of Mokha for the second day in a row. It also targeted a gas station in the Ma'bar area in Dhamar Governorate. The data reported deaths in the Qataba District of Al-Dhalea Governorate, and victims in the Al-Dhabab area in Taiz and the Shadaa District in Saada. Some border areas witnessed artillery shelling in addition to air strikes."
    }
   }
  },
@@ -8695,11 +8576,11 @@
    "ts": 1797841526000,
    "cat": "عربي",
    "country": "",
-   "score": 59.432830833333334,
+   "score": 59.23614288888889,
    "verifiedBy": [
     "الشرق الأوسط"
    ],
-   "verifiedAt": 1797842465429,
+   "verifiedAt": 1797842784985,
    "matches": 1,
    "world": false,
    "realImg": "https://static.srpcdigital.com/styles/1200x600/public/2026-12/1919814.jpeg.webp?VersionId=AjHn4AJ4fpMVgJ0xrYmUulJMFvOmAfPt",
@@ -8735,11 +8616,11 @@
    "ts": 1797833407000,
    "cat": "سياسة",
    "country": "",
-   "score": 64.47121972222223,
+   "score": 64.27453177777778,
    "verifiedBy": [
     "BBC World"
    ],
-   "verifiedAt": 1797842465428,
+   "verifiedAt": 1797842784984,
    "matches": 1,
    "world": false,
    "realImg": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/b971/live/0435bf40-fcfe-11f1-9e17-6baccad93aa4.jpg",
@@ -8775,13 +8656,13 @@
    "ts": 1797841886000,
    "cat": "تكنولوجيا",
    "country": "",
-   "score": 59.65283083333333,
+   "score": 59.45614288888889,
    "verifiedBy": [
     "عربي21",
     "الرؤية عمان",
     "الشرق الأوسط"
    ],
-   "verifiedAt": 1797842465429,
+   "verifiedAt": 1797842784985,
    "matches": 3,
    "world": false,
    "realImg": "",
@@ -8817,11 +8698,11 @@
    "ts": 1797829080000,
    "cat": "سياسة",
    "country": "لبنان",
-   "score": 58.82694194444444,
+   "score": 58.630254,
    "verifiedBy": [
     "الجزيرة نت"
    ],
-   "verifiedAt": 1797842465429,
+   "verifiedAt": 1797842784985,
    "matches": 1,
    "world": true,
    "realImg": "https://www.aljazeera.net/wp-content/uploads/2023/01/6QHDLBTFPVHNBPMDV5MGRANBLU.jpg?resize=1920%2C1440",
@@ -8857,11 +8738,11 @@
    "ts": 1797842389000,
    "cat": "عالمي",
    "country": "",
-   "score": 79.96021972222222,
+   "score": 79.76353177777779,
    "verifiedBy": [
     "سكاي نيوز عربية"
    ],
-   "verifiedAt": 1797842465427,
+   "verifiedAt": 1797842784984,
    "matches": 1,
    "world": false,
    "realImg": "https://www.skynewsarabia.com/images/v1/2026/12/21/1912530/1200/630/1-1912530.png",
@@ -8897,11 +8778,11 @@
    "ts": 1797841457000,
    "cat": "سياسة",
    "country": "السعودية",
-   "score": 69.39066416666667,
+   "score": 69.19397622222222,
    "verifiedBy": [
     "Al Jazeera English"
    ],
-   "verifiedAt": 1797842465427,
+   "verifiedAt": 1797842784984,
    "matches": 1,
    "world": true,
    "realImg": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1797841442.jpg?resize=1920%2C1080&amp;quality=80",
@@ -8937,12 +8818,12 @@
    "ts": 1797842037000,
    "cat": "سياسة",
    "country": "إسرائيل",
-   "score": 65.7451086111111,
+   "score": 65.54842066666666,
    "verifiedBy": [
     "عربي21",
     "القدس العربي دولي"
    ],
-   "verifiedAt": 1797842465428,
+   "verifiedAt": 1797842784984,
    "matches": 2,
    "world": true,
    "realImg": "",
@@ -8978,11 +8859,11 @@
    "ts": 1797842013000,
    "cat": "عالمي",
    "country": "إسبانيا",
-   "score": 60.73044194444444,
+   "score": 60.533754,
    "verifiedBy": [
     "Euronews"
    ],
-   "verifiedAt": 1797842465429,
+   "verifiedAt": 1797842784985,
    "matches": 1,
    "world": true,
    "realImg": "https://images.euronews.com/articles/stories/10/04/29/67/1200x675_cmsv2_8f612ccb-82d0-5660-88fe-ce0c87964fbc-10042967.jpg",
@@ -9002,6 +8883,125 @@
     "title": "الآلاف من بابا نويل يركضون ويركبون عبر جنوب أوروبا",
     "summary": "يملأ الآلاف من بابا نويل شوارع اليونان وإسبانيا والبرتغال، ويحتفلون بعيد الميلاد من خلال السباقات الاحتفالية والمبادرات الخيرية ومسيرات الدراجات النارية.",
     "body": "شارك آلاف الأشخاص الذين يرتدون زي بابا نويل في فعاليات احتفالية في جميع أنحاء اليونان وإسبانيا والبرتغال يوم الأحد 20 ديسمبر 2026. وفي أثينا، انضم أكثر من 2000 مشارك إلى حملة خيرية بطول 2.8 كيلومتر لدعم السكان الضعفاء، بما في ذلك المشردين. انضم ما يقرب من 4000 عداء، معظمهم من الأطفال، إلى سباق سانتا كلوز الذي يبلغ طوله خمسة كيلومترات في برشلونة، حيث ظهر حتى غرينش. وفي البرتغال، ركب المئات من سائقي الدراجات النارية الذين يرتدون زي بابا نويل، شوارع كاسكايس والقرى المجاورة على دراجات مزينة بشكل احتفالي. أطلق المنظم زيكا دوارتي المبادرة خلال جائحة كوفيد لجلب فرحة عيد الميلاد للأشخاص الذين يعانون من الوحدة أو العزلة. كما انضم كلب صغير يرتدي زي سانتا إلى الاحتفالات."
+   }
+  }
+ },
+ {
+  "id": "9e811a2254",
+  "title": "حريق في تجهيزات فرح بالسويس، والسيطرة عليه دون وفيات",
+  "label": "أخبار، مصر",
+  "cat": "أخبار",
+  "ts": 1797644220000,
+  "s": {
+   "link": "manual:suez-wedding-fire-20261219",
+   "src": "الخبر دلوقتي",
+   "lang": "ar",
+   "ts": 1797644220000,
+   "cat": "أخبار",
+   "country": "مصر",
+   "score": 999,
+   "manual": true,
+   "verifiedBy": [
+    "القاهرة 24"
+   ],
+   "verifiedAt": 1797842789962,
+   "matches": 1,
+   "world": false,
+   "realImg": "https://cdn.cairo24.com/UploadCache/libfiles/199/1/1200x675o/147.webp",
+   "manualImage": "",
+   "realVideo": "",
+   "hasRealMedia": true,
+   "sourceName": "القاهرة 24",
+   "sourceUrl": "https://www.cairo24.com/2550262",
+   "ar": {
+    "title": "حريق في تجهيزات فرح بالسويس، والسيطرة عليه دون وفيات",
+    "summary": "النيران اندلعت في موقع تجهيزات حفل زفاف بمنطقة السادات في السويس قبل ساعات من موعده، وقوات الحماية المدنية سيطرت على الحريق ومنعت امتداده للمناطق المجاورة، واتنقل مصابون بحالات اختناق للمستشفى دون وفيات.",
+    "body": "اندلع حريق في موقع تجهيزات حفل زفاف بمنطقة السادات التابعة لحي الأربعين في السويس، في الساعات الأولى من صباح السبت، أثناء تجهيزات حفل الحناء الذي يسبق الزفاف.\n\nدفعت قوات الحماية المدنية بعدد من سيارات الإطفاء إلى الموقع فور تلقي البلاغ، وسيطرت على النيران ومنعت امتدادها إلى المباني والمناطق المجاورة، وواصلت أعمال التبريد للتأكد من عدم تجدد الاشتعال.\n\nاستقبل مستشفى السويس الطبي مصابين بحالات اختناق نتيجة الأدخنة، دون وقوع وفيات أو حالات خطرة، وتحرر محضر بالواقعة وأُخطرت الجهات المختصة للتحقيق في أسباب الحريق."
+   },
+   "en": {
+    "title": "Fire at Suez wedding preparations contained, no deaths",
+    "summary": "Flames broke out at the wedding set-up site in Suez's Sadat district hours before the ceremony. Civil protection crews contained the blaze and stopped it spreading to nearby buildings; several people were treated for smoke inhalation, with no fatalities.",
+    "body": ""
+   }
+  }
+ },
+ {
+  "id": "6de84122eb",
+  "title": "بين تهديدات قاسم ورصاص بيروت.. لبنان أمام اختبار جديد",
+  "label": "عربي، لبنان",
+  "cat": "عربي",
+  "ts": 1797842642000,
+  "s": {
+   "link": "https://www.skynewsarabia.com/middle-east/1912545-%D8%AA%D9%87%D8%AF%D9%8A%D8%AF%D8%A7%D8%AA-%D9%82%D8%A7%D8%B3%D9%85-%D9%88%D8%B1%D8%B5%D8%A7%D8%B5-%D8%A8%D9%8A%D8%B1%D9%88%D8%AA-%D9%84%D8%A8%D9%86%D8%A7%D9%86-%D8%A3%D9%85%D8%A7%D9%85-%D8%A7%D8%AE%D8%AA%D8%A8%D8%A7%D8%B1-%D8%AC%D8%AF%D9%8A%D8%AF",
+   "src": "سكاي نيوز عربية",
+   "lang": "ar",
+   "ts": 1797842642000,
+   "cat": "عربي",
+   "country": "لبنان",
+   "score": 61.91814288888889,
+   "verifiedBy": [
+    "سكاي نيوز عربية"
+   ],
+   "verifiedAt": 1797842784985,
+   "matches": 1,
+   "world": true,
+   "realImg": "https://www.skynewsarabia.com/images/v1/2026/12/21/1912544/1200/630/1-1912544.jpeg",
+   "realVideo": "",
+   "hasRealMedia": true,
+   "imgLicensed": false,
+   "singleSource": true,
+   "breaking": true,
+   "breakingSince": 1797842784984,
+   "numbersRemoved": [],
+   "ar": {
+    "title": "بين تهديدات قاسم ورصاص بيروت.. لبنان أمام اختبار جديد",
+    "summary": "أعاد حشد حزب الله في وسط بيروت وخطاب أمينه العام نعيم قاسم المواجهة مع مؤسسات الدولة إلى التصعيد، بعدما لوّح بتحركات \"بلا سقف وبلا حدود\". وتزامن ذلك مع تطور أمني عقب التظاهرة، إذ أفادت رويترز بمقتل مواطن وإصابة آخرين بإطلاق نار مجهول المصدر.",
+    "body": "أعاد حشد حزب الله في وسط بيروت وخطاب أمينه العام نعيم قاسم المواجهة مع مؤسسات الدولة إلى التصعيد، بعدما لوّح بتحركات \"بلا سقف وبلا حدود\". وتزامن ذلك مع تطور أمني عقب التظاهرة، إذ أفادت رويترز بمقتل مواطن وإصابة آخرين بإطلاق نار مجهول المصدر.\nوفي برنامج \" رادار \" على \"سكاي نيوز عربية\"، تباينت قراءات رئيس تجمع العشائر العربية في لبنان بدر عبيد، ومكرم رباح، والكاتب والباحث السياسي علي السبيتي، بين التشديد على شرعية المؤسسات ورفض احتكار التمثيل الشيعي، وانتقاد غياب رؤية رسمية لمواجهة ضغط الحزب في الشارع.\nقال عبيد إن امتلاك حزب الله جمهورا لا يمنحه حق التحدث باسم الطائفة الشيعية، مشيرا إلى وجود حركة أمل وشخصيات مستقلة، وإلى حضور رئيس مجلس النواب نبيه بري . واعتبر أن الحزب حاول مصادرة تمثيل الطائفة لمصلحة موقفه الحزبي، لكنه لم ينجح.\nوأكد عبيد وقوفه خلف الدولة والجيش ومواقف الرئيس جوزيف عون ورئيس الحكومة نواف سلام، مشددا على أن الحكومة تستمد شرعيتها من تكليف مجلس النواب وثقته، في مقابل محاولة فرض المواقف عبر التعبئة الشعبية.\nمن جهته، حمّل رباح الحزب مسؤولية التجييش ومقتل المواطن عقب التظاهرة، رغم أن مصدر إطلاق النار ظل مجهولا في رواية رويترز. ودعا الجيش إلى حماية السلم الأهلي، معتبرا أن خطاب قاسم يستهدف الدولة وبري قبل سلام، ويعكس خشية من عودة الشيعة إلى مؤسسات الدولة.\nووجّه رباح اتهامات للحزب بالمسؤولية عن اغتيال رفيق الحريري، والتورط في حروب إقليمية وتهريب المخدرات وتدريب الحوثيين على استهداف السعودية، والمشاركة في العمليات العسكرية ضد السوريين. ووضع هذه الاتهامات ضمن موقفه من ارتباط سلاح الحزب بإيران وكلفته على لبنان والشيعة.\nورفض تحميل الدولة مسؤولية حرب لم تستشر في قرارها، مستشهدا بجهود سلام لإعادة الجنوبيين إلى قراهم.\nكما حذر من توظيف إعادة الإعمار لإنشاء مواقع تخدم الحرس الثوري الإيراني، بحسب تعبيره، وانتقد استمرار مشاركة الحزب في الحكومة بينما يصعّد ضدها.\nواعتبر رباح أن الخلاف يتجاوز ملف متفجرات ضهر البيدر إلى مسألة السلاح نفسه. ورفض وصف شاحنة المتفجرات بأنها \"شاحنة العزة والشرف\"، قائلا إن جوهر المواجهة هو نزع سلاح ميليشيا مرتبطة بإيران، لا معالجة قضية قضائية منفردة.\nفي المقابل، رأى السبيتي أن الحشد أظهر استمرار تفوق الحزب في القدرة على التعبئة، ووضع ضغطا شعبيا أمام السلطة. لكنه اعتبر أن الحزب يتحرك من موقع مأزوم، ويستخدم ما لديه لمواجهة الحكومة والقرارات الدولية.\nوأدان السبيتي قطع الطرق والإضرار بالأمن الاجتماعي، مؤكدا أن هذه التصرفات لا تعبر عن قوة. وميز بذلك بين قدرة الحزب على جمع مناصريه وبين توظيف التحركات بما يمس مصالح الناس واستقرارهم.\nوانتقد ردود فعل الرئاسة والحكومة، معتبرا أنها تنشغل بتبرير مواقفها بدلا من تقديم رؤية سياسية واضحة. وقال إن الحزب استطاع تحويل هزيمته أمام إسرائيل إلى مكسب داخلي، مستفيدا من غياب خطاب رسمي يحول تراجعه العسكري إلى قوة للدولة اللبنانية.\nوتساءل السبيتي عن إجراءات الدولة والقضاء بحق قاسم، وعن بقاء الحزب داخل الحكومة رغم التصعيد ضدها. وأكد أن موقفه المعلن لا يزال يرفض تسليم السلاح، رابطا الأزمة بحسابات إقليمية وإيرانية، مع احتمال أن يكون الخطاب المفتوح وسيلة لتنفيس الاحتقان داخل قواعده."
+   },
+   "en": {
+    "title": "Between Qassem's threats and Beirut's bullets... Lebanon is facing a new test",
+    "summary": "Hezbollah's mobilization in central Beirut and the speech of its Secretary-General, Naim Qassem, escalated the confrontation with state institutions, after he threatened \"without ceiling and without limits\" movements. This coincided with a security development following the demonstration, as Reuters reported that a citizen was killed and others injured by gunfire from an unknown source.",
+    "body": "Hezbollah's mobilization in central Beirut and the speech of its Secretary-General, Naim Qassem, escalated the confrontation with state institutions, after he threatened \"without ceiling and without limits\" movements. This coincided with a security development following the demonstration, as Reuters reported that a citizen was killed and others injured by gunfire from an unknown source. In the “Radar” program on “Sky News Arabia,” the readings of the head of the Arab Clans Association in Lebanon, Badr Obaid, Makram Rabah, and the writer and political researcher Ali Al-Sabiti, varied between emphasizing the legitimacy of institutions and rejecting the monopoly of Shiite representation, and criticizing the absence of an official vision to confront the party’s pressure in the street. Obaid said that Hezbollah having an audience does not give it the right to speak on behalf of the Shiite community, pointing to the presence of the Amal Movement and independent figures, and the presence of Parliament Speaker Nabih Berri. He considered that the party tried to confiscate the sect's representation in favor of its partisan position, but it did not succeed. Obaid affirmed his support for the state, the army, and the positions of President Joseph Aoun and Prime Minister Nawaf Salam, stressing that the government derives its legitimacy from the mandate and confidence of the House of Representatives, as opposed to trying to impose positions through popular mobilization. For his part, Rabah held the party responsible for the army and the killing of the citizen following the demonstration, although the source of the shooting remained unknown in the Reuters account. He called on the army to protect civil peace, considering that Qassem's speech targets the state and Berri before Salam, and reflects a fear of the Shiites' return to state institutions. Rabah accused the party of being responsible for the assassination of Rafik Hariri, involvement in regional wars, drug smuggling, training the Houthis to target Saudi Arabia, and participating in military operations against the Syrians. He placed these accusations within his position on the connection of the party’s weapons to Iran and its cost to Lebanon and the Shiites. He refused to hold the state responsible for a war that was not consulted in its decision, citing peace efforts to return the southerners to their villages. He also warned against using reconstruction to create sites that serve the Iranian Revolutionary Guard, as he put it, and criticized the party’s continued participation in the government while it escalates against it. Rabah considered that the dispute goes beyond the issue of the Dahr al-Baidar explosives to the issue of the weapon itself. He refused to describe the explosives truck as a \"truck of pride and honour,\" saying that the essence of the confrontation was to disarm a militia linked to Iran, not to address a single judicial case. On the other hand, Al-Subaiti believed that the crowd demonstrated the party’s continued superiority in the ability to mobilize, and put popular pressure on the authorities. But he considered that the party was moving from a position of crisis, and was using what it had to confront the government and international resolutions. Al-Sabiti condemned the blocking of roads and harming social security, stressing that these actions do not express force. In this way, he distinguished between the party's ability to gather its supporters and employing movements in a way that affects people's interests and stability. He criticized the reactions of the presidency and the government, considering that they were preoccupied with justifying their positions instead of presenting a clear political vision. He said that the party was able to turn its defeat against Israel into an internal gain, benefiting from the absence of an official discourse that would transform its military decline into strength for the Lebanese state. Al-Sabiti wondered about the state and judicial measures against Qasim, and about the party remaining within the government despite the escalation against it. He stressed that his stated position still refuses to hand over weapons, linking the crisis to regional and Iranian calculations, with the possibility that the open discourse will be a means of venting tension within his bases."
+   }
+  }
+ },
+ {
+  "id": "db22bc0c02",
+  "title": "رئيس نابولي يهاجم لاعبيه: ارحلوا إن كنتم مشتتين",
+  "label": "رياضة",
+  "cat": "رياضة",
+  "ts": 1797842485000,
+  "s": {
+   "link": "https://aawsat.com/node/5355120",
+   "src": "الشرق الأوسط",
+   "lang": "ar",
+   "ts": 1797842485000,
+   "cat": "رياضة",
+   "country": "",
+   "score": 43.822198444444446,
+   "verifiedBy": [
+    "الشرق الأوسط"
+   ],
+   "verifiedAt": 1797842784986,
+   "matches": 1,
+   "world": false,
+   "realImg": "https://static.srpcdigital.com/styles/1200x600/public/2026-12/1919828.png.webp?VersionId=OyW0iLUsq3620qDVqPHrqXzKrVa9fqXZ",
+   "realVideo": "",
+   "hasRealMedia": true,
+   "imgLicensed": false,
+   "singleSource": true,
+   "breaking": true,
+   "breakingSince": 1797842784986,
+   "numbersRemoved": [],
+   "ar": {
+    "title": "رئيس نابولي يهاجم لاعبيه: ارحلوا إن كنتم مشتتين",
+    "summary": "وجَّه أوريليو دي لورينتيس رئيس نادي نابولي انتقادات حادة للاعبين نوا لانغ ورافا مارين عقب تعادل فريقه مع أتالانتا 2 / 2 مساء الأحد في الدوري الإيطالي.",
+    "body": "وجَّه أوريليو دي لورينتيس، رئيس نادي نابولي، انتقادات حادة للاعبين نوا لانغ ورافا مارين، عقب تعادل فريقه مع أتالانتا 2 / 2 مساء الأحد في الدوري الإيطالي لكرة القدم، كما دخل في مشادة كلامية مع تشيرو فيرارا، لاعب نابولي السابق والمحلل التلفزيوني، خلال مداخلة هاتفية مباشرة عبر منصة «دازن» الإيطالية.\nوكتب دي لورينتيس رسالة عبر منصة «إكس» انتقد فيها اللاعبين، قائلاً: «قدم نابولي مباراة جيدة، لكننا كنا نلعب بتسعة لاعبين أمام 13، بالنظر إلى الأخطاء التي ارتكبها رافا مارين ولانغ وكلفتنا الكثير. عندما تلعب في الدوري الإيطالي، ولنادٍ كبير مثل نابولي، لا يمكنك ارتكاب مثل هذه الأخطاء. عليهما أن يتعلما كيفية ارتداء قميص نابولي، وأن يتخذا من كوستانتينو فافاسولي قدوة. هدفان رائعان من هويلوند ومكتوميناي».\nوتابع رئيس نابولي المباراة عبر بث منصة «دازن» على متن طائرته الخاصة، واتصل هاتفياً بالمذيعة ديليتا ليوتا للتعليق على ما كتبه، قائلاً إن الأخطاء التي يرتكبها بعض اللاعبين تضر بثقة زملائهم الذين يبذلون كل ما لديهم من أجل الفريق.\nوبعدما انتقد فيرارا توجيه اللوم علناً إلى لاعبين بعينهما، عاود دي لورينتيس الاتصال وطلب الحديث مباشرة مع المدافع السابق، قائلاً: «عزيزي تشيرو، ربما تنتمي إلى عالم كرة قدم تغير كثيراً خلال السنوات التي أعقبت اعتزالك»، وأضاف: «لدينا مسؤولية تجاه الجماهير. عندما ترتدي قميص نابولي، لا يمكنك ارتكاب أخطاء معينة، وهذه ليست أخطاء مباراة واحدة، بل تتكرر كثيراً خلال الأشهر الماضية. لا يوجد انقسام داخل غرفة الملابس، لكن يجب قول بعض الأمور لحماية اللاعبين الذين يقاتلون من أجل القميص، بينما هناك آخرون غائبون بأذهانهم. وإذا كانوا مشتتين، فيمكنهم الذهاب واللعب في مكان آخر»."
+   },
+   "en": {
+    "title": "The Napoli president attacks his players: Leave if you are distracted",
+    "summary": "Napoli club president Aurelio De Laurentiis harshly criticized players Noah Lang and Rafa Marin after his team tied with Atalanta 2-2 on Sunday evening in the Italian League.",
+    "body": "Aurelio De Laurentiis, president of Napoli, directed sharp criticism at players Noah Lang and Rafa Marin, following his team's 2-2 draw with Atalanta on Sunday evening in the Italian Football League. He also entered into a verbal altercation with Ciro Ferrara, a former Napoli player and television analyst, during a direct phone call on the Italian DAZN platform. De Laurentiis wrote a message on the “X” platform in which he criticized the players, saying: “Napoli played a good match, but we were playing with nine players against 13, given the mistakes made by Rafa Marin and Lange, which cost us a lot. When you play in the Italian League, for a big club like Napoli, you cannot make mistakes like this. They need to learn how to wear a Napoli shirt, and take Costantino Favasoli as a role model. Two great goals from Hoylund and McTominay.” The Napoli president followed the match via the DAZN platform on board his private plane, and phoned broadcaster Diletta Liotta to comment on what he wrote, saying that the mistakes committed by some players harm the confidence of their colleagues who are giving everything they have for the team. After Ferrara criticized the public blaming of specific players, De Laurentiis called back and asked to speak directly with the former defender, saying: “Dear Ciro, perhaps you belong to a football world that has changed a lot in the years that followed your retirement,” and added: “We have a responsibility towards the fans. When you wear a Napoli shirt, you cannot commit certain mistakes, and these are not mistakes in one match, but rather have been repeated frequently over the past months. There is no division in the dressing room, but some things need to be said to protect the players who are fighting for the shirt, while others are out of their minds. “If they are distracted, they can go and play somewhere else.”"
    }
   }
  }
