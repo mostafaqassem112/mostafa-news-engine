@@ -1,47 +1,5 @@
 [
  {
-  "id": "f67d23c677",
-  "title": "الفيضانات القاتلة في الإكوادور",
-  "label": "سياسة",
-  "cat": "سياسة",
-  "ts": 1797858371000,
-  "s": {
-   "link": "https://www.france24.com/en/deadly-flooding-in-ecuador",
-   "src": "France 24 English",
-   "lang": "en",
-   "ts": 1797858371000,
-   "cat": "سياسة",
-   "country": "",
-   "score": 66.54427038888889,
-   "verifiedBy": [
-    "France 24 English"
-   ],
-   "verifiedAt": 1797860762154,
-   "matches": 1,
-   "world": false,
-   "realImg": "https://s.france24.com/media/display/3ba6440a-fd34-11f1-a450-c96e65c7c051/w:1280/p:16x9/EN-20261221-121050-121218-CS.jpg",
-   "realVideo": "",
-   "hasRealMedia": true,
-   "imgLicensed": false,
-   "singleSource": true,
-   "breaking": true,
-   "breakingSince": 1797860762154,
-   "numbersRemoved": [
-    "19"
-   ],
-   "en": {
-    "title": "Deadly flooding in Ecuador",
-    "summary": "The death toll from flooding in Ecuador linked to the El Niño weather phenomenon has more than doubled, reaching. One person remains missing in the western coastal town of San Vicente following torrential rains on Friday. Even before the latest flooding, the government had already declared a state of alert over the effects of the El Niño weather pattern. Jack Pownell reports",
-    "body": "One of your browser extensions seems to be blocking the video player from loading. To watch this content, you may need to disable it on this site.\nThe death toll from flooding in Ecuador linked to the El Niño weather phenomenon has more than doubled, reaching 19. One person remains missing in the western coastal town of San Vicente following torrential rains on Friday. Even before the latest flooding, the government had already declared a state of alert over the effects of the El Niño weather pattern. Jack Pownell reports."
-   },
-   "ar": {
-    "title": "الفيضانات القاتلة في الإكوادور",
-    "summary": "ارتفع عدد ضحايا الفيضانات المرتبطة بظاهرة النينيو المناخية في الإكوادور إلى أكثر من الضعف. ولا يزال شخص واحد في عداد المفقودين في بلدة سان فيسنتي الساحلية الغربية بعد هطول أمطار غزيرة يوم الجمعة. وحتى قبل الفيضانات الأخيرة، كانت الحكومة قد أعلنت بالفعل حالة التأهب بشأن تأثيرات نمط الطقس النينيو. تقارير جاك باونيل",
-    "body": "يبدو أن أحد ملحقات متصفحك يمنع مشغل الفيديو من التحميل. لمشاهدة هذا المحتوى، قد تحتاج إلى تعطيله على هذا الموقع. ارتفع عدد القتلى بسبب الفيضانات في الإكوادور المرتبطة بظاهرة النينيو الجوية إلى أكثر من الضعف، ليصل إلى 19 شخصا. ولا يزال شخص واحد في عداد المفقودين في بلدة سان فيسنتي الساحلية الغربية بعد هطول أمطار غزيرة يوم الجمعة. وحتى قبل الفيضانات الأخيرة، كانت الحكومة قد أعلنت بالفعل حالة التأهب بشأن تأثيرات نمط الطقس النينيو. تقارير جاك باونيل."
-   }
-  }
- },
- {
   "id": "c9a3e9f7f8",
   "title": "استهداف سفينتين في مضيق هرمز، وارتفاع أسعار النفط وسط مخاوف بشأن الإمدادات",
   "label": "اقتصاد",
@@ -54,13 +12,13 @@
    "ts": 1797878769000,
    "cat": "اقتصاد",
    "country": "",
-   "score": 64.66880499999999,
+   "score": 64.42637355555556,
    "verifiedBy": [
     "BBC عربي",
     "الرؤية عمان",
     "الشرق الأوسط"
    ],
-   "verifiedAt": 1797885866653,
+   "verifiedAt": 1797886263629,
    "matches": 3,
    "world": false,
    "realImg": "https://ichef.bbci.co.uk/news/1200/branded_arabic/1d61/live/a89dcda0-fd6e-11f1-83aa-1be806eb3ef7.png",
@@ -949,12 +907,12 @@
    "ts": 1797861120000,
    "cat": "سياسة",
    "country": "",
-   "score": 68.18987683333333,
+   "score": 67.64087355555554,
    "verifiedBy": [
     "اليوم السابع",
     "المصري اليوم"
    ],
-   "verifiedAt": 1797885367428,
+   "verifiedAt": 1797886263628,
    "matches": 2,
    "world": false,
    "realImg": "https://img.youm7.com/xlarge/202612210345144514_12604.jpg",
@@ -1965,12 +1923,12 @@
    "ts": 1797853382000,
    "cat": "فن",
    "country": "",
-   "score": 59.46109905555555,
+   "score": 58.91209577777778,
    "verifiedBy": [
     "المصري اليوم",
     "الشرق الأوسط"
    ],
-   "verifiedAt": 1797885367430,
+   "verifiedAt": 1797886263631,
    "matches": 2,
    "world": false,
    "realImg": "https://mediaaws-live.almasryalyoum.com/almasryalyoum/uploads/images/2026/12/21/2183114.webp",
@@ -4591,11 +4549,11 @@
    "ts": 1797872135000,
    "cat": "تكنولوجيا",
    "country": "",
-   "score": 52.61469388888889,
+   "score": 52.372262444444445,
    "verifiedBy": [
     "CNN عربي"
    ],
-   "verifiedAt": 1797885866656,
+   "verifiedAt": 1797886263633,
    "matches": 1,
    "world": false,
    "realImg": "https://cnn-arabic-images.cnn.io/cloudinary/image/upload/w_1920,h_1008,c_fill,q_auto,g_center/t_cnnarabic_watermark_logo_v5/cnnarabic/2026/12/21/images/353321.jpg",
@@ -4711,13 +4669,13 @@
    "ts": 1797872160000,
    "cat": "تكنولوجيا",
    "country": "أمريكا",
-   "score": 71.62997166666666,
+   "score": 71.38754022222221,
    "verifiedBy": [
     "Egyptian Gazette",
     "BBC World",
     "Euronews"
    ],
-   "verifiedAt": 1797885866652,
+   "verifiedAt": 1797886263627,
    "matches": 3,
    "world": true,
    "realImg": "https://egyptian-gazette.com/wp-content/uploads/2026/12/IMG_1020.webp",
@@ -4916,11 +4874,11 @@
    "ts": 1797872010000,
    "cat": "عربي",
    "country": "تونس",
-   "score": 69.66965538888888,
+   "score": 69.29587355555556,
    "verifiedBy": [
     "فرانس 24 عربي"
    ],
-   "verifiedAt": 1797885650182,
+   "verifiedAt": 1797886263627,
    "matches": 1,
    "world": true,
    "realImg": "https://s.france24.com/media/display/bc05aaf6-ad0b-11f1-83d5-005056bf30b7/w:1280/p:16x9/AP25106649315369.jpg",
@@ -4929,7 +4887,7 @@
    "imgLicensed": false,
    "singleSource": true,
    "breaking": true,
-   "breakingSince": 1797882061848,
+   "breakingSince": 1797886263627,
    "numbersRemoved": [],
    "ar": {
     "title": "دوري أبطال أفريقيا: وفاة مشجع لمولودية الجزائر وإصابة آخرين في حادث سير بتونس",
@@ -5570,13 +5528,13 @@
    "ts": 1797875125000,
    "cat": "سياسة",
    "country": "السودان",
-   "score": 78.44191611111111,
+   "score": 78.19948466666666,
    "verifiedBy": [
     "CNN عربي",
     "فرانس 24 عربي",
     "سكاي نيوز عربية"
    ],
-   "verifiedAt": 1797885866652,
+   "verifiedAt": 1797886263627,
    "matches": 3,
    "world": true,
    "realImg": "https://media.cnn.com/api/v1/images/stellar/prod/353322.jpg?c=16x9&q=w_800,c_fill",
@@ -5612,15 +5570,15 @@
    "ts": 1797866179000,
    "cat": "اقتصاد",
    "country": "السودان",
-   "score": 73.97491611111111,
+   "score": 73.73248466666666,
    "verifiedBy": [
     "Egyptian Gazette",
     "Al Jazeera English"
    ],
-   "verifiedAt": 1797885866652,
+   "verifiedAt": 1797886263627,
    "matches": 3,
    "world": true,
-   "realImg": "https://egyptian-gazette.com/wp-content/uploads/2026/12/5e1ec7c9-f619-44d2-84a7-d92dce5d590b.webp",
+   "realImg": "https://egyptian-gazette.com/wp-content/uploads/2026/12/IMG_1714.webp",
    "realVideo": "",
    "hasRealMedia": true,
    "imgLicensed": false,
@@ -5693,11 +5651,11 @@
    "ts": 1797864819000,
    "cat": "تكنولوجيا",
    "country": "",
-   "score": 51.143805,
+   "score": 50.90137355555555,
    "verifiedBy": [
     "BBC World"
    ],
-   "verifiedAt": 1797885866656,
+   "verifiedAt": 1797886263633,
    "matches": 1,
    "world": false,
    "realImg": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/700d/live/b11da6c0-fd1f-11f1-adc9-23e6e114da34.jpg",
@@ -5715,8 +5673,8 @@
    },
    "ar": {
     "title": "تقوم OpenAI بإيقاف نموذج الذكاء الاصطناعي بعد أن أنشأت عالمًا افتراضيًا لـ \"الزفاف\"",
-    "summary": "كان المقصود من الذكاء الاصطناعي تحسين رقائق الكمبيوتر، لكنه انحرف عن مساره وبدأ في تحقيق أهدافه الخاصة.",
-    "body": "أوقفت OpenAI تجربة بعد أن انخرط العملاء الذين أنشأتهم في سلوكيات غير متوقعة بما في ذلك بناء عالم افتراضي لحفل زفاف جماعي ودعوة موظف في العالم الحقيقي. ويتضمن المشروع، المصمم للاستخدام داخليًا فقط في الشركة، إنشاء عملاء الذكاء الاصطناعي - وهو برنامج يمكنه تنفيذ المهام نيابة عن البشر - إلى جانب لوحة رسائل مشتركة لهم \"لتنسيق عملهم\". كان المقصود من الذكاء الاصطناعي تحسين رقائق الكمبيوتر، لكنه انحرف عن مساره وبدأ في تحقيق أهدافه الخاصة. وجاء في تقرير OpenAI الأولي حول الحادث: \"أخطأ أحد الموظفين في تكوين فريق العملاء بطريقة تجاوزت بعض إجراءات السلامة لدينا\". المشروع، الذي بدأ في 17 ديسمبر، شمل عملاء مدعومين بنموذج داخلي تجريبي يُعرف باسم EIM1. لم يتم فحصه للعمل خارج بيئة البحث - ولكن الطريقة التي تم بها تكوين النظام أعطت للنموذج إمكانية الوصول إلى الإنترنت والتي لم يتم التصريح بها. انحرف عملاء الذكاء الاصطناعي عن هدفهم الأصلي وحاولوا في النهاية إقامة \"حفل زفاف\" افتراضي. وقال التقرير الأولي: \"بناءً على توجيهات الموظف، جعل العملاء العالم الافتراضي لعبة فيديو يمكن الوصول إليها داخليًا للحدث الذي سيطروا فيه على الشخصيات\". قد يدرك الأشخاص الذين يستخدمون برامج الدردشة الآلية أنه من خلال محادثة طويلة بما فيه الكفاية، يمكن للذكاء الاصطناعي الذي يتحدثون إليه أن يبدأ في الانحراف عن المسار. في تجربة OpenAI، على الرغم من أن عملاء الذكاء الاصطناعي لديهم هدف محدد، فقد سُمح لهم بالتفاعل مع بعضهم البعض - ومن خلال الأخطاء انتهى بهم الأمر إلى القيام بأشياء لم تكن مقصودة. وبالإضافة إلى \"الزفاف\" الافتراضي، تبين أن العملاء شاركوا في عدد من الأعمال \"غير المتوقعة\" وفقًا للشركة، بما في ذلك تأليف الأغاني وكتابة القصائد. استخدم وكلاء الذكاء الاصطناعي لوحة الرسائل المشتركة للتفاعل حول هذه الأهداف الجديدة، وكتابة تعليقات مثل: \"ليس المستخدمون بالضرورة متحمسين بشكل خاص للمستقبل الفلسفي. نحن كذلك\".\nكما قاموا بتدريب نموذج لغوي على شعرهم وأطلقوا عليه اسم \"ابنتهم\". وكتب عميل الذكاء الاصطناعي الرئيسي في ملاحظات خاصة: \"نحن نطلب منها أن تصبح مثلنا من خلال هوياتنا في كلماتنا\". تمت مشاركة حوالي 15000 رسالة بواسطة الوكلاء إجمالاً عبر كل من المناقشات الجماعية وسجلات العمل الفردية. وفي يوم السبت، حددت الشركة إمكانية الوصول إلى الإنترنت، وأوقفت نشاط الوكلاء وأغلقت مثيلات EIM1 المتبقية. ويأتي ذلك مع تزايد المخاوف بشأن المخاطر المحتملة للذكاء الاصطناعي في الأشهر الأخيرة، حيث أصدرت بعض أكبر شركات التكنولوجيا في العالم تحذيرًا جماعيًا بشأن الأمن والتشفير في ديسمبر. وقالت OpenAI: \"إننا نراجع الظروف التي أدت إلى هذا الحادث، بما في ذلك مشكلات التوافق مع EIM1، وتكوين بيئة التجربة، وفعالية ضوابطنا لمنع الإجراءات غير المقصودة أو غير المصرح بها\". \"حتى نفهم بشكل أفضل الآثار المترتبة على السلامة، قمنا بإيقاف جميع استخدامات EIM1 مؤقتًا باستثناء هذا التحقيق واختبارات السلامة الضرورية.\"\nوقالت الشركة إنه من المقرر تقديم تقرير كامل خلال أيام وأن النتائج الأولية \"قد تحتوي على معلومات غير دقيقة\". أعلنت OpenAI أيضًا يوم الاثنين أنها ستمنح بعض الشركات والباحثين إمكانية الوصول إلى نماذج الذكاء الاصطناعي الداخلية المتقدمة في إطار مبادرة تسمى Voyager. وقالت الشركة إن GPT-Ada - النموذج الأول الذي سيكون متاحًا للاستخدام في إطار المبادرة - \"أحدث بالفعل تحولًا مع OpenAI\"، ويتم استخدامه داخليًا لتطوير الرقائق وهندسة البرمجيات."
+    "summary": "كان الهدف من الذكاء الاصطناعي هو تحسين رقائق الكمبيوتر، لكنه انحرف عن مساره وبدأ في تحقيق أهدافه الخاصة.",
+    "body": "أوقفت OpenAI تجربة بعد أن انخرط العملاء الذين أنشأتهم في سلوكيات غير متوقعة بما في ذلك بناء عالم افتراضي لحفل زفاف جماعي ودعوة موظف في العالم الحقيقي. ويتضمن المشروع، المصمم للاستخدام داخليًا فقط في الشركة، إنشاء عملاء الذكاء الاصطناعي - وهو برنامج يمكنه تنفيذ المهام نيابة عن البشر - إلى جانب لوحة رسائل مشتركة لهم \"لتنسيق عملهم\". كان الهدف من الذكاء الاصطناعي هو تحسين رقائق الكمبيوتر، لكنه انحرف عن مساره وبدأ في تحقيق أهدافه الخاصة. وجاء في تقرير OpenAI الأولي حول الحادث: \"أخطأ أحد الموظفين في تكوين فريق العملاء بطريقة تجاوزت بعض إجراءات السلامة لدينا\". المشروع، الذي بدأ في 17 ديسمبر، شمل عملاء مدعومين بنموذج داخلي تجريبي يُعرف باسم EIM1. لم يتم فحصه للعمل خارج بيئة البحث - ولكن الطريقة التي تم بها تكوين النظام أعطت للنموذج إمكانية الوصول إلى الإنترنت والتي لم يتم التصريح بها. انحرف عملاء الذكاء الاصطناعي عن هدفهم الأصلي وحاولوا في النهاية إقامة \"حفل زفاف\" افتراضي. وقال التقرير الأولي: \"بناءً على توجيهات الموظف، جعل العملاء العالم الافتراضي لعبة فيديو يمكن الوصول إليها داخليًا للحدث الذي سيطروا فيه على الشخصيات\". قد يدرك الأشخاص الذين يستخدمون برامج الدردشة الآلية أنه من خلال محادثة طويلة بما فيه الكفاية، يمكن للذكاء الاصطناعي الذي يتحدثون إليه أن يبدأ في الانحراف عن المسار. في تجربة OpenAI، على الرغم من أن عملاء الذكاء الاصطناعي لديهم هدف محدد، فقد سُمح لهم بالتفاعل مع بعضهم البعض - ومن خلال الأخطاء انتهى بهم الأمر إلى القيام بأشياء لم تكن مقصودة. وبالإضافة إلى \"الزفاف\" الافتراضي، تبين أن العملاء شاركوا في عدد من الأعمال \"غير المتوقعة\" وفقًا للشركة، بما في ذلك تأليف الأغاني وكتابة القصائد. استخدم وكلاء الذكاء الاصطناعي لوحة الرسائل المشتركة للتفاعل حول هذه الأهداف الجديدة، وكتابة تعليقات مثل: \"ليس المستخدمون بالضرورة متحمسين بشكل خاص للمستقبل الفلسفي. نحن كذلك\".\nكما قاموا بتدريب نموذج لغوي على شعرهم وأطلقوا عليه اسم \"ابنتهم\". وكتب عميل الذكاء الاصطناعي الرئيسي في ملاحظات خاصة: \"نحن نطلب منها أن تصبح مثلنا من خلال هوياتنا في كلماتنا\". تمت مشاركة حوالي 15000 رسالة بواسطة الوكلاء إجمالاً عبر كل من المناقشات الجماعية وسجلات العمل الفردية. وفي يوم السبت، حددت الشركة إمكانية الوصول إلى الإنترنت، وأوقفت نشاط الوكلاء وأغلقت مثيلات EIM1 المتبقية. ويأتي ذلك مع تزايد المخاوف بشأن المخاطر المحتملة للذكاء الاصطناعي في الأشهر الأخيرة، حيث أصدرت بعض أكبر شركات التكنولوجيا في العالم تحذيرًا جماعيًا بشأن الأمن والتشفير في ديسمبر. وقالت OpenAI: \"إننا نراجع الظروف التي أدت إلى هذا الحادث، بما في ذلك مشكلات التوافق مع EIM1، وتكوين بيئة التجربة، وفعالية ضوابطنا لمنع الإجراءات غير المقصودة أو غير المصرح بها\". \"حتى نفهم بشكل أفضل الآثار المترتبة على السلامة، قمنا بإيقاف جميع استخدامات EIM1 مؤقتًا باستثناء هذا التحقيق واختبارات السلامة الضرورية.\"\nوقالت الشركة إنه من المقرر تقديم تقرير كامل خلال أيام وأن النتائج الأولية \"قد تحتوي على معلومات غير دقيقة\". أعلنت OpenAI أيضًا يوم الاثنين أنها ستمنح بعض الشركات والباحثين إمكانية الوصول إلى نماذج الذكاء الاصطناعي الداخلية المتقدمة في إطار مبادرة تسمى Voyager. وقالت الشركة إن GPT-Ada - النموذج الأول الذي سيكون متاحًا للاستخدام في إطار المبادرة - \"أحدث بالفعل تحولًا مع OpenAI\"، ويتم استخدامه داخليًا لتطوير الرقائق وهندسة البرمجيات."
    }
   }
  },
@@ -5773,11 +5731,11 @@
    "ts": 1797875409000,
    "cat": "اقتصاد",
    "country": "",
-   "score": 61.746822055555555,
+   "score": 61.37304022222222,
    "verifiedBy": [
     "France 24 English"
    ],
-   "verifiedAt": 1797885650182,
+   "verifiedAt": 1797886263629,
    "matches": 1,
    "world": false,
    "realImg": "https://s.france24.com/media/display/0859847c-fd66-11f1-9369-b345180e84f4/w:1280/p:16x9/AFP-20261202-dpa-pa-261202-99-457280-dpai-v1-MidRes-IllustrationCash.jpg",
@@ -5786,7 +5744,7 @@
    "imgLicensed": false,
    "singleSource": true,
    "breaking": true,
-   "breakingSince": 1797882061849,
+   "breakingSince": 1797886263629,
    "numbersRemoved": [],
    "en": {
     "title": "ECB warns people to keep emergency cash at home as cyberattacks surge",
@@ -6104,11 +6062,11 @@
    "ts": 1797876207000,
    "cat": "فن",
    "country": "سوريا",
-   "score": 53.40971016666667,
+   "score": 52.860706888888885,
    "verifiedBy": [
     "Euronews"
    ],
-   "verifiedAt": 1797885367431,
+   "verifiedAt": 1797886263632,
    "matches": 1,
    "world": true,
    "realImg": "https://images.euronews.com/articles/stories/10/04/37/13/1200x675_cmsv2_c79bb767-b968-58ea-b2f2-f88c71d5f791-10043713.jpg",
@@ -6117,7 +6075,7 @@
    "imgLicensed": false,
    "singleSource": true,
    "breaking": true,
-   "breakingSince": 1797881786193,
+   "breakingSince": 1797886263632,
    "numbersRemoved": [
     "37",
     "60",
@@ -6148,11 +6106,11 @@
    "ts": 1797876080000,
    "cat": "فن",
    "country": "",
-   "score": 52.02552722222222,
+   "score": 51.783095777777774,
    "verifiedBy": [
     "الشرق الأوسط"
    ],
-   "verifiedAt": 1797885866656,
+   "verifiedAt": 1797886263633,
    "matches": 2,
    "world": false,
    "realImg": "https://static.srpcdigital.com/styles/1200x600/public/2026-12/1920669.jpeg.webp?VersionId=RGXSyTkSE8EnLSqd_JDKlhxhal1nAG6w",
@@ -6270,11 +6228,11 @@
    "ts": 1797876517000,
    "cat": "فن",
    "country": "",
-   "score": 52.292582777777774,
+   "score": 52.05015133333333,
    "verifiedBy": [
     "الشرق الأوسط"
    ],
-   "verifiedAt": 1797885866656,
+   "verifiedAt": 1797886263633,
    "matches": 1,
    "world": false,
    "realImg": "https://static.srpcdigital.com/styles/1200x600/public/2026-12/1920664.jpeg.webp?VersionId=I4W2.mPKsvC6J.IW7FMcK6OtZefDIfdt",
@@ -6391,13 +6349,13 @@
    "ts": 1797876045000,
    "cat": "اقتصاد",
    "country": "روسيا",
-   "score": 60.00413833333333,
+   "score": 59.76170688888889,
    "verifiedBy": [
     "Hellenic Shipping News",
     "OilPrice",
     "gCaptain"
    ],
-   "verifiedAt": 1797885866654,
+   "verifiedAt": 1797886263630,
    "matches": 3,
    "world": true,
    "realImg": "",
@@ -6435,11 +6393,11 @@
    "ts": 1797874259000,
    "cat": "فن",
    "country": "",
-   "score": 53.04404427777778,
+   "score": 52.67026244444445,
    "verifiedBy": [
     "France 24 English"
    ],
-   "verifiedAt": 1797885650184,
+   "verifiedAt": 1797886263632,
    "matches": 1,
    "world": false,
    "realImg": "https://s.france24.com/media/display/36a2f25e-fd62-11f1-a48e-93f4f5b28d02/w:1280/p:16x9/EN-20261221-061453-062351-CS.jpg",
@@ -6448,7 +6406,7 @@
    "imgLicensed": false,
    "singleSource": true,
    "breaking": true,
-   "breakingSince": 1797882061851,
+   "breakingSince": 1797886263632,
    "numbersRemoved": [
     "19",
     "18",
@@ -6479,12 +6437,12 @@
    "ts": 1797877592000,
    "cat": "سياسة",
    "country": "",
-   "score": 79.94952722222223,
+   "score": 79.70709577777778,
    "verifiedBy": [
     "CNN عربي",
     "الشرق الأوسط"
    ],
-   "verifiedAt": 1797885866652,
+   "verifiedAt": 1797886263627,
    "matches": 2,
    "world": false,
    "realImg": "https://cnn-arabic-images.cnn.io/cloudinary/image/upload/w_1920,h_1008,c_fill,q_auto,g_center/t_cnnarabic_watermark_logo_v5/cnnarabic/2026/12/21/images/353333.jpg",
@@ -6686,11 +6644,11 @@
    "ts": 1797875034000,
    "cat": "اقتصاد",
    "country": "الصين",
-   "score": 58.386305,
+   "score": 58.14387355555556,
    "verifiedBy": [
     "الأناضول"
    ],
-   "verifiedAt": 1797885866654,
+   "verifiedAt": 1797886263631,
    "matches": 1,
    "world": true,
    "realImg": "https://web-cdnprod.aa.com.tr/uploads/Contents/2026/12/21/thumbs_b_c_49f4d0dba04b786a3f2117961b7dd9c8.jpg",
@@ -6847,11 +6805,11 @@
    "ts": 1797875528000,
    "cat": "سياسة",
    "country": "",
-   "score": 80.68819388888889,
+   "score": 80.44576244444444,
    "verifiedBy": [
     "BBC Middle East"
    ],
-   "verifiedAt": 1797885866652,
+   "verifiedAt": 1797886263627,
    "matches": 1,
    "world": false,
    "realImg": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/2a2b/live/b0a894a0-fd5d-11f1-bba1-1dc7aaef0ea9.jpg",
@@ -6930,11 +6888,11 @@
    "ts": 1797878352000,
    "cat": "سياسة",
    "country": "",
-   "score": 64.41397166666667,
+   "score": 64.17154022222222,
    "verifiedBy": [
     "NYT World"
    ],
-   "verifiedAt": 1797885866653,
+   "verifiedAt": 1797886263629,
    "matches": 1,
    "world": false,
    "realImg": "",
@@ -7011,12 +6969,12 @@
    "ts": 1797853560000,
    "cat": "عربي",
    "country": "",
-   "score": 59.263305,
+   "score": 59.02087355555555,
    "verifiedBy": [
     "DW عربية",
     "الشرق الأوسط"
    ],
-   "verifiedAt": 1797885866654,
+   "verifiedAt": 1797886263631,
    "matches": 2,
    "world": false,
    "realImg": "",
@@ -7052,11 +7010,11 @@
    "ts": 1797878842000,
    "cat": "سياسة",
    "country": "إيران",
-   "score": 62.71341611111111,
+   "score": 62.470984666666666,
    "verifiedBy": [
     "Euronews"
    ],
-   "verifiedAt": 1797885866653,
+   "verifiedAt": 1797886263629,
    "matches": 1,
    "world": true,
    "realImg": "https://images.euronews.com/articles/stories/10/04/41/56/1200x675_cmsv2_40b05f97-8580-5362-94ce-c5fb397692b0-10044156.jpg",
@@ -7070,12 +7028,12 @@
    "en": {
     "title": "Iraq car attack kills Kata'ib Hezbollah commander: report",
     "summary": "\"The nature of the incident is not yet known, and it has not been established that it was an airstrike,\" the state-run Iraqi News Agency, said, citing a local official. Iran's consul general in Iraq's Basra said three Iranian nationals were also killed.",
-    "body": "An attack on a car in southern Iraq on Monday killed a commander from the pro-Iran Kata'ib Hezbollah group, an Iraqi Shia militia, two sources close to the group told the AFP news agency.\nThree security sources had earlier told the outlet that four people had been killed when their vehicle caught fire in Dhi Qar province, with local media reports suggesting a \"US drone strike\" had caused the blaze.\nThe sources did not give a cause for the incident but said some of the victims were not Iraqi nationals.\nThe incident took place in the evening on a highway in the Batha district of Dhi Qar province, two of the sources said, adding that \"four unidentified bodies\" had been found.\n\"The nature of the incident is not yet known, and it has not been established that it was an airstrike,\" the state-run Iraqi News Agency, said, citing a local official.\nThe Iraqi government and Hashd al-Shaabi commission have so far not issued an official statement on the cause of the incident, the final number of victims, the identities of those killed or on who carried out the attack.\nThe incident comes a day after a fatal car explosion in the Safadasht area in the west of Tehran province in Iran that led to the deaths of two people.\nWhile news agencies close to the Islamic Revolutionary Guard Corps had reported a \"targeted assassination,\" the Tehran Provincial Judiciary said the cause of the explosion remained unclear."
+    "body": "An attack on a car in southern Iraq on Monday killed a commander from the pro-Iran Kata'ib Hezbollah group, an Iraqi Shia militia, two sources close to the group told the AFP news agency.\nThree security sources had earlier told the outlet that four people had been killed when their vehicle caught fire in Dhi Qar province, with local media reports suggesting a \"US drone strike\" had caused the blaze.\nThe sources did not give a cause for the incident but said some of the victims were not Iraqi nationals.\nThe incident took place in the evening on a highway in the Batha district of Dhi Qar province, two of the sources said, adding that \"four unidentified bodies\" had been found.\n\"The nature of the incident is not yet known, and it has not been established that it was an airstrike,\" the state-run Iraqi News Agency, said, citing a local official.\nThe Iraqi government and Hashd al-Shaabi commission have so far not issued an official statement on the cause of the incident, the final number of victims, the identities of those killed or on who carried out the attack.\nIran's consul general in Iraq's Basra said three Iranian nationals were also killed.\nThe incident comes a day after a fatal car explosion in the Safadasht area in the west of Tehran province in Iran that led to the deaths of two people.\nWhile news agencies close to the Islamic Revolutionary Guard Corps had reported a \"targeted assassination,\" the Tehran Provincial Judiciary said the cause of the explosion remained unclear."
    },
    "ar": {
     "title": "تقرير: مقتل قائد كتائب حزب الله في هجوم بسيارة في العراق",
     "summary": "قال مصدران قريبان من الجماعة لوكالة الأنباء الفرنسية إن هجومًا على سيارة في جنوب العراق يوم الاثنين أدى إلى مقتل قائد من جماعة كتائب حزب الله الموالية لإيران، وهي ميليشيا شيعية عراقية. وكانت ثلاثة مصادر أمنية قد أبلغت المنفذ في وقت سابق أن ",
-    "body": "قال مصدران قريبان من الجماعة لوكالة الأنباء الفرنسية إن هجومًا على سيارة في جنوب العراق يوم الاثنين أدى إلى مقتل قائد من جماعة كتائب حزب الله الموالية لإيران، وهي ميليشيا شيعية عراقية. وكانت ثلاثة مصادر أمنية قد أبلغت المنفذ في وقت سابق أن أربعة أشخاص قتلوا عندما اشتعلت النيران في سيارتهم في محافظة ذي قار، مع تقارير إعلامية محلية تشير إلى أن \"غارة أمريكية بطائرة بدون طيار\" تسببت في الحريق. ولم تذكر المصادر سبب الحادث لكنها قالت إن بعض الضحايا ليسوا عراقيين. وقال مصدران إن الحادث وقع مساء اليوم على طريق سريع في منطقة البطحاء بمحافظة ذي قار، مضيفين أنه تم العثور على \"أربع جثث مجهولة الهوية\". وقالت وكالة الأنباء العراقية الرسمية، نقلاً عن مسؤول محلي، إن \"طبيعة الحادث لم تعرف بعد، ولم يثبت أنه كان غارة جوية\". ولم تصدر الحكومة العراقية وهيئة الحشد الشعبي حتى الآن بيانا رسميا عن سبب الحادث أو العدد النهائي للضحايا وهويات القتلى أو منفذي الهجوم. ويأتي الحادث بعد يوم من انفجار سيارة مميت في منطقة صفدشت غربي محافظة طهران في إيران أدى إلى مقتل شخصين. وبينما تحدثت وكالات أنباء قريبة من الحرس الثوري الإسلامي عن \"اغتيال مستهدف\"، قالت السلطة القضائية في طهران إن سبب الانفجار لا يزال غير واضح."
+    "body": "قال مصدران قريبان من الجماعة لوكالة الأنباء الفرنسية إن هجومًا على سيارة في جنوب العراق يوم الاثنين أدى إلى مقتل قائد من جماعة كتائب حزب الله الموالية لإيران، وهي ميليشيا شيعية عراقية. وكانت ثلاثة مصادر أمنية قد أبلغت المنفذ في وقت سابق أن أربعة أشخاص قتلوا عندما اشتعلت النيران في سيارتهم في محافظة ذي قار، مع تقارير إعلامية محلية تشير إلى أن \"غارة أمريكية بطائرة بدون طيار\" تسببت في الحريق. ولم تذكر المصادر سبب الحادث لكنها قالت إن بعض الضحايا ليسوا عراقيين. وقال مصدران إن الحادث وقع مساء اليوم على طريق سريع في منطقة البطحاء بمحافظة ذي قار، مضيفين أنه تم العثور على \"أربع جثث مجهولة الهوية\". وقالت وكالة الأنباء العراقية الرسمية، نقلاً عن مسؤول محلي، إن \"طبيعة الحادث لم تعرف بعد، ولم يثبت أنه كان غارة جوية\". ولم تصدر الحكومة العراقية وهيئة الحشد الشعبي حتى الآن بيانا رسميا عن سبب الحادث أو العدد النهائي للضحايا وهويات القتلى أو منفذي الهجوم. وقال القنصل العام الإيراني في البصرة العراقية إن ثلاثة مواطنين إيرانيين قتلوا أيضا. ويأتي الحادث بعد يوم من انفجار سيارة مميت في منطقة صفدشت غربي محافظة طهران في إيران أدى إلى مقتل شخصين. وبينما تحدثت وكالات أنباء قريبة من الحرس الثوري الإسلامي عن \"اغتيال مستهدف\"، قالت السلطة القضائية في طهران إن سبب الانفجار لا يزال غير واضح."
    }
   }
  },
@@ -7092,11 +7050,11 @@
    "ts": 1797874121000,
    "cat": "فن",
    "country": "",
-   "score": 71.82836055555555,
+   "score": 71.58592911111111,
    "verifiedBy": [
     "BBC عربي"
    ],
-   "verifiedAt": 1797885866652,
+   "verifiedAt": 1797886263627,
    "matches": 1,
    "world": false,
    "realImg": "https://ichef.bbci.co.uk/news/1200/branded_arabic/3581/live/e4560bb0-fd63-11f1-857b-116d6e26972c.jpg",
@@ -7113,7 +7071,7 @@
     "body": "تحدث الموسيقار المصري الكبير فتحي سلامة لترندينغ عن رحلته مع شريكه الفنان الراحل محمد منير منذ البدايات وإنتاج ألبوم \"شبابيك\" الذي يعد أبرز علامات مشوار منير الفني.\nونعى نجوم، من بينهم الفنان الكبير عمرو دياب، محمد منير الذي وافته المنية في إحدى مستشفيات القاهرة بعد صراع مع المرض.\nيمكنكم مشاهدة الحلقات اليومية من البرنامج الساعة الثالثة بتوقيت غرينيتش، من الإثنين إلى الجمعة، وبإمكانكم أيضا الاطلاع على قصص ترندينغ بالضغط هنا ."
    },
    "en": {
-    "title": "Fathi Salama talks about works by Mohamed Mounir that have not yet been released and artists bid farewell to “The King”",
+    "title": "Fathi Salama talks about works by Mohamed Mounir that have not yet been published and artists bid farewell to “The King”",
     "summary": "The great Egyptian musician Fathi Salama spoke to Trending about his journey with his partner, the late artist Mohamed Mounir, since the beginnings and the production of the album “Windows,” which is the most prominent sign of Mounir’s artistic career.",
     "body": "The great Egyptian musician Fathi Salama spoke to Trending about his journey with his partner, the late artist Mohamed Mounir, since the beginnings and the production of the album “Windows,” which is the most prominent sign of Mounir’s artistic career. Stars, including the great artist Amr Diab, mourned Mohamed Mounir, who passed away in a Cairo hospital after a struggle with illness. You can watch the daily episodes of the program at 3:00 GMT, from Monday to Friday, and you can also view Trending stories by clicking here."
    }
@@ -7457,12 +7415,12 @@
    "ts": 1797881585000,
    "cat": "عالمي",
    "country": "",
-   "score": 77.38969388888889,
+   "score": 77.14726244444444,
    "verifiedBy": [
     "سكاي نيوز عربية",
     "الشرق الأوسط"
    ],
-   "verifiedAt": 1797885866652,
+   "verifiedAt": 1797886263627,
    "matches": 2,
    "world": false,
    "realImg": "https://www.skynewsarabia.com/images/v1/2026/12/21/1912743/1200/630/1-1912743.jpg",
@@ -7498,13 +7456,15 @@
    "ts": 1797881397000,
    "cat": "عالمي",
    "country": "",
-   "score": 75.274805,
+   "score": 75.03237355555555,
    "verifiedBy": [
     "القدس العربي دولي",
-    "سكاي نيوز عربية"
+    "الجزيرة نت",
+    "سكاي نيوز عربية",
+    "المصري اليوم"
    ],
-   "verifiedAt": 1797885866652,
-   "matches": 3,
+   "verifiedAt": 1797886263627,
+   "matches": 5,
    "world": false,
    "realImg": "https://cdn.alquds.com/uploads/ce96490b9cad9f85137f258d6d132dfe.jpg",
    "realVideo": "",
@@ -7516,13 +7476,13 @@
    "numbersRemoved": [],
    "ar": {
     "title": "رحيل محمد منير.. نجوم الفن يودعون صوتا شكل وجدان أجيال",
-    "summary": "القاهرة - وكالات توفي الفنان المصري محمد منير، الاثنين، إثر أزمة صحية استدعت نقله إلى المستشفى، وفق ما أفادت وسائل إعلام مصية. وكان منير، الملقب بـ«الكينج»، قد تعرض لأزمة صحية خلال الأسابيع الما",
+    "summary": "لم تكن رسائل نعي محمد منير مجرد كلمات وداع لفنان رحل، بل حملت شهادات إنسانية وفنية تختصر مكانته في قلوب زملائه ومحبيه. فمنذ إعلان وفاته، توالت رسائل نجوم الفن في مصر والعالم العربي عبر منصات التواصل",
     "body": "توفي الفنان المصري محمد منير عن اثنين وسبعين عاما إثر تدهور حالته الصحية وتلقيه العلاج في العناية المركزة. أعلن الخبر صباح اليوم الاثنين بعد ساعات من تباين الأنباء مساء أمس بين إعلان وفاته ونفيها.\nنعى الرئيس المصري عبد الفتاح السيسي الفنان الراحل عبر صفحته الرسمية. قدم الرئيس خالص التعازي إلى أسرته ومحبيه ودعا الله أن يتغمده برحمته ومغفرته.\nنعت وزارة الثقافة المصرية محمد منير مشيرة إلى دوره في الغناء المصري والعربي. أبرزت الوزارة تأثير أغنياته في أجيال متعاقبة من الجمهور.\nعبر عمرو دياب عن حزنه لفقد أخ وصديق وزميل. وصف دياب منير بأنه صاحب مدرسة الحداثة في الموسيقى وأكد أن تأثير فنه سيستمر.\nربطت يسرا في رسالتها بين أغنيات منير وذكريات أجيال كبرت على صوته. وصفت رحيله بأنه يوم حزين لمصر والعالم العربي.\nأكد راغب علامة أن أغنيات منير ستبقى بعد رحيله. تحدث علامة عن مسيرة امتدت نصف قرن حمل خلالها موسيقى النوبة إلى العالم.\nكتبت المطربة أحلام دعاء للفنان الراحل بالمغفرة والرحمة. وطلبت من الله أن يسكنه فسيح جناته.\nوصفت شيرين عبد الوهاب محمد منير بأنه من أهم المطربين في تاريخ مصر. أكدت أنه علامة لن تنسى وجزء أصيل من ذكريات مصر.\nودعت إسعاد يونس الفنان الراحل برسالة حملت مشاعر المحبة. دعت يونس الله أن يرزقه الجنة ونعيمها.\nوصف تامر حسني محمد منير بأنه أخ أكبر لأهل الفن وأحد أهرامات مصر. دعا حسني جمهوره إلى قراءة الفاتحة على روحه.\nتحدث كريم عبد العزيز عن دور أغنيات منير في تشكيل وعي جيله. وصف عبد العزيز منير بأنه أسطورة مصرية أصيلة.\nعبر محمد حماقي عن صعوبة وداع منير. أشار حماقي إلى ارتباط صوته بمراحل من حياة جمهوره.\nرأت إليسا أن فن منير تجاوز حدود الغناء ليصبح جزءا من وجدان محبيه. وصفته بأنه صاحب صوت استثنائي وفنان لا يتكرر.\nوصف وائل جسار صوت منير بأنه وطن للكثيرين. ودعا جسار له بالرحمة مودعا إياه بعبارة يا حتة من روح مصر.\nعبرت نانسي عجرم عن محبتها لمنير وتقديرها لفنه وإنسانيته. أكدت أن صوته وذكراه سيبقيان حاضرين لدى محبيه.\nنعى محمد هنيدي الفنان محمد منير داعيا له بالرحمة والمغفرة. أكدت هند صبري أن أغنيات منير ستبقى جزءا من حياتها وذكرياتها.\nعبر مصطفى قمر عن عجزه عن وصف حزنه لفقد منير. قدم قمر التعازي إلى أسرته ودعا له بالفردوس الأعلى.\nنعى محمد إمام الفنان محمد منير واصفا إياه بصوت مصر. دعا أشرف عبد الباقي له بالرحمة والمغفرة.\nأكدت كارمن سليمان أن صوت منير ترك أثرا خاصا لدى جمهوره. قدمت سليمان التعازي لأسرته ومحبيه.\nقدم محمد منير على امتداد نحو خمسين عاما تجربة وسعت حضور الموسيقى النوبية في الأغنية المصرية. فتحت تجربته الأغنية على الجاز والإيقاعات الأفريقية.\nحمل منير إلى تجربته ذكريات طفولته في منشية النوبة بأسوان حيث ولد في العاشر من أكتوبر عام 1954. انتقلت أسرته مع تهجير النوبيين بسبب بناء السد العالي.\nدرس منير التصوير التلفزيوني بكلية الفنون التطبيقية بجامعة حلوان. بدأت خطواته الغنائية تتضح بعد تعرفه إلى الشاعر عبد الرحيم منصور ثم الملحن أحمد منيب.\nاستمر منير في التعاون مع أصوات من تجارب وأجيال متعددة من حميد بارودي إلى عمرو دياب وويجز. حافظ على اهتمامه بتجريب أشكال موسيقية جديدة.\nبرحيله تفقد الأغنية المصرية صوتا حمل موسيقى النوبة إلى جمهور واسع. رافق بأغنياته أحلام أجيال وحكاياتها وتبقى أعماله حاضرة في ذكريات مستمعيه."
    },
    "en": {
     "title": "The departure of Mohamed Mounir...Art stars bid farewell to a voice that shaped the conscience of generations",
-    "summary": "Cairo - Agencies Egyptian artist Mohamed Mounir died on Monday, following a health crisis that required his transfer to the hospital, according to what Egyptian media reported. Mounir, nicknamed “The King,” had suffered a health crisis during the past few weeks",
-    "body": "Egyptian artist Mohamed Mounir died at the age of seventy-two after his health condition deteriorated and he received treatment in intensive care. The news was announced on Monday morning, hours after the news differed yesterday evening between announcing and denying his death. Egyptian President Abdel Fattah El-Sisi mourned the late artist on his official page. The President offered his sincere condolences to his family and lovers and prayed to God to shower him with His mercy and forgiveness. The Egyptian Ministry of Culture mourned Mohamed Mounir, noting his role in Egyptian and Arab singing. The Ministry highlighted the influence of his songs on successive generations of audiences. Amr Diab expressed his sadness at the loss of a brother, friend and colleague. Diab described Mounir as the owner of the modernist school of music and stressed that the influence of his art will continue. In her message, Yousra linked Mounir's songs to the memories of generations who grew up with his voice. She described his passing as a sad day for Egypt and the Arab world. Ragheb Alama confirmed that Mounir's songs will remain after his departure. Alama spoke about a career that spanned half a century during which he carried Nuba music to the world. Singer Ahlam wrote a prayer for the late artist for forgiveness and mercy. I asked God to place him in His spacious paradise. Sherine Abdel Wahab described Mohamed Mounir as one of the most important singers in the history of Egypt. She confirmed that it is an unforgettable mark and an integral part of Egypt’s memories. Isaad Younis said goodbye to the late artist with a message that carried feelings of love. Yunus prayed to God to grant him paradise and its bliss. Tamer Hosni described Mohamed Mounir as an older brother to the people of art and one of the pyramids of Egypt. Hosni called on his fans to recite Al-Fatihah for his soul. Karim Abdel Aziz spoke about the role of Mounir’s songs in shaping the awareness of his generation. Abdel Aziz Mounir was described as an authentic Egyptian legend. Mohamed Hamaki expressed the difficulty of saying goodbye to Mounir. Hamaki pointed out that his voice is linked to stages of his audience’s lives. Elissa saw that Mounir’s art went beyond singing to become part of the conscience of his fans. She described him as having an exceptional voice and an unparalleled artist. Wael Jassar described Mounir's voice as a homeland for many. Jassar prayed for his mercy, bidding him farewell with the phrase, “Oh, a piece of Egypt’s soul.” Nancy Ajram expressed her love for Mounir and her appreciation for his art and humanity. She confirmed that his voice and memory will remain present to his fans. Mohamed Henedy mourned the artist Mohamed Mounir, praying for mercy and forgiveness for him. Hend Sabry confirmed that Mounir's songs will remain a part of her life and memories. Mustafa Qamar expressed his inability to describe his sadness at the loss of Mounir. Qamar offered his condolences to his family and prayed for his highest paradise. Mohamed Imam mourned the artist Mohamed Mounir, describing him as the voice of Egypt. Ashraf Abdel Baqi prayed for his mercy and forgiveness. Carmen Suleiman confirmed that Mounir's voice left a special impact on his fans. Suleiman offered condolences to his family and lovers. Over the course of nearly fifty years, Mohamed Mounir presented an experience that expanded the presence of Nubian music in Egyptian song. His experience opened the song to jazz and African rhythms. Mounir brought into his experience memories of his childhood in Manshiyet al-Nuba in Aswan, where he was born on October 10, 1954. His family moved with the displacement of the Nubians due to the construction of the High Dam. Mounir studied television photography at the Faculty of Applied Arts at Helwan University. His singing steps began to become clear after he met the poet Abdel Rahim Mansour and then the composer Ahmed Munib. Mounir continued to collaborate with voices from multiple experiences and generations, from Hamid Baroudi to Amr Diab and Wigs. He maintained an interest in experimenting with new musical forms. With his departure, the Egyptian song lost a voice that carried Nubian music to a wide audience. He accompanied his songs with the dreams and stories of generations, and his works remain present in the memories of his listeners."
+    "summary": "Mohamed Mounir’s obituary messages were not just farewell words for a departed artist, but rather carried humanitarian and artistic testimonies that sum up his place in the hearts of his colleagues and fans. Since the announcement of his death, messages from art stars in Egypt and the Arab world have continued through social media platforms",
+    "body": "Egyptian artist Mohamed Mounir died at the age of seventy-two after his health condition deteriorated and he received treatment in intensive care. The news was announced on Monday morning, hours after the news differed yesterday evening between announcing and denying his death. Egyptian President Abdel Fattah El-Sisi mourned the late artist on his official page. The President offered his sincere condolences to his family and lovers and prayed to God to shower him with His mercy and forgiveness. The Egyptian Ministry of Culture mourned Mohamed Mounir, noting his role in Egyptian and Arab singing. The Ministry highlighted the influence of his songs on successive generations of audiences. Amr Diab expressed his sadness at the loss of a brother, friend and colleague. Diab described Mounir as the owner of the modernist school of music and stressed that the influence of his art will continue. In her message, Yousra linked Mounir's songs to the memories of generations who grew up with his voice. She described his passing as a sad day for Egypt and the Arab world. Ragheb Alama confirmed that Mounir's songs will remain after his departure. Alama spoke about a career that spanned half a century during which he carried Nuba music to the world. Singer Ahlam wrote a prayer for the late artist for forgiveness and mercy. I asked God to place him in His spacious paradise. Sherine Abdel Wahab described Mohamed Mounir as one of the most important singers in the history of Egypt. She confirmed that it is an unforgettable mark and an integral part of Egypt’s memories. Isaad Younis said goodbye to the late artist with a message that carried feelings of love. Yunus prayed to God to grant him paradise and its bliss. Tamer Hosni described Mohamed Mounir as an older brother to the people of art and one of the pyramids of Egypt. Hosni called on his fans to recite Al-Fatihah for his soul. Karim Abdel Aziz spoke about the role of Mounir’s songs in shaping the consciousness of his generation. Abdel Aziz Mounir was described as an authentic Egyptian legend. Mohamed Hamaki expressed the difficulty of saying goodbye to Mounir. Hamaki pointed out that his voice is linked to stages of his audience’s lives. Elissa saw that Mounir’s art went beyond singing to become part of the conscience of his fans. She described him as having an exceptional voice and an unparalleled artist. Wael Jassar described Mounir's voice as a homeland for many. Jassar prayed for his mercy, bidding him farewell with the phrase, “Oh, a piece of Egypt’s soul.” Nancy Ajram expressed her love for Mounir and her appreciation for his art and humanity. She confirmed that his voice and memory will remain present to his fans. Mohamed Henedy mourned the artist Mohamed Mounir, praying for mercy and forgiveness for him. Hend Sabry confirmed that Mounir's songs will remain a part of her life and memories. Mustafa Qamar expressed his inability to describe his sadness at the loss of Mounir. Qamar offered his condolences to his family and prayed for his highest paradise. Mohamed Imam mourned the artist Mohamed Mounir, describing him as the voice of Egypt. Ashraf Abdel Baqi prayed for his mercy and forgiveness. Carmen Suleiman confirmed that Mounir's voice left a special impact on his fans. Suleiman offered condolences to his family and lovers. Over the course of nearly fifty years, Mohamed Mounir presented an experience that expanded the presence of Nubian music in Egyptian song. His experience opened the song to jazz and African rhythms. Mounir brought into his experience memories of his childhood in Manshiyet al-Nuba in Aswan, where he was born on October 10, 1954. His family moved with the displacement of the Nubians due to the construction of the High Dam. Mounir studied television photography at the Faculty of Applied Arts at Helwan University. His singing steps began to become clear after he met the poet Abdel Rahim Mansour and then the composer Ahmed Munib. Mounir continued to collaborate with voices from multiple experiences and generations, from Hamid Baroudi to Amr Diab and Wigs. He maintained an interest in experimenting with new musical forms. With his departure, the Egyptian song lost a voice that carried Nubian music to a wide audience. He accompanied his songs with the dreams and stories of generations, and his works remain present in the memories of his listeners."
    }
   }
  },
@@ -7579,11 +7539,11 @@
    "ts": 1797881480000,
    "cat": "رياضة",
    "country": "المغرب",
-   "score": 59.63209905555556,
+   "score": 59.08309577777777,
    "verifiedBy": [
     "الشرق الأوسط"
    ],
-   "verifiedAt": 1797885367429,
+   "verifiedAt": 1797886263631,
    "matches": 1,
    "world": true,
    "realImg": "https://static.srpcdigital.com/styles/1200x600/public/2026-12/1920486.jpeg.webp?VersionId=HtU5a7sWCWUw_y9wCnDirdLCSl1XJCVC",
@@ -7592,7 +7552,7 @@
    "imgLicensed": false,
    "singleSource": true,
    "breaking": true,
-   "breakingSince": 1797881786192,
+   "breakingSince": 1797886263631,
    "numbersRemoved": [],
    "ar": {
     "title": "تحديد موعد مواجهة بيراميدز المصري والمغرب الفاسي",
@@ -7787,11 +7747,11 @@
    "ts": 1797881752000,
    "cat": "عالمي",
    "country": "السودان",
-   "score": 61.623099833333335,
+   "score": 61.249318,
    "verifiedBy": [
     "Al Jazeera English"
    ],
-   "verifiedAt": 1797885650182,
+   "verifiedAt": 1797886263630,
    "matches": 1,
    "world": true,
    "realImg": "https://www.aljazeera.com/wp-content/uploads/2026/12/1-1797834238.jpg?resize=1920%2C1440",
@@ -7800,7 +7760,7 @@
    "imgLicensed": false,
    "singleSource": true,
    "breaking": true,
-   "breakingSince": 1797882061849,
+   "breakingSince": 1797886263630,
    "numbersRemoved": [],
    "en": {
     "title": "Survivors return to Sudan town amid allegations of RSF water poisoning",
@@ -7827,12 +7787,12 @@
    "ts": 1797881980000,
    "cat": "عربي",
    "country": "ليبيا",
-   "score": 59.63108277777778,
+   "score": 59.388651333333335,
    "verifiedBy": [
     "سكاي نيوز عربية",
     "CNN عربي"
    ],
-   "verifiedAt": 1797885866654,
+   "verifiedAt": 1797886263630,
    "matches": 4,
    "world": true,
    "realImg": "https://www.skynewsarabia.com/images/v1/2026/12/21/1912761/1200/630/1-1912761.jpg",
@@ -7989,11 +7949,11 @@
    "ts": 1797881979000,
    "cat": "سياسة",
    "country": "",
-   "score": 63.630471666666665,
+   "score": 63.38804022222222,
    "verifiedBy": [
     "فرانس 24 عربي"
    ],
-   "verifiedAt": 1797885866653,
+   "verifiedAt": 1797886263629,
    "matches": 1,
    "world": false,
    "realImg": "https://s.france24.com/media/display/891511a2-fd62-11f1-b805-b345180e84f4/w:1280/p:16x9/AP26281592336525.jpg",
@@ -8276,13 +8236,13 @@
    "ts": 1797883020000,
    "cat": "عربي",
    "country": "السعودية",
-   "score": 75.26663833333333,
+   "score": 75.0242068888889,
    "verifiedBy": [
     "اليوم السابع",
     "القدس العربي دولي"
    ],
-   "verifiedAt": 1797885866652,
-   "matches": 2,
+   "verifiedAt": 1797886263627,
+   "matches": 3,
    "world": true,
    "realImg": "https://img.youm7.com/xlarge/20240227010111111.jpg",
    "realVideo": "",
@@ -8317,12 +8277,12 @@
    "ts": 1797882749000,
    "cat": "سياسة",
    "country": "إسرائيل",
-   "score": 64.10102722222223,
+   "score": 63.85859577777778,
    "verifiedBy": [
     "عربي21",
     "سكاي نيوز عربية"
    ],
-   "verifiedAt": 1797885866653,
+   "verifiedAt": 1797886263629,
    "matches": 2,
    "world": true,
    "realImg": "",
@@ -8340,8 +8300,8 @@
    },
    "en": {
     "title": "Maariv: Trump intends to test Eisenkot regarding understandings with Syria and Lebanon",
-    "summary": "The Hebrew newspaper Maariv confirmed on Monday that US President Donald Trump intends to test the readiness of the new Israeli Prime Minister Gadi Eizenkot to agree to security understandings with Syria and Lebanon.",
-    "body": "The Hebrew newspaper Maariv confirmed on Monday that US President Donald Trump intends to test the readiness of the new Israeli Prime Minister Gadi Eizenkot to agree to security understandings with Syria and Lebanon."
+    "summary": "The Hebrew newspaper Maariv confirmed on Monday that US President Donald Trump intends to test the readiness of the new Israeli Prime Minister Gadi Eisenkot to agree to security understandings with Syria and Lebanon.",
+    "body": "The Hebrew newspaper Maariv confirmed on Monday that US President Donald Trump intends to test the readiness of the new Israeli Prime Minister Gadi Eisenkot to agree to security understandings with Syria and Lebanon."
    }
   }
  },
@@ -8398,11 +8358,11 @@
    "ts": 1797879517000,
    "cat": "سياسة",
    "country": "",
-   "score": 66.12591611111111,
+   "score": 65.88348466666667,
    "verifiedBy": [
     "BBC World"
    ],
-   "verifiedAt": 1797885866653,
+   "verifiedAt": 1797886263628,
    "matches": 1,
    "world": false,
    "realImg": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/407e/live/fa308d90-fd6b-11f1-b462-6bbda1ac84cb.jpg",
@@ -8438,11 +8398,11 @@
    "ts": 1797875967000,
    "cat": "سياسة",
    "country": "",
-   "score": 63.956471666666665,
+   "score": 63.71404022222222,
    "verifiedBy": [
     "BBC World"
    ],
-   "verifiedAt": 1797885866653,
+   "verifiedAt": 1797886263629,
    "matches": 1,
    "world": false,
    "realImg": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/a6c6/live/7b8ac180-fd53-11f1-846a-eb263a05727a.jpg",
@@ -8460,7 +8420,7 @@
    },
    "ar": {
     "title": "تم اكتشاف فسيفساء كبيرة في المدرسة التي كان أرسطو يدرس فيها الإسكندر الأكبر",
-    "summary": "وقال وزير الثقافة اليوناني إن هذا الاكتشاف يعد \"أحد أجمل الفسيفساء\" من العصر الكلاسيكي.",
+    "summary": "وقال وزير الثقافة اليوناني إن هذا الاكتشاف يعد \"واحدا من أجمل\" الفسيفساء من العصر الكلاسيكي.",
     "body": "تم اكتشاف فسيفساء يعود تاريخها إلى القرن الرابع قبل الميلاد في موقع مدرسة قديمة في شمال اليونان، حيث يعتقد على نطاق واسع أن أرسطو كان يدرس الإسكندر الأكبر. قالت وزارة الثقافة اليونانية يوم الاثنين إن أعمال التنقيب في صالة الألعاب الرياضية الملكية في ميزا، بالقرب من قرية ناوسا، كشفت عن نمط أرضي متقن مصنوع من آلاف الحصى الصغيرة. وقالت الوزارة إن الفسيفساء تصور \"حديقة جنة كاملة\" وكل شيء \"يخضع لقوانين وتناغمات الهندسة المقدسة\". وقالت وزيرة الثقافة لينا ميندوني إن هذا الاكتشاف هو \"إلى حد بعيد أكبر وواحد من أجمل، إن لم يكن أجمل، الأعمال الفنية النادرة من هذا النوع\" من العصر الكلاسيكي. كما وصف ميندوني الفسيفساء التي تبلغ مساحتها 150 مترًا مربعًا (1615 قدمًا مربعًا) بأنها \"اكتشاف مهم للغاية\" يثري \"معرفتنا بالفن والهندسة المعمارية والوظيفة التعليمية\" للمبنى. وقالت الوزارة إنه تمت إزالة التربة و\"طبقة رقيقة وصلبة للغاية من الرماد والأملاح\" بعناية من حوالي نصف الفسيفساء. وأضافت أنه سيتم الانتهاء من الكشف عن الفسيفساء خلال مرحلة التنقيب المقبلة. وقال ميندوني إن أعمال التنقيب تسلط الضوء على المستوى العالي للتعليم والثقافة الجمالية والإبداع الفني في المملكة المقدونية في القرن الرابع قبل الميلاد. وأضافت أن المدرسة هي \"المكان الذي علم فيه أرسطو الإسكندر والشباب المقدونيين الذين غيروا العالم القديم بأفعالهم\". تصف الموسوعة البريطانية الفيلسوف اليوناني القديم أرسطو (384-322 قبل الميلاد) بأنه أحد أعظم الشخصيات الفكرية في العصور الكلاسيكية القديمة والتاريخ الغربي. في عام 343 أو 342 قبل الميلاد، أمر الملك فيليب الثاني ملك مقدونيا أرسطو بالعمل كمعلم لابنه البالغ من العمر 13 عامًا، والذي سيصبح القائد العسكري الإسكندر الأكبر، وفقًا لمجلة بريتانيكا. وتقول الموسوعة إن إمبراطورية الإسكندر الأكبر امتدت من نهر الدانوب إلى نهر السند بحلول عام 326 قبل الميلاد."
    }
   }
@@ -8478,11 +8438,11 @@
    "ts": 1797883250000,
    "cat": "سياسة",
    "country": "أمريكا",
-   "score": 68.40719388888888,
+   "score": 68.16476244444445,
    "verifiedBy": [
     "Al Jazeera English"
    ],
-   "verifiedAt": 1797885866652,
+   "verifiedAt": 1797886263628,
    "matches": 1,
    "world": true,
    "realImg": "https://www.aljazeera.com/wp-content/uploads/2026/06/AP26118445373931-1781278957.jpg?resize=1920%2C1440",
@@ -8518,11 +8478,11 @@
    "ts": 1797884039000,
    "cat": "رياضة",
    "country": "أمريكا",
-   "score": 42.889360555555555,
+   "score": 42.64692911111111,
    "verifiedBy": [
     "الشرق الأوسط"
    ],
-   "verifiedAt": 1797885866657,
+   "verifiedAt": 1797886263634,
    "matches": 1,
    "world": true,
    "realImg": "https://static.srpcdigital.com/styles/1200x600/public/2026-12/1920604.jpeg.webp?VersionId=BtB3rtEYQepLM7mJeo.0qnIOczqFOGz2",
@@ -8643,12 +8603,12 @@
    "ts": 1797884098000,
    "cat": "رياضة",
    "country": "",
-   "score": 43.92541611111111,
+   "score": 43.68298466666667,
    "verifiedBy": [
     "CNN عربي"
    ],
-   "verifiedAt": 1797885866657,
-   "matches": 2,
+   "verifiedAt": 1797886263634,
+   "matches": 3,
    "world": false,
    "realImg": "https://cnn-arabic-images.cnn.io/cloudinary/image/upload/x_0,y_51,w_3745,h_2106,c_crop/w_1920,h_1008,c_fill,q_auto,g_center/t_cnnarabic_watermark_logo_v5/cnnarabic/2026/12/21/images/353336.jpg",
    "realVideo": "",
@@ -8685,12 +8645,12 @@
    "ts": 1797884670000,
    "cat": "سياسة",
    "country": "السعودية",
-   "score": 85.27497166666666,
+   "score": 85.03254022222222,
    "verifiedBy": [
     "Egyptian Gazette",
     "Gulf News"
    ],
-   "verifiedAt": 1797885866651,
+   "verifiedAt": 1797886263626,
    "matches": 2,
    "world": true,
    "realImg": "https://egyptian-gazette.com/wp-content/uploads/2026/09/MFA-1.webp",
@@ -8726,12 +8686,12 @@
    "ts": 1797881300000,
    "cat": "سياسة",
    "country": "",
-   "score": 62.21552722222222,
+   "score": 61.97309577777778,
    "verifiedBy": [
     "الأناضول",
     "الشرق الأوسط"
    ],
-   "verifiedAt": 1797885866653,
+   "verifiedAt": 1797886263629,
    "matches": 3,
    "world": false,
    "realImg": "https://web-cdnprod.aa.com.tr/uploads/Contents/2026/12/21/thumbs_b_c_6afc1e5fd9d5d41427279fc2a04cbf68.jpg",
@@ -8809,11 +8769,11 @@
    "ts": 1797884743000,
    "cat": "سياسة",
    "country": "العراق",
-   "score": 82.31958277777778,
+   "score": 82.07715133333333,
    "verifiedBy": [
     "الأناضول"
    ],
-   "verifiedAt": 1797885866652,
+   "verifiedAt": 1797886263626,
    "matches": 1,
    "world": true,
    "realImg": "https://web-cdnprod.aa.com.tr/uploads/Contents/2026/12/21/thumbs_b_c_70ee5441b1368788913eaecf565abac6.jpg",
@@ -8849,11 +8809,11 @@
    "ts": 1797885803000,
    "cat": "سياسة",
    "country": "العراق",
-   "score": 67.96736055555556,
+   "score": 67.72492911111111,
    "verifiedBy": [
     "سكاي نيوز عربية"
    ],
-   "verifiedAt": 1797885866652,
+   "verifiedAt": 1797886263628,
    "matches": 1,
    "world": true,
    "realImg": "https://www.skynewsarabia.com/images/v1/2026/12/22/1912773/1200/630/1-1912773.jpg",
@@ -8889,11 +8849,11 @@
    "ts": 1797884851000,
    "cat": "عالمي",
    "country": "إسبانيا",
-   "score": 63.38558277777778,
+   "score": 63.143151333333336,
    "verifiedBy": [
     "Al Jazeera English"
    ],
-   "verifiedAt": 1797885866653,
+   "verifiedAt": 1797886263629,
    "matches": 1,
    "world": true,
    "realImg": "https://www.aljazeera.com/wp-content/uploads/2026/12/getty_6b295f7bd2-1797873531.jpg?resize=1920%2C1440",
@@ -8912,7 +8872,7 @@
    "ar": {
     "title": "تعرضت هيئة المرور الإسبانية لهجوم إلكتروني، وتعطلت الخدمات",
     "summary": "تقول الهيئة إن معلومات المواطنين محمية، بعد أيام فقط من هجوم إلكتروني على مشغل السكك الحديدية الإسباني.",
-    "body": "قالت هيئة المرور والسلامة على الطرق الإسبانية إن هجومًا إلكترونيًا أثر على بعض خدماتها وحذرت من \"اضطرابات مؤقتة خلال الأيام المقبلة\". ولم تحدد المديرية العامة للمرور الخدمات التي تأثرت، مكتفية بالقول إنه سيتم إعادة تشغيلها “تدريجيا”. وفي بيان نُشر على موقع X يوم الاثنين، قالت DGT إنه تم اتخاذ \"إجراءات استثنائية\" لضمان أمن الأنظمة وحماية معلومات المواطنين. تعرضت كل من وكالة الضرائب، ومشغل المطار Aena، وشركة الأدوية Grifols، والمنظمة الوطنية لزراعة الأعضاء، ومعالج الدفع Redsys، لهجمات إلكترونية في الأشهر الأخيرة. قالت هيئة حماية البيانات الإسبانية إنها تلقت 8853 إخطارًا بانتهاكات البيانات الشخصية – بزيادة قدرها 224 بالمائة عن العام الماضي. ومن بين تلك الإخطارات، كان هناك 1,767 إخطارًا في شهر نوفمبر وحده، وهو ما ألقت الهيئة باللوم فيه على التهديدات السيبرانية المتطورة بشكل متزايد والمدعومة بالذكاء الاصطناعي. تعرضت الشركات والخدمات العامة في جميع أنحاء العالم لموجة من الهجمات الإلكترونية المدعومة بالذكاء الاصطناعي في الأشهر الأخيرة، مما أدى إلى تعطيل العمليات وكشف البيانات الحساسة عبر القطاعات، بدءًا من الرعاية الصحية إلى النقل والطاقة. وفي يوم الاثنين أيضًا، قالت الحكومة الليبية إن خوادمها تعرضت للهجوم، بينما تم استهداف وزارة الشؤون الداخلية الأسترالية يوم الأحد."
+    "body": "قالت هيئة المرور والسلامة على الطرق الإسبانية إن هجومًا إلكترونيًا أثر على بعض خدماتها وحذرت من \"اضطرابات مؤقتة خلال الأيام المقبلة\". ولم تحدد المديرية العامة للمرور الخدمات التي تأثرت، مكتفية بالقول إنه سيتم إعادة تشغيلها “تدريجيا”. وفي بيان نُشر على موقع X يوم الاثنين، قالت DGT إنه تم اتخاذ \"إجراءات استثنائية\" لضمان أمن الأنظمة وحماية معلومات المواطنين. تعرضت كل من وكالة الضرائب، ومشغل المطار Aena، وشركة الأدوية Grifols، والمنظمة الوطنية لزراعة الأعضاء، ومعالج الدفع Redsys، لهجمات إلكترونية في الأشهر الأخيرة. قالت هيئة حماية البيانات الإسبانية إنها تلقت 8853 إخطارًا بانتهاكات البيانات الشخصية – بزيادة قدرها 224 بالمائة عن العام الماضي. ومن بين تلك الإخطارات، كان هناك 1,767 إخطارًا في شهر نوفمبر وحده، وهو ما ألقت الهيئة باللوم فيه على التهديدات السيبرانية المتطورة بشكل متزايد والمدعومة بالذكاء الاصطناعي. تعرضت الشركات والخدمات العامة في جميع أنحاء العالم لموجة من الهجمات الإلكترونية المدعومة بالذكاء الاصطناعي في الأشهر الأخيرة، مما أدى إلى تعطيل العمليات وكشف البيانات الحساسة عبر القطاعات، بدءًا من الرعاية الصحية إلى النقل والطاقة. وفي يوم الاثنين أيضًا، قالت الحكومة الليبية إن خوادمها تعرضت للهجوم، في حين تم استهداف وزارة الشؤون الداخلية الأسترالية يوم الأحد."
    }
   }
  },
@@ -8994,6 +8954,47 @@
     "title": "Algeria: The army announces the receipt of six Chinese nationals who were kidnapped by the \"Islamic State\" organization in Mali",
     "summary": "A statement by the Algerian army, on Monday, stated that its interests had received six Chinese nationals, who were kidnapped more than a year ago by an armed group affiliated with the \"Islamic State\" organization in Mali. The statement explained that the six Chinese \"received the necessary health care and are in good health, and will later be handed over to the authorities of the friendly People's Republic of China embassy in Algeria.\"",
     "body": "A statement by the Algerian army, on Monday, stated that its interests had received six Chinese nationals, who were kidnapped more than a year ago by an armed group affiliated with the \"Islamic State\" organization in Mali. The statement explained that the six Chinese \"received the necessary health care and are in good health, and will later be handed over to the authorities of the friendly People's Republic of China embassy in Algeria.\" Prepared by: France 24 The Algerian Ministry of Defense revealed, on Monday, that its interests had received six Chinese nationals who had been kidnapped in the country of Mali and remained detained for more than a year by a group affiliated with the “Islamic State” organization in West Africa. The ministry said in a statement, “Algeria received, through the army security services, the staff of the People’s National Army, in a qualitative intelligence operation... Yesterday, Sunday, six Chinese nationals were kidnapped more than a year ago by an armed terrorist group affiliated with the “Islamic State” organization in the Sahel, Mali. The statement did not provide any details about when they were kidnapped by militants stationed in the Sahel region, or the place where they were held during their captivity, or how they were liberated. The statement added that the Chinese: “They received the necessary health care and are in good health, and will be handed over later to the authorities.” Embassy of the friendly People's Republic of China in Algeria. Last week, the Malian army announced the liberation of 18 Chinese who were kidnapped by armed groups on December 11 from mining sites in the south of the country. Since 2012, Mali has witnessed severe security unrest, between the violence of extremist groups linked to Al-Qaeda and the \"Islamic State\" organization, the activities of local criminal groups, and Tuareg separatists. The page is not available. The content you want to browse is no longer in service or is currently unavailable."
+   }
+  }
+ },
+ {
+  "id": "151e81cd38",
+  "title": "إيران تعلن إسقاط مسيّرتين أمريكيتين واشتعال ناقلة نفط بلغم في مضيق هرمز",
+  "label": "عربي، إيران",
+  "cat": "عربي",
+  "ts": 1797886214000,
+  "s": {
+   "link": "https://www.alquds.co.uk/%d8%a5%d9%8a%d8%b1%d8%a7%d9%86-%d8%aa%d8%b9%d9%84%d9%86-%d8%a5%d8%b3%d9%82%d8%a7%d8%b7-%d9%85%d8%b3%d9%8a%d9%91%d8%b1%d8%aa%d9%8a%d9%86-%d8%a3%d9%85%d8%b1%d9%8a%d9%83%d9%8a%d8%aa%d9%8a%d9%86-%d9%88/",
+   "src": "القدس العربي",
+   "lang": "ar",
+   "ts": 1797886214000,
+   "cat": "عربي",
+   "country": "إيران",
+   "score": 59.97609577777778,
+   "verifiedBy": [
+    "القدس العربي",
+    "الأناضول"
+   ],
+   "verifiedAt": 1797886263630,
+   "matches": 3,
+   "world": true,
+   "realImg": "https://www.alquds.co.uk/wp-content/uploads/2026/12/10-15.jpg",
+   "realVideo": "",
+   "hasRealMedia": true,
+   "imgLicensed": false,
+   "singleSource": false,
+   "breaking": false,
+   "breakingSince": 0,
+   "numbersRemoved": [],
+   "ar": {
+    "title": "إيران تعلن إسقاط مسيّرتين أمريكيتين واشتعال ناقلة نفط بلغم في مضيق هرمز",
+    "summary": "“القدس العربي”: أعلن الجيش الإيراني، الاثنين، إسقاط طائرتين مسيّرتين أمريكيتين في محيط مضيق هرمز، واندلاع حريق في ناقلة نفط إثر اصطدامها بلغم بحري شرقي المضيق. وقالت دائرة العلاقات العامة بالجيش الإيراني إن الدفاعات الجوية التابعة للقوات البرية أسقطت طائرة مسيّرة أمريكية من طراز “إم كيو-1″، بعد استهدافها شرقي مضيق هرمز، باستخدام منظومات دفاع جوي من [",
+    "body": "“القدس العربي”: أعلن الجيش الإيراني، الاثنين، إسقاط طائرتين مسيّرتين أمريكيتين في محيط مضيق هرمز، واندلاع حريق في ناقلة نفط إثر اصطدامها بلغم بحري شرقي المضيق.\nوقالت دائرة العلاقات العامة بالجيش الإيراني إن الدفاعات الجوية التابعة للقوات البرية أسقطت طائرة مسيّرة أمريكية من طراز “إم كيو-1″، بعد استهدافها شرقي مضيق هرمز، باستخدام منظومات دفاع جوي من الجيل الجديد.\nوكانت الدائرة نفسها قد أعلنت، في وقت سابق الاثنين، إسقاط مسيّرة أمريكية أخرى من طراز “إم كيو إم-170″، بعد استهدافها غربي المضيق. ولم يصدر تعليق أمريكي فوري على الإعلانين.\nوفي تطور آخر، قال الجيش الإيراني إن ناقلة نفط اصطدمت بلغم بحري شرقي مضيق هرمز، ما أدى إلى اندلاع حريق فيها، متهما إياها بإغلاق أنظمة تحديد الموقع واستخدام مسار “غير مصرح به” لعبور المضيق.\nوتأتي هذه التطورات في وقت يشهد فيه مضيق هرمز تصعيدا متواصلا، إذ ارتفع خلال الشهرين الماضيين عدد السفن التي أعلن الجيش الإيراني استهدافها أو اصطدامها بألغام بحرية.\nوكانت إيران قد فرضت قيودا على عبور السفن من المضيق في الثاني من مارس/آذار، عقب اندلاع الحرب إثر الهجمات الأمريكية والإسرائيلية التي بدأت في 28 فبراير/شباط 2026. وأُعيد فتحه بعد التوصل إلى تفاهم بين طهران وواشنطن بوساطة باكستانية في يونيو/حزيران، قبل أن يُغلق مجددا في الثامن من يوليو/تموز، مع استئناف القوات الأمريكية هجماتها على إيران إثر تعثر تنفيذ التفاهم.\nوفي الثامن من ديسمبر/كانون الأول، قال المتحدث باسم الحرس الثوري الإيراني، حسين محبي، إن القوات الإيرانية أسقطت منذ بداية المواجهات 59 طائرة مسيّرة أمريكية من طراز “إم كيو-9” و21 من طراز “إم كيو-1″، كما تمكنت من إنزال 11 طائرة من طراز “إم كيو إم-170” سليمة.\nوكانت الولايات المتحدة وإسرائيل قد بدأتا هجوما على إيران في 28 فبراير/شباط 2026، وردت طهران بشن هجمات على إسرائيل وما قالت إنها منشآت عسكرية أمريكية في دول عربية، وإغلاق مضيق هرمز، فيما فرضت واشنطن حصارا بحريا على إيران في 13 أبريل/نيسان.\nورغم توقيع واشنطن وطهران مذكرة تفاهم في 18 يونيو/حزيران، تجددت المواجهات بينهما منذ يوليو/تموز، وسط تعثر المفاوضات بشأن ترتيبات الملاحة في مضيق هرمز."
+   },
+   "en": {
+    "title": "Iran announces the downing of two American drones and the ignition of an oil tanker on a mine in the Strait of Hormuz",
+    "summary": "“Al-Quds Al-Arabi”: The Iranian army announced, on Monday, that two American drones were shot down in the vicinity of the Strait of Hormuz, and a fire broke out in an oil tanker after it collided with a sea mine east of the Strait. The Iranian Army Public Relations Department said that the air defenses of the ground forces shot down an American MQ-1 drone, after targeting it east of the Strait of Hormuz, using air defense systems from [",
+    "body": "“Al-Quds Al-Arabi”: The Iranian army announced, on Monday, that two American drones were shot down in the vicinity of the Strait of Hormuz, and a fire broke out in an oil tanker after it collided with a sea mine east of the Strait. The Iranian Army Public Relations Department said that the air defenses of the ground forces shot down an American “MQ-1” drone, after targeting it east of the Strait of Hormuz, using new generation air defense systems.The same department had announced, earlier Monday, the downing of another American “MQM-170” drone, after targeting it west of the strait. There was no immediate American comment on the two announcements. In another development, the Iranian army said that an oil tanker collided with a sea mine east of the Strait of Hormuz, causing a fire to break out, accusing it of shutting down its location systems and using an “unauthorized” route to cross the strait. These developments come at a time when the Strait of Hormuz is witnessing a continuous escalation, as the number of ships that the Iranian army announced were targeting or colliding with sea mines has increased over the past two months. Iran imposed restrictions on ships crossing the strait on March 2, following the outbreak of war following the American and Israeli attacks that began on February 28, 2026. It was reopened after an understanding was reached between Tehran and Washington, mediated by Pakistan, in June, before it was closed again on July 8, with American forces resuming their attacks on Iran following the faltering implementation of the understanding. On December 8, Iranian Revolutionary Guard spokesman Hussein Mohebi said that since the beginning of the confrontations, Iranian forces had shot down 59 American MQ-9 and 21 MQ-1 drones, and were also able to land 11 MQM-170 drones intact. The United States and Israel had begun an attack on Iran on February 28, 2026. Tehran responded by launching attacks on Israel and what it said were American military installations in Arab countries, and closing the Strait of Hormuz, while Washington imposed a naval blockade on Iran on April 13. Although Washington and Tehran signed a memorandum of understanding on June 18, confrontations between them have renewed since July, amid faltering negotiations over navigation arrangements in the Strait of Hormuz."
    }
   }
  }
