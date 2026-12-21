@@ -1,45 +1,5 @@
 [
  {
-  "id": "c119fcdb87",
-  "title": "تشيلي تعلق منجم النحاس الأنجلو أمريكان بعد تسرب مادة سامة في نهر",
-  "label": "عالمي",
-  "cat": "عالمي",
-  "ts": 1797790195000,
-  "s": {
-   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/20/chile-suspends-anglo-american-copper-mine-after-toxic-river-spill?traffic_source=rss",
-   "src": "Al Jazeera English",
-   "lang": "en",
-   "ts": 1797790195000,
-   "cat": "عالمي",
-   "country": "",
-   "score": 57.9155755,
-   "verifiedBy": [
-    "Al Jazeera English"
-   ],
-   "verifiedAt": 1797800158881,
-   "matches": 1,
-   "world": false,
-   "realImg": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1797790117.jpg?resize=1920%2C1080&amp;quality=80",
-   "realVideo": "",
-   "hasRealMedia": true,
-   "imgLicensed": false,
-   "singleSource": true,
-   "breaking": true,
-   "breakingSince": 1797800158881,
-   "numbersRemoved": [],
-   "en": {
-    "title": "Chile suspends Anglo American copper mine after toxic river spill",
-    "summary": "Chile ordered Anglo American's Los Bronces copper mine to suspend its operations after it polluted the Mapocho river.",
-    "body": "Chile’s environmental regulator ordered Anglo American’s Los Bronces copper mine to suspend its operations for 10 days, following discharges into the Mapocho river that authorities said damaged water quality."
-   },
-   "ar": {
-    "title": "تشيلي تعلق منجم النحاس الأنجلو أمريكان بعد تسرب مادة سامة في نهر",
-    "summary": "أمرت تشيلي منجم لوس برونسز للنحاس التابع لشركة أنجلو أمريكان بتعليق عملياته بعد أن أدى إلى تلويث نهر مابوتشو.",
-    "body": "أمرت هيئة تنظيم البيئة في تشيلي منجم لوس برونسز للنحاس التابع لشركة أنجلو أمريكان بتعليق عملياته لمدة 10 أيام، بعد تصريف المياه في نهر مابوتشو، والذي قالت السلطات إنه أضر بجودة المياه."
-   }
-  }
- },
- {
   "id": "994cb8569c",
   "title": "التسوية بين الحزبين الجمهوري والديمقراطي تسمح بتجديد صلاحيات التجسس الأمريكية، وتتوجه إلى مكتب ترامب",
   "label": "عالمي، أمريكا",
@@ -259,13 +219,13 @@
    "ts": 1797791729000,
    "cat": "رياضة",
    "country": "الكويت",
-   "score": 18.866675666666666,
+   "score": 18.681259666666662,
    "verifiedBy": [
     "الشرق الأوسط",
     "CNN عربي",
     "الأناضول"
    ],
-   "verifiedAt": 1797832863371,
+   "verifiedAt": 1797833165139,
    "matches": 3,
    "world": true,
    "realImg": "https://static.srpcdigital.com/styles/1200x600/public/2026-12/1919582.jpeg.webp?VersionId=GfRnGdOylMaW2fsgjzEupt0PtaatXzD4",
@@ -1621,11 +1581,11 @@
    "ts": 1797829135000,
    "cat": "سياسة",
    "country": "السعودية",
-   "score": 66.94859838888888,
+   "score": 66.54048188888889,
    "verifiedBy": [
     "BBC عربي"
    ],
-   "verifiedAt": 1797832499440,
+   "verifiedAt": 1797833165136,
    "matches": 1,
    "world": true,
    "realImg": "https://ichef.bbci.co.uk/news/1200/branded_arabic/2337/live/5a135110-fc73-11f1-a601-dfcf3c550564.jpg",
@@ -1634,7 +1594,7 @@
    "imgLicensed": false,
    "singleSource": true,
    "breaking": true,
-   "breakingSince": 1797829260020,
+   "breakingSince": 1797833165136,
    "numbersRemoved": [],
    "ar": {
     "title": "استهداف محطة غاز في جدة، والتحالف يتوعد بـ \"رد حازم\"",
@@ -3129,12 +3089,12 @@
    "ts": 1797823239000,
    "cat": "سياسة",
    "country": "",
-   "score": 64.12278677777778,
+   "score": 63.93737077777778,
    "verifiedBy": [
     "BBC World",
     "NYT World"
    ],
-   "verifiedAt": 1797832863366,
+   "verifiedAt": 1797833165136,
    "matches": 4,
    "world": false,
    "realImg": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/b7b1/live/0cedb9d0-fc77-11f1-857b-116d6e26972c.jpg",
@@ -3210,12 +3170,12 @@
    "ts": 1797801240000,
    "cat": "عربي",
    "country": "",
-   "score": 57.678953444444446,
+   "score": 57.49353744444444,
    "verifiedBy": [
     "اليوم السابع",
     "المصري اليوم"
    ],
-   "verifiedAt": 1797832863367,
+   "verifiedAt": 1797833165137,
    "matches": 3,
    "world": false,
    "realImg": "https://img.youm7.com/xlarge/202609291132433243_307.jpg",
@@ -3375,13 +3335,13 @@
    "ts": 1797799049000,
    "cat": "تكنولوجيا",
    "country": "أمريكا",
-   "score": 59.340008999999995,
+   "score": 59.154593,
    "verifiedBy": [
     "Egyptian Gazette",
     "Al Jazeera English",
     "Euronews"
    ],
-   "verifiedAt": 1797832863367,
+   "verifiedAt": 1797833165137,
    "matches": 3,
    "world": true,
    "realImg": "https://egyptian-gazette.com/wp-content/uploads/2026/12/IMG_1696.webp",
@@ -3400,7 +3360,7 @@
    "ar": {
     "title": "مجلس الشيوخ الأمريكي يوافق على مشروع قانون تصدير الرقائق وسط مخاوف نفيديا",
     "summary": "أقر مجلس الشيوخ الأمريكي تشريعًا لمراقبة الصادرات يوم الأحد بعد تصاعد الضغوط على المشرعين لاتخاذ إجراءات صارمة ضد وصول الصين إلى التكنولوجيا الأمريكية الحساسة في ظل فضيحة تجتاح شركة Nvidia ومديرها التنفيذي. ومن شأن مشروع القانون الذي أقره مجلس الشيوخ - والذي من المقرر أن ينظر فيه مجلس النواب الأمريكي يوم الاثنين - أن يمنح الكونجرس سلطة على [",
-    "body": "السيناتور الأمريكي بيت ريكيتس (جمهوري من ولاية نبراسكا) يصافح وزير التجارة الأمريكي هوارد لوتنيك أثناء سيره في يوم جلسة استماع للجنة المصرفية بمجلس الشيوخ حول ضوابط التصدير الأمريكية، في الكابيتول هيل في واشنطن العاصمة، الولايات المتحدة، 17 ديسمبر 2026. رويترز /\nأقر مجلس الشيوخ الأمريكي تشريعًا لمراقبة الصادرات يوم الأحد بعد تصاعد الضغوط على المشرعين لاتخاذ إجراءات صارمة ضد وصول الصين إلى التكنولوجيا الأمريكية الحساسة في ظل فضيحة تجتاح شركة Nvidia ومديرها التنفيذي. مشروع القانون الذي أقره مجلس الشيوخ - والذي من المقرر أن ينظر فيه مجلس النواب الأمريكي يوم الاثنين - سيمنح الكونجرس سلطة على صادرات الرقائق المتقدمة، ويفرض متطلبات جديدة على الشركات لتتبع رقائقها لمكافحة التهريب، ويطلب من حلفاء الولايات المتحدة تقييد المزيد من مبيعات معدات صناعة الرقائق إلى الصين، بما في ذلك آلات صنع الرقائق المغمورة DUV من ASML. تضمنت أحكام مشروع القانون نسخًا من قانون مراقبة الذكاء الاصطناعي، وقانون أمن الرقائق، وقانون المطابقة، وهي ثلاثة مشاريع قوانين منفصلة كان المشرعون يدفعون بها لتعزيز قوانين مراقبة الصادرات. اختار أعضاء مجلس الشيوخ تمريرها كجزء من حزمة بعد فشل مشروع قانون الدفاع السنوي في المرور. وقد صاغها مؤيدو فرض ضوابط أكثر صرامة على صادرات الرقائق على أنها ضرورية للحفاظ على التفوق التكنولوجي للولايات المتحدة على الصين، خاصة في ضوء الادعاءات حول حصول كيانات صينية على أشباه الموصلات التي تصنعها شركة إنفيديا. وقال السيناتور الأمريكي بيت ريكيتس، وهو جمهوري من ولاية نبراسكا، في بيان: \"إن العالم الذي تقود فيه الصين الشيوعية في مجال الذكاء الاصطناعي أمر سيئ لأمريكا وبقية العالم\". شارك ريكيتس والسيناتور الأمريكي آندي كيم، وهو ديمقراطي من نيوجيرسي، في رعاية المواءمة المتعددة الأطراف لضوابط التكنولوجيا على الأجهزة، أو قانون المطابقة، الذي من شأنه الضغط على حلفاء الولايات المتحدة لتقييد مبيعات وصيانة معدات صناعة الرقائق المتقدمة، بما في ذلك أدوات الطباعة الحجرية العميقة بالأشعة فوق البنفسجية التي تنتجها الشركة الهولندية ASML. وقال ريكيتس: \"لقد مررنا حزمة من الحزبين من شأنها حماية التكنولوجيا لدينا، وتعزيز ضوابط التصدير لدينا، ومحاسبة الجهات الفاعلة السيئة\". وقال زعيم الديمقراطيين في مجلس الشيوخ تشاك شومر من نيويورك إن التشريع يستهدف شركة إنفيديا. قال شومر يوم الأحد: “عندما يوافق مجلس النواب على مشروع القانون هذا غدًا، فإنه سيضع علامة توقف عملاقة تخبر (الرئيس التنفيذي) جنسن هوانغ وشركة إنفيديا: توقفوا عن وضع أرباحكم على حساب الأمن الأمريكي”. تعد صحيفة إيجيبشيان جازيت أقدم صحيفة يومية تصدر باللغة الإنجليزية في الشرق الأوسط. تم نشره لأول مرة في 26 يناير 1880 وهو جزء من دار التحرير للطباعة والنشر. حقوق الطبع والنشر © للجريدة المصرية - تحت إدارة إدارة التحول الرقمي."
+    "body": "السيناتور الأمريكي بيت ريكيتس (جمهوري من ولاية نبراسكا) يصافح وزير التجارة الأمريكي هوارد لوتنيك أثناء سيره في يوم جلسة استماع للجنة المصرفية بمجلس الشيوخ حول ضوابط التصدير الأمريكية، في الكابيتول هيل في واشنطن العاصمة، الولايات المتحدة، 17 ديسمبر 2026. رويترز /\nأقر مجلس الشيوخ الأمريكي تشريعًا لمراقبة الصادرات يوم الأحد بعد تصاعد الضغوط على المشرعين لاتخاذ إجراءات صارمة ضد وصول الصين إلى التكنولوجيا الأمريكية الحساسة في ظل فضيحة تجتاح شركة Nvidia ومديرها التنفيذي. مشروع القانون الذي أقره مجلس الشيوخ - والذي من المقرر أن ينظر فيه مجلس النواب الأمريكي يوم الاثنين - سيمنح الكونجرس سلطة على صادرات الرقائق المتقدمة، ويفرض متطلبات جديدة على الشركات لتتبع رقائقها لمكافحة التهريب، ويطلب من حلفاء الولايات المتحدة تقييد المزيد من مبيعات معدات صناعة الرقائق إلى الصين، بما في ذلك آلات صنع الرقائق المغمورة DUV من ASML. تضمنت أحكام مشروع القانون نسخًا من قانون مراقبة الذكاء الاصطناعي، وقانون أمن الرقائق، وقانون المطابقة، وهي ثلاثة مشاريع قوانين منفصلة كان المشرعون يدفعون بها لتعزيز قوانين مراقبة الصادرات. اختار أعضاء مجلس الشيوخ تمريرها كجزء من حزمة بعد فشل مشروع قانون الدفاع السنوي في تمريرها. وقد صاغها مؤيدو فرض ضوابط أكثر صرامة على صادرات الرقائق على أنها ضرورية للحفاظ على التفوق التكنولوجي للولايات المتحدة على الصين، خاصة في ضوء الادعاءات حول حصول كيانات صينية على أشباه الموصلات التي تصنعها شركة إنفيديا. وقال السيناتور الأمريكي بيت ريكيتس، وهو جمهوري من ولاية نبراسكا، في بيان: \"إن العالم الذي تقود فيه الصين الشيوعية في مجال الذكاء الاصطناعي أمر سيئ لأمريكا وبقية العالم\". شارك ريكيتس والسيناتور الأمريكي آندي كيم، وهو ديمقراطي من نيوجيرسي، في رعاية المواءمة المتعددة الأطراف لضوابط التكنولوجيا على الأجهزة، أو قانون المطابقة، الذي من شأنه الضغط على حلفاء الولايات المتحدة لتقييد مبيعات وصيانة معدات صناعة الرقائق المتقدمة، بما في ذلك أدوات الطباعة الحجرية العميقة بالأشعة فوق البنفسجية التي تنتجها الشركة الهولندية ASML. وقال ريكيتس: \"لقد مررنا حزمة من الحزبين من شأنها حماية التكنولوجيا لدينا، وتعزيز ضوابط التصدير لدينا، ومحاسبة الجهات الفاعلة السيئة\". وقال زعيم الديمقراطيين في مجلس الشيوخ تشاك شومر من نيويورك إن التشريع يستهدف شركة إنفيديا. قال شومر يوم الأحد: “عندما يوافق مجلس النواب على مشروع القانون هذا غدًا، فإنه سيضع علامة توقف عملاقة تخبر (الرئيس التنفيذي) جنسن هوانغ وشركة إنفيديا: توقفوا عن وضع أرباحكم على حساب الأمن الأمريكي”. تعد صحيفة إيجيبشيان جازيت أقدم صحيفة يومية تصدر باللغة الإنجليزية في الشرق الأوسط. تم نشره لأول مرة في 26 يناير 1880 وهو جزء من دار التحرير للطباعة والنشر. حقوق الطبع والنشر © للجريدة المصرية - تحت إدارة إدارة التحول الرقمي."
    }
   }
  },
@@ -3498,12 +3458,12 @@
    "ts": 1797804046000,
    "cat": "اقتصاد",
    "country": "إيران",
-   "score": 48.393731222222215,
+   "score": 48.20831522222222,
    "verifiedBy": [
     "Hellenic Shipping News",
     "gCaptain"
    ],
-   "verifiedAt": 1797832863368,
+   "verifiedAt": 1797833165138,
    "matches": 2,
    "world": true,
    "realImg": "",
@@ -3782,12 +3742,12 @@
    "ts": 1797804034000,
    "cat": "اقتصاد",
    "country": "",
-   "score": 48.386397888888894,
+   "score": 48.20098188888889,
    "verifiedBy": [
     "Hellenic Shipping News",
     "Splash247"
    ],
-   "verifiedAt": 1797832863368,
+   "verifiedAt": 1797833165138,
    "matches": 2,
    "world": false,
    "realImg": "",
@@ -4927,13 +4887,13 @@
    "ts": 1797811105000,
    "cat": "فن",
    "country": "لبنان",
-   "score": 47.70756455555556,
+   "score": 47.52214855555555,
    "verifiedBy": [
     "BBC عربي",
     "CNN عربي",
     "فرانس 24 عربي"
    ],
-   "verifiedAt": 1797832863369,
+   "verifiedAt": 1797833165138,
    "matches": 3,
    "world": true,
    "realImg": "https://ichef.bbci.co.uk/news/1200/branded_arabic/3f25/live/e0f2ee50-fcc5-11f1-a541-bda136e04dec.jpg",
@@ -5372,12 +5332,12 @@
    "ts": 1797814392000,
    "cat": "عالمي",
    "country": "",
-   "score": 69.71628677777778,
+   "score": 69.53087077777778,
    "verifiedBy": [
     "BBC عربي",
     "اليوم السابع"
    ],
-   "verifiedAt": 1797832863365,
+   "verifiedAt": 1797833165136,
    "matches": 2,
    "world": false,
    "realImg": "https://ichef.bbci.co.uk/news/1200/branded_arabic/efda/live/102b68f0-fcd5-11f1-aca6-7f63fe280827.jpg",
@@ -5396,7 +5356,7 @@
    "en": {
     "title": "“He is going through a difficult health crisis and the pulse continues.” An official denial of the death of Egyptian artist Mohamed Mounir",
     "summary": "A medical source at Dar Al Fouad Hospital, where the artist Mohamed Mounir is lying, confirmed that his health condition is difficult and delicate, but he is still alive and breathing continuously, while the pulse is still there, and he is subject to moment-by-moment medical follow-up. Source: Al-Youm Al-Sabea A medical source for Asha: Mohamed Mounir’s condition is difficult",
-    "body": "After widespread circulation in the Egyptian media of the news of the passing of Egyptian artist Mohamed Mounir, the Musical Professions Syndicate denied the news of his death on Sunday evening. The union explained that his health condition is difficult and that he is still receiving medical care in the hospital. The official Egyptian Middle East News Agency said that Mounir has been going through a difficult health crisis for weeks, which required him to remain in the intensive care room under close and continuous medical follow-up. The agency added: “Mohamed Mounir’s condition is difficult... but his pulse continues, and his vital signs are still there... the treating medical team does not leave the intensive care room.” Media reported that Mounir was suffering from health complications in the respiratory system and lungs, and problems with liver and kidney functions. The artist Tamer Hosni published a blog in which he called for intense prayers for Mounir, while the actor Akram Hosni spoke about “people’s great love” for Mounir, and called for avoiding spreading disturbing news. This page contains content from the X website. Your consent is required before viewing any material as it may contain cookies and other technical tools. You may prefer to review X's Cookie Policy and Privacy Policy before agreeing. To view the content, select Agree and Complete\nBefore he became a professional singer, Mounir sang for his comrades in the army, and began training on Nubian songs and melodies, and in his artistic beginnings he collaborated with musician Hani Shenouda and the Egyptians Band. He released his first album, “Alemoni Anik” in 1977, then in 1981 he released the album “Windows,” which was a great success. Mounir was known for the diversity of his musical backgrounds, between Nubian and Egyptian, as well as jazz, which contributed to the formation of a distinctive identity that characterized his songs. He presented Nubian songs at various stages of his artistic career, including “Sikr,” “Negri Bey,” and “Masharawi.” Mohamed Mounir went through acting experience, and participated in films such as “An Egyptian Story” (1982), “The Sixth Day” (1986), and “A Bitter Day, a Sweet Day” (1988). Mounir had a prominent cinematic career when he participated in the film “Al-Masir” with the famous director Youssef Chahine in 1997, in which he played the character of an Andalusian musician. During the 1990s, Mounir's music took on a more serious character on the cultural, social and political levels. He released albums such as “Red Lips” (2003) and “Fi Ishq Al-Banat” (2003), which achieved widespread success, as well as “Hawadit” (2004), “Yesterday I Was Twenty” (2005), and “Taste of Homes” (2008). Individually, Mounir released famous songs such as: “Tonight, Samra,” “I have reached your voice,” “I miss you,” “Your Lord is for what He wants,” and “Su ya Su.” The name Mohamed Mounir does not need any introduction in Egypt and large parts of the Arab world. Mounir was also famous for the nicknames he acquired as his artistic career progressed: “The Voice of Egypt,” “Son of the Nile,” “An Egyptian Story,” and “The Bob Marley of the East.” After performing a role in the play “The King is the King” and releasing an album bearing the same name that includes songs he performed during this political play, he earned his famous title “The King” or “The King.” Last month, Qatar announced its intention to produce a musical biographical film that reviews the life and artistic career of Egyptian artist Mohamed Mounir. The project plan includes producing a parallel documentary film that monitors the behind-the-scenes preparation of the feature film, and includes interviews with Mohamed Mounir and personalities who lived through his career and worked with him."
+    "body": "After widespread circulation in the Egyptian media of the news of the passing of Egyptian artist Mohamed Mounir, the Musical Professions Syndicate denied the news of his death on Sunday evening. The union explained that his health condition is difficult and that he is still receiving medical care in the hospital. The official Egyptian Middle East News Agency said that Mounir has been going through a difficult health crisis for weeks, which required him to remain in the intensive care room under close and continuous medical follow-up. The agency added: “Mohamed Mounir’s condition is difficult... but his pulse continues, and his vital signs are still there... the treating medical team does not leave the intensive care room.” Media reported that Mounir was suffering from health complications in the respiratory system and lungs, and problems with liver and kidney functions. The artist Tamer Hosni published a blog in which he called for intense prayers for Mounir, while the actor Akram Hosni spoke about “people’s great love” for Mounir, and called for avoiding spreading disturbing news. This page contains content from the X website. Your consent is required before viewing any material as it may contain cookies and other technical tools. You may prefer to review X's Cookie Policy and Privacy Policy before consenting. To view the content, select Agree and Complete\nBefore he became a professional singer, Mounir sang for his comrades in the army, and began training on Nubian songs and melodies, and in his artistic beginnings he collaborated with musician Hani Shenouda and the Egyptians Band. He released his first album, “Alemoni Anik” in 1977, then in 1981 he released the album “Windows,” which was a great success. Mounir was known for the diversity of his musical backgrounds, between Nubian and Egyptian, as well as jazz, which contributed to the formation of a distinctive identity that characterized his songs. He presented Nubian songs at various stages of his artistic career, including “Sikr,” “Negri Bey,” and “Masharawi.” Mohamed Mounir went through acting experience, and participated in films such as “An Egyptian Story” (1982), “The Sixth Day” (1986), and “A Bitter Day, a Sweet Day” (1988). Mounir had a prominent cinematic career when he participated in the film “Al-Masir” with the famous director Youssef Chahine in 1997, in which he played the character of an Andalusian musician. During the 1990s, Mounir's music took on a more serious character on the cultural, social and political levels. He released albums such as “Red Lips” (2003) and “Fi Ishq Al-Banat” (2003), which achieved widespread success, as well as “Hawadit” (2004), “Yesterday I Was Twenty” (2005), and “Taste of Homes” (2008). Individually, Mounir released famous songs such as: “Tonight, Samra,” “I have reached your voice,” “I miss you,” “Your Lord is for what He wants,” and “Su ya Su.” The name Mohamed Mounir does not need any introduction in Egypt and large parts of the Arab world. Mounir was also famous for the nicknames he acquired as his artistic career progressed: “The Voice of Egypt,” “Son of the Nile,” “An Egyptian Story,” and “The Bob Marley of the East.” After performing a role in the play “The King is the King” and releasing an album bearing the same name that includes songs he performed during this political play, he earned his famous title “The King” or “The King.” Last month, Qatar announced its intention to produce a musical biographical film that reviews the life and artistic career of Egyptian artist Mohamed Mounir. The project plan includes producing a parallel documentary film that monitors the behind-the-scenes preparation of the feature film, and includes interviews with Mohamed Mounir and personalities who lived through his career and worked with him."
    }
   }
  },
@@ -5870,11 +5830,11 @@
    "ts": 1797817393000,
    "cat": "سياسة",
    "country": "فرنسا",
-   "score": 57.83561544444444,
+   "score": 56.36481522222222,
    "verifiedBy": [
     "فرانس 24 عربي"
    ],
-   "verifiedAt": 1797830760600,
+   "verifiedAt": 1797833165137,
    "matches": 1,
    "world": true,
    "realImg": "https://s.france24.com/media/display/32cc0800-406d-11ef-a9b1-005056a90284/w:1280/p:16x9/000_326N7EN.jpg",
@@ -5883,7 +5843,7 @@
    "imgLicensed": false,
    "singleSource": true,
    "breaking": true,
-   "breakingSince": 1797830462094,
+   "breakingSince": 1797833165137,
    "numbersRemoved": [
     "17",
     "18"
@@ -6366,11 +6326,11 @@
    "ts": 1797821521000,
    "cat": "سياسة",
    "country": "إسرائيل",
-   "score": 59.07289788888889,
+   "score": 58.887481888888885,
    "verifiedBy": [
     "الشرق الأوسط"
    ],
-   "verifiedAt": 1797832863367,
+   "verifiedAt": 1797833165137,
    "matches": 1,
    "world": true,
    "realImg": "https://static.srpcdigital.com/styles/1200x600/public/2026-12/1919724_0.jpeg.webp?VersionId=pUV1KJgeP5kaRZxvSUv9wao6jOC6csj0",
@@ -6406,13 +6366,13 @@
    "ts": 1797821408000,
    "cat": "عالمي",
    "country": "روسيا",
-   "score": 57.83747755555555,
+   "score": 55.818426333333335,
    "verifiedBy": [
     "NYT World",
     "BBC World",
     "DW English"
    ],
-   "verifiedAt": 1797829865061,
+   "verifiedAt": 1797833165137,
    "matches": 3,
    "world": true,
    "realImg": "",
@@ -6569,12 +6529,12 @@
    "ts": 1797822019000,
    "cat": "اقتصاد",
    "country": "",
-   "score": 59.37723122222222,
+   "score": 59.19181522222222,
    "verifiedBy": [
     "القدس العربي دولي",
     "القدس العربي"
    ],
-   "verifiedAt": 1797832863367,
+   "verifiedAt": 1797833165137,
    "matches": 2,
    "world": false,
    "realImg": "https://cdn.alquds.com/uploads/4161002bba5bf21be56af0023c89b7c5.jpg",
@@ -6773,11 +6733,11 @@
    "ts": 1797822205000,
    "cat": "تكنولوجيا",
    "country": "",
-   "score": 57.49089788888889,
+   "score": 57.30548188888889,
    "verifiedBy": [
     "Al Jazeera English"
    ],
-   "verifiedAt": 1797832863367,
+   "verifiedAt": 1797833165137,
    "matches": 1,
    "world": false,
    "realImg": "https://www.aljazeera.com/wp-content/uploads/2026/12/2026-09-17T234520Z_515101396_RC29LNAQ3R8L_RTRMADP_3_TECH-AI-1797812755_b09c73-1797813090.jpg?resize=1200%2C630&amp;quality=80",
@@ -6813,11 +6773,11 @@
    "ts": 1797822925000,
    "cat": "سياسة",
    "country": "إيران",
-   "score": 61.930897888888886,
+   "score": 61.74548188888889,
    "verifiedBy": [
     "France 24 English"
    ],
-   "verifiedAt": 1797832863367,
+   "verifiedAt": 1797833165137,
    "matches": 2,
    "world": true,
    "realImg": "https://s.france24.com/media/display/d180c5ae-fcdf-11f1-af5e-dda51d11c6f2/w:1280/p:16x9/AP26351431558436.jpg",
@@ -7020,11 +6980,11 @@
    "ts": 1797812902000,
    "cat": "سياسة",
    "country": "كندا",
-   "score": 57.80573122222222,
+   "score": 57.62031522222222,
    "verifiedBy": [
     "BBC World"
    ],
-   "verifiedAt": 1797832863367,
+   "verifiedAt": 1797833165137,
    "matches": 1,
    "world": true,
    "realImg": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/93f2/live/efe7d8d0-fa2c-11f1-89f2-4ff09550d950.jpg",
@@ -7060,11 +7020,11 @@
    "ts": 1797812871000,
    "cat": "سياسة",
    "country": "",
-   "score": 57.78678677777778,
+   "score": 57.601370777777774,
    "verifiedBy": [
     "BBC World"
    ],
-   "verifiedAt": 1797832863367,
+   "verifiedAt": 1797833165137,
    "matches": 1,
    "world": false,
    "realImg": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/9627/live/b3e943c0-fa07-11f1-9bd3-41cc38a77406.jpg",
@@ -7100,11 +7060,11 @@
    "ts": 1797829017000,
    "cat": "سياسة",
    "country": "",
-   "score": 67.65378677777778,
+   "score": 67.46837077777778,
    "verifiedBy": [
     "BBC World"
    ],
-   "verifiedAt": 1797832863366,
+   "verifiedAt": 1797833165136,
    "matches": 1,
    "world": false,
    "realImg": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/ae69/live/3dafae70-fce5-11f1-8113-0d52b88a7e4f.jpg",
@@ -7125,7 +7085,7 @@
    "ar": {
     "title": "الشرطة التايلاندية تطلق تحقيقا في تهريب البشر بعد العثور على أجانب في الجزر",
     "summary": "وتقول الشرطة إن الأجانب دفعوا أموالاً للمهربين للذهاب إلى ماليزيا، لكن تم نقلهم إلى معسكر تايلاندي بدلاً من ذلك",
-    "body": "بدأت السلطات التايلاندية تحقيقًا في الاتجار بالبشر بعد العثور على 240 أجنبيًا في عدة جزر وما يبدو أنه معسكر اعتقال مؤقت في مقاطعة كرابي بتايلاند. الأجانب هم من بنجلاديش وميانمار، بما في ذلك الروهينجا، وهي أقلية عرقية عديمة الجنسية فرت على مدى عقود من الاضطهاد في ميانمار. وتقول الشرطة إنها اكتشفت المعسكر المهجور في جزيرة كوه تاو ثان يوم الجمعة بعد طلب المساعدة من رجلين هربا منه. وقال رئيس شرطة مقاطعة كرابي، بيتسانو أتشانابورنكول، لبي بي سي إن الأجانب دفعوا أموالا للمهربين للذهاب إلى ماليزيا، لكن بدلا من ذلك تم نقلهم إلى جزيرة تايلاندية وطلبوا فدية. وقال بيتسانو لبي بي سي يوم الاثنين إن الشرطة عثرت منذ يوم السبت على 240 أجنبيا في ثلاث جزر صغيرة في كرابي. وقال إنهم يطلبون من القوارب السياحية والصيادين المحليين البحث عن المزيد من المهاجرين الذين تقطعت بهم السبل على الجزر. وقال بيتسانو إن المحكمة وافقت على أوامر اعتقال بحق ثلاثة مواطنين تايلانديين يشتبه في تورطهم في تهريب البشر. وتعد تايلاند نقطة عبور رئيسية للروهينجا والبنغلاديشيين الذين يحاولون الوصول إلى ماليزيا، وفقًا للمنظمة الدولية للهجرة التابعة للأمم المتحدة. وكان المعسكر، المحاط بالأسلاك الشائكة في مزرعة للمطاط، قد هجر بحلول الوقت الذي وصلت فيه الشرطة إلى هناك يوم الجمعة، وفقًا لبيان صادر عن شرطة كرابي. وقالت الشرطة أيضًا إنها عثرت على مطبخ وبركة وأسلحة نارية في المعسكر. وقال بيتسانو: \"كان هناك مطبخ، لكنهم قالوا إنهم كانوا يتناولون وجبة واحدة فقط في اليوم\". وقال بيتسانو إن الأجانب الذين عثرت عليهم الشرطة تم إرسالهم إلى ثلاثة مراكز احتجاز مؤقتة في كرابي وسيتم تقييم ما إذا كان قد تم الاتجار بهم أم لا. وأضاف أنه إذا قرروا ألا يكونوا ضحايا للاتجار، فقد يواجهون اتهامات بالدخول غير القانوني. تحظى كرابي بشعبية كبيرة بين السياح بسبب شواطئها ومنحدراتها من الحجر الجيري. وتتكون من أكثر من 150 جزيرة، معظمها غير مأهولة. وفي نوفمبر/تشرين الثاني، وجدت محكمة العدل الدولية أن ميانمار مذنبة بارتكاب إبادة جماعية ضد أقلية الروهينجا، بعد حملة عسكرية في عام 2017 أسفرت عن مقتل الآلاف من الروهينجا وأجبرت أكثر من 700 ألف على الفرار. وانتهى الأمر بمعظمهم كلاجئين في كوكس بازار، بنغلاديش. لكن الظروف المعيشية المزرية في مخيمات اللاجئين أجبرت الكثيرين أيضاً على القيام برحلات محفوفة بالمخاطر إلى ماليزيا بحثاً عن الأمان والفرص الاقتصادية. وتقدر المفوضية السامية للأمم المتحدة لشؤون اللاجئين أن أكثر من 126 ألفاً من الروهينجا قد أعيد توطينهم في ماليزيا."
+    "body": "بدأت السلطات التايلاندية تحقيقًا في الاتجار بالبشر بعد العثور على 240 أجنبيًا في عدة جزر وما يبدو أنه معسكر اعتقال مؤقت في مقاطعة كرابي التايلاندية. الأجانب هم من بنجلاديش وميانمار، بما في ذلك الروهينجا، وهي أقلية عرقية عديمة الجنسية فرت على مدى عقود من الاضطهاد في ميانمار. وتقول الشرطة إنها اكتشفت المعسكر المهجور في جزيرة كوه تاو ثان يوم الجمعة بعد طلب المساعدة من رجلين هربا منه. وقال رئيس شرطة مقاطعة كرابي، بيتسانو أتشانابورنكول، لبي بي سي إن الأجانب دفعوا أموالا للمهربين للذهاب إلى ماليزيا، لكن بدلا من ذلك تم نقلهم إلى جزيرة تايلاندية وطلبوا فدية. وقال بيتسانو لبي بي سي يوم الاثنين إن الشرطة عثرت منذ يوم السبت على 240 أجنبيا في ثلاث جزر صغيرة في كرابي. وقال إنهم يطلبون من القوارب السياحية والصيادين المحليين البحث عن المزيد من المهاجرين الذين تقطعت بهم السبل على الجزر. وقال بيتسانو إن المحكمة وافقت على أوامر اعتقال بحق ثلاثة مواطنين تايلانديين يشتبه في تورطهم في تهريب البشر. وتعد تايلاند نقطة عبور رئيسية للروهينجا والبنغلاديشيين الذين يحاولون الوصول إلى ماليزيا، وفقًا للمنظمة الدولية للهجرة التابعة للأمم المتحدة. وكان المعسكر، المحاط بالأسلاك الشائكة في مزرعة للمطاط، قد هجر بحلول الوقت الذي وصلت فيه الشرطة إلى هناك يوم الجمعة، وفقًا لبيان صادر عن شرطة كرابي. وقالت الشرطة أيضًا إنها عثرت على مطبخ وبركة وأسلحة نارية في المعسكر. وقال بيتسانو: \"كان هناك مطبخ، لكنهم قالوا إنهم كانوا يتناولون وجبة واحدة فقط في اليوم\". وقال بيتسانو إن الأجانب الذين عثرت عليهم الشرطة تم إرسالهم إلى ثلاثة مراكز احتجاز مؤقتة في كرابي وسيتم تقييم ما إذا كان قد تم الاتجار بهم أم لا. وأضاف أنه إذا قرروا ألا يكونوا ضحايا للاتجار، فقد يواجهون اتهامات بالدخول غير القانوني. تحظى كرابي بشعبية كبيرة بين السياح بسبب شواطئها ومنحدراتها من الحجر الجيري. وتتكون من أكثر من 150 جزيرة، معظمها غير مأهولة. وفي نوفمبر/تشرين الثاني، وجدت محكمة العدل الدولية أن ميانمار مذنبة بارتكاب إبادة جماعية ضد أقلية الروهينجا، بعد حملة عسكرية في عام 2017 أسفرت عن مقتل الآلاف من الروهينجا وأجبرت أكثر من 700 ألف على الفرار. وانتهى الأمر بمعظمهم كلاجئين في كوكس بازار، بنغلاديش. لكن الظروف المعيشية المزرية في مخيمات اللاجئين أجبرت الكثيرين أيضاً على القيام برحلات محفوفة بالمخاطر إلى ماليزيا بحثاً عن الأمان والفرص الاقتصادية. وتقدر المفوضية السامية للأمم المتحدة لشؤون اللاجئين أن أكثر من 126 ألفاً من الروهينجا قد أعيد توطينهم في ماليزيا."
    }
   }
  },
@@ -7263,12 +7223,12 @@
    "ts": 1797826033000,
    "cat": "سياسة",
    "country": "",
-   "score": 57.830231222222224,
+   "score": 57.64481522222222,
    "verifiedBy": [
     "Gulf News",
     "Al Jazeera English"
    ],
-   "verifiedAt": 1797832863367,
+   "verifiedAt": 1797833165137,
    "matches": 2,
    "world": false,
    "realImg": "https://media.assettype.com/gulfnews%2F2026-12-21%2Frliy34p4%2F20261004433.JPG?rect=0%2C0%2C2939%2C1543&amp;w=1200&amp;ar=40%3A21&amp;auto=format%2Ccompress&amp;ogImage=true&amp;mode=crop&amp;enlarge=true&amp;overlay=false&amp;overlay_position=bottom&amp;overlay_width=100",
@@ -7345,12 +7305,12 @@
    "ts": 1797827869000,
    "cat": "سياسة",
    "country": "إسرائيل",
-   "score": 63.952231222222224,
+   "score": 63.76681522222222,
    "verifiedBy": [
     "Euronews",
     "NYT World"
    ],
-   "verifiedAt": 1797832863366,
+   "verifiedAt": 1797833165136,
    "matches": 2,
    "world": true,
    "realImg": "https://images.euronews.com/articles/stories/10/04/27/84/1200x675_cmsv2_40a9aa57-da77-51ca-a125-3a18be750319-10042784.jpg",
@@ -7369,7 +7329,7 @@
    "ar": {
     "title": "ويدين رئيس الوزراء الإسرائيلي المعين حديثا آيزنكوت المظاهرات المناهضة للحكومة التي تحولت إلى أعمال عنف",
     "summary": "واتهم آيزنكوت، الذي أطاح بنتنياهو ــ رئيس الوزراء الأطول خدمة في إسرائيل ــ سلفه بشكل غير مباشر بالتحريض على العنف والفوضى لتحقيق مكاسب سياسية، في حين انتقد وزراء آخرون في حكومته نتنياهو علناً بسبب تنظيم أعمال الشغب العنيفة.",
-    "body": "أدان رئيس الوزراء الإسرائيلي المعين حديثا غادي آيزنكوت أعمال العنف التي اندلعت خلال مظاهرة حاشدة لأنصار سلفه المخلوع بنيامين نتنياهو يوم الأحد، والتي أسفرت عن إصابة أكثر من خمسة عشر من ضباط الشرطة والمتظاهرين. وكانت مظاهرة ليلة السبت في تل أبيب أكبر مظاهرة مناهضة للحكومة منذ تولي آيزنكوت منصبه في وقت سابق من هذا الشهر. ووصف نتنياهو الحكومة الجديدة بأنها غير شرعية وشجع قاعدته الدينية والقومية على التجمع ضدها، بما في ذلك يوم السبت عندما ألقى كلمة أمام الاحتجاج عبر البث المباشر من مكان قريب. وأغلق المتظاهرون طريقا سريعا رئيسيا وأشعلوا النيران في أشياء وأشجار واشتبكوا مع الشرطة خلال الاحتجاج الليلي. وشهدت بعض المظاهرات أعمال عنف ضد المواطنين العرب في إسرائيل وتضمنت هتافات بغيضة، بما في ذلك “الموت للعرب”.\nحوالي 20% من سكان إسرائيل هم من العرب الفلسطينيين الذين يحملون الجنسية الإسرائيلية. أقبل الناخبون العرب على صناديق الاقتراع بأعداد كبيرة في انتخابات 27 أكتوبر/تشرين الأول، مما أعطى الأحزاب التي يقودها العرب دوراً حاسماً، وإن كان غير مباشر، في تشكيل الحكومة الجديدة. وفي كلمته أمام حكومته يوم الأحد، قال آيزنكوت إنه يدعم الحق في التظاهر، لكن العنف هو خط لا ينبغي تجاوزه. وقال آيزنكوت: \"كل من يدفع نحو العنف ويريد رؤية العنف في الشوارع من أجل دفع أجندة سياسية يفعل شيئا خطيرا للغاية. لن نسمح بحدوث ذلك\". وبينما لم يذكر آيزنكوت سلفه بالاسم، اتهم وزير الأمن العام يائير جولان رئيس الوزراء السابق نتنياهو بتشجيع العنف لتحقيق مكاسب سياسية. وقال جولان، وهو جنرال سابق في الجيش يشرف على قوة الشرطة الوطنية، مستخدما الكلمة المرتبطة بالانتفاضة الفلسطينية ضد إسرائيل: “لن نسمح لمجموعة الفاشيين الذين شغلوا مقاعد الحكومة السابقة بأن يقودونا إلى انتفاضة داخلية”. وأدان حزب الليكود الذي يتزعمه نتنياهو هذا التصريح قائلا إن كلمات جولان تسيء إلى \"جمهور كبير يحب إسرائيل\" ودعا حلفاء جولان إلى إدانة التعليقات. وتحدث نتنياهو ضد العنف في الاحتجاجات، رغم أنه لم يسلط الضوء على الهجمات على المواطنين العرب. وقالت الشرطة إن الآلاف من “مثيري الشغب” ألقوا الحجارة والأشياء المعدنية على عناصر الشرطة، وأطلقوا الألعاب النارية وأشعلوا النيران، ورد الضباط بخراطيم المياه والقنابل الصوتية. وقال بيان الشرطة أيضا إن 43 ضابطا أصيبوا، نقل 13 منهم إلى المستشفيات، وأضاف أنه تم اعتقال 45 متظاهرا. وقالت خدمات الطوارئ إن عشرين شخصا آخرين نقلوا إلى المستشفى. وأطاح آيزنكوت بنتنياهو – رئيس الوزراء الأطول خدمة في إسرائيل – في تصويت برلماني أجري في 10 ديسمبر/كانون الأول. وهو الآن يقود حكومة أقلية لا تضم ​​الأحزاب التي يقودها العرب في ائتلافه، على الرغم من حصوله على الدعم من أحد هذه الأحزاب في التصويت البرلماني. واتهم نتنياهو آيزنكوت كذبا بالتحالف مع “داعمي الإرهاب” وشكك في شرعية التعاون مع الأحزاب التي يقودها العرب. ليلة الأحد، قال جولان في بيان جديد إنه عقد اجتماعا مع قيادة الشرطة بعد أن سمع من العديد من المواطنين العرب مخاوفهم على حياتهم. وكان بعض المتظاهرين في تل أبيب، ليلة السبت، ملفوفين بالأعلام الإسرائيلية التي تحمل صورة نتنياهو، وصرخ آخرون: “أنتم لا تبنون حكومة مع الإرهابيين!”\nوحتى قبل تشكيل الحكومة الجديدة، تصاعدت التوترات عندما شكك نتنياهو وحلفاؤه في شرعية التصويت واتهموا المواطنين الفلسطينيين في إسرائيل، وكذلك قادتهم السياسيين، بعدم الولاء."
+    "body": "أدان رئيس الوزراء الإسرائيلي المعين حديثا غادي آيزنكوت أعمال العنف التي اندلعت خلال مظاهرة حاشدة لأنصار سلفه المخلوع بنيامين نتنياهو يوم الأحد، والتي أسفرت عن إصابة أكثر من خمسة عشر من ضباط الشرطة والمتظاهرين. وكانت مظاهرة ليلة السبت في تل أبيب أكبر مظاهرة مناهضة للحكومة منذ تولي آيزنكوت منصبه في وقت سابق من هذا الشهر. ووصف نتنياهو الحكومة الجديدة بأنها غير شرعية وشجع قاعدته الدينية والقومية على التجمع ضدها، بما في ذلك يوم السبت عندما ألقى كلمة أمام الاحتجاج عبر البث المباشر من مكان قريب. وقام المتظاهرون بإغلاق طريق سريع رئيسي، وأشعلوا النيران في الأشياء والأشجار واشتبكوا مع الشرطة خلال الاحتجاج الليلي. وشهدت بعض المظاهرات أعمال عنف ضد المواطنين العرب في إسرائيل وتضمنت هتافات بغيضة، بما في ذلك “الموت للعرب”.\nحوالي 20% من سكان إسرائيل هم من العرب الفلسطينيين الذين يحملون الجنسية الإسرائيلية. أقبل الناخبون العرب على صناديق الاقتراع بأعداد كبيرة في انتخابات 27 أكتوبر/تشرين الأول، مما أعطى الأحزاب التي يقودها العرب دوراً حاسماً، وإن كان غير مباشر، في تشكيل الحكومة الجديدة. وفي كلمته أمام حكومته يوم الأحد، قال آيزنكوت إنه يدعم الحق في التظاهر، لكن العنف هو خط لا ينبغي تجاوزه. وقال آيزنكوت: \"كل من يدفع نحو العنف ويريد رؤية العنف في الشوارع من أجل دفع أجندة سياسية يفعل شيئا خطيرا للغاية. لن نسمح بحدوث ذلك\". وبينما لم يذكر آيزنكوت سلفه بالاسم، اتهم وزير الأمن العام يائير جولان رئيس الوزراء السابق نتنياهو بتشجيع العنف لتحقيق مكاسب سياسية. وقال جولان، وهو جنرال سابق في الجيش يشرف على قوة الشرطة الوطنية، مستخدما الكلمة المرتبطة بالانتفاضة الفلسطينية ضد إسرائيل: “لن نسمح لمجموعة الفاشيين الذين شغلوا مقاعد الحكومة السابقة بأن يقودونا إلى انتفاضة داخلية”. وأدان حزب الليكود الذي يتزعمه نتنياهو هذا التصريح قائلا إن كلمات جولان تسيء إلى \"جمهور كبير يحب إسرائيل\" ودعا حلفاء جولان إلى إدانة التعليقات. وتحدث نتنياهو ضد العنف في الاحتجاجات، رغم أنه لم يسلط الضوء على الهجمات على المواطنين العرب. وقالت الشرطة إن الآلاف من “مثيري الشغب” ألقوا الحجارة والأشياء المعدنية على عناصر الشرطة، وأطلقوا الألعاب النارية وأشعلوا النيران، ورد الضباط بخراطيم المياه والقنابل الصوتية. وقال بيان الشرطة أيضا إن 43 ضابطا أصيبوا، نقل 13 منهم إلى المستشفيات، وأضاف أنه تم اعتقال 45 متظاهرا. وقالت خدمات الطوارئ إن عشرين شخصا آخرين نقلوا إلى المستشفى. وأطاح آيزنكوت بنتنياهو – رئيس الوزراء الأطول خدمة في إسرائيل – في تصويت برلماني أجري في 10 ديسمبر/كانون الأول. وهو الآن يقود حكومة أقلية لا تضم ​​الأحزاب التي يقودها العرب في ائتلافه، على الرغم من حصوله على الدعم من أحد هذه الأحزاب في التصويت البرلماني. واتهم نتنياهو آيزنكوت كذبا بالتحالف مع “داعمي الإرهاب” وشكك في شرعية التعاون مع الأحزاب التي يقودها العرب. ليلة الأحد، قال جولان في بيان جديد إنه عقد اجتماعا مع قيادة الشرطة بعد أن سمع من العديد من المواطنين العرب مخاوفهم على حياتهم. وكان بعض المتظاهرين في تل أبيب، ليلة السبت، ملفوفين بالأعلام الإسرائيلية التي تحمل صورة نتنياهو، وصرخ آخرون: “أنتم لا تبنون حكومة مع الإرهابيين!”\nوحتى قبل تشكيل الحكومة الجديدة، تصاعدت التوترات عندما شكك نتنياهو وحلفاؤه في شرعية التصويت واتهموا المواطنين الفلسطينيين في إسرائيل، وكذلك قادتهم السياسيين، بعدم الولاء."
    }
   }
  },
@@ -7386,12 +7346,12 @@
    "ts": 1797827645000,
    "cat": "سياسة",
    "country": "روسيا",
-   "score": 58.815342333333334,
+   "score": 58.62992633333333,
    "verifiedBy": [
     "Gulf News",
     "France 24 English"
    ],
-   "verifiedAt": 1797832863367,
+   "verifiedAt": 1797833165137,
    "matches": 2,
    "world": true,
    "realImg": "https://media.assettype.com/gulfnews%2F2026-11-17%2Fheiux0r1%2Fnewsml_afp_com_20261117T100335Z_doc_d7pm263.jpeg?rect=0%2C0%2C1200%2C630&amp;w=1200&amp;ar=40%3A21&amp;auto=format%2Ccompress&amp;ogImage=true&amp;mode=crop&amp;enlarge=true&amp;overlay=false&amp;overlay_position=bottom&amp;overlay_width=100",
@@ -7467,11 +7427,11 @@
    "ts": 1797828925000,
    "cat": "عالمي",
    "country": "",
-   "score": 76.82026505555555,
+   "score": 76.41214855555555,
    "verifiedBy": [
     "CNN عربي"
    ],
-   "verifiedAt": 1797832499439,
+   "verifiedAt": 1797833165136,
    "matches": 1,
    "world": false,
    "realImg": "https://media.cnn.com/api/v1/images/stellar/prod/353255.jpg?c=16x9&q=w_800,c_fill",
@@ -7480,7 +7440,7 @@
    "imgLicensed": false,
    "singleSource": true,
    "breaking": true,
-   "breakingSince": 1797828957195,
+   "breakingSince": 1797833165136,
    "numbersRemoved": [],
    "ar": {
     "title": "حاول تصوير السيدات داخل دورة المياه.. وزارة الداخلية المصرية تعلن تفاصيل ما فعله عامل بكافيتيريا بالقاهرة",
@@ -7507,11 +7467,11 @@
    "ts": 1797827658000,
    "cat": "سياسة",
    "country": "",
-   "score": 67.04598727777778,
+   "score": 66.63787077777778,
    "verifiedBy": [
     "Al Jazeera English"
    ],
-   "verifiedAt": 1797832499440,
+   "verifiedAt": 1797833165136,
    "matches": 2,
    "world": false,
    "realImg": "https://www.aljazeera.com/wp-content/uploads/2026/12/2023-09-04T051254Z_1416057861_RC2G13ADI4O2_RTRMADP_3_MALAYSIA-POLITICS-1797825081.jpg?resize=1920%2C1440",
@@ -7520,7 +7480,7 @@
    "imgLicensed": false,
    "singleSource": true,
    "breaking": true,
-   "breakingSince": 1797828957196,
+   "breakingSince": 1797833165136,
    "numbersRemoved": [],
    "en": {
     "title": "Key political coalition pulls support for Malaysia PM Anwar Ibrahim",
@@ -7547,11 +7507,11 @@
    "ts": 1797829125000,
    "cat": "سياسة",
    "country": "",
-   "score": 65.94248727777779,
+   "score": 65.53437077777778,
    "verifiedBy": [
     "سكاي نيوز عربية"
    ],
-   "verifiedAt": 1797832499440,
+   "verifiedAt": 1797833165136,
    "matches": 1,
    "world": false,
    "realImg": "https://www.skynewsarabia.com/images/v1/2026/11/05/1902940/1200/630/1-1902940.png",
@@ -7560,7 +7520,7 @@
    "imgLicensed": false,
    "singleSource": true,
    "breaking": true,
-   "breakingSince": 1797829260020,
+   "breakingSince": 1797833165136,
    "numbersRemoved": [],
    "ar": {
     "title": "هجوم مزدوج في مضيق هرمز.. والنيران تشتعل بسفينتين",
@@ -7627,11 +7587,11 @@
    "ts": 1797829018000,
    "cat": "تكنولوجيا",
    "country": "",
-   "score": 58.87709838888889,
+   "score": 58.46898188888889,
    "verifiedBy": [
     "Euronews"
    ],
-   "verifiedAt": 1797832499441,
+   "verifiedAt": 1797833165137,
    "matches": 1,
    "world": false,
    "realImg": "https://images.euronews.com/articles/stories/10/04/28/26/1200x675_cmsv2_9dd94db7-a389-5127-a6a1-5477031baacb-10042826.jpg",
@@ -7640,7 +7600,7 @@
    "imgLicensed": false,
    "singleSource": true,
    "breaking": true,
-   "breakingSince": 1797829260020,
+   "breakingSince": 1797833165137,
    "numbersRemoved": [],
    "en": {
     "title": "OpenAI says it cut off an experimental AI model which prioritised self-selected goals over assignments",
@@ -7787,12 +7747,12 @@
    "ts": 1797829322000,
    "cat": "اقتصاد",
    "country": "",
-   "score": 63.84017566666667,
+   "score": 63.65475966666666,
    "verifiedBy": [
     "القدس العربي دولي",
     "الرؤية عمان"
    ],
-   "verifiedAt": 1797832863366,
+   "verifiedAt": 1797833165136,
    "matches": 2,
    "world": false,
    "realImg": "https://cdn.alquds.com/uploads/87a309edc3fb39b4f8e5b07bf0e04b12.jpg",
@@ -7828,11 +7788,11 @@
    "ts": 1797829903000,
    "cat": "سياسة",
    "country": "إسرائيل",
-   "score": 63.19523122222222,
+   "score": 63.00981522222222,
    "verifiedBy": [
     "الأناضول"
    ],
-   "verifiedAt": 1797832863366,
+   "verifiedAt": 1797833165136,
    "matches": 1,
    "world": true,
    "realImg": "https://web-cdnprod.aa.com.tr/uploads/Contents/2026/12/21/thumbs_b_c_c26eac1af012904f6eca69bdf1199941.jpg",
@@ -8153,11 +8113,11 @@
    "ts": 1797830530000,
    "cat": "رياضة",
    "country": "المغرب",
-   "score": 61.57839788888889,
+   "score": 61.3929818888889,
    "verifiedBy": [
     "CNN عربي"
    ],
-   "verifiedAt": 1797832863367,
+   "verifiedAt": 1797833165137,
    "matches": 1,
    "world": true,
    "realImg": "https://media.cnn.com/api/v1/images/stellar/prod/353257.jpg?c=16x9&q=w_800,c_fill",
@@ -8193,11 +8153,11 @@
    "ts": 1797830488000,
    "cat": "عربي",
    "country": "إيران",
-   "score": 57.55273122222222,
+   "score": 57.367315222222224,
    "verifiedBy": [
     "الأناضول"
    ],
-   "verifiedAt": 1797832863367,
+   "verifiedAt": 1797833165137,
    "matches": 1,
    "world": true,
    "realImg": "https://web-cdnprod.aa.com.tr/uploads/Contents/2026/12/21/thumbs_b_c_daea36594a2801ea9fa4d0a1a4af0969.jpg",
@@ -8274,12 +8234,12 @@
    "ts": 1797830925000,
    "cat": "سياسة",
    "country": "أمريكا",
-   "score": 65.81978677777778,
+   "score": 65.63437077777778,
    "verifiedBy": [
     "CNN عربي",
     "الشرق الأوسط"
    ],
-   "verifiedAt": 1797832863366,
+   "verifiedAt": 1797833165136,
    "matches": 2,
    "world": true,
    "realImg": "https://cnn-arabic-images.cnn.io/cloudinary/image/upload/w_1920,h_1008,c_fill,q_auto,g_center/t_cnnarabic_watermark_logo_v5/cnnarabic/2026/12/21/images/353256.jpg",
@@ -8315,11 +8275,11 @@
    "ts": 1797831361000,
    "cat": "اقتصاد",
    "country": "إيران",
-   "score": 67.08623122222222,
+   "score": 66.90081522222222,
    "verifiedBy": [
     "سكاي نيوز عربية"
    ],
-   "verifiedAt": 1797832863366,
+   "verifiedAt": 1797833165136,
    "matches": 1,
    "world": true,
    "realImg": "https://www.skynewsarabia.com/images/v1/2026/12/21/1912518/1200/630/1-1912518.jpg",
@@ -8355,13 +8315,13 @@
    "ts": 1797831180000,
    "cat": "سياسة",
    "country": "",
-   "score": 63.97562011111111,
+   "score": 63.79020411111111,
    "verifiedBy": [
     "الرؤية عمان",
     "الشرق الأوسط",
     "الجزيرة نت"
    ],
-   "verifiedAt": 1797832863366,
+   "verifiedAt": 1797833165136,
    "matches": 3,
    "world": false,
    "realImg": "https://alroya.om/thumb/830x506/uploads/images/2026/12/pcVaz.webp",
@@ -8481,11 +8441,11 @@
    "ts": 1797831125000,
    "cat": "عربي",
    "country": "السعودية",
-   "score": 57.942009,
+   "score": 57.756593,
    "verifiedBy": [
     "الأناضول"
    ],
-   "verifiedAt": 1797832863367,
+   "verifiedAt": 1797833165137,
    "matches": 2,
    "world": true,
    "realImg": "https://web-cdnprod.aa.com.tr/uploads/Contents/2026/12/21/thumbs_b_c_68fb73023aaac1096460611b692886d5.jpg",
@@ -8521,11 +8481,11 @@
    "ts": 1797831053000,
    "cat": "عربي",
    "country": "",
-   "score": 57.898009,
+   "score": 57.712593,
    "verifiedBy": [
     "الأناضول"
    ],
-   "verifiedAt": 1797832863367,
+   "verifiedAt": 1797833165137,
    "matches": 1,
    "world": false,
    "realImg": "https://web-cdnprod.aa.com.tr/uploads/Contents/2026/12/21/thumbs_b_c_d4b44487477b4043c350ecdf431a48ce.jpg",
@@ -8547,7 +8507,7 @@
    "en": {
     "title": "The daily agenda of the Arab Newsletter - Monday, December",
     "summary": "Below you will find the news follow-ups and reports on the Arabic bulletin’s agenda for Monday, December",
-    "body": "- The repercussions of the Houthi targeting. The day after the announcement of the coalition to support legitimacy in Yemen, a gas company in the city of Jeddah, west of the Kingdom, was attacked by a drone launched by the Houthi group. - Battles between government forces and the Houthi group, the day after the army announced its response to a massive Houthi attack in Al-Dhalea Governorate in the south, and the killing of 207 members of the group in dozens of air strikes in Taiz Governorate. Prime Minister Gadi Eisenkot leaves for the United States to meet with US President Donald Trump on Tuesday in Florida. - Foreign Minister Yair Lapid’s meeting with his counterpart from Greek Cyprus, Constantinos Kombos, in Jerusalem. - Expected discussions between Eisenkot, Peace Council President Nikolai Mladenov, and Council member Tony Blair, regarding the future of Gaza and the implementation of the ceasefire agreement there. - Israel's continuing violations of the ceasefire agreement in Gaza, and attacks by settlers and the Israeli army against Palestinians and their property in the West Bank. - French President Emmanuel Macron begins a visit to Lebanon, during which he inspects his country’s forces operating within the UN “Universal” in the south, and meets with senior Lebanese officials on Tuesday. - Protests by Hezbollah supporters have been ongoing for weeks, objecting to the referral of the Dahr al-Baydar explosives truck case to the Judicial Council, the day after a person was killed and others injured by gunfire after thousands of party supporters demonstrated in central Beirut. - A two-day official visit by Pakistani Prime Minister Muhammad Shehbaz Sharif to Muscat, during which he will hold discussions with Sultan Haitham bin Tariq. - A press conference in Amman between Foreign Minister Ayman Safadi and his Polish counterpart, Radoslaw Sikorski. Safadi also holds a meeting with his counterpart from Nepal, Shishir Khanal. - A one-day strike in public hospitals called by the “Tunisian Organization of Young Doctors” to protest “deteriorating working conditions.” - A press conference in Cairo in which the Ministry of Tourism and Antiquities reveals the details of the unveiling of a new Pharaonic burial well in the Saqqara antiquities area in Giza Governorate, which includes a group of funerary pieces and furniture, in the presence of Prime Minister Mostafa Madbouly. - The start of the week's trading in financial markets and oil and metal prices, as Iran continues to target oil tankers in the Strait of Hormuz. A report on the preparations of the Arciyes Ski Center in Kayseri, central Türkiye, to receive New Year’s celebrants and tourist groups, following early snowfall and the completion of technical preparations. The center includes 21 hotel facilities with a capacity of 3,000 beds, while New Year's Eve is expected to witness various entertainment events, including night skiing, mountain sledding, concerts, lighting shows, and fireworks. (Turkish Bulletin / Kayseri / Ergun Haktanyan / photos and video / 450 words)\nA report examining Egyptian caution regarding the resumption of contacts with Israel after the Gadi Eisenkot government took power to succeed Benjamin Netanyahu, amid experts’ estimates that the return of bilateral relations and cooperation to normal after years of tension remains dependent on Tel Aviv’s commitment to implementing the ceasefire agreement in Gaza and halting settlement in the occupied West Bank, in light of the continued Israeli violations and stagnation in diplomatic representation between the two countries. (Arabic Bulletin / Cairo / Hussein Al-Qabbani / photos and video / 900 words)\nA report that highlights the experience of Palestinian athletes from the “Gaza Wings” team who continue to fulfill their dreams by continuing their sporting passion with gymnastics and parkour training on the rubble of destroyed buildings in Gaza City, after Israel destroyed their gyms during the genocidal war, and children gather around to watch the team’s training despite the absence of safe places and necessary equipment (Al-Nashra Al-Arabiya/Gaza/Hosni Nadim/video/600 words)\nA report examining the crisis facing the tourism sector in Lebanon during the Christmas and New Year season, as a result of protests by Hezbollah supporters and the closure of roads in refusal to refer the case of the Dahr al-Baydar explosives truck to the Judicial Council, at a time when hotels and restaurants are counting on the season to compensate for part of the losses from Israeli attacks, which puts the sector, which is a major artery of hard currency, at risk of incurring losses estimated at about one billion."
+    "body": "- The repercussions of the Houthi targeting. The day after the coalition’s announcement to support legitimacy in Yemen, a gas company in the city of Jeddah, west of the Kingdom, was attacked by a drone launched by the Houthi group. - Battles between government forces and the Houthi group, the day after the army announced its response to a massive Houthi attack in Al-Dhalea Governorate in the south, and the killing of 207 members of the group in dozens of air strikes in Taiz Governorate. Prime Minister Gadi Eisenkot leaves for the United States to meet with US President Donald Trump on Tuesday in Florida. - Foreign Minister Yair Lapid’s meeting with his counterpart from Greek Cyprus, Constantinos Kombos, in Jerusalem. - Expected discussions between Eisenkot, Peace Council President Nikolai Mladenov, and Council member Tony Blair, regarding the future of Gaza and the implementation of the ceasefire agreement there. - Israel's continuing violations of the ceasefire agreement in Gaza, and attacks by settlers and the Israeli army against Palestinians and their property in the West Bank. - French President Emmanuel Macron begins a visit to Lebanon, during which he inspects his country’s forces operating within the UN “Universal” in the south, and meets with senior Lebanese officials on Tuesday. - Protests by Hezbollah supporters have been ongoing for weeks, objecting to the referral of the Dahr al-Baydar explosives truck case to the Judicial Council, the day after a person was killed and others injured by gunfire after thousands of party supporters demonstrated in central Beirut. - A two-day official visit by Pakistani Prime Minister Muhammad Shehbaz Sharif to Muscat, during which he will hold discussions with Sultan Haitham bin Tariq. - A press conference in Amman between Foreign Minister Ayman Safadi and his Polish counterpart, Radoslaw Sikorski. Safadi also holds a meeting with his counterpart from Nepal, Shishir Khanal. - A one-day strike in public hospitals called by the “Tunisian Organization of Young Doctors” to protest “deteriorating working conditions.” - A press conference in Cairo in which the Ministry of Tourism and Antiquities reveals the details of the unveiling of a new Pharaonic burial well in the Saqqara antiquities area in Giza Governorate, which includes a group of funerary pieces and furniture, in the presence of Prime Minister Mostafa Madbouly. - The start of the week's trading in financial markets and oil and metal prices, as Iran continues to target oil tankers in the Strait of Hormuz. A report on the preparations of the Arciyes Ski Center in Kayseri, central Türkiye, to receive New Year’s celebrants and tourist groups, following early snowfall and the completion of technical preparations. The center includes 21 hotel facilities with a capacity of 3,000 beds, while New Year's Eve is expected to witness various entertainment events, including night skiing, mountain sledding, concerts, lighting shows, and fireworks. (Turkish Bulletin / Kayseri / Ergun Haktanyan / photos and video / 450 words)\nA report examining Egyptian caution regarding the resumption of contacts with Israel after the Gadi Eisenkot government took power to succeed Benjamin Netanyahu, amid experts’ estimates that the return of bilateral relations and cooperation to normal after years of tension remains dependent on Tel Aviv’s commitment to implementing the ceasefire agreement in Gaza and halting settlement in the occupied West Bank, in light of the continued Israeli violations and stagnation in diplomatic representation between the two countries. (Al-Nashra Al-Arabiya / Cairo / Hussein Al-Qabbani / photos and video / 900 words)\nA report that highlights the experience of Palestinian athletes from the “Gaza Wings” team who continue to fulfill their dreams by continuing their sporting passion with gymnastics and parkour training on the rubble of destroyed buildings in Gaza City, after Israel destroyed their gyms during the genocidal war, and children gather around to watch the team’s training despite the absence of safe places and necessary equipment (Al-Nashra Al-Arabiya/Gaza/Hosni Nadim/video/600 words)\nA report examining the crisis facing the tourism sector in Lebanon during the Christmas and New Year season, as a result of protests by Hezbollah supporters and the closure of roads in refusal to refer the case of the Dahr al-Baydar explosives truck to the Judicial Council, at a time when hotels and restaurants are counting on the season to compensate for part of the losses from Israeli attacks, which puts the sector, which is a major artery of hard currency, at risk of incurring losses estimated at about one billion."
    }
   }
  },
@@ -8564,11 +8524,11 @@
    "ts": 1797831850000,
    "cat": "عالمي",
    "country": "",
-   "score": 79.38506455555556,
+   "score": 79.19964855555556,
    "verifiedBy": [
     "سكاي نيوز عربية"
    ],
-   "verifiedAt": 1797832863365,
+   "verifiedAt": 1797833165136,
    "matches": 1,
    "world": false,
    "realImg": "https://www.skynewsarabia.com/images/v1/2026/12/04/1909064/1200/630/1-1909064.jpg",
@@ -8604,12 +8564,12 @@
    "ts": 1797831780000,
    "cat": "سياسة",
    "country": "السعودية",
-   "score": 64.34228677777779,
+   "score": 64.15687077777778,
    "verifiedBy": [
     "الرؤية عمان",
     "CNN عربي"
    ],
-   "verifiedAt": 1797832863366,
+   "verifiedAt": 1797833165136,
    "matches": 3,
    "world": true,
    "realImg": "https://alroya.om/thumb/830x506/uploads//images/2026/12/SOA9v.jpeg",
@@ -8645,13 +8605,13 @@
    "ts": 1797830453000,
    "cat": "عالمي",
    "country": "",
-   "score": 62.531342333333335,
+   "score": 62.34592633333333,
    "verifiedBy": [
     "Al Jazeera English",
     "Euronews",
     "Gulf News"
    ],
-   "verifiedAt": 1797832863367,
+   "verifiedAt": 1797833165137,
    "matches": 5,
    "world": false,
    "realImg": "https://www.aljazeera.com/wp-content/uploads/2026/12/reuters_6b28a78b-1797826443.jpg?resize=1200%2C675",
@@ -8669,7 +8629,7 @@
    },
    "ar": {
     "title": "ارتفاع عدد قتلى فيضانات الإكوادور المرتبطة بظاهرة النينو إلى 19 شخصا",
-    "summary": "ارتفع عدد قتلى الفيضانات الشديدة المرتبطة بظاهرة النينيو المناخية في الإكوادور إلى 19 شخصا، فيما يواصل رجال الإنقاذ البحث عن شخص مفقود بعد أن دمرت أمطار غزيرة بلدة ساحلية للمرة الثانية خلال أسبوعين. وترفع الكارثة الأخيرة عدد الوفيات المرتبطة بالطقس منذ أغسطس إلى 85 شخصا.",
+    "summary": "ارتفع عدد قتلى الفيضانات الشديدة المرتبطة بظاهرة النينيو المناخية في الإكوادور إلى 19 شخصا، فيما يواصل رجال الإنقاذ البحث عن شخص مفقود بعد أن دمرت أمطار غزيرة بلدة ساحلية للمرة الثانية خلال أسبوعين. وترفع الكارثة الأخيرة عدد الوفيات المرتبطة بالطقس منذ أغسطس إلى 85.",
     "body": "ارتفع عدد القتلى بسبب الفيضانات الناجمة عن ظاهرة النينيو القوية بشكل خاص في الإكوادور إلى 19 شخصا، حيث لا تزال مدينتا سان فيسينتي ومانتا في غرب البلاد مدفونتين تحت الطين والصخور والحطام. قالت وكالة المخاطر الوطنية في الإكوادور، اليوم الأحد، إن شخصا لا يزال مفقودا في مدينة سان فيسنتي الساحلية في مقاطعة مانابي، بعد هطول أمطار غزيرة يوم الجمعة. وتم إعلان حالة طوارئ منفصلة ومنطقة كوارث في سان فيسينتي بعد أن دفنت الفيضانات والانهيارات الطينية عشرات المنازل الأسبوع الماضي. وحالة الطوارئ منفصلة عن تلك التي أعلنت في الإكوادور بأكملها يوم الأحد. ومنذ أن أعلنت الحكومة حالة التأهب بسبب ظاهرة النينيو في أواخر أغسطس/آب الماضي، أدى الطقس العنيف إلى مقتل ما لا يقل عن 85 شخصاً في جميع أنحاء البلاد، وفقاً للوكالة. كان هذا هو الفيضان الثاني الذي يجتاح سان فيسنتي خلال أسبوعين. قُتل ستة أشخاص في أول هطول للأمطار في 5 ديسمبر. وقالت وزارة الدفاع الإكوادورية إن القوات المسلحة أنقذت 55 شخصًا وحيواناتهم الأليفة، الذين حاصرتهم مياه الفيضانات، بطائرة هليكوبتر في سان فيسنتي، بينما وصل فريق متخصص للبحث والإنقاذ في المناطق الحضرية مساء السبت لتقديم المساعدة. وأدت الفيضانات الناجمة عن هطول الأمطار لمدة 14 ساعة يوم الجمعة في مدينة مانتا القريبة، في مقاطعة مانابي أيضًا، إلى مقتل ثلاثة أشخاص. وتشمل المدن المتضررة الأخرى في المقاطعة توساغوا وسوكري وشوني. وتعهد الاتحاد الأوروبي بتقديم مساعدات بقيمة 1.3 مليون دولار تقريبًا \"لتلبية الاحتياجات العاجلة المتعلقة بالغذاء ومياه الشرب الآمنة والصرف الصحي\" في أعقاب الفيضانات، وأعرب عن قلقه بشأن الوضع في سان فيسينتي ومانتا. ويؤثر الطقس الشديد المرتبط بظاهرة النينيو أيضا على بلدان أخرى في المنطقة، بما في ذلك بيرو وأوروغواي والأرجنتين والبرازيل."
    }
   }
@@ -8767,12 +8727,12 @@
    "ts": 1797832353000,
    "cat": "عربي",
    "country": "الصين",
-   "score": 59.692453444444446,
+   "score": 59.50703744444444,
    "verifiedBy": [
     "القدس العربي",
     "الشرق الأوسط"
    ],
-   "verifiedAt": 1797832863367,
+   "verifiedAt": 1797833165137,
    "matches": 3,
    "world": true,
    "realImg": "https://www.alquds.co.uk/wp-content/uploads/2026/12/4ipj-16.jpg",
@@ -8811,13 +8771,13 @@
    "ts": 1797832240000,
    "cat": "تكنولوجيا",
    "country": "",
-   "score": 59.62339788888889,
+   "score": 59.43798188888889,
    "verifiedBy": [
     "الشرق الأوسط",
     "القدس العربي",
     "القدس العربي دولي"
    ],
-   "verifiedAt": 1797832863367,
+   "verifiedAt": 1797833165137,
    "matches": 3,
    "world": false,
    "realImg": "https://static.srpcdigital.com/styles/1200x600/public/2026-12/1919772.jpeg.webp?VersionId=q7qosKTVCndUHVvASsva.7gif9_0FWe_",
@@ -8853,11 +8813,11 @@
    "ts": 1797832278000,
    "cat": "رياضة",
    "country": "",
-   "score": 45.64662011111111,
+   "score": 45.46120411111111,
    "verifiedBy": [
     "سكاي نيوز عربية"
    ],
-   "verifiedAt": 1797832863369,
+   "verifiedAt": 1797833165138,
    "matches": 2,
    "world": false,
    "realImg": "https://www.skynewsarabia.com/images/v1/2026/12/14/1911003/1200/630/1-1911003.JPG",
@@ -8938,12 +8898,12 @@
    "ts": 1797832799000,
    "cat": "عالمي",
    "country": "روسيا",
-   "score": 59.965009,
+   "score": 59.779593,
    "verifiedBy": [
     "القدس العربي دولي",
     "الشرق الأوسط"
    ],
-   "verifiedAt": 1797832863367,
+   "verifiedAt": 1797833165137,
    "matches": 3,
    "world": true,
    "realImg": "https://cdn.alquds.com/uploads/a755b15cd251e0e8e4473f1c152dbf1e.png",
@@ -9004,6 +8964,47 @@
     "title": "South Korea denies discussing the withdrawal of US forces with Washington",
     "summary": "“Regarding the (possible) withdrawal or reduction in the number of US forces in Korea, there have been no discussions,” Defense Ministry spokeswoman Chung Bina said at a press conference.",
     "body": "The South Korean Ministry of Defense announced on Monday that it had not discussed with American defense officials any withdrawal or reduction in the number of American forces stationed in the country. The statement came after US President Donald Trump raised the possibility of withdrawing troops during a meeting with President Lee Jae-myung in Florida on Friday, with Trump linking the presence of the troops to the US trade deficit with Seoul and the cost of military support. A ministry spokesman confirmed during a press conference that the issue had not been raised in consultations between defense officials in the two countries, including the defense ministers' meeting held last week."
+   }
+  }
+ },
+ {
+  "id": "11a31ca4e1",
+  "title": "نيكي الياباني يرتفع بدعم من أسهم الذكاء الاصطناعي والدفاع",
+  "label": "عالمي، اليابان",
+  "cat": "عالمي",
+  "ts": 1797832979000,
+  "s": {
+   "link": "https://alquds.com/ar/posts/530374-nikkei-rises-ai-defense-stocks",
+   "src": "القدس العربي دولي",
+   "lang": "ar",
+   "ts": 1797832979000,
+   "cat": "عالمي",
+   "country": "اليابان",
+   "score": 59.889593,
+   "verifiedBy": [
+    "القدس العربي دولي",
+    "الرؤية عمان"
+   ],
+   "verifiedAt": 1797833165137,
+   "matches": 2,
+   "world": true,
+   "realImg": "https://cdn.alquds.com/uploads/bd3590b55c5917eab6fdf94ee79aa2b1.jpg",
+   "realVideo": "",
+   "hasRealMedia": true,
+   "imgLicensed": false,
+   "singleSource": false,
+   "breaking": false,
+   "breakingSince": 0,
+   "numbersRemoved": [],
+   "ar": {
+    "title": "نيكي الياباني يرتفع بدعم من أسهم الذكاء الاصطناعي والدفاع",
+    "summary": "د. عارف بن خميس الفزاري ** حين يستعين الباحث والأستاذ الجامعي والمُعلِّم بالذكاء الاصطناعي في مراجعة الدراسات وتحليل البيانات واستكشاف العلاقات بين المتغيرات وتطوير أساليب البحث والتعليم",
+    "body": "صعد المؤشر نيكي الياباني في جلسة الاثنين متأثرا بمكاسب وول ستريت خلال الأسبوع الماضي. قادت أسهم شركات الذكاء الاصطناعي وشركات الدفاع الارتفاعات في السوق.\nأغلق نيكي مرتفعا بنسبة 0.84 بالمئة عند 60993.40 نقطة مواصلا مكاسبه للجلسة الثالثة على التوالي. في المقابل ارتفع المؤشر توبكس الأوسع نطاقا بنسبة 1.01 بالمئة ليصل إلى 3883.35 نقطة.\nأنهت وول ستريت تعاملاتها يوم الجمعة على ارتفاع رغم تراجع سهم مايكرون تكنولوجي. حذرت الشركة من تحديات ناجمة عن ضوابط التصدير الأمريكية وضعف الطلب في الصين.\nتباين أداء الأسهم المرتبطة بالذكاء الاصطناعي في طوكيو حيث قفز سهم مجموعة سوفت بنك بنسبة 8.35 بالمئة. صعد سهم ياسكاوا إلكتريك بنسبة 3.62 بالمئة بينما تراجع سهم تاو يودن وسهم طوكيو إلكترون.\nحققت الأسهم اليابانية المرتبطة بالدفاع أداء قويا أيضا إذ ارتفع سهم ميتسوبيشي للصناعات الثقيلة بنسبة 5.66 بالمئة. صعد سهم آي.إتش.آي بنسبة 6.12 بالمئة بعد إعلان طوكيو خطة أمن قومي جديدة.\nقال المحلل يوشيتاكا أرايا إن المؤشر تجاوز مجددا مستوى 60 ألف نقطة بعد اجتماع بنك اليابان دون مفاجآت. أشار إلى أن الأنظار تتجه نحو استمرار الارتفاع حتى نهاية العام.\nهبط سهم رينيساس إلكترونيكس بنسبة 7.67 بالمئة ليكون أكبر الخاسرين على المؤشر. كما تراجع سهم كوكوساي إلكتريك بنسبة 5.46 بالمئة.\nمن المتوقع أن تنخفض أحجام التداول مع اقتراب عطلة عيد الميلاد ودخول الأسواق الخارجية فترة الإجازات."
+   },
+   "en": {
+    "title": "Japan's Nikkei rises supported by artificial intelligence and defense stocks",
+    "summary": "D. Arif bin Khamis Al-Fazari ** When the researcher, university professor and teacher uses artificial intelligence to review studies, analyze data, explore relationships between variables, and develop research and teaching methods",
+    "body": "Japan's Nikkei index rose in Monday's session, influenced by Wall Street's gains over the past week. Shares of artificial intelligence companies and defense companies led the rises in the market. The Nikkei closed up 0.84 percent at 60,993.40 points, extending its gains for the third session in a row. On the other hand, the broader Topix index rose by 1.01 percent to reach 3,883.35 points. Wall Street ended trading on Friday higher despite a decline in Micron Technology shares. The company warned of challenges from US export controls and weak demand in China. AI-related stocks were mixed in Tokyo, with SoftBank Group shares jumping 8.35 percent. Yaskawa Electric shares rose 3.62 percent, while Tao Yuden shares and Tokyo Electron shares declined. Japanese defense-related stocks also performed strongly, with Mitsubishi Heavy Industries rising 5.66 percent. IHI shares rose 6.12 percent after Tokyo announced a new national security plan. Analyst Yoshitaka Araya said that the index again exceeded the 60,000-point level after the Bank of Japan meeting without any surprises. He pointed out that all eyes are on the continued rise until the end of the year. Renesas Electronics shares fell by 7.67 percent, the largest losers on the index. Kokusai Electric shares also declined by 5.46 percent. Trading volumes are expected to decline as the Christmas holiday approaches and overseas markets enter the holiday period."
    }
   }
  }
