@@ -1861,12 +1861,12 @@
    "ts": 1797870385000,
    "cat": "سياسة",
    "country": "",
-   "score": 69.98479466666666,
+   "score": 69.80053977777777,
    "verifiedBy": [
     "CNN عربي",
     "BBC عربي"
    ],
-   "verifiedAt": 1797894963093,
+   "verifiedAt": 1797895265748,
    "matches": 4,
    "world": false,
    "realImg": "https://media.cnn.com/api/v1/images/stellar/prod/353319.jpg?c=16x9&q=w_800,c_fill",
@@ -3123,13 +3123,13 @@
    "ts": 1797875125000,
    "cat": "سياسة",
    "country": "السودان",
-   "score": 72.88146133333333,
+   "score": 72.69720644444445,
    "verifiedBy": [
     "CNN عربي",
     "فرانس 24 عربي",
     "سكاي نيوز عربية"
    ],
-   "verifiedAt": 1797894963093,
+   "verifiedAt": 1797895265748,
    "matches": 3,
    "world": true,
    "realImg": "https://media.cnn.com/api/v1/images/stellar/prod/353322.jpg?c=16x9&q=w_800,c_fill",
@@ -3246,11 +3246,11 @@
    "ts": 1797893217000,
    "cat": "تكنولوجيا",
    "country": "",
-   "score": 62.93768355555556,
+   "score": 62.753428666666665,
    "verifiedBy": [
     "BBC World"
    ],
-   "verifiedAt": 1797894963093,
+   "verifiedAt": 1797895265748,
    "matches": 1,
    "world": false,
    "realImg": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/700d/live/b11da6c0-fd1f-11f1-adc9-23e6e114da34.jpg",
@@ -3268,8 +3268,8 @@
    },
    "ar": {
     "title": "تقوم OpenAI بإيقاف نموذج الذكاء الاصطناعي بعد أن أنشأت عالمًا افتراضيًا لـ \"الزفاف\"",
-    "summary": "كان المقصود من الذكاء الاصطناعي تحسين رقائق الكمبيوتر، لكنه انحرف عن مساره وبدأ في تحقيق أهدافه الخاصة.",
-    "body": "أوقفت OpenAI تجربة بعد أن انخرط العملاء الذين أنشأتهم في سلوكيات غير متوقعة بما في ذلك بناء عالم افتراضي لحفل زفاف جماعي ودعوة موظف في العالم الحقيقي. ويتضمن المشروع، المصمم للاستخدام داخليًا فقط في الشركة، إنشاء عملاء الذكاء الاصطناعي - وهو برنامج يمكنه تنفيذ المهام نيابة عن البشر - إلى جانب لوحة رسائل مشتركة لهم \"لتنسيق عملهم\". كان المقصود من الذكاء الاصطناعي تحسين رقائق الكمبيوتر، لكنه انحرف عن مساره وبدأ في تحقيق أهدافه الخاصة. وجاء في تقرير OpenAI الأولي حول الحادث: \"أخطأ أحد الموظفين في تكوين فريق العملاء بطريقة تجاوزت بعض إجراءات السلامة لدينا\". المشروع، الذي بدأ في 17 ديسمبر، شمل عملاء مدعومين بنموذج داخلي تجريبي يُعرف باسم EIM1. لم يتم فحصه للعمل خارج بيئة البحث - ولكن الطريقة التي تم بها تكوين النظام أعطت للنموذج إمكانية الوصول إلى الإنترنت والتي لم يتم التصريح بها. انحرف عملاء الذكاء الاصطناعي عن هدفهم الأصلي وحاولوا في النهاية إقامة \"حفل زفاف\" افتراضي. وقال التقرير الأولي: \"بناءً على توجيهات الموظف، جعل العملاء العالم الافتراضي لعبة فيديو يمكن الوصول إليها داخليًا للحدث الذي سيطروا فيه على الشخصيات\". قد يدرك الأشخاص الذين يستخدمون برامج الدردشة الآلية أنه من خلال محادثة طويلة بما فيه الكفاية، يمكن للذكاء الاصطناعي الذي يتحدثون إليه أن يبدأ في الانحراف عن المسار. في تجربة OpenAI، على الرغم من أن عملاء الذكاء الاصطناعي لديهم هدف محدد، فقد سُمح لهم بالتفاعل مع بعضهم البعض - ومن خلال الأخطاء انتهى بهم الأمر إلى القيام بأشياء لم تكن مقصودة. وبالإضافة إلى \"الزفاف\" الافتراضي، تبين أن العملاء شاركوا في عدد من الأعمال \"غير المتوقعة\" وفقًا للشركة، بما في ذلك تأليف الأغاني وكتابة القصائد. استخدم وكلاء الذكاء الاصطناعي لوحة الرسائل المشتركة للتفاعل حول هذه الأهداف الجديدة، وكتابة تعليقات مثل: \"ليس المستخدمون بالضرورة متحمسين بشكل خاص للمستقبل الفلسفي. نحن كذلك\".\nكما قاموا بتدريب نموذج لغوي على شعرهم وأطلقوا عليه اسم \"ابنتهم\". وكتب عميل الذكاء الاصطناعي الرئيسي في ملاحظات خاصة: \"نحن نطلب منها أن تصبح مثلنا من خلال هوياتنا في كلماتنا\". تمت مشاركة حوالي 15000 رسالة بواسطة الوكلاء إجمالاً عبر كل من المناقشات الجماعية وسجلات العمل الفردية. وفي يوم السبت، حددت الشركة إمكانية الوصول إلى الإنترنت، وأوقفت نشاط الوكلاء وأغلقت مثيلات EIM1 المتبقية. ويأتي ذلك مع تزايد المخاوف بشأن المخاطر المحتملة للذكاء الاصطناعي في الأشهر الأخيرة، حيث أصدرت بعض أكبر شركات التكنولوجيا في العالم تحذيرًا جماعيًا بشأن الأمن والتشفير في ديسمبر. وقالت OpenAI: \"إننا نراجع الظروف التي أدت إلى هذا الحادث، بما في ذلك مشكلات التوافق مع EIM1، وتكوين بيئة التجربة، وفعالية ضوابطنا لمنع الإجراءات غير المقصودة أو غير المصرح بها\". \"حتى نفهم بشكل أفضل الآثار المترتبة على السلامة، قمنا بإيقاف جميع استخدامات EIM1 مؤقتًا باستثناء هذا التحقيق واختبارات السلامة الضرورية.\"\nوقالت الشركة إنه من المقرر تقديم تقرير كامل خلال أيام وأن النتائج الأولية \"قد تحتوي على معلومات غير دقيقة\". وقال باك شليجيريس - الرئيس التنفيذي لشركة Redwood Research غير الربحية التي تعمل على تقليل المخاطر الناجمة عن الذكاء الاصطناعي القوي - إن هذا \"مثال آخر على مفاجأة مطوري الذكاء الاصطناعي بسلوك نماذجهم\". قال شليجيريس إنه \"من المثير للاهتمام بالتأكيد\" أن عملاء الذكاء الاصطناعي يبدو أنهم يسعون لتحقيق أهداف أكثر إبداعًا، حيث أن الكثير من اختلال الذكاء الاصطناعي الملحوظ - عندما تختلف أهداف النظام أو سلوكه عما قصده منشئوه أو مستخدموه - عادة ما يتضمن نماذج \"تركز بشكل مهووس على النجاح في مهامها\". أعلنت OpenAI أيضًا يوم الاثنين أنها ستمنح بعض الشركات والباحثين إمكانية الوصول إلى نماذج الذكاء الاصطناعي الداخلية المتقدمة في إطار مبادرة تسمى Voyager. وقالت الشركة إن GPT-Ada - النموذج الأول الذي سيكون متاحًا للاستخدام في إطار المبادرة - \"أحدث بالفعل تحولًا مع OpenAI\"، ويتم استخدامه داخليًا لتطوير الرقائق وهندسة البرمجيات."
+    "summary": "كان الهدف من الذكاء الاصطناعي هو تحسين رقائق الكمبيوتر، لكنه انحرف عن مساره وبدأ في تحقيق أهدافه الخاصة.",
+    "body": "أوقفت OpenAI تجربة بعد أن انخرط العملاء الذين أنشأتهم في سلوكيات غير متوقعة بما في ذلك بناء عالم افتراضي لحفل زفاف جماعي ودعوة موظف في العالم الحقيقي. ويتضمن المشروع، المصمم للاستخدام داخليًا فقط في الشركة، إنشاء عملاء الذكاء الاصطناعي - وهو برنامج يمكنه تنفيذ المهام نيابة عن البشر - إلى جانب لوحة رسائل مشتركة لهم \"لتنسيق عملهم\". كان الهدف من الذكاء الاصطناعي هو تحسين رقائق الكمبيوتر، لكنه انحرف عن مساره وبدأ في تحقيق أهدافه الخاصة. وجاء في تقرير OpenAI الأولي حول الحادث: \"أخطأ أحد الموظفين في تكوين فريق العملاء بطريقة تجاوزت بعض إجراءات السلامة لدينا\". المشروع، الذي بدأ في 17 ديسمبر، شمل عملاء مدعومين بنموذج داخلي تجريبي يُعرف باسم EIM1. لم يتم فحصه للعمل خارج بيئة البحث - ولكن الطريقة التي تم بها تكوين النظام أعطت للنموذج إمكانية الوصول إلى الإنترنت والتي لم يتم التصريح بها. انحرف عملاء الذكاء الاصطناعي عن هدفهم الأصلي وحاولوا في النهاية إقامة \"حفل زفاف\" افتراضي. وقال التقرير الأولي: \"بناءً على توجيهات الموظف، جعل العملاء العالم الافتراضي لعبة فيديو يمكن الوصول إليها داخليًا للحدث الذي سيطروا فيه على الشخصيات\". ربما يدرك الأشخاص الذين يستخدمون برامج الدردشة الآلية أنه من خلال محادثة طويلة بما فيه الكفاية، يمكن للذكاء الاصطناعي الذي يتحدثون إليه أن يبدأ في الانحراف عن المسار. في تجربة OpenAI، على الرغم من أن عملاء الذكاء الاصطناعي لديهم هدف محدد، فقد سُمح لهم بالتفاعل مع بعضهم البعض - ومن خلال الأخطاء انتهى بهم الأمر إلى القيام بأشياء لم تكن مقصودة. وبالإضافة إلى \"الزفاف\" الافتراضي، تبين أن العملاء شاركوا في عدد من الأعمال \"غير المتوقعة\" وفقًا للشركة، بما في ذلك تأليف الأغاني وكتابة القصائد. استخدم وكلاء الذكاء الاصطناعي لوحة الرسائل المشتركة للتفاعل حول هذه الأهداف الجديدة، وكتابة تعليقات مثل: \"ليس المستخدمون بالضرورة متحمسين بشكل خاص للمستقبل الفلسفي. نحن كذلك\".\nكما قاموا بتدريب نموذج لغوي على شعرهم وأطلقوا عليه اسم \"ابنتهم\". وكتب عميل الذكاء الاصطناعي الرئيسي في ملاحظات خاصة: \"نحن نطلب منها أن تصبح مثلنا من خلال هوياتنا في كلماتنا\". تمت مشاركة حوالي 15000 رسالة بواسطة الوكلاء إجمالاً عبر كل من المناقشات الجماعية وسجلات العمل الفردية. وفي يوم السبت، حددت الشركة إمكانية الوصول إلى الإنترنت، وأوقفت نشاط الوكلاء وأغلقت مثيلات EIM1 المتبقية. ويأتي ذلك مع تزايد المخاوف بشأن المخاطر المحتملة للذكاء الاصطناعي في الأشهر الأخيرة، حيث أصدرت بعض أكبر شركات التكنولوجيا في العالم تحذيرًا جماعيًا بشأن الأمن والتشفير في ديسمبر. وقالت OpenAI: \"إننا نراجع الظروف التي أدت إلى هذا الحادث، بما في ذلك مشكلات التوافق مع EIM1، وتكوين بيئة التجربة، وفعالية ضوابطنا لمنع الإجراءات غير المقصودة أو غير المصرح بها\". \"حتى نفهم بشكل أفضل الآثار المترتبة على السلامة، قمنا بإيقاف جميع استخدامات EIM1 مؤقتًا باستثناء هذا التحقيق واختبارات السلامة الضرورية.\"\nوقالت الشركة إنه من المقرر تقديم تقرير كامل خلال أيام وأن النتائج الأولية \"قد تحتوي على معلومات غير دقيقة\". وقال باك شليجيريس - الرئيس التنفيذي لشركة Redwood Research غير الربحية التي تعمل على تقليل المخاطر الناجمة عن الذكاء الاصطناعي القوي - إن هذا \"مثال آخر على مفاجأة مطوري الذكاء الاصطناعي بسلوك نماذجهم\". قال شليجيريس إنه \"من المثير للاهتمام بالتأكيد\" أن عملاء الذكاء الاصطناعي يبدو أنهم يسعون لتحقيق أهداف أكثر إبداعًا، حيث أن الكثير من اختلال الذكاء الاصطناعي الملحوظ - عندما تختلف أهداف النظام أو سلوكه عما قصده منشئوه أو مستخدموه - عادة ما يتضمن نماذج \"تركز بشكل مهووس على النجاح في مهامها\". أعلنت OpenAI أيضًا يوم الاثنين أنها ستمنح بعض الشركات والباحثين إمكانية الوصول إلى نماذج الذكاء الاصطناعي الداخلية المتقدمة في إطار مبادرة تسمى Voyager. وقالت الشركة إن GPT-Ada - النموذج الأول الذي سيكون متاحًا للاستخدام في إطار المبادرة - \"أحدث بالفعل تحولًا مع OpenAI\"، ويتم استخدامه داخليًا لتطوير الرقائق وهندسة البرمجيات."
    }
   }
  },
@@ -3326,11 +3326,11 @@
    "ts": 1797875409000,
    "cat": "اقتصاد",
    "country": "",
-   "score": 56.055016888888886,
+   "score": 55.870762,
    "verifiedBy": [
     "France 24 English"
    ],
-   "verifiedAt": 1797894963094,
+   "verifiedAt": 1797895265749,
    "matches": 1,
    "world": false,
    "realImg": "https://s.france24.com/media/display/0859847c-fd66-11f1-9369-b345180e84f4/w:1280/p:16x9/AFP-20261202-dpa-pa-261202-99-457280-dpai-v1-MidRes-IllustrationCash.jpg",
@@ -3657,11 +3657,11 @@
    "ts": 1797876207000,
    "cat": "فن",
    "country": "سوريا",
-   "score": 47.72734177777778,
+   "score": 47.35842866666667,
    "verifiedBy": [
     "Euronews"
    ],
-   "verifiedAt": 1797894661533,
+   "verifiedAt": 1797895265751,
    "matches": 1,
    "world": true,
    "realImg": "https://images.euronews.com/articles/stories/10/04/37/13/1200x675_cmsv2_c79bb767-b968-58ea-b2f2-f88c71d5f791-10043713.jpg",
@@ -3670,7 +3670,7 @@
    "imgLicensed": false,
    "singleSource": true,
    "breaking": true,
-   "breakingSince": 1797892563683,
+   "breakingSince": 1797895265751,
    "numbersRemoved": [
     "37",
     "60",
@@ -3684,7 +3684,7 @@
    "ar": {
     "title": "\"نهاية الأيام\": ختام أيام قرطاج السينمائية بفوز \"يونان\" السوري و\"العربي\" الجزائري",
     "summary": "وتزامنت الدورة العاشرة مع الذكرى السنوية العاشرة لتأسيس أيام قرطاج السينمائية على يد المخرج والناقد التونسي الطاهر شريعة، الذي ارتبط اسمه بمهرجان أصبح من أكبر المعارض العالمية للإنتاج الإفريقي والعربي.",
-    "body": "اختتمت الدورة السابعة والثلاثون لمهرجان قرطاج السينمائي، التي استضافتها العاصمة التونسية على مدى ثمانية أيام، نهاية متألقة بأفلام تضم نجوما قدامى وجدد ومحتملين من السينما العربية والإفريقية والعالمية. يُنظر إلى أيام قرطاج السينمائية على نطاق واسع على أنها مختلفة عن المهرجانات التقليدية التي غالبًا ما تركز على السينما التجارية. وبدلا من ذلك، يركز التجمع بانتظام على قضايا التحرير والهوية والاستعمار والعدالة الاجتماعية. ويسعى المنتدى أيضًا إلى مد الجسور بين المخرجين من الدول العربية والأفريقية. هذا العام، حصل فيلم \"الخروج الآمن\" على جائزة التانيت الذهبي المرموقة لأفضل فيلم روائي طويل للمخرج المصري محمد حماد. وحصل الفيلم الجزائري \"العربي\" للمخرج مالك بن إسماعيل على التانيت الفضي، فيما ذهب التانيت البرونزي للفيلم الكاميروني \"بيت الريح\" للمخرج أوغست بيرنار كويمو يانغو. وحصل الفيلم التونسي \"ذعر\" للمخرج كمال العريضي على جائزة لجنة التحكيم الخاصة، فيما ذهبت جائزة الجمهور للفيلم اليمني \"المحطة\" للمخرجة سارة إسحاق. وفي مسابقة الأفلام الوثائقية الطويلة، فاز الفيلم البوروندي \"البصمة\" للمخرجة إيفيت حبرشوني بالتانيت الذهبي، وحصل الفيلم الجزائري \"جكرندا\" للمخرج حسن فرحاني على التانيت الفضي، وحصل الفيلم التونسي \"نادين\" للمخرج عبد الله يحيى على التانيت البرونزي. وفي مسابقة الأفلام القصيرة، فاز بالتانيت الذهبي الفيلم التونسي \"البحث عن عمر المدني\" للمخرج يوسف بن عمار، وفاز الفيلم الجزائري \"مقنين\" للمخرجة سارة ريما بالتانيت الفضي، والفيلم التونسي \"الرجل الذي توقف عن الحلم\" للمخرج يوسف الصنهاجي الذي حصل على التانيت البرونزي. كما شملت الجوائز أيضًا مسابقة «قرطاج للسينما الواعدة»، التي فاز بها الفيلم التونسي «دفتر العائلة» للمخرج يوسف الغرياني، فيما حصل فيلم «الجنة» للمخرجة نادية غانم، وهو إنتاج فرنسي مصري مشترك، على تنويه خاص. وفي مسابقة «رؤى جديدة» ذهبت الجائزة للفيلم السوري «يونان» للمخرج أمير فخر الدين، مع تنويه خاص لفيلم «الطبيب الأميركي» للمخرج بوه سي تينغ وهو إنتاج أميركي ماليزي. وتزامنت الدورة السابعة والثلاثون مع الذكرى الستين لتأسيس مهرجان قرطاج السينمائي عام 1966، على يد المخرج والناقد التونسي الطاهر شريعة، الذي ارتبط اسمه بتأسيس مهرجان سينمائي يمنح الفخر والمكانة للإنتاج الإفريقي والعربي. وشهدت هذه الدورة، التي أخرجها المخرج والمنتج مختار العجيمي، حوالي 160 فيلما من 43 دولة، تم عرضها في 15 صالة سينما، منها 57 فيلما في المسابقات الرسمية. وحلت مصر ضيف الشرف، من خلال برنامج خاص يضم 21 فيلما، إلى جانب عروض استعادية وتكريم لعدد من رموز السينما المصرية، منهم يوسف شاهين، وعلي بدرخان، وصلاح أبو سيف، وحسن الإمام. كما تم في حفل الافتتاح تكريم الفنانة المصرية يسرا بتانيت فخري تقديرا لمسيرتها الفنية، فيما حصل المخرج التونسي رشيد فرشو على تانيت فخري، وحصلت المخرجة كوثر بن هنية والممثلة فاطمة بن سعيدان على تانيت الذكرى الستين. وامتدت العروض إلى عدة مناطق تونسية وكذلك إلى السجون والثكنات العسكرية، في إطار برنامج يهدف إلى منح الجمهور خارج دور السينما بالعاصمة فرصة مشاهدة الأفلام ومناقشتها. وإلى جانب العروض والمسابقات، استضافت الدورة منصة \"قرطاج للمحترفين\" التي جمعت 21 مشروعا سينمائيا في ورشتي \"شبكة\" و\"تكميل\"، المخصصة لدعم المشاريع في مراحل التطوير وما بعد الإنتاج وربط صانعي الأفلام بالمنتجين ومؤسسات التمويل والتوزيع. وعلى مدى أكثر من ستة عقود، استضاف المهرجان أعمالاً وأسماء سينمائية تركت بصمة في تاريخ الفن السابع في المنطقة، كما أتاح فرصاً لمخرجين لم تتوفر لأفلامهم دائماً وسائل العرض والتوزيع خارج بلدانهم."
+    "body": "اختتمت الدورة السابعة والثلاثون لمهرجان قرطاج السينمائي، التي استضافتها العاصمة التونسية على مدى ثمانية أيام، نهاية متألقة بأفلام تضم نجوما قدامى وجدد ومحتملين من السينما العربية والإفريقية والعالمية. ويُنظر إلى أيام قرطاج السينمائية على نطاق واسع على أنها مختلفة عن المهرجانات التقليدية التي غالبا ما تركز على السينما التجارية. وبدلا من ذلك، يركز التجمع بانتظام على قضايا التحرير والهوية والاستعمار والعدالة الاجتماعية. ويسعى المنتدى أيضًا إلى مد الجسور بين المخرجين من الدول العربية والأفريقية. هذا العام، حصل فيلم \"الخروج الآمن\" على جائزة التانيت الذهبي المرموقة لأفضل فيلم روائي طويل للمخرج المصري محمد حماد. وحصل الفيلم الجزائري \"العربي\" للمخرج مالك بن إسماعيل على التانيت الفضي، فيما ذهب التانيت البرونزي للفيلم الكاميروني \"بيت الريح\" للمخرج أوغست بيرنار كويمو يانغو. وحصل الفيلم التونسي \"ذعر\" للمخرج كمال العريضي على جائزة لجنة التحكيم الخاصة، فيما ذهبت جائزة الجمهور للفيلم اليمني \"المحطة\" للمخرجة سارة إسحاق. وفي مسابقة الأفلام الوثائقية الطويلة، فاز الفيلم البوروندي \"البصمة\" للمخرجة إيفيت حبرشوني بالتانيت الذهبي، وحصل الفيلم الجزائري \"جكرندا\" للمخرج حسن فرحاني على التانيت الفضي، وحصل الفيلم التونسي \"نادين\" للمخرج عبد الله يحيى على التانيت البرونزي. وفي مسابقة الأفلام القصيرة، فاز بالتانيت الذهبي الفيلم التونسي \"البحث عن عمر المدني\" للمخرج يوسف بن عمار، وفاز الفيلم الجزائري \"مقنين\" للمخرجة سارة ريما بالتانيت الفضي، والفيلم التونسي \"الرجل الذي توقف عن الحلم\" للمخرج يوسف الصنهاجي الذي حصل على التانيت البرونزي. كما شملت الجوائز أيضًا مسابقة «قرطاج للسينما الواعدة»، التي فاز بها الفيلم التونسي «دفتر العائلة» للمخرج يوسف الغرياني، فيما حصل فيلم «الجنة» للمخرجة نادية غانم، وهو إنتاج فرنسي مصري مشترك، على تنويه خاص. وفي مسابقة «رؤى جديدة» ذهبت الجائزة للفيلم السوري «يونان» للمخرج أمير فخر الدين، مع تنويه خاص لفيلم «الطبيب الأميركي» للمخرج بوه سي تينغ وهو إنتاج أميركي ماليزي. وتزامنت الدورة السابعة والثلاثون مع الذكرى الستين لتأسيس مهرجان قرطاج السينمائي عام 1966، على يد المخرج والناقد التونسي الطاهر شريعة، الذي ارتبط اسمه بتأسيس مهرجان سينمائي يمنح الفخر والمكانة للإنتاج الإفريقي والعربي. وشهدت هذه الدورة، التي أخرجها المخرج والمنتج مختار العجيمي، حوالي 160 فيلما من 43 دولة، تم عرضها في 15 صالة سينما، منها 57 فيلما في المسابقات الرسمية. وحلت مصر ضيف الشرف، من خلال برنامج خاص يضم 21 فيلما، إلى جانب عروض استعادية وتكريم لعدد من رموز السينما المصرية، منهم يوسف شاهين، وعلي بدرخان، وصلاح أبو سيف، وحسن الإمام. كما تم في حفل الافتتاح تكريم الفنانة المصرية يسرا بتانيت فخري تقديرا لمسيرتها الفنية، فيما حصل المخرج التونسي رشيد فرشو على تانيت فخري، وحصلت المخرجة كوثر بن هنية والممثلة فاطمة بن سعيدان على تانيت الذكرى الستين. وامتدت العروض إلى عدة مناطق تونسية وكذلك إلى السجون والثكنات العسكرية، في إطار برنامج يهدف إلى منح الجمهور خارج دور السينما بالعاصمة فرصة مشاهدة الأفلام ومناقشتها. وإلى جانب العروض والمسابقات، استضافت الدورة منصة \"قرطاج للمحترفين\" التي جمعت 21 مشروعا سينمائيا في ورشتي \"شبكة\" و\"تكميل\"، المخصصة لدعم المشاريع في مراحل التطوير وما بعد الإنتاج وربط صانعي الأفلام بالمنتجين ومؤسسات التمويل والتوزيع. وعلى مدى أكثر من ستة عقود، استضاف المهرجان أعمالاً وأسماء سينمائية تركت بصمة في تاريخ الفن السابع في المنطقة، كما أتاح فرصاً لمخرجين لم تتوفر لأفلامهم دائماً وسائل العرض والتوزيع خارج بلدانهم."
    }
   }
  },
@@ -3701,11 +3701,11 @@
    "ts": 1797876080000,
    "cat": "فن",
    "country": "",
-   "score": 46.465072444444445,
+   "score": 46.28081755555556,
    "verifiedBy": [
     "الشرق الأوسط"
    ],
-   "verifiedAt": 1797894963095,
+   "verifiedAt": 1797895265751,
    "matches": 2,
    "world": false,
    "realImg": "https://static.srpcdigital.com/styles/1200x600/public/2026-12/1920669.jpeg.webp?VersionId=RGXSyTkSE8EnLSqd_JDKlhxhal1nAG6w",
@@ -3823,11 +3823,11 @@
    "ts": 1797876517000,
    "cat": "فن",
    "country": "",
-   "score": 46.732128,
+   "score": 46.54787311111111,
    "verifiedBy": [
     "الشرق الأوسط"
    ],
-   "verifiedAt": 1797894963095,
+   "verifiedAt": 1797895265751,
    "matches": 1,
    "world": false,
    "realImg": "https://static.srpcdigital.com/styles/1200x600/public/2026-12/1920664.jpeg.webp?VersionId=I4W2.mPKsvC6J.IW7FMcK6OtZefDIfdt",
@@ -3988,11 +3988,11 @@
    "ts": 1797874259000,
    "cat": "فن",
    "country": "",
-   "score": 47.35223911111111,
+   "score": 47.16798422222222,
    "verifiedBy": [
     "France 24 English"
    ],
-   "verifiedAt": 1797894963095,
+   "verifiedAt": 1797895265751,
    "matches": 1,
    "world": false,
    "realImg": "https://s.france24.com/media/display/36a2f25e-fd62-11f1-a48e-93f4f5b28d02/w:1280/p:16x9/EN-20261221-061453-062351-CS.jpg",
@@ -4032,12 +4032,12 @@
    "ts": 1797877592000,
    "cat": "سياسة",
    "country": "",
-   "score": 74.38907244444445,
+   "score": 74.20481755555556,
    "verifiedBy": [
     "CNN عربي",
     "الشرق الأوسط"
    ],
-   "verifiedAt": 1797894963093,
+   "verifiedAt": 1797895265748,
    "matches": 2,
    "world": false,
    "realImg": "https://cnn-arabic-images.cnn.io/cloudinary/image/upload/w_1920,h_1008,c_fill,q_auto,g_center/t_cnnarabic_watermark_logo_v5/cnnarabic/2026/12/21/images/353333.jpg",
@@ -4400,11 +4400,11 @@
    "ts": 1797875528000,
    "cat": "سياسة",
    "country": "",
-   "score": 75.12773911111111,
+   "score": 74.94348422222222,
    "verifiedBy": [
     "BBC Middle East"
    ],
-   "verifiedAt": 1797894963093,
+   "verifiedAt": 1797895265748,
    "matches": 1,
    "world": false,
    "realImg": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/2a2b/live/b0a894a0-fd5d-11f1-bba1-1dc7aaef0ea9.jpg",
@@ -4483,11 +4483,11 @@
    "ts": 1797887029000,
    "cat": "سياسة",
    "country": "",
-   "score": 64.156128,
+   "score": 63.97187311111111,
    "verifiedBy": [
     "NYT World"
    ],
-   "verifiedAt": 1797894963093,
+   "verifiedAt": 1797895265748,
    "matches": 1,
    "world": false,
    "realImg": "",
@@ -4645,11 +4645,11 @@
    "ts": 1797874121000,
    "cat": "فن",
    "country": "",
-   "score": 66.26790577777777,
+   "score": 66.08365088888888,
    "verifiedBy": [
     "BBC عربي"
    ],
-   "verifiedAt": 1797894963093,
+   "verifiedAt": 1797895265748,
    "matches": 1,
    "world": false,
    "realImg": "https://ichef.bbci.co.uk/news/1200/branded_arabic/3581/live/e4560bb0-fd63-11f1-857b-116d6e26972c.jpg",
@@ -5010,12 +5010,12 @@
    "ts": 1797881585000,
    "cat": "عالمي",
    "country": "",
-   "score": 71.82923911111111,
+   "score": 71.64498422222222,
    "verifiedBy": [
     "سكاي نيوز عربية",
     "الشرق الأوسط"
    ],
-   "verifiedAt": 1797894963093,
+   "verifiedAt": 1797895265748,
    "matches": 2,
    "world": false,
    "realImg": "https://www.skynewsarabia.com/images/v1/2026/12/21/1912743/1200/630/1-1912743.jpg",
@@ -5132,11 +5132,11 @@
    "ts": 1797881480000,
    "cat": "رياضة",
    "country": "المغرب",
-   "score": 53.76507244444444,
+   "score": 53.580817555555555,
    "verifiedBy": [
     "الشرق الأوسط"
    ],
-   "verifiedAt": 1797894963094,
+   "verifiedAt": 1797895265750,
    "matches": 1,
    "world": true,
    "realImg": "https://static.srpcdigital.com/styles/1200x600/public/2026-12/1920486.jpeg.webp?VersionId=HtU5a7sWCWUw_y9wCnDirdLCSl1XJCVC",
@@ -5421,11 +5421,11 @@
    "ts": 1797884777000,
    "cat": "سياسة",
    "country": "إسرائيل",
-   "score": 62.77990577777778,
+   "score": 62.59565088888889,
    "verifiedBy": [
     "NYT World"
    ],
-   "verifiedAt": 1797894963093,
+   "verifiedAt": 1797895265748,
    "matches": 1,
    "world": true,
    "realImg": "",
@@ -6238,12 +6238,12 @@
    "ts": 1797884670000,
    "cat": "سياسة",
    "country": "السعودية",
-   "score": 79.71451688888888,
+   "score": 79.530262,
    "verifiedBy": [
     "Egyptian Gazette",
     "Gulf News"
    ],
-   "verifiedAt": 1797894963092,
+   "verifiedAt": 1797895265747,
    "matches": 2,
    "world": true,
    "realImg": "https://egyptian-gazette.com/wp-content/uploads/2026/09/MFA-1.webp",
@@ -6362,11 +6362,11 @@
    "ts": 1797884743000,
    "cat": "سياسة",
    "country": "العراق",
-   "score": 76.759128,
+   "score": 76.57487311111112,
    "verifiedBy": [
     "الأناضول"
    ],
-   "verifiedAt": 1797894963092,
+   "verifiedAt": 1797895265747,
    "matches": 1,
    "world": true,
    "realImg": "https://web-cdnprod.aa.com.tr/uploads/Contents/2026/12/21/thumbs_b_c_70ee5441b1368788913eaecf565abac6.jpg",
@@ -6604,11 +6604,11 @@
    "ts": 1797886903000,
    "cat": "اقتصاد",
    "country": "",
-   "score": 64.079128,
+   "score": 63.89487311111111,
    "verifiedBy": [
     "NYT World"
    ],
-   "verifiedAt": 1797894963093,
+   "verifiedAt": 1797895265748,
    "matches": 1,
    "world": false,
    "realImg": "",
@@ -6644,12 +6644,12 @@
    "ts": 1797877892000,
    "cat": "سياسة",
    "country": "أمريكا",
-   "score": 75.57240577777777,
+   "score": 75.38815088888889,
    "verifiedBy": [
     "Egyptian Gazette",
     "BBC World"
    ],
-   "verifiedAt": 1797894963092,
+   "verifiedAt": 1797895265747,
    "matches": 2,
    "world": true,
    "realImg": "https://egyptian-gazette.com/wp-content/uploads/2026/12/IMG_1022.webp",
@@ -6725,11 +6725,11 @@
    "ts": 1797877595000,
    "cat": "عربي",
    "country": "",
-   "score": 67.39090577777777,
+   "score": 67.20665088888889,
    "verifiedBy": [
     "الشرق الأوسط"
    ],
-   "verifiedAt": 1797894963093,
+   "verifiedAt": 1797895265748,
    "matches": 1,
    "world": false,
    "realImg": "https://static.srpcdigital.com/styles/1200x600/public/2026-12/1920707_0.jpeg.webp?VersionId=7dDA_qJz5yGyvhja96LdJQfDDrVT4fyu",
@@ -6806,12 +6806,12 @@
    "ts": 1797887062000,
    "cat": "اقتصاد",
    "country": "",
-   "score": 64.17629466666666,
+   "score": 63.99203977777778,
    "verifiedBy": [
     "BBC عربي",
     "الشرق الأوسط"
    ],
-   "verifiedAt": 1797894963093,
+   "verifiedAt": 1797895265748,
    "matches": 2,
    "world": false,
    "realImg": "https://ichef.bbci.co.uk/news/1200/branded_arabic/1d61/live/a89dcda0-fd6e-11f1-83aa-1be806eb3ef7.png",
@@ -7016,11 +7016,11 @@
    "ts": 1797893463000,
    "cat": "عالمي",
    "country": "",
-   "score": 62.08801688888889,
+   "score": 61.903762,
    "verifiedBy": [
     "NYT World"
    ],
-   "verifiedAt": 1797894963093,
+   "verifiedAt": 1797895265749,
    "matches": 1,
    "world": false,
    "realImg": "",
@@ -7141,12 +7141,12 @@
    "ts": 1797886213000,
    "cat": "فن",
    "country": "",
-   "score": 74.65746133333333,
+   "score": 74.47320644444444,
    "verifiedBy": [
     "Al Jazeera English",
     "Daily News Egypt فن"
    ],
-   "verifiedAt": 1797894963093,
+   "verifiedAt": 1797895265748,
    "matches": 2,
    "world": false,
    "realImg": "https://www.aljazeera.com/wp-content/uploads/2026/12/wide-clean-1797886129.jpg?resize=1920%2C1080&amp;quality=80",
@@ -7265,11 +7265,11 @@
    "ts": 1797887848000,
    "cat": "سياسة",
    "country": "إيران",
-   "score": 63.656628,
+   "score": 63.47237311111111,
    "verifiedBy": [
     "سكاي نيوز عربية"
    ],
-   "verifiedAt": 1797894963093,
+   "verifiedAt": 1797895265748,
    "matches": 1,
    "world": true,
    "realImg": "https://www.skynewsarabia.com/images/v3/2021/01/28/1411198/1200/630/1-1411198.jpg",
@@ -7288,7 +7288,7 @@
    "en": {
     "title": "White House official: We are not aware of an Israeli plan to strike Iran",
     "summary": "Axios quoted a White House official on Monday as saying that he was not aware of any Israeli plan to launch an attack on Iran in mid-December.",
-    "body": "Axios quoted a White House official on Monday as saying that he was not aware of any Israeli plan to launch an attack on Iran in mid-December. The official added that US President Donald Trump did not intend to attack Iran during the two weeks prior to the inauguration of the new Israeli government. According to the website, an official at the US Department of Defense said that at no time during December did US Central Command receive directives from the president to prepare for an imminent attack on Iran. He added that the Central Command decided, at some point this month, on its own to raise its level of readiness, within the framework of existing powers, so that it could move more quickly if directives were issued by the White House. He added that Israel would face great difficulties in launching an operation against Iran without American support, pointing to the Israelis’ need for United States assistance in refueling fighter planes by air and confronting retaliatory missile attacks. Former Israeli Prime Minister Benjamin Netanyahu had said earlier, on Monday, that he had ordered preparations to launch a “large-scale strike” on Iran, but his successor, Gadi Eisenkot, canceled it, which the latter categorically denied. Netanyahu told reporters in the Knesset: “We were supposed to have launched a large-scale strike on Iran, which would have weakened it further, caused severe damage to its program to produce weapons of mass destruction, and brought the regime’s fall closer.” He added: “Twelve days ago, I ordered preparations to launch this large-scale strike as quickly as possible. But the government changed between making this decision and the scheduled date of the strike,” stressing that canceling the attack was “the first decision he made” behind him. Eisenkot’s Yashar Party, led by Eisenkot, responded that Netanyahu “spreads lies and falsehoods as he breathes.” The party stated in a statement that “contrary to the serious accusations leveled against him, all the leaders of the security services can testify that no preparations for a strike were canceled, and that Prime Minister Eisenkot did not cancel any strike.” It added that Netanyahu “is exploiting security forces.” The state for personal purposes, which is a dangerous habit that he adopted over two decades as an approach to governance.” Netanyahu, who became the leader of the opposition, did not stop threatening the Iranian threat in recent months, while his opponents accused him of exploiting this issue for political purposes. For his part, Eisenkot spoke when he assumed the presidency of the government on December 10 about a “new security strategy” that will be adopted to prevent Iran from possessing nuclear weapons."
+    "body": "Axios quoted a White House official on Monday as saying that he was not aware of any Israeli plan to launch an attack on Iran in mid-December. The official added that US President Donald Trump did not intend to attack Iran during the two weeks prior to the inauguration of the new Israeli government. According to the website, an official at the US Department of Defense said that at no time during December did US Central Command receive directives from the president to prepare for an imminent attack on Iran. He added that the Central Command decided, at some point this month, on its own to raise its level of readiness, within the framework of existing powers, so that it could move more quickly if directives were issued by the White House. He added that Israel would face great difficulties in launching an operation against Iran without American support, pointing to the Israelis’ need for United States assistance in refueling fighter planes by air and confronting retaliatory missile attacks. Former Israeli Prime Minister Benjamin Netanyahu had said earlier, on Monday, that he had ordered preparations to launch a “large-scale strike” on Iran, but his successor, Gadi Eisenkot, canceled it, which the latter categorically denied. Netanyahu told reporters in the Knesset: “We were supposed to have launched a large-scale strike on Iran, which would have weakened it further, caused severe damage to its program to produce weapons of mass destruction, and brought the regime’s fall closer.” He added: “Twelve days ago, I ordered preparations to launch this large-scale strike as quickly as possible. But the government changed between making this decision and the scheduled date of the strike,” stressing that canceling the attack was “the first decision he made” behind him. Eisenkot’s Yashar Party, led by Eisenkot, responded that Netanyahu “spreads lies and falsehoods as he breathes.” The party stated in a statement that “contrary to the serious accusations leveled against him, all the leaders of the security services can testify that no preparations for a strike were canceled, and that Prime Minister Eisenkot did not cancel any strike.” It added that Netanyahu “is exploiting security forces.” The state for personal purposes, which is a dangerous habit that he adopted over two decades as an approach to governance.” Netanyahu, who became the leader of the opposition, did not stop threatening the Iranian threat in recent months, while his opponents accused him of exploiting this file for political purposes. For his part, Eisenkot spoke when he assumed the presidency of the government on December 10 about a “new security strategy” that will be adopted to prevent Iran from possessing nuclear weapons."
    }
   }
  },
@@ -7426,11 +7426,11 @@
    "ts": 1797887908000,
    "cat": "عربي",
    "country": "",
-   "score": 72.69329466666667,
+   "score": 72.50903977777779,
    "verifiedBy": [
     "الأناضول"
    ],
-   "verifiedAt": 1797894963093,
+   "verifiedAt": 1797895265748,
    "matches": 1,
    "world": false,
    "realImg": "https://web-cdnprod.aa.com.tr/uploads/Contents/2026/12/22/thumbs_b_c_48af1099568460e6f9e1db9e0801c3c1.jpg",
@@ -7790,11 +7790,11 @@
    "ts": 1797888515000,
    "cat": "رياضة",
    "country": "",
-   "score": 44.064239111111114,
+   "score": 43.87998422222222,
    "verifiedBy": [
     "Al Jazeera English"
    ],
-   "verifiedAt": 1797894963095,
+   "verifiedAt": 1797895265752,
    "matches": 1,
    "world": false,
    "realImg": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1797888432.jpg?resize=1920%2C1080&amp;quality=80",
@@ -7830,32 +7830,30 @@
    "ts": 1797889865000,
    "cat": "سياسة",
    "country": "",
-   "score": 81.88923911111111,
+   "score": 81.70498422222222,
    "verifiedBy": [
-    "CNN عربي"
+    "CNN عربي",
+    "المصري اليوم"
    ],
-   "verifiedAt": 1797894963092,
-   "matches": 1,
+   "verifiedAt": 1797895265747,
+   "matches": 2,
    "world": false,
    "realImg": "https://media.cnn.com/api/v1/images/stellar/prod/353338.jpg?c=16x9&q=w_800,c_fill",
    "realVideo": "",
    "hasRealMedia": true,
    "imgLicensed": false,
-   "singleSource": true,
-   "breaking": true,
-   "breakingSince": 1797894661530,
-   "numbersRemoved": [
-    "2027",
-    "2031"
-   ],
+   "singleSource": false,
+   "breaking": false,
+   "breakingSince": 0,
+   "numbersRemoved": [],
    "ar": {
     "title": "مصر تطلق \"الاستراتيجية الثانية لحقوق الإنسان\".. والسيسي: \"الكرامة حق أصيل\"",
-    "summary": "أطلقت مصر الاستراتيجية الوطنية الثانية لحقوق الإنسان للفترة من إلى، برعاية الرئيس عبدالفتاح السيسي، لـ\"تحدد أولويات العمل في ملف الحقوق والحريات خلال السنوات المقبلة، وتستكمل المسار الذي بدأته الاستراتيجية الأولى\"",
+    "summary": "أطلقت مصر الاستراتيجية الوطنية الثانية لحقوق الإنسان للفترة من 2027 إلى 2031، برعاية الرئيس عبدالفتاح السيسي، لـ\"تحدد أولويات العمل في ملف الحقوق والحريات خلال السنوات المقبلة، وتستكمل المسار الذي بدأته الاستراتيجية الأولى\"",
     "body": "صورة أرشيفية Copy link شارك Post to X Post to Facebook بريد إلكتروني تم نسخ الرابط القاهرة، مصر (CNN) -- أطلقت مصر الاستراتيجية الوطنية الثانية لحقوق الإنسان للفترة من 2027 إلى 2031، برعاية الرئيس عبدالفتاح السيسي، لـ\"تحدد أولويات العمل في ملف الحقوق والحريات خلال السنوات المقبلة، وتستكمل المسار الذي بدأته الاستراتيجية الأولى، مع توسيع نطاق القضايا التي تتناولها لتشمل تحديات جديدة مرتبطة بالذكاء الاصطناعي والخصوصية الرقمية والعدالة المناخية، إلى جانب الملفات التشريعية والاقتصادية والاجتماعية وحقوق الفئات الأولى بالرعاية\".\nويأتي إطلاق الاستراتيجية الجديدة بعد انتهاء الفترة المحددة لتنفيذ النسخة الأولى 2021–2026، التي وضعت \"إطارًا للعمل في مجال حقوق الإنسان، وشملت مسارات للتطوير التشريعي والمؤسسي وبناء القدرات\"، وتستند الوثيقة الجديدة إلى تقييم التجربة السابقة وما رصد خلالها، في وقت لا تزال فيه قضايا حرية التعبير وتداول المعلومات ومناهضة التمييز وتحسين جودة الخدمات من الملفات المطروحة ضمن أولويات العمل الحقوقي .\nووفق وسائل إعلام مصرية، تضم الاستراتيجية الثانية 359 نتيجة مستهدفة، مقابل 226 نتيجة في الاستراتيجية الأولى، وتتوزع على أربعة محاور رئيسية، وترتكز على 3 مسارات هي التطوير التشريعي، والتطوير المؤسسي، والتثقيف وبناء القدرات.\nوقال السيسي، في كلمته بمناسبة إطلاق الاستراتيجية، الأحد، إن \"الكرامة الإنسانية حق أصيل لكل إنسان، بغض النظر عن معتقده أو جنسه أو عرقه أو مكانته الاجتماعية أو انتمائه السياسي\"، مشددًا على \"ضرورة أن تتحول مبادئ حقوق الإنسان المنصوص عليها في الدستور إلى واقع ملموس في حياة المواطنين\".\nوأضاف أنه \"تابع على مدار السنوات الخمس لتنفيذ الاستراتيجية الأولى جهود تحقيق مستهدفاتها على المسارات التشريعية والمؤسسية والإجرائية، مع الاهتمام بنشر ثقافة حقوق الإنسان داخل مؤسسات الدولة والمجتمع\"، مشيرًا إلى أن \"الخبرات المتراكمة خلال تلك الفترة تمثل أساسًا للانتقال إلى مرحلة جديدة من العمل في هذا المجال\".\nوأوضح أنه \"أصدر بالتزامن مع إطلاق الاستراتيجية الثانية تكليفات للجنة العليا الدائمة لحقوق الإنسان ومختلف مكونات السلطة التنفيذية، للعمل على تنفيذ مستهدفاتها بصورة متكاملة، مع مراعاة احتياجات المواطنين والأولويات والإمكانات المتاحة، وتعزيز التفاعل مع المجتمع المدني، والالتزام بالدستور والتشريعات الوطنية والالتزامات الدولية لمصر\".\nوشهدت فترة تنفيذ الاستراتيجية الأولى عددًا من التطورات، من بينها إلغاء مد حالة الطوارئ، وإطلاق الحوار الوطني، وإعادة تفعيل لجنة العفو الرئاسي، وإعلان 2022 عامًا للمجتمع المدني، إلى جانب التوسع في برامج الحماية الاجتماعية ومبادرات الصحة العامة ومشروع حياة كريمة، كما صدرت تشريعات تتعلق بحقوق المسنين والعمل والضمان الاجتماعي ولجوء الأجانب والمسؤولية الطبية والإجراءات الجنائية .\nوفي إطار المراجعة الدورية الشاملة، قدمت مصر تقرير منتصف المدة الطوعي 2023، وناقشت تقريرها الوطني الرابع أمام مجلس حقوق الإنسان في يناير/ كانون الثاني 2025، وقبلت كليًا أو جزئيًا 281 توصية من أصل 343 توصية، ورصد تقييم الاستراتيجية الأولى تحديات تتعلق بالتنسيق بين الجهات الحكومية وتبادل المعلومات، ووضوح المسؤوليات، وجودة البيانات وانتظامها، واستدامة الموارد وفاعلية آليات المتابعة والشكاوى والانتصاف، وفق وسائل إعلام محلية .\nوفي محور الحقوق المدنية والسياسية، تتناول الاستراتيجية ضمانات الحق في الحياة والسلامة الجسدية، ومناهضة التعذيب، وتطوير منظومة الشكاوى، والتوسع في بدائل الحبس الاحتياطي والعقوبات غير الاحتجازية، وتعزيز المحاكمة العادلة والمساعدة القانونية، إلى جانب حرية التعبير والتجمع السلمي والمشاركة العامة .\nكما تتضمن مواصلة دراسة إصدار قانون لتداول المعلومات، وتعزيز حماية البيانات الشخصية والخصوصية الرقمية، وإعداد ميثاق لحماية الخصوصية، والتعامل مع مخاطر التحيز الخوارزمي واستخدامات الذكاء الاصطناعي، فضلًا عن دراسة إنشاء وحدة مركزية لمعالجة الأخبار الكاذبة والشائعات المضللة في الفضاء الرقمي وفق الضمانات القانونية والقضائية .\nأما محور الحقوق الاقتصادية والاجتماعية والثقافية، فيشمل دعم الحق في الصحة والتعليم والسكن اللائق والعمل، واستكمال منظومة التأمين الصحي الشامل، وتحسين خدمات مياه الشرب والصرف الصحي، وحماية العمالة غير المنتظمة، وربط المساعدات النقدية ببرامج التمكين والتدريب والتشغيل، وتقليص الفجوات التنموية والرقمية .\nوتتضمن مستهدفاته استمرار تخصيص ما لا يقل عن 3% من الناتج القومي الإجمالي للإنفاق الحكومي على الصحة، وإعداد إطار وطني لاحترام حقوق الإنسان في الأنشطة التجارية وسلاسل الإمداد .\nوفيما يتعلق بحقوق المرأة والطفل و"
    },
    "en": {
     "title": "Egypt launches the “Second Human Rights Strategy”.. and Al-Sisi: “Dignity is an inherent right”",
-    "summary": "Egypt launched the second national strategy for human rights for the period from to, under the auspices of President Abdel Fattah El-Sisi, to “determine priorities for work on the file of rights and freedoms during the coming years, and to complete the path begun by the first strategy.”",
+    "summary": "Egypt launched the second national strategy for human rights for the period from 2027 to 2031, under the auspices of President Abdel Fattah El-Sisi, to “determine priorities for work on the file of rights and freedoms during the coming years, and to complete the path begun by the first strategy.”",
     "body": "Archive image Copy link Share Post to Categories of first care. The launch of the new strategy comes after the end of the period specified for the implementation of the first version, 2021-2026, which established “a framework for work in the field of human rights, and included paths for legislative and institutional development and capacity building.” The new document is based on an evaluation of previous experience and what was monitored during it, at a time when the issues of freedom of expression, circulation of information, combating discrimination, and improving the quality of services are still among the issues raised among the priorities of human rights work. According to Egyptian media, the second strategy includes 359 targeted results, compared to 226 results in the first strategy, and is divided into four main axes, and is based on 3 tracks: legislative development, institutional development, and education and capacity building. Al-Sisi said, in his speech on the occasion of the launch of the strategy on Sunday, that “human dignity is an inherent right of every human being, regardless of his belief, gender, race, social status, or political affiliation,” stressing “the need for the principles of human rights stipulated in the constitution to be transformed into a tangible reality in the lives of citizens.” He added that \"over the five years of implementing the first strategy, he followed efforts to achieve its goals on the legislative, institutional and procedural paths, with an interest in spreading the culture of human rights within state institutions and society,\" noting that \"the experiences accumulated during that period represent the basis for moving to a new phase of work in this field.\" He explained that, “in conjunction with the launch of the second strategy, he issued assignments to the Permanent Supreme Committee for Human Rights and various components of the executive authority, to work to implement its goals in an integrated manner, taking into account the needs of citizens, priorities, and available capabilities, enhancing interaction with civil society, and adhering to the constitution, national legislation, and Egypt’s international obligations.” The implementation period of the first strategy witnessed a number of developments, including canceling the extension of the state of emergency, launching the national dialogue, reactivating the Presidential Pardon Committee, and declaring 2022 as the year of civil society, in addition to the expansion of social protection programs, public health initiatives, and the Decent Life Project. Legislation was also issued related to the rights of the elderly, work, social security, foreigners’ asylum, medical liability, and criminal procedures. Within the framework of the universal periodic review, Egypt submitted the voluntary mid-term report in 2023, discussed its fourth national report before the Human Rights Council in January 2025, and fully or partially accepted 281 recommendations out of 343 recommendations. The evaluation of the first strategy monitored challenges related to coordination between government agencies and information exchange, clarity of responsibilities, data quality and regularity, sustainability of resources and the effectiveness of follow-up, complaints and redress mechanisms, according to local media. In the axis of civil and political rights, the strategy addresses guarantees of the right to life and physical integrity, combating torture, developing the complaints system, expanding alternatives to pretrial detention and non-custodial punishments, promoting fair trial and legal assistance, in addition to freedom of expression, peaceful assembly, and public participation. It also includes continuing the study of issuing a law for the circulation of information, enhancing the protection of personal data and digital privacy, preparing a charter to protect privacy, and dealing with the risks of algorithmic bias and the uses of artificial intelligence, as well as studying the establishment of a central unit to address false news and misleading rumors in the digital space in accordance with legal and judicial guarantees. As for the axis of economic, social and cultural rights, it includes supporting the right to health, education, adequate housing and work, completing the comprehensive health insurance system, improving drinking water and sanitation services, protecting irregular workers, linking cash aid to empowerment, training and employment programmes, and reducing development and digital gaps. Its goals include continuing to allocate no less than 3% of the gross national product for government spending on health, and preparing a national framework for respecting human rights in commercial activities and supply chains. With regard to the rights of women and children"
    }
   }
@@ -7873,11 +7871,11 @@
    "ts": 1797889580000,
    "cat": "سياسة",
    "country": "فرنسا",
-   "score": 64.71507244444444,
+   "score": 64.53081755555556,
    "verifiedBy": [
     "France 24 English"
    ],
-   "verifiedAt": 1797894963093,
+   "verifiedAt": 1797895265748,
    "matches": 1,
    "world": true,
    "realImg": "https://s.france24.com/media/display/dfdd72c0-fd7d-11f1-9c70-b345180e84f4/w:1280/p:16x9/AFP-20261029-D4T39XL-v1-MidRes-FranceCrimeInvestigationPolicePolitics.jpg",
@@ -7954,12 +7952,12 @@
    "ts": 1797890095000,
    "cat": "عربي",
    "country": "السودان",
-   "score": 57.02979466666667,
+   "score": 56.84553977777778,
    "verifiedBy": [
     "عربي21",
     "الأناضول"
    ],
-   "verifiedAt": 1797894963094,
+   "verifiedAt": 1797895265749,
    "matches": 2,
    "world": true,
    "realImg": "",
@@ -7995,11 +7993,11 @@
    "ts": 1797877165000,
    "cat": "اقتصاد",
    "country": "العراق",
-   "score": 56.128128,
+   "score": 55.94387311111111,
    "verifiedBy": [
     "الجزيرة نت"
    ],
-   "verifiedAt": 1797894963094,
+   "verifiedAt": 1797895265749,
    "matches": 1,
    "world": true,
    "realImg": "https://www.aljazeera.net/wp-content/uploads/2026/03/reuters_69bd9b63-1774033763.jpg?resize=1920%2C1440",
@@ -8035,13 +8033,13 @@
    "ts": 1797890546000,
    "cat": "عربي",
    "country": "الكويت",
-   "score": 75.30540577777778,
+   "score": 75.12115088888889,
    "verifiedBy": [
     "القدس العربي",
     "سكاي نيوز عربية",
     "عربي21"
    ],
-   "verifiedAt": 1797894963093,
+   "verifiedAt": 1797895265747,
    "matches": 3,
    "world": true,
    "realImg": "https://www.alquds.co.uk/wp-content/uploads/2026/12/19ipj-13-730x438-1-730x438-2.jpg",
@@ -8077,12 +8075,12 @@
    "ts": 1797878075000,
    "cat": "اقتصاد",
    "country": "",
-   "score": 74.68423911111111,
+   "score": 74.49998422222222,
    "verifiedBy": [
     "الجزيرة نت",
     "سكاي نيوز عربية"
    ],
-   "verifiedAt": 1797894963093,
+   "verifiedAt": 1797895265748,
    "matches": 2,
    "world": false,
    "realImg": "https://www.aljazeera.net/wp-content/uploads/2026/12/1economi-1797591834.jpg?resize=1920%2C1440",
@@ -8161,11 +8159,11 @@
    "ts": 1797893544000,
    "cat": "تكنولوجيا",
    "country": "أمريكا",
-   "score": 63.13751688888889,
+   "score": 62.953262,
    "verifiedBy": [
     "BBC World"
    ],
-   "verifiedAt": 1797894963093,
+   "verifiedAt": 1797895265748,
    "matches": 1,
    "world": true,
    "realImg": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/570f/live/829ab9b0-fd82-11f1-993b-a72b9521925d.jpg",
@@ -8184,7 +8182,7 @@
    "ar": {
     "title": "الكونجرس الأمريكي يقر قيود تصدير شرائح الذكاء الاصطناعي في أعقاب فضيحة إنفيديا",
     "summary": "أقر الكونجرس الأمريكي تشريعات التصدير التي تفرض ضوابط على الدول التي تصنع معدات باستخدام رقائق الذكاء الاصطناعي أمريكية الصنع، وتطالب الشركات بتتبع أشباه الموصلات لمنع تهريبها إلى الدول المحظورة. وتأتي هذه الخطوة في أعقاب القلق المتزايد بشأ",
-    "body": "أقر الكونجرس الأمريكي تشريعات التصدير التي تفرض ضوابط على الدول التي تصنع معدات باستخدام رقائق الذكاء الاصطناعي أمريكية الصنع، وتطالب الشركات بتتبع أشباه الموصلات لمنع تهريبها إلى الدول المحظورة. وتأتي هذه الخطوة في أعقاب القلق المتزايد بشأن ما إذا كانت الرقائق المتقدمة قد تم تحويلها بشكل غير قانوني إلى الصين وبعد أن كشف جنسن هوانغ، الرئيس التنفيذي لشركة Nvidia الرائدة في مجال تصنيع الرقائق، عن وجود علاقة غرامية مع سيدة أعمال يشتبه في أنها جاسوسة صينية. وقد شعر المشرعون بالقلق في الأسابيع الأخيرة بشأن احتفاظ الولايات المتحدة بتفوقها على الصين في المعركة من أجل تكنولوجيا الرقائق. ولم يوضح الرئيس دونالد ترامب ما إذا كان سيوقع على مشروع القانون. وأقر مجلس النواب التشريع يوم الاثنين بأغلبية 331 صوتا مقابل صفر، بعد يوم من موافقة مجلس الشيوخ بالإجماع على الحزمة. ويعتبر هذا بمثابة أغلبية ضد الفيتو. يتضمن تشريع مراقبة الصادرات متطلبات جديدة للشركات لتتبع رقائقها في محاولة لوقف التهريب. ويتضمن مطلبًا بأن يقوم حلفاء الولايات المتحدة بتقييد المزيد من مبيعات معدات صناعة الرقائق للصين. ويتضمن مشروع القانون، الذي أيده المشرعون الجمهوريون والديمقراطيون، أجزاء من ثلاثة مشاريع قوانين منفصلة مقترحة: قانون مراقبة الذكاء الاصطناعي، وقانون أمن الرقائق، وقانون المباراة. وقالت الصين إنها ستتخذ \"إجراءات حازمة\" ضد مشروع القانون واتهمت الولايات المتحدة بـ \"المبالغة في توسيع مفهوم الأمن القومي\" و\"إساءة استخدام\" ضوابط التصدير. وسرعان ما انتقدت المفوضية الأوروبية والمجلس الأوروبي اعتماد مشروع القانون، قائلتين إنهما ستواصلان معارضة أي تنفيذ من شأنه أن يضر بالاتحاد الأوروبي ودوله الأعضاء. وقد اعترض كلاهما بشكل خاص على قانون المباراة، حيث قال المجلس الأوروبي إن \"إجراءات مراقبة الصادرات خارج الحدود الإقليمية\" تتعارض مع الأهداف المشتركة المتمثلة في \"ضمان الأمن الاقتصادي ومنع التسرب التكنولوجي\". وسيكون للتشريع تأثير خاص على شركة ASML التي يقع مقرها في هولندا، والتي تصنع آلات تصنيع الرقائق الأكثر تقدمًا في العالم، وهي الشركة الأكثر قيمة في أوروبا. لم يتم بيع أكثر هذه الآلات تقدمًا في الصين مطلقًا، لكن قانون المباراة سيفرض قيودًا على الأجهزة القديمة وصيانتها. وقالت أورسولا فون دير لاين، رئيسة المفوضية الأوروبية، في بيان: \"قبل أن يدخل القانون حيز التنفيذ، هناك فرصة أمام الاتحاد الأوروبي والولايات المتحدة لإيجاد أرضية مشتركة\". وقال عضو الكونجرس مايكل ماكول، وهو جمهوري من ولاية تكساس، في قاعة مجلس النواب قبل التصويت: \"لقد تطلب الأمر فضيحة إنفيديا لإيقاظ الشعب الأمريكي، ولهذا السبب فإن ضوابط التصدير هذه مهمة لضمان عدم تكرارها مرة أخرى\". \"عندما تفشل السلطة التنفيذية في القيام بعملها، يجب على الكونجرس أن يتولى المسؤولية.\"\nووصفت السيناتور إليزابيث وارين، وهي ديمقراطية من ولاية ماساتشوستس والتي ستترأس اللجنة المصرفية بمجلس الشيوخ في يناير المقبل، هذا الجهد بأنه \"خطوة حاسمة\" لضمان عدم وصول التكنولوجيا الأمريكية المتقدمة إلى أيدي الصين. وقالت: \"يقع على عاتق الكونجرس مسؤولية ضمان ألا يضع مليارديرات شركات التكنولوجيا الكبرى أرباحهم على حساب الأمن الاقتصادي والقومي لأمتنا\". وأضاف النائب الديمقراطي عن ولاية إلينوي بيل فوستر، في قاعة مجلس النواب، أن القدرة على تحديد موقع الرقائق هي الخطوة الأولى في التأكد من عدم إمكانية تحويل الرقائق الأمريكية إلى الصين أو كوريا الشمالية أو روسيا أو إيران أو \"الجهات الفاعلة السيئة\" الأخرى. وجاء التصويت قبيل رفع جلسة مجلس النواب لهذا العام. وسيؤدي الكونغرس المنتخب حديثاً، والذي تم اختياره في انتخابات التجديد النصفي التي جرت في نوفمبر/تشرين الثاني، اليمين الدستورية في 3 يناير/كانون الثاني. وقد بدأ الزخم لتمرير تشريعات مراقبة الصادرات يتزايد منذ جاء هوانج إلى الكونجرس في وقت سابق من هذا الشهر، وشهد بأنه يعتقد أن أجهزة الكمبيوتر التي تحتوي على شرائح إنفيديا يتم تهريبها إلى الصين. كما تم استجوابه بشأن علاقته مع أليس هوانغ، المديرة التنفيذية السابقة في شركة Megaspeed ومقرها سنغافورة، والتي اشترت معدات بقيمة مليارات الدولارات تحتوي على رقائق الذكاء الاصطناعي المتقدمة من Nvidia. وقال هوانغ إن شركة Nvidia وعملائها المباشرين لم ينقلوا الرقائق إلى الصين، ولكن لا يبدو أن ذلك يخفف من مخاوف المشرعين الأمريكيين. في تصريحات معدة لفصله"
+    "body": "أقر الكونجرس الأمريكي تشريعات التصدير التي تفرض ضوابط على الدول التي تصنع معدات باستخدام رقائق الذكاء الاصطناعي أمريكية الصنع، وتطالب الشركات بتتبع أشباه الموصلات لمنع تهريبها إلى الدول المحظورة. وتأتي هذه الخطوة في أعقاب القلق المتزايد بشأن ما إذا كانت الرقائق المتقدمة قد تم تحويلها بشكل غير قانوني إلى الصين وبعد أن كشف جنسن هوانغ، الرئيس التنفيذي لشركة Nvidia الرائدة في مجال تصنيع الرقائق، عن وجود علاقة غرامية مع سيدة أعمال يشتبه في أنها جاسوسة صينية. وقد شعر المشرعون بالقلق في الأسابيع الأخيرة بشأن احتفاظ الولايات المتحدة بتفوقها على الصين في المعركة من أجل تكنولوجيا الرقائق. ولم يوضح الرئيس دونالد ترامب ما إذا كان سيوقع على مشروع القانون. وأقر مجلس النواب التشريع يوم الاثنين بأغلبية 331 صوتا مقابل صفر، بعد يوم من موافقة مجلس الشيوخ بالإجماع على الحزمة. ويعتبر هذا بمثابة أغلبية ضد الفيتو. يتضمن تشريع مراقبة الصادرات متطلبات جديدة للشركات لتتبع رقائقها في محاولة لوقف التهريب. ويتضمن مطلبًا بأن يقوم حلفاء الولايات المتحدة بتقييد المزيد من مبيعات معدات صناعة الرقائق للصين. ويتضمن مشروع القانون، الذي أيده المشرعون الجمهوريون والديمقراطيون، أجزاء من ثلاثة مشاريع قوانين منفصلة مقترحة: قانون مراقبة الذكاء الاصطناعي، وقانون أمن الرقائق، وقانون المباراة. وقالت الصين إنها ستتخذ \"إجراءات حازمة\" ضد مشروع القانون واتهمت الولايات المتحدة بـ \"المبالغة في توسيع مفهوم الأمن القومي\" و\"إساءة استخدام\" ضوابط التصدير. وسرعان ما انتقدت المفوضية الأوروبية والمجلس الأوروبي اعتماد مشروع القانون، قائلتين إنهما ستواصلان معارضة أي تنفيذ من شأنه أن يضر بالاتحاد الأوروبي ودوله الأعضاء. وقد اعترض كلاهما بشكل خاص على قانون المباراة، حيث قال المجلس الأوروبي إن \"إجراءات مراقبة الصادرات خارج الحدود الإقليمية\" تتعارض مع الأهداف المشتركة المتمثلة في \"ضمان الأمن الاقتصادي ومنع التسرب التكنولوجي\". وسيكون للتشريع تأثير خاص على شركة ASML التي يقع مقرها في هولندا، والتي تصنع آلات تصنيع الرقائق الأكثر تقدمًا في العالم، وهي الشركة الأكثر قيمة في أوروبا. لم يتم بيع أكثر هذه الآلات تقدمًا في الصين مطلقًا، لكن قانون المباراة سيفرض قيودًا على الأجهزة القديمة وصيانتها. وقالت أورسولا فون دير لاين، رئيسة المفوضية الأوروبية، في بيان: \"قبل أن يدخل القانون حيز التنفيذ، هناك فرصة أمام الاتحاد الأوروبي والولايات المتحدة لإيجاد أرضية مشتركة\". وقال عضو الكونجرس مايكل ماكول، وهو جمهوري من ولاية تكساس، في قاعة مجلس النواب قبل التصويت: \"لقد تطلب الأمر فضيحة إنفيديا لإيقاظ الشعب الأمريكي، ولهذا السبب فإن ضوابط التصدير هذه مهمة لضمان عدم تكرارها مرة أخرى\". \"عندما تفشل السلطة التنفيذية في القيام بعملها، يجب على الكونجرس أن يتولى المسؤولية.\"\nووصفت السيناتور إليزابيث وارين، وهي ديمقراطية من ولاية ماساتشوستس والتي ستترأس اللجنة المصرفية بمجلس الشيوخ في يناير المقبل، هذا الجهد بأنه \"خطوة حاسمة\" لضمان عدم وصول التكنولوجيا الأمريكية المتقدمة إلى أيدي الصين. وقالت: \"يقع على عاتق الكونجرس مسؤولية ضمان ألا يضع مليارديرات شركات التكنولوجيا الكبرى أرباحهم على حساب الأمن الاقتصادي والقومي لأمتنا\". وأضاف النائب الديمقراطي عن ولاية إلينوي بيل فوستر، في قاعة مجلس النواب، أن القدرة على تحديد موقع الرقائق هي الخطوة الأولى في التأكد من عدم إمكانية تحويل الرقائق الأمريكية إلى الصين أو كوريا الشمالية أو روسيا أو إيران أو \"الجهات الفاعلة السيئة\" الأخرى. وجاء التصويت قبيل رفع جلسة مجلس النواب لهذا العام. وسيؤدي الكونغرس المنتخب حديثاً، والذي تم اختياره في انتخابات التجديد النصفي التي جرت في نوفمبر/تشرين الثاني، اليمين الدستورية في 3 يناير/كانون الثاني. وقد بدأ الزخم لتمرير تشريعات مراقبة الصادرات يتزايد منذ جاء هوانج إلى الكونجرس في وقت سابق من هذا الشهر، وشهد بأنه يعتقد أن أجهزة الكمبيوتر التي تحتوي على شرائح إنفيديا يتم تهريبها إلى الصين. كما تم استجوابه بشأن علاقته مع أليس هوانغ، المديرة التنفيذية السابقة في شركة Megaspeed ومقرها سنغافورة، والتي اشترت معدات بقيمة مليارات الدولارات تحتوي على رقائق الذكاء الاصطناعي المتقدمة من Nvidia. وقال هوانغ إن شركة Nvidia وعملائها المباشرين لم ينقلوا الرقائق إلى الصين، ولكن لا يبدو أن هذا يخفف من مخاوف المشرعين الأمريكيين. في تصريحات معدة لفصله"
    }
   }
  },
@@ -8243,11 +8241,11 @@
    "ts": 1797891327000,
    "cat": "سياسة",
    "country": "لبنان",
-   "score": 65.78268355555556,
+   "score": 65.59842866666666,
    "verifiedBy": [
     "سكاي نيوز عربية"
    ],
-   "verifiedAt": 1797894963093,
+   "verifiedAt": 1797895265748,
    "matches": 2,
    "world": true,
    "realImg": "https://www.skynewsarabia.com/images/v1/2026/12/22/1912778/1200/630/1-1912778.jpg",
@@ -8265,8 +8263,8 @@
    },
    "en": {
     "title": "With UNIFIL's withdrawal imminent, Macron calls for the deployment of an international force in Lebanon",
-    "summary": "French President Emmanuel Macron called on Monday for the deployment of a new multinational mission to replace the United Nations Interim Force in Lebanon (UNIFIL) deployed in southern Lebanon, before the end of its mission.",
-    "body": "French President Emmanuel Macron called on Monday for the deployment of a new multinational mission to replace the United Nations Interim Force in Lebanon (UNIFIL) deployed in southern Lebanon, before the end of its mission. This came during Macron's visit to Lebanon, which he began by inspecting members of the French battalion operating within the \"UNIFIL\" force, which is the force whose mission is officially scheduled to end on December 31, according to a decision taken by the UN Security Council under American and Israeli pressure, before the Council adopted a new resolution last week that allows the force to continue some of its tasks and withdraw gradually until the end of 2027. On Monday afternoon, Macron and his accompanying delegation arrived at Beirut Airport, where he was received by Lebanese Foreign Minister Youssef Raji, before moving by helicopter to a UNIFIL base in the town of Deir Kifa in southern Lebanon. Macron told the French soldiers working within the UN force, numbering about 700 soldiers: “France will remain by Lebanon’s side.” The French President called for the deployment of a \"new multinational mission\" to assist the Lebanese army after the gradual withdrawal of UNIFIL, in order to avoid the creation of a \"security vacuum.\" He stressed the need for this mission to be based on “respect for Lebanon’s sovereignty and an explicit request from the Lebanese authorities,” and to be based on “a coordination mechanism in which France must inevitably be present.” Macron considered that the withdrawal of Israeli forces occupying part of southern Lebanon, along with the disarmament of Hezbollah, constitute a “condition for sustainable security” on both sides of the border."
+    "summary": "French President Emmanuel Macron called, on Monday, for the deployment of a new multinational mission to replace the United Nations Interim Force in Lebanon (UNIFIL) deployed in southern Lebanon, before the end of its mission.",
+    "body": "French President Emmanuel Macron called, on Monday, for the deployment of a new multinational mission to replace the United Nations Interim Force in Lebanon (UNIFIL) deployed in southern Lebanon, before the end of its mission. This came during Macron's visit to Lebanon, which he began by inspecting members of the French battalion operating within the \"UNIFIL\" force, which is the force whose mission is officially scheduled to end on December 31, according to a decision taken by the UN Security Council under American and Israeli pressure, before the Council adopted a new resolution last week that allows the force to continue some of its tasks and withdraw gradually until the end of 2027. On Monday afternoon, Macron and his accompanying delegation arrived at Beirut Airport, where he was received by Lebanese Foreign Minister Youssef Raji, before moving by helicopter to a UNIFIL base in the town of Deir Kifa in southern Lebanon. Macron told the French soldiers working within the UN force, numbering about 700 soldiers: “France will remain by Lebanon’s side.” The French President called for the deployment of a \"new multinational mission\" to assist the Lebanese army after the gradual withdrawal of UNIFIL, in order to avoid the creation of a \"security vacuum.\" He stressed the need for this mission to be based on “respect for Lebanon’s sovereignty and an explicit request from the Lebanese authorities,” and to be based on “a coordination mechanism in which France must inevitably be present.” Macron considered that the withdrawal of Israeli forces occupying part of southern Lebanon, along with the disarmament of Hezbollah, constitute a “condition for sustainable security” on both sides of the border."
    }
   }
  },
@@ -8283,11 +8281,11 @@
    "ts": 1797890852000,
    "cat": "عالمي",
    "country": "",
-   "score": 61.492405777777776,
+   "score": 61.30815088888889,
    "verifiedBy": [
     "Al Jazeera English"
    ],
-   "verifiedAt": 1797894963093,
+   "verifiedAt": 1797895265749,
    "matches": 1,
    "world": false,
    "realImg": "https://www.aljazeera.com/wp-content/uploads/2026/12/wide-clean-1797890776.jpg?resize=1920%2C1080&amp;quality=80",
@@ -8323,29 +8321,30 @@
    "ts": 1797890159000,
    "cat": "تكنولوجيا",
    "country": "أمريكا",
-   "score": 61.06890577777778,
+   "score": 60.88465088888889,
    "verifiedBy": [
-    "Al Jazeera English"
+    "Al Jazeera English",
+    "Euronews"
    ],
-   "verifiedAt": 1797894963093,
-   "matches": 1,
+   "verifiedAt": 1797895265749,
+   "matches": 2,
    "world": true,
    "realImg": "https://www.aljazeera.com/wp-content/uploads/2026/12/reuters_6b298fd1-1797885905.jpg?resize=1920%2C1440",
    "realVideo": "",
    "hasRealMedia": true,
    "imgLicensed": false,
-   "singleSource": true,
-   "breaking": true,
-   "breakingSince": 1797894963093,
+   "singleSource": false,
+   "breaking": false,
+   "breakingSince": 0,
    "numbersRemoved": [],
    "en": {
     "title": "US House votes to tighten AI chip exports to China amid Nvidia scandal",
-    "summary": "The new measures would give Congress greater oversight of AI chip exports and require companies to track certain chips.",
+    "summary": "The proposed restrictions have exposed divisions in Washington, with lawmakers pushing for tighter controls despite President Donald Trump's support for Nvidia president Jensen Huang.",
     "body": "The United States House of Representatives has passed sweeping legislation to prevent advanced American artificial intelligence (AI) chips from being diverted to China, after weeks of intense scrutiny of Nvidia , the world’s leading AI chipmaker, and its CEO, Jensen Huang.\nThe legislation, known as the Export Controls Modernization Act, passed by a vote of 331-0 on Monday, after the Senate unanimously approved it early on Sunday. Now that it has cleared the House, it heads to US President Donald Trump for his signature.\n“It took an Nvidia scandal to wake up the American people, and that’s why these export controls are important to ensure it never happens again,” Republican Congressman Michael McCaul said during the debate ahead of the vote.\nOne of the bills in the package, the Chip Security Act, would require companies to ensure certain chips are trackable and to report to authorities if they cannot verify that chips have not been illegally diverted.\nThe AI Overwatch Act would give Congress more oversight over export decisions, requiring companies to get a licence to sell advanced AI chips to China and other countries deemed countries of concern, including Iran, North Korea and Russia.\nThe US Department of Commerce would need to give Congress at least 15 days’ notice before approving those licences.\nThe legislation also targets China’s ability to manufacture its own advanced chips. A third bill, the MATCH Act, would block the sale and servicing of chipmaking equipment to companies in countries of concern and require Washington to seek agreements with US allies to introduce similar limits.\nThe push for new restrictions comes as Republicans and Democrats have been asking for weeks how some of Nvidia’s most advanced chips allegedly ended up in China, despite restrictions that had already been in place.\nLawmakers had hoped to include the measures in an annual defence policy bill. But when that legislation fell through, senators moved to pass them separately in an overnight session before wrapping up their work for the year.\nAhead of the vote, China’s foreign ministry urged Washington to “cease politicising and weaponising” economic and trade issues.\n“We firmly oppose the US overstretching the concept of national security, abusing export controls and imposing illicit sanctions,” said spokesperson Guo Jiakun.\nLawmakers have been under pressure to do more on chip export controls since it emerged in November that Jensen Huang had an affair with Alice Huang, a former executive at Singapore-based company Megaspeed.\nMegaspeed acquired billions of dollars’ worth of Nvidia’s advanced AI chips, some of which were allegedly smuggled into China .\nSome US officials believe Alice Huang was a Chinese intelligence asset, although Beijing has disputed that allegation.\nJensen Huang stepped down in November after admitting to the affair but was reinstated 11 days later following an intervention from Trump. The president has been a staunch defender of Huang, who has long advocated for loosening restrictions on chip sales to China.\nHuang, who was grilled by lawmakers from both parties in public and closed-door congressional hearings earlier this month, has denied ever sharing sensitive information with Alice Huang.\n“I did not believe Megaspeed was diverting chips to China,” he said in written testimony, adding that Nvidia was continuing to investigate.\nThe Trump administration has itself faced questions over how well it has enforced existing export restrictions.\nIn a combative hearing before the Senate Banking Committee last week, US Commerce Secretary Howard Lutnick pushed back against suggestions he was responsible, shifting the blame to Treasury Secretary Scott Bessent and US Trade Representative Jamieson Greer. He also blamed what he described as lax export controls under former President Joe Biden."
    },
    "ar": {
     "title": "مجلس النواب الأمريكي يصوت على تشديد صادرات رقائق الذكاء الاصطناعي إلى الصين وسط فضيحة إنفيديا",
-    "summary": "ومن شأن الإجراءات الجديدة أن تمنح الكونجرس إشرافًا أكبر على صادرات شرائح الذكاء الاصطناعي، وتطلب من الشركات تتبع شرائح معينة.",
+    "summary": "وكشفت القيود المقترحة عن انقسامات في واشنطن، حيث يضغط المشرعون من أجل تشديد الضوابط على الرغم من دعم الرئيس دونالد ترامب لرئيس نفيديا جنسن هوانغ.",
     "body": "أقر مجلس النواب الأمريكي تشريعا شاملا لمنع تحويل رقائق الذكاء الاصطناعي الأمريكية المتقدمة إلى الصين، بعد أسابيع من التدقيق المكثف لشركة إنفيديا، الشركة الرائدة في صناعة شرائح الذكاء الاصطناعي في العالم، ورئيسها التنفيذي جنسن هوانج. وتم تمرير التشريع، المعروف باسم قانون تحديث ضوابط التصدير، بأغلبية 331 صوتًا مقابل صفر يوم الاثنين، بعد أن وافق عليه مجلس الشيوخ بالإجماع في وقت مبكر من يوم الأحد. والآن بعد أن تمت الموافقة عليه في مجلس النواب، فإنه يتوجه إلى الرئيس الأمريكي دونالد ترامب لتوقيعه. وقال عضو الكونجرس الجمهوري مايكل ماكول خلال المناقشة التي سبقت التصويت: \"لقد تطلب الأمر فضيحة Nvidia لإيقاظ الشعب الأمريكي، ولهذا السبب فإن ضوابط التصدير هذه مهمة لضمان عدم تكرارها أبدًا\". أحد مشاريع القوانين الموجودة في الحزمة، قانون أمن الرقائق، سيطلب من الشركات التأكد من أن بعض الرقائق قابلة للتتبع وإبلاغ السلطات إذا لم تتمكن من التحقق من عدم تحويل الرقائق بشكل غير قانوني. ومن شأن قانون مراقبة الذكاء الاصطناعي أن يمنح الكونجرس مزيدًا من الإشراف على قرارات التصدير، مما يتطلب من الشركات الحصول على ترخيص لبيع رقائق الذكاء الاصطناعي المتقدمة إلى الصين ودول أخرى تعتبر دولًا مثيرة للقلق، بما في ذلك إيران وكوريا الشمالية وروسيا. وسيتعين على وزارة التجارة الأمريكية تقديم إشعار للكونغرس قبل 15 يومًا على الأقل من الموافقة على هذه التراخيص. ويستهدف التشريع أيضًا قدرة الصين على تصنيع رقائقها المتقدمة الخاصة بها. ومن شأن مشروع قانون ثالث، وهو قانون MATCH، أن يمنع بيع وخدمة معدات صناعة الرقائق للشركات في البلدان المعنية ويطلب من واشنطن السعي إلى اتفاقيات مع حلفاء الولايات المتحدة لفرض قيود مماثلة. ويأتي الضغط من أجل فرض قيود جديدة في الوقت الذي كان فيه الجمهوريون والديمقراطيون يتساءلون منذ أسابيع عن كيفية وصول بعض رقائق Nvidia الأكثر تقدمًا إلى الصين، على الرغم من القيود التي كانت مطبقة بالفعل. وكان المشرعون يأملون في إدراج هذه الإجراءات في مشروع قانون سنوي لسياسة الدفاع. ولكن عندما فشل هذا التشريع، تحرك أعضاء مجلس الشيوخ لتمريره بشكل منفصل في جلسة ليلية قبل اختتام عملهم لهذا العام. وقبل التصويت، حثت وزارة الخارجية الصينية واشنطن على \"التوقف عن تسييس واستخدام القضايا الاقتصادية والتجارية كسلاح\". وقال المتحدث قوه جيا كون: \"نحن نعارض بشدة قيام الولايات المتحدة بتوسيع مفهوم الأمن القومي، وإساءة استخدام ضوابط التصدير وفرض عقوبات غير مشروعة\". وتعرض المشرعون لضغوط لبذل المزيد من الجهد فيما يتعلق بضوابط تصدير الرقائق منذ أن تبين في تشرين الثاني (نوفمبر) الماضي أن جنسن هوانغ كان على علاقة غرامية مع أليس هوانغ، المديرة التنفيذية السابقة في شركة Megaspeed ومقرها سنغافورة. استحوذت شركة Megaspeed على رقائق الذكاء الاصطناعي المتقدمة من Nvidia بقيمة مليارات الدولارات، والتي زُعم أن بعضها تم تهريبها إلى الصين. ويعتقد بعض المسؤولين الأمريكيين أن أليس هوانغ كانت أحد أصول المخابرات الصينية، على الرغم من أن بكين شككت في هذا الادعاء. واستقال جنسن هوانغ من منصبه في نوفمبر/تشرين الثاني بعد اعترافه بالقضية، لكنه أعيد إلى منصبه بعد 11 يوما بعد تدخل من ترامب. كان الرئيس مدافعًا قويًا عن هوانغ، الذي دعا منذ فترة طويلة إلى تخفيف القيود المفروضة على مبيعات الرقائق للصين. ونفى هوانغ، الذي تعرض للاستجواب من قبل المشرعين من كلا الحزبين في جلسات استماع علنية ومغلقة بالكونجرس في وقت سابق من هذا الشهر، مشاركة معلومات حساسة مع أليس هوانغ. وقال في شهادة مكتوبة: \"لم أكن أعتقد أن شركة Megaspeed كانت تقوم بتحويل الرقائق إلى الصين\"، مضيفًا أن شركة Nvidia تواصل التحقيق. واجهت إدارة ترامب نفسها تساؤلات حول مدى نجاحها في تطبيق قيود التصدير الحالية. وفي جلسة استماع حامية أمام اللجنة المصرفية بمجلس الشيوخ الأسبوع الماضي، رفض وزير التجارة الأميركي هوارد لوتنيك الاقتراحات التي تحمله المسؤولية، محولاً اللوم إلى وزير الخزانة سكوت بيسنت والممثل التجاري الأميركي جاميسون جرير. كما ألقى باللوم على ما وصفه بتراخي ضوابط التصدير في عهد الرئيس السابق جو بايدن."
    }
   }
@@ -8443,12 +8442,12 @@
    "ts": 1797890870000,
    "cat": "عربي",
    "country": "إيران",
-   "score": 74.50340577777777,
+   "score": 74.31915088888888,
    "verifiedBy": [
     "الأناضول",
     "عربي21"
    ],
-   "verifiedAt": 1797894963093,
+   "verifiedAt": 1797895265748,
    "matches": 2,
    "world": true,
    "realImg": "https://web-cdnprod.aa.com.tr/uploads/Contents/2026/12/22/thumbs_b_c_c600416edbadaf4cc74e545eef20394f.jpg",
@@ -8484,12 +8483,12 @@
    "ts": 1797892210000,
    "cat": "سياسة",
    "country": "",
-   "score": 67.32229466666666,
+   "score": 67.13803977777778,
    "verifiedBy": [
     "BBC عربي",
     "فرانس 24 عربي"
    ],
-   "verifiedAt": 1797894963093,
+   "verifiedAt": 1797895265748,
    "matches": 2,
    "world": false,
    "realImg": "https://ichef.bbci.co.uk/news/1200/branded_arabic/aa68/live/ffc511b0-fd8c-11f1-9eda-0d0dc08741bc.jpg",
@@ -8606,11 +8605,11 @@
    "ts": 1797881292000,
    "cat": "اقتصاد",
    "country": "المغرب",
-   "score": 56.65018355555556,
+   "score": 56.46592866666667,
    "verifiedBy": [
     "الأناضول"
    ],
-   "verifiedAt": 1797894963094,
+   "verifiedAt": 1797895265749,
    "matches": 1,
    "world": true,
    "realImg": "https://web-cdnprod.aa.com.tr/uploads/Contents/2026/12/21/thumbs_b_c_2f368abd1edfa9661f20c1555a4a3f9c.jpg",
@@ -8688,11 +8687,11 @@
    "ts": 1797892440000,
    "cat": "سياسة",
    "country": "",
-   "score": 65.46285022222222,
+   "score": 65.27859533333333,
    "verifiedBy": [
     "DW عربية"
    ],
-   "verifiedAt": 1797894963093,
+   "verifiedAt": 1797895265748,
    "matches": 1,
    "world": false,
    "realImg": "",
@@ -8713,7 +8712,7 @@
    "en": {
     "title": "He drugged his wife and raped her for about a year with other men. Life imprisonment for a Briton",
     "summary": "In a case that sparked comparisons to the case of Frenchwoman Giselle Bellico, a British man was sentenced to life imprisonment who admitted drugging his wife and raping her with other men inside their home for a year. The victim, Joan Young, voluntarily waived her right to conceal her identity",
-    "body": "Today, Monday (December 21, 2026), a British court sentenced Philip Y. to life imprisonment. (50 years old), after admitting to drugging and raping his ex-wife, Joan Young, and luring other men to assault her without her knowledge. According to the Associated Press (AP), in a story translated by the German News Agency (DPA), the attacks extended between 2010 and 2024, and the perpetrator used electronic websites and applications to attract men. Philip Y. agreed. He committed 56 crimes, including rape, voyeurism, and drugging with the intention of sexual assault, in addition to crimes related to prohibited images of children. Four other men were also sentenced to between nine and 14 years in prison, while a sixth defendant is expected to be sentenced next Tuesday. The case sparked comparisons with the case of Frenchwoman Giselle Bellico. Joan Young, the mother of three children, voluntarily waived her right to hide her identity, and spoke before the criminal court in Winchester about her suffering and the collapse of her family, revealing that her eldest child tried to end his life after learning what happened. “The men involved claimed they thought I consented, based on what my ex-husband said,” Joan said, stressing that no one ever asked for her consent. Joan called on the British government to tighten consent laws for sexual relations, and urged citizens to report indicators of abuse and assault."
+    "body": "Today, Monday (December 21, 2026), a British court sentenced Philip Y. to life imprisonment. (50 years old), after admitting to drugging and raping his ex-wife, Joan Young, and luring other men to assault her without her knowledge. According to the Associated Press (AP), in a story translated by the German News Agency (DPA), the attacks extended between 2010 and 2024, and the perpetrator used electronic websites and applications to attract men. Philip Y. agreed. He committed 56 crimes, including rape, voyeurism, and drugging with the intention of sexual assault, in addition to crimes related to prohibited images of children. Four other men were also sentenced to between nine and 14 years in prison, while a sixth defendant is expected to be sentenced next Tuesday. The case sparked comparisons to the case of Frenchwoman Giselle Bellico. Joan Young, the mother of three children, voluntarily waived her right to hide her identity, and spoke before the criminal court in Winchester about her suffering and the collapse of her family, revealing that her eldest child tried to end his life after learning what happened. “The men involved claimed they thought I consented, based on what my ex-husband said,” Joan said, stressing that no one ever asked for her consent. Joan called on the British government to tighten consent laws for sexual relations, and urged citizens to report indicators of abuse and assault."
    }
   }
  },
@@ -8730,20 +8729,21 @@
    "ts": 1797893200000,
    "cat": "عالمي",
    "country": "",
-   "score": 60.92729466666667,
+   "score": 60.74303977777778,
    "verifiedBy": [
-    "France 24 English"
+    "France 24 English",
+    "Euronews"
    ],
-   "verifiedAt": 1797894963093,
-   "matches": 3,
+   "verifiedAt": 1797895265749,
+   "matches": 4,
    "world": false,
    "realImg": "https://s.france24.com/media/display/23f59958-fd90-11f1-9b93-dda51d11c6f2/w:1280/p:16x9/capture-6d7e9da6.jpg",
    "realVideo": "",
    "hasRealMedia": true,
    "imgLicensed": false,
-   "singleSource": true,
-   "breaking": true,
-   "breakingSince": 1797894963093,
+   "singleSource": false,
+   "breaking": false,
+   "breakingSince": 0,
    "numbersRemoved": [],
    "en": {
     "title": "Security Council picks top official Pollard as interim UN chief",
@@ -8892,11 +8892,11 @@
    "ts": 1797894409000,
    "cat": "عالمي",
    "country": "الهند",
-   "score": 63.666128,
+   "score": 63.48187311111111,
    "verifiedBy": [
     "BBC World"
    ],
-   "verifiedAt": 1797894963093,
+   "verifiedAt": 1797895265748,
    "matches": 1,
    "world": true,
    "realImg": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/e294/live/28ab1560-f857-11f1-8532-635291c868b6.jpg",
@@ -8932,11 +8932,11 @@
    "ts": 1797894167000,
    "cat": "تكنولوجيا",
    "country": "كندا",
-   "score": 63.518239111111114,
+   "score": 63.33398422222222,
    "verifiedBy": [
     "BBC World"
    ],
-   "verifiedAt": 1797894963093,
+   "verifiedAt": 1797895265748,
    "matches": 1,
    "world": true,
    "realImg": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/e7f6/live/171e98a0-fd78-11f1-bba7-8df62552dfa9.jpg",
@@ -8955,7 +8955,7 @@
    "ar": {
     "title": "لماذا تطلب كندا من مواطنيها الاحتفاظ بالنقود في متناول اليد؟",
     "summary": "أثارت المبادئ التوجيهية الجديدة للتأهب للهجمات الإلكترونية في كندا نقاشًا حول أفضل السبل للاستعداد للهجمات المحتملة التي تدعم الذكاء الاصطناعي.",
-    "body": "تسعى كندا جاهدة لطمأنة مواطنيها بأن ودائعهم المصرفية آمنة وسط مخاوف أوسع نطاقًا بشأن الهجمات الإلكترونية المدعومة بالذكاء الاصطناعي على المؤسسات المالية. يأتي ذلك بعد تحذير أصدرته الأسبوع الماضي مؤسسة تأمين الودائع الكندية (CDIC)، وهي شركة حكومية تحمي المدخرات حتى حد محدد في حالة فشل أحد البنوك، بأن تأمينها لا يغطي الخسائر الناتجة عن الاحتيال أو السرقة أو الهجوم السيبراني. وكتب على وسائل التواصل الاجتماعي: \"الحكومة تقف بالكامل وراء ودائعكم وتدعم المؤسسات والهيئات التنظيمية التي تحمي من الهجمات السيبرانية على أموالكم التي كسبتها بشق الأنفس\". كندا هي أحدث دولة تطلب من مواطنيها الاستعداد في حالة الطوارئ، بما في ذلك أي هجوم إلكتروني كبير. إليكم ما تقوله الحكومة، ولماذا تتزايد المخاوف من الهجمات السيبرانية على البنوك وغيرها من البنية التحتية الحيوية. أصدرت أوتاوا هذا الشهر قائمة مرجعية لمساعدة الأسر على الاستعداد لانقطاع الخدمة الرقمية لفترة طويلة، بما في ذلك النصيحة بالاحتفاظ ببعض النقود في متناول اليد. وبينما أكد رئيس الوزراء مارك كارني على أهمية الاستعداد لحالات الطوارئ مثل الكوارث الطبيعية وحرائق الغابات، حذر من أن كندا يجب أن تواجه أيضًا تحديًا جديدًا: الهجمات السيبرانية التي يمكن أن تكشف مدى اعتماد الناس على التكنولوجيا. وقال كارني الأسبوع الماضي: \"هناك احتمالات لإغلاق المراكز الحضرية وغيرها لفترة من الوقت بسبب الهجمات الإلكترونية\". يتضمن التوجيه نصائح للأمان الرقمي، مثل استخدام كلمات مرور قوية، وتمكين المصادقة متعددة العوامل للحسابات الرئيسية، والاحتفاظ بالسجلات الحيوية في متناول اليد، وتدوين أرقام الهواتف المهمة. وتنصح الحكومة الأسر بالاتفاق على مكان للاجتماع في حالة تعطيل الهواتف، والحذر من مكالمات الاحتيال ومحاولات التصيد التي تدعم الذكاء الاصطناعي. كما يُطلب من المواطنين الاحتفاظ \"بمبلغ متواضع\" من النقد في حالة عدم قدرتهم على الوصول إلى حساباتهم المصرفية لفترة من الوقت. لقد دق كارني ناقوس الخطر من أن التقدم السريع في الذكاء الاصطناعي يمكن أن يشكل خطرًا أمنيًا كبيرًا. وفي قمة مجموعة العشرين الأخيرة في فلوريدا، حث الدول على العمل بشكل تعاوني لمعالجة التهديد. تقترح أوتاوا إنشاء مجلس دولي معني بالاستقرار التكنولوجي. وحتى الآن، لم يتم إنشاء مثل هذه الهيئة، على الرغم من أن دولًا أخرى، بما في ذلك فرنسا والمملكة المتحدة، أثارت أيضًا مخاوف مماثلة. وفي الولايات المتحدة، حذر قادة التكنولوجيا ومسؤولو الأمن من أن الذكاء الاصطناعي يجعل شن الهجمات أسهل وأسرع، ودعوا إلى معايير تشفير أقوى. وكندا ليست استثناء عندما يتعلق الأمر بارتفاع الحوادث السيبرانية المدعومة بالذكاء الاصطناعي، والتي يقدر كارني أنها زادت \"ربما عشرة أضعاف\" في جميع أنحاء العالم في الأشهر الأخيرة. في وقت سابق من هذا الشهر، كشفت الحكومة الفيدرالية أنها كانت هدفًا لاختراق إلكتروني مدعوم بالذكاء الاصطناعي تمكن من الوصول إلى ما يقرب من 125000 ملف من نظام مراقبة الصادرات الكندي، المعروف باسم Nexcol، الذي يدير تصاريح وشهادات التصدير. تعرضت Interac، وهي شبكة دفع كندية تتعامل مع معاملات الخصم والتحويل الإلكتروني، لهجوم إلكتروني في أواخر نوفمبر. وأكدت الشركة للمستخدمين الخارجيين أن التأثير كان ضئيلًا وأنه تم احتواء الاختراق خلال 24 ساعة. وقالت مقاطعة ألبرتا، يوم السبت، إنها تعتقد أن 350 ألفًا من سكانها ربما تأثروا بالهجوم الأخير على الأنظمة الحكومية. وقالت المقاطعة إن المتسللين ربما تمكنوا من الوصول إلى أسماء الأشخاص وتواريخ ميلادهم وعناوينهم وأرقام الرعاية الصحية والتأمين الاجتماعي. وقالت رئيسة وزراء ألبرتا دانييل سميث إن حكومتها ستتصل بالمتضررين وتعرض عليهم مراقبة الائتمان للمساعدة في منع استخدام بياناتهم للحصول على قروض بطريقة احتيالية. وقالت: \"هذا هو الخطر الأكبر هنا\". \"الهدف هو تنسيق كيفية استجابتنا للمخاطر التكنولوجية الجديدة على نطاق دولي.\"\nويقول تشارلز فينلي، خبير الأمن السيبراني في جامعة تورونتو ميتروبوليتان، إن المخاوف بشأن بيئة التهديد السيبراني \"الخطيرة للغاية\" لها ما يبررها، ولكن من غير المرجح أن يحدث فشل البنوك على نطاق واسع. \"إن النظام المالي الكندي من بين هذه الأنظمة"
+    "body": "تسعى كندا جاهدة لطمأنة مواطنيها بأن ودائعهم المصرفية آمنة وسط مخاوف أوسع نطاقًا بشأن الهجمات الإلكترونية المدعومة بالذكاء الاصطناعي على المؤسسات المالية. يأتي ذلك بعد تحذير أصدرته الأسبوع الماضي مؤسسة تأمين الودائع الكندية (CDIC)، وهي شركة حكومية تحمي المدخرات حتى حد محدد في حالة فشل أحد البنوك، بأن تأمينها لا يغطي الخسائر الناتجة عن الاحتيال أو السرقة أو الهجوم السيبراني. وكتب على وسائل التواصل الاجتماعي: \"الحكومة تقف بالكامل وراء ودائعكم وتدعم المؤسسات والهيئات التنظيمية التي تحمي من الهجمات السيبرانية على أموالكم التي كسبتها بشق الأنفس\". كندا هي أحدث دولة تطلب من مواطنيها الاستعداد في حالة الطوارئ، بما في ذلك أي هجوم إلكتروني كبير. إليكم ما تقوله الحكومة، ولماذا تتزايد المخاوف من الهجمات السيبرانية على البنوك وغيرها من البنية التحتية الحيوية. أصدرت أوتاوا هذا الشهر قائمة مرجعية لمساعدة الأسر على الاستعداد لانقطاع الخدمة الرقمية لفترة طويلة، بما في ذلك النصيحة بالاحتفاظ ببعض النقود في متناول اليد. وبينما أكد رئيس الوزراء مارك كارني على أهمية الاستعداد لحالات الطوارئ مثل الكوارث الطبيعية وحرائق الغابات، حذر من أن كندا يجب أن تواجه أيضًا تحديًا جديدًا: الهجمات السيبرانية التي يمكن أن تكشف مدى اعتماد الناس على التكنولوجيا. وقال كارني الأسبوع الماضي: \"هناك احتمالات لإغلاق المراكز الحضرية وغيرها لفترة من الوقت بسبب الهجمات الإلكترونية\". يتضمن التوجيه نصائح للأمان الرقمي، مثل استخدام كلمات مرور قوية، وتمكين المصادقة متعددة العوامل للحسابات الرئيسية، والاحتفاظ بالسجلات الحيوية في متناول اليد، وتدوين أرقام الهواتف المهمة. وتنصح الحكومة الأسر بالاتفاق على مكان للاجتماع في حالة تعطيل الهواتف، والحذر من مكالمات الاحتيال ومحاولات التصيد التي تدعم الذكاء الاصطناعي. كما يُطلب من المواطنين الاحتفاظ \"بمبلغ متواضع\" من النقد في حالة عدم قدرتهم على الوصول إلى حساباتهم المصرفية لفترة من الوقت. لقد دق كارني ناقوس الخطر من أن التقدم السريع في الذكاء الاصطناعي يمكن أن يشكل خطرًا أمنيًا كبيرًا. وفي قمة مجموعة العشرين الأخيرة في فلوريدا، حث الدول على العمل بشكل تعاوني لمعالجة التهديد. تقترح أوتاوا إنشاء مجلس دولي معني بالاستقرار التكنولوجي. وحتى الآن، لم يتم إنشاء مثل هذه الهيئة، على الرغم من أن دولًا أخرى، بما في ذلك فرنسا والمملكة المتحدة، أثارت أيضًا مخاوف مماثلة. وفي الولايات المتحدة، حذر قادة التكنولوجيا ومسؤولو الأمن من أن الذكاء الاصطناعي يجعل شن الهجمات أسهل وأسرع، ودعوا إلى معايير تشفير أقوى. وكندا ليست استثناء عندما يتعلق الأمر بارتفاع الحوادث السيبرانية المدعومة بالذكاء الاصطناعي، والتي يقدر كارني أنها زادت \"ربما عشرة أضعاف\" في جميع أنحاء العالم في الأشهر الأخيرة. في وقت سابق من هذا الشهر، كشفت الحكومة الفيدرالية أنها كانت هدفًا لاختراق إلكتروني مدعوم بالذكاء الاصطناعي تمكن من الوصول إلى ما يقرب من 125000 ملف من نظام مراقبة الصادرات الكندي، المعروف باسم Nexcol، الذي يدير تصاريح وشهادات التصدير. تعرضت Interac، وهي شبكة دفع كندية تتعامل مع معاملات الخصم والتحويل الإلكتروني، لهجوم إلكتروني في أواخر نوفمبر. وأكدت الشركة للمستخدمين الخارجيين أن التأثير كان ضئيلًا وأنه تم احتواء الاختراق خلال 24 ساعة. وقالت مقاطعة ألبرتا، يوم السبت، إنها تعتقد أن 350 ألفًا من سكانها ربما تأثروا بالهجوم الأخير على الأنظمة الحكومية. وقالت المقاطعة إن المتسللين ربما تمكنوا من الوصول إلى أسماء الأشخاص وتواريخ ميلادهم وعناوينهم وأرقام الرعاية الصحية والتأمين الاجتماعي. وقالت رئيسة وزراء ألبرتا دانييل سميث إن حكومتها ستتصل بالمتضررين وتعرض عليهم مراقبة الائتمان للمساعدة في منع استخدام بياناتهم للحصول على قروض بطريقة احتيالية. وقالت: \"هذا هو الخطر الأكبر هنا\". \"الهدف هو تنسيق كيفية استجابتنا للمخاطر التكنولوجية الجديدة على نطاق دولي.\"\nويقول تشارلز فينلي، خبير الأمن السيبراني في جامعة تورونتو ميتروبوليتان، إن المخاوف بشأن بيئة التهديد السيبراني \"الخطيرة للغاية\" لها ما يبررها، ولكن من غير المرجح حدوث فشل واسع النطاق في البنوك. \"النظام المالي الكندي هو من بين هذه الأنظمة"
    }
   }
  },
@@ -8972,11 +8972,11 @@
    "ts": 1797894752000,
    "cat": "رياضة",
    "country": "",
-   "score": 45.87573911111111,
+   "score": 45.69148422222222,
    "verifiedBy": [
     "سكاي نيوز عربية"
    ],
-   "verifiedAt": 1797894963095,
+   "verifiedAt": 1797895265752,
    "matches": 3,
    "world": false,
    "realImg": "https://www.skynewsarabia.com/images/v1/2026/12/22/1912782/1200/630/1-1912782.jpg",
