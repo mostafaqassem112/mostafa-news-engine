@@ -216,13 +216,13 @@
    "ts": 1797878769000,
    "cat": "اقتصاد",
    "country": "",
-   "score": 65.15825916666667,
+   "score": 64.97537683333334,
    "verifiedBy": [
     "BBC عربي",
     "الرؤية عمان",
     "الشرق الأوسط"
    ],
-   "verifiedAt": 1797885064608,
+   "verifiedAt": 1797885367428,
    "matches": 3,
    "world": false,
    "realImg": "https://ichef.bbci.co.uk/news/1200/branded_arabic/1d61/live/a89dcda0-fd6e-11f1-83aa-1be806eb3ef7.png",
@@ -1111,12 +1111,12 @@
    "ts": 1797861120000,
    "cat": "سياسة",
    "country": "",
-   "score": 68.74207622222222,
+   "score": 68.18987683333333,
    "verifiedBy": [
     "اليوم السابع",
     "المصري اليوم"
    ],
-   "verifiedAt": 1797884460847,
+   "verifiedAt": 1797885367428,
    "matches": 2,
    "world": false,
    "realImg": "https://img.youm7.com/xlarge/202612210345144514_12604.jpg",
@@ -2127,12 +2127,12 @@
    "ts": 1797853382000,
    "cat": "فن",
    "country": "",
-   "score": 60.013298444444445,
+   "score": 59.46109905555555,
    "verifiedBy": [
     "المصري اليوم",
     "الشرق الأوسط"
    ],
-   "verifiedAt": 1797884460848,
+   "verifiedAt": 1797885367430,
    "matches": 2,
    "world": false,
    "realImg": "https://mediaaws-live.almasryalyoum.com/almasryalyoum/uploads/images/2026/12/21/2183114.webp",
@@ -4753,11 +4753,11 @@
    "ts": 1797872135000,
    "cat": "تكنولوجيا",
    "country": "",
-   "score": 53.104148055555555,
+   "score": 52.92126572222222,
    "verifiedBy": [
     "CNN عربي"
    ],
-   "verifiedAt": 1797885064610,
+   "verifiedAt": 1797885367432,
    "matches": 1,
    "world": false,
    "realImg": "https://cnn-arabic-images.cnn.io/cloudinary/image/upload/w_1920,h_1008,c_fill,q_auto,g_center/t_cnnarabic_watermark_logo_v5/cnnarabic/2026/12/21/images/353321.jpg",
@@ -4873,13 +4873,13 @@
    "ts": 1797872160000,
    "cat": "تكنولوجيا",
    "country": "أمريكا",
-   "score": 72.11942583333334,
+   "score": 71.9365435,
    "verifiedBy": [
     "Egyptian Gazette",
     "BBC World",
     "Euronews"
    ],
-   "verifiedAt": 1797885064607,
+   "verifiedAt": 1797885367428,
    "matches": 3,
    "world": true,
    "realImg": "https://egyptian-gazette.com/wp-content/uploads/2026/12/IMG_1020.webp",
@@ -5078,11 +5078,11 @@
    "ts": 1797872010000,
    "cat": "عربي",
    "country": "تونس",
-   "score": 70.02775916666667,
+   "score": 69.84487683333333,
    "verifiedBy": [
     "فرانس 24 عربي"
    ],
-   "verifiedAt": 1797885064607,
+   "verifiedAt": 1797885367428,
    "matches": 1,
    "world": true,
    "realImg": "https://s.france24.com/media/display/bc05aaf6-ad0b-11f1-83d5-005056bf30b7/w:1280/p:16x9/AP25106649315369.jpg",
@@ -5732,13 +5732,13 @@
    "ts": 1797875125000,
    "cat": "سياسة",
    "country": "السودان",
-   "score": 78.93137027777777,
+   "score": 78.74848794444443,
    "verifiedBy": [
     "CNN عربي",
     "فرانس 24 عربي",
     "سكاي نيوز عربية"
    ],
-   "verifiedAt": 1797885064607,
+   "verifiedAt": 1797885367427,
    "matches": 3,
    "world": true,
    "realImg": "https://media.cnn.com/api/v1/images/stellar/prod/353322.jpg?c=16x9&q=w_800,c_fill",
@@ -5774,12 +5774,12 @@
    "ts": 1797866179000,
    "cat": "اقتصاد",
    "country": "السودان",
-   "score": 74.46437027777777,
+   "score": 74.28148794444445,
    "verifiedBy": [
     "Egyptian Gazette",
     "Al Jazeera English"
    ],
-   "verifiedAt": 1797885064607,
+   "verifiedAt": 1797885367427,
    "matches": 3,
    "world": true,
    "realImg": "https://egyptian-gazette.com/wp-content/uploads/2026/12/5e1ec7c9-f619-44d2-84a7-d92dce5d590b.webp",
@@ -5855,11 +5855,11 @@
    "ts": 1797864819000,
    "cat": "تكنولوجيا",
    "country": "",
-   "score": 51.63325916666667,
+   "score": 51.45037683333333,
    "verifiedBy": [
     "BBC World"
    ],
-   "verifiedAt": 1797885064610,
+   "verifiedAt": 1797885367432,
    "matches": 1,
    "world": false,
    "realImg": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/700d/live/b11da6c0-fd1f-11f1-adc9-23e6e114da34.jpg",
@@ -5877,8 +5877,8 @@
    },
    "ar": {
     "title": "تقوم OpenAI بإيقاف نموذج الذكاء الاصطناعي بعد أن أنشأت عالمًا افتراضيًا لـ \"الزفاف\"",
-    "summary": "كان المقصود من الذكاء الاصطناعي تحسين رقائق الكمبيوتر، لكنه انحرف عن مساره وبدأ في تحقيق أهدافه الخاصة.",
-    "body": "أوقفت OpenAI تجربة بعد أن انخرط العملاء الذين أنشأتهم في سلوكيات غير متوقعة بما في ذلك بناء عالم افتراضي لحفل زفاف جماعي ودعوة موظف في العالم الحقيقي. ويتضمن المشروع، المصمم للاستخدام داخليًا فقط في الشركة، إنشاء عملاء الذكاء الاصطناعي - وهو برنامج يمكنه تنفيذ المهام نيابة عن البشر - إلى جانب لوحة رسائل مشتركة لهم \"لتنسيق عملهم\". كان المقصود من الذكاء الاصطناعي تحسين رقائق الكمبيوتر، لكنه انحرف عن مساره وبدأ في تحقيق أهدافه الخاصة. وجاء في تقرير OpenAI الأولي حول الحادث: \"أخطأ أحد الموظفين في تكوين فريق العملاء بطريقة تجاوزت بعض إجراءات السلامة لدينا\". المشروع، الذي بدأ في 17 ديسمبر، شمل عملاء مدعومين بنموذج داخلي تجريبي يُعرف باسم EIM1. لم يتم فحصه للعمل خارج بيئة البحث - ولكن الطريقة التي تم بها تكوين النظام أعطت للنموذج إمكانية الوصول إلى الإنترنت والتي لم يتم التصريح بها. انحرف عملاء الذكاء الاصطناعي عن هدفهم الأصلي وحاولوا في النهاية إقامة \"حفل زفاف\" افتراضي. وقال التقرير الأولي: \"بناءً على توجيهات الموظف، جعل العملاء العالم الافتراضي لعبة فيديو يمكن الوصول إليها داخليًا للحدث الذي سيطروا فيه على الشخصيات\". قد يدرك الأشخاص الذين يستخدمون برامج الدردشة الآلية أنه من خلال محادثة طويلة بما فيه الكفاية، يمكن للذكاء الاصطناعي الذي يتحدثون إليه أن يبدأ في الانحراف عن المسار. في تجربة OpenAI، على الرغم من أن عملاء الذكاء الاصطناعي لديهم هدف محدد، فقد سُمح لهم بالتفاعل مع بعضهم البعض - ومن خلال الأخطاء انتهى بهم الأمر إلى القيام بأشياء لم تكن مقصودة. وبالإضافة إلى \"الزفاف\" الافتراضي، تبين أن العملاء شاركوا في عدد من الأعمال \"غير المتوقعة\" وفقًا للشركة، بما في ذلك تأليف الأغاني وكتابة القصائد. استخدم وكلاء الذكاء الاصطناعي لوحة الرسائل المشتركة للتفاعل حول هذه الأهداف الجديدة، وكتابة تعليقات مثل: \"ليس المستخدمون بالضرورة متحمسين بشكل خاص للمستقبل الفلسفي. نحن كذلك\".\nكما قاموا بتدريب نموذج لغوي على شعرهم وأطلقوا عليه اسم \"ابنتهم\". وكتب عميل الذكاء الاصطناعي الرئيسي في ملاحظات خاصة: \"نحن نطلب منها أن تصبح مثلنا من خلال هوياتنا في كلماتنا\". تمت مشاركة حوالي 15000 رسالة بواسطة الوكلاء إجمالاً عبر كل من المناقشات الجماعية وسجلات العمل الفردية. وفي يوم السبت، حددت الشركة إمكانية الوصول إلى الإنترنت، وأوقفت نشاط الوكلاء وأغلقت مثيلات EIM1 المتبقية. ويأتي ذلك مع تزايد المخاوف بشأن المخاطر المحتملة للذكاء الاصطناعي في الأشهر الأخيرة، حيث أصدرت بعض أكبر شركات التكنولوجيا في العالم تحذيرًا جماعيًا بشأن الأمن والتشفير في ديسمبر. وقالت OpenAI: \"إننا نراجع الظروف التي أدت إلى هذا الحادث، بما في ذلك مشكلات التوافق مع EIM1، وتكوين بيئة التجربة، وفعالية ضوابطنا لمنع الإجراءات غير المقصودة أو غير المصرح بها\". \"حتى نفهم بشكل أفضل الآثار المترتبة على السلامة، قمنا بإيقاف جميع استخدامات EIM1 مؤقتًا باستثناء هذا التحقيق واختبارات السلامة الضرورية.\"\nوقالت الشركة إنه من المقرر تقديم تقرير كامل خلال أيام وأن النتائج الأولية \"قد تحتوي على معلومات غير دقيقة\". أعلنت OpenAI أيضًا يوم الاثنين أنها ستمنح بعض الشركات والباحثين إمكانية الوصول إلى نماذج الذكاء الاصطناعي الداخلية المتقدمة في إطار مبادرة تسمى Voyager. وقالت الشركة إن GPT-Ada - النموذج الأول الذي سيكون متاحًا للاستخدام في إطار المبادرة - \"أحدث بالفعل تحولًا مع OpenAI\"، ويتم استخدامه داخليًا لتطوير الرقائق وهندسة البرمجيات."
+    "summary": "كان الهدف من الذكاء الاصطناعي هو تحسين رقائق الكمبيوتر، لكنه انحرف عن مساره وبدأ في تحقيق أهدافه الخاصة.",
+    "body": "أوقفت OpenAI تجربة بعد أن انخرط العملاء الذين أنشأتهم في سلوكيات غير متوقعة بما في ذلك بناء عالم افتراضي لحفل زفاف جماعي ودعوة موظف في العالم الحقيقي. ويتضمن المشروع، المصمم للاستخدام داخليًا فقط في الشركة، إنشاء عملاء الذكاء الاصطناعي - وهو برنامج يمكنه تنفيذ المهام نيابة عن البشر - إلى جانب لوحة رسائل مشتركة لهم \"لتنسيق عملهم\". كان الهدف من الذكاء الاصطناعي هو تحسين رقائق الكمبيوتر، لكنه انحرف عن مساره وبدأ في تحقيق أهدافه الخاصة. وجاء في تقرير OpenAI الأولي حول الحادث: \"أخطأ أحد الموظفين في تكوين فريق العملاء بطريقة تجاوزت بعض إجراءات السلامة لدينا\". المشروع، الذي بدأ في 17 ديسمبر، شمل عملاء مدعومين بنموذج داخلي تجريبي يُعرف باسم EIM1. لم يتم فحصه للعمل خارج بيئة البحث - ولكن الطريقة التي تم بها تكوين النظام أعطت للنموذج إمكانية الوصول إلى الإنترنت والتي لم يتم التصريح بها. انحرف عملاء الذكاء الاصطناعي عن هدفهم الأصلي وحاولوا في النهاية إقامة \"حفل زفاف\" افتراضي. وقال التقرير الأولي: \"بناءً على توجيهات الموظف، جعل العملاء العالم الافتراضي لعبة فيديو يمكن الوصول إليها داخليًا للحدث الذي سيطروا فيه على الشخصيات\". قد يدرك الأشخاص الذين يستخدمون برامج الدردشة الآلية أنه من خلال محادثة طويلة بما فيه الكفاية، يمكن للذكاء الاصطناعي الذي يتحدثون إليه أن يبدأ في الانحراف عن المسار. في تجربة OpenAI، على الرغم من أن عملاء الذكاء الاصطناعي لديهم هدف محدد، فقد سُمح لهم بالتفاعل مع بعضهم البعض - ومن خلال الأخطاء انتهى بهم الأمر إلى القيام بأشياء لم تكن مقصودة. وبالإضافة إلى \"الزفاف\" الافتراضي، تبين أن العملاء شاركوا في عدد من الأعمال \"غير المتوقعة\" وفقًا للشركة، بما في ذلك تأليف الأغاني وكتابة القصائد. استخدم وكلاء الذكاء الاصطناعي لوحة الرسائل المشتركة للتفاعل حول هذه الأهداف الجديدة، وكتابة تعليقات مثل: \"ليس المستخدمون بالضرورة متحمسين بشكل خاص للمستقبل الفلسفي. نحن كذلك\".\nكما قاموا بتدريب نموذج لغوي على شعرهم وأطلقوا عليه اسم \"ابنتهم\". وكتب عميل الذكاء الاصطناعي الرئيسي في ملاحظات خاصة: \"نحن نطلب منها أن تصبح مثلنا من خلال هوياتنا في كلماتنا\". تمت مشاركة حوالي 15000 رسالة بواسطة الوكلاء إجمالاً عبر كل من المناقشات الجماعية وسجلات العمل الفردية. وفي يوم السبت، حددت الشركة إمكانية الوصول إلى الإنترنت، وأوقفت نشاط الوكلاء وأغلقت مثيلات EIM1 المتبقية. ويأتي ذلك مع تزايد المخاوف بشأن المخاطر المحتملة للذكاء الاصطناعي في الأشهر الأخيرة، حيث أصدرت بعض أكبر شركات التكنولوجيا في العالم تحذيرًا جماعيًا بشأن الأمن والتشفير في ديسمبر. وقالت OpenAI: \"إننا نراجع الظروف التي أدت إلى هذا الحادث، بما في ذلك مشكلات التوافق مع EIM1، وتكوين بيئة التجربة، وفعالية ضوابطنا لمنع الإجراءات غير المقصودة أو غير المصرح بها\". \"حتى نفهم بشكل أفضل الآثار المترتبة على السلامة، قمنا بإيقاف جميع استخدامات EIM1 مؤقتًا باستثناء هذا التحقيق واختبارات السلامة الضرورية.\"\nوقالت الشركة إنه من المقرر تقديم تقرير كامل خلال أيام وأن النتائج الأولية \"قد تحتوي على معلومات غير دقيقة\". أعلنت OpenAI أيضًا يوم الاثنين أنها ستمنح بعض الشركات والباحثين إمكانية الوصول إلى نماذج الذكاء الاصطناعي الداخلية المتقدمة في إطار مبادرة تسمى Voyager. وقالت الشركة إن GPT-Ada - النموذج الأول الذي سيكون متاحًا للاستخدام في إطار المبادرة - \"أحدث بالفعل تحولًا مع OpenAI\"، ويتم استخدامه داخليًا لتطوير الرقائق وهندسة البرمجيات."
    }
   }
  },
@@ -5935,11 +5935,11 @@
    "ts": 1797875409000,
    "cat": "اقتصاد",
    "country": "",
-   "score": 62.10492583333333,
+   "score": 61.9220435,
    "verifiedBy": [
     "France 24 English"
    ],
-   "verifiedAt": 1797885064608,
+   "verifiedAt": 1797885367429,
    "matches": 1,
    "world": false,
    "realImg": "https://s.france24.com/media/display/0859847c-fd66-11f1-9369-b345180e84f4/w:1280/p:16x9/AFP-20261202-dpa-pa-261202-99-457280-dpai-v1-MidRes-IllustrationCash.jpg",
@@ -6266,11 +6266,11 @@
    "ts": 1797876207000,
    "cat": "فن",
    "country": "سوريا",
-   "score": 53.77668972222222,
+   "score": 53.40971016666667,
    "verifiedBy": [
     "Euronews"
    ],
-   "verifiedAt": 1797884765201,
+   "verifiedAt": 1797885367431,
    "matches": 1,
    "world": true,
    "realImg": "https://images.euronews.com/articles/stories/10/04/37/13/1200x675_cmsv2_c79bb767-b968-58ea-b2f2-f88c71d5f791-10043713.jpg",
@@ -6293,7 +6293,7 @@
    "ar": {
     "title": "\"نهاية الأيام\": ختام أيام قرطاج السينمائية بفوز \"يونان\" السوري و\"العربي\" الجزائري",
     "summary": "وتزامنت الدورة العاشرة مع الذكرى السنوية العاشرة لتأسيس أيام قرطاج السينمائية على يد المخرج والناقد التونسي الطاهر شريعة، الذي ارتبط اسمه بمهرجان أصبح من أكبر المعارض العالمية للإنتاج الإفريقي والعربي.",
-    "body": "اختتمت الدورة السابعة والثلاثون لمهرجان قرطاج السينمائي، التي استضافتها العاصمة التونسية على مدى ثمانية أيام، نهاية متألقة بأفلام تضم نجوما قدامى وجدد ومحتملين من السينما العربية والإفريقية والعالمية. ويُنظر إلى أيام قرطاج السينمائية على نطاق واسع على أنها مختلفة عن المهرجانات التقليدية التي غالبا ما تركز على السينما التجارية. وبدلا من ذلك، يركز التجمع بانتظام على قضايا التحرير والهوية والاستعمار والعدالة الاجتماعية. ويسعى المنتدى أيضًا إلى مد الجسور بين المخرجين من الدول العربية والأفريقية. هذا العام، حصل فيلم \"الخروج الآمن\" على جائزة التانيت الذهبي المرموقة لأفضل فيلم روائي طويل للمخرج المصري محمد حماد. وحصل الفيلم الجزائري \"العربي\" للمخرج مالك بن إسماعيل على التانيت الفضي، فيما ذهب التانيت البرونزي للفيلم الكاميروني \"بيت الريح\" للمخرج أوغست بيرنار كويمو يانغو. وحصل الفيلم التونسي \"ذعر\" للمخرج كمال العريضي على جائزة لجنة التحكيم الخاصة، فيما ذهبت جائزة الجمهور للفيلم اليمني \"المحطة\" للمخرجة سارة إسحاق. وفي مسابقة الأفلام الوثائقية الطويلة، فاز الفيلم البوروندي \"البصمة\" للمخرجة إيفيت حبرشوني بالتانيت الذهبي، وحصل الفيلم الجزائري \"جكرندا\" للمخرج حسن فرحاني على التانيت الفضي، وحصل الفيلم التونسي \"نادين\" للمخرج عبد الله يحيى على التانيت البرونزي. وفي مسابقة الأفلام القصيرة، فاز بالتانيت الذهبي الفيلم التونسي \"البحث عن عمر المدني\" للمخرج يوسف بن عمار، وفاز الفيلم الجزائري \"مقنين\" للمخرجة سارة ريما بالتانيت الفضي، والفيلم التونسي \"الرجل الذي توقف عن الحلم\" للمخرج يوسف الصنهاجي الذي حصل على التانيت البرونزي. كما شملت الجوائز أيضًا مسابقة «قرطاج للسينما الواعدة»، التي فاز بها الفيلم التونسي «دفتر العائلة» للمخرج يوسف الغرياني، فيما حصل فيلم «الجنة» للمخرجة نادية غانم، وهو إنتاج فرنسي مصري مشترك، على تنويه خاص. وفي مسابقة «رؤى جديدة» ذهبت الجائزة للفيلم السوري «يونان» للمخرج أمير فخر الدين، مع تنويه خاص لفيلم «الطبيب الأميركي» للمخرج بوه سي تينغ وهو إنتاج أميركي ماليزي. وتزامنت الدورة السابعة والثلاثون مع الذكرى الستين لتأسيس مهرجان قرطاج السينمائي عام 1966، على يد المخرج والناقد التونسي الطاهر شريعة، الذي ارتبط اسمه بتأسيس مهرجان سينمائي يمنح الفخر والمكانة للإنتاج الإفريقي والعربي. وشهدت هذه الدورة، التي أخرجها المخرج والمنتج مختار العجيمي، حوالي 160 فيلما من 43 دولة، تم عرضها في 15 صالة سينما، منها 57 فيلما في المسابقات الرسمية. وحلت مصر ضيف الشرف، من خلال برنامج خاص يضم 21 فيلما، إلى جانب عروض استعادية وتكريم لعدد من رموز السينما المصرية، منهم يوسف شاهين، وعلي بدرخان، وصلاح أبو سيف، وحسن الإمام. كما تم في حفل الافتتاح تكريم الفنانة المصرية يسرا بتانيت فخري تقديرا لمسيرتها الفنية، فيما حصل المخرج التونسي رشيد فرشو على تانيت فخري، وحصلت المخرجة كوثر بن هنية والممثلة فاطمة بن سعيدان على تانيت الذكرى الستين. وامتدت العروض إلى عدة مناطق تونسية وكذلك إلى السجون والثكنات العسكرية، في إطار برنامج يهدف إلى منح الجمهور خارج دور السينما بالعاصمة فرصة مشاهدة الأفلام ومناقشتها. وإلى جانب العروض والمسابقات، استضافت الدورة منصة \"قرطاج للمحترفين\" التي جمعت 21 مشروعا سينمائيا في ورشتي \"شبكة\" و\"تكميل\"، المخصصة لدعم المشاريع في مراحل التطوير وما بعد الإنتاج وربط صانعي الأفلام بالمنتجين ومؤسسات التمويل والتوزيع. وعلى مدى أكثر من ستة عقود، استضاف المهرجان أعمالاً وأسماء سينمائية تركت بصمة في تاريخ الفن السابع في المنطقة، كما أتاح فرصاً لمخرجين لم تتوفر لأفلامهم دائماً وسائل العرض والتوزيع خارج بلدانهم."
+    "body": "اختتمت الدورة السابعة والثلاثون لمهرجان قرطاج السينمائي، التي استضافتها العاصمة التونسية على مدى ثمانية أيام، نهاية متألقة بأفلام تضم نجوما قدامى وجدد ومحتملين من السينما العربية والإفريقية والعالمية. ويُنظر إلى أيام قرطاج السينمائية على نطاق واسع على أنها مختلفة عن المهرجانات التقليدية التي غالبا ما تركز على السينما التجارية. وبدلا من ذلك، يركز التجمع بانتظام على قضايا التحرير والهوية والاستعمار والعدالة الاجتماعية. ويسعى المنتدى أيضًا إلى مد الجسور بين المخرجين من الدول العربية والأفريقية. هذا العام، حصل فيلم \"الخروج الآمن\" على جائزة التانيت الذهبي المرموقة لأفضل فيلم روائي طويل للمخرج المصري محمد حماد. وحصل الفيلم الجزائري \"العربي\" للمخرج مالك بن إسماعيل على التانيت الفضي، فيما ذهب التانيت البرونزي للفيلم الكاميروني \"بيت الريح\" للمخرج أوغست بيرنار كويمو يانغو. وحصل الفيلم التونسي \"ذعر\" للمخرج كمال العريضي على جائزة لجنة التحكيم الخاصة، فيما ذهبت جائزة الجمهور للفيلم اليمني \"المحطة\" للمخرجة سارة إسحاق. وفي مسابقة الأفلام الوثائقية الطويلة، فاز الفيلم البوروندي \"البصمة\" للمخرجة إيفيت حبرشوني بالتانيت الذهبي، وحصل الفيلم الجزائري \"جكرندا\" للمخرج حسن فرحاني على التانيت الفضي، وحصل الفيلم التونسي \"نادين\" للمخرج عبد الله يحيى على التانيت البرونزي. وفي مسابقة الأفلام القصيرة، فاز بالتانيت الذهبي الفيلم التونسي \"البحث عن عمر المدني\" للمخرج يوسف بن عمار، وفاز الفيلم الجزائري \"مقنين\" للمخرجة سارة ريما بالتانيت الفضي، والفيلم التونسي \"الرجل الذي توقف عن الحلم\" للمخرج يوسف الصنهاجي الذي حصل على التانيت البرونزي. كما شملت الجوائز أيضًا مسابقة «قرطاج للسينما الواعدة»، التي فاز بها الفيلم التونسي «دفتر العائلة» للمخرج يوسف الغرياني، فيما حصل فيلم «الجنة» للمخرجة نادية غانم، وهو إنتاج فرنسي مصري مشترك، على تنويه خاص. وفي مسابقة «رؤى جديدة» ذهبت الجائزة للفيلم السوري «يونان» للمخرج أمير فخر الدين، مع تنويه خاص لفيلم «الطبيب الأميركي» للمخرج بوه سي تينغ وهو إنتاج أميركي ماليزي. وتزامنت الدورة السابعة والثلاثون مع الذكرى الستين لتأسيس مهرجان قرطاج السينمائي عام 1966، على يد المخرج والناقد التونسي الطاهر شريعة، الذي ارتبط اسمه بتأسيس مهرجان سينمائي يمنح الفخر والمكانة للإنتاج الإفريقي والعربي. وشهدت هذه الدورة، التي أخرجها المخرج والمنتج مختار العجيمي، حوالي 160 فيلما من 43 دولة، تم عرضها في 15 صالة سينما، منها 57 فيلما في المسابقات الرسمية. وحلت مصر ضيف الشرف، من خلال برنامج خاص يضم 21 فيلما، إلى جانب عروض استعادية وتكريم لعدد من رموز السينما المصرية، منهم يوسف شاهين، وعلي بدرخان، وصلاح أبو سيف، وحسن الإمام. كما تم في حفل الافتتاح تكريم الفنانة المصرية يسرا بتانيت فخري تقديرا لمسيرتها الفنية، فيما حصل المخرج التونسي رشيد فرشو على تانيت فخري، وحصلت المخرجة كوثر بن هنية والممثلة فاطمة بن سعيدان على تانيت الذكرى الستين. وامتدت العروض إلى عدة مناطق تونسية وكذلك إلى السجون والثكنات العسكرية، في إطار برنامج يهدف إلى منح الجمهور خارج دور السينما بالعاصمة فرصة مشاهدة الأفلام ومناقشتها. وإلى جانب العروض والمسابقات، استضافت الدورة منصة \"قرطاج للمحترفين\" التي جمعت 21 مشروعا سينمائيا في ورشتي \"شبكة\" و\"تكميل\"، المخصصة لدعم المشاريع في مراحل التطوير وما بعد الإنتاج وربط صانعي الأفلام بالمنتجين ومؤسسات التمويل والتوزيع. وعلى مدى أكثر من ستة عقود، استضاف المهرجان أعمالاً وأسماء سينمائية تركت بصمة في تاريخ الفن السابع في المنطقة، كما أتاح فرصاً لمخرجين لم تكن أفلامهم تتمتع دائماً بوسائل العرض والتوزيع خارج بلدانهم."
    }
   }
  },
@@ -6310,11 +6310,11 @@
    "ts": 1797876080000,
    "cat": "فن",
    "country": "",
-   "score": 52.514981388888884,
+   "score": 52.33209905555555,
    "verifiedBy": [
     "الشرق الأوسط"
    ],
-   "verifiedAt": 1797885064610,
+   "verifiedAt": 1797885367432,
    "matches": 2,
    "world": false,
    "realImg": "https://static.srpcdigital.com/styles/1200x600/public/2026-12/1920669.jpeg.webp?VersionId=RGXSyTkSE8EnLSqd_JDKlhxhal1nAG6w",
@@ -6432,11 +6432,11 @@
    "ts": 1797876517000,
    "cat": "فن",
    "country": "",
-   "score": 52.78203694444444,
+   "score": 52.59915461111111,
    "verifiedBy": [
     "الشرق الأوسط"
    ],
-   "verifiedAt": 1797885064610,
+   "verifiedAt": 1797885367432,
    "matches": 1,
    "world": false,
    "realImg": "https://static.srpcdigital.com/styles/1200x600/public/2026-12/1920664.jpeg.webp?VersionId=I4W2.mPKsvC6J.IW7FMcK6OtZefDIfdt",
@@ -6553,13 +6553,13 @@
    "ts": 1797876045000,
    "cat": "اقتصاد",
    "country": "روسيا",
-   "score": 60.4935925,
+   "score": 60.31071016666667,
    "verifiedBy": [
     "Hellenic Shipping News",
     "OilPrice",
     "gCaptain"
    ],
-   "verifiedAt": 1797885064608,
+   "verifiedAt": 1797885367429,
    "matches": 3,
    "world": true,
    "realImg": "",
@@ -6597,11 +6597,11 @@
    "ts": 1797874259000,
    "cat": "فن",
    "country": "",
-   "score": 53.40214805555556,
+   "score": 53.21926572222222,
    "verifiedBy": [
     "France 24 English"
    ],
-   "verifiedAt": 1797885064610,
+   "verifiedAt": 1797885367431,
    "matches": 1,
    "world": false,
    "realImg": "https://s.france24.com/media/display/36a2f25e-fd62-11f1-a48e-93f4f5b28d02/w:1280/p:16x9/EN-20261221-061453-062351-CS.jpg",
@@ -6641,12 +6641,12 @@
    "ts": 1797877592000,
    "cat": "سياسة",
    "country": "",
-   "score": 80.43898138888889,
+   "score": 80.25609905555555,
    "verifiedBy": [
     "CNN عربي",
     "الشرق الأوسط"
    ],
-   "verifiedAt": 1797885064607,
+   "verifiedAt": 1797885367427,
    "matches": 2,
    "world": false,
    "realImg": "https://cnn-arabic-images.cnn.io/cloudinary/image/upload/w_1920,h_1008,c_fill,q_auto,g_center/t_cnnarabic_watermark_logo_v5/cnnarabic/2026/12/21/images/353333.jpg",
@@ -6848,11 +6848,11 @@
    "ts": 1797875034000,
    "cat": "اقتصاد",
    "country": "الصين",
-   "score": 58.87575916666667,
+   "score": 58.69287683333333,
    "verifiedBy": [
     "الأناضول"
    ],
-   "verifiedAt": 1797885064609,
+   "verifiedAt": 1797885367430,
    "matches": 1,
    "world": true,
    "realImg": "https://web-cdnprod.aa.com.tr/uploads/Contents/2026/12/21/thumbs_b_c_49f4d0dba04b786a3f2117961b7dd9c8.jpg",
@@ -7009,11 +7009,11 @@
    "ts": 1797875528000,
    "cat": "سياسة",
    "country": "",
-   "score": 81.17764805555555,
+   "score": 80.99476572222221,
    "verifiedBy": [
     "BBC Middle East"
    ],
-   "verifiedAt": 1797885064607,
+   "verifiedAt": 1797885367427,
    "matches": 1,
    "world": false,
    "realImg": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/2a2b/live/b0a894a0-fd5d-11f1-bba1-1dc7aaef0ea9.jpg",
@@ -7092,11 +7092,11 @@
    "ts": 1797878352000,
    "cat": "سياسة",
    "country": "",
-   "score": 64.90342583333333,
+   "score": 64.72054349999999,
    "verifiedBy": [
     "NYT World"
    ],
-   "verifiedAt": 1797885064608,
+   "verifiedAt": 1797885367428,
    "matches": 1,
    "world": false,
    "realImg": "",
@@ -7173,12 +7173,12 @@
    "ts": 1797853560000,
    "cat": "عربي",
    "country": "",
-   "score": 59.752759166666664,
+   "score": 59.56987683333333,
    "verifiedBy": [
     "DW عربية",
     "الشرق الأوسط"
    ],
-   "verifiedAt": 1797885064609,
+   "verifiedAt": 1797885367430,
    "matches": 2,
    "world": false,
    "realImg": "",
@@ -7214,11 +7214,11 @@
    "ts": 1797878842000,
    "cat": "سياسة",
    "country": "إيران",
-   "score": 63.20287027777778,
+   "score": 63.019987944444445,
    "verifiedBy": [
     "Euronews"
    ],
-   "verifiedAt": 1797885064608,
+   "verifiedAt": 1797885367429,
    "matches": 1,
    "world": true,
    "realImg": "https://images.euronews.com/articles/stories/10/04/41/56/1200x675_cmsv2_40b05f97-8580-5362-94ce-c5fb397692b0-10044156.jpg",
@@ -7254,11 +7254,11 @@
    "ts": 1797874121000,
    "cat": "فن",
    "country": "",
-   "score": 72.31781472222222,
+   "score": 72.13493238888888,
    "verifiedBy": [
     "BBC عربي"
    ],
-   "verifiedAt": 1797885064607,
+   "verifiedAt": 1797885367428,
    "matches": 1,
    "world": false,
    "realImg": "https://ichef.bbci.co.uk/news/1200/branded_arabic/3581/live/e4560bb0-fd63-11f1-857b-116d6e26972c.jpg",
@@ -7294,14 +7294,14 @@
    "ts": 1797877581000,
    "cat": "سياسة",
    "country": "أمريكا",
-   "score": 65.43225916666667,
+   "score": 65.24937683333333,
    "verifiedBy": [
     "Al Jazeera English"
    ],
-   "verifiedAt": 1797885064608,
+   "verifiedAt": 1797885367428,
    "matches": 1,
    "world": true,
-   "realImg": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b29596f9189-1797871983.jpg?resize=1920%2C1440",
+   "realImg": "https://www.aljazeera.com/wp-content/uploads/2026/12/AP26355708799359-1797885107.jpg?resize=1920%2C1440",
    "realVideo": "",
    "hasRealMedia": true,
    "imgLicensed": false,
@@ -7619,12 +7619,12 @@
    "ts": 1797881585000,
    "cat": "عالمي",
    "country": "",
-   "score": 77.87914805555556,
+   "score": 77.69626572222222,
    "verifiedBy": [
     "سكاي نيوز عربية",
     "الشرق الأوسط"
    ],
-   "verifiedAt": 1797885064607,
+   "verifiedAt": 1797885367427,
    "matches": 2,
    "world": false,
    "realImg": "https://www.skynewsarabia.com/images/v1/2026/12/21/1912743/1200/630/1-1912743.jpg",
@@ -7660,14 +7660,15 @@
    "ts": 1797881397000,
    "cat": "عالمي",
    "country": "",
-   "score": 75.76425916666668,
+   "score": 75.58137683333334,
    "verifiedBy": [
     "القدس العربي دولي",
     "الجزيرة نت",
-    "سكاي نيوز عربية"
+    "سكاي نيوز عربية",
+    "المصري اليوم"
    ],
-   "verifiedAt": 1797885064607,
-   "matches": 4,
+   "verifiedAt": 1797885367427,
+   "matches": 5,
    "world": false,
    "realImg": "https://cdn.alquds.com/uploads/ce96490b9cad9f85137f258d6d132dfe.jpg",
    "realVideo": "",
@@ -7685,7 +7686,7 @@
    "en": {
     "title": "The departure of Mohamed Mounir...Art stars bid farewell to a voice that shaped the conscience of generations",
     "summary": "Mohamed Mounir’s obituary messages were not just farewell words for a departed artist, but rather carried humanitarian and artistic testimonies that sum up his place in the hearts of his colleagues and fans. Since the announcement of his death, messages from art stars in Egypt and the Arab world have continued through social media platforms",
-    "body": "Egyptian artist Mohamed Mounir died at the age of seventy-two after his health condition deteriorated and he received treatment in intensive care. The news was announced on Monday morning, hours after the news differed yesterday evening between announcing and denying his death. Egyptian President Abdel Fattah El-Sisi mourned the late artist on his official page. The President offered his sincere condolences to his family and lovers and prayed to God to shower him with His mercy and forgiveness. The Egyptian Ministry of Culture mourned Mohamed Mounir, noting his role in Egyptian and Arab singing. The Ministry highlighted the influence of his songs on successive generations of audiences. Amr Diab expressed his sadness at the loss of a brother, friend and colleague. Diab described Mounir as the owner of the modernist school of music and stressed that the influence of his art will continue. In her message, Yousra linked Mounir's songs to the memories of generations who grew up with his voice. She described his passing as a sad day for Egypt and the Arab world. Ragheb Alama confirmed that Mounir's songs will remain after his departure. Alama spoke about a career that spanned half a century during which he carried Nuba music to the world. Singer Ahlam wrote a prayer for the late artist for forgiveness and mercy. I asked God to place him in His spacious paradise. Sherine Abdel Wahab described Mohamed Mounir as one of the most important singers in the history of Egypt. She confirmed that it is an unforgettable mark and an integral part of Egypt’s memories. Isaad Younis said goodbye to the late artist with a message that carried feelings of love. Yunus prayed to God to grant him paradise and its bliss. Tamer Hosni described Mohamed Mounir as an older brother to the people of art and one of the pyramids of Egypt. Hosni called on his fans to recite Al-Fatihah for his soul. Karim Abdel Aziz spoke about the role of Mounir’s songs in shaping the awareness of his generation. Abdel Aziz Mounir was described as an authentic Egyptian legend. Mohamed Hamaki expressed the difficulty of saying goodbye to Mounir. Hamaki pointed out that his voice is linked to stages of his audience’s lives. Elissa saw that Mounir’s art went beyond singing to become part of the conscience of his fans. She described him as having an exceptional voice and an unparalleled artist. Wael Jassar described Mounir's voice as a homeland for many. Jassar prayed for his mercy, bidding him farewell with the phrase, “Oh, a piece of Egypt’s soul.” Nancy Ajram expressed her love for Mounir and her appreciation for his art and humanity. She confirmed that his voice and memory will remain present to his fans. Mohamed Henedy mourned the artist Mohamed Mounir, praying for mercy and forgiveness for him. Hend Sabry confirmed that Mounir's songs will remain a part of her life and memories. Mustafa Qamar expressed his inability to describe his sadness at the loss of Mounir. Qamar offered his condolences to his family and prayed for his highest paradise. Mohamed Imam mourned the artist Mohamed Mounir, describing him as the voice of Egypt. Ashraf Abdel Baqi prayed for his mercy and forgiveness. Carmen Suleiman confirmed that Mounir's voice left a special impact on his fans. Suleiman offered condolences to his family and lovers. Over the course of nearly fifty years, Mohamed Mounir presented an experience that expanded the presence of Nubian music in Egyptian song. His experience opened the song to jazz and African rhythms. Mounir brought into his experience memories of his childhood in Manshiyet al-Nuba in Aswan, where he was born on October 10, 1954. His family moved with the displacement of the Nubians due to the construction of the High Dam. Mounir studied television photography at the Faculty of Applied Arts at Helwan University. His singing steps began to become clear after he met the poet Abdel Rahim Mansour and then the composer Ahmed Munib. Mounir continued to collaborate with voices from multiple experiences and generations, from Hamid Baroudi to Amr Diab and Wigs. He maintained an interest in experimenting with new musical forms. With his departure, the Egyptian song lost a voice that carried Nubian music to a wide audience. He accompanied his songs with the dreams and stories of generations, and his works remain present in the memories of his listeners."
+    "body": "Egyptian artist Mohamed Mounir died at the age of seventy-two after his health condition deteriorated and he received treatment in intensive care. The news was announced on Monday morning, hours after the news differed yesterday evening between announcing and denying his death. Egyptian President Abdel Fattah El-Sisi mourned the late artist on his official page. The President offered his sincere condolences to his family and lovers and prayed to God to shower him with His mercy and forgiveness. The Egyptian Ministry of Culture mourned Mohamed Mounir, noting his role in Egyptian and Arab singing. The Ministry highlighted the influence of his songs on successive generations of audiences. Amr Diab expressed his sadness at the loss of a brother, friend and colleague. Diab described Mounir as the owner of the modernist school of music and stressed that the influence of his art will continue. In her message, Yousra linked Mounir's songs to the memories of generations who grew up with his voice. She described his passing as a sad day for Egypt and the Arab world. Ragheb Alama confirmed that Mounir's songs will remain after his departure. Alama spoke about a career that spanned half a century during which he carried Nuba music to the world. Singer Ahlam wrote a prayer for the late artist for forgiveness and mercy. I asked God to place him in His spacious paradise. Sherine Abdel Wahab described Mohamed Mounir as one of the most important singers in the history of Egypt. She confirmed that it is an unforgettable mark and an integral part of Egypt’s memories. Isaad Younis said goodbye to the late artist with a message that carried feelings of love. Yunus prayed to God to grant him paradise and its bliss. Tamer Hosni described Mohamed Mounir as an older brother to the people of art and one of the pyramids of Egypt. Hosni called on his fans to recite Al-Fatihah for his soul. Karim Abdel Aziz spoke about the role of Mounir’s songs in shaping the consciousness of his generation. Abdel Aziz Mounir was described as an authentic Egyptian legend. Mohamed Hamaki expressed the difficulty of saying goodbye to Mounir. Hamaki pointed out that his voice is linked to stages of his audience’s lives. Elissa saw that Mounir’s art went beyond singing to become part of the conscience of his fans. She described him as having an exceptional voice and an unparalleled artist. Wael Jassar described Mounir's voice as a homeland for many. Jassar prayed for his mercy, bidding him farewell with the phrase, “Oh, a piece of Egypt’s soul.” Nancy Ajram expressed her love for Mounir and her appreciation for his art and humanity. She confirmed that his voice and memory will remain present to his fans. Mohamed Henedy mourned the artist Mohamed Mounir, praying for mercy and forgiveness for him. Hend Sabry confirmed that Mounir's songs will remain a part of her life and memories. Mustafa Qamar expressed his inability to describe his sadness at the loss of Mounir. Qamar offered his condolences to his family and prayed for his highest paradise. Mohamed Imam mourned the artist Mohamed Mounir, describing him as the voice of Egypt. Ashraf Abdel Baqi prayed for his mercy and forgiveness. Carmen Suleiman confirmed that Mounir's voice left a special impact on his fans. Suleiman offered condolences to his family and lovers. Over the course of nearly fifty years, Mohamed Mounir presented an experience that expanded the presence of Nubian music in Egyptian song. His experience opened the song to jazz and African rhythms. Mounir brought into his experience memories of his childhood in Manshiyet al-Nuba in Aswan, where he was born on October 10, 1954. His family moved with the displacement of the Nubians due to the construction of the High Dam. Mounir studied television photography at the Faculty of Applied Arts at Helwan University. His singing steps began to become clear after he met the poet Abdel Rahim Mansour and then the composer Ahmed Munib. Mounir continued to collaborate with voices from multiple experiences and generations, from Hamid Baroudi to Amr Diab and Wigs. He maintained an interest in experimenting with new musical forms. With his departure, the Egyptian song lost a voice that carried Nubian music to a wide audience. He accompanied his songs with the dreams and stories of generations, and his works remain present in the memories of his listeners."
    }
   }
  },
@@ -7742,11 +7743,11 @@
    "ts": 1797881480000,
    "cat": "رياضة",
    "country": "المغرب",
-   "score": 59.814981388888896,
+   "score": 59.63209905555556,
    "verifiedBy": [
     "الشرق الأوسط"
    ],
-   "verifiedAt": 1797885064609,
+   "verifiedAt": 1797885367429,
    "matches": 1,
    "world": true,
    "realImg": "https://static.srpcdigital.com/styles/1200x600/public/2026-12/1920486.jpeg.webp?VersionId=HtU5a7sWCWUw_y9wCnDirdLCSl1XJCVC",
@@ -7950,11 +7951,11 @@
    "ts": 1797881752000,
    "cat": "عالمي",
    "country": "السودان",
-   "score": 61.98120361111111,
+   "score": 61.79832127777778,
    "verifiedBy": [
     "Al Jazeera English"
    ],
-   "verifiedAt": 1797885064608,
+   "verifiedAt": 1797885367429,
    "matches": 1,
    "world": true,
    "realImg": "https://www.aljazeera.com/wp-content/uploads/2026/12/1-1797834238.jpg?resize=1920%2C1440",
@@ -7973,7 +7974,7 @@
    "ar": {
     "title": "يعود الناجون إلى بلدة سودانية وسط مزاعم عن تسمم قوات الدعم السريع بالمياه",
     "summary": "التحقيقات تكشف أدلة على وجود تسمم مائي متعمد مرتبط بوفيات في الهلالية السودانية.",
-    "body": "الهلالية، السودان – عندما عادت هويدا محمد إلى منزل عائلتها في الهلالية بعد عامين من فرارها من المدينة، لمعت في ذهنها ذكريات إطلاق النار والنهب والموت. ولا يزال منزل عائلتها في ولاية الجزيرة قائما، ولكن تم نهب كل شيء بداخله. لقد اختفت الممتلكات التي شاركتها مع عائلتها، وكذلك والديها. وصلت الحرب إلى مسقط رأسها – على بعد 125 كيلومترًا (77 ميلًا) جنوب شرق العاصمة الخرطوم – في أكتوبر 2024، كما تذكرت الفتاة البالغة من العمر 31 عامًا. لقد فرت من المدينة بعد أن فرضت قوات الدعم السريع شبه العسكرية، التي تقاتل القوات المسلحة السودانية منذ أبريل 2023، حصارًا، وحاصرت السكان في أحيائهم وسط نقص الغذاء وانهيار الخدمات الأساسية. وجاء الهجوم على الهلالية وسط تصعيد أوسع نطاقا للعنف في جميع أنحاء ولاية الجزيرة الشرقية، في أعقاب انشقاق أبوعاقلة كيكل، وهو قائد كبير في قوات الدعم السريع أصله من الهلالية، وانضمامه إلى القوات المسلحة السودانية. وأفادت الأمم المتحدة عن وقوع هجمات على المدنيين ونهب المنازل والأسواق وتهجير السكان من عدة قرى وكذلك الهلالية. ونزح أكثر من 13 مليون سوداني منذ بدء الحرب بسبب صراع على السلطة بين قوات الدعم السريع والقوات المسلحة السودانية. بدأ القتال في البداية في الخرطوم، لكنه امتد إلى معظم أنحاء البلاد، حيث سيطرت القوات المسلحة السودانية على المناطق الشمالية الشرقية والوسطى، بينما سيطرت قوات الدعم السريع على الجزء الغربي، المتمركز في دارفور. أصيبت والدة هويدا، التي كانت بصحة جيدة قبل هجوم قوات الدعم السريع على الهلالية، بألم شديد في البطن أعقبه إسهال. وذلك بعد أن اضطرت الأسرة إلى الاحتماء بمسجد الشيخ الطيب المحلي، والبقاء هناك لمدة 12 يومًا، خوفًا من المزيد من العنف. ومع عدم وجود وسيلة لنقلها إلى المستشفى، حاولت هويدا رعايتها في المسجد. \"لقد أعددت لها مشروبًا ساخنًا، لكنها أصيبت بعد ذلك بإسهال مائي استمر طوال الليل. وبحلول الصباح، كانت قد ماتت\".\nوتقول هويدا إن والدتها دُفنت مع سبعة أشخاص آخرين. وبعد أيام، توفي والدها أيضاً بعد إصابته بالإسهال. لقد عانت هي نفسها من نوبة أخف من المرض، لكنها نجت. في البداية لم يكن لدى السكان فهم يذكر لسبب المرض، الذي انتشر بسرعة وأودى بحياة العديد من الأشخاص. ومما زاد الوضع سوءًا، أن المقاتلين لم يوفروا مرافق الرعاية الصحية الأولية، ونهبوا الإمدادات الطبية، كما يقول هويدا، مضيفًا أن القدرة على توفير العلاج للأشخاص الذين يعانون من المرض قليلة. وقالت: \"لم تكن هناك إمدادات إسعافات أولية أو وسائل لعلاج المرضى. ولم يكن أحد يعرف سبب ذلك\". وقد أثبتت التقارير اللاحقة الصادرة عن المرصد السوداني لحقوق الإنسان أن حالات الإسهال المائي كانت ناجمة عن تلوث المياه. وفي الآونة الأخيرة، أفاد تحقيق أجرته المنظمة السودانية لحقوق الإنسان على مدى 18 شهراً تقريباً أن مقاتلي قوات الدعم السريع عمدوا إلى تلويث مصادر المياه في الهلالية والقرى المجاورة باستخدام مبيدات حشرية شديدة السمية بعد حصار السكان. وقال المرصد إنه وثق أكثر من 1900 حالة وفاة بسبب التسمم الغذائي وتدهور الأوضاع الصحية. وبحسب ما ورد كشفت الاختبارات المعملية لعينات المياه المأخوذة من بئر محلي عن مؤشرات كيميائية، بما في ذلك الأمونيوم والزرنيخ. وقال ممثل المرصد إن النتائج المخبرية تمت مشاركتها حصرا مع المنظمات الحقوقية والقضائية لاتخاذ الإجراءات القانونية. ويقول هويدا إن مقاتلي قوات الدعم السريع داهموا منازل السكان ونهبوا ممتلكاتهم خلال الهجوم على الهلالية. وتتذكر قائلة: \"لقد نهب كل شيء في البلدة. ولم يتركوا لنا أي شيء لنعيش عليه. حتى الإمدادات الغذائية سرقت من الأسواق\". واستخدم السكان قطع الملابس لبناء ملاجئ مؤقتة خارج المسجد، محاولين حماية أنفسهم من أشعة الشمس. كان الطعام نادرًا وكانت العائلات تكافح للعثور على ما يكفي من الطعام. بالنسبة لهويدة، أعقب العنف خسائر شخصية مدمرة. وبصرف النظر عن والديها، فقدت ثلاثة من أبناء عمومتها وخالتها. واضطرت هويدا في النهاية إلى الفرار مع تضاؤل ​​الإمدادات الغذائية"
+    "body": "الهلالية، السودان – عندما عادت هويدا محمد إلى منزل عائلتها في الهلالية بعد عامين من فرارها من المدينة، لمعت في ذهنها ذكريات إطلاق النار والنهب والموت. ولا يزال منزل عائلتها في ولاية الجزيرة قائما، ولكن تم نهب كل شيء بداخله. لقد اختفت الممتلكات التي شاركتها مع عائلتها، وكذلك والديها. وصلت الحرب إلى مسقط رأسها – على بعد 125 كيلومترًا (77 ميلًا) جنوب شرق العاصمة الخرطوم – في أكتوبر 2024، كما تذكرت الفتاة البالغة من العمر 31 عامًا. لقد فرت من المدينة بعد أن فرضت قوات الدعم السريع شبه العسكرية، التي تقاتل القوات المسلحة السودانية منذ أبريل 2023، حصارًا، وحاصرت السكان في أحيائهم وسط نقص الغذاء وانهيار الخدمات الأساسية. وجاء الهجوم على الهلالية وسط تصعيد أوسع نطاقا للعنف في جميع أنحاء ولاية الجزيرة الشرقية، في أعقاب انشقاق أبوعاقلة كيكل، وهو قائد كبير في قوات الدعم السريع أصله من الهلالية، وانضمامه إلى القوات المسلحة السودانية. وأفادت الأمم المتحدة عن وقوع هجمات على المدنيين ونهب المنازل والأسواق وتهجير السكان من عدة قرى وكذلك الهلالية. ونزح أكثر من 13 مليون سوداني منذ بدء الحرب بسبب صراع على السلطة بين قوات الدعم السريع والقوات المسلحة السودانية. بدأ القتال في البداية في الخرطوم، لكنه امتد إلى معظم أنحاء البلاد، حيث سيطرت القوات المسلحة السودانية على المناطق الشمالية الشرقية والوسطى، بينما سيطرت قوات الدعم السريع على الجزء الغربي، المتمركز في دارفور. أصيبت والدة هويدا، التي كانت بصحة جيدة قبل هجوم قوات الدعم السريع على الهلالية، بألم شديد في البطن أعقبه إسهال. وذلك بعد أن اضطرت الأسرة إلى الاحتماء بمسجد الشيخ الطيب المحلي، والبقاء هناك لمدة 12 يومًا، خوفًا من المزيد من العنف. ومع عدم وجود وسيلة لنقلها إلى المستشفى، حاولت هويدا رعايتها في المسجد. \"لقد أعددت لها مشروبًا ساخنًا، لكنها أصيبت بعد ذلك بإسهال مائي استمر طوال الليل. وبحلول الصباح، كانت قد ماتت\".\nوتقول هويدا إن والدتها دُفنت مع سبعة أشخاص آخرين. وبعد أيام، توفي والدها أيضاً بعد إصابته بالإسهال. لقد عانت هي نفسها من نوبة أخف من المرض، لكنها نجت. في البداية لم يكن لدى السكان فهم يذكر لسبب المرض، الذي انتشر بسرعة وأودى بحياة العديد من الأشخاص. ومما زاد الوضع سوءًا، أن المقاتلين لم يوفروا مرافق الرعاية الصحية الأولية، ونهبوا الإمدادات الطبية، كما يقول هويدا، مضيفًا أن القدرة على توفير العلاج للأشخاص الذين يعانون من المرض قليلة. وقالت: \"لم تكن هناك إمدادات إسعافات أولية أو وسائل لعلاج المرضى. ولم يكن أحد يعرف سبب ذلك\". وقد أثبتت التقارير اللاحقة الصادرة عن المرصد السوداني لحقوق الإنسان أن حالات الإسهال المائي كانت ناجمة عن تلوث المياه. وفي الآونة الأخيرة، أفاد تحقيق أجرته المنظمة السودانية لحقوق الإنسان على مدى 18 شهراً تقريباً أن مقاتلي قوات الدعم السريع عمدوا إلى تلويث مصادر المياه في الهلالية والقرى المجاورة باستخدام مبيدات حشرية شديدة السمية بعد حصار السكان. وقال المرصد إنه وثق أكثر من 1900 حالة وفاة بسبب التسمم الغذائي وتدهور الأوضاع الصحية. وبحسب ما ورد كشفت الاختبارات المعملية لعينات المياه المأخوذة من بئر محلي عن مؤشرات كيميائية، بما في ذلك الأمونيوم والزرنيخ. وقال ممثل المرصد إن النتائج المخبرية تمت مشاركتها حصرا مع المنظمات الحقوقية والقضائية لاتخاذ الإجراءات القانونية. ويقول هويدا إن مقاتلي قوات الدعم السريع داهموا منازل السكان ونهبوا ممتلكاتهم خلال الهجوم على الهلالية. وتتذكر قائلة: \"لقد نهب كل شيء في البلدة. ولم يتركوا لنا أي شيء لنعيش عليه. حتى الإمدادات الغذائية سرقت من الأسواق\". واستخدم السكان قطع الملابس لبناء ملاجئ مؤقتة خارج المسجد، محاولين حماية أنفسهم من أشعة الشمس. كان الطعام نادرًا وكانت العائلات تكافح للعثور على ما يكفي من الطعام. بالنسبة لهويدة، أعقب العنف خسائر شخصية مدمرة. وبصرف النظر عن والديها، فقدت ثلاثة من أبناء عمومتها وخالتها. واضطرت هويدا في نهاية المطاف إلى الفرار مع تضاؤل ​​الإمدادات الغذائية"
    }
   }
  },
@@ -7990,12 +7991,12 @@
    "ts": 1797881980000,
    "cat": "عربي",
    "country": "ليبيا",
-   "score": 60.120536944444446,
+   "score": 59.937654611111114,
    "verifiedBy": [
     "سكاي نيوز عربية",
     "CNN عربي"
    ],
-   "verifiedAt": 1797885064608,
+   "verifiedAt": 1797885367429,
    "matches": 4,
    "world": true,
    "realImg": "https://www.skynewsarabia.com/images/v1/2026/12/21/1912761/1200/630/1-1912761.jpg",
@@ -8031,11 +8032,11 @@
    "ts": 1797884777000,
    "cat": "سياسة",
    "country": "إسرائيل",
-   "score": 68.82981472222222,
+   "score": 68.6469323888889,
    "verifiedBy": [
     "NYT World"
    ],
-   "verifiedAt": 1797885064607,
+   "verifiedAt": 1797885367428,
    "matches": 1,
    "world": true,
    "realImg": "",
@@ -8152,11 +8153,11 @@
    "ts": 1797881979000,
    "cat": "سياسة",
    "country": "",
-   "score": 64.11992583333333,
+   "score": 63.9370435,
    "verifiedBy": [
     "فرانس 24 عربي"
    ],
-   "verifiedAt": 1797885064608,
+   "verifiedAt": 1797885367428,
    "matches": 1,
    "world": false,
    "realImg": "https://s.france24.com/media/display/891511a2-fd62-11f1-b805-b345180e84f4/w:1280/p:16x9/AP26281592336525.jpg",
@@ -8196,11 +8197,11 @@
    "ts": 1797880323000,
    "cat": "عالمي",
    "country": "أمريكا",
-   "score": 61.10792583333333,
+   "score": 60.9250435,
    "verifiedBy": [
     "BBC World"
    ],
-   "verifiedAt": 1797885064608,
+   "verifiedAt": 1797885367429,
    "matches": 2,
    "world": true,
    "realImg": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/30d1/live/e256b610-fd5f-11f1-bba1-1dc7aaef0ea9.jpg",
@@ -8439,13 +8440,13 @@
    "ts": 1797883020000,
    "cat": "عربي",
    "country": "السعودية",
-   "score": 75.7560925,
+   "score": 75.57321016666667,
    "verifiedBy": [
     "اليوم السابع",
     "القدس العربي دولي"
    ],
-   "verifiedAt": 1797885064607,
-   "matches": 2,
+   "verifiedAt": 1797885367427,
+   "matches": 3,
    "world": true,
    "realImg": "https://img.youm7.com/xlarge/20240227010111111.jpg",
    "realVideo": "",
@@ -8480,12 +8481,12 @@
    "ts": 1797882749000,
    "cat": "سياسة",
    "country": "إسرائيل",
-   "score": 64.59048138888889,
+   "score": 64.40759905555555,
    "verifiedBy": [
     "عربي21",
     "سكاي نيوز عربية"
    ],
-   "verifiedAt": 1797885064608,
+   "verifiedAt": 1797885367428,
    "matches": 2,
    "world": true,
    "realImg": "",
@@ -8503,8 +8504,8 @@
    },
    "en": {
     "title": "Maariv: Trump intends to test Eisenkot regarding understandings with Syria and Lebanon",
-    "summary": "The Hebrew newspaper Maariv confirmed on Monday that US President Donald Trump intends to test the readiness of the new Israeli Prime Minister Gadi Eizenkot to agree to security understandings with Syria and Lebanon.",
-    "body": "The Hebrew newspaper Maariv confirmed on Monday that US President Donald Trump intends to test the readiness of the new Israeli Prime Minister Gadi Eizenkot to agree to security understandings with Syria and Lebanon."
+    "summary": "The Hebrew newspaper Maariv confirmed on Monday that US President Donald Trump intends to test the readiness of the new Israeli Prime Minister Gadi Eisenkot to agree to security understandings with Syria and Lebanon.",
+    "body": "The Hebrew newspaper Maariv confirmed on Monday that US President Donald Trump intends to test the readiness of the new Israeli Prime Minister Gadi Eisenkot to agree to security understandings with Syria and Lebanon."
    }
   }
  },
@@ -8521,11 +8522,11 @@
    "ts": 1797883552000,
    "cat": "سياسة",
    "country": "لبنان",
-   "score": 67.0812036111111,
+   "score": 66.89832127777777,
    "verifiedBy": [
     "سكاي نيوز عربية"
    ],
-   "verifiedAt": 1797885064607,
+   "verifiedAt": 1797885367428,
    "matches": 1,
    "world": true,
    "realImg": "https://www.skynewsarabia.com/images/v1/2026/12/22/1912769/1200/630/1-1912769.JPG",
@@ -8561,11 +8562,11 @@
    "ts": 1797879517000,
    "cat": "سياسة",
    "country": "",
-   "score": 66.61537027777777,
+   "score": 66.43248794444445,
    "verifiedBy": [
     "BBC World"
    ],
-   "verifiedAt": 1797885064607,
+   "verifiedAt": 1797885367428,
    "matches": 1,
    "world": false,
    "realImg": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/407e/live/fa308d90-fd6b-11f1-b462-6bbda1ac84cb.jpg",
@@ -8601,11 +8602,11 @@
    "ts": 1797875967000,
    "cat": "سياسة",
    "country": "",
-   "score": 64.44592583333333,
+   "score": 64.26304350000001,
    "verifiedBy": [
     "BBC World"
    ],
-   "verifiedAt": 1797885064608,
+   "verifiedAt": 1797885367428,
    "matches": 1,
    "world": false,
    "realImg": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/a6c6/live/7b8ac180-fd53-11f1-846a-eb263a05727a.jpg",
@@ -8623,7 +8624,7 @@
    },
    "ar": {
     "title": "تم اكتشاف فسيفساء كبيرة في المدرسة التي كان أرسطو يدرس فيها الإسكندر الأكبر",
-    "summary": "وقال وزير الثقافة اليوناني إن هذا الاكتشاف يعد \"أحد أجمل الفسيفساء\" من العصر الكلاسيكي.",
+    "summary": "وقال وزير الثقافة اليوناني إن هذا الاكتشاف يعد \"واحدا من أجمل\" الفسيفساء من العصر الكلاسيكي.",
     "body": "تم اكتشاف فسيفساء يعود تاريخها إلى القرن الرابع قبل الميلاد في موقع مدرسة قديمة في شمال اليونان، حيث يعتقد على نطاق واسع أن أرسطو كان يدرس الإسكندر الأكبر. قالت وزارة الثقافة اليونانية يوم الاثنين إن أعمال التنقيب في صالة الألعاب الرياضية الملكية في ميزا، بالقرب من قرية ناوسا، كشفت عن نمط أرضي متقن مصنوع من آلاف الحصى الصغيرة. وقالت الوزارة إن الفسيفساء تصور \"حديقة جنة كاملة\" وكل شيء \"يخضع لقوانين وتناغمات الهندسة المقدسة\". وقالت وزيرة الثقافة لينا ميندوني إن هذا الاكتشاف هو \"إلى حد بعيد أكبر وواحد من أجمل، إن لم يكن أجمل، الأعمال الفنية النادرة من هذا النوع\" من العصر الكلاسيكي. كما وصف ميندوني الفسيفساء التي تبلغ مساحتها 150 مترًا مربعًا (1615 قدمًا مربعًا) بأنها \"اكتشاف مهم للغاية\" يثري \"معرفتنا بالفن والهندسة المعمارية والوظيفة التعليمية\" للمبنى. وقالت الوزارة إنه تمت إزالة التربة و\"طبقة رقيقة وصلبة للغاية من الرماد والأملاح\" بعناية من حوالي نصف الفسيفساء. وأضافت أنه سيتم الانتهاء من الكشف عن الفسيفساء خلال مرحلة التنقيب المقبلة. وقال ميندوني إن أعمال التنقيب تسلط الضوء على المستوى العالي للتعليم والثقافة الجمالية والإبداع الفني في المملكة المقدونية في القرن الرابع قبل الميلاد. وأضافت أن المدرسة هي \"المكان الذي علم فيه أرسطو الإسكندر والشباب المقدونيين الذين غيروا العالم القديم بأفعالهم\". تصف الموسوعة البريطانية الفيلسوف اليوناني القديم أرسطو (384-322 قبل الميلاد) بأنه أحد أعظم الشخصيات الفكرية في العصور الكلاسيكية القديمة والتاريخ الغربي. في عام 343 أو 342 قبل الميلاد، أمر الملك فيليب الثاني ملك مقدونيا أرسطو بالعمل كمعلم لابنه البالغ من العمر 13 عامًا، والذي سيصبح القائد العسكري الإسكندر الأكبر، وفقًا لمجلة بريتانيكا. وتقول الموسوعة إن إمبراطورية الإسكندر الأكبر امتدت من نهر الدانوب إلى نهر السند بحلول عام 326 قبل الميلاد."
    }
   }
@@ -8641,11 +8642,11 @@
    "ts": 1797883250000,
    "cat": "سياسة",
    "country": "أمريكا",
-   "score": 68.89664805555554,
+   "score": 68.71376572222222,
    "verifiedBy": [
     "Al Jazeera English"
    ],
-   "verifiedAt": 1797885064607,
+   "verifiedAt": 1797885367428,
    "matches": 1,
    "world": true,
    "realImg": "https://www.aljazeera.com/wp-content/uploads/2026/06/AP26118445373931-1781278957.jpg?resize=1920%2C1440",
@@ -8681,11 +8682,11 @@
    "ts": 1797884039000,
    "cat": "رياضة",
    "country": "أمريكا",
-   "score": 43.378814722222224,
+   "score": 43.19593238888889,
    "verifiedBy": [
     "الشرق الأوسط"
    ],
-   "verifiedAt": 1797885064611,
+   "verifiedAt": 1797885367433,
    "matches": 1,
    "world": true,
    "realImg": "https://static.srpcdigital.com/styles/1200x600/public/2026-12/1920604.jpeg.webp?VersionId=BtB3rtEYQepLM7mJeo.0qnIOczqFOGz2",
@@ -8806,11 +8807,11 @@
    "ts": 1797884098000,
    "cat": "رياضة",
    "country": "",
-   "score": 44.41487027777778,
+   "score": 44.23198794444444,
    "verifiedBy": [
     "CNN عربي"
    ],
-   "verifiedAt": 1797885064611,
+   "verifiedAt": 1797885367433,
    "matches": 2,
    "world": false,
    "realImg": "https://cnn-arabic-images.cnn.io/cloudinary/image/upload/x_0,y_51,w_3745,h_2106,c_crop/w_1920,h_1008,c_fill,q_auto,g_center/t_cnnarabic_watermark_logo_v5/cnnarabic/2026/12/21/images/353336.jpg",
@@ -8848,12 +8849,12 @@
    "ts": 1797884670000,
    "cat": "سياسة",
    "country": "السعودية",
-   "score": 85.76442583333333,
+   "score": 85.58154350000001,
    "verifiedBy": [
     "Egyptian Gazette",
     "Gulf News"
    ],
-   "verifiedAt": 1797885064606,
+   "verifiedAt": 1797885367426,
    "matches": 2,
    "world": true,
    "realImg": "https://egyptian-gazette.com/wp-content/uploads/2026/09/MFA-1.webp",
@@ -8866,13 +8867,13 @@
    "numbersRemoved": [],
    "en": {
     "title": "Egypt condemns attack on Saudi Arabia’s Jazan industrial Port",
-    "summary": "Egypt has strongly condemned an attack targeting Jazan Port for Basic and Transformation Industries in Saudi Arabia, which resulted in the death of one worker and injuries to others. In a statement, the Foreign Ministry described the attack as a flagrant violation of Saudi Arabia’s sovereignty and a threat to its security and stability, as [",
-    "body": "Egypt has strongly condemned an attack targeting Jazan Port for Basic and Transformation Industries in Saudi Arabia, which resulted in the death of one worker and injuries to others.\nIn a statement, the Foreign Ministry described the attack as a flagrant violation of Saudi Arabia’s sovereignty and a threat to its security and stability, as well as a clear breach of international law and international humanitarian law.\nEgypt stressed that targeting civilian and economic facilities threatens the safety of civilians and vital infrastructure.\nEgypt also reaffirmed its full solidarity with Saudi Arabia, expressing its support for the Kingdom in confronting any threats to its security, sovereignty and territorial integrity.\nThe statement called for an immediate halt to such attacks, warning against their impact on regional security and stability. It also stressed the importance of concerted regional and international efforts to prevent further escalation and prioritise political solutions and diplomatic channels.\nThe Egyptian Gazette is the oldest English-language daily newspaper in the Middle East. It was first published on January 26, 1880 and it is part of El Tahrir Printing and Publishing House.\nCopyrights for © Egyptian Gazette - Administered by Digital Transformation Management."
+    "summary": "Egypt has strongly condemned an attack targeting Jazan Port for Basic and Downstream Industries in Saudi Arabia, which killed one worker and injured others. In a statement, the Foreign Ministry described the attack as a flagrant violation of Saudi Arabia’s sovereignty and a threat to its security and stability, as well as a clear breach [",
+    "body": "Egypt has strongly condemned an attack targeting Jazan Port for Basic and Downstream Industries in Saudi Arabia, which killed one worker and injured others.\nIn a statement, the Foreign Ministry described the attack as a flagrant violation of Saudi Arabia’s sovereignty and a threat to its security and stability, as well as a clear breach of international law and international humanitarian law.\nEgypt stressed that targeting civilian and economic facilities threatens the safety of civilians and vital infrastructure.\nEgypt also reaffirmed its full solidarity with Saudi Arabia, expressing its support for the Kingdom in confronting any threats to its security, sovereignty and territorial integrity.\nThe statement called for an immediate halt to such attacks, warning against their impact on regional security and stability. It also stressed the importance of concerted regional and international efforts to prevent further escalation and prioritise political solutions and diplomatic channels.\nThe Egyptian Gazette is the oldest English-language daily newspaper in the Middle East. It was first published on January 26, 1880 and it is part of El Tahrir Printing and Publishing House.\nCopyrights for © Egyptian Gazette - Administered by Digital Transformation Management."
    },
    "ar": {
     "title": "مصر تدين الهجوم على ميناء جازان الصناعي بالمملكة العربية السعودية",
-    "summary": "أدانت مصر بشدة الهجوم الذي استهدف ميناء جازان للصناعات الأساسية والتحويلية بالمملكة العربية السعودية، وأدى إلى مقتل أحد العاملين وإصابة آخرين. ووصفت وزارة الخارجية، في بيان لها، الهجوم بأنه انتهاك صارخ لسيادة المملكة العربية السعودية وتهديد لأمنها واستقرارها، كما [",
-    "body": "أدانت مصر بشدة الهجوم الذي استهدف ميناء جازان للصناعات الأساسية والتحويلية بالمملكة العربية السعودية، وأدى إلى مقتل أحد العاملين وإصابة آخرين. ووصفت وزارة الخارجية، في بيان لها، الهجوم بأنه انتهاك صارخ لسيادة المملكة العربية السعودية وتهديد لأمنها واستقرارها، فضلا عن انتهاك واضح للقانون الدولي والقانون الإنساني الدولي. وشددت مصر على أن استهداف المنشآت المدنية والاقتصادية يهدد سلامة المدنيين والبنية التحتية الحيوية. كما جددت مصر التأكيد على تضامنها الكامل مع المملكة العربية السعودية، معربة عن دعمها للمملكة في مواجهة أي تهديد لأمنها وسيادتها وسلامة أراضيها. ودعا البيان إلى الوقف الفوري لمثل هذه الهجمات، محذرا من تأثيرها على الأمن والاستقرار الإقليميين. كما شدد على أهمية تضافر الجهود الإقليمية والدولية لمنع المزيد من التصعيد وإعطاء الأولوية للحلول السياسية والقنوات الدبلوماسية. تعد صحيفة إيجيبشيان جازيت أقدم صحيفة يومية تصدر باللغة الإنجليزية في الشرق الأوسط. تم نشره لأول مرة في 26 يناير 1880 وهو جزء من دار التحرير للطباعة والنشر. حقوق الطبع والنشر © للجريدة المصرية - تحت إدارة إدارة التحول الرقمي."
+    "summary": "أدانت مصر بشدة الهجوم الذي استهدف ميناء جازان للصناعات الأساسية والتحويلية بالمملكة العربية السعودية، وأدى إلى مقتل عامل وإصابة آخرين. ووصفت وزارة الخارجية، في بيان لها، الهجوم بأنه انتهاك صارخ لسيادة المملكة العربية السعودية وتهديد لأمنها واستقرارها، فضلا عن خرق واضح [",
+    "body": "أدانت مصر بشدة الهجوم الذي استهدف ميناء جازان للصناعات الأساسية والتحويلية بالمملكة العربية السعودية، وأدى إلى مقتل عامل وإصابة آخرين. ووصفت وزارة الخارجية، في بيان لها، الهجوم بأنه انتهاك صارخ لسيادة المملكة العربية السعودية وتهديد لأمنها واستقرارها، فضلا عن انتهاك واضح للقانون الدولي والقانون الإنساني الدولي. وشددت مصر على أن استهداف المنشآت المدنية والاقتصادية يهدد سلامة المدنيين والبنية التحتية الحيوية. كما جددت مصر التأكيد على تضامنها الكامل مع المملكة العربية السعودية، معربة عن دعمها للمملكة في مواجهة أي تهديد لأمنها وسيادتها وسلامة أراضيها. ودعا البيان إلى الوقف الفوري لمثل هذه الهجمات، محذرا من تأثيرها على الأمن والاستقرار الإقليميين. كما شدد على أهمية تضافر الجهود الإقليمية والدولية لمنع المزيد من التصعيد وإعطاء الأولوية للحلول السياسية والقنوات الدبلوماسية. تعد صحيفة إيجيبشيان جازيت أقدم صحيفة يومية تصدر باللغة الإنجليزية في الشرق الأوسط. تم نشره لأول مرة في 26 يناير 1880 وهو جزء من دار التحرير للطباعة والنشر. حقوق الطبع والنشر © للجريدة المصرية - تحت إدارة إدارة التحول الرقمي."
    }
   }
  },
@@ -8930,13 +8931,13 @@
    "ts": 1797884621000,
    "cat": "عربي",
    "country": "الصين",
-   "score": 59.73448138888889,
+   "score": 59.551599055555556,
    "verifiedBy": [
     "عربي21",
     "الشرق الأوسط",
     "القدس العربي دولي"
    ],
-   "verifiedAt": 1797885064609,
+   "verifiedAt": 1797885367430,
    "matches": 3,
    "world": true,
    "realImg": "",
@@ -8972,11 +8973,11 @@
    "ts": 1797884743000,
    "cat": "سياسة",
    "country": "العراق",
-   "score": 82.80903694444444,
+   "score": 82.6261546111111,
    "verifiedBy": [
     "الأناضول"
    ],
-   "verifiedAt": 1797885064606,
+   "verifiedAt": 1797885367427,
    "matches": 1,
    "world": true,
    "realImg": "https://web-cdnprod.aa.com.tr/uploads/Contents/2026/12/21/thumbs_b_c_70ee5441b1368788913eaecf565abac6.jpg",
