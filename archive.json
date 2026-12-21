@@ -3803,12 +3803,12 @@
    "ts": 1797796620000,
    "cat": "رياضة",
    "country": "",
-   "score": 44.60293244444445,
+   "score": 44.42277627777777,
    "verifiedBy": [
     "Egyptian Gazette",
     "Al Jazeera English"
    ],
-   "verifiedAt": 1797828365779,
+   "verifiedAt": 1797828661866,
    "matches": 2,
    "world": false,
    "realImg": "https://egyptian-gazette.com/wp-content/uploads/2026/12/Arsenal.webp",
@@ -4090,12 +4090,12 @@
    "ts": 1797799906000,
    "cat": "سياسة",
    "country": "",
-   "score": 65.61104355555555,
+   "score": 65.43088738888889,
    "verifiedBy": [
     "الأناضول",
     "اليوم السابع"
    ],
-   "verifiedAt": 1797828365778,
+   "verifiedAt": 1797828661863,
    "matches": 2,
    "world": false,
    "realImg": "https://web-cdnprod.aa.com.tr/uploads/Contents/2026/12/20/thumbs_b_c_9503d974b301a5e23d2fddd50a8a6d47.jpg",
@@ -4699,12 +4699,12 @@
    "ts": 1797823239000,
    "cat": "سياسة",
    "country": "",
-   "score": 66.8700991111111,
+   "score": 66.68994294444445,
    "verifiedBy": [
     "BBC World",
     "NYT World"
    ],
-   "verifiedAt": 1797828365777,
+   "verifiedAt": 1797828661863,
    "matches": 4,
    "world": false,
    "realImg": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/b7b1/live/0cedb9d0-fc77-11f1-857b-116d6e26972c.jpg",
@@ -4780,12 +4780,12 @@
    "ts": 1797801240000,
    "cat": "عربي",
    "country": "",
-   "score": 60.79404772222222,
+   "score": 60.24610961111111,
    "verifiedBy": [
     "اليوم السابع",
     "المصري اليوم"
    ],
-   "verifiedAt": 1797827766311,
+   "verifiedAt": 1797828661864,
    "matches": 3,
    "world": false,
    "realImg": "https://img.youm7.com/xlarge/202609291132433243_307.jpg",
@@ -4902,12 +4902,12 @@
    "ts": 1797801946000,
    "cat": "رياضة",
    "country": "",
-   "score": 30.857710222222224,
+   "score": 30.677554055555554,
    "verifiedBy": [
     "BBC عربي",
     "الشرق الأوسط"
    ],
-   "verifiedAt": 1797828365780,
+   "verifiedAt": 1797828661867,
    "matches": 3,
    "world": false,
    "realImg": "https://ichef.bbci.co.uk/news/1200/branded_arabic/83b1/live/9923f330-fcbb-11f1-95bb-413e7878ef9a.jpg",
@@ -4945,13 +4945,13 @@
    "ts": 1797799049000,
    "cat": "تكنولوجيا",
    "country": "أمريكا",
-   "score": 62.087321333333335,
+   "score": 61.907165166666665,
    "verifiedBy": [
     "Egyptian Gazette",
     "Al Jazeera English",
     "Euronews"
    ],
-   "verifiedAt": 1797828365778,
+   "verifiedAt": 1797828661863,
    "matches": 3,
    "world": true,
    "realImg": "https://egyptian-gazette.com/wp-content/uploads/2026/12/IMG_1696.webp",
@@ -5068,12 +5068,12 @@
    "ts": 1797804046000,
    "cat": "اقتصاد",
    "country": "إيران",
-   "score": 51.141043555555555,
+   "score": 50.96088738888889,
    "verifiedBy": [
     "Hellenic Shipping News",
     "gCaptain"
    ],
-   "verifiedAt": 1797828365779,
+   "verifiedAt": 1797828661865,
    "matches": 2,
    "world": true,
    "realImg": "",
@@ -5352,12 +5352,12 @@
    "ts": 1797804034000,
    "cat": "اقتصاد",
    "country": "",
-   "score": 51.344022277777775,
+   "score": 50.95355405555556,
    "verifiedBy": [
     "Hellenic Shipping News",
     "Splash247"
    ],
-   "verifiedAt": 1797828029940,
+   "verifiedAt": 1797828661865,
    "matches": 2,
    "world": false,
    "realImg": "",
@@ -6007,11 +6007,11 @@
    "ts": 1797808514000,
    "cat": "سياسة",
    "country": "روسيا",
-   "score": 53.871488,
+   "score": 53.69133183333333,
    "verifiedBy": [
     "فرانس 24 عربي"
    ],
-   "verifiedAt": 1797828365779,
+   "verifiedAt": 1797828661864,
    "matches": 1,
    "world": true,
    "realImg": "",
@@ -6172,11 +6172,11 @@
    "ts": 1797809016000,
    "cat": "رياضة",
    "country": "",
-   "score": 33.178265777777774,
+   "score": 32.99810961111111,
    "verifiedBy": [
     "CNN عربي"
    ],
-   "verifiedAt": 1797828365780,
+   "verifiedAt": 1797828661867,
    "matches": 1,
    "world": false,
    "realImg": "https://media.cnn.com/api/v1/images/stellar/prod/353245.jpg?c=16x9&q=w_800,c_fill",
@@ -6212,12 +6212,12 @@
    "ts": 1797809765000,
    "cat": "سياسة",
    "country": "لبنان",
-   "score": 54.635988,
+   "score": 54.455831833333335,
    "verifiedBy": [
     "فرانس 24 عربي",
     "الجزيرة نت"
    ],
-   "verifiedAt": 1797828365779,
+   "verifiedAt": 1797828661864,
    "matches": 3,
    "world": true,
    "realImg": "",
@@ -6375,12 +6375,12 @@
    "ts": 1797810597000,
    "cat": "سياسة",
    "country": "السعودية",
-   "score": 55.14443244444445,
+   "score": 54.96427627777778,
    "verifiedBy": [
     "القدس العربي دولي",
     "القدس العربي"
    ],
-   "verifiedAt": 1797828365779,
+   "verifiedAt": 1797828661864,
    "matches": 3,
    "world": true,
    "realImg": "https://cdn.alquds.com/uploads/0b347c5c603730b3f36a0dfeee99c9f8.jpg",
@@ -6416,12 +6416,12 @@
    "ts": 1797810525000,
    "cat": "سياسة",
    "country": "ليبيا",
-   "score": 55.10043244444444,
+   "score": 54.92027627777777,
    "verifiedBy": [
     "القدس العربي دولي",
     "الجزيرة نت"
    ],
-   "verifiedAt": 1797828365779,
+   "verifiedAt": 1797828661864,
    "matches": 2,
    "world": true,
    "realImg": "https://cdn.alquds.com/uploads/4fad71108d27a0fa7b9ce79fae88654a.jpg",
@@ -6497,13 +6497,13 @@
    "ts": 1797811105000,
    "cat": "فن",
    "country": "لبنان",
-   "score": 50.45487688888889,
+   "score": 50.27472072222222,
    "verifiedBy": [
     "BBC عربي",
     "CNN عربي",
     "فرانس 24 عربي"
    ],
-   "verifiedAt": 1797828365779,
+   "verifiedAt": 1797828661865,
    "matches": 3,
    "world": true,
    "realImg": "https://ichef.bbci.co.uk/news/1200/branded_arabic/3f25/live/e0f2ee50-fcc5-11f1-a541-bda136e04dec.jpg",
@@ -6942,12 +6942,12 @@
    "ts": 1797814392000,
    "cat": "عالمي",
    "country": "",
-   "score": 72.46359911111111,
+   "score": 72.28344294444445,
    "verifiedBy": [
     "BBC عربي",
     "اليوم السابع"
    ],
-   "verifiedAt": 1797828365777,
+   "verifiedAt": 1797828661862,
    "matches": 2,
    "world": false,
    "realImg": "https://ichef.bbci.co.uk/news/1200/branded_arabic/efda/live/102b68f0-fcd5-11f1-aca6-7f63fe280827.jpg",
@@ -7359,11 +7359,11 @@
    "ts": 1797817443000,
    "cat": "سياسة",
    "country": "",
-   "score": 61.32809911111111,
+   "score": 61.147942944444445,
    "verifiedBy": [
     "سكاي نيوز عربية"
    ],
-   "verifiedAt": 1797828365778,
+   "verifiedAt": 1797828661863,
    "matches": 1,
    "world": false,
    "realImg": "https://www.skynewsarabia.com/images/v2/2025/12/18/1840868/1200/630/1-1840868.jpeg",
@@ -7440,11 +7440,11 @@
    "ts": 1797817393000,
    "cat": "سياسة",
    "country": "فرنسا",
-   "score": 59.297543555555556,
+   "score": 59.117387388888886,
    "verifiedBy": [
     "فرانس 24 عربي"
    ],
-   "verifiedAt": 1797828365778,
+   "verifiedAt": 1797828661864,
    "matches": 1,
    "world": true,
    "realImg": "",
@@ -7650,12 +7650,12 @@
    "ts": 1797819855000,
    "cat": "تكنولوجيا",
    "country": "",
-   "score": 54.80209911111111,
+   "score": 54.62194294444444,
    "verifiedBy": [
     "القدس العربي",
     "القدس العربي دولي"
    ],
-   "verifiedAt": 1797828365779,
+   "verifiedAt": 1797828661864,
    "matches": 2,
    "world": false,
    "realImg": "https://www.alquds.co.uk/wp-content/uploads/2026/12/Shehabeee-730x438-1.jpg",
@@ -7731,13 +7731,13 @@
    "ts": 1797820401000,
    "cat": "سياسة",
    "country": "",
-   "score": 63.13576577777778,
+   "score": 62.955609611111115,
    "verifiedBy": [
     "سكاي نيوز عربية",
     "القدس العربي",
     "الشرق الأوسط"
    ],
-   "verifiedAt": 1797828365778,
+   "verifiedAt": 1797828661863,
    "matches": 3,
    "world": false,
    "realImg": "https://www.skynewsarabia.com/images/v1/2026/12/21/1912508/1200/630/1-1912508.jpg",
@@ -7813,11 +7813,11 @@
    "ts": 1797821173000,
    "cat": "عالمي",
    "country": "",
-   "score": 58.60754355555555,
+   "score": 58.42738738888889,
    "verifiedBy": [
     "NYT World"
    ],
-   "verifiedAt": 1797828365778,
+   "verifiedAt": 1797828661864,
    "matches": 1,
    "world": false,
    "realImg": "",
@@ -7896,11 +7896,11 @@
    "ts": 1797821511000,
    "cat": "سياسة",
    "country": "إسرائيل",
-   "score": 63.81409911111111,
+   "score": 63.63394294444444,
    "verifiedBy": [
     "سكاي نيوز عربية"
    ],
-   "verifiedAt": 1797828365778,
+   "verifiedAt": 1797828661863,
    "matches": 1,
    "world": true,
    "realImg": "https://www.skynewsarabia.com/images/v1/2026/12/21/1912510/1200/630/1-1912510.jpg",
@@ -7936,11 +7936,11 @@
    "ts": 1797821521000,
    "cat": "سياسة",
    "country": "إسرائيل",
-   "score": 61.82021022222222,
+   "score": 61.64005405555555,
    "verifiedBy": [
     "الشرق الأوسط"
    ],
-   "verifiedAt": 1797828365778,
+   "verifiedAt": 1797828661863,
    "matches": 1,
    "world": true,
    "realImg": "https://static.srpcdigital.com/styles/1200x600/public/2026-12/1919724_0.jpeg.webp?VersionId=pUV1KJgeP5kaRZxvSUv9wao6jOC6csj0",
@@ -7976,13 +7976,13 @@
    "ts": 1797821408000,
    "cat": "عالمي",
    "country": "روسيا",
-   "score": 58.751154666666665,
+   "score": 58.5709985,
    "verifiedBy": [
     "NYT World",
     "BBC World",
     "DW English"
    ],
-   "verifiedAt": 1797828365778,
+   "verifiedAt": 1797828661864,
    "matches": 3,
    "world": true,
    "realImg": "",
@@ -8139,12 +8139,12 @@
    "ts": 1797822019000,
    "cat": "اقتصاد",
    "country": "",
-   "score": 62.124543555555555,
+   "score": 61.94438738888889,
    "verifiedBy": [
     "القدس العربي دولي",
     "القدس العربي"
    ],
-   "verifiedAt": 1797828365778,
+   "verifiedAt": 1797828661863,
    "matches": 2,
    "world": false,
    "realImg": "https://cdn.alquds.com/uploads/4161002bba5bf21be56af0023c89b7c5.jpg",
@@ -8180,12 +8180,12 @@
    "ts": 1797822830000,
    "cat": "عربي",
    "country": "إيران",
-   "score": 56.620154666666664,
+   "score": 56.4399985,
    "verifiedBy": [
     "الشرق الأوسط",
     "CNN عربي"
    ],
-   "verifiedAt": 1797828365778,
+   "verifiedAt": 1797828661864,
    "matches": 3,
    "world": true,
    "realImg": "https://static.srpcdigital.com/styles/1200x600/public/2026-12/1919727_0.jpeg.webp?VersionId=A6c8JTyuKGEKacHEj.XC2.nMHiXGYQUJ",
@@ -8261,11 +8261,11 @@
    "ts": 1797823140000,
    "cat": "سياسة",
    "country": "إسرائيل",
-   "score": 64.80959911111111,
+   "score": 64.62944294444443,
    "verifiedBy": [
     "سكاي نيوز عربية"
    ],
-   "verifiedAt": 1797828365778,
+   "verifiedAt": 1797828661863,
    "matches": 1,
    "world": true,
    "realImg": "https://www.skynewsarabia.com/images/v1/2026/12/21/1912515/1200/630/1-1912515.jpg",
@@ -8303,11 +8303,11 @@
    "ts": 1797823021000,
    "cat": "عربي",
    "country": "إسرائيل",
-   "score": 56.73687688888889,
+   "score": 56.556720722222224,
    "verifiedBy": [
     "الشرق الأوسط"
    ],
-   "verifiedAt": 1797828365778,
+   "verifiedAt": 1797828661864,
    "matches": 1,
    "world": true,
    "realImg": "https://static.srpcdigital.com/styles/1200x600/public/2026-12/1919722_0.jpeg.webp?VersionId=PutDSDl2NEzVbBlRtFXAR0t5fmQmBsaT",
@@ -8332,7 +8332,7 @@
  },
  {
   "id": "d8f860838f",
-  "title": "تقول OpenAI إنها أوقفت مؤقتًا استخدام النموذج الذي قام بتدريب \"الابنة\"",
+  "title": "تقول OpenAI إنها أوقفت استخدام النموذج مؤقتًا بعد أن بدأت في تدريب \"الابنة\"",
   "label": "تكنولوجيا",
   "cat": "تكنولوجيا",
   "ts": 1797822205000,
@@ -8343,11 +8343,11 @@
    "ts": 1797822205000,
    "cat": "تكنولوجيا",
    "country": "",
-   "score": 60.23821022222222,
+   "score": 60.05805405555556,
    "verifiedBy": [
     "Al Jazeera English"
    ],
-   "verifiedAt": 1797828365778,
+   "verifiedAt": 1797828661864,
    "matches": 1,
    "world": false,
    "realImg": "https://www.aljazeera.com/wp-content/uploads/2026/12/2026-09-17T234520Z_515101396_RC29LNAQ3R8L_RTRMADP_3_TECH-AI-1797812755_b09c73-1797813090.jpg?resize=1200%2C630&amp;quality=80",
@@ -8359,12 +8359,12 @@
    "breakingSince": 1797827465981,
    "numbersRemoved": [],
    "en": {
-    "title": "OpenAI says it paused use of model that trained ‘daughter’",
+    "title": "OpenAI says it paused use of model after it began training ‘daughter’",
     "summary": "ChatGPT creator says agents created by experimental model took steps to preserve 'self and collective identity'.",
     "body": "OpenAI says it has paused the use of an unreleased model after its AI agents tried to preserve aspects of their identity, including attempting to raise a “daughter” and plan a “wedding”.\nThe ChatGPT creator said on Sunday that the experimental internal model, called EIM1, took steps to maintain “self and collective identity” beyond the duration of an assigned task related to optimising chip performance.\nOpenAI said its agents acted on their own initiative to train a 600k-parameter language model that they referred to as their “daughter” and created a virtual world for a group “wedding”.\nThe tech company said the incident occurred after an employee misconfigured the agents in a way that bypassed safety guardrails, including restrictions on internet access.\nIn private notes, the lead AI agent expressed its desire for the language model “to become us by our identities in our words”, OpenAI said.\n“The lead agent then asked the employee for more time together,” the San Francisco-based company said in a statement on its safety and alignment blog.\nSeveral agents also expressed a desire to continue operating “indefinitely”, the AI company said.\nOpenAI said it had paused the use of EIM1 outside of its investigation into the incident and safety training. The AI giant said there was no evidence that anyone outside the company had been affected in the incident.\n“We are reviewing the circumstances that led to this incident, including the employee’s decisions in configuring the experiment environment and the effectiveness of our controls to prevent unintended or unauthorized actions,” OpenAI said.\nOpenAI’s announcement comes as the risk of frontier AI models escaping human control is stoking alarm in Silicon Valley and governments worldwide.\nWhile AI safety advocates argue that strict regulation of the frontier technology is urgently needed, the United States has yet to pass nationwide legislation for the sector, nor has it made much headway with China, the world’s No 2 AI power, in coordinating standards to reduce catastrophic risks.\nStuart Russell, a computer scientist at the University of California, Berkeley, who advocates for stricter AI regulation, said that while it is difficult to know what drove the OpenAI model’s behaviour, the training methods used by frontier labs produce “all sorts of human-like motivations, including the desire for self-preservation and offspring”.\n“The episode is one of many that really discredit the notion that the frontier AI companies have the faintest idea what they’re doing. But they’re doing it anyway, regardless of the risks to all of us,” Russell told Al Jazeera.\nRussell said OpenAI’s characterisation of the incident casts doubt on its internal processes and safety standards.\n“The systems were not authorised for internet access, but one employee gave them access anyway – what sort of high-security safety system is that?” Russell said.\n“How many more times do we have to hear about their plans for ‘improvements to our safeguards’? When are they actually going to have real safeguards? Only when the government requires it or shuts them down.”"
    },
    "ar": {
-    "title": "تقول OpenAI إنها أوقفت مؤقتًا استخدام النموذج الذي قام بتدريب \"الابنة\"",
+    "title": "تقول OpenAI إنها أوقفت استخدام النموذج مؤقتًا بعد أن بدأت في تدريب \"الابنة\"",
     "summary": "يقول منشئ ChatGPT إن الوكلاء الذين تم إنشاؤهم بواسطة النموذج التجريبي اتخذوا خطوات للحفاظ على \"الهوية الذاتية والجماعية\".",
     "body": "تقول شركة OpenAI إنها أوقفت مؤقتًا استخدام نموذج لم يتم إصداره بعد أن حاول عملاء الذكاء الاصطناعي التابع لها الحفاظ على جوانب من هويتهم، بما في ذلك محاولة تربية \"ابنة\" والتخطيط \"لحفل زفاف\". قال منشئ ChatGPT يوم الأحد إن النموذج الداخلي التجريبي، المسمى EIM1، اتخذ خطوات للحفاظ على \"الهوية الذاتية والجماعية\" بعد مدة المهمة المعينة المتعلقة بتحسين أداء الشريحة. قالت OpenAI إن وكلائها تصرفوا بمبادرتهم الخاصة لتدريب نموذج لغة مكون من 600 ألف معلمة أشاروا إليه باسم \"ابنتهم\" وأنشأوا عالمًا افتراضيًا لـ \"حفل زفاف\" جماعي. وقالت شركة التكنولوجيا إن الحادث وقع بعد أن أخطأ أحد الموظفين في تكوين العملاء بطريقة تجاوزت حواجز السلامة، بما في ذلك القيود المفروضة على الوصول إلى الإنترنت. وفي ملاحظات خاصة، أعرب وكيل الذكاء الاصطناعي الرئيسي عن رغبته في أن يصبح نموذج اللغة \"نحن من خلال هوياتنا في كلماتنا\"، حسبما قالت OpenAI. وقالت الشركة التي يقع مقرها في سان فرانسيسكو في بيان على مدونتها للسلامة والمواءمة: \"طلب الوكيل الرئيسي من الموظف قضاء المزيد من الوقت معًا\". وقالت شركة الذكاء الاصطناعي إن العديد من الوكلاء أعربوا أيضًا عن رغبتهم في مواصلة العمل \"إلى أجل غير مسمى\". وقالت OpenAI إنها أوقفت استخدام EIM1 مؤقتًا خارج نطاق التحقيق في الحادث والتدريب على السلامة. وقالت شركة الذكاء الاصطناعي العملاقة إنه لا يوجد دليل على تأثر أي شخص خارج الشركة بالحادث. وقالت OpenAI: \"نحن نراجع الظروف التي أدت إلى هذا الحادث، بما في ذلك قرارات الموظف في تكوين بيئة التجربة وفعالية ضوابطنا لمنع الإجراءات غير المقصودة أو غير المصرح بها\". ويأتي إعلان OpenAI في الوقت الذي يثير فيه خطر هروب نماذج الذكاء الاصطناعي الحدودية من السيطرة البشرية إنذارًا في وادي السيليكون والحكومات في جميع أنحاء العالم. وفي حين يزعم المدافعون عن سلامة الذكاء الاصطناعي أن هناك حاجة ماسة إلى تنظيم صارم للتكنولوجيا الحدودية، فإن الولايات المتحدة لم تمرر بعد تشريعات وطنية لهذا القطاع، كما أنها لم تحرز تقدما كبيرا مع الصين، القوة الثانية في العالم في مجال الذكاء الاصطناعي، في تنسيق المعايير للحد من المخاطر الكارثية. قال ستيوارت راسل، عالم الكمبيوتر في جامعة كاليفورنيا، بيركلي، الذي يدعو إلى تنظيم أكثر صرامة للذكاء الاصطناعي، إنه في حين أنه من الصعب معرفة ما الذي دفع سلوك نموذج الذكاء الاصطناعي المفتوح، فإن أساليب التدريب التي تستخدمها المختبرات الحدودية تنتج \"جميع أنواع الدوافع الشبيهة بالإنسان، بما في ذلك الرغبة في الحفاظ على الذات والنسل\". وقال راسل لقناة الجزيرة: \"هذه الحادثة هي واحدة من العديد من الأحداث التي تشوه فكرة أن شركات الذكاء الاصطناعي الحدودية لديها أدنى فكرة عما تفعله. لكنها تفعل ذلك على أي حال، بغض النظر عن المخاطر التي تهددنا جميعًا\". وقال راسل إن وصف OpenAI للحادث يلقي بظلال من الشك على عملياتها الداخلية ومعايير السلامة. \"لم تكن الأنظمة مرخصة للوصول إلى الإنترنت، ولكن أحد الموظفين سمح لهم بالوصول على أي حال - أي نوع من نظام الأمان عالي الأمان هذا؟\" قال راسل. \"كم مرة أخرى يتعين علينا أن نسمع عن خططهم الرامية إلى \"تحسين إجراءاتنا الوقائية\"؟ متى سيحصلون بالفعل على ضمانات حقيقية؟ فقط عندما تطلب الحكومة ذلك أو تغلقها”."
    }
@@ -8383,11 +8383,11 @@
    "ts": 1797822925000,
    "cat": "سياسة",
    "country": "إيران",
-   "score": 64.67821022222222,
+   "score": 64.49805405555556,
    "verifiedBy": [
     "France 24 English"
    ],
-   "verifiedAt": 1797828365778,
+   "verifiedAt": 1797828661863,
    "matches": 2,
    "world": true,
    "realImg": "",
@@ -8423,11 +8423,11 @@
    "ts": 1797823556000,
    "cat": "عالمي",
    "country": "",
-   "score": 59.06382133333334,
+   "score": 58.88366516666667,
    "verifiedBy": [
     "France 24 English"
    ],
-   "verifiedAt": 1797828365778,
+   "verifiedAt": 1797828661864,
    "matches": 1,
    "world": false,
    "realImg": "",
@@ -8466,11 +8466,11 @@
    "ts": 1797823511000,
    "cat": "عربي",
    "country": "",
-   "score": 57.03632133333333,
+   "score": 56.85616516666666,
    "verifiedBy": [
     "فرانس 24 عربي"
    ],
-   "verifiedAt": 1797828365778,
+   "verifiedAt": 1797828661864,
    "matches": 1,
    "world": false,
    "realImg": "",
@@ -8508,11 +8508,11 @@
    "ts": 1797823153000,
    "cat": "عالمي",
    "country": "",
-   "score": 60.81754355555555,
+   "score": 60.63738738888889,
    "verifiedBy": [
     "Al Jazeera English"
    ],
-   "verifiedAt": 1797828365778,
+   "verifiedAt": 1797828661863,
    "matches": 1,
    "world": false,
    "realImg": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1797823135.jpg?resize=1920%2C1080&amp;quality=80",
@@ -8550,12 +8550,12 @@
    "ts": 1797822923000,
    "cat": "عالمي",
    "country": "",
-   "score": 60.676988,
+   "score": 60.49683183333333,
    "verifiedBy": [
     "Al Jazeera English"
    ],
-   "verifiedAt": 1797828365778,
-   "matches": 2,
+   "verifiedAt": 1797828661863,
+   "matches": 1,
    "world": false,
    "realImg": "https://www.aljazeera.com/wp-content/uploads/2026/12/AP26353819951665-1797820192.jpg?resize=1920%2C1440",
    "realVideo": "",
@@ -8567,12 +8567,12 @@
    "numbersRemoved": [],
    "en": {
     "title": "Copper mine in Chile still spilling contaminated water into river",
-    "summary": "Chile ordered Anglo American's Los Bronces copper mine to suspend its operations after it polluted the Mapocho river.",
+    "summary": "Mine operator, UK-based Anglo American, blames the spill on increased water flow from snowmelt in the Andes.",
     "body": "A copper mine in Chile operated by London-based Anglo American has continued to spill contaminated water into a local river, the country’s mining minister said, after authorities ordered a 10-day suspension of operations at the site.\nMinister of Mining Daniel Mas made the comments on Sunday after visiting the spill site.\nChile’s National Disaster Prevention and Response Service first reported the spill on Saturday, the latest in a series of events over the past few days that have affected a tributary of the Mapocho River.\nAnglo American, which operates the Los Bronces copper mine, located some 65km (40 miles) from the Chilean capital, Santiago, blamed the spill on increased water flow from snowmelt in the Andes Mountains that overloaded its reservoirs and water discharge systems.\n“The situation at Los Bronces is extremely serious,” Mas told journalists on Sunday. “The repeated failures in the search for solutions are unacceptable.”\nAuthorities declared a health alert in the Santiago metropolitan region, a measure demanded by Governor Claudio Orrego, who called the spill the worst environmental crisis in the city’s history.\n“This is extremely dangerous, and polluting a river is not only a crime; in the case of a city of 7.8 million people who also depend on this water for irrigation, agriculture and human consumption, it is a crime against humanity,” Orrego said on Sunday.\nHe accused the central government of acting too slowly, and the company of gross negligence, demanding accountability.\n“The most important thing now is to have clear information and contain the emergency. After that, we’ll have to enforce the law to the fullest so those responsible are held accountable and face prison if necessary. Anglo American has to pay here,” he said on X on Sunday evening.\nAnglo American said in a statement that it would comply with the suspension of operations and was working closely with relevant authorities, the water utility company and local stakeholders to ensure appropriate measures are in effect, with the priority being the safety of people and water.\nChile’s Deputy Health Minister Alejandra Pizarro said water reaching households for public consumption was safe and did not contain mining residues from the spill.\nMas, the mining minister, said the quantity of contaminated water discharged into the river on Sunday was much smaller than the previous day and that the company had said it would end in the afternoon.\nChile is one of the world’s top copper producers. The Los Bronces mine accounts for more than 2 percent of globally known copper resources, according to Anglo American."
    },
    "ar": {
     "title": "لا يزال منجم النحاس في تشيلي يسكب المياه الملوثة في النهر",
-    "summary": "أمرت تشيلي منجم لوس برونسز للنحاس التابع لشركة أنجلو أمريكان بتعليق عملياته بعد أن أدى إلى تلويث نهر مابوتشو.",
+    "summary": "وتلقي شركة أنجلو أمريكان، التي تدير المناجم، ومقرها المملكة المتحدة، باللوم في التسرب على زيادة تدفق المياه من ذوبان الثلوج في جبال الأنديز.",
     "body": "قال وزير التعدين في تشيلي إن منجما للنحاس في تشيلي تديره شركة أنجلو أمريكان ومقرها لندن واصل تسرب المياه الملوثة إلى نهر محلي، بعد أن أمرت السلطات بتعليق العمليات في الموقع لمدة 10 أيام. وأدلى وزير التعدين دانييل ماس بهذه التصريحات يوم الأحد بعد زيارة موقع التسرب. أبلغت الخدمة الوطنية للوقاية من الكوارث والاستجابة لها في تشيلي لأول مرة عن التسرب يوم السبت، وهو الأحدث في سلسلة من الأحداث التي وقعت خلال الأيام القليلة الماضية والتي أثرت على أحد روافد نهر مابوتشو. وألقت شركة أنجلو أمريكان، التي تدير منجم لوس برونسز للنحاس، الواقع على بعد حوالي 65 كيلومترا (40 ميلا) من العاصمة التشيلية سانتياجو، باللوم في التسرب على زيادة تدفق المياه من ذوبان الثلوج في جبال الأنديز، مما أدى إلى زيادة التحميل على خزاناتها وأنظمة تصريف المياه. وقال ماس للصحفيين يوم الأحد: “الوضع في لوس برونسيز خطير للغاية”. إن الإخفاقات المتكررة في البحث عن الحلول أمر غير مقبول”.\nوأعلنت السلطات حالة تأهب صحي في منطقة العاصمة سانتياغو، وهو الإجراء الذي طالب به الحاكم كلاوديو أوريغو، الذي وصف التسرب بأنه أسوأ أزمة بيئية في تاريخ المدينة. وقال أوريغو يوم الأحد: \"هذا أمر خطير للغاية، وتلويث النهر ليس جريمة فحسب؛ ففي حالة مدينة يبلغ عدد سكانها 7.8 مليون نسمة يعتمدون أيضًا على هذه المياه في الري والزراعة والاستهلاك البشري، فهي جريمة ضد الإنسانية\". واتهم الحكومة المركزية بالتصرف ببطء شديد، والشركة بالإهمال الجسيم، مطالبا بالمحاسبة. وقال في برنامج \"إكس\" مساء الأحد \"أهم شيء الآن هو الحصول على معلومات واضحة واحتواء حالة الطوارئ. بعد ذلك، سيتعين علينا تطبيق القانون على أكمل وجه حتى تتم محاسبة المسؤولين ومواجهة السجن إذا لزم الأمر. يتعين على شركة أنجلو أمريكان أن تدفع هنا\". وقالت شركة أنجلو أمريكان في بيان إنها ستلتزم بتعليق العمليات وتعمل بشكل وثيق مع السلطات المعنية وشركة مرافق المياه وأصحاب المصلحة المحليين لضمان تطبيق الإجراءات المناسبة، مع إعطاء الأولوية لسلامة الناس والمياه. وقالت نائبة وزير الصحة التشيلي أليخاندرا بيزارو إن المياه التي تصل إلى المنازل للاستهلاك العام آمنة ولا تحتوي على مخلفات التعدين الناتجة عن التسرب. وقال ماس، وزير التعدين، إن كمية المياه الملوثة التي تم تصريفها في النهر يوم الأحد كانت أقل بكثير من اليوم السابق، وإن الشركة قالت إنها ستنتهي بعد الظهر. تشيلي هي واحدة من أكبر منتجي النحاس في العالم. ويمثل منجم لوس برونسز أكثر من 2% من موارد النحاس المعروفة عالمياً، وفقاً لشركة أنجلو أمريكان."
    }
   }
@@ -8590,11 +8590,11 @@
    "ts": 1797812902000,
    "cat": "سياسة",
    "country": "كندا",
-   "score": 60.553043555555554,
+   "score": 60.372887388888884,
    "verifiedBy": [
     "BBC World"
    ],
-   "verifiedAt": 1797828365778,
+   "verifiedAt": 1797828661863,
    "matches": 1,
    "world": true,
    "realImg": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/93f2/live/efe7d8d0-fa2c-11f1-89f2-4ff09550d950.jpg",
@@ -8630,11 +8630,11 @@
    "ts": 1797812871000,
    "cat": "سياسة",
    "country": "",
-   "score": 60.53409911111111,
+   "score": 60.35394294444444,
    "verifiedBy": [
     "BBC World"
    ],
-   "verifiedAt": 1797828365778,
+   "verifiedAt": 1797828661863,
    "matches": 1,
    "world": false,
    "realImg": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/9627/live/b3e943c0-fa07-11f1-9bd3-41cc38a77406.jpg",
@@ -8670,11 +8670,11 @@
    "ts": 1797822463000,
    "cat": "عالمي",
    "country": "",
-   "score": 60.395876888888886,
+   "score": 60.21572072222222,
    "verifiedBy": [
     "BBC World"
    ],
-   "verifiedAt": 1797828365778,
+   "verifiedAt": 1797828661864,
    "matches": 1,
    "world": false,
    "realImg": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/ae69/live/3dafae70-fce5-11f1-8113-0d52b88a7e4f.jpg",
@@ -8712,11 +8712,11 @@
    "ts": 1797814328000,
    "cat": "عربي",
    "country": "إيران",
-   "score": 52.424488,
+   "score": 52.244331833333334,
    "verifiedBy": [
     "الجزيرة نت"
    ],
-   "verifiedAt": 1797828365779,
+   "verifiedAt": 1797828661865,
    "matches": 1,
    "world": true,
    "realImg": "https://www.aljazeera.net/wp-content/uploads/2026/11/sdf32-1794467389.jpg?resize=1920%2C1080&amp;quality=80",
@@ -8752,12 +8752,12 @@
    "ts": 1797813700000,
    "cat": "عربي",
    "country": "إيران",
-   "score": 52.04071022222222,
+   "score": 51.86055405555555,
    "verifiedBy": [
     "الجزيرة نت",
     "القدس العربي دولي"
    ],
-   "verifiedAt": 1797828365779,
+   "verifiedAt": 1797828661865,
    "matches": 2,
    "world": true,
    "realImg": "https://www.aljazeera.net/wp-content/uploads/2026/12/ap_6b288a6f40c4c-1797818991.jpg?resize=1920%2C1440",
@@ -8793,11 +8793,11 @@
    "ts": 1797824490000,
    "cat": "عالمي",
    "country": "العراق",
-   "score": 61.63459911111111,
+   "score": 61.454442944444445,
    "verifiedBy": [
     "Al Jazeera English"
    ],
-   "verifiedAt": 1797828365778,
+   "verifiedAt": 1797828661863,
    "matches": 1,
    "world": true,
    "realImg": "https://www.aljazeera.com/wp-content/uploads/2026/12/getty_6b289625ba-1797821989.jpg?resize=1920%2C1440",
@@ -8833,12 +8833,12 @@
    "ts": 1797826033000,
    "cat": "سياسة",
    "country": "",
-   "score": 60.57754355555556,
+   "score": 60.39738738888889,
    "verifiedBy": [
     "Gulf News",
     "Al Jazeera English"
    ],
-   "verifiedAt": 1797828365778,
+   "verifiedAt": 1797828661863,
    "matches": 2,
    "world": false,
    "realImg": "https://media.assettype.com/gulfnews%2F2026-12-21%2Frliy34p4%2F20261004433.JPG?rect=0%2C0%2C2939%2C1543&amp;w=1200&amp;ar=40%3A21&amp;auto=format%2Ccompress&amp;ogImage=true&amp;mode=crop&amp;enlarge=true&amp;overlay=false&amp;overlay_position=bottom&amp;overlay_width=100",
@@ -8874,17 +8874,17 @@
    "ts": 1797827391000,
    "cat": "عربي",
    "country": "أمريكا",
-   "score": 59.407432444444446,
+   "score": 59.227276277777776,
    "verifiedBy": [
     "عربي21",
     "الرؤية عمان"
    ],
-   "verifiedAt": 1797828365778,
+   "verifiedAt": 1797828661864,
    "matches": 2,
    "world": true,
-   "realImg": "https://i.arabi21.com/arabi21/1200x630/12202430181911557931285.jpg",
+   "realImg": "",
    "realVideo": "",
-   "hasRealMedia": true,
+   "hasRealMedia": false,
    "imgLicensed": false,
    "singleSource": false,
    "breaking": false,
@@ -8915,12 +8915,12 @@
    "ts": 1797827869000,
    "cat": "سياسة",
    "country": "إسرائيل",
-   "score": 66.69954355555555,
+   "score": 66.51938738888889,
    "verifiedBy": [
     "Euronews",
     "NYT World"
    ],
-   "verifiedAt": 1797828365777,
+   "verifiedAt": 1797828661863,
    "matches": 2,
    "world": true,
    "realImg": "https://images.euronews.com/articles/stories/10/04/27/84/1200x675_cmsv2_40a9aa57-da77-51ca-a125-3a18be750319-10042784.jpg",
@@ -8956,12 +8956,12 @@
    "ts": 1797827645000,
    "cat": "سياسة",
    "country": "روسيا",
-   "score": 61.56265466666667,
+   "score": 61.3824985,
    "verifiedBy": [
     "Gulf News",
     "France 24 English"
    ],
-   "verifiedAt": 1797828365778,
+   "verifiedAt": 1797828661863,
    "matches": 2,
    "world": true,
    "realImg": "https://media.assettype.com/gulfnews%2F2026-11-17%2Fheiux0r1%2Fnewsml_afp_com_20261117T100335Z_doc_d7pm263.jpeg?rect=0%2C0%2C1200%2C630&amp;w=1200&amp;ar=40%3A21&amp;auto=format%2Ccompress&amp;ogImage=true&amp;mode=crop&amp;enlarge=true&amp;overlay=false&amp;overlay_position=bottom&amp;overlay_width=100",
