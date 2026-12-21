@@ -1,45 +1,5 @@
 [
  {
-  "id": "13303a21da",
-  "title": "سانتا يصبح رياضيًا قبل عيد الميلاد",
-  "label": "فن",
-  "cat": "فن",
-  "ts": 1797859716000,
-  "s": {
-   "link": "https://www.france24.com/en/video/20261221-santa-gets-sporty-ahead-of-christmas",
-   "src": "France 24 English",
-   "lang": "en",
-   "ts": 1797859716000,
-   "cat": "فن",
-   "country": "",
-   "score": 46.9019425,
-   "verifiedBy": [
-    "France 24 English"
-   ],
-   "verifiedAt": 1797881157337,
-   "matches": 1,
-   "world": false,
-   "realImg": "https://s.france24.com/media/display/d0e9b5fe-fd40-11f1-b74b-dda51d11c6f2/w:1280/p:16x9/EN-20261221-131734-131932-CS.jpg",
-   "realVideo": "",
-   "hasRealMedia": true,
-   "imgLicensed": false,
-   "singleSource": true,
-   "breaking": true,
-   "breakingSince": 1797879990389,
-   "numbersRemoved": [],
-   "en": {
-    "title": "Santa gets sporty ahead of Christmas",
-    "summary": "With Christmas just around the corner, Santa is getting into the festive spirit through a series of sporting events around the world. From Christmas-themed motorbike rides in Bulgaria to Santa runs through the streets of Barcelona and paddleboarding off the coast of Greece, Santas are finding all sorts of ways to stay fit and spread some Christmas cheer ahead of the big day. Liza Kaminov reports.",
-    "body": "One of your browser extensions seems to be blocking the video player from loading. To watch this content, you may need to disable it on this site.\nWith Christmas just around the corner, Santa is getting into the festive spirit through a series of sporting events around the world. From Christmas-themed motorbike rides in Bulgaria to Santa runs through the streets of Barcelona and paddleboarding off the coast of Greece, Santas are finding all sorts of ways to stay fit and spread some Christmas cheer ahead of the big day. Liza Kaminov reports."
-   },
-   "ar": {
-    "title": "سانتا يصبح رياضيًا قبل عيد الميلاد",
-    "summary": "مع اقتراب عيد الميلاد، يدخل سانتا في روح الاحتفال من خلال سلسلة من الأحداث الرياضية حول العالم. بدءًا من جولات الدراجات النارية التي تحمل طابع عيد الميلاد في بلغاريا إلى جولات سانتا كلوز في شوارع برشلونة والتجديف قبالة سواحل اليونان، يجد بابا نويل جميع أنواع الطرق للحفاظ على لياقته ونشر بعض هتافات عيد الميلاد قبل اليوم الكبير. تقارير ليزا كامينوف.",
-    "body": "يبدو أن أحد ملحقات متصفحك يمنع مشغل الفيديو من التحميل. لمشاهدة هذا المحتوى، قد تحتاج إلى تعطيله على هذا الموقع. مع اقتراب عيد الميلاد، يدخل سانتا في روح الاحتفال من خلال سلسلة من الأحداث الرياضية حول العالم. بدءًا من جولات الدراجات النارية التي تحمل طابع عيد الميلاد في بلغاريا إلى جولات سانتا كلوز في شوارع برشلونة والتجديف قبالة سواحل اليونان، يجد بابا نويل جميع أنواع الطرق للحفاظ على لياقته ونشر بعض هتافات عيد الميلاد قبل اليوم الكبير. تقارير ليزا كامينوف."
-   }
-  }
- },
- {
   "id": "c10d11173c",
   "title": "المراهق الإيراني يصبح رمزًا للتحدي بعد اقتحام الملعب",
   "label": "رياضة، إيران",
@@ -4144,11 +4104,11 @@
    "ts": 1797872135000,
    "cat": "تكنولوجيا",
    "country": "",
-   "score": 51.99326722222222,
+   "score": 51.821164277777775,
    "verifiedBy": [
     "CNN عربي"
    ],
-   "verifiedAt": 1797886880508,
+   "verifiedAt": 1797887168102,
    "matches": 1,
    "world": false,
    "realImg": "https://cnn-arabic-images.cnn.io/cloudinary/image/upload/w_1920,h_1008,c_fill,q_auto,g_center/t_cnnarabic_watermark_logo_v5/cnnarabic/2026/12/21/images/353321.jpg",
@@ -4264,13 +4224,13 @@
    "ts": 1797872160000,
    "cat": "تكنولوجيا",
    "country": "أمريكا",
-   "score": 71.008545,
+   "score": 70.83644205555555,
    "verifiedBy": [
     "Egyptian Gazette",
     "BBC World",
     "Euronews"
    ],
-   "verifiedAt": 1797886880504,
+   "verifiedAt": 1797887168098,
    "matches": 3,
    "world": true,
    "realImg": "https://egyptian-gazette.com/wp-content/uploads/2026/12/IMG_1020.webp",
@@ -4469,11 +4429,11 @@
    "ts": 1797872010000,
    "cat": "عربي",
    "country": "تونس",
-   "score": 68.91687833333333,
+   "score": 68.74477538888888,
    "verifiedBy": [
     "فرانس 24 عربي"
    ],
-   "verifiedAt": 1797886880504,
+   "verifiedAt": 1797887168098,
    "matches": 1,
    "world": true,
    "realImg": "https://s.france24.com/media/display/bc05aaf6-ad0b-11f1-83d5-005056bf30b7/w:1280/p:16x9/AP25106649315369.jpg",
@@ -4633,11 +4593,11 @@
    "ts": 1797872885000,
    "cat": "سياسة",
    "country": "أمريكا",
-   "score": 62.74657861111111,
+   "score": 61.27949761111111,
    "verifiedBy": [
     "Al Jazeera English"
    ],
-   "verifiedAt": 1797884765198,
+   "verifiedAt": 1797887168100,
    "matches": 2,
    "world": true,
    "realImg": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1797872790.jpg?resize=1920%2C1080&amp;quality=80",
@@ -4646,7 +4606,7 @@
    "imgLicensed": false,
    "singleSource": true,
    "breaking": true,
-   "breakingSince": 1797884765198,
+   "breakingSince": 1797887168100,
    "numbersRemoved": [],
    "en": {
     "title": "Russia accused of involvement in deadly Serbia factory blasts",
@@ -5165,12 +5125,12 @@
    "ts": 1797866179000,
    "cat": "اقتصاد",
    "country": "السودان",
-   "score": 73.35348944444445,
+   "score": 73.1813865,
    "verifiedBy": [
     "Egyptian Gazette",
     "Al Jazeera English"
    ],
-   "verifiedAt": 1797886880504,
+   "verifiedAt": 1797887168098,
    "matches": 3,
    "world": true,
    "realImg": "https://egyptian-gazette.com/wp-content/uploads/2026/12/IMG_1714.webp",
@@ -5326,21 +5286,20 @@
    "ts": 1797875409000,
    "cat": "اقتصاد",
    "country": "",
-   "score": 60.994045,
+   "score": 60.82194205555555,
    "verifiedBy": [
-    "France 24 English",
-    "Arab News"
+    "France 24 English"
    ],
-   "verifiedAt": 1797886880505,
-   "matches": 2,
+   "verifiedAt": 1797887168100,
+   "matches": 1,
    "world": false,
    "realImg": "https://s.france24.com/media/display/0859847c-fd66-11f1-9369-b345180e84f4/w:1280/p:16x9/AFP-20261202-dpa-pa-261202-99-457280-dpai-v1-MidRes-IllustrationCash.jpg",
    "realVideo": "",
    "hasRealMedia": true,
    "imgLicensed": false,
-   "singleSource": false,
-   "breaking": false,
-   "breakingSince": 0,
+   "singleSource": true,
+   "breaking": true,
+   "breakingSince": 1797887168100,
    "numbersRemoved": [],
    "en": {
     "title": "ECB warns people to keep emergency cash at home as cyberattacks surge",
@@ -5658,11 +5617,11 @@
    "ts": 1797876207000,
    "cat": "فن",
    "country": "سوريا",
-   "score": 52.48171166666667,
+   "score": 52.30960872222222,
    "verifiedBy": [
     "Euronews"
    ],
-   "verifiedAt": 1797886880508,
+   "verifiedAt": 1797887168102,
    "matches": 1,
    "world": true,
    "realImg": "https://images.euronews.com/articles/stories/10/04/37/13/1200x675_cmsv2_c79bb767-b968-58ea-b2f2-f88c71d5f791-10043713.jpg",
@@ -5685,7 +5644,7 @@
    "ar": {
     "title": "\"نهاية الأيام\": ختام أيام قرطاج السينمائية بفوز \"يونان\" السوري و\"العربي\" الجزائري",
     "summary": "وتزامنت الدورة العاشرة مع الذكرى السنوية العاشرة لتأسيس أيام قرطاج السينمائية على يد المخرج والناقد التونسي الطاهر شريعة، الذي ارتبط اسمه بمهرجان أصبح من أكبر المعارض العالمية للإنتاج الإفريقي والعربي.",
-    "body": "اختتمت الدورة السابعة والثلاثون لمهرجان قرطاج السينمائي، التي استضافتها العاصمة التونسية على مدى ثمانية أيام، نهاية متألقة بأفلام تضم نجوما قدامى وجدد ومحتملين من السينما العربية والإفريقية والعالمية. ويُنظر إلى أيام قرطاج السينمائية على نطاق واسع على أنها مختلفة عن المهرجانات التقليدية التي غالبا ما تركز على السينما التجارية. وبدلا من ذلك، يركز التجمع بانتظام على قضايا التحرير والهوية والاستعمار والعدالة الاجتماعية. ويسعى المنتدى أيضًا إلى مد الجسور بين المخرجين من الدول العربية والأفريقية. هذا العام، حصل فيلم \"الخروج الآمن\" على جائزة التانيت الذهبي المرموقة لأفضل فيلم روائي طويل للمخرج المصري محمد حماد. وحصل الفيلم الجزائري \"العربي\" للمخرج مالك بن إسماعيل على التانيت الفضي، فيما ذهب التانيت البرونزي للفيلم الكاميروني \"بيت الريح\" للمخرج أوغست بيرنار كويمو يانغو. وحصل الفيلم التونسي \"ذعر\" للمخرج كمال العريضي على جائزة لجنة التحكيم الخاصة، فيما ذهبت جائزة الجمهور للفيلم اليمني \"المحطة\" للمخرجة سارة إسحاق. وفي مسابقة الأفلام الوثائقية الطويلة، فاز الفيلم البوروندي \"البصمة\" للمخرجة إيفيت حبرشوني بالتانيت الذهبي، وحصل الفيلم الجزائري \"جكرندا\" للمخرج حسن فرحاني على التانيت الفضي، وحصل الفيلم التونسي \"نادين\" للمخرج عبد الله يحيى على التانيت البرونزي. وفي مسابقة الأفلام القصيرة، فاز بالتانيت الذهبي الفيلم التونسي \"البحث عن عمر المدني\" للمخرج يوسف بن عمار، وفاز الفيلم الجزائري \"مقنين\" للمخرجة سارة ريما بالتانيت الفضي، والفيلم التونسي \"الرجل الذي توقف عن الحلم\" للمخرج يوسف الصنهاجي الذي حصل على التانيت البرونزي. كما شملت الجوائز أيضًا مسابقة «قرطاج للسينما الواعدة»، التي فاز بها الفيلم التونسي «دفتر العائلة» للمخرج يوسف الغرياني، فيما حصل فيلم «الجنة» للمخرجة نادية غانم، وهو إنتاج فرنسي مصري مشترك، على تنويه خاص. وفي مسابقة «رؤى جديدة» ذهبت الجائزة للفيلم السوري «يونان» للمخرج أمير فخر الدين، مع تنويه خاص لفيلم «الطبيب الأميركي» للمخرج بوه سي تينغ وهو إنتاج أميركي ماليزي. وتزامنت الدورة السابعة والثلاثون مع الذكرى الستين لتأسيس مهرجان قرطاج السينمائي عام 1966، على يد المخرج والناقد التونسي الطاهر شريعة، الذي ارتبط اسمه بتأسيس مهرجان سينمائي يمنح الفخر والمكانة للإنتاج الإفريقي والعربي. وشهدت هذه الدورة، التي أخرجها المخرج والمنتج مختار العجيمي، حوالي 160 فيلما من 43 دولة، تم عرضها في 15 صالة سينما، منها 57 فيلما في المسابقات الرسمية. وحلت مصر ضيف الشرف، من خلال برنامج خاص يضم 21 فيلما، إلى جانب عروض استعادية وتكريم لعدد من رموز السينما المصرية، منهم يوسف شاهين، وعلي بدرخان، وصلاح أبو سيف، وحسن الإمام. كما تم في حفل الافتتاح تكريم الفنانة المصرية يسرا بتانيت فخري تقديرا لمسيرتها الفنية، فيما حصل المخرج التونسي رشيد فرشو على تانيت فخري، وحصلت المخرجة كوثر بن هنية والممثلة فاطمة بن سعيدان على تانيت الذكرى الستين. وامتدت العروض إلى عدة مناطق تونسية وكذلك إلى السجون والثكنات العسكرية، في إطار برنامج يهدف إلى منح الجمهور خارج دور السينما بالعاصمة فرصة مشاهدة الأفلام ومناقشتها. وإلى جانب العروض والمسابقات، استضافت الدورة منصة \"قرطاج للمحترفين\" التي جمعت 21 مشروعا سينمائيا في ورشتي \"شبكة\" و\"تكميل\"، المخصصة لدعم المشاريع في مراحل التطوير وما بعد الإنتاج وربط صانعي الأفلام بالمنتجين ومؤسسات التمويل والتوزيع. وعلى مدى أكثر من ستة عقود، استضاف المهرجان أعمالاً وأسماء سينمائية تركت بصمة في تاريخ الفن السابع في المنطقة، كما أتاح فرصاً لمخرجين لم تكن أفلامهم تتمتع دائماً بوسائل العرض والتوزيع خارج بلدانهم."
+    "body": "اختتمت الدورة السابعة والثلاثون لمهرجان قرطاج السينمائي، التي استضافتها العاصمة التونسية على مدى ثمانية أيام، نهاية متألقة بأفلام تضم نجوما قدامى وجدد ومحتملين من السينما العربية والإفريقية والعالمية. يُنظر إلى أيام قرطاج السينمائية على نطاق واسع على أنها مختلفة عن المهرجانات التقليدية التي غالبًا ما تركز على السينما التجارية. وبدلا من ذلك، يركز التجمع بانتظام على قضايا التحرير والهوية والاستعمار والعدالة الاجتماعية. ويسعى المنتدى أيضًا إلى مد الجسور بين المخرجين من الدول العربية والأفريقية. هذا العام، حصل فيلم \"الخروج الآمن\" على جائزة التانيت الذهبي المرموقة لأفضل فيلم روائي طويل للمخرج المصري محمد حماد. وحصل الفيلم الجزائري \"العربي\" للمخرج مالك بن إسماعيل على التانيت الفضي، فيما ذهب التانيت البرونزي للفيلم الكاميروني \"بيت الريح\" للمخرج أوغست بيرنار كويمو يانغو. وحصل الفيلم التونسي \"ذعر\" للمخرج كمال العريضي على جائزة لجنة التحكيم الخاصة، فيما ذهبت جائزة الجمهور للفيلم اليمني \"المحطة\" للمخرجة سارة إسحاق. وفي مسابقة الأفلام الوثائقية الطويلة، فاز الفيلم البوروندي \"البصمة\" للمخرجة إيفيت حبرشوني بالتانيت الذهبي، وحصل الفيلم الجزائري \"جكرندا\" للمخرج حسن فرحاني على التانيت الفضي، وحصل الفيلم التونسي \"نادين\" للمخرج عبد الله يحيى على التانيت البرونزي. وفي مسابقة الأفلام القصيرة، فاز بالتانيت الذهبي الفيلم التونسي \"البحث عن عمر المدني\" للمخرج يوسف بن عمار، وفاز الفيلم الجزائري \"مقنين\" للمخرجة سارة ريما بالتانيت الفضي، والفيلم التونسي \"الرجل الذي توقف عن الحلم\" للمخرج يوسف الصنهاجي الذي حصل على التانيت البرونزي. كما شملت الجوائز أيضًا مسابقة «قرطاج للسينما الواعدة»، التي فاز بها الفيلم التونسي «دفتر العائلة» للمخرج يوسف الغرياني، فيما حصل فيلم «الجنة» للمخرجة نادية غانم، وهو إنتاج فرنسي مصري مشترك، على تنويه خاص. وفي مسابقة «رؤى جديدة» ذهبت الجائزة للفيلم السوري «يونان» للمخرج أمير فخر الدين، مع تنويه خاص لفيلم «الطبيب الأميركي» للمخرج بوه سي تينغ وهو إنتاج أميركي ماليزي. وتزامنت الدورة السابعة والثلاثون مع الذكرى الستين لتأسيس مهرجان قرطاج السينمائي عام 1966، على يد المخرج والناقد التونسي الطاهر شريعة، الذي ارتبط اسمه بتأسيس مهرجان سينمائي يمنح الفخر والمكانة للإنتاج الإفريقي والعربي. وشهدت هذه الدورة، التي أخرجها المخرج والمنتج مختار العجيمي، حوالي 160 فيلما من 43 دولة، تم عرضها في 15 صالة سينما، منها 57 فيلما في المسابقات الرسمية. وحلت مصر ضيف الشرف، من خلال برنامج خاص يضم 21 فيلما، إلى جانب عروض استعادية وتكريم لعدد من رموز السينما المصرية، منهم يوسف شاهين، وعلي بدرخان، وصلاح أبو سيف، وحسن الإمام. كما تم في حفل الافتتاح تكريم الفنانة المصرية يسرا بتانيت فخري تقديرا لمسيرتها الفنية، فيما حصل المخرج التونسي رشيد فرشو على تانيت فخري، وحصلت المخرجة كوثر بن هنية والممثلة فاطمة بن سعيدان على تانيت الذكرى الستين. وامتدت العروض إلى عدة مناطق تونسية وكذلك إلى السجون والثكنات العسكرية، في إطار برنامج يهدف إلى منح الجمهور خارج دور السينما بالعاصمة فرصة مشاهدة الأفلام ومناقشتها. وإلى جانب العروض والمسابقات، استضافت الدورة منصة \"قرطاج للمحترفين\" التي جمعت 21 مشروعا سينمائيا في ورشتي \"شبكة\" و\"تكميل\"، المخصصة لدعم المشاريع في مراحل التطوير وما بعد الإنتاج وربط صانعي الأفلام بالمنتجين ومؤسسات التمويل والتوزيع. وعلى مدى أكثر من ستة عقود، استضاف المهرجان أعمالاً وأسماء سينمائية تركت بصمة في تاريخ الفن السابع في المنطقة، كما أتاح فرصاً لمخرجين لم تتوفر لأفلامهم دائماً وسائل العرض والتوزيع خارج بلدانهم."
    }
   }
  },
@@ -5702,11 +5661,11 @@
    "ts": 1797876080000,
    "cat": "فن",
    "country": "",
-   "score": 51.40410055555556,
+   "score": 51.23199761111111,
    "verifiedBy": [
     "الشرق الأوسط"
    ],
-   "verifiedAt": 1797886880508,
+   "verifiedAt": 1797887168103,
    "matches": 2,
    "world": false,
    "realImg": "https://static.srpcdigital.com/styles/1200x600/public/2026-12/1920669.jpeg.webp?VersionId=RGXSyTkSE8EnLSqd_JDKlhxhal1nAG6w",
@@ -5824,11 +5783,11 @@
    "ts": 1797876517000,
    "cat": "فن",
    "country": "",
-   "score": 51.67115611111111,
+   "score": 51.49905316666667,
    "verifiedBy": [
     "الشرق الأوسط"
    ],
-   "verifiedAt": 1797886880508,
+   "verifiedAt": 1797887168103,
    "matches": 1,
    "world": false,
    "realImg": "https://static.srpcdigital.com/styles/1200x600/public/2026-12/1920664.jpeg.webp?VersionId=I4W2.mPKsvC6J.IW7FMcK6OtZefDIfdt",
@@ -5945,13 +5904,13 @@
    "ts": 1797876045000,
    "cat": "اقتصاد",
    "country": "روسيا",
-   "score": 59.382711666666665,
+   "score": 59.21060872222222,
    "verifiedBy": [
     "Hellenic Shipping News",
     "OilPrice",
     "gCaptain"
    ],
-   "verifiedAt": 1797886880506,
+   "verifiedAt": 1797887168100,
    "matches": 3,
    "world": true,
    "realImg": "",
@@ -5989,11 +5948,11 @@
    "ts": 1797874259000,
    "cat": "فن",
    "country": "",
-   "score": 52.291267222222224,
+   "score": 52.11916427777778,
    "verifiedBy": [
     "France 24 English"
    ],
-   "verifiedAt": 1797886880508,
+   "verifiedAt": 1797887168102,
    "matches": 1,
    "world": false,
    "realImg": "https://s.france24.com/media/display/36a2f25e-fd62-11f1-a48e-93f4f5b28d02/w:1280/p:16x9/EN-20261221-061453-062351-CS.jpg",
@@ -6033,12 +5992,12 @@
    "ts": 1797877592000,
    "cat": "سياسة",
    "country": "",
-   "score": 79.32810055555555,
+   "score": 79.1559976111111,
    "verifiedBy": [
     "CNN عربي",
     "الشرق الأوسط"
    ],
-   "verifiedAt": 1797886880504,
+   "verifiedAt": 1797887168098,
    "matches": 2,
    "world": false,
    "realImg": "https://cnn-arabic-images.cnn.io/cloudinary/image/upload/w_1920,h_1008,c_fill,q_auto,g_center/t_cnnarabic_watermark_logo_v5/cnnarabic/2026/12/21/images/353333.jpg",
@@ -6240,11 +6199,11 @@
    "ts": 1797875034000,
    "cat": "اقتصاد",
    "country": "الصين",
-   "score": 58.14387355555556,
+   "score": 57.59277538888889,
    "verifiedBy": [
     "الأناضول"
    ],
-   "verifiedAt": 1797886263631,
+   "verifiedAt": 1797887168101,
    "matches": 1,
    "world": true,
    "realImg": "https://web-cdnprod.aa.com.tr/uploads/Contents/2026/12/21/thumbs_b_c_49f4d0dba04b786a3f2117961b7dd9c8.jpg",
@@ -6253,7 +6212,7 @@
    "imgLicensed": false,
    "singleSource": true,
    "breaking": true,
-   "breakingSince": 1797883501480,
+   "breakingSince": 1797887168101,
    "numbersRemoved": [],
    "ar": {
     "title": "الصين: واشنطن تسيّس التجارة وتسيء استخدام ضوابط تصدير الرقائق",
@@ -6524,12 +6483,12 @@
    "ts": 1797874699000,
    "cat": "سياسة",
    "country": "",
-   "score": 61.736763555555555,
+   "score": 61.388053166666666,
    "verifiedBy": [
     "BBC Middle East",
     "France 24 English"
    ],
-   "verifiedAt": 1797886591513,
+   "verifiedAt": 1797887168100,
    "matches": 3,
    "world": false,
    "realImg": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/8418/live/5a0c0bf0-fd61-11f1-bba1-1dc7aaef0ea9.jpg",
@@ -6606,11 +6565,11 @@
    "ts": 1797878842000,
    "cat": "سياسة",
    "country": "إيران",
-   "score": 62.26859688888889,
+   "score": 61.9198865,
    "verifiedBy": [
     "Euronews"
    ],
-   "verifiedAt": 1797886591513,
+   "verifiedAt": 1797887168099,
    "matches": 1,
    "world": true,
    "realImg": "https://images.euronews.com/articles/stories/10/04/41/56/1200x675_cmsv2_40b05f97-8580-5362-94ce-c5fb397692b0-10044156.jpg",
@@ -6619,7 +6578,7 @@
    "imgLicensed": false,
    "singleSource": true,
    "breaking": true,
-   "breakingSince": 1797885064608,
+   "breakingSince": 1797887168099,
    "numbersRemoved": [],
    "en": {
     "title": "Iraq car attack kills Kata'ib Hezbollah commander: report",
@@ -6646,11 +6605,11 @@
    "ts": 1797874121000,
    "cat": "فن",
    "country": "",
-   "score": 71.2069338888889,
+   "score": 71.03483094444445,
    "verifiedBy": [
     "BBC عربي"
    ],
-   "verifiedAt": 1797886880504,
+   "verifiedAt": 1797887168098,
    "matches": 1,
    "world": false,
    "realImg": "https://ichef.bbci.co.uk/news/1200/branded_arabic/3581/live/e4560bb0-fd63-11f1-857b-116d6e26972c.jpg",
@@ -6667,7 +6626,7 @@
     "body": "تحدث الموسيقار المصري الكبير فتحي سلامة لترندينغ عن رحلته مع شريكه الفنان الراحل محمد منير منذ البدايات وإنتاج ألبوم \"شبابيك\" الذي يعد أبرز علامات مشوار منير الفني.\nونعى نجوم، من بينهم الفنان الكبير عمرو دياب، محمد منير الذي وافته المنية في إحدى مستشفيات القاهرة بعد صراع مع المرض.\nيمكنكم مشاهدة الحلقات اليومية من البرنامج الساعة الثالثة بتوقيت غرينيتش، من الإثنين إلى الجمعة، وبإمكانكم أيضا الاطلاع على قصص ترندينغ بالضغط هنا ."
    },
    "en": {
-    "title": "Fathi Salama talks about works by Mohamed Mounir that have not yet been published and artists bid farewell to “The King”",
+    "title": "Fathi Salama talks about works by Mohamed Mounir that have not yet been released and artists bid farewell to “The King”",
     "summary": "The great Egyptian musician Fathi Salama spoke to Trending about his journey with his partner, the late artist Mohamed Mounir, since the beginnings and the production of the album “Windows,” which is the most prominent sign of Mounir’s artistic career.",
     "body": "The great Egyptian musician Fathi Salama spoke to Trending about his journey with his partner, the late artist Mohamed Mounir, since the beginnings and the production of the album “Windows,” which is the most prominent sign of Mounir’s artistic career. Stars, including the great artist Amr Diab, mourned Mohamed Mounir, who passed away in a Cairo hospital after a struggle with illness. You can watch the daily episodes of the program at 3:00 GMT, from Monday to Friday, and you can also view Trending stories by clicking here."
    }
@@ -6686,11 +6645,11 @@
    "ts": 1797877581000,
    "cat": "سياسة",
    "country": "أمريكا",
-   "score": 64.32137833333334,
+   "score": 64.1492753888889,
    "verifiedBy": [
     "Al Jazeera English"
    ],
-   "verifiedAt": 1797886880505,
+   "verifiedAt": 1797887168099,
    "matches": 1,
    "world": true,
    "realImg": "https://www.aljazeera.com/wp-content/uploads/2026/12/AP26355708799359-1797885107.jpg?resize=1920%2C1440",
@@ -7011,12 +6970,12 @@
    "ts": 1797881585000,
    "cat": "عالمي",
    "country": "",
-   "score": 76.76826722222222,
+   "score": 76.59616427777777,
    "verifiedBy": [
     "سكاي نيوز عربية",
     "الشرق الأوسط"
    ],
-   "verifiedAt": 1797886880504,
+   "verifiedAt": 1797887168098,
    "matches": 2,
    "world": false,
    "realImg": "https://www.skynewsarabia.com/images/v1/2026/12/21/1912743/1200/630/1-1912743.jpg",
@@ -7052,14 +7011,13 @@
    "ts": 1797881397000,
    "cat": "عالمي",
    "country": "",
-   "score": 74.65337833333334,
+   "score": 74.48127538888889,
    "verifiedBy": [
     "القدس العربي دولي",
-    "سكاي نيوز عربية",
-    "المصري اليوم"
+    "سكاي نيوز عربية"
    ],
-   "verifiedAt": 1797886880504,
-   "matches": 4,
+   "verifiedAt": 1797887168098,
+   "matches": 3,
    "world": false,
    "realImg": "https://cdn.alquds.com/uploads/ce96490b9cad9f85137f258d6d132dfe.jpg",
    "realVideo": "",
@@ -7077,7 +7035,7 @@
    "en": {
     "title": "The departure of Mohamed Mounir...Art stars bid farewell to a voice that shaped the conscience of generations",
     "summary": "Cairo - Agencies Egyptian artist Mohamed Mounir died on Monday, following a health crisis that required his transfer to the hospital, according to what Egyptian media reported. Mounir, nicknamed “The King,” had suffered a health crisis during the past few weeks",
-    "body": "Egyptian artist Mohamed Mounir died at the age of seventy-two after his health condition deteriorated and he received treatment in intensive care. The news was announced on Monday morning, hours after the news differed yesterday evening between announcing and denying his death. Egyptian President Abdel Fattah El-Sisi mourned the late artist on his official page. The President offered his sincere condolences to his family and lovers and prayed to God to shower him with His mercy and forgiveness. The Egyptian Ministry of Culture mourned Mohamed Mounir, noting his role in Egyptian and Arab singing. The Ministry highlighted the influence of his songs on successive generations of audiences. Amr Diab expressed his sadness at the loss of a brother, friend and colleague. Diab described Mounir as the owner of the modernist school of music and stressed that the influence of his art will continue. In her message, Yousra linked Mounir's songs to the memories of generations who grew up with his voice. She described his passing as a sad day for Egypt and the Arab world. Ragheb Alama confirmed that Mounir's songs will remain after his departure. Alama spoke about a career that spanned half a century during which he carried Nuba music to the world. Singer Ahlam wrote a prayer for the late artist for forgiveness and mercy. I asked God to place him in His spacious paradise. Sherine Abdel Wahab described Mohamed Mounir as one of the most important singers in the history of Egypt. She confirmed that it is an unforgettable mark and an integral part of Egypt’s memories. Isaad Younis said goodbye to the late artist with a message that carried feelings of love. Yunus prayed to God to grant him paradise and its bliss. Tamer Hosni described Mohamed Mounir as an older brother to the people of art and one of the pyramids of Egypt. Hosni called on his fans to recite Al-Fatihah for his soul. Karim Abdel Aziz spoke about the role of Mounir’s songs in shaping the consciousness of his generation. Abdel Aziz Mounir was described as an authentic Egyptian legend. Mohamed Hamaki expressed the difficulty of saying goodbye to Mounir. Hamaki pointed out that his voice is linked to stages of his audience’s lives. Elissa saw that Mounir’s art went beyond singing to become part of the conscience of his fans. She described him as having an exceptional voice and an unparalleled artist. Wael Jassar described Mounir's voice as a homeland for many. Jassar prayed for his mercy, bidding him farewell with the phrase, “Oh, a piece of Egypt’s soul.” Nancy Ajram expressed her love for Mounir and her appreciation for his art and humanity. She confirmed that his voice and memory will remain present to his fans. Mohamed Henedy mourned the artist Mohamed Mounir, praying for mercy and forgiveness for him. Hend Sabry confirmed that Mounir's songs will remain a part of her life and memories. Mustafa Qamar expressed his inability to describe his sadness at the loss of Mounir. Qamar offered his condolences to his family and prayed for his highest paradise. Mohamed Imam mourned the artist Mohamed Mounir, describing him as the voice of Egypt. Ashraf Abdel Baqi prayed for his mercy and forgiveness. Carmen Suleiman confirmed that Mounir's voice left a special impact on his fans. Suleiman offered condolences to his family and lovers. Over the course of nearly fifty years, Mohamed Mounir presented an experience that expanded the presence of Nubian music in Egyptian song. His experience opened the song to jazz and African rhythms. Mounir brought into his experience memories of his childhood in Manshiyet al-Nuba in Aswan, where he was born on October 10, 1954. His family moved with the displacement of the Nubians due to the construction of the High Dam. Mounir studied television photography at the Faculty of Applied Arts at Helwan University. His singing steps began to become clear after he met the poet Abdel Rahim Mansour and then the composer Ahmed Munib. Mounir continued to collaborate with voices from multiple experiences and generations, from Hamid Baroudi to Amr Diab and Wigs. He maintained an interest in experimenting with new musical forms. With his departure, the Egyptian song lost a voice that carried Nubian music to a wide audience. He accompanied his songs with the dreams and stories of generations, and his works remain present in the memories of his listeners."
+    "body": "Egyptian artist Mohamed Mounir died at the age of seventy-two after his health condition deteriorated and he received treatment in intensive care. The news was announced on Monday morning, hours after the news differed yesterday evening between announcing and denying his death. Egyptian President Abdel Fattah El-Sisi mourned the late artist on his official page. The President offered his sincere condolences to his family and lovers and prayed to God to shower him with His mercy and forgiveness. The Egyptian Ministry of Culture mourned Mohamed Mounir, noting his role in Egyptian and Arab singing. The Ministry highlighted the influence of his songs on successive generations of audiences. Amr Diab expressed his sadness at the loss of a brother, friend and colleague. Diab described Mounir as the owner of the modernist school of music and stressed that the influence of his art will continue. In her message, Yousra linked Mounir's songs to the memories of generations who grew up with his voice. She described his passing as a sad day for Egypt and the Arab world. Ragheb Alama confirmed that Mounir's songs will remain after his departure. Alama spoke about a career that spanned half a century during which he carried Nuba music to the world. Singer Ahlam wrote a prayer for the late artist for forgiveness and mercy. I asked God to place him in His spacious paradise. Sherine Abdel Wahab described Mohamed Mounir as one of the most important singers in the history of Egypt. She confirmed that it is an unforgettable mark and an integral part of Egypt’s memories. Isaad Younis said goodbye to the late artist with a message that carried feelings of love. Yunus prayed to God to grant him paradise and its bliss. Tamer Hosni described Mohamed Mounir as an older brother to the people of art and one of the pyramids of Egypt. Hosni called on his fans to recite Al-Fatihah for his soul. Karim Abdel Aziz spoke about the role of Mounir’s songs in shaping the awareness of his generation. Abdel Aziz Mounir was described as an authentic Egyptian legend. Mohamed Hamaki expressed the difficulty of saying goodbye to Mounir. Hamaki pointed out that his voice is linked to stages of his audience’s lives. Elissa saw that Mounir’s art went beyond singing to become part of the conscience of his fans. She described him as having an exceptional voice and an unparalleled artist. Wael Jassar described Mounir's voice as a homeland for many. Jassar prayed for his mercy, bidding him farewell with the phrase, “Oh, a piece of Egypt’s soul.” Nancy Ajram expressed her love for Mounir and her appreciation for his art and humanity. She confirmed that his voice and memory will remain present to his fans. Mohamed Henedy mourned the artist Mohamed Mounir, praying for mercy and forgiveness for him. Hend Sabry confirmed that Mounir's songs will remain a part of her life and memories. Mustafa Qamar expressed his inability to describe his sadness at the loss of Mounir. Qamar offered his condolences to his family and prayed for his highest paradise. Mohamed Imam mourned the artist Mohamed Mounir, describing him as the voice of Egypt. Ashraf Abdel Baqi prayed for his mercy and forgiveness. Carmen Suleiman confirmed that Mounir's voice left a special impact on his fans. Suleiman offered condolences to his family and lovers. Over the course of nearly fifty years, Mohamed Mounir presented an experience that expanded the presence of Nubian music in Egyptian song. His experience opened the song to jazz and African rhythms. Mounir brought into his experience memories of his childhood in Manshiyet al-Nuba in Aswan, where he was born on October 10, 1954. His family moved with the displacement of the Nubians due to the construction of the High Dam. Mounir studied television photography at the Faculty of Applied Arts at Helwan University. His singing steps began to become clear after he met the poet Abdel Rahim Mansour and then the composer Ahmed Munib. Mounir continued to collaborate with voices from multiple experiences and generations, from Hamid Baroudi to Amr Diab and Wigs. He maintained an interest in experimenting with new musical forms. With his departure, the Egyptian song lost a voice that carried Nubian music to a wide audience. He accompanied his songs with the dreams and stories of generations, and his works remain present in the memories of his listeners."
    }
   }
  },
@@ -7134,11 +7092,11 @@
    "ts": 1797881480000,
    "cat": "رياضة",
    "country": "المغرب",
-   "score": 58.704100555555556,
+   "score": 58.53199761111111,
    "verifiedBy": [
     "الشرق الأوسط"
    ],
-   "verifiedAt": 1797886880506,
+   "verifiedAt": 1797887168101,
    "matches": 1,
    "world": true,
    "realImg": "https://static.srpcdigital.com/styles/1200x600/public/2026-12/1920486.jpeg.webp?VersionId=HtU5a7sWCWUw_y9wCnDirdLCSl1XJCVC",
@@ -7382,12 +7340,12 @@
    "ts": 1797881980000,
    "cat": "عربي",
    "country": "ليبيا",
-   "score": 59.186263555555556,
+   "score": 58.837553166666666,
    "verifiedBy": [
     "سكاي نيوز عربية",
     "CNN عربي"
    ],
-   "verifiedAt": 1797886591514,
+   "verifiedAt": 1797887168100,
    "matches": 4,
    "world": true,
    "realImg": "https://www.skynewsarabia.com/images/v1/2026/12/21/1912761/1200/630/1-1912761.jpg",
@@ -7423,11 +7381,11 @@
    "ts": 1797884777000,
    "cat": "سياسة",
    "country": "إسرائيل",
-   "score": 67.7189338888889,
+   "score": 67.54683094444445,
    "verifiedBy": [
     "NYT World"
    ],
-   "verifiedAt": 1797886880505,
+   "verifiedAt": 1797887168099,
    "matches": 1,
    "world": true,
    "realImg": "",
@@ -7544,11 +7502,11 @@
    "ts": 1797881979000,
    "cat": "سياسة",
    "country": "",
-   "score": 63.38804022222222,
+   "score": 62.836942055555554,
    "verifiedBy": [
     "فرانس 24 عربي"
    ],
-   "verifiedAt": 1797886263629,
+   "verifiedAt": 1797887168099,
    "matches": 1,
    "world": false,
    "realImg": "https://s.france24.com/media/display/891511a2-fd62-11f1-b805-b345180e84f4/w:1280/p:16x9/AP26281592336525.jpg",
@@ -7557,7 +7515,7 @@
    "imgLicensed": false,
    "singleSource": true,
    "breaking": true,
-   "breakingSince": 1797882750164,
+   "breakingSince": 1797887168099,
    "numbersRemoved": [
     "4000",
     "3152",
@@ -7831,13 +7789,13 @@
    "ts": 1797883020000,
    "cat": "عربي",
    "country": "السعودية",
-   "score": 74.64521166666667,
+   "score": 74.47310872222222,
    "verifiedBy": [
     "اليوم السابع",
     "القدس العربي دولي"
    ],
-   "verifiedAt": 1797886880504,
-   "matches": 3,
+   "verifiedAt": 1797887168098,
+   "matches": 2,
    "world": true,
    "realImg": "https://img.youm7.com/xlarge/20240227010111111.jpg",
    "realVideo": "",
@@ -7872,17 +7830,17 @@
    "ts": 1797882749000,
    "cat": "سياسة",
    "country": "إسرائيل",
-   "score": 63.47960055555556,
+   "score": 63.30749761111111,
    "verifiedBy": [
     "عربي21",
     "سكاي نيوز عربية"
    ],
-   "verifiedAt": 1797886880505,
+   "verifiedAt": 1797887168099,
    "matches": 2,
    "world": true,
-   "realImg": "https://i.arabi21.com/arabi21/1200x630/12202610184439103614973.jpg",
+   "realImg": "",
    "realVideo": "",
-   "hasRealMedia": true,
+   "hasRealMedia": false,
    "imgLicensed": false,
    "singleSource": false,
    "breaking": false,
@@ -7895,8 +7853,8 @@
    },
    "en": {
     "title": "Maariv: Trump intends to test Eisenkot regarding understandings with Syria and Lebanon",
-    "summary": "The Hebrew newspaper Maariv confirmed on Monday that US President Donald Trump intends to test the readiness of the new Israeli Prime Minister Gadi Eisenkot to agree to security understandings with Syria and Lebanon.",
-    "body": "The Hebrew newspaper Maariv confirmed on Monday that US President Donald Trump intends to test the readiness of the new Israeli Prime Minister Gadi Eisenkot to agree to security understandings with Syria and Lebanon."
+    "summary": "The Hebrew newspaper Maariv confirmed on Monday that US President Donald Trump intends to test the readiness of the new Israeli Prime Minister Gadi Eizenkot to agree to security understandings with Syria and Lebanon.",
+    "body": "The Hebrew newspaper Maariv confirmed on Monday that US President Donald Trump intends to test the readiness of the new Israeli Prime Minister Gadi Eizenkot to agree to security understandings with Syria and Lebanon."
    }
   }
  },
@@ -7953,11 +7911,11 @@
    "ts": 1797879517000,
    "cat": "سياسة",
    "country": "",
-   "score": 65.50448944444445,
+   "score": 65.3323865,
    "verifiedBy": [
     "BBC World"
    ],
-   "verifiedAt": 1797886880505,
+   "verifiedAt": 1797887168099,
    "matches": 1,
    "world": false,
    "realImg": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/407e/live/fa308d90-fd6b-11f1-b462-6bbda1ac84cb.jpg",
@@ -7993,11 +7951,11 @@
    "ts": 1797875967000,
    "cat": "سياسة",
    "country": "",
-   "score": 63.511652444444444,
+   "score": 63.162942055555554,
    "verifiedBy": [
     "BBC World"
    ],
-   "verifiedAt": 1797886591513,
+   "verifiedAt": 1797887168099,
    "matches": 1,
    "world": false,
    "realImg": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/a6c6/live/7b8ac180-fd53-11f1-846a-eb263a05727a.jpg",
@@ -8006,7 +7964,7 @@
    "imgLicensed": false,
    "singleSource": true,
    "breaking": true,
-   "breakingSince": 1797883862611,
+   "breakingSince": 1797887168099,
    "numbersRemoved": [],
    "en": {
     "title": "Large mosaic unearthed at school where Aristotle taught Alexander the Great",
@@ -8016,7 +7974,7 @@
    "ar": {
     "title": "تم اكتشاف فسيفساء كبيرة في المدرسة التي كان أرسطو يدرس فيها الإسكندر الأكبر",
     "summary": "وقال وزير الثقافة اليوناني إن هذا الاكتشاف يعد \"أحد أجمل الفسيفساء\" من العصر الكلاسيكي.",
-    "body": "تم اكتشاف فسيفساء يعود تاريخها إلى القرن الرابع قبل الميلاد في موقع مدرسة قديمة في شمال اليونان، حيث يعتقد على نطاق واسع أن أرسطو كان يدرس الإسكندر الأكبر. قالت وزارة الثقافة اليونانية يوم الاثنين إن أعمال التنقيب في صالة الألعاب الرياضية الملكية في ميزا، بالقرب من قرية ناوسا، كشفت عن نمط أرضي متقن مصنوع من آلاف الحصى الصغيرة. وقالت الوزارة إن الفسيفساء تصور \"حديقة جنة كاملة\" وكل شيء \"يخضع لقوانين وتناغمات الهندسة المقدسة\". وقالت وزيرة الثقافة لينا ميندوني إن هذا الاكتشاف هو \"إلى حد بعيد أكبر وواحد من أجمل، إن لم يكن أجمل، الأعمال الفنية النادرة من هذا النوع\" من العصر الكلاسيكي. كما وصف ميندوني الفسيفساء التي تبلغ مساحتها 150 مترًا مربعًا (1615 قدمًا مربعًا) بأنها \"اكتشاف مهم للغاية\" يثري \"معرفتنا بالفن والهندسة المعمارية والوظيفة التعليمية\" للمبنى. وقالت الوزارة إنه تمت إزالة التربة و\"طبقة رقيقة وصلبة للغاية من الرماد والأملاح\" بعناية من حوالي نصف الفسيفساء. وأضافت أنه سيتم الانتهاء من الكشف عن الفسيفساء خلال مرحلة التنقيب المقبلة. وقال ميندوني إن أعمال التنقيب تسلط الضوء على المستوى العالي للتعليم والثقافة الجمالية والإبداع الفني في المملكة المقدونية في القرن الرابع قبل الميلاد. وأضافت أن المدرسة هي \"المكان الذي علم فيه أرسطو الإسكندر والشباب المقدونيين الذين غيروا العالم القديم بأفعالهم\". تصف الموسوعة البريطانية الفيلسوف اليوناني القديم أرسطو (384-322 قبل الميلاد) بأنه أحد أعظم الشخصيات الفكرية في العصور الكلاسيكية القديمة والتاريخ الغربي. في عام 343 أو 342 قبل الميلاد، أمر الملك فيليب الثاني ملك مقدونيا أرسطو بالعمل كمعلم لابنه البالغ من العمر 13 عامًا، والذي سيصبح القائد العسكري الإسكندر الأكبر، وفقًا لمجلة بريتانيكا. وتقول الموسوعة إن إمبراطورية الإسكندر الأكبر امتدت من نهر الدانوب إلى نهر السند بحلول عام 326 قبل الميلاد."
+    "body": "تم اكتشاف فسيفساء يعود تاريخها إلى القرن الرابع قبل الميلاد في موقع مدرسة قديمة في شمال اليونان، حيث يعتقد على نطاق واسع أن أرسطو كان يدرس الإسكندر الأكبر. قالت وزارة الثقافة اليونانية يوم الاثنين إن أعمال التنقيب في صالة الألعاب الرياضية الملكية في ميزا، بالقرب من قرية ناوسا، كشفت عن نمط أرضي متقن مصنوع من آلاف الحصى الصغيرة. وقالت الوزارة إن الفسيفساء تصور \"حديقة الجنة بأكملها\" وكل شيء \"يخضع لقوانين وتناغم الهندسة المقدسة\". وقالت وزيرة الثقافة لينا ميندوني إن هذا الاكتشاف هو \"إلى حد بعيد أكبر وواحد من أجمل، إن لم يكن أجمل، الأعمال الفنية النادرة من هذا النوع\" من العصر الكلاسيكي. كما وصف ميندوني الفسيفساء التي تبلغ مساحتها 150 مترًا مربعًا (1615 قدمًا مربعًا) بأنها \"اكتشاف مهم للغاية\" يثري \"معرفتنا بالفن والهندسة المعمارية والوظيفة التعليمية\" للمبنى. وقالت الوزارة إنه تمت إزالة التربة و\"طبقة رقيقة وصلبة للغاية من الرماد والأملاح\" بعناية من حوالي نصف الفسيفساء. وأضافت أنه سيتم الانتهاء من الكشف عن الفسيفساء خلال مرحلة التنقيب المقبلة. وقال ميندوني إن أعمال التنقيب تسلط الضوء على المستوى العالي للتعليم والثقافة الجمالية والإبداع الفني في المملكة المقدونية في القرن الرابع قبل الميلاد. وأضافت أن المدرسة هي \"المكان الذي علم فيه أرسطو الإسكندر والشباب المقدونيين الذين غيروا العالم القديم بأفعالهم\". تصف الموسوعة البريطانية الفيلسوف اليوناني القديم أرسطو (384-322 قبل الميلاد) بأنه أحد أعظم الشخصيات الفكرية في العصور الكلاسيكية القديمة والتاريخ الغربي. في عام 343 أو 342 قبل الميلاد، أمر الملك فيليب الثاني ملك مقدونيا أرسطو بالعمل كمعلم لابنه البالغ من العمر 13 عامًا، والذي سيصبح القائد العسكري الإسكندر الأكبر، وفقًا لمجلة بريتانيكا. وتقول الموسوعة إن إمبراطورية الإسكندر الأكبر امتدت من نهر الدانوب إلى نهر السند بحلول عام 326 قبل الميلاد."
    }
   }
  },
@@ -8033,30 +7991,29 @@
    "ts": 1797883250000,
    "cat": "سياسة",
    "country": "أمريكا",
-   "score": 67.78576722222222,
+   "score": 67.61366427777779,
    "verifiedBy": [
-    "Al Jazeera English",
-    "Arab News"
+    "Al Jazeera English"
    ],
-   "verifiedAt": 1797886880505,
-   "matches": 2,
+   "verifiedAt": 1797887168099,
+   "matches": 1,
    "world": true,
    "realImg": "https://www.aljazeera.com/wp-content/uploads/2026/06/AP26118445373931-1781278957.jpg?resize=1920%2C1440",
    "realVideo": "",
    "hasRealMedia": true,
    "imgLicensed": false,
-   "singleSource": false,
-   "breaking": false,
-   "breakingSince": 0,
+   "singleSource": true,
+   "breaking": true,
+   "breakingSince": 1797887168099,
    "numbersRemoved": [],
    "en": {
     "title": "US issues travel restrictions on four members of UK-based Palestine Action",
-    "summary": "The United States has imposed visa restrictions on four members of Palestine Action from the UK, following their involvement in causing damage to a UK factory run by Israeli arms manufacturer Elbit Systems.",
+    "summary": "Cofounder accuses US government of seeking to influence UK appeal of members of pro-Palestine group.",
     "body": "The United States has imposed visa restrictions on four members of Palestine Action in the latest move against the United Kingdom-based antiwar group.\nThe announcement on Monday came months after the administration of US President Donald Trump imposed sanctions on the UK-based organisation, labelling it a “Specially Designated Global Terrorist” organisation.\nA Department of State spokesman did not directly identify the four members in question. He said they were involved in “causing major damage” to a UK factory operated by Elbit Systems, Israel’s largest private weapons contractor, in 2024.\n“Far-left terrorist and aligned groups, like Palestine Action, often use sophisticated, organised networks to perpetrate violence as a political tool – seeking to implement an extreme political vision through intimidation and coordinated campaigns of terror,” spokesman Tommy Pigott said in a statement.\nHe added the visa restrictions would “safeguard the American homeland”.\nFour members of Palestine Action, 30-year-old Charlotte Head, 24-year-old Samuel Corner, 31-year-old Leona Kamio and 22-year-old Fatema Rajwani, were sentenced to prison in June this year for damaging an Elbit Systems facility near Bristol in August 2024.\nIn a post on X, Palestine Action cofounder Huda Ammori accused the Trump administration of seeking to influence the four members’ ongoing appeal of the “terror” charges against them.\n“This is just a cynical ploy to influence the outcome of the four’s appeal against their unprecedented terrorism sentence,” she said.\nThe UK government proscribed Palestine Action in July 2025 as a “terrorist organisation”, making support for the organisation, including carrying signs, a criminal offence.\nAt least 2,779 people were arrested in Great Britain in 2025 for supporting the group, in what represented a 1,114 percent increase in arrests under the Terrorism Act 2000 compared to the previous year, according to government data.\nSpeaking to Al Jazeera in November, Ammori said the harsh government response underscored the potency of the group’s actions.\n“Their repression demonstrates to ordinary people how effective direct action is. It is precisely because direct action threatens the Israeli war machine that they must [throw] everything at our movement to protect the military-industrial complex,” Ammori said."
    },
    "ar": {
     "title": "الولايات المتحدة تصدر قيود سفر على أربعة أعضاء في منظمة العمل الفلسطيني ومقرها المملكة المتحدة",
-    "summary": "فرضت الولايات المتحدة قيودًا على تأشيرة دخول أربعة أعضاء من منظمة العمل الفلسطيني من المملكة المتحدة، بعد تورطهم في التسبب في أضرار لمصنع في المملكة المتحدة تديره شركة تصنيع الأسلحة الإسرائيلية \"إلبيت سيستمز\".",
+    "summary": "يتهم أحد المؤسسين الحكومة الأمريكية بالسعي للتأثير على جاذبية المملكة المتحدة لأعضاء المجموعة المؤيدة لفلسطين.",
     "body": "فرضت الولايات المتحدة قيودا على تأشيرة دخول أربعة أعضاء من منظمة العمل الفلسطيني في أحدث خطوة ضد المجموعة المناهضة للحرب ومقرها المملكة المتحدة. وجاء هذا الإعلان يوم الاثنين بعد أشهر من فرض إدارة الرئيس الأمريكي دونالد ترامب عقوبات على المنظمة التي تتخذ من المملكة المتحدة مقرا لها، ووصفتها بأنها منظمة “إرهابية عالمية محددة بشكل خاص”. ولم يحدد متحدث باسم وزارة الخارجية هوية الأعضاء الأربعة المعنيين بشكل مباشر. وقال إنهم متورطون في “التسبب في أضرار جسيمة” لمصنع بريطاني تديره شركة إلبيت سيستمز، أكبر مقاول أسلحة خاص في إسرائيل، في عام 2024. وقال المتحدث تومي بيجوت في بيان: “إن الجماعات الإرهابية اليسارية المتطرفة والجماعات المتحالفة معها، مثل منظمة العمل الفلسطيني، غالبا ما تستخدم شبكات متطورة ومنظمة لارتكاب العنف كأداة سياسية – وتسعى إلى تنفيذ رؤية سياسية متطرفة من خلال التخويف وحملات الإرهاب المنسقة”. وأضاف أن القيود على التأشيرات من شأنها \"حماية الوطن الأمريكي\". حُكم على أربعة أعضاء في منظمة العمل الفلسطيني، وهم شارلوت هيد البالغة من العمر 30 عامًا، وصامويل كورنر البالغ من العمر 24 عامًا، وليونا كاميو البالغة من العمر 31 عامًا، وفاطمة راجواني البالغة من العمر 22 عامًا، بالسجن في يونيو من هذا العام بتهمة إتلاف منشأة إلبيت سيستمز بالقرب من بريستول في أغسطس 2024. وفي منشور على موقع X، اتهمت هدى عموري، إحدى مؤسسي منظمة العمل الفلسطيني، إدارة ترامب بالسعي للتأثير على استئناف الأعضاء الأربعة المستمر لتهم “الإرهاب” الموجهة إليهم. وقالت: \"هذه مجرد حيلة ساخرة للتأثير على نتيجة استئناف الأربعة ضد حكمهم غير المسبوق بالإرهاب\". وحظرت حكومة المملكة المتحدة منظمة العمل الفلسطيني في يوليو/تموز 2025 باعتبارها \"منظمة إرهابية\"، مما يجعل دعم المنظمة، بما في ذلك حمل اللافتات، جريمة جنائية. وتم القبض على ما لا يقل عن 2779 شخصًا في بريطانيا العظمى في عام 2025 لدعمهم التنظيم، وهو ما يمثل زيادة بنسبة 1114 بالمائة في الاعتقالات بموجب قانون الإرهاب لعام 2000 مقارنة بالعام السابق، وفقًا للبيانات الحكومية. وفي حديثه لقناة الجزيرة في نوفمبر، قال عموري إن رد الحكومة القاسي أكد على فعالية تصرفات الجماعة. وقال عموري: \"يُظهر قمعهم للناس العاديين مدى فعالية العمل المباشر. ولأن العمل المباشر يهدد آلة الحرب الإسرائيلية على وجه التحديد، يجب عليهم [رمي] كل شيء على حركتنا لحماية المجمع الصناعي العسكري\"."
    }
   }
@@ -8074,11 +8031,11 @@
    "ts": 1797884039000,
    "cat": "رياضة",
    "country": "أمريكا",
-   "score": 42.44454133333333,
+   "score": 42.095830944444444,
    "verifiedBy": [
     "الشرق الأوسط"
    ],
-   "verifiedAt": 1797886591516,
+   "verifiedAt": 1797887168104,
    "matches": 1,
    "world": true,
    "realImg": "https://static.srpcdigital.com/styles/1200x600/public/2026-12/1920604.jpeg.webp?VersionId=BtB3rtEYQepLM7mJeo.0qnIOczqFOGz2",
@@ -8087,7 +8044,7 @@
    "imgLicensed": false,
    "singleSource": true,
    "breaking": true,
-   "breakingSince": 1797884162622,
+   "breakingSince": 1797887168104,
    "numbersRemoved": [
     "2030"
    ],
@@ -8199,11 +8156,11 @@
    "ts": 1797884098000,
    "cat": "رياضة",
    "country": "",
-   "score": 43.30398944444445,
+   "score": 43.1318865,
    "verifiedBy": [
     "CNN عربي"
    ],
-   "verifiedAt": 1797886880509,
+   "verifiedAt": 1797887168104,
    "matches": 3,
    "world": false,
    "realImg": "https://cnn-arabic-images.cnn.io/cloudinary/image/upload/x_0,y_51,w_3745,h_2106,c_crop/w_1920,h_1008,c_fill,q_auto,g_center/t_cnnarabic_watermark_logo_v5/cnnarabic/2026/12/21/images/353336.jpg",
@@ -8241,12 +8198,12 @@
    "ts": 1797884670000,
    "cat": "سياسة",
    "country": "السعودية",
-   "score": 84.65354500000001,
+   "score": 84.48144205555556,
    "verifiedBy": [
     "Egyptian Gazette",
     "Gulf News"
    ],
-   "verifiedAt": 1797886880503,
+   "verifiedAt": 1797887168097,
    "matches": 2,
    "world": true,
    "realImg": "https://egyptian-gazette.com/wp-content/uploads/2026/09/MFA-1.webp",
@@ -8282,12 +8239,12 @@
    "ts": 1797881300000,
    "cat": "سياسة",
    "country": "",
-   "score": 61.770708,
+   "score": 61.42199761111111,
    "verifiedBy": [
     "الأناضول",
     "الشرق الأوسط"
    ],
-   "verifiedAt": 1797886591513,
+   "verifiedAt": 1797887168100,
    "matches": 3,
    "world": false,
    "realImg": "https://web-cdnprod.aa.com.tr/uploads/Contents/2026/12/21/thumbs_b_c_6afc1e5fd9d5d41427279fc2a04cbf68.jpg",
@@ -8365,11 +8322,11 @@
    "ts": 1797884743000,
    "cat": "سياسة",
    "country": "العراق",
-   "score": 81.6981561111111,
+   "score": 81.52605316666666,
    "verifiedBy": [
     "الأناضول"
    ],
-   "verifiedAt": 1797886880503,
+   "verifiedAt": 1797887168098,
    "matches": 1,
    "world": true,
    "realImg": "https://web-cdnprod.aa.com.tr/uploads/Contents/2026/12/21/thumbs_b_c_70ee5441b1368788913eaecf565abac6.jpg",
@@ -8405,11 +8362,11 @@
    "ts": 1797885803000,
    "cat": "سياسة",
    "country": "العراق",
-   "score": 67.34593388888888,
+   "score": 67.17383094444445,
    "verifiedBy": [
     "سكاي نيوز عربية"
    ],
-   "verifiedAt": 1797886880505,
+   "verifiedAt": 1797887168099,
    "matches": 1,
    "world": true,
    "realImg": "https://www.skynewsarabia.com/images/v1/2026/12/22/1912773/1200/630/1-1912773.jpg",
@@ -8445,11 +8402,11 @@
    "ts": 1797884851000,
    "cat": "عالمي",
    "country": "إسبانيا",
-   "score": 62.76415611111111,
+   "score": 62.592053166666666,
    "verifiedBy": [
     "Al Jazeera English"
    ],
-   "verifiedAt": 1797886880505,
+   "verifiedAt": 1797887168099,
    "matches": 1,
    "world": true,
    "realImg": "https://www.aljazeera.com/wp-content/uploads/2026/12/getty_6b295f7bd2-1797873531.jpg?resize=1920%2C1440",
@@ -8468,7 +8425,7 @@
    "ar": {
     "title": "تعرضت هيئة المرور الإسبانية لهجوم إلكتروني، وتعطلت الخدمات",
     "summary": "تقول الهيئة إن معلومات المواطنين محمية، بعد أيام فقط من هجوم إلكتروني على مشغل السكك الحديدية الإسباني.",
-    "body": "قالت هيئة المرور والسلامة على الطرق الإسبانية إن هجومًا إلكترونيًا أثر على بعض خدماتها وحذرت من \"اضطرابات مؤقتة خلال الأيام المقبلة\". ولم تحدد المديرية العامة للمرور الخدمات التي تأثرت، مكتفية بالقول إنه سيتم إعادة تشغيلها “تدريجيا”. وفي بيان نُشر على موقع X يوم الاثنين، قالت DGT إنه تم اتخاذ \"إجراءات استثنائية\" لضمان أمن الأنظمة وحماية معلومات المواطنين. تعرضت كل من وكالة الضرائب، ومشغل المطار Aena، وشركة الأدوية Grifols، والمنظمة الوطنية لزراعة الأعضاء، ومعالج الدفع Redsys، لهجمات إلكترونية في الأشهر الأخيرة. قالت هيئة حماية البيانات الإسبانية إنها تلقت 8853 إخطارًا بانتهاكات البيانات الشخصية – بزيادة قدرها 224 بالمائة عن العام الماضي. ومن بين تلك الإخطارات، كان هناك 1,767 إخطارًا في شهر نوفمبر وحده، وهو ما ألقت الهيئة باللوم فيه على التهديدات السيبرانية المتطورة بشكل متزايد والمدعومة بالذكاء الاصطناعي. تعرضت الشركات والخدمات العامة في جميع أنحاء العالم لموجة من الهجمات الإلكترونية المدعومة بالذكاء الاصطناعي في الأشهر الأخيرة، مما أدى إلى تعطيل العمليات وكشف البيانات الحساسة عبر القطاعات، بدءًا من الرعاية الصحية إلى النقل والطاقة. وفي يوم الاثنين أيضًا، قالت الحكومة الليبية إن خوادمها تعرضت للهجوم، في حين تم استهداف وزارة الشؤون الداخلية الأسترالية يوم الأحد."
+    "body": "قالت هيئة المرور والسلامة على الطرق الإسبانية إن هجومًا إلكترونيًا أثر على بعض خدماتها وحذرت من \"اضطرابات مؤقتة خلال الأيام المقبلة\". ولم تحدد المديرية العامة للمرور الخدمات التي تأثرت، مكتفية بالقول إنه سيتم إعادة تشغيلها “تدريجيا”. وفي بيان نُشر على موقع X يوم الاثنين، قالت DGT إنه تم اتخاذ \"إجراءات استثنائية\" لضمان أمن الأنظمة وحماية معلومات المواطنين. تعرضت كل من وكالة الضرائب، ومشغل المطار Aena، وشركة الأدوية Grifols، والمنظمة الوطنية لزراعة الأعضاء، ومعالج الدفع Redsys، لهجمات إلكترونية في الأشهر الأخيرة. قالت هيئة حماية البيانات الإسبانية إنها تلقت 8853 إخطارًا بانتهاكات البيانات الشخصية – بزيادة قدرها 224 بالمائة عن العام الماضي. ومن بين تلك الإخطارات، كان هناك 1,767 إخطارًا في شهر نوفمبر وحده، وهو ما ألقت الهيئة باللوم فيه على التهديدات السيبرانية المتطورة بشكل متزايد والمدعومة بالذكاء الاصطناعي. تعرضت الشركات والخدمات العامة في جميع أنحاء العالم لموجة من الهجمات الإلكترونية المدعومة بالذكاء الاصطناعي في الأشهر الأخيرة، مما أدى إلى تعطيل العمليات وكشف البيانات الحساسة عبر القطاعات، بدءًا من الرعاية الصحية إلى النقل والطاقة. وفي يوم الاثنين أيضًا، قالت الحكومة الليبية إن خوادمها تعرضت للهجوم، بينما تم استهداف وزارة الشؤون الداخلية الأسترالية يوم الأحد."
    }
   }
  },
@@ -8485,11 +8442,11 @@
    "ts": 1797880922000,
    "cat": "سياسة",
    "country": "إيران",
-   "score": 61.539708,
+   "score": 61.19099761111111,
    "verifiedBy": [
     "الأناضول"
    ],
-   "verifiedAt": 1797886591513,
+   "verifiedAt": 1797887168100,
    "matches": 1,
    "world": true,
    "realImg": "https://web-cdnprod.aa.com.tr/uploads/Contents/2026/12/21/thumbs_b_c_2bd9e6c8a290e0cb8c8ff14c0dcb36cb.jpg",
@@ -8498,7 +8455,7 @@
    "imgLicensed": false,
    "singleSource": true,
    "breaking": true,
-   "breakingSince": 1797886591513,
+   "breakingSince": 1797887168100,
    "numbersRemoved": [],
    "ar": {
     "title": "آيزنكوت: إيران على رأس جدول أعمال زيارتي إلى واشنطن",
@@ -8566,12 +8523,12 @@
    "ts": 1797886214000,
    "cat": "عربي",
    "country": "إيران",
-   "score": 59.597100555555556,
+   "score": 59.42499761111111,
    "verifiedBy": [
     "القدس العربي",
     "الأناضول"
    ],
-   "verifiedAt": 1797886880506,
+   "verifiedAt": 1797887168100,
    "matches": 3,
    "world": true,
    "realImg": "https://www.alquds.co.uk/wp-content/uploads/2026/12/10-15.jpg",
@@ -8599,19 +8556,19 @@
   "title": "قبضة أميركا الجديدة على كوبا",
   "label": "اقتصاد",
   "cat": "اقتصاد",
-  "ts": 1797885926000,
+  "ts": 1797886903000,
   "s": {
    "link": "https://www.nytimes.com/2026/12/21/world/cuba-us-fuel-openai.html",
    "src": "NYT World",
    "lang": "en",
-   "ts": 1797885926000,
+   "ts": 1797886903000,
    "cat": "اقتصاد",
    "country": "",
-   "score": 68.42110055555555,
+   "score": 68.84605316666666,
    "verifiedBy": [
     "NYT World"
    ],
-   "verifiedAt": 1797886880505,
+   "verifiedAt": 1797887168098,
    "matches": 1,
    "world": false,
    "realImg": "",
@@ -8768,12 +8725,12 @@
    "ts": 1797886491000,
    "cat": "سياسة",
    "country": "تركيا",
-   "score": 65.76637833333334,
+   "score": 65.59427538888889,
    "verifiedBy": [
     "القدس العربي دولي",
     "الأناضول"
    ],
-   "verifiedAt": 1797886880505,
+   "verifiedAt": 1797887168099,
    "matches": 2,
    "world": true,
    "realImg": "https://cdn.alquds.com/uploads/eb0db00fa2f7f306d0925e5a9f8d3471.jpg",
@@ -8798,25 +8755,24 @@
  },
  {
   "id": "c9a3e9f7f8",
-  "title": "استهداف سفينتين في مضيق هرمز، وارتفاع أسعار النفط وسط مخاوف بشأن الإمدادات",
+  "title": "استهداف سفينتين في مضيق هرمز وأسعار النفط ترتفع وسط مخاوف من اضطراب الإمدادات",
   "label": "اقتصاد",
   "cat": "اقتصاد",
-  "ts": 1797878769000,
+  "ts": 1797887062000,
   "s": {
    "link": "https://www.bbc.com/arabic/articles/cqrmmwlj9jvlo?at_medium=RSS&at_campaign=rss",
    "src": "BBC عربي",
    "lang": "ar",
-   "ts": 1797878769000,
+   "ts": 1797887062000,
    "cat": "اقتصاد",
    "country": "",
-   "score": 64.04737833333334,
+   "score": 68.94321983333333,
    "verifiedBy": [
     "BBC عربي",
-    "الرؤية عمان",
     "الشرق الأوسط"
    ],
-   "verifiedAt": 1797886880505,
-   "matches": 3,
+   "verifiedAt": 1797887168098,
+   "matches": 2,
    "world": false,
    "realImg": "https://ichef.bbci.co.uk/news/1200/branded_arabic/1d61/live/a89dcda0-fd6e-11f1-83aa-1be806eb3ef7.png",
    "realVideo": "",
@@ -8827,12 +8783,12 @@
    "breakingSince": 0,
    "numbersRemoved": [],
    "ar": {
-    "title": "استهداف سفينتين في مضيق هرمز، وارتفاع أسعار النفط وسط مخاوف بشأن الإمدادات",
+    "title": "استهداف سفينتين في مضيق هرمز وأسعار النفط ترتفع وسط مخاوف من اضطراب الإمدادات",
     "summary": "أعلنت هيئة عمليات التجارة البحرية البريطانية تعرّض سفينتين للاستهداف بمقذوفين مجهولين أثناء عبورهما مضيق هرمز، مما أدى إلى اندلاع حرائق على متنيهما، في حين ارتفعت أسعار النفط العالمية وسط مخاوف من اضطراب الإمدادات جراء تصاعد الهجمات على السفن ومنشآت الطاقة في الشرق الأوسط.",
     "body": "أعلنت هيئة عمليات التجارة البحرية البريطانية عن تعرّض سفينتين للاستهداف بمقذوفين مجهولين أثناء عبورهما مضيق هرمز، مما أدى إلى اندلاع حرائق على متنيهما.\nوقالت الهيئة إن ربان ناقلة نفط أبلغ عن إصابة مقدمة سفينته بمقذوف مجهول، مما تسبب في اندلاع حريق جرى إخماده، دون ورود تقارير عن إصابات بشرية أو أضرار بيئية.\nوكانت الهيئة قد أعلنت في وقت سابق تعرض سفينة لنقل البضائع السائبة لمقذوف مجهول أصاب جانبها الأيمن وأدى إلى نشوب حريق، داعية السفن العابرة للمنطقة إلى توخي الحذر.\nوارتفع عدد السفن التي تعرّضتْ للاستهداف في مضيق هرمز وحوله إلى رقم قياسي جديد، وفق تحليلٍ لبيانات حصلت عليها بي بي سي من هيئة عمليات التجارة البحرية البريطانية.\nوبحسب خبراء، فإن إيران وسّعت النطاق الجغرافي لهجماتها، في محاولة لعرقلة عمليات حراسة ناقلات النفط عبر المضيق التي تقودها الولايات المتحدة.\nومنذ اندلاع الحرب في الشرق الأوسط في فبراير/شباط، إثر هجمات إسرائيلية وأمريكية على إيران، سعت طهران إلى تقييد حركة الملاحة عبر مضيق هرمز، واستهدفت مراراً سفناً تعبره دون إذن منها.\nوقبل اندلاع الحرب، كان نحو خُمس إمدادات النفط والغاز الطبيعي المسال في العالم يمر عبر المضيق الإستراتيجي.\nوفي المقابل، تواصل الولايات المتحدة فرض حصار بحري على الموانئ الإيرانية في إطار مساعيها لتشديد الضغوط الاقتصادية على طهران.\nوقالت القيادة المركزية الأمريكية عبر منصة إكس إن قواتها أعادت توجيه 174 سفينة تجارية وعطّلت سبع سفن حاولت خرق الحصار حتى 20 ديسمبر/كانون الأول، بينما سمحت بمرور 122 سفينة لأسباب إنسانية.\nواتهم الرئيس الأمريكي دونالد ترامب، الاثنين، الديمقراطيين بـ \"منْح وثيقة أمل\" لإيران عبر عرقلة مسودة مشروع قانون التفويض السنوي للدفاع.\nوحذّر ترامب من أن هذه الخطوة من جانب الديمقراطيين \"ستكلفنا وقتاً وأرواحاً\"، على حدّ تعبيره.\nوقال ترامب، عبر منصته للتواصل الاجتماعي تروث سوشال، إن إيران تعاني خسائر فادحة وكادت تستسلم أو توقع على صفقة\".\nلكنه استدرك مؤكداً بأن الولايات المتحدة \"ستنتصر\" بغضّ النظر عن أي شيء، متعهداً بعدم السماح لإيران بامتلاك سلاح نووي.\nتصريحات ترامب أعقبت تصويتاً جرى في مجلس الشيوخ يوم الأحد على مسودة مشروع قانون التفويض السنوي للدفاع لعام 2027 والبالغ قيمته 1.15 تريليون دولار.\nوجاء التصويت 56 صوتاً موافقاً، مقابل 42 رافضاً؛ وتحتاج المسودة موافقة 60 عضواً على الأقل لتمريرها.\nولم يعرقل الكونغرس مسودة مشروع قانون التفويض السنوي للدفاع منذ عام 1961.\nفي حين ارتفعت أسعار النفط العالمية وسط مخاوف من اضطراب الإمدادات جراء تصاعد الهجمات على السفن ومنشآت الطاقة في الشرق الأوسط.\nوارتفعت أسعار النفط، الاثنين، مع تزايد المخاوف بشأن اضطراب حركة الشحن، على خلفية تصاعد الهجمات على ناقلات النفط في الشرق الأوسط واستهداف الحوثيين، المدعومين من إيران، منشآت النفط والغاز في السعودية.\nوصعدت العقود الآجلة لخام برنت بنسبة 0.6 في المئة إلى 90.53 دولاراً للبرميل بحلول الساعة 04:30 بتوقيت غرينتش، بينما ارتفعت العقود الآجلة لخام غرب تكساس الوسيط الأمريكي تسليم يناير/كانون الثاني بالنسبة ذاتها إلى 81.74 دولاراً للبرميل.\nوقالت بريانكا ساشديفا، رئيسة قسم رؤى الأسواق لدى شركة \"فيليب نوفا\"، إن المشكلة لا تكمن بالضرورة في نقص إمدادات النفط، بل في حالة عدم اليقين المحيطة بوصولها إلى الأسواق العالمية."
    },
    "en": {
-    "title": "Two ships were targeted in the Strait of Hormuz, and oil prices rose amid concerns about supplies",
+    "title": "Two ships were targeted in the Strait of Hormuz, and oil prices rise amid fears of supply disruption",
     "summary": "The British Maritime Trade Operations Authority announced that two ships were targeted by unknown projectiles while crossing the Strait of Hormuz, causing fires to break out on board, while global oil prices rose amid fears of supply disruption due to escalating attacks on ships and energy facilities in the Middle East.",
     "body": "The British Maritime Trade Operations Authority announced that two ships were targeted by unknown projectiles while crossing the Strait of Hormuz, which led to fires breaking out on board. The authority said that the captain of an oil tanker reported that the front of his ship was hit by an unknown projectile, causing a fire that was extinguished, without reports of human injuries or environmental damage. The authority had previously announced that a ship transporting bulk goods was hit by an unknown projectile that hit its right side and led to a fire, calling on ships crossing the area to be careful. The number of ships targeted in and around the Strait of Hormuz has risen to a new record, according to an analysis of data obtained by the BBC from the British Maritime Trade Operations Authority. According to experts, Iran has expanded the geographical scope of its attacks, in an attempt to obstruct the US-led operations to guard oil tankers across the strait. Since the outbreak of war in the Middle East in February, following Israeli and American attacks on Iran, Tehran has sought to restrict navigation through the Strait of Hormuz, and has repeatedly targeted ships crossing it without its permission. Before the outbreak of war, about a fifth of the world's oil and liquefied natural gas supplies passed through the strategic strait. In contrast, the United States continues to impose a naval blockade on Iranian ports as part of its efforts to increase economic pressure on Tehran. The US Central Command said on the X platform that its forces redirected 174 commercial ships and disabled seven ships that attempted to violate the blockade until December 20, while allowing 122 ships to pass for humanitarian reasons. On Monday, US President Donald Trump accused Democrats of \"providing a document of hope\" to Iran by obstructing the draft annual defense authorization bill. Trump warned that this step by the Democrats “will cost us time and lives,” as he put it. Trump said, through his social media platform, Truth Social, that “Iran is suffering huge losses and is on the verge of surrendering or signing a deal.” But he went on to stress that the United States “will win” regardless of anything, pledging not to allow Iran to possess a nuclear weapon. Trump's statements followed a vote in the Senate on Sunday on a draft of the $1.15 trillion annual defense authorization bill for 2027. The vote was 56 in favor, compared to 42 against. The draft requires the approval of at least 60 members to pass. Congress has not obstructed the draft annual defense authorization bill since 1961. Meanwhile, global oil prices rose amid fears of supply disruption due to escalating attacks on ships and energy facilities in the Middle East. Oil prices rose on Monday, with growing concerns about disruption to shipping traffic, against the backdrop of escalating attacks on oil tankers in the Middle East and the Houthis, who are supported by Iran, targeting oil and gas facilities in Saudi Arabia. Brent crude futures rose by 0.6 percent to $90.53 per barrel by 04:30 GMT, while US West Texas Intermediate crude futures for January delivery rose by the same percentage to $81.74 per barrel. Priyanka Sachdeva, head of market insights at Philip Nova, said that the problem is not necessarily the lack of oil supplies, but rather the uncertainty surrounding its arrival in global markets."
    }
@@ -8851,11 +8807,11 @@
    "ts": 1797886571000,
    "cat": "عربي",
    "country": "العراق",
-   "score": 60.815267222222225,
+   "score": 60.64316427777778,
    "verifiedBy": [
     "CNN عربي"
    ],
-   "verifiedAt": 1797886880505,
+   "verifiedAt": 1797887168100,
    "matches": 1,
    "world": true,
    "realImg": "https://media.cnn.com/api/v1/images/stellar/prod/353337.jpg?c=16x9&q=w_800,c_fill",
@@ -9004,6 +8960,46 @@
     "title": "رافينيا يقود برشلونة للفوز باللقب بعد تبديل مركزه الأخير",
     "summary": "برشلونة: يدخل برشلونة العطلة الشتوية بفارق ثماني نقاط عن ريال مدريد صاحب المركز الثاني في الدوري الإسباني، مدفوعًا بأداء رافينيا الرائع أمام المرمى. يمكن القول إنه لا يوجد لاعب يجسد النهج الهجومي العدواني والضغط المكثف الذي ميز فترة المدير الفني هانسي فليك في برشلونة أكثر من البرازيلي البالغ من العمر عامًا، والذي أصبح قلب الهجوم هذا الموسم. اسمه",
     "body": "برشلونة: يدخل برشلونة العطلة الشتوية بفارق ثماني نقاط عن ريال مدريد صاحب المركز الثاني في الدوري الإسباني، مدفوعًا بأداء رافينيا الرائع أمام المرمى. يمكن القول إنه لا يوجد لاعب يجسد النهج الهجومي العدواني والضغط المكثف الذي ميز فترة المدير الفني هانسي فليك في برشلونة أكثر من البرازيلي البالغ من العمر عامًا، والذي أصبح قلب الهجوم هذا الموسم. تم تعيين رافينيا كقائد للفريق من قبل فليك في أغسطس، ولديه أهداف في المباريات في جميع المسابقات. ر"
+   }
+  }
+ },
+ {
+  "id": "b853fa7e33",
+  "title": "الأمم المتحدة تستعد لتعيين رئيس \"تصريف الأعمال\" مع اقتراب الأزمة",
+  "label": "عالمي",
+  "cat": "عالمي",
+  "ts": 1797886749000,
+  "s": {
+   "link": "https://www.nytimes.com/2026/12/21/world/americas/un-interim-secretary-general.html",
+   "src": "NYT World",
+   "lang": "en",
+   "ts": 1797886749000,
+   "cat": "عالمي",
+   "country": "",
+   "score": 62.75194205555555,
+   "verifiedBy": [
+    "NYT World"
+   ],
+   "verifiedAt": 1797887168099,
+   "matches": 1,
+   "world": false,
+   "realImg": "",
+   "realVideo": "",
+   "hasRealMedia": false,
+   "imgLicensed": false,
+   "singleSource": true,
+   "breaking": true,
+   "breakingSince": 1797887168099,
+   "numbersRemoved": [],
+   "en": {
+    "title": "United Nations Set to Appoint a ‘Caretaker’ Leader as Crisis Looms",
+    "summary": "The selection process for a secretary general to lead the world body has been long and fraught, prompting the Security Council to recommend an interim chief.",
+    "body": "The selection process for a secretary general to lead the world body has been long and fraught, prompting the Security Council to recommend an interim chief."
+   },
+   "ar": {
+    "title": "الأمم المتحدة تستعد لتعيين رئيس \"تصريف الأعمال\" مع اقتراب الأزمة",
+    "summary": "وكانت عملية اختيار أمين عام لقيادة المنظمة الدولية طويلة ومحفوفة بالمخاطر، مما دفع مجلس الأمن إلى التوصية بتعيين أمين عام مؤقت.",
+    "body": "وكانت عملية اختيار أمين عام لقيادة المنظمة الدولية طويلة ومحفوفة بالمخاطر، مما دفع مجلس الأمن إلى التوصية بتعيين أمين عام مؤقت."
    }
   }
  }
