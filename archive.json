@@ -1079,13 +1079,13 @@
    "ts": 1797784360000,
    "cat": "عربي",
    "country": "أمريكا",
-   "score": 58.62606666666667,
+   "score": 58.44710888888889,
    "verifiedBy": [
     "الشرق الأوسط",
     "عربي21",
     "BBC عربي"
    ],
-   "verifiedAt": 1797816137963,
+   "verifiedAt": 1797816363817,
    "matches": 3,
    "world": true,
    "realImg": "https://static.srpcdigital.com/styles/1200x600/public/2026-12/1919198.png.webp?VersionId=hJk0ceJQFJdPm6OiDku7wLUWrPVYwkcW",
@@ -4868,12 +4868,12 @@
    "ts": 1797717600000,
    "cat": "اقتصاد",
    "country": "أمريكا",
-   "score": 25.828288888888885,
+   "score": 25.649331111111103,
    "verifiedBy": [
     "Enterprise",
     "OilPrice"
    ],
-   "verifiedAt": 1797816137966,
+   "verifiedAt": 1797816363821,
    "matches": 2,
    "world": true,
    "realImg": "https://i0.wp.com/ent.news/2026/12/1166.jpg?fit=%2C&ssl=1",
@@ -4914,12 +4914,12 @@
    "ts": 1797791230000,
    "cat": "سياسة",
    "country": "السعودية",
-   "score": 53.8244,
+   "score": 53.64544222222222,
    "verifiedBy": [
     "BBC عربي",
     "فرانس 24 عربي"
    ],
-   "verifiedAt": 1797816137964,
+   "verifiedAt": 1797816363818,
    "matches": 2,
    "world": true,
    "realImg": "https://ichef.bbci.co.uk/news/1200/branded_arabic/2337/live/5a135110-fc73-11f1-a601-dfcf3c550564.jpg",
@@ -5158,11 +5158,11 @@
    "ts": 1797796140000,
    "cat": "سياسة",
    "country": "",
-   "score": 54.824955555555555,
+   "score": 54.64599777777778,
    "verifiedBy": [
     "DW عربية"
    ],
-   "verifiedAt": 1797816137963,
+   "verifiedAt": 1797816363817,
    "matches": 1,
    "world": false,
    "realImg": "",
@@ -5198,11 +5198,11 @@
    "ts": 1797797138000,
    "cat": "سياسة",
    "country": "السعودية",
-   "score": 71.80267894444444,
+   "score": 71.25588666666667,
    "verifiedBy": [
     "الأناضول"
    ],
-   "verifiedAt": 1797815469908,
+   "verifiedAt": 1797816363816,
    "matches": 1,
    "world": true,
    "realImg": "https://web-cdnprod.aa.com.tr/uploads/Contents/2026/12/20/thumbs_b_c_db7ccd3eebeb5842ff656c68002253a1.jpg",
@@ -5211,7 +5211,7 @@
    "imgLicensed": false,
    "singleSource": true,
    "breaking": true,
-   "breakingSince": 1797814257852,
+   "breakingSince": 1797816363816,
    "numbersRemoved": [],
    "ar": {
     "title": "\"مصر للطيران\" تؤجل استئناف رحلاتها إلى الرياض حتى الخميس",
@@ -5238,11 +5238,11 @@
    "ts": 1797797907000,
    "cat": "عربي",
    "country": "",
-   "score": 66.90478888888889,
+   "score": 66.7258311111111,
    "verifiedBy": [
     "الشرق الأوسط"
    ],
-   "verifiedAt": 1797816137962,
+   "verifiedAt": 1797816363816,
    "matches": 1,
    "world": false,
    "realImg": "https://static.srpcdigital.com/styles/1200x600/public/2026-12/1919402.jpeg.webp?VersionId=SgJvNcpOTDN5NgAw7a28dq4YwXarp7VZ",
@@ -5319,11 +5319,11 @@
    "ts": 1797797102000,
    "cat": "سياسة",
    "country": "فرنسا",
-   "score": 56.412844444444445,
+   "score": 56.23388666666666,
    "verifiedBy": [
     "France 24 English"
    ],
-   "verifiedAt": 1797816137963,
+   "verifiedAt": 1797816363817,
    "matches": 1,
    "world": true,
    "realImg": "",
@@ -5359,12 +5359,12 @@
    "ts": 1797798246000,
    "cat": "سياسة",
    "country": "لبنان",
-   "score": 56.111955555555554,
+   "score": 55.93299777777778,
    "verifiedBy": [
     "CNN عربي",
     "سكاي نيوز عربية"
    ],
-   "verifiedAt": 1797816137963,
+   "verifiedAt": 1797816363817,
    "matches": 3,
    "world": true,
    "realImg": "https://media.cnn.com/api/v1/images/stellar/prod/353239.jpg?c=16x9&q=w_800,c_fill",
@@ -5528,12 +5528,12 @@
    "ts": 1797796620000,
    "cat": "رياضة",
    "country": "",
-   "score": 52.486123388888885,
+   "score": 51.9393311111111,
    "verifiedBy": [
     "Egyptian Gazette",
     "Al Jazeera English"
    ],
-   "verifiedAt": 1797815469910,
+   "verifiedAt": 1797816363818,
    "matches": 2,
    "world": false,
    "realImg": "https://egyptian-gazette.com/wp-content/uploads/2026/12/Arsenal.webp",
@@ -5552,7 +5552,7 @@
    "ar": {
     "title": "الدوري الإنجليزي: أرسنال يبقى في القمة بينما يتراجع مانشستر يونايتد إلى القاع",
     "summary": "لندن - ترك أرسنال مانشستر يونايتد في قاع جدول الدوري الإنجليزي الممتاز لكرة القدم لعيد الميلاد وشدد قبضته على السباق على اللقب بفوزه 3-2 يوم الأحد. وأعادت أهداف كريستوس تزوليس وبييرو هينكابي وكاي هافيرتز تقدم حامل اللقب بفارق ست نقاط في الصدارة على مانشستر سيتي. سجل برونو فرنانديز هدفين أيضًا [",
-    "body": "لندن - ترك أرسنال مانشستر يونايتد في قاع جدول الدوري الإنجليزي الممتاز لكرة القدم لعيد الميلاد وشدد قبضته على السباق على اللقب بفوزه 3-2 يوم الأحد. وأعادت أهداف كريستوس تزوليس وبييرو هينكابي وكاي هافيرتز تقدم حامل اللقب بفارق ست نقاط في الصدارة على مانشستر سيتي. سجل برونو فرنانديز هدفين في كل من الشوطين ليمنح يونايتد الأمل ويشكل نهاية متوترة لأرسنال. لكن الهزيمة الخامسة في ست مباريات بالدوري منذ تولي ماوريسيو بوكيتينو المسؤولية تركت يونايتد في خطر الهبوط من دوري الدرجة الأولى للمرة الأولى منذ عام 1974. ولم تتمكن سوى أربعة فرق في عصر الدوري الإنجليزي الممتاز من تجاوز الهبوط عندما كانت في القاع في عيد الميلاد. وفشل أرسنال في تحقيق الفوز في ست مباريات بجميع المسابقات قبل فوزه على بورنموث 4-1 نهاية الأسبوع الماضي. لكن لم يتم ممارسة سوى القليل من الضغط على رجال ميكيل أرتيتا من قبل مجموعة المطاردة، وأصبح أرسنال يبدو وكأنه البطل المنتخب في وقت مبكر من خلال بداية بطيئة أخرى ليونايتد. وفي غياب المصاب بوكايو ساكا، ظهرت علامات استفهام حول خيارات أرسنال الهجومية. أسكت تزوليس منتقديه بأسلوبه من خلال تسديد الكرة في الزاوية العليا بعد تبادل رائع مع غابرييل ماجالهايس على الجهة اليسرى. اجتمع ظهيري أرسنال معًا في الهدف الثاني حيث قوبلت عرضية بن وايت بضربة رأس من هينكابي. أهدر نوني مادويكي فرصة رائعة لإضافة الهدف الثالث من تمريرة هينكابي، حيث بدا أن أرسنال على وشك القيام بأعمال شغب حتى تم منح يونايتد طريقًا للعودة إلى المباراة. سقط هاري ماجواير بسهولة لكن غابرييل لم يكن لديه شكوى تذكر بعد أن لف ذراعيه حول مدافع إنجلترا من ركلة حرة. تم استعادة تقدم أرسنال بهدفين بعد أربع دقائق فقط من الشوط الثاني عندما سدد هافرتز كرة مباشرة من رأسية وايت إلى أسفل. انحنى فرنانديز ليسجل برأسه كرة عرضية جذابة من ماركوس راشفورد ليقلص الهدف على الفور. ثم سدد ديوجو دالوت في القائم وقام إزري كونسا بصد الكرة الأخيرة ليحرم راشفورد من اللعب بينما ظل أرسنال معلقًا. وفي وقت سابق، تراجع كريستال بالاس من أسفل الترتيب لكنه شعر بمزيد من الندم بعد أن أهدر تقدمه المتأخر بالتعادل 2-2 مع سندرلاند. سجل داريو أوسوريو هدفين وتم إلغاء البطاقة الحمراء في أول 45 دقيقة مليئة بالأحداث قبل أن يتم استبدال التشيلي بتوماس فرانك في الشوط الأول. لكن للمرة الثالثة في أربع مباريات بالدوري، أهدر بالاس تقدمه ليظل في المركز الثالث. نجح نوردي موكيلي في تقليص الفارق في وقت مبكر من الشوط الثاني وأنقذت ضربة رأس كيفن دانسو في الدقيقة 94 نقطة أبقت سندرلاند فوق منطقة الهبوط مباشرة. قال فرانك: \"لسوء الحظ، نحن معتادون على ذلك. بالطبع من الصعب تحمل هذا الأمر\". \"كان من الممكن أن يكون هذا فوزًا هائلاً.\"\nوتراجع إبسويتش إلى المركز الثاني من القاع بعد هزيمته 4-0 أمام برايتون. سجل دييجو جوميز هدفين، بينما سجل باسكال جروس ويانكوبا مينتيه هدفين أيضًا ليحلق النورس فوق ليفربول ويعود إلى المركز الثالث في الترتيب. خفف نوتنغهام فورست من مخاوفه من الانجرار إلى معركة الهبوط بفوزه 2-1 على إيفرتون. وسجل دان ندوي وليام ديلاب هدفي فورست ليصعدوا فوق إيفرتون بفارق الأهداف إلى المركز 13. نجح هاريسون أرمسترونج في تقليص الفارق لصالح فريق Toffees قبل 15 دقيقة من نهاية المباراة، لكن إيفرتون الآن بلا فوز في سبع مباريات بالدوري. تعد صحيفة إيجيبشيان جازيت أقدم صحيفة يومية تصدر باللغة الإنجليزية في الشرق الأوسط. تم نشره لأول مرة في 26 يناير 1880 وهو جزء من دار التحرير للطباعة والنشر. حقوق الطبع والنشر © للجريدة المصرية - تحت إدارة إدارة التحول الرقمي."
+    "body": "لندن - ترك أرسنال مانشستر يونايتد في قاع جدول الدوري الإنجليزي الممتاز لكرة القدم لعيد الميلاد وشدد قبضته على السباق على اللقب بفوزه 3-2 يوم الأحد. وأعادت أهداف كريستوس تزوليس وبييرو هينكابي وكاي هافيرتز تقدم حامل اللقب بفارق ست نقاط في الصدارة على مانشستر سيتي. سجل برونو فرنانديز هدفين في كل من الشوطين ليمنح يونايتد الأمل ويشكل نهاية متوترة لأرسنال. لكن الهزيمة الخامسة في ست مباريات بالدوري منذ تولي ماوريسيو بوكيتينو المسؤولية تركت يونايتد في خطر الهبوط من دوري الدرجة الأولى للمرة الأولى منذ عام 1974. ولم تتمكن سوى أربعة فرق في عصر الدوري الإنجليزي الممتاز من تجاوز الهبوط عندما كانت في القاع في عيد الميلاد. وفشل أرسنال في تحقيق الفوز في ست مباريات بجميع المسابقات قبل فوزه على بورنموث 4-1 نهاية الأسبوع الماضي. لكن لم يتم ممارسة سوى القليل من الضغط على رجال ميكيل أرتيتا من قبل مجموعة المطاردة، وأصبح أرسنال يبدو وكأنه البطل المنتخب في وقت مبكر من خلال بداية بطيئة أخرى ليونايتد. وفي غياب المصاب بوكايو ساكا، ظهرت علامات استفهام حول خيارات أرسنال الهجومية. أسكت تزوليس منتقديه بأسلوبه من خلال تسديد الكرة في الزاوية العليا بعد تبادل رائع مع غابرييل ماجالهايس على الجهة اليسرى. اجتمع ظهيري أرسنال معًا في الهدف الثاني حيث قوبلت عرضية بن وايت بضربة رأس من هينكابي. أهدر نوني مادويكي فرصة رائعة لإضافة الهدف الثالث من تمريرة هينكابي، حيث بدا أن أرسنال على وشك القيام بأعمال شغب حتى تم منح يونايتد طريقًا للعودة إلى المباراة. سقط هاري ماجواير بسهولة لكن غابرييل لم يكن لديه شكوى تذكر بعد أن لف ذراعيه حول مدافع إنجلترا من ركلة حرة. تم استعادة تقدم أرسنال بهدفين بعد أربع دقائق فقط من الشوط الثاني عندما سدد هافرتز كرة مباشرة من رأسية وايت إلى أسفل. انحنى فرنانديز ليسجل برأسه كرة عرضية جذابة من ماركوس راشفورد ليقلص الهدف على الفور. ثم سدد ديوجو دالوت في القائم وقام إزري كونسا بصد الكرة الأخيرة ليحرم راشفورد من اللعب بينما ظل أرسنال معلقًا. وفي وقت سابق، تراجع كريستال بالاس من أسفل الترتيب لكنه شعر بمزيد من الندم بعد أن أهدر تقدمه المتأخر بالتعادل 2-2 مع سندرلاند. سجل داريو أوسوريو هدفين وتم إلغاء البطاقة الحمراء في أول 45 دقيقة مليئة بالأحداث قبل أن يتم استبدال التشيلي بتوماس فرانك في الشوط الأول. لكن للمرة الثالثة في أربع مباريات بالدوري، أهدر بالاس تقدمه ليظل في المركز الثالث. نجح نوردي موكيلي في تقليص الفارق في وقت مبكر من الشوط الثاني وأنقذت ضربة رأس كيفن دانسو في الدقيقة 94 نقطة أبقت سندرلاند فوق منطقة الهبوط مباشرة. قال فرانك: \"لسوء الحظ، نحن معتادون على ذلك. بالطبع من الصعب تحمل هذا الأمر\". \"كان من الممكن أن يكون هذا فوزًا كبيرًا.\"\nوتراجع إبسويتش إلى المركز الثاني من القاع بعد هزيمته 4-0 أمام برايتون. سجل دييجو جوميز هدفين، بينما سجل باسكال جروس ويانكوبا مينتيه هدفين أيضًا ليحلق النورس فوق ليفربول ويعود إلى المركز الثالث في الترتيب. خفف نوتنغهام فورست من مخاوفه من الانجرار إلى معركة الهبوط بفوزه 2-1 على إيفرتون. وسجل دان ندوي وليام ديلاب هدفي فورست ليصعدوا فوق إيفرتون بفارق الأهداف إلى المركز 13. نجح هاريسون أرمسترونج في تقليص الفارق لصالح فريق Toffees قبل 15 دقيقة من نهاية المباراة، لكن إيفرتون الآن بلا فوز في سبع مباريات بالدوري. تعد صحيفة إيجيبشيان جازيت أقدم صحيفة يومية تصدر باللغة الإنجليزية في الشرق الأوسط. تم نشره لأول مرة في 26 يناير 1880 وهو جزء من دار التحرير للطباعة والنشر. حقوق الطبع والنشر © للجريدة المصرية - تحت إدارة إدارة التحول الرقمي."
    }
   }
  },
@@ -5569,11 +5569,11 @@
    "ts": 1797798145000,
    "cat": "صحة",
    "country": "",
-   "score": 52.05023333333333,
+   "score": 51.871275555555556,
    "verifiedBy": [
     "NYT World"
    ],
-   "verifiedAt": 1797816137964,
+   "verifiedAt": 1797816363818,
    "matches": 1,
    "world": false,
    "realImg": "",
@@ -5735,11 +5735,11 @@
    "ts": 1797799393000,
    "cat": "سياسة",
    "country": "",
-   "score": 74.8129,
+   "score": 74.63394222222223,
    "verifiedBy": [
     "CNN عربي"
    ],
-   "verifiedAt": 1797816137962,
+   "verifiedAt": 1797816363815,
    "matches": 1,
    "world": false,
    "realImg": "https://media.cnn.com/api/v1/images/stellar/prod/353241.jpg?c=16x9&q=w_800,c_fill",
@@ -5804,7 +5804,7 @@
  },
  {
   "id": "f3ceff9c6c",
-  "title": "مصر تطلق استراتيجيتها الوطنية الثانية لحقوق الإنسان حتى 2031",
+  "title": "مصر تطلق استراتيجيتها الوطنية الثانية لحقوق الإنسان",
   "label": "سياسة",
   "cat": "سياسة",
   "ts": 1797799906000,
@@ -5815,14 +5815,13 @@
    "ts": 1797799906000,
    "cat": "سياسة",
    "country": "",
-   "score": 73.4942345,
+   "score": 72.94744222222222,
    "verifiedBy": [
     "الأناضول",
-    "المصري اليوم",
     "اليوم السابع"
    ],
-   "verifiedAt": 1797815469908,
-   "matches": 3,
+   "verifiedAt": 1797816363815,
+   "matches": 2,
    "world": false,
    "realImg": "https://web-cdnprod.aa.com.tr/uploads/Contents/2026/12/20/thumbs_b_c_9503d974b301a5e23d2fddd50a8a6d47.jpg",
    "realVideo": "",
@@ -5831,14 +5830,16 @@
    "singleSource": false,
    "breaking": false,
    "breakingSince": 0,
-   "numbersRemoved": [],
+   "numbersRemoved": [
+    "2031"
+   ],
    "ar": {
-    "title": "مصر تطلق استراتيجيتها الوطنية الثانية لحقوق الإنسان حتى 2031",
+    "title": "مصر تطلق استراتيجيتها الوطنية الثانية لحقوق الإنسان",
     "summary": "تقدم فخامة الرئيس عبد الفتاح السيسى، بالتهنئة بمناسبة اليوم العالمي لحقوق الإنسان، والذي حلت ذكراه قبل عدة أيام، مضيفًا:\"هذا اليوم؛ الذي نتذكر معه أن الكرامة الإنسانية المصدر:اليوم السابع نص كلمة فخامة الرئيس السيسى خلال احتفالية إطلاق الاستراتيجية الوطنية الثانية لحقوق الإنسان",
     "body": "أعلن الرئيس المصري عبد الفتاح السيسي، الأحد، إطلاق الاستراتيجية الوطنية الثانية لحقوق الإنسان للفترة بين عامي 2027 و2031، وتكليف مؤسسات الدولة بالعمل على تنفيذ مستهدفاتها.\nوتأتي الخطوة استكمالا للاستراتيجية الوطنية الأولى التي أطلقتها سلطات البلاد في سبتمبر/ أيلول 2021، وشملت الحقوق المدنية والسياسية والاقتصادية والاجتماعية والثقافية.\nوقال السيسي، في كلمة بمناسبة إطلاق الاستراتيجية الجديدة، إن بناء الدولة المصرية الحديثة وتحقيق التنمية يرتبطان بصون كرامة الإنسان واحترام حقوقه وحرياته والارتقاء بجودة حياته.\nوأضاف: \"مع إطلاق النسخة الثانية من الاستراتيجية الوطنية لحقوق الإنسان (2027 إلى 2031)، فإننا نجدد التزامنا القوي بمواصلة هذا المسار\".\nوأوضح السيسي أن الاستراتيجية تقوم على مبادئ المواطنة والعدل وسيادة القانون وتكافؤ الفرص واحترام التنوع والاختلاف.\nوشدد على حق كل مواطن في العيش بأمان والتمتع بحقوقه وحرياته التي يكفلها الدستور.\nوأكد أنه \"لا يمكن لأحد أن يكون فوق القانون، كما لا ينبغي حرمان أي فرد من الحماية التي يوفرها القانون\".\nوأعرب السيسي عن ثقته في أن الخبرات المكتسبة خلال تنفيذ الاستراتيجية الأولى ستسهم في تطوير العمل بمجال حقوق الإنسان.\nكما أعلن إصدار تكليفات للجنة العليا الدائمة لحقوق الإنسان ومختلف مؤسسات السلطة التنفيذية للعمل على تنفيذ مستهدفات الاستراتيجية الجديدة بصورة متكاملة ومتسارعة.\nوفي 12 ديسمبر/ كانون الأول الجاري، اطلع السيسي على المسودة النهائية للاستراتيجية الثانية والتقرير التنفيذي الختامي للاستراتيجية الأولى، خلال اجتماع مع وزير الخارجية بدر عبد العاطي، وفق بيان للرئاسة.\nووجه حينها بوضع مسار تنفيذي واضح للاستراتيجية الجديدة، وإدماج مبادئ حقوق الإنسان في عمل مختلف الوزارات والهيئات الحكومية، وتعزيز التعاون مع المجتمع المدني والمجلس القومي لحقوق الإنسان.\nوجرى إعداد الاستراتيجية الجديدة بناء على تكليف رئاسي صدر في سبتمبر 2025، وعبر مشاورات مع المؤسسات الوطنية وممثلي المجتمع المدني في مختلف أنحاء البلاد.\nوعلى الصعيد الدولي، تشغل مصر عضوية مجلس حقوق الإنسان التابع للأمم المتحدة للفترة 2026–2028."
    },
    "en": {
-    "title": "Egypt launches its second national human rights strategy until 2031",
+    "title": "Egypt launches its second national human rights strategy",
     "summary": "His Excellency President Abdel Fattah El-Sisi offered congratulations on the occasion of International Human Rights Day, which was commemorated several days ago, adding: “This is the day with which we remember that human dignity Source: Youm7 Text of His Excellency President El-Sisi’s speech during the ceremony of launching the second national strategy for human rights",
     "body": "On Sunday, Egyptian President Abdel Fattah El-Sisi announced the launch of the second national human rights strategy for the period between 2027 and 2031, and assigned state institutions to work on implementing its goals. The step comes as a continuation of the first national strategy launched by the country’s authorities in September 2021, which included civil, political, economic, social and cultural rights. In a speech on the occasion of the launch of the new strategy, Sisi said that building the modern Egyptian state and achieving development are linked to preserving human dignity, respecting his rights and freedoms, and improving the quality of his life. He added: \"With the launch of the second version of the National Human Rights Strategy (2027 to 2031), we renew our strong commitment to continuing this path.\" Al-Sisi explained that the strategy is based on the principles of citizenship, justice, the rule of law, equal opportunities, and respect for diversity and difference. He stressed the right of every citizen to live in safety and enjoy his rights and freedoms guaranteed by the Constitution. He stressed that \"no one can be above the law, and no individual should be deprived of the protection provided by the law.\" Al-Sisi expressed his confidence that the experiences gained during the implementation of the first strategy will contribute to developing work in the field of human rights. He also announced the issuance of assignments to the Permanent Supreme Committee for Human Rights and various institutions of the executive authority to work on implementing the goals of the new strategy in an integrated and accelerated manner. On December 12, Al-Sisi reviewed the final draft of the second strategy and the final executive report of the first strategy, during a meeting with Foreign Minister Badr Abdel-Aty, according to a presidential statement. He then directed the establishment of a clear implementation path for the new strategy, the integration of human rights principles into the work of various ministries and government bodies, and the strengthening of cooperation with civil society and the National Council for Human Rights. The new strategy was prepared based on a presidential mandate issued in September 2025, and through consultations with national institutions and civil society representatives in various parts of the country. At the international level, Egypt is a member of the United Nations Human Rights Council for the period 2026–2028."
    }
@@ -5857,12 +5858,12 @@
    "ts": 1797772858000,
    "cat": "سياسة",
    "country": "أمريكا",
-   "score": 61.59706666666666,
+   "score": 61.41810888888888,
    "verifiedBy": [
     "Egypt Independent",
     "BBC World"
    ],
-   "verifiedAt": 1797816137963,
+   "verifiedAt": 1797816363816,
    "matches": 3,
    "world": true,
    "realImg": "https://amayei.nyc3.digitaloceanspaces.com/2026/12/serbia-loop-3-hp-20261220105505678.jpg",
@@ -5898,12 +5899,12 @@
    "ts": 1797800284000,
    "cat": "سياسة",
    "country": "إسرائيل",
-   "score": 56.7252345,
+   "score": 56.17844222222222,
    "verifiedBy": [
     "القدس العربي دولي",
     "الأناضول"
    ],
-   "verifiedAt": 1797815469910,
+   "verifiedAt": 1797816363817,
    "matches": 2,
    "world": true,
    "realImg": "https://cdn.alquds.com/uploads/3d21f8574f7ca62d410936bd8e9dbd6e.jpg",
@@ -6381,11 +6382,11 @@
    "ts": 1797799936000,
    "cat": "سياسة",
    "country": "إسرائيل",
-   "score": 55.512567833333335,
+   "score": 54.96577555555555,
    "verifiedBy": [
     "الأناضول"
    ],
-   "verifiedAt": 1797815469910,
+   "verifiedAt": 1797816363817,
    "matches": 1,
    "world": true,
    "realImg": "https://web-cdnprod.aa.com.tr/uploads/Contents/2026/12/20/thumbs_b_c_6257f7eba7f0119335c340deb73a4e1a.jpg",
@@ -6394,7 +6395,7 @@
    "imgLicensed": false,
    "singleSource": true,
    "breaking": true,
-   "breakingSince": 1797814257853,
+   "breakingSince": 1797816363817,
    "numbersRemoved": [
     "11"
    ],
@@ -6504,12 +6505,12 @@
    "ts": 1797801240000,
    "cat": "عربي",
    "country": "",
-   "score": 67.94162222222222,
+   "score": 67.76266444444444,
    "verifiedBy": [
     "اليوم السابع",
     "المصري اليوم"
    ],
-   "verifiedAt": 1797816137962,
+   "verifiedAt": 1797816363816,
    "matches": 3,
    "world": false,
    "realImg": "https://img.youm7.com/xlarge/202609291132433243_307.jpg",
@@ -6669,14 +6670,13 @@
    "ts": 1797799049000,
    "cat": "تكنولوجيا",
    "country": "أمريكا",
-   "score": 69.60267777777779,
+   "score": 69.42372,
    "verifiedBy": [
     "Egyptian Gazette",
-    "Arab News",
     "Euronews"
    ],
-   "verifiedAt": 1797816137962,
-   "matches": 3,
+   "verifiedAt": 1797816363816,
+   "matches": 2,
    "world": true,
    "realImg": "https://egyptian-gazette.com/wp-content/uploads/2026/12/IMG_1696.webp",
    "realVideo": "",
@@ -6688,12 +6688,12 @@
    "numbersRemoved": [],
    "en": {
     "title": "US Senate passes chip export bill amid Nvidia concerns",
-    "summary": "WASHINGTON: The US Senate passed export-control legislation early on Sunday after pressure mounted on lawmakers to crack down on Chinese access to sensitive American technology as a scandal engulfs chipmaker Nvidia and its CEO. The Senate-passed bill — which is set to be considered by the US House of Representatives on Monday — would give Congress power over advanced chip exports, impose new requirements for businesses to track their chips to combat smuggling, and require US allies to restrict m",
+    "summary": "The US Senate passed export-control legislation on ‌Sunday after pressure mounted on lawmakers to crack down on Chinese access to sensitive American technology as a scandal engulfs Nvidia and its CEO. The Senate-passed bill — which is set to be considered by the US House of Representatives on Monday — would give Congress power over [",
     "body": "US Senator Pete Ricketts (R-NE) shakes hands with US Commerce Secretary Howard Lutnick as he walks on the day of a Senate Banking Committee hearing on US export controls, on Capitol Hill in Washington, DC, US, December 17, 2026. REUTERS/\nThe US Senate passed export-control legislation on ‌Sunday after pressure mounted on lawmakers to crack down on Chinese access to sensitive American technology as a scandal engulfs Nvidia and its CEO.\nThe Senate-passed bill — which is set to be considered by the US House of Representatives on Monday — would give Congress power over advanced chip exports, impose new requirements for businesses to track ​their chips to combat smuggling and require US allies to restrict more sales of chipmaking equipment to China, including ASML’s DUV ​immersion chipmaking machines.\nProvisions of the bill incorporated versions of the AI Overwatch Act, the Chip Security Act and ⁠the Match Act, three separate bills lawmakers had been pushing to strengthen export-control laws.\nSenators opted to pass them as part of a ​package after an annual defence bill failed to pass.\nSupporters of tighter controls over chip exports have framed them as necessary to maintain the United States’ technological ​edge over China, especially in light of allegations about Chinese entities acquiring semiconductors made by Nvidia.\n“A world where Communist China leads in AI is bad for America and the rest of the world,” US Senator Pete Ricketts, a Nebraska Republican, said in a statement.\nRicketts and US Senator Andy Kim, a New Jersey Democrat, co-sponsored the ​Multilateral Alignment of Technology Controls on Hardware, or Match Act, which would pressure US allies to restrict sales and maintenance of advanced chipmaking equipment, ​including Dutch company ASML’s immersion deep ultraviolet lithography tools.\n“We passed a bipartisan package that will safeguard our technology, strengthen our export controls, and hold bad actors accountable,” Ricketts ‌said.\nSenate Democratic ⁠leader Chuck Schumer of New York said the legislation was aimed at Nvidia. “When the House passes this bill tomorrow, it throws up a giant stop sign telling (CEO) Jensen Huang and Nvidia: stop putting your profits over American security,” Schumer said Sunday.\nThe Egyptian Gazette is the oldest English-language daily newspaper in the Middle East. It was first published on January 26, 1880 and it is part of El Tahrir Printing and Publishing House.\nCopyrights for © Egyptian Gazette - Administered by Digital Transformation Management."
    },
    "ar": {
     "title": "مجلس الشيوخ الأمريكي يوافق على مشروع قانون تصدير الرقائق وسط مخاوف نفيديا",
-    "summary": "واشنطن: أقر مجلس الشيوخ الأمريكي تشريعًا لمراقبة الصادرات في وقت مبكر من يوم الأحد بعد تصاعد الضغوط على المشرعين لاتخاذ إجراءات صارمة ضد وصول الصين إلى التكنولوجيا الأمريكية الحساسة في ظل فضيحة تجتاح شركة صناعة الرقائق Nvidia ورئيسها التنفيذي. ومن شأن مشروع القانون الذي أقره مجلس الشيوخ - والذي من المقرر أن ينظر فيه مجلس النواب الأمريكي يوم الاثنين - أن يمنح الكونجرس سلطة على صادرات الرقائق المتقدمة، ويفرض متطلبات جديدة.",
+    "summary": "أقر مجلس الشيوخ الأمريكي تشريعًا لمراقبة الصادرات يوم الأحد بعد تصاعد الضغوط على المشرعين لاتخاذ إجراءات صارمة ضد وصول الصين إلى التكنولوجيا الأمريكية الحساسة في ظل فضيحة تجتاح شركة Nvidia ومديرها التنفيذي. ومن شأن مشروع القانون الذي أقره مجلس الشيوخ - والذي من المقرر أن ينظر فيه مجلس النواب الأمريكي يوم الاثنين - أن يمنح الكونجرس سلطة على [",
     "body": "السيناتور الأمريكي بيت ريكيتس (جمهوري من ولاية نبراسكا) يصافح وزير التجارة الأمريكي هوارد لوتنيك أثناء سيره في يوم جلسة استماع للجنة المصرفية بمجلس الشيوخ حول ضوابط التصدير الأمريكية، في الكابيتول هيل في واشنطن العاصمة، الولايات المتحدة، 17 ديسمبر 2026. رويترز /\nأقر مجلس الشيوخ الأمريكي تشريعًا لمراقبة الصادرات يوم الأحد بعد تصاعد الضغوط على المشرعين لاتخاذ إجراءات صارمة ضد وصول الصين إلى التكنولوجيا الأمريكية الحساسة في ظل فضيحة تجتاح شركة Nvidia ومديرها التنفيذي. مشروع القانون الذي أقره مجلس الشيوخ - والذي من المقرر أن ينظر فيه مجلس النواب الأمريكي يوم الاثنين - سيمنح الكونجرس سلطة على صادرات الرقائق المتقدمة، ويفرض متطلبات جديدة على الشركات لتتبع رقائقها لمكافحة التهريب، ويطلب من حلفاء الولايات المتحدة تقييد المزيد من مبيعات معدات صناعة الرقائق إلى الصين، بما في ذلك آلات صنع الرقائق المغمورة DUV من ASML. تضمنت أحكام مشروع القانون نسخًا من قانون مراقبة الذكاء الاصطناعي، وقانون أمن الرقائق، وقانون المطابقة، وهي ثلاثة مشاريع قوانين منفصلة كان المشرعون يدفعون بها لتعزيز قوانين مراقبة الصادرات. اختار أعضاء مجلس الشيوخ تمريرها كجزء من حزمة بعد فشل مشروع قانون الدفاع السنوي في المرور. وقد صاغها مؤيدو فرض ضوابط أكثر صرامة على صادرات الرقائق على أنها ضرورية للحفاظ على التفوق التكنولوجي للولايات المتحدة على الصين، خاصة في ضوء الادعاءات حول حصول كيانات صينية على أشباه الموصلات التي تصنعها شركة إنفيديا. وقال السيناتور الأمريكي بيت ريكيتس، وهو جمهوري من ولاية نبراسكا، في بيان: \"إن العالم الذي تقود فيه الصين الشيوعية في مجال الذكاء الاصطناعي أمر سيئ لأمريكا وبقية العالم\". شارك ريكيتس والسيناتور الأمريكي آندي كيم، وهو ديمقراطي من نيوجيرسي، في رعاية المواءمة المتعددة الأطراف لضوابط التكنولوجيا على الأجهزة، أو قانون المطابقة، الذي من شأنه الضغط على حلفاء الولايات المتحدة لتقييد مبيعات وصيانة معدات صناعة الرقائق المتقدمة، بما في ذلك أدوات الطباعة الحجرية العميقة بالأشعة فوق البنفسجية التي تنتجها الشركة الهولندية ASML. وقال ريكيتس: \"لقد مررنا حزمة من الحزبين من شأنها حماية التكنولوجيا لدينا، وتعزيز ضوابط التصدير لدينا، ومحاسبة الجهات الفاعلة السيئة\". وقال زعيم الديمقراطيين في مجلس الشيوخ تشاك شومر من نيويورك إن التشريع يستهدف شركة إنفيديا. قال شومر يوم الأحد: “عندما يوافق مجلس النواب على مشروع القانون هذا غدًا، فإنه سيضع علامة توقف عملاقة تخبر (الرئيس التنفيذي) جنسن هوانغ وشركة إنفيديا: توقفوا عن وضع أرباحكم على حساب الأمن الأمريكي”. تعد صحيفة إيجيبشيان جازيت أقدم صحيفة يومية تصدر باللغة الإنجليزية في الشرق الأوسط. تم نشره لأول مرة في 26 يناير 1880 وهو جزء من دار التحرير للطباعة والنشر. حقوق الطبع والنشر © للجريدة المصرية - تحت إدارة إدارة التحول الرقمي."
    }
   }
@@ -6792,12 +6792,12 @@
    "ts": 1797804046000,
    "cat": "اقتصاد",
    "country": "إيران",
-   "score": 58.6564,
+   "score": 58.47744222222222,
    "verifiedBy": [
     "Hellenic Shipping News",
     "gCaptain"
    ],
-   "verifiedAt": 1797816137963,
+   "verifiedAt": 1797816363816,
    "matches": 2,
    "world": true,
    "realImg": "",
@@ -6954,11 +6954,11 @@
    "ts": 1797804485000,
    "cat": "عالمي",
    "country": "",
-   "score": 72.92467777777777,
+   "score": 72.74572,
    "verifiedBy": [
     "سكاي نيوز عربية"
    ],
-   "verifiedAt": 1797816137962,
+   "verifiedAt": 1797816363816,
    "matches": 1,
    "world": false,
    "realImg": "https://www.skynewsarabia.com/images/v1/2026/12/20/1912485/1200/630/1-1912485.jpeg",
@@ -6994,11 +6994,11 @@
    "ts": 1797804386000,
    "cat": "عالمي",
    "country": "",
-   "score": 53.864177777777776,
+   "score": 53.68522,
    "verifiedBy": [
     "Euronews"
    ],
-   "verifiedAt": 1797816137964,
+   "verifiedAt": 1797816363818,
    "matches": 1,
    "world": false,
    "realImg": "https://images.euronews.com/articles/stories/10/04/26/82/1200x675_cmsv2_8ad526f3-39a9-5684-980e-f78870fb563a-10042682.jpg",
@@ -7076,12 +7076,12 @@
    "ts": 1797804034000,
    "cat": "اقتصاد",
    "country": "",
-   "score": 59.01690116666666,
+   "score": 58.47010888888889,
    "verifiedBy": [
     "Hellenic Shipping News",
     "Splash247"
    ],
-   "verifiedAt": 1797815469909,
+   "verifiedAt": 1797816363817,
    "matches": 2,
    "world": false,
    "realImg": "",
@@ -7157,13 +7157,13 @@
    "ts": 1797805155000,
    "cat": "عالمي",
    "country": "أوكرانيا",
-   "score": 57.33412222222222,
+   "score": 57.155164444444445,
    "verifiedBy": [
     "BBC World",
     "DW English",
     "NYT World"
    ],
-   "verifiedAt": 1797816137963,
+   "verifiedAt": 1797816363817,
    "matches": 3,
    "world": true,
    "realImg": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/13db/live/5e29ad90-fc7c-11f1-a601-dfcf3c550564.jpg",
@@ -7321,12 +7321,12 @@
    "ts": 1797778935000,
    "cat": "عربي",
    "country": "تونس",
-   "score": 55.31078888888889,
+   "score": 55.13183111111111,
    "verifiedBy": [
     "فرانس 24 عربي",
     "سكاي نيوز عربية"
    ],
-   "verifiedAt": 1797816137963,
+   "verifiedAt": 1797816363817,
    "matches": 2,
    "world": true,
    "realImg": "",
@@ -7526,11 +7526,11 @@
    "ts": 1797796116000,
    "cat": "رياضة",
    "country": "",
-   "score": 49.17812338888888,
+   "score": 48.63133111111111,
    "verifiedBy": [
     "الأناضول"
    ],
-   "verifiedAt": 1797815469911,
+   "verifiedAt": 1797816363819,
    "matches": 1,
    "world": false,
    "realImg": "https://web-cdnprod.aa.com.tr/uploads/Contents/2026/12/20/thumbs_b_c_42fab882b355f31d6de683b3e9491f1b.jpg",
@@ -7539,7 +7539,7 @@
    "imgLicensed": false,
    "singleSource": true,
    "breaking": true,
-   "breakingSince": 1797814257855,
+   "breakingSince": 1797816363819,
    "numbersRemoved": [],
    "ar": {
     "title": "الأهلي يهزم الرجاء بثلاثية ويعزز صدارته لمجموعته بالكونفيدرالية الإفريقية",
@@ -7691,11 +7691,11 @@
    "ts": 1797808184000,
    "cat": "سياسة",
    "country": "أمريكا",
-   "score": 63.18517777777778,
+   "score": 63.00622,
    "verifiedBy": [
     "سكاي نيوز عربية"
    ],
-   "verifiedAt": 1797816137962,
+   "verifiedAt": 1797816363816,
    "matches": 1,
    "world": true,
    "realImg": "https://www.skynewsarabia.com/images/v1/2026/12/21/1912502/1200/630/1-1912502.jpg",
@@ -7731,11 +7731,11 @@
    "ts": 1797808514000,
    "cat": "سياسة",
    "country": "روسيا",
-   "score": 61.38684444444444,
+   "score": 61.20788666666667,
    "verifiedBy": [
     "فرانس 24 عربي"
    ],
-   "verifiedAt": 1797816137963,
+   "verifiedAt": 1797816363816,
    "matches": 1,
    "world": true,
    "realImg": "",
@@ -7896,11 +7896,11 @@
    "ts": 1797809016000,
    "cat": "رياضة",
    "country": "",
-   "score": 40.693622222222224,
+   "score": 40.51466444444444,
    "verifiedBy": [
     "CNN عربي"
    ],
-   "verifiedAt": 1797816137965,
+   "verifiedAt": 1797816363819,
    "matches": 1,
    "world": false,
    "realImg": "https://media.cnn.com/api/v1/images/stellar/prod/353245.jpg?c=16x9&q=w_800,c_fill",
@@ -7936,13 +7936,13 @@
    "ts": 1797809765000,
    "cat": "سياسة",
    "country": "لبنان",
-   "score": 62.15134444444445,
+   "score": 61.972386666666665,
    "verifiedBy": [
     "فرانس 24 عربي",
     "الجزيرة نت"
    ],
-   "verifiedAt": 1797816137963,
-   "matches": 2,
+   "verifiedAt": 1797816363816,
+   "matches": 3,
    "world": true,
    "realImg": "",
    "realVideo": "",
@@ -7977,12 +7977,12 @@
    "ts": 1797809964000,
    "cat": "عالمي",
    "country": "إيران",
-   "score": 59.272955555555555,
+   "score": 59.09399777777778,
    "verifiedBy": [
     "NYT World",
     "BBC World"
    ],
-   "verifiedAt": 1797816137963,
+   "verifiedAt": 1797816363816,
    "matches": 2,
    "world": true,
    "realImg": "",
@@ -8100,12 +8100,12 @@
    "ts": 1797810597000,
    "cat": "سياسة",
    "country": "السعودية",
-   "score": 62.65978888888889,
+   "score": 62.48083111111111,
    "verifiedBy": [
     "القدس العربي دولي",
     "القدس العربي"
    ],
-   "verifiedAt": 1797816137962,
+   "verifiedAt": 1797816363816,
    "matches": 4,
    "world": true,
    "realImg": "https://cdn.alquds.com/uploads/0b347c5c603730b3f36a0dfeee99c9f8.jpg",
@@ -8141,12 +8141,12 @@
    "ts": 1797810525000,
    "cat": "سياسة",
    "country": "ليبيا",
-   "score": 62.615788888888886,
+   "score": 62.43683111111111,
    "verifiedBy": [
     "القدس العربي دولي",
     "الجزيرة نت"
    ],
-   "verifiedAt": 1797816137963,
+   "verifiedAt": 1797816363816,
    "matches": 2,
    "world": true,
    "realImg": "https://cdn.alquds.com/uploads/4fad71108d27a0fa7b9ce79fae88654a.jpg",
@@ -8222,13 +8222,13 @@
    "ts": 1797811105000,
    "cat": "فن",
    "country": "لبنان",
-   "score": 57.97023333333333,
+   "score": 57.79127555555556,
    "verifiedBy": [
     "BBC عربي",
     "CNN عربي",
     "فرانس 24 عربي"
    ],
-   "verifiedAt": 1797816137963,
+   "verifiedAt": 1797816363817,
    "matches": 3,
    "world": true,
    "realImg": "https://ichef.bbci.co.uk/news/1200/branded_arabic/3f25/live/e0f2ee50-fcc5-11f1-a541-bda136e04dec.jpg",
@@ -8264,11 +8264,11 @@
    "ts": 1797811826000,
    "cat": "عالمي",
    "country": "",
-   "score": 61.41084444444444,
+   "score": 61.23188666666667,
    "verifiedBy": [
     "Al Jazeera English"
    ],
-   "verifiedAt": 1797816137963,
+   "verifiedAt": 1797816363816,
    "matches": 1,
    "world": false,
    "realImg": "https://www.aljazeera.com/wp-content/uploads/2026/12/IMG-20261217-WA0045-1-1797694685.jpg?resize=1200%2C630",
@@ -8304,11 +8304,11 @@
    "ts": 1797813389000,
    "cat": "عربي",
    "country": "",
-   "score": 60.36601111111111,
+   "score": 60.18705333333333,
    "verifiedBy": [
     "سكاي نيوز عربية"
    ],
-   "verifiedAt": 1797816137963,
+   "verifiedAt": 1797816363816,
    "matches": 1,
    "world": false,
    "realImg": "https://www.skynewsarabia.com/images/v1/2026/12/21/1912506/1200/630/1-1912506.jpg",
@@ -8344,11 +8344,11 @@
    "ts": 1797812703000,
    "cat": "عالمي",
    "country": "اليابان",
-   "score": 59.94678888888889,
+   "score": 59.76783111111111,
    "verifiedBy": [
     "سكاي نيوز عربية"
    ],
-   "verifiedAt": 1797816137963,
+   "verifiedAt": 1797816363816,
    "matches": 1,
    "world": true,
    "realImg": "https://www.skynewsarabia.com/images/v1/2026/12/20/1912489/1200/630/1-1912489.jpg",
@@ -8384,11 +8384,11 @@
    "ts": 1797813617000,
    "cat": "عربي",
    "country": "إيران",
-   "score": 58.50534444444445,
+   "score": 58.326386666666664,
    "verifiedBy": [
     "فرانس 24 عربي"
    ],
-   "verifiedAt": 1797816137963,
+   "verifiedAt": 1797816363817,
    "matches": 1,
    "world": true,
    "realImg": "",
@@ -8424,11 +8424,11 @@
    "ts": 1797799993000,
    "cat": "سياسة",
    "country": "فرنسا",
-   "score": 58.179566666666666,
+   "score": 58.00060888888889,
    "verifiedBy": [
     "France 24 English"
    ],
-   "verifiedAt": 1797816137963,
+   "verifiedAt": 1797816363817,
    "matches": 1,
    "world": true,
    "realImg": "",
@@ -8467,11 +8467,11 @@
    "ts": 1797802104000,
    "cat": "سياسة",
    "country": "",
-   "score": 57.83745672222222,
+   "score": 57.290664444444445,
    "verifiedBy": [
     "الشرق الأوسط"
    ],
-   "verifiedAt": 1797815469910,
+   "verifiedAt": 1797816363817,
    "matches": 1,
    "world": false,
    "realImg": "https://static.srpcdigital.com/styles/1200x600/public/2026-12/1919690.jpeg.webp?VersionId=Me0jYJY15HA2PHCLLYNe0C2oBmsQbzpI",
@@ -8480,7 +8480,7 @@
    "imgLicensed": false,
    "singleSource": true,
    "breaking": true,
-   "breakingSince": 1797813969274,
+   "breakingSince": 1797816363817,
    "numbersRemoved": [],
    "ar": {
     "title": "تعثر مشروع قانون الإنفاق الدفاعي الأميركي في مجلس الشيوخ",
@@ -8587,30 +8587,29 @@
    "ts": 1797813467000,
    "cat": "سياسة",
    "country": "ليبيا",
-   "score": 68.41367777777778,
+   "score": 68.23472000000001,
    "verifiedBy": [
-    "Al Jazeera English",
-    "Arab News"
+    "Al Jazeera English"
    ],
-   "verifiedAt": 1797816137962,
-   "matches": 2,
+   "verifiedAt": 1797816363816,
+   "matches": 1,
    "world": true,
    "realImg": "https://www.aljazeera.com/wp-content/uploads/2026/12/reuters_6b2865cc-1797809612.jpg?resize=1920%2C1440",
    "realVideo": "",
    "hasRealMedia": true,
    "imgLicensed": false,
-   "singleSource": false,
-   "breaking": false,
-   "breakingSince": 0,
+   "singleSource": true,
+   "breaking": true,
+   "breakingSince": 1797816363816,
    "numbersRemoved": [],
    "en": {
     "title": "Cyberattack targets Libya’s government websites, disrupts services",
-    "summary": "A cyberattack on Libya’s state-owned telecommunications company disrupted access to several government websites. Authorities responded with an emergency plan to protect affected systems.",
+    "summary": "Technical teams are investigating the cyberattack on Libya's servers as its origins and full impact remain unclear.",
     "body": "A cyberattack targeting servers operated by the state-owned Libya Telecommunications and Technology Company has partially disrupted access to several government websites, according to Libyan authorities.\nIn a joint statement published on Sunday, Libya’s General Authority for Communications and Informatics, the ‌National Information Security and Safety Authority (NISSA) and the telecommunications company said Saturday’s attack triggered an emergency response plan to contain the impact.\nThe statement said that after the attack was detected, the Libyan authorities “began joint coordination to contain the attack and analyse its source and nature”.\nThe perpetrators of the attack and the full extent of the disruption remain unknown.\nTechnical teams are still working to fully restore affected services, according to NISSA.\nThe attack is the latest in a growing number of cyber-related incidents in countries across the world.\nAlso on Sunday, Australia’s Department of Home Affairs said it was investigating a “cyber incident affecting a limited number of non-core online services”.\nAustralia has seen a heightened frequency of artificial intelligence-led attacks on the country’s major companies, including top supermarkets.\nEurope has also been hit by cyberattacks that have disrupted refrigeration systems and spoiled millions of dollars’ worth of food in at least six countries, including France, Italy, Ireland, Sweden and the Netherlands.\nOn Monday, the European Union sanctioned three Iranian individuals and one entity, alleging they were responsible for “significant cyberattacks carried out on EU territory”.\nThose sanctioned are subject to “an asset freeze, and EU citizens and companies are forbidden from making funds, financial assets or economic resources available to them”, the EU said. “Natural persons also face a travel ban that prohibits them from entering or transiting through EU territories.”\nEuropean officials have also accused Russia of being behind the attacks that have plagued the continent.\nThe United Kingdom imposed sanctions against Russia’s Federal Security Service last week, saying the intelligence agency “almost certainly carried out an offensive cyberattack against a target in Britain’s energy sector” in June."
    },
    "ar": {
     "title": "هجوم إلكتروني يستهدف المواقع الحكومية الليبية ويعطل الخدمات",
-    "summary": "أدى هجوم إلكتروني على شركة الاتصالات المملوكة للدولة في ليبيا إلى تعطيل الوصول إلى العديد من المواقع الحكومية. استجابت السلطات بخطة طوارئ لحماية الأنظمة المتضررة.",
+    "summary": "تقوم الفرق الفنية بالتحقيق في الهجوم السيبراني على خوادم ليبيا حيث لا تزال أصوله وتأثيره الكامل غير واضحة.",
     "body": "قالت السلطات الليبية إن هجومًا إلكترونيًا استهدف الخوادم التي تديرها الشركة الليبية للاتصالات والتكنولوجيا المملوكة للدولة، أدى إلى تعطيل الوصول جزئيًا إلى العديد من المواقع الحكومية. وفي بيان مشترك نُشر يوم الأحد، قالت الهيئة العامة للاتصالات والمعلوماتية الليبية والهيئة الوطنية لأمن وسلامة المعلومات (NISSA) وشركة الاتصالات إن هجوم يوم السبت أدى إلى إطلاق خطة استجابة طارئة لاحتواء التأثير. وقال البيان إنه بعد الكشف عن الهجوم، بدأت السلطات الليبية “التنسيق المشترك لاحتواء الهجوم وتحليل مصدره وطبيعته”. ولا يزال مرتكبو الهجوم والمدى الكامل للتعطيل مجهولين. ولا تزال الفرق الفنية تعمل على استعادة الخدمات المتضررة بالكامل، وفقًا لـ NISSA. ويعد هذا الهجوم هو الأحدث في عدد متزايد من الحوادث ذات الصلة بالإنترنت في بلدان في جميع أنحاء العالم. وفي يوم الأحد أيضًا، قالت وزارة الشؤون الداخلية الأسترالية إنها تحقق في \"حادث إلكتروني أثر على عدد محدود من الخدمات غير الأساسية عبر الإنترنت\". وشهدت أستراليا تكرارًا متزايدًا للهجمات التي يقودها الذكاء الاصطناعي على الشركات الكبرى في البلاد، بما في ذلك المتاجر الكبرى. كما تعرضت أوروبا أيضًا لهجمات إلكترونية عطلت أنظمة التبريد وأفسدت أغذية بقيمة ملايين الدولارات في ستة دول على الأقل، بما في ذلك فرنسا وإيطاليا وأيرلندا والسويد وهولندا. فرض الاتحاد الأوروبي يوم الاثنين عقوبات على ثلاثة أفراد وكيان إيراني واحد، زاعمين أنهم مسؤولون عن \"هجمات إلكترونية كبيرة نفذت على أراضي الاتحاد الأوروبي\". وقال الاتحاد الأوروبي إن الأشخاص الخاضعين للعقوبات يخضعون \"لتجميد أصولهم، ويحظر على مواطني الاتحاد الأوروبي وشركاته توفير الأموال أو الأصول المالية أو الموارد الاقتصادية لهم\". \"يواجه الأشخاص الطبيعيون أيضًا حظرًا على السفر يمنعهم من الدخول أو المرور عبر أراضي الاتحاد الأوروبي.\"\nكما اتهم المسؤولون الأوروبيون روسيا بالوقوف وراء الهجمات التي ابتليت بها القارة. وفرضت المملكة المتحدة عقوبات على جهاز الأمن الفيدرالي الروسي الأسبوع الماضي، قائلة إن وكالة المخابرات \"نفذت بشكل شبه مؤكد هجومًا إلكترونيًا هجوميًا ضد هدف في قطاع الطاقة البريطاني\" في يونيو."
    }
   }
@@ -8628,11 +8627,11 @@
    "ts": 1797802893000,
    "cat": "سياسة",
    "country": "إيران",
-   "score": 58.951788888888885,
+   "score": 58.77283111111111,
    "verifiedBy": [
     "الجزيرة نت"
    ],
-   "verifiedAt": 1797816137963,
+   "verifiedAt": 1797816363816,
    "matches": 1,
    "world": true,
    "realImg": "https://www.aljazeera.net/wp-content/uploads/2026/12/4a75sd45a8s4d-1796106822.jpg?resize=1920%2C1280&amp;quality=80",
@@ -8668,12 +8667,12 @@
    "ts": 1797814392000,
    "cat": "عالمي",
    "country": "",
-   "score": 79.97895555555556,
+   "score": 79.79999777777778,
    "verifiedBy": [
     "BBC عربي",
     "اليوم السابع"
    ],
-   "verifiedAt": 1797816137961,
+   "verifiedAt": 1797816363814,
    "matches": 2,
    "world": false,
    "realImg": "https://ichef.bbci.co.uk/news/1200/branded_arabic/efda/live/102b68f0-fcd5-11f1-aca6-7f63fe280827.jpg",
@@ -8791,11 +8790,11 @@
    "ts": 1797814283000,
    "cat": "عالمي",
    "country": "إسرائيل",
-   "score": 62.91234444444444,
+   "score": 62.73338666666667,
    "verifiedBy": [
     "Al Jazeera English"
    ],
-   "verifiedAt": 1797816137962,
+   "verifiedAt": 1797816363816,
    "matches": 1,
    "world": true,
    "realImg": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1797814253.jpg?resize=1920%2C1080&amp;quality=80",
@@ -8835,14 +8834,14 @@
    "ts": 1797815806000,
    "cat": "سياسة",
    "country": "",
-   "score": 65.84306666666666,
+   "score": 65.66410888888889,
    "verifiedBy": [
     "الشرق الأوسط"
    ],
-   "verifiedAt": 1797816137962,
+   "verifiedAt": 1797816363816,
    "matches": 1,
    "world": false,
-   "realImg": "https://aawsat.com/s3/files/styles/1200x600/public/2026-12/1919719.jpeg.webp",
+   "realImg": "https://static.srpcdigital.com/styles/1200x600/public/2026-12/1919719.jpeg.webp?VersionId=g_dJu17FwSDlBhVKgfEBUYC.SRYWLtRE",
    "realVideo": "",
    "hasRealMedia": true,
    "imgLicensed": false,
