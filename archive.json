@@ -1,5 +1,125 @@
 [
  {
+  "id": "9962a46817",
+  "title": "يتم طرد الآلاف من المهاجرين القانونيين من الرعاية الطبية والمساعدات الطبية",
+  "label": "عالمي",
+  "cat": "عالمي",
+  "ts": 1797967692000,
+  "s": {
+   "link": "https://www.nytimes.com/2026/12/22/business/immigrants-health-insurance-trump.html",
+   "src": "NYT World",
+   "lang": "en",
+   "ts": 1797967692000,
+   "cat": "عالمي",
+   "country": "",
+   "score": 62.89832088888889,
+   "verifiedBy": [
+    "NYT World"
+   ],
+   "verifiedAt": 1797967866741,
+   "matches": 1,
+   "world": false,
+   "realImg": "",
+   "realVideo": "",
+   "hasRealMedia": false,
+   "imgLicensed": false,
+   "singleSource": true,
+   "breaking": true,
+   "breakingSince": 1797967866741,
+   "numbersRemoved": [],
+   "en": {
+    "title": "Thousands of Legal Immigrants Are Being Cast Off Medicare and Medicaid",
+    "summary": "The Trump administration and the Republican-controlled Congress narrowed eligibility rules for Medicare and Medicaid, leaving longtime beneficiaries without access to care.",
+    "body": "The Trump administration and the Republican-controlled Congress narrowed eligibility rules for Medicare and Medicaid, leaving longtime beneficiaries without access to care."
+   },
+   "ar": {
+    "title": "يتم طرد الآلاف من المهاجرين القانونيين من الرعاية الطبية والمساعدات الطبية",
+    "summary": "قامت إدارة ترامب والكونغرس الذي يسيطر عليه الجمهوريون بتضييق نطاق قواعد الأهلية لبرنامجي Medicare و Medicaid، مما ترك المستفيدين منذ فترة طويلة دون إمكانية الوصول إلى الرعاية.",
+    "body": "قامت إدارة ترامب والكونغرس الذي يسيطر عليه الجمهوريون بتضييق نطاق قواعد الأهلية لبرنامجي Medicare و Medicaid، مما ترك المستفيدين منذ فترة طويلة دون إمكانية الوصول إلى الرعاية."
+   }
+  }
+ },
+ {
+  "id": "8d5d2ff388",
+  "title": "كيف هزت فضيحة إنفيديا الولايات المتحدة في سباق الذكاء الاصطناعي مع الصين؟",
+  "label": "تكنولوجيا، أمريكا",
+  "cat": "تكنولوجيا",
+  "ts": 1797967505000,
+  "s": {
+   "link": "https://www.france24.com/en/business/20261222-how-the-nvidia-scandal-rattled-the-us-in-the-ai-race-with-china",
+   "src": "France 24 English",
+   "lang": "en",
+   "ts": 1797967505000,
+   "cat": "تكنولوجيا",
+   "country": "أمريكا",
+   "score": 61.78404311111111,
+   "verifiedBy": [
+    "France 24 English"
+   ],
+   "verifiedAt": 1797967866742,
+   "matches": 1,
+   "world": true,
+   "realImg": "https://s.france24.com/media/display/b04a88da-fe32-11f1-b86a-b345180e84f4/w:1280/p:16x9/nimia-vierge.jpg",
+   "realVideo": "",
+   "hasRealMedia": true,
+   "imgLicensed": false,
+   "singleSource": true,
+   "breaking": true,
+   "breakingSince": 1797967866742,
+   "numbersRemoved": [],
+   "en": {
+    "title": "How the Nvidia scandal rattled the US in the AI race with China",
+    "summary": "A romantic affair, an alleged spy and microchips smuggled to China",
+    "body": "A romantic affair, an alleged spy and microchips smuggled to China… The Jensen Huang scandal took an explosive turn when the Nvidia CEO was summoned to testify before Congress, accused of jeopardizing US national security, and President Donald Trump personally intervened in the case. Behind the scandal lies a more significant issue: the future of America's AI dominance. Is the US at risk of losing its technological edge to China?\nOne of your browser extensions seems to be blocking the video player from loading. To watch this content, you may need to disable it on this site.\nNvidia boss Jensen Huang is one of the most powerful men on the planet.\nIn October 2025, his company became the highest-valued corporation in stock market history.\nThe chips it develops power artificial models used by the likes of Amazon , Apple , Microsoft and Meta .\nWhen US President Donald Trump travelled to China this year to discuss artificial intelligence with President Xi Jinping , Huang was invited aboard Air Force One.\nSince then, the Nvidia boss has made headlines for much more personal reasons.\nIn November 2026, news broke that he had been having an affair with Alice Huang, a businesswoman suspected of being a spy with ties to Chinese intelligence services.\nThe scandal quickly took on a political dimension: the relationship may have allowed China to obtain Nvidia chips illegally, jeopardizing the United States' technological lead.\nHuang was summoned by Congress, accused of compromising US national security.\nHow did an affair turn into a matter of national – and maybe even global – importance? Why did Trump fight for Huang’s return as Nvidia CEO? And why did the affair grip the tech world, the news and social media... raising issues that extend far beyond the realm of artificial intelligence?\nPage not found The content you requested does not exist or is not available anymore."
+   },
+   "ar": {
+    "title": "كيف هزت فضيحة إنفيديا الولايات المتحدة في سباق الذكاء الاصطناعي مع الصين؟",
+    "summary": "علاقة رومانسية وجاسوس مزعوم وتهريب رقائق دقيقة إلى الصين",
+    "body": "علاقة رومانسية وجاسوس مزعوم وتهريب رقائق دقيقة إلى الصين... اتخذت فضيحة جنسن هوانغ منحى متفجرا عندما تم استدعاء الرئيس التنفيذي لشركة إنفيديا للإدلاء بشهادته أمام الكونجرس، المتهم بتعريض الأمن القومي الأمريكي للخطر، وتدخل الرئيس دونالد ترامب شخصيا في القضية. ووراء الفضيحة تكمن قضية أكثر أهمية: مستقبل هيمنة الذكاء الاصطناعي في أميركا. فهل تواجه الولايات المتحدة خطر خسارة تفوقها التكنولوجي لصالح الصين؟ يبدو أن أحد ملحقات متصفحك يمنع مشغل الفيديو من التحميل. لمشاهدة هذا المحتوى، قد تحتاج إلى تعطيله على هذا الموقع. يعد رئيس Nvidia Jensen Huang أحد أقوى الرجال على هذا الكوكب. وفي أكتوبر 2025، أصبحت شركته الشركة الأعلى قيمة في تاريخ سوق الأوراق المالية. وتقوم الرقائق التي تطورها بتطوير نماذج صناعية تستخدمها شركات مثل أمازون وأبل ومايكروسوفت وميتا. وعندما سافر الرئيس الأمريكي دونالد ترامب إلى الصين هذا العام لمناقشة الذكاء الاصطناعي مع الرئيس شي جين بينج، تمت دعوة هوانج على متن طائرة الرئاسة. منذ ذلك الحين، تصدر رئيس شركة Nvidia عناوين الأخبار لأسباب شخصية أكثر بكثير. في نوفمبر 2026، انتشرت أنباء عن أنه كان على علاقة غرامية مع أليس هوانغ، سيدة الأعمال المشتبه في كونها جاسوسة ولها علاقات مع أجهزة المخابرات الصينية. وسرعان ما اتخذت الفضيحة بعدا سياسيا: ربما سمحت العلاقة للصين بالحصول على رقائق إنفيديا بشكل غير قانوني، مما يعرض التفوق التكنولوجي للولايات المتحدة للخطر. واستدعى الكونجرس هوانج بتهمة تعريض الأمن القومي الأمريكي للخطر. فكيف تحولت قضية ما إلى مسألة ذات أهمية وطنية - وربما حتى عالمية -؟ لماذا ناضل ترامب من أجل عودة هوانغ كرئيس تنفيذي لشركة Nvidia؟ ولماذا سيطرت القضية على عالم التكنولوجيا والأخبار ووسائل التواصل الاجتماعي.. وأثارت قضايا تتجاوز نطاق الذكاء الاصطناعي؟ لم يتم العثور على الصفحة المحتوى الذي طلبته غير موجود أو لم يعد متاحًا."
+   }
+  }
+ },
+ {
+  "id": "6dd092cd53",
+  "title": "مستشارة آيزنكوت: سننتقل إلى تنفيذ خطة ترامب لقطاع غزة",
+  "label": "سياسة، إسرائيل",
+  "cat": "سياسة",
+  "ts": 1797967400000,
+  "s": {
+   "link": "https://www.skynewsarabia.com/middle-east/1912985-%D9%85%D8%B3%D8%AA%D8%B4%D8%A7%D8%B1%D8%A9-%D8%A2%D9%8A%D8%B2%D9%86%D9%83%D9%88%D8%AA-%D8%B3%D9%86%D9%86%D8%AA%D9%82%D9%84-%D8%AA%D9%86%D9%81%D9%8A%D8%B0-%D8%AE%D8%B7%D8%A9-%D8%AA%D8%B1%D8%A7%D9%85%D8%A8-%D9%84%D9%82%D8%B7%D8%A7%D8%B9-%D8%BA%D8%B2%D8%A9",
+   "src": "سكاي نيوز عربية",
+   "lang": "ar",
+   "ts": 1797967400000,
+   "cat": "سياسة",
+   "country": "إسرائيل",
+   "score": 67.71987644444445,
+   "verifiedBy": [
+    "سكاي نيوز عربية"
+   ],
+   "verifiedAt": 1797967866741,
+   "matches": 1,
+   "world": true,
+   "realImg": "https://www.skynewsarabia.com/images/v1/2026/12/22/1912984/1200/630/1-1912984.jpeg",
+   "realVideo": "",
+   "hasRealMedia": true,
+   "imgLicensed": false,
+   "singleSource": true,
+   "breaking": true,
+   "breakingSince": 1797967866741,
+   "numbersRemoved": [],
+   "ar": {
+    "title": "مستشارة آيزنكوت: سننتقل إلى تنفيذ خطة ترامب لقطاع غزة",
+    "summary": "أكدت مستشارة السياسة الخارجية والأمن لرئيس الوزراء الإسرائيلي، ليان بولاك، أن حكومة غادي آيزنكوت تسعى إلى الانتقال من مرحلة الالتزام بخطة الرئيس الأميركي دونالد ترامب بشأن قطاع غزة إلى مرحلة التنفيذ، مشددة على أن إسرائيل لن تتراجع عن مواجهة حركة حماس.",
+    "body": "أكدت مستشارة السياسة الخارجية والأمن لرئيس الوزراء الإسرائيلي، ليان بولاك، أن حكومة غادي آيزنكوت تسعى إلى الانتقال من مرحلة الالتزام بخطة الرئيس الأميركي دونالد ترامب بشأن قطاع غزة إلى مرحلة التنفيذ، مشددة على أن إسرائيل لن تتراجع عن مواجهة حركة حماس.\nوقالت بولاك، في مقابلة مع سكاي نيوز عربية، إن رئيس الوزراء السابق بنيامين نتنياهو لم يلتزم بخطة ترامب بشأن غزة، الأمر الذي قوّض مصالح إسرائيل .\nوفيما يتعلق بإيران، أكدت مستشارة آيزنكوت أن تل أبيب وواشنطن تعملان بتنسيق كامل بشأن المخاطر الإيرانية، مشددة على أن الأولوية الحالية تتمثل في منع طهران من امتلاك سلاح نووي.\nوأوضحت أن محادثات آيزنكوت مع ترامب ستشمل ملفات إيران وغزة ولبنان، مشيرة إلى أن رسائل رئيس الوزراء الإسرائيلي للرئيس الأميركي ستراعي الترابط الوثيق بين البلدين.\nوأكدت بولاك أن الحكومة الإسرائيلية تسعى إلى بلورة إطار دبلوماسي يخدم الاستقرار الإقليمي ويضمن حماية أمن إسرائيل، عبر مسار سياسي يتماشى مع الرؤية الأميركية للمنطقة.\nوأشارت إلى أن التحركات الدبلوماسية الإسرائيلية تستهدف ترجمة التحالفات الجديدة إلى مكاسب ملموسة خلال المرحلة المقبلة.\nوتأتي تصريحات بولاك بالتزامن مع زيارة آيزنكوت إلى الولايات المتحدة للقاء ترامب، في أول اجتماع بينهما منذ توليه رئاسة الحكومة الإسرائيلية خلفا لنتنياهو، وسط تحديات إقليمية تتصدرها ملفات إيران وغزة ولبنان."
+   },
+   "en": {
+    "title": "Eisenkot Advisor: We will move to implementing Trump's plan for the Gaza Strip",
+    "summary": "Foreign and security policy advisor to the Israeli Prime Minister, Liane Pollack, confirmed that Gadi Eisenkot's government seeks to move from the stage of commitment to US President Donald Trump's plan regarding the Gaza Strip to the implementation stage, stressing that Israel will not back down from confronting the Hamas movement.",
+    "body": "Foreign and security policy advisor to the Israeli Prime Minister, Liane Pollack, confirmed that Gadi Eisenkot's government seeks to move from the stage of commitment to US President Donald Trump's plan regarding the Gaza Strip to the implementation stage, stressing that Israel will not back down from confronting the Hamas movement. Pollack said, in an interview with Sky News Arabia, that former Prime Minister Benjamin Netanyahu did not adhere to Trump's plan regarding Gaza, which undermined Israel's interests. Regarding Iran, Eisenkot's advisor confirmed that Tel Aviv and Washington are working in full coordination regarding the Iranian risks, stressing that the current priority is to prevent Tehran from possessing a nuclear weapon. She explained that Eisenkot's talks with Trump would include the files of Iran, Gaza, and Lebanon, noting that the Israeli Prime Minister's messages to the American President would take into account the close interdependence between the two countries. Pollack stressed that the Israeli government seeks to develop a diplomatic framework that serves regional stability and ensures the protection of Israel's security, through a political path consistent with the American vision for the region. She indicated that Israeli diplomatic moves aim to translate the new alliances into tangible gains during the next phase. Pollack's statements came in conjunction with Eisenkot's visit to the United States to meet with Trump, in their first meeting since he assumed the presidency of the Israeli government, succeeding Netanyahu, amid regional challenges, led by the files of Iran, Gaza, and Lebanon."
+   }
+  }
+ },
+ {
   "id": "3e7dae7c5f",
   "title": "محكمة إسبانية تؤكد إدانة روبياليس بتهمة الاعتداء الجنسي في قضية هيرموسو",
   "label": "سياسة",
@@ -12,13 +132,13 @@
    "ts": 1797966721000,
    "cat": "سياسة",
    "country": "",
-   "score": 65.67182538888889,
+   "score": 65.30493200000001,
    "verifiedBy": [
     "عربي21",
     "الشرق الأوسط",
     "فرانس 24 عربي"
    ],
-   "verifiedAt": 1797967268681,
+   "verifiedAt": 1797967866741,
    "matches": 3,
    "world": false,
    "realImg": "",
@@ -136,11 +256,11 @@
    "ts": 1797965974000,
    "cat": "عربي",
    "country": "السودان",
-   "score": 77.21532538888889,
+   "score": 76.848432,
    "verifiedBy": [
     "الشرق الأوسط"
    ],
-   "verifiedAt": 1797967268680,
+   "verifiedAt": 1797967866740,
    "matches": 1,
    "world": true,
    "realImg": "https://static.srpcdigital.com/styles/1200x600/public/2026-12/1921751.png.webp?VersionId=BIKlQTpNxkmWBErA5mlIeXAxJZIN4Nn8",
@@ -216,11 +336,11 @@
    "ts": 1797965288000,
    "cat": "سياسة",
    "country": "إيران",
-   "score": 65.79610316666667,
+   "score": 65.42920977777777,
    "verifiedBy": [
     "CNN عربي"
    ],
-   "verifiedAt": 1797967268681,
+   "verifiedAt": 1797967866741,
    "matches": 1,
    "world": true,
    "realImg": "https://media.cnn.com/api/v1/images/stellar/prod/353411.jpg?c=16x9&q=w_800,c_fill",
@@ -256,11 +376,11 @@
    "ts": 1797965279000,
    "cat": "سياسة",
    "country": "",
-   "score": 68.79060316666667,
+   "score": 68.42370977777779,
    "verifiedBy": [
     "Al Jazeera English"
    ],
-   "verifiedAt": 1797967268681,
+   "verifiedAt": 1797967866741,
    "matches": 1,
    "world": false,
    "realImg": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b2ab64f50ba-1797961295.jpg?resize=1920%2C1440",
@@ -279,7 +399,7 @@
    "ar": {
     "title": "السجن لرجل سادس بتهمة الاعتداء الجنسي على امرأة بريطانية في قضية شبيهة بقضية بيليكوت",
     "summary": "قضت محكمة بريطانية بالسجن ثماني سنوات على رجل سادس متورط في الاعتداء الجنسي على امرأة بريطانية خدرها زوجها آنذاك بشكل متكرر. أدين محمد حسن، مدير مستودع أمازون البالغ من العمر 38 عامًا، بتهمة الاعتداء الجنسي في محكمة وينشستر كراون في جنوب إن",
-    "body": "قضت محكمة بريطانية بالسجن ثماني سنوات على رجل سادس متورط في الاعتداء الجنسي على امرأة بريطانية خدرها زوجها آنذاك بشكل متكرر. أدين محمد حسن، مدير مستودع أمازون البالغ من العمر 38 عامًا، بتهمة الاعتداء الجنسي في محكمة وينشستر كراون في جنوب إنجلترا يوم الثلاثاء. ويأتي الحكم عليه بعد يوم من الحكم على فيليب يونج بالسجن مدى الحياة، بعد اعترافه بالذنب في تخدير زوجته آنذاك والإعلان عبر الإنترنت للرجال لممارسة الجنس معها دون وقاية عندما كانت فاقدة للوعي، فضلا عن جرائم أخرى. ومن المقرر أن يقضي فيليب يونج ما لا يقل عن 24 عامًا في السجن، بينما حُكم على أربعة رجال آخرين بالسجن لمدد تتراوح بين تسعة و14 عامًا بتهمة الاغتصاب أو الاعتداء الجنسي. وتقول شرطة ويلتشير إن التحقيق مستمر لتحديد مشتبه به آخر ظهر جزئيًا في مقطع فيديو للمخالفة. وتذكرت جوان يونغ اللحظة التي اكتشفت فيها في فبراير 2023 عندما اكتشفت أن زوجها آنذاك كان يحضر رجالًا آخرين لممارسة الجنس معها وهو فاقد للوعي. وتذكرت يونغ في المحكمة أنها استيقظت لتجد \"شخصين\" في غرفة نومها وهي معصوبة العينين ومقيدة. قالت: \"كان أحدهم يلمس معصمي والآخر يمارس الجنس عن طريق الفم\". وقال القاضي مخاطبًا حسن أثناء النطق بالحكم: \"أنا متأكد من أنه لو لم تستيقظ جو يونج، لكنت اغتصبتها واعتدت عليها أكثر\".\nتنازلت جوان يونغ، التي وصفها القاضي سايني بأنها \"بطلة عصرنا\"، عن حقها في عدم الكشف عن هويتها للفت الانتباه إلى القضية، التي تحاكي قضية جيزيل بيليكوت الفرنسية. ومن خلال التنازل عن حقها في عدم الكشف عن هويتها، يمكن الكشف عن أسماء الرجال الذين اغتصبوها واعتدوا عليها علنًا والتعرف عليهم. ودعا يونغ إلى تغيير القانون يوم الاثنين في أعقاب صدور الأحكام. \"قال الرجال في هذه الحالة إنهم يعتقدون أنني [وافقت]، بسبب ما قاله زوجي السابق. \"لا يمكن أن يكون من المعقول أبدًا تصديق أن المرأة وافقت بسبب كلمات زوجها وأفعاله. \"الرجل الذي يريد ممارسة الجنس مع امرأة يحتاج إلى أن يسألها. لم يتم سؤالي قط. إنني أحث الحكومة على التحرك الآن وتعزيز قانون الموافقة لدينا، حتى لا تواجه أي امرأة أخرى هذا الأمر.\nينص قانون الجرائم الجنسية في المملكة المتحدة لعام 2003 على أن المشتبه به يجب أن يعتقد \"بشكل معقول\" أن الشخص الآخر يوافق. وقد أثارت هذه القضية غضباً واسع النطاق ونقاشاً حول الموافقة. وقال محامو الرجال إن لديهم اعتقاد \"معقول\" بأن الضحية الفاقدة للوعي وافقت بناء على تأكيدات زوجها. ودعا رئيس الوزراء آندي بورنهام إلى \"تغيير الثقافة\"، مضيفًا أنه مستعد للعمل مع يونج \"لمعرفة ما إذا كان بإمكاننا وضع قانون يمنع فكرة موافقة الطرف الثالث، وهو أمر خاطئ تمامًا\". وقال بعد مشاهدة صور الاغتصاب والاعتداءات التي تعرضت لها جوان يونغ ومشاركتها عبر الإنترنت: \"أعتقد أن شركات وسائل التواصل الاجتماعي بحاجة إلى التدخل هنا وتحمل المزيد من المسؤولية\". كما دعا القاضي الذي يرأس القضية شركات التكنولوجيا إلى تحسين الوصول إلى الرسائل الخاصة لمساعدة الشرطة على مكافحة \"الإساءة للنساء التي يتم ترتيبها عبر الإنترنت\". وفي تصريحاته بشأن الحكم، قال القاضي سايني إن هناك \"قلقًا حقيقيًا\" من أن الرجال قادرون على \"تغطية مساراتهم لأن استعادة تاريخ الإنترنت والتطبيقات أمر صعب\". \"كما يُظهر تاريخ السيد يونج، غالبًا ما يتباهى المعتدون بعد وقوع الحدث بالانتهاكات. وهناك أيضًا سوق تبادل نشط حيث يتبادلون الصور ومقاطع الفيديو الخاصة بإساءة معاملة ضحاياهم من أجل إرضاء بعضهم البعض جنسيًا. لا ينبغي إخفاء أي من ذلك. ويجب أن تتم صيانتها رقميًا وأن يكون من الممكن الكشف عنها من قبل أولئك الذين يوفرون المنصات. ويجب ألا يكتشف الضحايا أنهم تعرضوا للإيذاء نتيجة تفتيش هاتف المعتدي لسبب غير ذي صلة.\nوقالت الشرطة البريطانية في وقت سابق من هذا الشهر إنها حددت مئات الشبكات على الإنترنت المخصصة لتخدير النساء والاعتداء عليهن جنسيا والتي تضم آلاف الرجال. كما أنشأت وكالة إنفاذ القانون التابعة للاتحاد الأوروبي يوروبول عملية دولية لمعالجة هذه القضية، بقيادة محققين من المملكة المتحدة وألمانيا، وتضم سلطات من"
+    "body": "قضت محكمة بريطانية بالسجن ثماني سنوات على رجل سادس متورط في الاعتداء الجنسي على امرأة بريطانية خدرها زوجها آنذاك بشكل متكرر. أدين محمد حسن، مدير مستودع أمازون البالغ من العمر 38 عامًا، بتهمة الاعتداء الجنسي في محكمة وينشستر كراون في جنوب إنجلترا يوم الثلاثاء. ويأتي الحكم عليه بعد يوم من الحكم على فيليب يونج بالسجن مدى الحياة، بعد اعترافه بالذنب في تخدير زوجته آنذاك والإعلان عبر الإنترنت للرجال لممارسة الجنس معها دون وقاية عندما كانت فاقدة للوعي، فضلا عن جرائم أخرى. ومن المقرر أن يقضي فيليب يونج ما لا يقل عن 24 عامًا في السجن، بينما حُكم على أربعة رجال آخرين بالسجن لمدد تتراوح بين تسعة و14 عامًا بتهمة الاغتصاب أو الاعتداء الجنسي. وتقول شرطة ويلتشير إن التحقيق مستمر لتحديد مشتبه به آخر ظهر جزئيًا في مقطع فيديو للمخالفة. وتذكرت جوان يونغ اللحظة التي اكتشفت فيها في فبراير 2023 عندما اكتشفت أن زوجها آنذاك كان يحضر رجالًا آخرين لممارسة الجنس معها وهو فاقد للوعي. وتذكرت يونغ في المحكمة أنها استيقظت لتجد \"شخصين\" في غرفة نومها وهي معصوبة العينين ومقيدة. قالت: \"كان أحدهم يلمس معصمي والآخر يمارس الجنس عن طريق الفم\". وقال القاضي مخاطبًا حسن أثناء النطق بالحكم: \"أنا متأكد من أنه لو لم تستيقظ جو يونج، لكنت اغتصبتها واعتدت عليها أكثر\".\nتنازلت جوان يونغ، التي وصفها القاضي سايني بأنها \"بطلة عصرنا\"، عن حقها في عدم الكشف عن هويتها للفت الانتباه إلى القضية، التي تحاكي قضية جيزيل بيليكوت الفرنسية. ومن خلال التنازل عن حقها في عدم الكشف عن هويتها، يمكن الكشف عن أسماء الرجال الذين اغتصبوها واعتدوا عليها علنًا والتعرف عليهم. ودعا يونج إلى تغيير القانون يوم الاثنين في أعقاب صدور الأحكام. \"قال الرجال في هذه الحالة إنهم يعتقدون أنني [وافقت]، بسبب ما قاله زوجي السابق. \"لا يمكن أن يكون من المعقول أبدًا تصديق أن المرأة وافقت بسبب كلمات زوجها وأفعاله. \"الرجل الذي يريد ممارسة الجنس مع امرأة يحتاج إلى أن يسألها. لم يتم سؤالي قط. إنني أحث الحكومة على التحرك الآن وتعزيز قانون الموافقة لدينا، حتى لا تواجه أي امرأة أخرى هذا الأمر.\nينص قانون الجرائم الجنسية في المملكة المتحدة لعام 2003 على أن المشتبه به يجب أن يعتقد \"بشكل معقول\" أن الشخص الآخر يوافق. وقد أثارت هذه القضية غضباً واسع النطاق ونقاشاً حول الموافقة. وقال محامو الرجال إن لديهم اعتقاد \"معقول\" بأن الضحية الغائبة عن الوعي وافقت بناء على تأكيدات زوجها. ودعا رئيس الوزراء آندي بورنهام إلى \"تغيير الثقافة\"، مضيفًا أنه مستعد للعمل مع يونج \"لمعرفة ما إذا كان بإمكاننا وضع قانون يمنع فكرة موافقة الطرف الثالث، وهو أمر خاطئ تمامًا\". وقال بعد مشاهدة صور الاغتصاب والاعتداءات التي تعرضت لها جوان يونغ ومشاركتها عبر الإنترنت: \"أعتقد أن شركات وسائل التواصل الاجتماعي بحاجة إلى التدخل هنا وتحمل المزيد من المسؤولية\". كما دعا القاضي الذي يرأس القضية شركات التكنولوجيا إلى تحسين الوصول إلى الرسائل الخاصة لمساعدة الشرطة على مكافحة \"الإساءة للنساء التي يتم ترتيبها عبر الإنترنت\". وفي تصريحاته بشأن الحكم، قال القاضي سايني إن هناك \"قلقًا حقيقيًا\" من أن الرجال قادرون على \"تغطية مساراتهم لأن استعادة تاريخ الإنترنت والتطبيقات أمر صعب\". \"كما يُظهر تاريخ السيد يونج، غالبًا ما يتباهى المعتدون بعد وقوع الحدث بالانتهاكات. وهناك أيضًا سوق تبادل نشط حيث يتبادلون الصور ومقاطع الفيديو الخاصة بإساءة معاملة ضحاياهم من أجل إرضاء بعضهم البعض جنسيًا. لا ينبغي إخفاء أي من ذلك. ويجب أن تتم صيانتها رقميًا وأن يكون من الممكن الكشف عنها من قبل أولئك الذين يوفرون المنصات. ويجب ألا يكتشف الضحايا أنهم تعرضوا للإيذاء نتيجة تفتيش هاتف المعتدي لسبب غير ذي صلة.\nوقالت الشرطة البريطانية في وقت سابق من هذا الشهر إنها حددت مئات الشبكات على الإنترنت المخصصة لتخدير النساء والاعتداء عليهن جنسيا والتي تضم آلاف الرجال. كما أنشأت وكالة إنفاذ القانون التابعة للاتحاد الأوروبي يوروبول عملية دولية لمعالجة هذه القضية، بقيادة محققين من المملكة المتحدة وألمانيا، وتضم سلطات من"
    }
   }
  },
@@ -296,11 +416,11 @@
    "ts": 1797965224000,
    "cat": "سياسة",
    "country": "إسرائيل",
-   "score": 67.75699205555556,
+   "score": 67.39009866666666,
    "verifiedBy": [
     "NYT World"
    ],
-   "verifiedAt": 1797967268681,
+   "verifiedAt": 1797967866741,
    "matches": 3,
    "world": true,
    "realImg": "",
@@ -376,11 +496,11 @@
    "ts": 1797965140000,
    "cat": "رياضة",
    "country": "",
-   "score": 42.705658722222225,
+   "score": 42.338765333333335,
    "verifiedBy": [
     "الشرق الأوسط"
    ],
-   "verifiedAt": 1797967268687,
+   "verifiedAt": 1797967866745,
    "matches": 1,
    "world": false,
    "realImg": "https://static.srpcdigital.com/styles/1200x600/public/2026-12/1921830.jpeg.webp?VersionId=h5irfk2ttTNfhMG435HEiMmvk1LuU1Qv",
@@ -416,11 +536,11 @@
    "ts": 1797965100000,
    "cat": "رياضة",
    "country": "إسبانيا",
-   "score": 43.68121427777778,
+   "score": 43.314320888888886,
    "verifiedBy": [
     "DW عربية"
    ],
-   "verifiedAt": 1797967268687,
+   "verifiedAt": 1797967866745,
    "matches": 1,
    "world": true,
    "realImg": "",
@@ -498,13 +618,14 @@
    "ts": 1797964800000,
    "cat": "عربي",
    "country": "ألمانيا",
-   "score": 77.49788094444445,
+   "score": 77.13098755555555,
    "verifiedBy": [
     "DW عربية",
+    "الجزيرة نت",
     "عربي21"
    ],
-   "verifiedAt": 1797967268680,
-   "matches": 3,
+   "verifiedAt": 1797967866740,
+   "matches": 4,
    "world": true,
    "realImg": "",
    "realVideo": "",
@@ -539,12 +660,12 @@
    "ts": 1797964457000,
    "cat": "عالمي",
    "country": "أمريكا",
-   "score": 62.28826983333333,
+   "score": 61.92137644444445,
    "verifiedBy": [
     "Al Jazeera English",
     "Euronews"
    ],
-   "verifiedAt": 1797967268682,
+   "verifiedAt": 1797967866742,
    "matches": 2,
    "world": true,
    "realImg": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b2a8b751916-1797950325.jpg?resize=1920%2C1440",
@@ -582,12 +703,12 @@
    "ts": 1797964433000,
    "cat": "اقتصاد",
    "country": "",
-   "score": 64.27360316666667,
+   "score": 63.90670977777778,
    "verifiedBy": [
     "عربي21",
     "فرانس 24 عربي"
    ],
-   "verifiedAt": 1797967268681,
+   "verifiedAt": 1797967866741,
    "matches": 2,
    "world": false,
    "realImg": "",
@@ -623,11 +744,11 @@
    "ts": 1797964358000,
    "cat": "سياسة",
    "country": "أمريكا",
-   "score": 65.22776983333333,
+   "score": 64.86087644444444,
    "verifiedBy": [
     "Euronews"
    ],
-   "verifiedAt": 1797967268681,
+   "verifiedAt": 1797967866741,
    "matches": 1,
    "world": true,
    "realImg": "https://images.euronews.com/articles/stories/10/04/55/72/1200x675_cmsv2_62feb7ee-0471-5bad-9502-3eb83583ce2f-10045572.jpg",
@@ -743,13 +864,14 @@
    "ts": 1797963933000,
    "cat": "عربي",
    "country": "ليبيا",
-   "score": 74.9680476111111,
+   "score": 74.60115422222222,
    "verifiedBy": [
     "الأناضول",
-    "CNN عربي"
+    "CNN عربي",
+    "الشرق الأوسط"
    ],
-   "verifiedAt": 1797967268681,
-   "matches": 2,
+   "verifiedAt": 1797967866741,
+   "matches": 3,
    "world": true,
    "realImg": "https://web-cdnprod.aa.com.tr/uploads/Contents/2026/12/22/thumbs_b_c_b9e6e61a0e7c434af83cf0871a1e673b.jpg",
    "realVideo": "",
@@ -761,12 +883,12 @@
    "numbersRemoved": [],
    "ar": {
     "title": "الجيش المصري يهنئ صدام حفتر بمنصبه الجديد ويؤكد استمرار التعاون",
-    "summary": "هنأ الجيش المصري، الثلاثاء، الفريق صدام حفتر بتوليه منصب القائد العام للقوات في شرق ليبيا (الجيش الوطني)، خلفاً لوالده المشير خليفة حفتر.",
+    "summary": "صوّت مجلس النواب الليبي في جلسة مغلقة، أمس، على تكليف صدام حفتر قائداً عاماً لـ«الجيش الوطني»، خلفاً لوالده المشير خليفة حفتر، وإلغاء منصب نائب القائد العام.",
     "body": "هنأ الجيش المصري، الثلاثاء، صدام خليفة حفتر بمناسبة توليه منصب القائد العام لقوات شرق ليبيا \"الجيش الوطني الليبي\"، مؤكدا حرصه على استمرار علاقات التعاون والتنسيق بين البلدين.\nوقال الجيش المصري، في بيان، إن \"القوات المسلحة المصرية تتقدم بخالص التهنئة إلى صدام خليفة حفتر بمناسبة توليه منصب القائد العام للجيش الليبي\"، معربة عن أصدق تمنياتها له بالتوفيق والسداد في الاضطلاع بمهامه.\nوأكد الجيش تقديره \"لعمق العلاقات التاريخية والروابط الأخوية التي تجمع مصر وليبيا، والحرص على استمرار علاقات التعاون والتنسيق بين البلدين الشقيقين، بما يدعم المصالح المشتركة، ويسهم في ترسيخ دعائم الأمن والاستقرار في المنطقة\".\nوالاثنين، أعلن مجلس النواب الليبي تعيين صدام حفتر قائدا عاما للجيش الوطني الليبي خلفا لوالده المشير خليفة حفتر.\nوقال متحدث مجلس النواب عبد الله بليحق، في بيان، إن قرار التعيين صدر عن رئيس المجلس بصفته القائد الأعلى للقوات المسلحة، بناء على ترشيح من خليفة حفتر.\nوفي 11 أغسطس/ آب 2025، عيّن حفتر نجله صدام نائبا له، بعدما كان يشغل منصب رئيس أركان القوات البرية بالجيش الوطني.\nوالاثنين، رحبت الولايات المتحدة، بتعيين صدام حفتر في منصبه الجديد، معتبرة الخطوة \"فرصة هامة\" لتعزيز الحوار وتوحيد مؤسسات البلاد.\nوتقود واشنطن جهودا لتوحيد المؤسسات الليبية، ضمن مبادرة أعلنها كبير مستشاري الرئيس الأمريكي مسعد بولس في يونيو/ حزيران الماضي.\nوتقوم المبادرة، وفق تقارير متداولة، على دمج حكومة الوحدة الوطنية برئاسة عبد الحميد الدبيبة، التي تدير غربي البلاد، والحكومة المكلفة من مجلس النواب برئاسة أسامة حماد، التي تدير شرقها وجنوبها، في حكومة موحدة برئاسة الدبيبة، وتشكيل مجلس رئاسي جديد برئاسة صدام حفتر.\nوبالتوازي، تقود بعثة الأمم المتحدة للدعم في ليبيا حوارات بين الأطراف الليبية، بهدف إنهاء الانقسام السياسي والمؤسسي وتهيئة الظروف لإجراء انتخابات رئاسية وبرلمانية."
    },
    "en": {
     "title": "The Egyptian army congratulates Saddam Haftar on his new position and confirms continued cooperation",
-    "summary": "On Tuesday, the Egyptian Army congratulated Lieutenant General Saddam Haftar on assuming the position of Commander-in-Chief of the forces in eastern Libya (the National Army), succeeding his father, Field Marshal Khalifa Haftar.",
+    "summary": "The Libyan House of Representatives voted in a closed session yesterday to appoint Saddam Haftar as Commander-in-Chief of the National Army, succeeding his father, Field Marshal Khalifa Haftar, and to abolish the position of Deputy Commander-in-Chief.",
     "body": "The Egyptian Army, on Tuesday, congratulated Saddam Khalifa Haftar on the occasion of his assumption of the position of Commander-in-Chief of the forces of eastern Libya, the “Libyan National Army,” stressing its keenness to continue relations of cooperation and coordination between the two countries. The Egyptian army said, in a statement, “The Egyptian Armed Forces extend their sincere congratulations to Saddam Khalifa Haftar on the occasion of his assuming the position of Commander-in-Chief of the Libyan Army,” expressing its sincere wishes for him for success in carrying out his duties. The army affirmed its appreciation for “the depth of the historical relations and fraternal ties that bring Egypt and Libya together, and its keenness to continue relations of cooperation and coordination between the two brotherly countries, in a way that supports common interests and contributes to consolidating the foundations of security and stability in the region.” On Monday, the Libyan House of Representatives announced the appointment of Saddam Haftar as Commander-in-Chief of the Libyan National Army, succeeding his father, Field Marshal Khalifa Haftar. House of Representatives spokesman Abdullah Belhaq said in a statement that the appointment decision was issued by the Speaker of the House in his capacity as the Supreme Commander of the Armed Forces, based on the nomination of Khalifa Haftar. On August 11, 2025, Haftar appointed his son Saddam as his deputy, after he had served as Chief of Staff of the Land Forces of the National Army. On Monday, the United States welcomed the appointment of Saddam Haftar to his new position, considering the step an “important opportunity” to enhance dialogue and unify the country’s institutions. Washington is leading efforts to unify Libyan institutions, as part of an initiative announced by the US President’s senior advisor, Massad Boulos, last June. The initiative, according to circulating reports, is based on merging the national unity government headed by Abdul Hamid Dabaiba, which runs the west of the country, and the government appointed by the House of Representatives, headed by Osama Hammad, which runs the east and south, into a unified government headed by Dabaiba, and the formation of a new presidential council headed by Saddam Haftar. In parallel, the United Nations Support Mission in Libya is leading dialogues between the Libyan parties, with the aim of ending the political and institutional division and creating conditions for holding presidential and parliamentary elections."
    }
   }
@@ -784,11 +906,11 @@
    "ts": 1797963862000,
    "cat": "صحة",
    "country": "إسرائيل",
-   "score": 56.92465872222222,
+   "score": 56.557765333333336,
    "verifiedBy": [
     "الأناضول"
    ],
-   "verifiedAt": 1797967268684,
+   "verifiedAt": 1797967866743,
    "matches": 1,
    "world": true,
    "realImg": "https://web-cdnprod.aa.com.tr/uploads/Contents/2026/12/22/thumbs_b_c_fc530bd5ac4cc9420c77eb32cd65bf29.jpg",
@@ -824,12 +946,12 @@
    "ts": 1797963756000,
    "cat": "رياضة",
    "country": "",
-   "score": 59.85988094444444,
+   "score": 59.49298755555556,
    "verifiedBy": [
     "الشرق الأوسط",
     "CNN عربي"
    ],
-   "verifiedAt": 1797967268683,
+   "verifiedAt": 1797967866742,
    "matches": 2,
    "world": false,
    "realImg": "https://static.srpcdigital.com/styles/1200x600/public/2026-12/1921824.jpeg.webp?VersionId=rnNvpXk_.KtL4gdcGMBb_iuK_HW_U7Hx",
@@ -951,14 +1073,14 @@
    "ts": 1797963347000,
    "cat": "سياسة",
    "country": "لبنان",
-   "score": 63.609936499999996,
+   "score": 63.24304311111111,
    "verifiedBy": [
     "القدس العربي دولي",
     "فرانس 24 عربي",
     "سكاي نيوز عربية",
     "الشرق الأوسط"
    ],
-   "verifiedAt": 1797967268682,
+   "verifiedAt": 1797967866741,
    "matches": 6,
    "world": true,
    "realImg": "https://cdn.alquds.com/uploads/c10e9175cd43526ad250a1d570a278b3.jpg",
@@ -1035,11 +1157,11 @@
    "ts": 1797962921000,
    "cat": "اقتصاد",
    "country": "",
-   "score": 66.71497672222222,
+   "score": 65.98270977777779,
    "verifiedBy": [
     "NYT World"
    ],
-   "verifiedAt": 1797966669976,
+   "verifiedAt": 1797967866741,
    "matches": 1,
    "world": false,
    "realImg": "",
@@ -1048,7 +1170,7 @@
    "imgLicensed": false,
    "singleSource": true,
    "breaking": true,
-   "breakingSince": 1797963102141,
+   "breakingSince": 1797967866741,
    "numbersRemoved": [
     "1969",
     "85",
@@ -1120,11 +1242,11 @@
    "ts": 1797962785000,
    "cat": "عالمي",
    "country": "",
-   "score": 77.26649205555555,
+   "score": 76.89959866666666,
    "verifiedBy": [
     "سكاي نيوز عربية"
    ],
-   "verifiedAt": 1797967268680,
+   "verifiedAt": 1797967866740,
    "matches": 1,
    "world": false,
    "realImg": "https://www.skynewsarabia.com/images/v1/2026/12/22/1912970/1200/630/1-1912970.jpg",
@@ -1407,12 +1529,12 @@
    "ts": 1797961535000,
    "cat": "سياسة",
    "country": "لبنان",
-   "score": 65.50260316666666,
+   "score": 65.13570977777778,
    "verifiedBy": [
     "BBC عربي",
     "فرانس 24 عربي"
    ],
-   "verifiedAt": 1797967268681,
+   "verifiedAt": 1797967866741,
    "matches": 2,
    "world": true,
    "realImg": "https://ichef.bbci.co.uk/news/1200/branded_arabic/c173/live/3469a7a0-fe0f-11f1-946f-6352b676968a.jpg",
@@ -1569,11 +1691,11 @@
    "ts": 1797961090000,
    "cat": "سياسة",
    "country": "",
-   "score": 66.23065872222222,
+   "score": 65.86376533333333,
    "verifiedBy": [
     "BBC World"
    ],
-   "verifiedAt": 1797967268681,
+   "verifiedAt": 1797967866741,
    "matches": 1,
    "world": false,
    "realImg": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/584a/live/4acc3850-fde2-11f1-b2ba-512104b4ad08.jpg",
@@ -2028,11 +2150,11 @@
    "ts": 1797959557000,
    "cat": "سياسة",
    "country": "إسرائيل",
-   "score": 63.29382538888889,
+   "score": 62.926932,
    "verifiedBy": [
     "France 24 English"
    ],
-   "verifiedAt": 1797967268682,
+   "verifiedAt": 1797967866741,
    "matches": 1,
    "world": true,
    "realImg": "https://s.france24.com/media/display/2b737636-fe27-11f1-af8a-216aed18483f/w:1280/p:16x9/EN-20261222-170229-170545-CS.jpg",
@@ -2068,11 +2190,11 @@
    "ts": 1797959511000,
    "cat": "سياسة",
    "country": "السعودية",
-   "score": 65.26571427777778,
+   "score": 64.89882088888889,
    "verifiedBy": [
     "BBC World"
    ],
-   "verifiedAt": 1797967268681,
+   "verifiedAt": 1797967866741,
    "matches": 1,
    "world": true,
    "realImg": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/b897/live/9c697230-fe24-11f1-857b-116d6e26972c.jpg",
@@ -2110,11 +2232,11 @@
    "ts": 1797959460000,
    "cat": "سياسة",
    "country": "إيران",
-   "score": 63.23454761111111,
+   "score": 62.86765422222222,
    "verifiedBy": [
     "DW English"
    ],
-   "verifiedAt": 1797967268682,
+   "verifiedAt": 1797967866741,
    "matches": 1,
    "world": true,
    "realImg": "",
@@ -2438,11 +2560,11 @@
    "ts": 1797957982000,
    "cat": "سياسة",
    "country": "",
-   "score": 63.69669894444444,
+   "score": 62.964432,
    "verifiedBy": [
     "NYT World"
    ],
-   "verifiedAt": 1797966669976,
+   "verifiedAt": 1797967866741,
    "matches": 1,
    "world": false,
    "realImg": "",
@@ -2451,7 +2573,7 @@
    "imgLicensed": false,
    "singleSource": true,
    "breaking": true,
-   "breakingSince": 1797963667938,
+   "breakingSince": 1797967866741,
    "numbersRemoved": [],
    "en": {
     "title": "Icelandic Police Kill Polar Bears That Came Ashore",
@@ -2562,12 +2684,12 @@
    "ts": 1797957668000,
    "cat": "سياسة",
    "country": "إسبانيا",
-   "score": 65.4184175,
+   "score": 63.77254311111111,
    "verifiedBy": [
     "BBC World",
     "Al Jazeera English"
    ],
-   "verifiedAt": 1797965177668,
+   "verifiedAt": 1797967866741,
    "matches": 2,
    "world": true,
    "realImg": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/9862/live/d5d136f0-fe21-11f1-b462-6bbda1ac84cb.jpg",
@@ -2731,12 +2853,12 @@
    "ts": 1797957318000,
    "cat": "سياسة",
    "country": "إيران",
-   "score": 63.925547611111114,
+   "score": 63.55865422222222,
    "verifiedBy": [
     "Al Jazeera English",
     "NYT World"
    ],
-   "verifiedAt": 1797967268682,
+   "verifiedAt": 1797967866741,
    "matches": 3,
    "world": true,
    "realImg": "https://www.aljazeera.com/wp-content/uploads/2026/12/2026-12-22T064638Z_669246444_RC2TCPAFC1EQ_RTRMADP_3_IRAQ-SECURITY-1797945947.jpg?resize=1920%2C1440",
@@ -2755,7 +2877,7 @@
    "ar": {
     "title": "هجوم غامض بطائرة بدون طيار يقتل عراقياً وثلاثة إيرانيين: ماذا نعرف؟",
     "summary": "وأدان رئيس الوزراء العراقي الهجوم على مركبة مدنية ووصفه بأنه انتهاك لسيادة البلاد، لكنه لم يذكر الجهة التي قد تكون مسؤولة.",
-    "body": "سلطت غارة بطائرة بدون طيار أدت إلى مقتل أربعة أشخاص في جنوب العراق يوم الاثنين، الضوء على مساعي بغداد المتجددة للحد من نفوذ الجماعات المسلحة المدعومة من إيران على أراضيها. وأدى الهجوم إلى تحويل مركبة على الطريق السريع في محافظة ذي قار إلى حطام مشتعل، مما أسفر عن مقتل أربعة مقاتلين، بينهم ثلاثة مواطنين إيرانيين. ولم تعلن أي جهة مسؤوليتها رسميا عن الهجوم، لكن إيران ألقت باللوم على الولايات المتحدة. لقد وقع العراق بين القوتين منذ غزو الولايات المتحدة، الحليف الوثيق، في عام 2003، وقد تعقدت حملتها المضاعفة لكسب احتكار الأسلحة في البلاد أخيرًا بسبب الحرب الأمريكية الإسرائيلية على إيران. هاجمت الجماعات المسلحة الموالية لإيران والتي تتمتع بنفوذ في العراق البنية التحتية العسكرية الأمريكية والسفارة الأمريكية في بغداد دعما لطهران، وأطلقت الولايات المتحدة النار على بعض معاقل الجماعات ردا على ذلك. وتباطأت الهجمات على المواقع الأمريكية مع دخول الحرب في مأزق غير مستقر، مع عدم وجود ضربات انتقامية أمريكية معروفة على الجماعات منذ يوليو/تموز. ومع ذلك، واصلت بغداد مساعيها المحفوفة بالمخاطر لنزع سلاح الجماعات، في عملية سياسية محلية وإقليمية حساسة يمكن أن تهددها الضربة الأخيرة بطائرة بدون طيار. لكن موقع الأخبار الأمريكي أكسيوس أفاد بأن مسؤولين أمريكيين قالوا إن واشنطن نفذت غارة بطائرة بدون طيار أسفرت عن مقتل ثلاثة ضباط من الحرس الثوري الإسلامي وقائد ميليشيا عراقية في العراق. رفضت القيادة المركزية الأمريكية (CENTCOM) والبنتاغون طلبًا من الجزيرة للتعليق. قُتل الجنرال الإيراني قاسم سليماني، أحد كبار قادة الحرس الثوري الإيراني، في غارة بطائرة بدون طيار في العراق إلى جانب كبار قادة الجماعات المسلحة العراقية في يناير/كانون الثاني 2020. وألقت إيران باللوم في الهجوم على واشنطن، ووصفته بأنه \"انتهاك صارخ لسيادة العراق وسلطته الوطنية\". وأضافت وزارة الخارجية الإيرانية في بيان، الثلاثاء، أن ثلاثة إيرانيين قتلوا مع مواطن عراقي في “هجوم إرهابي نفذه مجرمين أمريكيين”. وطالبت الحكومة العراقية بتفسير، وأضافت أن إيران \"ستستخدم كل قدراتها وأدواتها للدفاع عن مواطنيها وحقوقها ومصالحها ضد الأعمال العدوانية للولايات المتحدة وشركائها\". وقالت رانيا قاسمي من قناة الجزيرة إن المسؤولين الإيرانيين قالوا للتلفزيون الرسمي إن الإيرانيين الثلاثة توفوا متأثرين بجراحهم. وذكر سامر يوسف مراسل الجزيرة في بغداد أن السائق نجا ويتلقى العلاج. وذكر التلفزيون الرسمي الإيراني أيضًا أن السلطات نقلت جثث المواطنين الإيرانيين الثلاثة عبر الحدود من العراق. وأدرجت جماعة كتائب حزب الله العراقية المسلحة المدعومة من إيران، في بيان لها، أسماء القتلى، ووصفتهم بـ”مقاتليها” واتهمت واشنطن بشن “هجوم غادر”. ولم يذكر جنسياتهم أو يوضح هوياتهم. وقال محسن رضائي، أمين المجلس الأعلى للأمن القومي الإيراني، إن أعداء إيران يلجأون إلى \"الاغتيالات المتسرعة\" بعد تعرضهم للهزيمة في ساحة المعركة. وقُتل باحث كيميائي إيراني يوم الاثنين في انفجار سيارة مفخخة في طهران. ومرة أخرى، لم يعلن أحد مسؤوليته. وأدان المكتب الإعلامي لرئيس الوزراء العراقي علي الزيدي الهجوم على مركبة \"مدنية\" ووصفه بأنه \"انتهاك صارخ\" للقانون الدولي وأمر بإجراء تحقيق. قبل الهجوم، بدا أن الزيدي كان يحرز تقدماً في محاولته المتزايدة للضغط على كتائب حزب الله والجماعات الأخرى للحد من أنشطتها المسلحة. وقال مسؤولون عراقيون لوكالة أسوشيتد برس للأنباء، دون الكشف عن هويتهم، إن الغارة أسفرت عن مقتل قائد كتائب حزب الله وثلاثة مستشارين إيرانيين مرتبطين بالحرس الثوري الإيراني. تعود الجماعات المسلحة المرتبطة بإيران إلى الحرب الإيرانية العراقية التي استمرت عقدًا من الزمن، عندما تحالفت طهران مع أنصار شيعة في العراق ودربتهم لمواجهة حكومة صدام حسين، السني. وفي أعقاب الغزو الأمريكي للعراق عام 2003، استهدفت الجماعات المدعومة من إيران مثل كتائب حزب الله الجنود الأمريكيين أيضًا. ودخلت بعض الفصائل الشيعية السياسة الوطنية، مما دفع الميليشيات إلى اكتساب المزيد من الأهمية. وأصبحوا أقوى وأكثر رسوخاً في المؤسسة الأمنية"
+    "body": "سلطت غارة بطائرة بدون طيار أدت إلى مقتل أربعة أشخاص في جنوب العراق يوم الاثنين، الضوء على مساعي بغداد المتجددة للحد من نفوذ الجماعات المسلحة المدعومة من إيران على أراضيها. وأدى الهجوم إلى تحويل مركبة على الطريق السريع في محافظة ذي قار إلى حطام مشتعل، مما أسفر عن مقتل أربعة مقاتلين، بينهم ثلاثة مواطنين إيرانيين. ولم تعلن أي جهة مسؤوليتها رسميا، لكن إيران ألقت باللوم على الولايات المتحدة. لقد وقع العراق بين القوتين منذ غزو الولايات المتحدة، الحليف الوثيق، في عام 2003، وقد تعقدت حملتها المضاعفة لكسب احتكار الأسلحة في البلاد أخيرًا بسبب الحرب الأمريكية الإسرائيلية على إيران. هاجمت الجماعات المسلحة الموالية لإيران والتي تتمتع بنفوذ في العراق البنية التحتية العسكرية الأمريكية والسفارة الأمريكية في بغداد دعما لطهران، وأطلقت الولايات المتحدة النار على بعض معاقل الجماعات ردا على ذلك. وتباطأت الهجمات على المواقع الأمريكية مع دخول الحرب في مأزق غير مستقر، مع عدم وجود ضربات انتقامية أمريكية معروفة على الجماعات منذ يوليو/تموز. ومع ذلك، واصلت بغداد مساعيها المحفوفة بالمخاطر لنزع سلاح الجماعات، في عملية سياسية محلية وإقليمية حساسة يمكن أن تهددها الضربة الأخيرة بطائرة بدون طيار. لكن موقع الأخبار الأمريكي أكسيوس أفاد بأن مسؤولين أمريكيين قالوا إن واشنطن نفذت غارة بطائرة بدون طيار أسفرت عن مقتل ثلاثة ضباط من الحرس الثوري الإسلامي وقائد ميليشيا عراقية في العراق. رفضت القيادة المركزية الأمريكية (CENTCOM) والبنتاغون طلبًا من الجزيرة للتعليق. قُتل الجنرال الإيراني قاسم سليماني، أحد كبار قادة الحرس الثوري الإيراني، في غارة بطائرة بدون طيار في العراق إلى جانب كبار قادة الجماعات المسلحة العراقية في يناير/كانون الثاني 2020. وألقت إيران باللوم في الهجوم على واشنطن، ووصفته بأنه \"انتهاك صارخ لسيادة العراق وسلطته الوطنية\". وأضافت وزارة الخارجية الإيرانية في بيان، الثلاثاء، أن ثلاثة إيرانيين قتلوا مع مواطن عراقي في “هجوم إرهابي نفذه مجرمين أمريكيين”. وطالبت الحكومة العراقية بتفسير، وأضافت أن إيران \"ستستخدم كل قدراتها وأدواتها للدفاع عن مواطنيها وحقوقها ومصالحها ضد الأعمال العدوانية للولايات المتحدة وشركائها\". وقالت رانيا قاسمي من قناة الجزيرة إن المسؤولين الإيرانيين قالوا للتلفزيون الرسمي إن الإيرانيين الثلاثة توفوا متأثرين بجراحهم. وذكر سامر يوسف مراسل الجزيرة في بغداد أن السائق نجا ويتلقى العلاج. وذكر التلفزيون الرسمي الإيراني أيضًا أن السلطات نقلت جثث المواطنين الإيرانيين الثلاثة عبر الحدود من العراق. وأدرجت جماعة كتائب حزب الله العراقية المسلحة المدعومة من إيران، في بيان لها، أسماء القتلى، ووصفتهم بـ”مقاتليها” واتهمت واشنطن بشن “هجوم غادر”. ولم يذكر جنسياتهم أو يوضح هوياتهم. وقال محسن رضائي، أمين المجلس الأعلى للأمن القومي الإيراني، إن أعداء إيران يلجأون إلى \"الاغتيالات المتسرعة\" بعد تعرضهم للهزيمة في ساحة المعركة. وقُتل باحث كيميائي إيراني يوم الاثنين في انفجار سيارة مفخخة في طهران. ومرة أخرى، لم يعلن أحد مسؤوليته. وأدان المكتب الإعلامي لرئيس الوزراء العراقي علي الزيدي الهجوم على مركبة \"مدنية\" ووصفه بأنه \"انتهاك صارخ\" للقانون الدولي وأمر بإجراء تحقيق. قبل الهجوم، بدا أن الزيدي كان يحرز تقدماً في محاولته المتزايدة للضغط على كتائب حزب الله والجماعات الأخرى للحد من أنشطتها المسلحة. وقال مسؤولون عراقيون لوكالة أسوشيتد برس للأنباء، دون الكشف عن هويتهم، إن الغارة أسفرت عن مقتل قائد كتائب حزب الله وثلاثة مستشارين إيرانيين مرتبطين بالحرس الثوري الإيراني. تعود الجماعات المسلحة المرتبطة بإيران إلى الحرب الإيرانية العراقية التي استمرت عقدًا من الزمن، عندما تحالفت طهران مع أنصار شيعة في العراق ودربتهم لمواجهة حكومة صدام حسين، السني. وفي أعقاب الغزو الأمريكي للعراق عام 2003، استهدفت الجماعات المدعومة من إيران مثل كتائب حزب الله الجنود الأمريكيين أيضًا. ودخلت بعض الفصائل الشيعية السياسة الوطنية، مما دفع الميليشيات إلى اكتساب المزيد من الأهمية. وأصبحوا أقوى وأكثر رسوخاً في المؤسسة الأمنية"
    }
   }
  },
@@ -2772,11 +2894,11 @@
    "ts": 1797957290000,
    "cat": "سياسة",
    "country": "العراق",
-   "score": 61.63075333333333,
+   "score": 60.54154311111111,
    "verifiedBy": [
     "CNN عربي"
    ],
-   "verifiedAt": 1797966089272,
+   "verifiedAt": 1797967866742,
    "matches": 1,
    "world": true,
    "realImg": "https://cnn-arabic-images.cnn.io/cloudinary/image/upload/w_1200,h_630,c_fill,q_auto,g_center/t_cnnarabic_watermark_logo_v5/cnnarabic/2026/12/22/images/353406.jpg",
@@ -2785,7 +2907,7 @@
    "imgLicensed": false,
    "singleSource": true,
    "breaking": true,
-   "breakingSince": 1797963102142,
+   "breakingSince": 1797967866742,
    "numbersRemoved": [],
    "ar": {
     "title": "العراق.. الزيدي يبحث مع القائم بأعمال السفير الأمريكي هجوم ذي قار",
@@ -3059,11 +3181,11 @@
    "ts": 1797956340000,
    "cat": "فن",
    "country": "",
-   "score": 51.327880944444445,
+   "score": 50.960987555555555,
    "verifiedBy": [
     "الشرق الأوسط"
    ],
-   "verifiedAt": 1797967268685,
+   "verifiedAt": 1797967866744,
    "matches": 1,
    "world": false,
    "realImg": "https://static.srpcdigital.com/styles/1200x600/public/2026-12/1921421.jpeg.webp?VersionId=rNf.rkBlqrEEsLyGKlwsqYKWx9zsEWHa",
@@ -3470,11 +3592,11 @@
    "ts": 1797955118000,
    "cat": "اقتصاد",
    "country": "",
-   "score": 60.581103166666665,
+   "score": 60.214209777777775,
    "verifiedBy": [
     "سكاي نيوز عربية"
    ],
-   "verifiedAt": 1797967268682,
+   "verifiedAt": 1797967866742,
    "matches": 1,
    "world": false,
    "realImg": "https://www.skynewsarabia.com/images/v1/2025/10/31/1830770/1200/630/1-1830770.JPG",
@@ -3551,11 +3673,11 @@
    "ts": 1797954913000,
    "cat": "سياسة",
    "country": "الهند",
-   "score": 62.82119894444445,
+   "score": 62.088932,
    "verifiedBy": [
     "Al Jazeera English"
    ],
-   "verifiedAt": 1797966669976,
+   "verifiedAt": 1797967866742,
    "matches": 1,
    "world": true,
    "realImg": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b2a7e61a73f-1797946977.jpg?resize=1920%2C1440",
@@ -3564,7 +3686,7 @@
    "imgLicensed": false,
    "singleSource": true,
    "breaking": true,
-   "breakingSince": 1797963102142,
+   "breakingSince": 1797967866742,
    "numbersRemoved": [
     "58",
     "36"
@@ -3843,11 +3965,11 @@
    "ts": 1797953759000,
    "cat": "فن",
    "country": "",
-   "score": 50.750603166666664,
+   "score": 50.38370977777778,
    "verifiedBy": [
     "الجزيرة نت"
    ],
-   "verifiedAt": 1797967268685,
+   "verifiedAt": 1797967866744,
    "matches": 1,
    "world": false,
    "realImg": "https://www.aljazeera.net/wp-content/uploads/2026/12/1a4s68d4a-1797928517.jpg?resize=1920%2C1440",
@@ -3860,13 +3982,13 @@
    "numbersRemoved": [],
    "ar": {
     "title": "سانتا واللص والجنية المتمردة.. خلطة كوميدية فوضوية في \"الرجل ذو الحقيبة\"",
-    "summary": "يطرح فيلم \"الرجل ذو الحقيبة\" عبر مغامرة كوميدية في أجواء الكريسماس سؤالا عن الاستحقاق والقبول، مقدّما رسالة إنسانية عن أن الأخطاء لا يجب أن تحرم أصحابها من فرصة ثانية.",
+    "summary": "يطرح فيلم \"الرجل ذو الحقيبة\" عبر مغامرة كوميدية في أجواء الكريسماس سؤالا عن الاستحقاق والقبول، مقدّما رسالة إنسانية مفادها أن الأخطاء لا ينبغي أن تحرم أصحابها من فرصة ثانية.",
     "body": "تصدر فيلم \" الرجل ذو الحقيبة \" (The Man with the Bag) قائمة أفلام برايم فيديو الأصلية الأكثر مشاهدة عالميا خلال أسبوع 7-13 ديسمبر/كانون الأول 2026، رغم التباين في استقباله النقدي.\nولا يبدو ذلك غريبا في موسم الأعياد، حين تكفي الأسماء اللامعة وأجواء الاحتفال لجذب المشاهد إلى الشاشة. غير أن الضغط على زر التشغيل شيء، وما يبقى بعد المشاهدة شيء آخر، وهنا يُطرح السؤال عن قدرة العمل الذي أخرجه آدم شانكمان على الموازنة بين المغامرة والكوميديا والرسالة الإنسانية.\nتبدأ الحكاية بسرقة نادية نايس (أوكوافينا)، الجنية المتمردة المنفية من عالم العيد، حقيبة سانتا كلوز (أرنولد شوارزنيغر)، ليضطر الأخير إلى الاستعانة بفانس (آلان ريتشسون)، وهو لص محترف خرج من السجن بعد 4 سنوات ويحاول استعادة مكانه في حياة ابنته إيما (بيركلي جيمس) وزوجته السابقة.\nيتخذ الفيلم من هذه المغامرة مدخلا إلى فكرة أعمق تتعلق بالاستحقاق والقبول. فسانتا يؤمن بأن الهدايا للأطفال الطيبين وحدهم، ولهذا حُرم منها فانس في طفولته بسبب شقاوته، بينما نُفيت نادية لأنها تفسد احتفالات العيد.\nوهكذا تتجاوز السرقة إنقاذ الهدايا، لتصبح صداما بين رؤية تضع شروطا للانتماء إلى عالم العيد، وأخرى تتمرد على تلك الشروط. ومع إعادة سانتا النظر في أحكامه، يطرح الفيلم فكرة أن الخطأ لا يسلب الإنسان حقه في فرصة جديدة.\nساعة و53 دقيقة من أجل حقيبة مسروقة؟ يفرض السؤال نفسه، خصوصا في عمل يخاطب العائلة والأطفال. ولا تكمن المشكلة في طول العرض وحده، إذ قد يطول فيلم دون أن يفقد اهتمام مشاهديه، وإنما في تمهيد يستنفد وقتا أكبر مما يحتاج إليه.\nففي النصف الأول، يكرر العمل شرح تعثر فانس وماضيه ورغبته في بدء حياة جديدة، رغم أن لقاءه بزوجته السابقة وابنته بعد خروجه من السجن كان كافيا لتقديم أزمته وترك تفاصيلها تتكشف عبر تصرفاته وعلاقاته.\nويظهر التكرار بصورة أوضح في محاولات الإقناع بأن الرجل الذي أمامهم هو سانتا الحقيقي. إذ تبدأ مع فانس، ثم تنتقل إلى ابنته، وبعدها إلى أفراد العصابة، مع اختلاف ردود الفعل وبقاء الموقف الأساسي على حاله. وتتيح هذه المشاهد فرصا للكوميديا، لكنها تؤجل انطلاق المغامرة وتضعف أثر المفاجأة.\nوما إن تبدأ السرقة حتى يتبدل الإيقاع، لتمنح المطاردات والمواقف غير المتوقعة الأحداث حيوية افتقدتها البداية، وتتسع مساحة الصراع النفسي بين الشخصيات، وهو ما يجعل الفيلم يبدو كما لو أنه أراد مخاطبة جمهورين؛ من يبحث عن مغامرة مرحة وخفيفة، ومن ينتظر حكاية عائلية ذات معنى، لكنه انتهى إلى منح كل منهما نصف فيلم.\nوإذا كان النصف الأول يدور حول نفسه، فإن إيما هي من تدفع الحكاية إلى الأمام. فهي ليست مجرد ذريعة لإضافة خط عائلي إلى مغامرة السرقة، وإنما عصب العلاقة الإنسانية فيها، والشخصية التي تمنح رحلة الأب معنى يتجاوز استعادة الحقيبة.\nفمن خلال علاقته بابنته يواجه فانس نتائج اختياراته القديمة، ويحاول إصلاح ما أفسده، ويجد طريقا لمصالحة الطفل الذي كانه يوما، ذلك الذي ظل يحمل شعورا بالرفض. وتزداد أهمية إيما عندما تدخل عملية السرقة من دون تخطيط مسبق، لتتغير حسابات الشخصيات، وتصبح مشاركتها عاملا في نجاح المهمة بدلا من أن تكون عبئا عليها.\nيتفاوت أثر الأداء بين أبطال الفيلم. ففي حين يحمل أرنولد شوارزنيغر صورته المرتبطة بأفلام الحركة والقوة الجسدية إلى شخصية سانتا شديدة الطيبة، نشاهده يتعامل مع الأزمات بروح مرحة، ويبدو مستمتعا بالتخلي عن صرامة شخصياته المعتادة. وتأتي الكوميديا من هذا التناقض أكثر مما تأتي من النكات المكتوبة، إذ يكفي حضوره الضخم داخل زي سانتا لخلق البسمة على وجوه المشاهدين.\nأما آلان ريتشسون، فيظل أسير قالب الرجل الصلب قليل الكلام، الذي يعتمد على حضوره الجسدي أكثر من التعبير عن مشاعره. وإن كان جانب الحركة والمغامرة يناسبه، لكنه لا يحقق الأثر نفسه حين يتطلب المشهد إظهار هشاشة فانس واضطرابه الداخلي، خصوصا في علاقته بابنته.\nفي المقابل، تضيف أوكوافينا إلى نادية طاقة مختلفة، بمبالغتها الكوميدية وحركاتها وردود أفعالها المليئة بالفوضى. ومع ذلك، لا تخلو الشخصية من تهديد حقيقي، إذ يصعب توقع تصرفاتها أو معرفة ما يدور في رأسها. هذا المزيج يجعلها خصما أكثر إثارة للاهتمام من شريرة تقليدية هدفها إفساد العيد.\nيحتاج هذا التنوع إلى إخراج يضبط نبرته، غير أن شانكمان لا يستعيد هنا حيوية \"هيرسبراي\" ولا تناغمها. وتحضر أجواء الكريسماس في الصورة، من الزينة والألوان إلى تفاصيل عالم سانتا ومساعديه، أكثر مما تحضر في الموسيقى.\nولا تبدو الحركة أكثر إحكاما، إذ تأتي مشاهد السرقة والمواجهة عشوائية لكنها ظريفة، تجمع التوتر بالكوميديا دون أن تقدم قتالا متقنا، وتبقي المغامرة في مساحة آمنة تناسب جمهورا عائليا واسعا.\nعلى أن هذه العشوائية تجد أفضل صورها في"
    },
    "en": {
     "title": "Santa, the thief, and the rebellious fairy...a chaotic comedy mix in “The Man with the Bag”",
     "summary": "Through a comedic adventure in the Christmas atmosphere, the movie “The Man with the Suitcase” raises a question about entitlement and acceptance, presenting a human message that mistakes should not deprive those who make them of a second chance.",
-    "body": "The film “The Man with the Bag” topped the list of Prime Video’s most watched original films globally during the week of December 7-13, 2026, despite the mixed critical reception. This does not seem strange during the holiday season, when the bright names and festive atmosphere are enough to attract the viewer to the screen. However, pressing the play button is one thing, and what remains after watching is another thing, and here the question arises about the ability of the work directed by Adam Shankman to balance adventure, comedy, and a humanitarian message. The story begins with Nadia Nice (Awkwafina), a rebellious fairy exiled from the holiday world, stealing Santa Claus's (Arnold Schwarzenegger) bag. The latter is forced to seek the help of Vance (Alan Ritchson), a professional thief who has been released from prison after 4 years and is trying to regain his place in the lives of his daughter Emma (Berkeley James) and his ex-wife. The film takes this adventure as an introduction to a deeper idea of ​​entitlement and acceptance. Santa believes that gifts are only for good children, which is why Vance was deprived of them as a child because of his naughtiness, while Nadia was banished because she spoiled the holiday celebrations. Thus, the theft goes beyond saving gifts, and becomes a clash between a vision that sets conditions for belonging to the world of the holiday, and another that rebels against those conditions. As Santa reconsiders his judgments, the film raises the idea that a mistake does not rob a person of his right to a new opportunity. 1 hour and 53 minutes for a stolen bag? The question imposes itself, especially in a work that addresses the family and children. The problem does not lie in the length of the show alone, as a movie can be long without losing the interest of its viewers, but rather in the introduction that takes up more time than it needs. In the first half, the work repeats the explanation of Vance’s stumble, his past, and his desire to start a new life, although his meeting with his ex-wife and daughter after his release from prison was enough to present his crisis and let its details unfold through his actions and relationships. The repetition appears most clearly in attempts to convince them that the man in front of them is the real Santa. It begins with Vance, then moves to his daughter, and then to the gang members, with different reactions and the basic situation remaining the same. These scenes provide opportunities for comedy, but they postpone the start of the adventure and weaken the effect of surprise. As soon as the theft begins, the rhythm changes, giving the chases and unexpected situations a liveliness that was lacking in the beginning, and the scope of the psychological conflict between the characters expands, which makes the film seem as if it wanted to address two audiences. Who is looking for a fun and light adventure, and who is waiting for a meaningful family tale, but he ended up giving each of them half a movie. If the first half revolves around itself, it is Emma who drives the story forward. It is not just an excuse to add a family line to the heist adventure, but rather the backbone of the human relationship in it, and the character who gives the father’s journey meaning beyond retrieving the bag. Through his relationship with his daughter, Vance faces the consequences of his old choices, tries to repair what he damaged, and finds a way to reconcile the child he once was, the one who continued to carry a feeling of rejection. Emma's importance increases when she enters the theft operation without prior planning, causing the characters' calculations to change, and her participation becomes a factor in the success of the mission instead of being a burden on them. The impact of performance varies between the film's protagonists. While Arnold Schwarzenegger carries his image associated with action movies and physical strength into the character of a very kind Santa, we see him dealing with crises with a cheerful spirit, and he seems to enjoy abandoning the strictness of his usual characters. The comedy comes from this contradiction more than from the written jokes, as his huge presence inside the Santa costume is enough to put a smile on the faces of the viewers. As for Alan Ritchson, he remains captive to the mold of the tough, taciturn man who relies more on his physical presence than on expressing his feelings. Although the action and adventure aspect suits him, it does not achieve the same effect when the scene requires showing Vance's fragility and inner turmoil, especially in his relationship with his daughter. On the other hand, Awkwafina adds a different energy to Nadia, with her comedic exaggeration and chaotic movements and reactions. However, the character is not without a real threat, as it is difficult to predict her actions or know what is going on in her head. This combination makes her a more interesting antagonist than a traditional villain whose goal is to spoil the holiday. This diversity needs a direction that adjusts its tone, but Shankman does not restore the vitality or harmony of “Hairspray” here. The Christmas atmosphere is present in the picture, from the decorations and colors to the details of the world of Santa and his helpers, more than it is present in the music. The movement does not seem tighter, as the scenes of theft and confrontation are random but cute, combining tension with comedy without presenting an elaborate fight, and keeping the adventure in a safe space suitable for a broad family audience. However, this randomness finds its best form in..."
+    "body": "The film “The Man with the Bag” topped the list of Prime Video’s most watched original films globally during the week of December 7-13, 2026, despite the mixed critical reception. This does not seem strange during the holiday season, when the bright names and festive atmosphere are enough to attract the viewer to the screen. However, pressing the play button is one thing, and what remains after watching is another thing, and here the question arises about the ability of the work directed by Adam Shankman to balance adventure, comedy, and a humanitarian message. The story begins with Nadia Nice (Awkwafina), a rebellious fairy exiled from the holiday world, stealing Santa Claus's (Arnold Schwarzenegger) bag. The latter is forced to seek the help of Vance (Alan Ritchson), a professional thief who has been released from prison after 4 years and is trying to regain his place in the lives of his daughter Emma (Berkeley James) and his ex-wife. The film takes this adventure as an introduction to a deeper idea of ​​entitlement and acceptance. Santa believes that gifts are only for good children, which is why Vance was deprived of them as a child because of his naughtiness, while Nadia was banished because she spoiled the holiday celebrations. Thus, the theft goes beyond saving gifts, and becomes a clash between a vision that sets conditions for belonging to the world of the holiday, and another that rebels against those conditions. As Santa reconsiders his judgments, the film raises the idea that a mistake does not rob a person of his right to a new opportunity. 1 hour and 53 minutes for a stolen bag? The question imposes itself, especially in a work that addresses the family and children. The problem does not lie in the length of the show alone, as a movie can be long without losing the interest of its viewers, but rather in the introduction that takes up more time than it needs. In the first half, the work repeats the explanation of Vance’s stumble, his past, and his desire to start a new life, although his meeting with his ex-wife and daughter after his release from prison was enough to present his crisis and let its details unfold through his actions and relationships. The repetition appears most clearly in attempts to convince them that the man in front of them is the real Santa. It begins with Vance, then moves to his daughter, and then to the gang members, with different reactions and the basic situation remaining the same. These scenes provide opportunities for comedy, but they postpone the start of the adventure and weaken the effect of surprise. As soon as the theft begins, the rhythm changes, giving the chases and unexpected situations a liveliness that was lacking in the beginning, and the scope of the psychological conflict between the characters expands, which makes the film seem as if it wanted to address two audiences. Who is looking for a fun and light adventure, and who is waiting for a meaningful family tale, but he ended up giving each of them half a movie. If the first half revolves around itself, it is Emma who drives the story forward. It is not just an excuse to add a family line to the heist adventure, but rather the backbone of the human relationship in it, and the character who gives the father’s journey meaning beyond retrieving the bag. Through his relationship with his daughter, Vance faces the consequences of his old choices, tries to repair what he damaged, and finds a way to reconcile the child he once was, the one who continued to carry a feeling of rejection. Emma's importance increases when she enters the theft operation without prior planning, causing the characters' calculations to change, and her participation becomes a factor in the success of the mission instead of being a burden on them. The impact of performance varies between the film's protagonists. While Arnold Schwarzenegger carries his image associated with action movies and physical strength into the character of a very kind Santa, we see him dealing with crises with a cheerful spirit, and he seems to enjoy abandoning the strictness of his usual characters. The comedy comes from this contradiction more than from the written jokes, as his huge presence inside the Santa costume is enough to put a smile on the faces of the viewers. As for Alan Ritchson, he remains captive to the mold of the tough, taciturn man who relies more on his physical presence than on expressing his feelings. Although the action and adventure aspect suits him, it does not achieve the same effect when the scene requires showing Vance's fragility and inner turmoil, especially in his relationship with his daughter. On the other hand, Awkwafina adds a different energy to Nadia, with her comedic exaggeration and chaotic movements and reactions. However, the character is not without a real threat, as it is difficult to predict her actions or know what is going on in her head. This combination makes her a more interesting opponent than a traditional villain whose goal is to spoil the holiday. This diversity needs a direction that adjusts its tone, but Shankman does not restore the vitality or harmony of “Hairspray” here. The Christmas atmosphere is present in the picture, from the decorations and colors to the details of the world of Santa and his helpers, more than it is present in the music. The movement does not seem tighter, as the scenes of theft and confrontation are random but cute, combining tension with comedy without presenting an elaborate fight, and keeping the adventure in a safe space suitable for a broad family audience. However, this randomness finds its best form in..."
    }
   }
  },
@@ -4037,46 +4159,6 @@
   }
  },
  {
-  "id": "9962a46817",
-  "title": "يتم طرد الآلاف من المهاجرين القانونيين من الرعاية الطبية والمساعدات الطبية",
-  "label": "عالمي",
-  "cat": "عالمي",
-  "ts": 1797953307000,
-  "s": {
-   "link": "https://www.nytimes.com/2026/12/22/business/immigrants-health-insurance-trump.html",
-   "src": "NYT World",
-   "lang": "en",
-   "ts": 1797953307000,
-   "cat": "عالمي",
-   "country": "",
-   "score": 62.166731666666664,
-   "verifiedBy": [
-    "NYT World"
-   ],
-   "verifiedAt": 1797954678771,
-   "matches": 1,
-   "world": false,
-   "realImg": "",
-   "realVideo": "",
-   "hasRealMedia": false,
-   "imgLicensed": false,
-   "singleSource": true,
-   "breaking": true,
-   "breakingSince": 1797954678771,
-   "numbersRemoved": [],
-   "en": {
-    "title": "Thousands of Legal Immigrants Are Being Cast Off Medicare and Medicaid",
-    "summary": "The Trump administration and the Republican-controlled Congress narrowed eligibility rules for Medicare and Medicaid, leaving longtime beneficiaries without access to care.",
-    "body": "The Trump administration and the Republican-controlled Congress narrowed eligibility rules for Medicare and Medicaid, leaving longtime beneficiaries without access to care."
-   },
-   "ar": {
-    "title": "يتم طرد الآلاف من المهاجرين القانونيين من الرعاية الطبية والمساعدات الطبية",
-    "summary": "قامت إدارة ترامب والكونغرس الذي يسيطر عليه الجمهوريون بتضييق نطاق قواعد الأهلية لبرنامجي Medicare و Medicaid، مما ترك المستفيدين منذ فترة طويلة دون إمكانية الوصول إلى الرعاية.",
-    "body": "قامت إدارة ترامب والكونغرس الذي يسيطر عليه الجمهوريون بتضييق نطاق قواعد الأهلية لبرنامجي Medicare و Medicaid، مما ترك المستفيدين منذ فترة طويلة دون إمكانية الوصول إلى الرعاية."
-   }
-  }
- },
- {
   "id": "325f19c8f3",
   "title": "دول ومنظمات عربية: اعتداءات إيران على الكويت انتهاك صارخ",
   "label": "عربي، إيران",
@@ -4089,11 +4171,11 @@
    "ts": 1797953234000,
    "cat": "عربي",
    "country": "إيران",
-   "score": 68.42976983333332,
+   "score": 68.06287644444444,
    "verifiedBy": [
     "الأناضول"
    ],
-   "verifiedAt": 1797967268681,
+   "verifiedAt": 1797967866741,
    "matches": 1,
    "world": true,
    "realImg": "https://web-cdnprod.aa.com.tr/uploads/Contents/2026/12/22/thumbs_b_c_341d3a51fa9d7b438fc0f451efd959de.jpg",
@@ -4210,11 +4292,11 @@
    "ts": 1797952778000,
    "cat": "تكنولوجيا",
    "country": "أمريكا",
-   "score": 53.151103166666665,
+   "score": 52.784209777777775,
    "verifiedBy": [
     "France 24 English"
    ],
-   "verifiedAt": 1797967268685,
+   "verifiedAt": 1797967866743,
    "matches": 3,
    "world": true,
    "realImg": "https://s.france24.com/media/display/dc01f430-fe1a-11f1-b3c5-216aed18483f/w:1280/p:16x9/Nvidia-EN-vignette.jpg",
@@ -4290,11 +4372,11 @@
    "ts": 1797952658000,
    "cat": "اقتصاد",
    "country": "كندا",
-   "score": 59.443143388888885,
+   "score": 58.710876444444445,
    "verifiedBy": [
     "سكاي نيوز عربية"
    ],
-   "verifiedAt": 1797966669977,
+   "verifiedAt": 1797967866742,
    "matches": 1,
    "world": true,
    "realImg": "https://www.skynewsarabia.com/images/v1/2026/12/22/1912956/1200/630/1-1912956.JPG",
@@ -4303,7 +4385,7 @@
    "imgLicensed": false,
    "singleSource": true,
    "breaking": true,
-   "breakingSince": 1797963667939,
+   "breakingSince": 1797967866742,
    "numbersRemoved": [
     "2007",
     "251",
@@ -4457,11 +4539,11 @@
    "ts": 1797952268000,
    "cat": "اقتصاد",
    "country": "",
-   "score": 57.8394365,
+   "score": 57.47254311111111,
    "verifiedBy": [
     "Euronews"
    ],
-   "verifiedAt": 1797967268683,
+   "verifiedAt": 1797967866743,
    "matches": 1,
    "world": false,
    "realImg": "https://images.euronews.com/articles/stories/10/04/51/73/1200x675_cmsv2_5fbb87a3-fcea-5f61-911d-3d5faa047835-10045173.jpg",
@@ -4703,12 +4785,12 @@
    "ts": 1797951969000,
    "cat": "اقتصاد",
    "country": "",
-   "score": 75.65671427777778,
+   "score": 75.2898208888889,
    "verifiedBy": [
     "الجزيرة نت",
     "الشرق الأوسط"
    ],
-   "verifiedAt": 1797967268681,
+   "verifiedAt": 1797967866740,
    "matches": 2,
    "world": false,
    "realImg": "https://www.aljazeera.net/wp-content/uploads/2026/12/egypt_dollar_22_12_26-1797960221.jpg?resize=1920%2C1440",
@@ -4722,12 +4804,12 @@
    "ar": {
     "title": "ارتفاع معدل الفقر في مصر إلى 36.6% في 2024/2023",
     "summary": "جهاز الإحصاء المصري يعلن ارتفاع معدل الفقر في مصر ⁠⁠إلى 36.6% في عام ⁠⁠2023-2024 مقابل 33.5% في 2021-2022، مع ارتفاع كبير في نسبة التضخم.",
-    "body": "أعلن ‌‌الجهاز المركزي للتعبئة العامة والإحصاء في وقت متأخر أمس الاثنين ارتفاع معدل الفقر في مصر ⁠⁠إلى 36.6% في عام ⁠⁠2023-2024 مقابل 33.5% في 2021-2022، مما يعني أن أكثر من واحد من كل ثلاثة مصريين يُصنف على أنه فقير، وفق تصنيف جهاز الإحصاء، بعد أن أدى التضخم القياسي إلى تآكل ⁠⁠القوة الشرائية للأسر.\nيأتي نشر الجهاز المركزي للتعبئة العامة والإحصاء نتائج بحث الدخل والإنفاق والاستهلاك لعام 2023-2024 بعد أكثر من عامين على انتهاء أعمال المسح، ونحو 6 سنوات على آخر إعلان رسمي كامل لنتائج البحث في ديسمبر/كانون الأول 2020، إذ اكتفى جهاز الإحصاء بإتاحة بيانات جزئية لبحث 2021-2022.\nوتشكل هذه الأرقام أساسا مرجعيا رسميا في وقت تغير فيه مصر طريقة دعمها لأفقر فئات المجتمع، حيث تقوم الحكومة المصرية بتخفيض دعم الوقود والكهرباء في إطار برنامج صندوق النقد الدولي الذي انتهى هذا الشهر.\nومن ⁠⁠المقرر أن تعلن مصر عن خطتها الاقتصادية، بعد انتهاء الاتفاق مع صندوق النقد الدولي، هذا الأسبوع، وتخطط لأن يحل الدعم النقدي محل الدعم الغذائي العيني بحلول منتصف 2027.\nوشمل المسح الذي قام به جهاز الإحصاء المصري 24 ألفا و350 أسرة، من عينة تضم نحو 27 ألف أسرة، وأجري في الفترة ما بين أكتوبر/تشرين الأول 2023 وسبتمبر/أيلول 2024، وهي فترة شهدت نقصا في إيرادات مصر من العملات الأجنبية، كما تضمنت توسيع قرض صندوق النقد الدولي في مارس/آذار 2024 إلى 8 مليارات دولار.\nوسجّلت آخر قراءة نشرها الجهاز المركزي للتعبئة العامة والإحصاء لنسبة الفقر عند 29.7% عن الفترة 2019-2020.\nويحدد الجهاز المركزي للتعبئة العامة والإحصاء خط الفقر ما بين نحو 2130 ⁠⁠جنيها مصريا (نحو 39.6 دولارا) إلى 2370 جنيها (44.1 دولارا) للفرد الواحد شهريا بحسب المنطقة، وهو ما يُعد منخفضا عند احتسابه بالدولار، رغم ارتفاعه من 857 جنيها الذي كان خط الفقر، وفق جهاز الإحصاء، في 2019-2020.\nتسبب ارتفاع مستوى التضخم، الذي بلغ ذروته عند 40.3% في سبتمبر/أيلول 2023 قبل بدء المسح مباشرة، في تآكل القوة الشرائية للجنيه المصري، إذ ارتفعت أسعار المواد الغذائية في المناطق الحضرية بنحو 74% في ذروتها. واستحوذت المواد الغذائية والمشروبات على 40.2% من إنفاق الأسر بارتفاع عن 31.1% في 2019-2020، علاوة على ارتفاع أسعار الكهرباء والغاز والوقود.\nيُذكر أن مصر شهدت خلال العام الجاري زيادتين في أسعار المحروقات، الأولى في مارس/آذار الماضي، والثانية في 10 ديسمبر/كانون الأول الجاري، في ظل ارتفاع تكاليف استيراد الطاقة والشحن والتأمين، وتأكيد الحكومة عدم قدرتها على مواصلة تحمل الأعباء المتزايدة لارتفاع أسعار الوقود عالميا.\nوباحتساب الزيادتين معا، ارتفع سعر بنزين 80 بنحو 28.2% مقارنة بمستوياته قبل مارس/آذار، فيما بلغت الزيادة التراكمية في السولار 28.6%.\nكما أسهم ارتفاع سعر صرف الدولار مقابل الجنيه المصري في زيادة تكلفة الخامات والسلع الوسيطة والنهائية المستوردة، وهو بدوره أسهم في قفزات الأسعار خلال السنوات الماضية.\nعلى الجانب الآخر، أفاد 1.2% فقط من الأسر بتجاوز دخلها السنوي 390 ألف جنيه (7253 دولارا)، وحتى ⁠⁠هؤلاء يبلغ متوسط دخلهم الشهري نحو 43 ألفا و700 جنيه (813 دولارا).\nوذكر الجهاز أن الدعم الحكومي خفف من حدة الأثر، إذ أسهمت الإعانات بجميع أنواعها، بما في ⁠⁠ذلك الدعم الغذائي ودعم الكهرباء وغاز الطهو والنقل وبرامج المساعدات النقدية، ⁠⁠في خفض معدل الفقر بنحو 10 نقاط مئوية. ولولا هذه الإعانات، لكان المعدل بلغ 46.9%.\nوارتفع مؤشر منفصل متعدد الأبعاد يقيس الحرمان في مجالات الصحة والتعليم والإسكان إلى 23.8% من 21.3%. وقال الجهاز إن انقطاع التيار الكهربائي كان التحدي الأكبر ‌‌حتى مع تحسن الوصول إلى المياه النظيفة والصرف الصحي والرعاية الصحية والإسكان.\nوجاء معدل امتلاك السلع الرئيسية منخفضا، إذ يمتلك 4.8% من الأسر سيارة و14% مكيف هواء على الرغم من امتلاك 78.7% ‌‌من ‌‌الأسر هاتفا ذكيا.\nوتتراجع الخدمات في الريف، حيث لا يتصل بشبكة الصرف الصحي العامة سوى 42.2% من المنازل، مقابل 94.8% في المدن."
+    "body": "أعلن ‌‌الجهاز المركزي للتعبئة العامة والإحصاء في وقت متأخر أمس الاثنين ارتفاع معدل الفقر في مصر ⁠⁠إلى 36.6% في عام ⁠⁠2023-2024 مقابل 33.5% في 2021-2022، مما يعني أن أكثر من واحد من كل ثلاثة مصريين يُصنف على أنه فقير، وفق تصنيف جهاز الإحصاء، بعد أن أدى التضخم القياسي إلى تآكل ⁠⁠القوة الشرائية للأسر.\nيأتي نشر الجهاز المركزي للتعبئة العامة والإحصاء نتائج بحث الدخل والإنفاق والاستهلاك لعام 2023-2024 بعد أكثر من عامين على انتهاء أعمال المسح، ونحو 6 سنوات على آخر إعلان رسمي كامل لنتائج البحث في ديسمبر/كانون الأول 2020، إذ اكتفى الجهاز بإتاحة بيانات جزئية لبحث 2021-2022.\nوتشكل هذه الأرقام أساسا مرجعيا رسميا في وقت تغير فيه مصر طريقة دعمها لأفقر فئات المجتمع، حيث تقوم الحكومة المصرية بتخفيض دعم الوقود والكهرباء في إطار برنامج صندوق النقد الدولي الذي انتهى هذا الشهر.\nومن ⁠⁠المقرر أن تعلن مصر عن خطتها الاقتصادية، بعد انتهاء الاتفاق مع صندوق النقد الدولي، هذا الأسبوع، وتخطط لأن يحل الدعم النقدي محل الدعم الغذائي العيني بحلول منتصف 2027.\nوشمل المسح الذي قام به جهاز الإحصاء المصري 24 ألفا و350 أسرة، من عينة تضم نحو 27 ألف أسرة، وأجري في الفترة ما بين أكتوبر/تشرين الأول 2023 وسبتمبر/أيلول 2024، وهي فترة شهدت نقصا في إيرادات مصر من العملات الأجنبية، كما تضمنت توسيع قرض صندوق النقد الدولي في مارس/آذار 2024 إلى 8 مليارات دولار.\nوسجّلت آخر قراءة نشرها الجهاز المركزي للتعبئة العامة والإحصاء لنسبة الفقر عند 29.7% عن الفترة 2019-2020.\nويحدد الجهاز المركزي للتعبئة العامة والإحصاء خط الفقر ما بين نحو 2130 ⁠⁠جنيها مصريا (نحو 39.6 دولارا) إلى 2370 جنيها (44.1 دولارا) للفرد الواحد شهريا بحسب المنطقة، وهو ما يُعد منخفضا عند احتسابه بالدولار، رغم ارتفاعه من 857 جنيها الذي كان خط الفقر، وفق جهاز الإحصاء، في 2019-2020.\nتسبب ارتفاع مستوى التضخم، الذي بلغ ذروته عند 40.3% في سبتمبر/أيلول 2023 قبل بدء المسح مباشرة، في تآكل القوة الشرائية للجنيه المصري، إذ ارتفعت أسعار المواد الغذائية في المناطق الحضرية بنحو 74% في ذروتها. واستحوذت المواد الغذائية والمشروبات على 40.2% من إنفاق الأسر بارتفاع عن 31.1% في 2019-2020، علاوة على ارتفاع أسعار الكهرباء والغاز والوقود.\nيُذكر أن مصر شهدت خلال العام الجاري زيادتين في أسعار المحروقات، الأولى في مارس/آذار الماضي، والثانية في 10 ديسمبر/كانون الأول الجاري، في ظل ارتفاع تكاليف استيراد الطاقة والشحن والتأمين، وتأكيد الحكومة عدم قدرتها على مواصلة تحمل الأعباء المتزايدة لارتفاع أسعار الوقود عالميا.\nوباحتساب الزيادتين معا، ارتفع سعر بنزين 80 بنحو 28.2% مقارنة بمستوياته قبل مارس/آذار، فيما بلغت الزيادة التراكمية في السولار 28.6%.\nكما أسهم ارتفاع سعر صرف الدولار مقابل الجنيه المصري في زيادة تكلفة الخامات والسلع الوسيطة والنهائية المستوردة، وهو بدوره أسهم في قفزات الأسعار خلال السنوات الماضية.\nعلى الجانب الآخر، أفاد 1.2% فقط من الأسر بتجاوز دخلها السنوي 390 ألف جنيه (7253 دولارا)، وحتى ⁠⁠هؤلاء يبلغ متوسط دخلهم الشهري نحو 43 ألفا و700 جنيه (813 دولارا).\nوذكر الجهاز أن الدعم الحكومي خفف من حدة الأثر، إذ أسهمت الإعانات بجميع أنواعها، بما في ⁠⁠ذلك الدعم الغذائي ودعم الكهرباء وغاز الطهو والنقل وبرامج المساعدات النقدية، ⁠⁠في خفض معدل الفقر بنحو 10 نقاط مئوية. ولولا هذه الإعانات، لكان المعدل بلغ 46.9%.\nوارتفع مؤشر منفصل متعدد الأبعاد يقيس الحرمان في مجالات الصحة والتعليم والإسكان إلى 23.8% من 21.3%. وقال الجهاز إن انقطاع التيار الكهربائي كان التحدي الأكبر ‌‌حتى مع تحسن الوصول إلى المياه النظيفة والصرف الصحي والرعاية الصحية والإسكان.\nوجاء معدل امتلاك السلع الرئيسية منخفضا، إذ يمتلك 4.8% من الأسر سيارة و14% مكيف هواء على الرغم من امتلاك 78.7% ‌‌من ‌‌الأسر هاتفا ذكيا.\nوتتراجع الخدمات في الريف، حيث لا يتصل بشبكة الصرف الصحي العامة سوى 42.2% من المنازل، مقابل 94.8% في المدن."
    },
    "en": {
     "title": "The poverty rate in Egypt will rise to 36.6% in 2023/24",
     "summary": "The Egyptian Statistics Authority announces that the poverty rate in Egypt has risen to 36.6% in 2023-2024, compared to 33.5% in 2021-2022, with a significant increase in the inflation rate.",
-    "body": "The Central Agency for Public Mobilization and Statistics announced late yesterday, Monday, that the poverty rate in Egypt has risen to 36.6% in the year 2023-2024, compared to 33.5% in 2021-2022, which means that more than one in three Egyptians is classified as poor, according to the statistics agency’s classification, after record inflation led to the erosion of... ⁠⁠Household purchasing power. The Central Agency for Public Mobilization and Statistics’ publication of the results of the income, expenditure, and consumption research for the year 2023-2024 comes more than two years after the end of the survey work, and about 6 years since the last complete official announcement of the research results in December 2020, as the Statistics Authority was content with making partial data available for the 2021-2022 research. These numbers constitute an official reference basis at a time when Egypt is changing the way it supports the poorest segments of society, as the Egyptian government is reducing fuel and electricity subsidies within the framework of the International Monetary Fund program that ended this month. Egypt is scheduled to announce its economic plan, after the end of the agreement with the International Monetary Fund, this week, and it plans for cash support to replace in-kind food support by mid-2027. The survey conducted by the Egyptian Statistics Authority included 24,350 families, from a sample of about 27,000 families, and was conducted in the period between October 2023 and September 2024, a period that witnessed a decrease in Egypt’s foreign currency revenues. It included expanding the IMF loan in March 2024 to $8 billion. The latest reading published by the Central Agency for Public Mobilization and Statistics recorded the poverty rate at 29.7% for the period 2019-2020. The Central Agency for Public Mobilization and Statistics sets the poverty line between about 2,130 Egyptian pounds (about 39.6 dollars) to 2,370 pounds (about 44.1 dollars) per person per month, depending on the region, which is considered low when calculated in dollars, despite its rise from 857 pounds, which was the poverty line, according to the Statistics Authority, in 2019-2020. The high level of inflation, which peaked at 40.3% in September 2023 just before the start of the survey, eroded the purchasing power of the Egyptian pound, as food prices in urban areas rose by about 74% at their peak. Food and beverages accounted for 40.2% of household spending, up from 31.1% in 2019-2020, in addition to the rise in electricity, gas, and fuel prices. It is noteworthy that Egypt witnessed two increases in fuel prices during the current year, the first last March, and the second on December 10, in light of the rising costs of energy imports, shipping, and insurance, and the government’s confirmation of its inability to continue bearing the increasing burden of rising fuel prices globally. Taking the two increases together, the price of 80 gasoline increased by about 28.2% compared to its levels before March, while the cumulative increase in diesel reached 28.6%. The rise in the exchange rate of the dollar against the Egyptian pound also contributed to an increase in the cost of imported raw materials and intermediate and final goods, which in turn contributed to price jumps over the past years. On the other hand, only 1.2% of families reported that their annual income exceeded 390,000 pounds ($7,253), and even their average monthly income was about 43,700 pounds ($813). The agency stated that government support mitigated the severity of the impact, as subsidies of all kinds, including food support, electricity support, cooking gas, transportation, and cash assistance programs, contributed to reducing the poverty rate by about 10 percentage points. Without these subsidies, the rate would have reached 46.9%. A separate multidimensional index measuring deprivation in the areas of health, education and housing rose to 23.8% from 21.3%. The agency said power outages were the biggest challenge, even as access to clean water, sanitation, health care and housing improved. The rate of ownership of basic goods was low, with 4.8% of families owning a car and 14% of an air conditioner, despite 78.7% of families owning a smartphone. Services are declining in the countryside, as only 42.2% of homes are connected to the public sewage network, compared to 94.8% in cities."
+    "body": "The Central Agency for Public Mobilization and Statistics announced late yesterday, Monday, that the poverty rate in Egypt has risen to 36.6% in the year 2023-2024, compared to 33.5% in 2021-2022, which means that more than one in three Egyptians is classified as poor, according to the statistics agency’s classification, after record inflation led to the erosion of... ⁠⁠Household purchasing power. The Central Agency for Public Mobilization and Statistics’ publication of the results of the income, expenditure, and consumption research for the year 2023-2024 comes more than two years after the end of the survey work, and about 6 years since the last complete official announcement of the research results in December 2020, as the agency was content with making partial data available for the 2021-2022 research. These numbers constitute an official reference basis at a time when Egypt is changing the way it supports the poorest segments of society, as the Egyptian government is reducing fuel and electricity subsidies within the framework of the International Monetary Fund program that ended this month. Egypt is scheduled to announce its economic plan, after the end of the agreement with the International Monetary Fund, this week, and it plans for cash support to replace in-kind food support by mid-2027. The survey conducted by the Egyptian Statistics Authority included 24,350 families, from a sample of about 27,000 families, and was conducted in the period between October 2023 and September 2024, a period that witnessed a decrease in Egypt’s foreign currency revenues. It included expanding the IMF loan in March 2024 to $8 billion. The latest reading published by the Central Agency for Public Mobilization and Statistics recorded the poverty rate at 29.7% for the period 2019-2020. The Central Agency for Public Mobilization and Statistics sets the poverty line between about 2,130 Egyptian pounds (about 39.6 dollars) to 2,370 pounds (about 44.1 dollars) per person per month, depending on the region, which is considered low when calculated in dollars, despite its rise from 857 pounds, which was the poverty line, according to the Statistics Authority, in 2019-2020. The high level of inflation, which peaked at 40.3% in September 2023 just before the start of the survey, eroded the purchasing power of the Egyptian pound, as food prices in urban areas rose by about 74% at their peak. Food and beverages accounted for 40.2% of household spending, up from 31.1% in 2019-2020, in addition to the rise in electricity, gas, and fuel prices. It is noteworthy that Egypt witnessed two increases in fuel prices during the current year, the first last March, and the second on December 10, in light of the rising costs of energy imports, shipping, and insurance, and the government’s confirmation of its inability to continue bearing the increasing burden of rising fuel prices globally. Taking the two increases together, the price of 80 gasoline increased by about 28.2% compared to its levels before March, while the cumulative increase in diesel reached 28.6%. The rise in the exchange rate of the dollar against the Egyptian pound also contributed to an increase in the cost of imported raw materials and intermediate and final goods, which in turn contributed to price jumps over the past years. On the other hand, only 1.2% of families reported that their annual income exceeded 390,000 pounds ($7,253), and even their average monthly income was about 43,700 pounds ($813). The agency stated that government support mitigated the severity of the impact, as subsidies of all kinds, including food support, electricity support, cooking gas, transportation, and cash assistance programs, contributed to reducing the poverty rate by about 10 percentage points. Without these subsidies, the rate would have reached 46.9%. A separate multidimensional index measuring deprivation in the areas of health, education and housing rose to 23.8% from 21.3%. The agency said power outages were the biggest challenge, even as access to clean water, sanitation, health care and housing improved. The rate of ownership of basic goods was low, with 4.8% of families owning a car and 14% of an air conditioner, despite 78.7% of families owning a smartphone. Services are declining in the countryside, as only 42.2% of homes are connected to the public sewage network, compared to 94.8% in cities."
    }
   }
  },
@@ -5607,11 +5689,11 @@
    "ts": 1797950308000,
    "cat": "تكنولوجيا",
    "country": "أمريكا",
-   "score": 53.64165872222222,
+   "score": 53.274765333333335,
    "verifiedBy": [
     "BBC World"
    ],
-   "verifiedAt": 1797967268685,
+   "verifiedAt": 1797967866743,
    "matches": 1,
    "world": true,
    "realImg": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/9283/live/4fd835b0-fdba-11f1-b2a6-1bb9d5928d38.jpg",
@@ -6682,12 +6764,12 @@
    "ts": 1797946578000,
    "cat": "سياسة",
    "country": "",
-   "score": 75.36221427777778,
+   "score": 74.99532088888888,
    "verifiedBy": [
     "Egypt Independent",
     "Al Jazeera English"
    ],
-   "verifiedAt": 1797967268681,
+   "verifiedAt": 1797967866741,
    "matches": 2,
    "world": false,
    "realImg": "https://amayei.nyc3.digitaloceanspaces.com/2026/12/gettyimages-2310167797_jpg.jpg",
@@ -6934,11 +7016,11 @@
    "ts": 1797946368000,
    "cat": "فن",
    "country": "",
-   "score": 44.233880944444444,
+   "score": 43.86698755555555,
    "verifiedBy": [
     "الأناضول"
    ],
-   "verifiedAt": 1797967268686,
+   "verifiedAt": 1797967866745,
    "matches": 1,
    "world": false,
    "realImg": "https://web-cdnprod.aa.com.tr/uploads/Contents/2026/12/22/thumbs_b_c_d13eea03a4d0817a623218c78e2d1a1d.jpg",
@@ -7264,12 +7346,12 @@
    "ts": 1797945823000,
    "cat": "عالمي",
    "country": "",
-   "score": 65.90082538888889,
+   "score": 65.533932,
    "verifiedBy": [
     "CNN عربي",
     "الشرق الأوسط"
    ],
-   "verifiedAt": 1797967268681,
+   "verifiedAt": 1797967866741,
    "matches": 2,
    "world": false,
    "realImg": "https://media.cnn.com/api/v1/images/stellar/prod/353393.jpg?c=16x9&q=w_800,c_fill",
@@ -7677,12 +7759,12 @@
    "ts": 1797944435000,
    "cat": "عالمي",
    "country": "",
-   "score": 66.05260316666667,
+   "score": 65.68570977777777,
    "verifiedBy": [
     "France 24 English",
     "BBC Middle East"
    ],
-   "verifiedAt": 1797967268681,
+   "verifiedAt": 1797967866741,
    "matches": 2,
    "world": false,
    "realImg": "https://s.france24.com/media/display/4d8327b4-fe02-11f1-8ed5-c96e65c7c051/w:1280/p:16x9/vignette-11.jpg",
@@ -8967,89 +9049,6 @@
     "title": "مهاجر يروي محنته في معسكر اعتقال المتجرين بالبشر في الجزيرة التايلاندية",
     "summary": "قال مهاجر تم إنقاذه من جزيرة تايلاندية غير مأهولة لقناة الجزيرة إنهم تعرضوا للاختطاف والضرب والاحتجاز للحصول على فدية.",
     "body": "قال مهاجر تم إنقاذه من جزيرة تايلاندية غير مأهولة لقناة الجزيرة إنه تعرض للاختطاف والضرب والاحتجاز للحصول على فدية. عثرت السلطات على مئات الأشخاص في معسكر اعتقال مؤقت يستخدمه تجار البشر المشتبه بهم."
-   }
-  }
- },
- {
-  "id": "4e19d7692c",
-  "title": "عين بن ستوكس كابتن كولكاتا نايت رايدرز لموسم IPL",
-  "label": "رياضة، الهند",
-  "cat": "رياضة",
-  "ts": 1797941724000,
-  "s": {
-   "link": "https://www.aljazeera.com/sports/2026/12/22/ben-stokes-named-kolkata-knight-riders-captain-for-2027-ipl-season?traffic_source=rss",
-   "src": "Al Jazeera English",
-   "lang": "en",
-   "ts": 1797941724000,
-   "cat": "رياضة",
-   "country": "الهند",
-   "score": 42.81602816666667,
-   "verifiedBy": [
-    "Al Jazeera English"
-   ],
-   "verifiedAt": 1797950213766,
-   "matches": 1,
-   "world": true,
-   "realImg": "https://www.aljazeera.com/wp-content/uploads/2026/12/2026-06-28T180847Z_1675578338_UP1EM6S1EELBO_RTRMADP_3_CRICKET-ENG-NZL-1797940734.jpg?resize=1920%2C1440",
-   "realVideo": "",
-   "hasRealMedia": true,
-   "imgLicensed": false,
-   "singleSource": true,
-   "breaking": true,
-   "breakingSince": 1797948100969,
-   "numbersRemoved": [
-    "2027",
-    "2023"
-   ],
-   "en": {
-    "title": "Ben Stokes named Kolkata Knight Riders captain for IPL season",
-    "summary": "Former England skipper Ben Stokes was named captain by the Kolkata Knight Riders for the 2027 Indian Premier League season after being bought for $1.52m by the three-time champions in last week’s auction .",
-    "body": "Former England skipper Ben Stokes was named captain by the Kolkata Knight Riders for the 2027 Indian Premier League season after being bought for $1.52m by the three-time champions in last week’s auction .\nThe 35-year-old, who was born in New Zealand, retired from international cricket this year following 279 appearances for England since his debut in 2011.\n“It’s a fantastic franchise with a great history and some of the most passionate fans in the game,” Stokes said late on Monday.\n“I know the expectations are high, and that’s exactly how you want it as a player and captain.\n“I’ll give it everything I’ve got, and I am sure, so will the team. Hopefully, together, we can bring that fourth trophy to Kolkata.”\nAll-rounder Stokes is back in the IPL for the first time since 2023, having previously scored 935 runs and taken 28 wickets in 45 matches in the T20 competition.\n“His experience, competitive spirit and ability to inspire those around him make him a great fit for KKR,” said Venky Mysore, chief executive of Knight Riders Sports.\n“We look forward to seeing him lead this talented group of players as we embark on the journey to create more history together.”\nSeparately, Lucknow Super Giants named West Indies batsman Nicholas Pooran captain on Monday.\nThe 20th season of the IPL, the richest T20 league in the world, will begin in March and run until May."
-   },
-   "ar": {
-    "title": "عين بن ستوكس كابتن كولكاتا نايت رايدرز لموسم IPL",
-    "summary": "تم تعيين قائد منتخب إنجلترا السابق بن ستوكس كقائد لفريق كولكاتا نايت رايدرز لموسم الدوري الهندي الممتاز 2027 بعد أن اشتراه الأبطال ثلاث مرات مقابل 1.52 مليون دولار في مزاد الأسبوع الماضي. واعتزل اللاعب البالغ من العمر 35 عامًا، والمولود في ",
-    "body": "تم تعيين قائد منتخب إنجلترا السابق بن ستوكس كقائد لفريق كولكاتا نايت رايدرز لموسم الدوري الهندي الممتاز 2027 بعد أن اشتراه الأبطال ثلاث مرات مقابل 1.52 مليون دولار في مزاد الأسبوع الماضي. واعتزل اللاعب البالغ من العمر 35 عامًا، والمولود في نيوزيلندا، لعبة الكريكيت الدولية هذا العام بعد 279 مباراة مع إنجلترا منذ ظهوره الأول في عام 2011. وقال ستوكس في وقت متأخر من يوم الاثنين: \"إنه امتياز رائع وله تاريخ عظيم وبعض المشجعين الأكثر حماسًا في اللعبة\". وأضاف: \"أعلم أن التوقعات عالية، وهذا هو بالضبط ما تريده كلاعب وقائد. سأقدم كل ما أملك، وأنا متأكد من أن الفريق سيفعل ذلك أيضًا\". آمل أن نتمكن معًا من جلب الكأس الرابعة إلى كولكاتا.\nعاد Stokes متعدد المستويات إلى الدوري الهندي الممتاز للمرة الأولى منذ عام 2023، بعد أن سجل سابقًا 935 نقطة وحصل على 28 ويكيت في 45 مباراة في مسابقة T20. قال فينكي ميسور، الرئيس التنفيذي لشركة Knight Riders Sports: \"إن خبرته وروحه التنافسية وقدرته على إلهام من حوله تجعله مناسبًا تمامًا لـ KKR\". \"نحن نتطلع إلى رؤيته يقود هذه المجموعة الموهوبة من اللاعبين بينما نبدأ الرحلة لخلق المزيد من التاريخ معًا.\"\nبشكل منفصل، عين فريق Lucknow Super Giants ضارب جزر الهند الغربية نيكولاس بوران قائدًا يوم الاثنين. سيبدأ الموسم العشرين من IPL، أغنى دوري T20 في العالم، في مارس ويستمر حتى مايو."
-   }
-  }
- },
- {
-  "id": "95a3abf415",
-  "title": "أعداء في ساحة المعركة في اليمن، وإخوة محبون على الهاتف",
-  "label": "تكنولوجيا، اليمن",
-  "cat": "تكنولوجيا",
-  "ts": 1797941639000,
-  "s": {
-   "link": "https://www.aljazeera.com/features/2026/12/22/enemies-on-yemens-battlefield-loving-brothers-on-the-phone?traffic_source=rss",
-   "src": "Al Jazeera English",
-   "lang": "en",
-   "ts": 1797941639000,
-   "cat": "تكنولوجيا",
-   "country": "اليمن",
-   "score": 50.88791444444445,
-   "verifiedBy": [
-    "Al Jazeera English"
-   ],
-   "verifiedAt": 1797963102145,
-   "matches": 1,
-   "world": true,
-   "realImg": "https://www.aljazeera.com/wp-content/uploads/2026/12/AFP__20261026__D4GV6KE__v1__HighRes__YemenSaudiIsranUsIsraelWar-1797933589.jpg?resize=1920%2C1440",
-   "realVideo": "",
-   "hasRealMedia": true,
-   "imgLicensed": false,
-   "singleSource": true,
-   "breaking": true,
-   "breakingSince": 1797960625951,
-   "numbersRemoved": [],
-   "en": {
-    "title": "Enemies on Yemen’s battlefield, loving brothers on the phone",
-    "summary": "Across enemy lines, two brothers maintain family ties despite fighting for opposing sides in Yemen's war.",
-    "body": "Sanaa, Yemen – Abdu, 35, frequently scrolls through his WhatsApp contacts, looking for his brother, Nawaf. He sends him messages to check that he is fine, especially when fighting along Yemen’s front lines intensifies.\nBoth are fighting for rival sides in Yemen’s long-running war. Nawaf is stationed on the Yemeni-Saudi border, fighting alongside forces loyal to Yemen’s internationally recognised government, while Abdu is deployed to Yemen’s western coast, fighting for the Houthi group.\nWhen they chat, they avoid delving into military issues and focus on their personal affairs, including their health, finances, children and parents.\n“I am a fighter with the Houthis. My brother fights for the Yemeni government. But we still care about each other, and we understand the circumstances of each other,” Abdu, a father of four, told Al Jazeera by phone.\nAlthough the war has divided some Yemeni families politically and militarily, relationships have endured. The bond between Abdu and Nawaf is one example.\n“The war has imposed this division on us, but it cannot rob our hearts of love for each other,” Abdu said.\nFuad Mussed, a Yemeni political author and conflict researcher, said the existence of political and ideological differences within a single family is both plausible and expected, given the longstanding climate of polarisation, recruitment and spread of the conflict across the country.\n“While the war has lent these disagreements a tragic dimension with siblings finding themselves on opposing sides, kinship ties often endure. Many individuals remain committed to maintaining these bonds,” Mussed said.\nHe attributed this to the specific nature of political discord in Yemeni society. “There are no deep-seated sectarian divisions of the kind seen in other societies where the struggle is rooted in fundamental, structural divisions rather than mere political disagreement.”\nHowever, Mussed warned that if the fighting continues along its current trajectory, particularly with the Houthis’ recent military advances, these divisions could harden into a profound and irreparable rift.\nWhen the Houthis expanded into Nawaf’s village in northern Yemen in 2015, he was 20 years old.\nHe had no intention of joining the group or the Yemeni government, the now 31-year-old recalled. However, his unexpected encounter with Houthi fighters at a checkpoint altered the direction of his life.\n“I was on my way to a local market, which is 1 kilometre [0.6 miles] away from my village. A Houthi militant stopped me at a checkpoint and wanted to question me about carrying a Kalashnikov. They wanted to capture me and seize my weapon,” Nawaf told Al Jazeera in a phone interview.\nNawaf said he had done nothing wrong at the checkpoint, arguing that carrying a weapon was part of the village’s culture.\nWhen Nawaf’s father learned of the incident at the time, he rushed to the checkpoint to resolve the dispute. He apologised to the fighters and managed to placate them.\nHowever, Nawaf did not feel safe, fearing he could be “killed or forcibly disappeared”.\nHe decided to flee to Marib in north-central Yemen, where he began his military career. Although more than a decade has passed, he has not forgotten his village, family or friends.\n“I still remember my brothers and friends, and I cannot erase the childhood memories. Whether they become Houthi members or not, our shared past, for me, is memorable,” said Nawaf, a father of two.\nAbdu had been a Houthi security recruit for eight years in Hodeidah in western Yemen. He was not needed to fight on the front lines, but after the renewed fighting broke out this year, he was mobilised alongside other security personnel and civilians recruited to fight on the coastal front.\n“Many fighters are not fighting to seek revenge. They fight to avoid being idle or being unable to make ends meet,” Abdu said. “These fighters have households, and they need to provide for them. When we collect our salaries, many of us send them immediately to our fa"
-   },
-   "ar": {
-    "title": "أعداء في ساحة المعركة في اليمن، وإخوة محبون على الهاتف",
-    "summary": "عبر خطوط العدو، يحافظ شقيقان على روابط عائلية على الرغم من القتال إلى جانب الأطراف المتعارضة في حرب اليمن.",
-    "body": "صنعاء، اليمن – عبده، 35 عاماً، يتصفح بشكل متكرر جهات الاتصال الخاصة به على تطبيق واتساب، بحثاً عن شقيقه نواف. يرسل له رسائل للتأكد من أنه بخير، خاصة مع اشتداد القتال على طول الخطوط الأمامية في اليمن. وكلاهما يقاتلان إلى جانب طرفين متنافسين في حرب اليمن المستمرة منذ فترة طويلة. ويتمركز نواف على الحدود اليمنية السعودية، ويقاتل إلى جانب القوات الموالية للحكومة اليمنية المعترف بها دولياً، بينما ينتشر عبده في الساحل الغربي لليمن، ويقاتل إلى جانب جماعة الحوثي. عندما يتحدثون، يتجنبون الخوض في القضايا العسكرية ويركزون على شؤونهم الشخصية، بما في ذلك صحتهم وأموالهم وأطفالهم ووالديهم. \"أنا مقاتل مع الحوثيين. أخي يقاتل من أجل الحكومة اليمنية. \"لكننا ما زلنا نهتم ببعضنا البعض، ونتفهم ظروف بعضنا البعض،\" قال عبده، وهو أب لأربعة أطفال، لقناة الجزيرة عبر الهاتف. على الرغم من أن الحرب قسمت بعض العائلات اليمنية سياسياً وعسكرياً، إلا أن العلاقات استمرت. الرابطة بين عبده ونواف هي أحد الأمثلة. وقال عبده: \"لقد فرضت الحرب هذا الانقسام علينا، لكنها لا يمكن أن تسرق قلوبنا من الحب لبعضنا البعض\". وقال فؤاد مسعد، وهو مؤلف سياسي يمني وباحث في الصراع، إن وجود اختلافات سياسية وأيديولوجية داخل الأسرة الواحدة أمر معقول ومتوقع، بالنظر إلى مناخ الاستقطاب والتجنيد وانتشار الصراع في جميع أنحاء البلاد منذ فترة طويلة. وقال مسعد: \"على الرغم من أن الحرب أعطت هذه الخلافات بعداً مأساوياً حيث يجد الأشقاء أنفسهم على طرفي نقيض، إلا أن روابط القرابة غالباً ما تستمر. ويظل العديد من الأفراد ملتزمين بالحفاظ على هذه الروابط\". وأرجع ذلك إلى طبيعة الخلاف السياسي في المجتمع اليمني. \"لا توجد انقسامات طائفية عميقة الجذور من النوع الذي نشهده في المجتمعات الأخرى حيث يتجذر الصراع في الانقسامات الهيكلية الأساسية وليس مجرد الخلاف السياسي.\"\nومع ذلك، حذر مسعد من أنه إذا استمر القتال على مساره الحالي، لا سيما مع التقدم العسكري الأخير للحوثيين، فإن هذه الانقسامات يمكن أن تتشدد وتتحول إلى صدع عميق وغير قابل للإصلاح. عندما توسع الحوثيون في قرية نواف في شمال اليمن في عام 2015، كان عمره 20 عامًا. ولم يكن لديه أي نية للانضمام إلى الجماعة أو الحكومة اليمنية، كما يتذكر الرجل البالغ من العمر 31 عامًا. ومع ذلك، فإن مواجهته غير المتوقعة مع المقاتلين الحوثيين عند نقطة تفتيش غيرت اتجاه حياته. وقال نواف لقناة الجزيرة في مقابلة عبر الهاتف: \"كنت في طريقي إلى سوق محلي، على بعد كيلومتر واحد [0.6 ميل] من قريتي. أوقفني أحد المسلحين الحوثيين عند نقطة تفتيش وأراد استجوابي حول حمل كلاشينكوف. لقد أرادوا القبض علي والاستيلاء على سلاحي\". وقال نواف إنه لم يرتكب أي خطأ عند نقطة التفتيش، بحجة أن حمل السلاح جزء من ثقافة القرية. وعندما علم والد نواف بالحادثة حينها، سارع إلى الحاجز لحل الخلاف. واعتذر للمقاتلين وتمكن من تهدئتهم. لكن نواف لم يشعر بالأمان، خوفا من “القتل أو الاختفاء القسري”. وقرر الفرار إلى مأرب في شمال وسط اليمن، حيث بدأ مسيرته العسكرية. وعلى الرغم من مرور أكثر من عقد من الزمن، إلا أنه لم ينس قريته أو عائلته أو أصدقائه. وقال نواف، وهو أب لطفلين: \"ما زلت أتذكر إخوتي وأصدقائي، ولا أستطيع محو ذكريات الطفولة. سواء أصبحوا أعضاء في جماعة الحوثي أم لا، فإن ماضينا المشترك، بالنسبة لي، لا يُنسى\". وكان عبده مجنداً أمنياً للحوثيين لمدة ثماني سنوات في الحديدة غرب اليمن. ولم تكن هناك حاجة إليه للقتال على الخطوط الأمامية، ولكن بعد تجدد القتال هذا العام، تم تعبئته إلى جانب أفراد الأمن الآخرين والمدنيين الذين تم تجنيدهم للقتال على الجبهة الساحلية. وقال عبده: \"العديد من المقاتلين لا يقاتلون سعياً للانتقام. إنهم يقاتلون لتجنب البقاء خاملين أو عدم القدرة على تغطية نفقاتهم\". \"هؤلاء المقاتلون لديهم أسر، وهم بحاجة إلى إعالتها. عندما نجمع رواتبنا، يرسلها الكثير منا على الفور إلى عائلاتنا\"."
    }
   }
  }
