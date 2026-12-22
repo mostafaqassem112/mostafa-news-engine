@@ -12,11 +12,11 @@
    "ts": 1797973770000,
    "cat": "اقتصاد",
    "country": "إسرائيل",
-   "score": 69.761124,
+   "score": 69.5776055,
    "verifiedBy": [
     "Al Jazeera English"
    ],
-   "verifiedAt": 1797974168364,
+   "verifiedAt": 1797974483293,
    "matches": 1,
    "world": true,
    "realImg": "https://www.aljazeera.com/wp-content/uploads/2026/12/reuters_6b2ad311-1797968657.jpg?resize=1920%2C1440",
@@ -54,11 +54,11 @@
    "ts": 1797973701000,
    "cat": "عالمي",
    "country": "",
-   "score": 63.718957333333336,
+   "score": 63.53543883333333,
    "verifiedBy": [
     "BBC World"
    ],
-   "verifiedAt": 1797974168365,
+   "verifiedAt": 1797974483293,
    "matches": 2,
    "world": false,
    "realImg": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/1efe/live/892d88d0-fe44-11f1-a1c3-f32b9e31c188.jpg",
@@ -96,11 +96,11 @@
    "ts": 1797973428000,
    "cat": "سياسة",
    "country": "لبنان",
-   "score": 64.55212399999999,
+   "score": 64.3686055,
    "verifiedBy": [
     "الأناضول"
    ],
-   "verifiedAt": 1797974168365,
+   "verifiedAt": 1797974483293,
    "matches": 1,
    "world": true,
    "realImg": "https://web-cdnprod.aa.com.tr/uploads/Contents/2026/12/23/thumbs_b_c_8ca312883c7925efdec3d1e256041a3f.jpg",
@@ -136,11 +136,11 @@
    "ts": 1797973422000,
    "cat": "سياسة",
    "country": "إيران",
-   "score": 64.54845733333333,
+   "score": 64.36493883333333,
    "verifiedBy": [
     "الأناضول"
    ],
-   "verifiedAt": 1797974168365,
+   "verifiedAt": 1797974483293,
    "matches": 1,
    "world": true,
    "realImg": "https://web-cdnprod.aa.com.tr/uploads/Contents/2026/12/23/thumbs_b_c_9c92f31eef53f06e01c9baf0a82d7b90.jpg",
@@ -176,11 +176,11 @@
    "ts": 1797973249000,
    "cat": "عالمي",
    "country": "",
-   "score": 62.44273511111111,
+   "score": 62.259216611111114,
    "verifiedBy": [
     "NYT World"
    ],
-   "verifiedAt": 1797974168365,
+   "verifiedAt": 1797974483293,
    "matches": 1,
    "world": false,
    "realImg": "",
@@ -207,7 +207,7 @@
  },
  {
   "id": "e8f49ec28f",
-  "title": "الرقائق الأمريكية زودت الطائرات بدون طيار الإيرانية التي هاجمت القوات الأمريكية",
+  "title": "الرقائق الأمريكية زودت الطائرات الإيرانية بدون طيار التي هاجمت القوات الأمريكية",
   "label": "تكنولوجيا، إيران",
   "cat": "تكنولوجيا",
   "ts": 1797973205000,
@@ -218,11 +218,11 @@
    "ts": 1797973205000,
    "cat": "تكنولوجيا",
    "country": "إيران",
-   "score": 62.41584622222222,
+   "score": 62.23232772222222,
    "verifiedBy": [
     "NYT World"
    ],
-   "verifiedAt": 1797974168365,
+   "verifiedAt": 1797974483293,
    "matches": 1,
    "world": true,
    "realImg": "",
@@ -239,7 +239,7 @@
     "body": "Nvidia chips were found this year in Iranian drones that were used to attack U.S. forces in the Middle East, as concerns over chip smuggling rise."
    },
    "ar": {
-    "title": "الرقائق الأمريكية زودت الطائرات بدون طيار الإيرانية التي هاجمت القوات الأمريكية",
+    "title": "الرقائق الأمريكية زودت الطائرات الإيرانية بدون طيار التي هاجمت القوات الأمريكية",
     "summary": "تم العثور على رقائق إنفيديا هذا العام في طائرات بدون طيار إيرانية استخدمت لمهاجمة القوات الأمريكية في الشرق الأوسط، مع تزايد المخاوف بشأن تهريب الرقائق.",
     "body": "تم العثور على رقائق إنفيديا هذا العام في طائرات بدون طيار إيرانية استخدمت لمهاجمة القوات الأمريكية في الشرق الأوسط، مع تزايد المخاوف بشأن تهريب الرقائق."
    }
@@ -258,11 +258,11 @@
    "ts": 1797973197000,
    "cat": "سياسة",
    "country": "",
-   "score": 67.41095733333333,
+   "score": 67.22743883333334,
    "verifiedBy": [
     "سكاي نيوز عربية"
    ],
-   "verifiedAt": 1797974168364,
+   "verifiedAt": 1797974483293,
    "matches": 1,
    "world": false,
    "realImg": "https://www.skynewsarabia.com/images/v1/2026/12/23/1912995/1200/630/1-1912995.jpg",
@@ -279,7 +279,7 @@
     "body": "أعلنت شركة \"أبل\" عن وجود ثغرة ⁠أمنية ربما استُغلت في \"هجوم بالغ التعقيد\"، استهدف \"أفرادا معينين\".\nوأثارت سلسلة من حوادث الاختراق الإلكتروني، إلى جانب ‌نماذج الذكاء الاصطناعي المتطورة القادرة على اكتشاف نقاط ‌الضعف ‌في البرمجيات، مخاوف إزاء الخصوصية والأمن الإلكتروني في الأشهر القليلة الماضية.\nو‌قالت \" أبل \" ‌إنها ⁠عالجت المشكلة من خلال \"27.3.1\"، وهو أحدث إصدار من نظام التشغيل \"آي أو إس\".\nوأضافت الشركة الأميركية أن ⁠الهجوم ‌ربما استهدف مستخدمين محددين ⁠لإصدارات من نظام \"آي أو إس\" أقدم من ⁠الإصدار \"27.3\".\nولم ترد \"أبل\" بعد على طلب \"⁠رويترز\"، للتعليق على تفاصيل عن مرتكبي الهجوم وأهدافه.\nوأشارت الشركة إلى أن المتخصصيْن مادي ستون من \" أوبن إيه آي \"، وبيل مارزاك من \"ذا سيتيزن لاب\" التابع ‌لكلية مونك بجامعة تورونتو الكندية، أبلغا عن الثغرة."
    },
    "en": {
-    "title": "Apple announces a security vulnerability used in a \"highly complex attack\"",
+    "title": "Apple announces a security vulnerability used in a “highly complex attack”",
     "summary": "Apple announced the existence of a security vulnerability that may have been exploited in a “highly complex attack” targeting “specific individuals.”",
     "body": "Apple announced the existence of a security vulnerability that may have been exploited in a “highly complex attack” targeting “specific individuals.” A series of hacking incidents, along with advanced artificial intelligence models capable of detecting software vulnerabilities, have raised concerns about privacy and cybersecurity in the past few months. Apple said that it addressed the problem with 27.3.1, which is the latest version of the iOS operating system. The American company added that the attack may have targeted specific users of iOS versions earlier than version 27.3. Apple has not yet responded to Reuters' request to comment on details about the perpetrators of the attack and its goals. The company indicated that specialists Maddy Stone from Open AI and Bill Marczak from The Citizen Lab, affiliated with Munk College at the University of Toronto, Canada, reported the vulnerability."
    }
@@ -298,11 +298,11 @@
    "ts": 1797973043000,
    "cat": "سياسة",
    "country": "إيران",
-   "score": 69.31684622222222,
+   "score": 69.13332772222222,
    "verifiedBy": [
     "Al Jazeera English"
    ],
-   "verifiedAt": 1797974168364,
+   "verifiedAt": 1797974483293,
    "matches": 1,
    "world": true,
    "realImg": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b2a88c1c9ab-1797949633.jpg?resize=1920%2C1440",
@@ -338,11 +338,11 @@
    "ts": 1797973030000,
    "cat": "عالمي",
    "country": "",
-   "score": 63.30890177777778,
+   "score": 63.12538327777778,
    "verifiedBy": [
     "Al Jazeera English"
    ],
-   "verifiedAt": 1797974168365,
+   "verifiedAt": 1797974483293,
    "matches": 1,
    "world": false,
    "realImg": "https://www.aljazeera.com/wp-content/uploads/2026/12/getty_6b2ae36d65-1797972845.jpg?resize=1920%2C1440",
@@ -378,11 +378,11 @@
    "ts": 1797972931000,
    "cat": "رياضة",
    "country": "",
-   "score": 43.24840177777778,
+   "score": 43.06488327777778,
    "verifiedBy": [
     "الشرق الأوسط"
    ],
-   "verifiedAt": 1797974168368,
+   "verifiedAt": 1797974483296,
    "matches": 1,
    "world": false,
    "realImg": "https://static.srpcdigital.com/styles/1200x600/public/2026-12/1921846.jpeg.webp?VersionId=gjrXwfisQJsC1bHqpZd7eyDpBzImpYA7",
@@ -418,11 +418,11 @@
    "ts": 1797972410000,
    "cat": "عربي",
    "country": "إسرائيل",
-   "score": 60.93001288888889,
+   "score": 60.74649438888889,
    "verifiedBy": [
     "سكاي نيوز عربية"
    ],
-   "verifiedAt": 1797974168365,
+   "verifiedAt": 1797974483294,
    "matches": 1,
    "world": true,
    "realImg": "https://www.skynewsarabia.com/images/v1/2026/12/23/1912993/1200/630/1-1912993.jpg",
@@ -539,11 +539,11 @@
    "ts": 1797972060000,
    "cat": "سياسة",
    "country": "",
-   "score": 66.71612400000001,
+   "score": 66.5326055,
    "verifiedBy": [
     "DW English"
    ],
-   "verifiedAt": 1797974168364,
+   "verifiedAt": 1797974483293,
    "matches": 1,
    "world": false,
    "realImg": "",
@@ -564,7 +564,7 @@
    "ar": {
     "title": "عملية وقف إطلاق النار في مجلس السلام في غزة تتعثر وسط جمود سياسي",
     "summary": "تحدد خطة وقف إطلاق النار التي طرحها دونالد ترامب مسارًا للمضي قدمًا في غزة، لكن تنفيذها يواجه عقبات أمنية وإدارية كبيرة",
-    "body": "بينما يستعد الرئيس الأمريكي دونالد ترامب لاستضافة رئيس الوزراء الإسرائيلي الجديد، غادي آيزنكوت، على بعد آلاف الأميال في فلوريدا، يظل الفلسطينيون في غزة في طي النسيان مع تعثر عملية وقف إطلاق النار. \"الحياة بائسة بكل معنى الكلمة. من المستحيل وصف ما نمر به الآن. نحن نعيش في حالة من الارتباك التام\"، يقول أيمن عماد لـ DW عبر الهاتف من مدينة غزة. يعمل خريج علوم الكمبيوتر البالغ من العمر 24 عامًا في متجر القرطاسية الخاص بشقيقه ليتمكن من تدبر أموره. لقد دُمر منزل عائلته في الحرب، ويعتبر نفسه محظوظاً لاستئجار شقة في مدينة غزة مع والده وإخوته بدلاً من العيش في خيمة، كما يفعل معظم النازحين في غزة هذا الشتاء. وقال: \"حتى مشاهدة مشاهد المخيمات أمر صعب بالنسبة لنا، لذا تخيل كيف يكون الأمر بالنسبة لأولئك الذين يعيشون هناك بالفعل\". إن ما يثقل كاهله، وعلى الفلسطينيين الآخرين في غزة، هو أنه لا يبدو أن هناك أي مخرج من هذا الوضع. يقول عماد: \"كل المقترحات التي يتحدثون عنها حبر على ورق، ولا يوجد شيء على الأرض. لقد وقعوا اتفاق وقف إطلاق النار، لكن لا يوجد وقف لإطلاق النار، والقصف مستمر. تحدثوا عن قوة دولية، لكن لا يوجد شيء هنا. تحدثوا عن المساعدات، لكن ما بالكاد يصل بالكاد يساعد\". لدى الناس في غزة أسباب وجيهة للحذر بشأن الحكومة الإسرائيلية الجديدة، بقيادة رئيس الأركان العسكري السابق غادي آيزنكوت، الذي تولى منصبه في 10 ديسمبر/كانون الأول. وقد بدأ وقف إطلاق النار بين إسرائيل وحماس منذ أكتوبر/تشرين الأول 2025، ومع ذلك فإن إسرائيل تضرب المنطقة بشكل شبه يومي، قائلة إنها تستهدف المسلحين. وكثيراً ما يكون المدنيون بين القتلى والجرحى. وقُتل أكثر من 1700 شخص منذ بدء وقف إطلاق النار، منهم العشرات منذ تولت الحكومة الجديدة مهامها، وفقاً لوزارة الصحة في غزة. ولا يزال محمد الحلو يعمل نجاراً، ولكن بشكل مختلف تماماً عن ذي قبل. \"أنا أصنع أشياء من خشب البليت، لأنه لا يدخل أي خشب إلى غزة. اعتدت أن أصنع خزائن وأسرة. وقال عبر الهاتف من غزة لـ DW: \"الآن نصنع إطارات النوافذ بحيث يمكن تثبيت القماش عليها\". الدخل محدود، كما يقول، لأن قلة من الناس يستطيعون شراء الكثير. \"هناك الكثير من الشائعات حول دور القوة الدولية، والكثير من الشائعات عن أن مرحلة جديدة على وشك البدء، وأن الحكومة الإسرائيلية ستجري تغييرات في غزة. وقال الحلو: \"إلى أن يحدث شيء فعليًا على الأرض، كل هذا مجرد كلام فارغ\". وبعد مرور أكثر من عام على إعلانها، لا تزال خطة إدارة ترامب المكونة من 20 نقطة لوقف إطلاق النار عالقة. ودعت حماس إلى نزع سلاحها، وانسحاب الجيش الإسرائيلي، ودخول المزيد من المساعدات والسلع إلى غزة، والبدء في إعادة الإعمار. هناك ثلاثة لاعبين يحملون المفتاح: إسرائيل، التي تحتل معظم الأراضي؛ وحماس التي تسيطر على الباقي؛ ومجلس السلام المكلف بالإشراف على وقف إطلاق النار. ووصل بنيامين نتنياهو والمجلس إلى طريق مسدود بشأن تسلسل الخطوات، حيث انتقد مسؤولون أمريكيون رئيس الوزراء السابق لعدم المضي قدما في العملية. لقد التزمت حكومة آيزنكوت بتنفيذ خطة ترامب مع الولايات المتحدة والمجلس، لكن مبادئها التوجيهية تجعل إعادة الإعمار مشروطة بنزع سلاح حماس، وتجريد القطاع من السلاح و\"نزع التطرف\".\nيوم الأحد، قال وزير الدفاع أفيغدور ليبرمان لمسؤولي مجلس السلام أن أمامهم ثلاثة أشهر لضمان نزع سلاح حماس، وإلا فإن \"إسرائيل ستتحرك لنزع سلاحها بكل الوسائل المتاحة لها\".\nوبعد لقاء الممثل الأعلى لمجلس السلام في غزة، نيكولاي ملادينوف، مع آيزنكوت يوم الاثنين، قال المجلس في بيان له إن \"نزع السلاح من خلال الوسائل الدبلوماسية\" لديه فرصة \"محددة زمنيا\" للنجاح. \"الناس يعيشون على أمل لم يتحقق. ورحبوا بوقف إطلاق النار قبل عام وأعربوا عن أملهم في أن يكون خبرا جيدا. لكن داخل غزة، أدركوا أن الأمور كانت صعبة وستستغرق وقتا طويلا. وقال مصطفى إبراهيم، المحلل السياسي، في اتصال هاتفي مع DW: \"لقد تلاشى هذا الأمل بعد أشهر من عجز الوسطاء عن التحرك واصطفاف الإدارة الأمريكية مع وجهة النظر الإسرائيلية\"."
+    "body": "بينما يستعد الرئيس الأمريكي دونالد ترامب لاستضافة رئيس الوزراء الإسرائيلي الجديد، غادي آيزنكوت، على بعد آلاف الأميال في فلوريدا، يظل الفلسطينيون في غزة في طي النسيان مع تعثر عملية وقف إطلاق النار. \"الحياة بائسة بكل معنى الكلمة. من المستحيل وصف ما نمر به الآن. نحن نعيش في حالة من الارتباك التام\"، يقول أيمن عماد لـ DW عبر الهاتف من مدينة غزة. يعمل خريج علوم الكمبيوتر البالغ من العمر 24 عامًا في متجر القرطاسية الخاص بشقيقه ليتمكن من تدبر أموره. لقد دُمر منزل عائلته في الحرب، ويعتبر نفسه محظوظاً لاستئجار شقة في مدينة غزة مع والده وإخوته بدلاً من العيش في خيمة، كما يفعل معظم النازحين في غزة هذا الشتاء. وقال: \"حتى مشاهدة مشاهد المخيمات أمر صعب بالنسبة لنا، لذا تخيل كيف يكون الأمر بالنسبة لأولئك الذين يعيشون هناك بالفعل\". إن ما يثقل كاهله، وعلى الفلسطينيين الآخرين في غزة، هو أنه لا يبدو أن هناك أي مخرج من هذا الوضع. يقول عماد: \"كل المقترحات التي يتحدثون عنها حبر على ورق، ولا يوجد شيء على الأرض. لقد وقعوا اتفاق وقف إطلاق النار، لكن لا يوجد وقف لإطلاق النار، والقصف مستمر. تحدثوا عن قوة دولية، لكن لا يوجد شيء هنا. تحدثوا عن المساعدات، لكن ما بالكاد يصل بالكاد يساعد\". لدى الناس في غزة أسباب وجيهة للحذر بشأن الحكومة الإسرائيلية الجديدة، بقيادة رئيس الأركان العسكري السابق غادي آيزنكوت، الذي تولى منصبه في 10 ديسمبر/كانون الأول. وقد بدأ وقف إطلاق النار بين إسرائيل وحماس منذ أكتوبر/تشرين الأول 2025، ومع ذلك فإن إسرائيل تضرب المنطقة بشكل شبه يومي، قائلة إنها تستهدف المسلحين. وكثيراً ما يكون المدنيون بين القتلى والجرحى. وقُتل أكثر من 1700 شخص منذ بدء وقف إطلاق النار، منهم العشرات منذ تولت الحكومة الجديدة مهامها، وفقاً لوزارة الصحة في غزة. ولا يزال محمد الحلو يعمل نجاراً، ولكن بشكل مختلف تماماً عن ذي قبل. \"أصنع أشياء من خشب البليت، لأنه لا يدخل أي خشب إلى غزة. اعتدت أن أصنع خزائن وأسرة. وقال عبر الهاتف من غزة لـ DW: \"الآن نصنع إطارات النوافذ بحيث يمكن تثبيت القماش عليها\". الدخل محدود، كما يقول، لأن قلة من الناس يستطيعون شراء الكثير. \"هناك الكثير من الشائعات حول دور القوة الدولية، والكثير من الشائعات عن أن مرحلة جديدة على وشك البدء، وأن الحكومة الإسرائيلية ستجري تغييرات في غزة. وقال الحلو: \"إلى أن يحدث شيء فعليًا على الأرض، كل هذا مجرد كلام فارغ\". وبعد مرور أكثر من عام على إعلانها، لا تزال خطة إدارة ترامب المكونة من 20 نقطة لوقف إطلاق النار عالقة. ودعت حماس إلى نزع سلاحها، وانسحاب الجيش الإسرائيلي، ودخول المزيد من المساعدات والسلع إلى غزة، والبدء في إعادة الإعمار. هناك ثلاثة لاعبين يحملون المفتاح: إسرائيل، التي تحتل معظم الأراضي؛ وحماس التي تسيطر على الباقي؛ ومجلس السلام المكلف بالإشراف على وقف إطلاق النار. ووصل بنيامين نتنياهو والمجلس إلى طريق مسدود بشأن تسلسل الخطوات، حيث انتقد مسؤولون أمريكيون رئيس الوزراء السابق لعدم المضي قدما في العملية. لقد التزمت حكومة آيزنكوت بتنفيذ خطة ترامب مع الولايات المتحدة والمجلس، لكن مبادئها التوجيهية تجعل إعادة الإعمار مشروطة بنزع سلاح حماس، وتجريد القطاع من السلاح و\"نزع التطرف\".\nيوم الأحد، قال وزير الدفاع أفيغدور ليبرمان لمسؤولي مجلس السلام أن أمامهم ثلاثة أشهر لضمان نزع سلاح حماس، وإلا فإن \"إسرائيل ستتحرك لنزع سلاحها بكل الوسائل المتاحة لها\".\nوبعد لقاء الممثل الأعلى لمجلس السلام في غزة، نيكولاي ملادينوف، مع آيزنكوت يوم الاثنين، قال المجلس في بيان له إن \"نزع السلاح من خلال الوسائل الدبلوماسية\" لديه فرصة \"محددة زمنيا\" للنجاح. \"الناس يعيشون على أمل لم يتحقق. ورحبوا بوقف إطلاق النار قبل عام وأعربوا عن أملهم في أن يكون خبرا جيدا. لكن داخل غزة، أدركوا أن الأمور كانت صعبة وستستغرق وقتا طويلا. وقال مصطفى إبراهيم، المحلل السياسي، في اتصال هاتفي مع DW: \"لقد تلاشى هذا الأمل بعد أشهر من عجز الوسطاء عن التحرك واصطفاف الإدارة الأمريكية مع وجهة النظر الإسرائيلية\"."
    }
   }
  },
@@ -581,12 +581,12 @@
    "ts": 1797971880000,
    "cat": "سياسة",
    "country": "روسيا",
-   "score": 66.606124,
+   "score": 66.4226055,
    "verifiedBy": [
     "DW English",
     "BBC World"
    ],
-   "verifiedAt": 1797974168364,
+   "verifiedAt": 1797974483293,
    "matches": 2,
    "world": true,
    "realImg": "",
@@ -622,11 +622,11 @@
    "ts": 1797971640000,
    "cat": "عالمي",
    "country": "إسبانيا",
-   "score": 60.45945733333333,
+   "score": 60.275938833333335,
    "verifiedBy": [
     "DW English"
    ],
-   "verifiedAt": 1797974168365,
+   "verifiedAt": 1797974483294,
    "matches": 1,
    "world": true,
    "realImg": "",
@@ -645,7 +645,7 @@
    "ar": {
     "title": "يأتي عيد الميلاد مبكرًا بالنسبة للفائزين في يانصيب El Gordo في إسبانيا",
     "summary": "وزع يانصيب عيد الميلاد في إسبانيا منذ قرون ما يقرب من 2.9 مليار يورو من الجوائز، مع احتفالات باهظة تمثل واحدة من أكثر التقاليد الاحتفالية العزيزة في البلاد.",
-    "body": "انطلق يانصيب عيد الميلاد الإسباني، المعروف أيضًا باسم El Gordo، \"The Fat One\"، احتفالات احتفالية يوم الثلاثاء، مما جلب الفرح للفائزين في جميع أنحاء البلاد حيث احتشد المتفرجون الذين يرتدون الأزياء الباهظة في دار الأوبرا تياترو ريال في مدريد. وقدم اليانصيب الذي تديره الدولة ما يقرب من 2.9 مليار يورو (3.1 مليار دولار) من الجوائز هذا العام، بزيادة 3.5٪ عن عام 2025. وأنفق الإسبان ما متوسطه حوالي 75 يورو للشخص الواحد على تذاكر اليانصيب، وفقًا لشركة اليانصيب المملوكة للدولة SELAE. تم بيع الرقم الفائز بالجائزة الكبرى، 11076، بشكل رئيسي في أراندا دي دويرو، وهي مدينة تاريخية في منطقة ريبيرا ديل دويرو المشهورة بنبيذها الأحمر. كما تم بيع بعض التذاكر الفائزة في مدينتي قادس وملقة الساحليتين الجنوبيتين، بالإضافة إلى بلاسينسيا في غرب إسبانيا. خارج منصة اليانصيب في أراندا دي دويرو، احتفل الفائزون بالشمبانيا، وهتف بعضهم: \"هذا سيدفع ثمن الأعياد!\"\nسيتم دفع الجائزة الكبرى البالغة 4 ملايين يورو 205 مرات هذا العام. يحصل حاملو التذكرة الأكثر شيوعًا بقيمة 20 يورو على 400000 يورو قبل الضرائب إذا فاز عددهم بالجائزة الكبرى. على عكس العديد من ألعاب اليانصيب الكبرى الأخرى، تقوم El Gordo بتوزيع مكاسبها على العديد من حاملي التذاكر بدلاً من منح جائزة كبرى ضخمة لفائز واحد. خلال السحب المتلفز على المستوى الوطني، غنى أطفال المدارس من مدرسة سان إلديفونسو الداخلية في مدريد الأرقام الفائزة والجوائز المقابلة لها، استمرارًا لتقليد يمتد لأجيال. أضاف الجمهور إلى المشهد الاحتفالي، حيث ارتدى المتفرجون زي غرينش والبابا وحتى شخصية دون كيشوت والفلامنجو الهجين من الرسوم المتحركة ون بيس. تقدم رجل يرتدي زي النمر الوردي لخطبة شريكه الذي كان يرتدي زي الراكون. تم إطلاق يانصيب عيد الميلاد في إسبانيا في قادس عام 1812، ويعتبر أحد أقدم اليانصيب في العالم والأكبر من حيث إجمالي جوائزه المالية. من خلال التذاكر المتعددة التي تحمل نفس الرقم، يمكن للعائلات بأكملها وأماكن العمل ومجموعات الأصدقاء وحتى الأحياء مشاركة الجائزة الكبرى. وفي حين أن بعض الإسبان يشترون التذاكر في وقت مبكر من شهر يوليو/تموز، إلا أن طوابير طويلة تتشكل خارج أكثر من 10 آلاف منفذ يانصيب في البلاد في الأيام التي تسبق عيد الميلاد. يختار الكثيرون أرقامًا مرتبطة بأعياد الميلاد أو الذكرى السنوية للزفاف أو الأحداث المهمة في العام. كما ترتفع مبيعات تذاكر اليانصيب في بعض الأحيان في المجتمعات المتضررة من الكوارث."
+    "body": "انطلق يانصيب عيد الميلاد الإسباني، المعروف أيضًا باسم El Gordo، \"The Fat One\"، احتفالات احتفالية يوم الثلاثاء، مما جلب الفرح للفائزين في جميع أنحاء البلاد حيث احتشد المتفرجون الذين يرتدون الأزياء الباهظة في دار الأوبرا تياترو ريال في مدريد. وقدم اليانصيب الذي تديره الدولة ما يقرب من 2.9 مليار يورو (3.1 مليار دولار) من الجوائز هذا العام، بزيادة 3.5٪ عن عام 2025. وأنفق الإسبان ما متوسطه حوالي 75 يورو للشخص الواحد على تذاكر اليانصيب، وفقًا لشركة اليانصيب المملوكة للدولة SELAE. تم بيع الرقم الفائز بالجائزة الكبرى، 11076، بشكل رئيسي في أراندا دي دويرو، وهي مدينة تاريخية في منطقة ريبيرا ديل دويرو المشهورة بنبيذها الأحمر. كما تم بيع بعض التذاكر الفائزة في مدينتي قادس وملقة الساحليتين الجنوبيتين، بالإضافة إلى بلاسينسيا في غرب إسبانيا. خارج منصة اليانصيب في أراندا دي دويرو، احتفل الفائزون بالشمبانيا، وهتف البعض: \"هذا سيدفع ثمن الأعياد!\"\nسيتم دفع الجائزة الكبرى البالغة 4 ملايين يورو 205 مرات هذا العام. يحصل حاملو التذكرة الأكثر شيوعًا بقيمة 20 يورو على 400000 يورو قبل الضرائب إذا فاز عددهم بالجائزة الكبرى. على عكس العديد من ألعاب اليانصيب الكبرى الأخرى، تقوم El Gordo بتوزيع مكاسبها على العديد من حاملي التذاكر بدلاً من منح جائزة كبرى ضخمة لفائز واحد. خلال السحب المتلفز على المستوى الوطني، غنى أطفال المدارس من مدرسة سان إلديفونسو الداخلية في مدريد الأرقام الفائزة والجوائز المقابلة لها، استمرارًا لتقليد يمتد لأجيال. أضاف الجمهور إلى المشهد الاحتفالي، حيث ارتدى المتفرجون زي غرينش والبابا وحتى شخصية دون كيشوت والفلامنجو الهجين من الرسوم المتحركة ون بيس. تقدم رجل يرتدي زي النمر الوردي لخطبة شريكه الذي كان يرتدي زي الراكون. تم إطلاق يانصيب عيد الميلاد في إسبانيا في قادس عام 1812، ويعتبر أحد أقدم اليانصيب في العالم والأكبر من حيث إجمالي جوائزه المالية. من خلال التذاكر المتعددة التي تحمل نفس الرقم، يمكن للعائلات بأكملها وأماكن العمل ومجموعات الأصدقاء وحتى الأحياء مشاركة الجائزة الكبرى. وفي حين أن بعض الإسبان يشترون التذاكر في وقت مبكر من شهر يوليو/تموز، إلا أن طوابير طويلة تتشكل خارج أكثر من 10 آلاف منفذ يانصيب في البلاد في الأيام التي تسبق عيد الميلاد. يختار الكثيرون أرقامًا مرتبطة بأعياد الميلاد أو الذكرى السنوية للزفاف أو الأحداث المهمة في العام. كما ترتفع مبيعات تذاكر اليانصيب في بعض الأحيان في المجتمعات المتضررة من الكوارث."
    }
   }
  },
@@ -785,11 +785,11 @@
    "ts": 1797970900000,
    "cat": "عالمي",
    "country": "فرنسا",
-   "score": 60.007235111111115,
+   "score": 59.82371661111111,
    "verifiedBy": [
     "France 24 English"
    ],
-   "verifiedAt": 1797974168365,
+   "verifiedAt": 1797974483294,
    "matches": 1,
    "world": true,
    "realImg": "https://s.france24.com/media/display/4ae0c2d0-fe45-11f1-a1b2-216aed18483f/w:1280/p:16x9/6a1e7f6019467f935afa1471271957662efdfb72.jpg",
@@ -1053,11 +1053,11 @@
    "ts": 1797969228000,
    "cat": "صحة",
    "country": "",
-   "score": 56.985457333333336,
+   "score": 56.80193883333333,
    "verifiedBy": [
     "الشرق الأوسط"
    ],
-   "verifiedAt": 1797974168366,
+   "verifiedAt": 1797974483294,
    "matches": 1,
    "world": false,
    "realImg": "https://static.srpcdigital.com/styles/1200x600/public/2026-12/1921829.jpeg.webp?VersionId=ZYdkiRhH_.UARFqRtAhIcZRZ0LIUT_Zs",
@@ -1093,12 +1093,12 @@
    "ts": 1797969161000,
    "cat": "رياضة",
    "country": "",
-   "score": 58.94451288888888,
+   "score": 58.76099438888889,
    "verifiedBy": [
     "عربي21",
     "الشرق الأوسط"
    ],
-   "verifiedAt": 1797974168366,
+   "verifiedAt": 1797974483294,
    "matches": 2,
    "world": false,
    "realImg": "",
@@ -1134,12 +1134,12 @@
    "ts": 1797969112000,
    "cat": "فن",
    "country": "",
-   "score": 54.91456844444444,
+   "score": 54.73104994444444,
    "verifiedBy": [
     "القدس العربي دولي",
     "الجزيرة نت"
    ],
-   "verifiedAt": 1797974168367,
+   "verifiedAt": 1797974483295,
    "matches": 2,
    "world": false,
    "realImg": "https://cdn.alquds.com/uploads/1dfe86ed754129eaf8d920ea9c29b8d2.jpg",
@@ -1156,7 +1156,7 @@
     "body": "عادت شيرين إلى الساحة الفنية بعد غياب استمر عاما كاملا. تخلل هذا الغياب أزمات شخصية وصحية ومرحلة علاج. أكدت المغنية أن دعم الجمهور ساعدها على تجاوز تلك الظروف.\nنشر موقع يوتيوب قوائم نهاية العام في ديسمبر 2026. جاءت أغنية شيرين في الصدارة على مستوى المنطقة. سبق ذلك ظهورها الأول بعد الغياب في تسجيل أغنية الحضن شوك.\nأصدرت شيرين أغنية الحضن شوك في أبريل 2026 بالتعاون مع سوني ميوزك الشرق الأوسط. تحدثت في مداخلة هاتفية عن مرحلة العلاج التي مرت بها. أشارت إلى أنها تبدأ صفحة جديدة بعد ظروف صعبة.\nطرحت أغنية تباعا تباعا في مايو 2026 من كلمات وألحان عزيز الشافعي. تميزت الأغنية بطابع رومانسي خفيف يختلف عن الأغنية السابقة. لاقت الأغنية استجابة واسعة من الجمهور الذي تابع تطورات عودتها.\nساهم عزيز الشافعي في مراحل العودة الفنية لشيرين. وثق بنفسه تجاوز الأغنية حاجز 153 مليون مشاهدة. شكل التعاون مع ملحن واحد انسجاما واضحا بين الأغنيتين الجديدتين.\nحقق نجاح شيرين على يوتيوب تفوقا ملحوظا مقارنة بمنصات أخرى. جاءت ضمن العشرة الأوائل في قائمة سبوتيفاي بمصر. يعكس ذلك طبيعة جمهورها الأوسع والأكثر كلاسيكية الذي يفضل مشاهدة الفيديوهات.\nأحيت شيرين حفلا في الساحل الشمالي خلال موسم الصيف. دخلت أغنيتا خاين وكان عندك كام سنة قائمة الأكثر رواجا بعد 15 ساعة من طرحهما. استمرت الإصدارات الجديدة في جذب الانتباه.\nيحتاج استمرار النجاح إلى مشروع فني متماسك واختيارات مدروسة. يمثل عام 2026 مرحلة العودة بعد الغياب. يتوقع الجمهور أن يشهد العام التالي إجابات عن أسئلة تتعلق بالاستمرارية.\nتابع الجمهور أزمات شيرين الشخصية والمهنية على مدى السنوات الأخيرة. جاءت العودة لتؤكد العلاقة الخاصة بينها وبين محبيها. اعتمدت هذه العلاقة على الصوت والإحساس أكثر من التفاصيل الشخصية."
    },
    "en": {
-    "title": "Sherine Abdel Wahab tops the YouTube charts with one song, one after another",
+    "title": "Sherine Abdel Wahab tops the YouTube charts with one song after another",
     "summary": "After a whole year of absence, 2026 ended, crowning Sherine the number one song on YouTube in the Middle East and North Africa region. What made the audience return to it so quickly?",
     "body": "Sherine returned to the artistic scene after an absence that lasted a whole year. This absence included personal and health crises and a treatment phase. The singer confirmed that the public's support helped her overcome those circumstances. YouTube published its year-end lists in December 2026. Sherine's song came in first in the region. This was preceded by her first appearance after her absence, recording the song Al-Hudn Shouk. Sherine released the song “The Cuddle Shock” in April 2026 in cooperation with Sony Music Middle East. She spoke in a telephone interview about the stage of treatment she went through. She indicated that she is starting a new page after difficult circumstances. The song “Successively” was released in May 2026, written and composed by Aziz Al-Shafi’i. The song was characterized by a light romantic nature, different from the previous song. The song received a wide response from the audience, who followed the developments of her comeback. Aziz Al-Shafi’i contributed to the stages of Sherine’s artistic comeback. He confirmed that the song has surpassed 153 million views. Collaboration with one composer formed a clear harmony between the two new songs. Sherine's success on YouTube has achieved remarkable superiority compared to other platforms. It ranked among the top ten on Spotify's list in Egypt. This reflects the nature of its broader, more classic audience that prefers watching videos. Sherine performed a concert on the North Coast during the summer season. Two songs, “Khaen” and “Kanadak Kaam Sana,” entered the most popular songs list 15 hours after they were released. New releases continued to attract attention. Sustained success requires a cohesive artistic project and thoughtful choices. The year 2026 represents the stage of return after absence. The public expects that the following year will see answers to questions regarding continuity. The public has followed Sherine's personal and professional crises over recent years. The return came to confirm the special relationship between her and her fans. This relationship relied more on sound and feel than personal details."
    }
@@ -1256,14 +1256,14 @@
    "ts": 1797968432000,
    "cat": "سياسة",
    "country": "أمريكا",
-   "score": 64.49901288888888,
+   "score": 64.31549438888888,
    "verifiedBy": [
     "Daily News Egypt",
     "Egypt Independent",
     "BBC World",
     "Euronews"
    ],
-   "verifiedAt": 1797974168365,
+   "verifiedAt": 1797974483293,
    "matches": 4,
    "world": true,
    "realImg": "https://images.dailynewsegypt.com/2026/12/XhEYwDOejO_1797951371.webp",
@@ -1299,11 +1299,11 @@
    "ts": 1797968363000,
    "cat": "سياسة",
    "country": "فرنسا",
-   "score": 66.45684622222223,
+   "score": 66.27332772222222,
    "verifiedBy": [
     "Al Jazeera English"
    ],
-   "verifiedAt": 1797974168364,
+   "verifiedAt": 1797974483293,
    "matches": 1,
    "world": true,
    "realImg": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1797968349.jpg?resize=1920%2C1080&amp;quality=80",
@@ -1339,12 +1339,12 @@
    "ts": 1797968040000,
    "cat": "اقتصاد",
    "country": "",
-   "score": 63.25945733333333,
+   "score": 63.07593883333333,
    "verifiedBy": [
     "Splash247",
     "Hellenic Shipping News"
    ],
-   "verifiedAt": 1797974168365,
+   "verifiedAt": 1797974483293,
    "matches": 2,
    "world": false,
    "realImg": "https://splash247.com/wp-content/uploads/2025/10/Kuang-Ming-Shipping.jpg",
@@ -1548,16 +1548,16 @@
    "ts": 1797967505000,
    "cat": "تكنولوجيا",
    "country": "أمريكا",
-   "score": 57.93251288888889,
+   "score": 57.74899438888889,
    "verifiedBy": [
     "France 24 English"
    ],
-   "verifiedAt": 1797974168366,
+   "verifiedAt": 1797974483294,
    "matches": 1,
    "world": true,
-   "realImg": "",
+   "realImg": "https://s.france24.com/media/display/b04a88da-fe32-11f1-b86a-b345180e84f4/w:1280/p:16x9/nimia-vierge.jpg",
    "realVideo": "",
-   "hasRealMedia": false,
+   "hasRealMedia": true,
    "imgLicensed": false,
    "singleSource": true,
    "breaking": true,
@@ -1566,12 +1566,12 @@
    "en": {
     "title": "How the Nvidia scandal rattled the US in the AI race with China",
     "summary": "A romantic affair, an alleged spy and microchips smuggled to China",
-    "body": "A romantic affair, an alleged spy and microchips smuggled to China… The Jensen Huang scandal took an explosive turn when the Nvidia CEO was summoned to testify before Congress, accused of jeopardizing US national security, and President Donald Trump personally intervened in the case. Behind the scandal lies a more significant issue: the future of America's AI dominance. Is the US at risk of losing its technological edge to China?"
+    "body": "A romantic affair, an alleged spy and microchips smuggled to China… The Jensen Huang scandal took an explosive turn when the Nvidia CEO was summoned to testify before Congress, accused of jeopardizing US national security, and President Donald Trump personally intervened in the case. Behind the scandal lies a more significant issue: the future of America's AI dominance. Is the US at risk of losing its technological edge to China?\nOne of your browser extensions seems to be blocking the video player from loading. To watch this content, you may need to disable it on this site.\nNvidia boss Jensen Huang is one of the most powerful men on the planet.\nIn October 2025, his company became the highest-valued corporation in stock market history.\nThe chips it develops power artificial models used by the likes of Amazon , Apple , Microsoft and Meta .\nWhen US President Donald Trump travelled to China this year to discuss artificial intelligence with President Xi Jinping , Huang was invited aboard Air Force One.\nSince then, the Nvidia boss has made headlines for much more personal reasons.\nIn November 2026, news broke that he had been having an affair with Alice Huang, a businesswoman suspected of being a spy with ties to Chinese intelligence services.\nThe scandal quickly took on a political dimension: the relationship may have allowed China to obtain Nvidia chips illegally, jeopardizing the United States' technological lead.\nHuang was summoned by Congress, accused of compromising US national security.\nHow did an affair turn into a matter of national – and maybe even global – importance? Why did Trump fight for Huang’s return as Nvidia CEO? And why did the affair grip the tech world, the news and social media... raising issues that extend far beyond the realm of artificial intelligence?\nPage not found The content you requested does not exist or is not available anymore."
    },
    "ar": {
     "title": "كيف هزت فضيحة إنفيديا الولايات المتحدة في سباق الذكاء الاصطناعي مع الصين؟",
     "summary": "علاقة رومانسية وجاسوس مزعوم وتهريب رقائق دقيقة إلى الصين",
-    "body": "علاقة رومانسية وجاسوس مزعوم وتهريب رقائق دقيقة إلى الصين... اتخذت فضيحة جنسن هوانغ منحى متفجرا عندما تم استدعاء الرئيس التنفيذي لشركة إنفيديا للإدلاء بشهادته أمام الكونجرس، المتهم بتعريض الأمن القومي الأمريكي للخطر، وتدخل الرئيس دونالد ترامب شخصيا في القضية. ووراء الفضيحة تكمن قضية أكثر أهمية: مستقبل هيمنة الذكاء الاصطناعي في أميركا. فهل تواجه الولايات المتحدة خطر خسارة تفوقها التكنولوجي لصالح الصين؟"
+    "body": "علاقة رومانسية وجاسوس مزعوم وتهريب رقائق دقيقة إلى الصين... اتخذت فضيحة جنسن هوانغ منحى متفجرا عندما تم استدعاء الرئيس التنفيذي لشركة إنفيديا للإدلاء بشهادته أمام الكونجرس، المتهم بتعريض الأمن القومي الأمريكي للخطر، وتدخل الرئيس دونالد ترامب شخصيا في القضية. ووراء الفضيحة تكمن قضية أكثر أهمية: مستقبل هيمنة الذكاء الاصطناعي في أميركا. فهل تواجه الولايات المتحدة خطر خسارة تفوقها التكنولوجي لصالح الصين؟ يبدو أن أحد ملحقات متصفحك يمنع مشغل الفيديو من التحميل. لمشاهدة هذا المحتوى، قد تحتاج إلى تعطيله على هذا الموقع. يعد رئيس Nvidia Jensen Huang أحد أقوى الرجال على هذا الكوكب. وفي أكتوبر 2025، أصبحت شركته الشركة الأعلى قيمة في تاريخ سوق الأوراق المالية. وتقوم الرقائق التي تطورها بتطوير نماذج صناعية تستخدمها شركات مثل أمازون وأبل ومايكروسوفت وميتا. وعندما سافر الرئيس الأمريكي دونالد ترامب إلى الصين هذا العام لمناقشة الذكاء الاصطناعي مع الرئيس شي جين بينج، تمت دعوة هوانج على متن طائرة الرئاسة. منذ ذلك الحين، تصدر رئيس شركة Nvidia عناوين الأخبار لأسباب شخصية أكثر بكثير. في نوفمبر 2026، انتشرت أنباء عن أنه كان على علاقة غرامية مع أليس هوانغ، سيدة الأعمال المشتبه في كونها جاسوسة ولها علاقات مع أجهزة المخابرات الصينية. وسرعان ما اتخذت الفضيحة بعدا سياسيا: ربما سمحت العلاقة للصين بالحصول على رقائق إنفيديا بشكل غير قانوني، مما يعرض التفوق التكنولوجي للولايات المتحدة للخطر. واستدعى الكونجرس هوانج بتهمة تعريض الأمن القومي الأمريكي للخطر. فكيف تحولت قضية ما إلى مسألة ذات أهمية وطنية - وربما حتى عالمية -؟ لماذا ناضل ترامب من أجل عودة هوانغ كرئيس تنفيذي لشركة Nvidia؟ ولماذا سيطرت القضية على عالم التكنولوجيا والأخبار ووسائل التواصل الاجتماعي.. وأثارت قضايا تتجاوز نطاق الذكاء الاصطناعي؟ لم يتم العثور على الصفحة المحتوى الذي طلبته غير موجود أو لم يعد متاحًا."
    }
   }
  },
@@ -1668,13 +1668,13 @@
    "ts": 1797966721000,
    "cat": "سياسة",
    "country": "",
-   "score": 61.45340177777778,
+   "score": 61.26988327777778,
    "verifiedBy": [
     "عربي21",
     "الشرق الأوسط",
     "فرانس 24 عربي"
    ],
-   "verifiedAt": 1797974168365,
+   "verifiedAt": 1797974483293,
    "matches": 3,
    "world": false,
    "realImg": "",
@@ -1750,11 +1750,11 @@
    "ts": 1797965974000,
    "cat": "عربي",
    "country": "السودان",
-   "score": 72.99690177777778,
+   "score": 72.81338327777777,
    "verifiedBy": [
     "الشرق الأوسط"
    ],
-   "verifiedAt": 1797974168364,
+   "verifiedAt": 1797974483293,
    "matches": 1,
    "world": true,
    "realImg": "https://static.srpcdigital.com/styles/1200x600/public/2026-12/1921751.png.webp?VersionId=BIKlQTpNxkmWBErA5mlIeXAxJZIN4Nn8",
@@ -1910,11 +1910,11 @@
    "ts": 1797965288000,
    "cat": "سياسة",
    "country": "إيران",
-   "score": 61.577679555555555,
+   "score": 61.39416105555556,
    "verifiedBy": [
     "CNN عربي"
    ],
-   "verifiedAt": 1797974168365,
+   "verifiedAt": 1797974483293,
    "matches": 1,
    "world": true,
    "realImg": "https://media.cnn.com/api/v1/images/stellar/prod/353411.jpg?c=16x9&q=w_800,c_fill",
@@ -2070,11 +2070,11 @@
    "ts": 1797965100000,
    "cat": "رياضة",
    "country": "إسبانيا",
-   "score": 39.46279066666666,
+   "score": 39.279272166666665,
    "verifiedBy": [
     "DW عربية"
    ],
-   "verifiedAt": 1797974168369,
+   "verifiedAt": 1797974483296,
    "matches": 1,
    "world": true,
    "realImg": "",
@@ -2110,12 +2110,12 @@
    "ts": 1797964800000,
    "cat": "عربي",
    "country": "ألمانيا",
-   "score": 73.27945733333334,
+   "score": 73.09593883333334,
    "verifiedBy": [
     "DW عربية",
     "الجزيرة نت"
    ],
-   "verifiedAt": 1797974168363,
+   "verifiedAt": 1797974483292,
    "matches": 3,
    "world": true,
    "realImg": "",
@@ -2133,7 +2133,7 @@
    },
    "en": {
     "title": "Mohamed Mounir and Germany...a story of love and friendship that extended from Cairo to Bonn",
-    "summary": "Friendships that spanned decades, and one day he thought of “immigrating” to them. What did Germany mean to Mohamed Mounir? Between two fleeting meetings in Frankfurt and Bonn, one of his fans tells a human story about the King and his relationship with Germany.",
+    "summary": "Friendships that spanned decades, and one day he thought about “immigrating” to them. What did Germany mean to Mohamed Mounir? Between two fleeting meetings in Frankfurt and Bonn, one of his fans tells a human story about the King and his relationship with Germany.",
     "body": "“Farewell, King...your voice and art will remain immortal.” With these words, the German Embassy in Cairo bid farewell to the Egyptian artist Mohamed Mounir, whom it described as a “dear friend,” after his passing on Monday (December 21, 2026) at the age of 72 years. This farewell reflects a relationship that spanned decades, during which Germany was not just a country that Mounir visited to perform concerts, but rather a home for friendships he had with German musicians, and his attachment to Germany even reached the point of thinking about emigrating there. What is Mohamed Mounir’s story with Germany, and what is the secret of this connection that transcended the boundaries of music? Mohamed Mounir was born on October 10, 1954, in Manshiyet al-Nuba, south of the beautiful city of Aswan, which is famous for its Pharaonic antiquities and Nubian heritage, and attracts tourists from all over the world, including Germans. It is not known whether Mounir formed relationships with Germans during his growing up years in Aswan, before moving to Cairo to study applied arts, and launching his artistic career in the mid-seventies of the last century. But what is certain is that Germany later became an important station in his artistic career, especially through his friendship and cooperation with German musician Roman Bonka. In this context, Heba Ismail wrote, in an article entitled “Why did the Germans love Mohamed Mounir?”, published by the Egyptian Al-Ahram Portal on Tuesday (December 22): “One of the most prominent chapters of Mohamed Mounir’s relationship with Germany is his friendship and cooperation with the German musician Roman Bonka, the guitarist, oud player, and composer who became one of his closest musical partners.” The beginning of this relationship dates back to 1982, when Bonca came to Cairo to study the oud, driven by his interest in Arabic music. There he met Mounir, who was at the beginning of his artistic ascension, and a friendship and cooperation began between them that lasted for decades, according to what Ismail wrote. The friendship continued until Bonka's death in June 2022. Despite his advanced age and suffering from health problems, Mounir traveled to Munich to participate in his friend's funeral, in a trip that reflected the status of the German musician in his regard. Mounir's artistic relationships in Germany were not limited to musicians of his generation, but rather extended to younger generations, such as the German artist of Arab origins, Adel Al-Taweel, who was born in Berlin to an Egyptian father and a Tunisian mother, and who is approximately 24 years younger than “The King.” The two brought together friendship and artistic cooperation that included concerts and joint singing works, such as the album “Bon Voyage” (Gute Reise) in 2010, and they undertook a concert tour that included a concert in the capital, Berlin, in the summer of 2010 and before that in Oberhausen. The two also participated with the Senegalese artist Youssou Ndour in the song “One World” in 2017. Mounir also participated with Adel Al-Taweel in a concert in Dortmund in 2019. Mounir and Al-Taweel also appeared on television programs, through which Al-Taweel’s appreciation for Mounir was shown in his conversations about him and the way he received him during those meetings. Mounir's relationship with Germany was not limited to friendships and parties, but rather reached the point of thinking about moving to live there. In 1999, Mounir was quoted as saying his intention to “migrate” to Germany, in protest against what he considered to be a deterioration in the conditions of the Egyptian singing community. According to words attributed to him at the time, Mounir said: “I decided to leave my country for Germany, a country that values ​​excellence and respects the strenuous efforts I have made to preserve a heritage that has almost disappeared..”, according to the “Roya” news network. Talk about immigration sparked negative reactions in Egyptian artistic circles, as a number of artists, including Laila Alawi, his former classmate Ali Al-Haggar, and Hani Shenouda called on him to retract his decision. But Mounir returned to clarify his position in a television interview with the artist Safaa Abu Al-Saud, as part of the “Safa Hour” program, saying that perhaps his expression betrayed him or the journalist who reported his words made a mistake. He added: “There is no word about immigration in the broad sense, because we are not immigrants,” before saying with a smile: “We will land here,” in a sarcastic reference to the fact that he will remain in Egypt. Thus, Mounir remained in his country, without severing his relationship with Germany, which he continued to visit over many years. Around that period, around 1999, a coincidence brought Mohamed Mounir together with the Egyptian translator residing in Germany, Mohamed Abdel Hadi, who was traveling to Egypt accompanied by his German wife and their two children, when the wife drew his attention to the presence of the Egyptian artist in the departure lounge at Frankfurt Airport. Abdel Hadi told DW Arabia that they approached to greet him, and the wife greeted him in English, saying: “Pleased to meet you.” Mounir was surprised that a German woman knew him, so he asked her in amazement: “Do you know me?” She replied that she knew him through her husband, who used to listen to his music tapes. Mounir's interest increased when he learned how his music reached this Egyptian-German family. He asked the wife her name, and offered to write a dedication to her in her diary. Abdul Hadi remembers that the artist"
    }
   }
@@ -2193,12 +2193,12 @@
    "ts": 1797964433000,
    "cat": "اقتصاد",
    "country": "",
-   "score": 60.055179555555554,
+   "score": 59.871661055555556,
    "verifiedBy": [
     "عربي21",
     "فرانس 24 عربي"
    ],
-   "verifiedAt": 1797974168365,
+   "verifiedAt": 1797974483294,
    "matches": 2,
    "world": false,
    "realImg": "",
@@ -2234,16 +2234,16 @@
    "ts": 1797964358000,
    "cat": "سياسة",
    "country": "أمريكا",
-   "score": 61.00934622222222,
+   "score": 60.82582772222222,
    "verifiedBy": [
     "Euronews"
    ],
-   "verifiedAt": 1797974168365,
+   "verifiedAt": 1797974483294,
    "matches": 1,
    "world": true,
-   "realImg": "",
+   "realImg": "https://images.euronews.com/articles/stories/10/04/55/72/1200x675_cmsv2_62feb7ee-0471-5bad-9502-3eb83583ce2f-10045572.jpg",
    "realVideo": "",
-   "hasRealMedia": false,
+   "hasRealMedia": true,
    "imgLicensed": false,
    "singleSource": true,
    "breaking": true,
@@ -2252,12 +2252,12 @@
    "en": {
     "title": "US holds military drills near Cuba as Trump continues to heap pressure on Havana",
     "summary": "Trump recently said he believed \"something very dramatic and positive will happen with Cuba\" in the next two years.",
-    "body": "Trump recently said he believed \"something very dramatic and positive will happen with Cuba\" in the next two years."
+    "body": "The US military is carrying out training drills around Guantanamo Bay in Cuba, it said on Tuesday, as the Trump administration continues to pile pressure on Havana.\n\"US Southern Command is conducting a series of maritime and amphibious training events in the Caribbean, including in the vicinity of US Naval Station Guantanamo Bay, Cuba,\" a SOUTHCOM spokesperson said in a statement to Euronews.\nThe drills include maritime interdiction, personnel recovery and casualty evacuation, according to the statement, along with \"other activities\" aimed at strengthening the US military's ability to respond to what it called \"all hemispheric threats to include narco-terrorists.\"\nUS President Donald Trump has ramped up sanctions and raised the possibility of military action against Cuba since returning to the White House in January 2025, with Washington arguing that the country's government undermines democracy and suppresses political rights and economic freedoms.\nIn an interview with Fox News aired over the weekend, Secretary of State Marco Rubio branded Cuba a \"failed state\" and said it \"has to change.\"\n\"The question is, does it change now, or does it suffer for another five years before it decides it needs to change? Our hope is that they'll do it now. We're going to do everything we can to accelerate that,\" he added.\nHis comments came after he announced sanctions against five individuals and 11 entities from across Cuba’s financial services, manufacturing and energy sectors.\nSpeaking to reporters from his Mar-a-Lago resort in Florida on Friday, Trump was asked about Cuba and the possibility of a US operation to enforce a regime change on the island.\nHe said he did not want \"to be talking about toppling a regime or anybody else right now\" but that he believed \"something very dramatic and positive will happen with Cuba\" in the next two years.\nMiguel Díaz-Canel Bermúdez, the president of Cuba, has warned that his country would become \"hell on Earth\" for any invading force and has vowed not to flee.\nIn a post on X last week, Rep. Jim McGovern, a Democrat, said Americans do not want \"another endless war\" and that \"invading Cuba would be an incredibly stupid mistake.\""
    },
    "ar": {
     "title": "تجري الولايات المتحدة مناورات عسكرية بالقرب من كوبا بينما يواصل ترامب الضغط على هافانا",
     "summary": "وقال ترامب مؤخرا إنه يعتقد أن \"شيئا مثيرا وإيجابيا للغاية سيحدث مع كوبا\" في العامين المقبلين.",
-    "body": "وقال ترامب مؤخرا إنه يعتقد أن \"شيئا مثيرا وإيجابيا للغاية سيحدث مع كوبا\" في العامين المقبلين."
+    "body": "أعلن الجيش الأميركي، الثلاثاء، أنه يجري تدريبات حول خليج غوانتانامو في كوبا، في وقت تواصل فيه إدارة ترامب الضغط على هافانا. وقال متحدث باسم القيادة الجنوبية الأمريكية في بيان ليورونيوز: \"تجري القيادة الجنوبية الأمريكية سلسلة من التدريبات البحرية والبرمائية في منطقة البحر الكاريبي، بما في ذلك بالقرب من القاعدة البحرية الأمريكية في خليج جوانتانامو بكوبا\". وتشمل التدريبات الاعتراض البحري واستعادة الأفراد وإجلاء المصابين، وفقًا للبيان، إلى جانب \"أنشطة أخرى\" تهدف إلى تعزيز قدرة الجيش الأمريكي على الرد على ما أسماه \"جميع التهديدات في نصف الكرة الغربي التي تشمل إرهابيي المخدرات\".\nوشدد الرئيس الأمريكي دونالد ترامب العقوبات وأثار إمكانية القيام بعمل عسكري ضد كوبا منذ عودته إلى البيت الأبيض في يناير 2025، حيث قالت واشنطن إن حكومة البلاد تقوض الديمقراطية وتقمع الحقوق السياسية والحريات الاقتصادية. وفي مقابلة مع شبكة فوكس نيوز بثت نهاية الأسبوع، وصف وزير الخارجية ماركو روبيو كوبا بأنها \"دولة فاشلة\" وقال إنها \"يجب أن تتغير\".\nوأضاف \"السؤال هو هل يتغير الآن أم أنه سيعاني لخمس سنوات أخرى قبل أن يقرر أنه بحاجة للتغيير؟ أملنا هو أن يفعلوا ذلك الآن. سنبذل كل ما في وسعنا لتسريع ذلك\". وجاءت تصريحاته بعد أن أعلن فرض عقوبات على خمسة أفراد و11 كيانا من مختلف قطاعات الخدمات المالية والتصنيع والطاقة في كوبا. وفي حديثه للصحفيين من منتجع مارالاجو في فلوريدا يوم الجمعة، سُئل ترامب عن كوبا وإمكانية القيام بعملية أمريكية لفرض تغيير النظام في الجزيرة. وقال إنه لا يريد \"الحديث عن الإطاحة بنظام أو أي شخص آخر في الوقت الحالي\" لكنه يعتقد أن \"شيئا مثيرا وإيجابيا للغاية سيحدث مع كوبا\" في العامين المقبلين. حذر ميغيل دياز كانيل بيرموديز، رئيس كوبا، من أن بلاده ستصبح \"جحيما على الأرض\" لأي قوة غازية وتعهد بعدم الفرار. وفي منشور على موقع X الأسبوع الماضي، قال النائب الديمقراطي جيم ماكغفرن إن الأمريكيين لا يريدون \"حربًا أخرى لا نهاية لها\" وأن \"غزو كوبا سيكون خطأً غبيًا للغاية\"."
    }
   }
  },
@@ -2397,12 +2397,12 @@
    "ts": 1797963933000,
    "cat": "عربي",
    "country": "ليبيا",
-   "score": 70.749624,
+   "score": 70.56610549999999,
    "verifiedBy": [
     "الأناضول",
     "CNN عربي"
    ],
-   "verifiedAt": 1797974168364,
+   "verifiedAt": 1797974483293,
    "matches": 2,
    "world": true,
    "realImg": "https://web-cdnprod.aa.com.tr/uploads/Contents/2026/12/22/thumbs_b_c_b9e6e61a0e7c434af83cf0871a1e673b.jpg",
@@ -2480,11 +2480,11 @@
    "ts": 1797963874000,
    "cat": "اقتصاد",
    "country": "الكويت",
-   "score": 58.71356844444444,
+   "score": 58.53004994444444,
    "verifiedBy": [
     "الأناضول"
    ],
-   "verifiedAt": 1797974168366,
+   "verifiedAt": 1797974483294,
    "matches": 1,
    "world": true,
    "realImg": "https://web-cdnprod.aa.com.tr/uploads/Contents/2026/12/22/thumbs_b_c_d42033fe874de38afccba0cfbfc64d8e.jpg",
@@ -2731,11 +2731,11 @@
    "ts": 1797962921000,
    "cat": "اقتصاد",
    "country": "",
-   "score": 62.131179555555555,
+   "score": 61.94766105555556,
    "verifiedBy": [
     "NYT World"
    ],
-   "verifiedAt": 1797974168365,
+   "verifiedAt": 1797974483293,
    "matches": 1,
    "world": false,
    "realImg": "",
@@ -2816,11 +2816,11 @@
    "ts": 1797962785000,
    "cat": "عالمي",
    "country": "",
-   "score": 73.04806844444445,
+   "score": 72.86454994444443,
    "verifiedBy": [
     "سكاي نيوز عربية"
    ],
-   "verifiedAt": 1797974168364,
+   "verifiedAt": 1797974483293,
    "matches": 1,
    "world": false,
    "realImg": "https://www.skynewsarabia.com/images/v1/2026/12/22/1912970/1200/630/1-1912970.jpg",
@@ -3103,12 +3103,12 @@
    "ts": 1797961535000,
    "cat": "سياسة",
    "country": "لبنان",
-   "score": 61.28417955555555,
+   "score": 61.100661055555555,
    "verifiedBy": [
     "BBC عربي",
     "فرانس 24 عربي"
    ],
-   "verifiedAt": 1797974168365,
+   "verifiedAt": 1797974483293,
    "matches": 2,
    "world": true,
    "realImg": "https://ichef.bbci.co.uk/news/1200/branded_arabic/c173/live/3469a7a0-fe0f-11f1-946f-6352b676968a.jpg",
@@ -3265,11 +3265,11 @@
    "ts": 1797961090000,
    "cat": "سياسة",
    "country": "",
-   "score": 62.01223511111111,
+   "score": 61.82871661111111,
    "verifiedBy": [
     "BBC World"
    ],
-   "verifiedAt": 1797974168365,
+   "verifiedAt": 1797974483293,
    "matches": 1,
    "world": false,
    "realImg": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/584a/live/4acc3850-fde2-11f1-b2ba-512104b4ad08.jpg",
@@ -3764,11 +3764,11 @@
    "ts": 1797959511000,
    "cat": "سياسة",
    "country": "السعودية",
-   "score": 61.04729066666667,
+   "score": 60.863772166666664,
    "verifiedBy": [
     "BBC World"
    ],
-   "verifiedAt": 1797974168365,
+   "verifiedAt": 1797974483294,
    "matches": 1,
    "world": true,
    "realImg": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/b897/live/9c697230-fe24-11f1-857b-116d6e26972c.jpg",
@@ -3789,7 +3789,7 @@
    "ar": {
     "title": "الحوثيون والحكومة اليمنية يتبادلون اللوم بعد مقتلهم في الغارة",
     "summary": "ويقول الحوثيون إن الطائرات السعودية قصفت معسكرا للمدنيين، لكن الحكومة تقول إن صاروخا باليستيا حوثيا أصاب المنطقة",
-    "body": "قُتل ما لا يقل عن 17 شخصاً، بينهم أطفال، وأصيب 30 آخرون في غارة جوية على العاصمة اليمنية صنعاء، بحسب وزارة الصحة التي يديرها الحوثيون. وقال متحدث إن الطائرات السعودية قصفت معسكرا للمدنيين في مديرية بني الحارث بشمال البلاد. ولم يصدر تعليق فوري من الجيش السعودي. لكن المتحدث العسكري باسم الحكومة اليمنية المدعومة من السعودية قال إن صاروخا باليستيا أطلقه الحوثيون أصاب بني الحارث. اندلعت الحرب الأهلية في اليمن منذ يوليو/تموز، مع قتال عنيف على طول خطوط جبهات متعددة بين الحوثيين، المدعومين من إيران والذين يسيطرون على جزء كبير من شمال غرب البلاد، والقوات الموالية للحكومة المدعومة بضربات جوية من التحالف الذي تقوده السعودية. وألقى المتحدث باسم وزارة الصحة التي يديرها الحوثيون، أنيس الأصبحي، باللوم على غارة جوية سعودية في الهجوم على مخيم أحفاد بلال في منطقة الخميس في بني الحارث - الذي يستضيف أفراداً من مجتمع فقير من اليمنيين السود. وحذر من أن عدد القتلى من المرجح أن يرتفع لأن العديد من الجرحى في حالة خطيرة وما زالت الجهود مستمرة لاستعادة الضحايا وتحديد هوياتهم. وقال الحوثيون إنهم ردوا على \"المذبحة الوحشية\" بشن ثلاث هجمات على أهداف في السعودية، بما في ذلك ميناء جيزان على البحر الأحمر ومحطة غاز العثمانية في المنطقة الشرقية. ويؤوي مخيم أحفاد بلال أفراد الأقلية السوداء في اليمن المعروفة باسم \"المهمشين\" والتي تعني \"المهمشين\" باللغة العربية. وفقًا لمجموعة حقوق الأقليات، يواجه المهمشون التمييز الطبقي والفقر العميق والإقصاء على الرغم من أنهم يشكلون ما يصل إلى 10٪ من السكان. وأظهرت صور للمخيم نشرتها وكالات الأنباء الفرنسية ورويترز عدة منازل مدمرة مكونة من طابق واحد مبنية بكتل خرسانية وأسقف من الصفيح أو القماش المشمع. كما شوهدت سيارات الإسعاف وهي تنقل الجثث إلى مستشفى المجالي في بني الحارث، حيث ذكرت قناة \"المسيرة\" أنها صورت لقطات للقتلى في الهجوم. وقال رجل في المستشفى إن العديد من أقاربه كانوا من بين القتلى. وقال مرسال السليمي لوكالة فرانس برس \"لقد قُتلت ابنة أخي وزوجة أخي مع جنينها\". \"أما البعض الآخر، فلم نتمكن من التعرف عليهم. ولم نعرف من هم. لقد تم تفجيرهم إربا\".\nوقال المتحدث باسم القوات المسلحة للحكومة اليمنية العقيد ماجد النزيلي، اليوم الثلاثاء، إنهم رصدوا إطلاق صاروخ باليستي حوثي من محافظة ذمار جنوب صنعاء سقط في بني الحارث. وأضاف أنه \"منذ بدء التصعيد، أطلقت الميليشيا مئات الصواريخ الباليستية والطائرات المسيرة على مواقع مدنية ومناطق مأهولة بالسكان وباتجاه باب المندب\"، في إشارة إلى الممر المائي الضيق الذي يربط بين البحر الأحمر وخليج عدن. وقال الحوثيون إن الضربات السعودية قتلت مئات المدنيين في المناطق التي تسيطر عليها الجماعة منذ أن بدأ انهيار وقف إطلاق النار غير الرسمي الذي دام أربع سنوات قبل خمسة أشهر. وفي الوقت نفسه، أبلغت وزارة الصحة التي تديرها الحكومة عن وفاة 2785 شخصا في المناطق التي تسيطر عليها الحكومة وحلفاؤها خلال الفترة نفسها. تقول السلطات في المملكة العربية السعودية إن 25 مدنياً قتلوا في هجمات الحوثيين بطائرات بدون طيار وصواريخ على مطارات المملكة ومنشآت الطاقة والبنية التحتية الأخرى."
+    "body": "قُتل ما لا يقل عن 17 شخصاً، بينهم أطفال، وأصيب 30 آخرون في غارة جوية على العاصمة اليمنية صنعاء، بحسب وزارة الصحة التي يديرها الحوثيون. وقال متحدث إن الطائرات السعودية قصفت معسكرا للمدنيين في مديرية بني الحارث بشمال البلاد. ولم يصدر تعليق فوري من الجيش السعودي. لكن المتحدث العسكري باسم الحكومة اليمنية المدعومة من السعودية قال إن صاروخا باليستيا أطلقه الحوثيون أصاب بني الحارث. اندلعت الحرب الأهلية في اليمن منذ يوليو/تموز، مع قتال عنيف على طول خطوط جبهات متعددة بين الحوثيين، المدعومين من إيران والذين يسيطرون على جزء كبير من شمال غرب البلاد، والقوات الموالية للحكومة المدعومة بضربات جوية من التحالف الذي تقوده السعودية. وألقى المتحدث باسم وزارة الصحة التي يديرها الحوثيون، أنيس الأصبحي، باللوم على غارة جوية سعودية في الهجوم على مخيم أحفاد بلال في منطقة الخميس في بني الحارث - الذي يستضيف أفراداً من مجتمع فقير من اليمنيين السود. وحذر من أن عدد القتلى من المرجح أن يرتفع لأن العديد من الجرحى في حالة خطيرة وما زالت الجهود مستمرة لاستعادة الضحايا وتحديد هوياتهم. وقال الحوثيون إنهم ردوا على \"المذبحة الوحشية\" بشن ثلاث هجمات على أهداف في السعودية، بما في ذلك ميناء جيزان على البحر الأحمر ومحطة غاز العثمانية في المنطقة الشرقية. ويؤوي مخيم أحفاد بلال أفراد الأقلية السوداء في اليمن المعروفة باسم \"المهمشين\" والتي تعني \"المهمشين\" باللغة العربية. وفقًا لمجموعة حقوق الأقليات، يواجه المهمشون التمييز الطبقي والفقر العميق والإقصاء على الرغم من أنهم يشكلون ما يصل إلى 10٪ من السكان. وأظهرت صور للمخيم نشرتها وكالات الأنباء الفرنسية ورويترز عدة منازل مدمرة مكونة من طابق واحد مبنية بكتل خرسانية وأسقف من الصفيح أو القماش المشمع. كما شوهدت سيارات الإسعاف وهي تنقل الجثث إلى مستشفى المجالي في بني الحارث، حيث ذكرت قناة \"المسيرة\" أنها صورت لقطات للقتلى في الهجوم. وقال رجل في المستشفى إن العديد من أقاربه كانوا من بين القتلى. وقال مرسل السليمي لوكالة فرانس برس \"لقد قُتلت ابنة أخي وزوجة أخي مع جنينها\". وأضاف \"أما البعض الآخر فلم نتمكن من التعرف عليهم. ولم نعرف من هم. لقد تمزقوا إربا\".\nوقال المتحدث باسم القوات المسلحة للحكومة اليمنية العقيد ماجد النزيلي، اليوم الثلاثاء، إنهم رصدوا إطلاق صاروخ باليستي حوثي من محافظة ذمار جنوب صنعاء سقط في بني الحارث. وأضاف أنه \"منذ بدء التصعيد، أطلقت الميليشيا مئات الصواريخ الباليستية والطائرات المسيرة على مواقع مدنية ومناطق مأهولة بالسكان وباتجاه باب المندب\"، في إشارة إلى الممر المائي الضيق الذي يربط بين البحر الأحمر وخليج عدن. وقال الحوثيون إن الضربات السعودية قتلت مئات المدنيين في المناطق التي تسيطر عليها الجماعة منذ أن بدأ انهيار وقف إطلاق النار غير الرسمي الذي دام أربع سنوات قبل خمسة أشهر. وفي الوقت نفسه، أبلغت وزارة الصحة التي تديرها الحكومة عن وفاة 2785 شخصا في المناطق التي تسيطر عليها الحكومة وحلفاؤها خلال الفترة نفسها. تقول السلطات في المملكة العربية السعودية إن 25 مدنياً قتلوا في هجمات الحوثيين بطائرات بدون طيار وصواريخ على مطارات المملكة ومنشآت الطاقة والبنية التحتية الأخرى."
    }
   }
  },
@@ -4342,11 +4342,11 @@
    "ts": 1797957668000,
    "cat": "سياسة",
    "country": "إسبانيا",
-   "score": 59.92101288888889,
+   "score": 59.73749438888889,
    "verifiedBy": [
     "BBC World"
    ],
-   "verifiedAt": 1797974168365,
+   "verifiedAt": 1797974483294,
    "matches": 1,
    "world": true,
    "realImg": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/9862/live/d5d136f0-fe21-11f1-b462-6bbda1ac84cb.jpg",
@@ -4840,11 +4840,11 @@
    "ts": 1797956340000,
    "cat": "فن",
    "country": "",
-   "score": 47.10945733333333,
+   "score": 46.92593883333333,
    "verifiedBy": [
     "الشرق الأوسط"
    ],
-   "verifiedAt": 1797974168368,
+   "verifiedAt": 1797974483295,
    "matches": 1,
    "world": false,
    "realImg": "https://static.srpcdigital.com/styles/1200x600/public/2026-12/1921421.jpeg.webp?VersionId=rNf.rkBlqrEEsLyGKlwsqYKWx9zsEWHa",
@@ -5211,11 +5211,11 @@
    "ts": 1797955118000,
    "cat": "اقتصاد",
    "country": "",
-   "score": 56.36267955555556,
+   "score": 56.179161055555554,
    "verifiedBy": [
     "سكاي نيوز عربية"
    ],
-   "verifiedAt": 1797974168366,
+   "verifiedAt": 1797974483294,
    "matches": 1,
    "world": false,
    "realImg": "https://www.skynewsarabia.com/images/v1/2025/10/31/1830770/1200/630/1-1830770.JPG",
@@ -5625,11 +5625,11 @@
    "ts": 1797953759000,
    "cat": "فن",
    "country": "",
-   "score": 46.70652527777778,
+   "score": 46.34866105555555,
    "verifiedBy": [
     "الجزيرة نت"
    ],
-   "verifiedAt": 1797973881894,
+   "verifiedAt": 1797974483295,
    "matches": 1,
    "world": false,
    "realImg": "https://www.aljazeera.net/wp-content/uploads/2026/12/1a4s68d4a-1797928517.jpg?resize=1920%2C1440",
@@ -5638,7 +5638,7 @@
    "imgLicensed": false,
    "singleSource": true,
    "breaking": true,
-   "breakingSince": 1797973551267,
+   "breakingSince": 1797974483295,
    "numbersRemoved": [],
    "ar": {
     "title": "سانتا واللص والجنية المتمردة.. خلطة كوميدية فوضوية في \"الرجل ذو الحقيبة\"",
@@ -5648,7 +5648,7 @@
    "en": {
     "title": "Santa, the thief, and the rebellious fairy...a chaotic comedy mix in “The Man with the Bag”",
     "summary": "Through a comedic adventure in the Christmas atmosphere, the movie “The Man with the Suitcase” raises a question about entitlement and acceptance, presenting a human message that mistakes should not deprive those who make them of a second chance.",
-    "body": "The film “The Man with the Bag” topped the list of Prime Video’s most watched original films globally during the week of December 7-13, 2026, despite the mixed critical reception. This does not seem strange during the holiday season, when the bright names and festive atmosphere are enough to attract the viewer to the screen. However, pressing the play button is one thing, and what remains after watching is another thing, and here the question arises about the ability of the work directed by Adam Shankman to balance adventure, comedy, and a humanitarian message. The story begins with Nadia Nice (Awkwafina), a rebellious fairy exiled from the holiday world, stealing Santa Claus's (Arnold Schwarzenegger) bag. The latter is forced to seek the help of Vance (Alan Ritchson), a professional thief who has been released from prison after 4 years and is trying to regain his place in the lives of his daughter Emma (Berkeley James) and his ex-wife. The film takes this adventure as an introduction to a deeper idea of ​​entitlement and acceptance. Santa believes that gifts are only for good children, which is why Vance was deprived of them as a child because of his naughtiness, while Nadia was banished because she spoiled the holiday celebrations. Thus, the theft goes beyond saving gifts, and becomes a clash between a vision that sets conditions for belonging to the world of the holiday, and another that rebels against those conditions. As Santa reconsiders his judgments, the film raises the idea that a mistake does not rob a person of his right to a new opportunity. 1 hour and 53 minutes for a stolen bag? The question imposes itself, especially in a work that addresses the family and children. The problem does not lie in the length of the show alone, as a movie can be long without losing the interest of its viewers, but rather in the introduction that takes up more time than it needs. In the first half, the work repeats the explanation of Vance’s stumble, his past, and his desire to start a new life, although his meeting with his ex-wife and daughter after his release from prison was enough to present his crisis and let its details unfold through his actions and relationships. The repetition appears most clearly in attempts to convince them that the man in front of them is the real Santa. It begins with Vance, then moves to his daughter, and then to the gang members, with different reactions and the basic situation remaining the same. These scenes provide opportunities for comedy, but they postpone the start of the adventure and weaken the effect of surprise. As soon as the theft begins, the rhythm changes, giving the chases and unexpected situations a liveliness that was lacking in the beginning, and the scope of the psychological conflict between the characters expands, which makes the film seem as if it wanted to address two audiences. Who is looking for a fun and light adventure, and who is waiting for a meaningful family tale, but he ended up giving each of them half a movie. If the first half revolves around itself, it is Emma who drives the story forward. It is not just an excuse to add a family line to the heist adventure, but rather the backbone of the human relationship in it, and the character who gives the father’s journey meaning beyond retrieving the bag. Through his relationship with his daughter, Vance faces the consequences of his old choices, tries to repair what he damaged, and finds a way to reconcile the child he once was, the one who continued to carry a feeling of rejection. Emma's importance increases when she enters the theft operation without prior planning, causing the characters' calculations to change, and her participation becomes a factor in the success of the mission instead of being a burden on them. The impact of performance varies between the film's protagonists. While Arnold Schwarzenegger carries his image associated with action movies and physical strength into the character of a very kind Santa, we see him dealing with crises with a cheerful spirit, and he seems to enjoy abandoning the strictness of his usual characters. The comedy comes from this contradiction more than from the written jokes, as his huge presence inside the Santa costume is enough to put a smile on the faces of the viewers. As for Alan Ritchson, he remains captive to the mold of the tough, taciturn man who relies more on his physical presence than on expressing his feelings. Although the action and adventure aspect suits him, it does not achieve the same effect when the scene requires showing Vance's fragility and inner turmoil, especially in his relationship with his daughter. On the other hand, Awkwafina adds a different energy to Nadia, with her comedic exaggeration and chaotic movements and reactions. However, the character is not without a real threat, as it is difficult to predict her actions or know what is going on in her head. This combination makes her a more interesting antagonist than a traditional villain whose goal is to spoil the holiday. This diversity needs a direction that adjusts its tone, but Shankman does not restore the vitality or harmony of “Hairspray” here. The Christmas atmosphere is present in the picture, from the decorations and colors to the details of the world of Santa and his helpers, more than it is present in the music. The movement does not seem tighter, as the scenes of theft and confrontation are random but cute, combining tension with comedy without presenting an elaborate fight, and keeping the adventure in a safe space suitable for a broad family audience. However, this randomness finds its best form in..."
+    "body": "The film “The Man with the Bag” topped the list of Prime Video’s most watched original films globally during the week of December 7-13, 2026, despite the mixed critical reception. This does not seem strange during the holiday season, when the bright names and festive atmosphere are enough to attract the viewer to the screen. However, pressing the play button is one thing, and what remains after watching is another thing, and here the question arises about the ability of the work directed by Adam Shankman to balance adventure, comedy, and a humanitarian message. The story begins with Nadia Nice (Awkwafina), a rebellious fairy exiled from the holiday world, stealing Santa Claus's (Arnold Schwarzenegger) bag. The latter is forced to seek the help of Vance (Alan Ritchson), a professional thief who has been released from prison after 4 years and is trying to regain his place in the lives of his daughter Emma (Berkeley James) and his ex-wife. The film takes this adventure as an introduction to a deeper idea of ​​entitlement and acceptance. Santa believes that gifts are only for good children, which is why Vance was deprived of them as a child because of his naughtiness, while Nadia was banished because she spoiled the holiday celebrations. Thus, the theft goes beyond saving gifts, and becomes a clash between a vision that sets conditions for belonging to the world of the holiday, and another that rebels against those conditions. As Santa reconsiders his judgments, the film raises the idea that a mistake does not rob a person of his right to a new opportunity. 1 hour and 53 minutes for a stolen bag? The question imposes itself, especially in a work that addresses the family and children. The problem does not lie in the length of the show alone, as a movie can be long without losing the interest of its viewers, but rather in the introduction that takes up more time than it needs. In the first half, the work repeats the explanation of Vance’s stumble, his past, and his desire to start a new life, although his meeting with his ex-wife and daughter after his release from prison was enough to present his crisis and let its details unfold through his actions and relationships. The repetition appears most clearly in attempts to convince them that the man in front of them is the real Santa. It begins with Vance, then moves to his daughter, and then to the gang members, with different reactions and the basic situation remaining the same. These scenes provide opportunities for comedy, but they postpone the start of the adventure and weaken the effect of surprise. As soon as the theft begins, the rhythm changes, giving the chases and unexpected situations a liveliness that was lacking in the beginning, and the scope of the psychological conflict between the characters expands, which makes the film seem as if it wanted to address two audiences. Who is looking for a fun and light adventure, and who is waiting for a meaningful family tale, but he ended up giving each of them half a movie. If the first half revolves around itself, it is Emma who drives the story forward. It is not just an excuse to add a family line to the heist adventure, but rather the backbone of the human relationship in it, and the character who gives the father’s journey meaning beyond retrieving the bag. Through his relationship with his daughter, Vance faces the consequences of his old choices, tries to repair what he damaged, and finds a way to reconcile the child he once was, the one who continued to carry a feeling of rejection. Emma's importance increases when she enters the theft operation without prior planning, causing the characters' calculations to change, and her participation becomes a factor in the success of the mission instead of being a burden on them. The impact of performance varies between the film's protagonists. While Arnold Schwarzenegger carries his image associated with action movies and physical strength into the character of a very kind Santa, we see him dealing with crises with a cheerful spirit, and he seems to enjoy abandoning the strictness of his usual characters. The comedy comes from this contradiction more than from the written jokes, as his huge presence inside the Santa costume is enough to put a smile on the faces of the viewers. As for Alan Ritchson, he remains captive to the mold of the tough, taciturn man who relies more on his physical presence than on expressing his feelings. Although the action and adventure aspect suits him, it does not achieve the same effect when the scene requires showing Vance's fragility and inner turmoil, especially in his relationship with his daughter. On the other hand, Awkwafina adds a different energy to Nadia, with her comedic exaggeration and chaotic movements and reactions. However, the character is not without a real threat, as it is difficult to predict her actions or know what is going on in her head. This combination makes her a more interesting opponent than a traditional villain whose goal is to spoil the holiday. This diversity needs a direction that adjusts its tone, but Shankman does not restore the vitality or harmony of “Hairspray” here. The Christmas atmosphere is present in the picture, from the decorations and colors to the details of the world of Santa and his helpers, more than it is present in the music. The movement does not seem tighter, as the scenes of theft and confrontation are random but cute, combining tension with comedy without presenting an elaborate fight, and keeping the adventure in a safe space suitable for a broad family audience. However, this randomness finds its best form in..."
    }
   }
  },
@@ -8964,12 +8964,12 @@
    "ts": 1797945823000,
    "cat": "عالمي",
    "country": "",
-   "score": 61.68240177777778,
+   "score": 61.49888327777778,
    "verifiedBy": [
     "CNN عربي",
     "الشرق الأوسط"
    ],
-   "verifiedAt": 1797974168365,
+   "verifiedAt": 1797974483293,
    "matches": 2,
    "world": false,
    "realImg": "https://media.cnn.com/api/v1/images/stellar/prod/353393.jpg?c=16x9&q=w_800,c_fill",
