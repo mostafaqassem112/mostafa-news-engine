@@ -216,7 +216,20 @@ let arch=[];try{arch=JSON.parse(fs.readFileSync(archPath,"utf8"));}catch(e){}
 const curIds=new Set(d.stories.map(s=>sid(s)));
 d.stories.forEach(s=>{const id=sid(s);const e={id,title:s.ar.title,label:s.cat+(s.country?"، "+s.country:""),cat:s.cat,ts:s.ts,s};
   const i=arch.findIndex(a=>a.id===id); if(i>=0) arch[i]=e; else arch.push(e);});
-arch=arch.slice(-220);
+// one story appears once: same link or same headline never lands twice in the archive
+{
+  const seenL=new Set(), seenT=new Set(), clean=[];
+  [...arch].sort((a,b)=>(b.ts||0)-(a.ts||0)).forEach(a=>{
+    const lk=String((a.s&&a.s.link)||a.sourceUrl||"").split("?")[0].replace(/\/+$/,"");
+    const tk=String(a.title||"").replace(/[^\p{L}\p{N} ]/gu,"").replace(/\s+/g," ").trim().slice(0,70);
+    if((lk&&seenL.has(lk))||(tk&&seenT.has(tk))) return;
+    if(lk) seenL.add(lk);
+    if(tk) seenT.add(tk);
+    clean.push(a);
+  });
+  arch=clean;
+}
+arch=arch.slice(0,220);
 fs.writeFileSync(archPath,JSON.stringify(arch,null,1));
 const legacyPage=a=>`<!doctype html><html lang="ar" dir="rtl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="robots" content="index,follow"><link rel="canonical" href="${BASE}/s/${a.id}"><meta property="og:type" content="article"><meta property="og:site_name" content="الخبر دلوقتي | NEWS NOW"><meta property="og:locale" content="ar_EG"><meta property="og:title" content="${esc(a.title)}"><meta property="og:description" content="${esc(a.title)} — خبر من أرشيف الخبر دلوقتي"><meta property="og:image" content="${BASE}/assets/og/${a.id}.png"><meta property="og:url" content="${BASE}/s/${a.id}"><meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="${esc(a.title)}"><meta name="twitter:image" content="${BASE}/assets/og/${a.id}.png"><title>${esc(a.title)} | الخبر دلوقتي</title>
