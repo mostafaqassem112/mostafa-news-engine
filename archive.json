@@ -1558,13 +1558,13 @@
    "ts": 1797875125000,
    "cat": "سياسة",
    "country": "السودان",
-   "score": 66.63072905555555,
+   "score": 66.46317522222222,
    "verifiedBy": [
     "CNN عربي",
     "فرانس 24 عربي",
     "سكاي نيوز عربية"
    ],
-   "verifiedAt": 1797905189549,
+   "verifiedAt": 1797905467753,
    "matches": 3,
    "world": true,
    "realImg": "https://media.cnn.com/api/v1/images/stellar/prod/353322.jpg?c=16x9&q=w_800,c_fill",
@@ -1681,11 +1681,11 @@
    "ts": 1797893217000,
    "cat": "تكنولوجيا",
    "country": "",
-   "score": 56.68695127777778,
+   "score": 56.519397444444444,
    "verifiedBy": [
     "BBC World"
    ],
-   "verifiedAt": 1797905189550,
+   "verifiedAt": 1797905467754,
    "matches": 1,
    "world": false,
    "realImg": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/700d/live/b11da6c0-fd1f-11f1-adc9-23e6e114da34.jpg",
@@ -2467,12 +2467,12 @@
    "ts": 1797877592000,
    "cat": "سياسة",
    "country": "",
-   "score": 68.13834016666667,
+   "score": 67.97078633333334,
    "verifiedBy": [
     "CNN عربي",
     "الشرق الأوسط"
    ],
-   "verifiedAt": 1797905189549,
+   "verifiedAt": 1797905467753,
    "matches": 2,
    "world": false,
    "realImg": "https://cnn-arabic-images.cnn.io/cloudinary/image/upload/w_1920,h_1008,c_fill,q_auto,g_center/t_cnnarabic_watermark_logo_v5/cnnarabic/2026/12/21/images/353333.jpg",
@@ -2918,11 +2918,11 @@
    "ts": 1797887029000,
    "cat": "سياسة",
    "country": "",
-   "score": 57.905395722222224,
+   "score": 57.73784188888889,
    "verifiedBy": [
     "NYT World"
    ],
-   "verifiedAt": 1797905189550,
+   "verifiedAt": 1797905467754,
    "matches": 1,
    "world": false,
    "realImg": "",
@@ -3445,12 +3445,12 @@
    "ts": 1797881585000,
    "cat": "عالمي",
    "country": "",
-   "score": 65.57850683333334,
+   "score": 65.410953,
    "verifiedBy": [
     "سكاي نيوز عربية",
     "الشرق الأوسط"
    ],
-   "verifiedAt": 1797905189549,
+   "verifiedAt": 1797905467753,
    "matches": 2,
    "world": false,
    "realImg": "https://www.skynewsarabia.com/images/v1/2026/12/21/1912743/1200/630/1-1912743.jpg",
@@ -3856,11 +3856,11 @@
    "ts": 1797884777000,
    "cat": "سياسة",
    "country": "إسرائيل",
-   "score": 56.5291735,
+   "score": 56.36161966666667,
    "verifiedBy": [
     "NYT World"
    ],
-   "verifiedAt": 1797905189550,
+   "verifiedAt": 1797905467754,
    "matches": 1,
    "world": true,
    "realImg": "",
@@ -5039,11 +5039,11 @@
    "ts": 1797886903000,
    "cat": "اقتصاد",
    "country": "",
-   "score": 57.82839572222222,
+   "score": 57.66084188888889,
    "verifiedBy": [
     "NYT World"
    ],
-   "verifiedAt": 1797905189550,
+   "verifiedAt": 1797905467754,
    "matches": 1,
    "world": false,
    "realImg": "",
@@ -5079,12 +5079,12 @@
    "ts": 1797877892000,
    "cat": "سياسة",
    "country": "أمريكا",
-   "score": 69.3216735,
+   "score": 69.15411966666666,
    "verifiedBy": [
     "Egyptian Gazette",
     "BBC World"
    ],
-   "verifiedAt": 1797905189549,
+   "verifiedAt": 1797905467752,
    "matches": 2,
    "world": true,
    "realImg": "https://egyptian-gazette.com/wp-content/uploads/2026/12/IMG_1022.webp",
@@ -5241,12 +5241,12 @@
    "ts": 1797901443000,
    "cat": "اقتصاد",
    "country": "",
-   "score": 66.71395127777778,
+   "score": 66.54639744444444,
    "verifiedBy": [
     "BBC عربي",
     "الشرق الأوسط"
    ],
-   "verifiedAt": 1797905189549,
+   "verifiedAt": 1797905467753,
    "matches": 2,
    "world": false,
    "realImg": "https://ichef.bbci.co.uk/news/1200/branded_arabic/1d61/live/a89dcda0-fd6e-11f1-83aa-1be806eb3ef7.png",
@@ -5576,12 +5576,12 @@
    "ts": 1797886213000,
    "cat": "فن",
    "country": "",
-   "score": 68.40672905555556,
+   "score": 68.23917522222223,
    "verifiedBy": [
     "Al Jazeera English",
     "Daily News Egypt فن"
    ],
-   "verifiedAt": 1797905189549,
+   "verifiedAt": 1797905467752,
    "matches": 2,
    "world": false,
    "realImg": "https://www.aljazeera.com/wp-content/uploads/2026/12/wide-clean-1797886129.jpg?resize=1920%2C1080&amp;quality=80",
@@ -5861,12 +5861,12 @@
    "ts": 1797887908000,
    "cat": "عربي",
    "country": "",
-   "score": 66.44256238888889,
+   "score": 66.27500855555556,
    "verifiedBy": [
     "الأناضول"
    ],
-   "verifiedAt": 1797905189549,
-   "matches": 1,
+   "verifiedAt": 1797905467753,
+   "matches": 3,
    "world": false,
    "realImg": "https://web-cdnprod.aa.com.tr/uploads/Contents/2026/12/22/thumbs_b_c_48af1099568460e6f9e1db9e0801c3c1.jpg",
    "realVideo": "",
@@ -5878,12 +5878,12 @@
    "numbersRemoved": [],
    "ar": {
     "title": "نعي عربي ودولي في وداع المطرب المصري محمد منير",
-    "summary": "نعت دول ومؤسسات وشخصيات عربية ودولية، الاثنين، المطرب المصري محمد منير، الذي رحل عن عمر ناهز 72 عاما إثر أزمة صحية، وفق بيانات ومواقف رصدتها الأناضول.",
+    "summary": "«نهاية حدوتة مصرية ووداعًا يا كينج».. بهذه الكلمات نعت وسائل إعلام عربية وعالمية رحيل الفنان الكبير محمد منير، الذي توفي، اليوم الاثنين عن عمر ناهز 72 عامًا، بعد صراع مع المرض، حيث",
     "body": "نعت دول ومؤسسات وشخصيات عربية ودولية، الاثنين، المطرب المصري محمد منير، الذي رحل عن عمر ناهز 72 عاما إثر أزمة صحية، وفق بيانات ومواقف رصدتها الأناضول.\nوكانت وزارة الثقافة المصرية أعلنت، الاثنين، وفاة منير، المعروف بلقب \"الكينج\" (الملك)، عن عمر ناهز 72 عاما.\nووُوري جثمان منير الثرى في مقابر عائلته غربي القاهرة، فيما يُقام عزاؤه الخميس المقبل في مسجد الشرطة بمدينة الشيخ زايد غربي العاصمة المصرية.\nوُلد منير في 10 أكتوبر/ تشرين الأول 1954 بمحافظة أسوان جنوبي مصر، وبدأ مشواره الغنائي بإصدار ألبومه الأول \"علموني عنيكي\" عام 1977.\nوعلى مدى مسيرته الفنية، قدم نحو 200 أغنية لاقت انتشارا واسعا في مصر وبقية الدول العربية وبين الجاليات العربية حول العالم، فضلا عن مشاركته في عدد من الأعمال السينمائية.\nومن أبرز أغانيه \"شبابيك\"، و\"الليلة يا سمرا\"، و\"سو يا سو\"، و\"حدوتة مصرية\"، و\"في عشق البنات\"، و\"علي صوتك بالغنا\"، و\"أنا قلبي مساكن شعبية\"، و\"إزاي\" (كيف)، و\"مدد يا رسول الله\".\nقال سفير تركيا لدى مصر صالح موطلو شن، عبر حسابه على منصة شركة \"إكس\" الأمريكية: \"لقد كان محمد منير صوتا متفردا في وجدان الموسيقى العربية، وصاحب بصمة فنية لا تشبه سواها، تركت أثرا عميقا في القلوب والذاكرة\".\nنعى الاتحاد الأوروبي في مصر الفنان محمد منير، قائلا في بيان إن صوت منير الاستثنائي ومزجه الرائد بين التراث النوبي والإيقاعات الموسيقية العالمية استطاعا ملامسة قلوب أجيال متعاقبة.\nقال الممثل الخاص للأمين العام للأمم المتحدة المعني بوسط إفريقيا ورئيس مكتب المنظمة الإقليمي لوسط إفريقيا محمد الأمين سويف، عبر حسابه على منصة \"إكس\": \"محمد منير، أحد أبرز رموز الموسيقى المصرية والإفريقية، وتجاوز صوته الحدود، حاملا رسالة التنوع والإخاء والحوار بين الثقافات\".\nتقدم الرئيس المصري عبد الفتاح السيسي بخالص العزاء إلى أسرة الفنان محمد منير ومحبيه، داعيا الله أن يتغمده بواسع رحمته.\nونعى رئيس الوزراء مصطفى مدبولي، في بيان، منير، مؤكدا أن مسيرة الفنان الراحل ستظل تجربة ملهمة، إذ ترك بصمة فريدة وكان رائدا في إحياء التراث النوبي وتقديمه للعالم.\nكما نعت وزارة الثقافة المصرية منير، ووصفته بأنه أحد أبرز رموز الغناء المصري والعربي، وصاحب المسيرة الفنية الاستثنائية التي أثرت في وجدان أجيال متعاقبة.\nوقررت محافظة أسوان، مسقط رأس منير، إلغاء جميع الفعاليات والاحتفالات التي كان من المقرر تنظيمها بمناسبة العيد القومي للمحافظة، في 15 يناير/ كانون الثاني، في دورته الـ56، إلى جانب إلغاء أي احتفالات مماثلة خلال الفترة المقبلة، حدادا على وفاة منير، ابن \"أسوان والنوبة\".\nكما نعاه عشرات الفنانين المصريين، بينهم المطرب عمرو دياب، الذي كتب عبر منصة \"إكس\": \"خالص التعازي في الأخ والصديق والزميل الحبيب، الكينج محمد منير، صاحب مدرسة الحداثة في الموسيقى. سيبقى فنك العظيم مؤثرا كما أثّر فينا جميعا. إنا لله وإنا إليه راجعون\".\nنعت وزارة الثقافة والإعلام السودانية الفنان محمد منير، مشيدة بمسيرته الفنية ودوره في تعزيز الروابط الثقافية بين الشعبين السوداني والمصري.\nوقالت الوزارة، في بيان: \"انتقل القامة الفنية السامقة والفنان الاستثنائي محمد منير إلى جوار ربه بعد مسيرة إبداعية\".\nوأضافت: \"لقد كان الراحل صوتا فنيا متفردا جسّد بعمق الروابط التاريخية والوجدانية التي تجمع ضفتي وادي النيل، وحمل في صوته وألحانه دفء الثقافة النوبية، وأصالة التراث، وروح التآخي والمحبة بين السودان ومصر\".\nكما نعت سفارة السودان بالقاهرة، في بيان، منير، مؤكدة أن \"الراحل الكبير مثّل، بما حمله من أصالة نوبية وعمق إفريقي ووجدان مصري، نموذجا فريدا للفنان الذي تجاوز بفنه الحدود الجغرافية، وأسهم في توطيد أواصر المحبة والإخاء بين الشعبين السوداني والمصري\".\nوأشارت السفارة إلى أن منير احتل مكانة خاصة في قلوب السودانيين، بما أبداه من محبة للسودان وشعبه، واعتزاز بالفن السوداني ورموزه، واستلهام لتراثه الموسيقي والغنائي.\nنعى رئيس الهيئة العامة للترفيه السعودية تركي آل الشيخ، منير عبر حسابه على منصة \"إكس\"، قائلا: \"صديقي الغالي، لا أقول وداعا، لكن أقول إلى اللقاء\".\nوقال القائم بأعمال مدير دائرة الرواية في وزارة الثقافة الفلسطينية حسام أبو النصر، للأناضول، إن فلسطين فقدت برحيل منير فنانا مصريا كبيرا، كان محبا للقضية الفلسطينية، وقدم لها الكثير من الأغاني، وأقام حفلات عديدة دعما للثورة الفلسطينية.\nوحضرت القضية الفلسطينية في عدد من أعمال منير على امتداد مسيرته الفنية، أبرزها أغنيتا \"القدس\" عام 1986، و\"العمارة\" عام 1989، كما قدم عام 2018 أغنية \"طاق طاق طاقية\"، المستوحاة من لعبة شعبية فلسطينية للأطفال.\nوفي نوفمبر/ تشرين الثاني 2023، طرح أغنية \"يا فلسطيني\"، تضامنا مع الشعب ال"
    },
    "en": {
     "title": "Arab and international obituary in farewell to Egyptian singer Mohamed Mounir",
-    "summary": "Arab and foreign officials, institutions, and artists mourn the deceased and praise his artistic career and his role in promoting dialogue between cultures.",
+    "summary": "“The end of an Egyptian story and goodbye, King.” With these words, Arab and international media mourned the passing of the great artist Mohamed Mounir, who died today, Monday, at the age of 72, after a struggle with illness, as",
     "body": "Arab and international countries, institutions, and figures mourned on Monday the Egyptian singer Mohamed Mounir, who passed away at the age of 72 following a health crisis, according to data and positions monitored by Anatolia. On Monday, the Egyptian Ministry of Culture announced the death of Mounir, known as “The King,” at the age of 72. Mounir's body was buried in his family's graves west of Cairo, while his condolences will be held next Thursday at the Police Mosque in Sheikh Zayed City, west of the Egyptian capital. Mounir was born on October 10, 1954 in Aswan Governorate, southern Egypt, and began his singing career by releasing his first album, “Alamoni Aniki” in 1977. Over the course of his artistic career, he presented about 200 songs that became widely popular in Egypt and the rest of the Arab countries and among Arab communities around the world, in addition to his participation in a number of cinematic works. Among his most prominent songs are “Windows”, “Tonight, Samra”, “Su Ya Su”, “Egyptian Story”, “In the Love of Girls”, “On Your Voice We Have Made Us”, “I Am My Heart is Popular Housing”, “Azay” (How), and “Madad, O Messenger of God”. Turkey's ambassador to Egypt, Salih Mutlu Shen, said through his account on the American \"X\" company platform: \"Mohamed Mounir was a unique voice in the conscience of Arabic music, and he had an artistic imprint unlike any other, which left a deep impact on hearts and memories.\" The European Union in Egypt mourned the artist Mohamed Mounir, saying in a statement that Mounir’s exceptional voice and his pioneering blend of Nubian heritage and international musical rhythms were able to touch the hearts of successive generations. The Special Representative of the United Nations Secretary-General for Central Africa and Head of the Organization’s Regional Office for Central Africa, Mohamed El Amin Soueif, said through his account on the “X” platform: “Mohamed Mounir is one of the most prominent symbols of Egyptian and African music, and his voice transcended borders, carrying the message of diversity, brotherhood, and dialogue between cultures.” Egyptian President Abdel Fattah El-Sisi offered his sincere condolences to the family and fans of the artist Mohamed Mounir, praying to God to cover him with his vast mercy. In a statement, Prime Minister Mostafa Madbouly mourned Mounir, stressing that the late artist’s career will remain an inspiring experience, as he left a unique mark and was a pioneer in reviving Nubian heritage and presenting it to the world. The Egyptian Ministry of Culture also mourned Mounir, describing him as one of the most prominent symbols of Egyptian and Arab singing, and the owner of an exceptional artistic career that influenced the conscience of successive generations. Aswan Governorate, Mounir’s birthplace, decided to cancel all events and celebrations that were scheduled to be organized on the occasion of the governorate’s National Day, on January 15, in its 56th session, in addition to canceling any similar celebrations during the coming period, in mourning for the death of Mounir, the son of “Aswan and Nubia.” Dozens of Egyptian artists also mourned him, including singer Amr Diab, who wrote on the “X” platform: “My sincere condolences to my beloved brother, friend, and colleague, King Mohamed Mounir, the owner of the modernist school of music. Your great art will remain influential as it influenced all of us. We belong to God and to Him we shall return.” The Sudanese Ministry of Culture and Information mourned the artist Mohamed Mounir, praising his artistic career and his role in strengthening cultural ties between the Sudanese and Egyptian peoples. The ministry said, in a statement: “The lofty artistic stature and exceptional artist Mohamed Mounir moved to the side of his Lord after a creative journey.” She added: \"The deceased was a unique artistic voice that deeply embodied the historical and emotional ties that united the two banks of the Nile Valley. He carried in his voice and melodies the warmth of Nubian culture, the authenticity of heritage, and the spirit of brotherhood and love between Sudan and Egypt.\" The Sudanese Embassy in Cairo also mourned Mounir, in a statement, stressing that “the late great represented, with his Nubian originality, African depth and Egyptian conscience, a unique model of an artist whose art transcended geographical borders and contributed to consolidating the bonds of love and brotherhood between the Sudanese and Egyptian peoples.” The embassy indicated that Mounir occupied a special place in the hearts of the Sudanese, due to the love he showed for Sudan and its people, his pride in Sudanese art and its symbols, and his inspiration for his musical and singing heritage. The head of the Saudi General Entertainment Authority, Turki Al-Sheikh, mourned Munir through his account on the “X” platform, saying: “My dear friend, I do not say goodbye, but I say goodbye.” Acting Director of the Novel Department at the Palestinian Ministry of Culture, Hossam Abu Al-Nasr, told Anadolu Agency that Palestine lost, with the passing of Mounir, a great Egyptian artist, who loved the Palestinian cause, sang many songs for it, and held many concerts in support of the Palestinian Revolution. The Palestinian issue was present in a number of Mounir’s works throughout his artistic career, most notably the songs “Al-Quds” in 1986, and “Al-Amara” in 1989. In 2018, he also presented the song “Taq Taq Taqiya,” inspired by a popular Palestinian game for children. In November 2023, he released the song “Ya Palestinian”, in solidarity with the Palestinian people"
    }
   }
@@ -6225,11 +6225,11 @@
    "ts": 1797888515000,
    "cat": "رياضة",
    "country": "",
-   "score": 37.813506833333335,
+   "score": 37.645953,
    "verifiedBy": [
     "Al Jazeera English"
    ],
-   "verifiedAt": 1797905189552,
+   "verifiedAt": 1797905467757,
    "matches": 1,
    "world": false,
    "realImg": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1797888432.jpg?resize=1920%2C1080&amp;quality=80",
@@ -6265,11 +6265,11 @@
    "ts": 1797889865000,
    "cat": "سياسة",
    "country": "",
-   "score": 75.63850683333334,
+   "score": 75.47095300000001,
    "verifiedBy": [
     "CNN عربي"
    ],
-   "verifiedAt": 1797905189548,
+   "verifiedAt": 1797905467752,
    "matches": 1,
    "world": false,
    "realImg": "https://media.cnn.com/api/v1/images/stellar/prod/353338.jpg?c=16x9&q=w_800,c_fill",
@@ -6308,11 +6308,11 @@
    "ts": 1797889580000,
    "cat": "سياسة",
    "country": "فرنسا",
-   "score": 58.464340166666666,
+   "score": 58.29678633333333,
    "verifiedBy": [
     "France 24 English"
    ],
-   "verifiedAt": 1797905189550,
+   "verifiedAt": 1797905467754,
    "matches": 1,
    "world": true,
    "realImg": "https://s.france24.com/media/display/dfdd72c0-fd7d-11f1-9c70-b345180e84f4/w:1280/p:16x9/AFP-20261029-D4T39XL-v1-MidRes-FranceCrimeInvestigationPolicePolitics.jpg",
@@ -6470,13 +6470,13 @@
    "ts": 1797890546000,
    "cat": "عربي",
    "country": "الكويت",
-   "score": 69.0546735,
+   "score": 68.88711966666666,
    "verifiedBy": [
     "القدس العربي",
     "سكاي نيوز عربية",
     "عربي21"
    ],
-   "verifiedAt": 1797905189549,
+   "verifiedAt": 1797905467752,
    "matches": 3,
    "world": true,
    "realImg": "https://www.alquds.co.uk/wp-content/uploads/2026/12/19ipj-13-730x438-1-730x438-2.jpg",
@@ -6512,12 +6512,12 @@
    "ts": 1797878075000,
    "cat": "اقتصاد",
    "country": "",
-   "score": 68.43350683333333,
+   "score": 68.265953,
    "verifiedBy": [
     "الجزيرة نت",
     "سكاي نيوز عربية"
    ],
-   "verifiedAt": 1797905189549,
+   "verifiedAt": 1797905467752,
    "matches": 2,
    "world": false,
    "realImg": "https://www.aljazeera.net/wp-content/uploads/2026/12/1economi-1797591834.jpg?resize=1920%2C1440",
@@ -6596,12 +6596,12 @@
    "ts": 1797903315000,
    "cat": "تكنولوجيا",
    "country": "أمريكا",
-   "score": 62.85795127777778,
+   "score": 62.69039744444444,
    "verifiedBy": [
     "BBC World",
     "Euronews"
    ],
-   "verifiedAt": 1797905189549,
+   "verifiedAt": 1797905467753,
    "matches": 2,
    "world": true,
    "realImg": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/570f/live/829ab9b0-fd82-11f1-993b-a72b9521925d.jpg",
@@ -6879,11 +6879,11 @@
    "ts": 1797890870000,
    "cat": "عربي",
    "country": "إيران",
-   "score": 68.2526735,
+   "score": 68.08511966666666,
    "verifiedBy": [
     "الأناضول"
    ],
-   "verifiedAt": 1797905189549,
+   "verifiedAt": 1797905467753,
    "matches": 1,
    "world": true,
    "realImg": "https://web-cdnprod.aa.com.tr/uploads/Contents/2026/12/22/thumbs_b_c_c600416edbadaf4cc74e545eef20394f.jpg",
@@ -6919,14 +6919,14 @@
    "ts": 1797892210000,
    "cat": "سياسة",
    "country": "",
-   "score": 61.071562388888886,
+   "score": 60.904008555555556,
    "verifiedBy": [
     "BBC عربي",
     "القدس العربي",
     "الجزيرة نت",
     "فرانس 24 عربي"
    ],
-   "verifiedAt": 1797905189550,
+   "verifiedAt": 1797905467754,
    "matches": 4,
    "world": false,
    "realImg": "https://ichef.bbci.co.uk/news/1200/branded_arabic/aa68/live/ffc511b0-fd8c-11f1-9eda-0d0dc08741bc.jpg",
@@ -7125,11 +7125,11 @@
    "ts": 1797892440000,
    "cat": "سياسة",
    "country": "",
-   "score": 59.212117944444444,
+   "score": 59.04456411111111,
    "verifiedBy": [
     "DW عربية"
    ],
-   "verifiedAt": 1797905189550,
+   "verifiedAt": 1797905467754,
    "matches": 1,
    "world": false,
    "realImg": "",
@@ -7250,11 +7250,11 @@
    "ts": 1797894502000,
    "cat": "رياضة",
    "country": "",
-   "score": 37.47222905555556,
+   "score": 37.30467522222222,
    "verifiedBy": [
     "الشرق الأوسط"
    ],
-   "verifiedAt": 1797905189552,
+   "verifiedAt": 1797905467757,
    "matches": 1,
    "world": false,
    "realImg": "https://static.srpcdigital.com/styles/1200x600/public/2026-12/1920788.jpeg.webp?VersionId=0dkZpj4Yu5hAnp0iuh5qwgrjrQ9QEXmd",
@@ -7330,11 +7330,11 @@
    "ts": 1797894409000,
    "cat": "عالمي",
    "country": "الهند",
-   "score": 57.41539572222222,
+   "score": 57.247841888888885,
    "verifiedBy": [
     "BBC World"
    ],
-   "verifiedAt": 1797905189550,
+   "verifiedAt": 1797905467754,
    "matches": 1,
    "world": true,
    "realImg": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/e294/live/28ab1560-f857-11f1-8532-635291c868b6.jpg",
@@ -7370,11 +7370,11 @@
    "ts": 1797894167000,
    "cat": "تكنولوجيا",
    "country": "كندا",
-   "score": 57.267506833333336,
+   "score": 57.099953,
    "verifiedBy": [
     "BBC World"
    ],
-   "verifiedAt": 1797905189550,
+   "verifiedAt": 1797905467754,
    "matches": 1,
    "world": true,
    "realImg": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/e7f6/live/171e98a0-fd78-11f1-bba7-8df62552dfa9.jpg",
@@ -7410,12 +7410,12 @@
    "ts": 1797894752000,
    "cat": "رياضة",
    "country": "",
-   "score": 39.62500683333333,
+   "score": 39.457453,
    "verifiedBy": [
     "سكاي نيوز عربية",
     "عربي21"
    ],
-   "verifiedAt": 1797905189552,
+   "verifiedAt": 1797905467757,
    "matches": 4,
    "world": false,
    "realImg": "https://www.skynewsarabia.com/images/v1/2026/12/22/1912782/1200/630/1-1912782.jpg",
@@ -7576,12 +7576,12 @@
    "ts": 1797853382000,
    "cat": "فن",
    "country": "",
-   "score": 48.09307144444444,
+   "score": 47.175786333333335,
    "verifiedBy": [
     "المصري اليوم",
     "الشرق الأوسط"
    ],
-   "verifiedAt": 1797903968212,
+   "verifiedAt": 1797905467755,
    "matches": 2,
    "world": false,
    "realImg": "https://mediaaws-live.almasryalyoum.com/almasryalyoum/uploads/images/2026/12/21/2183114.webp",
@@ -7660,12 +7660,12 @@
    "ts": 1797896810000,
    "cat": "سياسة",
    "country": "إيران",
-   "score": 60.882673499999996,
+   "score": 60.715119666666666,
    "verifiedBy": [
     "القدس العربي دولي",
     "سكاي نيوز عربية"
    ],
-   "verifiedAt": 1797905189550,
+   "verifiedAt": 1797905467754,
    "matches": 2,
    "world": true,
    "realImg": "https://cdn.alquds.com/uploads/a87ce830ccd9621e8a07c0e2f48a4395.jpg",
@@ -7701,12 +7701,12 @@
    "ts": 1797897261000,
    "cat": "سياسة",
    "country": "",
-   "score": 61.158284611111114,
+   "score": 60.99073077777778,
    "verifiedBy": [
     "فرانس 24 عربي",
     "الجزيرة نت"
    ],
-   "verifiedAt": 1797905189550,
+   "verifiedAt": 1797905467753,
    "matches": 2,
    "world": false,
    "realImg": "https://s.france24.com/media/display/d9073158-f480-11f1-af20-f11af202405b/w:1280/p:16x9/2026-12-10T005454Z-1967181956-RC2BVOASIF9C-RTRMADP-3-SOUTHKOREA-USA-NUCLEAR.jpg",
@@ -7943,17 +7943,17 @@
    "ts": 1797898243000,
    "cat": "سياسة",
    "country": "إسرائيل",
-   "score": 61.75839572222222,
+   "score": 61.59084188888889,
    "verifiedBy": [
     "عربي21",
     "سكاي نيوز عربية"
    ],
-   "verifiedAt": 1797905189550,
+   "verifiedAt": 1797905467753,
    "matches": 2,
    "world": true,
-   "realImg": "https://i.arabi21.com/arabi21/1200x630/12202612141853508820725.jpg",
+   "realImg": "",
    "realVideo": "",
-   "hasRealMedia": true,
+   "hasRealMedia": false,
    "imgLicensed": false,
    "singleSource": false,
    "breaking": false,
@@ -7984,12 +7984,12 @@
    "ts": 1797895871000,
    "cat": "سياسة",
    "country": "",
-   "score": 60.30884016666667,
+   "score": 60.14128633333333,
    "verifiedBy": [
     "الشرق الأوسط",
     "القدس العربي دولي"
    ],
-   "verifiedAt": 1797905189550,
+   "verifiedAt": 1797905467754,
    "matches": 2,
    "world": false,
    "realImg": "https://static.srpcdigital.com/styles/1200x600/public/2026-12/1920789.jpeg.webp?VersionId=YE8Lrl8Opem0cmJh3Y6FRJGi0km8zoZ0",
@@ -8066,11 +8066,11 @@
    "ts": 1797898939000,
    "cat": "تكنولوجيا",
    "country": "أمريكا",
-   "score": 58.18372905555555,
+   "score": 58.01617522222222,
    "verifiedBy": [
     "France 24 English"
    ],
-   "verifiedAt": 1797905189550,
+   "verifiedAt": 1797905467754,
    "matches": 2,
    "world": true,
    "realImg": "https://s.france24.com/media/display/2f8d8b48-de93-11f1-a9de-29048b396e03/w:1280/p:16x9/2026-11-12T102421Z-1209333075-RC2KYNAHC9BM-RTRMADP-3-NVIDIA-PROBE-CHINA-CHIPS.jpg",
@@ -8149,12 +8149,12 @@
    "ts": 1797865180000,
    "cat": "اقتصاد",
    "country": "",
-   "score": 41.553229055555555,
+   "score": 41.38567522222222,
    "verifiedBy": [
     "الشرق الأوسط",
     "الرؤية عمان"
    ],
-   "verifiedAt": 1797905189552,
+   "verifiedAt": 1797905467757,
    "matches": 2,
    "world": false,
    "realImg": "https://static.srpcdigital.com/styles/1200x600/public/2026-12/1920193.jpeg.webp?VersionId=d0fyY0PisacFY2FOF1t3Mmj891A05pJH",
@@ -8190,12 +8190,12 @@
    "ts": 1797899580000,
    "cat": "عربي",
    "country": "سوريا",
-   "score": 75.57545127777777,
+   "score": 75.40789744444444,
    "verifiedBy": [
     "CNN عربي",
     "القدس العربي دولي"
    ],
-   "verifiedAt": 1797905189549,
+   "verifiedAt": 1797905467752,
    "matches": 3,
    "world": true,
    "realImg": "https://media.cnn.com/api/v1/images/stellar/prod/353348.jpg?c=16x9&q=w_800,c_fill",
@@ -8231,11 +8231,11 @@
    "ts": 1797884712000,
    "cat": "عربي",
    "country": "الإمارات",
-   "score": 64.48945127777777,
+   "score": 64.32189744444445,
    "verifiedBy": [
     "الأناضول"
    ],
-   "verifiedAt": 1797905189549,
+   "verifiedAt": 1797905467753,
    "matches": 1,
    "world": true,
    "realImg": "https://web-cdnprod.aa.com.tr/uploads/Contents/2026/12/21/thumbs_b_c_bb664adfcda2064d9e75067a3cc30987.jpg",
@@ -8314,12 +8314,12 @@
    "ts": 1797899635000,
    "cat": "سياسة",
    "country": "إيران",
-   "score": 64.60906238888889,
+   "score": 64.44150855555556,
    "verifiedBy": [
     "سكاي نيوز عربية",
     "القدس العربي"
    ],
-   "verifiedAt": 1797905189549,
+   "verifiedAt": 1797905467753,
    "matches": 2,
    "world": true,
    "realImg": "https://www.skynewsarabia.com/images/v1/2026/12/22/1912784/1200/630/1-1912784.jpg",
@@ -8355,11 +8355,11 @@
    "ts": 1797884250000,
    "cat": "اقتصاد",
    "country": "إيران",
-   "score": 52.20711794444444,
+   "score": 52.03956411111111,
    "verifiedBy": [
     "الأناضول"
    ],
-   "verifiedAt": 1797905189550,
+   "verifiedAt": 1797905467755,
    "matches": 2,
    "world": true,
    "realImg": "https://web-cdnprod.aa.com.tr/uploads/Contents/2026/12/21/thumbs_b_c_a1bf7c240950b9d87ab0c92acaa16661.jpg",
@@ -8521,12 +8521,12 @@
    "ts": 1797899804000,
    "cat": "سياسة",
    "country": "المغرب",
-   "score": 62.712340166666664,
+   "score": 62.544786333333334,
    "verifiedBy": [
     "القدس العربي دولي",
     "الجزيرة نت"
    ],
-   "verifiedAt": 1797905189549,
+   "verifiedAt": 1797905467753,
    "matches": 2,
    "world": true,
    "realImg": "https://cdn.alquds.com/uploads/5cc6d7a1e7e514005d43c5c04556c8e3.jpg",
@@ -8646,12 +8646,12 @@
    "ts": 1797856404000,
    "cat": "اقتصاد",
    "country": "",
-   "score": 36.19011794444444,
+   "score": 36.02256411111111,
    "verifiedBy": [
     "الشرق الأوسط",
     "الأناضول"
    ],
-   "verifiedAt": 1797905189552,
+   "verifiedAt": 1797905467757,
    "matches": 2,
    "world": false,
    "realImg": "https://static.srpcdigital.com/styles/1200x600/public/2026-12/1919965.jpeg.webp?VersionId=L6CoYoMWpcsJf2AvMmfmj83OmCuGAUWx",
@@ -8729,18 +8729,18 @@
    "ts": 1797902797000,
    "cat": "سياسة",
    "country": "لبنان",
-   "score": 64.54139572222222,
+   "score": 64.37384188888889,
    "verifiedBy": [
     "عربي21",
     "سكاي نيوز عربية",
     "الشرق الأوسط"
    ],
-   "verifiedAt": 1797905189549,
+   "verifiedAt": 1797905467753,
    "matches": 3,
    "world": true,
-   "realImg": "https://i.arabi21.com/arabi21/1200x630/420255231734132711223.jpg",
+   "realImg": "",
    "realVideo": "",
-   "hasRealMedia": true,
+   "hasRealMedia": false,
    "imgLicensed": false,
    "singleSource": false,
    "breaking": false,
@@ -8851,11 +8851,11 @@
    "ts": 1797903641000,
    "cat": "سياسة",
    "country": "روسيا",
-   "score": 67.0571735,
+   "score": 66.88961966666668,
    "verifiedBy": [
     "سكاي نيوز عربية"
    ],
-   "verifiedAt": 1797905189549,
+   "verifiedAt": 1797905467753,
    "matches": 1,
    "world": true,
    "realImg": "https://www.skynewsarabia.com/images/v1/2026/12/22/1912786/1200/630/1-1912786.jpg",
@@ -8891,11 +8891,11 @@
    "ts": 1797903061000,
    "cat": "عالمي",
    "country": "",
-   "score": 62.70272905555556,
+   "score": 62.53517522222222,
    "verifiedBy": [
     "Al Jazeera English"
    ],
-   "verifiedAt": 1797905189549,
+   "verifiedAt": 1797905467753,
    "matches": 1,
    "world": false,
    "realImg": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1797902957.jpg?resize=1815%2C1080&amp;quality=80",
@@ -8931,12 +8931,12 @@
    "ts": 1797899313000,
    "cat": "سياسة",
    "country": "أمريكا",
-   "score": 62.41228461111111,
+   "score": 62.244730777777775,
    "verifiedBy": [
     "القدس العربي",
     "عربي21"
    ],
-   "verifiedAt": 1797905189550,
+   "verifiedAt": 1797905467753,
    "matches": 2,
    "world": true,
    "realImg": "https://www.alquds.co.uk/wp-content/uploads/2026/12/1-82-730x438-2.jpg",
@@ -8974,12 +8974,12 @@
    "ts": 1797904814000,
    "cat": "عالمي",
    "country": "",
-   "score": 63.77400683333333,
+   "score": 63.606453,
    "verifiedBy": [
     "Al Jazeera English",
     "Euronews"
    ],
-   "verifiedAt": 1797905189549,
+   "verifiedAt": 1797905467753,
    "matches": 2,
    "world": false,
    "realImg": "https://www.aljazeera.com/wp-content/uploads/2026/12/AP26355695228675-1797897358.jpg?resize=1920%2C1440",
