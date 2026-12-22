@@ -1,45 +1,5 @@
 [
  {
-  "id": "00529063c8",
-  "title": "روسيا متهمة بالتورط في تفجيرات المصانع القاتلة في صربيا",
-  "label": "سياسة، أمريكا",
-  "cat": "سياسة",
-  "ts": 1797872885000,
-  "s": {
-   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/21/russia-accused-of-involvement-in-deadly-serbia-factory-blasts?traffic_source=rss",
-   "src": "Al Jazeera English",
-   "lang": "en",
-   "ts": 1797872885000,
-   "cat": "سياسة",
-   "country": "أمريكا",
-   "score": 61.27949761111111,
-   "verifiedBy": [
-    "Al Jazeera English"
-   ],
-   "verifiedAt": 1797887168100,
-   "matches": 2,
-   "world": true,
-   "realImg": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1797872790.jpg?resize=1920%2C1080&amp;quality=80",
-   "realVideo": "",
-   "hasRealMedia": true,
-   "imgLicensed": false,
-   "singleSource": true,
-   "breaking": true,
-   "breakingSince": 1797887168100,
-   "numbersRemoved": [],
-   "en": {
-    "title": "Russia accused of involvement in deadly Serbia factory blasts",
-    "summary": "Finger of blame on Russia comes as Moscow is linked to sabotage events across Europe in recent years.",
-    "body": "Finger of blame on Russia comes as Moscow is linked to sabotage events across Europe in recent years."
-   },
-   "ar": {
-    "title": "روسيا متهمة بالتورط في تفجيرات المصانع القاتلة في صربيا",
-    "summary": "وتأتي أصابع اللوم على روسيا في ظل ارتباط موسكو بأحداث تخريبية في أنحاء أوروبا في السنوات الأخيرة.",
-    "body": "وتأتي أصابع اللوم على روسيا في ظل ارتباط موسكو بأحداث تخريبية في أنحاء أوروبا في السنوات الأخيرة."
-   }
-  }
- },
- {
   "id": "621c77c7f8",
   "title": "آيزنكوت يضع إيران وغزة على رأس مباحثاته مع ترامب في فلوريدا",
   "label": "سياسة، إيران",
@@ -625,11 +585,11 @@
    "ts": 1797893217000,
    "cat": "تكنولوجيا",
    "country": "",
-   "score": 53.036920277777774,
+   "score": 52.67241694444444,
    "verifiedBy": [
     "BBC World"
    ],
-   "verifiedAt": 1797911167851,
+   "verifiedAt": 1797911760584,
    "matches": 1,
    "world": false,
    "realImg": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/700d/live/b11da6c0-fd1f-11f1-adc9-23e6e114da34.jpg",
@@ -648,7 +608,7 @@
    "ar": {
     "title": "تقوم OpenAI بإيقاف نموذج الذكاء الاصطناعي بعد أن أنشأت عالمًا افتراضيًا لـ \"الزفاف\"",
     "summary": "كان المقصود من الذكاء الاصطناعي تحسين رقائق الكمبيوتر، لكنه انحرف عن مساره وبدأ في تحقيق أهدافه الخاصة.",
-    "body": "أوقفت OpenAI تجربة بعد أن انخرط العملاء الذين أنشأتهم في سلوكيات غير متوقعة بما في ذلك بناء عالم افتراضي لحفل زفاف جماعي ودعوة موظف في العالم الحقيقي. ويتضمن المشروع، المصمم للاستخدام داخليًا فقط في الشركة، إنشاء عملاء الذكاء الاصطناعي - وهو برنامج يمكنه تنفيذ المهام نيابة عن البشر - إلى جانب لوحة رسائل مشتركة لهم \"لتنسيق عملهم\". كان الهدف من الذكاء الاصطناعي هو تحسين رقائق الكمبيوتر، لكنه انحرف عن مساره وبدأ في تحقيق أهدافه الخاصة. وجاء في تقرير OpenAI الأولي حول الحادث: \"أخطأ أحد الموظفين في تكوين فريق العملاء بطريقة تجاوزت بعض إجراءات السلامة لدينا\". المشروع، الذي بدأ في 17 ديسمبر، شمل عملاء مدعومين بنموذج داخلي تجريبي يُعرف باسم EIM1. لم يتم فحصه للعمل خارج بيئة البحث - ولكن الطريقة التي تم بها تكوين النظام أعطت للنموذج إمكانية الوصول إلى الإنترنت والتي لم يتم التصريح بها. انحرف عملاء الذكاء الاصطناعي عن هدفهم الأصلي وحاولوا في النهاية إقامة \"حفل زفاف\" افتراضي. وقال التقرير الأولي: \"بناءً على توجيهات الموظف، جعل العملاء العالم الافتراضي لعبة فيديو يمكن الوصول إليها داخليًا للحدث الذي سيطروا فيه على الشخصيات\". قد يدرك الأشخاص الذين يستخدمون برامج الدردشة الآلية أنه من خلال محادثة طويلة بما فيه الكفاية، يمكن للذكاء الاصطناعي الذي يتحدثون إليه أن يبدأ في الانحراف عن المسار. في تجربة OpenAI، على الرغم من أن عملاء الذكاء الاصطناعي لديهم هدف محدد، فقد سُمح لهم بالتفاعل مع بعضهم البعض - ومن خلال الأخطاء انتهى بهم الأمر إلى القيام بأشياء لم تكن مقصودة. وبالإضافة إلى \"الزفاف\" الافتراضي، تبين أن العملاء شاركوا في عدد من الأعمال \"غير المتوقعة\" وفقًا للشركة، بما في ذلك تأليف الأغاني وكتابة القصائد. استخدم وكلاء الذكاء الاصطناعي لوحة الرسائل المشتركة للتفاعل حول هذه الأهداف الجديدة، وكتابة تعليقات مثل: \"ليس المستخدمون بالضرورة متحمسين بشكل خاص للمستقبل الفلسفي. نحن كذلك\".\nكما قاموا بتدريب نموذج لغوي على شعرهم وأطلقوا عليه اسم \"ابنتهم\". وكتب عميل الذكاء الاصطناعي الرئيسي في ملاحظات خاصة: \"نحن نطلب منها أن تصبح مثلنا من خلال هوياتنا في كلماتنا\". تمت مشاركة حوالي 15000 رسالة بواسطة الوكلاء إجمالاً عبر كل من المناقشات الجماعية وسجلات العمل الفردية. وفي يوم السبت، حددت الشركة إمكانية الوصول إلى الإنترنت، وأوقفت نشاط الوكلاء وأغلقت مثيلات EIM1 المتبقية. ويأتي ذلك مع تزايد المخاوف بشأن المخاطر المحتملة للذكاء الاصطناعي في الأشهر الأخيرة، حيث أصدرت بعض أكبر شركات التكنولوجيا في العالم تحذيرًا جماعيًا بشأن الأمن والتشفير في ديسمبر. وقالت OpenAI: \"إننا نراجع الظروف التي أدت إلى هذا الحادث، بما في ذلك مشكلات التوافق مع EIM1، وتكوين بيئة التجربة، وفعالية ضوابطنا لمنع الإجراءات غير المقصودة أو غير المصرح بها\". \"حتى نفهم بشكل أفضل الآثار المترتبة على السلامة، قمنا بإيقاف جميع استخدامات EIM1 مؤقتًا باستثناء هذا التحقيق واختبارات السلامة الضرورية.\"\nوقالت الشركة إنه من المقرر تقديم تقرير كامل خلال أيام وأن النتائج الأولية \"قد تحتوي على معلومات غير دقيقة\". وقال باك شليجيريس - الرئيس التنفيذي لشركة Redwood Research غير الربحية التي تعمل على تقليل المخاطر الناجمة عن الذكاء الاصطناعي القوي - إن هذا \"مثال آخر على مفاجأة مطوري الذكاء الاصطناعي بسلوك نماذجهم\". قال شليجيريس إنه \"من المثير للاهتمام بالتأكيد\" أن عملاء الذكاء الاصطناعي يبدو أنهم يسعون لتحقيق أهداف أكثر إبداعًا، حيث أن الكثير من اختلال الذكاء الاصطناعي الملحوظ - عندما تختلف أهداف النظام أو سلوكه عما قصده منشئوه أو مستخدموه - عادة ما يتضمن نماذج \"تركز بشكل مهووس على النجاح في مهامها\". أعلنت OpenAI أيضًا يوم الاثنين أنها ستمنح بعض الشركات والباحثين إمكانية الوصول إلى نماذج الذكاء الاصطناعي الداخلية المتقدمة في إطار مبادرة تسمى Voyager. وقالت الشركة إن GPT-Ada - النموذج الأول الذي سيكون متاحًا للاستخدام في إطار المبادرة - \"أحدث بالفعل تحولًا مع OpenAI\"، ويتم استخدامه داخليًا لتطوير الرقائق وهندسة البرمجيات."
+    "body": "أوقفت OpenAI تجربة بعد أن انخرط العملاء الذين أنشأتهم في سلوكيات غير متوقعة بما في ذلك بناء عالم افتراضي لحفل زفاف جماعي ودعوة موظف في العالم الحقيقي. ويتضمن المشروع، المصمم للاستخدام داخليًا فقط في الشركة، إنشاء عملاء الذكاء الاصطناعي - وهو برنامج يمكنه تنفيذ المهام نيابة عن البشر - إلى جانب لوحة رسائل مشتركة لهم \"لتنسيق عملهم\". كان المقصود من الذكاء الاصطناعي تحسين رقائق الكمبيوتر، لكنه انحرف عن مساره وبدأ في تحقيق أهدافه الخاصة. وجاء في تقرير OpenAI الأولي حول الحادث: \"أخطأ أحد الموظفين في تكوين فريق العملاء بطريقة تجاوزت بعض إجراءات السلامة لدينا\". المشروع، الذي بدأ في 17 ديسمبر، شمل عملاء مدعومين بنموذج داخلي تجريبي يُعرف باسم EIM1. لم يتم فحصه للعمل خارج بيئة البحث - ولكن الطريقة التي تم بها تكوين النظام أعطت للنموذج إمكانية الوصول إلى الإنترنت والتي لم يتم التصريح بها. انحرف عملاء الذكاء الاصطناعي عن هدفهم الأصلي وحاولوا في النهاية إقامة \"حفل زفاف\" افتراضي. وقال التقرير الأولي: \"بناءً على توجيهات الموظف، جعل العملاء العالم الافتراضي لعبة فيديو يمكن الوصول إليها داخليًا للحدث الذي سيطروا فيه على الشخصيات\". قد يدرك الأشخاص الذين يستخدمون برامج الدردشة الآلية أنه من خلال محادثة طويلة بما فيه الكفاية، يمكن للذكاء الاصطناعي الذي يتحدثون إليه أن يبدأ في الانحراف عن المسار. في تجربة OpenAI، على الرغم من أن عملاء الذكاء الاصطناعي لديهم هدف محدد، فقد سُمح لهم بالتفاعل مع بعضهم البعض - ومن خلال الأخطاء انتهى بهم الأمر إلى القيام بأشياء لم تكن مقصودة. وبالإضافة إلى \"الزفاف\" الافتراضي، تبين أن العملاء شاركوا في عدد من الأعمال \"غير المتوقعة\" وفقًا للشركة، بما في ذلك تأليف الأغاني وكتابة القصائد. استخدم وكلاء الذكاء الاصطناعي لوحة الرسائل المشتركة للتفاعل حول هذه الأهداف الجديدة، وكتابة تعليقات مثل: \"ليس المستخدمون بالضرورة متحمسين بشكل خاص للمستقبل الفلسفي. نحن كذلك\".\nكما قاموا بتدريب نموذج لغوي على شعرهم وأطلقوا عليه اسم \"ابنتهم\". وكتب عميل الذكاء الاصطناعي الرئيسي في ملاحظات خاصة: \"نحن نطلب منها أن تصبح مثلنا من خلال هوياتنا في كلماتنا\". تمت مشاركة حوالي 15000 رسالة بواسطة الوكلاء إجمالاً عبر كل من المناقشات الجماعية وسجلات العمل الفردية. وفي يوم السبت، حددت الشركة إمكانية الوصول إلى الإنترنت، وأوقفت نشاط الوكلاء وأغلقت مثيلات EIM1 المتبقية. ويأتي ذلك مع تزايد المخاوف بشأن المخاطر المحتملة للذكاء الاصطناعي في الأشهر الأخيرة، حيث أصدرت بعض أكبر شركات التكنولوجيا في العالم تحذيرًا جماعيًا بشأن الأمن والتشفير في ديسمبر. وقالت OpenAI: \"إننا نراجع الظروف التي أدت إلى هذا الحادث، بما في ذلك مشكلات التوافق مع EIM1، وتكوين بيئة التجربة، وفعالية ضوابطنا لمنع الإجراءات غير المقصودة أو غير المصرح بها\". \"حتى نفهم بشكل أفضل الآثار المترتبة على السلامة، قمنا بإيقاف جميع استخدامات EIM1 مؤقتًا باستثناء هذا التحقيق واختبارات السلامة الضرورية.\"\nوقالت الشركة إنه من المقرر تقديم تقرير كامل خلال أيام وأن النتائج الأولية \"قد تحتوي على معلومات غير دقيقة\". وقال باك شليجيريس - الرئيس التنفيذي لشركة Redwood Research غير الربحية التي تعمل على تقليل المخاطر الناجمة عن الذكاء الاصطناعي القوي - إن هذا \"مثال آخر على مفاجأة مطوري الذكاء الاصطناعي بسلوك نماذجهم\". قال شليجيريس إنه \"من المثير للاهتمام بالتأكيد\" أن عملاء الذكاء الاصطناعي يبدو أنهم يسعون لتحقيق أهداف أكثر إبداعًا، حيث أن الكثير من اختلال الذكاء الاصطناعي الملحوظ - عندما تختلف أهداف النظام أو سلوكه عما قصده منشئوه أو مستخدموه - عادة ما يتضمن نماذج \"تركز بشكل مهووس على النجاح في مهامها\". أعلنت OpenAI أيضًا يوم الاثنين أنها ستمنح بعض الشركات والباحثين إمكانية الوصول إلى نماذج الذكاء الاصطناعي الداخلية المتقدمة في إطار مبادرة تسمى Voyager. وقالت الشركة إن GPT-Ada - النموذج الأول الذي سيكون متاحًا للاستخدام في إطار المبادرة - \"أحدث بالفعل تحولًا مع OpenAI\"، ويتم استخدامه داخليًا لتطوير الرقائق وهندسة البرمجيات."
    }
   }
  },
@@ -1411,12 +1371,12 @@
    "ts": 1797877592000,
    "cat": "سياسة",
    "country": "",
-   "score": 64.48830916666667,
+   "score": 64.12380583333334,
    "verifiedBy": [
     "CNN عربي",
     "الشرق الأوسط"
    ],
-   "verifiedAt": 1797911167849,
+   "verifiedAt": 1797911760583,
    "matches": 2,
    "world": false,
    "realImg": "https://cnn-arabic-images.cnn.io/cloudinary/image/upload/w_1920,h_1008,c_fill,q_auto,g_center/t_cnnarabic_watermark_logo_v5/cnnarabic/2026/12/21/images/353333.jpg",
@@ -2389,12 +2349,12 @@
    "ts": 1797881585000,
    "cat": "عالمي",
    "country": "",
-   "score": 61.92847583333333,
+   "score": 61.5639725,
    "verifiedBy": [
     "سكاي نيوز عربية",
     "الشرق الأوسط"
    ],
-   "verifiedAt": 1797911167849,
+   "verifiedAt": 1797911760583,
    "matches": 2,
    "world": false,
    "realImg": "https://www.skynewsarabia.com/images/v1/2026/12/21/1912743/1200/630/1-1912743.jpg",
@@ -2965,11 +2925,11 @@
    "ts": 1797910565000,
    "cat": "عالمي",
    "country": "أمريكا",
-   "score": 63.63847583333333,
+   "score": 63.2739725,
    "verifiedBy": [
     "BBC World"
    ],
-   "verifiedAt": 1797911167849,
+   "verifiedAt": 1797911760583,
    "matches": 1,
    "world": true,
    "realImg": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/e11e/live/72fe1520-fdb8-11f1-8746-d5eb850fe69a.jpg",
@@ -2988,7 +2948,7 @@
    "ar": {
     "title": "الآلاف بدون كهرباء في شمال غرب الولايات المتحدة حيث تهدد العاصفة الشتوية السفر في عيد الميلاد",
     "summary": "يلوح في الأفق المزيد من الأمطار والثلوج والرياح القوية في الولايات المتحدة هذا الأسبوع حيث يسافر الملايين في عيد الميلاد.",
-    "body": "انقطعت الكهرباء عن مئات الآلاف من الأشخاص في ولايات واشنطن وكاليفورنيا وأوريجون بعد عطلة نهاية أسبوع شهدت عواصف شتوية، وهي مقدمة لطقس عاصف من المتوقع أن يضرب القارة خلال عطلة عيد الميلاد. وحذر المسؤولون في كندا والولايات المتحدة المسافرين من الاستعداد لأي اضطرابات، حيث من المتوقع أن تؤدي العاصفة الشتوية القوية إلى سرعة رياح خطيرة وتساقط ثلوج كثيفة. ومن المتوقع أن يصل النظام إلى الساحل الشرقي للولايات المتحدة يوم الثلاثاء ويستمر حتى يوم الجمعة، يوم عيد الميلاد. وفي الوقت نفسه، توقع المسؤولون الأمريكيون أن يكون موسم العطلات هذا واحدًا من أكثر المواسم ازدحامًا بالسفر الجوي خلال العشرين عامًا الماضية، حيث من المتوقع أن يصل عدد المسافرين إلى 18 مليون مسافر. وفي ولاية واشنطن، انقطعت الكهرباء عن ما يقرب من 232 ألف عميل مساء الاثنين، وفقًا لموقع Poweroutage.us. كما انقطعت الكهرباء عن نحو 27 ألف شخص في أوريجون و16 ألفًا في كاليفورنيا. سجلت مدينة سياتل 5 بوصات (13 سم) من الثلوج يوم الأحد، وهو رقم أقل مما تراه المدينة عادة خلال عام كامل، وهو 6.3 بوصات. شهد مطار سياتل تأخيرات واسعة النطاق يوم الأحد، حيث أفاد بعض الركاب أنهم تركوا في طائرات جالسة على المدرج لأكثر من ست ساعات. أصدرت إدارة الطيران الفيدرالية (FAA) توقفًا أرضيًا كاملاً بسبب الطقس. وتوقعت هيئة الأرصاد الجوية الوطنية (NWS) تساقط الثلوج بما يصل إلى 9 بوصات (22 سم) في الأجزاء الجنوبية من ولاية أوريغون وشمال كاليفورنيا. وتم إلغاء ما يقرب من 300 رحلة طيران من وإلى سياتل يوم الاثنين وتأخير 600 رحلة أخرى، وفقًا لموقع Flightaware.com. وبشكل عام، شهدت ما يقرب من 6500 رحلة جوية من وإلى الولايات المتحدة تأخيرات يوم الاثنين، بينما تم إلغاء 1130 رحلة جوية. ومن المتوقع أن تتحرك العواصف شرقا على مدار الأسبوع لتضرب مينيسوتا وويسكونسن وأجزاء أخرى من الغرب الأوسط. ومن المتوقع أيضًا أن تؤثر على ساحل الخليج الأمريكي، بما في ذلك ألاباما وميسيسيبي ولويزيانا. ومن المتوقع أن يتأثر ما يقرب من 300 مليون شخص بالعاصفة التي تجتاح البلاد، وفقا لشبكة سي بي إس نيوز، شريكة بي بي سي في الولايات المتحدة. ومن المتوقع هطول أمطار غزيرة في الجنوب الشرقي حول جورجيا وفلوريدا وكارولينا، قبل أن تتجه الرياح القوية شمالا إلى واشنطن العاصمة ونيويورك. يمكن أن تصل سرعة الرياح إلى 70 ميلاً في الساعة (113 كم / ساعة). وقالت هيئة الأرصاد الجوية في ساوث كارولينا: \"الثقة في هطول أمطار غزيرة واسعة النطاق من الأربعاء إلى الخميس مستمرة في التزايد\". \"يمكن أن تشهد معظم مناطق جنوب شرق جورجيا وكارولينا الجنوبية سقوط أمطار تزيد عن بوصتين، بما في ذلك احتمال حدوث بعض الفيضانات المحلية\". وفي ألاباما، قالت هيئة الأرصاد الجوية إن \"احتمال حدوث عواصف شديدة يبدو بشكل رئيسي من ليلة الثلاثاء إلى الأربعاء، مع احتمال حدوث رياح مدمرة وبعض الأعاصير\". وتأثر الساحل الشرقي لكندا بالفعل بالعواصف الشتوية، مما أدى إلى انقطاع التيار الكهربائي وإغلاق المدارس في نيوفاوندلاند. وفي مطار سانت جون في نيوفاوندلاند، تم إلغاء جميع الرحلات الجوية المغادرة ومعظم الرحلات القادمة يوم الاثنين، وفقا للمطار. وقال خبراء الأرصاد هناك إنه من المتوقع أن تستمر الثلوج الكثيفة والرياح القوية التي تصل سرعتها إلى 68 ميلاً في الساعة (109 كم / ساعة) حتى مساء الاثنين، قبل أن تتراجع يوم الثلاثاء. وقال فينس ماكنزي، رئيس إطفاء غراند فولز-ويندسور، لشبكة سي بي سي نيوز: “يجب على أي شخص في وسط نيوفاوندلاند على الطريق السريع أن يكون على الطريق السريع فقط إذا كانت هناك حالة طوارئ مطلقة للحياة أو الموت”. وفي الوقت نفسه، تتجه العواصف إلى المقاطعات الغربية، بما في ذلك ألبرتا وساسكاتشوان، والتي تخضع لتحذيرات من الثلوج والعواصف الثلجية. من المتوقع أن تشهد أجزاء من ألبرتا تساقط ثلوج يتراوح من 15 إلى 23 بوصة (40 إلى 60 سم). ستضرب عاصفة شتوية كبرى جنوب ساسكاتشوان يوم الاثنين، ومن المتوقع أن تستمر حتى يوم الثلاثاء، حيث من المتوقع أيضًا تساقط ثلوج كثيفة. وفي الولايات المتحدة، يمكن أن تؤدي الظروف إلى عرقلة رحلات العطلات المزدحمة بالفعل، خاصة في الأيام التي تسبق عيد الميلاد، وقد تتسبب في اضطرابات كبيرة. وقال وزير النقل الأمريكي شون دافي الأسبوع الماضي: \"من المتوقع أن يكون اليوم الأكثر ازدحاما للسفر الجوي هذا الموسم هو 23 ديسمبر\"، مضيفا أنه من المتوقع إقلاع رحلات إضافية بنسبة 4% هذا العام مقارنة بالعام الماضي. إدارة أمن النقل (TSA)، التي تشرف على أمن الركاب في المطار"
+    "body": "انقطعت الكهرباء عن مئات الآلاف من الأشخاص في ولايات واشنطن وكاليفورنيا وأوريجون بعد عطلة نهاية أسبوع شهدت عواصف شتوية، وهي مقدمة لطقس عاصف من المتوقع أن يضرب القارة خلال عطلة عيد الميلاد. وحذر المسؤولون في كندا والولايات المتحدة المسافرين من الاستعداد لأي اضطرابات، حيث من المتوقع أن تؤدي العاصفة الشتوية القوية إلى سرعة رياح خطيرة وتساقط ثلوج كثيفة. ومن المتوقع أن يصل النظام إلى الساحل الشرقي للولايات المتحدة يوم الثلاثاء ويستمر حتى يوم الجمعة، يوم عيد الميلاد. وفي الوقت نفسه، توقع المسؤولون الأمريكيون أن يكون موسم العطلات هذا واحدًا من أكثر المواسم ازدحامًا بالسفر الجوي خلال العشرين عامًا الماضية، حيث من المتوقع أن يصل عدد المسافرين إلى 18 مليون مسافر. وفي ولاية واشنطن، انقطعت الكهرباء عن ما يقرب من 232 ألف عميل مساء الاثنين، وفقًا لموقع Poweroutage.us. كما انقطعت الكهرباء عن نحو 27 ألف شخص في ولاية أوريجون و16 ألفًا في كاليفورنيا. سجلت مدينة سياتل 5 بوصات (13 سم) من الثلوج يوم الأحد، وهو رقم أقل مما تراه المدينة عادة خلال عام كامل، وهو 6.3 بوصات. شهد مطار سياتل تأخيرات واسعة النطاق يوم الأحد، حيث أفاد بعض الركاب أنهم تركوا في طائرات جالسة على المدرج لأكثر من ست ساعات. أصدرت إدارة الطيران الفيدرالية (FAA) توقفًا أرضيًا كاملاً بسبب الطقس. وتوقعت هيئة الأرصاد الجوية الوطنية (NWS) تساقط الثلوج بما يصل إلى 9 بوصات (22 سم) في الأجزاء الجنوبية من ولاية أوريغون وشمال كاليفورنيا. وتم إلغاء ما يقرب من 300 رحلة طيران من وإلى سياتل يوم الاثنين وتأخير 600 رحلة أخرى، وفقًا لموقع Flightaware.com. وبشكل عام، شهدت ما يقرب من 6500 رحلة جوية من وإلى الولايات المتحدة تأخيرات يوم الاثنين، بينما تم إلغاء 1130 رحلة جوية. ومن المتوقع أن تتحرك العواصف شرقا على مدار الأسبوع لتضرب مينيسوتا وويسكونسن وأجزاء أخرى من الغرب الأوسط. ومن المتوقع أيضًا أن تؤثر على ساحل الخليج الأمريكي، بما في ذلك ألاباما وميسيسيبي ولويزيانا. ومن المتوقع أن يتأثر ما يقرب من 300 مليون شخص بالعاصفة التي تجتاح البلاد، وفقا لشبكة سي بي إس نيوز، شريكة بي بي سي في الولايات المتحدة. ومن المتوقع هطول أمطار غزيرة في الجنوب الشرقي حول جورجيا وفلوريدا وكارولينا، قبل أن تتجه الرياح القوية شمالا إلى واشنطن العاصمة ونيويورك. يمكن أن تصل سرعة الرياح إلى 70 ميلاً في الساعة (113 كم / ساعة). وقالت هيئة الأرصاد الجوية في ساوث كارولينا: \"الثقة في هطول أمطار غزيرة واسعة النطاق من الأربعاء إلى الخميس مستمرة في التزايد\". \"يمكن أن تشهد معظم مناطق جنوب شرق جورجيا وكارولينا الجنوبية سقوط أمطار تزيد عن بوصتين، بما في ذلك احتمال حدوث بعض الفيضانات المحلية\". وفي ألاباما، قالت هيئة الأرصاد الجوية إن \"احتمال حدوث عواصف شديدة يبدو بشكل رئيسي من ليلة الثلاثاء إلى الأربعاء، مع احتمال حدوث رياح مدمرة وبعض الأعاصير\". وتأثر الساحل الشرقي لكندا بالفعل بالعواصف الشتوية، مما أدى إلى انقطاع التيار الكهربائي وإغلاق المدارس في نيوفاوندلاند. وفي مطار سانت جون في نيوفاوندلاند، تم إلغاء جميع الرحلات الجوية المغادرة ومعظم الرحلات القادمة يوم الاثنين، وفقا للمطار. وقال خبراء الأرصاد هناك إنه من المتوقع أن تستمر الثلوج الكثيفة والرياح القوية التي تصل سرعتها إلى 68 ميلاً في الساعة (109 كم / ساعة) حتى مساء الاثنين، قبل أن تتراجع يوم الثلاثاء. وقال فينس ماكنزي، رئيس إطفاء غراند فولز-ويندسور، لشبكة سي بي سي نيوز: “يجب على أي شخص في وسط نيوفاوندلاند على الطريق السريع أن يكون على الطريق السريع فقط إذا كانت هناك حالة طوارئ مطلقة للحياة أو الموت”. وفي الوقت نفسه، تتجه العواصف إلى المقاطعات الغربية، بما في ذلك ألبرتا وساسكاتشوان، والتي تخضع لتحذيرات من الثلوج والعواصف الثلجية. من المتوقع أن تشهد أجزاء من ألبرتا تساقط ثلوج يتراوح من 15 إلى 23 بوصة (40 إلى 60 سم). ستضرب عاصفة شتوية كبرى جنوب ساسكاتشوان يوم الاثنين، ومن المتوقع أن تستمر حتى يوم الثلاثاء، حيث من المتوقع أيضًا تساقط ثلوج كثيفة. وفي الولايات المتحدة، يمكن أن تؤدي الظروف إلى عرقلة رحلات العطلات المزدحمة بالفعل، خاصة في الأيام التي تسبق عيد الميلاد، وقد تتسبب في اضطرابات كبيرة. وقال وزير النقل الأمريكي شون دافي الأسبوع الماضي: \"من المتوقع أن يكون اليوم الأكثر ازدحاما للسفر الجوي هذا الموسم هو 23 ديسمبر\"، مضيفا أنه من المتوقع إقلاع رحلات إضافية بنسبة 4% هذا العام مقارنة بالعام الماضي. إدارة أمن النقل (TSA)، التي تشرف على أمن الركاب في المطار"
    }
   }
  },
@@ -4023,12 +3983,12 @@
    "ts": 1797877892000,
    "cat": "سياسة",
    "country": "أمريكا",
-   "score": 65.67164249999999,
+   "score": 65.30713916666666,
    "verifiedBy": [
     "Egyptian Gazette",
     "BBC World"
    ],
-   "verifiedAt": 1797911167849,
+   "verifiedAt": 1797911760583,
    "matches": 2,
    "world": true,
    "realImg": "https://egyptian-gazette.com/wp-content/uploads/2026/12/IMG_1022.webp",
@@ -4185,12 +4145,12 @@
    "ts": 1797910718000,
    "cat": "اقتصاد",
    "country": "إيران",
-   "score": 68.73197583333334,
+   "score": 68.36747249999999,
    "verifiedBy": [
     "BBC عربي",
     "CNN عربي"
    ],
-   "verifiedAt": 1797911167849,
+   "verifiedAt": 1797911760582,
    "matches": 2,
    "world": true,
    "realImg": "https://ichef.bbci.co.uk/news/1200/branded_arabic/3496/live/ac69a310-fdb8-11f1-8746-d5eb850fe69a.jpg",
@@ -4520,12 +4480,12 @@
    "ts": 1797886213000,
    "cat": "فن",
    "country": "",
-   "score": 64.75669805555555,
+   "score": 64.39219472222223,
    "verifiedBy": [
     "Al Jazeera English",
     "Daily News Egypt فن"
    ],
-   "verifiedAt": 1797911167849,
+   "verifiedAt": 1797911760583,
    "matches": 2,
    "world": false,
    "realImg": "https://www.aljazeera.com/wp-content/uploads/2026/12/wide-clean-1797886129.jpg?resize=1920%2C1080&amp;quality=80",
@@ -5209,20 +5169,21 @@
    "ts": 1797889865000,
    "cat": "سياسة",
    "country": "",
-   "score": 71.98847583333333,
+   "score": 71.62397250000001,
    "verifiedBy": [
-    "CNN عربي"
+    "CNN عربي",
+    "المصري اليوم"
    ],
-   "verifiedAt": 1797911167848,
-   "matches": 1,
+   "verifiedAt": 1797911760582,
+   "matches": 4,
    "world": false,
    "realImg": "https://media.cnn.com/api/v1/images/stellar/prod/353338.jpg?c=16x9&q=w_800,c_fill",
    "realVideo": "",
    "hasRealMedia": true,
    "imgLicensed": false,
-   "singleSource": true,
-   "breaking": true,
-   "breakingSince": 1797911167848,
+   "singleSource": false,
+   "breaking": false,
+   "breakingSince": 0,
    "numbersRemoved": [
     "2027",
     "2031"
@@ -5456,12 +5417,12 @@
    "ts": 1797878075000,
    "cat": "اقتصاد",
    "country": "",
-   "score": 64.78347583333333,
+   "score": 64.4189725,
    "verifiedBy": [
     "الجزيرة نت",
     "سكاي نيوز عربية"
    ],
-   "verifiedAt": 1797911167849,
+   "verifiedAt": 1797911760583,
    "matches": 2,
    "world": false,
    "realImg": "https://www.aljazeera.net/wp-content/uploads/2026/12/1economi-1797591834.jpg?resize=1920%2C1440",
@@ -5540,11 +5501,11 @@
    "ts": 1797903315000,
    "cat": "تكنولوجيا",
    "country": "أمريكا",
-   "score": 59.207920277777774,
+   "score": 58.84341694444444,
    "verifiedBy": [
     "BBC World"
    ],
-   "verifiedAt": 1797911167850,
+   "verifiedAt": 1797911760583,
    "matches": 1,
    "world": true,
    "realImg": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/570f/live/829ab9b0-fd82-11f1-993b-a72b9521925d.jpg",
@@ -5822,11 +5783,11 @@
    "ts": 1797890870000,
    "cat": "عربي",
    "country": "إيران",
-   "score": 64.78604183333333,
+   "score": 64.23813916666666,
    "verifiedBy": [
     "الأناضول"
    ],
-   "verifiedAt": 1797910864921,
+   "verifiedAt": 1797911760583,
    "matches": 1,
    "world": true,
    "realImg": "https://web-cdnprod.aa.com.tr/uploads/Contents/2026/12/22/thumbs_b_c_c600416edbadaf4cc74e545eef20394f.jpg",
@@ -5835,7 +5796,7 @@
    "imgLicensed": false,
    "singleSource": true,
    "breaking": true,
-   "breakingSince": 1797907539191,
+   "breakingSince": 1797911760583,
    "numbersRemoved": [],
    "ar": {
     "title": "إيران: اشتعال ناقلة نفط اصطدمت بلغم شرقي مضيق هرمز",
@@ -5862,14 +5823,14 @@
    "ts": 1797892210000,
    "cat": "سياسة",
    "country": "",
-   "score": 57.42153138888889,
+   "score": 57.057028055555556,
    "verifiedBy": [
     "BBC عربي",
     "القدس العربي",
     "الجزيرة نت",
     "فرانس 24 عربي"
    ],
-   "verifiedAt": 1797911167850,
+   "verifiedAt": 1797911760584,
    "matches": 4,
    "world": false,
    "realImg": "https://ichef.bbci.co.uk/news/1200/branded_arabic/aa68/live/ffc511b0-fd8c-11f1-9eda-0d0dc08741bc.jpg",
@@ -6026,11 +5987,11 @@
    "ts": 1797892018000,
    "cat": "رياضة",
    "country": "قطر",
-   "score": 31.304198055555553,
+   "score": 30.93969472222222,
    "verifiedBy": [
     "الأناضول"
    ],
-   "verifiedAt": 1797911167854,
+   "verifiedAt": 1797911760586,
    "matches": 1,
    "world": true,
    "realImg": "https://web-cdnprod.aa.com.tr/uploads/Contents/2026/12/22/thumbs_b_c_df8fc26b344f0e1e3cc87bb0de3ff2e0.jpg",
@@ -6193,11 +6154,11 @@
    "ts": 1797894502000,
    "cat": "رياضة",
    "country": "",
-   "score": 34.00559738888889,
+   "score": 33.45769472222222,
    "verifiedBy": [
     "الشرق الأوسط"
    ],
-   "verifiedAt": 1797910864925,
+   "verifiedAt": 1797911760586,
    "matches": 1,
    "world": false,
    "realImg": "https://static.srpcdigital.com/styles/1200x600/public/2026-12/1920788.jpeg.webp?VersionId=0dkZpj4Yu5hAnp0iuh5qwgrjrQ9QEXmd",
@@ -6206,7 +6167,7 @@
    "imgLicensed": false,
    "singleSource": true,
    "breaking": true,
-   "breakingSince": 1797907539195,
+   "breakingSince": 1797911760586,
    "numbersRemoved": [],
    "ar": {
     "title": "الدوري الإسباني: وليامز يقود بلباو لإسقاط بيتيس بتسعة لاعبين",
@@ -6353,12 +6314,12 @@
    "ts": 1797894752000,
    "cat": "رياضة",
    "country": "",
-   "score": 35.97497583333333,
+   "score": 35.6104725,
    "verifiedBy": [
     "سكاي نيوز عربية",
     "عربي21"
    ],
-   "verifiedAt": 1797911167854,
+   "verifiedAt": 1797911760586,
    "matches": 4,
    "world": false,
    "realImg": "https://www.skynewsarabia.com/images/v1/2026/12/22/1912782/1200/630/1-1912782.jpg",
@@ -7049,11 +7010,11 @@
    "ts": 1797894486000,
    "cat": "عربي",
    "country": "",
-   "score": 49.812420277777775,
+   "score": 49.447916944444444,
    "verifiedBy": [
     "الشرق الأوسط"
    ],
-   "verifiedAt": 1797911167851,
+   "verifiedAt": 1797911760584,
    "matches": 1,
    "world": false,
    "realImg": "https://static.srpcdigital.com/styles/1200x600/public/2026-12/1920787.jpeg.webp?VersionId=PP8m_sbX1FeFGcAKZZQVHHYl54Jdsdl_",
@@ -7092,12 +7053,12 @@
    "ts": 1797865180000,
    "cat": "اقتصاد",
    "country": "",
-   "score": 37.90319805555555,
+   "score": 37.53869472222222,
    "verifiedBy": [
     "الشرق الأوسط",
     "الرؤية عمان"
    ],
-   "verifiedAt": 1797911167853,
+   "verifiedAt": 1797911760586,
    "matches": 2,
    "world": false,
    "realImg": "https://static.srpcdigital.com/styles/1200x600/public/2026-12/1920193.jpeg.webp?VersionId=d0fyY0PisacFY2FOF1t3Mmj891A05pJH",
@@ -7133,12 +7094,12 @@
    "ts": 1797899580000,
    "cat": "عربي",
    "country": "سوريا",
-   "score": 71.92542027777777,
+   "score": 71.56091694444444,
    "verifiedBy": [
     "CNN عربي",
     "القدس العربي دولي"
    ],
-   "verifiedAt": 1797911167848,
+   "verifiedAt": 1797911760582,
    "matches": 3,
    "world": true,
    "realImg": "https://media.cnn.com/api/v1/images/stellar/prod/353348.jpg?c=16x9&q=w_800,c_fill",
@@ -7382,12 +7343,12 @@
    "ts": 1797874553000,
    "cat": "سياسة",
    "country": "إسرائيل",
-   "score": 64.81454183333334,
+   "score": 64.26663916666666,
    "verifiedBy": [
     "المصري اليوم",
     "سكاي نيوز عربية"
    ],
-   "verifiedAt": 1797910864921,
+   "verifiedAt": 1797911760583,
    "matches": 2,
    "world": true,
    "realImg": "https://mediaaws-live.almasryalyoum.com/almasryalyoum/uploads/images/2026/12/21/2183882.webp",
@@ -7423,12 +7384,12 @@
    "ts": 1797869513000,
    "cat": "سياسة",
    "country": "",
-   "score": 61.73454183333333,
+   "score": 61.186639166666666,
    "verifiedBy": [
     "المصري اليوم",
     "اليوم السابع"
    ],
-   "verifiedAt": 1797910864922,
+   "verifiedAt": 1797911760583,
    "matches": 2,
    "world": false,
    "realImg": "https://mediaaws-live.almasryalyoum.com/almasryalyoum/uploads/images/2026/12/21/2183807.jfif",
@@ -7464,12 +7425,12 @@
    "ts": 1797899804000,
    "cat": "سياسة",
    "country": "المغرب",
-   "score": 59.062309166666665,
+   "score": 58.697805833333334,
    "verifiedBy": [
     "القدس العربي دولي",
     "الجزيرة نت"
    ],
-   "verifiedAt": 1797911167850,
+   "verifiedAt": 1797911760583,
    "matches": 2,
    "world": true,
    "realImg": "https://cdn.alquds.com/uploads/5cc6d7a1e7e514005d43c5c04556c8e3.jpg",
@@ -7546,14 +7507,13 @@
    "ts": 1797846842000,
    "cat": "صحة",
    "country": "",
-   "score": 41.696642499999996,
+   "score": 41.332139166666664,
    "verifiedBy": [
     "BBC عربي",
-    "الشرق الأوسط",
-    "المصري اليوم"
+    "الشرق الأوسط"
    ],
-   "verifiedAt": 1797911167853,
-   "matches": 5,
+   "verifiedAt": 1797911760585,
+   "matches": 3,
    "world": false,
    "realImg": "https://ichef.bbci.co.uk/news/1200/branded_arabic/d86b/live/08dfa300-fd24-11f1-857b-116d6e26972c.jpg",
    "realVideo": "",
@@ -7567,12 +7527,12 @@
    ],
    "ar": {
     "title": "وداعاً محمد منير.. حكاية صوت غيّر وجه الأغنية المصرية",
-    "summary": "لم تكن علاقة الفنان محمد منير بجمهوره مجرد ارتباط بمطرب يقدم أغنيات مختلفة، لكنها تحولت على مدار سنوات طويلة إلى حالة من الانتماء جمعت أجيالًا متعددة تحت اسم «المنايرة»، الذين لم ي",
+    "summary": "لم تكن الموسيقى العشق الوحيد في حياة الفنان المصري محمد منير، الذي رحل عن عالمنا تاركاً إرثاً فنياً استثنائياً، فقد احتلت كرة القدم مساحة كبيرة في قلب «الكينغ»",
     "body": "رحل عن عالمنا الفنان المصري محمد منير، بعد رحلة استثنائية من العطاء الموسيقي والغنائي، مزج خلالها تراث النوبة حيث نشأ، بإيقاعات الجاز والريغي والراي، وألوان موسيقية من أنحاء العالم، ليصنع لنفسه مساحة خاصة في الموسيقى العربية، ويُلقب بين جمهوره ب\"الملك\"."
    },
    "en": {
     "title": "Goodbye Mohamed Mounir... the story of a voice that changed the face of Egyptian song",
-    "summary": "The artist Mohamed Mounir’s relationship with his fans was not just a connection with a singer who performed different songs, but it transformed over many years into a state of belonging that brought together multiple generations under the name “Al-Manayra,” who did not",
+    "summary": "Music was not the only love in the life of the Egyptian artist Mohamed Mounir, who passed away from our world leaving an exceptional artistic legacy. Football occupied a large space in the heart of “The King.”",
     "body": "The Egyptian artist Mohamed Mounir left our world, after an exceptional journey of musical and singing talent, during which he mixed the heritage of Nubia, where he grew up, with the rhythms of jazz, reggae, and rai, and musical colors from around the world, to create a special space for himself in Arabic music, and he was nicknamed “The King” among his fans."
    }
   }
@@ -7673,13 +7633,13 @@
    "ts": 1797902797000,
    "cat": "سياسة",
    "country": "لبنان",
-   "score": 60.89136472222222,
+   "score": 60.52686138888889,
    "verifiedBy": [
     "عربي21",
     "سكاي نيوز عربية",
     "الشرق الأوسط"
    ],
-   "verifiedAt": 1797911167850,
+   "verifiedAt": 1797911760583,
    "matches": 3,
    "world": true,
    "realImg": "",
@@ -7795,11 +7755,11 @@
    "ts": 1797903641000,
    "cat": "سياسة",
    "country": "روسيا",
-   "score": 63.4071425,
+   "score": 63.04263916666667,
    "verifiedBy": [
     "سكاي نيوز عربية"
    ],
-   "verifiedAt": 1797911167849,
+   "verifiedAt": 1797911760583,
    "matches": 1,
    "world": true,
    "realImg": "https://www.skynewsarabia.com/images/v1/2026/12/22/1912786/1200/630/1-1912786.jpg",
@@ -7875,12 +7835,12 @@
    "ts": 1797899313000,
    "cat": "سياسة",
    "country": "أمريكا",
-   "score": 58.76225361111111,
+   "score": 58.397750277777774,
    "verifiedBy": [
     "القدس العربي",
     "عربي21"
    ],
-   "verifiedAt": 1797911167850,
+   "verifiedAt": 1797911760583,
    "matches": 2,
    "world": true,
    "realImg": "https://www.alquds.co.uk/wp-content/uploads/2026/12/1-82-730x438-2.jpg",
@@ -7959,11 +7919,11 @@
    "ts": 1797893723000,
    "cat": "سياسة",
    "country": "",
-   "score": 56.71313611111111,
+   "score": 55.98163916666667,
    "verifiedBy": [
     "الجزيرة نت"
    ],
-   "verifiedAt": 1797910564173,
+   "verifiedAt": 1797911760584,
    "matches": 1,
    "world": false,
    "realImg": "https://www.aljazeera.net/wp-content/uploads/2026/05/reuters_69fc510a-1778143498.jpg?resize=1200%2C675",
@@ -7972,7 +7932,7 @@
    "imgLicensed": false,
    "singleSource": true,
    "breaking": true,
-   "breakingSince": 1797910564173,
+   "breakingSince": 1797911760584,
    "numbersRemoved": [
     "2026"
    ],
@@ -7984,7 +7944,7 @@
    "en": {
     "title": "“Christ” and a torrent of threats... Trump’s tumultuous year on Truth Social",
     "summary": "A Guardian report monitored Trump's activity on Truth Social during the period, where thousands of posts mixed military threats, political and personal attacks, and images generated by artificial intelligence, in a scene that reflects a controversial style of governance.",
-    "body": "US President Donald Trump transformed thousands of his posts on the Truth Social platform throughout 2026 into a mixture of military threats, personal attacks, artificial intelligence-generated images, and controversial political claims, a mixture that paints a turbulent picture of a government in which presidential communication intersects with digital provocation. Trump began the year by escalating his rhetoric regarding the island of Greenland, considering American control of it a necessity for national and global security. He posted private messages he received from French President Emmanuel Macron, then shared an AI-generated photo showing him with his deputy and foreign minister raising the American flag over the island. He also defended an immigration officer who killed American citizen Renee Nicole Goode, accusing the victim of trying to run him over, based on an edited and misleading video clip. Trump sparked widespread anger after he posted a clip depicting former President Barack Obama and his wife, Michelle, in the form of two monkeys. He later deleted the post, placing responsibility on an employee. In the same month, he announced the start of American military operations against Iran, and published a video speech in which he announced the start of the confrontation, before confirming the killing of Iranian guide Ali Khamenei. Trump claimed that the United States had destroyed Iran's entire military capabilities, then threatened to target power plants if Tehran did not open the Strait of Hormuz. He used direct escalatory language, concluding his threat with his usual phrase: Thank you for your interest in this matter. He also celebrated the death of former FBI Director Robert Mueller, who led the investigation into Russian interference in the US elections. The escalation reached an unprecedented level when Trump threatened to destroy Iranian civilization, saying that an entire civilization might be destroyed. The post raised concerns about his mental competency and prompted lawmakers to demand a comprehensive medical and psychological evaluation. He also attacked Pope Leo Trump renewed his talk about annexing Canada, and shared content depicting the character Naruto from the world of Japanese cartoons. He also entered into an argument with Italian Prime Minister Giorgia Meloni, accusing her of seeking to gain his popularity. He continued his attack on Meloni, and posted a picture of her looking at him with admiration. He also announced the end of the ceasefire with Iran, and launched a new attack on its leadership, before publishing 35 publications within 90 minutes that dealt with the elections, the Nobel Prize, and the Strait of Hormuz. His accounts were filled with artificial intelligence-generated images showing him as Elvis Presley, and others grouping him with aliens and the first American president, George Washington. He went further by announcing that Lake Ontario would be renamed \"Lake America,\" before issuing an executive order to do so. He continued to post strange pictures, including one that gathered him with frightening actors and robots, and another declaring that the moon belongs to the United States, in a continuous display of his political and digital imagination. Trump called for replacing the term artificial intelligence with the term “superintelligence,” and considered those who disagreed with it as enemies. He also posted a shocking clip of a tiger attacking a British young man, then a fake video showing him wrestling with the animal. After the Republicans lost the midterm elections, Trump justified the defeat by saying that he was not a candidate on the ballot. Then he questioned the integrity of the elections, and posted a photo of himself with Russian President Vladimir Putin, before sending a hostile Thanksgiving greeting. As the countdown to the end of the year began, Trump attacked the Federal Reserve because of its refusal to lower interest rates, and continued to publish pictures glorifying his achievements and projects, which made Truth Social appear to be an extension of his political struggles and showmanship, rather than an official channel for presidential communication."
+    "body": "US President Donald Trump transformed thousands of his posts on the Truth Social platform throughout 2026 into a mixture of military threats, personal attacks, artificial intelligence-generated images, and controversial political claims, a mixture that paints a turbulent picture of a government in which presidential communication intersects with digital provocation. Trump began the year by escalating his rhetoric regarding the island of Greenland, considering American control of it a necessity for national and global security. He posted private messages he received from French President Emmanuel Macron, then shared an AI-generated photo showing him with his deputy and foreign minister raising the American flag over the island. He also defended an immigration officer who killed American citizen Renee Nicole Goode, accusing the victim of trying to run him over, based on an edited and misleading video clip. Trump sparked widespread anger after he posted a clip depicting former President Barack Obama and his wife, Michelle, in the form of two monkeys. He later deleted the post, placing responsibility on an employee. In the same month, he announced the start of American military operations against Iran, and published a video speech in which he announced the start of the confrontation, before confirming the killing of Iranian guide Ali Khamenei. Trump claimed that the United States had destroyed Iran's entire military capabilities, then threatened to target power plants if Tehran did not open the Strait of Hormuz. He used direct escalatory language, concluding his threat with his usual phrase: Thank you for your interest in this matter. He also celebrated the death of former FBI Director Robert Mueller, who led the investigation into Russian interference in the US elections. The escalation reached an unprecedented level when Trump threatened to destroy Iranian civilization, saying that an entire civilization might be destroyed. The post raised concerns about his mental competency and prompted lawmakers to demand a comprehensive medical and psychological evaluation. He also attacked Pope Leo Trump renewed his talk about annexing Canada, and shared content depicting the character Naruto from the world of Japanese cartoons. He also entered into an argument with Italian Prime Minister Giorgia Meloni, accusing her of seeking to gain his popularity. He continued his attack on Meloni, and posted a picture of her looking at him with admiration. He also announced the end of the ceasefire with Iran, and launched a new attack on its leadership, before publishing 35 publications within 90 minutes that dealt with the elections, the Nobel Prize, and the Strait of Hormuz. His accounts were filled with artificial intelligence-generated images showing him in the form of Elvis Presley, and others grouping him with aliens and the first American president, George Washington. He went further by announcing that Lake Ontario would be renamed \"Lake America,\" before issuing an executive order to do so. He continued to post strange pictures, including one that gathered him with frightening actors and robots, and another declaring that the moon belongs to the United States, in a continuous display of his political and digital imagination. Trump called for replacing the term artificial intelligence with the term “superintelligence,” and considered those who disagreed with it as enemies. He also posted a shocking clip of a tiger attacking a British young man, then a fake video showing him wrestling with the animal. After the Republicans lost the midterm elections, Trump justified the defeat by saying that he was not a candidate on the ballot. Then he questioned the integrity of the elections, and posted a photo of himself with Russian President Vladimir Putin, before sending a hostile Thanksgiving greeting. As the countdown to the end of the year began, Trump attacked the Federal Reserve because of its refusal to lower interest rates, and continued to publish pictures glorifying his achievements and projects, which made Truth Social appear to be an extension of his political struggles and showmanship, rather than an official channel for presidential communication."
    }
   }
  },
@@ -8125,12 +8085,12 @@
    "ts": 1797906301000,
    "cat": "سياسة",
    "country": "المغرب",
-   "score": 63.03269805555556,
+   "score": 62.668194722222225,
    "verifiedBy": [
     "القدس العربي دولي",
     "القدس العربي"
    ],
-   "verifiedAt": 1797911167849,
+   "verifiedAt": 1797911760583,
    "matches": 2,
    "world": true,
    "realImg": "https://cdn.alquds.com/uploads/a755b15cd251e0e8e4473f1c152dbf1e.png",
@@ -8166,12 +8126,12 @@
    "ts": 1797906189000,
    "cat": "اقتصاد",
    "country": "أمريكا",
-   "score": 62.96425361111111,
+   "score": 62.59975027777778,
    "verifiedBy": [
     "القدس العربي دولي",
     "الشرق الأوسط"
    ],
-   "verifiedAt": 1797911167849,
+   "verifiedAt": 1797911760583,
    "matches": 2,
    "world": true,
    "realImg": "https://cdn.alquds.com/uploads/d49c2950178d648a0994962bd96df471.jpg",
@@ -8292,11 +8252,11 @@
    "ts": 1797906432000,
    "cat": "عالمي",
    "country": "الهند",
-   "score": 60.11275361111111,
+   "score": 59.74825027777778,
    "verifiedBy": [
     "NYT World"
    ],
-   "verifiedAt": 1797911167850,
+   "verifiedAt": 1797911760583,
    "matches": 1,
    "world": true,
    "realImg": "",
@@ -8332,11 +8292,11 @@
    "ts": 1797906380000,
    "cat": "سياسة",
    "country": "أمريكا",
-   "score": 67.08097583333333,
+   "score": 66.71647250000001,
    "verifiedBy": [
     "Al Jazeera English"
    ],
-   "verifiedAt": 1797911167849,
+   "verifiedAt": 1797911760582,
    "matches": 2,
    "world": true,
    "realImg": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1797906352.jpg?resize=1920%2C1080&amp;quality=80",
@@ -8372,11 +8332,11 @@
    "ts": 1797907145000,
    "cat": "صحة",
    "country": "",
-   "score": 59.73187516666667,
+   "score": 59.1839725,
    "verifiedBy": [
     "سكاي نيوز عربية"
    ],
-   "verifiedAt": 1797910864922,
+   "verifiedAt": 1797911760583,
    "matches": 1,
    "world": false,
    "realImg": "https://www.skynewsarabia.com/images/v1/2026/12/22/1912790/1200/630/1-1912790.jpg",
@@ -8385,7 +8345,7 @@
    "imgLicensed": false,
    "singleSource": true,
    "breaking": true,
-   "breakingSince": 1797907539192,
+   "breakingSince": 1797911760583,
    "numbersRemoved": [],
    "ar": {
     "title": "دراسة تكشف إضافة فاكهة إلى الخبز تجعله أكثر صحة",
@@ -8535,11 +8495,11 @@
    "ts": 1797896219000,
    "cat": "سياسة",
    "country": "أمريكا",
-   "score": 57.871475833333335,
+   "score": 57.5069725,
    "verifiedBy": [
     "الجزيرة نت"
    ],
-   "verifiedAt": 1797911167850,
+   "verifiedAt": 1797911760584,
    "matches": 1,
    "world": true,
    "realImg": "https://www.aljazeera.net/wp-content/uploads/2026/03/afp_69a730c9f206-1772564682.jpg?resize=1920%2C1440",
@@ -8578,12 +8538,12 @@
    "ts": 1797908360000,
    "cat": "اقتصاد",
    "country": "الصين",
-   "score": 64.29097583333333,
+   "score": 63.9264725,
    "verifiedBy": [
     "فرانس 24 عربي",
     "الشرق الأوسط"
    ],
-   "verifiedAt": 1797911167849,
+   "verifiedAt": 1797911760583,
    "matches": 2,
    "world": true,
    "realImg": "https://s.france24.com/media/display/8d49b6dc-fdb3-11f1-a22c-93f4f5b28d02/w:1280/p:16x9/AFP-20261221-2311102555-v1-HighRes-HouseLawmakersWrapUpWorkOnCapitolHillAheadOf.jpg",
@@ -8619,12 +8579,12 @@
    "ts": 1797907135000,
    "cat": "عربي",
    "country": "إيران",
-   "score": 57.542364722222224,
+   "score": 57.177861388888886,
    "verifiedBy": [
     "فرانس 24 عربي",
     "سكاي نيوز عربية"
    ],
-   "verifiedAt": 1797911167850,
+   "verifiedAt": 1797911760584,
    "matches": 2,
    "world": true,
    "realImg": "https://s.france24.com/media/display/69f6c77c-fdb0-11f1-a6ab-b345180e84f4/w:1280/p:16x9/2026-12-21T211551Z-867720801-RC2LCPAFDNBY-RTRMADP-3-IRAQ-SECURITY.jpg",
@@ -8660,12 +8620,12 @@
    "ts": 1797909482000,
    "cat": "سياسة",
    "country": "روسيا",
-   "score": 64.9766425,
+   "score": 64.61213916666667,
    "verifiedBy": [
     "فرانس 24 عربي",
     "القدس العربي"
    ],
-   "verifiedAt": 1797911167849,
+   "verifiedAt": 1797911760583,
    "matches": 2,
    "world": true,
    "realImg": "https://s.france24.com/media/display/08af5f56-fdb5-11f1-ad1d-c96e65c7c051/w:1280/p:16x9/AFP-20261221-E36J663-v1-HighRes-UkraineRussiaConflictWar.jpg",
@@ -8701,12 +8661,12 @@
    "ts": 1797909201000,
    "cat": "اقتصاد",
    "country": "",
-   "score": 64.80492027777777,
+   "score": 64.44041694444445,
    "verifiedBy": [
     "القدس العربي دولي",
     "القدس العربي"
    ],
-   "verifiedAt": 1797911167849,
+   "verifiedAt": 1797911760583,
    "matches": 2,
    "world": false,
    "realImg": "https://cdn.alquds.com/uploads/0e760d408478a4a3abb3691c947768ce.jpg",
@@ -8742,20 +8702,21 @@
    "ts": 1797909853000,
    "cat": "عالمي",
    "country": "",
-   "score": 78.20336472222222,
+   "score": 77.83886138888889,
    "verifiedBy": [
-    "CNN عربي"
+    "CNN عربي",
+    "القدس العربي دولي"
    ],
-   "verifiedAt": 1797911167848,
-   "matches": 2,
+   "verifiedAt": 1797911760581,
+   "matches": 3,
    "world": false,
    "realImg": "https://media.cnn.com/api/v1/images/stellar/prod/353351.jpg?c=16x9&q=w_800,c_fill",
    "realVideo": "",
    "hasRealMedia": true,
    "imgLicensed": false,
-   "singleSource": true,
-   "breaking": true,
-   "breakingSince": 1797909916868,
+   "singleSource": false,
+   "breaking": false,
+   "breakingSince": 0,
    "numbersRemoved": [],
    "ar": {
     "title": "محمد منير.. \"داخلية\" مصر ترد على \"الزعم بمنع تنظيم جنازة شعبية\" لـ\"الكينغ\"",
@@ -8782,11 +8743,11 @@
    "ts": 1797910182000,
    "cat": "عالمي",
    "country": "",
-   "score": 61.404420277777774,
+   "score": 61.03991694444444,
    "verifiedBy": [
     "France 24 English"
    ],
-   "verifiedAt": 1797911167849,
+   "verifiedAt": 1797911760583,
    "matches": 2,
    "world": false,
    "realImg": "https://s.france24.com/media/display/1cc0885a-449f-11f1-9950-005056a90284/w:1280/p:16x9/2026-04-29T093535Z-973353287-RC2WYKAYW4I4-RTRMADP-3-EUROPE-BANKS-MYTHOS.jpg",
@@ -8824,11 +8785,11 @@
    "ts": 1797909849000,
    "cat": "تكنولوجيا",
    "country": "",
-   "score": 63.200920277777776,
+   "score": 62.836416944444444,
    "verifiedBy": [
     "Al Jazeera English"
    ],
-   "verifiedAt": 1797911167849,
+   "verifiedAt": 1797911760583,
    "matches": 1,
    "world": false,
    "realImg": "https://www.aljazeera.com/wp-content/uploads/2026/12/2026-12-15T011841Z_991886815_RC22ROAENKRJ_RTRMADP_3_AI-MACQUARIE-TECH-ANTHROPIC-PBC-1797908092.jpg?resize=1920%2C1440",
@@ -8864,11 +8825,11 @@
    "ts": 1797910806000,
    "cat": "سياسة",
    "country": "",
-   "score": 69.78575361111112,
+   "score": 69.42125027777777,
    "verifiedBy": [
     "Al Jazeera English"
    ],
-   "verifiedAt": 1797911167849,
+   "verifiedAt": 1797911760582,
    "matches": 1,
    "world": false,
    "realImg": "https://www.aljazeera.com/wp-content/uploads/2026/12/ap_6b29d31a8a9f8-1797903130.jpg?resize=1920%2C1440",
@@ -9018,6 +8979,47 @@
     "title": "FT.. “UEFA” opens a disciplinary investigation into the events of the match between Besiktas and Hapoel Beersheba",
     "summary": "The European Football Association (UEFA) opened a disciplinary investigation into the events that took place in the stands of the Turkish Besiktas stadium and the Israeli Hapoel Beersheba match in the Georgian city of Batumi, against the ba",
     "body": "The European Football Association (UEFA) opened a disciplinary investigation into the events that took place in the stands of the Turkish Besiktas stadium and the Israeli Hapoel Beersheba match in the Georgian city of Batumi, against the backdrop of local police intervention against fans of the Turkish team. On Monday, Besiktas Club explained that the investigation relates to the events that accompanied the match that was held on November 26, 2026, within the European League competitions, and the tensions and security interventions witnessed in the stands against a number of its fans. The club's media spokesman, Mette Duren, said on the Besiktas website that UEFA has set January 11, 2027 as the date for a hearing within the framework of disciplinary procedures, with the Disciplinary Committee announcing its decision after the end of the session. Dorin stressed that the club has not yet received any notification of imposing sanctions, stressing that the case is still in the investigation stage, and that it is incorrect to talk about Besiktas being subjected to any punishment at the present time. The match witnessed tension in the stands, after the Georgian police intervened to deal with quarrels between fans of the Turkish team, in an incident that coincided with the raising of Palestinian flags and banners supporting the Palestinian cause. The events led to the match being temporarily stopped before resuming, and Besiktas decided the confrontation in its favor with a score of 2-1. Following the incident, the Turkish club condemned what it described as the excessive use of force against its fans, demanding an investigation into the circumstances of the security intervention, while the Turkish Football Federation announced its solidarity with the club and called for those responsible for the violations to be held accountable. UEFA announced, in a statement issued on November 27, the appointment of ethics and disciplinary inspectors to investigate the events of the match, examine the available evidence, and determine the circumstances of the incident, stressing its rejection of acts of violence, chaos, and inflammatory and discriminatory behavior in stadiums. UEFA explained, in a previous statement, that the transfer of the match from Istanbul to Batumi came based on a notification from the Turkish Football Association, based on the recommendations of the local authorities regarding security considerations, indicating that the responsibility for securing the stadium lies with the competent local authorities."
+   }
+  }
+ },
+ {
+  "id": "4a0f87d898",
+  "title": "محمد منير يرحل... ويطوي «حدوتة مصرية»",
+  "label": "عربي",
+  "cat": "عربي",
+  "ts": 1797911524000,
+  "s": {
+   "link": "https://aawsat.com/node/5355448",
+   "src": "الشرق الأوسط",
+   "lang": "ar",
+   "ts": 1797911524000,
+   "cat": "عربي",
+   "country": "",
+   "score": 77.86002805555555,
+   "verifiedBy": [
+    "الشرق الأوسط",
+    "DW عربية"
+   ],
+   "verifiedAt": 1797911760581,
+   "matches": 2,
+   "world": false,
+   "realImg": "https://static.srpcdigital.com/styles/1200x600/public/2026-12/1920817_0.jpeg.webp?VersionId=RKN2izzCMetZRRAFSVYAT4O.xh_zaxaD",
+   "realVideo": "",
+   "hasRealMedia": true,
+   "imgLicensed": false,
+   "singleSource": false,
+   "breaking": false,
+   "breakingSince": 0,
+   "numbersRemoved": [],
+   "ar": {
+    "title": "محمد منير يرحل... ويطوي «حدوتة مصرية»",
+    "summary": "عن عمر بلغ 72 عاما وبعد صراع مع المرض، توفي الفنان المصري محمد منير، أحد أبرز نجوم الغناء في مصر والعالم العربي، مُنهياً بذلك مسيرة فنية استثنائية امتدت لنحو نصف قرن. محطات بارزة في حياة \"الكينج\" محمد منير.",
+    "body": "ودعت مصر أمس مطربها الكبير محمد منير الذي توفي عن عمر ناهز 72 عاماً بعد صراع مع المرض، حسبما أعلنت وزارة الثقافة المصرية.\nورحل منير بعد مشوار غنائي وفني حافل امتد لنحو 50 عاماً، قدم خلاله عشرات الألبومات الغنائية، فضلاً عن مشاركته في العديد من الأعمال السينمائية والمسرحية.\nونعى الرئيس المصري عبد الفتاح السيسي المطرب الراحل، قائلاً: «أتقدم بخالص العزاء إلى أسرة ومحبي الفنان الكبير محمد منير» ومواسياً أهله وجمهوره.\nكما نعى الدكتور مصطفى مدبولي، رئيس مجلس الوزراء المصري، الفقيد وقال إنه كان رائداً في إحياء التراث النوبي ليجذب جمهوراً عريضاً في كل العواصم، عشق موسيقاه، وتغنى بكلمات أغانيه، وعرف فيه صوتاً يعبر عن عراقة مصر ليكون بحق «حدوتة مصرية»، سترويها الأجيال المتعاقبة."
+   },
+   "en": {
+    "title": "Mohamed Mounir leaves... and folds his “Egyptian story”",
+    "summary": "At the age of 72, after a struggle with illness, Egyptian artist Mohamed Mounir, one of the most prominent singing stars in Egypt and the Arab world, died, thus ending an exceptional artistic career that spanned nearly half a century. Notable stations in the life of “King” Mohamed Mounir.",
+    "body": "Yesterday, Egypt said goodbye to its great singer Mohamed Mounir, who died at the age of 72 after a struggle with illness, according to the Egyptian Ministry of Culture. Mounir passed away after a long singing and artistic career that spanned nearly 50 years, during which he presented dozens of albums, in addition to his participation in many cinematic and theatrical works. Egyptian President Abdel Fattah El-Sisi mourned the late singer, saying: “I offer my sincere condolences to the family and fans of the great artist Mohamed Mounir,” and consoled his family and fans. Dr. Mostafa Madbouly, Egyptian Prime Minister, also mourned the deceased and said that he was a pioneer in reviving the Nubian heritage to attract a wide audience in all capitals, who loved his music, sang along with the lyrics of his songs, and knew in him a voice that expressed the ancient heritage of Egypt, to be truly an “Egyptian story,” which successive generations will narrate."
    }
   }
  }
