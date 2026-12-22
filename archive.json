@@ -1,336 +1,5 @@
 [
  {
-  "id": "0ca2644947",
-  "title": "مصرع شخصا وإصابة آخرين بحادث مروري في الشارقة",
-  "label": "عربي، الإمارات",
-  "cat": "عربي",
-  "ts": 1797884712000,
-  "s": {
-   "link": "https://www.aa.com.tr/ar/%D8%AF%D9%88%D9%84%D9%8A/%D9%85%D8%B5%D8%B1%D8%B9-12-%D8%B4%D8%AE%D8%B5%D8%A7-%D9%88%D8%A5%D8%B5%D8%A7%D8%A8%D8%A9-31-%D8%A2%D8%AE%D8%B1%D9%8A%D9%86-%D8%A8%D8%AD%D8%A7%D8%AF%D8%AB-%D9%85%D8%B1%D9%88%D8%B1%D9%8A-%D9%81%D9%8A-%D8%A7%D9%84%D8%B4%D8%A7%D8%B1%D9%82%D8%A9/4166553",
-   "src": "الأناضول",
-   "lang": "ar",
-   "ts": 1797884712000,
-   "cat": "عربي",
-   "country": "الإمارات",
-   "score": 64.13928522222221,
-   "verifiedBy": [
-    "الأناضول"
-   ],
-   "verifiedAt": 1797905766079,
-   "matches": 1,
-   "world": true,
-   "realImg": "https://web-cdnprod.aa.com.tr/uploads/Contents/2026/12/21/thumbs_b_c_bb664adfcda2064d9e75067a3cc30987.jpg",
-   "realVideo": "",
-   "hasRealMedia": true,
-   "imgLicensed": false,
-   "singleSource": true,
-   "breaking": true,
-   "breakingSince": 1797903968210,
-   "numbersRemoved": [
-    "12",
-    "31"
-   ],
-   "ar": {
-    "title": "مصرع شخصا وإصابة آخرين بحادث مروري في الشارقة",
-    "summary": "ثالث حادث مروري مميت تعلن عنه السلطات الإماراتية منذ نوفمبر الماضي",
-    "body": "أعلنت السلطات الإماراتية، الاثنين، مصرع 12 شخصا وإصابة 31 آخرين جراء حادث مروري في إمارة الشارقة.\nوأفاد الإسعاف الوطني الإماراتي في بيان، بأن حادثا مروريا وقع على شارع الإمارات، من التقاطع السابع باتجاه إمارة دبي، حيث تصادمت شاحنة وحافلة.\nوهذا ثالث حادث مروري مميت تعلن عنه السلطات الإماراتية منذ 12 نوفمبر/ تشرين الثاني الماضي، حين أعلنت وزارة الداخلية مصرع 14 شخصا وإصابة 30 آخرين جراء حادث تصادم مروري أعقبه حريق في إمارة الفجيرة شرقي البلاد.\nوفي 24 من الشهر نفسه، أعلنت الوزارة مصرع 11 شخصا جراء تصادم حافلة وشاحنة في أقصى شمالي البلاد."
-   },
-   "en": {
-    "title": "One person was killed and others injured in a traffic accident in Sharjah",
-    "summary": "The third fatal traffic accident announced by the UAE authorities since last November",
-    "body": "On Monday, the UAE authorities announced that 12 people were killed and 31 others were injured as a result of a traffic accident in the Emirate of Sharjah. The UAE National Ambulance reported in a statement that a traffic accident occurred on Emirates Road, from the seventh intersection towards the Emirate of Dubai, where a truck and a bus collided. This is the third fatal traffic accident announced by the UAE authorities since last November 12, when the Ministry of Interior announced the death of 14 people and the injury of 30 others as a result of a traffic collision followed by a fire in the emirate of Fujairah, east of the country. On the 24th of the same month, the Ministry announced the death of 11 people as a result of a bus and a truck collision in the far north of the country."
-   }
-  }
- },
- {
-  "id": "d4c403ac70",
-  "title": "صافرات الإنذار تدوي مع تعرض الكويت لهجوم إيراني",
-  "label": "سياسة، إيران",
-  "cat": "سياسة",
-  "ts": 1797898807000,
-  "s": {
-   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/22/sirens-sound-as-kuwait-comes-under-iranian-attack?traffic_source=rss",
-   "src": "Al Jazeera English",
-   "lang": "en",
-   "ts": 1797898807000,
-   "cat": "سياسة",
-   "country": "إيران",
-   "score": 61.53943066666667,
-   "verifiedBy": [
-    "Al Jazeera English"
-   ],
-   "verifiedAt": 1797912659151,
-   "matches": 1,
-   "world": true,
-   "realImg": "https://www.aljazeera.com/wp-content/uploads/2026/12/WIDE-THUMB-1797898777.jpg?resize=1920%2C1080&amp;quality=80",
-   "realVideo": "",
-   "hasRealMedia": true,
-   "imgLicensed": false,
-   "singleSource": true,
-   "breaking": true,
-   "breakingSince": 1797912361561,
-   "numbersRemoved": [],
-   "en": {
-    "title": "Sirens sound as Kuwait comes under Iranian attack",
-    "summary": "Sirens sounded across Kuwait City as the military responded to missile and drone threats.",
-    "body": "Sirens sounded across Kuwait City as the military responded to missile and drone threats. Iran’s Revolutionary Guard said it targeted a Kuwaiti base where US troops are stationed and US Patriot missile positions in response to alleged violations of Iranian airspace."
-   },
-   "ar": {
-    "title": "صافرات الإنذار تدوي مع تعرض الكويت لهجوم إيراني",
-    "summary": "دوت صفارات الإنذار في جميع أنحاء مدينة الكويت مع رد الجيش على تهديدات الصواريخ والطائرات بدون طيار.",
-    "body": "دوت صفارات الإنذار في جميع أنحاء مدينة الكويت مع رد الجيش على تهديدات الصواريخ والطائرات بدون طيار. وقال الحرس الثوري الإيراني إنه استهدف قاعدة كويتية تتمركز فيها قوات أمريكية ومواقع صواريخ باتريوت أمريكية ردا على انتهاكات مزعومة للمجال الجوي الإيراني."
-   }
-  }
- },
- {
-  "id": "856331eef2",
-  "title": "ترامب يتهم الديمقراطيين بمساعدة إيران بعد تعثر قانون الدفاع",
-  "label": "سياسة، إيران",
-  "cat": "سياسة",
-  "ts": 1797899635000,
-  "s": {
-   "link": "https://www.skynewsarabia.com/middle-east/1912785-%D8%AA%D8%B1%D8%A7%D9%85%D8%A8-%D9%8A%D8%AA%D9%87%D9%85-%D8%A7%D9%84%D8%AF%D9%8A%D9%85%D9%82%D8%B1%D8%A7%D8%B7%D9%8A%D9%8A%D9%86-%D8%A8%D9%85%D8%B3%D8%A7%D8%B9%D8%AF%D8%A9-%D8%A5%D9%8A%D8%B1%D8%A7%D9%86-%D8%AA%D8%B9%D8%AB%D8%B1-%D9%82%D8%A7%D9%86%D9%88%D9%86-%D8%A7%D9%84%D8%AF%D9%81%D8%A7%D8%B9",
-   "src": "سكاي نيوز عربية",
-   "lang": "ar",
-   "ts": 1797899635000,
-   "cat": "سياسة",
-   "country": "إيران",
-   "score": 58.23256466666666,
-   "verifiedBy": [
-    "سكاي نيوز عربية",
-    "القدس العربي"
-   ],
-   "verifiedAt": 1797915631239,
-   "matches": 2,
-   "world": true,
-   "realImg": "https://www.skynewsarabia.com/images/v1/2026/12/22/1912784/1200/630/1-1912784.jpg",
-   "realVideo": "",
-   "hasRealMedia": true,
-   "imgLicensed": false,
-   "singleSource": false,
-   "breaking": false,
-   "breakingSince": 0,
-   "numbersRemoved": [],
-   "ar": {
-    "title": "ترامب يتهم الديمقراطيين بمساعدة إيران بعد تعثر قانون الدفاع",
-    "summary": "واشنطن (الولايات المتحدة): اتهم الرئيس الأمريكي دونالد ترامب الديمقراطيين الإثنين بمساعدة إيران بعدما فشل الكونغرس المنتهية ولايته في تمرير مشروع قانون سنوي للسياسة الدفاعية، في سابقة منذ أكثر من ستة عقود. وستنتقل هذه المهمة الآن إلى الكونغرس الجديد الذي يسيطر عليه الديمقراطيون، والذي سيؤدي أعضاؤه اليمين الدستورية في يناير/ كانون الثاني، ومن المرجح أن يعمل [",
-    "body": "اتهم الرئيس الأميركي دونالد ترامب الديمقراطيين، الاثنين، بمساعدة إيران، بعدما فشل الكونغرس المنتهية ولايته في إقرار مشروع قانون سنوي للسياسة الدفاعية، في سابقة هي الأولى منذ أكثر من ستة عقود.\nوستنتقل مهمة إقرار القانون الآن إلى الكونغرس الجديد، الذي سيؤدي أعضاؤه اليمين الدستورية في يناير، وسط توقعات بأن يسعى الديمقراطيون إلى إلغاء بعض أولويات ترامب ، بما في ذلك فئة جديدة من السفن الحربية تحمل اسم الرئيس البالغ 80 عاما.\nوتضمن مشروع القانون الذي تعذر إقراره ميزانية قياسية لوزارة الدفاع بلغت 1.1 تريليون دولار لعام 2027.\nوكتب ترامب على منصته \"تروث سوشال\": \" إيران تتكبد خسائر فادحة وهي في حالة يأس تدفعها إلى السعي للاستسلام أو إبرام اتفاق، لكن الديمقراطيين منحوها للتو شهادة أمل من خلال قيامهم بعرقلة مشروع قانون تفويض الدفاع السنوي\".\nوأضاف: \"سيكلفنا ذلك وقتا وأرواحا. لكن لا تقلقوا، سننتصر رغم عرقلة الديمقراطيين. لن تمتلك إيران سلاحا نوويا أبدا!\".\nوهذه هي المرة الأولى منذ عام 1961 التي يفشل فيها الكونغرس في إقرار ما يعرف باسم \"قانون تفويض الدفاع الوطني\".\nويضع القانون قواعد ملزمة تنظم عمل الجيش، ويجيز البرامج الدفاعية ومستويات الإنفاق، لكنه لا يوفر التمويل بنفسه، إذ يتطلب ذلك تشريعا منفصلا للمخصصات المالية.\nوكان الديمقراطيون قد أدرجوا في مشروع القانون بندا يحظر تمويل أي عملية هجومية ضد إيران من دون تفويض من الكونغرس. وكان ترامب قد تجاوز الكونغرس عندما شن هجوما أميركيا إسرائيليا مشتركا على إيران في فبراير.\nويسيطر الجمهوريون حاليا على الكونغرس، لكن الديمقراطيين سيسيطرون على مجلسيه في يناير، عندما يؤدي الأعضاء المنتخبون حديثا اليمين الدستورية، عقب فوزهم الكاسح في انتخابات التجديد النصفي التي جرت في نوفمبر تشرين الثاني.\nوعندها، سيتعين على الكونغرس صياغة نسخة جديدة من قانون الدفاع، يرجح أن تستهدف بعض المشاريع التي طرحها ترامب."
-   },
-   "en": {
-    "title": "Trump accuses Democrats of helping Iran after the defense law falters",
-    "summary": "Washington (United States): US President Donald Trump accused Democrats on Monday of helping Iran after the outgoing Congress failed to pass an annual defense policy bill, a precedent in more than six decades. That task will now shift to the new Democratic-controlled Congress, whose members will be sworn in in January and will likely [",
-    "body": "US President Donald Trump accused Democrats, on Monday, of helping Iran, after the outgoing Congress failed to pass an annual defense policy bill, the first in more than six decades. The task of approving the law will now move to the new Congress, whose members will be sworn in in January, amid expectations that Democrats will seek to cancel some of Trump’s priorities, including a new class of warships bearing the name of the 80-year-old president. The bill, which could not be passed, included a record budget for the Ministry of Defense amounting to $1.1 trillion for the year 2027. Trump wrote on his platform, \"Truth Social\": \"Iran is suffering huge losses and is in a state of desperation that drives it to seek surrender or conclude an agreement, but the Democrats have just given it a certificate of hope by blocking the annual defense authorization bill.\" He added: \"This will cost us time and lives. But do not worry, we will prevail despite the Democrats' obstruction. Iran will never possess a nuclear weapon!\" This is the first time since 1961 that Congress has failed to pass what is known as the National Defense Authorization Act. The law sets binding rules regulating the work of the army, and authorizes defense programs and spending levels, but it does not provide funding itself, as this requires separate legislation for financial allocations. Democrats had included in the bill a clause prohibiting the financing of any offensive operation against Iran without authorization from Congress. Trump bypassed Congress when he launched a joint American-Israeli attack on Iran in February. Republicans currently control Congress, but Democrats will take control of both chambers in January, when the newly elected members are sworn in, following their landslide victory in the midterm elections that took place in November. Then, Congress will have to draft a new version of the defense law, likely targeting some of the projects proposed by Trump."
-   }
-  }
- },
- {
-  "id": "367c7fab02",
-  "title": "احتياطي النفط الأمريكي عند أدنى مستوى في عاما بـ.4 مليون برميل",
-  "label": "اقتصاد، إيران",
-  "cat": "اقتصاد",
-  "ts": 1797884250000,
-  "s": {
-   "link": "https://www.aa.com.tr/ar/%D8%AF%D9%88%D9%84%D9%8A/%D8%A7%D8%AD%D8%AA%D9%8A%D8%A7%D8%B7%D9%8A-%D8%A7%D9%84%D9%86%D9%81%D8%B7-%D8%A7%D9%84%D8%A3%D9%85%D8%B1%D9%8A%D9%83%D9%8A-%D8%B9%D9%86%D8%AF-%D8%A3%D8%AF%D9%86%D9%89-%D9%85%D8%B3%D8%AA%D9%88%D9%89-%D9%81%D9%8A-44-%D8%B9%D8%A7%D9%85%D8%A7-%D8%A8%D9%802594-%D9%85%D9%84%D9%8A%D9%88%D9%86-%D8%A8%D8%B1%D9%85%D9%8A%D9%84/4166530",
-   "src": "الأناضول",
-   "lang": "ar",
-   "ts": 1797884250000,
-   "cat": "اقتصاد",
-   "country": "إيران",
-   "score": 51.85695188888889,
-   "verifiedBy": [
-    "الأناضول"
-   ],
-   "verifiedAt": 1797905766080,
-   "matches": 2,
-   "world": true,
-   "realImg": "https://web-cdnprod.aa.com.tr/uploads/Contents/2026/12/21/thumbs_b_c_a1bf7c240950b9d87ab0c92acaa16661.jpg",
-   "realVideo": "",
-   "hasRealMedia": true,
-   "imgLicensed": false,
-   "singleSource": true,
-   "breaking": true,
-   "breakingSince": 1797904478447,
-   "numbersRemoved": [
-    "44",
-    "259"
-   ],
-   "ar": {
-    "title": "احتياطي النفط الأمريكي عند أدنى مستوى في عاما بـ.4 مليون برميل",
-    "summary": "تراجع إنتاج روسيا من النفط الخام إلى أدنى مستوياته منذ نحو عاماً، في ظل صعوبات تواجهها موسكو في تصدير الكميات التي لم تعد قادرة على تكريرها أو تخزينها، نتيجة الهجمات الأوكرانية المتواصلة على منشآتها النفطية، بحسب ما ذكرت وكالة بلومبرغ نيوز",
-    "body": "ووفق البيانات، تراجعت مخزونات النفط الخام في الاحتياطي الاستراتيجي الأمريكي بنحو 3.7 ملايين برميل خلال الأسبوع الماضي، لتبلغ 259.4 مليون برميل، وهو أدنى مستوى منذ بدء تسجيل البيانات الأسبوعية في 1982.\nويأتي هذا التراجع في إطار التزام واشنطن بالإفراج عن 172 مليون برميل من احتياطياتها النفطية الاستراتيجية، ضمن خطة منسقة مع وكالة الطاقة الدولية لتعويض نقص الإمدادات العالمية والحد من ارتفاع أسعار الطاقة.\nوفي 11 مارس/ آذار الماضي، أقرت الدول الـ32 الأعضاء في وكالة الطاقة الدولية أكبر عملية سحب منسقة من احتياطيات النفط في تاريخ الوكالة، بإتاحة 400 مليون برميل للأسواق لمواجهة اضطرابات الإمدادات الناجمة عن الحرب وإغلاق مضيق هرمز.\nوفي 15 أكتوبر/ تشرين الأول الماضي، أعلنت الوكالة تسريع ضخ الكميات المتبقية من الاحتياطيات، مع إعطاء الأولوية للديزل، مشيرة إلى أن إجمالي الكميات التي تعتزم الدول الأعضاء الإفراج عنها سيتجاوز 400 مليون برميل.\nوفي 28 فبراير/ شباط 2026، بدأت الولايات المتحدة وإسرائيل عدوانا على إيران، ردت عليه طهران بشن هجمات على إسرائيل وما قالت إنها منشآت عسكرية أمريكية في دول عربية، وإغلاق مضيق هرمز، فيما فرضت واشنطن حصارا بحريا على إيران في 13 أبريل/ نيسان.\nورغم توقيع واشنطن وطهران مذكرة تفاهم في 18 يونيو/ حزيران، تجددت المواجهات بينهما منذ يوليو/ تموز، وسط تعثر المفاوضات بشأن الملاحة في مضيق هرمز."
-   },
-   "en": {
-    "title": "US oil reserves are at their lowest level in a year at .4 million barrels",
-    "summary": "Russia's crude oil production fell to its lowest levels in about a year, in light of the difficulties Moscow faces in exporting quantities that it is no longer able to refine or store, as a result of the ongoing Ukrainian attacks on its oil facilities, according to what Bloomberg News reported.",
-    "body": "According to the data, crude oil stocks in the US Strategic Reserve fell by about 3.7 million barrels last week, reaching 259.4 million barrels, which is the lowest level since the beginning of weekly data recording in 1982. This decline comes within the framework of Washington’s commitment to release 172 million barrels of its strategic oil reserves, as part of a coordinated plan with the International Energy Agency to compensate for the shortage of global supplies and reduce the rise in energy prices. On March 11, the 32 member states of the International Energy Agency approved the largest coordinated withdrawal of oil reserves in the agency’s history, making 400 million barrels available to the markets to address supply disruptions resulting from the war and the closure of the Strait of Hormuz. On October 15, the agency announced the acceleration of pumping the remaining quantities of reserves, giving priority to diesel, noting that the total quantities that member states intend to release will exceed 400 million barrels. On February 28, 2026, the United States and Israel began aggression against Iran, to which Tehran responded by launching attacks on Israel and what it said were American military installations in Arab countries, and closing the Strait of Hormuz, while Washington imposed a naval blockade on Iran on April 13. Although Washington and Tehran signed a memorandum of understanding on June 18, confrontations between them have renewed since July, amid faltering negotiations over navigation in the Strait of Hormuz."
-   }
-  }
- },
- {
-  "id": "7e173833d9",
-  "title": "عمرو دياب يكشف سبب غيابه عن حضور جنازة محمد منير",
-  "label": "سياسة",
-  "cat": "سياسة",
-  "ts": 1797885966000,
-  "s": {
-   "link": "https://www.almasryalyoum.com/news/details/4444814",
-   "src": "المصري اليوم",
-   "lang": "ar",
-   "ts": 1797885966000,
-   "cat": "سياسة",
-   "country": "",
-   "score": 72.70613311111111,
-   "verifiedBy": [
-    "المصري اليوم",
-    "CNN عربي"
-   ],
-   "verifiedAt": 1797909362097,
-   "matches": 2,
-   "world": false,
-   "realImg": "https://mediaaws-live.almasryalyoum.com/almasryalyoum/uploads/images/2026/12/21/2184187.jfif",
-   "realVideo": "",
-   "hasRealMedia": true,
-   "imgLicensed": false,
-   "singleSource": false,
-   "breaking": false,
-   "breakingSince": 0,
-   "numbersRemoved": [],
-   "ar": {
-    "title": "عمرو دياب يكشف سبب غيابه عن حضور جنازة محمد منير",
-    "summary": "حضر وزير التعليم العالي والقائم بأعمال وزير الثقافة المصري، عبدالعزيز قنصوة، مراسم جنازة الفنان الراحل محمد منير، الاثنين. كما حرص العديد من زملائه على توديعه إلى مثواه الأخير، كما نعاه الكثير من الفنانين المصريين والعرب عبر مواقع التواصل.",
-    "body": "كشف الفنان عمرو دياب سبب عدم حضوره جنازة الفنان الراحل محمد منير، موضحًا أنه يتواجد خارج مصر، وهو ما حال دون مشاركته في مراسم تشييع جثمانه.\nوقال عمرو دياب، خلال ظهوره في برنامج «الحكاية»، ردًا على غيابه عن الجنازة: «أنا بره مصر»، موضحًا بذلك سبب عدم وجوده بين الفنانين والمحبين الذين حرصوا على وداع الكينج.\nوقال إن محمد منير طلب منه غناء الأغنية، مؤكدًا له أنه سيظهر فيها كضيف شرف، وهو ما كشف عن طبيعة الاتفاق بين النجمين خلال التحضير للعمل.\nوتُعد أغنية «القاهرة» من الأعمال التي جمعت صوتي عمرو دياب ومحمد منير، وشكلت تعاونًا لافتًا بين اثنين من أبرز نجوم الغناء في مصر."
-   },
-   "en": {
-    "title": "Amr Diab reveals the reason for his absence from Mohamed Mounir's funeral",
-    "summary": "The Egyptian Minister of Higher Education and Acting Minister of Culture, Abdelaziz Qanswa, attended the funeral ceremony of the late artist Mohamed Mounir, on Monday. Many of his colleagues were keen to bid him farewell to his final resting place, and many Egyptian and Arab artists mourned him on social media.",
-    "body": "The artist Amr Diab revealed the reason for not attending the funeral of the late artist Mohamed Mounir, explaining that he is outside Egypt, which prevented him from participating in the funeral ceremony for his body. Amr Diab said, during his appearance on the “Al-Hekaya” program, in response to his absence from the funeral: “I am outside Egypt,” explaining the reason for his absence among the artists and fans who were keen to bid farewell to the King. He said that Mohamed Mounir asked him to sing the song, assuring him that he would appear in it as a guest of honour, which revealed the nature of the agreement between the two stars during preparation for the work. The song “Cairo” is one of the works that brought together the voices of Amr Diab and Mohamed Mounir, and formed a remarkable collaboration between two of the most prominent singing stars in Egypt."
-   }
-  }
- },
- {
-  "id": "bb1632cf3c",
-  "title": "أستاذ علوم سياسية عن اتصال السيسي وآيزنكوت: «الرئيس وضع النقاط فوق الحروف»",
-  "label": "سياسة، إسرائيل",
-  "cat": "سياسة",
-  "ts": 1797874553000,
-  "s": {
-   "link": "https://www.almasryalyoum.com/news/details/4444657",
-   "src": "المصري اليوم",
-   "lang": "ar",
-   "ts": 1797874553000,
-   "cat": "سياسة",
-   "country": "إسرائيل",
-   "score": 57.48123233333333,
-   "verifiedBy": [
-    "المصري اليوم",
-    "سكاي نيوز عربية"
-   ],
-   "verifiedAt": 1797922866827,
-   "matches": 2,
-   "world": true,
-   "realImg": "https://mediaaws-live.almasryalyoum.com/almasryalyoum/uploads/images/2026/12/21/2183882.webp",
-   "realVideo": "",
-   "hasRealMedia": true,
-   "imgLicensed": false,
-   "singleSource": false,
-   "breaking": false,
-   "breakingSince": 0,
-   "numbersRemoved": [],
-   "ar": {
-    "title": "أستاذ علوم سياسية عن اتصال السيسي وآيزنكوت: «الرئيس وضع النقاط فوق الحروف»",
-    "summary": "قال الدكتور طارق فهمي، أستاذ العلوم السياسية، إن الاتصال الهاتفي بين الرئيس عبد الفتاح السيسي ورئيس الوزراء الإسرائيلي جادي آيزنكوت، يحمل أهمية كبيرة، في ظل التطورات المرتبطة بقطاع",
-    "body": "قال الدكتور طارق فهمي، أستاذ العلوم السياسية، إن الاتصال الهاتفي بين الرئيس عبد الفتاح السيسي ورئيس الوزراء الإسرائيلي جادي آيزنكوت، يحمل أهمية كبيرة، في ظل التطورات المرتبطة بقطاع غزة، وقبيل زيارة رئيس الوزراء الإسرائيلي إلى الولايات المتحدة، مشيرًا إلى أن الاتصال تضمن رسائل مصرية واضحة بشأن معاهدة السلام والتزامات إسرائيل تجاه خطة الرئيس الأمريكي دونالد ترامب.\nوأضاف «فهمي»، خلال مداخلة هاتفية ببرنامج «اليوم»، المُذاع عبر قناة «DMC»، أن أهمية الاتصال تأتي من عدة اعتبارات، في مقدمتها أن معاهدة السلام تمثل إطارًا رئيسيًا للعلاقات المصرية الإسرائيلية، فضلًا عن استمرار التواصل بين الجانبين على مستويات مختلفة.\nوأوضح أن الاتصال جاء بعد تدوينة الرئيس السيسي التي حدد خلالها أسس ومتطلبات التعامل مع إسرائيل وفق الخطة الأمريكية والمحددات الرئيسية للموقف المصري، وقبل زيارة آيزنكوت إلى الولايات المتحدة خلال الساعات المقبلة. أخبار متعلقة نائب ينتقد ضآلة المخصصات المالية المطروحة للطرق: «لا تكفي سوى لتنفيذ 4 آلاف كيلومتر» «الخارجية»: النسخة الثانية من الاستراتيجية الوطنية لحقوق الإنسان تستند لخبرات السنوات الخمس الماضية\nوأشار أستاذ العلوم السياسية إلى أن الاتصال يحمل رسالة مهمة من رئيس الوزراء الإسرائيلي إلى الرئيس الأمريكي دونالد ترامب، مفادها الانفتاح على مختلف الأطراف، وفي مقدمتها مصر، باعتبارها أكبر دولة عربية وأول دولة عربية عقدت معاهدة سلام مع إسرائيل.\nوأكد «فهمي» أن الرئيس السيسي ركز خلال الاتصال على معاهدة السلام باعتبارها المسار الرئيسي والمفصلي في العلاقات بين البلدين، مع ضرورة تنفيذ الاستحقاقات والالتزامات المرتبطة بها.\nوشدد على أن المرحلة الحالية تتطلب من الحكومة الإسرائيلية ترجمة تصريحاتها إلى خطوات عملية، قائلًا: «مطلوب الآن من الحكومة الإسرائيلية أن يترجموا الأقوال إلى أفعال وإلى تدابير وإجراءات حقيقية».\nوحول إمكانية أن يمثل الاتصال بداية صفحة جديدة في العلاقات المصرية الإسرائيلية، خاصة فيما يتعلق بقطاع غزة، قال فهمي: «خلينا نتفاءل، لكن هو تفاؤل بحذر»، مشيرًا إلى أن مصر طرحت مجموعة من الاستحقاقات المهمة، وأكد الرئيس السيسي ثوابت الموقف المصري تجاه التطورات في القطاع.\nوأوضح أن هناك أربعة هياكل من المفترض إنشاؤها في غزة وفق القرار الدولي، تشمل القوى التكنوقراطية، والمجلس التنفيذي لمجلس السلام، والترتيبات الأمنية، إلى جانب الترتيبات الأخرى التي تضمنها القرار.\nوأضاف أن تجاوب إسرائيل مع الخطوات المطلوبة يجب أن ينعكس على أرض الواقع، لافتًا إلى أن الحكومة الإسرائيلية لا تزال تنفذ عمليات اغتيالات وتصفيات في قطاع غزة، وهو ما يجب وضعه في الاعتبار عند تقييم التطورات.\nوأكد أستاذ العلوم السياسية أن الحضور المصري في الملف الفلسطيني يكتسب أهمية كبيرة بفضل مكانة مصر ومصداقيتها ودورها التاريخي في دعم القضية الفلسطينية، مشددًا على أن هذا الدور لا يقتصر على قطاع غزة وحده.\nوأشار إلى أن رسائل الرئيس السيسي خلال الاتصال كانت واضحة ومباشرة، قائلًا: «اليوم كانت النقاط فوق الحروف مباشرة من الرئيس لرئيس الوزراء الإسرائيلي آيزنكوت»."
-   },
-   "en": {
-    "title": "Political science professor on Sisi and Eisenkot’s contact: “The president put dots above the letters.”",
-    "summary": "Dr. Tariq Fahmy, professor of political science, said that the phone call between President Abdel Fattah El-Sisi and Israeli Prime Minister Gadi Eisenkot carries great importance, in light of the developments related to the sector",
-    "body": "Dr. Tariq Fahmy, professor of political science, said that the phone call between President Abdel Fattah El-Sisi and Israeli Prime Minister Gadi Eisenkot is of great importance, in light of the developments related to the Gaza Strip, and prior to the Israeli Prime Minister’s visit to the United States, noting that the call included clear Egyptian messages regarding the peace treaty and Israel’s obligations towards US President Donald Trump’s plan. Fahmy added, during a phone call to the “Al-Youm” program, broadcast on the “DMC” channel, that the importance of communication comes from several considerations, foremost of which is that the peace treaty represents a main framework for Egyptian-Israeli relations, as well as continued communication between the two sides at various levels. He explained that the call came after President Sisi’s blog post, in which he outlined the foundations and requirements for dealing with Israel according to the American plan and the main determinants of the Egyptian position, and before Eisenkot’s visit to the United States in the coming hours. Related news: A deputy criticizes the small financial allocations offered for roads: “It is only enough to implement 4,000 kilometers.” Foreign Ministry: The second version of the National Human Rights Strategy is based on the experiences of the past five years.\nThe political science professor pointed out that the call carries an important message from the Israeli Prime Minister to US President Donald Trump, stating openness to various parties, most notably Egypt, as the largest Arab country and the first Arab country to conclude a peace treaty with Israel. Fahmy confirmed that President Sisi focused during the call on the peace treaty as the main and critical path in relations between the two countries, with the necessity of implementing the entitlements and obligations associated with it. He stressed that the current stage requires the Israeli government to translate its statements into practical steps, saying: “The Israeli government is now required to translate words into actions and into real measures and measures.” Regarding the possibility that the call represents the beginning of a new page in Egyptian-Israeli relations, especially with regard to the Gaza Strip, Fahmy said: “Let us be optimistic, but it is cautious optimism,” noting that Egypt has put forward a set of important entitlements, and President Sisi affirmed the constants of the Egyptian position regarding developments in the Strip. He explained that there are four structures that are supposed to be established in Gaza in accordance with the international resolution, including the technocratic forces, the Executive Council of the Peace Council, and the security arrangements, in addition to other arrangements included in the resolution. He added that Israel's response to the required steps must be reflected on the ground, pointing out that the Israeli government is still carrying out assassinations and liquidations in the Gaza Strip, which must be taken into account when evaluating developments. The political science professor stressed that the Egyptian presence in the Palestinian file is of great importance thanks to Egypt’s status, credibility, and historical role in supporting the Palestinian cause, stressing that this role is not limited to the Gaza Strip alone. He pointed out that President Sisi’s messages during the call were clear and direct, saying: “Today the dots above the letters were directly from the president to Israeli Prime Minister Eisenkot.”"
-   }
-  }
- },
- {
-  "id": "9b83d64d95",
-  "title": "وزير الخارجية: الاستراتيجية الوطنية لحقوق الإنسان أصبحت مصدر إلهام لدول عربية وإفريقية",
-  "label": "سياسة",
-  "cat": "سياسة",
-  "ts": 1797869513000,
-  "s": {
-   "link": "https://www.almasryalyoum.com/news/details/4444569",
-   "src": "المصري اليوم",
-   "lang": "ar",
-   "ts": 1797869513000,
-   "cat": "سياسة",
-   "country": "",
-   "score": 54.40123233333333,
-   "verifiedBy": [
-    "المصري اليوم",
-    "اليوم السابع"
-   ],
-   "verifiedAt": 1797922866828,
-   "matches": 2,
-   "world": false,
-   "realImg": "https://mediaaws-live.almasryalyoum.com/almasryalyoum/uploads/images/2026/12/21/2183807.jfif",
-   "realVideo": "",
-   "hasRealMedia": true,
-   "imgLicensed": false,
-   "singleSource": false,
-   "breaking": false,
-   "breakingSince": 0,
-   "numbersRemoved": [],
-   "ar": {
-    "title": "وزير الخارجية: الاستراتيجية الوطنية لحقوق الإنسان أصبحت مصدر إلهام لدول عربية وإفريقية",
-    "summary": "قال الدكتور بدر عبد العاطي وزير الخارجية المصري، إنّ تقييم ما تحقق خلال السنوات الخمس الماضية على صعيد تنفيذ مستهدفات الاستراتيجية الوطنية لحقوق الإنسان المصدر:اليوم السابع بدر عبد العاطي: الاستراتيجية الوطنية لحقوق الإنسان أصبحت مصدر إلهام لبعض الدول",
-    "body": "قال الدكتور بدر عبد العاطي، وزير الخارجية والتعاون الدولي والمصريين بالخارج، إنّ تقييم ما تحقق خلال السنوات الخمس الماضية على صعيد تنفيذ مستهدفات الاستراتيجية الوطنية لحقوق الإنسان شديدة الإيجابية، مؤكدًا أن إنجاز هذه المستهدفات رغم التحديات الإقليمية والجيوسياسية والاقتصادية الصعبة يُحسب للقيادة المصرية والحكومة ومؤسسات الدولة.\nوأضاف عبد العاطي، في لقاء خاص مع سلسبيل سليم مراسلة قناة «القاهرة الإخبارية»، أنّ السنوات الخمس الماضية شهدت تحديات كبيرة نتيجة الأوضاع الإقليمية والجيوسياسية والاقتصادية الصعبة، واضطراب حركة الملاحة، إلى جانب الأزمات المتلاحقة في المنطقة، ورغم ذلك صدرت تعليمات واضحة من الرئيس عبد الفتاح السيسي بالعمل على تنفيذ النسخة الأولى من الاستراتيجية الوطنية لحقوق الإنسان، ومتابعة وتقييم ما تحقق من مستهدفاتها سنوياً، بصرف النظر عن التحديات القائمة.\nوأوضح وزير الخارجية والتعاون الدولي والمصريين بالخارج، أن هذا النهج كان مصدر إلهام للعديد من الدول في القارة الإفريقية والمنطقة العربية، مشيراً إلى أن تنفيذ المستهدفات رغم الصعوبات التي واجهت الدولة طوال السنوات الخمس الماضية يُحسب للقيادة المصرية والحكومة ومؤسسات الدولة. أخبار متعلقة «القومي لحقوق الإنسان» يبحث تطوير منظومة الرصد وتقييم الأوضاع الحقوقية مع «الإحصاء» الاستعانة بـ«بيانات الإحصاء» لتقييم أوضاع حقوق الإنسان محمد عبدالعزيز: رفع الوعي بحقوق الآخرين ضرورة لتعزيز ثقافة حقوق الإنسان\nوأشار عبدالعاطي، إلى زيادة المستهدفات في النسخة الثانية من الاستراتيجية الوطنية لحقوق الإنسان بنسبة 59%، معتبرًا أن هذه الزيادة تعكس الثقة الكاملة لدى المؤسسات الوطنية في المضي قدماً على طريق الإصلاح والارتقاء بأوضاع حقوق الإنسان.\nوأكد وزير الخارجية والتعاون الدولي والمصريين بالخارج، أن جهود التطوير تشمل مختلف جوانب حقوق الإنسان، سواء السياسية أو المدنية أو الاقتصادية أو الاجتماعية أو الثقافية، لافتاً إلى أن ما تحقق وما تستهدفه النسخة الثانية من الاستراتيجية لم يكن ليتحقق دون توافر الإرادة السياسية والتوجيهات المباشرة من الرئيس عبد الفتاح السيسي."
-   },
-   "en": {
-    "title": "Foreign Minister: The National Human Rights Strategy has become a source of inspiration for Arab and African countries",
-    "summary": "Dr. Badr Abdel Aty, Egyptian Minister of Foreign Affairs, said that an evaluation of what has been achieved during the past five years in terms of implementing the goals of the National Human Rights Strategy. Source: Al-Youm Al-Sabea Badr Abdel Aty: The National Human Rights Strategy has become a source of inspiration for some countries.",
-    "body": "Dr. Badr Abdel Aty, Minister of Foreign Affairs, International Cooperation, and Egyptians Abroad, said that the assessment of what has been achieved over the past five years in terms of implementing the goals of the National Human Rights Strategy is very positive, stressing that achieving these goals despite the difficult regional, geopolitical, and economic challenges is credited to the Egyptian leadership, government, and state institutions. Abdel Ati added, in an exclusive interview with Salsabil Selim, a correspondent for the Cairo News channel, that the past five years have witnessed great challenges as a result of the difficult regional, geopolitical and economic conditions, the disruption of shipping traffic, in addition to the successive crises in the region. Despite this, clear instructions were issued by President Abdel Fattah El-Sisi to work on implementing the first version of the National Human Rights Strategy, and to follow up and evaluate the achievement of its goals annually, regardless of the existing challenges. The Minister of Foreign Affairs, International Cooperation and Egyptians Abroad explained that this approach was a source of inspiration for many countries on the African continent and the Arab region, noting that implementing the goals despite the difficulties that the country has faced over the past five years is credited to the Egyptian leadership, the government and state institutions. Related News “The National Center for Human Rights” discusses developing the system of monitoring and evaluating human rights situations with the “Census Bureau” Using “census data” to evaluate human rights situations Muhammad Abdel Aziz: Raising awareness of the rights of others is a necessity to enhance the culture of human rights\nAbdel Ati pointed out that the targets in the second version of the National Human Rights Strategy increased by 59%, considering that this increase reflects the full confidence of national institutions in moving forward on the path of reform and improving human rights conditions. The Minister of Foreign Affairs, International Cooperation and Egyptians Abroad stressed that development efforts include various aspects of human rights, whether political, civil, economic, social or cultural, pointing out that what has been achieved and what the second version of the strategy targets would not have been achieved without the availability of political will and direct guidance from President Abdel Fattah El-Sisi."
-   }
-  }
- },
- {
-  "id": "6d03062e9e",
-  "title": "برشلونة يغلق ملف المدافع المغربي إلياس الحيداوي بعد تعثر المفاوضات",
-  "label": "سياسة، المغرب",
-  "cat": "سياسة",
-  "ts": 1797899804000,
-  "s": {
-   "link": "https://alquds.com/ar/posts/530830-barcelona-ends-moroccan-defender-talks",
-   "src": "القدس العربي دولي",
-   "lang": "ar",
-   "ts": 1797899804000,
-   "cat": "سياسة",
-   "country": "المغرب",
-   "score": 54.295617444444446,
-   "verifiedBy": [
-    "القدس العربي دولي",
-    "الجزيرة نت"
-   ],
-   "verifiedAt": 1797918965796,
-   "matches": 2,
-   "world": true,
-   "realImg": "https://cdn.alquds.com/uploads/5cc6d7a1e7e514005d43c5c04556c8e3.jpg",
-   "realVideo": "",
-   "hasRealMedia": true,
-   "imgLicensed": false,
-   "singleSource": false,
-   "breaking": false,
-   "breakingSince": 0,
-   "numbersRemoved": [],
-   "ar": {
-    "title": "برشلونة يغلق ملف المدافع المغربي إلياس الحيداوي بعد تعثر المفاوضات",
-    "summary": "تعثرت مفاوضات برشلونة لضم المدافع المغربي الشاب إلياس الحيداوي بسبب مطالب مالية ورفض فترة تجريبية.",
-    "body": "وصلت مفاوضات نادي برشلونة الإسباني لضم المدافع المغربي الشاب إلياس الحيداوي من أكاديمية محمد السادس إلى طريق مسدود. وأكدت مصادر أن الطرفين لم يتمكنا من تجاوز الخلافات المالية والإجرائية التي حالت دون إتمام الصفقة.\nطالب وكلاء اللاعب بعرض مالي إضافي يشمل زيادة في الراتب ورفع رسوم الانتقال المستحقة للأكاديمية. ورفض برشلونة هذه المطالب مؤكدا عدم وجود إمكانية لتقديم عرض جديد في ظل الوضع المالي الحالي للنادي.\nامتد الخلاف إلى رفض اللاعب ووكلائه فكرة الخضوع لفترة تجريبية داخل المدينة الرياضية لبرشلونة. وأدى هذا الرفض إلى تراكم العقبات أمام الصفقة ودفع النادي الكتالوني لإنهاء اهتمامه باللاعب.\nيمتاز إلياس الحيداوي بطول فارع يبلغ 1.87 متر وقدرة على اللعب في مركزي قلب الدفاع والظهير الأيمن. وقد برز بشكل لافت مع منتخب المغرب في كأس العالم تحت 17 عاما التي أقيمت في قطر.\nرغم إغلاق باب برشلونة لا يزال المدافع الواعد محط أنظار أندية أوروبية أخرى. ويأتي في مقدمة هذه الأندية إيفرتون الإنجليزي وأياكس أمستردام الهولندي اللذان تواصلا مع وكلاء اللاعب في وقت مبكر.\nخضع الحيداوي لفترة تدريبية داخل المجمع التدريبي لأياكس وفقا لمصادر. وتتحدث مصادر أخرى عن استعداد النادي الهولندي لبدء مفاوضات رسمية وتقديم عرض انتقال مبدئي لضم اللاعب في المستقبل القريب."
-   },
-   "en": {
-    "title": "Barcelona closes the file of Moroccan defender Elias El Hidaoui after negotiations faltered",
-    "summary": "Barcelona's negotiations to include young Moroccan defender Elias El Hidaoui faltered due to financial demands and the refusal of a trial period.",
-    "body": "Spanish club Barcelona's negotiations to include young Moroccan defender Elias El Hidaoui from the Mohammed VI Academy have reached a dead end. Sources confirmed that the two parties were unable to overcome the financial and procedural differences that prevented the completion of the deal. The player's agents demanded an additional financial offer that included a salary increase and a raise in the transfer fees due to the academy. Barcelona rejected these demands, stressing that there was no possibility of submitting a new offer in light of the club’s current financial situation. The dispute extended to the player and his agents rejecting the idea of ​​undergoing a trial period within Barcelona's Sports City. This refusal led to the accumulation of obstacles to the deal and prompted the Catalan club to end its interest in the player. Elias Al-Haidawi is distinguished by his impressive height of 1.87 meters and the ability to play in the positions of central defense and right-back. He appeared remarkably with the Moroccan national team in the U-17 World Cup, which was held in Qatar. Despite Barcelona's closing door, the promising defender is still the focus of attention of other European clubs. At the forefront of these clubs are Everton of England and Ajax Amsterdam of Holland, which contacted the player’s agents early on. Al-Hidawi underwent a training period within the Ajax training complex, according to sources. Other sources talk about the Dutch club’s willingness to begin official negotiations and make an initial transfer offer to include the player in the near future."
-   }
-  }
- },
- {
   "id": "bf69a67f38",
   "title": "كوثر مصطفى تنهار بالبكاء على الهواء حزناً على رحيل محمد منير",
   "label": "سياسة",
@@ -3709,11 +3378,11 @@
    "ts": 1797919828000,
    "cat": "فن",
    "country": "لبنان",
-   "score": 50.32446561111111,
+   "score": 49.99467766666667,
    "verifiedBy": [
     "CNN عربي"
    ],
-   "verifiedAt": 1797934034762,
+   "verifiedAt": 1797934573055,
    "matches": 1,
    "world": true,
    "realImg": "https://media.cnn.com/api/v1/images/stellar/prod/353341.jpg?c=16x9&q=w_800,c_fill",
@@ -4405,12 +4074,12 @@
    "ts": 1797922848000,
    "cat": "عالمي",
    "country": "",
-   "score": 73.17002116666666,
+   "score": 72.84023322222222,
    "verifiedBy": [
     "سكاي نيوز عربية",
     "CNN عربي"
    ],
-   "verifiedAt": 1797934034757,
+   "verifiedAt": 1797934573051,
    "matches": 2,
    "world": false,
    "realImg": "https://www.skynewsarabia.com/images/v1/2026/12/22/1912831/1200/630/1-1912831.jpg",
@@ -4572,11 +4241,11 @@
    "ts": 1797922831000,
    "cat": "تكنولوجيا",
    "country": "",
-   "score": 52.159632277777774,
+   "score": 51.829844333333334,
    "verifiedBy": [
     "الأناضول"
    ],
-   "verifiedAt": 1797934034762,
+   "verifiedAt": 1797934573055,
    "matches": 1,
    "world": false,
    "realImg": "https://web-cdnprod.aa.com.tr/uploads/Contents/2026/12/22/thumbs_b_c_a10794a35899d9de55420d9f93f1176b.jpg",
@@ -5302,21 +4971,21 @@
   "title": "طهران تتهم واشنطن بشنّ هجوم استهدف إيرانيين في العراق وتصفه بـ\"الإرهابي\"",
   "label": "سياسة، إيران",
   "cat": "سياسة",
-  "ts": 1797930922000,
+  "ts": 1797934386000,
   "s": {
    "link": "https://www.bbc.com/arabic/articles/c9x2205x6v8zo?at_medium=RSS&at_campaign=rss",
    "src": "BBC عربي",
    "lang": "ar",
-   "ts": 1797930922000,
+   "ts": 1797934386000,
    "cat": "سياسة",
    "country": "إيران",
-   "score": 67.10413227777778,
+   "score": 68.89123322222221,
    "verifiedBy": [
     "BBC عربي",
     "الشرق الأوسط",
     "فرانس 24 عربي"
    ],
-   "verifiedAt": 1797934034758,
+   "verifiedAt": 1797934573051,
    "matches": 3,
    "world": true,
    "realImg": "https://ichef.bbci.co.uk/news/1200/branded_arabic/d1d8/live/1579fcd0-fdda-11f1-b2ba-512104b4ad08.jpg",
@@ -5330,12 +4999,12 @@
    "ar": {
     "title": "طهران تتهم واشنطن بشنّ هجوم استهدف إيرانيين في العراق وتصفه بـ\"الإرهابي\"",
     "summary": "اتهمت إيران الولايات المتحدة بالوقوف وراء هجوم وصفته بـ\"الإرهابي\" في جنوب العراق، الإثنين، أسفر عن مقتل ثلاثة إيرانيين وقيادي في فصيل مسلح مقرب من نظامها. ودانت وزارة الخارجية الإيرانية \"بشدة\" الهجوم، داعية السلطات العراقية إلى فتح \"تحقيق فوري\" فيه. كما توعد أمين المجلس الأعلى للأمن القومي الإيراني محسن رضائي أعداء الجمهورية الإسلامية بالرد على \"الاغتيالات\". تابعوا تغطيتنا المباشرة.",
-    "body": "اتهمت طهران الولايات المتحدة، الثلاثاء، بالوقوف خلف ما وصفته بـ \"الهجوم الإرهابي\" في جنوب العراق، الذي وقع يوم أمس الاثنين، وأسفر عن مقتل ثلاثة إيرانيين وقيادي في كتائب حزب الله العراقية.\nودانت وزارة الخارجية الإيرانية \"بشدة الهجوم الإرهابي الذي نفذه المجرمون الأمريكيون على مركبة على الطريق بين البصرة وبغداد... والذي أسفر عن استشهاد ثلاثة مواطنين إيرانيين ومواطن عراقي\".\nوقد توعد أمين المجلس الأعلى للأمن القومي الإيراني، محسن رضائي بالرد على ما وصفه بـ\"الاغتيالات\"، غداة مقتل ثلاثة إيرانيين وقيادي في كتائب حزب الله العراقية في هجوم بمحافظة ذي قار جنوبي العراق، وسط تقارير عن مسؤولية الولايات المتحدة عن تنفيذه.\nوكتب رضائي، في منشور على منصة إكس: \"أعداء الأمة الإيرانية العظيمة الذين تلقوا هزيمة ساحقة في ميدان المعركة، ويئسوا من نجاح الحصار الاقتصادي على الشعب الإيراني، لجأوا إلى الاغتيالات المتسرعة. ينتظرهم انتقام موجع\".\nوشُيعت جثامين الإيرانيين الثلاثة أمام مقر القنصلية الإيرانية في البصرة، الثلاثاء، قبل نقلها إلى إيران.\nونقل موقع أكسيوس عن مسؤول أمريكي قوله إن الولايات المتحدة نفذت ضربة استهدفت عناصر إيرانية في العراق، بينما لم يصدر إعلان رسمي أمريكي بتبني الهجوم.\nتحتوي هذه الصفحة على محتوى من موقع X. موافقتكم مطلوبة قبل عرض أي مواد لأنها قد تتضمن ملفات ارتباط (كوكيز) وغيرها من الأدوات التقنية. قد تفضلون الاطلاع على سياسة ملفات الارتباط الخاصة بموقع X وسياسة الخصوصية قبل الموافقة. لعرض المحتوى، اختر \"موافقة وإكمال\"\nونعت كتائب حزب الله القتلى الأربعة، وهم أبو المجتبى، ومجتبى عظيمي، ويوسف بورسه، ومصطفى سراج، متهمة الولايات المتحدة وإسرائيل بالمسؤولية عن الهجوم، دون تحديد جنسياتهم أو طبيعة ارتباطهم التنظيمي بها.\nوأكد القنصل العام الإيراني في البصرة، مصطفى الطرفي، مقتل ثلاثة مواطنين إيرانيين في الهجوم، مشيراً إلى أن القنصلية تتابع تداعيات الحادث والتحقيقات الرامية إلى التحقق من هويات الضحايا.\nونقلت وكالة مهر الإيرانية للأنباء عن مصدر قوله إن طهران طلبت توضيحاً رسمياً من بغداد بشأن الحادث.\nوأظهر تسجيل مصور حصلت عليه وكالة رويترز وتحققت من صحته تجمّع عشرات الأشخاص أمام مستشفى ذي قار العام، حيث رددوا هتافات \"لا لأمريكا\".\nوجاء الهجوم غداة مقتل شخصين في انفجار سيارة قرب العاصمة الإيرانية طهران، قالت تقارير إعلامية محلية إنه قد يكون ناجماً عن عملية اغتيال.\nوأكدت القوات المسلحة العراقية مقتل مواطنين إيرانيين في الهجوم، واصفة إياه بأنه عملية اغتيال وانتهاك للسيادة العراقية والقوانين والأعراف الدولية.\nوقال مكتب القائد العام للقوات المسلحة إن رئيس الوزراء، علي الزيدي، وجّه بفتح تحقيق فوري وشامل للوقوف على ملابسات الهجوم ودوافعه وتحديد المسؤولين عنه، واتخاذ الإجراءات القانونية والأمنية اللازمة لمنع تكرار مثل هذه الاعتداءات.\nوأكدت القوات المسلحة العراقية أنها لن تسمح بتحويل الأراضي العراقية إلى ساحة لـ\"تصفية الحسابات\" أو المساس بأمن المنطقة واستقرارها.\nوكان المكتب الإعلامي لرئيس الوزراء العراقي قد أكد، في بيان سابق، استهداف مركبة مدنية بطائرة مسيّرة في محافظة ذي قار.\nوأعلن رئيس خلية الإعلام الأمني العراقية، الفريق سعد معن، العثور على أربع جثث داخل المركبة التي احترقت بالكامل، فضلاً عن إصابة سائقها ونقله إلى المستشفى.\nوأفاد مصدر أمني عراقي بأن القتلى الأربعة بينهم ثلاثة إيرانيين وقيادي في أحد الفصائل المسلحة، في حين يحمل السائق المصاب الجنسية العراقية.\nولم تكشف السلطات العراقية رسمياً عن عدد المواطنين الإيرانيين الذين قُتلوا في الهجوم أو هوياتهم أو الجهة المسؤولة عن تنفيذه.\nويأتي الهجوم وسط ضغوط متزايدة تمارسها الحكومة العراقية على كتائب حزب الله، أحد أبرز الفصائل المسلحة المدعومة من إيران في العراق، في إطار مساعيها لحصر السلاح بيد الدولة، وسط ضغوط أمريكية على بغداد للحد من نفوذ الفصائل الموالية لطهران.\nوكان الزيدي، الذي يحظى بدعم الرئيس الأمريكي دونالد ترامب، قد أمر الأسبوع الماضي بحل ثلاثة ألوية تابعة للكتائب وإعادة توزيع عناصرها على وحدات أخرى ضمن هيئة الحشد الشعبي، فضلاً عن تسليم مقارّها وأسلحتها، تحت طائلة الملاحقة القانونية.\nكما أعلن الزيدي ضرورة خضوع كافة الجماعات المسلحة العراقية لإشراف الحشد الشعبي، الذي أُدمج رسمياً ضمن القوات الحكومية.\nوقالت السلطات العراقية إن أربعة آلاف عنصر من الفصيل امتثلوا للقرارات الحكومية، في حين أفاد الإعلام الرسمي بتسلّم القوات الحكومية مقارّ الكتائب بشكل سلمي في جرف الصخر، واكتمال انسحاب عناصر الألوية الملغاة من مقارّها في عكاشات والقائم غربي العراق.\nولم تؤكد الكتائب انسحابها الكامل من تلك المقارّ أو أعداد ال"
+    "body": "اتهمت طهران الولايات المتحدة، الثلاثاء، بالوقوف خلف ما وصفته بـ \"الهجوم الإرهابي\" في جنوب العراق، الذي وقع يوم أمس الاثنين، وأسفر عن مقتل ثلاثة إيرانيين وقيادي في كتائب حزب الله العراقية.\nودانت وزارة الخارجية الإيرانية \"بشدة الهجوم الإرهابي الذي نفذه المجرمون الأمريكيون على مركبة على الطريق بين البصرة وبغداد... والذي أسفر عن استشهاد ثلاثة مواطنين إيرانيين ومواطن عراقي\".\nوأفادت ثلاثة مصادر في العراق لوكالة فرانس برس، الثلاثاء، بأن الإيرانيين الثلاثة الذين قتلوا في الهجوم كانوا ينتمون إلى الحرس الثوري.\nوقال مصدر مقرب من كتائب حزب الله ومصدر سياسي عراقي وآخر أمني إن الإيرانيين القتلى كانوا ينتمون للحرس الثوري.\nوأوضح أنهم \"استشهدوا في اليوم نفسه الذي وصلوا به\" إلى العراق، وأن اثنين منهم \"كانوا ضمن استخبارات تابعة للحرس\".\nوقد توعد أمين المجلس الأعلى للأمن القومي الإيراني، محسن رضائي بالرد على ما وصفه بـ\"الاغتيالات\"، غداة مقتل ثلاثة إيرانيين وقيادي في كتائب حزب الله العراقية في هجوم بمحافظة ذي قار جنوبي العراق، وسط تقارير عن مسؤولية الولايات المتحدة عن تنفيذه.\nوكتب رضائي، في منشور على منصة إكس: \"أعداء الأمة الإيرانية العظيمة الذين تلقوا هزيمة ساحقة في ميدان المعركة، ويئسوا من نجاح الحصار الاقتصادي على الشعب الإيراني، لجأوا إلى الاغتيالات المتسرعة. ينتظرهم انتقام موجع\".\nوشُيعت جثامين الإيرانيين الثلاثة أمام مقر القنصلية الإيرانية في البصرة، الثلاثاء، قبل نقلها إلى إيران.\nونقل موقع أكسيوس عن مسؤول أمريكي قوله إن الولايات المتحدة نفذت ضربة استهدفت عناصر إيرانية في العراق، بينما لم يصدر إعلان رسمي أمريكي بتبني الهجوم.\nتحتوي هذه الصفحة على محتوى من موقع X. موافقتكم مطلوبة قبل عرض أي مواد لأنها قد تتضمن ملفات ارتباط (كوكيز) وغيرها من الأدوات التقنية. قد تفضلون الاطلاع على سياسة ملفات الارتباط الخاصة بموقع X وسياسة الخصوصية قبل الموافقة. لعرض المحتوى، اختر \"موافقة وإكمال\"\nونعت كتائب حزب الله القتلى الأربعة، وهم أبو المجتبى، ومجتبى عظيمي، ويوسف بورسه، ومصطفى سراج، متهمة الولايات المتحدة وإسرائيل بالمسؤولية عن الهجوم، دون تحديد جنسياتهم أو طبيعة ارتباطهم التنظيمي بها.\nوأكد القنصل العام الإيراني في البصرة، مصطفى الطرفي، مقتل ثلاثة مواطنين إيرانيين في الهجوم، مشيراً إلى أن القنصلية تتابع تداعيات الحادث والتحقيقات الرامية إلى التحقق من هويات الضحايا.\nونقلت وكالة مهر الإيرانية للأنباء عن مصدر قوله إن طهران طلبت توضيحاً رسمياً من بغداد بشأن الحادث.\nوأظهر تسجيل مصور حصلت عليه وكالة رويترز وتحققت من صحته تجمّع عشرات الأشخاص أمام مستشفى ذي قار العام، حيث رددوا هتافات \"لا لأمريكا\".\nوجاء الهجوم غداة مقتل شخصين في انفجار سيارة قرب العاصمة الإيرانية طهران، قالت تقارير إعلامية محلية إنه قد يكون ناجماً عن عملية اغتيال.\nوأكدت القوات المسلحة العراقية مقتل مواطنين إيرانيين في الهجوم، واصفة إياه بأنه عملية اغتيال وانتهاك للسيادة العراقية والقوانين والأعراف الدولية.\nوقال مكتب القائد العام للقوات المسلحة إن رئيس الوزراء، علي الزيدي، وجّه بفتح تحقيق فوري وشامل للوقوف على ملابسات الهجوم ودوافعه وتحديد المسؤولين عنه، واتخاذ الإجراءات القانونية والأمنية اللازمة لمنع تكرار مثل هذه الاعتداءات.\nوأكدت القوات المسلحة العراقية أنها لن تسمح بتحويل الأراضي العراقية إلى ساحة لـ\"تصفية الحسابات\" أو المساس بأمن المنطقة واستقرارها.\nوكان المكتب الإعلامي لرئيس الوزراء العراقي قد أكد، في بيان سابق، استهداف مركبة مدنية بطائرة مسيّرة في محافظة ذي قار.\nوأعلن رئيس خلية الإعلام الأمني العراقية، الفريق سعد معن، العثور على أربع جثث داخل المركبة التي احترقت بالكامل، فضلاً عن إصابة سائقها ونقله إلى المستشفى.\nوأفاد مصدر أمني عراقي بأن القتلى الأربعة بينهم ثلاثة إيرانيين وقيادي في أحد الفصائل المسلحة، في حين يحمل السائق المصاب الجنسية العراقية.\nولم تكشف السلطات العراقية رسمياً عن عدد المواطنين الإيرانيين الذين قُتلوا في الهجوم أو هوياتهم أو الجهة المسؤولة عن تنفيذه.\nويأتي الهجوم وسط ضغوط متزايدة تمارسها الحكومة العراقية على كتائب حزب الله، أحد أبرز الفصائل المسلحة المدعومة من إيران في العراق، في إطار مساعيها لحصر السلاح بيد الدولة، وسط ضغوط أمريكية على بغداد للحد من نفوذ الفصائل الموالية لطهران.\nوكان الزيدي، الذي يحظى بدعم الرئيس الأمريكي دونالد ترامب، قد أمر الأسبوع الماضي بحل ثلاثة ألوية تابعة للكتائب وإعادة توزيع عناصرها على وحدات أخرى ضمن هيئة الحشد الشعبي، فضلاً عن تسليم مقارّها وأسلحتها، تحت طائلة الملاحقة القانونية.\nكما أعلن الزيدي ضرورة خضوع كافة الجماعات المسلحة العراقية لإشراف الحش"
    },
    "en": {
     "title": "Tehran accuses Washington of launching an attack targeting Iranians in Iraq and describes it as a \"terrorist\"",
     "summary": "Iran accused the United States of being behind an attack it described as “terrorist” in southern Iraq on Monday, which resulted in the killing of three Iranians and a leader in an armed faction close to its regime. The Iranian Foreign Ministry \"strongly\" condemned the attack, calling on the Iraqi authorities to open an \"immediate investigation\" into it. Secretary of Iran's Supreme National Security Council, Mohsen Rezaei, also threatened the enemies of the Islamic Republic to respond to the \"assassinations.\" Follow our live coverage.",
-    "body": "Tehran accused the United States, on Tuesday, of being behind what it described as a \"terrorist attack\" in southern Iraq, which occurred yesterday, Monday, and resulted in the killing of three Iranians and a leader in the Iraqi Hezbollah Brigades. The Iranian Ministry of Foreign Affairs \"strongly condemned the terrorist attack carried out by American criminals on a vehicle on the road between Basra and Baghdad... which resulted in the martyrdom of three Iranian citizens and an Iraqi citizen.\" Secretary of the Iranian Supreme National Security Council, Mohsen Rezaei, vowed to respond to what he described as “assassinations,” the day after the killing of three Iranians and a leader in the Iraqi Hezbollah Brigades in an attack in Dhi Qar Governorate in southern Iraq, amid reports of the United States’ responsibility for carrying it out. Rezaei wrote, in a post on the The bodies of the three Iranians were buried in front of the Iranian consulate in Basra on Tuesday, before being transported to Iran. Axios quoted an American official as saying that the United States carried out a strike targeting Iranian elements in Iraq, while there was no official American announcement claiming responsibility for the attack. This page contains content from the X website. Your consent is required before viewing any material as it may contain cookies and other technical tools. You may prefer to review X's Cookie Policy and Privacy Policy before consenting. To view the content, select Agree and Complete\nThe Hezbollah Brigades mourned the four dead, namely Abu Al-Mujtaba, Mojtaba Azimi, Youssef Bourassa, and Mustafa Siraj, accusing the United States and Israel of responsibility for the attack, without specifying their nationalities or the nature of their organizational affiliation with it. The Iranian Consul General in Basra, Mustafa Al-Tarfi, confirmed that three Iranian citizens were killed in the attack, noting that the consulate is following the repercussions of the incident and investigations aimed at verifying the identities of the victims. The Iranian Mehr News Agency quoted a source as saying that Tehran requested an official clarification from Baghdad regarding the incident. A video recording obtained and verified by Reuters showed dozens of people gathering in front of Dhi Qar General Hospital, where they chanted “No to America.” The attack came the day after two people were killed in a car explosion near the Iranian capital, Tehran, which local media reports said may have been the result of an assassination. The Iraqi Armed Forces confirmed the killing of Iranian citizens in the attack, describing it as an assassination and a violation of Iraqi sovereignty and international laws and norms. The Office of the Commander-in-Chief of the Armed Forces said that the Prime Minister, Ali Al-Zaidi, directed the opening of an immediate and comprehensive investigation to determine the circumstances of the attack and its motives, identify those responsible for it, and take the necessary legal and security measures to prevent the recurrence of such attacks. The Iraqi Armed Forces confirmed that they will not allow Iraqi lands to be turned into an arena for \"settling scores\" or harming the security and stability of the region. The Iraqi Prime Minister's Media Office had confirmed, in a previous statement, that a civilian vehicle had been targeted by a drone in Dhi Qar Governorate. The head of the Iraqi Security Media Cell, Lieutenant General Saad Maan, announced that four bodies were found inside the vehicle, which was completely burned, in addition to the injury of its driver and his transfer to the hospital. An Iraqi security source reported that the four dead included three Iranians and a leader in one of the armed factions, while the injured driver held Iraqi citizenship. The Iraqi authorities did not officially reveal the number of Iranian citizens killed in the attack, their identities, or the party responsible for its implementation. The attack comes amid increasing pressure exerted by the Iraqi government on Kataib Hezbollah, one of the most prominent Iranian-backed armed factions in Iraq, as part of its efforts to confine arms to the state, amid American pressure on Baghdad to limit the influence of factions loyal to Tehran. Al-Zaidi, who enjoys the support of US President Donald Trump, last week ordered the dissolution of three brigades affiliated with the brigades and the redistribution of their members to other units within the Popular Mobilization Forces, in addition to the surrender of their headquarters and weapons, under penalty of legal prosecution. Al-Zaidi also announced the need for all Iraqi armed groups to be subject to the supervision of the Popular Mobilization Forces, which has been officially integrated into the government forces. The Iraqi authorities said that four thousand members of the faction complied with government decisions, while the official media reported that government forces had peacefully taken over the brigades’ headquarters in Jurf al-Sakhar, and the completion of the withdrawal of members of the abolished brigades from their headquarters in Akashat and al-Qaim in western Iraq. The brigades did not confirm their complete withdrawal from those headquarters or the numbers of the brigades"
+    "body": "Tehran accused the United States, on Tuesday, of being behind what it described as a \"terrorist attack\" in southern Iraq, which occurred yesterday, Monday, and resulted in the killing of three Iranians and a leader in the Iraqi Hezbollah Brigades. The Iranian Ministry of Foreign Affairs \"strongly condemned the terrorist attack carried out by American criminals on a vehicle on the road between Basra and Baghdad... which resulted in the martyrdom of three Iranian citizens and an Iraqi citizen.\" Three sources in Iraq told Agence France-Presse on Tuesday that the three Iranians killed in the attack belonged to the Revolutionary Guards. A source close to Kataib Hezbollah, an Iraqi political source, and another security source said that the dead Iranians belonged to the Revolutionary Guard. He explained that they \"were martyred on the same day they arrived\" in Iraq, and that two of them \"were part of Guard intelligence.\" Secretary of the Iranian Supreme National Security Council, Mohsen Rezaei, vowed to respond to what he described as “assassinations,” the day after the killing of three Iranians and a leader in the Iraqi Hezbollah Brigades in an attack in Dhi Qar Governorate in southern Iraq, amid reports of the United States’ responsibility for carrying it out. Rezaei wrote, in a post on the The bodies of the three Iranians were buried in front of the Iranian consulate in Basra on Tuesday, before being transported to Iran. Axios quoted an American official as saying that the United States carried out a strike targeting Iranian elements in Iraq, while there was no official American announcement claiming responsibility for the attack. This page contains content from the X website. Your consent is required before viewing any material as it may contain cookies and other technical tools. You may prefer to review X's Cookie Policy and Privacy Policy before agreeing. To view the content, select Agree and Complete\nThe Hezbollah Brigades mourned the four dead, namely Abu Al-Mujtaba, Mojtaba Azimi, Youssef Bourassa, and Mustafa Siraj, accusing the United States and Israel of responsibility for the attack, without specifying their nationalities or the nature of their organizational affiliation with it. The Iranian Consul General in Basra, Mustafa Al-Tarfi, confirmed that three Iranian citizens were killed in the attack, noting that the consulate is following the repercussions of the incident and investigations aimed at verifying the identities of the victims. The Iranian Mehr News Agency quoted a source as saying that Tehran requested an official clarification from Baghdad regarding the incident. A video recording obtained and verified by Reuters showed dozens of people gathering in front of Dhi Qar General Hospital, where they chanted “No to America.” The attack came the day after two people were killed in a car explosion near the Iranian capital, Tehran, which local media reports said may have been the result of an assassination. The Iraqi Armed Forces confirmed the killing of Iranian citizens in the attack, describing it as an assassination and a violation of Iraqi sovereignty and international laws and norms. The Office of the Commander-in-Chief of the Armed Forces said that the Prime Minister, Ali Al-Zaidi, directed the opening of an immediate and comprehensive investigation to determine the circumstances of the attack and its motives, identify those responsible for it, and take the necessary legal and security measures to prevent the recurrence of such attacks. The Iraqi Armed Forces confirmed that they will not allow Iraqi lands to be turned into an arena for \"settling scores\" or harming the security and stability of the region. The Iraqi Prime Minister's Media Office had confirmed, in a previous statement, that a civilian vehicle had been targeted by a drone in Dhi Qar Governorate. The head of the Iraqi Security Media Cell, Lieutenant General Saad Maan, announced that four bodies were found inside the vehicle, which was completely burned, in addition to the injury of its driver and his transfer to the hospital. An Iraqi security source reported that the four dead included three Iranians and a leader in one of the armed factions, while the injured driver held Iraqi citizenship. The Iraqi authorities did not officially reveal the number of Iranian citizens killed in the attack, their identities, or the party responsible for its implementation. The attack comes amid increasing pressure exerted by the Iraqi government on Kataib Hezbollah, one of the most prominent Iranian-backed armed factions in Iraq, as part of its efforts to confine arms to the state, amid American pressure on Baghdad to limit the influence of factions loyal to Tehran. Al-Zaidi, who enjoys the support of US President Donald Trump, last week ordered the dissolution of three brigades affiliated with the brigades and the redistribution of their members to other units within the Popular Mobilization Forces, in addition to the surrender of their headquarters and weapons, under penalty of legal prosecution. Al-Zaidi also announced the necessity of all Iraqi armed groups being subject to the supervision of Al-Hash"
    }
   }
  },
@@ -5557,11 +5226,11 @@
    "ts": 1797925271000,
    "cat": "تكنولوجيا",
    "country": "",
-   "score": 54.65074338888889,
+   "score": 54.320955444444444,
    "verifiedBy": [
     "الشرق الأوسط"
    ],
-   "verifiedAt": 1797934034761,
+   "verifiedAt": 1797934573054,
    "matches": 1,
    "world": false,
    "realImg": "https://static.srpcdigital.com/styles/1200x600/public/2026-12/1920877.jpeg.webp?VersionId=avTOF5RmFO8UfSwc09NCyMmXU10K.0Um",
@@ -5639,11 +5308,11 @@
    "ts": 1797925062000,
    "cat": "رياضة",
    "country": "",
-   "score": 39.523021166666666,
+   "score": 39.19323322222222,
    "verifiedBy": [
     "Euronews"
    ],
-   "verifiedAt": 1797934034763,
+   "verifiedAt": 1797934573056,
    "matches": 1,
    "world": false,
    "realImg": "https://images.euronews.com/articles/stories/10/04/45/51/1200x675_cmsv2_b468780d-17ea-587b-85e9-27db62d85dec-10044551.jpg",
@@ -6333,11 +6002,11 @@
    "ts": 1797926159000,
    "cat": "صحة",
    "country": "الصين",
-   "score": 59.19341005555555,
+   "score": 58.86362211111111,
    "verifiedBy": [
     "Al Jazeera English"
    ],
-   "verifiedAt": 1797934034760,
+   "verifiedAt": 1797934573053,
    "matches": 1,
    "world": true,
    "realImg": "https://www.aljazeera.com/wp-content/uploads/2026/12/getty_6b2a1e1491-1797922324.jpg?resize=1920%2C1440",
@@ -6535,12 +6204,12 @@
    "ts": 1797928267000,
    "cat": "عربي",
    "country": "إيران",
-   "score": 73.48163227777778,
+   "score": 73.15184433333333,
    "verifiedBy": [
     "الأناضول",
     "عربي21"
    ],
-   "verifiedAt": 1797934034757,
+   "verifiedAt": 1797934573051,
    "matches": 3,
    "world": true,
    "realImg": "https://web-cdnprod.aa.com.tr/uploads/Contents/2026/12/22/thumbs_b_c_4fe5681e22fa99f5615d2218bf5cb80e.jpg",
@@ -6576,11 +6245,11 @@
    "ts": 1797928158000,
    "cat": "اقتصاد",
    "country": "الإمارات",
-   "score": 64.41502116666666,
+   "score": 64.08523322222223,
    "verifiedBy": [
     "سكاي نيوز عربية"
    ],
-   "verifiedAt": 1797934034758,
+   "verifiedAt": 1797934573052,
    "matches": 1,
    "world": true,
    "realImg": "https://www.skynewsarabia.com/images/v1/2025/03/11/1782952/1200/630/1-1782952.jpg",
@@ -6947,11 +6616,11 @@
    "ts": 1797929411000,
    "cat": "تكنولوجيا",
    "country": "",
-   "score": 57.180743388888885,
+   "score": 56.850955444444445,
    "verifiedBy": [
     "الشرق الأوسط"
    ],
-   "verifiedAt": 1797934034761,
+   "verifiedAt": 1797934573054,
    "matches": 1,
    "world": false,
    "realImg": "https://static.srpcdigital.com/styles/1200x600/public/2026-12/1920925.jpeg.webp?VersionId=J8aJZG3VSAZevSGbrwwxe.rRGlMo5QR_",
@@ -7028,11 +6697,11 @@
    "ts": 1797929790000,
    "cat": "عربي",
    "country": "السعودية",
-   "score": 76.41235449999999,
+   "score": 76.08256655555556,
    "verifiedBy": [
     "CNN عربي"
    ],
-   "verifiedAt": 1797934034757,
+   "verifiedAt": 1797934573051,
    "matches": 1,
    "world": true,
    "realImg": "https://media.cnn.com/api/v1/images/stellar/prod/353374.jpg?c=16x9&q=w_800,c_fill",
@@ -7111,11 +6780,11 @@
    "ts": 1797929682000,
    "cat": "سياسة",
    "country": "أمريكا",
-   "score": 66.34635449999999,
+   "score": 66.01656655555556,
    "verifiedBy": [
     "BBC عربي"
    ],
-   "verifiedAt": 1797934034758,
+   "verifiedAt": 1797934573052,
    "matches": 1,
    "world": true,
    "realImg": "https://ichef.bbci.co.uk/news/1200/branded_arabic/5350/live/6175d560-fdbb-11f1-857b-116d6e26972c.jpg",
@@ -7272,14 +6941,14 @@
    "ts": 1797930134000,
    "cat": "سياسة",
    "country": "إيران",
-   "score": 83.62257672222222,
+   "score": 83.29278877777779,
    "verifiedBy": [
     "Egyptian Gazette",
     "France 24 English",
     "Euronews",
     "Al Jazeera English"
    ],
-   "verifiedAt": 1797934034757,
+   "verifiedAt": 1797934573051,
    "matches": 5,
    "world": true,
    "realImg": "https://egyptian-gazette.com/wp-content/uploads/2026/12/DEPT36DLSJMIVBDELCI2EYA4LQ.avif",
@@ -7356,12 +7025,12 @@
    "ts": 1797930561000,
    "cat": "اقتصاد",
    "country": "السعودية",
-   "score": 65.88352116666667,
+   "score": 65.55373322222222,
    "verifiedBy": [
     "سكاي نيوز عربية",
     "القدس العربي دولي"
    ],
-   "verifiedAt": 1797934034758,
+   "verifiedAt": 1797934573052,
    "matches": 2,
    "world": true,
    "realImg": "https://www.skynewsarabia.com/images/v1/2026/12/22/1912871/1200/630/1-1912871.jpg",
@@ -7562,12 +7231,12 @@
    "ts": 1797930925000,
    "cat": "سياسة",
    "country": "إسرائيل",
-   "score": 81.10596561111112,
+   "score": 80.77617766666667,
    "verifiedBy": [
     "عربي بوست",
     "سكاي نيوز عربية"
    ],
-   "verifiedAt": 1797934034757,
+   "verifiedAt": 1797934573051,
    "matches": 2,
    "world": true,
    "realImg": "https://arabicpost.net/wp-content/uploads/2026/12/egypt-gaza-rafah-crossing.jpg",
@@ -7855,11 +7524,11 @@
    "ts": 1797931432000,
    "cat": "فن",
    "country": "",
-   "score": 57.41579894444445,
+   "score": 57.086011,
    "verifiedBy": [
     "CNN عربي"
    ],
-   "verifiedAt": 1797934034761,
+   "verifiedAt": 1797934573054,
    "matches": 1,
    "world": false,
    "realImg": "https://media.cnn.com/api/v1/images/stellar/prod/351018.jpg?c=16x9&q=w_800,c_fill",
@@ -7897,11 +7566,11 @@
    "ts": 1797922491000,
    "cat": "تكنولوجيا",
    "country": "أمريكا",
-   "score": 56.951854499999996,
+   "score": 56.622066555555556,
    "verifiedBy": [
     "BBC World"
    ],
-   "verifiedAt": 1797934034761,
+   "verifiedAt": 1797934573054,
    "matches": 1,
    "world": true,
    "realImg": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/9283/live/4fd835b0-fdba-11f1-b2a6-1bb9d5928d38.jpg",
@@ -7920,7 +7589,7 @@
    "ar": {
     "title": "الكونجرس الأمريكي يقر قيود تصدير شرائح الذكاء الاصطناعي في أعقاب فضيحة إنفيديا",
     "summary": "أقر الكونجرس الأمريكي تشريعات التصدير التي تفرض ضوابط على الدول التي تصنع المعدات باستخدام رقائق الذكاء الاصطناعي أمريكية الصنع، وتطالب الشركات بتتبع أشباه الموصلات لمنع تهريبها إلى الدول المحظورة. وتأتي هذه الخطوة في أعقاب القلق المتزايد ب",
-    "body": "أقر الكونجرس الأمريكي تشريعات التصدير التي تفرض ضوابط على الدول التي تصنع المعدات باستخدام رقائق الذكاء الاصطناعي أمريكية الصنع، وتطالب الشركات بتتبع أشباه الموصلات لمنع تهريبها إلى الدول المحظورة. وتأتي هذه الخطوة في أعقاب القلق المتزايد بشأن ما إذا كانت الرقائق المتقدمة قد تم تحويلها بشكل غير قانوني إلى الصين وبعد أن كشف جنسن هوانغ، الرئيس التنفيذي لشركة Nvidia الرائدة في مجال تصنيع الرقائق، عن وجود علاقة غرامية مع سيدة أعمال يشتبه في أنها جاسوسة صينية. أصبح المشرعون قلقين بشكل متزايد في الأسابيع الأخيرة بشأن ما إذا كانت الولايات المتحدة قادرة على الحفاظ على تفوقها على الصين في تكنولوجيا الرقائق. وأدانت وزارة التجارة الصينية في بيان هذه الخطوة، واتهمت واشنطن باستخدام الأمن القومي كذريعة لقمع التطور التكنولوجي في الصين. وزعمت أن القيود كانت مفرطة وفظيعة، وتعرقل إنشاء الذكاء الاصطناعي من أجل الصالح العام. وقالت الوزارة إن الولايات المتحدة \"تعرقل بشدة\" تطوير التكنولوجيا والمنافسة العادلة، واتهمت واشنطن بتجاهل احتياجات شركاتها. وأقر مجلس النواب التشريع يوم الاثنين بأغلبية 331 صوتا مقابل صفر، بعد يوم من موافقة مجلس الشيوخ بالإجماع على الحزمة. ويعتبر هذا بمثابة أغلبية ضد الفيتو. ولم يوضح الرئيس دونالد ترامب ما إذا كان سيوقع على مشروع القانون. يتضمن تشريع مراقبة الصادرات متطلبات جديدة للشركات لتتبع رقائقها في محاولة لوقف التهريب. كما يتطلب من حلفاء الولايات المتحدة تقييد المزيد من مبيعات معدات صناعة الرقائق للصين. ومن المرجح أن تجعل الإجراءات الجديدة من الصعب على عمالقة التكنولوجيا في الصين مثل علي بابا وبايت دانس الوصول إلى الرقائق الأمريكية المتقدمة. يتضمن مشروع القانون، الذي أيده المشرعون الجمهوريون والديمقراطيون، أجزاء من ثلاثة مشاريع قوانين منفصلة مقترحة: قانون مراقبة الذكاء الاصطناعي، وقانون أمن الرقائق، وقانون المباراة. وسرعان ما انتقدت المفوضية الأوروبية والمجلس الأوروبي اعتماد مشروع القانون، قائلتين إنهما سيواصلان معارضة أي تنفيذ من شأنه أن يضر بالاتحاد الأوروبي والدول الأعضاء فيه. وقد اعترض كلاهما بشكل خاص على قانون المباراة، الذي يدفع الحلفاء إلى مواءمة القيود المفروضة على معدات صناعة الرقائق مع الولايات المتحدة. وقال المجلس الأوروبي في بيان له إن \"إجراءات مراقبة الصادرات خارج الحدود الإقليمية\" تتعارض مع الأهداف المشتركة المتمثلة في \"ضمان الأمن الاقتصادي ومنع التسرب التكنولوجي\". سيكون للتشريع تأثير خاص على شركة ASML التي يقع مقرها في هولندا، وهي الشركة الأكثر قيمة في أوروبا، والتي تصنع آلات تصنيع الرقائق الأكثر تقدمًا في العالم. لم يتم بيع أكثر هذه الآلات تقدمًا إلى الصين مطلقًا، لكن قانون المباراة سيفرض قيودًا على الأجهزة القديمة وصيانتها. وقالت رئيسة المفوضية الأوروبية أورسولا فون دير لاين في بيان: \"قبل أن يدخل القانون حيز التنفيذ، هناك فرصة أمام الاتحاد الأوروبي والولايات المتحدة لإيجاد أرضية مشتركة\". ومن المرجح أن تؤدي هذه القيود الجديدة إلى إشعال التوترات التجارية مع كل من الاتحاد الأوروبي والصين. وكلاهما منزعج بالفعل من تحرك إدارة ترامب لفرض تعريفات جديدة عليهما الشهر الماضي بسبب الطاقة التصنيعية الزائدة. وفي عملية الموافقة على الاتفاق التجاري الذي أبرم العام الماضي مع الولايات المتحدة، قام الاتحاد الأوروبي ببناء أدوات تسمح له باتخاذ إجراءات انتقامية ضد القيود التجارية الأمريكية. وقد ألمح الرئيس المؤثر للجنة التجارة الدولية في البرلمان الأوروبي، بيرند لانج، إلى ضرورة النظر في هذا الأمر ردًا على القوانين الأمريكية الجديدة. وكتب على وسائل التواصل الاجتماعي أن الاتحاد الأوروبي يجب أن \"يحاول إيجاد حل مع نظرائنا الأمريكيين، لكن يجب أن نكون مستعدين أيضًا للدفاع عن سيادتنا\". وفي الوقت نفسه، لا تزال العلاقات التجارية بين الولايات المتحدة والصين متوترة لأنه لم يتم الاتفاق بعد على تمديد الهدنة بينهما. ومن المقرر أن تنتهي الاتفاقية في 10 يناير. وقد أظهرت الصين بالفعل استعدادها لاستخدام سيطرتها على المعادن النادرة، والتي تشكل أهمية بالغة لعملية تصنيع رقائق الكمبيوتر، لصالحها. من المرجح أن يكون أي تصعيد للتوترات التجارية بين أكبر اقتصادين في العالم ضارًا بالاقتصاد العالمي الأوسع."
+    "body": "أقر الكونجرس الأمريكي تشريعات التصدير التي تفرض ضوابط على الدول التي تصنع المعدات باستخدام رقائق الذكاء الاصطناعي أمريكية الصنع، وتطالب الشركات بتتبع أشباه الموصلات لمنع تهريبها إلى الدول المحظورة. وتأتي هذه الخطوة في أعقاب القلق المتزايد بشأن ما إذا كانت الرقائق المتقدمة قد تم تحويلها بشكل غير قانوني إلى الصين وبعد أن كشف جنسن هوانغ، الرئيس التنفيذي لشركة Nvidia الرائدة في مجال تصنيع الرقائق، عن وجود علاقة غرامية مع سيدة أعمال يشتبه في أنها جاسوسة صينية. أصبح المشرعون قلقين بشكل متزايد في الأسابيع الأخيرة بشأن ما إذا كانت الولايات المتحدة قادرة على الحفاظ على تفوقها على الصين في تكنولوجيا الرقائق. وأدانت وزارة التجارة الصينية في بيان هذه الخطوة، واتهمت واشنطن باستخدام الأمن القومي كذريعة لقمع التطور التكنولوجي في الصين. وزعمت أن القيود كانت مفرطة وفظيعة، وتعرقل إنشاء الذكاء الاصطناعي من أجل الصالح العام. وقالت الوزارة إن الولايات المتحدة \"تعرقل بشدة\" تطوير التكنولوجيا والمنافسة العادلة، واتهمت واشنطن بتجاهل احتياجات شركاتها. وأقر مجلس النواب التشريع يوم الاثنين بأغلبية 331 صوتا مقابل صفر، بعد يوم من موافقة مجلس الشيوخ بالإجماع على الحزمة. ويعتبر هذا بمثابة أغلبية ضد الفيتو. ولم يوضح الرئيس دونالد ترامب ما إذا كان سيوقع على مشروع القانون. يتضمن تشريع مراقبة الصادرات متطلبات جديدة للشركات لتتبع رقائقها في محاولة لوقف التهريب. كما يتطلب من حلفاء الولايات المتحدة تقييد المزيد من مبيعات معدات صناعة الرقائق للصين. ومن المرجح أن تجعل الإجراءات الجديدة من الصعب على عمالقة التكنولوجيا في الصين مثل علي بابا وبايت دانس الوصول إلى الرقائق الأمريكية المتقدمة. يتضمن مشروع القانون، الذي أيده المشرعون الجمهوريون والديمقراطيون، أجزاء من ثلاثة مشاريع قوانين منفصلة مقترحة: قانون مراقبة الذكاء الاصطناعي، وقانون أمن الرقائق، وقانون المباراة. وسرعان ما انتقدت المفوضية الأوروبية والمجلس الأوروبي اعتماد مشروع القانون، قائلتين إنهما سيواصلان معارضة أي تنفيذ من شأنه أن يضر بالاتحاد الأوروبي والدول الأعضاء فيه. وقد اعترض كلاهما بشكل خاص على قانون المباراة، الذي يدفع الحلفاء إلى مواءمة القيود المفروضة على معدات صناعة الرقائق مع الولايات المتحدة. وقال المجلس الأوروبي في بيان له إن \"إجراءات مراقبة الصادرات خارج الحدود الإقليمية\" تتعارض مع الأهداف المشتركة المتمثلة في \"ضمان الأمن الاقتصادي ومنع التسرب التكنولوجي\". سيكون للتشريع تأثير خاص على شركة ASML التي يقع مقرها في هولندا، وهي الشركة الأكثر قيمة في أوروبا، والتي تصنع آلات تصنيع الرقائق الأكثر تقدمًا في العالم. لم يتم بيع أكثر هذه الآلات تقدمًا إلى الصين مطلقًا، لكن قانون المباراة سيفرض قيودًا على الأجهزة القديمة وصيانتها. وقالت رئيسة المفوضية الأوروبية أورسولا فون دير لاين في بيان: \"قبل أن يدخل القانون حيز التنفيذ، هناك فرصة أمام الاتحاد الأوروبي والولايات المتحدة لإيجاد أرضية مشتركة\". ومن المرجح أن تؤدي هذه القيود الجديدة إلى إشعال التوترات التجارية مع كل من الاتحاد الأوروبي والصين. وكلاهما منزعج بالفعل من تحرك إدارة ترامب لفرض رسوم جمركية جديدة عليهما الشهر الماضي بسبب الطاقة التصنيعية الزائدة. وفي عملية الموافقة على الاتفاق التجاري الذي أبرم العام الماضي مع الولايات المتحدة، قام الاتحاد الأوروبي ببناء أدوات تسمح له باتخاذ إجراءات انتقامية ضد القيود التجارية الأمريكية. وقد ألمح الرئيس المؤثر للجنة التجارة الدولية في البرلمان الأوروبي، بيرند لانج، إلى ضرورة النظر في هذا الأمر ردًا على القوانين الأمريكية الجديدة. وكتب على وسائل التواصل الاجتماعي أن الاتحاد الأوروبي يجب أن \"يحاول إيجاد حل مع نظرائنا الأمريكيين، لكن يجب أن نكون مستعدين أيضًا للدفاع عن سيادتنا\". وفي الوقت نفسه، لا تزال العلاقات التجارية بين الولايات المتحدة والصين متوترة لأنه لم يتم الاتفاق بعد على تمديد الهدنة. ومن المقرر أن تنتهي الاتفاقية في 10 يناير. وقد أظهرت الصين بالفعل استعدادها لاستخدام سيطرتها على المعادن النادرة، والتي تشكل أهمية بالغة لعملية تصنيع رقائق الكمبيوتر، لصالحها. من المرجح أن يكون أي تصعيد للتوترات التجارية بين أكبر اقتصادين في العالم ضارًا بالاقتصاد العالمي الأوسع."
    }
   }
  },
@@ -8020,13 +7689,13 @@
    "ts": 1797931784000,
    "cat": "اقتصاد",
    "country": "",
-   "score": 64.63091005555555,
+   "score": 64.30112211111111,
    "verifiedBy": [
     "القدس العربي دولي",
     "الشرق الأوسط",
     "الرؤية عمان"
    ],
-   "verifiedAt": 1797934034758,
+   "verifiedAt": 1797934573052,
    "matches": 3,
    "world": false,
    "realImg": "https://cdn.alquds.com/uploads/edd6ef8f4bd26f01995075a06b50c88a.jpg",
@@ -8145,12 +7814,12 @@
    "ts": 1797931832000,
    "cat": "عربي",
    "country": "السعودية",
-   "score": 58.66024338888889,
+   "score": 58.330455444444446,
    "verifiedBy": [
     "القدس العربي",
     "الأناضول"
    ],
-   "verifiedAt": 1797934034760,
+   "verifiedAt": 1797934573053,
    "matches": 2,
    "world": true,
    "realImg": "https://www.alquds.co.uk/wp-content/uploads/2026/12/22ipj-13.jpg",
@@ -8228,14 +7897,14 @@
    "ts": 1797932652000,
    "cat": "اقتصاد",
    "country": "السعودية",
-   "score": 68.1613545,
+   "score": 67.83156655555555,
    "verifiedBy": [
     "BBC عربي",
     "الأناضول",
     "الرؤية عمان",
     "فرانس 24 عربي"
    ],
-   "verifiedAt": 1797934034758,
+   "verifiedAt": 1797934573051,
    "matches": 5,
    "world": true,
    "realImg": "https://ichef.bbci.co.uk/news/1200/branded_arabic/674c/live/d62f1df0-fdeb-11f1-aeca-836e7cd560a6.jpg",
@@ -8256,7 +7925,7 @@
    "en": {
     "title": "Washington approves a potential deal to sell Saudi Arabia defense equipment and satellite technology worth $1 billion",
     "summary": "On Monday, the United States approved a potential deal to sell Saudi Arabia, which is still waging a war against the Houthis in Yemen, defense equipment and satellite technology worth $1 billion, which also includes “training individuals” and providing “engineering, technical, and logistical support services.” A US statement said: “The proposed sale will contribute to achieving the foreign policy goals and objectives related to the national security of the United States, by enhancing the security of a key ally from abroad.”",
-    "body": "On Monday, the US State Department announced its approval of a potential deal to sell defense equipment and satellite technology to Saudi Arabia worth $12 billion. The deal includes satellites for early warning of ballistic missiles, ground stations to control them, in addition to training services and technical and logistical support. Washington said that the proposed deal would enhance the security of Saudi Arabia, which is a major ally of the United States outside of NATO. The fighting in Yemen was renewed last July, following the collapse of a truce that had been in effect since 2022, and its intensity increased following the Ansar Allah movement’s control in September of new areas along the Bab al-Mandab Strait and the western coast of Yemen. The Houthis have since launched repeated attacks on targets inside Saudi Arabia, including energy facilities and airports, while the Saudi-led coalition responded with air strikes on areas under the group’s control. The conflict broke out in Yemen in 2014, when the Houthis took control of large areas of the country, including the capital, Sanaa, before a Saudi-led military coalition intervened the following year in support of the internationally recognized government. The conflict resulted in the deaths of hundreds of thousands and caused a severe humanitarian crisis in the country. On the ground, the Saudi-led military coalition announced the implementation of air strikes on Houthi sites in Taiz Governorate, southwest of Yemen, amid escalating confrontations between the group and Yemeni government forces. Coalition forces spokesman Turki Al-Maliki said that the raids targeted Houthi supply sites and gatherings of their members in Taiz, announcing that the air defenses intercepted and destroyed two drones launched by the Houthis towards the Riyadh region. This page contains content from the X website. Your consent is required before viewing any material as it may contain cookies and other technical tools. You may prefer to review X's Cookie Policy and Privacy Policy before consenting. To view the content, select Agree and Complete\nMeanwhile, local Yemeni media quoted the spokesman for the Yemeni Armed Forces, Colonel Majid Al-Nuzaili, as saying that 178 Houthi members were killed or wounded during the past hours, as a result of confrontations with government forces supported by the popular resistance on the Taiz fronts. Al-Nazili accused the Houthis of bombing residential areas west of the city of Taiz on Monday evening, which, he said, led to more civilian casualties, noting that government forces had made field progress on the Sabar fronts."
+    "body": "On Monday, the US State Department announced its approval of a potential deal to sell defense equipment and satellite technology to Saudi Arabia worth $12 billion. The deal includes satellites for early warning of ballistic missiles, ground stations to control them, in addition to training services and technical and logistical support. Washington said that the proposed deal would enhance the security of Saudi Arabia, which is a major ally of the United States outside of NATO. The fighting in Yemen was renewed last July, following the collapse of a truce that had been in effect since 2022, and its intensity increased following the Ansar Allah movement’s control in September of new areas along the Bab al-Mandab Strait and the western coast of Yemen. The Houthis have since launched repeated attacks on targets inside Saudi Arabia, including energy facilities and airports, while the Saudi-led coalition responded with air strikes on areas under the group’s control. The conflict broke out in Yemen in 2014, when the Houthis took control of large areas of the country, including the capital, Sanaa, before a Saudi-led military coalition intervened the following year in support of the internationally recognized government. The conflict resulted in the deaths of hundreds of thousands and caused a severe humanitarian crisis in the country. On the ground, the Saudi-led military coalition announced the implementation of air strikes on Houthi sites in Taiz Governorate, southwest of Yemen, amid escalating confrontations between the group and Yemeni government forces. Coalition forces spokesman Turki Al-Maliki said that the raids targeted Houthi supply sites and gatherings of their members in Taiz, announcing that the air defenses intercepted and destroyed two drones launched by the Houthis towards the Riyadh region. This page contains content from the X website. Your consent is required before viewing any material as it may contain cookies and other technical tools. You may prefer to review X's Cookie Policy and Privacy Policy before agreeing. To view the content, select Agree and Complete\nMeanwhile, local Yemeni media quoted the spokesman for the Yemeni Armed Forces, Colonel Majid Al-Nuzaili, as saying that 178 Houthi members were killed or wounded during the past hours, as a result of confrontations with government forces supported by the popular resistance on the Taiz fronts. Al-Nazili accused the Houthis of bombing residential areas west of the city of Taiz on Monday evening, which, he said, led to more civilian casualties, noting that government forces had made field progress on the Sabar fronts."
    }
   }
  },
@@ -8273,11 +7942,11 @@
    "ts": 1797930827000,
    "cat": "سياسة",
    "country": "",
-   "score": 68.04607672222222,
+   "score": 67.71628877777778,
    "verifiedBy": [
     "BBC World"
    ],
-   "verifiedAt": 1797934034758,
+   "verifiedAt": 1797934573052,
    "matches": 1,
    "world": false,
    "realImg": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/584a/live/4acc3850-fde2-11f1-b2ba-512104b4ad08.jpg",
@@ -8316,11 +7985,11 @@
    "ts": 1797932431000,
    "cat": "اقتصاد",
    "country": "إيران",
-   "score": 65.02629894444445,
+   "score": 64.696511,
    "verifiedBy": [
     "فرانس 24 عربي"
    ],
-   "verifiedAt": 1797934034758,
+   "verifiedAt": 1797934573052,
    "matches": 1,
    "world": true,
    "realImg": "https://s.france24.com/media/display/cc527df6-fde9-11f1-a173-216aed18483f/w:1280/p:16x9/AR-20261222-090808-091010-CS.jpg",
@@ -8479,11 +8148,11 @@
    "ts": 1797932742000,
    "cat": "عالمي",
    "country": "",
-   "score": 79.2163545,
+   "score": 78.88656655555556,
    "verifiedBy": [
     "France 24 English"
    ],
-   "verifiedAt": 1797934034757,
+   "verifiedAt": 1797934573051,
    "matches": 1,
    "world": false,
    "realImg": "https://s.france24.com/media/display/d5cefe32-fde8-11f1-a14e-b345180e84f4/w:1280/p:16x9/2026-12-21T095157Z-1870977227-RC28CPA6HKHP-RTRMADP-3-EGYPT-ARCHAEOLOGY-SAQQARA.jpg",
@@ -8519,11 +8188,11 @@
    "ts": 1797931987000,
    "cat": "عالمي",
    "country": "فرنسا",
-   "score": 78.75496561111112,
+   "score": 78.42517766666667,
    "verifiedBy": [
     "France 24 English"
    ],
-   "verifiedAt": 1797934034757,
+   "verifiedAt": 1797934573051,
    "matches": 1,
    "world": true,
    "realImg": "https://s.france24.com/media/display/b47d3c3e-fde9-11f1-8237-b345180e84f4/w:1280/p:16x9/EN-20261222-101025-101155-CS.jpg",
@@ -8559,11 +8228,11 @@
    "ts": 1797931613000,
    "cat": "سياسة",
    "country": "",
-   "score": 66.52641005555556,
+   "score": 66.19662211111111,
    "verifiedBy": [
     "France 24 English"
    ],
-   "verifiedAt": 1797934034758,
+   "verifiedAt": 1797934573052,
    "matches": 1,
    "world": false,
    "realImg": "https://s.france24.com/media/display/d94879a4-fde7-11f1-b377-93f4f5b28d02/w:1280/p:16x9/EN-20261222-090429-090627-CS.jpg",
@@ -8601,12 +8270,12 @@
    "ts": 1797931669000,
    "cat": "تكنولوجيا",
    "country": "أمريكا",
-   "score": 60.56063227777778,
+   "score": 60.23084433333333,
    "verifiedBy": [
     "France 24 English",
     "Gulf News"
    ],
-   "verifiedAt": 1797934034760,
+   "verifiedAt": 1797934573053,
    "matches": 2,
    "world": true,
    "realImg": "https://s.france24.com/media/display/8adbd728-fde4-11f1-8c68-dda51d11c6f2/w:1280/p:16x9/EN-20261222-091102-091552-CS.jpg",
@@ -8683,12 +8352,12 @@
    "ts": 1797933137000,
    "cat": "سياسة",
    "country": "",
-   "score": 65.45774338888889,
+   "score": 65.12795544444444,
    "verifiedBy": [
     "القدس العربي دولي",
     "الشرق الأوسط"
    ],
-   "verifiedAt": 1797934034758,
+   "verifiedAt": 1797934573052,
    "matches": 4,
    "world": false,
    "realImg": "https://cdn.alquds.com/uploads/d0375b24c15bfc1ec42fdfbec6d0c233.jpg",
@@ -8806,11 +8475,11 @@
    "ts": 1797933088000,
    "cat": "سياسة",
    "country": "",
-   "score": 66.42779894444445,
+   "score": 66.098011,
    "verifiedBy": [
     "Euronews"
    ],
-   "verifiedAt": 1797934034758,
+   "verifiedAt": 1797934573052,
    "matches": 1,
    "world": false,
    "realImg": "https://images.euronews.com/articles/stories/10/04/45/27/1200x675_cmsv2_72afd3b5-aa96-5ba0-8a16-f2fa7ebf7ede-10044527.jpg",
@@ -8831,7 +8500,7 @@
    "ar": {
     "title": "المملكة المتحدة وأذربيجان توقعان أكبر خطة للتعاون الدفاعي بينهما",
     "summary": "في خطوة جيوسياسية مهمة، وقعت أذربيجان والمملكة المتحدة خطة دفاعية مشتركة تغطي التدريب العسكري والأمن السيبراني وتطوير القدرات",
-    "body": "لقد وقعت المملكة المتحدة وأذربيجان خطتهما الدفاعية الثنائية الأكثر شمولاً حتى الآن، والتي تترجم شراكتهما الاستراتيجية التي تم إطلاقها حديثًا إلى برنامج عسكري مشترك يركز على \"مستقبل مشترك يكون أكثر أمانًا وأمانًا وازدهارًا\".\nوتحدد خطة التعاون العسكري لعام 2027، التي تم التوقيع عليها في باكو يوم الاثنين بعد الجولة الثامنة من محادثات طاقم الدفاع، إطارًا موسعًا للمشاركة الثنائية في المجالات البرية والبحرية والجوية والسيبرانية. وجمعت المحادثات كبار ممثلي وزارة الدفاع الأذربيجانية ووفد من وزارة الدفاع البريطانية يضم كريستوفر كيي، مدير سياسة الدفاع لروسيا وأوروبا الشرقية وآسيا الوسطى، واللواء إلتشين عبد اللاييف من إدارة التعاون العسكري الدولي. وقال سفير المملكة المتحدة لدى أذربيجان دنكان نورمان: \"أنا فخور بأن خطة التعاون الدفاعي الجديدة لعام 2027 تعمق العلاقات مع شريك دفاعي وأمني مهم\". \"كشريكين استراتيجيين، تلتزم المملكة المتحدة وأذربيجان بفتح فرص جديدة للتعاون الدفاعي لبناء مستقبل مشترك أكثر أمانًا وأمانًا وازدهارًا.\"\nوتغطي خطة 2027 التعليم والتدريب العسكري وتنمية القدرات والحوار الاستراتيجي، ومن المقرر تنفيذ أنشطة مشتركة في كلا البلدين. وفقًا للسفارة البريطانية في باكو، يعد هذا أكبر برنامج دفاعي بريطاني-أذربيجاني يتم الاتفاق عليه على الإطلاق. وتأتي الاتفاقية بعد زيارة وزير الدفاع البريطاني اللورد كوكر إلى باكو في سبتمبر وإطلاق الشراكة الاستراتيجية بين المملكة المتحدة وأذربيجان على مستوى القادة في دبلن في 12 نوفمبر. وقد أنشأ الإعلان المشترك، الذي وقعه الرئيس إلهام علييف ورئيس وزراء المملكة المتحدة آندي بورنهام، إطار عمل يتألف من ثلاث ركائز: الدفاع والأمن، والتجارة والاستثمار، والتعليم والإبداع. وخلال محادثات باكو، شكر اللواء عبد اللاييف المملكة المتحدة على دعمها المستمر في أنشطة إزالة الألغام وأشار إلى أن العلاقات العسكرية الثنائية تساعد في تطوير القوات المسلحة لكلا البلدين. وأضاف كيي أن الزيارات واللقاءات المتبادلة تلعب دورا مهما في توسيع العلاقات العسكرية الثنائية من خلال تبادل الخبرات. وقال مراد مرادوف، نائب مدير مركز توبشوباشوف، وهو مركز أبحاث مقره باكو: \"إن خطة التعاون الدفاعي الطموحة بين المملكة المتحدة وأذربيجان في عام 2027 هي صدى مباشر لإعلان الشراكة الاستراتيجية الموقع مؤخرًا\". \"بينما تكتسب أذربيجان إمكانية الوصول إلى سوق الأسلحة في المملكة المتحدة ويمكنها الاستفادة من المعرفة التكنولوجية المتخصصة في بريطانيا، قد تستفيد لندن من تجربة باكو في إجراء عمليات عسكرية حديثة واسعة النطاق وحماية نفسها بشكل فعال من العديد من المخاطر السيبرانية ومخاطر البنية التحتية في بيئة غير مستقرة للغاية\".\nوأضاف مرادوف أن كلا القوات المسلحة تعطي الأولوية بقوة للقوات الخاصة المدربة على المعايير الصعبة ويمكنها تبادل الأفكار حول إعدادها واستخدامها في الصراع. لأكثر من ثلاثة عقود، كانت بريطانيا أحد الشركاء الاقتصاديين الرئيسيين لأذربيجان، وترتكز على استثمارات كبيرة في قطاع النفط والغاز. تعمل خطة الدفاع لعام 2027 على توسيع العلاقات الثنائية لتشمل التعاون المؤسسي والتبادل العسكري المهني دون تغيير السياسة الخارجية المستقلة لأذربيجان. وقال إميل حسنوف، محلل الشؤون الدولية والجيوسياسية، \"لا ينبغي الخلط بين أهمية الاتفاقية وعضوية الناتو أو إنشاء قواعد عسكرية بريطانية في أذربيجان. وهذا ليس مطلوبًا أو متصورًا في الخطة المعلنة علنًا\". وأضاف حسنوف أن \"قيمتها الأساسية تكمن في تعزيز المؤسسات العسكرية المهنية وتبادل الخبرات وخلق فرص للتعاون التكنولوجي والصناعي الدفاعي مع الحفاظ على السياسة الخارجية المستقلة لأذربيجان\". بالنسبة لباكو، يوفر هذا الترتيب الوصول إلى التعليم العسكري المعترف به دوليًا والخبرة المؤسسية مع تنويع شراكاتها الدولية. إنه يعمل جنبًا إلى جنب مع الأطر الموجودة مثل"
+    "body": "لقد وقعت المملكة المتحدة وأذربيجان خطتهما الدفاعية الثنائية الأكثر شمولاً حتى الآن، والتي تترجم شراكتهما الاستراتيجية التي تم إطلاقها حديثًا إلى برنامج عسكري مشترك يركز على \"مستقبل مشترك يكون أكثر أمانًا وأمانًا وازدهارًا\".\nوتحدد خطة التعاون العسكري لعام 2027، التي تم التوقيع عليها في باكو يوم الاثنين بعد الجولة الثامنة من محادثات طاقم الدفاع، إطارًا موسعًا للمشاركة الثنائية في المجالات البرية والبحرية والجوية والسيبرانية. وجمعت المحادثات كبار ممثلي وزارة الدفاع الأذربيجانية ووفد من وزارة الدفاع البريطانية يضم كريستوفر كيي، مدير سياسة الدفاع لروسيا وأوروبا الشرقية وآسيا الوسطى، واللواء إلتشين عبد اللاييف من إدارة التعاون العسكري الدولي. وقال سفير المملكة المتحدة لدى أذربيجان دنكان نورمان: \"أنا فخور بأن خطة التعاون الدفاعي الجديدة لعام 2027 تعمق العلاقات مع شريك دفاعي وأمني مهم\". \"كشريكين استراتيجيين، تلتزم المملكة المتحدة وأذربيجان بفتح فرص جديدة للتعاون الدفاعي لبناء مستقبل مشترك أكثر أمانًا وأمانًا وازدهارًا.\"\nوتغطي خطة 2027 التعليم والتدريب العسكري وتنمية القدرات والحوار الاستراتيجي، ومن المقرر تنفيذ أنشطة مشتركة في كلا البلدين. وفقًا للسفارة البريطانية في باكو، يعد هذا أكبر برنامج دفاعي بريطاني-أذربيجاني يتم الاتفاق عليه على الإطلاق. وتأتي الاتفاقية بعد زيارة وزير الدفاع البريطاني اللورد كوكر إلى باكو في سبتمبر وإطلاق الشراكة الاستراتيجية بين المملكة المتحدة وأذربيجان على مستوى القادة في دبلن في 12 نوفمبر. وقد أنشأ الإعلان المشترك، الذي وقعه الرئيس إلهام علييف ورئيس وزراء المملكة المتحدة آندي بورنهام، إطار عمل يتألف من ثلاث ركائز: الدفاع والأمن، والتجارة والاستثمار، والتعليم والإبداع. وخلال محادثات باكو، شكر اللواء عبد اللاييف المملكة المتحدة على دعمها المستمر في أنشطة إزالة الألغام وأشار إلى أن العلاقات العسكرية الثنائية تساعد في تطوير القوات المسلحة لكلا البلدين. وأضاف كيي أن الزيارات واللقاءات المتبادلة تلعب دورا مهما في توسيع العلاقات العسكرية الثنائية من خلال تبادل الخبرات. وقال مراد مرادوف، نائب مدير مركز توبشوباشوف، وهو مركز أبحاث مقره باكو: \"إن خطة التعاون الدفاعي الطموحة بين المملكة المتحدة وأذربيجان في عام 2027 هي صدى فوري لإعلان الشراكة الاستراتيجية الموقع مؤخرًا\". \"بينما تكتسب أذربيجان إمكانية الوصول إلى سوق الأسلحة في المملكة المتحدة ويمكنها الاستفادة من المعرفة التكنولوجية المتخصصة في بريطانيا، قد تستفيد لندن من تجربة باكو في إجراء عمليات عسكرية حديثة واسعة النطاق وحماية نفسها بشكل فعال من العديد من المخاطر السيبرانية ومخاطر البنية التحتية في بيئة غير مستقرة للغاية\".\nوأضاف مرادوف أن كلا القوات المسلحة تعطي الأولوية بقوة للقوات الخاصة المدربة على المعايير الصعبة ويمكنها تبادل الأفكار حول إعدادها واستخدامها في الصراع. لأكثر من ثلاثة عقود، كانت بريطانيا أحد الشركاء الاقتصاديين الرئيسيين لأذربيجان، وترتكز على استثمارات كبيرة في قطاع النفط والغاز. تعمل خطة الدفاع لعام 2027 على توسيع العلاقات الثنائية لتشمل التعاون المؤسسي والتبادل العسكري المهني دون تغيير السياسة الخارجية المستقلة لأذربيجان. وقال إميل حسنوف، محلل الشؤون الدولية والجيوسياسية، \"لا ينبغي الخلط بين أهمية الاتفاقية وعضوية الناتو أو إنشاء قواعد عسكرية بريطانية في أذربيجان. وهذا ليس مطلوبًا أو متصورًا في الخطة المعلنة علنًا\". وأضاف حسنوف أن \"قيمتها الأساسية تكمن في تعزيز المؤسسات العسكرية المهنية وتبادل الخبرات وخلق فرص للتعاون التكنولوجي والصناعي الدفاعي مع الحفاظ على السياسة الخارجية المستقلة لأذربيجان\". بالنسبة لباكو، يوفر هذا الترتيب الوصول إلى التعليم العسكري المعترف به دوليًا والخبرة المؤسسية مع تنويع شراكاتها الدولية. إنه يعمل جنبًا إلى جنب مع الأطر الموجودة مثل"
    }
   }
  },
@@ -8888,11 +8557,11 @@
    "ts": 1797933306000,
    "cat": "عربي",
    "country": "إسرائيل",
-   "score": 58.56102116666667,
+   "score": 58.23123322222222,
    "verifiedBy": [
     "الأناضول"
    ],
-   "verifiedAt": 1797934034760,
+   "verifiedAt": 1797934573053,
    "matches": 1,
    "world": true,
    "realImg": "https://web-cdnprod.aa.com.tr/uploads/Contents/2026/12/22/thumbs_b_c_6068dd134f62275a20b08fe125f1bff1.jpg",
@@ -8928,11 +8597,11 @@
    "ts": 1797933731000,
    "cat": "عالمي",
    "country": "",
-   "score": 62.820743388888886,
+   "score": 62.490955444444445,
    "verifiedBy": [
     "NYT World"
    ],
-   "verifiedAt": 1797934034759,
+   "verifiedAt": 1797934573052,
    "matches": 1,
    "world": false,
    "realImg": "",
@@ -8968,11 +8637,11 @@
    "ts": 1797933668000,
    "cat": "فن",
    "country": "",
-   "score": 58.78224338888889,
+   "score": 58.452455444444446,
    "verifiedBy": [
     "CNN عربي"
    ],
-   "verifiedAt": 1797934034760,
+   "verifiedAt": 1797934573053,
    "matches": 1,
    "world": false,
    "realImg": "https://media.cnn.com/api/v1/images/stellar/prod/353378.jpg?c=16x9&q=w_800,c_fill",
@@ -9008,11 +8677,11 @@
    "ts": 1797933718000,
    "cat": "رياضة",
    "country": "",
-   "score": 43.812798944444445,
+   "score": 43.483011,
    "verifiedBy": [
     "الشرق الأوسط"
    ],
-   "verifiedAt": 1797934034763,
+   "verifiedAt": 1797934573055,
    "matches": 1,
    "world": false,
    "realImg": "https://static.srpcdigital.com/styles/1200x600/public/2026-12/1921030.jpeg.webp?VersionId=gLBK8U2r5B7zzNFsWZnHU9ZsTUW6wuyR",
@@ -9031,7 +8700,333 @@
    "en": {
     "title": "Al-Ahly and Al-Nasr...an unprecedented final in the history of the Saudi Super Cup",
     "summary": "The final comes amid a state of escalating competition between the two teams during the last year",
-    "body": "After 16 months of the confrontation, which Al-Ahly decided on penalties in Hong Kong, the struggle will be renewed with Al-Nasr for the Saudi Super Cup title, tomorrow, Wednesday, at Jaber Al-Ahmad International Stadium in Kuwait, in a precedent that the tournament has not witnessed since its launch in 2013, with the two sides of the final match being repeated in two successive editions. Senegalese Sadio Mane, Al-Nasr player, acknowledged Al-Ahly’s right to win the last edition, but stressed that facing Kuwait will be different, saying: “They won the title last year and they deserved it.” I can't say we're happy about it, but they deserved to win. Now we are facing another different match.” Mane added: “It will be a great match against a great competitor. We are looking forward to it,” stressing the importance of good preparation, and the fans continuing to support the team. Although Wednesday's confrontation represents the first case in which the two final sides were repeated in two successive editions, the history of the Super Cup witnessed repeated final confrontations between specific clubs in separate years. Al-Hilal and Al-Nasr hold the record for three final confrontations, the first of which Al-Hilal won with an unanswered goal in London in 2015, before Al-Nasr returned its credit with a clean 3-0 win in Riyadh in the 2020 edition, while Al-Hilal won the third confrontation in Abha in 2024 with a score of 4-1. Al-Hilal and Al-Ittihad also met in two finals, ending with Al-Hilal winning 2-1 in London in 2018, and 4-1 in Abu Dhabi in the 2023 edition. These confrontations present two different scenarios for the Kuwait final; While Al-Nasr previously succeeded in compensating for its loss against Al-Hilal when the confrontation was renewed, Al-Ittihad failed to restore its reputation against the same competitor. Al-Ahly will compete in the final after playing against Al-Qadisiyah one of its most prominent tactical matches this season, under the leadership of its coach Marino Pusic, who faced public demands to leave during the recent period. The numbers were a testament to the success of the approach adopted by the coach against his Northern Irish counterpart, Brendan Rodgers, as Al-Ahly was satisfied with a possession rate of 33 percent, compared to 67 percent for Al-Qadisiyah, but it shot five balls on goal compared to two shots for its opponent. Pusic relied on advanced pressure with the participation of Firas Al-Braikan and Ivan Toni, giving the latter the freedom to move away from his traditional position, in addition to using three defenders in some stages of the game, to close spaces and limit the danger of Julian Quiñones and Italian Matteo Retegui. Pusic said after the match: “The most important point was our defense and discipline, and playing smartly with and without the ball, especially in dealing with transitions against a strong team.” Regarding his technical style and possession rate, he added: “Sometimes the opponent imposes the way of play, and I am a tactical coach and do not think about numbers.” The performance was an extension of the positive indicators that Al-Ahly showed in the second half of their previous confrontation against Al-Nasr, after suffering losses against Al-Hilal, Al-Shabab, Al-Qadisiyah and Al-Koloud, which raised questions about Pusic’s departure from the team’s technical identity. Brazilian Roger Ibanez, Al-Ahly's defender, confirmed that the fighting spirit and the players' help to each other on the field made the difference against Al-Qadisiyah, stressing the importance of continuing to work in the same spirit to achieve the title. Pusic has a chance to achieve his first title with Al-Ahly, after losing the last local final he played with Al-Jazira, UAE, to Al-Ain, 1-4. On the other hand, Australian Postecoglou, Al-Nasr’s coach, raised the issue of Al-Ahly’s advantage of rest, after he played his semi-final match one day before Al-Nasr. Postecoglou said: “Al-Ahly has an extra day of rest compared to us, and this applies to all the teams that we face, as they get more days of rest than us. “This is a challenge we recognize and have accepted.” The Al-Nasr coach attributed Al-Khouloud's overcoming to discipline, despite the difficulties imposed by his opponent's defensive style and his closing of spaces, indicating his confidence that scoring the first goal will push Al-Khouloud to open the field. He also praised the young players Rakan, Awad and Salem, indicating that he would determine the extent of their participation in the final within the next two days. The issue of recovery is of particular importance to Al-Nasr players, as the Portuguese Samo Costa confirmed that preparations began immediately after the end of the Al-Khuloul match, indicating his intention to use the Jacuzzi for recovery upon his return to the hotel. Costa expressed his enthusiasm for playing in the first final with Al-Nasr jersey, saying: “It may be my first championship as well, so I will continue working, and I will give my life for the final, and if we achieve victory, I will celebrate.” Pusic and members of his technical staff had followed the Al-Nasr and Al-Khouloud match from the stands, while two members of Al-Nasr’s technical staff attended the Al-Ahly and Al-Qadisiyah match, to evaluate the technical aspects before the final. The final comes amid a state of escalating competition between the two teams during the last year. Defender A"
+    "body": "After 16 months of the confrontation, which Al-Ahly decided on penalties in Hong Kong, the struggle will be renewed with Al-Nasr for the Saudi Super Cup title, tomorrow, Wednesday, at Jaber Al-Ahmad International Stadium in Kuwait, in a precedent that the tournament has not witnessed since its launch in 2013, with the two sides of the final match being repeated in two successive editions. Senegalese Sadio Mane, Al-Nasr player, acknowledged Al-Ahly’s right to win the last edition, but stressed that facing Kuwait will be different, saying: “They won the title last year and they deserved it.” I can't say we're happy about it, but they deserved to win. Now we are facing another different match.” Mane added: “It will be a great match against a great competitor. We are looking forward to it,” stressing the importance of good preparation, and the fans continuing to support the team. Although Wednesday's confrontation represents the first case in which the two final sides were repeated in two successive editions, the history of the Super Cup witnessed repeated final confrontations between specific clubs in separate years. Al-Hilal and Al-Nasr hold the record for three final confrontations, the first of which Al-Hilal won with an unanswered goal in London in 2015, before Al-Nasr returned its credit with a clean 3-0 win in Riyadh in the 2020 edition, while Al-Hilal won the third confrontation in Abha in 2024 with a score of 4-1. Al-Hilal and Al-Ittihad also met in two finals, ending with Al-Hilal winning 2-1 in London in 2018, and 4-1 in Abu Dhabi in the 2023 edition. These confrontations present two different scenarios for the Kuwait final; While Al-Nasr previously succeeded in compensating for its loss against Al-Hilal when the confrontation was renewed, Al-Ittihad failed to restore its reputation against the same competitor. Al-Ahly will compete in the final after playing against Al-Qadisiyah one of its most prominent tactical matches this season, under the leadership of its coach Marino Pusic, who faced public demands to leave during the recent period. The numbers were a testament to the success of the approach adopted by the coach against his Northern Irish counterpart, Brendan Rodgers, as Al-Ahly was satisfied with a possession rate of 33 percent, compared to 67 percent for Al-Qadisiyah, but it shot five balls on goal compared to two shots for its opponent. Pusic relied on advanced pressure with the participation of Firas Al-Braikan and Ivan Toni, giving the latter the freedom to move away from his traditional position, in addition to using three defenders in some stages of the game, to close spaces and limit the danger of Julian Quiñones and Italian Matteo Retegui. Pusic said after the match: “The most important point was our defense and discipline, and playing smartly with and without the ball, especially in dealing with transitions against a strong team.” Regarding his technical style and possession rate, he added: “Sometimes the opponent imposes the way of play, and I am a tactical coach and do not think about numbers.” The performance was an extension of the positive indicators that Al-Ahly showed in the second half of their previous confrontation against Al-Nasr, after suffering losses against Al-Hilal, Al-Shabab, Al-Qadisiyah and Al-Koloud, which raised questions about Pusic’s departure from the team’s technical identity. Brazilian Roger Ibanez, Al-Ahly's defender, confirmed that the fighting spirit and the players' help to each other on the field made the difference against Al-Qadisiyah, stressing the importance of continuing to work in the same spirit to achieve the title. Pusic has a chance to achieve his first title with Al-Ahly, after losing the last local final he played with Al-Jazira, UAE, to Al-Ain, 1-4. On the other hand, Australian Postecoglou, Al-Nasr’s coach, raised the issue of Al-Ahly’s advantage of rest, after he played his semi-final match one day before Al-Nasr. Postecoglou said: “Al-Ahly has an extra day of rest compared to us, and this applies to all the teams that we face, as they get more days of rest than us. “This is a challenge we recognize and have accepted.” The Al-Nasr coach attributed Al-Khouloud's overcoming to discipline, despite the difficulties imposed by his opponent's defensive style and his closing of spaces, indicating his confidence that scoring the first goal will push Al-Khouloud to open the field. He also praised the young players Rakan, Awad and Salem, indicating that he would determine the extent of their participation in the final within the next two days. The issue of recovery is of particular importance to Al-Nasr players, as the Portuguese Samo Costa confirmed that preparations began immediately after the end of the Al-Khuloul match, indicating his intention to use the Jacuzzi for recovery upon his return to the hotel. Costa expressed his enthusiasm for playing in the first final with Al-Nasr jersey, saying: “It may be my first championship as well, so I will continue working, and I will give my life for the final, and if we achieve victory, I will celebrate.” Pusic and members of his technical staff had followed the Al-Nasr and Al-Khouloud match from the stands, while two members of Al-Nasr’s technical staff attended the Al-Ahly and Al-Qadisiyah match, to assess the technical aspects before the final. The final comes amid a state of escalating competition between the two teams during the last year. Defender A"
+   }
+  }
+ },
+ {
+  "id": "01ed9d5efc",
+  "title": "علماء آثار يكتشفون مقبرة لأسرة رمسيس الثاني جنوب القاهرة",
+  "label": "سياسة",
+  "cat": "سياسة",
+  "ts": 1797933982000,
+  "s": {
+   "link": "https://www.france24.com/ar/%D9%81%D9%8A%D8%AF%D9%8A%D9%88/20261222-%D8%B9%D9%84%D9%85%D8%A7%D8%A1-%D8%A2%D8%AB%D8%A7%D8%B1-%D9%8A%D9%83%D8%AA%D8%B4%D9%81%D9%88%D9%86-%D9%85%D9%82%D8%A8%D8%B1%D8%A9-%D9%84%D8%A3%D8%B3%D8%B1%D8%A9-%D8%B1%D9%85%D8%B3%D9%8A%D8%B3-%D8%A7%D9%84%D8%AB%D8%A7%D9%86%D9%8A-%D8%AC%D9%86%D9%88%D8%A8-%D8%A7%D9%84%D9%82%D8%A7%D9%87%D8%B1%D8%A9",
+   "src": "فرانس 24 عربي",
+   "lang": "ar",
+   "ts": 1797933982000,
+   "cat": "سياسة",
+   "country": "",
+   "score": 83.64434433333334,
+   "verifiedBy": [
+    "فرانس 24 عربي"
+   ],
+   "verifiedAt": 1797934573050,
+   "matches": 1,
+   "world": false,
+   "realImg": "https://s.france24.com/media/display/027cbbee-fdea-11f1-bee3-216aed18483f/w:1280/p:16x9/AR-20261222-091353-091524-CS.jpg",
+   "realVideo": "",
+   "hasRealMedia": true,
+   "imgLicensed": false,
+   "singleSource": true,
+   "breaking": true,
+   "breakingSince": 1797934573050,
+   "numbersRemoved": [],
+   "ar": {
+    "title": "علماء آثار يكتشفون مقبرة لأسرة رمسيس الثاني جنوب القاهرة",
+    "summary": "اكتشف علماء آثار مقبرة جنوب القاهرة على صلة بأسرة أحد أشهر الفراعنة في مصر القديمة رمسيس الثاني، وفق ما أعلنت الحكومة الاثنين. وفي مؤتمر صحافي في القاهرة، قال رئيس الوزراء مصطفى مدبولي إن \"الكشف الأثري الذي يتم الإعلان عنه اليوم يكتسب أهمية استثنائية لارتباطه بأحد أبرز أمراء مصر القديمة، وهو ابن الملك رمسيس الثاني، الذي يعد أول مرمم للآثار في التاريخ\".",
+    "body": "اكتشف علماء آثار مقبرة جنوب القاهرة على صلة بأسرة أحد أشهر الفراعنة في مصر القديمة رمسيس الثاني، وفق ما أعلنت الحكومة الاثنين. وفي مؤتمر صحافي في القاهرة، قال رئيس الوزراء مصطفى مدبولي إن \"الكشف الأثري الذي يتم الإعلان عنه اليوم يكتسب أهمية استثنائية لارتباطه بأحد أبرز أمراء مصر القديمة، وهو ابن الملك رمسيس الثاني، الذي يعد أول مرمم للآثار في التاريخ\"."
+   },
+   "en": {
+    "title": "Archaeologists discover a tomb for the family of Ramesses II south of Cairo",
+    "summary": "Archaeologists have discovered a cemetery south of Cairo linked to the family of one of the most famous pharaohs in ancient Egypt, Ramesses II, the government announced Monday. In a press conference in Cairo, Prime Minister Mostafa Madbouly said, “The archaeological discovery being announced today is of exceptional importance because of its connection to one of the most prominent princes of ancient Egypt, the son of King Ramesses II, who is considered the first restorer of antiquities in history.”",
+    "body": "Archaeologists have discovered a cemetery south of Cairo linked to the family of one of the most famous pharaohs in ancient Egypt, Ramesses II, the government announced Monday. In a press conference in Cairo, Prime Minister Mostafa Madbouly said, “The archaeological discovery being announced today is of exceptional importance because of its connection to one of the most prominent princes of ancient Egypt, the son of King Ramesses II, who is considered the first restorer of antiquities in history.”"
+   }
+  }
+ },
+ {
+  "id": "8b11aa64a1",
+  "title": "المحكمة الأرجنتينية ستعلن الحكم في المحاكمة المتعلقة بوفاة مارادونا",
+  "label": "سياسة",
+  "cat": "سياسة",
+  "ts": 1797933419000,
+  "s": {
+   "link": "https://www.aljazeera.com/sports/2026/12/22/argentina-court-to-announce-verdict-in-trial-over-maradonas-2020-death?traffic_source=rss",
+   "src": "Al Jazeera English",
+   "lang": "en",
+   "ts": 1797933419000,
+   "cat": "سياسة",
+   "country": "",
+   "score": 69.30028877777778,
+   "verifiedBy": [
+    "Al Jazeera English"
+   ],
+   "verifiedAt": 1797934573051,
+   "matches": 1,
+   "world": false,
+   "realImg": "https://www.aljazeera.com/wp-content/uploads/2026/12/ap_6b2905c5bc7da-1797850565.jpg?resize=1920%2C1440",
+   "realVideo": "",
+   "hasRealMedia": true,
+   "imgLicensed": false,
+   "singleSource": true,
+   "breaking": true,
+   "breakingSince": 1797934573051,
+   "numbersRemoved": [
+    "2020"
+   ],
+   "en": {
+    "title": "Argentina court to announce verdict in trial over Maradona’s death",
+    "summary": "Three doctors, two nurses, and a psychologist are awaiting verdict in the trial that lasted six months",
+    "body": "An emotional six-month trial over the 2020 death of Argentinian football legend Diego Maradona comes to a climax on Tuesday, when judges will rule whether members of his medical team were criminally responsible.\nThree doctors, two nurses, and a psychologist are accused of failing to adequately care for Maradona while he was recovering from surgery for a brain clot.\nThe larger-than-life footballer, who had a history of substance abuse, died on November 25, 2020. He was found dead in his bed in a residence in Tigre, near Buenos Aires, that he had rented for his convalescence.\nHis death at the age of 60, from acute pulmonary oedema secondary to congestive heart failure, plunged the country into mourning in the middle of the COVID-19 pandemic.\nHis medical team, including his chief doctor, psychiatrist, psychologist and nurses, are accused of providing grossly inadequate care in the lead-up to his death. They deny the charges.\nIn his closing arguments, prosecutor Patricio Ferrai said the defendants’ “chaotic organisation” left the ailing patient “in a helpless situation, abandoning him to his fate”.\nHe accused them of having “breached their duties, performed actions contrary to the art of healing” and having “omitted all the acts they were required to perform”.\nThe defendants are charged with “dolo eventual” – a legal term meaning that a person is aware that their actions could cause harm but persisted nonetheless.\nOne of two forensic experts who performed Maradona’s autopsy said he suffered “agony” for at least 12 hours before he died.\n“The heart was completely covered in fat and blood clots, which indicate agony,” Carlos Cassinelli, director of forensic medicine at the Scientific Police Superintendency, told the court.\nHe was not a patient who should have been treated at home, Cassinelli added.\n“This is a patient who had been collecting water over the days; that’s not acute. This was something that was foreseeable,” he said. “Any doctor examining a patient would find this.”\nDuring the investigation, several witnesses testified that they noticed Maradona’s face and abdomen were excessively swollen.\nThe defendants in the case are accused of “homicide with possible intent” – pursuing a course of action despite knowing it can lead to their patient’s death.\nSix healthcare workers are awaiting a verdict while a seventh, nurse Dahiana Gisela Madrid, is awaiting trial separately.\nThe charges against clinical physician Pedro Di Spagna were dropped, and he was formally acquitted on October 22 over insufficient evidence.\nLuque, a 45-year-old neurosurgeon and longtime physician to Maradona, has described the late player as a “friend” to whom he was devoted.\nDuring the trial, he emerged as the main decision-maker within the medical team, despite not having regular contact with the star.\nLuque insisted he was not Maradona’s primary care physician during his convalescence. His brief, he says, was limited to monitoring his recovery from brain surgery.\nThe prosecution argued his approach was “always to do nothing” when faced with warning signs, such as Maradona’s oedema and heart failure. They are seeking a 12-year sentence and 10-year ban on practicing medicine.\nThe 57-year-old medical coordinator for private care provider Swiss Medical was in charge of organising Maradona’s home convalescence.\nShe denies responsibility for deficiencies in his care, saying Luque and psychiatrist Agustina Cosachov “took all the decisions”.\nProsecutors want a 10-year prison sentence and 10-year ban on her practicing medicine.\nThe 41-year-old psychiatrist who treated Maradona for five months at Luque’s request also emerged as a key decision-maker in the medical team.\nShe told the court she was “insufficiently informed” about his condition and blamed Swiss Medical, which she said broke its promise to organise “proper” home care. Prosecutors are seeking an eight-year sentence.\nDiaz, 34, treated Maradona for addiction in the last month of his life.\nThe prosecution is "
+   },
+   "ar": {
+    "title": "المحكمة الأرجنتينية ستعلن الحكم في المحاكمة المتعلقة بوفاة مارادونا",
+    "summary": "وينتظر ثلاثة أطباء وممرضتين وطبيب نفسي الحكم في المحاكمة التي استمرت ستة أشهر",
+    "body": "تصل المحاكمة العاطفية التي تستمر ستة أشهر بشأن وفاة أسطورة كرة القدم الأرجنتينية دييغو مارادونا عام 2020 إلى ذروتها يوم الثلاثاء، عندما سيحكم القضاة فيما إذا كان أعضاء فريقه الطبي مسؤولين جنائياً. واتهم ثلاثة أطباء وممرضتين وطبيب نفسي بالفشل في تقديم الرعاية الكافية لمارادونا أثناء تعافيه من عملية جراحية لجلطة دماغية. توفي لاعب كرة القدم الأكبر من العمر، والذي كان لديه تاريخ من تعاطي المخدرات، في 25 نوفمبر 2020. وعُثر عليه ميتًا في سريره في مسكن في تيغري، بالقرب من بوينس آيرس، كان قد استأجره لفترة النقاهة. أدت وفاته عن عمر يناهز 60 عامًا، بسبب الوذمة الرئوية الحادة الثانوية إلى قصور القلب الاحتقاني، إلى إغراق البلاد في حالة حداد وسط جائحة كوفيد-19. ويتهم فريقه الطبي، الذي يضم كبير أطبائه وطبيبه النفسي وطبيبه النفسي وممرضاته، بتقديم رعاية غير كافية على الإطلاق في الفترة التي سبقت وفاته. وينفون هذه الاتهامات. وفي مرافعاته الختامية، قال المدعي العام باتريسيو فيراي إن \"التنظيم الفوضوي\" للمتهمين ترك المريض المريض \"في وضع عاجز، وتركه لمصيره\". واتهمهم بـ \"الإخلال بواجباتهم، والقيام بأعمال تتعارض مع فن الشفاء\" و\"إغفال جميع الأعمال التي كان مطلوبًا منهم القيام بها\". ووجهت إلى المدعى عليهم تهمة \"التسبب في نهاية المطاف\" - وهو مصطلح قانوني يعني أن الشخص يدرك أن أفعاله يمكن أن تسبب ضررا ولكنه استمر على الرغم من ذلك. وقال أحد خبيري الطب الشرعي اللذين أجريا تشريح جثة مارادونا إنه عانى من \"العذاب\" لمدة 12 ساعة على الأقل قبل وفاته. وقال كارلوس كاسينيلي، مدير الطب الشرعي في هيئة الرقابة العلمية للشرطة، للمحكمة: “كان القلب مغطى بالكامل بالدهون والجلطات الدموية، مما يشير إلى الألم”. وأضاف كاسينيلي أنه لم يكن مريضاً ينبغي علاجه في المنزل. وقال: \"هذا مريض كان يجمع المياه على مدار الأيام، وهذه ليست حالة حادة. كان هذا شيئًا متوقعًا\". \"أي طبيب يفحص مريضا سيجد هذا.\"\nوأثناء التحقيق، شهد العديد من الشهود أنهم لاحظوا أن وجه مارادونا وبطنه منتفخان بشكل مفرط. المتهمون في القضية متهمون بـ \"القتل بقصد محتمل\" - اتباع مسار العمل على الرغم من علمهم أنه يمكن أن يؤدي إلى وفاة مريضهم. وينتظر ستة من العاملين في مجال الرعاية الصحية الحكم بينما تنتظر الممرضة السابعة، داهيانا جيزيلا مدريد، المحاكمة بشكل منفصل. تم إسقاط التهم الموجهة إلى الطبيب السريري بيدرو دي سباجنا، وتمت تبرئته رسميًا في 22 أكتوبر بسبب عدم كفاية الأدلة. ووصف لوكي، جراح الأعصاب البالغ من العمر 45 عاماً وطبيب مارادونا منذ فترة طويلة، اللاعب الراحل بأنه “صديق” كان مخلصاً له. وخلال المحاكمة، برز باعتباره صانع القرار الرئيسي ضمن الفريق الطبي، على الرغم من عدم وجود اتصال منتظم مع النجم. وأصر لوكي على أنه لم يكن طبيب الرعاية الأولية لمارادونا خلال فترة النقاهة. ويقول إن موجزه اقتصر على مراقبة تعافيه من جراحة الدماغ. وقال الادعاء إن نهجه كان \"عدم القيام بأي شيء دائمًا\" عندما واجه علامات تحذيرية، مثل وذمة مارادونا وقصور القلب. ويطالبون بالسجن لمدة 12 عاما والمنع من ممارسة الطب لمدة 10 سنوات. كان المنسق الطبي البالغ من العمر 57 عامًا لشركة الرعاية الصحية الخاصة Swiss Medical مسؤولاً عن تنظيم فترة النقاهة المنزلية لمارادونا. وتنفي مسؤوليتها عن أوجه القصور في رعايته، قائلة إن لوكي والطبيبة النفسية أوجستينا كوساتشوف \"اتخذا جميع القرارات\". ويريد الادعاء الحكم عليها بالسجن لمدة 10 سنوات ومنعها من ممارسة الطب لمدة 10 سنوات. كما ظهر الطبيب النفسي البالغ من العمر 41 عامًا، والذي عالج مارادونا لمدة خمسة أشهر بناءً على طلب لوكي، كصانع قرار رئيسي في الفريق الطبي. وقالت للمحكمة إنها \"لم تكن على علم كاف\" بحالته وألقت باللوم على شركة \"سويس ميديكال\" التي قالت إنها أخلت بوعدها بتنظيم رعاية منزلية \"مناسبة\". ويطالب الادعاء بعقوبة السجن ثماني سنوات. وعالج دياز (34 عاما) مارادونا من الإدمان في الشهر الأخير من حياته. النيابة هي"
+   }
+  }
+ },
+ {
+  "id": "ddd9253280",
+  "title": "شركة كندية تعلن حالة القوة القاهرة في منجم بباكستان بعد الهجوم المميت",
+  "label": "سياسة، الهند",
+  "cat": "سياسة",
+  "ts": 1797933067000,
+  "s": {
+   "link": "https://www.aljazeera.com/news/2026/12/22/canadian-firm-declares-force-majeure-at-pakistan-mine-after-deadly-attack?traffic_source=rss",
+   "src": "Al Jazeera English",
+   "lang": "en",
+   "ts": 1797933067000,
+   "cat": "سياسة",
+   "country": "الهند",
+   "score": 69.08517766666667,
+   "verifiedBy": [
+    "Al Jazeera English"
+   ],
+   "verifiedAt": 1797934573051,
+   "matches": 1,
+   "world": true,
+   "realImg": "https://www.aljazeera.com/wp-content/uploads/2026/12/AP20262412906638-1797932610.jpg?resize=1920%2C1258",
+   "realVideo": "",
+   "hasRealMedia": true,
+   "imgLicensed": false,
+   "singleSource": true,
+   "breaking": true,
+   "breakingSince": 1797934573051,
+   "numbersRemoved": [],
+   "en": {
+    "title": "Canadian firm declares force majeure at Pakistan mine after deadly attack",
+    "summary": "Barrick suspends operations at key copper-gold project as Pakistan claims evidence against India and Afghanistan.",
+    "body": "Islamabad, Pakistan – Canadian company Barrick Mining has declared force majeure at Pakistan’s Reko Diq copper-gold project in Balochistan province after an attack this month that killed eight civilians, including three foreigners.\nThe state-owned Oil and Gas Development Company Ltd (OGDCL), a minority partner in one of the world’s largest copper-gold projects, confirmed the development on Monday.\nForce majeure means a company is free from liabilities if it is not able to meet its contractual obligations due to an unforeseen event that hampers its operations.\nThe federal Pakistani and provincial Balochistan governments own half of Reko Diq while Barrick has the remaining stake. Mining is yet to begin there.\nThe Canadian company said on Friday that it had “timely issued a notice of force majeure to our named counterparties” and all operations remained suspended. A notice to the Pakistan Stock Exchange also said Barrick had suspended its obligations and was assessing the impact of the December 4-5 attack.\nThe company did not specify how long the suspension would last nor did it respond to Al Jazeera’s queries about it.\n“Just because they [Barrick] have claimed force majeure does not mean it applies to every aspect of the agreement,” Sikander Ahmed Shah, professor of international law at Lahore University of Management Sciences, told Al Jazeera.\n“There could be negotiations to revise or temporarily suspend the agreement until security measures are undertaken and then move forward,” he added.\nZain Kazmi, an expert on mining, said a pause in the operations at Reko Diq in southwestern Pakistan could carry a heavy cost.\n“A construction suspension of this nature is not simply a matter of stopping and restarting the clock,” he told Al Jazeera, adding that Barrick’s declaration of force majeure “does not necessitate finding a new investor”.\nMineral-rich Balochistan, Pakistan’s largest and most impoverished province, has seen separatist violence for decades and thousands of people have been killed.\nThe Reko Diq attack began on the night of December 4 when attackers stormed a camp at the mining site and took dozens of hostages.\nThe Balochistan Liberation Front (BLF), a separatist organisation proscribed as a “terrorist group” by the Pakistani government, claimed responsibility for the attack. Five Pakistanis, including a soldier; an Australian; and two South Africans were killed in the hours-long assault besides seven BLF fighters.\nPakistan has repeatedly accused archrival India of backing unrest in Balochistan – allegation New Delhi denies.\nAddressing a news conference in Islamabad on Monday, Pakistani military spokesman Lieutenant General Ahmed Sharif Chaudhry and Foreign Secretary Asim Iftikhar Ahmad said they had “concrete evidence” of direct Indian involvement in the Reko Diq attack, which they claimed was orchestrated from neighbouring Afghanistan.\nChaudhry said the attackers were in contact with two handlers in Zaranj, the capital of Afghanistan’s Nimroz province. He said one of the handlers belonged to the BLF and the other to the Pakistan Taliban.\nAt the news conference, which lasted more than three hours, the officials shared transcripts of WhatsApp messages and played recordings of what they said were conversations between the attackers and their handlers, most of them in the Balochi language.\nIn one of those exchanges, Chaudhry said, a handler told the attackers to keep the hostages until orders came from India. The Pakistani officials also shared alleged details of financial transactions from India to armed groups in Pakistan through the Indian embassy in Afghanistan.\nChaudhry said an air strike in Afghanistan’s Zaranj on December 7 killed 37 people, including three Afghan Taliban intelligence operatives and a man he described as an Indian intelligence agent, who allegedly financed the attack.\nIn a statement, India’s Ministry of External Affairs rejected the allegations as “baseless”, accusing Pakistan of seeking to deflect a"
+   },
+   "ar": {
+    "title": "شركة كندية تعلن حالة القوة القاهرة في منجم بباكستان بعد الهجوم المميت",
+    "summary": "شركة باريك تعلق عملياتها في مشروع النحاس والذهب الرئيسي بينما تطالب باكستان بأدلة ضد الهند وأفغانستان.",
+    "body": "إسلام أباد، باكستان – أعلنت شركة باريك ماينينغ الكندية حالة القوة القاهرة في مشروع ريكو ديك للنحاس والذهب الباكستاني في مقاطعة بلوشستان بعد هجوم هذا الشهر أدى إلى مقتل ثمانية مدنيين، من بينهم ثلاثة أجانب. وأكدت شركة تطوير النفط والغاز المملوكة للدولة (OGDCL)، وهي شريك أقلية في أحد أكبر مشاريع النحاس والذهب في العالم، هذا التطور يوم الاثنين. القوة القاهرة تعني أن الشركة خالية من الالتزامات إذا لم تكن قادرة على الوفاء بالتزاماتها التعاقدية بسبب حدث غير متوقع يعيق عملياتها. تمتلك حكومتا باكستان الفيدرالية وحكومة بلوشستان الإقليمية نصف شركة ريكو ديك بينما تمتلك باريك الحصة المتبقية. التعدين لم يبدأ بعد هناك. وقالت الشركة الكندية يوم الجمعة إنها \"أصدرت في الوقت المناسب إشعارًا بالقوة القاهرة لأطرافنا المقابلة المذكورة\" وظلت جميع العمليات معلقة. وجاء في إشعار إلى البورصة الباكستانية أيضًا أن باريك علقت التزاماتها وتقوم بتقييم تأثير الهجوم الذي وقع في الرابع والخامس من ديسمبر/كانون الأول. ولم تحدد الشركة مدة التعليق ولم ترد على استفسارات الجزيرة حول هذا الموضوع. وقال سيكندر أحمد شاه، أستاذ القانون الدولي في جامعة لاهور للعلوم الإدارية، لقناة الجزيرة: “لمجرد أنهم [باريك] زعموا أن القوة القاهرة لا تعني أنها تنطبق على كل جانب من جوانب الاتفاقية”. وأضاف: \"من الممكن أن تكون هناك مفاوضات لمراجعة الاتفاق أو تعليقه مؤقتا لحين اتخاذ الإجراءات الأمنية ومن ثم المضي قدما\". وقال زين كاظمي، خبير التعدين، إن توقف العمليات في ريكو ديك بجنوب غرب باكستان قد يؤدي إلى تكلفة باهظة. وقال للجزيرة: \"إن تعليق البناء من هذا النوع ليس مجرد مسألة إيقاف وإعادة تشغيل الساعة\"، مضيفًا أن إعلان باريك عن القوة القاهرة \"لا يستلزم العثور على مستثمر جديد\". ويشهد إقليم بلوشستان الغني بالمعادن، وهو أكبر أقاليم باكستان وأكثرها فقرا، أعمال عنف انفصالية منذ عقود وقُتل فيها آلاف الأشخاص. بدأ هجوم ريكو ديك ليلة 4 ديسمبر/كانون الأول عندما اقتحم مهاجمون معسكرًا في موقع التعدين واحتجزوا عشرات الرهائن. وأعلنت جبهة تحرير بلوشستان، وهي منظمة انفصالية تصنفها الحكومة الباكستانية \"جماعة إرهابية\"، مسؤوليتها عن الهجوم. خمسة باكستانيين، بينهم جندي؛ أسترالي؛ وقتل اثنان من جنوب إفريقيا في الهجوم الذي استمر لساعات إلى جانب سبعة من مقاتلي جبهة تحرير بلوشستان. واتهمت باكستان مراراً وتكراراً خصمها اللدود الهند بدعم الاضطرابات في بلوشستان، وهو ما تنفيه نيودلهي. وفي مؤتمر صحفي في إسلام آباد يوم الاثنين، قال المتحدث باسم الجيش الباكستاني اللفتنانت جنرال أحمد شريف شودري ووزير الخارجية عاصم افتخار أحمد إن لديهما \"أدلة ملموسة\" على تورط هندي مباشر في هجوم ريكو ديك، الذي زعما أنه تم تنسيقه من أفغانستان المجاورة. وقال تشودري إن المهاجمين كانوا على اتصال باثنين من العاملين في زارانج، عاصمة إقليم نمروز الأفغاني. وقال إن أحد المتعاملين ينتمي إلى جبهة التحرير الباكستانية والآخر إلى حركة طالبان الباكستانية. وفي المؤتمر الصحفي، الذي استمر أكثر من ثلاث ساعات، تبادل المسؤولون نصوص رسائل واتساب وقاموا بتشغيل تسجيلات لما قالوا إنها محادثات بين المهاجمين ومسؤوليهم، ومعظمها باللغة البلوشية. وقال تشودري إنه في إحدى تلك عمليات التبادل، طلب أحد المتعاملين من المهاجمين الاحتفاظ بالرهائن حتى تأتي الأوامر من الهند. كما شارك المسؤولون الباكستانيون تفاصيل مزعومة عن معاملات مالية من الهند إلى الجماعات المسلحة في باكستان من خلال السفارة الهندية في أفغانستان. وقال تشودري إن غارة جوية في زارنج بأفغانستان في 7 ديسمبر/كانون الأول أسفرت عن مقتل 37 شخصا، من بينهم ثلاثة من عملاء استخبارات طالبان الأفغانية ورجل وصفه بأنه عميل مخابرات هندي يُزعم أنه قام بتمويل الهجوم. ورفضت وزارة الخارجية الهندية في بيان هذه الاتهامات ووصفتها بأنها \"لا أساس لها من الصحة\" واتهمت باكستان بالسعي لصرف النظر عن هذه الاتهامات."
+   }
+  }
+ },
+ {
+  "id": "eedc0b1372",
+  "title": "ألمانيا \"خرجت قليلاً من التدريب\" لكن لا يوجد مبرر لإعادة الهيكلة، كما يقول وزير الاقتصاد",
+  "label": "سياسة، ألمانيا",
+  "cat": "سياسة",
+  "ts": 1797934228000,
+  "s": {
+   "link": "https://www.euronews.com/2026/12/22/germany-a-bit-out-of-training-but-no-case-for-restructuring-says-economy-minister",
+   "src": "Euronews",
+   "lang": "en",
+   "ts": 1797934228000,
+   "cat": "سياسة",
+   "country": "ألمانيا",
+   "score": 66.79467766666667,
+   "verifiedBy": [
+    "Euronews"
+   ],
+   "verifiedAt": 1797934573052,
+   "matches": 1,
+   "world": true,
+   "realImg": "https://images.euronews.com/articles/stories/10/04/46/17/1200x675_cmsv2_4a919ded-ec96-527c-84e3-728c63f480a0-10044617.jpg",
+   "realVideo": "https://video.euronews.com/mp4/SHD/64/51/90/09/SHD_PYR_6451909_20261221125005.mp4",
+   "hasRealMedia": true,
+   "imgLicensed": false,
+   "singleSource": true,
+   "breaking": true,
+   "breakingSince": 1797934573052,
+   "numbersRemoved": [],
+   "en": {
+    "title": "Germany 'a bit out of training' but no case for restructuring, says economy minister",
+    "summary": "Industrial AI, defence start-ups and nuclear rethink: Katherina Reiche explains to Euronews how Germany can regain economic strength and why the EU should ease off regulation.",
+    "body": "Euronews: If Germany were a company, how would you describe it? Are we a corporate giant, a global player? Are we a successful medium-sized business or are we even a case for restructuring?\nKatherina Reiche: We are not a corporate giant, because Germany consists of at least 1.6 million companies. The vast majority are small and medium-sized, many of them family-owned. That is solid and they are all solid. Some of them are world market leaders. But overall our macroeconomic data are not good. So I would say we are not a restructuring case. But we have definitely got a bit out of training.\nEuronews: An important issue for you is mobilising private capital, private investment. What is the idea behind that?\nKatherina Reiche: Piles of debt do not help, because the need for infrastructure and for investment in our companies, in education and research, is so great that this investment can only be financed by leveraging private capital. A rough rule of thumb is that one euro of public capital must be leveraged or complemented by ten euros of private capital, otherwise the investment needs cannot be met.\nWhen does a private investor come in? When it is worthwhile. We have good examples this year of companies from Germany investing here, and of foreign companies investing here too. BMW, for example, is converting one of its main plants entirely to electric vehicles, with investments of €600 million. The company Carl Zeiss is investing heavily. Tesla in Grünheide wants to expand significantly, and Sanofi, a pharmaceutical group, will invest in its site near Frankfurt and expand production.\nThat is needed. But there are also many questions about whether it is worthwhile in the long term to invest here, whether it is worth making an expansion investment in Germany, or whether it is better to go abroad. And we see, when I look at the business cycle figures, that economic growth is coming two thirds from public investment and only one third from private investment, and that is mostly from exports. That is not a healthy ratio in the long run and we have to tackle it.\nEuronews: Start-ups are supported through the Germany fund. Are there any examples?\nKatherina Reiche: The highlight of this year for me personally is that we have more business start-ups than ever before. There will be well over 3,000 young companies founded this year. I have just spoken in the passive. They did not, of course, simply \"come into being\"; there are one or two young women, young men, who have teamed up and say: \"We are building a company.\" They do not ask: \"What does not work here?\" Instead they choose Germany as a location and say: \"We will just try this. We will take on the risk, we have an idea, we have a product, we want to scale it up and invest in the market.\" We have never seen this kind of dynamism before, and we can support it in part through the Germany fund and through start-ups and scale-ups.\nCompanies in the defence sector are particularly successful and innovative. I know this is a sensitive topic externally, because many people ask me: \"Is it really good that so many young companies in particular are setting out to develop new business in the defence sector?\" Since many defence applications often have a dual benefit, we call that dual use. Should that not make me pessimistic? On the contrary. Because we are now killing two birds with one stone.\nFirst, we are mobilising private capital. Second, new companies are being founded and value creation is taking place here. Scaling often happens together with large, established industrial companies from Germany. And at the same time we are investing in our security. Yes, drones are urgently needed in Ukraine to push back the aggressor Russia. But drones are also needed, for example, to monitor infrastructure, or when there is a disaster area, a flood. Today no one wades through a flooded area in rubber boots any more, they use drones to survey the area.\nAnd this dual benefit exists and we support it through th"
+   },
+   "ar": {
+    "title": "ألمانيا \"خرجت قليلاً من التدريب\" لكن لا يوجد مبرر لإعادة الهيكلة، كما يقول وزير الاقتصاد",
+    "summary": "الذكاء الاصطناعي الصناعي والشركات الناشئة في مجال الدفاع وإعادة التفكير النووي: تشرح كاثرينا رايش ليورونيوز كيف يمكن لألمانيا أن تستعيد قوتها الاقتصادية ولماذا يجب على الاتحاد الأوروبي تخفيف القيود التنظيمية.",
+    "body": "يورونيوز: لو كانت ألمانيا شركة، كيف تصفها؟ هل نحن شركة عملاقة، لاعب عالمي؟ هل نحن شركة ناجحة متوسطة الحجم أم أننا بحاجة إلى إعادة الهيكلة؟ كاترينا رايش: نحن لسنا شركة عملاقة، لأن ألمانيا تتكون من 1.6 مليون شركة على الأقل. الغالبية العظمى منها هي شركات صغيرة ومتوسطة الحجم، وكثير منها مملوك لعائلات. هذا صلب وكلهم صلبون. وبعضهم من قادة السوق العالمية. لكن بشكل عام، بيانات الاقتصاد الكلي لدينا ليست جيدة. لذلك أود أن أقول إننا لسنا في حالة إعادة هيكلة. لكننا بالتأكيد خرجنا قليلاً من التدريب. يورونيوز: من الأمور المهمة بالنسبة لكم تعبئة رأس المال الخاص والاستثمار الخاص. ما هي الفكرة وراء ذلك؟ كاترينا رايش: أكوام الديون لا تساعد، لأن الحاجة إلى البنية التحتية والاستثمار في شركاتنا، وفي التعليم والبحث، كبيرة للغاية بحيث لا يمكن تمويل هذا الاستثمار إلا من خلال الاستفادة من رأس المال الخاص. والقاعدة الأساسية هنا هي أن يورو واحداً من رأس المال العام لابد أن يتم تعزيزه أو تكميله بعشرة يورو من رأس المال الخاص، وإلا فلن نتمكن من تلبية احتياجات الاستثمار. متى يأتي مستثمر خاص؟ عندما يكون من المفيد. لدينا أمثلة جيدة هذا العام لشركات من ألمانيا تستثمر هنا، وشركات أجنبية تستثمر هنا أيضًا. على سبيل المثال، تعمل شركة BMW على تحويل أحد مصانعها الرئيسية بالكامل إلى السيارات الكهربائية، باستثمارات تبلغ 600 مليون يورو. شركة كارل زايس تستثمر بكثافة. تريد شركة تيسلا في غرونهايد التوسع بشكل كبير، وستستثمر مجموعة سانوفي للأدوية في موقعها بالقرب من فرانكفورت وتوسع الإنتاج. هذا مطلوب. ولكن هناك أيضًا العديد من الأسئلة حول ما إذا كان من المفيد الاستثمار هنا على المدى الطويل، أو ما إذا كان الأمر يستحق القيام باستثمار توسعي في ألمانيا، أو ما إذا كان من الأفضل السفر إلى الخارج. ونحن نرى، عندما أنظر إلى أرقام دورة الأعمال، أن النمو الاقتصادي يأتي بثلثيه من الاستثمار العام وثلثه فقط من الاستثمار الخاص، ومعظمه من الصادرات. وهذه ليست نسبة صحية على المدى الطويل وعلينا معالجتها. يورونيوز: يتم دعم الشركات الناشئة من خلال الصندوق الألماني. هل هناك أي أمثلة؟ كاثرينا رايش: أهم ما يميز هذا العام بالنسبة لي شخصيًا هو أن لدينا عددًا أكبر من الشركات الناشئة أكثر من أي وقت مضى. سيكون هناك أكثر من 3000 شركة شابة تأسست هذا العام. لقد تحدثت للتو في السلبي. إنهم، بطبيعة الحال، لم \"يأتوا إلى الوجود\" ببساطة؛ هناك شابة أو شابتان، شباب، يتعاونون ويقولون: \"نحن نبني شركة\". لا يسألون: \"ما الذي لا يعمل هنا؟\" وبدلاً من ذلك اختاروا ألمانيا كموقع ويقولون: \"سنحاول فقط ذلك. سنتحمل المخاطر، ولدينا فكرة، ولدينا منتج، ونريد توسيع نطاقه والاستثمار في السوق\". ولم نشهد قط مثل هذا النوع من الديناميكية من قبل، وبوسعنا أن ندعمه جزئياً من خلال الصندوق الألماني ومن خلال الشركات البادئة والناشئة. الشركات في قطاع الدفاع ناجحة ومبتكرة بشكل خاص. أعلم أن هذا موضوع حساس خارجيا، لأن الكثير من الناس يسألونني: \"هل من الجيد حقا أن العديد من الشركات الناشئة على وجه الخصوص تشرع في تطوير أعمال جديدة في قطاع الدفاع؟\" نظرًا لأن العديد من تطبيقات الدفاع غالبًا ما تكون لها فائدة مزدوجة، فإننا نسمي ذلك الاستخدام المزدوج. ألا ينبغي أن يجعلني ذلك متشائما؟ على العكس تماما. لأننا الآن نضرب عصفورين بحجر واحد. أولا، نقوم بتعبئة رأس المال الخاص. ثانياً، يتم تأسيس شركات جديدة ويتم خلق القيمة هنا. غالبًا ما يتم التوسع بالتعاون مع شركات صناعية كبيرة وراسخة من ألمانيا. وفي نفس الوقت نحن نستثمر في أمننا. نعم، هناك حاجة ماسة للطائرات بدون طيار في أوكرانيا لصد روسيا المعتدية. لكن هناك حاجة أيضًا إلى طائرات بدون طيار، على سبيل المثال، لمراقبة البنية التحتية، أو عندما تكون هناك منطقة منكوبة، أو فيضان. اليوم، لم يعد أحد يخوض في منطقة غمرتها الفيضانات بأحذية مطاطية، بل يستخدمون طائرات بدون طيار لمسح المنطقة. وهذه الفائدة المزدوجة موجودة ونحن ندعمها من خلال ذلك"
+   }
+  }
+ },
+ {
+  "id": "6d5ae9d7d0",
+  "title": "هجوم جديد يستهدف ناقلة نفط في ميناء البصرة",
+  "label": "سياسة، العراق",
+  "cat": "سياسة",
+  "ts": 1797931290000,
+  "s": {
+   "link": "https://www.skynewsarabia.com/middle-east/1912875-%D9%87%D8%AC%D9%88%D9%85-%D8%AC%D8%AF%D9%8A%D8%AF-%D9%8A%D8%B3%D8%AA%D9%87%D8%AF%D9%81-%D9%86%D8%A7%D9%82%D9%84%D8%A9-%D9%86%D9%81%D8%B7-%D9%85%D9%8A%D9%86%D8%A7%D8%A1-%D8%A7%D9%84%D8%A8%D8%B5%D8%B1%D8%A9",
+   "src": "سكاي نيوز عربية",
+   "lang": "ar",
+   "ts": 1797931290000,
+   "cat": "سياسة",
+   "country": "العراق",
+   "score": 65.99923322222222,
+   "verifiedBy": [
+    "سكاي نيوز عربية",
+    "عربي21",
+    "الأناضول"
+   ],
+   "verifiedAt": 1797934573052,
+   "matches": 3,
+   "world": true,
+   "realImg": "https://www.skynewsarabia.com/images/v2/2026/08/14/1886146/1200/630/1-1886146.jpeg",
+   "realVideo": "",
+   "hasRealMedia": true,
+   "imgLicensed": false,
+   "singleSource": false,
+   "breaking": false,
+   "breakingSince": 0,
+   "numbersRemoved": [],
+   "ar": {
+    "title": "هجوم جديد يستهدف ناقلة نفط في ميناء البصرة",
+    "summary": "أعلنت هيئة بريطانية تعرض ناقلة لهجوم بمقذوفين مجهولين قرب الفاو، دون خسائر بشرية أو أضرار بيئية، وسط تصاعد التوترات البحرية الإقليمية",
+    "body": "أكد رئيس خلية الإعلام الأمني في العراق، الفريق سعد معن، الثلاثاء، تعرض ناقلة نفط في ميناء البصرة لاستهداف من مقذوف مجهول.\nوقال معن، لوكالة الأنباء العراقية، إن \"ناقلة نفط في ميناء البصرة تعرضت لاستهداف من مقذوف مجهول\".\nوبدورها قالت غرفة عمليات التجارة البحرية البريطانية \"يو كاي إم تي أو\" الثلاثاء إن ناقلة أصيبت الإثنين بـ\"مقذوفات مجهولة\" قبالة سواحل العراق.\nووقع الهجوم على بعد 32 ميلا بحريا من سواحل الفاو ومئات الكيلومترات من مضيق هرمز الحيوي.\nوأوضحت الهيئة البريطانية أن الناقلة \"أصيبت في جانبها الأيمن بمقذوفين مجهولين\"، من دون تسجيل إصابات.\nوهذه خامس سفينة على الأقل تصاب خلال الأيام الأخيرة قبالة السواحل العراقية.\nوسبق أن أفادت الحكومة العراقية بأن هوية الجهة التي تقف وراء هذه الهجمات لم تتّضح بعد. وبات مضيق هرمز محور مواجهات بين طهران وواشنطن منذ اندلاع الحرب.\nومنذ بدء الحرب، تسعى طهران إلى تقييد حركة الملاحة عبر المضيق وإجبار السفن على سلوك مسار تسيطر عليه، وتستهدف بانتظام السفن التي تسلك مسارا آخر.\nوردا على ذلك، فرضت الولايات المتحدة حصارا بحريا على الموانئ الإيرانية سعيا إلى خنق الاقتصاد الإيراني."
+   },
+   "en": {
+    "title": "A new attack targets an oil tanker in the port of Basra",
+    "summary": "A British authority announced that a tanker was attacked by unknown projectiles near Al-Faw, without human casualties or environmental damage, amid escalating regional maritime tensions.",
+    "body": "The head of the Security Media Cell in Iraq, Lieutenant General Saad Maan, confirmed on Tuesday that an oil tanker in the port of Basra was targeted by an unknown projectile. Maan told the Iraqi News Agency, \"An oil tanker in the port of Basra was targeted by an unknown projectile.\" In turn, the British Maritime Trade Operations Chamber (UKMTO) said on Tuesday that a tanker was hit on Monday by “unidentified projectiles” off the coast of Iraq. The attack occurred 32 nautical miles from the coast of Al-Faw and hundreds of kilometers from the vital Strait of Hormuz. The British authority explained that the tanker \"was hit on the right side by unknown projectiles,\" but no injuries were recorded. This is at least the fifth ship to be hit in recent days off the Iraqi coast. The Iraqi government previously reported that the identity of the party behind these attacks is not yet clear. The Strait of Hormuz has become the focus of confrontations between Tehran and Washington since the outbreak of the war. Since the start of the war, Tehran has sought to restrict navigation through the strait and force ships to take a route it controls, and regularly targets ships that take another route. In response, the United States imposed a naval blockade of Iranian ports, seeking to strangle the Iranian economy."
+   }
+  }
+ },
+ {
+  "id": "ec7dd475de",
+  "title": "البنك المركزي الأوروبي ينصح بالاحتفاظ ببعض النقود في المنازل تحسبا لهجمات إلكترونية على المصارف",
+  "label": "اقتصاد",
+  "cat": "اقتصاد",
+  "ts": 1797934258000,
+  "s": {
+   "link": "https://www.france24.com/ar/%D8%A7%D9%82%D8%AA%D8%B5%D8%A7%D8%AF/20261222-%D8%A7%D9%84%D8%A8%D9%86%D9%83-%D8%A7%D9%84%D9%85%D8%B1%D9%83%D8%B2%D9%8A-%D8%A7%D9%84%D8%A3%D9%88%D8%B1%D9%88%D8%A8%D9%8A-%D9%8A%D9%86%D8%B5%D8%AD-%D8%A8%D8%A7%D9%84%D8%A7%D8%AD%D8%AA%D9%81%D8%A7%D8%B8-%D8%A8%D8%A8%D8%B9%D8%B6-%D8%A7%D9%84%D9%86%D9%82%D9%88%D8%AF-%D9%81%D9%8A-%D8%A7%D9%84%D9%85%D9%86%D8%A7%D8%B2%D9%84-%D8%AA%D8%AD%D8%B3%D8%A8%D8%A7-%D9%84%D9%87%D8%AC%D9%85%D8%A7%D8%AA-%D8%A5%D9%84%D9%83%D8%AA%D8%B1%D9%88%D9%86%D9%8A%D8%A9-%D8%B9%D9%84%D9%89-%D8%A7%D9%84%D9%85%D8%B5%D8%A7%D8%B1%D9%81",
+   "src": "فرانس 24 عربي",
+   "lang": "ar",
+   "ts": 1797934258000,
+   "cat": "اقتصاد",
+   "country": "",
+   "score": 65.813011,
+   "verifiedBy": [
+    "فرانس 24 عربي",
+    "سكاي نيوز عربية"
+   ],
+   "verifiedAt": 1797934573052,
+   "matches": 2,
+   "world": false,
+   "realImg": "https://s.france24.com/media/display/0859847c-fd66-11f1-9369-b345180e84f4/w:1280/p:16x9/AFP-20261202-dpa-pa-261202-99-457280-dpai-v1-MidRes-IllustrationCash.jpg",
+   "realVideo": "",
+   "hasRealMedia": true,
+   "imgLicensed": false,
+   "singleSource": false,
+   "breaking": false,
+   "breakingSince": 0,
+   "numbersRemoved": [],
+   "ar": {
+    "title": "البنك المركزي الأوروبي ينصح بالاحتفاظ ببعض النقود في المنازل تحسبا لهجمات إلكترونية على المصارف",
+    "summary": "دعت المشرفة في البنك المركزي الأوروبي أنيلي تومينين، الإثنين، مواطني منطقة اليورو إلى الاحتفاظ ببعض النقود في منازلهم، \"حتى يتمكنوا من ‌الاستمرار في الدفع في حال ​حدوث اضطرابات\"، في ظل تصاعد الهجمات السيبرانية مدعومة بالذكاء الاصطناعي، والتي قد تؤدي إلى حدوث اضطرابات خلال الأشهر المقبلة، وفق المسؤولة الأوروبية.",
+    "body": "دعت المشرفة في البنك المركزي الأوروبي أنيلي تومينين، الإثنين، مواطني منطقة اليورو إلى الاحتفاظ ببعض النقود في منازلهم، \"حتى يتمكنوا من ‌الاستمرار في الدفع في حال ​حدوث اضطرابات\"، في ظل تصاعد الهجمات السيبرانية مدعومة بالذكاء الاصطناعي، والتي قد تؤدي إلى حدوث اضطرابات خلال الأشهر المقبلة، وفق المسؤولة الأوروبية.\nإعداد: فرانس24 نصحت أنيلي تومينين، المشرفة في البنك ​المركزي الأوروبي، في مقابلة نشرتها صحيفة \"هاندلسبلات\" الألمانية اليومية، الإثنين، مواطني منطقة ​اليورو بالاحتفاظ ببعض السيولة النقدية في منازلهم، تحسبا لتعرض بنوكهم لموجة متصاعدة من الهجمات الإلكترونية المدعومة بالذكاء الاصطناعي.\nوأضافت المسؤولة بالمركزي الأوروبي، بأن على مواطني الدول الأوروبية \"الاحتفاظ بمبلغ ‌محدود من النقود في منازلهم تحسبا لحالات الطوارئ، حتى يتمكنوا من ‌الاستمرار في الدفع في حال ​حدوث اضطرابات\".\nوأوضحت تومينين أن الحوادث الإلكترونية التي أبلغت عنها البنوك تضاعفت هذا العام، لتصل إلى 90 حادثة، مقارنة بـ45 حادثة في عام 2025. كما أشارت إلى أن البنوك الكبرى أكثر تقدما عموما من البنوك الصغيرة في حماية أنظمتها.\nوحثت المسؤولة البنوك على اعتماد تقنيات تشفير لا تستطيع أجهزة الكمبيوتر الكمية كسرها، في أسرع وقت ممكن.\nالصفحة غير متوفرة المحتوى الذي تريدون تصفحه لم يعد في الخدمة أو غير متوفر حاليا."
+   },
+   "en": {
+    "title": "The European Central Bank advises keeping some cash at home in anticipation of cyber attacks on banks",
+    "summary": "On Monday, European Central Bank Supervisor Anneli Tuominen called on citizens of the euro zone to keep some money in their homes, “so that they can continue to pay in the event of disturbances,” in light of the escalation of cyber attacks supported by artificial intelligence, which may lead to disturbances in the coming months, according to the European official.",
+    "body": "On Monday, European Central Bank Supervisor Anneli Tuominen called on citizens of the euro zone to keep some money in their homes, “so that they can continue to pay in the event of disturbances,” in light of the escalation of cyber attacks supported by artificial intelligence, which may lead to disturbances in the coming months, according to the European official. Prepared by: France 24, in an interview published by the German daily newspaper “Handelsblatt” on Monday, Anneli Tuominen, a supervisor at the European Central Bank, advised citizens of the euro zone to keep some cash in their homes, in anticipation of their banks being exposed to a rising wave of cyber attacks supported by artificial intelligence. The European Central Bank official added that citizens of European countries \"should keep a limited amount of money in their homes in anticipation of emergency situations, so that they can continue to pay in the event of unrest.\" Tuominen explained that electronic incidents reported by banks doubled this year, reaching 90 incidents, compared to 45 incidents in 2025. She also indicated that large banks are generally more advanced than small banks in protecting their systems. The official urged banks to adopt encryption techniques that quantum computers cannot break, as soon as possible. The page is not available. The content you want to browse is no longer in service or is currently unavailable."
+   }
+  }
+ },
+ {
+  "id": "68c5c629fa",
+  "title": "نيويورك تايمز: المؤسسة العسكرية الإيرانية سيطرت على الثروة النفطية وبنت دولة داخل الدولة",
+  "label": "عربي، إيران",
+  "cat": "عربي",
+  "ts": 1797934150000,
+  "s": {
+   "link": "https://www.alquds.co.uk/%d9%86%d9%8a%d9%88%d9%8a%d9%88%d8%b1%d9%83-%d8%aa%d8%a7%d9%8a%d9%85%d8%b2-%d8%a7%d9%84%d9%85%d8%a4%d8%b3%d8%b3%d8%a9-%d8%a7%d9%84%d8%b9%d8%b3%d9%83%d8%b1%d9%8a%d8%a9-%d8%a7%d9%84%d8%a5%d9%8a%d8%b1/",
+   "src": "القدس العربي",
+   "lang": "ar",
+   "ts": 1797934150000,
+   "cat": "عربي",
+   "country": "إيران",
+   "score": 59.747011,
+   "verifiedBy": [
+    "القدس العربي",
+    "الشرق الأوسط"
+   ],
+   "verifiedAt": 1797934573053,
+   "matches": 2,
+   "world": true,
+   "realImg": "https://www.alquds.co.uk/wp-content/uploads/2026/12/11-11.jpg",
+   "realVideo": "",
+   "hasRealMedia": true,
+   "imgLicensed": false,
+   "singleSource": false,
+   "breaking": false,
+   "breakingSince": 0,
+   "numbersRemoved": [],
+   "ar": {
+    "title": "نيويورك تايمز: المؤسسة العسكرية الإيرانية سيطرت على الثروة النفطية وبنت دولة داخل الدولة",
+    "summary": "لندن- “القدس العربي”: نشرت صحيفة “نيويورك تايمز” تقريرا أعدته يغاني تورباتي قالت فيه إن الجيش الإيراني بنى دولة داخل الدولة، معتمدا على الثروة النفطية للبلاد. ويكشف تحليل لسنوات من الإنفاق العام كيف بنى الجنرالات ترسانة تضمن بقاءهم بأي ثمن وبالضرورة النظام الحاكم أيضا. أمام المواطنون الإيرانيون فقد دفعوا الثمن، على حد قول الصحيفة. فقد سيطر [",
+    "body": "لندن- “القدس العربي”: نشرت صحيفة “نيويورك تايمز” تقريرا أعدته يغاني تورباتي قالت فيه إن الجيش الإيراني بنى دولة داخل الدولة، معتمدا على الثروة النفطية للبلاد .\nويكشف تحليل لسنوات من الإنفاق العام كيف بنى الجنرالات ترسانة تضمن بقاءهم بأي ثمن وبالضرورة النظام الحاكم أيضا. أمام المواطنون الإيرانيون فقد دفعوا الثمن، على حد قول الصحيفة. فقد سيطر الجيش الإيراني على مالية البلاد خلال العقد الماضي، محققا مليارات الدولارات سنويا في تحول تدريجي ولكنه جذري في موازين القوى من خلال الاستيلاء على أهم موارد البلاد: النفط.\nوأضافت أن الجيش يعمل الآن كوزارة نفط موازية ويدير شبكة تهريب معقدة لتمويل نفسه. ويعمل على نقل النفط سرا، فيما تحول الموارد المالية عبر العملات المشفرة، يتولى فيها وسطاء غامضون مرتبطون بالجيش تسويق النفط.\nكما يكشف التحليل كيف تهيمن القوات المسلحة، ولا سيما أقوى فصائلها، الحرس الثوري، على إيران من خلال الجمع بين سلطتها الجديدة على مبيعات النفط ومصالحها التجارية الراسخة. وعلى الرغم من أن هذا التحول بدأ منذ سنوات، إلا أن الحرب الأمريكية الإسرائيلية لم تعمل إلا على تعزيز أهمية الجيش.\nوتقول الصحيفة إن الجيش طور نظام اكتفاء ذاتيا، يؤمّن له احتياجاته ويحافظ على سلطته، وهو ما يفسر كيف تمكنت إيران من الحفاظ على مخزونها من الأسلحة خلال الحرب وإطلاق آلاف الصواريخ والطائرات المسيرة على القواعد الأمريكية حول الخليج العربي حتى في ظل القصف الشديد. وترى الصحيفة أن التمويل من النفط يشكل في الوقت نفسه نقطة ضعف رئيسية للقوات المسلحة الإيرانية، إذ تغلق الولايات المتحدة الآن معظم منافذ بيع النفط الإيرانية.\nوجاءت هيمنة الجيش على الثروة النفطية في وقت يعاني فيه الشعب من ندرة المواد الغذائية وارتفاع التضخم وخسارة العملة الإيرانية لقوتها الشرائية.\nولاحظت الصحيفة أن الإنفاق العسكري، ارتفع في العقد الماضي بنسبة 78%، بينما زاد إجمالي الميزانية بنسبة 13%. وبلغ الإنفاق العسكري ما يقارب 19 مليار دولار أمريكي في السنة المالية 2025-2026، أي ما يعادل 23% من إجمالي الإنفاق الحكومي، وهو ما يقارب إجمالي الإنفاق على الرعاية الصحية والمدارس والبنية التحتية مجتمعة.\nومن أجل فهم كيفية استغلال الثروة النفطية، قامت “نيويورك تايمز” بحصر الإنفاق في ثلاثة فروع: الجيش النظامي والحرس الثوري والشرطة الوطنية، بالإضافة إلى وزارة الدفاع وهياكل القيادة الأخرى.\nواعتمدت الصحيفة في تحليلها على آلاف الصفحات من وثائق الميزانية التي أجرتها “فاكتنامه”، وهي مؤسسة تقصي الحقائق باللغة الفارسية مقرها كندا. وتمول “فاكتنامه” من منح حكومية وخاصة، بالإضافة إلى التبرعات وعائدات الخدمات الإعلانية. وقامت “نيويورك تايمز” بتقييم الوثائق بشكل مستقل واستشارت خبراء في الاقتصاد الإيراني والإنفاق الحكومي. كما راجعت وثائق سرية تظهر سيطرة الجيش على قطاعات واسعة من الإنفاق العام.\nواعتمادا على موارد النفط، تُحكِمُ القوات المسلحة سيطرتها على البنية التحتية المدنية، كالسكك الحديدية والطرق والسدود، كما يمتلك الجيش شركات تتعاقد غالبا على بناء هذه المشاريع، ما يعني أنه يمولها ويستفيد منها في آن واحد.\nوزادت سلطة القوات المسلحة مع صعود المرشد الأعلى الجديد لإيران، آية الله مجتبى خامنئي، الذي تولى السلطة بعد مقتل والده في الحرب. ولطالما كان آية الله خامنئي مقربا من الجيش.\nويقول الخبراء إنه في عهده، باتت القرارات تتخذ بشكل متزايد من قبل القادة الحاليين والسابقين.\nوقد عجّل هذا من تغير كان يحدث ببطء في الجمهورية الإسلامية، أي التحول من نظام ديني يأخذ فيه رجال الدين المصالح المتضاربة بعين الاعتبار، إلى نظام يمارس فيه الجنرالات السلطة الداخلية، وتعمل فيه القوات المسلحة من خلف الستار.\nوتعلق الصحيفة أن سيطرة الجيش على السلطة تؤثر بشكل مباشر على قرارات السياسة الأمريكية المتعلقة بإيران. فقد ركزت واشنطن ولسنوات، على تجارة النفط واستهدفت تلك المتعلقة بالجيش بالعقوبات، لكن يبدو أن إدارة ترامب قد استهانت بصمود القوات المسلحة الإيرانية في بداية الحرب، متوقعةً انهيارها سريعا.\nثم زادت أمريكا من الضغط الاقتصادي على إيران، فأغلقت موانئها وقطعت معظم شحنات النفط. وتسعى واشنطن لكي تجبر طهران على التخلي عن سيطرتها على مضيق هرمز ووقف برنامجها النووي.\nووصف مسؤولون أمريكيون حملة الضغط بـ”عملية المنبوذ الاقتصادي”، وألمحوا إلى أن الجنود سيبدأون قريبا بالشعور بآثارها. ووفقا لخبراء السوق، فإن صادرات الطاقة الإيرانية لا تمثل سوى جزء ضئيل مما كانت عليه قبل الحرب.\nوقالت الصحيفة إن الجنرال جمشيد إسحاقي كان يعتبر شخصية محورية في إيران، حيث تحول إلى قوة دافعة رئيسية وراء تمويل الجيش ولعب دور تاجر نفط سري. وهو ما جعله هدفا، حيث قتل بغارة إسرائيلية "
+   },
+   "en": {
+    "title": "New York Times: The Iranian military established control of oil wealth and built a state within a state",
+    "summary": "London - “Al-Quds Al-Arabi”: The New York Times published a report prepared by Yaghani Torbati in which it said that the Iranian army built a state within a state, relying on the country’s oil wealth. An analysis of years of public spending reveals how the generals built an arsenal that ensured their survival at all costs, and necessarily the ruling regime as well. In front of the Iranian citizens, they have paid the price, according to the newspaper. He took control [",
+    "body": "London - “Al-Quds Al-Arabi”: The New York Times published a report prepared by Yaghani Torbati in which it said that the Iranian army built a state within a state, relying on the country’s oil wealth. An analysis of years of public spending reveals how the generals built an arsenal that ensured their survival at all costs, and necessarily the ruling regime as well. In front of the Iranian citizens, they have paid the price, according to the newspaper. The Iranian army has taken control of the country's finances over the past decade, generating billions of dollars annually in a gradual but radical shift in the balance of power by seizing the country's most important resource: oil. She added that the army now operates as a parallel oil ministry and runs a complex smuggling network to finance itself. It secretly transports oil, while financial resources are transferred via cryptocurrencies, in which mysterious intermediaries linked to the army are responsible for marketing the oil. The analysis also reveals how the armed forces, particularly its most powerful faction, the Revolutionary Guards, dominate Iran by combining their new power over oil sales with their entrenched commercial interests. Although this transformation began years ago, the US-Israeli war only served to enhance the importance of the army. The newspaper says that the army has developed a self-sufficiency system that provides for its needs and maintains its authority, which explains how Iran was able to maintain its weapons stock during the war and launch thousands of missiles and drones at American bases around the Arabian Gulf, even under heavy bombardment. The newspaper believes that financing from oil constitutes, at the same time, a major weakness for the Iranian armed forces, as the United States is now closing most Iranian oil outlets. The army’s control over oil wealth came at a time when the people were suffering from food scarcity, high inflation, and the Iranian currency’s loss of purchasing power. The newspaper noted that military spending increased in the past decade by 78%, while the total budget increased by 13%. Military spending amounted to approximately $19 billion in the 2025-2026 fiscal year, equivalent to 23% of total government spending, which is close to total spending on health care, schools, and infrastructure combined. In order to understand how oil wealth is exploited, the New York Times limited spending to three branches: the regular army, the Revolutionary Guard, and the National Police, in addition to the Ministry of Defense and other command structures. The newspaper based its analysis on thousands of pages of budget documents conducted by “Faktanama,” a Persian-language fact-finding organization based in Canada. “Faktanama” is funded by government and private grants, in addition to donations and revenues from advertising services. The New York Times independently evaluated the documents and consulted experts on the Iranian economy and government spending. It also reviewed secret documents showing the army's control over large sectors of public spending. Depending on oil resources, the armed forces maintain tight control over civilian infrastructure, such as railways, roads and dams, and the army also owns companies that often contract to build these projects, which means that it finances and benefits from them at the same time. The power of the armed forces increased with the rise of Iran's new supreme leader, Ayatollah Mojtaba Khamenei, who took power after his father was killed in the war. Ayatollah Khamenei has always been close to the army. Experts say that under his rule, decisions were increasingly made by current and former leaders. This hastened a change that had been slowly occurring in the Islamic Republic: a shift from a theocracy in which the clerics took conflicting interests into account, to a system in which the generals exercised internal authority and the armed forces operated behind the scenes. The newspaper comments that the army’s control of power directly affects American policy decisions related to Iran. For years, Washington has focused on oil trade and targeted those related to the military with sanctions, but the Trump administration appears to have underestimated the steadfastness of the Iranian armed forces at the beginning of the war, anticipating their rapid collapse. Then America increased economic pressure on Iran, closing its ports and cutting off most oil shipments. Washington is seeking to force Tehran to give up its control over the Strait of Hormuz and stop its nuclear program. American officials described the pressure campaign as “Operation Economic Outcast,” and hinted that soldiers would soon begin to feel its effects. According to market experts, Iranian energy exports represent only a fraction of what they were before the war. The newspaper said that General Jamshid Eshaqi was considered a pivotal figure in Iran, as he became a major driving force behind financing the army and played the role of a secret oil trader. This made him a target, as he was killed in an Israeli raid"
+   }
+  }
+ },
+ {
+  "id": "e76af1b221",
+  "title": "مانشستر يونايتد يستنجد بواتكينز للهروب من الهبوط... والهلال يتمسك به",
+  "label": "رياضة",
+  "cat": "رياضة",
+  "ts": 1797934135000,
+  "s": {
+   "link": "https://aawsat.com/node/5355552",
+   "src": "الشرق الأوسط",
+   "lang": "ar",
+   "ts": 1797934135000,
+   "cat": "رياضة",
+   "country": "",
+   "score": 43.737844333333335,
+   "verifiedBy": [
+    "الشرق الأوسط"
+   ],
+   "verifiedAt": 1797934573055,
+   "matches": 1,
+   "world": false,
+   "realImg": "https://static.srpcdigital.com/styles/1200x600/public/2026-12/1920997.jpeg.webp?VersionId=FxTPEWsv9Aoq9h9p5qIxNOivL4o42odK",
+   "realVideo": "",
+   "hasRealMedia": true,
+   "imgLicensed": false,
+   "singleSource": true,
+   "breaking": true,
+   "breakingSince": 1797934573055,
+   "numbersRemoved": [],
+   "ar": {
+    "title": "مانشستر يونايتد يستنجد بواتكينز للهروب من الهبوط... والهلال يتمسك به",
+    "summary": "يدرس نادي مانشستر يونايتد الإنجليزي التعاقد مع الدولي الإنجليزي أولي واتكينز، مهاجم الهلال السعودي، خلال فترة الانتقالات الشتوية في يناير (كانون الثاني) المقبل.",
+    "body": "يدرس نادي مانشستر يونايتد الإنجليزي التعاقد مع الدولي الإنجليزي أولي واتكينز، مهاجم الهلال السعودي، خلال فترة الانتقالات الشتوية في يناير (كانون الثاني) المقبل، في إطار مساعيه لتعزيز خياراته الهجومية وإنقاذ الفريق من شبح الهبوط.\nووفقاً لصحيفة «التلغراف» البريطانية، فإن إتمام صفقة التعاقد مع المهاجم البالغ 30 عاماً سيكون بالغ التعقيد، في ظل تأكيد اللاعب سعادته باللعب في السعودية.\nوكان مانشستر يونايتد قد وضع واتكينز ضمن خياراته الهجومية قبل التعاقد مع السلوفيني بنيامين سيسكو، الذي يصغره بـ7 أعوام، في صيف 2025، لكن المهاجم السلوفيني عانى من مشكلات بدنية متكررة، ولم يترك بصمة تُذكر منذ انتقاله من لايبزيغ الألماني.\nويعاني سيسكو (23 عاماً) حالياً من إصابة مستمرة في قصبة الساق، ولا يُتوقع أن يعود إلى الملاعب قبل العام الجديد.\nويتطلع الأرجنتيني ماوريسيو بوكتينيو، مدرب مانشستر يونايتد، بشدة إلى التعاقد مع لاعبين جاهزين للمشاركة مباشرة في التشكيلة الأساسية فور افتتاح سوق الانتقالات الشتوية، في خضم معركته لإنقاذ النادي من الهبوط.\nوتنطبق هذه المواصفات على واتكينز، لكن أي تحرك للتعاقد معه سيواجه صعوبات كبيرة، في مقدمتها عدم رغبة الهلال في التفريط بصفقته الصيفية الكبيرة، بعدما تعاقد معه مقابل 60 مليون يورو (52 مليون جنيه إسترليني) من أستون فيلا الإنجليزي.\nورغم ما تردد عن عدم شعور واتكينز بالاستقرار، فإن المهاجم الإنجليزي لم يطلب الرحيل والعودة إلى الدوري الإنجليزي الممتاز.\nوإلى جانب مانشستر يونايتد، أبدى توتنهام هوتسبير، الذي يبحث بدوره عن مهاجم صريح، اهتمامه بالتعاقد مع اللاعب.\nوهناك أيضاً تبعات ضريبية كبيرة على واتكينز من شأنها رفع تكلفة الصفقة، وهو ما يزيد من صعوبة إتمامها في ظل الميزانية المحدودة التي يعمل وفقها مانشستر يونايتد.\nوبحسب «التلغراف»، فإن الهلال لا يرغب في الظهور بموقف الضعيف في الصفقة، ما يعني أن واتكينز سيتعين عليه طلب الرحيل والضغط لإتمام انتقاله.\nلكن واتكينز نأى بنفسه عن الرغبة في الانتقال، عندما سُئل مباشرة عن اهتمام مانشستر يونايتد وتوتنهام بالتعاقد معه.\nوقال: «لا أعتقد أن التقارير ذكرت أنني أرغب في الرحيل. ما ذكرته هو أن هناك أندية مهتمة بي، وهي بالفعل مهتمة، لكنني سعيد هنا في الهلال. أنا سعيد للغاية».\nوأضاف: «الأندية مهتمة بي، لكنني لا أرغب في العودة إلى الدوري الإنجليزي الممتاز».\nوتابع: «اتخذت هذه الخطوة لسبب، وأنا سعيد للغاية هنا. أحب الجماهير والطريقة التي تدعمني بها وتدعم زملائي في الفريق. لقد تأقلمت بشكل جيد جداً، وأنا سعيد داخل الملعب وخارجه»."
+   },
+   "en": {
+    "title": "Manchester United is calling on Watkins to escape relegation... and Al Hilal is clinging to him",
+    "summary": "English club Manchester United is considering signing English international Ollie Watkins, the Saudi Al Hilal striker, during the winter transfer period next January.",
+    "body": "The English club Manchester United is considering signing English international Ollie Watkins, the Saudi Al Hilal striker, during the winter transfer period next January, as part of its efforts to enhance its attacking options and save the team from the specter of relegation. According to the British newspaper “The Telegraph”, completing the contract deal with the 30-year-old striker will be very complicated, in light of the player confirming his happiness to play in Saudi Arabia. Manchester United had included Watkins among its attacking options before signing Slovenian Benjamin Sisko, who is 7 years younger than him, in the summer of 2025, but the Slovenian striker suffered from recurring physical problems, and did not leave a significant mark since his move from German Leipzig. Cisco (23 years old) is currently suffering from a persistent injury to his shin, and is not expected to return to the field before the new year. Argentine Mauricio Pochettino, coach of Manchester United, is very much looking forward to signing players ready to participate directly in the starting lineup immediately after the opening of the winter transfer market, in the midst of his battle to save the club from relegation. These specifications apply to Watkins, but any move to sign him will face major difficulties, foremost of which is Al Hilal’s unwillingness to give up its big summer deal, after it signed him for 60 million euros (52 million pounds sterling) from Aston Villa, England. Despite reports that Watkins does not feel stable, the English striker did not ask to leave and return to the English Premier League. In addition to Manchester United, Tottenham Hotspur, which is also searching for an outright striker, has expressed interest in signing the player. There are also significant tax consequences for Watkins that would raise the cost of the deal, which makes it more difficult to complete it in light of the limited budget that Manchester United operates under. According to The Telegraph, Al Hilal does not want to appear weak in the deal, which means that Watkins will have to ask to leave and put pressure to complete his transfer. But Watkins distanced himself from wanting to move, when asked directly about Manchester United and Tottenham's interest in signing him. He said: “I don’t think the reports said I wanted to leave. What I mentioned is that there are clubs interested in me, and they are indeed interested, but I am happy here at Al Hilal. \"I am very happy.\" He added: “The clubs are interested in me, but I do not want to return to the English Premier League.” He continued: “I took this step for a reason, and I am very happy here. I love the fans and the way they support me and my teammates. “I have adapted very well, and I am happy on and off the field.”"
    }
   }
  }
