@@ -1,45 +1,5 @@
 [
  {
-  "id": "6bf106c051",
-  "title": "نيجيريا.. مصرع 7 أشخاص جراء غرق قارب بولاية ناساراوا",
-  "label": "عالمي",
-  "cat": "عالمي",
-  "ts": 1797868619000,
-  "s": {
-   "link": "https://www.aa.com.tr/ar/%D8%AF%D9%88%D9%84%D9%8A/%D9%86%D9%8A%D8%AC%D9%8A%D8%B1%D9%8A%D8%A7-%D9%85%D8%B5%D8%B1%D8%B9-7-%D8%A3%D8%B4%D8%AE%D8%A7%D8%B5-%D8%AC%D8%B1%D8%A7%D8%A1-%D8%BA%D8%B1%D9%82-%D9%82%D8%A7%D8%B1%D8%A8-%D8%A8%D9%88%D9%84%D8%A7%D9%8A%D8%A9-%D9%86%D8%A7%D8%B3%D8%A7%D8%B1%D8%A7%D9%88%D8%A7/4166256",
-   "src": "الأناضول",
-   "lang": "ar",
-   "ts": 1797868619000,
-   "cat": "عالمي",
-   "country": "",
-   "score": 67.5064341111111,
-   "verifiedBy": [
-    "الأناضول"
-   ],
-   "verifiedAt": 1797884162619,
-   "matches": 1,
-   "world": false,
-   "realImg": "https://web-cdnprod.aa.com.tr/uploads/Contents/2026/12/21/thumbs_b_c_764e926c28461b394b69557ce5425c63.jpg",
-   "realVideo": "",
-   "hasRealMedia": true,
-   "imgLicensed": false,
-   "singleSource": true,
-   "breaking": true,
-   "breakingSince": 1797883501478,
-   "numbersRemoved": [],
-   "ar": {
-    "title": "نيجيريا.. مصرع 7 أشخاص جراء غرق قارب بولاية ناساراوا",
-    "summary": "لقي 7 أشخاص مصرعهم وفُقد آخرون جراء غرق قارب كان يقل أشخاصا عائدين من حفل زفاف في نيجيريا.",
-    "body": "لقي 7 أشخاص مصرعهم وفُقد آخرون جراء غرق قارب كان يقل أشخاصا عائدين من حفل زفاف في نيجيريا.\nوأفادت وسائل إعلام محلية، الاثنين، بأن القارب غرق في نهر \"بينو\" بولاية ناساراوا شمالي وسط البلاد.\nوأسفر الحادث عن مصرع 7 أشخاص، بينهم طفلان، وفقدان عدد كبير من الأشخاص.\nوأفاد مسؤولون باستمرار عمليات البحث والإنقاذ في المنطقة، وسط مخاوف من ارتفاع حصيلة الوفيات."
-   },
-   "en": {
-    "title": "Nigeria.. 7 people died as a result of a boat sinking in Nasarawa state",
-    "summary": "7 people were killed and others went missing as a result of a boat carrying people returning from a wedding in Nigeria sinking. Local media reported on Monday that the boat sank in the Benue River in Nasarawa State, north-central of the cou",
-    "body": "7 people were killed and others went missing as a result of a boat carrying people returning from a wedding in Nigeria sinking. Local media reported on Monday that the boat sank in the Benue River in Nasarawa State, north-central of the country. The accident resulted in the death of 7 people, including two children, and the loss of a large number of people. Officials reported that search and rescue operations were continuing in the area, amid fears of a high death toll."
-   }
-  }
- },
- {
   "id": "6c4de23218",
   "title": "السودان.. مصرع معدّنا وإصابة 9 آخرين في انهيار منجم ذهب",
   "label": "عربي، السودان",
@@ -1927,13 +1887,13 @@
    "ts": 1797875125000,
    "cat": "سياسة",
    "country": "السودان",
-   "score": 68.84983544444444,
+   "score": 68.66224572222222,
    "verifiedBy": [
     "CNN عربي",
     "فرانس 24 عربي",
     "سكاي نيوز عربية"
    ],
-   "verifiedAt": 1797901560583,
+   "verifiedAt": 1797901869504,
    "matches": 3,
    "world": true,
    "realImg": "https://media.cnn.com/api/v1/images/stellar/prod/353322.jpg?c=16x9&q=w_800,c_fill",
@@ -2836,12 +2796,12 @@
    "ts": 1797877592000,
    "cat": "سياسة",
    "country": "",
-   "score": 70.35744655555555,
+   "score": 70.16985683333334,
    "verifiedBy": [
     "CNN عربي",
     "الشرق الأوسط"
    ],
-   "verifiedAt": 1797901560583,
+   "verifiedAt": 1797901869504,
    "matches": 2,
    "world": false,
    "realImg": "https://cnn-arabic-images.cnn.io/cloudinary/image/upload/w_1920,h_1008,c_fill,q_auto,g_center/t_cnnarabic_watermark_logo_v5/cnnarabic/2026/12/21/images/353333.jpg",
@@ -3287,11 +3247,11 @@
    "ts": 1797887029000,
    "cat": "سياسة",
    "country": "",
-   "score": 60.12450211111111,
+   "score": 59.936912388888885,
    "verifiedBy": [
     "NYT World"
    ],
-   "verifiedAt": 1797901560583,
+   "verifiedAt": 1797901869505,
    "matches": 1,
    "world": false,
    "realImg": "",
@@ -3814,12 +3774,12 @@
    "ts": 1797881585000,
    "cat": "عالمي",
    "country": "",
-   "score": 67.79761322222222,
+   "score": 67.6100235,
    "verifiedBy": [
     "سكاي نيوز عربية",
     "الشرق الأوسط"
    ],
-   "verifiedAt": 1797901560583,
+   "verifiedAt": 1797901869504,
    "matches": 2,
    "world": false,
    "realImg": "https://www.skynewsarabia.com/images/v1/2026/12/21/1912743/1200/630/1-1912743.jpg",
@@ -3936,11 +3896,11 @@
    "ts": 1797881480000,
    "cat": "رياضة",
    "country": "المغرب",
-   "score": 49.73344655555556,
+   "score": 49.54585683333333,
    "verifiedBy": [
     "الشرق الأوسط"
    ],
-   "verifiedAt": 1797901560585,
+   "verifiedAt": 1797901869506,
    "matches": 1,
    "world": true,
    "realImg": "https://static.srpcdigital.com/styles/1200x600/public/2026-12/1920486.jpeg.webp?VersionId=HtU5a7sWCWUw_y9wCnDirdLCSl1XJCVC",
@@ -4225,11 +4185,11 @@
    "ts": 1797884777000,
    "cat": "سياسة",
    "country": "إسرائيل",
-   "score": 58.74827988888889,
+   "score": 58.56069016666667,
    "verifiedBy": [
     "NYT World"
    ],
-   "verifiedAt": 1797901560584,
+   "verifiedAt": 1797901869505,
    "matches": 1,
    "world": true,
    "realImg": "",
@@ -4346,11 +4306,11 @@
    "ts": 1797881979000,
    "cat": "سياسة",
    "country": "",
-   "score": 54.57617305555556,
+   "score": 53.85080127777778,
    "verifiedBy": [
     "فرانس 24 عربي"
    ],
-   "verifiedAt": 1797900678639,
+   "verifiedAt": 1797901869505,
    "matches": 1,
    "world": false,
    "realImg": "https://s.france24.com/media/display/891511a2-fd62-11f1-b805-b345180e84f4/w:1280/p:16x9/AP26281592336525.jpg",
@@ -4359,7 +4319,7 @@
    "imgLicensed": false,
    "singleSource": true,
    "breaking": true,
-   "breakingSince": 1797900678639,
+   "breakingSince": 1797901869505,
    "numbersRemoved": [
     "4000",
     "3152",
@@ -5408,11 +5368,11 @@
    "ts": 1797886903000,
    "cat": "اقتصاد",
    "country": "",
-   "score": 60.047502111111115,
+   "score": 59.85991238888889,
    "verifiedBy": [
     "NYT World"
    ],
-   "verifiedAt": 1797901560583,
+   "verifiedAt": 1797901869505,
    "matches": 1,
    "world": false,
    "realImg": "",
@@ -5448,12 +5408,12 @@
    "ts": 1797877892000,
    "cat": "سياسة",
    "country": "أمريكا",
-   "score": 71.54077988888889,
+   "score": 71.35319016666666,
    "verifiedBy": [
     "Egyptian Gazette",
     "BBC World"
    ],
-   "verifiedAt": 1797901560582,
+   "verifiedAt": 1797901869503,
    "matches": 2,
    "world": true,
    "realImg": "https://egyptian-gazette.com/wp-content/uploads/2026/12/IMG_1022.webp",
@@ -5610,12 +5570,12 @@
    "ts": 1797901443000,
    "cat": "اقتصاد",
    "country": "",
-   "score": 68.93305766666667,
+   "score": 68.74546794444444,
    "verifiedBy": [
     "BBC عربي",
     "الشرق الأوسط"
    ],
-   "verifiedAt": 1797901560583,
+   "verifiedAt": 1797901869504,
    "matches": 2,
    "world": false,
    "realImg": "https://ichef.bbci.co.uk/news/1200/branded_arabic/1d61/live/a89dcda0-fd6e-11f1-83aa-1be806eb3ef7.png",
@@ -5945,12 +5905,12 @@
    "ts": 1797886213000,
    "cat": "فن",
    "country": "",
-   "score": 70.62583544444445,
+   "score": 70.43824572222222,
    "verifiedBy": [
     "Al Jazeera English",
     "Daily News Egypt فن"
    ],
-   "verifiedAt": 1797901560583,
+   "verifiedAt": 1797901869504,
    "matches": 2,
    "world": false,
    "realImg": "https://www.aljazeera.com/wp-content/uploads/2026/12/wide-clean-1797886129.jpg?resize=1920%2C1080&amp;quality=80",
@@ -6230,11 +6190,11 @@
    "ts": 1797887908000,
    "cat": "عربي",
    "country": "",
-   "score": 68.66166877777778,
+   "score": 68.47407905555556,
    "verifiedBy": [
     "الأناضول"
    ],
-   "verifiedAt": 1797901560583,
+   "verifiedAt": 1797901869504,
    "matches": 3,
    "world": false,
    "realImg": "https://web-cdnprod.aa.com.tr/uploads/Contents/2026/12/22/thumbs_b_c_48af1099568460e6f9e1db9e0801c3c1.jpg",
@@ -6634,11 +6594,11 @@
    "ts": 1797889865000,
    "cat": "سياسة",
    "country": "",
-   "score": 77.85761322222223,
+   "score": 77.6700235,
    "verifiedBy": [
     "CNN عربي"
    ],
-   "verifiedAt": 1797901560582,
+   "verifiedAt": 1797901869503,
    "matches": 1,
    "world": false,
    "realImg": "https://media.cnn.com/api/v1/images/stellar/prod/353338.jpg?c=16x9&q=w_800,c_fill",
@@ -6677,11 +6637,11 @@
    "ts": 1797889580000,
    "cat": "سياسة",
    "country": "فرنسا",
-   "score": 60.683446555555555,
+   "score": 60.495856833333335,
    "verifiedBy": [
     "France 24 English"
    ],
-   "verifiedAt": 1797901560583,
+   "verifiedAt": 1797901869505,
    "matches": 1,
    "world": true,
    "realImg": "https://s.france24.com/media/display/dfdd72c0-fd7d-11f1-9c70-b345180e84f4/w:1280/p:16x9/AFP-20261029-D4T39XL-v1-MidRes-FranceCrimeInvestigationPolicePolitics.jpg",
@@ -6839,13 +6799,13 @@
    "ts": 1797890546000,
    "cat": "عربي",
    "country": "الكويت",
-   "score": 71.2737798888889,
+   "score": 71.08619016666667,
    "verifiedBy": [
     "القدس العربي",
     "سكاي نيوز عربية",
     "عربي21"
    ],
-   "verifiedAt": 1797901560582,
+   "verifiedAt": 1797901869503,
    "matches": 3,
    "world": true,
    "realImg": "https://www.alquds.co.uk/wp-content/uploads/2026/12/19ipj-13-730x438-1-730x438-2.jpg",
@@ -6881,12 +6841,12 @@
    "ts": 1797878075000,
    "cat": "اقتصاد",
    "country": "",
-   "score": 70.65261322222221,
+   "score": 70.4650235,
    "verifiedBy": [
     "الجزيرة نت",
     "سكاي نيوز عربية"
    ],
-   "verifiedAt": 1797901560582,
+   "verifiedAt": 1797901869504,
    "matches": 2,
    "world": false,
    "realImg": "https://www.aljazeera.net/wp-content/uploads/2026/12/1economi-1797591834.jpg?resize=1920%2C1440",
@@ -6965,12 +6925,12 @@
    "ts": 1797893544000,
    "cat": "تكنولوجيا",
    "country": "أمريكا",
-   "score": 59.105891,
+   "score": 58.91830127777778,
    "verifiedBy": [
     "BBC World",
     "Euronews"
    ],
-   "verifiedAt": 1797901560584,
+   "verifiedAt": 1797901869505,
    "matches": 2,
    "world": true,
    "realImg": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/570f/live/829ab9b0-fd82-11f1-993b-a72b9521925d.jpg",
@@ -7249,12 +7209,12 @@
    "ts": 1797890870000,
    "cat": "عربي",
    "country": "إيران",
-   "score": 70.47177988888889,
+   "score": 70.28419016666666,
    "verifiedBy": [
     "الأناضول",
     "عربي21"
    ],
-   "verifiedAt": 1797901560583,
+   "verifiedAt": 1797901869504,
    "matches": 2,
    "world": true,
    "realImg": "https://web-cdnprod.aa.com.tr/uploads/Contents/2026/12/22/thumbs_b_c_c600416edbadaf4cc74e545eef20394f.jpg",
@@ -7290,14 +7250,14 @@
    "ts": 1797892210000,
    "cat": "سياسة",
    "country": "",
-   "score": 63.290668777777775,
+   "score": 63.103079055555554,
    "verifiedBy": [
     "BBC عربي",
     "القدس العربي",
     "الجزيرة نت",
     "فرانس 24 عربي"
    ],
-   "verifiedAt": 1797901560583,
+   "verifiedAt": 1797901869504,
    "matches": 4,
    "world": false,
    "realImg": "https://ichef.bbci.co.uk/news/1200/branded_arabic/aa68/live/ffc511b0-fd8c-11f1-9eda-0d0dc08741bc.jpg",
@@ -7373,12 +7333,12 @@
    "ts": 1797892483000,
    "cat": "عالمي",
    "country": "الصين",
-   "score": 54.45750211111111,
+   "score": 54.26991238888889,
    "verifiedBy": [
     "القدس العربي دولي",
     "الجزيرة نت"
    ],
-   "verifiedAt": 1797901560584,
+   "verifiedAt": 1797901869505,
    "matches": 2,
    "world": true,
    "realImg": "https://cdn.alquds.com/uploads/68dec71460648423763255b0ae510b7e.jpg",
@@ -7538,12 +7498,12 @@
    "ts": 1797893200000,
    "cat": "عالمي",
    "country": "",
-   "score": 56.89566877777778,
+   "score": 56.70807905555556,
    "verifiedBy": [
     "France 24 English",
     "Euronews"
    ],
-   "verifiedAt": 1797901560584,
+   "verifiedAt": 1797901869505,
    "matches": 4,
    "world": false,
    "realImg": "https://s.france24.com/media/display/23f59958-fd90-11f1-9b93-dda51d11c6f2/w:1280/p:16x9/capture-6d7e9da6.jpg",
@@ -7621,11 +7581,11 @@
    "ts": 1797894502000,
    "cat": "رياضة",
    "country": "",
-   "score": 41.15730605555556,
+   "score": 39.50374572222222,
    "verifiedBy": [
     "الشرق الأوسط"
    ],
-   "verifiedAt": 1797899162456,
+   "verifiedAt": 1797901869508,
    "matches": 1,
    "world": false,
    "realImg": "https://static.srpcdigital.com/styles/1200x600/public/2026-12/1920788.jpeg.webp?VersionId=0dkZpj4Yu5hAnp0iuh5qwgrjrQ9QEXmd",
@@ -7634,7 +7594,7 @@
    "imgLicensed": false,
    "singleSource": true,
    "breaking": true,
-   "breakingSince": 1797899162456,
+   "breakingSince": 1797901869508,
    "numbersRemoved": [],
    "ar": {
     "title": "الدوري الإسباني: وليامز يقود بلباو لإسقاط بيتيس بتسعة لاعبين",
@@ -7701,11 +7661,11 @@
    "ts": 1797894409000,
    "cat": "عالمي",
    "country": "الهند",
-   "score": 59.63450211111111,
+   "score": 59.44691238888889,
    "verifiedBy": [
     "BBC World"
    ],
-   "verifiedAt": 1797901560584,
+   "verifiedAt": 1797901869505,
    "matches": 1,
    "world": true,
    "realImg": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/e294/live/28ab1560-f857-11f1-8532-635291c868b6.jpg",
@@ -7741,11 +7701,11 @@
    "ts": 1797894167000,
    "cat": "تكنولوجيا",
    "country": "كندا",
-   "score": 59.486613222222225,
+   "score": 59.2990235,
    "verifiedBy": [
     "BBC World"
    ],
-   "verifiedAt": 1797901560584,
+   "verifiedAt": 1797901869505,
    "matches": 1,
    "world": true,
    "realImg": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/e7f6/live/171e98a0-fd78-11f1-bba7-8df62552dfa9.jpg",
@@ -7781,12 +7741,12 @@
    "ts": 1797894752000,
    "cat": "رياضة",
    "country": "",
-   "score": 41.84411322222222,
+   "score": 41.6565235,
    "verifiedBy": [
     "سكاي نيوز عربية",
     "عربي21"
    ],
-   "verifiedAt": 1797901560586,
+   "verifiedAt": 1797901869508,
    "matches": 4,
    "world": false,
    "realImg": "https://www.skynewsarabia.com/images/v1/2026/12/22/1912782/1200/630/1-1912782.jpg",
@@ -7947,12 +7907,12 @@
    "ts": 1797853382000,
    "cat": "فن",
    "country": "",
-   "score": 49.56244655555555,
+   "score": 49.374856833333325,
    "verifiedBy": [
     "المصري اليوم",
     "الشرق الأوسط"
    ],
-   "verifiedAt": 1797901560585,
+   "verifiedAt": 1797901869506,
    "matches": 2,
    "world": false,
    "realImg": "https://mediaaws-live.almasryalyoum.com/almasryalyoum/uploads/images/2026/12/21/2183114.webp",
@@ -8031,12 +7991,12 @@
    "ts": 1797896810000,
    "cat": "سياسة",
    "country": "إيران",
-   "score": 63.10177988888889,
+   "score": 62.914190166666664,
    "verifiedBy": [
     "القدس العربي دولي",
     "سكاي نيوز عربية"
    ],
-   "verifiedAt": 1797901560583,
+   "verifiedAt": 1797901869504,
    "matches": 2,
    "world": true,
    "realImg": "https://cdn.alquds.com/uploads/a87ce830ccd9621e8a07c0e2f48a4395.jpg",
@@ -8072,12 +8032,12 @@
    "ts": 1797897261000,
    "cat": "سياسة",
    "country": "",
-   "score": 63.377391,
+   "score": 63.189801277777775,
    "verifiedBy": [
     "فرانس 24 عربي",
     "الجزيرة نت"
    ],
-   "verifiedAt": 1797901560583,
+   "verifiedAt": 1797901869504,
    "matches": 2,
    "world": false,
    "realImg": "https://s.france24.com/media/display/d9073158-f480-11f1-af20-f11af202405b/w:1280/p:16x9/2026-12-10T005454Z-1967181956-RC2BVOASIF9C-RTRMADP-3-SOUTHKOREA-USA-NUCLEAR.jpg",
@@ -8153,12 +8113,12 @@
    "ts": 1797896532000,
    "cat": "سياسة",
    "country": "ليبيا",
-   "score": 69.12564238888889,
+   "score": 66.74430127777778,
    "verifiedBy": [
     "Al Jazeera English",
     "France 24 English"
    ],
-   "verifiedAt": 1797897969642,
+   "verifiedAt": 1797901869504,
    "matches": 2,
    "world": true,
    "realImg": "https://www.aljazeera.com/wp-content/uploads/2026/12/ap_6b299b633b1a2-1797888867.jpg?resize=1920%2C1440",
@@ -8170,14 +8130,14 @@
    "breakingSince": 0,
    "numbersRemoved": [],
    "en": {
-    "title": "Who is Saddam Haftar, the new military commander of east Libya?",
+    "title": "Who is Saddam Haftar, eastern Libya’s new military commander?",
     "summary": "Saddam Haftar, the son of Libya's powerful military commander Khalifa Haftar, has replaced his father as the leader of the eastern Libyan National Army, three eastern-based lawmakers and local media said on Monday.",
     "body": "Saddam Haftar has replaced his father as commander-in-chief of Libya’s powerful eastern military forces, the Libyan National Army (LNA), as pressure builds to reunify the country after 12 years of divided rule.\nIn the family’s latest move to consolidate control in the east, Libya’s eastern-based House of Representatives appointed Saddam Haftar on Monday after his father, LNA commander Khalifa Haftar, nominated him for the position.\nThe Haftars run oil-rich eastern Libya from Benghazi, a key supply route to Africa, and are powerbrokers central to forming a unified government. The rival Government of National Unity (GNU) in Tripoli is widely recognised internationally as the state’s legitimate representative in a country split between warring factions since 2014.\nBut the Haftar family is increasingly engaging diplomatically as formidable political actors with de facto control on the ground in eastern Libya.\nInternational and regional allies with strategic interests in Libya, including the United States, Turkiye and Russia, have met Saddam Haftar over the past year amid shifting diplomatic and military alliances with the LNA and Tripoli. Ankara and Washington are leading the push for Libya to reunify, with the US favouring Saddam to lead the presidency with a GNU leader serving as prime minister.\nSaddam Haftar, said to be named after the toppled Iraqi leader Saddam Hussein, was born in 1987. Although he has no formal military training, he has assisted his father in both military operations and diplomatic meetings over the past 10 years, laying the groundwork for his rise to power.\nSaddam was appointed by his father to lead the army’s 106th Brigade, a unit responsible for the security of the army’s commander, in 2017, before gradually being promoted into the forces’ higher ranks. By early 2025, Saddam began positioning himself internationally as his father’s successor, carrying out visits to Washington and Ankara on his behalf.\nAs of 2026, Saddam has focused his efforts on reaching agreements with other political and military factions, most notably the GNU, to jockey for a role as head of state in leading the Presidential Council.\nEastern Libya’s vast oil reserves, Mediterranean coastline and proximity to the Sahel – a region south of the Sahara where Russia has expanded its military presence – have made it strategically important to several foreign powers, including Russia, Turkiye, Egypt and the United Arab Emirates.\nSaddam has been instrumental in recent talks and agreements, accompanying his father or meeting with leaders on his behalf, and will inherit these new relationships when he assumes the role at the end of December.\nThe United States has been brokering a power-sharing arrangement between Tripoli and Benghazi since April that could see Saddam serve as head of the Presidential Council.\nWith Massad Boulos , US President Donald Trump’s senior adviser for Arab and African affairs, mediating, US Secretary of State Marco Rubio and Saddam Haftar also met in June, reinforcing Washington’s support for the LNA successor.\nIn a post shared by Boulos on X, the US welcomed the decision to appoint Saddam Haftar as the next commander-in-chief for eastern Libya, urging national leaders to “strengthen national reconciliation efforts”.\n“The United States reaffirms its commitment to supporting a Libyan-led and Libyan-owned process towards national unity,” he said.\nThe US is also reportedly considering a $6bn military package for Libya as part of efforts to unify the country by bringing its rival armed forces under a joint military command. The plan, which is under congressional review, seeks to bring together the LNA and forces aligned with the GNU, led by Prime Minister Abdul Hamid Dbeibah.\nCongressional sources raised concerns about how the rival forces would be integrated and whether the military aircraft in the package could be misused, given Libya’s instability and Russia’s military presence in the country.\nRussia has established a s"
    },
    "ar": {
     "title": "من هو صدام حفتر القائد العسكري الجديد لشرق ليبيا؟",
     "summary": "قال ثلاثة مشرعين من شرق ليبيا ووسائل إعلام محلية يوم الاثنين إن صدام حفتر، نجل القائد العسكري الليبي القوي خليفة حفتر، حل محل والده كقائد للجيش الوطني الليبي الشرقي.",
-    "body": "حل صدام حفتر محل والده كقائد أعلى للقوات العسكرية القوية في شرق ليبيا، الجيش الوطني الليبي، مع تزايد الضغوط لإعادة توحيد البلاد بعد 12 عامًا من الحكم المنقسم. وفي أحدث خطوة للعائلة لتعزيز سيطرتها في الشرق، قام مجلس النواب الليبي المتمركز في شرق ليبيا بتعيين صدام حفتر يوم الاثنين بعد أن رشحه والده قائد الجيش الوطني الليبي خليفة حفتر لهذا المنصب. ويدير حفتر شرق ليبيا الغني بالنفط من بنغازي، وهو طريق إمداد رئيسي إلى أفريقيا، وهم أصحاب النفوذ المركزي في تشكيل حكومة موحدة. تحظى حكومة الوحدة الوطنية المنافسة في طرابلس بالاعتراف الدولي على نطاق واسع باعتبارها الممثل الشرعي للدولة في بلد منقسم بين الفصائل المتحاربة منذ عام 2014. لكن عائلة حفتر تنخرط على نحو متزايد دبلوماسيا باعتبارها جهات فاعلة سياسية هائلة تتمتع بسيطرة فعلية على الأرض في شرق ليبيا. وقد التقى الحلفاء الدوليون والإقليميون الذين لهم مصالح استراتيجية في ليبيا، بما في ذلك الولايات المتحدة وتركيا وروسيا، مع صدام حفتر خلال العام الماضي وسط تحول في التحالفات الدبلوماسية والعسكرية مع الجيش الوطني الليبي وطرابلس. وتقود أنقرة وواشنطن الجهود من أجل إعادة توحيد ليبيا، حيث تفضل الولايات المتحدة أن يتولى صدام رئاسة البلاد وأن يتولى أحد قادة حكومة الوفاق الوطني منصب رئيس الوزراء. ولد صدام حفتر، الذي يقال إنه سمي على اسم الزعيم العراقي المخلوع صدام حسين، عام 1987. وعلى الرغم من أنه لم يتلق أي تدريب عسكري رسمي، إلا أنه ساعد والده في كل من العمليات العسكرية والاجتماعات الدبلوماسية على مدى السنوات العشر الماضية، مما وضع الأساس لصعوده إلى السلطة. وعين والده صدام لقيادة اللواء 106 بالجيش، وهي وحدة مسؤولة عن أمن قائد الجيش، في عام 2017، قبل أن يتم ترقيته تدريجيا إلى الرتب العليا في القوات. وبحلول أوائل عام 2025، بدأ صدام في تقديم نفسه على المستوى الدولي كخليفة لوالده، حيث قام بزيارات إلى واشنطن وأنقرة نيابة عنه. اعتبارًا من عام 2026، ركز صدام جهوده على التوصل إلى اتفاقيات مع الفصائل السياسية والعسكرية الأخرى، وأبرزها حكومة الوحدة الوطنية، للتنافس على دور رئيس الدولة في قيادة المجلس الرئاسي. إن احتياطيات النفط الهائلة في شرق ليبيا، وساحل البحر الأبيض المتوسط، وقربها من منطقة الساحل - وهي منطقة جنوب الصحراء الكبرى حيث وسعت روسيا وجودها العسكري - جعلتها ذات أهمية استراتيجية للعديد من القوى الأجنبية، بما في ذلك روسيا وتركيا ومصر والإمارات العربية المتحدة. وكان لصدام دور فعال في المحادثات والاتفاقات الأخيرة، حيث كان يرافق والده أو يجتمع مع القادة نيابة عنه، وسوف يرث هذه العلاقات الجديدة عندما يتولى منصبه في نهاية ديسمبر/كانون الأول. وتتوسط الولايات المتحدة في ترتيب لتقاسم السلطة بين طرابلس وبنغازي منذ نيسان/ابريل الماضي قد يؤدي الى تولي صدام منصب رئيس المجلس الرئاسي. وبوساطة مسعد بولس، كبير مستشاري الرئيس الأمريكي دونالد ترامب للشؤون العربية والإفريقية، التقى وزير الخارجية الأمريكي ماركو روبيو وصدام حفتر في يونيو/حزيران، مما عزز دعم واشنطن لخليفة الجيش الوطني الليبي. وفي منشور شاركه بولس على موقع X، رحبت الولايات المتحدة بقرار تعيين صدام حفتر كقائد أعلى مقبل لشرق ليبيا، وحثت القادة الوطنيين على \"تعزيز جهود المصالحة الوطنية\". وقال: \"تؤكد الولايات المتحدة من جديد التزامها بدعم عملية يقودها ويمتلكها الليبيون نحو الوحدة الوطنية\". وبحسب ما ورد تدرس الولايات المتحدة أيضًا حزمة عسكرية بقيمة 6 مليارات دولار لليبيا كجزء من الجهود الرامية إلى توحيد البلاد من خلال وضع القوات المسلحة المتنافسة تحت قيادة عسكرية مشتركة. وتسعى الخطة، التي تخضع لمراجعة الكونجرس، إلى الجمع بين الجيش الوطني الليبي والقوات المتحالفة مع حكومة الوفاق الوطني بقيادة رئيس الوزراء عبد الحميد دبيبة. وأثارت مصادر في الكونجرس مخاوف بشأن كيفية دمج القوات المتنافسة وما إذا كان من الممكن إساءة استخدام الطائرات العسكرية المدرجة في الحزمة، بالنظر إلى عدم الاستقرار في ليبيا والوجود العسكري الروسي في البلاد. أنشأت روسيا ق"
+    "body": "حل صدام حفتر محل والده كقائد أعلى للقوات العسكرية القوية في شرق ليبيا، الجيش الوطني الليبي، مع تزايد الضغوط لإعادة توحيد البلاد بعد 12 عامًا من الحكم المنقسم. وفي أحدث خطوة للعائلة لتعزيز سيطرتها في الشرق، قام مجلس النواب الليبي المتمركز في شرق ليبيا بتعيين صدام حفتر يوم الاثنين بعد أن رشحه والده قائد الجيش الوطني الليبي خليفة حفتر لهذا المنصب. ويدير حفتر شرق ليبيا الغني بالنفط من بنغازي، وهو طريق إمداد رئيسي إلى أفريقيا، وهم أصحاب النفوذ المركزي في تشكيل حكومة موحدة. تحظى حكومة الوحدة الوطنية المنافسة في طرابلس بالاعتراف الدولي على نطاق واسع باعتبارها الممثل الشرعي للدولة في بلد منقسم بين الفصائل المتحاربة منذ عام 2014. لكن عائلة حفتر تنخرط على نحو متزايد دبلوماسيا باعتبارها جهات فاعلة سياسية هائلة تتمتع بسيطرة فعلية على الأرض في شرق ليبيا. وقد التقى الحلفاء الدوليون والإقليميون الذين لهم مصالح استراتيجية في ليبيا، بما في ذلك الولايات المتحدة وتركيا وروسيا، مع صدام حفتر خلال العام الماضي وسط تحول في التحالفات الدبلوماسية والعسكرية مع الجيش الوطني الليبي وطرابلس. وتقود أنقرة وواشنطن الجهود من أجل إعادة توحيد ليبيا، حيث تفضل الولايات المتحدة أن يتولى صدام رئاسة البلاد وأن يتولى أحد قادة حكومة الوفاق الوطني منصب رئيس الوزراء. ولد صدام حفتر، الذي يقال إنه سمي على اسم الزعيم العراقي المخلوع صدام حسين، عام 1987. وعلى الرغم من أنه لم يتلق أي تدريب عسكري رسمي، إلا أنه ساعد والده في كل من العمليات العسكرية والاجتماعات الدبلوماسية على مدى السنوات العشر الماضية، مما وضع الأساس لصعوده إلى السلطة. وعين والده صدام لقيادة اللواء 106 بالجيش، وهي وحدة مسؤولة عن أمن قائد الجيش، في عام 2017، قبل أن يتم ترقيته تدريجيا إلى الرتب العليا في القوات. وبحلول أوائل عام 2025، بدأ صدام في تقديم نفسه على المستوى الدولي كخليفة لوالده، حيث قام بزيارات إلى واشنطن وأنقرة نيابة عنه. اعتبارًا من عام 2026، ركز صدام جهوده على التوصل إلى اتفاقيات مع الفصائل السياسية والعسكرية الأخرى، وأبرزها حكومة الوحدة الوطنية، للتنافس على دور رئيس الدولة في قيادة المجلس الرئاسي. إن احتياطيات النفط الهائلة في شرق ليبيا، وساحل البحر الأبيض المتوسط، وقربها من منطقة الساحل - وهي منطقة جنوب الصحراء الكبرى حيث وسعت روسيا وجودها العسكري - جعلتها ذات أهمية استراتيجية للعديد من القوى الأجنبية، بما في ذلك روسيا وتركيا ومصر والإمارات العربية المتحدة. وكان لصدام دور فعال في المحادثات والاتفاقات الأخيرة، حيث كان يرافق والده أو يجتمع مع القادة نيابة عنه، وسوف يرث هذه العلاقات الجديدة عندما يتولى منصبه في نهاية ديسمبر/كانون الأول. وتتوسط الولايات المتحدة في ترتيب لتقاسم السلطة بين طرابلس وبنغازي منذ نيسان/ابريل الماضي قد يؤدي الى تولي صدام منصب رئيس المجلس الرئاسي. وبوساطة مسعد بولس، كبير مستشاري الرئيس الأمريكي دونالد ترامب للشؤون العربية والإفريقية، التقى وزير الخارجية الأمريكي ماركو روبيو وصدام حفتر في يونيو/حزيران، مما عزز دعم واشنطن لخليفة الجيش الوطني الليبي. وفي منشور شاركه بولس على موقع X، رحبت الولايات المتحدة بقرار تعيين صدام حفتر كقائد أعلى مقبل لشرق ليبيا، وحثت القادة الوطنيين على \"تعزيز جهود المصالحة الوطنية\". وقال: \"تؤكد الولايات المتحدة مجددًا التزامها بدعم عملية يقودها ويمتلكها الليبيون نحو الوحدة الوطنية\". وبحسب ما ورد تدرس الولايات المتحدة أيضًا حزمة عسكرية بقيمة 6 مليارات دولار لليبيا كجزء من الجهود الرامية إلى توحيد البلاد من خلال وضع القوات المسلحة المتنافسة تحت قيادة عسكرية مشتركة. وتسعى الخطة، التي تخضع لمراجعة الكونجرس، إلى الجمع بين الجيش الوطني الليبي والقوات المتحالفة مع حكومة الوفاق الوطني بقيادة رئيس الوزراء عبد الحميد دبيبة. وأثارت مصادر في الكونجرس مخاوف بشأن كيفية دمج القوات المتنافسة وما إذا كان من الممكن إساءة استخدام الطائرات العسكرية المدرجة في الحزمة، بالنظر إلى عدم الاستقرار في ليبيا والوجود العسكري الروسي في البلاد. أنشأت روسيا ق"
    }
   }
  },
@@ -8274,11 +8234,11 @@
    "ts": 1797897540000,
    "cat": "عالمي",
    "country": "",
-   "score": 60.277068166666666,
+   "score": 59.36030127777778,
    "verifiedBy": [
     "سكاي نيوز عربية"
    ],
-   "verifiedAt": 1797900367394,
+   "verifiedAt": 1797901869505,
    "matches": 1,
    "world": false,
    "realImg": "https://www.skynewsarabia.com/images/v1/2026/12/22/1912780/1200/630/1-1912780.jpg",
@@ -8287,7 +8247,7 @@
    "imgLicensed": false,
    "singleSource": true,
    "breaking": true,
-   "breakingSince": 1797900367394,
+   "breakingSince": 1797901869505,
    "numbersRemoved": [],
    "ar": {
     "title": "الناتو ينشر معدات مضادة للمسيرات في رومانيا",
@@ -8314,12 +8274,12 @@
    "ts": 1797898243000,
    "cat": "سياسة",
    "country": "إسرائيل",
-   "score": 63.97750211111111,
+   "score": 63.78991238888889,
    "verifiedBy": [
     "عربي21",
     "سكاي نيوز عربية"
    ],
-   "verifiedAt": 1797901560583,
+   "verifiedAt": 1797901869504,
    "matches": 2,
    "world": true,
    "realImg": "",
@@ -8385,7 +8345,7 @@
  },
  {
   "id": "effcaf6888",
-  "title": "حرب إيران على الهواء مباشرة: الحرس الثوري الإيراني يتبنى الهجوم على الكويت؛ مقتل ثلاثة إيرانيين في العراق",
+  "title": "حرب إيران على الهواء مباشرة: الحرس الثوري الإيراني يتبنى الهجوم على الكويت؛ مقتل 3 إيرانيين في غارة بالعراق",
   "label": "سياسة، إيران",
   "cat": "سياسة",
   "ts": 1797897600000,
@@ -8396,30 +8356,31 @@
    "ts": 1797897600000,
    "cat": "سياسة",
    "country": "إيران",
-   "score": 68.68281966666666,
+   "score": 67.39696794444444,
    "verifiedBy": [
-    "Al Jazeera English"
+    "Al Jazeera English",
+    "Gulf News"
    ],
-   "verifiedAt": 1797899763571,
-   "matches": 2,
+   "verifiedAt": 1797901869504,
+   "matches": 4,
    "world": true,
    "realImg": "https://www.aljazeera.com/wp-content/uploads/2026/12/AFP__20261220__E3332WH__v1__HighRes__IraqIranUsConflictHezbollah-1797896944_cf80bc-1797897190.jpg?resize=1200%2C630&amp;quality=80",
    "realVideo": "",
    "hasRealMedia": true,
    "imgLicensed": false,
-   "singleSource": true,
-   "breaking": true,
-   "breakingSince": 1797899162452,
+   "singleSource": false,
+   "breaking": false,
+   "breakingSince": 0,
    "numbersRemoved": [],
    "en": {
-    "title": "Iran war live: IRGC claims Kuwait attack; three Iranians killed in Iraq",
-    "summary": "IRGC says it targeted Patriot missiles at Kuwait air base as Iraq condemns deadly drone strike in its south.",
-    "body": "IRGC says it targeted Patriot missiles at Kuwait air base as Iraq condemns deadly drone strike in its south."
+    "title": "Iran war live: IRGC claims Kuwait attack; 3 Iranians killed in Iraq strike",
+    "summary": "Foreign Ministry spokesman Ismail Baghaei said Khaled Mazrouei's account of Emirati air strikes on Iran increases the UAE's \"international responsibility\". The UAE has not commented on the claims, which have remained unverified, and the podcast interview in which he made them was removed.",
+    "body": "Foreign Ministry spokesman Ismail Baghaei said Khaled Mazrouei's account of Emirati air strikes on Iran increases the UAE's \"international responsibility\". The UAE has not commented on the claims, which have remained unverified, and the podcast interview in which he made them was removed."
    },
    "ar": {
-    "title": "حرب إيران على الهواء مباشرة: الحرس الثوري الإيراني يتبنى الهجوم على الكويت؛ مقتل ثلاثة إيرانيين في العراق",
-    "summary": "يقول الحرس الثوري الإيراني إنه استهدف بصواريخ باتريوت قاعدة جوية في الكويت بينما يدين العراق الضربة القاتلة بطائرات بدون طيار في جنوبه.",
-    "body": "يقول الحرس الثوري الإيراني إنه استهدف بصواريخ باتريوت قاعدة جوية في الكويت بينما يدين العراق الضربة القاتلة بطائرات بدون طيار في جنوبه."
+    "title": "حرب إيران على الهواء مباشرة: الحرس الثوري الإيراني يتبنى الهجوم على الكويت؛ مقتل 3 إيرانيين في غارة بالعراق",
+    "summary": "وقال المتحدث باسم وزارة الخارجية إسماعيل بقائي إن رواية خالد المزروعي عن الضربات الجوية الإماراتية على إيران تزيد من \"المسؤولية الدولية\" لدولة الإمارات. ولم تعلق الإمارات العربية المتحدة على هذه المزاعم، التي لم يتم التحقق منها، وتم حذف المقابلة التي أدلى بها فيها.",
+    "body": "وقال المتحدث باسم وزارة الخارجية إسماعيل بقائي إن رواية خالد المزروعي عن الضربات الجوية الإماراتية على إيران تزيد من \"المسؤولية الدولية\" لدولة الإمارات. ولم تعلق الإمارات العربية المتحدة على هذه المزاعم، التي لم يتم التحقق منها، وتم حذف المقابلة التي أدلى بها فيها."
    }
   }
  },
@@ -8436,11 +8397,11 @@
    "ts": 1797898939000,
    "cat": "تكنولوجيا",
    "country": "أمريكا",
-   "score": 60.40283544444444,
+   "score": 60.21524572222222,
    "verifiedBy": [
     "France 24 English"
    ],
-   "verifiedAt": 1797901560583,
+   "verifiedAt": 1797901869505,
    "matches": 2,
    "world": true,
    "realImg": "https://s.france24.com/media/display/2f8d8b48-de93-11f1-a9de-29048b396e03/w:1280/p:16x9/2026-11-12T102421Z-1209333075-RC2KYNAHC9BM-RTRMADP-3-NVIDIA-PROBE-CHINA-CHIPS.jpg",
@@ -8519,12 +8480,12 @@
    "ts": 1797865180000,
    "cat": "اقتصاد",
    "country": "",
-   "score": 43.772335444444444,
+   "score": 43.58474572222222,
    "verifiedBy": [
     "الشرق الأوسط",
     "الرؤية عمان"
    ],
-   "verifiedAt": 1797901560586,
+   "verifiedAt": 1797901869507,
    "matches": 2,
    "world": false,
    "realImg": "https://static.srpcdigital.com/styles/1200x600/public/2026-12/1920193.jpeg.webp?VersionId=d0fyY0PisacFY2FOF1t3Mmj891A05pJH",
@@ -8560,12 +8521,12 @@
    "ts": 1797899580000,
    "cat": "عربي",
    "country": "سوريا",
-   "score": 77.79455766666666,
+   "score": 77.60696794444445,
    "verifiedBy": [
     "CNN عربي",
     "القدس العربي دولي"
    ],
-   "verifiedAt": 1797901560582,
+   "verifiedAt": 1797901869503,
    "matches": 3,
    "world": true,
    "realImg": "https://media.cnn.com/api/v1/images/stellar/prod/353348.jpg?c=16x9&q=w_800,c_fill",
@@ -8601,11 +8562,11 @@
    "ts": 1797884712000,
    "cat": "عربي",
    "country": "الإمارات",
-   "score": 66.70855766666666,
+   "score": 66.52096794444444,
    "verifiedBy": [
     "الأناضول"
    ],
-   "verifiedAt": 1797901560583,
+   "verifiedAt": 1797901869504,
    "matches": 1,
    "world": true,
    "realImg": "https://web-cdnprod.aa.com.tr/uploads/Contents/2026/12/21/thumbs_b_c_bb664adfcda2064d9e75067a3cc30987.jpg",
@@ -8644,11 +8605,11 @@
    "ts": 1797898807000,
    "cat": "سياسة",
    "country": "إيران",
-   "score": 68.32216877777778,
+   "score": 68.13457905555555,
    "verifiedBy": [
     "Al Jazeera English"
    ],
-   "verifiedAt": 1797901560583,
+   "verifiedAt": 1797901869504,
    "matches": 1,
    "world": true,
    "realImg": "https://www.aljazeera.com/wp-content/uploads/2026/12/WIDE-THUMB-1797898777.jpg?resize=1920%2C1080&amp;quality=80",
@@ -8684,12 +8645,12 @@
    "ts": 1797899635000,
    "cat": "سياسة",
    "country": "إيران",
-   "score": 66.82816877777778,
+   "score": 66.64057905555555,
    "verifiedBy": [
     "سكاي نيوز عربية",
     "القدس العربي"
    ],
-   "verifiedAt": 1797901560583,
+   "verifiedAt": 1797901869504,
    "matches": 2,
    "world": true,
    "realImg": "https://www.skynewsarabia.com/images/v1/2026/12/22/1912784/1200/630/1-1912784.jpg",
@@ -8725,11 +8686,11 @@
    "ts": 1797884250000,
    "cat": "اقتصاد",
    "country": "إيران",
-   "score": 54.42622433333333,
+   "score": 54.23863461111111,
    "verifiedBy": [
     "الأناضول"
    ],
-   "verifiedAt": 1797901560584,
+   "verifiedAt": 1797901869505,
    "matches": 2,
    "world": true,
    "realImg": "https://web-cdnprod.aa.com.tr/uploads/Contents/2026/12/21/thumbs_b_c_a1bf7c240950b9d87ab0c92acaa16661.jpg",
@@ -8891,12 +8852,12 @@
    "ts": 1797899804000,
    "cat": "سياسة",
    "country": "المغرب",
-   "score": 64.93144655555555,
+   "score": 64.74385683333333,
    "verifiedBy": [
     "القدس العربي دولي",
     "الجزيرة نت"
    ],
-   "verifiedAt": 1797901560583,
+   "verifiedAt": 1797901869504,
    "matches": 2,
    "world": true,
    "realImg": "https://cdn.alquds.com/uploads/5cc6d7a1e7e514005d43c5c04556c8e3.jpg",
@@ -9000,6 +8961,49 @@
     "title": "Goodbye Mohamed Mounir... the story of a voice that changed the face of Egyptian song",
     "summary": "Music was not the only love in the life of the Egyptian artist Mohamed Mounir, who passed away from our world leaving an exceptional artistic legacy. Football occupied a large space in the heart of “The King.”",
     "body": "The Egyptian artist Mohamed Mounir left our world, after an exceptional journey of musical and singing talent, during which he mixed the heritage of Nubia, where he grew up, with the rhythms of jazz, reggae, and rai, and musical colors from around the world, to create a special space for himself in Arabic music, and he was nicknamed “The King” among his fans."
+   }
+  }
+ },
+ {
+  "id": "5d0953d498",
+  "title": "توتنهام يوافق على بيع ريتشارليسون لطرابزون سبور مقابل.7 مليون دولار",
+  "label": "اقتصاد",
+  "cat": "اقتصاد",
+  "ts": 1797856404000,
+  "s": {
+   "link": "https://aawsat.com/node/5355204",
+   "src": "الشرق الأوسط",
+   "lang": "ar",
+   "ts": 1797856404000,
+   "cat": "اقتصاد",
+   "country": "",
+   "score": 38.22163461111111,
+   "verifiedBy": [
+    "الشرق الأوسط",
+    "الأناضول"
+   ],
+   "verifiedAt": 1797901869508,
+   "matches": 2,
+   "world": false,
+   "realImg": "https://static.srpcdigital.com/styles/1200x600/public/2026-12/1919965.jpeg.webp?VersionId=L6CoYoMWpcsJf2AvMmfmj83OmCuGAUWx",
+   "realVideo": "",
+   "hasRealMedia": true,
+   "imgLicensed": false,
+   "singleSource": false,
+   "breaking": false,
+   "breakingSince": 0,
+   "numbersRemoved": [
+    "10"
+   ],
+   "ar": {
+    "title": "توتنهام يوافق على بيع ريتشارليسون لطرابزون سبور مقابل.7 مليون دولار",
+    "summary": "المهاجم البرازيلي يقترب من خوض تجربة جديدة في الدوري التركي بعد خروجه من حسابات الفريق اللندني، في صفقة تبلغ قيمتها مليون يورو، بحسب هيئة الإذاعة البريطانية",
+    "body": "توصل ناديا توتنهام الإنجليزي وطرابزون سبور إلى اتفاق لانتقال المهاجم البرازيلي ريتشارليسون إلى صفوف الفريق التركي، في صفقة تقدر قيمتها بنحو 10 ملايين جنيه إسترليني، بانتظار موافقة اللاعب النهائية على البنود الشخصية.\nولم يشارك اللاعب البالغ من العمر 29 عاماً سوى مرة واحدة في الدوري الإنجليزي الممتاز هذا الموسم، عندما خسر توتنهام أمام برنتفورد في أغسطس (آب) الماضي، قبل أن يستبعده النادي من قائمته.\nوانضم ريتشارليسون إلى توتنهام قادماً من إيفرتون في يوليو (تموز) 2022، في صفقة قُدِّرت قيمتها بنحو 60 مليون جنيه إسترليني.\nوحسب هيئة الإذاعة البريطانية (بي بي سي) كان المهاجم البرازيلي قريباً من العودة إلى إيفرتون خلال فترة الانتقالات الصيفية الماضية، في صفقة بلغت قيمتها 35 مليون جنيه إسترليني؛ لكنها لم تكتمل بعدما فشل الطرفان في التوصل إلى اتفاق بشأن الشروط الشخصية للاعب.\nوأبدى ريتشارليسون في ذلك الوقت رغبته في التوصل إلى اتفاق مع توتنهام يسمح له بالرحيل مجاناً؛ لكن النادي اللندني لم يعتبر هذا الخيار واقعياً.\nويمتد عقد اللاعب مع توتنهام حتى نهاية الموسم الحالي، مع امتلاك النادي خيار تمديده لموسم إضافي."
+   },
+   "en": {
+    "title": "Tottenham agrees to sell Richarlison to Trabzonspor for $7 million",
+    "summary": "The Brazilian striker is close to having a new experience in the Turkish League after leaving the accounts of the London team, in a deal worth one million euros, according to the BBC.",
+    "body": "English club Tottenham and Trabzonspor have reached an agreement for the transfer of Brazilian striker Richarlison to the Turkish team, in a deal valued at approximately 10 million pounds, pending the player’s final approval of personal terms. The 29-year-old player only participated once in the English Premier League this season, when Tottenham lost to Brentford last August, before the club excluded him from its list. Richarlison joined Tottenham from Everton in July 2022, in a deal valued at approximately 60 million pounds sterling. According to the British Broadcasting Corporation (BBC), the Brazilian striker was close to returning to Everton during the last summer transfer period, in a deal worth 35 million pounds sterling. But it was not completed after the two parties failed to reach an agreement on the player’s personal conditions. At that time, Richarlison expressed his desire to reach an agreement with Tottenham that would allow him to leave for free. But the London club did not consider this option realistic. The player's contract with Tottenham extends until the end of the current season, with the club having the option to extend it for an additional season."
    }
   }
  }
