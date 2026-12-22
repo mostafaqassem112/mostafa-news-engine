@@ -1,208 +1,5 @@
 [
  {
-  "id": "34e96bd2ed",
-  "title": "من البرمجة إلى الطباعة ثلاثية الأبعاد.. \"كلود\" يوسع قدراته",
-  "label": "عالمي",
-  "cat": "عالمي",
-  "ts": 1797917050000,
-  "s": {
-   "link": "https://www.skynewsarabia.com/technology/1912811-%D8%A7%D9%84%D8%A8%D8%B1%D9%85%D8%AC%D8%A9-%D8%A7%D9%84%D8%B7%D8%A8%D8%A7%D8%B9%D8%A9-%D8%AB%D9%84%D8%A7%D8%AB%D9%8A%D8%A9-%D8%A7%D9%84%D8%A3%D8%A8%D8%B9%D8%A7%D8%AF-%D9%83%D9%84%D9%88%D8%AF-%D9%8A%D9%88%D8%B3%D8%B9-%D9%82%D8%AF%D8%B1%D8%A7%D8%AA%D9%87",
-   "src": "سكاي نيوز عربية",
-   "lang": "ar",
-   "ts": 1797917050000,
-   "cat": "عالمي",
-   "country": "",
-   "score": 58.814323611111114,
-   "verifiedBy": [
-    "سكاي نيوز عربية"
-   ],
-   "verifiedAt": 1797922272014,
-   "matches": 1,
-   "world": false,
-   "realImg": "https://www.skynewsarabia.com/images/v1/2026/12/22/1912810/1200/630/1-1912810.jpg",
-   "realVideo": "",
-   "hasRealMedia": true,
-   "imgLicensed": false,
-   "singleSource": true,
-   "breaking": true,
-   "breakingSince": 1797922272014,
-   "numbersRemoved": [],
-   "ar": {
-    "title": "من البرمجة إلى الطباعة ثلاثية الأبعاد.. \"كلود\" يوسع قدراته",
-    "summary": "أطلقت شركة \"أنثروبيك\"، الإثنين، نموذجي الذكاء الاصطناعي الجديدين \"كلود أوبوس 5.6\" و\"كلود سونيت 5.6\"، بقدرات محسنة في مجالات البرمجة والأعمال المهنية، مع تشديد إجراءات الحماية والإبقاء على الأسعار دون تغيير.",
-    "body": "أطلقت شركة \"أنثروبيك\"، الإثنين، نموذجي الذكاء الاصطناعي الجديدين \"كلود أوبوس 5.6\" و\"كلود سونيت 5.6\"، بقدرات محسنة في مجالات البرمجة والأعمال المهنية، مع تشديد إجراءات الحماية والإبقاء على الأسعار دون تغيير.\nويأتي الإطلاق في ظل احتدام المنافسة بين شركات الذكاء الاصطناعي لتزويد المؤسسات بأدوات أكثر تطورا، وسط تدقيق متزايد في معايير السلامة ومخاطر إساءة استخدام هذه التقنيات .\nوقالت \"أنثروبيك\" إن نموذج \"أوبوس 5.6\" حقق في اختبارات سير العمل التجاري نتيجة تتجاوز ضعف ما حققه سلفه، كما تصدر التصنيفات في مجالات البرمجة والأعمال القانونية والرعاية الصحية .\nوأضافت أن نموذج \"سونيت 5.6\"، الذي تبلغ تكلفة استخدامه نصف تكلفة \"أوبوس\"، يتفوق في مجال البرمجة على نموذج \"جي بي تي-6.3 أسترا\" التابع لمنافستها \"أوبن إيه آي\"، مشيرة إلى أنه سيصبح الخيار الافتراضي لمستخدمي النسخة المجانية من \"كلود \".\nوتبلغ تكلفة استخدام \"أوبوس 5.6\" 4 دولارات لكل مليون رمز من المدخلات، و20 دولارا لكل مليون رمز من المخرجات، مقابل دولارين و10 دولارات على التوالي لنموذج \"سونيت 5.6\"، وفق وكالة رويترز .\nوأوضحت الشركة أن الإجراءات الوقائية الجديدة تستهدف منع إساءة استخدام نماذجها في مجالات تشمل تحليل الشفرات، إضافة إلى الأبحاث وعمليات التطوير المتقدمة في مجال الذكاء الاصطناعي بالنسبة لنموذج \"أوبوس 5.6\".\nوأقرت بأن بعض الطلبات غير الضارة قد تتعرض للحظر في البداية، لكنها تخطط لتخفيف هذه القيود تدريجيا .\nكما كشفت الشركة عن ميزة جديدة تحمل اسم \" كلود 3 دي بيلدز \" (Claude 3D Builds) ، تتيح تحويل الأوصاف النصية التي يقدمها المستخدمون إلى نماذج ثلاثية الأبعاد يمكن إرسالها إلى طابعات ثلاثية الأبعاد .\nوكانت \" أنثروبيك \" قد أجرت، في وقت سابق من الإثنين، تعديلات على ما يعرف بـ\"دستور كلود\"، بهدف الحد من مخاطر إساءة استخدام وكلاء الذكاء الاصطناعي، الذين يتمتعون بقدرات متزايدة على العمل بصورة مستقلة ."
-   },
-   "en": {
-    "title": "From programming to 3D printing... Claude expands his capabilities",
-    "summary": "On Monday, Anthropic launched its new artificial intelligence models, “Cloud Opus 5.6” and “Cloud Sonet 5.6,” with improved capabilities in the areas of programming and professional work, while tightening protection measures and keeping prices unchanged.",
-    "body": "On Monday, Anthropic launched its new artificial intelligence models, “Cloud Opus 5.6” and “Cloud Sonet 5.6,” with improved capabilities in the areas of programming and professional work, while tightening protection measures and keeping prices unchanged. The launch comes in light of the intense competition between artificial intelligence companies to provide organizations with more advanced tools, amid increasing scrutiny of safety standards and the risks of misuse of these technologies. Anthropic said that the Opus 5.6 model achieved a result more than double its predecessor in business workflow tests, and also topped the rankings in the areas of programming, legal work, and health care. She added that the Sonet 5.6 model, which costs half the cost of Opus, is superior in programming to the GPT-6.3 Astra model of its competitor, OpenAI, noting that it will become the default choice for users of the free version of Cloud. The cost of using “Opus 5.6” is $4 per million symbols of input and $20 per million symbols of output, compared to $2 and $10 respectively for the “Sonet 5.6” model, according to Reuters. The company explained that the new preventive measures aim to prevent the misuse of its models in areas including cryptanalysis, in addition to advanced research and development in the field of artificial intelligence for the “Opus 5.6” model. She acknowledged that some harmless requests may be blocked initially, but she plans to ease these restrictions gradually. The company also revealed a new feature called “Claude 3D Builds,” which allows text descriptions provided by users to be converted into 3D models that can be sent to 3D printers. Earlier Monday, Anthropic made amendments to what is known as the “Claude Constitution”, with the aim of reducing the risks of misuse of artificial intelligence agents, who have increasing capabilities to operate independently."
-   }
-  }
- },
- {
-  "id": "dace2e10dc",
-  "title": "بعيدا عن التجاعيد.. مؤشرات تكشف آثار العمر على جسدك",
-  "label": "عالمي",
-  "cat": "عالمي",
-  "ts": 1797916728000,
-  "s": {
-   "link": "https://www.skynewsarabia.com/technology/1912797-%D8%A8%D8%B9%D9%8A%D8%AF%D8%A7-%D8%A7%D9%84%D8%AA%D8%AC%D8%A7%D8%B9%D9%8A%D8%AF-%D9%85%D8%A4%D8%B4%D8%B1%D8%A7%D8%AA-%D8%AA%D9%83%D8%B4%D9%81-%D8%A2%D8%AB%D8%A7%D8%B1-%D8%A7%D9%84%D8%B9%D9%85%D8%B1-%D8%AC%D8%B3%D8%AF%D9%83",
-   "src": "سكاي نيوز عربية",
-   "lang": "ar",
-   "ts": 1797916728000,
-   "cat": "عالمي",
-   "country": "",
-   "score": 60.63806188888889,
-   "verifiedBy": [
-    "سكاي نيوز عربية"
-   ],
-   "verifiedAt": 1797918965795,
-   "matches": 1,
-   "world": false,
-   "realImg": "https://www.skynewsarabia.com/images/v1/2026/12/22/1912796/1200/630/1-1912796.png",
-   "realVideo": "",
-   "hasRealMedia": true,
-   "imgLicensed": false,
-   "singleSource": true,
-   "breaking": true,
-   "breakingSince": 1797917190437,
-   "numbersRemoved": [],
-   "ar": {
-    "title": "بعيدا عن التجاعيد.. مؤشرات تكشف آثار العمر على جسدك",
-    "summary": "قد تبدأ الملاحظة بغطاء عبوة أصبح فتحه أصعب، أو بصوت تلفاز يرتفع تدريجيا، أو بحذاء لم يعد مريحا رغم بقاء مقاسه كما هو. تفاصيل صغيرة قد ترافق التقدم في العمر، لكنها لا تصلح وحدها لقياس العمر البيولوجي أو تشخيص تسارع الشيخوخة.",
-    "body": "قد تبدأ الملاحظة بغطاء عبوة أصبح فتحه أصعب، أو بصوت تلفاز يرتفع تدريجيا، أو بحذاء لم يعد مريحا رغم بقاء مقاسه كما هو. تفاصيل صغيرة قد ترافق التقدم في العمر، لكنها لا تصلح وحدها لقياس العمر البيولوجي أو تشخيص تسارع الشيخوخة.\nفبعض التغيرات يرتبط بتراجع القوة أو تغير الحواس، بينما قد ينتج بعضها الآخر عن أدوية أو حالات صحية قابلة للعلاج. لذلك، فإن جمعها في قائمة واحدة بوصفها إشارات مؤكدة للشيخوخة قد يحجب السبب الحقيقي وراءها.\nوتوضح إرشادات المعهد الوطني الأميركي للشيخوخة أن متابعة الوظائف اليومية، مثل الحركة و السمع والرؤية، تساعد على ملاحظة التغيرات التي تستحق التقييم.\nيصبح الجلد مع العمر أرق وأقل مرونة، وقد تنتج غدده كميات أقل من الزيوت والعرق، ما يسهم في الجفاف والحكة. لكن البيئة الجافة والاستحمام بالماء الساخن وبعض الأمراض قد تؤدي إلى الأعراض نفسها، ولذلك تستدعي الحكة الشديدة أو المستمرة مراجعة الطبيب.\nأما صعوبة فتح العبوات أو حمل الأغراض، فقد تلفت الانتباه إلى تراجع القوة العضلية. ومع ذلك، لا يكفي ضعف القبضة وحده للحكم على الحالة العضلية أو سرعة التقدم في العمر، بل يحتاج إلى تقييم في سياق الصحة العامة والقدرة على أداء المهام اليومية.\nولا ينبغي تفسير تراجع شعر الساقين تلقائيا باعتباره تغيرا عمريا. فقد يظهر ضمن أعراض مرض الشرايين الطرفية، خصوصا إذا صاحبه ألم عند المشي أو برودة القدمين أو جروح لا تلتئم.\nصعوبة ارتداء الجوارب ملاحظة وظيفية تستحق الانتباه، لكنها ليست اختبارا معتمدا للشيخوخة. وقد ترتبط بالألم أو التيبس أو محدودية الحركة، ويحتاج تحديد سببها إلى تقييم.\nكذلك قد يتغير شكل القدم مع السنوات، نتيجة تغير الأنسجة الداعمة لقوسها وزيادة الضغط عليها، ما يجعل الحذاء المعتاد أقل ملاءمة. ولا يعني ذلك أن كل زيادة في المقاس سببها العمر.\nأما اختلال التوازن المتكرر، فقد يرتبط بالأذن الداخلية أو بعض الأدوية أو حالات صحية أخرى. وتزداد أهمية فحصه لأنه قد يرفع خطر السقوط ويؤثر في الاستقلالية.\nقد تصعب رؤية الأشياء القريبة مع التقدم في العمر، لكن تشوش الرؤية قد يرتبط أيضا بإعتام العدسة أو مشكلات أخرى تحتاج إلى فحص العين.\nوفي السمع، قد تكون صعوبة متابعة الحديث أو سماع التلفاز من العلامات التي تدفع إلى طلب التقييم. فالتراجع المرتبط بالعمر يحدث تدريجيا، وقد لا ينتبه إليه الشخص بسهولة.\nكما تتغير حاستا الشم والتذوق لدى بعض الناس، فيبدو الطعام أقل نكهة. غير أن الأدوية والعدوى ومشكلات الأنف قد تؤثر فيهما أيضا، ولذلك لا تكون زيادة الملح حلا مناسبا لتغير المذاق.\nلا تعد الحازوقة بعد الطعام مؤشرا مستقلا على الشيخوخة . وتوصي هيئة الخدمات الصحية الوطنية البريطانية بمراجعة الطبيب إذا استمرت أكثر من 48 ساعة، أو تكررت كثيرا وأثرت في الحياة اليومية.\nكذلك لا تصلح مدة إطالة النغمة أثناء الغناء اختبارا منزليا لكفاءة الرئتين أو العمر البيولوجي؛ فالصوت يتأثر بعوامل متعددة، منها حالة الحنجرة وطريقة استخدامها.\nويساعد النشاط البدني الملائم وتمارين القوة والتوازن على الحفاظ على القدرة الوظيفية مع العمر. والأهم أن تؤخذ التغيرات المستمرة بجدية، بدلا من إرجاعها جميعا إلى السنوات أو التعامل معها بوصفها دليلا على شيخوخة متسارعة."
-   },
-   "en": {
-    "title": "Aside from wrinkles... indicators that reveal the effects of age on your body",
-    "summary": "The observation may begin with a package lid that is becoming more difficult to open, or a television sound that is gradually getting louder, or a shoe that is no longer comfortable even though its size remains the same. Small details may accompany aging, but they are not suitable alone for measuring biological age or diagnosing accelerated aging.",
-    "body": "The observation may begin with a package lid that is becoming more difficult to open, or a television sound that is gradually getting louder, or a shoe that is no longer comfortable even though its size remains the same. Small details may accompany aging, but they are not suitable alone for measuring biological age or diagnosing accelerated aging. Some changes are associated with decreased strength or altered senses, while others may result from medications or treatable health conditions. Therefore, lumping them into one list as sure signs of aging may obscure the real cause behind them. Guidelines from the US National Institute on Aging explain that monitoring daily functions, such as movement, hearing and vision, helps notice changes that are worth evaluating. With age, skin becomes thinner and less elastic, and its glands may produce less oil and sweat, contributing to dryness and itching. But a dry environment, hot showers, and some diseases may lead to the same symptoms, so severe or persistent itching requires seeing a doctor. Difficulty opening packages or carrying objects may draw attention to a decline in muscle strength. However, grip weakness alone is not sufficient to judge muscular condition or the speed of aging, but rather needs to be evaluated in the context of general health and ability to perform daily tasks. Decreased leg hair should not be automatically interpreted as an age change. It may appear as a symptom of peripheral arterial disease, especially if it is accompanied by pain when walking, cold feet, or wounds that do not heal. Difficulty putting on socks is a functional observation that deserves attention, but it is not a reliable test for aging. It may be associated with pain, stiffness, or limited movement, and determining its cause requires evaluation. The shape of the foot may also change over the years, as a result of changes in the tissues supporting the arch and increased pressure on it, which makes the usual shoe less suitable. This does not mean that every increase in size is due to age. As for frequent imbalance, it may be related to the inner ear, certain medications, or other health conditions. It is increasingly important to examine it because it may increase the risk of falling and affect independence. It may become more difficult to see close objects as you age, but blurred vision may also be associated with cataracts or other problems that require eye examination. In hearing, difficulty following speech or listening to television may be signs that prompt an evaluation request. Age-related decline occurs gradually, and a person may not notice it easily. Some people's senses of smell and taste also change, making food seem less flavorful. However, medications, infections, and nasal problems may also affect them, so increasing salt is not an appropriate solution to change the taste. Hiccups after eating are not an independent indicator of aging. The British National Health Service recommends seeing a doctor if it lasts more than 48 hours, or recurs frequently and affects daily life. Likewise, the duration of the prolongation of the note while singing is not a home test for lung efficiency or biological age. The voice is affected by multiple factors, including the condition of the larynx and the way it is used. Adequate physical activity, strength and balance exercises help maintain functional ability with age. The most important thing is to take the ongoing changes seriously, rather than attribute them all to the years or treat them as evidence of accelerated aging."
-   }
-  }
- },
- {
-  "id": "221ee79ede",
-  "title": "لبنان.. إحالة مذكرات توقيف بحق نائبين ووزير سابق وقاض بقضية مرفأ بيروت",
-  "label": "عربي، لبنان",
-  "cat": "عربي",
-  "ts": 1797886115000,
-  "s": {
-   "link": "https://www.aa.com.tr/ar/%D8%A7%D9%84%D8%AF%D9%88%D9%84-%D8%A7%D9%84%D8%B9%D8%B1%D8%A8%D9%8A%D8%A9/%D9%84%D8%A8%D9%86%D8%A7%D9%86-%D8%A5%D8%AD%D8%A7%D9%84%D8%A9-%D9%85%D8%B0%D9%83%D8%B1%D8%A7%D8%AA-%D8%AA%D9%88%D9%82%D9%8A%D9%81-%D8%A8%D8%AD%D9%82-%D9%86%D8%A7%D8%A6%D8%A8%D9%8A%D9%86-%D9%88%D9%88%D8%B2%D9%8A%D8%B1-%D8%B3%D8%A7%D8%A8%D9%82-%D9%88%D9%82%D8%A7%D8%B6-%D8%A8%D9%82%D8%B6%D9%8A%D8%A9-%D9%85%D8%B1%D9%81%D8%A3-%D8%A8%D9%8A%D8%B1%D9%88%D8%AA/4166574",
-   "src": "الأناضول",
-   "lang": "ar",
-   "ts": 1797886115000,
-   "cat": "عربي",
-   "country": "لبنان",
-   "score": 40.012583444444445,
-   "verifiedBy": [
-    "الأناضول",
-    "سكاي نيوز عربية"
-   ],
-   "verifiedAt": 1797917190438,
-   "matches": 3,
-   "world": true,
-   "realImg": "https://web-cdnprod.aa.com.tr/uploads/Contents/2026/12/21/thumbs_b_c_0e0000f39a11344184db6191ee0e980b.jpg",
-   "realVideo": "",
-   "hasRealMedia": true,
-   "imgLicensed": false,
-   "singleSource": false,
-   "breaking": false,
-   "breakingSince": 0,
-   "numbersRemoved": [],
-   "ar": {
-    "title": "لبنان.. إحالة مذكرات توقيف بحق نائبين ووزير سابق وقاض بقضية مرفأ بيروت",
-    "summary": "أصدر المحقق العدلي في قضية انفجار مرفأ بيروت، القاضي طارق البيطار، القرار الاتهامي في القضية، متضمنا إحالة الرئيس اللبناني السابق ميشال عون إلى المجلس الأعلى لمحاكمة الرؤساء والوزراء، ومذكرات توقيف بحق رئيس الحكومة السابق حسان دياب ووزراء وقيادات عسكرية وأمنية سابقة.",
-    "body": "أحال مدعي عام التمييز في لبنان القاضي أحمد رامي الحاج، الاثنين، مذكرات توقيف صادرة بحق نائبين ووزير سابق وقاضٍ، في إطار التحقيقات بانفجار مرفأ بيروت، إلى الجهات المعنية لاتخاذ الإجراءات القانونية اللازمة.\nوقال المكتب الإعلامي للمدعي العام التمييزي، في بيان، إن الحاج أحال مذكرتي التوقيف الصادرتين بحق النائبين علي حسن خليل وغازي زعيتر إلى رئيس مجلس النواب، عبر الأمين العام للمجلس، للاطلاع واتخاذ المقتضى القانوني، استنادا إلى المادة 40 من الدستور اللبناني.\nوأضاف البيان أن الحاج أحال مذكرة التوقيف الصادرة بحق مدعي عام التمييز السابق القاضي غسان عويدات إلى الرئيس الأول لمحكمة التمييز القاضي سهيل عبود، لاتخاذ الإجراءات القانونية وفق الأصول، استنادا إلى المادة 348 من قانون أصول المحاكمات الجزائية، التي تنص على أن مذكرة التوقيف لا تصبح نافذة إلا بموافقة الرئيس الأول لمحكمة التمييز.\nكما أحال الحاج مذكرة التوقيف الصادرة بحق الوزير السابق يوسف فنيانوس إلى الجهات المختصة لتنفيذها.\nوكان المحقق العدلي في قضية انفجار مرفأ بيروت القاضي طارق البيطار أصدر، الاثنين، القرار الاتهامي في القضية، بعد أكثر من 6 سنوات على وقوع الانفجار، فيما أحال ملف الرئيس اللبناني السابق ميشال عون إلى مجلس النواب للنظر في اتهامه رسميا في القضية.\nوفي وقت سابق الاثنين، أوقف القضاء اللبناني 10 أشخاص على خلفية القضية، بينهم قائد الجيش السابق جان قهوجي، ومدير المخابرات السابق كميل ضاهر، وعميدان سابقان في الجيش، وفق وكالة الأنباء اللبنانية الرسمية.\nوفي 4 أغسطس/ آب 2020، وقع انفجار ضخم في مرفأ بيروت، أسفر عن مقتل أكثر من 235 شخصا وإصابة ما يزيد على 7 آلاف آخرين، فضلا عن دمار واسع في العاصمة اللبنانية.\nوعزت السلطات اللبنانية الانفجار آنذاك إلى اندلاع حريق مجهول الأسباب في المرفأ، حيث كانت تُخزن كميات ضخمة من مادة نترات الأمونيوم دون إجراءات وقائية.\nوفي 30 مارس/ آذار الماضي، أعلن البيطار اختتام التحقيقات وإحالة الملف إلى النيابة العامة التمييزية لإبداء مطالعتها، بعد تحقيقات استمرت أكثر من 5 سنوات وشملت أكثر من 70 مدعى عليه، بينهم سياسيون ومسؤولون أمنيون وعسكريون وموظفون رسميون."
-   },
-   "en": {
-    "title": "لبنان.. إحالة مذكرات توقيف بحق نائبين ووزير سابق وقاض بقضية مرفأ بيروت",
-    "summary": "",
-    "body": ""
-   }
-  }
- },
- {
-  "id": "6daac3ec9e",
-  "title": "الجزائر.. تحرير 6 صينيين كانوا مختطفين لدى \"داعش\" منذ أكثر من عام",
-  "label": "عربي، الجزائر",
-  "cat": "عربي",
-  "ts": 1797883918000,
-  "s": {
-   "link": "https://www.aa.com.tr/ar/%D8%A7%D9%84%D8%AF%D9%88%D9%84-%D8%A7%D9%84%D8%B9%D8%B1%D8%A8%D9%8A%D8%A9/%D8%A7%D9%84%D8%AC%D8%B2%D8%A7%D8%A6%D8%B1-%D8%AA%D8%AD%D8%B1%D9%8A%D8%B1-6-%D8%B5%D9%8A%D9%86%D9%8A%D9%8A%D9%86-%D9%83%D8%A7%D9%86%D9%88%D8%A7-%D9%85%D8%AE%D8%AA%D8%B7%D9%81%D9%8A%D9%86-%D9%84%D8%AF%D9%89-%D8%AF%D8%A7%D8%B9%D8%B4-%D9%85%D9%86%D8%B0-%D8%A3%D9%83%D8%AB%D8%B1-%D9%85%D9%86-%D8%B9%D8%A7%D9%85/4166525",
-   "src": "الأناضول",
-   "lang": "ar",
-   "ts": 1797883918000,
-   "cat": "عربي",
-   "country": "الجزائر",
-   "score": 38.669972333333334,
-   "verifiedBy": [
-    "الأناضول",
-    "الشرق الأوسط"
-   ],
-   "verifiedAt": 1797917190439,
-   "matches": 2,
-   "world": true,
-   "realImg": "https://web-cdnprod.aa.com.tr/uploads/Contents/2026/12/21/thumbs_b_c_deeb39e11fcdf3d50d7563267d2ca9ec.jpg",
-   "realVideo": "",
-   "hasRealMedia": true,
-   "imgLicensed": false,
-   "singleSource": false,
-   "breaking": false,
-   "breakingSince": 0,
-   "numbersRemoved": [],
-   "ar": {
-    "title": "الجزائر.. تحرير 6 صينيين كانوا مختطفين لدى \"داعش\" منذ أكثر من عام",
-    "summary": "أعلنت وزارة الدفاع الجزائرية، الاثنين، أن «مصالح أمن الجيش» تسلَّمت 6 رعايا صينيين كانوا مختطفين منذ أكثر من سنة لدى مجموعة مسلحة في مالي.",
-    "body": "أعلنت وزارة الخارجية الجزائرية، الأحد، تحرير 6 مواطنين صينيين كانوا مختطفين منذ أكثر من عام لدى مجموعة تابعة لتنظيم \"داعش\" الإرهابي في منطقة الساحل الإفريقي.\nوقالت الوزارة، في بيان، إن أفراد الجيش الوطني الشعبي تمكنوا من تحرير الرهائن الصينيين الستة، دون تقديم تفاصيل بشأن مكان العملية أو ظروفها.\nوأضافت أن وزير الخارجية أحمد عطاف أبلغ سفير الصين لدى الجزائر دونغ قوانغلي رسميا، خلال استقباله، بتحرير مواطني بلاده.\nوأوضحت أن السلطات الجزائرية ستسلم المواطنين الصينيين، في أقرب الآجال، إلى سفارة بلادهم بالجزائر، تمهيدا لعودتهم سالمين إلى وطنهم.\nمن جانبه، أعرب السفير الصيني عن امتنان بلاده للسلطات الجزائرية على العملية والجهود المبذولة لتحرير مواطنيه، مشيدا بحسن استقبالهم والرعاية التي تلقوها خلال فترة وجودهم في الجزائر، وفق المصدر ذاته.\nكما أشاد الدبلوماسي الصيني بكفاءة الجيش الوطني الشعبي واحترافيته في مجال مكافحة الإرهاب، وبالدور الذي تضطلع به الجزائر في دعم أمن منطقة الساحل واستقرارها.\nومنذ سنوات، تنشط في منطقة الساحل الإفريقي جماعات مسلحة مرتبطة بتنظيمي \"القاعدة\" و\"داعش\"، مستفيدة من اتساع المنطقة الصحراوية وهشاشة الأوضاع الأمنية وصعوبة مراقبة الحدود.\nوتصاعد نشاط هذه الجماعات عقب سقوط نظام معمر القذافي في ليبيا عام 2011، مع انتشار الأسلحة القادمة من الترسانات الليبية وتدفقها إلى دول الساحل، بالتزامن مع توتر الأوضاع الأمنية شمالي مالي عام 2012."
-   },
-   "en": {
-    "title": "الجزائر.. تحرير 6 صينيين كانوا مختطفين لدى \"داعش\" منذ أكثر من عام",
-    "summary": "",
-    "body": ""
-   }
-  }
- },
- {
-  "id": "a7f85e183b",
-  "title": "انفجار مرفأ بيروت: ماذا يعني توقيف تسعة مسؤولين عسكريين وأمنيين سابقين؟",
-  "label": "عالمي",
-  "cat": "عالمي",
-  "ts": 1797855938000,
-  "s": {
-   "link": "https://www.bbc.com/arabic/articles/cw33gklkyz1eo?at_medium=RSS&at_campaign=rss",
-   "src": "BBC عربي",
-   "lang": "ar",
-   "ts": 1797855938000,
-   "cat": "عالمي",
-   "country": "",
-   "score": 25.571083444444447,
-   "verifiedBy": [
-    "BBC عربي",
-    "الشرق الأوسط"
-   ],
-   "verifiedAt": 1797917190439,
-   "matches": 2,
-   "world": false,
-   "realImg": "https://ichef.bbci.co.uk/news/1200/branded_arabic/3d40/live/56601d30-f7ca-11f1-8195-9b194497d3ab.jpg",
-   "realVideo": "",
-   "hasRealMedia": true,
-   "imgLicensed": false,
-   "singleSource": false,
-   "breaking": false,
-   "breakingSince": 0,
-   "numbersRemoved": [],
-   "ar": {
-    "title": "انفجار مرفأ بيروت: ماذا يعني توقيف تسعة مسؤولين عسكريين وأمنيين سابقين؟",
-    "summary": "بعد أكثر من ست سنوات على انفجار مرفأ بيروت، توقيف تسعة مسؤولين عسكريين وأمنيين سابقين، بينهم قائد الجيش السابق جان قهوجي والمدير العام السابق للأمن العام عباس إبراهيم. فماذا تعني هذه التوقيفات، وما الذي يفصل القضية عن المحاكمة؟",
-    "body": "أوقفت السلطات اللبنانية، الاثنين، تسعة مسؤولين عسكريين وأمنيين سابقين، بينهم قائد الجيش السابق العماد جان قهوجي والمدير العام السابق للأمن العام اللواء عباس إبراهيم، في إطار التحقيقات في قضية انفجار مرفأ بيروت عام 2020، وفق ما أفاد أربعة مسؤولين قضائيين لوكالة أسوشيتد برس.\nوشملت التوقيفات مديرَي المخابرات السابقَين في الجيش اللبناني كميل ضاهر وإدمون عيد، والعميدَين السابقَين غسان غرز الدين وجودت عويدات، إلى جانب ضباط آخرين.\nوأصدر المحقق العدلي في القضية، القاضي طارق البيطار، مذكرة توقيف غيابية بحق إبراهيم بعدما تغيب عن الجلسة لأسباب صحية، وجرى توقيفه في المستشفى.\nكما أصدر البيطار قرارات بمنع السفر بحق رئيس أركان سابق للجيش ومسؤول قضائي سابق، فضلاً عن قرارات بإعادة توقيف أشخاص سبق أن أُخلي سبيلهم في يناير/كانون الثاني 2023، بينهم مسؤولون سابقون في المرفأ والجمارك.\nوأفادت وسائل إعلام لبنانية بأن رئيس الحكومة الأسبق حسان دياب لم يحضر جلسته بسبب وجوده خارج البلاد.\nوسبق أن نفى كل من دياب وإبراهيم تحمّله مسؤولية شخصية عن الانفجار، في حين قال قهوجي إنه أوصى بإزالة المواد المخزنة في المرفأ قبل سنوات من وقوعه.\nوتأتي هذه الإجراءات بعدما استدعى البيطار الأسبوع الماضي عشرات الأشخاص، بينهم مسؤولون سياسيون وعسكريون وأمنيون وقضائيون سابقون، تمهيداً لإصدار القرار الاتهامي المرتقب.\nومضى أكثر من ست سنوات على الانفجار الذي أودى بحياة أكثر من 200 شخص وأصاب آلافاً آخرين، من دون صدور أي إدانة في القضية حتى الآن.\nوهذه أول توقيفات في القضية داخل لبنان منذ إطلاق سراح جميع الموقوفين على ذمتها في يناير/كانون الثاني 2023، وتأتي في إطار استكمال الإجراءات القضائية التي تسبق صدور القرار الاتهامي.\nسبق للبيطار أن استجوب الأشخاص الذين شملتهم هذه الدفعة من الاستدعاءات، وبينهم مسؤولون سياسيون وأمنيون وقضائيون وإداريون.\nوجاء طلب مثولهم مجدداً أمامه لحسم وضع كلّ منهم خلال هذه المرحلة من التحقيق، وليس بالضرورة لإعادة استجوابهم.\nوتتفاوت القرارات التي يتخذها المحقق العدلي بحق المدعى عليهم، بين التوقيف والمنع من السفر والترك بسند إقامة.\nولا تعني التوقيفات إدانة المعنيين بها، إذ أن البتّ في مسؤوليتهم الجزائية يعود إلى المجلس العدلي في حال إحالتهم إليه للمحاكمة.\nوفي المقابل، لا يعني ترك أحد المدعى عليهم حراً إسقاط الملاحقة القضائية بحقه، إذ يمكن أن يشمله القرار الاتهامي المرتقب وأن يُحال إلى المحاكمة من دون أن يكون موقوفاً خلال مرحلة التحقيق.\nأنهى البيطار تحقيقاته في 30 مارس/آذار 2026، بعد الادعاء على نحو 70 شخصاً، وأحال الملف إلى النيابة العامة التمييزية لإبداء رأيها.\nوفي سبتمبر/أيلول، تسلّم مطالعتها وهي وثيقة من 270 صفحة قدّمها المحامي العام لدى محكمة التمييز القاضي محمد صعب، ولا تُلزم المحقق العدلي.\nوبموجب المادة 364 من قانون أصول المحاكمات الجزائية، يراجع المحقق العدلي التحقيقات وأوراق الدعوى ويقرر، بالنسبة إلى كل مدعى عليه، إما منع المحاكمة عنه أو اتهامه وإحالته إلى المجلس العدلي.\nولا تقبل أحكام المجلس العدلي الطعن بطرق المراجعة العادية أو غير العادية، باستثناء الاعتراض وإعادة المحاكمة (المادة 366)، كما لا تقبل مذكرات التوقيف التي يصدرها المحقق العدلي الطعن (المادة 362).\nفي 4 أغسطس/آب 2020، اندلع حريق في العنبر رقم 12 في مرفأ بيروت، حيث أُفرغت عام 2014 شحنة من نحو 2750 طناً من نترات الأمونيوم كانت على متن السفينة \"روسوس\".\nووثّقت منظمة هيومن رايتس ووتش مراسلات وتحذيرات بشأن الشحنة ومخاطر تخزينها قبل الانفجار، وهو ما وضع في صلب القضية سؤالاً عن المسؤولين الذين علموا بالخطر، ومتى علموا به، وما الإجراءات التي اتخذوها.\nوقال لهيومن رايتس ووتش إنه تسلّم في 22 يوليو/تموز 2020 تقريراً لجهاز أمن الدولة عن الشحنة، وطلب إحالته إلى وزارتي العدل والأشغال العامة لدراسته، مضيفاً أنه لم يكن يدرك مدى خطورة المادة وقابليتها للانفجار إلا بعد وقوع الانفجار.\nولفتت المنظمة إلى أن التقرير وصف المادة بأنها شديدة الانفجار وسريعة الاشتعال، لكنه ركّز أساساً على خطر سرقتها، معتبرةً أن المعلومات التي قدّمها الجهاز عن المخاطر جاءت منقوصة ووصلت متأخرة إلى كبار المسؤولين.\nفي المقابل، قال مكتب دياب إنه بذل كل ما في وسعه منذ إبلاغه رسمياً بالتقرير.\nوتعطّل التحقيق مراراً على مدى سنوات بفعل عشرات الدعاوى والطعون التي تقدّم بها مسؤولون شملهم الملف، في ظل شغور في محكمة التمييز حال دون البتّ في كثير منها.\nكما تمسّك وزراء سابقون بأن ملاحقتهم من اختصاص المجلس الأعلى لمحاكمة الرؤساء والوزراء لا القضاء العادي.\nوفي يناير/ كانون الثاني 2023، أمر النائب العام التمييزي آنذاك غسان عويدات بإطلاق سراح جميع الموقوفي"
-   },
-   "en": {
-    "title": "انفجار مرفأ بيروت: ماذا يعني توقيف تسعة مسؤولين عسكريين وأمنيين سابقين؟",
-    "summary": "",
-    "body": ""
-   }
-  }
- },
- {
   "id": "e02252442d",
   "title": "الأمم المتحدة تعين رئيسا مؤقتا للبحث عن خليفة غوتيريش",
   "label": "عالمي",
@@ -2672,12 +2469,12 @@
    "ts": 1797936228000,
    "cat": "سياسة",
    "country": "إيران",
-   "score": 65.80352405555556,
+   "score": 65.42220416666666,
    "verifiedBy": [
     "BBC عربي",
     "فرانس 24 عربي"
    ],
-   "verifiedAt": 1797941468815,
+   "verifiedAt": 1797942093493,
    "matches": 2,
    "world": true,
    "realImg": "https://ichef.bbci.co.uk/news/1200/branded_arabic/d1d8/live/1579fcd0-fdda-11f1-b2ba-512104b4ad08.jpg",
@@ -2696,7 +2493,7 @@
    "en": {
     "title": "Tehran accuses Washington of launching an attack targeting Iranians in Iraq and describes it as a \"terrorist\"",
     "summary": "Iran accused the United States of being behind an attack it described as “terrorist” in southern Iraq on Monday, which resulted in the killing of three Iranians and a leader in an armed faction close to its regime. The Iranian Foreign Ministry \"strongly\" condemned the attack, calling on the Iraqi authorities to open an \"immediate investigation\" into it. Secretary of Iran's Supreme National Security Council, Mohsen Rezaei, also threatened the enemies of the Islamic Republic to respond to the \"assassinations.\" Follow our live coverage.",
-    "body": "Tehran accused the United States, on Tuesday, of being behind what it described as a \"terrorist attack\" in southern Iraq, which occurred yesterday, Monday, and resulted in the killing of three Iranians and a leader in the Iraqi Hezbollah Brigades. The Iranian Ministry of Foreign Affairs \"strongly condemned the terrorist attack carried out by American criminals on a vehicle on the road between Basra and Baghdad... which resulted in the martyrdom of three Iranian citizens and an Iraqi citizen.\" Three sources in Iraq told Agence France-Presse on Tuesday that the three Iranians killed in the attack belonged to the Revolutionary Guards. A source close to Kataib Hezbollah, an Iraqi political source, and another security source said that the dead Iranians belonged to the Revolutionary Guard. He explained that they \"were martyred on the same day they arrived\" in Iraq, and that two of them \"were part of Guard intelligence.\" Secretary of the Iranian Supreme National Security Council, Mohsen Rezaei, vowed to respond to what he described as “assassinations,” the day after the killing of three Iranians and a leader in the Iraqi Hezbollah Brigades in an attack in Dhi Qar Governorate in southern Iraq, amid reports of the United States’ responsibility for carrying it out. Rezaei wrote, in a post on the The bodies of the three Iranians were buried in front of the Iranian consulate in Basra on Tuesday, before being transported to Iran. Axios quoted an American official as saying that the United States carried out a strike targeting Iranian elements in Iraq, while there was no official American announcement claiming responsibility for the attack. For his part, the Secretary-General of the Iraqi Al-Nujaba Movement, Akram Al-Kaabi, on Tuesday accused the United States and Israel of repeatedly violating Iraqi airspace, considering that these violations require not to be tolerated. Al-Kaabi said, in a post on the X platform, that what he described as “repeated violations of Iraqi sovereignty represent a violation of international laws and norms,” calling for those responsible to be held accountable. This page contains content from the X website. Your consent is required before viewing any material as it may contain cookies and other technical tools. You may prefer to review X's Cookie Policy and Privacy Policy before agreeing. To view the content, select Agree and Complete\nThe Hezbollah Brigades mourned the four dead, namely Abu Al-Mujtaba, Mojtaba Azimi, Youssef Bourassa, and Mustafa Siraj, accusing the United States and Israel of responsibility for the attack, without specifying their nationalities or the nature of their organizational affiliation with it. The Iranian Consul General in Basra, Mustafa Al-Tarfi, confirmed that three Iranian citizens were killed in the attack, noting that the consulate is following the repercussions of the incident and investigations aimed at verifying the identities of the victims. The Iranian Mehr News Agency quoted a source as saying that Tehran requested an official clarification from Baghdad regarding the incident. A video recording obtained and verified by Reuters showed dozens of people gathering in front of Dhi Qar General Hospital, where they chanted “No to America.” The attack came the day after two people were killed in a car explosion near the Iranian capital, Tehran, which local media reports said may have been the result of an assassination. The Iraqi Armed Forces confirmed the killing of Iranian citizens in the attack, describing it as an assassination and a violation of Iraqi sovereignty and international laws and norms. The Office of the Commander-in-Chief of the Armed Forces said that the Prime Minister, Ali Al-Zaidi, directed the opening of an immediate and comprehensive investigation to determine the circumstances of the attack and its motives, identify those responsible for it, and take the necessary legal and security measures to prevent the recurrence of such attacks. The Iraqi Armed Forces confirmed that they will not allow Iraqi lands to be turned into an arena for \"settling scores\" or harming the security and stability of the region. The Iraqi Prime Minister's Media Office had confirmed, in a previous statement, that a civilian vehicle had been targeted by a drone in Dhi Qar Governorate. The head of the Iraqi Security Media Cell, Lieutenant General Saad Maan, announced that four bodies were found inside the vehicle, which was completely burned, in addition to the injury of its driver and his transfer to the hospital. An Iraqi security source reported that the four dead included three Iranians and a leader in one of the armed factions, while the injured driver held Iraqi citizenship. The Iraqi authorities did not officially reveal the number of Iranian citizens killed in the attack, their identities, or the party responsible for its implementation. The attack comes amid increasing pressure exerted by the Iraqi government on Kataib Hezbollah, one of the most prominent Iranian-backed armed factions in Iraq, as part of its efforts to confine weapons to the state, amid American pressure."
+    "body": "Tehran accused the United States, on Tuesday, of being behind what it described as a \"terrorist attack\" in southern Iraq, which occurred yesterday, Monday, and resulted in the killing of three Iranians and a leader in the Iraqi Hezbollah Brigades. The Iranian Ministry of Foreign Affairs \"strongly condemned the terrorist attack carried out by American criminals on a vehicle on the road between Basra and Baghdad... which resulted in the martyrdom of three Iranian citizens and an Iraqi citizen.\" Three sources in Iraq told Agence France-Presse on Tuesday that the three Iranians killed in the attack belonged to the Revolutionary Guards. A source close to Kataib Hezbollah, an Iraqi political source, and another security source said that the dead Iranians belonged to the Revolutionary Guard. He explained that they \"were martyred on the same day they arrived\" in Iraq, and that two of them \"were part of Guard intelligence.\" Secretary of the Iranian Supreme National Security Council, Mohsen Rezaei, vowed to respond to what he described as “assassinations,” the day after the killing of three Iranians and a leader in the Iraqi Hezbollah Brigades in an attack in Dhi Qar Governorate in southern Iraq, amid reports of the United States’ responsibility for carrying it out. Rezaei wrote, in a post on the The bodies of the three Iranians were buried in front of the Iranian consulate in Basra on Tuesday, before being transported to Iran. Axios quoted an American official as saying that the United States carried out a strike targeting Iranian elements in Iraq, while there was no official American announcement claiming responsibility for the attack. For his part, the Secretary-General of the Iraqi Al-Nujaba Movement, Akram Al-Kaabi, on Tuesday accused the United States and Israel of repeatedly violating Iraqi airspace, considering that these violations require not to be tolerated. Al-Kaabi said, in a post on the X platform, that what he described as “repeated violations of Iraqi sovereignty represent a violation of international laws and norms,” calling for those responsible to be held accountable. This page contains content from the X website. Your consent is required before viewing any material as it may contain cookies and other technical tools. You may prefer to review X's Cookie Policy and Privacy Policy before consenting. To view the content, select Agree and Complete\nThe Hezbollah Brigades mourned the four dead, namely Abu Al-Mujtaba, Mojtaba Azimi, Youssef Bourassa, and Mustafa Siraj, accusing the United States and Israel of responsibility for the attack, without specifying their nationalities or the nature of their organizational affiliation with it. The Iranian Consul General in Basra, Mustafa Al-Tarfi, confirmed that three Iranian citizens were killed in the attack, noting that the consulate is following the repercussions of the incident and investigations aimed at verifying the identities of the victims. The Iranian Mehr News Agency quoted a source as saying that Tehran requested an official clarification from Baghdad regarding the incident. A video recording obtained and verified by Reuters showed dozens of people gathering in front of Dhi Qar General Hospital, where they chanted “No to America.” The attack came the day after two people were killed in a car explosion near the Iranian capital, Tehran, which local media reports said may have been the result of an assassination. The Iraqi Armed Forces confirmed the killing of Iranian citizens in the attack, describing it as an assassination and a violation of Iraqi sovereignty and international laws and norms. The Office of the Commander-in-Chief of the Armed Forces said that the Prime Minister, Ali Al-Zaidi, directed the opening of an immediate and comprehensive investigation to determine the circumstances of the attack and its motives, identify those responsible for it, and take the necessary legal and security measures to prevent the recurrence of such attacks. The Iraqi Armed Forces confirmed that they will not allow Iraqi lands to be turned into an arena for \"settling scores\" or harming the security and stability of the region. The Iraqi Prime Minister's Media Office had confirmed, in a previous statement, that a civilian vehicle had been targeted by a drone in Dhi Qar Governorate. The head of the Iraqi Security Media Cell, Lieutenant General Saad Maan, announced that four bodies were found inside the vehicle, which was completely burned, in addition to the injury of its driver and his transfer to the hospital. An Iraqi security source reported that the four dead included three Iranians and a leader in one of the armed factions, while the injured driver held Iraqi citizenship. The Iraqi authorities did not officially reveal the number of Iranian citizens killed in the attack, their identities, or the party responsible for its implementation. The attack comes amid increasing pressure exerted by the Iraqi government on Kataib Hezbollah, one of the most prominent Iranian-backed armed factions in Iraq, as part of its efforts to confine weapons to the state, amid American pressure."
    }
   }
  },
@@ -3694,11 +3491,11 @@
    "ts": 1797926159000,
    "cat": "صحة",
    "country": "الصين",
-   "score": 55.00014772222222,
+   "score": 54.268926388888886,
    "verifiedBy": [
     "Al Jazeera English"
    ],
-   "verifiedAt": 1797940897475,
+   "verifiedAt": 1797942093496,
    "matches": 1,
    "world": true,
    "realImg": "https://www.aljazeera.com/wp-content/uploads/2026/12/getty_6b2a1e1491-1797922324.jpg?resize=1920%2C1440",
@@ -3707,7 +3504,7 @@
    "imgLicensed": false,
    "singleSource": true,
    "breaking": true,
-   "breakingSince": 1797940897475,
+   "breakingSince": 1797942093496,
    "numbersRemoved": [],
    "en": {
     "title": "MERS cases confirmed in China: Here’s what you need to know",
@@ -3896,11 +3693,11 @@
    "ts": 1797928267000,
    "cat": "عربي",
    "country": "إيران",
-   "score": 68.9384685,
+   "score": 68.5571486111111,
    "verifiedBy": [
     "الأناضول"
    ],
-   "verifiedAt": 1797941468815,
+   "verifiedAt": 1797942093492,
    "matches": 2,
    "world": true,
    "realImg": "https://web-cdnprod.aa.com.tr/uploads/Contents/2026/12/22/thumbs_b_c_4fe5681e22fa99f5615d2218bf5cb80e.jpg",
@@ -4266,12 +4063,12 @@
    "ts": 1797929371000,
    "cat": "عالمي",
    "country": "",
-   "score": 71.61313516666667,
+   "score": 71.23181527777777,
    "verifiedBy": [
     "CNN عربي",
     "سكاي نيوز عربية"
    ],
-   "verifiedAt": 1797941468815,
+   "verifiedAt": 1797942093492,
    "matches": 2,
    "world": false,
    "realImg": "https://cnn-arabic-images.cnn.io/cloudinary/image/upload/x_0,y_445,w_3197,h_1798,c_crop/w_1920,h_1008,c_fill,q_auto,g_center/t_cnnarabic_watermark_logo_v5/cnnarabic/2026/12/22/images/353363.jpg",
@@ -4307,11 +4104,11 @@
    "ts": 1797929411000,
    "cat": "تكنولوجيا",
    "country": "",
-   "score": 52.8257725,
+   "score": 52.256259722222225,
    "verifiedBy": [
     "الشرق الأوسط"
    ],
-   "verifiedAt": 1797941156957,
+   "verifiedAt": 1797942093497,
    "matches": 1,
    "world": false,
    "realImg": "https://static.srpcdigital.com/styles/1200x600/public/2026-12/1920925.jpeg.webp?VersionId=J8aJZG3VSAZevSGbrwwxe.rRGlMo5QR_",
@@ -4320,7 +4117,7 @@
    "imgLicensed": false,
    "singleSource": true,
    "breaking": true,
-   "breakingSince": 1797937582512,
+   "breakingSince": 1797942093497,
    "numbersRemoved": [],
    "ar": {
     "title": "النمو البريطاني يسجل 0.6 % في الربع الثالث وسط مؤشرات تباطؤ",
@@ -5217,11 +5014,11 @@
    "ts": 1797931432000,
    "cat": "فن",
    "country": "",
-   "score": 52.87263516666667,
+   "score": 52.49131527777778,
    "verifiedBy": [
     "CNN عربي"
    ],
-   "verifiedAt": 1797941468819,
+   "verifiedAt": 1797942093497,
    "matches": 1,
    "world": false,
    "realImg": "https://media.cnn.com/api/v1/images/stellar/prod/351018.jpg?c=16x9&q=w_800,c_fill",
@@ -5259,11 +5056,11 @@
    "ts": 1797939750000,
    "cat": "تكنولوجيا",
    "country": "أمريكا",
-   "score": 62.95585738888889,
+   "score": 62.5745375,
    "verifiedBy": [
     "BBC World"
    ],
-   "verifiedAt": 1797941468816,
+   "verifiedAt": 1797942093494,
    "matches": 1,
    "world": true,
    "realImg": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/9283/live/4fd835b0-fdba-11f1-b2a6-1bb9d5928d38.jpg",
@@ -5282,7 +5079,7 @@
    "ar": {
     "title": "الكونجرس الأمريكي يقر قيود تصدير شرائح الذكاء الاصطناعي في أعقاب فضيحة إنفيديا",
     "summary": "أقر الكونجرس الأمريكي قوانين جديدة لتقييد مبيعات رقائق الذكاء الاصطناعي الأمريكية الأكثر تقدما في الخارج في أعقاب فضيحة إنفيديا. تم تمرير التشريع - الذي يتطلب أيضًا من الشركات تتبع المنتجات لمنع تهريب الرقائق إلى البلدان المحظورة - بعد أن ص",
-    "body": "أقر الكونجرس الأمريكي قوانين جديدة لتقييد مبيعات رقائق الذكاء الاصطناعي الأمريكية الأكثر تقدما في الخارج في أعقاب فضيحة إنفيديا. تم تمرير التشريع - الذي يتطلب أيضًا من الشركات تتبع المنتجات لمنع تهريب الرقائق إلى البلدان المحظورة - بعد أن صوت كل من الجمهوريين والديمقراطيين بأغلبية ساحقة لصالح المزيد من ضوابط التصدير. أصبح المشرعون يشعرون بالقلق بشكل متزايد من تحويل التكنولوجيا المتقدمة بشكل غير قانوني إلى الصين بعد أن كشف جنسن هوانغ، الرئيس التنفيذي لشركة نفيديا العملاقة لرقائق الذكاء الاصطناعي، عن وجود علاقة غرامية مع سيدة أعمال يشتبه في أنها جاسوسة صينية. وتخاطر القوانين الجديدة بتأجيج التوترات التجارية بعد أن انتقدت الصين والاتحاد الأوروبي التغييرات. وكلاهما منزعج بالفعل من تحرك إدارة ترامب لفرض رسوم جمركية جديدة عليهما الشهر الماضي بسبب الطاقة التصنيعية الزائدة. واتهمت وزارة التجارة الصينية واشنطن باستخدام الأمن القومي كذريعة لقمع التطور التكنولوجي في الصين. وزعمت أن القيود كانت مفرطة وفظيعة، وتعرقل إنشاء الذكاء الاصطناعي من أجل الصالح العام. وسرعان ما انتقدت المفوضية الأوروبية والمجلس الأوروبي اعتماد مشروع القانون، قائلتين إنهما سيواصلان معارضة أي تنفيذ من شأنه أن يضر بالاتحاد الأوروبي والدول الأعضاء فيه. أصبح المشرعون الأمريكيون قلقين بشكل متزايد في الأسابيع الأخيرة بشأن ما إذا كانت أمريكا قادرة على الحفاظ على تفوقها على الصين في نشر الذكاء الاصطناعي. وأقر مجلس النواب التشريع يوم الاثنين بأغلبية 331 صوتا مقابل صفر، بعد يوم من موافقة مجلس الشيوخ بالإجماع على الحزمة. ويعتبر هذا بمثابة أغلبية ضد الفيتو. الرئيس دونالد ترامب - الذي دافع علنًا عن هوانغ ودعا إلى إعادة تنصيبه بعد استقالة الرئيس التنفيذي لشركة Nvidia لفترة وجيزة - لم يشر إلى ما إذا كان سيوقع على مشروع القانون. تم التصويت عليه بعد أيام قليلة من استجواب وزير التجارة هوارد لوتنيك من قبل الجمهوريين والديمقراطيين حول سبب حظر وزارته مؤخرًا لشركة سنغافورية في قلب فضيحة Nvidia. يتطلب تشريع مراقبة الصادرات من الشركات تتبع رقائقها في محاولة لوقف التهريب. كما يتطلب من حلفاء الولايات المتحدة تقييد المزيد من مبيعات معدات صناعة الرقائق للصين. وبشكل عام، تهدف هذه الخطوة إلى جعل الأمر أكثر صرامة بالنسبة لدول مثل الصين وكوبا وإيران وروسيا وكوريا الشمالية للوصول إلى رقائق الذكاء الاصطناعي الأكثر تقدمًا. ومن المرجح أن تجعل الإجراءات الجديدة من الصعب على عمالقة التكنولوجيا في الصين مثل علي بابا وبايت دانس الوصول إلى الرقائق الأمريكية المتقدمة. يتضمن مشروع القانون أجزاء من ثلاثة مشاريع قوانين منفصلة مقترحة: قانون AI Overwatch، وقانون Chip Security، وقانون Match. وقد اعترضت المفوضية الأوروبية والمجلس الأوروبي بشكل خاص على قانون المباراة، الذي يدفع الحلفاء إلى مواءمة القيود المفروضة على معدات صناعة الرقائق مع الولايات المتحدة. وقال المجلس الأوروبي إن \"إجراءات مراقبة الصادرات خارج الحدود الإقليمية\" تتعارض مع الأهداف المشتركة المتمثلة في \"ضمان الأمن الاقتصادي ومنع التسرب التكنولوجي\". سيكون للتشريع تأثير خاص على ASML، الشركة الأكثر قيمة في أوروبا، والتي تصنع آلات تصنيع الرقائق الأكثر تقدمًا في العالم. وقالت ASML إنها يمكن أن \"تزيد من تعطيل\" سلاسل التوريد العالمية للرقائق، وتفاقم النقص والتأثير سلبًا على الولايات المتحدة وأوروبا والاقتصادات الأخرى. لم يتم بيع أحدث أجهزتها إلى الصين مطلقًا، لكن قانون المباراة سيفرض قيودًا على الأجهزة القديمة وصيانتها. وقالت رئيسة المفوضية الأوروبية أورسولا فون دير لاين في بيان: \"قبل أن يدخل القانون حيز التنفيذ، هناك فرصة أمام الاتحاد الأوروبي والولايات المتحدة لإيجاد أرضية مشتركة\". وقال تيري هينز، مؤسس شركة بانجيا بوليسي الاستشارية ومقرها واشنطن العاصمة، إن الاتحاد الأوروبي - والمملكة المتحدة - يمكن أن يسعيا للحصول على استثناء من القواعد الجديدة. وقال إن \"المملكة المتحدة والاتحاد الأوروبي لديهما حجج جيوسياسية جيدة لتقديمها\" لصالح استمرار الوصول إلى الرقائق الأمريكية. وقال \"نتيجة للتحالف الغربي... يجب أن يكونوا قادرين على الاستفادة من بعض هذه الرقائق\". في طور الموافقة على اتفاقية التجارة"
+    "body": "أقر الكونجرس الأمريكي قوانين جديدة لتقييد مبيعات رقائق الذكاء الاصطناعي الأمريكية الأكثر تقدما في الخارج في أعقاب فضيحة إنفيديا. تم تمرير التشريع - الذي يتطلب أيضًا من الشركات تتبع المنتجات لمنع تهريب الرقائق إلى البلدان المحظورة - بعد أن صوت كل من الجمهوريين والديمقراطيين بأغلبية ساحقة لصالح المزيد من ضوابط التصدير. أصبح المشرعون يشعرون بالقلق بشكل متزايد من تحويل التكنولوجيا المتقدمة بشكل غير قانوني إلى الصين بعد أن كشف جنسن هوانغ، الرئيس التنفيذي لشركة نفيديا العملاقة لرقائق الذكاء الاصطناعي، عن وجود علاقة غرامية مع سيدة أعمال يشتبه في أنها جاسوسة صينية. وتخاطر القوانين الجديدة بتأجيج التوترات التجارية بعد أن انتقدت الصين والاتحاد الأوروبي التغييرات. وكلاهما منزعج بالفعل من تحرك إدارة ترامب لفرض تعريفات جديدة عليهما الشهر الماضي بسبب الطاقة التصنيعية الزائدة. واتهمت وزارة التجارة الصينية واشنطن باستخدام الأمن القومي كذريعة لقمع التطور التكنولوجي في الصين. وزعمت أن القيود كانت مفرطة وفظيعة، وتعرقل إنشاء الذكاء الاصطناعي من أجل الصالح العام. وسرعان ما انتقدت المفوضية الأوروبية والمجلس الأوروبي اعتماد مشروع القانون، قائلتين إنهما سيواصلان معارضة أي تنفيذ من شأنه أن يضر بالاتحاد الأوروبي والدول الأعضاء فيه. أصبح المشرعون الأمريكيون قلقين بشكل متزايد في الأسابيع الأخيرة بشأن ما إذا كانت أمريكا قادرة على الحفاظ على تفوقها على الصين في نشر الذكاء الاصطناعي. وأقر مجلس النواب التشريع يوم الاثنين بأغلبية 331 صوتا مقابل صفر، بعد يوم من موافقة مجلس الشيوخ بالإجماع على الحزمة. ويعتبر هذا بمثابة أغلبية ضد الفيتو. الرئيس دونالد ترامب - الذي دافع علنًا عن هوانغ ودعا إلى إعادة تنصيبه بعد استقالة الرئيس التنفيذي لشركة Nvidia لفترة وجيزة - لم يشر إلى ما إذا كان سيوقع على مشروع القانون. تم التصويت عليه بعد أيام قليلة من استجواب وزير التجارة هوارد لوتنيك من قبل الجمهوريين والديمقراطيين حول سبب حظر وزارته مؤخرًا لشركة سنغافورية في قلب فضيحة Nvidia. يتطلب تشريع مراقبة الصادرات من الشركات تتبع رقائقها في محاولة لوقف التهريب. كما يتطلب من حلفاء الولايات المتحدة تقييد المزيد من مبيعات معدات صناعة الرقائق للصين. وبشكل عام، تهدف هذه الخطوة إلى جعل الأمر أكثر صرامة بالنسبة لدول مثل الصين وكوبا وإيران وروسيا وكوريا الشمالية للوصول إلى رقائق الذكاء الاصطناعي الأكثر تقدمًا. ومن المرجح أن تجعل الإجراءات الجديدة من الصعب على عمالقة التكنولوجيا في الصين مثل علي بابا وبايت دانس الوصول إلى الرقائق الأمريكية المتقدمة. يتضمن مشروع القانون أجزاء من ثلاثة مشاريع قوانين منفصلة مقترحة: قانون AI Overwatch، وقانون Chip Security، وقانون Match. وقد اعترضت المفوضية الأوروبية والمجلس الأوروبي بشكل خاص على قانون المباراة، الذي يدفع الحلفاء إلى مواءمة القيود المفروضة على معدات صناعة الرقائق مع الولايات المتحدة. وقال المجلس الأوروبي إن \"إجراءات مراقبة الصادرات خارج الحدود الإقليمية\" تتعارض مع الأهداف المشتركة المتمثلة في \"ضمان الأمن الاقتصادي ومنع التسرب التكنولوجي\". سيكون للتشريع تأثير خاص على ASML، الشركة الأكثر قيمة في أوروبا، والتي تصنع آلات تصنيع الرقائق الأكثر تقدمًا في العالم. وقالت ASML إنها يمكن أن \"تزيد من تعطيل\" سلاسل التوريد العالمية للرقائق، وتفاقم النقص والتأثير سلبًا على الولايات المتحدة وأوروبا والاقتصادات الأخرى. لم يتم بيع أحدث أجهزتها إلى الصين مطلقًا، لكن قانون المباراة سيفرض قيودًا على الأجهزة القديمة وصيانتها. وقالت رئيسة المفوضية الأوروبية أورسولا فون دير لاين في بيان: \"قبل أن يدخل القانون حيز التنفيذ، هناك فرصة أمام الاتحاد الأوروبي والولايات المتحدة لإيجاد أرضية مشتركة\". وقال تيري هينز، مؤسس شركة بانجيا بوليسي الاستشارية ومقرها واشنطن العاصمة، إن الاتحاد الأوروبي - والمملكة المتحدة - يمكن أن يسعيا للحصول على استثناء من القواعد الجديدة. وقال إن \"المملكة المتحدة والاتحاد الأوروبي لديهما حجج جيوسياسية جيدة لتقديمها\" لصالح استمرار الوصول إلى الرقائق الأمريكية. وقال \"نتيجة للتحالف الغربي... يجب أن يكونوا قادرين على الاستفادة من بعض هذه الرقائق\". في طور الموافقة على اتفاقية التجارة"
    }
   }
  },
@@ -5342,11 +5139,11 @@
    "ts": 1797932335000,
    "cat": "سياسة",
    "country": "",
-   "score": 81.6041295,
+   "score": 79.0431486111111,
    "verifiedBy": [
     "CNN عربي"
    ],
-   "verifiedAt": 1797937898750,
+   "verifiedAt": 1797942093492,
    "matches": 2,
    "world": false,
    "realImg": "https://media.cnn.com/api/v1/images/stellar/prod/353383.jpg?c=16x9&q=w_800,c_fill",
@@ -5355,7 +5152,7 @@
    "imgLicensed": false,
    "singleSource": true,
    "breaking": true,
-   "breakingSince": 1797937898749,
+   "breakingSince": 1797942093492,
    "numbersRemoved": [],
    "ar": {
     "title": "\"ابن النيل والنوبة\".. عمرو موسى ينعى محمد منير بكلمات مؤثرة",
@@ -5589,13 +5386,13 @@
    "ts": 1797940117000,
    "cat": "اقتصاد",
    "country": "السعودية",
-   "score": 68.18013516666667,
+   "score": 67.79881527777778,
    "verifiedBy": [
     "BBC عربي",
     "الرؤية عمان",
     "فرانس 24 عربي"
    ],
-   "verifiedAt": 1797941468815,
+   "verifiedAt": 1797942093493,
    "matches": 4,
    "world": true,
    "realImg": "https://ichef.bbci.co.uk/news/1200/branded_arabic/674c/live/d62f1df0-fdeb-11f1-aeca-836e7cd560a6.jpg",
@@ -5611,12 +5408,12 @@
    "ar": {
     "title": "واشنطن توافق على صفقة دفاعية محتملة مع السعودية بـ مليار دولار",
     "summary": "وافقت الولايات المتحدة، الإثنين، على صفقة محتملة لبيع السعودية، التي لا تزال تخوض حربا ضد الحوثيين في اليمن، معدات دفاعية وتكنولوجيا أقمار اصطناعية بقيمة مليار دولار، تتضمن أيضا \"تدريب أفراد\" وتقديم \"خدمات دعم هندسي وتقني ولوجستي\". وأفاد بيان أمريكي بأن \"عملية البيع المقترحة ستساهم في تحقيق أهداف السياسة الخارجية والغايات المتعلقة بالأمن القومي للولايات المتحدة، من خلال تعزيز أمن حليف رئيسي من خارج حلف الناتو\"",
-    "body": "أعلنت وزارة الخارجية الأمريكية، الاثنين، موافقتها على صفقة محتملة لبيع معدات دفاعية وتكنولوجيا أقمار اصطناعية للسعودية بقيمة 12 مليار دولار.\nوتشمل الصفقة أقماراً اصطناعية للإنذار المبكر من الصواريخ الباليستية، ومحطات أرضية للتحكم فيها، إلى جانب خدمات التدريب والدعم الفني واللوجستي.\nوقالت واشنطن إن الصفقة المقترحة من شأنها تعزيز أمن السعودية، التي تعد حليفاً رئيسياً للولايات المتحدة من خارج حلف شمال الأطلسي (الناتو).\nوتجددت المعارك في اليمن في يوليو/تموز الماضي، عقب انهيار هدنة كانت سارية منذ عام 2022، وازدادت حدتها إثر سيطرة حركة أنصار الله الحوثية في سبتمبر/أيلول على مناطق جديدة بمحاذاة مضيق باب المندب والساحل الغربي لليمن.\nوشن الحوثيون منذ ذلك الحين هجمات متكررة على أهداف داخل السعودية، شملت منشآت للطاقة ومطارات، فيما رد التحالف بقيادة السعودية بغارات جوية على مناطق خاضعة لسيطرة الجماعة.\nواندلع النزاع في اليمن عام 2014، عندما سيطر الحوثيون على مناطق واسعة من البلاد، بينها العاصمة صنعاء، قبل أن يتدخل تحالف عسكري بقيادة السعودية في العام التالي دعماً للحكومة المعترف بها دولياً.\nوأسفر النزاع عن مقتل مئات الآلاف وتسبب في أزمة إنسانية حادة في البلاد.\nميدانياً، أعلن التحالف العسكري بقيادة السعودية تنفيذ ضربات جوية على مواقع للحوثيين في محافظة تعز جنوبي غرب اليمن، وسط تصاعد المواجهات بين الجماعة والقوات الحكومية اليمنية.\nوقال المتحدث باسم قوات التحالف تركي المالكي إن الغارات استهدفت مواقع لإمدادات الحوثيين وتجمعات لعناصرهم في تعز، معلناً اعتراض الدفاعات الجوية طائرتين مسيرتين أطلقهما الحوثيون باتجاه منطقة الرياض وتدميرهما.\nتحتوي هذه الصفحة على محتوى من موقع X. موافقتكم مطلوبة قبل عرض أي مواد لأنها قد تتضمن ملفات ارتباط (كوكيز) وغيرها من الأدوات التقنية. قد تفضلون الاطلاع على سياسة ملفات الارتباط الخاصة بموقع X وسياسة الخصوصية قبل الموافقة. لعرض المحتوى، اختر \"موافقة وإكمال\"\nفي غضون ذلك، نقلت وسائل إعلام يمنية محلية عن المتحدث باسم القوات المسلحة اليمنية، العقيد ماجد النزيلي، قوله إن 178 عنصراً من الحوثيين سقطوا بين قتيل وجريح خلال الساعات الماضية، جراء مواجهات مع القوات الحكومية المدعومة بالمقاومة الشعبية في جبهات تعز.\nواتهم النزيلي الحوثيين بقصف مناطق سكنية غربي مدينة تعز مساء الاثنين، ما أدى، بحسب قوله، إلى سقوط مزيد من الضحايا المدنيين، مشيراً إلى إحراز القوات الحكومية تقدماً ميدانياً في جبهات صبر."
+    "body": "أعلنت وزارة الخارجية الأمريكية، الاثنين، موافقتها على صفقة محتملة لبيع معدات دفاعية وتكنولوجيا أقمار اصطناعية للسعودية بقيمة 12 مليار دولار.\nوتشمل الصفقة أقماراً اصطناعية للإنذار المبكر من الصواريخ الباليستية، ومحطات أرضية للتحكم فيها، إلى جانب خدمات التدريب والدعم الفني واللوجستي.\nوقالت واشنطن إن الصفقة المقترحة من شأنها تعزيز أمن السعودية، التي تعد حليفاً رئيسياً للولايات المتحدة من خارج حلف شمال الأطلسي (الناتو).\nوتجددت المعارك في اليمن في يوليو/تموز الماضي، عقب انهيار هدنة كانت سارية منذ عام 2022، وازدادت حدتها إثر سيطرة حركة أنصار الله الحوثية في سبتمبر/أيلول على مناطق جديدة بمحاذاة مضيق باب المندب والساحل الغربي لليمن.\nوشن الحوثيون منذ ذلك الحين هجمات متكررة على أهداف داخل السعودية، شملت منشآت للطاقة ومطارات، فيما رد التحالف بقيادة السعودية بغارات جوية على مناطق خاضعة لسيطرة الجماعة.\nواندلع النزاع في اليمن عام 2014، عندما سيطر الحوثيون على مناطق واسعة من البلاد، بينها العاصمة صنعاء، قبل أن يتدخل تحالف عسكري بقيادة السعودية في العام التالي دعماً للحكومة المعترف بها دولياً.\nوأسفر النزاع عن مقتل مئات الآلاف وتسبب في أزمة إنسانية حادة في البلاد.\nميدانياً، أعلن التحالف العسكري بقيادة السعودية تنفيذ ضربات جوية على مواقع للحوثيين في محافظة تعز جنوبي غرب اليمن، وسط تصاعد المواجهات بين الجماعة والقوات الحكومية اليمنية.\nوقال المتحدث باسم قوات التحالف تركي المالكي إن الغارات استهدفت مواقع لإمدادات الحوثيين وتجمعات لعناصرهم في تعز، معلناً اعتراض الدفاعات الجوية طائرتين مسيرتين أطلقهما الحوثيون باتجاه منطقة الرياض وتدميرهما.\nتحتوي هذه الصفحة على محتوى من موقع X. موافقتكم مطلوبة قبل عرض أي مواد لأنها قد تتضمن ملفات ارتباط (كوكيز) وغيرها من الأدوات التقنية. قد تفضلون الاطلاع على سياسة ملفات الارتباط الخاصة بموقع X وسياسة الخصوصية قبل الموافقة. لعرض المحتوى، اختر \"موافقة وإكمال\"\nفي غضون ذلك، نقلت وسائل إعلام يمنية محلية عن المتحدث باسم القوات المسلحة اليمنية، العقيد ماجد النزيلي، قوله إن 178 عنصراً من الحوثيين سقطوا بين قتيل وجريح خلال الساعات الماضية، جراء مواجهات مع القوات الحكومية المدعومة بالمقاومة الشعبية في جبهات تعز.\nواتهم النزيلي الحوثيين بقصف مناطق سكنية غربي مدينة تعز مساء الاثنين، ما أدى، بحسب قوله، إلى سقوط مزيد من الضحايا المدنيين، مشيراً إلى إحراز القوات الحكومية تقدماً ميدانياً في جبهات صبر.\nمن جانبها، قالت قناة \"المسيرة\" التابعة للحوثيين إن سبعة عشر شخصاً قُتلوا كما أُصيب ثلاثون آخرون أغلبهم من الأطفال جرّاء غارات سعودية على مخيمات أحفاد بلال بالعاصمة اليمنية صنعاء."
    },
    "en": {
     "title": "Washington agrees to a potential defense deal with Saudi Arabia worth one billion dollars",
     "summary": "On Monday, the United States approved a potential deal to sell Saudi Arabia, which is still waging a war against the Houthis in Yemen, defense equipment and satellite technology worth $1 billion, which also includes “training individuals” and providing “engineering, technical, and logistical support services.” A US statement said: “The proposed sale will contribute to achieving the foreign policy goals and objectives related to the national security of the United States, by enhancing the security of a key ally from abroad.”",
-    "body": "On Monday, the US State Department announced its approval of a potential deal to sell defense equipment and satellite technology to Saudi Arabia worth $12 billion. The deal includes satellites for early warning of ballistic missiles, ground stations to control them, in addition to training services and technical and logistical support. Washington said that the proposed deal would enhance the security of Saudi Arabia, which is a major ally of the United States outside of NATO. The fighting in Yemen was renewed last July, following the collapse of a truce that had been in effect since 2022, and its intensity increased following the Ansar Allah movement’s control in September of new areas along the Bab al-Mandab Strait and the western coast of Yemen. The Houthis have since launched repeated attacks on targets inside Saudi Arabia, including energy facilities and airports, while the Saudi-led coalition responded with air strikes on areas under the group’s control. The conflict broke out in Yemen in 2014, when the Houthis took control of large areas of the country, including the capital, Sanaa, before a Saudi-led military coalition intervened the following year in support of the internationally recognized government. The conflict resulted in the deaths of hundreds of thousands and caused a severe humanitarian crisis in the country. On the ground, the Saudi-led military coalition announced the implementation of air strikes on Houthi sites in Taiz Governorate, southwest of Yemen, amid escalating confrontations between the group and Yemeni government forces. Coalition forces spokesman Turki Al-Maliki said that the raids targeted Houthi supply sites and gatherings of their members in Taiz, announcing that the air defenses intercepted and destroyed two drones launched by the Houthis towards the Riyadh region. This page contains content from the X website. Your consent is required before viewing any material as it may contain cookies and other technical tools. You may prefer to review X's Cookie Policy and Privacy Policy before agreeing. To view the content, select Agree and Complete\nMeanwhile, local Yemeni media quoted the spokesman for the Yemeni Armed Forces, Colonel Majid Al-Nuzaili, as saying that 178 Houthi members were killed or wounded during the past hours, as a result of confrontations with government forces supported by the popular resistance on the Taiz fronts. Al-Nazili accused the Houthis of bombing residential areas west of the city of Taiz on Monday evening, which, he said, led to more civilian casualties, noting that government forces had made field progress on the Sabar fronts."
+    "body": "On Monday, the US State Department announced its approval of a potential deal to sell defense equipment and satellite technology to Saudi Arabia worth $12 billion. The deal includes satellites for early warning of ballistic missiles, ground stations to control them, in addition to training services and technical and logistical support. Washington said that the proposed deal would enhance the security of Saudi Arabia, which is a major ally of the United States outside of NATO. The fighting in Yemen was renewed last July, following the collapse of a truce that had been in effect since 2022, and its intensity increased following the Ansar Allah movement’s control in September of new areas along the Bab al-Mandab Strait and the western coast of Yemen. The Houthis have since launched repeated attacks on targets inside Saudi Arabia, including energy facilities and airports, while the Saudi-led coalition responded with air strikes on areas under the group’s control. The conflict broke out in Yemen in 2014, when the Houthis took control of large areas of the country, including the capital, Sanaa, before a Saudi-led military coalition intervened the following year in support of the internationally recognized government. The conflict resulted in the deaths of hundreds of thousands and caused a severe humanitarian crisis in the country. On the ground, the Saudi-led military coalition announced the implementation of air strikes on Houthi sites in Taiz Governorate, southwest of Yemen, amid escalating confrontations between the group and Yemeni government forces. Coalition forces spokesman Turki Al-Maliki said that the raids targeted Houthi supply sites and gatherings of their members in Taiz, announcing that the air defenses intercepted and destroyed two drones launched by the Houthis towards the Riyadh region. This page contains content from the X website. Your consent is required before viewing any material as it may contain cookies and other technical tools. You may prefer to review X's Cookie Policy and Privacy Policy before consenting. To view the content, select Agree and Complete\nMeanwhile, local Yemeni media quoted the spokesman for the Yemeni Armed Forces, Colonel Majid Al-Nuzaili, as saying that 178 Houthi members were killed or wounded during the past hours, as a result of confrontations with government forces supported by the popular resistance on the Taiz fronts. Al-Nazili accused the Houthis of bombing residential areas west of the city of Taiz on Monday evening, which, he said, led to more civilian casualties, noting that government forces had made field progress on the Sabar fronts. For its part, the Houthi-affiliated \"Al-Masirah\" channel said that seventeen people were killed and thirty others were injured, most of them children, as a result of Saudi raids on the Ahfad Bilal camps in the Yemeni capital, Sana'a."
    }
   }
  },
@@ -5633,11 +5430,11 @@
    "ts": 1797939609000,
    "cat": "سياسة",
    "country": "",
-   "score": 68.86969072222223,
+   "score": 68.48837083333333,
    "verifiedBy": [
     "BBC World"
    ],
-   "verifiedAt": 1797941468815,
+   "verifiedAt": 1797942093493,
    "matches": 1,
    "world": false,
    "realImg": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/584a/live/4acc3850-fde2-11f1-b2ba-512104b4ad08.jpg",
@@ -5839,11 +5636,11 @@
    "ts": 1797932742000,
    "cat": "عالمي",
    "country": "",
-   "score": 74.67319072222222,
+   "score": 74.29187083333333,
    "verifiedBy": [
     "France 24 English"
    ],
-   "verifiedAt": 1797941468814,
+   "verifiedAt": 1797942093492,
    "matches": 1,
    "world": false,
    "realImg": "https://s.france24.com/media/display/d5cefe32-fde8-11f1-a14e-b345180e84f4/w:1280/p:16x9/2026-12-21T095157Z-1870977227-RC28CPA6HKHP-RTRMADP-3-EGYPT-ARCHAEOLOGY-SAQQARA.jpg",
@@ -5879,11 +5676,11 @@
    "ts": 1797931987000,
    "cat": "عالمي",
    "country": "فرنسا",
-   "score": 74.21180183333334,
+   "score": 73.83048194444444,
    "verifiedBy": [
     "France 24 English"
    ],
-   "verifiedAt": 1797941468814,
+   "verifiedAt": 1797942093492,
    "matches": 1,
    "world": true,
    "realImg": "https://s.france24.com/media/display/b47d3c3e-fde9-11f1-8237-b345180e84f4/w:1280/p:16x9/EN-20261222-101025-101155-CS.jpg",
@@ -5961,16 +5758,16 @@
    "ts": 1797931669000,
    "cat": "تكنولوجيا",
    "country": "أمريكا",
-   "score": 56.0174685,
+   "score": 55.63614861111111,
    "verifiedBy": [
     "France 24 English"
    ],
-   "verifiedAt": 1797941468818,
+   "verifiedAt": 1797942093496,
    "matches": 1,
    "world": true,
-   "realImg": "",
+   "realImg": "https://s.france24.com/media/display/8adbd728-fde4-11f1-8c68-dda51d11c6f2/w:1280/p:16x9/EN-20261222-091102-091552-CS.jpg",
    "realVideo": "",
-   "hasRealMedia": false,
+   "hasRealMedia": true,
    "imgLicensed": false,
    "singleSource": true,
    "breaking": true,
@@ -5979,12 +5776,12 @@
    "en": {
     "title": "EU 'regrets' adoption of new US chip export restrictions as China vows 'countermeasures'",
     "summary": "After the US Congress approved a bill that would further curb the export of AI chips, China called the move \"egregious in nature\" and vowed to take countermeasures. Meanwhile the European Union expressed regret at the measure which could affect EU manufacturers of chipmaking equipment like ASML. In this edition, we take a closer look at what China's retaliation could entail, and why Europe has become collateral damage in a US-China confrontation.",
-    "body": "After the US Congress approved a bill that would further curb the export of AI chips, China called the move \"egregious in nature\" and vowed to take countermeasures. Meanwhile the European Union expressed regret at the measure which could affect EU manufacturers of chipmaking equipment like ASML. In this edition, we take a closer look at what China's retaliation could entail, and why Europe has become collateral damage in a US-China confrontation."
+    "body": "One of your browser extensions seems to be blocking the video player from loading. To watch this content, you may need to disable it on this site.\nPlay (04:50 min) From the show Reading time 1 min After the US Congress approved a bill that would further curb the export of AI chips, China called the move \"egregious in nature\" and vowed to take countermeasures. Meanwhile the European Union expressed regret at the measure which could affect EU manufacturers of chipmaking equipment like ASML. In this edition, we take a closer look at what China's retaliation could entail, and why Europe has become collateral damage in a US-China confrontation.\nPage not found The content you requested does not exist or is not available anymore."
    },
    "ar": {
     "title": "الاتحاد الأوروبي \"يأسف\" لاعتماد قيود جديدة على تصدير الرقائق الأمريكية بينما تتعهد الصين باتخاذ \"إجراءات مضادة\"",
     "summary": "وبعد أن وافق الكونجرس الأمريكي على مشروع قانون من شأنه أن يزيد من تقييد تصدير رقائق الذكاء الاصطناعي، وصفت الصين هذه الخطوة بأنها \"فظيعة بطبيعتها\" وتعهدت باتخاذ إجراءات مضادة. وفي الوقت نفسه، أعرب الاتحاد الأوروبي عن أسفه إزاء الإجراء الذي قد يؤثر على الشركات المصنعة لمعدات صناعة الرقائق في الاتحاد الأوروبي مثل ASML. في هذا الإصدار، نلقي نظرة فاحصة على ما يمكن أن يترتب على الانتقام الصيني، ولماذا أصبحت أوروبا",
-    "body": "وبعد أن وافق الكونجرس الأمريكي على مشروع قانون من شأنه أن يزيد من تقييد تصدير رقائق الذكاء الاصطناعي، وصفت الصين هذه الخطوة بأنها \"فظيعة بطبيعتها\" وتعهدت باتخاذ إجراءات مضادة. وفي الوقت نفسه، أعرب الاتحاد الأوروبي عن أسفه إزاء الإجراء الذي قد يؤثر على الشركات المصنعة لمعدات صناعة الرقائق في الاتحاد الأوروبي مثل ASML. في هذه الطبعة، نلقي نظرة فاحصة على ما قد يترتب على الانتقام الصيني، ولماذا تحولت أوروبا إلى أضرار جانبية في المواجهة بين الولايات المتحدة والصين."
+    "body": "يبدو أن أحد ملحقات متصفحك يمنع مشغل الفيديو من التحميل. لمشاهدة هذا المحتوى، قد تحتاج إلى تعطيله على هذا الموقع. عرض (04:50 دقيقة) من العرض مدة القراءة دقيقة واحدة بعد أن وافق الكونجرس الأمريكي على مشروع قانون من شأنه أن يزيد من تقييد تصدير رقائق الذكاء الاصطناعي، وصفت الصين هذه الخطوة بأنها \"فظيعة بطبيعتها\" وتعهدت باتخاذ إجراءات مضادة. وفي الوقت نفسه، أعرب الاتحاد الأوروبي عن أسفه إزاء الإجراء الذي قد يؤثر على الشركات المصنعة لمعدات صناعة الرقائق في الاتحاد الأوروبي مثل ASML. في هذه الطبعة، نلقي نظرة فاحصة على ما قد يترتب على الانتقام الصيني، ولماذا تحولت أوروبا إلى أضرار جانبية في المواجهة بين الولايات المتحدة والصين. لم يتم العثور على الصفحة المحتوى الذي طلبته غير موجود أو لم يعد متاحًا."
    }
   }
  },
@@ -6165,11 +5962,11 @@
    "ts": 1797933088000,
    "cat": "سياسة",
    "country": "",
-   "score": 62.23453661111111,
+   "score": 61.50331527777778,
    "verifiedBy": [
     "Euronews"
    ],
-   "verifiedAt": 1797940897474,
+   "verifiedAt": 1797942093494,
    "matches": 1,
    "world": false,
    "realImg": "https://images.euronews.com/articles/stories/10/04/45/27/1200x675_cmsv2_72afd3b5-aa96-5ba0-8a16-f2fa7ebf7ede-10044527.jpg",
@@ -6178,7 +5975,7 @@
    "imgLicensed": false,
    "singleSource": true,
    "breaking": true,
-   "breakingSince": 1797939378289,
+   "breakingSince": 1797942093494,
    "numbersRemoved": [
     "2027"
    ],
@@ -6407,11 +6204,11 @@
    "ts": 1797933982000,
    "cat": "سياسة",
    "country": "",
-   "score": 79.4309685,
+   "score": 79.04964861111111,
    "verifiedBy": [
     "فرانس 24 عربي"
    ],
-   "verifiedAt": 1797941468814,
+   "verifiedAt": 1797942093492,
    "matches": 1,
    "world": false,
    "realImg": "https://s.france24.com/media/display/027cbbee-fdea-11f1-bee3-216aed18483f/w:1280/p:16x9/AR-20261222-091353-091524-CS.jpg",
@@ -6529,11 +6326,11 @@
    "ts": 1797934228000,
    "cat": "سياسة",
    "country": "ألمانيا",
-   "score": 62.76949472222222,
+   "score": 62.199981944444446,
    "verifiedBy": [
     "Euronews"
    ],
-   "verifiedAt": 1797941156955,
+   "verifiedAt": 1797942093494,
    "matches": 1,
    "world": true,
    "realImg": "https://images.euronews.com/articles/stories/10/04/46/17/1200x675_cmsv2_4a919ded-ec96-527c-84e3-728c63f480a0-10044617.jpg",
@@ -6542,7 +6339,7 @@
    "imgLicensed": false,
    "singleSource": true,
    "breaking": true,
-   "breakingSince": 1797939670325,
+   "breakingSince": 1797942093494,
    "numbersRemoved": [],
    "en": {
     "title": "Germany 'a bit out of training' but no case for restructuring, says economy minister",
@@ -6854,11 +6651,11 @@
    "ts": 1797934710000,
    "cat": "سياسة",
    "country": "إيران",
-   "score": 65.87585738888889,
+   "score": 65.4945375,
    "verifiedBy": [
     "Al Jazeera English"
    ],
-   "verifiedAt": 1797941468815,
+   "verifiedAt": 1797942093493,
    "matches": 1,
    "world": true,
    "realImg": "https://www.aljazeera.com/wp-content/uploads/2026/06/ap_6a4247f9624e2-1782728697.jpg?resize=1920%2C1440",
@@ -7060,11 +6857,11 @@
    "ts": 1797936007000,
    "cat": "سياسة",
    "country": "إسبانيا",
-   "score": 63.85666138888889,
+   "score": 63.287148611111114,
    "verifiedBy": [
     "Euronews"
    ],
-   "verifiedAt": 1797941156955,
+   "verifiedAt": 1797942093494,
    "matches": 1,
    "world": true,
    "realImg": "https://images.euronews.com/articles/stories/10/04/45/91/1200x675_cmsv2_371d0b54-3d40-590c-a02c-390ef8935e17-10044591.jpg",
@@ -7073,7 +6870,7 @@
    "imgLicensed": false,
    "singleSource": true,
    "breaking": true,
-   "breakingSince": 1797940567422,
+   "breakingSince": 1797942093494,
    "numbersRemoved": [
     "23"
    ],
@@ -7102,11 +6899,11 @@
    "ts": 1797936546000,
    "cat": "سياسة",
    "country": "أمريكا",
-   "score": 62.99785738888889,
+   "score": 62.6165375,
    "verifiedBy": [
     "فرانس 24 عربي"
    ],
-   "verifiedAt": 1797941468816,
+   "verifiedAt": 1797942093494,
    "matches": 1,
    "world": true,
    "realImg": "https://s.france24.com/media/display/c1bef4c8-fdee-11f1-8a4e-c96e65c7c051/w:1280/p:16x9/capture-2b6b1cb9.jpg",
@@ -7142,11 +6939,11 @@
    "ts": 1797936790000,
    "cat": "صحة",
    "country": "روسيا",
-   "score": 59.1469685,
+   "score": 58.76564861111111,
    "verifiedBy": [
     "سكاي نيوز عربية"
    ],
-   "verifiedAt": 1797941468817,
+   "verifiedAt": 1797942093495,
    "matches": 1,
    "world": true,
    "realImg": "https://www.skynewsarabia.com/images/v4/2026/06/17/1875672/1200/630/1-1875672.jpg",
@@ -7306,12 +7103,12 @@
    "ts": 1797935454000,
    "cat": "سياسة",
    "country": "إيران",
-   "score": 62.33052405555556,
+   "score": 61.94920416666667,
    "verifiedBy": [
     "القدس العربي دولي",
     "الأناضول"
    ],
-   "verifiedAt": 1797941468816,
+   "verifiedAt": 1797942093494,
    "matches": 3,
    "world": true,
    "realImg": "https://cdn.alquds.com/uploads/7e601a7f83184ab16a8a39e4cb5a6d81.jpg",
@@ -7475,12 +7272,12 @@
    "ts": 1797936851000,
    "cat": "سياسة",
    "country": "أمريكا",
-   "score": 67.18424627777777,
+   "score": 66.80292638888889,
    "verifiedBy": [
     "Al Jazeera English",
     "NYT World"
    ],
-   "verifiedAt": 1797941468815,
+   "verifiedAt": 1797942093493,
    "matches": 2,
    "world": true,
    "realImg": "https://www.aljazeera.com/wp-content/uploads/2026/12/ap_6b2a3c5015892-1797930064.jpg?resize=1920%2C1440",
@@ -7499,7 +7296,7 @@
    "ar": {
     "title": "إيران تلوم الولايات المتحدة على الضربة التي أسفرت عن مقتل ثلاثة إيرانيين وعراقي",
     "summary": "وأدان رئيس الوزراء العراقي الهجوم على مركبة مدنية ووصفه بأنه انتهاك لسيادة البلاد، لكنه لم يذكر الجهة التي قد تكون مسؤولة.",
-    "body": "ألقت إيران باللوم على الولايات المتحدة في هجوم بطائرة بدون طيار على مركبة في جنوب العراق أدى إلى مقتل ثلاثة إيرانيين وقائد في جماعة كتائب حزب الله العراقية المسلحة، فيما توعد رئيس الأمن الإيراني \"بالانتقام المؤلم\". واتهمت وزارة الخارجية الإيرانية، في بيان لها، الثلاثاء، الولايات المتحدة بتنفيذ “هجوم إرهابي” و”انتهاك صارخ لسيادة العراق وسلطته الوطنية”. وقالت الوزارة إن إيران “ستستخدم كل الوسائل والقدرات المتاحة للدفاع عن حقوقها ومصالحها” ضد الولايات المتحدة و”المتواطئين معها”، ودعت إلى إجراء تحقيق فوري في جميع جوانب الهجوم الذي وقع مساء الاثنين. وقال البيان أيضًا إن الضربة أظهرت الحاجة إلى تعزيز “القدرات الدفاعية والعسكرية لدول المنطقة” لمواجهة الولايات المتحدة وإسرائيل. واتهم محسن رضائي، أمين المجلس الأعلى للأمن القومي الإيراني، أعداء إيران بالتحول إلى \"الاغتيالات المتسرعة\" بعد هزيمتهم في ساحة المعركة. وجاء الهجوم بعد يوم من مقتل كيميائي في انفجار بمنطقة صفدشت غربي العاصمة طهران. وقالت رانيا قاسمي من قناة الجزيرة، في تقرير من طهران، إن الهجوم في العراق يمكن اعتباره عودة إلى حرب الظل التي تشن من خلال الاغتيالات والتوقف عن مواجهة كاملة ومباشرة مع إيران. \"السؤال هو: كيف ستتعامل طهران مع هذا؟ هل سترد في نفس المنطقة الرمادية؟\" قالت. وذكر قاسمي أن القنصل العام الإيراني في البصرة جنوبي العراق قال للتلفزيون الإيراني إن الإيرانيين الثلاثة توفوا متأثرين بجراحهم بعد انفجار سيارة. وقد ذهب وفد قنصلي إلى مكان الحادث، ويعمل المسؤولون مع السلطات العراقية لتحديد السبب والتأكد من هويات الضحايا. وقال سامر يوسف مراسل الجزيرة في بغداد إن السيارة كانت مسافرة من كربلاء إلى البصرة عندما تعرضت للقصف في منطقة البطحاء بمحافظة ذي قار مساء الاثنين. وأضاف نقلا عن خلية الإعلام الأمني ​​العراقية أن السائق نجا ويتلقى العلاج. وذكرت كتائب حزب الله أسماء الأشخاص الأربعة الذين قتلوا في بيان مقتضب وألقت باللوم على الولايات المتحدة وإسرائيل في الهجوم “الغادر”. وعرفتهم بأنهم أبو المجتبى ومجتبى عظيمي ويوسف بورصة ومصطفى سراج، دون أن تحدد جنسياتهم. وقال مسؤولون أمريكيون، تحدثوا شريطة عدم الكشف عن هوياتهم، لموقع أكسيوس الإخباري الأمريكي، إن القوات الأمريكية نفذت الهجوم. ووصف رئيس الوزراء العراقي علي الزيدي الهجوم بأنه “انتهاك صارخ” للقانون الدولي وأمر بإجراء تحقيق. وقال يوسف: \"قالت كتلة بدر النيابية إن الإيرانيين كانوا مستشارين دون تحديد هوية أو طبيعة هؤلاء المستشارين أو الجهة التي يتبعون لها بالتحديد\". وأضاف أن \"تنسيقية الإطار\"، وهي تحالف من الأحزاب الشيعية يشكل الكتلة الأكبر في البرلمان العراقي، \"طالبت أيضا بالكشف عن ملابسات هذه الحادثة وعدم تكرارها\". وأضاف يوسف أن الإضراب يأتي وسط توترات بين الحكومة والفصائل المسلحة بشأن نزع السلاح. وتقول الفصائل إن الاحتلال الأمريكي للعراق مستمر من خلال سيطرته على أجواء البلاد. وقال بسام القزويني، المحلل السياسي في بغداد، لقناة الجزيرة: “العراق الآن في وضع حرج”. وقال إن وجود أهداف عالية القيمة في البلاد أعطى الولايات المتحدة أو إسرائيل ذريعة لتنفيذ ضربات، كما أدى التدخل الإيراني والأمريكي إلى تقويض سيادة العراق. وقال هادي أفقهي، الدبلوماسي الإيراني السابق، إن وجود مستشارين إيرانيين في العراق ليس بالأمر غير المعتاد. وقال لقناة الجزيرة من طهران: \"كل دولة لديها مستشارون وخبراء عسكريون وخبراء ثقافيون وسفراء. وهذا أمر طبيعي\". \"أليس لدى أمريكا الآن مستشارون عسكريون هناك؟\"\nوأضاف أن “السيادة العراقية ستبقى منقوصة ما لم تتوقف أميركا عن انتهاك هذا المجال الجوي”. وقال أفقهي إن الحكومة العراقية، حكومة وشعبا وبرلمانا، لهم \"الحق في مطالبة أمريكا بوقف\" سيطرتها على المجال الجوي للبلاد، كما يحق لبغداد الحصول على أسلحة لجيشها."
+    "body": "ألقت إيران باللوم على الولايات المتحدة في هجوم بطائرة بدون طيار على مركبة في جنوب العراق أدى إلى مقتل ثلاثة إيرانيين وقائد في جماعة كتائب حزب الله العراقية المسلحة، فيما توعد رئيس الأمن الإيراني \"بالانتقام المؤلم\". واتهمت وزارة الخارجية الإيرانية، في بيان لها، الثلاثاء، الولايات المتحدة بتنفيذ “هجوم إرهابي” و”انتهاك صارخ لسيادة العراق وسلطته الوطنية”. وقالت الوزارة إن إيران “ستستخدم كل الوسائل والقدرات المتاحة للدفاع عن حقوقها ومصالحها” ضد الولايات المتحدة و”المتواطئين معها”، ودعت إلى إجراء تحقيق فوري في جميع جوانب الهجوم الذي وقع مساء الاثنين. وقال البيان أيضًا إن الضربة أظهرت الحاجة إلى تعزيز “القدرات الدفاعية والعسكرية لدول المنطقة” لمواجهة الولايات المتحدة وإسرائيل. واتهم محسن رضائي، أمين المجلس الأعلى للأمن القومي الإيراني، أعداء إيران بالتحول إلى \"الاغتيالات المتسرعة\" بعد هزيمتهم في ساحة المعركة. وجاء الهجوم بعد يوم من مقتل كيميائي في انفجار بمنطقة صفدشت غربي العاصمة طهران. وقالت رانيا قاسمي من قناة الجزيرة، في تقرير من طهران، إن الهجوم في العراق يمكن اعتباره عودة إلى حرب الظل التي تشن من خلال الاغتيالات والتوقف عن مواجهة كاملة ومباشرة مع إيران. \"السؤال هو: كيف ستتعامل طهران مع هذا؟ هل سترد في نفس المنطقة الرمادية؟\" قالت. وذكر قاسمي أن القنصل العام الإيراني في البصرة جنوبي العراق قال للتلفزيون الإيراني إن الإيرانيين الثلاثة توفوا متأثرين بجراحهم بعد انفجار سيارة. وقد ذهب وفد قنصلي إلى مكان الحادث، ويعمل المسؤولون مع السلطات العراقية لتحديد السبب والتأكد من هويات الضحايا. وقال سامر يوسف مراسل الجزيرة في بغداد إن السيارة كانت مسافرة من كربلاء إلى البصرة عندما تعرضت للقصف في منطقة البطحاء بمحافظة ذي قار مساء الاثنين. وأضاف نقلا عن خلية الإعلام الأمني ​​العراقية أن السائق نجا ويتلقى العلاج. وذكرت كتائب حزب الله أسماء الأشخاص الأربعة الذين قتلوا في بيان مقتضب وألقت باللوم على الولايات المتحدة وإسرائيل في الهجوم “الغادر”. وعرفتهم بأنهم أبو المجتبى ومجتبى عظيمي ويوسف بورصة ومصطفى سراج، دون أن تحدد جنسياتهم. وقال مسؤولون أمريكيون، تحدثوا شريطة عدم الكشف عن هوياتهم، لموقع أكسيوس الإخباري الأمريكي، إن القوات الأمريكية نفذت الهجوم. ووصف رئيس الوزراء العراقي علي الزيدي الهجوم بأنه “انتهاك صارخ” للقانون الدولي وأمر بإجراء تحقيق. وقال يوسف: \"قالت كتلة بدر النيابية إن الإيرانيين كانوا مستشارين دون تحديد هوية أو طبيعة هؤلاء المستشارين أو الجهة التي يتبعون لها بالتحديد\". وأضاف أن \"تنسيقية الإطار\"، وهي تحالف من الأحزاب الشيعية يشكل الكتلة الأكبر في البرلمان العراقي، \"طالبت أيضا بالكشف عن ملابسات هذه الحادثة وعدم تكرارها\". وأضاف يوسف أن الإضراب يأتي وسط توترات بين الحكومة والفصائل المسلحة بشأن نزع السلاح. وتقول الفصائل إن الاحتلال الأمريكي للعراق مستمر من خلال سيطرته على أجواء البلاد. وقال بسام القزويني، المحلل السياسي في بغداد، لقناة الجزيرة: “العراق الآن في وضع حرج”. وقال إن وجود أهداف عالية القيمة في البلاد أعطى الولايات المتحدة أو إسرائيل ذريعة لتنفيذ ضربات، كما أدى التدخل الإيراني والأمريكي إلى تقويض سيادة العراق. وقال هادي أفقهي، الدبلوماسي الإيراني السابق، إن وجود مستشارين إيرانيين في العراق ليس بالأمر غير المعتاد. وقال لقناة الجزيرة من طهران: \"كل دولة لديها مستشارون وخبراء عسكريون وخبراء ثقافيون وسفراء. وهذا أمر طبيعي\". \"أليس لدى أمريكا الآن مستشارون عسكريون هناك؟\"\nوأضاف أن “السيادة العراقية تظل ناقصة ما لم تتوقف أمريكا عن انتهاك هذا المجال الجوي”. وقال أفقهي إن الحكومة العراقية، حكومة وشعبا وبرلمانا، لها \"الحق في مطالبة أمريكا بوقف\" سيطرتها على المجال الجوي للبلاد، كما يحق لبغداد الحصول على أسلحة لجيشها."
    }
   }
  },
@@ -7516,12 +7313,12 @@
    "ts": 1797937385000,
    "cat": "سياسة",
    "country": "أمريكا",
-   "score": 63.51057961111111,
+   "score": 63.12925972222222,
    "verifiedBy": [
     "فرانس 24 عربي",
     "سكاي نيوز عربية"
    ],
-   "verifiedAt": 1797941468816,
+   "verifiedAt": 1797942093494,
    "matches": 3,
    "world": true,
    "realImg": "https://s.france24.com/media/display/ca6cb0b4-fdf4-11f1-bef0-c96e65c7c051/w:1280/p:16x9/AR-20261222-100929-101111-CS.jpg",
@@ -7640,12 +7437,12 @@
    "ts": 1797937607000,
    "cat": "عربي",
    "country": "اليمن",
-   "score": 57.64624627777778,
+   "score": 57.26492638888889,
    "verifiedBy": [
     "القدس العربي دولي",
     "الجزيرة نت"
    ],
-   "verifiedAt": 1797941468817,
+   "verifiedAt": 1797942093496,
    "matches": 2,
    "world": true,
    "realImg": "https://cdn.alquds.com/uploads/dba5fe3ac132501435daa19bc046d575.jpg",
@@ -7664,7 +7461,7 @@
    "en": {
     "title": "Abi Marzouk's appeal regarding Taiz sparks controversy and is followed by responses from Ansar Allah and an official Hamas statement",
     "summary": "An appeal by Hamas leader Musa Abu Marzouk to the Houthi group not to impose a siege on Taiz sparked a digital controversy, and the group denied this. The movement then issued a statement praising Yemen and “Ansar Allah” and calling for dialogue without mentioning Taiz.",
-    "body": "An appeal launched by the Deputy Chairman of Hamas abroad, Dr. Musa Abu Marzouk, through his personal accounts, sparked widespread interaction on social media platforms. In it, he called on the leadership of the Ansar Allah group not to impose a siege on the Yemeni city of Taiz or to cut off the supplies of water, food, medicine, and fuel to its residents. Abu Marzouk emphasized that civilians should not become victims of political and military conflicts. He stressed that protecting their lives and dignity represents a humanitarian and moral responsibility that does not waive, even in times of war. The Hamas leader explained that he received calls from Yemeni figures who conveyed to him the suffering of the residents of Taiz. He recalled the siege that the Gaza Strip is experiencing and pointed out that depriving people of basic needs is a form of murder. Abu Marzouk stressed the need to adhere to international laws and norms that protect civilians. He cited the prophetic commandments that forbid killing women and children, destroying trees, and demolishing buildings. He called for ensuring the flow of water, food, medicine and fuel to the people of Taiz and not using the needs of civilians as a means of pressure. He stressed that the lives and dignity of about two million Yemenis outweigh all other considerations. Abu Marzouk expressed his hope to stop the war and called on the Yemeni parties to dialogue and understanding for the sake of national reconciliation that preserves Yemen’s unity and sovereignty. He stressed that Yemen deserves peace and that its people deserve to live in dignity. A member of the Ansar Allah political bureau, Muhammad Al-Bukhaiti, responded to the appeal in a video clip. He stressed that the Sanaa government does not impose any blockade that prevents the entry of food, medicine, fuel and water into Taiz and that it is making efforts to ensure continued supplies. Al-Bukhaiti called on Abu Marzouk to verify the facts before making statements. Digital reactions varied between supporters of Abi Marzouk’s position and others who see the need for a broader reading of the field situation in Taiz. The Hamas movement issued an official statement in which it affirmed its pride in the positions of the Yemeni people, led by Ansar Allah, in supporting Palestine. The movement renewed its concern for the security, stability and unity of Yemen and considered the strength of Yemen to be the strength of Palestine."
+    "body": "An appeal launched by the Deputy Chairman of Hamas abroad, Dr. Musa Abu Marzouk, through his personal accounts, sparked widespread interaction on social media platforms. In it, he called on the leadership of the Ansar Allah group not to impose a siege on the Yemeni city of Taiz or to cut off the supplies of water, food, medicine, and fuel to its residents. Abu Marzouk emphasized that civilians should not become victims of political and military conflicts. He stressed that protecting their lives and dignity represents a humanitarian and moral responsibility that does not waive, even in times of war. The Hamas leader explained that he received calls from Yemeni figures who conveyed to him the suffering of the residents of Taiz. He recalled the siege that the Gaza Strip is experiencing and pointed out that depriving people of basic needs is a form of murder. Abu Marzouk stressed the need to adhere to international laws and norms that protect civilians. He cited the prophetic commandments that forbid killing women and children, destroying trees, and demolishing buildings. He called for ensuring the flow of water, food, medicine and fuel to the people of Taiz and not using the needs of civilians as a means of pressure. He stressed that the lives and dignity of about two million Yemenis outweigh all other considerations. Abu Marzouk expressed his hope to stop the war and called on the Yemeni parties to dialogue and understanding for the sake of national reconciliation that preserves Yemen’s unity and sovereignty. He stressed that Yemen deserves peace and that its people deserve to live in dignity. Member of the Ansar Allah political bureau, Muhammad Al-Bukhaiti, responded to the appeal in a video clip. He stressed that the Sanaa government does not impose any blockade that prevents the entry of food, medicine, fuel and water into Taiz and that it is making efforts to ensure continued supplies. Al-Bukhaiti called on Abu Marzouk to verify the facts before making statements. Digital reactions varied between supporters of Abi Marzouk’s position and others who see the need for a broader reading of the field situation in Taiz. The Hamas movement issued an official statement in which it affirmed its pride in the positions of the Yemeni people, led by Ansar Allah, in supporting Palestine. The movement renewed its concern for the security, stability and unity of Yemen and considered the strength of Yemen to be the strength of Palestine."
    }
   }
  },
@@ -7681,12 +7478,12 @@
    "ts": 1797938546000,
    "cat": "اقتصاد",
    "country": "الصين",
-   "score": 66.22007961111112,
+   "score": 65.83875972222222,
    "verifiedBy": [
     "سكاي نيوز عربية",
     "الشرق الأوسط"
    ],
-   "verifiedAt": 1797941468815,
+   "verifiedAt": 1797942093493,
    "matches": 6,
    "world": true,
    "realImg": "https://www.skynewsarabia.com/images/v1/2025/12/09/1838967/1200/630/1-1838967.jpeg",
@@ -7722,12 +7519,12 @@
    "ts": 1797938410000,
    "cat": "اقتصاد",
    "country": "الصين",
-   "score": 66.1369685,
+   "score": 65.75564861111111,
    "verifiedBy": [
     "سكاي نيوز عربية",
     "الشرق الأوسط"
    ],
-   "verifiedAt": 1797941468815,
+   "verifiedAt": 1797942093493,
    "matches": 2,
    "world": true,
    "realImg": "https://www.skynewsarabia.com/images/v1/2026/12/22/1912909/1200/630/1-1912909.JPG",
@@ -7763,11 +7560,11 @@
    "ts": 1797935951000,
    "cat": "اقتصاد",
    "country": "",
-   "score": 61.63424627777778,
+   "score": 61.25292638888889,
    "verifiedBy": [
     "الأناضول"
    ],
-   "verifiedAt": 1797941468816,
+   "verifiedAt": 1797942093494,
    "matches": 2,
    "world": false,
    "realImg": "https://web-cdnprod.aa.com.tr/uploads/Contents/2026/12/22/thumbs_b_c_de711388ac53f43efc51f3a82c532fd5.jpg",
@@ -7849,11 +7646,11 @@
    "ts": 1797935966000,
    "cat": "عربي",
    "country": "الإمارات",
-   "score": 55.64341294444444,
+   "score": 55.26209305555555,
    "verifiedBy": [
     "الأناضول"
    ],
-   "verifiedAt": 1797941468818,
+   "verifiedAt": 1797942093496,
    "matches": 1,
    "world": true,
    "realImg": "https://web-cdnprod.aa.com.tr/uploads/Contents/2026/12/22/thumbs_b_c_4f2bb505629448e796c37b8b60071dc6.jpg",
@@ -8010,11 +7807,11 @@
    "ts": 1797939036000,
    "cat": "عربي",
    "country": "إسرائيل",
-   "score": 60.51952405555556,
+   "score": 60.13820416666667,
    "verifiedBy": [
     "سكاي نيوز عربية"
    ],
-   "verifiedAt": 1797941468816,
+   "verifiedAt": 1797942093494,
    "matches": 1,
    "world": true,
    "realImg": "https://www.skynewsarabia.com/images/v3/2025/11/09/1832636/1200/630/1-1832636.jpg",
@@ -8256,11 +8053,11 @@
    "ts": 1797939041000,
    "cat": "فن",
    "country": "الصين",
-   "score": 57.7107725,
+   "score": 57.14125972222222,
    "verifiedBy": [
     "Euronews"
    ],
-   "verifiedAt": 1797941156956,
+   "verifiedAt": 1797942093496,
    "matches": 1,
    "world": true,
    "realImg": "https://images.euronews.com/articles/stories/10/04/47/32/1200x675_cmsv2_269735b2-9ae7-5a9e-908f-1937a382c8d5-10044732.jpg",
@@ -8269,7 +8066,7 @@
    "imgLicensed": false,
    "singleSource": true,
    "breaking": true,
-   "breakingSince": 1797939378289,
+   "breakingSince": 1797942093496,
    "numbersRemoved": [
     "2026"
    ],
@@ -8340,11 +8137,11 @@
    "ts": 1797939763000,
    "cat": "رياضة",
    "country": "الصين",
-   "score": 42.963801833333335,
+   "score": 42.582481944444446,
    "verifiedBy": [
     "الشرق الأوسط"
    ],
-   "verifiedAt": 1797941468820,
+   "verifiedAt": 1797942093498,
    "matches": 1,
    "world": true,
    "realImg": "https://static.srpcdigital.com/styles/1200x600/public/2026-12/1921039.jpeg.webp?VersionId=7sj1swGeHapDSYLt4hQ48tpuNJGqpN1V",
@@ -8424,11 +8221,11 @@
    "ts": 1797938840000,
    "cat": "تكنولوجيا",
    "country": "أمريكا",
-   "score": 60.39974627777778,
+   "score": 60.01842638888889,
    "verifiedBy": [
     "France 24 English"
    ],
-   "verifiedAt": 1797941468817,
+   "verifiedAt": 1797942093495,
    "matches": 1,
    "world": true,
    "realImg": "https://s.france24.com/media/display/66429262-fdf8-11f1-992a-c96e65c7c051/w:1280/p:16x9/EN-20261222-111012-111210-CS.jpg",
@@ -8464,13 +8261,13 @@
    "ts": 1797940331000,
    "cat": "اقتصاد",
    "country": "",
-   "score": 64.31091294444445,
+   "score": 63.92959305555556,
    "verifiedBy": [
     "الأناضول",
     "الجزيرة نت",
     "الشرق الأوسط"
    ],
-   "verifiedAt": 1797941468815,
+   "verifiedAt": 1797942093493,
    "matches": 4,
    "world": false,
    "realImg": "https://web-cdnprod.aa.com.tr/uploads/Contents/2026/12/22/thumbs_b_c_b859d83afc5c67f2de5d5efe943acc14.jpg",
@@ -8591,12 +8388,12 @@
    "ts": 1797937259000,
    "cat": "اقتصاد",
    "country": "",
-   "score": 63.433579611111114,
+   "score": 63.052259722222225,
    "verifiedBy": [
     "Hellenic Shipping News",
     "gCaptain"
    ],
-   "verifiedAt": 1797941468816,
+   "verifiedAt": 1797942093494,
    "matches": 2,
    "world": false,
    "realImg": "",
@@ -8632,11 +8429,11 @@
    "ts": 1797939955000,
    "cat": "عالمي",
    "country": "أمريكا",
-   "score": 63.08113516666667,
+   "score": 62.69981527777778,
    "verifiedBy": [
     "Al Jazeera English"
    ],
-   "verifiedAt": 1797941468816,
+   "verifiedAt": 1797942093494,
    "matches": 1,
    "world": true,
    "realImg": "https://www.aljazeera.com/wp-content/uploads/2026/12/AP26349831766153-1797939554.jpg?resize=1920%2C1440",
@@ -8757,11 +8554,11 @@
    "ts": 1797940829000,
    "cat": "فن",
    "country": "",
-   "score": 57.61524627777778,
+   "score": 57.23392638888889,
    "verifiedBy": [
     "الشرق الأوسط"
    ],
-   "verifiedAt": 1797941468817,
+   "verifiedAt": 1797942093496,
    "matches": 1,
    "world": false,
    "realImg": "https://static.srpcdigital.com/styles/1200x600/public/2026-12/1921080.jpeg.webp?VersionId=RAqgIlBvLpCAndW8FJzXXjTsedXectX3",
@@ -8797,11 +8594,11 @@
    "ts": 1797929836000,
    "cat": "رياضة",
    "country": "",
-   "score": 56.08549472222222,
+   "score": 55.515981944444434,
    "verifiedBy": [
     "الجزيرة نت"
    ],
-   "verifiedAt": 1797941156957,
+   "verifiedAt": 1797942093496,
    "matches": 1,
    "world": false,
    "realImg": "https://www.aljazeera.net/wp-content/uploads/2025/06/2220172808-1750104738.jpg?resize=1920%2C1440",
@@ -8810,7 +8607,7 @@
    "imgLicensed": false,
    "singleSource": true,
    "breaking": true,
-   "breakingSince": 1797941156957,
+   "breakingSince": 1797942093496,
    "numbersRemoved": [],
    "ar": {
     "title": "شرط وحيد يفصل الأهلي عن استعادة هدافه السابق وسام أبو علي",
@@ -8879,11 +8676,11 @@
    "ts": 1797936042000,
    "cat": "سياسة",
    "country": "إيران",
-   "score": 65.6898573888889,
+   "score": 65.3085375,
    "verifiedBy": [
     "NYT World"
    ],
-   "verifiedAt": 1797941468815,
+   "verifiedAt": 1797942093493,
    "matches": 1,
    "world": true,
    "realImg": "",
@@ -9025,6 +8822,210 @@
     "title": "Somalia.. The battles of Wajid and Baidoa reshuffle the cards of government in the southwest",
     "summary": "The governance crisis is escalating in the southwestern state of Somalia after the former president of the state announced that his forces had recently taken control of the city of Wajid, amid escalating disputes with Mogadishu over elections and the distribution of power.",
     "body": "The power struggle escalated in the southwestern state of Somalia following the announcement by the former president of the state, Abdulaziz Hassan Mohamed (Liftagrin), that forces loyal to him had taken control of the city of Wajid in Bakool Governorate on December 20. This development brings to the fore the dispute over the legitimacy of the regional leadership, in light of Leftagrin’s efforts to return to power and the escalation of confrontations with forces loyal to the federal government, according to what was reported during the “Noon Issue” segment on Al Jazeera. The entry of Wajid represents a new development in the state’s crisis, as it is the sixth city that supporters of the former president have declared control over within 3 months. The background to the confrontations is due to Fataghrin’s rejection of the elections organized by the central government in the middle of this year, in which the current president of the state, Adam Madobe, won. This development gains its political importance from Wajid’s location as the second largest city in Bakool Province, and from the expansion of the disputed areas between the two parties. While Leftagrin announced the restoration of security and order in the city, the French news agency reported different stories about its control, including pro-government forces denying its fall. Journalist and political analyst Hussein Abdel Adam believes that the confrontations have come to reflect the former president’s efforts to restore the state’s authority, after the influence of his supporters expanded in Bay Governorate, including the city of Baidoa, which represents the administrative center of the state. He estimated - in his interview with the \"Noon Issue\" segment - that Fatagrin supporters control about 90% of Baidoa, without this meaning the transfer of regional authority to them. Abdul Adam links these developments to the approaching electoral elections for the central government, considering that Leftagrin seeks to resolve his political dispute before their due date. The political repercussions extend beyond the borders of South West State, according to Abdul Adam, who monitors similar tensions in Hirshabelle State, located north of Mogadishu, which includes Hiran and Middle Shabelle governorates. This is based on the escalation of confrontations between tribal forces and forces loyal to the federal government in Hiran, as well as tensions in the coastal city of Marka. The political analyst links these tensions to the disputes that accompanied the organization of direct elections in the states of South West and Hirshabelle, as they resulted in the victory of candidates supported by the central government, according to his assessment, which deepened the feeling of some tribal components that they are no longer represented in government to the extent they aspire to. Abd Adam distinguishes between tribal affiliation as a means of mobilizing supporters, and the struggle for rule as the primary goal of confrontations. He believes that resorting to tribal mobilization, in this context, is linked to the competition of local forces for political influence, and not to tribal disputes isolated from the election crisis and the relationship between Mogadishu and the states. These developments come at a time when the state of southwest Somalia is witnessing a worsening governance crisis and violent armed confrontations, concentrated in the city of Baidoa and its environs between federal government forces and forces loyal to the former state governor of Fatagrin, against the backdrop of disputes over constitutional amendments and the extension of electoral mandates. These developments on the ground raised widespread regional and international concern, amid warnings of catastrophic humanitarian repercussions, as the battles caused the displacement of tens of thousands, damage to vital facilities, and the cessation of relief flights in an area already suffering from drought and food insecurity."
+   }
+  }
+ },
+ {
+  "id": "b78c72211b",
+  "title": "رئيس الوزراء الإسرائيلي الجديد آيزنكوت سيلتقي ترامب للمرة الأولى، مع وضع إيران على رأس جدول الأعمال",
+  "label": "سياسة، إيران",
+  "cat": "سياسة",
+  "ts": 1797941460000,
+  "s": {
+   "link": "https://www.bbc.co.uk/news/articles/cmn003y2p407o?at_medium=RSS&at_campaign=rss",
+   "src": "BBC Middle East",
+   "lang": "en",
+   "ts": 1797941460000,
+   "cat": "سياسة",
+   "country": "إيران",
+   "score": 68.6195375,
+   "verifiedBy": [
+    "BBC Middle East",
+    "France 24 English"
+   ],
+   "verifiedAt": 1797942093492,
+   "matches": 5,
+   "world": true,
+   "realImg": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/d962/live/58cc9160-fe01-11f1-b16b-6d56b4275ee4.jpg",
+   "realVideo": "",
+   "hasRealMedia": true,
+   "imgLicensed": false,
+   "singleSource": false,
+   "breaking": false,
+   "breakingSince": 0,
+   "numbersRemoved": [],
+   "en": {
+    "title": "New Israeli PM Eisenkot to meet Trump for first time, with Iran high on agenda",
+    "summary": "Gadi Eisenkot is heading to Florida for his first overseas visit as Israel's new prime minister, where he is due to meet US President Donald Trump on Tuesday in a bid to strengthen ties with Israel's closest ally. But he faces a major challenge: Israel's international reputation has been severely damaged after years of Benjamin Netanyahu's far-right government. Amid accusations of genocide in Gaza, rising settler violence in the West Bank and a failed war with Iran, public support for Israel in the US has fallen to its lowest level on record. Bryan Quinn reports.",
+    "body": "Israel's new Prime Minister Gadi Eisenkot is in Florida on Tuesday to meet US President Donald Trump for the first time since taking power 12 days ago.\nIt comes amid heightened tension in the Middle East, with possible further strikes against Iran top of the agenda. Like Trump, Eisenkot appears less eager than his predecessor Benjamin Netanyahu to quickly resume attacks.\nBut the new PM made clear ahead of the visit that there would be no change in policy in general towards Iran.\n\"My uncompromising position for decades has been that Iran must not possess nuclear weapons,\" he said, \"and we will do everything in our power to prevent Iran from acquiring nuclear and unconventional weapons.\"\nThe two leaders are also expected to discuss how to move forward with Trump's 20-point peace plan for Gaza.\nEisenkot has previously insisted reconstruction there cannot begin until Hamas has been disarmed, and has ruled out withdrawing troops in the foreseeable future - steps that are cornerstones of Trump's plan.\nSince Eisenkot took office, around 50 Palestinians, including women and children, have been killed in Israeli attacks, according to health officials in Gaza.\nMeanwhile, nearly 1.4 million people are living in tents and makeshift shelters, according to the UN, with tens of thousands of families struggling to protect themselves from the bitter cold and repeated flooding.\nFor Donald Trump, who called Eisenkot to congratulate him the evening he was sworn in, inviting him to the US, diplomacy is often personal.\nFor much of his presidency, America's relationship with Israel has been closely intertwined with his relationship with one man: Benjamin Netanyahu.\nOn Tuesday, Trump will sit down with a very different Israeli prime minister in Gadi Eisenkot.\nThis is not an official visit to the White House or a bilateral meeting on the sidelines of an international summit. Eisenkot will not even spend the night in Florida, planning to fly back to Israel immediately after the meeting at Trump's Mar-a-Lago resort.\nBut establishing a rapport with Trump is important to Eisenkot as he attempts to convince Israelis that their country is on a new trajectory after years of division and conflict.\nLess than two weeks into office, Eisenkot faces violent anti-government protests, a fragile minority government and the challenge of improving Israel's international standing.\nTrump is dealing with the fallout from bruising midterm elections, an unpopular war with Iran and unfinished diplomatic projects.\nNetanyahu has encouraged the protests and wants to see the new government collapse. He and his supporters question its legitimacy because of its reliance on parliamentary support from Israel's Arab-led parties.\nA successful meeting with Trump would help reassure Israelis that Netanyahu's departure has not jeopardised their country's most important strategic relationship.\nThe costly conflict with Iran has compounded the concerns of Americans around affordability, while US military support for Israel faces growing scrutiny over the humanitarian crisis in Gaza and settler violence in the occupied West Bank.\nIsrael's $38bn (£28bn) 10-year US military assistance agreement runs until 2028.\nBut with Democrats preparing to take control of Congress, Eisenkot faces the broader challenge of rebuilding the bipartisan support Israel once enjoyed in Washington.\nTrump and Netanyahu's relationship was close, complex and at times fraught.\nTrump delivered major diplomatic and military gains for Israel, but the two clashed over Israeli strikes on Iran following a US-brokered ceasefire in June 2025, and Israel's strike targeting Hamas leaders in Qatar.\nThis year's war with Iran became another source of friction, with Netanyahu pressing a reluctant Trump for renewed military action.\nA senior Israeli official told the American news website Axios that Eisenkot intends to offer Trump a more straightforward partnership and is expected to tell him: \"I will say what I mean and mean what I say"
+   },
+   "ar": {
+    "title": "رئيس الوزراء الإسرائيلي الجديد آيزنكوت سيلتقي ترامب للمرة الأولى، مع وضع إيران على رأس جدول الأعمال",
+    "summary": "يتوجه غادي آيزنكوت إلى فلوريدا في أول زيارة خارجية له كرئيس وزراء إسرائيلي جديد، حيث من المقرر أن يلتقي بالرئيس الأمريكي دونالد ترامب يوم الثلاثاء في محاولة لتعزيز العلاقات مع أقرب حلفاء إسرائيل. لكنه يواجه تحدياً كبيراً: لقد تضررت سمعة إسرائيل الدولية بشدة بعد سنوات من حكومة بنيامين نتنياهو اليمينية المتطرفة. وسط اتهامات بالإبادة الجماعية في غزة",
+    "body": "وصل رئيس الوزراء الإسرائيلي الجديد غادي آيزنكوت إلى فلوريدا يوم الثلاثاء للقاء الرئيس الأمريكي دونالد ترامب للمرة الأولى منذ توليه السلطة قبل 12 يومًا. ويأتي ذلك وسط تصاعد التوتر في الشرق الأوسط، مع احتمال شن ضربات أخرى ضد إيران على رأس جدول الأعمال. ومثل ترامب، يبدو آيزنكوت أقل حماسا من سلفه بنيامين نتنياهو لاستئناف الهجمات بسرعة. لكن رئيس الوزراء الجديد أوضح قبل الزيارة أنه لن يكون هناك تغيير في السياسة بشكل عام تجاه إيران. وقال: \"موقفي المتشدد منذ عقود هو أنه يجب على إيران ألا تمتلك أسلحة نووية، وسنبذل كل ما في وسعنا لمنع إيران من الحصول على أسلحة نووية وغير تقليدية\".\nومن المتوقع أيضًا أن يناقش الزعيمان كيفية المضي قدمًا في خطة ترامب المكونة من 20 نقطة للسلام في غزة. وكان آيزنكوت قد أصر في السابق على أن إعادة الإعمار هناك لا يمكن أن تبدأ إلا بعد نزع سلاح حماس، واستبعد سحب القوات في المستقبل المنظور – وهي الخطوات التي تشكل حجر الزاوية في خطة ترامب. منذ أن تولى آيزنكوت منصبه، قُتل حوالي 50 فلسطينيًا، بينهم نساء وأطفال، في الهجمات الإسرائيلية، وفقًا لمسؤولي الصحة في غزة. وفي الوقت نفسه، يعيش ما يقرب من 1.4 مليون شخص في خيام وملاجئ مؤقتة، وفقًا للأمم المتحدة، فيما تكافح عشرات الآلاف من العائلات لحماية نفسها من البرد القارس والفيضانات المتكررة. بالنسبة لدونالد ترامب، الذي اتصل بآيزنكوت لتهنئته في الليلة التي أدى فيها اليمين الدستورية، ودعاه لزيارة الولايات المتحدة، فإن الدبلوماسية غالبا ما تكون شخصية. طوال فترة رئاسته، كانت علاقة أمريكا بإسرائيل متشابكة بشكل وثيق مع علاقته برجل واحد: بنيامين نتنياهو. يوم الثلاثاء، سيجلس ترامب مع رئيس وزراء إسرائيلي مختلف تمامًا في غادي آيزنكوت. هذه ليست زيارة رسمية للبيت الأبيض أو لقاء ثنائي على هامش قمة دولية. ولن يقضي آيزنكوت حتى الليلة في فلوريدا، ويخطط للعودة إلى إسرائيل مباشرة بعد الاجتماع في منتجع ترامب مارالاغو. لكن إقامة علاقة مع ترامب أمر مهم بالنسبة لأيزنكوت وهو يحاول إقناع الإسرائيليين بأن بلادهم تسير على مسار جديد بعد سنوات من الانقسام والصراع. وبعد أقل من أسبوعين من توليه منصبه، يواجه آيزنكوت احتجاجات عنيفة مناهضة للحكومة، وحكومة أقلية هشة، والتحدي المتمثل في تحسين مكانة إسرائيل الدولية. ويتعامل ترامب مع تداعيات الانتخابات النصفية المؤلمة، والحرب التي لا تحظى بشعبية مع إيران والمشاريع الدبلوماسية غير المكتملة. وقد شجع نتنياهو الاحتجاجات ويريد رؤية الحكومة الجديدة تنهار. ويشكك هو ومؤيدوه في شرعيتها بسبب اعتمادها على الدعم البرلماني من الأحزاب التي يقودها العرب في إسرائيل. ومن شأن اللقاء الناجح مع ترامب أن يساعد في طمأنة الإسرائيليين بأن رحيل نتنياهو لم يعرض العلاقة الاستراتيجية الأكثر أهمية في بلادهم للخطر. وقد أدى الصراع المكلف مع إيران إلى تفاقم مخاوف الأميركيين بشأن القدرة على تحمل التكاليف، في حين يواجه الدعم العسكري الأميركي لإسرائيل تدقيقاً متزايداً بشأن الأزمة الإنسانية في غزة وعنف المستوطنين في الضفة الغربية المحتلة. وتسري اتفاقية المساعدة العسكرية الأمريكية لإسرائيل البالغة قيمتها 38 مليار دولار (28 مليار جنيه استرليني) لمدة 10 سنوات حتى عام 2028. ولكن مع استعداد الديمقراطيين للسيطرة على الكونجرس، يواجه آيزنكوت التحدي الأوسع المتمثل في إعادة بناء الدعم الحزبي الذي كانت إسرائيل تتمتع به في واشنطن ذات يوم. كانت العلاقة بين ترامب ونتنياهو وثيقة ومعقدة ومحفوفة بالمخاطر في بعض الأحيان. حقق ترامب مكاسب دبلوماسية وعسكرية كبيرة لإسرائيل، لكنهما اختلفا بشأن الضربات الإسرائيلية على إيران بعد وقف إطلاق النار الذي توسطت فيه الولايات المتحدة في يونيو 2025، والضربة الإسرائيلية التي استهدفت قادة حماس في قطر. وأصبحت الحرب مع إيران هذا العام مصدرا آخر للخلاف، حيث ضغط نتنياهو على ترامب المتردد من أجل تجديد العمل العسكري. وقال مسؤول إسرائيلي كبير لموقع أكسيوس الإخباري الأمريكي إن آيزنكوت يعتزم أن يعرض على ترامب شراكة أكثر وضوحا ومن المتوقع أن يقول له: \"سأقول ما أعنيه وأعني ما أقوله\"."
+   }
+  }
+ },
+ {
+  "id": "bc724873f0",
+  "title": "الحرب والجفاف يؤديان إلى تفاقم أزمة انتحار المزارعين في الهند",
+  "label": "سياسة، الهند",
+  "cat": "سياسة",
+  "ts": 1797941079000,
+  "s": {
+   "link": "https://www.nytimes.com/video/world/asia/100000011295555/india-farmer-suicide-drought-el-nino.html",
+   "src": "NYT World",
+   "lang": "en",
+   "ts": 1797941079000,
+   "cat": "سياسة",
+   "country": "الهند",
+   "score": 68.38670416666668,
+   "verifiedBy": [
+    "NYT World"
+   ],
+   "verifiedAt": 1797942093493,
+   "matches": 1,
+   "world": true,
+   "realImg": "",
+   "realVideo": "",
+   "hasRealMedia": false,
+   "imgLicensed": false,
+   "singleSource": true,
+   "breaking": true,
+   "breakingSince": 1797941468815,
+   "numbersRemoved": [],
+   "en": {
+    "title": "War and Drought Escalate India’s Farmer Suicide Crisis",
+    "summary": "A record-breaking El Niño and the war in Iran have devastated farmers in India’s agricultural hub of Maharashtra, driving many into deep debt and a mental health crisis.",
+    "body": "A record-breaking El Niño and the war in Iran have devastated farmers in India’s agricultural hub of Maharashtra, driving many into deep debt and a mental health crisis."
+   },
+   "ar": {
+    "title": "الحرب والجفاف يؤديان إلى تفاقم أزمة انتحار المزارعين في الهند",
+    "summary": "أدت ظاهرة النينيو التي حطمت الأرقام القياسية والحرب في إيران إلى تدمير المزارعين في المركز الزراعي في الهند في ولاية ماهاراشترا، مما دفع الكثيرين إلى الديون العميقة وأزمة الصحة العقلية.",
+    "body": "أدت ظاهرة النينيو التي حطمت الأرقام القياسية والحرب في إيران إلى تدمير المزارعين في المركز الزراعي في الهند في ولاية ماهاراشترا، مما دفع الكثيرين إلى الديون العميقة وأزمة الصحة العقلية."
+   }
+  }
+ },
+ {
+  "id": "e859ea1bef",
+  "title": "لبنان: الرئيس جوزاف عون يستقبل نظيره الفرنسي إيمانويل ماكرون اليوم",
+  "label": "سياسة، إسرائيل",
+  "cat": "سياسة",
+  "ts": 1797938076000,
+  "s": {
+   "link": "https://www.france24.com/ar/%D9%81%D9%8A%D8%AF%D9%8A%D9%88/20261222-%D9%84%D8%A8%D9%86%D8%A7%D9%86-%D8%A7%D9%84%D8%B1%D8%A6%D9%8A%D8%B3-%D8%AC%D9%88%D8%B2%D8%A7%D9%81-%D8%B9%D9%88%D9%86-%D9%8A%D8%B3%D8%AA%D9%82%D8%A8%D9%84-%D9%86%D8%B8%D9%8A%D8%B1%D9%87-%D8%A7%D9%84%D9%81%D8%B1%D9%86%D8%B3%D9%8A-%D8%A5%D9%8A%D9%85%D8%A7%D9%86%D9%88%D9%8A%D9%84-%D9%85%D8%A7%D9%83%D8%B1%D9%88%D9%86-%D8%A7%D9%84%D9%8A%D9%88%D9%85",
+   "src": "فرانس 24 عربي",
+   "lang": "ar",
+   "ts": 1797938076000,
+   "cat": "سياسة",
+   "country": "إسرائيل",
+   "score": 63.5515375,
+   "verifiedBy": [
+    "فرانس 24 عربي"
+   ],
+   "verifiedAt": 1797942093493,
+   "matches": 1,
+   "world": true,
+   "realImg": "https://s.france24.com/media/display/c5df9be0-fdf6-11f1-b910-c96e65c7c051/w:1280/p:16x9/capture-532c49ef.jpg",
+   "realVideo": "",
+   "hasRealMedia": true,
+   "imgLicensed": false,
+   "singleSource": true,
+   "breaking": true,
+   "breakingSince": 1797942093493,
+   "numbersRemoved": [],
+   "ar": {
+    "title": "لبنان: الرئيس جوزاف عون يستقبل نظيره الفرنسي إيمانويل ماكرون اليوم",
+    "summary": "يستكمل الرئيس الفرنسي إيمانويل ماكرون زيارته إلى لبنان الثلاثاء بلقاء نظيره جوزاف عون، وسط تصاعد التوتر السياسي بين السلطات وحزب الله على خلفية قضية شحنة المتفجرات ورفض الحزب قرارات نزع سلاحه والمفاوضات مع إسرائيل. وتأتي هذه الزيارة الرابعة لماكرون قبل أشهر من انتهاء ولايته الرئاسية، غداة تفقده الجنود الفرنسيين ضمن قوة \"يونيفيل\" في جنوب لبنان. وحذّر ماكرون من خطر حدوث \"فراغ أمني\" مع اقتراب موعد انسحاب القوة الدولية التدريجي، مقترحًا نشر بعثة جديدة متعددة الجنسيات لمواكبة الجيش اللبناني.",
+    "body": "يستكمل الرئيس الفرنسي إيمانويل ماكرون زيارته إلى لبنان الثلاثاء بلقاء نظيره جوزاف عون، وسط تصاعد التوتر السياسي بين السلطات وحزب الله على خلفية قضية شحنة المتفجرات ورفض الحزب قرارات نزع سلاحه والمفاوضات مع إسرائيل. وتأتي هذه الزيارة الرابعة لماكرون قبل أشهر من انتهاء ولايته الرئاسية، غداة تفقده الجنود الفرنسيين ضمن قوة \"يونيفيل\" في جنوب لبنان. وحذّر ماكرون من خطر حدوث \"فراغ أمني\" مع اقتراب موعد انسحاب القوة الدولية التدريجي، مقترحًا نشر بعثة جديدة متعددة الجنسيات لمواكبة الجيش اللبناني."
+   },
+   "en": {
+    "title": "Lebanon: President Joseph Aoun receives his French counterpart Emmanuel Macron today",
+    "summary": "French President Emmanuel Macron will continue his visit to Lebanon on Tuesday with a meeting with his counterpart Joseph Aoun, amid escalating political tension between the authorities and Hezbollah against the backdrop of the explosives shipment issue and the party’s rejection of decisions to disarm and negotiations with Israel. This fourth visit by Macron comes months before the end of his presidential term, the day after he inspected French soldiers within the UNIFIL force in southern Lebanon. Macron warned of the risk of a “security vacuum” as the date approaches",
+    "body": "French President Emmanuel Macron will continue his visit to Lebanon on Tuesday with a meeting with his counterpart Joseph Aoun, amid escalating political tension between the authorities and Hezbollah against the backdrop of the explosives shipment issue and the party’s rejection of decisions to disarm and negotiations with Israel. This fourth visit by Macron comes months before the end of his presidential term, the day after he inspected French soldiers within the UNIFIL force in southern Lebanon. Macron warned of the risk of a \"security vacuum\" as the date for the gradual withdrawal of the international force approached, proposing the deployment of a new multinational mission to accompany the Lebanese army."
+   }
+  }
+ },
+ {
+  "id": "e8ae326822",
+  "title": "جنرال موتورز تتيح «سوبر كروز» لمساعدة السائق في السعودية",
+  "label": "عربي، السعودية",
+  "cat": "عربي",
+  "ts": 1797941498000,
+  "s": {
+   "link": "https://aitnews.com/2026/12/22/%d9%85%d8%b3%d8%a7%d8%b9%d8%af%d8%a9-%d8%a7%d9%84%d8%b3%d8%a7%d8%a6%d9%82-%d8%af%d9%88%d9%86-%d8%a7%d9%84%d9%8a%d8%af%d9%8a%d9%86-%d8%a7%d9%84%d8%b3%d8%b9%d9%88%d8%af%d9%8a%d8%a9/",
+   "src": "عربية تكنولوجيا",
+   "lang": "ar",
+   "ts": 1797941498000,
+   "cat": "عربي",
+   "country": "السعودية",
+   "score": 59.64275972222222,
+   "verifiedBy": [
+    "عربية تكنولوجيا",
+    "الشرق الأوسط"
+   ],
+   "verifiedAt": 1797942093495,
+   "matches": 2,
+   "world": true,
+   "realImg": "https://aitnews.com/wp-content/uploads/2026/12/gm-super-cruise-saudi-1200x675-807b07931ec8.webp",
+   "realVideo": "",
+   "hasRealMedia": true,
+   "imgLicensed": false,
+   "singleSource": false,
+   "breaking": false,
+   "breakingSince": 0,
+   "numbersRemoved": [
+    "36"
+   ],
+   "ar": {
+    "title": "جنرال موتورز تتيح «سوبر كروز» لمساعدة السائق في السعودية",
+    "summary": "جنرال موتورز تتيح «سوبر كروز» في السعودية على أكثر من ألف كيلومتر من الطرق المتوافقة، مع ضرورة انتباه السائق للطريق واستعداده للتحكم بالمركبة. نُشر المقال جنرال موتورز تتيح «سوبر كروز» لمساعدة السائق في السعودية أولًا على البوابة التقنية",
+    "body": "أعلنت شركة جنرال موتورز اليوم إتاحة نظام «سوبر كروز» لمساعدة السائق دون استخدام اليدين في المركبات المؤهلة بالسعودية، على طرق سريعة متوافقة يزيد طولها على 36 ألف كيلومتر.\nوأوضحت الشركة، في بيان صحافي تلقت «البوابة التقنية» نسخة منه، أن التقنية متاحة للمركبات المزوّدة بالنظام من علامات «شفروليه» و«جي إم سي» و«كاديلاك»، ضمن طرح إقليمي تدريجي للتقنية.\nيجمع «سوبر كروز» بين الأجهزة والبرمجيات، ويستخدم الكاميرات والرادارات ونظام تحديد المواقع العالمي (GPS) وخرائط الليدار (LiDAR) عالية الدقة لإبقاء المركبة وسط المسار. وتدعم منصة الخدمات المتصلة «أونستار» تشغيل النظام عبر بيانات الخرائط وتحديثاتها المستمرة.\nويتيح النظام للسائق رفع يديه عن عجلة القيادة عند تفعيله، لكنه ليس نظامًا للقيادة الذاتية؛ إذ يجب على السائق إبقاء نظره على الطريق والاستعداد لتولي التوجيه أو الفرملة والتحكم بالمركبة عند الحاجة. ويقتصر تشغيل الميزة على الطرق المتوافقة والمدرجة في الخرائط، وعندما تشير المركبة إلى إتاحتها وتتحقق ظروف التشغيل الملائمة.\nوبحسب الشركة، يمكن تفعيل النظام في المركبات المزوّدة به لاستخدامه على شبكة طرق متوافقة تمتد لأكثر من 36 ألف كيلومتر في المملكة. وتشمل التغطية طرقًا في الرياض وجدة ومكة المكرمة والمدينة المنورة والدمام وأبها وجازان وينبع وتبوك، إلى جانب مناطق أخرى.\nوتعمل جنرال موتورز مع الهيئة العامة للمساحة والمعلومات الجيومكانية وهيئة الاتصالات والفضاء والتقنية في السعودية لإعداد الخرائط عالية الدقة اللازمة لتهيئة الطرق السريعة المحلية لاستخدام النظام.\nوقال هورهي بلاتا، الرئيس والمدير التنفيذي لعمليات جنرال موتورز في أفريقيا والشرق الأوسط، إن إتاحة هذه التقنية تعتمد على البيانات الموثوقة والبنية التحتية والشراكات المحلية، مشيرًا إلى أهمية التعاون مع السعودية في طرحها بالمنطقة.\nوأشار البيان إلى طرازات مؤهلة، منها «شفروليه تاهو» و«جي إم سي يوكون» و«كاديلاك إسكاليد»، مع اختلاف الإتاحة بحسب المركبة وسنة الطراز والسوق وتغطية الطرق. ودعت الشركة العملاء إلى مراجعة «أونستار» أو الوكيل المعتمد للتحقق من أهلية مركباتهم، إذ تختلف التجهيزات ومتطلبات الاتصال والشروط بحسب المركبة والسوق.\nوأوضح لويس دي لا كروز، المدير التنفيذي للخدمات والتجارب الرقمية لدى «جنرال موتورز أفريقيا والشرق الأوسط»، أن تصميم التقنية وطرحها يراعيان الرحلات الطويلة على الطرق السريعة والمسافات بين المدن، بهدف تخفيف عناء القيادة المطولة.\nوتتوقع جنرال موتورز طرح «سوبر كروز» في أسواق إقليمية إضافية خلال الأشهر المقبلة، رهنًا بالجاهزية والموافقات المحلية وتغطية الطرق بالخرائط الرقمية."
+   },
+   "en": {
+    "title": "General Motors makes Super Cruise available for driver assistance in Saudi Arabia",
+    "summary": "General Motors makes Super Cruise available in Saudi Arabia on more than a thousand kilometers of compatible roads, with the need for the driver to pay attention to the road and be prepared to control the vehicle. The article General Motors makes “Super Cruise” available for driver assistance in Saudi Arabia was first published on the technical portal",
+    "body": "General Motors announced today the availability of the “Super Cruise” hands-free driver assistance system in eligible vehicles in Saudi Arabia, on compatible highways with a length of more than 36,000 kilometers. The company explained, in a press release, a copy of which was received by the “Technical Portal”, that the technology is available for vehicles equipped with the system from the “Chevrolet”, “GMC” and “Cadillac” brands, as part of a gradual regional rollout of the technology. Super Cruise combines hardware and software, and uses cameras, radars, GPS and high-resolution LiDAR maps to keep the vehicle centered in the lane. The OnStar connected services platform supports the operation of the system through map data and its continuous updates. The system allows the driver to remove his hands from the steering wheel when activated, but it is not a self-driving system; The driver must keep his eyes on the road and be prepared to take over steering or braking and control the vehicle when needed. The feature is only activated on compatible routes listed on maps, and when the vehicle indicates it is available and appropriate operating conditions are achieved. According to the company, the system can be activated in vehicles equipped with it for use on a compatible road network extending more than 36 thousand kilometers in the Kingdom. Coverage includes routes in Riyadh, Jeddah, Makkah, Medina, Dammam, Abha, Jazan, Yanbu, and Tabuk, among other regions. General Motors is working with the General Authority for Survey and Geospatial Information and the Communications, Space and Technology Commission in Saudi Arabia to prepare the high-resolution maps necessary to prepare local highways for use of the system. Horhi Plata, President and CEO of General Motors operations in Africa and the Middle East, said that making this technology available depends on reliable data, infrastructure and local partnerships, noting the importance of cooperation with Saudi Arabia in introducing it in the region. The statement indicated eligible models, including “Chevrolet Tahoe,” “GMC Yukon,” and “Cadillac Escalade,” with availability varying according to the vehicle, model year, market, and road coverage. The company called on customers to visit OnStar or the authorized dealer to verify the eligibility of their vehicles, as equipment, communication requirements, and conditions vary depending on the vehicle and market. Luis de la Cruz, Executive Director of Digital Services and Experiences at General Motors Africa and the Middle East, explained that the design and introduction of the technology takes into account long trips on highways and distances between cities, with the aim of relieving the fatigue of prolonged driving. General Motors expects to launch “Super Cruise” in additional regional markets in the coming months, subject to readiness, local approvals, and coverage of roads with digital maps."
+   }
+  }
+ },
+ {
+  "id": "fe79060b7f",
+  "title": "يوفنتوس ونابولي يدرسان صفقة تبادلية",
+  "label": "رياضة",
+  "cat": "رياضة",
+  "ts": 1797941581000,
+  "s": {
+   "link": "https://aawsat.com/node/5355601",
+   "src": "الشرق الأوسط",
+   "lang": "ar",
+   "ts": 1797941581000,
+   "cat": "رياضة",
+   "country": "",
+   "score": 43.69348194444444,
+   "verifiedBy": [
+    "الشرق الأوسط"
+   ],
+   "verifiedAt": 1797942093498,
+   "matches": 1,
+   "world": false,
+   "realImg": "https://static.srpcdigital.com/styles/1200x600/public/2026-12/1921063.jpeg.webp?VersionId=ZvWZ6L4wzESrx6qCm2.Yg6OYbSs_2rmq",
+   "realVideo": "",
+   "hasRealMedia": true,
+   "imgLicensed": false,
+   "singleSource": true,
+   "breaking": true,
+   "breakingSince": 1797942093498,
+   "numbersRemoved": [],
+   "ar": {
+    "title": "يوفنتوس ونابولي يدرسان صفقة تبادلية",
+    "summary": "لا يزال نادي يوفنتوس الإيطالي لكرة القدم مهتماً بالتعاقد مع لاعب نابولي، ماتياس أوليفيرا، حسبما أفادت صحيفة «توتو سبورت» الإيطالية، اليوم (الثلاثاء).",
+    "body": "​لا يزال نادي يوفنتوس الإيطالي لكرة القدم مهتماً بالتعاقد مع لاعب نابولي، ماتياس أوليفيرا، حسبما أفادت صحيفة «توتو سبورت» الإيطالية، اليوم (الثلاثاء).\nأضافت الصحيفة أيضاً أن ذلك يأتي في الوقت الذي يتطلع فيه نابولي لضم فيديريكو غاتي، لاعب يوفنتوس، مما يفتح الباب أمام إمكانية إجراء صفقة تبادلية بين الناديين، خلال فترة الانتقالات الشتوية الشهر المقبل.\nوقد يعقد مسؤولو يوفنتوس ونابولي محادثات في الأيام المقبلة لمناقشة صفقة تبادلية تشمل غاتي وأوليفيرا، وفقاً لـ«توتو سبورت» التي أشارت في تقريرها إلى أن مسؤولي فريق «السيدة العجوز» يتابعون أوليفيرا منذ فترة طويلة، مضيفة أن إدارة النادي استفسرت عن إمكانية ضمه في الصيف الماضي، إلا أن نابولي رفض حينها التخلي عنه.\nلكن الوضع تغير حالياً؛ إذ يحتاج نابولي للتعاقد مع مدافع واحد على الأقل الشهر القادم؛ خصوصاً في ظل طلب أمير رحماني الرحيل، وضبابية مستقبل رافا مارين بعد التصريحات القاسية التي أدلى بها رئيس النادي أوريليو دي لورينتيس مؤخراً.\nفي المقابل، يحظى غاتي باهتمام في نابولي؛ حيث قد يجتمع مجدداً مع مدربه السابق في يوفنتوس، ماسيميليانو أليغري، بينما تشير «توتو سبورت» إلى أن يوفنتوس منفتح على تلقي عروض بشأن المدافع الإيطالي.\nيذكر أن أوليفيرا سبق له اللعب أيضاً تحت قيادة سباليتي في نابولي؛ حيث توجا معاً بلقب الدوري الإيطالي خلال موسم 2022- 2023.\nوتفيد التقارير بأن الناديين ربما يبحثان صيغة انتقال على سبيل الإعارة مع خيار الشراء، بحيث ينتقل أوليفيرا لمدينة تورينو، بينما يتجه جاتي جنوباً إلى نابولي.\nكما أبدى يوفنتوس اهتماماً بلاعب آخر سبق له التدرب تحت قيادة سباليتي، وهو إيمرسون بالميري؛ حيث تشير التقارير إلى أن النادي قد التقى بالفعل بوكيل الظهير الأيسر الذي يلعب حالياً في صفوف أولمبيك مارسيليا الفرنسي."
+   },
+   "en": {
+    "title": "Juventus and Napoli are considering a swap deal",
+    "summary": "The Italian football club Juventus is still interested in signing Napoli player, Matias Oliveira, according to the Italian newspaper Tuttosport, today (Tuesday).",
+    "body": "The Italian football club Juventus is still interested in signing Napoli player, Matias Oliveira, according to the Italian newspaper Tuttosport, today (Tuesday). The newspaper also added that this comes at a time when Napoli is looking to include Federico Gatti, the Juventus player, which opens the door to the possibility of conducting a swap deal between the two clubs during the winter transfer period next month. Juventus and Napoli officials may hold talks in the coming days to discuss a swap deal that includes Gatti and Oliveira, according to Tuttosport, which indicated in its report that officials of the “Old Lady” team have been following Oliveira for a long time, adding that the club’s management inquired about the possibility of including him last summer, but Napoli then refused to give up on him. But the situation has changed now; Napoli needs to sign at least one defender next month; Especially in light of Amir Rahmani’s request to leave, and the uncertainty of Rafa Marin’s future after the harsh statements made recently by club president Aurelio De Laurentiis. On the other hand, Gatti is receiving attention in Naples; He may meet again with his former coach at Juventus, Massimiliano Allegri, while Tuttosport indicates that Juventus is open to receiving offers for the Italian defender. It is noteworthy that Oliveira also previously played under Spalletti in Naples. Together they won the Italian League title during the 2022-2023 season. It is reported that the two clubs may be discussing a loan transfer formula with an option to buy, with Oliveira moving to Turin, while Gatti heads south to Napoli. Juventus also showed interest in another player who previously trained under Spalletti, Emerson Palmieri. Reports indicate that the club has already met with the agent of the left-back, who currently plays for French club Olympique Marseille."
    }
   }
  }
