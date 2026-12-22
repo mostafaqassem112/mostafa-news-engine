@@ -1,48 +1,5 @@
 [
  {
-  "id": "f28faa8a16",
-  "title": "SpaceX تلتقط معزز Starship، الجزء الأول من الالتقاط المزدوج",
-  "label": "عالمي",
-  "cat": "عالمي",
-  "ts": 1797906784000,
-  "s": {
-   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/22/spacex-catches-starship-booster-part-one-of-double-catch?traffic_source=rss",
-   "src": "Al Jazeera English",
-   "lang": "en",
-   "ts": 1797906784000,
-   "cat": "عالمي",
-   "country": "",
-   "score": 59.67920122222222,
-   "verifiedBy": [
-    "Al Jazeera English",
-    "France 24 English"
-   ],
-   "verifiedAt": 1797913863124,
-   "matches": 2,
-   "world": false,
-   "realImg": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1797906770.jpg?resize=1920%2C1080&amp;quality=80",
-   "realVideo": "",
-   "hasRealMedia": true,
-   "imgLicensed": false,
-   "singleSource": false,
-   "breaking": false,
-   "breakingSince": 0,
-   "numbersRemoved": [
-    "16"
-   ],
-   "en": {
-    "title": "SpaceX catches Starship booster, part one of double catch",
-    "summary": "SpaceX launched its giant Starship rocket from Texas on Monday, successfully catching its Super Heavy booster at the launch pad as it attempts to recover both stages of the vehicle for the first time. The upper stage is due to return on Tuesday after releasing Starlink satellites, in a test of the fully reusable rocket central to Elon Musk's ambitions for lunar and Mars missions",
-    "body": "SpaceX has successfully caught its Super Heavy booster during Starship’s 16th test flight, ticking off phase one in its historic attempt at a double catch. It will try to catch the upper stage when it returns after 22 hours in orbit."
-   },
-   "ar": {
-    "title": "SpaceX تلتقط معزز Starship، الجزء الأول من الالتقاط المزدوج",
-    "summary": "أطلقت شركة SpaceX صاروخها العملاق Starship من تكساس يوم الاثنين، ونجحت في التقاط معززها Super Heavy عند منصة الإطلاق أثناء محاولتها استعادة مرحلتي المركبة لأول مرة. ومن المقرر أن تعود المرحلة العليا يوم الثلاثاء بعد إطلاق أقمار ستارلينك الصناعية، في اختبار للصاروخ القابل لإعادة الاستخدام بالكامل والذي يعد محورًا لطموحات إيلون ماسك في مهمات القمر والمريخ.",
-    "body": "نجحت شركة SpaceX في التقاط معززها الثقيل للغاية خلال الرحلة التجريبية السادسة عشرة لمركبة Starship، لتنهي المرحلة الأولى في محاولتها التاريخية للالتقاط المزدوج. وسيحاول اللحاق بالمرحلة العليا عندما يعود بعد 22 ساعة في المدار."
-   }
-  }
- },
- {
   "id": "a622d5f8a1",
   "title": "أكسيوس: اغتيال مسؤول عن مشروع الأسلحة الكيميائية الإيراني",
   "label": "عالمي، إيران",
@@ -636,12 +593,12 @@
    "ts": 1797911524000,
    "cat": "عربي",
    "country": "",
-   "score": 61.88629616666667,
+   "score": 61.722101611111114,
    "verifiedBy": [
     "الشرق الأوسط",
     "DW عربية"
    ],
-   "verifiedAt": 1797937898751,
+   "verifiedAt": 1797938185842,
    "matches": 2,
    "world": false,
    "realImg": "https://static.srpcdigital.com/styles/1200x600/public/2026-12/1920817_0.jpeg.webp?VersionId=RKN2izzCMetZRRAFSVYAT4O.xh_zaxaD",
@@ -1210,11 +1167,11 @@
    "ts": 1797936042000,
    "cat": "سياسة",
    "country": "إيران",
-   "score": 67.86951838888889,
+   "score": 67.70532383333332,
    "verifiedBy": [
     "NYT World"
    ],
-   "verifiedAt": 1797937898750,
+   "verifiedAt": 1797938185840,
    "matches": 1,
    "world": true,
    "realImg": "",
@@ -2472,11 +2429,11 @@
    "ts": 1797919828000,
    "cat": "فن",
    "country": "لبنان",
-   "score": 47.96096283333333,
+   "score": 47.79676827777777,
    "verifiedBy": [
     "CNN عربي"
    ],
-   "verifiedAt": 1797937898753,
+   "verifiedAt": 1797938185845,
    "matches": 1,
    "world": true,
    "realImg": "https://media.cnn.com/api/v1/images/stellar/prod/353341.jpg?c=16x9&q=w_800,c_fill",
@@ -3335,11 +3292,11 @@
    "ts": 1797922831000,
    "cat": "تكنولوجيا",
    "country": "",
-   "score": 49.7961295,
+   "score": 49.63193494444444,
    "verifiedBy": [
     "الأناضول"
    ],
-   "verifiedAt": 1797937898753,
+   "verifiedAt": 1797938185845,
    "matches": 1,
    "world": false,
    "realImg": "https://web-cdnprod.aa.com.tr/uploads/Contents/2026/12/22/thumbs_b_c_a10794a35899d9de55420d9f93f1176b.jpg",
@@ -4073,12 +4030,12 @@
    "ts": 1797936228000,
    "cat": "سياسة",
    "country": "إيران",
-   "score": 67.98318505555555,
+   "score": 67.8189905,
    "verifiedBy": [
     "BBC عربي",
     "فرانس 24 عربي"
    ],
-   "verifiedAt": 1797937898750,
+   "verifiedAt": 1797938185840,
    "matches": 2,
    "world": true,
    "realImg": "https://ichef.bbci.co.uk/news/1200/branded_arabic/d1d8/live/1579fcd0-fdda-11f1-b2ba-512104b4ad08.jpg",
@@ -4097,7 +4054,7 @@
    "en": {
     "title": "Tehran accuses Washington of launching an attack targeting Iranians in Iraq and describes it as a \"terrorist\"",
     "summary": "Iran accused the United States of being behind an attack it described as “terrorist” in southern Iraq on Monday, which resulted in the killing of three Iranians and a leader in an armed faction close to its regime. The Iranian Foreign Ministry \"strongly\" condemned the attack, calling on the Iraqi authorities to open an \"immediate investigation\" into it. Secretary of Iran's Supreme National Security Council, Mohsen Rezaei, also threatened the enemies of the Islamic Republic to respond to the \"assassinations.\" Follow our live coverage.",
-    "body": "Tehran accused the United States, on Tuesday, of being behind what it described as a \"terrorist attack\" in southern Iraq, which occurred yesterday, Monday, and resulted in the killing of three Iranians and a leader in the Iraqi Hezbollah Brigades. The Iranian Ministry of Foreign Affairs \"strongly condemned the terrorist attack carried out by American criminals on a vehicle on the road between Basra and Baghdad... which resulted in the martyrdom of three Iranian citizens and an Iraqi citizen.\" Three sources in Iraq told Agence France-Presse on Tuesday that the three Iranians killed in the attack belonged to the Revolutionary Guards. A source close to Kataib Hezbollah, an Iraqi political source, and another security source said that the dead Iranians belonged to the Revolutionary Guard. He explained that they \"were martyred on the same day they arrived\" in Iraq, and that two of them \"were part of Guard intelligence.\" Secretary of the Iranian Supreme National Security Council, Mohsen Rezaei, vowed to respond to what he described as “assassinations,” the day after the killing of three Iranians and a leader in the Iraqi Hezbollah Brigades in an attack in Dhi Qar Governorate in southern Iraq, amid reports of the United States’ responsibility for carrying it out. Rezaei wrote, in a post on the The bodies of the three Iranians were buried in front of the Iranian consulate in Basra on Tuesday, before being transported to Iran. Axios quoted an American official as saying that the United States carried out a strike targeting Iranian elements in Iraq, while there was no official American announcement claiming responsibility for the attack. For his part, the Secretary-General of the Iraqi Al-Nujaba Movement, Akram Al-Kaabi, on Tuesday accused the United States and Israel of repeatedly violating Iraqi airspace, considering that these violations require not to be tolerated. Al-Kaabi said, in a post on the X platform, that what he described as “repeated violations of Iraqi sovereignty represent a violation of international laws and norms,” calling for those responsible to be held accountable. This page contains content from the X website. Your consent is required before viewing any material as it may contain cookies and other technical tools. You may prefer to review X's Cookie Policy and Privacy Policy before consenting. To view the content, select Agree and Complete\nThe Hezbollah Brigades mourned the four dead, namely Abu Al-Mujtaba, Mojtaba Azimi, Youssef Bourassa, and Mustafa Siraj, accusing the United States and Israel of responsibility for the attack, without specifying their nationalities or the nature of their organizational affiliation with it. The Iranian Consul General in Basra, Mustafa Al-Tarfi, confirmed that three Iranian citizens were killed in the attack, noting that the consulate is following the repercussions of the incident and investigations aimed at verifying the identities of the victims. The Iranian Mehr News Agency quoted a source as saying that Tehran requested an official clarification from Baghdad regarding the incident. A video recording obtained and verified by Reuters showed dozens of people gathering in front of Dhi Qar General Hospital, where they chanted “No to America.” The attack came the day after two people were killed in a car explosion near the Iranian capital, Tehran, which local media reports said may have been the result of an assassination. The Iraqi Armed Forces confirmed the killing of Iranian citizens in the attack, describing it as an assassination and a violation of Iraqi sovereignty and international laws and norms. The Office of the Commander-in-Chief of the Armed Forces said that the Prime Minister, Ali Al-Zaidi, directed the opening of an immediate and comprehensive investigation to determine the circumstances of the attack and its motives, identify those responsible for it, and take the necessary legal and security measures to prevent the recurrence of such attacks. The Iraqi Armed Forces confirmed that they will not allow Iraqi lands to be turned into an arena for \"settling scores\" or harming the security and stability of the region. The Iraqi Prime Minister's Media Office had confirmed, in a previous statement, that a civilian vehicle had been targeted by a drone in Dhi Qar Governorate. The head of the Iraqi Security Media Cell, Lieutenant General Saad Maan, announced that four bodies were found inside the vehicle, which was completely burned, in addition to the injury of its driver and his transfer to the hospital. An Iraqi security source reported that the four dead included three Iranians and a leader in one of the armed factions, while the injured driver held Iraqi citizenship. The Iraqi authorities did not officially reveal the number of Iranian citizens killed in the attack, their identities, or the party responsible for its implementation. The attack comes amid increasing pressure exerted by the Iraqi government on Kataib Hezbollah, one of the most prominent Iranian-backed armed factions in Iraq, as part of its efforts to confine weapons to the state, amid American pressure."
+    "body": "Tehran accused the United States, on Tuesday, of being behind what it described as a \"terrorist attack\" in southern Iraq, which occurred yesterday, Monday, and resulted in the killing of three Iranians and a leader in the Iraqi Hezbollah Brigades. The Iranian Ministry of Foreign Affairs \"strongly condemned the terrorist attack carried out by American criminals on a vehicle on the road between Basra and Baghdad... which resulted in the martyrdom of three Iranian citizens and an Iraqi citizen.\" Three sources in Iraq told Agence France-Presse on Tuesday that the three Iranians killed in the attack belonged to the Revolutionary Guards. A source close to Kataib Hezbollah, an Iraqi political source, and another security source said that the dead Iranians belonged to the Revolutionary Guard. He explained that they \"were martyred on the same day they arrived\" in Iraq, and that two of them \"were part of Guard intelligence.\" Secretary of the Iranian Supreme National Security Council, Mohsen Rezaei, vowed to respond to what he described as “assassinations,” the day after the killing of three Iranians and a leader in the Iraqi Hezbollah Brigades in an attack in Dhi Qar Governorate in southern Iraq, amid reports of the United States’ responsibility for carrying it out. Rezaei wrote, in a post on the The bodies of the three Iranians were buried in front of the Iranian consulate in Basra on Tuesday, before being transported to Iran. Axios quoted an American official as saying that the United States carried out a strike targeting Iranian elements in Iraq, while there was no official American announcement claiming responsibility for the attack. For his part, the Secretary-General of the Iraqi Al-Nujaba Movement, Akram Al-Kaabi, on Tuesday accused the United States and Israel of repeatedly violating Iraqi airspace, considering that these violations require not to be tolerated. Al-Kaabi said, in a post on the X platform, that what he described as “repeated violations of Iraqi sovereignty represent a violation of international laws and norms,” calling for those responsible to be held accountable. This page contains content from the X website. Your consent is required before viewing any material as it may contain cookies and other technical tools. You may prefer to review X's Cookie Policy and Privacy Policy before agreeing. To view the content, select Agree and Complete\nThe Hezbollah Brigades mourned the four dead, namely Abu Al-Mujtaba, Mojtaba Azimi, Youssef Bourassa, and Mustafa Siraj, accusing the United States and Israel of responsibility for the attack, without specifying their nationalities or the nature of their organizational affiliation with it. The Iranian Consul General in Basra, Mustafa Al-Tarfi, confirmed that three Iranian citizens were killed in the attack, noting that the consulate is following the repercussions of the incident and investigations aimed at verifying the identities of the victims. The Iranian Mehr News Agency quoted a source as saying that Tehran requested an official clarification from Baghdad regarding the incident. A video recording obtained and verified by Reuters showed dozens of people gathering in front of Dhi Qar General Hospital, where they chanted “No to America.” The attack came the day after two people were killed in a car explosion near the Iranian capital, Tehran, which local media reports said may have been the result of an assassination. The Iraqi Armed Forces confirmed the killing of Iranian citizens in the attack, describing it as an assassination and a violation of Iraqi sovereignty and international laws and norms. The Office of the Commander-in-Chief of the Armed Forces said that the Prime Minister, Ali Al-Zaidi, directed the opening of an immediate and comprehensive investigation to determine the circumstances of the attack and its motives, identify those responsible for it, and take the necessary legal and security measures to prevent the recurrence of such attacks. The Iraqi Armed Forces confirmed that they will not allow Iraqi lands to be turned into an arena for \"settling scores\" or harming the security and stability of the region. The Iraqi Prime Minister's Media Office had confirmed, in a previous statement, that a civilian vehicle had been targeted by a drone in Dhi Qar Governorate. The head of the Iraqi Security Media Cell, Lieutenant General Saad Maan, announced that four bodies were found inside the vehicle, which was completely burned, in addition to the injury of its driver and his transfer to the hospital. An Iraqi security source reported that the four dead included three Iranians and a leader in one of the armed factions, while the injured driver held Iraqi citizenship. The Iraqi authorities did not officially reveal the number of Iranian citizens killed in the attack, their identities, or the party responsible for its implementation. The attack comes amid increasing pressure exerted by the Iraqi government on Kataib Hezbollah, one of the most prominent Iranian-backed armed factions in Iraq, as part of its efforts to confine weapons to the state, amid American pressure."
    }
   }
  },
@@ -4319,11 +4276,11 @@
    "ts": 1797925271000,
    "cat": "تكنولوجيا",
    "country": "",
-   "score": 52.480588222222224,
+   "score": 52.123046055555555,
    "verifiedBy": [
     "الشرق الأوسط"
    ],
-   "verifiedAt": 1797937582513,
+   "verifiedAt": 1797938185844,
    "matches": 1,
    "world": false,
    "realImg": "https://static.srpcdigital.com/styles/1200x600/public/2026-12/1920877.jpeg.webp?VersionId=avTOF5RmFO8UfSwc09NCyMmXU10K.0Um",
@@ -4332,7 +4289,7 @@
    "imgLicensed": false,
    "singleSource": true,
    "breaking": true,
-   "breakingSince": 1797934034761,
+   "breakingSince": 1797938185844,
    "numbersRemoved": [],
    "ar": {
     "title": "«أنثروبيك» تتوقع تمكن الذكاء الاصطناعي من التطور ذاتياً بحلول الصيف",
@@ -4401,11 +4358,11 @@
    "ts": 1797925062000,
    "cat": "رياضة",
    "country": "",
-   "score": 37.159518388888884,
+   "score": 36.99532383333333,
    "verifiedBy": [
     "Euronews"
    ],
-   "verifiedAt": 1797937898754,
+   "verifiedAt": 1797938185845,
    "matches": 1,
    "world": false,
    "realImg": "https://images.euronews.com/articles/stories/10/04/45/51/1200x675_cmsv2_b468780d-17ea-587b-85e9-27db62d85dec-10044551.jpg",
@@ -5297,11 +5254,11 @@
    "ts": 1797928267000,
    "cat": "عربي",
    "country": "إيران",
-   "score": 71.11812950000001,
+   "score": 70.95393494444444,
    "verifiedBy": [
     "الأناضول"
    ],
-   "verifiedAt": 1797937898750,
+   "verifiedAt": 1797938185840,
    "matches": 2,
    "world": true,
    "realImg": "https://web-cdnprod.aa.com.tr/uploads/Contents/2026/12/22/thumbs_b_c_4fe5681e22fa99f5615d2218bf5cb80e.jpg",
@@ -5708,11 +5665,11 @@
    "ts": 1797929411000,
    "cat": "تكنولوجيا",
    "country": "",
-   "score": 54.81724061111111,
+   "score": 54.653046055555556,
    "verifiedBy": [
     "الشرق الأوسط"
    ],
-   "verifiedAt": 1797937898753,
+   "verifiedAt": 1797938185844,
    "matches": 1,
    "world": false,
    "realImg": "https://static.srpcdigital.com/styles/1200x600/public/2026-12/1920925.jpeg.webp?VersionId=J8aJZG3VSAZevSGbrwwxe.rRGlMo5QR_",
@@ -5789,11 +5746,11 @@
    "ts": 1797929790000,
    "cat": "عربي",
    "country": "السعودية",
-   "score": 74.24219933333333,
+   "score": 73.88465716666667,
    "verifiedBy": [
     "CNN عربي"
    ],
-   "verifiedAt": 1797937582509,
+   "verifiedAt": 1797938185840,
    "matches": 1,
    "world": true,
    "realImg": "https://media.cnn.com/api/v1/images/stellar/prod/353374.jpg?c=16x9&q=w_800,c_fill",
@@ -5802,7 +5759,7 @@
    "imgLicensed": false,
    "singleSource": true,
    "breaking": true,
-   "breakingSince": 1797934034757,
+   "breakingSince": 1797938185840,
    "numbersRemoved": [
     "2020"
    ],
@@ -6617,11 +6574,11 @@
    "ts": 1797931432000,
    "cat": "فن",
    "country": "",
-   "score": 55.052296166666665,
+   "score": 54.88810161111111,
    "verifiedBy": [
     "CNN عربي"
    ],
-   "verifiedAt": 1797937898753,
+   "verifiedAt": 1797938185844,
    "matches": 1,
    "world": false,
    "realImg": "https://media.cnn.com/api/v1/images/stellar/prod/351018.jpg?c=16x9&q=w_800,c_fill",
@@ -6659,11 +6616,11 @@
    "ts": 1797922491000,
    "cat": "تكنولوجيا",
    "country": "أمريكا",
-   "score": 54.58835172222222,
+   "score": 54.42415716666667,
    "verifiedBy": [
     "BBC World"
    ],
-   "verifiedAt": 1797937898753,
+   "verifiedAt": 1797938185844,
    "matches": 1,
    "world": true,
    "realImg": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/9283/live/4fd835b0-fdba-11f1-b2a6-1bb9d5928d38.jpg",
@@ -6682,7 +6639,7 @@
    "ar": {
     "title": "الكونجرس الأمريكي يقر قيود تصدير شرائح الذكاء الاصطناعي في أعقاب فضيحة إنفيديا",
     "summary": "أقر الكونجرس الأمريكي قوانين جديدة لتقييد مبيعات رقائق الذكاء الاصطناعي الأمريكية الأكثر تقدما في الخارج في أعقاب فضيحة إنفيديا. تم تمرير التشريع - الذي يتطلب أيضًا من الشركات تتبع المنتجات لمنع تهريب الرقائق إلى البلدان المحظورة - بعد أن ص",
-    "body": "أقر الكونجرس الأمريكي قوانين جديدة لتقييد مبيعات رقائق الذكاء الاصطناعي الأمريكية الأكثر تقدما في الخارج في أعقاب فضيحة إنفيديا. تم تمرير التشريع - الذي يتطلب أيضًا من الشركات تتبع المنتجات لمنع تهريب الرقائق إلى البلدان المحظورة - بعد أن صوت كل من الجمهوريين والديمقراطيين بأغلبية ساحقة لصالح المزيد من ضوابط التصدير. أصبح المشرعون يشعرون بالقلق بشكل متزايد من تحويل التكنولوجيا المتقدمة بشكل غير قانوني إلى الصين بعد أن كشف جنسن هوانغ، الرئيس التنفيذي لشركة نفيديا العملاقة لرقائق الذكاء الاصطناعي، عن وجود علاقة غرامية مع سيدة أعمال يشتبه في أنها جاسوسة صينية. وتخاطر القوانين الجديدة بتأجيج التوترات التجارية بعد أن انتقدت الصين والاتحاد الأوروبي التغييرات. وكلاهما منزعج بالفعل من تحرك إدارة ترامب لفرض تعريفات جديدة عليهما الشهر الماضي بسبب الطاقة التصنيعية الزائدة. واتهمت وزارة التجارة الصينية واشنطن باستخدام الأمن القومي كذريعة لقمع التطور التكنولوجي في الصين. وزعمت أن القيود كانت مفرطة وفظيعة، وتعرقل إنشاء الذكاء الاصطناعي من أجل الصالح العام. وسرعان ما انتقدت المفوضية الأوروبية والمجلس الأوروبي اعتماد مشروع القانون، قائلتين إنهما سيواصلان معارضة أي تنفيذ من شأنه أن يضر بالاتحاد الأوروبي والدول الأعضاء فيه. أصبح المشرعون الأمريكيون قلقين بشكل متزايد في الأسابيع الأخيرة بشأن ما إذا كانت أمريكا قادرة على الحفاظ على تفوقها على الصين في نشر الذكاء الاصطناعي. وأقر مجلس النواب التشريع يوم الاثنين بأغلبية 331 صوتا مقابل صفر، بعد يوم من موافقة مجلس الشيوخ بالإجماع على الحزمة. ويعتبر هذا بمثابة أغلبية ضد الفيتو. الرئيس دونالد ترامب - الذي دافع علنًا عن هوانغ ودعا إلى إعادة تنصيبه بعد استقالة الرئيس التنفيذي لشركة Nvidia لفترة وجيزة - لم يشر إلى ما إذا كان سيوقع على مشروع القانون. تم التصويت عليه بعد أيام قليلة من استجواب وزير التجارة هوارد لوتنيك من قبل الجمهوريين والديمقراطيين حول سبب حظر وزارته مؤخرًا لشركة سنغافورية في قلب فضيحة Nvidia. يتطلب تشريع مراقبة الصادرات من الشركات تتبع رقائقها في محاولة لوقف التهريب. كما يتطلب من حلفاء الولايات المتحدة تقييد المزيد من مبيعات معدات صناعة الرقائق للصين. وبشكل عام، تهدف هذه الخطوة إلى جعل الأمر أكثر صرامة بالنسبة لدول مثل الصين وكوبا وإيران وروسيا وكوريا الشمالية للوصول إلى رقائق الذكاء الاصطناعي الأكثر تقدمًا. ومن المرجح أن تجعل الإجراءات الجديدة من الصعب على عمالقة التكنولوجيا في الصين مثل علي بابا وبايت دانس الوصول إلى الرقائق الأمريكية المتقدمة. يتضمن مشروع القانون أجزاء من ثلاثة مشاريع قوانين منفصلة مقترحة: قانون AI Overwatch، وقانون Chip Security، وقانون Match. وقد اعترضت المفوضية الأوروبية والمجلس الأوروبي بشكل خاص على قانون المباراة، الذي يدفع الحلفاء إلى مواءمة القيود المفروضة على معدات صناعة الرقائق مع الولايات المتحدة. وقال المجلس الأوروبي إن \"إجراءات مراقبة الصادرات خارج الحدود الإقليمية\" تتعارض مع الأهداف المشتركة المتمثلة في \"ضمان الأمن الاقتصادي ومنع التسرب التكنولوجي\". سيكون للتشريع تأثير خاص على ASML، الشركة الأكثر قيمة في أوروبا، والتي تصنع آلات تصنيع الرقائق الأكثر تقدمًا في العالم. وقالت ASML إنها يمكن أن \"تزيد من تعطيل\" سلاسل التوريد العالمية للرقائق، وتفاقم النقص والتأثير سلبًا على الولايات المتحدة وأوروبا والاقتصادات الأخرى. لم يتم بيع أحدث أجهزتها إلى الصين مطلقًا، لكن قانون المباراة سيفرض قيودًا على الأجهزة القديمة وصيانتها. وقالت رئيسة المفوضية الأوروبية أورسولا فون دير لاين في بيان: \"قبل أن يدخل القانون حيز التنفيذ، هناك فرصة أمام الاتحاد الأوروبي والولايات المتحدة لإيجاد أرضية مشتركة\". وقال تيري هينز، مؤسس شركة بانجيا بوليسي الاستشارية ومقرها واشنطن العاصمة، إن الاتحاد الأوروبي - والمملكة المتحدة - يمكن أن يسعيا للحصول على استثناء من القواعد الجديدة. وقال إن \"المملكة المتحدة والاتحاد الأوروبي لديهما حجج جيوسياسية جيدة لتقديمها\" لصالح استمرار الوصول إلى الرقائق الأمريكية. وقال: \"نتيجة للتحالف الغربي... يجب أن يكونوا قادرين على الاستفادة من بعض هذه الرقائق\". في طور الموافقة على اتفاقية التجارة"
+    "body": "أقر الكونجرس الأمريكي قوانين جديدة لتقييد مبيعات رقائق الذكاء الاصطناعي الأمريكية الأكثر تقدما في الخارج في أعقاب فضيحة إنفيديا. تم تمرير التشريع - الذي يتطلب أيضًا من الشركات تتبع المنتجات لمنع تهريب الرقائق إلى البلدان المحظورة - بعد أن صوت كل من الجمهوريين والديمقراطيين بأغلبية ساحقة لصالح المزيد من ضوابط التصدير. أصبح المشرعون يشعرون بالقلق بشكل متزايد من تحويل التكنولوجيا المتقدمة بشكل غير قانوني إلى الصين بعد أن كشف جنسن هوانغ، الرئيس التنفيذي لشركة نفيديا العملاقة لرقائق الذكاء الاصطناعي، عن وجود علاقة غرامية مع سيدة أعمال يشتبه في أنها جاسوسة صينية. وتخاطر القوانين الجديدة بتأجيج التوترات التجارية بعد أن انتقدت الصين والاتحاد الأوروبي التغييرات. وكلاهما منزعج بالفعل من تحرك إدارة ترامب لفرض رسوم جمركية جديدة عليهما الشهر الماضي بسبب الطاقة التصنيعية الزائدة. واتهمت وزارة التجارة الصينية واشنطن باستخدام الأمن القومي كذريعة لقمع التطور التكنولوجي في الصين. وزعمت أن القيود كانت مفرطة وفظيعة، وتعرقل إنشاء الذكاء الاصطناعي من أجل الصالح العام. وسرعان ما انتقدت المفوضية الأوروبية والمجلس الأوروبي اعتماد مشروع القانون، قائلتين إنهما سيواصلان معارضة أي تنفيذ من شأنه أن يضر بالاتحاد الأوروبي والدول الأعضاء فيه. أصبح المشرعون الأمريكيون قلقين بشكل متزايد في الأسابيع الأخيرة بشأن ما إذا كانت أمريكا قادرة على الحفاظ على تفوقها على الصين في نشر الذكاء الاصطناعي. وأقر مجلس النواب التشريع يوم الاثنين بأغلبية 331 صوتا مقابل صفر، بعد يوم من موافقة مجلس الشيوخ بالإجماع على الحزمة. ويعتبر هذا بمثابة أغلبية ضد الفيتو. الرئيس دونالد ترامب - الذي دافع علنًا عن هوانغ ودعا إلى إعادة تنصيبه بعد استقالة الرئيس التنفيذي لشركة Nvidia لفترة وجيزة - لم يشر إلى ما إذا كان سيوقع على مشروع القانون. تم التصويت عليه بعد أيام قليلة من استجواب وزير التجارة هوارد لوتنيك من قبل الجمهوريين والديمقراطيين حول سبب حظر وزارته مؤخرًا لشركة سنغافورية في قلب فضيحة Nvidia. يتطلب تشريع مراقبة الصادرات من الشركات تتبع رقائقها في محاولة لوقف التهريب. كما يتطلب من حلفاء الولايات المتحدة تقييد المزيد من مبيعات معدات صناعة الرقائق للصين. وبشكل عام، تهدف هذه الخطوة إلى جعل الأمر أكثر صرامة بالنسبة لدول مثل الصين وكوبا وإيران وروسيا وكوريا الشمالية للوصول إلى رقائق الذكاء الاصطناعي الأكثر تقدمًا. ومن المرجح أن تجعل الإجراءات الجديدة من الصعب على عمالقة التكنولوجيا في الصين مثل علي بابا وبايت دانس الوصول إلى الرقائق الأمريكية المتقدمة. يتضمن مشروع القانون أجزاء من ثلاثة مشاريع قوانين منفصلة مقترحة: قانون AI Overwatch، وقانون Chip Security، وقانون Match. وقد اعترضت المفوضية الأوروبية والمجلس الأوروبي بشكل خاص على قانون المباراة، الذي يدفع الحلفاء إلى مواءمة القيود المفروضة على معدات صناعة الرقائق مع الولايات المتحدة. وقال المجلس الأوروبي إن \"إجراءات مراقبة الصادرات خارج الحدود الإقليمية\" تتعارض مع الأهداف المشتركة المتمثلة في \"ضمان الأمن الاقتصادي ومنع التسرب التكنولوجي\". سيكون للتشريع تأثير خاص على ASML، الشركة الأكثر قيمة في أوروبا، والتي تصنع آلات تصنيع الرقائق الأكثر تقدمًا في العالم. وقالت ASML إنها يمكن أن \"تزيد من تعطيل\" سلاسل التوريد العالمية للرقائق، وتفاقم النقص والتأثير سلبًا على الولايات المتحدة وأوروبا والاقتصادات الأخرى. لم يتم بيع أحدث أجهزتها إلى الصين مطلقًا، لكن قانون المباراة سيفرض قيودًا على الأجهزة القديمة وصيانتها. وقالت رئيسة المفوضية الأوروبية أورسولا فون دير لاين في بيان: \"قبل أن يدخل القانون حيز التنفيذ، هناك فرصة أمام الاتحاد الأوروبي والولايات المتحدة لإيجاد أرضية مشتركة\". وقال تيري هينز، مؤسس شركة بانجيا بوليسي الاستشارية ومقرها واشنطن العاصمة، إن الاتحاد الأوروبي - والمملكة المتحدة - يمكن أن يسعيا للحصول على استثناء من القواعد الجديدة. وقال إن \"المملكة المتحدة والاتحاد الأوروبي لديهما حجج جيوسياسية جيدة لتقديمها\" لصالح استمرار الوصول إلى الرقائق الأمريكية. وقال \"نتيجة للتحالف الغربي... يجب أن يكونوا قادرين على الاستفادة من بعض هذه الرقائق\". في طور الموافقة على اتفاقية التجارة"
    }
   }
  },
@@ -6782,12 +6739,12 @@
    "ts": 1797931784000,
    "cat": "اقتصاد",
    "country": "",
-   "score": 62.26740727777778,
+   "score": 62.103212722222224,
    "verifiedBy": [
     "القدس العربي دولي",
     "الشرق الأوسط"
    ],
-   "verifiedAt": 1797937898751,
+   "verifiedAt": 1797938185842,
    "matches": 2,
    "world": false,
    "realImg": "https://cdn.alquds.com/uploads/edd6ef8f4bd26f01995075a06b50c88a.jpg",
@@ -6989,14 +6946,14 @@
    "ts": 1797936325000,
    "cat": "اقتصاد",
    "country": "السعودية",
-   "score": 68.04246283333333,
+   "score": 67.87826827777778,
    "verifiedBy": [
     "BBC عربي",
     "الأناضول",
     "الرؤية عمان",
     "فرانس 24 عربي"
    ],
-   "verifiedAt": 1797937898750,
+   "verifiedAt": 1797938185840,
    "matches": 5,
    "world": true,
    "realImg": "https://ichef.bbci.co.uk/news/1200/branded_arabic/674c/live/d62f1df0-fdeb-11f1-aeca-836e7cd560a6.jpg",
@@ -7017,7 +6974,7 @@
    "en": {
     "title": "Washington agrees to a potential defense deal with Saudi Arabia worth one billion dollars",
     "summary": "On Monday, the United States approved a potential deal to sell Saudi Arabia, which is still waging a war against the Houthis in Yemen, defense equipment and satellite technology worth $1 billion, which also includes “training individuals” and providing “engineering, technical, and logistical support services.” A US statement said: “The proposed sale will contribute to achieving the foreign policy goals and objectives related to the national security of the United States, by enhancing the security of a key ally from abroad.”",
-    "body": "On Monday, the US State Department announced its approval of a potential deal to sell defense equipment and satellite technology to Saudi Arabia worth $12 billion. The deal includes satellites for early warning of ballistic missiles, ground stations to control them, in addition to training services and technical and logistical support. Washington said that the proposed deal would enhance the security of Saudi Arabia, which is a major ally of the United States outside of NATO. The fighting in Yemen was renewed last July, following the collapse of a truce that had been in effect since 2022, and its intensity increased following the Ansar Allah movement’s control in September of new areas along the Bab al-Mandab Strait and the western coast of Yemen. The Houthis have since launched repeated attacks on targets inside Saudi Arabia, including energy facilities and airports, while the Saudi-led coalition responded with air strikes on areas under the group’s control. The conflict broke out in Yemen in 2014, when the Houthis took control of large areas of the country, including the capital, Sanaa, before a Saudi-led military coalition intervened the following year in support of the internationally recognized government. The conflict resulted in the deaths of hundreds of thousands and caused a severe humanitarian crisis in the country. On the ground, the Saudi-led military coalition announced the implementation of air strikes on Houthi sites in Taiz Governorate, southwest of Yemen, amid escalating confrontations between the group and Yemeni government forces. Coalition forces spokesman Turki Al-Maliki said that the raids targeted Houthi supply sites and gatherings of their members in Taiz, announcing that the air defenses intercepted and destroyed two drones launched by the Houthis towards the Riyadh region. This page contains content from the X website. Your consent is required before viewing any material as it may contain cookies and other technical tools. You may prefer to review X's Cookie Policy and Privacy Policy before consenting. To view the content, select Agree and Complete\nMeanwhile, local Yemeni media quoted the spokesman for the Yemeni Armed Forces, Colonel Majid Al-Nuzaili, as saying that 178 Houthi members were killed or wounded during the past hours, as a result of confrontations with government forces supported by the popular resistance on the Taiz fronts. Al-Nazili accused the Houthis of bombing residential areas west of the city of Taiz on Monday evening, which, he said, led to more civilian casualties, noting that government forces had made field progress on the Sabar fronts. For its part, the authorities in the Ansar Allah group said that 13 people were killed in a Saudi strike near Sanaa."
+    "body": "On Monday, the US State Department announced its approval of a potential deal to sell defense equipment and satellite technology to Saudi Arabia worth $12 billion. The deal includes satellites for early warning of ballistic missiles, ground stations to control them, in addition to training services and technical and logistical support. Washington said that the proposed deal would enhance the security of Saudi Arabia, which is a major ally of the United States outside of NATO. The fighting in Yemen was renewed last July, following the collapse of a truce that had been in effect since 2022, and its intensity increased following the Ansar Allah movement’s control in September of new areas along the Bab al-Mandab Strait and the western coast of Yemen. The Houthis have since launched repeated attacks on targets inside Saudi Arabia, including energy facilities and airports, while the Saudi-led coalition responded with air strikes on areas under the group’s control. The conflict broke out in Yemen in 2014, when the Houthis took control of large areas of the country, including the capital, Sanaa, before a Saudi-led military coalition intervened the following year in support of the internationally recognized government. The conflict resulted in the deaths of hundreds of thousands and caused a severe humanitarian crisis in the country. On the ground, the Saudi-led military coalition announced the implementation of air strikes on Houthi sites in Taiz Governorate, southwest of Yemen, amid escalating confrontations between the group and Yemeni government forces. Coalition forces spokesman Turki Al-Maliki said that the raids targeted Houthi supply sites and gatherings of their members in Taiz, announcing that the air defenses intercepted and destroyed two drones launched by the Houthis towards the Riyadh region. This page contains content from the X website. Your consent is required before viewing any material as it may contain cookies and other technical tools. You may prefer to review X's Cookie Policy and Privacy Policy before agreeing. To view the content, select Agree and Complete\nMeanwhile, local Yemeni media quoted the spokesman for the Yemeni Armed Forces, Colonel Majid Al-Nuzaili, as saying that 178 Houthi members were killed or wounded during the past hours, as a result of confrontations with government forces supported by the popular resistance on the Taiz fronts. Al-Nazili accused the Houthis of bombing residential areas west of the city of Taiz on Monday evening, which, he said, led to more civilian casualties, noting that government forces had made field progress on the Sabar fronts. For its part, the authorities in the Ansar Allah group said that 13 people were killed in a Saudi strike near Sanaa."
    }
   }
  },
@@ -7034,11 +6991,11 @@
    "ts": 1797930827000,
    "cat": "سياسة",
    "country": "",
-   "score": 65.68257394444444,
+   "score": 65.51837938888889,
    "verifiedBy": [
     "BBC World"
    ],
-   "verifiedAt": 1797937898750,
+   "verifiedAt": 1797938185841,
    "matches": 1,
    "world": false,
    "realImg": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/584a/live/4acc3850-fde2-11f1-b2ba-512104b4ad08.jpg",
@@ -7077,11 +7034,11 @@
    "ts": 1797932431000,
    "cat": "اقتصاد",
    "country": "إيران",
-   "score": 62.662796166666666,
+   "score": 62.49860161111111,
    "verifiedBy": [
     "فرانس 24 عربي"
    ],
-   "verifiedAt": 1797937898751,
+   "verifiedAt": 1797938185842,
    "matches": 1,
    "world": true,
    "realImg": "https://s.france24.com/media/display/cc527df6-fde9-11f1-a173-216aed18483f/w:1280/p:16x9/AR-20261222-090808-091010-CS.jpg",
@@ -7240,11 +7197,11 @@
    "ts": 1797932742000,
    "cat": "عالمي",
    "country": "",
-   "score": 76.85285172222223,
+   "score": 76.68865716666667,
    "verifiedBy": [
     "France 24 English"
    ],
-   "verifiedAt": 1797937898750,
+   "verifiedAt": 1797938185840,
    "matches": 1,
    "world": false,
    "realImg": "https://s.france24.com/media/display/d5cefe32-fde8-11f1-a14e-b345180e84f4/w:1280/p:16x9/2026-12-21T095157Z-1870977227-RC28CPA6HKHP-RTRMADP-3-EGYPT-ARCHAEOLOGY-SAQQARA.jpg",
@@ -7280,11 +7237,11 @@
    "ts": 1797931987000,
    "cat": "عالمي",
    "country": "فرنسا",
-   "score": 76.39146283333334,
+   "score": 76.22726827777777,
    "verifiedBy": [
     "France 24 English"
    ],
-   "verifiedAt": 1797937898750,
+   "verifiedAt": 1797938185840,
    "matches": 1,
    "world": true,
    "realImg": "https://s.france24.com/media/display/b47d3c3e-fde9-11f1-8237-b345180e84f4/w:1280/p:16x9/EN-20261222-101025-101155-CS.jpg",
@@ -7362,11 +7319,11 @@
    "ts": 1797931669000,
    "cat": "تكنولوجيا",
    "country": "أمريكا",
-   "score": 58.1971295,
+   "score": 58.03293494444444,
    "verifiedBy": [
     "France 24 English"
    ],
-   "verifiedAt": 1797937898752,
+   "verifiedAt": 1797938185843,
    "matches": 1,
    "world": true,
    "realImg": "https://s.france24.com/media/display/8adbd728-fde4-11f1-8c68-dda51d11c6f2/w:1280/p:16x9/EN-20261222-091102-091552-CS.jpg",
@@ -7566,11 +7523,11 @@
    "ts": 1797933088000,
    "cat": "سياسة",
    "country": "",
-   "score": 64.06429616666667,
+   "score": 63.90010161111111,
    "verifiedBy": [
     "Euronews"
    ],
-   "verifiedAt": 1797937898751,
+   "verifiedAt": 1797938185841,
    "matches": 1,
    "world": false,
    "realImg": "https://images.euronews.com/articles/stories/10/04/45/27/1200x675_cmsv2_72afd3b5-aa96-5ba0-8a16-f2fa7ebf7ede-10044527.jpg",
@@ -7591,7 +7548,7 @@
    "ar": {
     "title": "المملكة المتحدة وأذربيجان توقعان أكبر خطة للتعاون الدفاعي بينهما",
     "summary": "في خطوة جيوسياسية مهمة، وقعت أذربيجان والمملكة المتحدة خطة دفاعية مشتركة تغطي التدريب العسكري والأمن السيبراني وتطوير القدرات",
-    "body": "لقد وقعت المملكة المتحدة وأذربيجان خطتهما الدفاعية الثنائية الأكثر شمولاً حتى الآن، والتي تترجم شراكتهما الاستراتيجية التي تم إطلاقها حديثًا إلى برنامج عسكري مشترك يركز على \"مستقبل مشترك يكون أكثر أمانًا وأمانًا وازدهارًا\".\nوتحدد خطة التعاون العسكري لعام 2027، التي تم التوقيع عليها في باكو يوم الاثنين بعد الجولة الثامنة من محادثات طاقم الدفاع، إطارًا موسعًا للمشاركة الثنائية في المجالات البرية والبحرية والجوية والسيبرانية. وجمعت المحادثات كبار ممثلي وزارة الدفاع الأذربيجانية ووفد من وزارة الدفاع البريطانية يضم كريستوفر كيي، مدير سياسة الدفاع لروسيا وأوروبا الشرقية وآسيا الوسطى، واللواء إلتشين عبد اللاييف من إدارة التعاون العسكري الدولي. وقال سفير المملكة المتحدة لدى أذربيجان دنكان نورمان: \"أنا فخور بأن خطة التعاون الدفاعي الجديدة لعام 2027 تعمق العلاقات مع شريك دفاعي وأمني مهم\". \"كشريكين استراتيجيين، تلتزم المملكة المتحدة وأذربيجان بفتح فرص جديدة للتعاون الدفاعي لبناء مستقبل مشترك أكثر أمانًا وأمانًا وازدهارًا.\"\nوتغطي خطة 2027 التعليم والتدريب العسكري وتنمية القدرات والحوار الاستراتيجي، ومن المقرر تنفيذ أنشطة مشتركة في كلا البلدين. وفقًا للسفارة البريطانية في باكو، يعد هذا أكبر برنامج دفاعي بريطاني-أذربيجاني يتم الاتفاق عليه على الإطلاق. وتأتي الاتفاقية بعد زيارة وزير الدفاع البريطاني اللورد كوكر إلى باكو في سبتمبر وإطلاق الشراكة الاستراتيجية بين المملكة المتحدة وأذربيجان على مستوى القادة في دبلن في 12 نوفمبر. وقد أنشأ الإعلان المشترك، الذي وقعه الرئيس إلهام علييف ورئيس وزراء المملكة المتحدة آندي بورنهام، إطار عمل يتألف من ثلاث ركائز: الدفاع والأمن، والتجارة والاستثمار، والتعليم والإبداع. وخلال محادثات باكو، شكر اللواء عبد اللاييف المملكة المتحدة على دعمها المستمر في أنشطة إزالة الألغام وأشار إلى أن العلاقات العسكرية الثنائية تساعد في تطوير القوات المسلحة لكلا البلدين. وأضاف كيي أن الزيارات واللقاءات المتبادلة تلعب دورا مهما في توسيع العلاقات العسكرية الثنائية من خلال تبادل الخبرات. وقال مراد مرادوف، نائب مدير مركز توبشوباشوف، وهو مركز أبحاث مقره باكو: \"إن خطة التعاون الدفاعي الطموحة بين المملكة المتحدة وأذربيجان في عام 2027 هي صدى مباشر لإعلان الشراكة الاستراتيجية الموقع مؤخرًا\". \"بينما تكتسب أذربيجان إمكانية الوصول إلى سوق الأسلحة في المملكة المتحدة ويمكنها الاستفادة من المعرفة التكنولوجية المتخصصة في بريطانيا، قد تستفيد لندن من تجربة باكو في إجراء عمليات عسكرية حديثة واسعة النطاق وحماية نفسها بشكل فعال من العديد من المخاطر السيبرانية ومخاطر البنية التحتية في بيئة غير مستقرة للغاية\".\nوأضاف مرادوف أن كلا القوات المسلحة تعطي الأولوية بقوة للقوات الخاصة المدربة على المعايير الصعبة ويمكنها تبادل الأفكار حول إعدادها واستخدامها في الصراع. لأكثر من ثلاثة عقود، كانت بريطانيا أحد الشركاء الاقتصاديين الرئيسيين لأذربيجان، وترتكز على استثمارات كبيرة في قطاع النفط والغاز. تعمل خطة الدفاع لعام 2027 على توسيع العلاقات الثنائية لتشمل التعاون المؤسسي والتبادل العسكري المهني دون تغيير السياسة الخارجية المستقلة لأذربيجان. وقال إميل حسنوف، محلل الشؤون الدولية والجيوسياسية، \"لا ينبغي الخلط بين أهمية الاتفاقية وعضوية الناتو أو إنشاء قواعد عسكرية بريطانية في أذربيجان. وهذا ليس مطلوبًا أو متصورًا في الخطة المعلنة علنًا\". وأضاف حسنوف أن \"قيمتها الأساسية تكمن في تعزيز المؤسسات العسكرية المهنية وتبادل الخبرات وخلق فرص للتعاون التكنولوجي والصناعي الدفاعي مع الحفاظ على السياسة الخارجية المستقلة لأذربيجان\". بالنسبة لباكو، يوفر هذا الترتيب الوصول إلى التعليم العسكري المعترف به دوليًا والخبرة المؤسسية مع تنويع شراكاتها الدولية. إنه يعمل جنبًا إلى جنب مع الأطر الموجودة مثل"
+    "body": "لقد وقعت المملكة المتحدة وأذربيجان خطتهما الدفاعية الثنائية الأكثر شمولاً حتى الآن، والتي تترجم شراكتهما الاستراتيجية التي تم إطلاقها حديثًا إلى برنامج عسكري مشترك يركز على \"مستقبل مشترك يكون أكثر أمانًا وأمانًا وازدهارًا\".\nوتحدد خطة التعاون العسكري لعام 2027، التي تم التوقيع عليها في باكو يوم الاثنين بعد الجولة الثامنة من محادثات طاقم الدفاع، إطارًا موسعًا للمشاركة الثنائية في المجالات البرية والبحرية والجوية والسيبرانية. وجمعت المحادثات كبار ممثلي وزارة الدفاع الأذربيجانية ووفد من وزارة الدفاع البريطانية يضم كريستوفر كيي، مدير سياسة الدفاع لروسيا وأوروبا الشرقية وآسيا الوسطى، واللواء إلتشين عبد اللاييف من إدارة التعاون العسكري الدولي. وقال سفير المملكة المتحدة لدى أذربيجان دنكان نورمان: \"أنا فخور بأن خطة التعاون الدفاعي الجديدة لعام 2027 تعمق العلاقات مع شريك دفاعي وأمني مهم\". \"كشريكين استراتيجيين، تلتزم المملكة المتحدة وأذربيجان بفتح فرص جديدة للتعاون الدفاعي لبناء مستقبل مشترك أكثر أمانًا وأمانًا وازدهارًا.\"\nوتغطي خطة 2027 التعليم والتدريب العسكري وتنمية القدرات والحوار الاستراتيجي، ومن المقرر تنفيذ أنشطة مشتركة في كلا البلدين. وفقًا للسفارة البريطانية في باكو، يعد هذا أكبر برنامج دفاعي بريطاني-أذربيجاني يتم الاتفاق عليه على الإطلاق. وتأتي الاتفاقية بعد زيارة وزير الدفاع البريطاني اللورد كوكر إلى باكو في سبتمبر وإطلاق الشراكة الاستراتيجية بين المملكة المتحدة وأذربيجان على مستوى القادة في دبلن في 12 نوفمبر. وقد أنشأ الإعلان المشترك، الذي وقعه الرئيس إلهام علييف ورئيس وزراء المملكة المتحدة آندي بورنهام، إطار عمل يتألف من ثلاث ركائز: الدفاع والأمن، والتجارة والاستثمار، والتعليم والإبداع. وخلال محادثات باكو، شكر اللواء عبد اللاييف المملكة المتحدة على دعمها المستمر في أنشطة إزالة الألغام وأشار إلى أن العلاقات العسكرية الثنائية تساعد في تطوير القوات المسلحة لكلا البلدين. وأضاف كيي أن الزيارات واللقاءات المتبادلة تلعب دورا مهما في توسيع العلاقات العسكرية الثنائية من خلال تبادل الخبرات. وقال مراد مرادوف، نائب مدير مركز توبشوباشوف، وهو مركز أبحاث مقره باكو: \"إن خطة التعاون الدفاعي الطموحة بين المملكة المتحدة وأذربيجان في عام 2027 هي صدى فوري لإعلان الشراكة الاستراتيجية الموقع مؤخرًا\". \"بينما تكتسب أذربيجان إمكانية الوصول إلى سوق الأسلحة في المملكة المتحدة ويمكنها الاستفادة من المعرفة التكنولوجية المتخصصة في بريطانيا، قد تستفيد لندن من تجربة باكو في إجراء عمليات عسكرية حديثة واسعة النطاق وحماية نفسها بشكل فعال من العديد من المخاطر السيبرانية ومخاطر البنية التحتية في بيئة غير مستقرة للغاية\".\nوأضاف مرادوف أن كلا القوات المسلحة تعطي الأولوية بقوة للقوات الخاصة المدربة على المعايير الصعبة ويمكنها تبادل الأفكار حول إعدادها واستخدامها في الصراع. لأكثر من ثلاثة عقود، كانت بريطانيا أحد الشركاء الاقتصاديين الرئيسيين لأذربيجان، وترتكز على استثمارات كبيرة في قطاع النفط والغاز. تعمل خطة الدفاع لعام 2027 على توسيع العلاقات الثنائية لتشمل التعاون المؤسسي والتبادل العسكري المهني دون تغيير السياسة الخارجية المستقلة لأذربيجان. وقال إميل حسنوف، محلل الشؤون الدولية والجيوسياسية، \"لا ينبغي الخلط بين أهمية الاتفاقية وعضوية الناتو أو إنشاء قواعد عسكرية بريطانية في أذربيجان. وهذا ليس مطلوبًا أو متصورًا في الخطة المعلنة علنًا\". وأضاف حسنوف أن \"قيمتها الأساسية تكمن في تعزيز المؤسسات العسكرية المهنية وتبادل الخبرات وخلق فرص للتعاون التكنولوجي والصناعي الدفاعي مع الحفاظ على السياسة الخارجية المستقلة لأذربيجان\". بالنسبة لباكو، يوفر هذا الترتيب الوصول إلى التعليم العسكري المعترف به دوليًا والخبرة المؤسسية مع تنويع شراكاتها الدولية. إنه يعمل جنبًا إلى جنب مع الأطر الموجودة مثل"
    }
   }
  },
@@ -7688,11 +7645,11 @@
    "ts": 1797937072000,
    "cat": "عالمي",
    "country": "",
-   "score": 62.692310444444445,
+   "score": 62.334768277777776,
    "verifiedBy": [
     "NYT World"
    ],
-   "verifiedAt": 1797937582511,
+   "verifiedAt": 1797938185842,
    "matches": 1,
    "world": false,
    "realImg": "",
@@ -7701,7 +7658,7 @@
    "imgLicensed": false,
    "singleSource": true,
    "breaking": true,
-   "breakingSince": 1797937582511,
+   "breakingSince": 1797938185842,
    "numbersRemoved": [],
    "en": {
     "title": "In a Roar of Rock and Mud From Nepal’s Flood, She Was Orphaned",
@@ -7728,11 +7685,11 @@
    "ts": 1797933668000,
    "cat": "فن",
    "country": "",
-   "score": 56.61208822222222,
+   "score": 56.25454605555556,
    "verifiedBy": [
     "CNN عربي"
    ],
-   "verifiedAt": 1797937582512,
+   "verifiedAt": 1797938185843,
    "matches": 1,
    "world": false,
    "realImg": "https://media.cnn.com/api/v1/images/stellar/prod/353378.jpg?c=16x9&q=w_800,c_fill",
@@ -7741,7 +7698,7 @@
    "imgLicensed": false,
    "singleSource": true,
    "breaking": true,
-   "breakingSince": 1797934034760,
+   "breakingSince": 1797938185843,
    "numbersRemoved": [],
    "ar": {
     "title": "على جدار الفصل في بيت لحم.. فنانة أمريكية ترسم مريم تحمل الطفل يسوع بالكوفية الفلسطينية",
@@ -7768,11 +7725,11 @@
    "ts": 1797933718000,
    "cat": "رياضة",
    "country": "",
-   "score": 41.64264377777778,
+   "score": 41.28510161111111,
    "verifiedBy": [
     "الشرق الأوسط"
    ],
-   "verifiedAt": 1797937582514,
+   "verifiedAt": 1797938185845,
    "matches": 1,
    "world": false,
    "realImg": "https://static.srpcdigital.com/styles/1200x600/public/2026-12/1921030.jpeg.webp?VersionId=gLBK8U2r5B7zzNFsWZnHU9ZsTUW6wuyR",
@@ -7781,7 +7738,7 @@
    "imgLicensed": false,
    "singleSource": true,
    "breaking": true,
-   "breakingSince": 1797934034763,
+   "breakingSince": 1797938185845,
    "numbersRemoved": [],
    "ar": {
     "title": "الأهلي والنصر... نهائي غير مسبوق في تاريخ السوبر السعودي",
@@ -7848,11 +7805,11 @@
    "ts": 1797933419000,
    "cat": "سياسة",
    "country": "",
-   "score": 67.26657394444445,
+   "score": 67.10237938888889,
    "verifiedBy": [
     "Al Jazeera English"
    ],
-   "verifiedAt": 1797937898750,
+   "verifiedAt": 1797938185840,
    "matches": 1,
    "world": false,
    "realImg": "https://www.aljazeera.com/wp-content/uploads/2026/12/ap_6b2905c5bc7da-1797850565.jpg?resize=1920%2C1440",
@@ -7890,11 +7847,11 @@
    "ts": 1797933067000,
    "cat": "سياسة",
    "country": "الهند",
-   "score": 67.24481044444445,
+   "score": 66.88726827777778,
    "verifiedBy": [
     "Al Jazeera English"
    ],
-   "verifiedAt": 1797937582510,
+   "verifiedAt": 1797938185840,
    "matches": 1,
    "world": true,
    "realImg": "https://www.aljazeera.com/wp-content/uploads/2026/12/AP20262412906638-1797932610.jpg?resize=1920%2C1258",
@@ -7903,7 +7860,7 @@
    "imgLicensed": false,
    "singleSource": true,
    "breaking": true,
-   "breakingSince": 1797935768684,
+   "breakingSince": 1797938185840,
    "numbersRemoved": [],
    "en": {
     "title": "Canadian firm declares force majeure at Pakistan mine after deadly attack",
@@ -7930,11 +7887,11 @@
    "ts": 1797934228000,
    "cat": "سياسة",
    "country": "ألمانيا",
-   "score": 64.76096283333334,
+   "score": 64.59676827777778,
    "verifiedBy": [
     "Euronews"
    ],
-   "verifiedAt": 1797937898750,
+   "verifiedAt": 1797938185841,
    "matches": 1,
    "world": true,
    "realImg": "https://images.euronews.com/articles/stories/10/04/46/17/1200x675_cmsv2_4a919ded-ec96-527c-84e3-728c63f480a0-10044617.jpg",
@@ -7953,7 +7910,7 @@
    "ar": {
     "title": "ألمانيا \"خرجت قليلاً من التدريب\" لكن لا يوجد مبرر لإعادة الهيكلة، كما يقول وزير الاقتصاد",
     "summary": "الذكاء الاصطناعي الصناعي والشركات الناشئة في مجال الدفاع وإعادة التفكير النووي: تشرح كاثرينا رايش ليورونيوز كيف يمكن لألمانيا أن تستعيد قوتها الاقتصادية ولماذا يجب على الاتحاد الأوروبي تخفيف القيود التنظيمية.",
-    "body": "يورونيوز: لو كانت ألمانيا شركة، كيف تصفها؟ هل نحن شركة عملاقة، لاعب عالمي؟ هل نحن شركة ناجحة متوسطة الحجم أم أننا بحاجة إلى إعادة الهيكلة؟ كاترينا رايش: نحن لسنا شركة عملاقة، لأن ألمانيا تتكون من 1.6 مليون شركة على الأقل. الغالبية العظمى منها هي شركات صغيرة ومتوسطة الحجم، وكثير منها مملوك لعائلات. هذا صلب وكلهم صلبون. وبعضهم من قادة السوق العالمية. لكن بشكل عام، بيانات الاقتصاد الكلي لدينا ليست جيدة. لذلك أود أن أقول إننا لسنا في حالة إعادة هيكلة. لكننا بالتأكيد خرجنا قليلاً من التدريب. يورونيوز: من الأمور المهمة بالنسبة لكم تعبئة رأس المال الخاص والاستثمار الخاص. ما هي الفكرة وراء ذلك؟ كاترينا رايش: أكوام الديون لا تساعد، لأن الحاجة إلى البنية التحتية والاستثمار في شركاتنا، وفي التعليم والبحث، كبيرة للغاية بحيث لا يمكن تمويل هذا الاستثمار إلا من خلال الاستفادة من رأس المال الخاص. والقاعدة الأساسية هنا هي أن يورو واحداً من رأس المال العام لابد أن يتم تعزيزه أو تكميله بعشرة يورو من رأس المال الخاص، وإلا فلن نتمكن من تلبية احتياجات الاستثمار. متى يأتي مستثمر خاص؟ عندما يكون من المفيد. لدينا أمثلة جيدة هذا العام لشركات من ألمانيا تستثمر هنا، وشركات أجنبية تستثمر هنا أيضًا. على سبيل المثال، تعمل شركة BMW على تحويل أحد مصانعها الرئيسية بالكامل إلى السيارات الكهربائية، باستثمارات تبلغ 600 مليون يورو. شركة كارل زايس تستثمر بكثافة. تريد شركة تيسلا في غرونهايد التوسع بشكل كبير، وستستثمر مجموعة سانوفي للأدوية في موقعها بالقرب من فرانكفورت وتوسع الإنتاج. هذا مطلوب. ولكن هناك أيضًا العديد من الأسئلة حول ما إذا كان من المفيد الاستثمار هنا على المدى الطويل، أو ما إذا كان الأمر يستحق القيام باستثمار توسعي في ألمانيا، أو ما إذا كان من الأفضل السفر إلى الخارج. ونحن نرى، عندما أنظر إلى أرقام دورة الأعمال، أن النمو الاقتصادي يأتي بثلثيه من الاستثمار العام وثلثه فقط من الاستثمار الخاص، ومعظمه من الصادرات. وهذه ليست نسبة صحية على المدى الطويل وعلينا معالجتها. يورونيوز: يتم دعم الشركات الناشئة من خلال الصندوق الألماني. هل هناك أي أمثلة؟ كاثرينا رايش: أبرز ما حدث هذا العام بالنسبة لي شخصيًا هو أن لدينا عددًا أكبر من الشركات الناشئة أكثر من أي وقت مضى. سيكون هناك أكثر من 3000 شركة شابة تأسست هذا العام. لقد تحدثت للتو في السلبي. إنهم، بطبيعة الحال، لم \"يأتوا إلى الوجود\" ببساطة؛ هناك شابة أو شابتان، شباب، يتعاونون ويقولون: \"نحن نبني شركة\". لا يسألون: \"ما الذي لا يعمل هنا؟\" وبدلاً من ذلك اختاروا ألمانيا كموقع ويقولون: \"سنحاول فقط ذلك. سنتحمل المخاطر، ولدينا فكرة، ولدينا منتج، ونريد توسيع نطاقه والاستثمار في السوق\". ولم نشهد قط مثل هذا النوع من الديناميكية من قبل، وبوسعنا أن ندعمه جزئياً من خلال الصندوق الألماني ومن خلال الشركات البادئة والناشئة. الشركات في قطاع الدفاع ناجحة ومبتكرة بشكل خاص. أعلم أن هذا موضوع حساس خارجيا، لأن الكثير من الناس يسألونني: \"هل من الجيد حقا أن العديد من الشركات الناشئة على وجه الخصوص تشرع في تطوير أعمال جديدة في قطاع الدفاع؟\" نظرًا لأن العديد من تطبيقات الدفاع غالبًا ما تكون لها فائدة مزدوجة، فإننا نسمي ذلك الاستخدام المزدوج. ألا ينبغي أن يجعلني ذلك متشائما؟ على العكس تماما. لأننا الآن نضرب عصفورين بحجر واحد. أولا، نقوم بتعبئة رأس المال الخاص. ثانياً، يتم تأسيس شركات جديدة ويتم خلق القيمة هنا. غالبًا ما يتم التوسع بالتعاون مع شركات صناعية كبيرة وراسخة من ألمانيا. وفي نفس الوقت نحن نستثمر في أمننا. نعم، هناك حاجة ماسة للطائرات بدون طيار في أوكرانيا لصد روسيا المعتدية. لكن هناك حاجة أيضًا إلى طائرات بدون طيار، على سبيل المثال، لمراقبة البنية التحتية، أو عندما تكون هناك منطقة منكوبة، أو فيضان. اليوم، لم يعد أحد يخوض في منطقة غمرتها الفيضانات بأحذية مطاطية، بل يستخدمون طائرات بدون طيار لمسح المنطقة. وهذه الفائدة المزدوجة موجودة ونحن ندعمها من خلال ذلك"
+    "body": "يورونيوز: لو كانت ألمانيا شركة، كيف تصفها؟ هل نحن شركة عملاقة، لاعب عالمي؟ هل نحن شركة ناجحة متوسطة الحجم أم أننا بحاجة إلى إعادة الهيكلة؟ كاترينا رايش: نحن لسنا شركة عملاقة، لأن ألمانيا تتكون من 1.6 مليون شركة على الأقل. الغالبية العظمى منها هي شركات صغيرة ومتوسطة الحجم، وكثير منها مملوك لعائلات. هذا صلب وكلهم صلبون. وبعضهم من قادة السوق العالمية. لكن بشكل عام، بيانات الاقتصاد الكلي لدينا ليست جيدة. لذلك أود أن أقول إننا لسنا في حالة إعادة هيكلة. لكننا بالتأكيد خرجنا قليلاً من التدريب. يورونيوز: من الأمور المهمة بالنسبة لكم تعبئة رأس المال الخاص والاستثمار الخاص. ما هي الفكرة وراء ذلك؟ كاترينا رايش: أكوام الديون لا تساعد، لأن الحاجة إلى البنية التحتية والاستثمار في شركاتنا، وفي التعليم والبحث، كبيرة للغاية بحيث لا يمكن تمويل هذا الاستثمار إلا من خلال الاستفادة من رأس المال الخاص. والقاعدة الأساسية هنا هي أن يورو واحداً من رأس المال العام لابد أن يتم تعزيزه أو تكميله بعشرة يورو من رأس المال الخاص، وإلا فلن نتمكن من تلبية احتياجات الاستثمار. متى يأتي مستثمر خاص؟ عندما يكون من المفيد. لدينا أمثلة جيدة هذا العام لشركات من ألمانيا تستثمر هنا، وشركات أجنبية تستثمر هنا أيضًا. على سبيل المثال، تعمل شركة BMW على تحويل أحد مصانعها الرئيسية بالكامل إلى السيارات الكهربائية، باستثمارات تبلغ 600 مليون يورو. شركة كارل زايس تستثمر بكثافة. تريد شركة تيسلا في غرونهايد التوسع بشكل كبير، وستستثمر مجموعة سانوفي للأدوية في موقعها بالقرب من فرانكفورت وتوسع الإنتاج. هذا مطلوب. ولكن هناك أيضًا العديد من الأسئلة حول ما إذا كان من المفيد الاستثمار هنا على المدى الطويل، أو ما إذا كان الأمر يستحق القيام باستثمار توسعي في ألمانيا، أو ما إذا كان من الأفضل السفر إلى الخارج. ونحن نرى، عندما أنظر إلى أرقام دورة الأعمال، أن النمو الاقتصادي يأتي بثلثيه من الاستثمار العام وثلثه فقط من الاستثمار الخاص، ومعظمه من الصادرات. وهذه ليست نسبة صحية على المدى الطويل وعلينا معالجتها. يورونيوز: يتم دعم الشركات الناشئة من خلال الصندوق الألماني. هل هناك أي أمثلة؟ كاثرينا رايش: أهم ما يميز هذا العام بالنسبة لي شخصيًا هو أن لدينا عددًا أكبر من الشركات الناشئة أكثر من أي وقت مضى. سيكون هناك أكثر من 3000 شركة شابة تأسست هذا العام. لقد تحدثت للتو في السلبي. إنهم، بطبيعة الحال، لم \"يأتوا إلى الوجود\" ببساطة؛ هناك شابة أو شابتان، شباب، يتعاونون ويقولون: \"نحن نبني شركة\". لا يسألون: \"ما الذي لا يعمل هنا؟\" وبدلاً من ذلك اختاروا ألمانيا كموقع ويقولون: \"سنحاول فقط ذلك. سنتحمل المخاطر، ولدينا فكرة، ولدينا منتج، ونريد توسيع نطاقه والاستثمار في السوق\". ولم نشهد قط مثل هذا النوع من الديناميكية من قبل، وبوسعنا أن ندعمه جزئياً من خلال الصندوق الألماني ومن خلال الشركات البادئة والناشئة. الشركات في قطاع الدفاع ناجحة ومبتكرة بشكل خاص. أعلم أن هذا موضوع حساس خارجيا، لأن الكثير من الناس يسألونني: \"هل من الجيد حقا أن العديد من الشركات الناشئة على وجه الخصوص تشرع في تطوير أعمال جديدة في قطاع الدفاع؟\" نظرًا لأن العديد من تطبيقات الدفاع غالبًا ما تكون لها فائدة مزدوجة، فإننا نسمي ذلك الاستخدام المزدوج. ألا ينبغي أن يجعلني ذلك متشائما؟ على العكس تماما. لأننا الآن نضرب عصفورين بحجر واحد. أولا، نقوم بتعبئة رأس المال الخاص. ثانياً، يتم تأسيس شركات جديدة ويتم خلق القيمة هنا. غالبًا ما يتم التوسع بالتعاون مع شركات صناعية كبيرة وراسخة من ألمانيا. وفي نفس الوقت نحن نستثمر في أمننا. نعم، هناك حاجة ماسة للطائرات بدون طيار في أوكرانيا لصد روسيا المعتدية. لكن هناك حاجة أيضًا إلى طائرات بدون طيار، على سبيل المثال، لمراقبة البنية التحتية، أو عندما تكون هناك منطقة منكوبة، أو فيضان. اليوم، لم يعد أحد يخوض في منطقة غمرتها الفيضانات بأحذية مطاطية، بل يستخدمون طائرات بدون طيار لمسح المنطقة. وهذه الفائدة المزدوجة موجودة ونحن ندعمها من خلال ذلك"
    }
   }
  },
@@ -8012,12 +7969,12 @@
    "ts": 1797934258000,
    "cat": "اقتصاد",
    "country": "",
-   "score": 63.77929616666667,
+   "score": 63.61510161111111,
    "verifiedBy": [
     "فرانس 24 عربي",
     "سكاي نيوز عربية"
    ],
-   "verifiedAt": 1797937898751,
+   "verifiedAt": 1797938185841,
    "matches": 3,
    "world": false,
    "realImg": "https://s.france24.com/media/display/0859847c-fd66-11f1-9369-b345180e84f4/w:1280/p:16x9/AFP-20261202-dpa-pa-261202-99-457280-dpai-v1-MidRes-IllustrationCash.jpg",
@@ -8174,12 +8131,12 @@
    "ts": 1797931668000,
    "cat": "سياسة",
    "country": "أمريكا",
-   "score": 64.19651838888889,
+   "score": 64.03232383333334,
    "verifiedBy": [
     "France 24 English",
     "Al Jazeera English"
    ],
-   "verifiedAt": 1797937898751,
+   "verifiedAt": 1797938185841,
    "matches": 3,
    "world": true,
    "realImg": "https://s.france24.com/media/display/215ec0e0-fde8-11f1-9ea2-93f4f5b28d02/w:1280/p:16x9/EN-20261222-090659-090855-CS.jpg",
@@ -8215,11 +8172,11 @@
    "ts": 1797935271000,
    "cat": "اقتصاد",
    "country": "",
-   "score": 66.39835172222223,
+   "score": 66.23415716666668,
    "verifiedBy": [
     "سكاي نيوز عربية"
    ],
-   "verifiedAt": 1797937898750,
+   "verifiedAt": 1797938185840,
    "matches": 1,
    "world": false,
    "realImg": "https://www.skynewsarabia.com/images/v1/2026/12/22/1912784/1200/630/1-1912784.jpg",
@@ -8255,11 +8212,11 @@
    "ts": 1797934710000,
    "cat": "سياسة",
    "country": "إيران",
-   "score": 68.05551838888888,
+   "score": 67.89132383333333,
    "verifiedBy": [
     "Al Jazeera English"
    ],
-   "verifiedAt": 1797937898750,
+   "verifiedAt": 1797938185840,
    "matches": 1,
    "world": true,
    "realImg": "https://www.aljazeera.com/wp-content/uploads/2026/06/ap_6a4247f9624e2-1782728697.jpg?resize=1920%2C1440",
@@ -8295,19 +8252,19 @@
    "ts": 1797934803000,
    "cat": "سياسة",
    "country": "العراق",
-   "score": 64.11235172222223,
+   "score": 63.94815716666667,
    "verifiedBy": [
     "عربي21",
     "سكاي نيوز عربية",
     "الشرق الأوسط",
     "الأناضول"
    ],
-   "verifiedAt": 1797937898751,
+   "verifiedAt": 1797938185841,
    "matches": 5,
    "world": true,
-   "realImg": "https://i.arabi21.com/arabi21/1200x630/820172013644580.jpg",
+   "realImg": "",
    "realVideo": "",
-   "hasRealMedia": true,
+   "hasRealMedia": false,
    "imgLicensed": false,
    "singleSource": false,
    "breaking": false,
@@ -8380,11 +8337,11 @@
    "ts": 1797935596000,
    "cat": "عالمي",
    "country": "",
-   "score": 61.16597205555556,
+   "score": 60.432768277777775,
    "verifiedBy": [
     "سكاي نيوز عربية"
    ],
-   "verifiedAt": 1797936970786,
+   "verifiedAt": 1797938185842,
    "matches": 1,
    "world": false,
    "realImg": "https://www.skynewsarabia.com/images/v1/2026/12/22/1912898/1200/630/1-1912898.jpg",
@@ -8393,7 +8350,7 @@
    "imgLicensed": false,
    "singleSource": true,
    "breaking": true,
-   "breakingSince": 1797936066790,
+   "breakingSince": 1797938185842,
    "numbersRemoved": [],
    "ar": {
     "title": "أزمة رواتب وتأمين تدفع مطار \"روستوك-لاغه\" الألماني للإفلاس",
@@ -8461,11 +8418,11 @@
    "ts": 1797936007000,
    "cat": "سياسة",
    "country": "إسبانيا",
-   "score": 65.8481295,
+   "score": 65.68393494444445,
    "verifiedBy": [
     "Euronews"
    ],
-   "verifiedAt": 1797937898750,
+   "verifiedAt": 1797938185841,
    "matches": 1,
    "world": true,
    "realImg": "https://images.euronews.com/articles/stories/10/04/45/91/1200x675_cmsv2_371d0b54-3d40-590c-a02c-390ef8935e17-10044591.jpg",
@@ -8503,11 +8460,11 @@
    "ts": 1797936546000,
    "cat": "سياسة",
    "country": "أمريكا",
-   "score": 65.370866,
+   "score": 65.01332383333333,
    "verifiedBy": [
     "فرانس 24 عربي"
    ],
-   "verifiedAt": 1797937582510,
+   "verifiedAt": 1797938185841,
    "matches": 1,
    "world": true,
    "realImg": "https://s.france24.com/media/display/c1bef4c8-fdee-11f1-8a4e-c96e65c7c051/w:1280/p:16x9/capture-2b6b1cb9.jpg",
@@ -8516,7 +8473,7 @@
    "imgLicensed": false,
    "singleSource": true,
    "breaking": true,
-   "breakingSince": 1797936970785,
+   "breakingSince": 1797938185841,
    "numbersRemoved": [],
    "ar": {
     "title": "العراق: مقتل أربعة أشخاص في ضربة بمسيرة في محافظة ذي قار وبغداد تفتح تحقيقا",
@@ -8543,11 +8500,11 @@
    "ts": 1797936790000,
    "cat": "صحة",
    "country": "روسيا",
-   "score": 61.3266295,
+   "score": 61.16243494444444,
    "verifiedBy": [
     "سكاي نيوز عربية"
    ],
-   "verifiedAt": 1797937898751,
+   "verifiedAt": 1797938185842,
    "matches": 1,
    "world": true,
    "realImg": "https://www.skynewsarabia.com/images/v4/2026/06/17/1875672/1200/630/1-1875672.jpg",
@@ -8583,12 +8540,12 @@
    "ts": 1797936825000,
    "cat": "عربي",
    "country": "اليمن",
-   "score": 59.34801838888889,
+   "score": 59.183823833333335,
    "verifiedBy": [
     "القدس العربي",
     "الأناضول"
    ],
-   "verifiedAt": 1797937898752,
+   "verifiedAt": 1797938185842,
    "matches": 2,
    "world": true,
    "realImg": "https://www.alquds.co.uk/wp-content/uploads/2026/12/26ipj-9.jpg",
@@ -8665,11 +8622,11 @@
    "ts": 1797937423000,
    "cat": "اقتصاد",
    "country": "",
-   "score": 67.71346283333332,
+   "score": 67.54926827777777,
    "verifiedBy": [
     "سكاي نيوز عربية"
    ],
-   "verifiedAt": 1797937898750,
+   "verifiedAt": 1797938185840,
    "matches": 1,
    "world": false,
    "realImg": "https://www.skynewsarabia.com/images/v1/2026/04/15/1864259/1200/630/1-1864259.JPG",
@@ -8707,12 +8664,12 @@
    "ts": 1797935454000,
    "cat": "سياسة",
    "country": "إيران",
-   "score": 64.51018505555555,
+   "score": 64.3459905,
    "verifiedBy": [
     "القدس العربي دولي",
     "الأناضول"
    ],
-   "verifiedAt": 1797937898751,
+   "verifiedAt": 1797938185841,
    "matches": 3,
    "world": true,
    "realImg": "https://cdn.alquds.com/uploads/7e601a7f83184ab16a8a39e4cb5a6d81.jpg",
@@ -8876,12 +8833,12 @@
    "ts": 1797936851000,
    "cat": "سياسة",
    "country": "أمريكا",
-   "score": 69.36390727777777,
+   "score": 69.19971272222222,
    "verifiedBy": [
     "Al Jazeera English",
     "NYT World"
    ],
-   "verifiedAt": 1797937898750,
+   "verifiedAt": 1797938185840,
    "matches": 2,
    "world": true,
    "realImg": "https://www.aljazeera.com/wp-content/uploads/2026/12/ap_6b2a3c5015892-1797930064.jpg?resize=1920%2C1440",
@@ -8900,7 +8857,7 @@
    "ar": {
     "title": "إيران تلوم الولايات المتحدة على الضربة التي أسفرت عن مقتل ثلاثة إيرانيين وعراقي",
     "summary": "وأدان رئيس الوزراء العراقي الهجوم على مركبة مدنية ووصفه بأنه انتهاك لسيادة البلاد، لكنه لم يذكر الجهة التي قد تكون مسؤولة.",
-    "body": "ألقت إيران باللوم على الولايات المتحدة في هجوم بطائرة بدون طيار على مركبة في جنوب العراق أدى إلى مقتل ثلاثة إيرانيين وقائد في جماعة كتائب حزب الله العراقية المسلحة، فيما توعد رئيس الأمن الإيراني \"بالانتقام المؤلم\". واتهمت وزارة الخارجية الإيرانية، في بيان لها، الثلاثاء، الولايات المتحدة بتنفيذ “هجوم إرهابي” و”انتهاك صارخ لسيادة العراق وسلطته الوطنية”. وقالت الوزارة إن إيران “ستستخدم كل الوسائل والقدرات المتاحة للدفاع عن حقوقها ومصالحها” ضد الولايات المتحدة و”المتواطئين معها”، ودعت إلى إجراء تحقيق فوري في جميع جوانب الهجوم الذي وقع مساء الاثنين. وقال البيان أيضًا إن الضربة أظهرت الحاجة إلى تعزيز “القدرات الدفاعية والعسكرية لدول المنطقة” لمواجهة الولايات المتحدة وإسرائيل. واتهم محسن رضائي، أمين المجلس الأعلى للأمن القومي الإيراني، أعداء إيران بالتحول إلى \"الاغتيالات المتسرعة\" بعد هزيمتهم في ساحة المعركة. وجاء الهجوم بعد يوم من مقتل كيميائي في انفجار بمنطقة صفدشت غربي العاصمة طهران. وقالت رانيا قاسمي من قناة الجزيرة، في تقرير من طهران، إن الهجوم في العراق يمكن اعتباره عودة إلى حرب الظل التي تشن من خلال الاغتيالات والتوقف عن مواجهة كاملة ومباشرة مع إيران. \"السؤال هو: كيف ستتعامل طهران مع هذا؟ هل سترد في نفس المنطقة الرمادية؟\" قالت. وذكر قاسمي أن القنصل العام الإيراني في البصرة جنوبي العراق قال للتلفزيون الإيراني إن الإيرانيين الثلاثة توفوا متأثرين بجراحهم بعد انفجار سيارة. وقد ذهب وفد قنصلي إلى مكان الحادث، ويعمل المسؤولون مع السلطات العراقية لتحديد السبب والتأكد من هويات الضحايا. وقال سامر يوسف مراسل الجزيرة في بغداد إن السيارة كانت مسافرة من كربلاء إلى البصرة عندما تعرضت للقصف في منطقة البطحاء بمحافظة ذي قار مساء الاثنين. وأضاف نقلا عن خلية الإعلام الأمني ​​العراقية أن السائق نجا ويتلقى العلاج. وذكرت كتائب حزب الله أسماء الأشخاص الأربعة الذين قتلوا في بيان مقتضب وألقت باللوم على الولايات المتحدة وإسرائيل في الهجوم “الغادر”. وعرفتهم بأنهم أبو المجتبى ومجتبى عظيمي ويوسف بورصة ومصطفى سراج، دون أن تحدد جنسياتهم. وقال مسؤولون أمريكيون، تحدثوا شريطة عدم الكشف عن هوياتهم، لموقع أكسيوس الإخباري الأمريكي، إن القوات الأمريكية نفذت الهجوم. ووصف رئيس الوزراء العراقي علي الزيدي الهجوم بأنه “انتهاك صارخ” للقانون الدولي وأمر بإجراء تحقيق. وقال يوسف: \"قالت كتلة بدر النيابية إن الإيرانيين كانوا مستشارين دون تحديد هوية أو طبيعة هؤلاء المستشارين أو الجهة التي يتبعون لها بالتحديد\". وأضاف أن \"تنسيقية الإطار\"، وهي تحالف من الأحزاب الشيعية يشكل الكتلة الأكبر في البرلمان العراقي، \"طالبت أيضا بالكشف عن ملابسات هذه الحادثة وعدم تكرارها\". وأضاف يوسف أن الإضراب يأتي وسط توترات بين الحكومة والفصائل المسلحة بشأن نزع السلاح. وتقول الفصائل إن الاحتلال الأمريكي للعراق مستمر من خلال سيطرته على أجواء البلاد. وقال بسام القزويني، المحلل السياسي في بغداد، لقناة الجزيرة: “العراق الآن في وضع حرج”. وقال إن وجود أهداف عالية القيمة في البلاد أعطى الولايات المتحدة أو إسرائيل ذريعة لتنفيذ ضربات، كما أدى التدخل الإيراني والأمريكي إلى تقويض سيادة العراق. وقال هادي أفقهي، الدبلوماسي الإيراني السابق، إن وجود مستشارين إيرانيين في العراق ليس بالأمر غير المعتاد. وقال لقناة الجزيرة من طهران: \"كل دولة لديها مستشارون وخبراء عسكريون وخبراء ثقافيون وسفراء. وهذا أمر طبيعي\". \"أليس لدى أمريكا الآن مستشارون عسكريون هناك؟\"\nوأضاف أن “السيادة العراقية تظل ناقصة ما لم تتوقف أمريكا عن انتهاك هذا المجال الجوي”. وقال أفقهي إن الحكومة العراقية، حكومة وشعبا وبرلمانا، لها \"الحق في مطالبة أمريكا بوقف\" سيطرتها على المجال الجوي للبلاد، كما يحق لبغداد أن تطلب أسلحة لجيشها."
+    "body": "ألقت إيران باللوم على الولايات المتحدة في هجوم بطائرة بدون طيار على مركبة في جنوب العراق أدى إلى مقتل ثلاثة إيرانيين وقائد في جماعة كتائب حزب الله العراقية المسلحة، فيما توعد رئيس الأمن الإيراني \"بالانتقام المؤلم\". واتهمت وزارة الخارجية الإيرانية، في بيان لها، الثلاثاء، الولايات المتحدة بتنفيذ “هجوم إرهابي” و”انتهاك صارخ لسيادة العراق وسلطته الوطنية”. وقالت الوزارة إن إيران “ستستخدم كل الوسائل والقدرات المتاحة للدفاع عن حقوقها ومصالحها” ضد الولايات المتحدة و”المتواطئين معها”، ودعت إلى إجراء تحقيق فوري في جميع جوانب الهجوم الذي وقع مساء الاثنين. وقال البيان أيضًا إن الضربة أظهرت الحاجة إلى تعزيز “القدرات الدفاعية والعسكرية لدول المنطقة” لمواجهة الولايات المتحدة وإسرائيل. واتهم محسن رضائي، أمين المجلس الأعلى للأمن القومي الإيراني، أعداء إيران بالتحول إلى \"الاغتيالات المتسرعة\" بعد هزيمتهم في ساحة المعركة. وجاء الهجوم بعد يوم من مقتل كيميائي في انفجار بمنطقة صفدشت غربي العاصمة طهران. وقالت رانيا قاسمي من قناة الجزيرة، في تقرير من طهران، إن الهجوم في العراق يمكن اعتباره عودة إلى حرب الظل التي تشن من خلال الاغتيالات والتوقف عن مواجهة كاملة ومباشرة مع إيران. \"السؤال هو: كيف ستتعامل طهران مع هذا؟ هل سترد في نفس المنطقة الرمادية؟\" قالت. وذكر قاسمي أن القنصل العام الإيراني في البصرة جنوبي العراق قال للتلفزيون الإيراني إن الإيرانيين الثلاثة توفوا متأثرين بجراحهم بعد انفجار سيارة. وقد ذهب وفد قنصلي إلى مكان الحادث، ويعمل المسؤولون مع السلطات العراقية لتحديد السبب والتأكد من هويات الضحايا. وقال سامر يوسف مراسل الجزيرة في بغداد إن السيارة كانت مسافرة من كربلاء إلى البصرة عندما تعرضت للقصف في منطقة البطحاء بمحافظة ذي قار مساء الاثنين. وأضاف نقلا عن خلية الإعلام الأمني ​​العراقية أن السائق نجا ويتلقى العلاج. وذكرت كتائب حزب الله أسماء الأشخاص الأربعة الذين قتلوا في بيان مقتضب وألقت باللوم على الولايات المتحدة وإسرائيل في الهجوم “الغادر”. وعرفتهم بأنهم أبو المجتبى ومجتبى عظيمي ويوسف بورصة ومصطفى سراج، دون أن تحدد جنسياتهم. وقال مسؤولون أمريكيون، تحدثوا شريطة عدم الكشف عن هوياتهم، لموقع أكسيوس الإخباري الأمريكي، إن القوات الأمريكية نفذت الهجوم. ووصف رئيس الوزراء العراقي علي الزيدي الهجوم بأنه “انتهاك صارخ” للقانون الدولي وأمر بإجراء تحقيق. وقال يوسف: \"قالت كتلة بدر النيابية إن الإيرانيين كانوا مستشارين دون تحديد هوية أو طبيعة هؤلاء المستشارين أو الجهة التي يتبعون لها بالتحديد\". وأضاف أن \"تنسيقية الإطار\"، وهي تحالف من الأحزاب الشيعية يشكل الكتلة الأكبر في البرلمان العراقي، \"طالبت أيضا بالكشف عن ملابسات هذه الحادثة وعدم تكرارها\". وأضاف يوسف أن الإضراب يأتي وسط توترات بين الحكومة والفصائل المسلحة بشأن نزع السلاح. وتقول الفصائل إن الاحتلال الأمريكي للعراق مستمر من خلال سيطرته على أجواء البلاد. وقال بسام القزويني، المحلل السياسي في بغداد، لقناة الجزيرة: “العراق الآن في وضع حرج”. وقال إن وجود أهداف عالية القيمة في البلاد أعطى الولايات المتحدة أو إسرائيل ذريعة لتنفيذ ضربات، كما أدى التدخل الإيراني والأمريكي إلى تقويض سيادة العراق. وقال هادي أفقهي، الدبلوماسي الإيراني السابق، إن وجود مستشارين إيرانيين في العراق ليس بالأمر غير المعتاد. وقال لقناة الجزيرة من طهران: \"كل دولة لديها مستشارون وخبراء عسكريون وخبراء ثقافيون وسفراء. وهذا أمر طبيعي\". \"أليس لدى أمريكا الآن مستشارون عسكريون هناك؟\"\nوأضاف أن “السيادة العراقية ستبقى منقوصة ما لم تتوقف أميركا عن انتهاك هذا المجال الجوي”. وقال أفقهي إن الحكومة العراقية، حكومة وشعبا وبرلمانا، لهم \"الحق في مطالبة أمريكا بوقف\" سيطرتها على المجال الجوي للبلاد، كما يحق لبغداد الحصول على أسلحة لجيشها."
    }
   }
  },
@@ -8917,12 +8874,12 @@
    "ts": 1797937385000,
    "cat": "سياسة",
    "country": "أمريكا",
-   "score": 65.69024061111111,
+   "score": 65.52604605555555,
    "verifiedBy": [
     "فرانس 24 عربي",
     "سكاي نيوز عربية"
    ],
-   "verifiedAt": 1797937898750,
+   "verifiedAt": 1797938185841,
    "matches": 3,
    "world": true,
    "realImg": "https://s.france24.com/media/display/ca6cb0b4-fdf4-11f1-bef0-c96e65c7c051/w:1280/p:16x9/AR-20261222-100929-101111-CS.jpg",
@@ -9001,11 +8958,11 @@
    "ts": 1797926088000,
    "cat": "رياضة",
    "country": "الجزائر",
-   "score": 37.78651838888889,
+   "score": 37.62232383333333,
    "verifiedBy": [
     "الجزيرة نت"
    ],
-   "verifiedAt": 1797937898754,
+   "verifiedAt": 1797938185845,
    "matches": 1,
    "world": true,
    "realImg": "https://www.aljazeera.net/wp-content/uploads/2026/10/65456-1793292549.png?resize=1920%2C1280&amp;quality=80",
@@ -9025,6 +8982,47 @@
     "title": "Mouloudia Oran announces the identity of its new coach",
     "summary": "The Mouloudia Club of Oran announced the decision of the technical crossbar file, in a new step through which the club seeks to improve its results and its position in the Algerian league table.",
     "body": "Mouloudia Oran club announced, on Monday, its contract with coach Djilali Bahloul to take over the leadership of the first football team, succeeding Tahar Sharif El Ouazzani, who left his position after the contract was terminated by mutual consent between the two parties. The club management welcomed the new coach, wishing him success in his mission and leading the team towards achieving the goals set during the next stage. Bahloul had started the current season as coach of Al-Ruwaisat Futures, and succeeded in achieving positive results that placed him among the teams competing for advanced positions in the tournament, before he announced his resignation at the beginning of last November, without revealing the reasons for his decision. The new coach of Mouloudia Oran has experience in the Algerian championship, having had training experiences with several clubs, including JS Kabylie and USK Khenchela, which gives him knowledge of the nature of the competition and its challenges. Mouloudia Oran occupies seventh place in the Algerian league standings with 18 points from 12 matches, after suffering 3 consecutive defeats, so its new coach, Djilali Bahloul, finds himself faced with the challenge of stopping the bleeding of points and improving the team’s position in the standings."
+   }
+  }
+ },
+ {
+  "id": "d03489cb12",
+  "title": "مناشدة أبي مرزوق بشأن تعز تثير جدلا وتتبعها ردود من أنصار الله وبيان رسمي لحماس",
+  "label": "عربي، اليمن",
+  "cat": "عربي",
+  "ts": 1797937607000,
+  "s": {
+   "link": "https://alquds.com/ar/posts/531024-abu-marzouk-taiz-appeal-houthis-hamas-statement",
+   "src": "القدس العربي دولي",
+   "lang": "ar",
+   "ts": 1797937607000,
+   "cat": "عربي",
+   "country": "اليمن",
+   "score": 59.66171272222222,
+   "verifiedBy": [
+    "القدس العربي دولي",
+    "الجزيرة نت"
+   ],
+   "verifiedAt": 1797938185842,
+   "matches": 2,
+   "world": true,
+   "realImg": "https://cdn.alquds.com/uploads/dba5fe3ac132501435daa19bc046d575.jpg",
+   "realVideo": "",
+   "hasRealMedia": true,
+   "imgLicensed": false,
+   "singleSource": false,
+   "breaking": false,
+   "breakingSince": 0,
+   "numbersRemoved": [],
+   "ar": {
+    "title": "مناشدة أبي مرزوق بشأن تعز تثير جدلا وتتبعها ردود من أنصار الله وبيان رسمي لحماس",
+    "summary": "أثارت مناشدة القيادي في حركة حماس موسى أبو مرزوق لجماعة الحوثي عدم فرض حصار على تعز جدلا رقميا، ونفت الجماعة ذلك، ثم أصدرت الحركة بيانا يشيد باليمن و\"أنصار الله\" ويدعو إلى الحوار دون التطرق إلى تعز.",
+    "body": "أثارت مناشدة أطلقها نائب رئيس حركة حماس في الخارج الدكتور موسى أبو مرزوق عبر حساباته الشخصية تفاعلا واسعا على منصات التواصل الاجتماعي. دعا فيها قيادة جماعة أنصار الله إلى عدم فرض حصار على مدينة تعز اليمنية أو قطع إمدادات المياه والغذاء والدواء والمحروقات عن سكانها.\nأكد أبو مرزوق أن المدنيين يجب ألا يصبحوا ضحية للصراعات السياسية والعسكرية. شدد على أن حماية حياتهم وكرامتهم تمثل مسؤولية إنسانية وأخلاقية لا تسقط حتى في أوقات الحروب.\nأوضح القيادي في حماس أنه تلقى اتصالات من شخصيات يمنية نقلت إليه معاناة سكان تعز. استحضر في ذلك ما يعيشه قطاع غزة من حصار وأشار إلى أن حرمان الناس من الاحتياجات الأساسية يعد شكلا من أشكال القتل.\nشدد أبو مرزوق على ضرورة الالتزام بالقوانين والأعراف الدولية التي تحمي المدنيين. استشهد بالوصايا النبوية التي تحرم قتل النساء والأطفال وإتلاف الأشجار وهدم العمران.\nطالب بضمان تدفق المياه والغذاء والدواء والمحروقات إلى أهالي تعز وعدم استخدام احتياجات المدنيين وسيلة للضغط. أكد أن حياة نحو مليوني يمني وكرامتهم تفوق كل الاعتبارات الأخرى.\nأعرب أبو مرزوق عن أمله في وقف الحرب ودعا الفرقاء اليمنيين إلى الحوار والتفاهم من أجل مصالحة وطنية تحفظ وحدة اليمن وسيادته. أكد أن اليمن يستحق السلام وأن أبناءه يستحقون العيش بكرامة.\nرد عضو المكتب السياسي لجماعة أنصار الله محمد البخيتي على المناشدة في مقطع مصور. أكد أن حكومة صنعاء لا تفرض أي حصار يمنع دخول الغذاء والدواء والوقود والمياه إلى تعز وأنها تبذل جهودا لضمان استمرار الإمدادات.\nدعا البخيتي أبو مرزوق إلى التحقق من الوقائع قبل إطلاق التصريحات. تباينت ردود الفعل الرقمية بين مؤيد لموقف أبي مرزوق وآخرين يرون ضرورة قراءة أوسع للوضع الميداني في تعز.\nأصدرت حركة حماس بيانا رسميا أكدت فيه اعتزازها بمواقف الشعب اليمني وفي مقدمتهم أنصار الله في نصرة فلسطين. جددت الحركة حرصها على أمن اليمن واستقراره ووحدته واعتبرت أن قوة اليمن قوة لفلسطين."
+   },
+   "en": {
+    "title": "Abi Marzouk's appeal regarding Taiz sparks controversy and is followed by responses from Ansar Allah and an official Hamas statement",
+    "summary": "An appeal by Hamas leader Musa Abu Marzouk to the Houthi group not to impose a siege on Taiz sparked a digital controversy, and the group denied this. The movement then issued a statement praising Yemen and “Ansar Allah” and calling for dialogue without mentioning Taiz.",
+    "body": "An appeal launched by the Deputy Chairman of Hamas abroad, Dr. Musa Abu Marzouk, through his personal accounts, sparked widespread interaction on social media platforms. In it, he called on the leadership of the Ansar Allah group not to impose a siege on the Yemeni city of Taiz or to cut off the supplies of water, food, medicine, and fuel to its residents. Abu Marzouk emphasized that civilians should not become victims of political and military conflicts. He stressed that protecting their lives and dignity represents a humanitarian and moral responsibility that does not waive, even in times of war. The Hamas leader explained that he received calls from Yemeni figures who conveyed to him the suffering of the residents of Taiz. He recalled the siege that the Gaza Strip is experiencing and pointed out that depriving people of basic needs is a form of murder. Abu Marzouk stressed the need to adhere to international laws and norms that protect civilians. He cited the prophetic commandments that forbid killing women and children, destroying trees, and demolishing buildings. He called for ensuring the flow of water, food, medicine and fuel to the people of Taiz and not using the needs of civilians as a means of pressure. He stressed that the lives and dignity of about two million Yemenis outweigh all other considerations. Abu Marzouk expressed his hope to stop the war and called on the Yemeni parties to dialogue and understanding for the sake of national reconciliation that preserves Yemen’s unity and sovereignty. He stressed that Yemen deserves peace and that its people deserve to live in dignity. A member of the Ansar Allah political bureau, Muhammad Al-Bukhaiti, responded to the appeal in a video clip. He stressed that the Sanaa government does not impose any blockade that prevents the entry of food, medicine, fuel and water into Taiz and that it is making efforts to ensure continued supplies. Al-Bukhaiti called on Abu Marzouk to verify the facts before making statements. Digital reactions varied between supporters of Abi Marzouk’s position and others who see the need for a broader reading of the field situation in Taiz. The Hamas movement issued an official statement in which it affirmed its pride in the positions of the Yemeni people, led by Ansar Allah, in supporting Palestine. The movement renewed its concern for the security, stability and unity of Yemen and considered the strength of Yemen to be the strength of Palestine."
    }
   }
  }
