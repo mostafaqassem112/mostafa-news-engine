@@ -12,12 +12,12 @@
    "ts": 1797968040000,
    "cat": "اقتصاد",
    "country": "",
-   "score": 66.78430466666666,
+   "score": 66.55631744444445,
    "verifiedBy": [
     "Splash247",
     "Hellenic Shipping News"
    ],
-   "verifiedAt": 1797968402785,
+   "verifiedAt": 1797969070789,
    "matches": 2,
    "world": false,
    "realImg": "https://splash247.com/wp-content/uploads/2025/10/Kuang-Ming-Shipping.jpg",
@@ -45,6 +45,46 @@
   }
  },
  {
+  "id": "6fdd9968f7",
+  "title": "قال طالب إسرائيلي إنه يفضل أن يكون نازيا على أن يكون عربيا في المناظرات المدرسية",
+  "label": "عالمي، إسرائيل",
+  "cat": "عالمي",
+  "ts": 1797967841000,
+  "s": {
+   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/22/israeli-student-says-hed-rather-be-a-nazi-than-an-arab-in-school-debate?traffic_source=rss",
+   "src": "Al Jazeera English",
+   "lang": "en",
+   "ts": 1797967841000,
+   "cat": "عالمي",
+   "country": "إسرائيل",
+   "score": 63.43470633333333,
+   "verifiedBy": [
+    "Al Jazeera English"
+   ],
+   "verifiedAt": 1797969070789,
+   "matches": 1,
+   "world": true,
+   "realImg": "https://www.aljazeera.com/wp-content/uploads/2026/12/SV-ISRAELI-STUDENTS-DEBATE-PALE-1797967826.jpg?resize=1200%2C675",
+   "realVideo": "",
+   "hasRealMedia": true,
+   "imgLicensed": false,
+   "singleSource": true,
+   "breaking": true,
+   "breakingSince": 1797969070789,
+   "numbersRemoved": [],
+   "en": {
+    "title": "Israeli student says he’d rather be a Nazi than an Arab in school debate",
+    "summary": "A video from an Israeli classroom is going viral after students denied Palestinians’ humanity and rights.",
+    "body": "A video from an Israeli classroom is going viral after students denied Palestinians’ humanity and rights, with one saying he would rather be a Nazi than an Arab. The footage comes amid growing anti-Arab hostility across Israel."
+   },
+   "ar": {
+    "title": "قال طالب إسرائيلي إنه يفضل أن يكون نازيا على أن يكون عربيا في المناظرات المدرسية",
+    "summary": "انتشر مقطع فيديو من أحد الفصول الدراسية الإسرائيلية على نطاق واسع بعد أن نفى الطلاب إنسانية الفلسطينيين وحقوقهم، حيث قال أحدهم إنه يفضل أن يكون نازيًا على أن يكون عربيًا. وتأتي اللقطات وسط تزايد العداء ضد العرب في جميع أنحاء إسرائيل.",
+    "body": "انتشر مقطع فيديو من أحد الفصول الدراسية الإسرائيلية على نطاق واسع بعد أن نفى الطلاب إنسانية الفلسطينيين وحقوقهم، حيث قال أحدهم إنه يفضل أن يكون نازيًا على أن يكون عربيًا. وتأتي اللقطات وسط تزايد العداء ضد العرب في جميع أنحاء إسرائيل."
+   }
+  }
+ },
+ {
   "id": "9962a46817",
   "title": "يتم طرد الآلاف من المهاجرين القانونيين من الرعاية الطبية والمساعدات الطبية",
   "label": "عالمي",
@@ -57,11 +97,11 @@
    "ts": 1797967692000,
    "cat": "عالمي",
    "country": "",
-   "score": 62.571638,
+   "score": 62.343650777777775,
    "verifiedBy": [
     "NYT World"
    ],
-   "verifiedAt": 1797968402785,
+   "verifiedAt": 1797969070790,
    "matches": 1,
    "world": false,
    "realImg": "",
@@ -129,6 +169,46 @@
   }
  },
  {
+  "id": "ef921ebb69",
+  "title": "تستأنف لجنة الاتصالات الفيدرالية الأمريكية (FCC) حكم المحكمة في نزاع تجديد ترخيص ديزني",
+  "label": "سياسة، أمريكا",
+  "cat": "سياسة",
+  "ts": 1797967515000,
+  "s": {
+   "link": "https://www.aljazeera.com/economy/2026/12/22/us-fcc-appeals-a-court-ruling-in-disney-licence-renewal-dispute?traffic_source=rss",
+   "src": "Al Jazeera English",
+   "lang": "en",
+   "ts": 1797967515000,
+   "cat": "سياسة",
+   "country": "أمريكا",
+   "score": 69.2354841111111,
+   "verifiedBy": [
+    "Al Jazeera English"
+   ],
+   "verifiedAt": 1797969070789,
+   "matches": 1,
+   "world": true,
+   "realImg": "https://www.aljazeera.com/wp-content/uploads/2026/12/reuters_6b2abe74-1797963380.jpg?resize=1920%2C1440",
+   "realVideo": "",
+   "hasRealMedia": true,
+   "imgLicensed": false,
+   "singleSource": true,
+   "breaking": true,
+   "breakingSince": 1797969070789,
+   "numbersRemoved": [],
+   "en": {
+    "title": "US FCC appeals a court ruling in Disney licence renewal dispute",
+    "summary": "The United States Federal Communications Commission (FCC) is turning up the volume in its legal battle with Walt Disney.",
+    "body": "The United States Federal Communications Commission (FCC) is turning up the volume in its legal battle with Walt Disney.\nThe FCC has appealed a court ruling that prevented it from carrying out an early broadcast licence review of ABC’s owned-and-operated local television stations across the US, according to a court filing made public on Tuesday.\nThe FCC took its fight to the US Court of Appeals for the District of Columbia Circuit, seeking to overturn a late-November ruling by Judge Loren AliKhan that effectively took the agency’s accelerated licence renewal proceedings off the table.\nThe appeal marks the latest development in a broader battle over press freedom in the US, with the FCC facing accusations of weaponising its regulatory authority to advance a retaliatory campaign by US President Donald Trump against a network whose coverage he has repeatedly criticised.\nThe legal setback struck a chord with the FCC’s sole Democrat, Commissioner Anna Gomez, who has emerged as a vocal critic of her Republican colleagues and applauded the court’s November 25 decision.\n“For nearly two years, the agency has weaponised its licensing authority to retaliate against broadcasters for exercising their right to free expression, and now a federal court has stepped in to put a check on that conduct,” Gomez said at the time.\n“That brings badly needed accountability to a Commission and an administration that have politicised the machinery of government in a sustained campaign of censorship and control,” she added.\nAt the epicentre of the legal showdown are Disney’s eight owned-and-operated television stations , which beam programming into some of the country’s largest media markets, including New York, Los Angeles, Chicago, San Francisco and Houston.\nNone of the stations was due for a licence renewal before 2028. The push for an early renewal decision marks the first time in roughly half a century that the agency had sought to accelerate a broadcaster’s licence renewal proceedings.\nTensions between ABC and the Trump White House have been simmering for months, with the network repeatedly finding itself in the administration’s crosshairs.\nThe White House has ratcheted up pressure on ABC to fire late-night host Jimmy Kimmel over comments about First Lady Melania Trump, following an earlier firestorm over remarks the comedian made about Charlie Kirk, the right-wing activist who was shot and killed in September 2025.\nTrump has also trained his sights on ABC’s news division, including over its coverage of the controversy surrounding the refurbishment of the Reflecting Pool on the National Mall in Washington, DC.\nUnlike cable news networks such as CNN, Fox News Channel and MS NOW, local television stations affiliated with broadcasters such as ABC, CBS and NBC rely on public airwaves to reach audiences, putting them under the regulatory purview of the federal government. The revocation of broadcast licences, however, is exceedingly rare.\nFCC Chairman Brendan Carr told reporters last week that the agency disputed the district court’s jurisdiction to hear Disney’s lawsuit.\n“Congress was clear that claims like this that effectively try to stop or regulate an FCC order have to be heard in the Court of Appeals,” Carr said. “Hopefully, we quickly get resolution of that.”\nThe legal tussle has its roots in a March 2025 investigation into diversity, equity and inclusion (DEI) practices at Disney and ABC, which Carr alleges may run afoul of US equal employment opportunity laws.\nCarr has sought to cast the scrutiny of ABC as part of a broader regulatory push rather than a targeted campaign against the Disney-owned network.\n“We’re also working across dozens of different fronts right now on lots of different broadcasters in an effort to make sure they’re living up to ‌‌their ⁠⁠end of the deal with the American people operating in the public interest,” Carr said last week.\nCarr has previously struck a markedly different tone when conservative-leaning broadcasters hav"
+   },
+   "ar": {
+    "title": "تستأنف لجنة الاتصالات الفيدرالية الأمريكية (FCC) حكم المحكمة في نزاع تجديد ترخيص ديزني",
+    "summary": "رفعت لجنة الاتصالات الفيدرالية الأمريكية (FCC) مستوى الصوت في معركتها القانونية مع والت ديزني. استأنفت لجنة الاتصالات الفيدرالية (FCC) حكمًا قضائيًا منعها من إجراء مراجعة مبكرة لتراخيص البث لمحطات التلفزيون المحلية التي تملكها وتديرها شبكة ",
+    "body": "رفعت لجنة الاتصالات الفيدرالية الأمريكية (FCC) مستوى الصوت في معركتها القانونية مع والت ديزني. استأنفت لجنة الاتصالات الفيدرالية (FCC) حكمًا قضائيًا منعها من إجراء مراجعة مبكرة لتراخيص البث لمحطات التلفزيون المحلية التي تملكها وتديرها شبكة ABC في جميع أنحاء الولايات المتحدة، وفقًا لملف المحكمة الذي تم نشره يوم الثلاثاء. رفعت لجنة الاتصالات الفيدرالية معركتها إلى محكمة الاستئناف الأمريكية لدائرة مقاطعة كولومبيا، سعيًا لإلغاء الحكم الذي أصدره القاضي لورين علي خان في أواخر نوفمبر/تشرين الثاني، والذي أدى فعليًا إلى استبعاد إجراءات تجديد الترخيص المعجلة للوكالة. يمثل هذا الاستئناف أحدث تطور في معركة أوسع حول حرية الصحافة في الولايات المتحدة، حيث تواجه لجنة الاتصالات الفيدرالية اتهامات باستخدام سلطتها التنظيمية كسلاح لدفع حملة انتقامية يشنها الرئيس الأمريكي دونالد ترامب ضد شبكة انتقد تغطيتها مرارا وتكرارا. وقد ضربت هذه الانتكاسة القانونية على وتر حساس لدى العضوة الديمقراطية الوحيدة في لجنة الاتصالات الفيدرالية، المفوضة آنا جوميز، التي ظهرت كمنتقدة صريحة لزملائها الجمهوريين وأشادت بقرار المحكمة الصادر في 25 نوفمبر/تشرين الثاني. وقال جوميز في ذلك الوقت: \"على مدى عامين تقريبًا، استخدمت الوكالة سلطة الترخيص الخاصة بها كسلاح للانتقام من المذيعين لممارستهم حقهم في حرية التعبير، والآن تدخلت محكمة فيدرالية لفحص هذا السلوك\". وأضافت: \"هذا يؤدي إلى المساءلة التي تشتد الحاجة إليها أمام اللجنة والإدارة التي قامت بتسييس آلية الحكومة في حملة مستمرة من الرقابة والسيطرة\". في قلب المواجهة القانونية، توجد محطات التلفزيون الثماني التي تملكها وتديرها شركة ديزني، والتي تبث برامجها إلى بعض أكبر الأسواق الإعلامية في البلاد، بما في ذلك نيويورك ولوس أنجلوس وشيكاغو وسان فرانسيسكو وهيوستن. ولم يكن من المقرر تجديد ترخيص أي من المحطات قبل عام 2028. ويمثل الضغط من أجل قرار التجديد المبكر المرة الأولى منذ نصف قرن تقريبًا التي سعت فيها الوكالة إلى تسريع إجراءات تجديد ترخيص هيئة البث. ظلت التوترات بين شبكة ABC وبيت ترامب الأبيض تتصاعد منذ أشهر، حيث وجدت الشبكة نفسها مرارًا وتكرارًا في مرمى الإدارة. كثف البيت الأبيض ضغوطه على شبكة ABC لإقالة مضيفه جيمي كيميل في وقت متأخر من الليل بسبب تعليقاته حول السيدة الأولى ميلانيا ترامب، بعد عاصفة نارية سابقة بسبب تصريحات أدلى بها الممثل الكوميدي حول تشارلي كيرك، الناشط اليميني الذي قُتل بالرصاص في سبتمبر 2025. كما ركز ترامب أنظاره على قسم الأخبار في شبكة ABC، بما في ذلك تغطيته للجدل الدائر حول تجديد المسبح العاكس في المركز التجاري الوطني في واشنطن العاصمة. على عكس شبكات الأخبار الكبلية مثل CNN وقناة Fox News وMS NOW، تعتمد محطات التلفزيون المحلية التابعة لمحطات البث مثل ABC وCBS وNBC على موجات الأثير العامة للوصول إلى الجماهير، مما يضعها تحت السلطة التنظيمية للحكومة الفيدرالية. ومع ذلك، فإن إلغاء تراخيص البث أمر نادر للغاية. وقال بريندان كار، رئيس لجنة الاتصالات الفيدرالية (FCC)، للصحفيين الأسبوع الماضي، إن الوكالة اعترضت على اختصاص محكمة المقاطعة للنظر في دعوى ديزني القضائية. قال كار: “كان الكونجرس واضحًا في أن ادعاءات مثل هذه التي تحاول بشكل فعال إيقاف أو تنظيم أمر لجنة الاتصالات الفيدرالية يجب أن يتم الاستماع إليها في محكمة الاستئناف”. \"نأمل أن نحصل على حل سريع لذلك.\"\nتعود جذور الصراع القانوني إلى التحقيق الذي أجري في مارس 2025 حول ممارسات التنوع والمساواة والشمول (DEI) في ديزني وABC، والتي يزعم كار أنها قد تتعارض مع قوانين تكافؤ فرص العمل الأمريكية. سعى كار إلى جعل التدقيق في ABC جزءًا من حملة تنظيمية أوسع بدلاً من حملة مستهدفة ضد الشبكة المملوكة لشركة ديزني. وقال كار الأسبوع الماضي: \"نحن نعمل أيضًا عبر عشرات الجبهات المختلفة في الوقت الحالي على الكثير من محطات البث المختلفة في محاولة للتأكد من أنهم يلتزمون بنهاية الصفقة مع الشعب الأمريكي الذي يعمل من أجل المصلحة العامة\". لقد استخدم كار في السابق لهجة مختلفة بشكل ملحوظ عندما قام المذيعون ذوو الميول المحافظة بذلك"
+   }
+  }
+ },
+ {
   "id": "8d5d2ff388",
   "title": "كيف هزت فضيحة إنفيديا الولايات المتحدة في سباق الذكاء الاصطناعي مع الصين؟",
   "label": "تكنولوجيا، أمريكا",
@@ -141,11 +221,11 @@
    "ts": 1797967505000,
    "cat": "تكنولوجيا",
    "country": "أمريكا",
-   "score": 61.45736022222222,
+   "score": 61.229373,
    "verifiedBy": [
     "France 24 English"
    ],
-   "verifiedAt": 1797968402786,
+   "verifiedAt": 1797969070790,
    "matches": 1,
    "world": true,
    "realImg": "https://s.france24.com/media/display/b04a88da-fe32-11f1-b86a-b345180e84f4/w:1280/p:16x9/nimia-vierge.jpg",
@@ -181,11 +261,11 @@
    "ts": 1797967400000,
    "cat": "سياسة",
    "country": "إسرائيل",
-   "score": 67.39319355555556,
+   "score": 67.16520633333333,
    "verifiedBy": [
     "سكاي نيوز عربية"
    ],
-   "verifiedAt": 1797968402785,
+   "verifiedAt": 1797969070789,
    "matches": 1,
    "world": true,
    "realImg": "https://www.skynewsarabia.com/images/v1/2026/12/22/1912984/1200/630/1-1912984.jpeg",
@@ -209,6 +289,46 @@
   }
  },
  {
+  "id": "0afae339ee",
+  "title": "يقول مسؤول كبير في المحكمة الجنائية الدولية إنه يجب على الدول أن تتحرك \"الآن\" للحماية من العقوبات الأمريكية",
+  "label": "سياسة، أمريكا",
+  "cat": "سياسة",
+  "ts": 1797966910000,
+  "s": {
+   "link": "https://www.aljazeera.com/news/2026/12/22/top-icc-official-says-states-must-act-now-to-protect-against-us-sanctions?traffic_source=rss",
+   "src": "Al Jazeera English",
+   "lang": "en",
+   "ts": 1797966910000,
+   "cat": "سياسة",
+   "country": "أمريكا",
+   "score": 68.8657618888889,
+   "verifiedBy": [
+    "Al Jazeera English"
+   ],
+   "verifiedAt": 1797969070789,
+   "matches": 1,
+   "world": true,
+   "realImg": "https://www.aljazeera.com/wp-content/uploads/2026/12/reuters_6b2ab7bd-1797961661.jpg?resize=1920%2C1440",
+   "realVideo": "",
+   "hasRealMedia": true,
+   "imgLicensed": false,
+   "singleSource": true,
+   "breaking": true,
+   "breakingSince": 1797969070789,
+   "numbersRemoved": [],
+   "en": {
+    "title": "Top ICC official says states must act ‘now’ to protect against US sanctions",
+    "summary": "The ICC pushes to shift financial systems away from the US dollar to protect the court's work.",
+    "body": "A top International Criminal Court (ICC) official says member states must urgently establish a centralised, euro-based financing system to protect the court’s work against United States sanctions.\nOsvaldo Zavala Giler, the registrar of the world’s permanent war crimes tribunal, told the news agency Reuters on Monday that the court cannot expect commercial banks to face the risk of US sanctions.\nInstead, the court in The Hague is seeking a sovereign, euro-based central funding arrangement, backed by European governments and entirely independent of the US dollar to protect its financial independence, Giler ⁠⁠said.\nUS President ‌‌Donald Trump’s administration announced bruising sanctions against the ICC in October, targeting companies and individuals providing services to the court, including banking.\nUS Secretary of State Marco Rubio said the measures “will ban transactions with this rogue court, cutting off their resources and crippling its ability to operate”.\nThe crisis facing the court is set to come to a head next year, but it is already affecting operations.\nZavala said the court has ⁠⁠not been formally notified of a cutoff date, but “we understand that the future of the International Criminal Court cannot depend on the willingness of commercial banks to assume geopolitical risks.”\nMember states, including the European Union, have clearly expressed support for the court and “we need that political commitment to be translated into practical solutions”, Zavala said. It has ⁠⁠to happen “right now”.\n“It is about whether or not we protect an international order based on rules, or whether we give in to coercion,” said Zavala. If “we don’t identify ways in which we can protect an institution like the ICC, this is not going to stop with the court.”\nThe sanctions on the ICC marked a major escalation of longstanding US opposition to the court.\nThe second Trump administration has sanctioned judges and prosecutors for investigations into alleged US troop abuses committed in Afghanistan, as well as the ICC’s arrest warrant for Israeli Prime Minister Benjamin Netanyahu and former Defence Minister Yoav Gallant for war crimes committed in Gaza.\nThe US set a precedent after it targeted ICC Chief Prosecutor Karim Khan in February 2025 for issuing arrest warrants for Netanyahu and Gallant in 2024.\nGiler’s call for financial independence comes amid broader concerns about Western countries’ reliance on Washington.\nOn Monday, British political podcast host and former Conservative cabinet minister Rory Stewart told Al Jazeera that middle powers should all be thinking about how to reduce their dependence on the US.\n“In a world in which the United States is no longer on your side – but [is] on the enemy’s side – then you can’t possibly allow yourself to be completely dependent on the US for 65 percent of your defence equipment, your payment systems, the dollar,” Stewart said.\nThe 27-nation EU, wealthy democracies and dozens of developing countries in Africa and Asia back the 125-member court, which was created in 2002 to prosecute individuals for war crimes, crimes against humanity and genocide."
+   },
+   "ar": {
+    "title": "يقول مسؤول كبير في المحكمة الجنائية الدولية إنه يجب على الدول أن تتحرك \"الآن\" للحماية من العقوبات الأمريكية",
+    "summary": "وتدفع المحكمة الجنائية الدولية إلى تحويل الأنظمة المالية بعيداً عن الدولار الأمريكي لحماية عمل المحكمة.",
+    "body": "قال مسؤول كبير في المحكمة الجنائية الدولية إنه يجب على الدول الأعضاء إنشاء نظام تمويل مركزي قائم على اليورو بشكل عاجل لحماية عمل المحكمة من العقوبات الأمريكية. قال أوزفالدو زافالا جيلر، أمين سجل محكمة جرائم الحرب الدائمة في العالم، لوكالة رويترز للأنباء يوم الاثنين، إن المحكمة لا يمكنها أن تتوقع أن تواجه البنوك التجارية خطر العقوبات الأمريكية. وقال جيلر إنه بدلاً من ذلك، تسعى المحكمة في لاهاي إلى ترتيب تمويل مركزي سيادي قائم على اليورو، تدعمه الحكومات الأوروبية ومستقل تمامًا عن الدولار الأمريكي لحماية استقلالها المالي. وأعلنت إدارة الرئيس الأمريكي دونالد ترامب عن عقوبات قاسية ضد المحكمة الجنائية الدولية في أكتوبر/تشرين الأول، استهدفت الشركات والأفراد الذين يقدمون خدمات للمحكمة، بما في ذلك الخدمات المصرفية. وقال وزير الخارجية الأمريكي ماركو روبيو إن الإجراءات \"ستحظر المعاملات مع هذه المحكمة المارقة، وتقطع مواردها وتشل قدرتها على العمل\". ومن المقرر أن تصل الأزمة التي تواجه المحكمة إلى ذروتها في العام المقبل، لكنها تؤثر بالفعل على العمليات. وقال زافالا إن المحكمة لم يتم إخطارها رسميًا بالموعد النهائي، لكننا \"ندرك أن مستقبل المحكمة الجنائية الدولية لا يمكن أن يعتمد على استعداد البنوك التجارية لتحمل المخاطر الجيوسياسية\".\nوقال زافالا إن الدول الأعضاء، بما في ذلك الاتحاد الأوروبي، أعربت بوضوح عن دعمها للمحكمة و\"نحن بحاجة إلى ترجمة هذا الالتزام السياسي إلى حلول عملية\". لا بد أن يحدث \"الآن\". وقال زافالا: \"الأمر يتعلق بما إذا كنا نحمي النظام الدولي القائم على القواعد أم لا، أو ما إذا كنا نستسلم للإكراه\". وإذا \"لم نحدد السبل التي يمكننا من خلالها حماية مؤسسة مثل المحكمة الجنائية الدولية، فإن هذا لن يتوقف عند المحكمة\".\nكانت العقوبات المفروضة على المحكمة الجنائية الدولية بمثابة تصعيد كبير للمعارضة الأمريكية القائمة منذ فترة طويلة للمحكمة. وفرضت إدارة ترامب الثانية عقوبات على قضاة ومدعين عامين للتحقيق في الانتهاكات المزعومة للقوات الأمريكية المرتكبة في أفغانستان، فضلا عن مذكرة الاعتقال الصادرة عن المحكمة الجنائية الدولية بحق رئيس الوزراء الإسرائيلي بنيامين نتنياهو ووزير الدفاع السابق يوآف غالانت بتهمة ارتكاب جرائم حرب في غزة. وشكلت الولايات المتحدة سابقة بعد أن استهدفت المدعي العام للمحكمة الجنائية الدولية كريم خان في فبراير 2025 لإصداره مذكرات اعتقال بحق نتنياهو وجالانت في عام 2024. وتأتي دعوة جيلر للاستقلال المالي وسط مخاوف أوسع نطاقا بشأن اعتماد الدول الغربية على واشنطن. وفي يوم الاثنين، قال مضيف البودكاست السياسي البريطاني والوزير السابق في حكومة المحافظين، روري ستيوارت، لقناة الجزيرة إن القوى المتوسطة يجب أن تفكر جميعًا في كيفية تقليل اعتمادها على الولايات المتحدة. وقال ستيوارت: \"في عالم لم تعد فيه الولايات المتحدة إلى جانبك - بل إلى جانب العدو - لا يمكنك أن تسمح لنفسك بالاعتماد بشكل كامل على الولايات المتحدة للحصول على 65% من معداتك الدفاعية، وأنظمة الدفع الخاصة بك، والدولار\". ويدعم الاتحاد الأوروبي الذي يضم 27 دولة والديمقراطيات الغنية وعشرات الدول النامية في أفريقيا وآسيا المحكمة التي تضم 125 عضوا والتي تم إنشاؤها عام 2002 لمحاكمة الأفراد بتهمة ارتكاب جرائم حرب وجرائم ضد الإنسانية والإبادة الجماعية."
+   }
+  }
+ },
+ {
   "id": "3e7dae7c5f",
   "title": "محكمة إسبانية تؤكد إدانة روبياليس بتهمة الاعتداء الجنسي في قضية هيرموسو",
   "label": "سياسة",
@@ -221,13 +341,13 @@
    "ts": 1797966721000,
    "cat": "سياسة",
    "country": "",
-   "score": 64.97824911111111,
+   "score": 64.75026188888889,
    "verifiedBy": [
     "عربي21",
     "الشرق الأوسط",
     "فرانس 24 عربي"
    ],
-   "verifiedAt": 1797968402785,
+   "verifiedAt": 1797969070789,
    "matches": 3,
    "world": false,
    "realImg": "",
@@ -263,11 +383,11 @@
    "ts": 1797966328000,
    "cat": "سياسة",
    "country": "لبنان",
-   "score": 66.73808244444444,
+   "score": 66.51009522222222,
    "verifiedBy": [
     "سكاي نيوز عربية"
    ],
-   "verifiedAt": 1797968402785,
+   "verifiedAt": 1797969070789,
    "matches": 1,
    "world": true,
    "realImg": "https://www.skynewsarabia.com/images/v1/2026/12/22/1912981/1200/630/1-1912981.jpeg",
@@ -345,11 +465,11 @@
    "ts": 1797965974000,
    "cat": "عربي",
    "country": "السودان",
-   "score": 76.52174911111112,
+   "score": 76.2937618888889,
    "verifiedBy": [
     "الشرق الأوسط"
    ],
-   "verifiedAt": 1797968402785,
+   "verifiedAt": 1797969070789,
    "matches": 1,
    "world": true,
    "realImg": "https://static.srpcdigital.com/styles/1200x600/public/2026-12/1921751.png.webp?VersionId=BIKlQTpNxkmWBErA5mlIeXAxJZIN4Nn8",
@@ -385,11 +505,11 @@
    "ts": 1797965820000,
    "cat": "عربي",
    "country": "ألمانيا",
-   "score": 59.427638,
+   "score": 59.19965077777778,
    "verifiedBy": [
     "DW عربية"
    ],
-   "verifiedAt": 1797968402786,
+   "verifiedAt": 1797969070790,
    "matches": 1,
    "world": true,
    "realImg": "",
@@ -409,6 +529,46 @@
     "title": "Jewish Community Day in Berlin: Concern over anti-Semitism rises",
     "summary": "“Jewish Community Day” is the largest meeting place for Jews in Germany. Many of its participants were exposed to experiences of hatred for Jews.",
     "body": "“It is unbearable that Jews in Germany are currently being subjected to such hatred and violence, and I am ashamed of it.” With these words, German Defense Minister Boris Pistorius opened on Thursday evening (December 17) in Berlin the “Jewish Community Day 2026”, the largest meeting of Jews in Germany. The politician belonging to the Social Democratic Party (SPD) expressed his strong dissatisfaction with anti-Semitism in Germany. He denounced the hatred of Jews practiced by the right-wing Alternative for Germany party, part of which belongs to the extreme right. He strongly criticized the Left Party in Berlin and its handling of Jew hatred and anti-Israel sentiment. He said that he does not understand the desire to form a coalition with this party, which is what the Social Democratic Party in Berlin is currently seeking. “Where Jews are under attack, democracy has been in danger, for a long time,” Pistorius said. He was repeatedly interrupted by applause. More than a thousand Jews, male and female, participated in this meeting, which lasted four days (December 17-20) in one of the major hotels in the German capital. The hotel is located a few minutes' walk from Breichscheidplatz Square, which ten years ago was the scene of an Islamist terrorist attack that killed 13 people. The building complex appears to be surrounded by stricter security measures compared to previous meetings in 2019 and 2023. When part of the hotel lobby was closed for a short period before opening, and a policewoman accompanied by a dog trained to detect explosives searched certain areas of the place; Everyone waited patiently. Most of those here are aware of anti-Semitic incidents, whether or not they are punished under German law, either through their own personal experiences or through accounts from friends. Many people feel anxious and change their behavior. “Do you see my necklace with the Star of David on it?” asked one of the participants in an interview with DW. “I took it off for two days after October 7th. But it is part of me,” adds the woman who lives in Berlin and does not wish to give her name. She continued: \"When I ride the subway or the suburban train these days, or when I hear Arabic anywhere, my hand automatically goes to the chain and hides it.\" Igor Volodarsky is the head of the Jewish Association in the state of Schleswig-Holstein in the far north of Germany. In response to a question about how he deals with anti-Semitism at the present time, he said that one has to adapt for security reasons, adding: “It is self-evident that we must always be more careful. Unfortunately.” But does Volodarsky have concrete examples of anti-Semitism? He answers immediately: “The latest incident, which I did not know about until yesterday.” The heads of two wild boars were thrown into the garden of a Jewish family in a village with a population of 1,100 located south of the city of Lübeck. In the Jewish religion, pigs are considered an unclean animal. “This is classic anti-Semitism, a recognizable pattern,” he said, noting that such things happen regularly. After October 7, 2023, the date of the terrorist attack launched by the Islamist Hamas movement on Israel, which resulted in the killing of 1,250 people and the kidnapping of 251 hostages to Gaza; The number of anti-Semitic incidents in Germany has risen sharply. Marco Sigmund tells DW that even in 2026 \"no decline in anti-Semitic incidents has been observed.\" Sigmund serves as the spokesperson for the Federal Association of Research and Information Centers on Anti-Semitism (RIAS). He describes the situation for Jews in Germany as \"still very tense.\" For many, this feeling of anxiety has become “part of a burdensome new reality.” Minister Pistorius and German Chancellor Friedrich Merz also spoke about the \"new normal\". Mertz addressed Germany's Jewish community on opening night via a nearly four-minute video, recalling his visit to the main synagogue in Munich in early November. “Many Jewish men and women tell me that they often have the experience of feeling left alone in the face of anti-Semitism and marginalization,” the counselor said. Meretz also touched on the Jewish Community Day slogan, “Together for Each Other.” He noted that Jews and Jewish women must be \"strong for each other\" because they \"face hostility from abroad or indifference to growing anti-Semitism.\" The advisor stressed that what is known as the “majority community” must confront this. Katharina von Schnurbein, the new Federal Government delegate for Jewish life in Germany and the fight against anti-Semitism, who has been in office since the end of October, participated in a 90-minute panel discussion. And in bitterness"
+   }
+  }
+ },
+ {
+  "id": "ca7276bb12",
+  "title": "مخالفات «السناتر التعليمية» تتفاقم في مصر... ومطالبات بـ«ضبط الفوضى»",
+  "label": "عربي",
+  "cat": "عربي",
+  "ts": 1797965753000,
+  "s": {
+   "link": "https://aawsat.com/node/5355757",
+   "src": "الشرق الأوسط",
+   "lang": "ar",
+   "ts": 1797965753000,
+   "cat": "عربي",
+   "country": "",
+   "score": 76.15870633333333,
+   "verifiedBy": [
+    "الشرق الأوسط"
+   ],
+   "verifiedAt": 1797969070789,
+   "matches": 1,
+   "world": false,
+   "realImg": "https://static.srpcdigital.com/styles/1200x600/public/2026-12/1921465.jpeg.webp?VersionId=hvhtr0DBthNnhIY8GHiqYB6fyfqi5fa6",
+   "realVideo": "",
+   "hasRealMedia": true,
+   "imgLicensed": false,
+   "singleSource": true,
+   "breaking": true,
+   "breakingSince": 1797969070789,
+   "numbersRemoved": [],
+   "ar": {
+    "title": "مخالفات «السناتر التعليمية» تتفاقم في مصر... ومطالبات بـ«ضبط الفوضى»",
+    "summary": "لم تهدأ موجة الجدل التي أثارتها معلمة مُنتقبة داخل أحد المراكز التعليمية الخاصة بمحافظة القليوبية (شمال القاهرة)، إثر تقديمها نصائح دينية لطالبات في المرحلة الإعدادية بشأن ارتداء الحجاب، واستعانتها بقطعتَي «حلوى» إحداهما مغلفة والأخرى مكشوف",
+    "body": "لم تهدأ موجة الجدل التي أثارتها معلمة مُنتقبة داخل أحد المراكز التعليمية الخاصة بمحافظة القليوبية (شمال القاهرة)، إثر تقديمها نصائح دينية لطالبات في المرحلة الإعدادية بشأن ارتداء الحجاب، واستعانتها بقطعتَي «حلوى» إحداهما مغلفة والأخرى مكشوفة، لبيان أثره، حتى فجّرت واقعة جديدة في مركز تعليمي بمحافظة الإسكندرية تساؤلات بشأن ما يجري داخل مراكز الدروس الخصوصية، المعروفة باسم «السناتر التعليمية»، ومدى خضوع القائمين عليها للرقابة والمحاسبة.\nوأعلنت وزارة الداخلية المصرية، أمس (الثلاثاء)، ضبط سيدة بالإسكندرية، تُدعى سماح صبحي، تدرّس الفلسفة وعلم النفس، عقب تداول مقطعَي فيديو ظهرت فيهما خلال شرح الدروس للطلاب وهي تستخدم عبارات وصفتها الوزارة بأنها «خارجة بصورة مبتذلة خارج الإطار التعليمي».\nوأضافت أن صاحبة المقطعين حاصلة على ليسانس الآداب، وتمارس التدريس دون تصريح، مع ادعائها الحصول على درجة الدكتوراه خلافاً للحقيقة، وأنها تصوّر مقاطع من دروسها وتنشرها عبر مواقع التواصل الاجتماعي بهدف جذب الطلاب وتحقيق مكاسب مادية، موضحة أن مقطعَي الفيديو يعودان إلى عامَي 2021 و2025، وصوّرا داخل مركز تعليمي آخر، لافتة إلى التنسيق مع الجهات المعنية لإغلاقه.\nوفجّرت الواقعتان المتلاحقتان داخل «السناتر التعليمية» انتقادات واسعة عبر مواقع التواصل الاجتماعي، وسط دعوات لوضع حد لما وصفه مستخدمون بـ«الفوضى» التي تحكم عمل بعض مراكز الدروس الخصوصية، وتفاقم مشكلاتها في ظل غياب الرقابة عليها أو خضوع أصحابها للمساءلة.\nوطالت الانتقادات سلوكيات المعلمين، ومحاولة جذبهم أعداداً كبيرة من الطلاب بأساليب استعراضية، عبر استخدام ألفاظ غير ملائمة، أو تقديم توجيهات خارج نطاق التخصص، إلى جانب تجاوزات في العلاقة بين المعلم والطالب.\nكما عبّر آخرون عن غضبهم من تحمّل الأسر تكاليف الدروس الخصوصية، في حين تشهد بعض الحصص ممارسات لا تتناسب مع العملية التعليمية. وطالب مستخدمون بإعادة الاعتبار لدور المدرسة بوصفها المؤسسة الأساسية للتعليم والتربية، معتبرين أن انتشار «السناتر» يعكس تراجعاً في دور المدرسة.\nويرى خبراء، من بينهم الدكتور حسن شحاتة أستاذ علم المناهج في جامعة عين شمس، أن مهنة التعليم تحكمها ضوابط مهنية وأخلاقية تنظم تعامل المعلمين مع الطلاب، وتستهدف ترسيخ القيم التربوية والوطنية، مشيراً إلى أن كليات التربية تعتمد معايير وشروطاً لإعداد المعلمين وتأهيلهم بما يتناسب مع طبيعة المهنة ومسؤولياتها.\nوفي حديثه لـ«الشرق الأوسط»، عدّ شحاتة أن التجاوزات الأخيرة المثيرة للجدل تصدر عن قلة لا تمثل عموم المعلمين، ويرتبط بعضها بأشخاص لم يتلقوا تأهيلاً تربوياً متخصصاً، محذراً من توظيف العملية التعليمية داخل المراكز التعليمية لتمرير توجهات سياسية أو دينية متشددة، أو التأثير في قناعات الطلاب خارج الإطار التعليمي، بما قد يسيء إلى صورة المؤسسات التعليمية، ويقوّض رسالتها التربوية.\nويلفت إلى أن «افتقار بعض مراكز الدروس الخصوصية إلى الرقابة الفاعلة يجعلها بيئة محتملة لنشر مفاهيم اجتماعية ودينية وسياسية مغلوطة»، مشدداً على ضرورة إخضاعها لإشراف تربوي منتظم يضمن حماية الطلاب وسلامة المحتوى المقدم إليهم.\nولا يوجد إحصاء رسمي حول عدد مراكز الدروس الخصوصية في مصر، غير أن بيانات سابقة لوزارة التنمية المحلية عام 2021 أشارت إلى إغلاق نحو 97 ألف مركز خلال حملات موجهة بالتنسيق بين المحافظات والشرطة ومديريات التعليم.\nووفق تصريحات صحافية للمتحدث باسم وزارة التنمية المحلية خالد قاسم، في العام نفسه، فإن «معظم مراكز الدروس الخصوصية الموجودة بالمحافظات تعد غير قانونية»، إلا أن أستاذ الإدارة الحكومية والمحلية حمدي عرفة يرى أن إغلاق مراكز الدروس الخصوصية غير المرخصة لا يكفي لمواجهة تجاوزاتها، في حين أن تكرار الحملات المشتركة التي تشنها الشرطة والأجهزة المحلية وممثلو مديريات التعليم على مراكز الدروس الخصوصية، يطرح تساؤلاً مهماً حول ضرورة إعادة تنظيم العلاقة المؤسسية بين المحليات ووزارة التربية والتعليم، وتحديد اختصاصات كل جهة بصورة واضحة، بما يمنع تضارب المسؤوليات، ويضمن وجود منظومة رقابية مستمرة وليست مجرد حملات موسمية.\nوأشار عرفة في تصريحات لـ«الشرق الأوسط» إلى أن «هذه المراكز لا يمكن التعامل معها باعتبارها مجرد مخالفة إدارية، أو إشغال لوحدات سكنية دون ترخيص تجاري»، موضحاً أن هناك ضرورة لوضع إطار قانوني وإداري واضح للترخيص، بالتنسيق بين كافة الجهات المعنية، بحيث تتولى وزارة التربية والتعليم تحديد الاشتراطات التعليمية والفنية، في حين تتولى المحليات مراجعة الاشتراطات الخاصة بالموقع والنشاط والتراخيص والسلامة الإنشائية والحماية المدنية والصحة العامة، وفقاً للقوانين المنظمة لكل اختصاص. ويلفت عرفة إلى أهمية توفير مسار قانوني لت"
+   },
+   "en": {
+    "title": "Violations of “educational centers” are worsening in Egypt... and demands are made to “control the chaos.”",
+    "summary": "A new incident in an educational center in Alexandria Governorate has raised questions about what is happening inside private tuition centers in Egypt.",
+    "body": "The wave of controversy sparked by a veiled teacher inside one of the private educational centers in Qalyubia Governorate (north of Cairo) did not subside after she provided religious advice to middle school students about wearing the hijab, and used two pieces of “candy,” one wrapped and the other uncovered, to demonstrate its effect, until a new incident in an educational center in Alexandria Governorate sparked questions about what is happening inside the private lesson centers, known as “educational centers,” and the extent of Those responsible for it are subject to oversight and accountability. Yesterday (Tuesday), the Egyptian Ministry of Interior announced the arrest of a woman in Alexandria, called Samah Sobhi, who teaches philosophy and psychology, after two video clips were circulated in which she appeared while explaining lessons to students, using phrases that the ministry described as “vulgarly outside the educational framework.” She added that the author of the two clips holds a Bachelor of Arts degree, and is teaching without a permit, while claiming to have a doctorate degree, contrary to the truth, and that she films clips of her lessons and publishes them on social media sites with the aim of attracting students and making financial gains, explaining that the two video clips date back to the years 2021 and 2025, and were filmed inside another educational center, pointing to coordination with the relevant authorities to close it. The two successive incidents within the “educational centers” sparked widespread criticism on social media, amid calls to put an end to what users described as the “chaos” that governs the work of some private tutoring centers, and the exacerbation of their problems in the absence of oversight over them or the subjection of their owners to accountability. The criticism included the behavior of teachers, and their attempts to attract large numbers of students with showy methods, through the use of inappropriate language, or providing directions outside the scope of specialization, in addition to transgressions in the relationship between teacher and student. Others also expressed their anger that families bear the costs of private lessons, while some classes witness practices that are not compatible with the educational process. Users demanded that the role of the school be reconsidered as the basic institution of teaching and upbringing, considering that the spread of “centres” reflects a decline in the role of the school. Experts, including Dr. Hassan Shehata, Professor of Curriculum at Ain Shams University, believe that the teaching profession is governed by professional and ethical regulations that regulate teachers’ dealings with students, and aims to consolidate educational and national values, indicating that colleges of education adopt standards and conditions for preparing and qualifying teachers in a way that is commensurate with the nature of the profession and its responsibilities. Speaking to Asharq Al-Awsat, Shehata considered that the recent controversial transgressions are coming from a few that do not represent the general population of teachers, and some of them are linked to people who have not received specialized educational training. He warned against employing the educational process within educational centers to pass on extremist political or religious trends, or to influence students’ convictions outside the educational framework, which may harm the image of educational institutions and undermine their educational mission. He points out that “the lack of effective oversight by some private tutoring centers makes them a potential environment for spreading false social, religious and political concepts,” stressing the need to subject them to regular educational supervision that ensures the protection of students and the safety of the content provided to them. There is no official statistics on the number of private tutoring centers in Egypt, but previous data from the Ministry of Local Development in 2021 indicated the closure of about 97,000 centers during campaigns directed in coordination between the governorates, police, and education directorates. According to press statements by the spokesman for the Ministry of Local Development, Khaled Qassem, in the same year, “most of the private tutoring centers in the governorates are illegal,” but the professor of government and local administration, Hamdi Arafa, believes that closing unlicensed private tutoring centers is not enough to confront their violations, while the repeated joint campaigns launched by the police, local agencies, and representatives of education directorates on private tutoring centers, raises an important question about the necessity of reorganizing the institutional relationship between the localities and the Ministry of Education, and clearly defining the powers of each party, including: It prevents conflicts of responsibilities and ensures the existence of a continuous monitoring system and not just seasonal campaigns. Arafa pointed out in statements to Asharq Al-Awsat that “these centers cannot be treated as merely an administrative violation, or occupancy of residential units without a commercial license,” explaining that there is a need to establish a clear legal and administrative framework for licensing, in coordination between all concerned parties, so that the Ministry of Education is responsible for determining educational and technical requirements, while localities are responsible for reviewing requirements for location, activity, licenses, structural safety, civil protection, and public health, in accordance with the laws regulating each jurisdiction. Arafa points out the importance of providing a legal path for..."
    }
   }
  },
@@ -465,11 +625,11 @@
    "ts": 1797965288000,
    "cat": "سياسة",
    "country": "إيران",
-   "score": 65.10252688888889,
+   "score": 64.87453966666666,
    "verifiedBy": [
     "CNN عربي"
    ],
-   "verifiedAt": 1797968402785,
+   "verifiedAt": 1797969070789,
    "matches": 1,
    "world": true,
    "realImg": "https://media.cnn.com/api/v1/images/stellar/prod/353411.jpg?c=16x9&q=w_800,c_fill",
@@ -545,11 +705,11 @@
    "ts": 1797965224000,
    "cat": "سياسة",
    "country": "إسرائيل",
-   "score": 67.20791422222223,
+   "score": 66.83542855555555,
    "verifiedBy": [
     "NYT World"
    ],
-   "verifiedAt": 1797968165594,
+   "verifiedAt": 1797969070789,
    "matches": 3,
    "world": true,
    "realImg": "",
@@ -558,7 +718,7 @@
    "imgLicensed": false,
    "singleSource": true,
    "breaking": true,
-   "breakingSince": 1797964575476,
+   "breakingSince": 1797969070789,
    "numbersRemoved": [],
    "en": {
     "title": "What to Know About the Anti-Government Protests in Israel",
@@ -665,11 +825,11 @@
    "ts": 1797965100000,
    "cat": "رياضة",
    "country": "إسبانيا",
-   "score": 42.987638,
+   "score": 42.75965077777778,
    "verifiedBy": [
     "DW عربية"
    ],
-   "verifiedAt": 1797968402788,
+   "verifiedAt": 1797969070793,
    "matches": 1,
    "world": true,
    "realImg": "",
@@ -747,13 +907,13 @@
    "ts": 1797964800000,
    "cat": "عربي",
    "country": "ألمانيا",
-   "score": 76.80430466666667,
+   "score": 76.57631744444444,
    "verifiedBy": [
     "DW عربية",
     "عربي21",
     "الجزيرة نت"
    ],
-   "verifiedAt": 1797968402784,
+   "verifiedAt": 1797969070788,
    "matches": 4,
    "world": true,
    "realImg": "",
@@ -831,12 +991,12 @@
    "ts": 1797964433000,
    "cat": "اقتصاد",
    "country": "",
-   "score": 63.58002688888889,
+   "score": 63.35203966666667,
    "verifiedBy": [
     "عربي21",
     "فرانس 24 عربي"
    ],
-   "verifiedAt": 1797968402785,
+   "verifiedAt": 1797969070789,
    "matches": 2,
    "world": false,
    "realImg": "",
@@ -872,30 +1032,30 @@
    "ts": 1797964358000,
    "cat": "سياسة",
    "country": "أمريكا",
-   "score": 64.86087644444444,
+   "score": 64.30620633333334,
    "verifiedBy": [
     "Euronews"
    ],
-   "verifiedAt": 1797967866741,
+   "verifiedAt": 1797969070789,
    "matches": 1,
    "world": true,
-   "realImg": "https://images.euronews.com/articles/stories/10/04/55/72/1200x675_cmsv2_62feb7ee-0471-5bad-9502-3eb83583ce2f-10045572.jpg",
+   "realImg": "",
    "realVideo": "",
-   "hasRealMedia": true,
+   "hasRealMedia": false,
    "imgLicensed": false,
    "singleSource": true,
    "breaking": true,
-   "breakingSince": 1797964575477,
+   "breakingSince": 1797969070789,
    "numbersRemoved": [],
    "en": {
     "title": "US holds military drills near Cuba as Trump continues to heap pressure on Havana",
     "summary": "Trump recently said he believed \"something very dramatic and positive will happen with Cuba\" in the next two years.",
-    "body": "The US military is carrying out training drills around Guantanamo Bay in Cuba, it said on Tuesday, as the Trump administration continues to pile pressure on Havana.\n\"US Southern Command is conducting a series of maritime and amphibious training events in the Caribbean, including in the vicinity of US Naval Station Guantanamo Bay, Cuba,\" a SOUTHCOM spokesperson said in a statement to Euronews.\nThe drills include maritime interdiction, personnel recovery and casualty evacuation, according to the statement, along with \"other activities\" aimed at strengthening the US military's ability to respond to what it called \"all hemispheric threats to include narco-terrorists.\"\nUS President Donald Trump has ramped up sanctions and raised the possibility of military action against Cuba since returning to the White House in January 2025, with Washington arguing that the country's government undermines democracy and suppresses political rights and economic freedoms.\nIn an interview with Fox News aired over the weekend, Secretary of State Marco Rubio branded Cuba a \"failed state\" and said it \"has to change.\"\n\"The question is, does it change now, or does it suffer for another five years before it decides it needs to change? Our hope is that they'll do it now. We're going to do everything we can to accelerate that,\" he added.\nHis comments came after he announced sanctions against five individuals and 11 entities from across Cuba’s financial services, manufacturing and energy sectors.\nSpeaking to reporters from his Mar-a-Lago resort in Florida on Friday, Trump was asked about Cuba and the possibility of a US operation to enforce a regime change on the island.\nHe said he did not want \"to be talking about toppling a regime or anybody else right now\" but that he believed \"something very dramatic and positive will happen with Cuba\" in the next two years.\nMiguel Díaz-Canel Bermúdez, the president of Cuba, has warned that his country would become \"hell on Earth\" for any invading force and has vowed not to flee.\nIn a post on X last week, Rep. Jim McGovern, a Democrat, said Americans do not want \"another endless war\" and that \"invading Cuba would be an incredibly stupid mistake.\""
+    "body": "Trump recently said he believed \"something very dramatic and positive will happen with Cuba\" in the next two years."
    },
    "ar": {
     "title": "تجري الولايات المتحدة مناورات عسكرية بالقرب من كوبا بينما يواصل ترامب الضغط على هافانا",
     "summary": "وقال ترامب مؤخرا إنه يعتقد أن \"شيئا مثيرا وإيجابيا للغاية سيحدث مع كوبا\" في العامين المقبلين.",
-    "body": "أعلن الجيش الأميركي، الثلاثاء، أنه يجري تدريبات حول خليج غوانتانامو في كوبا، في وقت تواصل فيه إدارة ترامب الضغط على هافانا. وقال متحدث باسم القيادة الجنوبية الأمريكية في بيان ليورونيوز: \"تجري القيادة الجنوبية الأمريكية سلسلة من التدريبات البحرية والبرمائية في منطقة البحر الكاريبي، بما في ذلك بالقرب من القاعدة البحرية الأمريكية في خليج جوانتانامو بكوبا\". وتشمل التدريبات الاعتراض البحري واستعادة الأفراد وإجلاء المصابين، وفقًا للبيان، إلى جانب \"أنشطة أخرى\" تهدف إلى تعزيز قدرة الجيش الأمريكي على الرد على ما أسماه \"جميع التهديدات في نصف الكرة الغربي التي تشمل إرهابيي المخدرات\".\nوشدد الرئيس الأمريكي دونالد ترامب العقوبات وأثار إمكانية القيام بعمل عسكري ضد كوبا منذ عودته إلى البيت الأبيض في يناير 2025، حيث قالت واشنطن إن حكومة البلاد تقوض الديمقراطية وتقمع الحقوق السياسية والحريات الاقتصادية. وفي مقابلة مع شبكة فوكس نيوز بثت نهاية الأسبوع، وصف وزير الخارجية ماركو روبيو كوبا بأنها \"دولة فاشلة\" وقال إنها \"يجب أن تتغير\".\nوأضاف \"السؤال هو هل يتغير الآن أم أنه سيعاني لخمس سنوات أخرى قبل أن يقرر أنه بحاجة للتغيير؟ أملنا هو أن يفعلوا ذلك الآن. سنبذل كل ما في وسعنا لتسريع ذلك\". وجاءت تصريحاته بعد أن أعلن فرض عقوبات على خمسة أفراد و11 كيانا من مختلف قطاعات الخدمات المالية والتصنيع والطاقة في كوبا. وفي حديثه للصحفيين من منتجع مارالاجو في فلوريدا يوم الجمعة، سُئل ترامب عن كوبا وإمكانية القيام بعملية أمريكية لفرض تغيير النظام في الجزيرة. وقال إنه لا يريد \"الحديث عن الإطاحة بنظام أو أي شخص آخر في الوقت الحالي\" لكنه يعتقد أن \"شيئا مثيرا وإيجابيا للغاية سيحدث مع كوبا\" في العامين المقبلين. حذر ميغيل دياز كانيل بيرموديز، رئيس كوبا، من أن بلاده ستصبح \"جحيما على الأرض\" لأي قوة غازية وتعهد بعدم الفرار. وفي منشور على موقع X الأسبوع الماضي، قال النائب الديمقراطي جيم ماكغفرن إن الأمريكيين لا يريدون \"حربًا أخرى لا نهاية لها\" وأن \"غزو كوبا سيكون خطأً غبيًا للغاية\"."
+    "body": "وقال ترامب مؤخرا إنه يعتقد أن \"شيئا مثيرا وإيجابيا للغاية سيحدث مع كوبا\" في العامين المقبلين."
    }
   }
  },
@@ -1035,12 +1195,12 @@
    "ts": 1797963933000,
    "cat": "عربي",
    "country": "ليبيا",
-   "score": 74.27447133333334,
+   "score": 74.04648411111111,
    "verifiedBy": [
     "الأناضول",
     "CNN عربي"
    ],
-   "verifiedAt": 1797968402785,
+   "verifiedAt": 1797969070789,
    "matches": 2,
    "world": true,
    "realImg": "https://web-cdnprod.aa.com.tr/uploads/Contents/2026/12/22/thumbs_b_c_b9e6e61a0e7c434af83cf0871a1e673b.jpg",
@@ -1106,6 +1266,50 @@
   }
  },
  {
+  "id": "dc8edc87fb",
+  "title": "سوريا تمنح \"زين\" الكويتية رخصة تشغيل اتصالات خلوية بـ مليون دولار",
+  "label": "اقتصاد، الكويت",
+  "cat": "اقتصاد",
+  "ts": 1797963874000,
+  "s": {
+   "link": "https://www.aa.com.tr/ar/%D8%B3%D9%88%D8%B1%D9%8A%D8%A7/%D8%B3%D9%88%D8%B1%D9%8A%D8%A7-%D8%AA%D9%85%D9%86%D8%AD-%D8%B2%D9%8A%D9%86-%D8%A7%D9%84%D9%83%D9%88%D9%8A%D8%AA%D9%8A%D8%A9-%D8%B1%D8%AE%D8%B5%D8%A9-%D8%AA%D8%B4%D8%BA%D9%8A%D9%84-%D8%A7%D8%AA%D8%B5%D8%A7%D9%84%D8%A7%D8%AA-%D8%AE%D9%84%D9%88%D9%8A%D8%A9-%D8%A8%D9%80747-%D9%85%D9%84%D9%8A%D9%88%D9%86-%D8%AF%D9%88%D9%84%D8%A7%D8%B1/4167733",
+   "src": "الأناضول",
+   "lang": "ar",
+   "ts": 1797963874000,
+   "cat": "اقتصاد",
+   "country": "الكويت",
+   "score": 62.010428555555556,
+   "verifiedBy": [
+    "الأناضول"
+   ],
+   "verifiedAt": 1797969070790,
+   "matches": 1,
+   "world": true,
+   "realImg": "https://web-cdnprod.aa.com.tr/uploads/Contents/2026/12/22/thumbs_b_c_d42033fe874de38afccba0cfbfc64d8e.jpg",
+   "realVideo": "",
+   "hasRealMedia": true,
+   "imgLicensed": false,
+   "singleSource": true,
+   "breaking": true,
+   "breakingSince": 1797969070790,
+   "numbersRemoved": [
+    "747",
+    "20",
+    "11"
+   ],
+   "ar": {
+    "title": "سوريا تمنح \"زين\" الكويتية رخصة تشغيل اتصالات خلوية بـ مليون دولار",
+    "summary": "الرخصة تمتد عاما وتترافق مع اتفاقية تنظم دخول المجموعة إلى السوق السورية - وزير المالية السوري محمد يسر برنية وصف دخول \"زين\" إلى السوق السورية بأنه \"صفقة تاريخية وغير تقليدية\"",
+    "body": "وقعت سوريا، الثلاثاء، اتفاقية لمنح شركة \"زين سوريا\"، التابعة لمجموعة \"زين\" الكويتية، رخصة المشغل الثاني للاتصالات الخلوية لمدة 20 عاما، بقيمة 747 مليون دولار.\nوقالت وكالة الأنباء السورية \"سانا\" إن الاتفاقية وقعها المدير العام للهيئة الناظمة للاتصالات والبريد خالد الحمصي، وممثل مجموعة \"زين\" نديم خاطر، في العاصمة دمشق.\nوجرى التوقيع بحضور وزيري الاتصالات وتقانة المعلومات في سوريا عبد السلام هيكل، والمالية محمد يسر برنية.\nوأوضحت الوكالة أن التوقيع تتويج لمسار تنافسي بدأ خلال العام الجاري، عبر مزايدة دولية علنية فازت بها مجموعة \"زين\" بقيمة 747 مليون دولار.\nوأضافت أن المزايدة أعقبتها تسوية قانونية وتنظيمية أنهت ملف المشغل السابق، ومهدت لعملية انتقال سلسة ومنظمة، لينتقل المشروع رسميا إلى مرحلة التنفيذ الفعلي.\nونقلت \"سانا\" عن هيكل قوله إن إصدار الرخصة \"يمثل المحطة الأخيرة في مسار تفاوضي معقد وطويل امتد على مدى الأشهر الماضية، بعد الإعلان عن فوز الشركة بالرخصة\".\nوأوضح أن الرخصة تمتد 20 عاما، وتترافق مع 11 اتفاقية أخرى تنظم دخول الشركة إلى السوق السورية.\nمن جانبه، وصف برنية دخول \"زين\" إلى السوق السورية بأنه \"صفقة تاريخية وغير تقليدية\"، وفق الوكالة.\nوأكد أن الحكومة ستعمل على \"تقديم كل أشكال الدعم والتسهيلات اللازمة لتمكين الشركة من توسيع أعمالها، وترسيخ حضورها كشريك حقيقي في سوريا\".\nبدوره، قال الحمصي إن منح الرخصة للشركة \"يؤسس لمرحلة جديدة في بناء البنية التحتية الرقمية وتطوير قطاع الاتصالات في سوريا\".\nفيما أكد خاطر أن انضمام سوريا إلى منظومة مجموعة \"زين\" يعزز امتدادها الجغرافي من الخليج العربي إلى البحر الأبيض المتوسط.\nوأشار إلى أن المجموعة تعمل في المنطقة منذ نحو 25 عاما، وتقدم خدماتها لأكثر من 30 مليون مشترك.\nوفي 30 يونيو/ حزيران الماضي، أعلنت مجموعة \"زين\" تلقيها إشعارا رسميا من وزارة الاتصالات السورية بفوزها بالمزايدة الدولية للحصول على رخصة تشغيل شبكة اتصالات متنقلة.\nووفق بيانات المجموعة، تمتد الرخصة 20 عاما قابلة للتمديد 5 سنوات إضافية، فيما تبلغ حصة \"زين\" في الشركة الجديدة 75 بالمئة، مقابل 25 بالمئة لجهة حكومية سورية.\nوستحل \"زين سوريا\" محل المشغل السابق \"إم تي إن\"، الذي تتجاوز قاعدة مشتركيه 6.3 ملايين عميل، بحسب المجموعة الكويتية.\nوتعتزم المجموعة استثمار أكثر من 800 مليون دولار خلال السنوات العشر المقبلة لتحديث البنية التحتية للشبكة وتوسيع نطاق التغطية وإدخال تقنيات الجيل الخامس.\nوبحسب أحدث عرض للمستثمرين نشرته المجموعة في نوفمبر/ تشرين الثاني الماضي، من المقرر إطلاق خدمات \"زين سوريا\" تجاريا خلال الربع الأول من عام 2027.\nويأتي دخول المجموعة الكويتية إلى السوق السورية ضمن جهود الحكومة لاستقطاب الاستثمارات الخارجية وإعادة تأهيل البنية التحتية لقطاع الاتصالات ودعم التحول الرقمي."
+   },
+   "en": {
+    "title": "Syria grants Kuwaiti \"Zain\" a license to operate cellular communications for one million dollars",
+    "summary": "The license extends for one year and is accompanied by an agreement regulating the group’s entry into the Syrian market - Syrian Finance Minister Muhammad Yusser Barneyeh described Zain’s entry into the Syrian market as a “historic and unconventional deal.”",
+    "body": "On Tuesday, Syria signed an agreement to grant Zain Syria, a subsidiary of the Kuwaiti Zain Group, the second cellular telecommunications operator license for a period of 20 years, worth $747 million. The Syrian news agency \"SANA\" said that the agreement was signed by the Director General of the Telecommunications and Postal Regulatory Authority, Khaled Al-Homsi, and the representative of the \"Zain\" group, Nadeem Khater, in the capital, Damascus. The signing took place in the presence of the Syrian Minister of Communications and Information Technology, Abdul Salam Heikal, and the Minister of Finance, Muhammad Yusser Barneyeh. The agency explained that the signing is the culmination of a competitive process that began this year, through a public international bidding won by the Zain Group, at a value of $747 million. She added that the auction was followed by a legal and regulatory settlement that ended the file of the previous operator and paved the way for a smooth and orderly transition process, so that the project officially moved to the actual implementation stage. SANA quoted Heikal as saying that the issuance of the license “represents the last stop in a complex and long negotiation process that extended over the past months, after the announcement of the company’s winning of the license.” He explained that the license extends for 20 years, and is accompanied by 11 other agreements regulating the company’s entry into the Syrian market. For his part, Bernieh described Zain's entry into the Syrian market as a \"historic and unconventional deal,\" according to the agency. He stressed that the government will work to \"provide all forms of support and facilities necessary to enable the company to expand its business and consolidate its presence as a true partner in Syria.\" In turn, Al-Homsi said that granting the license to the company “establishes a new stage in building the digital infrastructure and developing the communications sector in Syria.” While Khater stressed that Syria's accession to the \"Zain\" group system enhances its geographical extension from the Arabian Gulf to the Mediterranean Sea. He pointed out that the group has been operating in the region for about 25 years, providing its services to more than 30 million subscribers. On June 30, Zain Group announced that it had received official notification from the Syrian Ministry of Communications that it had won the international bid to obtain a license to operate a mobile communications network. According to the group's data, the license extends for 20 years, extendable for an additional 5 years, while Zain's share in the new company is 75 percent, compared to 25 percent for a Syrian government entity. Zain Syria will replace the previous operator, MTN, whose subscriber base exceeds 6.3 million customers, according to the Kuwaiti group. The group intends to invest more than $800 million over the next ten years to modernize the network infrastructure, expand coverage, and introduce fifth generation technologies. According to the latest investor presentation published by the group last November, “Zain Syria” services are scheduled to be launched commercially during the first quarter of 2027. The Kuwaiti group’s entry into the Syrian market comes as part of the government’s efforts to attract foreign investments, rehabilitate the infrastructure of the communications sector, and support digital transformation."
+   }
+  }
+ },
+ {
   "id": "f1035598cf",
   "title": "صحة غزة تعلن مقتل ممرضة وإصابة 4 آخرين بقصف إسرائيلي",
   "label": "صحة، إسرائيل",
@@ -1118,11 +1322,11 @@
    "ts": 1797963862000,
    "cat": "صحة",
    "country": "إسرائيل",
-   "score": 56.37558088888889,
+   "score": 56.00309522222222,
    "verifiedBy": [
     "الأناضول"
    ],
-   "verifiedAt": 1797968165595,
+   "verifiedAt": 1797969070791,
    "matches": 1,
    "world": true,
    "realImg": "https://web-cdnprod.aa.com.tr/uploads/Contents/2026/12/22/thumbs_b_c_fc530bd5ac4cc9420c77eb32cd65bf29.jpg",
@@ -1131,7 +1335,7 @@
    "imgLicensed": false,
    "singleSource": true,
    "breaking": true,
-   "breakingSince": 1797964575479,
+   "breakingSince": 1797969070791,
    "numbersRemoved": [],
    "ar": {
     "title": "صحة غزة تعلن مقتل ممرضة وإصابة 4 آخرين بقصف إسرائيلي",
@@ -1158,12 +1362,12 @@
    "ts": 1797963756000,
    "cat": "رياضة",
    "country": "",
-   "score": 59.16630466666666,
+   "score": 58.938317444444436,
    "verifiedBy": [
     "الشرق الأوسط",
     "CNN عربي"
    ],
-   "verifiedAt": 1797968402786,
+   "verifiedAt": 1797969070790,
    "matches": 2,
    "world": false,
    "realImg": "https://static.srpcdigital.com/styles/1200x600/public/2026-12/1921824.jpeg.webp?VersionId=rnNvpXk_.KtL4gdcGMBb_iuK_HW_U7Hx",
@@ -1241,14 +1445,14 @@
    "ts": 1797963347000,
    "cat": "سياسة",
    "country": "لبنان",
-   "score": 62.916360222222224,
+   "score": 62.688373,
    "verifiedBy": [
     "القدس العربي دولي",
     "فرانس 24 عربي",
     "سكاي نيوز عربية",
     "الشرق الأوسط"
    ],
-   "verifiedAt": 1797968402785,
+   "verifiedAt": 1797969070790,
    "matches": 6,
    "world": true,
    "realImg": "https://cdn.alquds.com/uploads/c10e9175cd43526ad250a1d570a278b3.jpg",
@@ -1325,11 +1529,11 @@
    "ts": 1797962921000,
    "cat": "اقتصاد",
    "country": "",
-   "score": 65.65602688888889,
+   "score": 65.42803966666666,
    "verifiedBy": [
     "NYT World"
    ],
-   "verifiedAt": 1797968402785,
+   "verifiedAt": 1797969070789,
    "matches": 1,
    "world": false,
    "realImg": "",
@@ -1410,11 +1614,11 @@
    "ts": 1797962785000,
    "cat": "عالمي",
    "country": "",
-   "score": 76.57291577777778,
+   "score": 76.34492855555555,
    "verifiedBy": [
     "سكاي نيوز عربية"
    ],
-   "verifiedAt": 1797968402784,
+   "verifiedAt": 1797969070789,
    "matches": 1,
    "world": false,
    "realImg": "https://www.skynewsarabia.com/images/v1/2026/12/22/1912970/1200/630/1-1912970.jpg",
@@ -1697,12 +1901,12 @@
    "ts": 1797961535000,
    "cat": "سياسة",
    "country": "لبنان",
-   "score": 64.8090268888889,
+   "score": 64.58103966666667,
    "verifiedBy": [
     "BBC عربي",
     "فرانس 24 عربي"
    ],
-   "verifiedAt": 1797968402785,
+   "verifiedAt": 1797969070789,
    "matches": 2,
    "world": true,
    "realImg": "https://ichef.bbci.co.uk/news/1200/branded_arabic/c173/live/3469a7a0-fe0f-11f1-946f-6352b676968a.jpg",
@@ -1859,11 +2063,11 @@
    "ts": 1797961090000,
    "cat": "سياسة",
    "country": "",
-   "score": 65.53708244444445,
+   "score": 65.30909522222223,
    "verifiedBy": [
     "BBC World"
    ],
-   "verifiedAt": 1797968402785,
+   "verifiedAt": 1797969070789,
    "matches": 1,
    "world": false,
    "realImg": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/584a/live/4acc3850-fde2-11f1-b2ba-512104b4ad08.jpg",
@@ -2318,11 +2522,11 @@
    "ts": 1797959557000,
    "cat": "سياسة",
    "country": "إسرائيل",
-   "score": 62.60024911111111,
+   "score": 62.372261888888886,
    "verifiedBy": [
     "France 24 English"
    ],
-   "verifiedAt": 1797968402785,
+   "verifiedAt": 1797969070790,
    "matches": 1,
    "world": true,
    "realImg": "https://s.france24.com/media/display/2b737636-fe27-11f1-af8a-216aed18483f/w:1280/p:16x9/EN-20261222-170229-170545-CS.jpg",
@@ -2358,11 +2562,11 @@
    "ts": 1797959511000,
    "cat": "سياسة",
    "country": "السعودية",
-   "score": 64.71663644444445,
+   "score": 64.34415077777777,
    "verifiedBy": [
     "BBC World"
    ],
-   "verifiedAt": 1797968165594,
+   "verifiedAt": 1797969070789,
    "matches": 1,
    "world": true,
    "realImg": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/b897/live/9c697230-fe24-11f1-857b-116d6e26972c.jpg",
@@ -2371,7 +2575,7 @@
    "imgLicensed": false,
    "singleSource": true,
    "breaking": true,
-   "breakingSince": 1797964575476,
+   "breakingSince": 1797969070789,
    "numbersRemoved": [
     "17"
    ],
@@ -2400,11 +2604,11 @@
    "ts": 1797959460000,
    "cat": "سياسة",
    "country": "إيران",
-   "score": 62.685469777777776,
+   "score": 62.31298411111111,
    "verifiedBy": [
     "DW English"
    ],
-   "verifiedAt": 1797968165594,
+   "verifiedAt": 1797969070790,
    "matches": 1,
    "world": true,
    "realImg": "",
@@ -2413,7 +2617,7 @@
    "imgLicensed": false,
    "singleSource": true,
    "breaking": true,
-   "breakingSince": 1797964575477,
+   "breakingSince": 1797969070790,
    "numbersRemoved": [],
    "en": {
     "title": "Hezbollah s protests grow as Lebanon, Israel push disarmament",
@@ -2440,11 +2644,11 @@
    "ts": 1797959414000,
    "cat": "سياسة",
    "country": "",
-   "score": 61.51286022222222,
+   "score": 61.284873,
    "verifiedBy": [
     "CNN عربي"
    ],
-   "verifiedAt": 1797968402786,
+   "verifiedAt": 1797969070790,
    "matches": 1,
    "world": false,
    "realImg": "https://media.cnn.com/api/v1/images/stellar/prod/353407.jpg?c=16x9&q=w_800,c_fill",
@@ -2728,11 +2932,11 @@
    "ts": 1797957982000,
    "cat": "سياسة",
    "country": "",
-   "score": 62.63774911111111,
+   "score": 62.40976188888889,
    "verifiedBy": [
     "NYT World"
    ],
-   "verifiedAt": 1797968402785,
+   "verifiedAt": 1797969070790,
    "matches": 1,
    "world": false,
    "realImg": "",
@@ -2852,12 +3056,12 @@
    "ts": 1797957668000,
    "cat": "سياسة",
    "country": "إسبانيا",
-   "score": 63.44586022222222,
+   "score": 63.217873,
    "verifiedBy": [
     "BBC World",
     "Al Jazeera English"
    ],
-   "verifiedAt": 1797968402785,
+   "verifiedAt": 1797969070790,
    "matches": 2,
    "world": true,
    "realImg": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/9862/live/d5d136f0-fe21-11f1-b462-6bbda1ac84cb.jpg",
@@ -2893,12 +3097,12 @@
    "ts": 1797957636000,
    "cat": "رياضة",
    "country": "",
-   "score": 42.84219777777778,
+   "score": 41.19831744444444,
    "verifiedBy": [
     "Al Jazeera English",
     "France 24 English"
    ],
-   "verifiedAt": 1797966089277,
+   "verifiedAt": 1797969070793,
    "matches": 2,
    "world": false,
    "realImg": "https://www.aljazeera.com/wp-content/uploads/2026/12/AFP__20261222__E38Z6T7__v1__HighRes__ArgentinaFblMaradonaDeathTrial-1797955497.jpg?resize=1920%2C1440",
@@ -3062,11 +3266,11 @@
    "ts": 1797957290000,
    "cat": "سياسة",
    "country": "العراق",
-   "score": 60.21486022222222,
+   "score": 59.986873,
    "verifiedBy": [
     "CNN عربي"
    ],
-   "verifiedAt": 1797968402786,
+   "verifiedAt": 1797969070790,
    "matches": 1,
    "world": true,
    "realImg": "https://cnn-arabic-images.cnn.io/cloudinary/image/upload/w_1200,h_630,c_fill,q_auto,g_center/t_cnnarabic_watermark_logo_v5/cnnarabic/2026/12/22/images/353406.jpg",
@@ -3760,11 +3964,11 @@
    "ts": 1797955118000,
    "cat": "اقتصاد",
    "country": "",
-   "score": 60.03202533333333,
+   "score": 59.65953966666667,
    "verifiedBy": [
     "سكاي نيوز عربية"
    ],
-   "verifiedAt": 1797968165594,
+   "verifiedAt": 1797969070790,
    "matches": 1,
    "world": false,
    "realImg": "https://www.skynewsarabia.com/images/v1/2025/10/31/1830770/1200/630/1-1830770.JPG",
@@ -3773,7 +3977,7 @@
    "imgLicensed": false,
    "singleSource": true,
    "breaking": true,
-   "breakingSince": 1797964575478,
+   "breakingSince": 1797969070790,
    "numbersRemoved": [],
    "ar": {
     "title": "شل تبيع حصتها في سيليكون رانش مقابل 1.5 مليار دولار",
@@ -4121,6 +4325,47 @@
   }
  },
  {
+  "id": "840fd0a5c5",
+  "title": "تساؤلات في مصر عن عدم تنظيم جنازة شعبية لمنير",
+  "label": "سياسة",
+  "cat": "سياسة",
+  "ts": 1797953998000,
+  "s": {
+   "link": "https://aawsat.com/node/5355691",
+   "src": "الشرق الأوسط",
+   "lang": "ar",
+   "ts": 1797953998000,
+   "cat": "سياسة",
+   "country": "",
+   "score": 74.97509522222222,
+   "verifiedBy": [
+    "الشرق الأوسط",
+    "سكاي نيوز عربية"
+   ],
+   "verifiedAt": 1797969070789,
+   "matches": 2,
+   "world": false,
+   "realImg": "https://static.srpcdigital.com/styles/1200x600/public/2026-12/1921311.jpeg.webp?VersionId=BoNDCr9ydKxu.aM_CK.wVfLBiY8pGxEA",
+   "realVideo": "",
+   "hasRealMedia": true,
+   "imgLicensed": false,
+   "singleSource": false,
+   "breaking": false,
+   "breakingSince": 0,
+   "numbersRemoved": [],
+   "ar": {
+    "title": "تساؤلات في مصر عن عدم تنظيم جنازة شعبية لمنير",
+    "summary": "نفت الداخلية المصرية، الثلاثاء، الأنباء المتداولة على مواقع التواصل الاجتماعي بشأن منع تنظيم جنازة شعبية للفنان الراحل محمد منير، الذي توفي عن عمر ناهز 72 عاما.",
+    "body": "لم تكد مراسم دفن الفنان المصري محمد منير تنتهي حتى تصاعدت التساؤلات بشأن عدم تنظيم جنازة شعبية له تليق بمسيرته الطويلة ومكانته بين المصريين، عقب مشهد وداعه الهادئ.\nوشُيّع جثمان منير، الذي رحل صباح الاثنين عن عمر ناهز 72 عاماً، من مسجد الشرطة بمدينة الشيخ زايد، غرب القاهرة، إلى مقابر الواحات بمدينة السادس من أكتوبر، بحضور عدد كبير من الفنانين والإعلاميين ومحبيه، فيما اتخذت مشاركة جانب من الجمهور شكل موكب من السيارات التي حملت صور الراحل، من دون أن تشهد الجنازة مسيرة جماهيرية سيراً على الأقدام، على غرار ما عرفته مصر في وداع عدد من كبار فنانيها.\nوعاتبت الفنانة رانيا فريد شوقي المسؤولين ونقابة المهن الموسيقية على طريقة تنظيم جنازة محمد منير، معتبرة أن مكانته الفنية والشعبية كانت تستدعي إقامة جنازة رسمية وشعبية، على غرار جنازة عبد الحليم حافظ. وأشارت إلى أن منير نجح في بناء علاقة وجدانية مع أجيال متعاقبة، وجسّد انتماءه لمصر عبر مسيرته الغنائية.\nوانتقد رئيس قطاع الإعلام المرئي والمسموع الخاص بوزارة الدولة للإعلام، الكاتب الصحافي محمد صلاح، إخفاق الجهات المنظمة في تقدير حجم الحدث، وحرمان الجمهور من المشاركة في التشييع، فضلاً عن الفوضى خلال الصلاة والدفن. فيما اعتبر رئيس تحرير موقع «تليجراف مصر»، الكاتب الصحافي سامي عبد الراضي، أن منير «تعرض للظلم منذ فترة مرضه وحتى إعلان وفاته وتشييع جثمانه»، مشدداً على أنه كان يستحق وداعاً يتناسب مع تاريخه الفني ومكانته لدى المصريين.\nوتقديراً لمسيرة منير الفنية المتميزة وإسهاماته في إثراء الغناء المصري والعربي والتعريف بالتراث النوبي، أصدر الرئيس المصري عبد الفتاح السيسي، الثلاثاء، توجيهاً إلى محافظ أسوان بإطلاق اسم الفنان الراحل على أحد الشوارع المهمة بمدينة أسوان (جنوب مصر)، مسقط رأسه.\nواستعاد محبو منير عناوين أغنياته وكلماتها للتعبير عن مرارة افتقادهم فرصة الوداع، مستحضرين أعمالاً من بينها «شبابيك» و«لما النسيم» و«في شتا»، وما ارتبط بها من ذكريات شخصية وجماعية، فيما انصبت انتقاداتهم على المفارقة بين حضور الجمهور في الخطاب الغنائي لمنير طوال مسيرته ومحدودية مشاركته في المشهد الأخير من حياته.\nواستدعى الجدل صوراً من الذاكرة المصرية لجنازتي أم كلثوم وعبد الحليم حافظ، اللتين تجاوزتا في سبعينات القرن الماضي نطاق مراسم الدفن، وتحولتا إلى حدثين جماهيريين احتفظت بهما الذاكرة العامة باعتبارهما جزءاً من تاريخ الفنانين الراحلين.\nونفت وزارة الداخلية المصرية، في بيان أمس، «جملة وتفصيلاً صحة ما تم تداوله بعدد من الصفحات بمواقع التواصل الاجتماعي، والذي تضمن الزعم بمنع تنظيم جنازة شعبية للفنان القدير الراحل»، مشددة على أن «جميع الإجراءات تمت في الإطار الطبيعي ومن دون تدخل».\nوقال فتحي منيب، نجل الفنان أحمد منيب وأحد المقربين من محمد منير، لـ«الشرق الأوسط»، إن ترتيبات الجنازة جاءت استجابة لرغبة الأسرة في إتمام مراسم الدفن، موضحاً أنه مع بدء الإجراءات عقب الوفاة، كان أقرب موعد لإقامة صلاة الجنازة هو عصر اليوم نفسه، فجرى ترتيب انتقال الجثمان من المستشفى إلى المسجد، ومنه إلى المقابر مباشرة.\nوبحسب أحد أصدقاء منير المقربين، في تصريح لـ«الشرق الأوسط»، فإن الإجراءات الأمنية التي رافقت الجنازة سهّلت الكثير من الأمور على من سارعوا إلى الحضور، مع وجود أقماع إرشادية على الطريق من المسجد إلى المقابر، حتى يتمكن أي شخص من الوصول إليها، في ظل وصول الآلاف بسياراتهم التي امتدت لأكثر من خمسة كيلومترات في محيط المقابر من جميع الاتجاهات.\nوقال الناقد الفني محمد عبد الرحمن لـ«الشرق الأوسط» إن مراسم العزاء ربما تعوّض جانبا مما افتقده الجمهور في جنازة منير، التي لم تحظَ، في تقديره، بترتيبات تتناسب مع مكانة الفنان وحجم محبة المصريين له، خصوصاً أن تدهور حالته الصحية خلال الفترة الأخيرة كان معروفاً، وهو ما كان يسمح بوضع تصورات مسبقة لتنظيم التشييع، وإتاحة الفرصة أمام أعداد أكبر من محبيه للمشاركة فيه.\nوأوضح عبد الرحمن أن إعلان الوفاة سبق موعد الجنازة بنحو ثلاث ساعات فقط، وهي مهلة لم تكن كافية لوصول كثير من الراغبين في حضورها، مشيراً إلى أن الغضب الذي أعقب مراسم الدفن يعكس في جوهره قيمة منير لدى المصريين، وأن غياب مشهد الوداع بالصورة التي تمناها جمهوره لن ينتقص من مكانته، مؤكداً أن جنازته ستظل حاضرة في قلوب محبيه، حتى ممن لم يتمكنوا من المشاركة فيها.\nوتستقبل أسرة الفنان المعزين، الخميس، في مسجد الشرطة بمدينة الشيخ زايد، الذي شهد الصلاة على جثمانه. وأعلن محافظ أسوان، المهندس عمرو لاشين، في تصريحات تلفزيونية، بدء الاستعدادات لإقامة عزاء شعبي للراحل، بعدما تواصل مع إبراهيم، نجل شقيق منير، وحصل على موافقة عائلته، في خطوة تتيح لأبناء المحافظة، خصوص"
+   },
+   "en": {
+    "title": "Questions in Egypt about not organizing a popular funeral for Mounir",
+    "summary": "On Tuesday, the Egyptian Interior Ministry denied reports circulating on social media regarding preventing the organization of a popular funeral for the late artist Mohamed Mounir, who died at the age of 72.",
+    "body": "The burial ceremony of the Egyptian artist Mohamed Mounir had hardly ended when questions rose about the failure to organize a popular funeral for him that befits his long career and his standing among Egyptians, following the scene of his quiet farewell. The funeral of Mounir, who passed away on Monday morning at the age of 72, took place from the Police Mosque in Sheikh Zayed City, west of Cairo, to the oasis cemeteries in 6th of October City, in the presence of a large number of artists, media figures, and his fans, while the participation of a part of the public took the form of a procession of cars carrying pictures of the deceased, without the funeral witnessing a mass march on foot, similar to what Egypt has known in the farewell of a number of its major artists. Actress Rania Farid Shawqi blamed the officials and the Syndicate of Musical Professions for the way Mohamed Mounir’s funeral was organized, considering that his artistic and popular status required holding an official and popular funeral, similar to the funeral of Abdel Halim Hafez. She pointed out that Mounir succeeded in building an emotional relationship with successive generations, and embodied his belonging to Egypt through his singing career. The head of the audiovisual media sector of the Ministry of State for Information, journalist Mohamed Salah, criticized the failure of the organizing authorities to estimate the scale of the event, depriving the public of participating in the funeral, as well as the chaos during prayer and burial. While the editor-in-chief of the “Telegraph Egypt” website, journalist Sami Abdel Rady, considered that Mounir “was subjected to injustice from the time of his illness until the announcement of his death and the funeral of his body,” stressing that he deserved a farewell commensurate with his artistic history and his status among Egyptians. In appreciation of Mounir’s distinguished artistic career and his contributions to enriching Egyptian and Arab singing and introducing the Nubian heritage, Egyptian President Abdel Fattah El-Sisi, on Tuesday, issued a directive to the Governor of Aswan to name one of the important streets in the city of Aswan (southern Egypt), his birthplace, after the late artist. Mounir’s fans recalled the titles and lyrics of his songs to express the bitterness of missing the opportunity to say goodbye, recalling works including “Windows,” “Lama El-Nassim,” and “In Winter,” and the personal and collective memories associated with them, while their criticism focused on the paradox between the audience’s presence in Mounir’s lyrical discourse throughout his career and the limited participation in the last scene of his life. The controversy recalled images from Egyptian memory of the funerals of Umm Kulthum and Abdel Halim Hafez, which in the 1970s went beyond the scope of burial ceremonies and turned into two public events preserved in public memory as part of the history of the late artists. In a statement yesterday, the Egyptian Ministry of Interior denied “entirely and in detail the validity of what was circulated on a number of pages on social networking sites, which included the claim of preventing the organization of a popular funeral for the late great artist,” stressing that “all procedures were carried out within the normal framework and without interference.” Fathi Munib, the son of the artist Ahmed Munib and one of those close to Muhammad Munir, told Asharq Al-Awsat that the funeral arrangements came in response to the family’s desire to complete the burial ceremonies, explaining that with the start of the procedures following the death, the earliest time for the funeral prayer to be held was the afternoon of the same day, so arrangements were made to transport the body from the hospital to the mosque, and from there directly to the cemetery. According to one of Mounir's close friends, in a statement to Asharq Al-Awsat, the security measures that accompanied the funeral made many things easier for those who rushed to attend, with guidance cones on the road from the mosque to the cemeteries, so that anyone could reach them, in light of the arrival of thousands in their cars, which extended for more than five kilometers in the vicinity of the cemeteries from all directions. Art critic Mohamed Abdel Rahman told Asharq Al-Awsat that the condolence ceremony may make up for part of what the public missed at Mounir’s funeral, which, in his estimation, did not receive arrangements commensurate with the artist’s status and the extent of the Egyptians’ love for him, especially since the deterioration of his health during the recent period was known, which allowed for setting preconceptions about organizing the funeral, and providing the opportunity for larger numbers of his fans to participate in it. Abdel Rahman explained that the announcement of the death preceded the funeral by only about three hours, which was not enough time for the arrival of many of those wishing to attend. He pointed out that the anger that followed the burial ceremony essentially reflects Mounir’s value to Egyptians, and that the absence of the farewell scene in the way his fans hoped would not detract from his status, stressing that his funeral will remain present in the hearts of his fans, even those who were unable to participate in it. On Thursday, the artist’s family receives mourners at the Police Mosque in Sheikh Zayed City, where prayers were held over his body. The Governor of Aswan, Engineer Amr Lashin, announced in television statements that preparations had begun to hold a public funeral for the deceased, after he contacted Ibrahim, Mounir’s brother’s son, and obtained the approval of his family, in a step that allows the people of the governorate, in particular, to"
+   }
+  }
+ },
+ {
   "id": "119c9cae44",
   "title": "سانتا واللص والجنية المتمردة.. خلطة كوميدية فوضوية في \"الرجل ذو الحقيبة\"",
   "label": "فن",
@@ -4339,11 +4584,11 @@
    "ts": 1797953234000,
    "cat": "عربي",
    "country": "إيران",
-   "score": 67.880692,
+   "score": 67.50820633333333,
    "verifiedBy": [
     "الأناضول"
    ],
-   "verifiedAt": 1797968165594,
+   "verifiedAt": 1797969070789,
    "matches": 1,
    "world": true,
    "realImg": "https://web-cdnprod.aa.com.tr/uploads/Contents/2026/12/22/thumbs_b_c_341d3a51fa9d7b438fc0f451efd959de.jpg",
@@ -4352,7 +4597,7 @@
    "imgLicensed": false,
    "singleSource": true,
    "breaking": true,
-   "breakingSince": 1797964575476,
+   "breakingSince": 1797969070789,
    "numbersRemoved": [],
    "ar": {
     "title": "دول ومنظمات عربية: اعتداءات إيران على الكويت انتهاك صارخ",
@@ -4460,11 +4705,11 @@
    "ts": 1797952778000,
    "cat": "تكنولوجيا",
    "country": "أمريكا",
-   "score": 52.45752688888889,
+   "score": 52.22953966666667,
    "verifiedBy": [
     "France 24 English"
    ],
-   "verifiedAt": 1797968402787,
+   "verifiedAt": 1797969070792,
    "matches": 3,
    "world": true,
    "realImg": "https://s.france24.com/media/display/dc01f430-fe1a-11f1-b3c5-216aed18483f/w:1280/p:16x9/Nvidia-EN-vignette.jpg",
@@ -4953,12 +5198,12 @@
    "ts": 1797951969000,
    "cat": "اقتصاد",
    "country": "",
-   "score": 74.963138,
+   "score": 74.73515077777778,
    "verifiedBy": [
     "الجزيرة نت",
     "الشرق الأوسط"
    ],
-   "verifiedAt": 1797968402785,
+   "verifiedAt": 1797969070789,
    "matches": 2,
    "world": false,
    "realImg": "https://www.aljazeera.net/wp-content/uploads/2026/12/egypt_dollar_22_12_26-1797960221.jpg?resize=1920%2C1440",
@@ -5857,11 +6102,11 @@
    "ts": 1797950308000,
    "cat": "تكنولوجيا",
    "country": "أمريكا",
-   "score": 52.948082444444445,
+   "score": 52.72009522222222,
    "verifiedBy": [
     "BBC World"
    ],
-   "verifiedAt": 1797968402787,
+   "verifiedAt": 1797969070791,
    "matches": 1,
    "world": true,
    "realImg": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/9283/live/4fd835b0-fdba-11f1-b2a6-1bb9d5928d38.jpg",
@@ -7514,12 +7759,12 @@
    "ts": 1797945823000,
    "cat": "عالمي",
    "country": "",
-   "score": 65.20724911111111,
+   "score": 64.97926188888889,
    "verifiedBy": [
     "CNN عربي",
     "الشرق الأوسط"
    ],
-   "verifiedAt": 1797968402785,
+   "verifiedAt": 1797969070789,
    "matches": 2,
    "world": false,
    "realImg": "https://media.cnn.com/api/v1/images/stellar/prod/353393.jpg?c=16x9&q=w_800,c_fill",
@@ -7927,12 +8172,12 @@
    "ts": 1797944435000,
    "cat": "عالمي",
    "country": "",
-   "score": 65.35902688888889,
+   "score": 65.13103966666667,
    "verifiedBy": [
     "France 24 English",
     "BBC Middle East"
    ],
-   "verifiedAt": 1797968402785,
+   "verifiedAt": 1797969070789,
    "matches": 2,
    "world": false,
    "realImg": "https://s.france24.com/media/display/4d8327b4-fe02-11f1-8ed5-c96e65c7c051/w:1280/p:16x9/vignette-11.jpg",
@@ -8811,248 +9056,6 @@
     "title": "The arms race is heating up in Asia. Japan is rising, China is expanding, and India is competing",
     "summary": "As Japan seeks to expand its military options, China prolongs its naval reach, while India attempts defense independence with technical, industrial, and logistical constraints that govern the three countries' ability to transform ambition into sustainable power.",
     "body": "Japan's approval of security documents expanding its military options, the return of the Chinese aircraft carrier \"Liaoning\" from a deployment of more than two months, and India's readiness to receive a delayed batch of \"Tejas\" fighters represent varying paths to transforming armament ambitions into an operable and sustainable force. These paths converge upon the bet on transforming financial spending and technical capabilities into a ready force that can continue operations, forming overlapping dimensions of an Asian military competition in which the value of weapons is determined by the extent of the ability to operate, supply, and produce them on a regular basis. Combining a submarine nuclear propulsion system with vertical launch of missiles could expand Japan's strategic strike capability and enable it to target a wider range of neighboring countries.\nOn December 18, the Japanese government approved three amended security documents that include enhancing combat capabilities and studying the acquisition of nuclear-powered submarines. According to the People's Daily, total defense spending for the five years starting with fiscal year 2027 will reach about 66.3 trillion yen (about 410.6 billion US dollars), compared to about 43 trillion in the current plan. Details reported by the Huan Chiu newspaper reveal a discrepancy in the maturity of Japanese submarine plans. The issue of acquiring nuclear-propelled submarines awaits a decision during the fiscal year 2027, while the documents include an explicit plan to introduce submarines equipped with vertical missile launch systems. The construction of the first submarine with this capability is scheduled to begin in fiscal year 2031, and to be deployed approximately in fiscal year 2036. Tokyo sets its mission by launching hypersonic glide missiles and long-range cruise missiles to enhance what it calls “counter-response capabilities.” On the other hand, China practically tested its ability to sustain naval operations away from the bases, and the South China Morning Post reported on central television that the “Liaoning” aircraft carrier group had spent at least 69 days at sea since mid-October continuously without stopping at any port. Japanese plans and Chinese experience converge when seeking to prolong the duration of operations and expand their scope, with differences in the means and stage of implementation. While Tokyo is studying nuclear propulsion to enhance sustainable movement under water, the deployment of the Chinese aircraft carrier group shows the role of the supply network at sea for long periods. Supply arrangements reveal an essential aspect of this naval deployment. The Global Times quoted Zhang Junshe, a Chinese expert on military affairs, as saying that the long deployment demonstrated the effectiveness of mobile naval supply and the carrier’s integration with its guard ships, and that the supply ships give the group greater flexibility in changing its locations and reduce its dependence on permissions to use foreign ports. Indications of the emergence of a new Chinese supply ship also add a future dimension to these capabilities, as Beijing appears to have begun sea trials of its newest naval supply ships, which may be the largest of their kind in the world, in a move aimed at keeping its growing fleet of aircraft carriers in a state of deployment for longer periods, according to what was reported by the South China Morning Post. The newspaper quoted Sean O'Connor, an intelligence analyst specializing in satellite images and military affairs, as suggesting that this ship is a larger copy of the Chinese Type 901 rapid supply ships and was designed specifically to support the most advanced aircraft carriers, such as the Type 004 aircraft carrier and its battle groups. In this context, a gap of another kind appears in the Japanese project between the experience of building submarines and the ability to equip them with a suitable marine reactor, and the Huan Chiu newspaper defines the nuclear propulsion system as a The main technical obstacle that, if Japan overcomes it, will make the submarines a trans-regional attack force with high stealth capabilities. Huan Qiu quotes Chinese experts warning that combining the nuclear propulsion system with the vertical launch of missiles may expand Japan's strategic strike capability and enable it to target a wider range of neighboring countries. This assessment relates to a possible path to developing capabilities, but it differs from making a decision to possess nuclear weapons. India is providing the industrial face of this test. According to the Huan Chiu newspaper - citing Indian media - the Air Force has granted initial approval to operate the locally manufactured Tejas Mk-1A light combat aircraft, with the expected delivery of 5 aircraft by the end of 2026, after delivery of the first batch was scheduled to begin in March 2024. Although the Indian Ministry of Defense's orders for this version reached 180 fighters, the modernization process faced delays due to difficulties in integrating the radar and weapons, as the Israeli-made radar used in this fighter was unable to fully integrate with the Indian-made \"Astra\" missile. It also increased"
-   }
-  }
- },
- {
-  "id": "3377687155",
-  "title": "ماكرون يدعو إلى قوة متعددة الجنسيات لمساندة الجيش اللبناني",
-  "label": "سياسة، لبنان",
-  "cat": "سياسة",
-  "ts": 1797942886000,
-  "s": {
-   "link": "https://alquds.com/ar/posts/531067-macron-calls-for-multinational-force-lebanon",
-   "src": "القدس العربي دولي",
-   "lang": "ar",
-   "ts": 1797942886000,
-   "cat": "سياسة",
-   "country": "لبنان",
-   "score": 63.94069183333333,
-   "verifiedBy": [
-    "القدس العربي دولي",
-    "الشرق الأوسط"
-   ],
-   "verifiedAt": 1797946271061,
-   "matches": 2,
-   "world": true,
-   "realImg": "https://cdn.alquds.com/uploads/98d607ae4fbb50d0f72b76643d5db781.jpg",
-   "realVideo": "",
-   "hasRealMedia": true,
-   "imgLicensed": false,
-   "singleSource": false,
-   "breaking": false,
-   "breakingSince": 0,
-   "numbersRemoved": [],
-   "ar": {
-    "title": "ماكرون يدعو إلى قوة متعددة الجنسيات لمساندة الجيش اللبناني",
-    "summary": "دعا الرئيس الفرنسي إيمانويل ماكرون خلال زيارته لبنان، الاثنين، إلى نشر \"بعثة جديدة متعددة الجنسيات\" لمساعدة الجيش اللبناني بعد مغادرة \"يونيفيل\".",
-    "body": "اقترح الرئيس الفرنسي إيمانويل ماكرون تشكيل قوة متعددة الجنسيات لدعم الجيش اللبناني. يأتي الاقتراح بالتزامن مع الانسحاب التدريجي لقوات اليونيفيل حتى نهاية عام 2027.\nالتقى ماكرون الرئيس اللبناني جوزيف عون في ختام زيارته إلى لبنان. جرت اللقاء بعد زيارة ماكرون لجنوب البلاد الذي لا يزال الاحتلال يسيطر على أجزاء منه.\nزار ماكرون الكتيبة الفرنسية العاملة ضمن قوة اليونيفيل في قاعدة دير كيفا جنوب لبنان. كرم الرئيس الجنود الفرنسيين الذين استشهدوا أثناء أداء مهامهم.\nوضع ماكرون إكليلا من الزهور في القاعدة تكريما للجنود القتلى. شارك الجنود الفرنسيين احتفالات عيد الميلاد خلال الزيارة التي سبقت انتهاء المرحلة الحالية من مهمة اليونيفيل.\nحذر ماكرون من أن النزاع في الشرق الأوسط وصل إلى طريق مسدود. جدد دعوته لحزب الله بتسليم سلاحه وللاحتلال بالانسحاب من لبنان.\nتأتي الزيارة قبل أسبوعين من انتهاء مهمة اليونيفيل في 31 ديسمبر. تبنى مجلس الأمن قرارا يسمح باستمرار بعض المهام والانسحاب التدريجي حتى نهاية 2027.\nحذر ماكرون من احتمال حدوث فراغ أمني. اقترح نشر بعثة جديدة متعددة الجنسيات لمساندة الجيش اللبناني بعد انتهاء مهمة اليونيفيل التي بدأت عام 1978.\nتسهم فرنسا بنحو 600 جندي في قوة حفظ السلام. يقع مقر الوحدة الفرنسية شمال المنطقة التي يحتلها الاحتلال."
-   },
-   "en": {
-    "title": "Macron calls for a multinational force to support the Lebanese army",
-    "summary": "During his visit to Lebanon, on Monday, French President Emmanuel Macron called for the deployment of a “new multinational mission” to assist the Lebanese army after UNIFIL left.",
-    "body": "French President Emmanuel Macron proposed forming a multinational force to support the Lebanese army. The proposal comes in conjunction with the gradual withdrawal of UNIFIL forces until the end of 2027. Macron met with Lebanese President Joseph Aoun at the conclusion of his visit to Lebanon. The meeting took place after Macron's visit to the south of the country, parts of which the occupation still controls. Macron visited the French battalion operating within the UNIFIL force at the Deir Kifa base in southern Lebanon. The President honored the French soldiers who were martyred while performing their duties. Macron laid a wreath at the base in honor of the fallen soldiers. French soldiers participated in Christmas celebrations during the visit that preceded the end of the current phase of UNIFIL's mission. Macron warned that the conflict in the Middle East has reached a dead end. He renewed his call for Hezbollah to surrender its weapons and for the occupation to withdraw from Lebanon. The visit comes two weeks before UNIFIL's mission ends on 31 December. The Security Council adopted a resolution allowing the continuation of some missions and gradual withdrawal until the end of 2027. Macron warned of the possibility of a security vacuum. It was proposed to deploy a new multinational mission to support the Lebanese army after the end of the UNIFIL mission that began in 1978. France contributes about 600 soldiers to the peacekeeping force. The headquarters of the French unit is located north of the area occupied by the occupation."
-   }
-  }
- },
- {
-  "id": "1750207328",
-  "title": "قطر للطاقة توقع اتفاقية لتوريد الغاز الطبيعي المسال مع شركة كوجاس الكورية الجنوبية",
-  "label": "اقتصاد",
-  "cat": "اقتصاد",
-  "ts": 1797942600000,
-  "s": {
-   "link": "https://oilprice.com/Latest-Energy-News/World-News/QatarEnergy-Signs-LNG-Supply-Deal-with-South-Koreas-KOGAS.html",
-   "src": "OilPrice",
-   "lang": "en",
-   "ts": 1797942600000,
-   "cat": "اقتصاد",
-   "country": "",
-   "score": 57.615294388888884,
-   "verifiedBy": [
-    "OilPrice",
-    "Gulf Times"
-   ],
-   "verifiedAt": 1797957963884,
-   "matches": 2,
-   "world": false,
-   "realImg": "https://d32r1sh890xpii.cloudfront.net/news/1200x675/2026-12-22_di812sb6l9.jpg",
-   "realVideo": "",
-   "hasRealMedia": true,
-   "imgLicensed": false,
-   "singleSource": false,
-   "breaking": false,
-   "breakingSince": 0,
-   "numbersRemoved": [],
-   "en": {
-    "title": "QatarEnergy Signs LNG Supply Deal with South Korea’s KOGAS",
-    "summary": "QatarEnergy will supply South Korea’s KOGAS with up to 2 million tons per annum (Mtpa) of LNG for three years, starting in 2028, Qatar’s state energy giant said on Tuesday as it looks to boost future sales despite the Hormuz crisis. The LNG volumes to be delivered to KOGAS will be sourced from QatarEnergy Trading’s global LNG portfolio, said the Qatari firm, which has become the single biggest buyer of U.S. LNG volumes this year. In an extraordinary turn of events, Qatar, the world’s second-largest",
-    "body": "Home Oil Prices Oil Futures Rig Count Energy Energy-General Oil Prices Crude Oil Heating Oil Gas Prices Natural Gas Coal Company News Interviews Geopolitics Alternative Energy Nuclear Power Solar Energy Hydroelectric Renewable Energy Geothermal Energy Wind Power Fuel Cells Tidal Energy Biofuels Environment Global Warming Oil Spills Company News Breaking News Premium Articles My Account Get Exclusive Intel All Prices OPEC Blends Canadian Blends U.S. Blends WTI Crude Futures • 11 mins 84.44 +2.77 +3.39% Brent Crude Futures • 11 mins 93.36 +2.75 +3.03% Murban Crude Physical • 10 hours 86.95 +1.04 +1.21% Natural Gas Futures • 11 mins 3.594 +0.095 +2.72% Heating Oil Futures • 11 mins 3.430 +0.106 +3.17% Gasoline Futures • 11 mins 2.512 +0.041 +1.67% Click Here for 150+ Global Oil Prices Gasoline Futures • 11 mins 2.512 +0.041 +1.67% Heating Oil Futures • 11 mins 3.430 +0.106 +3.17% WTI Midland Futures • 2 hours 86.04 +3.12 +3.76% Opec Basket Reference • 1 day 80.12 -9.23 -10.33% Indian Basket Reference • 1 day 89.38 +0.14 +0.16% Click Here for 150+ Global Oil Prices\nFrom Jan 1, some blends update hourly. Create a free account to maintain access to faster prices.\nWhat I Cover Tsvetana Paraskova is an energy and commodities journalist who has contributed to Oilprice.com for nearly a decade, covering global energy markets, commodities,…\nQatarEnergy will supply South Korea s KOGAS with up to 2 million tons per annum (Mtpa) of LNG for three years, starting in 2028, Qatar s state energy giant said on Tuesday as it looks to boost future sales despite the Hormuz crisis.\nThe LNG volumes to be delivered to KOGAS will be sourced from QatarEnergy Trading s global LNG portfolio, said the Qatari firm, which has become the single biggest buyer of U.S. LNG volumes this year.\nIn an extraordinary turn of events, Qatar, the world s second-largest LNG exporter before the Iran war, is set to become the biggest buyer of liquefied natural gas from the United States, the producer that overtook the Gulf nation as top LNG exporter earlier this decade.\nThis extraordinary turn of events is, of course, the result of the extraordinary disruption that the Iran war and the closure of the Strait of Hormuz inflicted on Qatar, the LNG producer whose expansion plans for the rest of this decade were rivaled only by the U.S.\nQatarEnergy is now scrambling to repair the damage at its LNG facilities caused by Iranian missile attacks in March.\nWith its only route to market blocked, Qatar earlier this year hedged its bets against future disruptions by signing agreements to buy LNG from U.S. producers to diversify its portfolio.\nQatarEnergy has recently signed two l ong-term deals with Cheniere to buy up to 4 million tons per annum of LNG from Cheniere s Sabine Pass and Corpus Christi export facilities, with deliveries expected to begin in 2031 and continue through 2054. The Qatari firm also signed a long-term agreement to buy 3 million tons per annum of LNG from Woodside Energy s Louisiana LNG project , which is currently under construction.\nSeparately, Qatar has reportedly resumed operations at all its LNG processing units that were not damaged in the March 2026 attacks, an analysis of satellite data by Bloomberg showed last week, in yet another sign that the world s second-biggest LNG exporter before the Iran war is moving to ramp up shipments.\nEuropean Gas Prices Near Four-Month Low as U.S. LNG Floods In Iran Claims Two More Oil Tankers Hit Naval Mines in Hormuz EVs Close In on 25% of Europe’s New Car Market Leave a comment Most Popular China-Bound Tankers Carrying 1.3 Million Barrels of Venezuelan Oil Make U-Turn\nThe materials provided on this Web site are for informational and educational purposes only and are not intended to provide tax, legal, or investment advice.\nNothing contained on the Web site shall be considered a recommendation, solicitation, or offer to buy or sell a security to any person in any jurisdiction."
-   },
-   "ar": {
-    "title": "قطر للطاقة توقع اتفاقية لتوريد الغاز الطبيعي المسال مع شركة كوجاس الكورية الجنوبية",
-    "summary": "قالت شركة قطر للطاقة، عملاق الطاقة القطري، اليوم الثلاثاء، إنها ستزود شركة كوجاس الكورية الجنوبية بما يصل إلى مليوني طن سنويا من الغاز الطبيعي المسال لمدة ثلاث سنوات، ابتداء من عام 2028، في إطار تطلعها إلى تعزيز المبيعات المستقبلية على الرغم من أزمة هرمز. وقالت الشركة القطرية، التي أصبحت أكبر شركة شراء منفردة، إن كميات الغاز الطبيعي المسال التي سيتم تسليمها إلى كوجاس سيتم الحصول عليها من محفظة الغاز الطبيعي المسال العالمية لشركة قطر إنرجي تريدينغ.",
-    "body": "الصفحة الرئيسية أسعار النفط العقود الآجلة للنفط عدد الحفارات الطاقة الطاقة العامة أسعار النفط الخام النفط التدفئة أسعار الغاز الغاز الطبيعي الفحم أخبار الشركة مقابلات الجغرافيا السياسية الطاقة البديلة الطاقة النووية الطاقة الشمسية الطاقة الكهرومائية الطاقة المتجددة الطاقة الحرارية الأرضية طاقة الرياح خلايا الوقود طاقة المد والجزر الوقود الحيوي البيئة الاحتباس الحراري الانسكابات النفطية أخبار الشركة الأخبار العاجلة مقالات مميزة حسابي احصل على حصري إنتل جميع الأسعار مزيج أوبك الكندي يمزج الولايات المتحدة. العقود الآجلة لخام غرب تكساس الوسيط • 11 دقيقة 84.44 +2.77 +3.39% العقود الآجلة لخام برنت • 11 دقيقة 93.36 +2.75 +3.03% خام مربان الفيزيائي • 10 ساعات 86.95 +1.04 +1.21% العقود الآجلة للغاز الطبيعي • 11 دقيقة 3.594 +0.095 +2.72% التدفئة العقود الآجلة للنفط • 11 دقيقة 3.430 +0.106 +3.17% العقود الآجلة للبنزين • 11 دقيقة 2.512 +0.041 +1.67% انقر هنا للحصول على 150+ أسعار النفط العالمية العقود الآجلة للبنزين • 11 دقيقة 2.512 +0.041 +1.67% العقود الآجلة لزيت التدفئة • 11 دقيقة 3.430 +0.106 +3.17% العقود الآجلة لخام غرب تكساس الوسيط ميدلاند • ساعتان 86.04 +3.12 +3.76% مرجع سلة أوبك • يوم واحد 80.12 -9.23 -10.33% مرجع السلة الهندية • يوم واحد 89.38 +0.14 +0.16% انقر هنا للحصول على أكثر من 150 سعرًا عالميًا للنفط\nاعتبارًا من 1 يناير، يتم تحديث بعض الخلطات كل ساعة.  في تحول غير عادي للأحداث، من المتوقع أن تصبح قطر، ثاني أكبر مصدر للغاز الطبيعي المسال في العالم قبل الحرب الإيرانية، أكبر مشتر للغاز الطبيعي المسال من الولايات المتحدة، المنتج الذي تفوق على الدولة الخليجية كأكبر مصدر للغاز الطبيعي المسال في وقت سابق من هذا العقد. هذا التحول الاستثنائي للأحداث هو، بطبيعة الحال، نتيجة للاضطراب غير العادي الذي سببته الحرب الإيرانية وإغلاق مضيق هرمز لقطر، منتج الغاز الطبيعي المسال الذي لم تنافس خططه التوسعية لبقية هذا العقد سوى الولايات المتحدة. وتسعى شركة قطر للطاقة الآن جاهدة لإصلاح الأضرار التي لحقت بمنشآت الغاز الطبيعي المسال بسبب الهجمات الصاروخية الإيرانية في مارس/آذار. ومع إغلاق طريقها الوحيد إلى السوق، قامت قطر في وقت سابق من هذا العام بتحوط رهاناتها ضد الاضطرابات المستقبلية من خلال توقيع اتفاقيات لشراء الغاز الطبيعي المسال من المنتجين الأمريكيين لتنويع محفظتها. وقد وقعت شركة قطر للطاقة مؤخرًا اتفاقيتين طويلتي الأجل مع شركة تشينير لشراء ما يصل إلى 4 ملايين طن سنويًا من الغاز الطبيعي المسال من منشآت التصدير التابعة لشركة تشينيير سابين باس وكوربوس كريستي، ومن المتوقع أن تبدأ عمليات التسليم في عام 2031 وتستمر حتى عام 2054. كما وقعت الشركة القطرية أيضًا اتفاقية طويلة الأجل لشراء 3 ملايين طن سنويًا من الغاز الطبيعي المسال من مشروع الغاز الطبيعي المسال التابع لشركة وودسايد إنيرجي في لويزيانا، والذي هو قيد الإنشاء حاليًا. بشكل منفصل، أفادت التقارير أن قطر استأنفت العمليات في جميع وحدات معالجة الغاز الطبيعي المسال التي لم تتضرر في هجمات مارس 2026، حسبما أظهر تحليل لبيانات الأقمار الصناعية أجرته بلومبرج الأسبوع الماضي، في علامة أخرى على أن ثاني أكبر مصدر للغاز الطبيعي المسال في العالم قبل حرب إيران يتحرك لزيادة الشحنات. أسعار الغاز الأوروبية تقترب من أدنى مستوياتها في أربعة أشهر مثل الولايات المتحدة فيضانات الغاز الطبيعي المسال في إيران تزعم أن ناقلتي نفط أخريين اصطدمتا بمناجم بحرية في هرمز\nالمواد المقدمة على هذا الموقع هي لأغراض إعلامية وتعليمية فقط وليس المقصود منها تقديم المشورة الضريبية أو القانونية أو الاستثمارية. لا يجوز اعتبار أي شيء وارد في موقع الويب بمثابة توصية أو التماس أو عرض لشراء أو بيع ضمان لأي شخص في أي ولاية قضائية."
-   }
-  }
- },
- {
-  "id": "e11d543466",
-  "title": "إلغاء «كأس العالم للمبارزة» في باريس بسبب مشاركة الرياضيين الروس",
-  "label": "رياضة، فرنسا",
-  "cat": "رياضة",
-  "ts": 1797942580000,
-  "s": {
-   "link": "https://aawsat.com/node/5355604",
-   "src": "الشرق الأوسط",
-   "lang": "ar",
-   "ts": 1797942580000,
-   "cat": "رياضة",
-   "country": "فرنسا",
-   "score": 43.045814166666666,
-   "verifiedBy": [
-    "الشرق الأوسط"
-   ],
-   "verifiedAt": 1797944148738,
-   "matches": 1,
-   "world": true,
-   "realImg": "https://static.srpcdigital.com/styles/1200x600/public/2026-12/1921076.jpeg.webp?VersionId=AUVf7XfvffahWVNiNiZbEccS2YxlZoGM",
-   "realVideo": "",
-   "hasRealMedia": true,
-   "imgLicensed": false,
-   "singleSource": true,
-   "breaking": true,
-   "breakingSince": 1797942663680,
-   "numbersRemoved": [],
-   "ar": {
-    "title": "إلغاء «كأس العالم للمبارزة» في باريس بسبب مشاركة الرياضيين الروس",
-    "summary": "أُلغيت بطولة «كأس العالم للمبارزة» المقررة في فرنسا، الثلاثاء؛ بعدما سمح «الاتحاد الدولي» للعبة بمشاركة الرياضيين الروس؛ في خطوة تتعارض مع أحدث حزمة عقوبات",
-    "body": "أُلغيت بطولة «كأس العالم للمبارزة» المقررة في فرنسا، الثلاثاء، بعدما سمح «الاتحاد الدولي» للعبة بمشاركة الرياضيين الروس؛ في خطوة تتعارض مع أحدث حزمة من العقوبات التي فرضها «الاتحاد الأوروبي» على روسيا بسبب حربها ضد أوكرانيا.\nوكان «الاتحاد الفرنسي للمبارزة» يعتزم تنظيم بطولة «تحدي باريس الدولي»، وهي إحدى جولات «كأس العالم لسلاح الشيش للرجال»، خلال الفترة من 15 إلى 17 يناير (كانون الثاني) المقبل.\nوكان «الاتحاد الدولي للمبارزة» قد قرر في يونيو (حزيران) الماضي رفع جميع القيود المفروضة على المشاركة، بما يسمح للرياضيين والمسؤولين الذين يحملون جوازات سفر روسية أو بيلاروسية بالمشاركة بزيهم الوطني وأعلام بلادهم وعزف النشيد الوطني.\nلكن «الاتحاد الأوروبي» فرض، ضمن أحدث حزم العقوبات، قيوداً على قدرة الرياضيين والفرق على تمثيل روسيا في الأحداث الرياضية، مع السماح للرياضيين الروس بالمشاركة بصورة فردية ومحايدة في المنافسات المقامة داخل دول «الاتحاد الأوروبي».\nكما حظر «المجلس الأوروبي» عرض الرموز الرسمية الروسية في الفعاليات الرياضية، وكذلك حضور المسؤولين الروس الأحداث أو المنافسات الرياضية في الدول الـ27 الأعضاء بالتكتل.\nوقالت كايا كالاس، مفوضة السياسة الخارجية في «الاتحاد الأوروبي»: «يكثف (الاتحاد الأوروبي) الضغوط على روسيا لإنهاء حربها غير القانونية. ونفرض قيوداً على مشاركة الرياضيين الروس والبيلاروسيين في المنافسات».\nمن جانبه، قال «الاتحاد الفرنسي للمبارزة»: «في ظل هذه الظروف، فإن استقبال الرياضيين الروس والبيلاروسيين يتعارض مع موقف الحكومة الفرنسية؛ المتوافق مع موقف (الاتحاد الأوروبي)، وكذلك مع الشروط المنظمة لدخول الأراضي الفرنسية».\nوتعدّ المبارزة من الرياضات المؤثرة في الأوساط الأولمبية، وقد اتخذ «الاتحاد الدولي» للعبة موقفاً متوافقاً مع «اللجنة الأولمبية الدولية»، التي خففت في يوليو (تموز) الماضي موقفها تجاه روسيا، عبر رفع تعليق عضوية لجنتها الأولمبية الوطنية، وتوجيه الهيئات الرياضية إلى أنها لم تعد مطالبة بإجراء عمليات تدقيق لتحديد أهلية الرياضيين للمشاركة بصفة محايدة.\nوكانت «اللجنة الأولمبية الدولية» حظرت في وقت سابق مشاركة الفرق الروسية في المنافسات الرياضية قبل «دورة الألعاب الأولمبية - باريس 2024»، التي شهدت مشاركة 15 رياضياً روسياً فقط، بعد الموافقة على مشاركتهم بصفة محايدة.\nوتتبنى «اللجنة الأولمبية الدولية» ورئيستها كريستي كوفنتري حالياً سياسة الحياد قبل «دورة الألعاب الأولمبية» المقررة في لوس أنجليس بالولايات المتحدة عام 2028؛ بهدف عدم معاقبة الرياضيين على القرارات التي تتخذها حكومات بلادهم."
-   },
-   "en": {
-    "title": "Canceling the “Fencing World Cup” in Paris due to the participation of Russian athletes",
-    "summary": "The “World Fencing Cup” tournament scheduled for France was cancelled, on Tuesday. After the International Federation allowed the game to involve Russian athletes; In a move that contradicts the latest sanctions package",
-    "body": "The Fencing World Cup, scheduled for France, was canceled on Tuesday after the International Federation allowed Russian athletes to participate. In a move that conflicts with the latest package of sanctions imposed by the European Union on Russia due to its war against Ukraine. The French Fencing Federation intended to organize the “Paris International Challenge” tournament, which is one of the rounds of the “Men’s Fencing World Cup,” during the period from 15 to 17 January. The International Fencing Federation decided last June to lift all restrictions on participation, allowing athletes and officials who hold Russian or Belarusian passports to participate in their national uniforms and flags and play the national anthem. But the European Union, as part of the latest sanctions package, imposed restrictions on the ability of athletes and teams to represent Russia in sporting events, while allowing Russian athletes to participate individually and impartially in competitions held within European Union countries. The European Council also banned the display of official Russian symbols at sporting events, as well as the attendance of Russian officials at sporting events or competitions in the bloc’s 27 member states. Kaya Kallas, European Union Foreign Policy Commissioner, said: “The European Union is intensifying pressure on Russia to end its illegal war. We impose restrictions on the participation of Russian and Belarusian athletes in competitions.” For its part, the French Fencing Federation said: “Under these circumstances, receiving Russian and Belarusian athletes contradicts the position of the French government. “In line with the position of the European Union, as well as with the conditions regulating entry into French territory.” Fencing is one of the influential sports in Olympic circles, and the International Federation of the sport has taken a position consistent with the International Olympic Committee, which last July softened its position towards Russia, by lifting the suspension of membership in its National Olympic Committee, and directing sports bodies that they are no longer required to conduct audits to determine the eligibility of athletes to participate in an impartial capacity. The International Olympic Committee had previously banned Russian teams from participating in sports competitions before the Paris 2024 Olympic Games, which witnessed the participation of only 15 Russian athletes, after agreeing to their participation in a neutral capacity. The International Olympic Committee and its president, Christy Coventry, are currently adopting a policy of neutrality before the Olympic Games scheduled to be held in Los Angeles, United States, in 2028. With the aim of not punishing athletes for the decisions taken by their country's governments."
-   }
-  }
- },
- {
-  "id": "f7a8214c14",
-  "title": "يهدد مشروع الطاقة الكهرومائية واحدة من أغنى النقاط الساخنة للتنوع البيولوجي في الهند",
-  "label": "عالمي، الهند",
-  "cat": "عالمي",
-  "ts": 1797942325000,
-  "s": {
-   "link": "https://www.bbc.co.uk/news/articles/cqkgr84npymno?at_medium=RSS&at_campaign=rss",
-   "src": "BBC World",
-   "lang": "en",
-   "ts": 1797942325000,
-   "cat": "عالمي",
-   "country": "الهند",
-   "score": 62.55513716666667,
-   "verifiedBy": [
-    "BBC World"
-   ],
-   "verifiedAt": 1797944976378,
-   "matches": 1,
-   "world": true,
-   "realImg": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/e294/live/28ab1560-f857-11f1-8532-635291c868b6.jpg",
-   "realVideo": "",
-   "hasRealMedia": true,
-   "imgLicensed": false,
-   "singleSource": true,
-   "breaking": true,
-   "breakingSince": 1797942663677,
-   "numbersRemoved": [],
-   "en": {
-    "title": "Hydropower project threatens one of India's richest biodiversity hotspots",
-    "summary": "Prasad Deshmukh fights back tears as he surveys the forest being cleared near his village in western India. Thousands of felled logs lie around him, with hundreds more trees marked for cutting.",
-    "body": "Prasad Deshmukh fights back tears as he surveys the forest being cleared near his village in western India. Thousands of felled logs lie around him, with hundreds more trees marked for cutting.\nHis village of Pali, in Maharashtra, lies in the biodiversity-rich Western Ghats. Its 1,500 residents have long relied on surrounding forests for food, fuel and livelihoods.\nIndian energy company Torrent Power is clearing part of the forest to build a pumped-storage hydropower facility.\nThis works by using surplus electricity from the grid to pump water from a lower reservoir to a higher one. When power demand rises or solar and wind generation falls, the water is released downhill through turbines to generate electricity.\nOpposition to the Saidongar-1 project, named after a nearby hill, intensified in October when videos of tree-felling went viral.\nOn 26 October, divisional forest officer Sameer Shinde halted the work. Nearly 2,000 trees had already been felled, he told BBC Marathi.\nTorrent Power told BBC Marathi it had obtained the necessary permissions and would plant 90,000 trees elsewhere to compensate for those felled. But environmentalists say new plantations cannot replace established forests.\nThe Pali dispute highlights a growing challenge: India's clean-energy push is putting pressure on its most ecologically sensitive landscapes.\nMaharashtra has signed at least 55 agreements for pumped-storage projects, which Chief Minister Devendra Fadnavis says could bring in over four trillion rupees in investment and create 127,000 jobs.\nFadnavis has defended the expansion, saying pumped-storage projects provide clean energy and cheap power during peak demand.\nHe has cited India's reliance on imported batteries and concerns over hazardous e-waste. Such projects, he said, could last 80 years and use entirely Indian-made machinery.\nBut a BBC Marathi analysis of 28 proposed projects found that 24 are in the Western Ghats, including 10 in areas the Indian government has designated as ecologically sensitive in its latest draft plan for the Western Ghats.\nNineteen projects require more than 2,135 hectares (5,276 acres) of forest land. Impact assessments for just five, commissioned by developers, estimate nearly 165,000 trees could be felled.\nBBC Marathi sought answers from India's environment and renewable energy ministries and state officials on site selection and whether less ecologically sensitive alternatives were considered. None responded.\nFadnavis has said that projects would be approved only after meeting all legal requirements.\nHis government has since ordered an inquiry into alleged irregularities in approving an Adani Green Energy pumped-storage project at Tarali, near two protected wildlife areas.\nThe company was required by the state's wildlife board to pay 4% of the project cost towards wildlife conservation. It faces allegations that it understated the project cost to reduce this payment.\nIn November, forest officials halted work, saying construction had begun without the required wildlife clearance.\nAdani told BBC Marathi at that time that it had complied with regulations, applied for wildlife clearance and voluntarily halted work, adding that it had received no stop work order.\nIn a subsequent statement sent via email, the company denied understating the project cost, saying the alleged discrepancy arose from separate estimates for preliminary surveys and the overall project.\n\"We welcome any investigation into the matter, as it will establish the facts and bring clarity,\" the company said.\nStretching 1,600km (994 miles) along India's western coast, the biodiversity-rich Western Ghats feed major rivers and harbour species found nowhere else. Their steep slopes also make them ideal for pumped storage.\nIndia has 10 operational pumped-storage projects and 11 more under construction, according to the Central Electricity Authority. The government has identified 320 potential sites nationwide.\nIn Pali, environmental clearance document"
-   },
-   "ar": {
-    "title": "يهدد مشروع الطاقة الكهرومائية واحدة من أغنى النقاط الساخنة للتنوع البيولوجي في الهند",
-    "summary": "يثير الدفع نحو الطاقة النظيفة مخاوف بشأن مستقبل الغابات والمجتمعات في منطقة غاتس الغربية.",
-    "body": "براساد ديشموخ يحبس دموعه وهو يتفقد الغابة التي يتم إزالتها بالقرب من قريته في غرب الهند. وتوجد حوله آلاف من جذوع الأشجار المقطوعة، مع تحديد مئات الأشجار الأخرى لقطعها. وتقع قريته بالي، في ولاية ماهاراشترا، في منطقة غاتس الغربية الغنية بالتنوع البيولوجي. ويعتمد سكانها البالغ عددهم 1500 نسمة منذ فترة طويلة على الغابات المحيطة للحصول على الغذاء والوقود وسبل العيش. تقوم شركة الطاقة الهندية Torrent Power بإزالة جزء من الغابة لبناء منشأة للطاقة الكهرومائية للتخزين بالضخ. ويعمل ذلك عن طريق استخدام الكهرباء الفائضة من الشبكة لضخ المياه من خزان منخفض إلى خزان أعلى. وعندما يرتفع الطلب على الطاقة أو ينخفض ​​توليد الطاقة الشمسية وطاقة الرياح، يتم إطلاق المياه إلى أسفل التل من خلال التوربينات لتوليد الكهرباء. اشتدت المعارضة لمشروع صيدونجار-1، الذي سمي على اسم تلة قريبة، في أكتوبر/تشرين الأول عندما انتشرت مقاطع فيديو لقطع الأشجار. وفي 26 أكتوبر/تشرين الأول، أوقف ضابط الغابات سمير شيندي العمل. وقال لبي بي سي الماراثية إن ما يقرب من 2000 شجرة قد تم قطعها بالفعل. وقالت تورنت باور لبي بي سي ماراثي إنها حصلت على التصاريح اللازمة وستزرع 90 ألف شجرة في أماكن أخرى للتعويض عن الأشجار المقطوعة. لكن علماء البيئة يقولون إن المزارع الجديدة لا يمكن أن تحل محل الغابات القائمة. يسلط نزاع بالي الضوء على تحدي متزايد: إذ أن توجه الهند نحو الطاقة النظيفة يفرض ضغوطاً على أكثر مناطقها الطبيعية حساسية من الناحية البيئية. وقعت ولاية ماهاراشترا ما لا يقل عن 55 اتفاقية لمشاريع تخزين الضخ، والتي يقول رئيس الوزراء ديفيندرا فادنافيس إنها يمكن أن تجلب أكثر من أربعة تريليونات روبية من الاستثمار وتخلق 127000 فرصة عمل. ودافع فادنافيس عن التوسع قائلا إن مشاريع التخزين بالضخ توفر طاقة نظيفة وطاقة رخيصة خلال ذروة الطلب. وأشار إلى اعتماد الهند على البطاريات المستوردة والمخاوف بشأن النفايات الإلكترونية الخطرة. وقال إن مثل هذه المشاريع يمكن أن تستمر 80 عاما وتستخدم آلات هندية الصنع بالكامل. لكن تحليل بي بي سي الماراثى لـ 28 مشروعًا مقترحًا وجد أن 24 منها تقع في منطقة غاتس الغربية، بما في ذلك 10 في مناطق صنفتها الحكومة الهندية على أنها حساسة بيئيًا في مسودة خطتها الأخيرة لمنطقة غاتس الغربية. يتطلب تسعة عشر مشروعًا أكثر من 2135 هكتارًا (5276 فدانًا) من أراضي الغابات. وتقدر تقييمات الأثر التي أجريت لخمسة أشخاص فقط، بتكليف من المطورين، أنه يمكن قطع ما يقرب من 165 ألف شجرة. طلبت بي بي سي ماراثي إجابات من وزارات البيئة والطاقة المتجددة الهندية ومسؤولي الدولة بشأن اختيار الموقع وما إذا كان قد تم النظر في بدائل أقل حساسية من الناحية البيئية. لم يستجب أحد. وقال فادنافيس إنه لن تتم الموافقة على المشاريع إلا بعد استيفاء جميع المتطلبات القانونية. وأمرت حكومته منذ ذلك الحين بإجراء تحقيق في المخالفات المزعومة في الموافقة على مشروع تخزين الطاقة Adani Green Energy في تارالي، بالقرب من منطقتين محميتين للحياة البرية. طُلب من الشركة من قبل مجلس الحياة البرية بالولاية دفع 4٪ من تكلفة المشروع للحفاظ على الحياة البرية. وتواجه ادعاءات بأنها قللت من تكلفة المشروع لتقليل هذه الدفعة. وفي نوفمبر/تشرين الثاني، أوقف مسؤولو الغابات العمل، قائلين إن البناء بدأ دون الحصول على تصريح الحياة البرية المطلوب. وقالت شركة أداني لبي بي سي ماراثي في ​​ذلك الوقت إنها امتثلت للوائح، وتقدمت بطلب للحصول على تصريح للحياة البرية وأوقفت العمل طوعا، مضيفة أنها لم تتلق أي أمر بوقف العمل. وفي بيان لاحق أرسل عبر البريد الإلكتروني، أنكرت الشركة تقديرها لتكلفة المشروع، قائلة إن التناقض المزعوم نشأ من تقديرات منفصلة للمسوحات الأولية والمشروع ككل. وقالت الشركة: \"إننا نرحب بأي تحقيق في الأمر، لأنه سيثبت الحقائق ويجلب الوضوح\". تمتد منطقة غاتس الغربية الغنية بالتنوع البيولوجي على مسافة 1600 كيلومتر (994 ميلاً) على طول الساحل الغربي للهند، وتغذي الأنهار الرئيسية وأنواع الموانئ التي لا توجد في أي مكان آخر. كما أن منحدراتها الحادة تجعلها مثالية للتخزين بالضخ. ولدى الهند 10 مشاريع تشغيلية لتخزين الضخ و11 مشروعًا آخر قيد الإنشاء، وفقًا لهيئة الكهرباء المركزية. وقد حددت الحكومة 320 موقعًا محتملاً على مستوى البلاد. في بالي، وثيقة التخليص البيئي"
-   }
-  }
- },
- {
-  "id": "1d919a8a23",
-  "title": "لافروف والباعور يؤكدان ضرورة تجاوز الخلافات الليبية بحوار شامل",
-  "label": "سياسة",
-  "cat": "سياسة",
-  "ts": 1797942305000,
-  "s": {
-   "link": "https://www.aa.com.tr/ar/%D8%AF%D9%88%D9%84%D9%8A/%D9%84%D8%A7%D9%81%D8%B1%D9%88%D9%81-%D9%88%D8%A7%D9%84%D8%A8%D8%A7%D8%B9%D9%88%D8%B1-%D9%8A%D8%A4%D9%83%D8%AF%D8%A7%D9%86-%D8%B6%D8%B1%D9%88%D8%B1%D8%A9-%D8%AA%D8%AC%D8%A7%D9%88%D8%B2-%D8%A7%D9%84%D8%AE%D9%84%D8%A7%D9%81%D8%A7%D8%AA-%D8%A7%D9%84%D9%84%D9%8A%D8%A8%D9%8A%D8%A9-%D8%A8%D8%AD%D9%88%D8%A7%D8%B1-%D8%B4%D8%A7%D9%85%D9%84/4167322",
-   "src": "الأناضول",
-   "lang": "ar",
-   "ts": 1797942305000,
-   "cat": "سياسة",
-   "country": "",
-   "score": 62.768750833333335,
-   "verifiedBy": [
-    "الأناضول"
-   ],
-   "verifiedAt": 1797945964854,
-   "matches": 1,
-   "world": false,
-   "realImg": "https://web-cdnprod.aa.com.tr/uploads/Contents/2026/12/22/thumbs_b_c_862ff63f2104fc3938a9575a35e7dc76.jpg",
-   "realVideo": "",
-   "hasRealMedia": true,
-   "imgLicensed": false,
-   "singleSource": true,
-   "breaking": true,
-   "breakingSince": 1797945376581,
-   "numbersRemoved": [],
-   "ar": {
-    "title": "لافروف والباعور يؤكدان ضرورة تجاوز الخلافات الليبية بحوار شامل",
-    "summary": "موسكو جددت دعمها لتسوية شاملة للأزمة الليبية على أساس وحدة البلاد وسلامة أراضيها وسيادتها، وفق الخارجية الروسية..",
-    "body": "شدد وزير الخارجية الروسي سيرغي لافروف، الثلاثاء، ووزير الخارجية المكلف بحكومة الوحدة الوطنية الليبية الطاهر الباعور، على ضرورة تجاوز الخلافات السياسية الداخلية في ليبيا عبر حوار وطني شامل.\nجاء ذلك خلال لقاء جمعهما على هامش الدورة السابعة لمنتدى التعاون العربي الروسي، المنعقدة في العاصمة موسكو، بحسب بيان لوزارة الخارجية الروسية.\nوتناول اللقاء الوضع في ليبيا ومحيطها، حيث جدد الجانب الروسي تأكيد موقفه الداعم لتسوية شاملة للأزمة الليبية على أساس وحدة البلاد وسلامة أراضيها وسيادتها.\nكما بحثا القضايا الراهنة في العلاقات الثنائية، في ضوء أهمية التعاون الروسي الليبي لاستقرار شمال إفريقيا ومنطقة البحر المتوسط.\nوتعيش ليبيا أزمة سياسية تتمثل في وجود حكومتين، الأولى حكومة الوحدة الوطنية برئاسة عبد الحميد الدبيبة، ومقرها طرابلس (غرب)، وتدير كامل غرب البلاد.\nوالثانية حكومة أسامة حماد، التي عينها مجلس النواب مطلع 2022، ومقرها بنغازي (شرق)، وتدير كامل شرق البلاد ومعظم مدن الجنوب.\nوتبذل بعثة الأمم المتحدة للدعم في ليبيا جهودا متعثرة، وتقود حوارات تهدف إلى إيصال البلاد إلى انتخابات عامة تنهي الأزمة السياسية والانقسام المؤسسي."
-   },
-   "en": {
-    "title": "Lavrov and Al-Baour stress the need to overcome Libyan differences through comprehensive dialogue",
-    "summary": "Moscow renewed its support for a comprehensive settlement of the Libyan crisis on the basis of the country’s unity, territorial integrity and sovereignty, according to the Russian Foreign Ministry.",
-    "body": "On Tuesday, Russian Foreign Minister Sergei Lavrov and the Foreign Minister in charge of the Libyan National Unity Government, Al-Taher Al-Baour, stressed the need to overcome internal political differences in Libya through a comprehensive national dialogue. This came during a meeting between them on the sidelines of the seventh session of the Arab-Russian Cooperation Forum, held in the capital, Moscow, according to a statement by the Russian Foreign Ministry. The meeting discussed the situation in Libya and its surroundings, where the Russian side reaffirmed its position in support of a comprehensive settlement of the Libyan crisis on the basis of the country’s unity, territorial integrity and sovereignty. They also discussed current issues in bilateral relations, in light of the importance of Russian-Libyan cooperation for the stability of North Africa and the Mediterranean region. Libya is experiencing a political crisis represented by the existence of two governments, the first of which is the National Unity Government headed by Abdul Hamid Al-Dabaiba, based in Tripoli (west), and administers the entire west of the country. The second is the government of Osama Hammad, which was appointed by the House of Representatives in early 2022, and is based in Benghazi (east), and administers the entire east of the country and most of the cities in the south. The United Nations Support Mission in Libya is making faltering efforts and leading dialogues aimed at bringing the country to general elections that will end the political crisis and institutional division."
-   }
-  }
- },
- {
-  "id": "df7aa575f3",
-  "title": "موسكو.. لافروف يؤكد دعم روسيا تسوية الصراع في السودان",
-  "label": "عربي، روسيا",
-  "cat": "عربي",
-  "ts": 1797942281000,
-  "s": {
-   "link": "https://www.aa.com.tr/ar/%D8%AF%D9%88%D9%84%D9%8A/%D9%85%D9%88%D8%B3%D9%83%D9%88-%D9%84%D8%A7%D9%81%D8%B1%D9%88%D9%81-%D9%8A%D8%A4%D9%83%D8%AF-%D8%AF%D8%B9%D9%85-%D8%B1%D9%88%D8%B3%D9%8A%D8%A7-%D8%AA%D8%B3%D9%88%D9%8A%D8%A9-%D8%A7%D9%84%D8%B5%D8%B1%D8%A7%D8%B9-%D9%81%D9%8A-%D8%A7%D9%84%D8%B3%D9%88%D8%AF%D8%A7%D9%86/4167320",
-   "src": "الأناضول",
-   "lang": "ar",
-   "ts": 1797942281000,
-   "cat": "عربي",
-   "country": "روسيا",
-   "score": 58.21710677777778,
-   "verifiedBy": [
-    "الأناضول"
-   ],
-   "verifiedAt": 1797943571597,
-   "matches": 1,
-   "world": true,
-   "realImg": "https://web-cdnprod.aa.com.tr/uploads/Contents/2026/12/22/thumbs_b_c_15de4c5cee135d175f02ff6b87bd362d.jpg",
-   "realVideo": "",
-   "hasRealMedia": true,
-   "imgLicensed": false,
-   "singleSource": true,
-   "breaking": true,
-   "breakingSince": 1797943571597,
-   "numbersRemoved": [],
-   "ar": {
-    "title": "موسكو.. لافروف يؤكد دعم روسيا تسوية الصراع في السودان",
-    "summary": "خلال لقاء في موسكو مع نظيره السوداني محيي الدين سالم على هامش الدورة السابعة لمنتدى التعاون الروسي العربي",
-    "body": "أكد وزير الخارجية الروسي سيرغي لافروف، الثلاثاء، دعم بلاده التوصل إلى تسوية للصراع في السودان في أقرب وقت ممكن، بما يحفظ سيادته ووحدته وسلامة أراضيه.\nجاء ذلك خلال لقائه وزير الخارجية السوداني محيي الدين سالم، على هامش الدورة السابعة لمنتدى التعاون الروسي العربي، المنعقد في موسكو الثلاثاء والأربعاء، وفق بيان للخارجية الروسية.\nوأفاد البيان بأن الجانبين تبادلا وجهات النظر بشأن الأزمة في السودان، في ظل استمرار الاشتباكات المسلحة بين الجيش و\"قوات الدعم السريع\".\nوأكد لافروف موقف روسيا الداعم للتوصل إلى حل للصراع في أقرب وقت ممكن، بما يضمن الحفاظ على سيادة السودان ووحدته وسلامة أراضيه.\nكما بحث الوزيران سبل تطوير التعاون الثنائي في المجالات التجارية والاقتصادية والإنسانية.\nومنذ أبريل/ نيسان 2023 يخوض الجيش السوداني و\"قوات الدعم السريع\" حربا اندلعت إثر خلاف بشأن دمج الأخيرة في المؤسسة العسكرية.\nوخلّفت الحرب واحدة من أسوأ الأزمات الإنسانية في العالم، وتسببت بنزوح ملايين السودانيين داخل البلاد وخارجها، ودمار واسع في البنية التحتية وتعطل الخدمات الأساسية، وانعدام الأمن الغذائي وبلوغ بعض المناطق مستويات المجاعة."
-   },
-   "en": {
-    "title": "Moscow.. Lavrov confirms Russia's support for settling the conflict in Sudan",
-    "summary": "During a meeting in Moscow with his Sudanese counterpart, Mohieldin Salem, on the sidelines of the seventh session of the Russian-Arab Cooperation Forum",
-    "body": "Russian Foreign Minister Sergei Lavrov affirmed, on Tuesday, his country's support for reaching a settlement of the conflict in Sudan as soon as possible, in a way that preserves its sovereignty, unity and territorial integrity. This came during his meeting with Sudanese Foreign Minister Mohieldin Salem, on the sidelines of the seventh session of the Russian-Arab Cooperation Forum, held in Moscow on Tuesday and Wednesday, according to a statement by the Russian Foreign Ministry. The statement stated that the two sides exchanged views on the crisis in Sudan, in light of the continuing armed clashes between the army and the Rapid Support Forces. Lavrov affirmed Russia's position in support of reaching a solution to the conflict as soon as possible, ensuring the preservation of Sudan's sovereignty, unity and territorial integrity. The two ministers also discussed ways to develop bilateral cooperation in the trade, economic and humanitarian fields. Since April 2023, the Sudanese army and the Rapid Support Forces have been fighting a war that broke out following a dispute over the latter’s integration into the military institution. The war left one of the worst humanitarian crises in the world, causing the displacement of millions of Sudanese inside and outside the country, widespread destruction of infrastructure, disruption of basic services, food insecurity, and some areas reaching famine levels."
    }
   }
  }
