@@ -12,14 +12,14 @@
    "ts": 1797981962000,
    "cat": "سياسة",
    "country": "إيران",
-   "score": 66.81812355555556,
+   "score": 66.63564761111111,
    "verifiedBy": [
     "CNN عربي",
     "سكاي نيوز عربية",
     "الجزيرة نت",
     "الشرق الأوسط"
    ],
-   "verifiedAt": 1797982266909,
+   "verifiedAt": 1797982566021,
    "matches": 4,
    "world": true,
    "realImg": "https://cnn-arabic-images.cnn.io/cloudinary/image/upload/w_1920,h_1008,c_fill,q_auto,g_center/t_cnnarabic_watermark_logo_v5/cnnarabic/2026/12/23/images/353415.jpg",
@@ -55,11 +55,11 @@
    "ts": 1797981700000,
    "cat": "سياسة",
    "country": "أمريكا",
-   "score": 66.65801244444444,
+   "score": 66.4755365,
    "verifiedBy": [
     "Euronews"
    ],
-   "verifiedAt": 1797982266909,
+   "verifiedAt": 1797982566021,
    "matches": 1,
    "world": true,
    "realImg": "https://images.euronews.com/articles/stories/10/04/56/66/1200x675_cmsv2_7c63316d-c592-54f8-9f65-f03550f2c869-10045666.jpg",
@@ -95,11 +95,11 @@
    "ts": 1797981692000,
    "cat": "سياسة",
    "country": "إسرائيل",
-   "score": 68.65312355555555,
+   "score": 68.4706476111111,
    "verifiedBy": [
     "NYT World"
    ],
-   "verifiedAt": 1797982266909,
+   "verifiedAt": 1797982566021,
    "matches": 1,
    "world": true,
    "realImg": "",
@@ -135,13 +135,13 @@
    "ts": 1797980807000,
    "cat": "عربي",
    "country": "السعودية",
-   "score": 59.11229022222222,
+   "score": 58.92981427777778,
    "verifiedBy": [
     "القدس العربي",
     "الشرق الأوسط",
     "الأناضول"
    ],
-   "verifiedAt": 1797982266910,
+   "verifiedAt": 1797982566022,
    "matches": 3,
    "world": true,
    "realImg": "https://www.alquds.co.uk/wp-content/uploads/2026/12/saaaarokh-730x438-1-730x438-1-730x438-1-1.jpg",
@@ -177,12 +177,12 @@
    "ts": 1797980634000,
    "cat": "رياضة",
    "country": "",
-   "score": 43.006568,
+   "score": 42.82409205555555,
    "verifiedBy": [
     "القدس العربي دولي",
     "الشرق الأوسط"
    ],
-   "verifiedAt": 1797982266912,
+   "verifiedAt": 1797982566025,
    "matches": 2,
    "world": false,
    "realImg": "https://cdn.alquds.com/uploads/82dc3aec08fec0fdbe9074f4c17a0104.jpg",
@@ -218,12 +218,12 @@
    "ts": 1797980473000,
    "cat": "سياسة",
    "country": "روسيا",
-   "score": 60.90817911111111,
+   "score": 60.72570316666667,
    "verifiedBy": [
     "Gulf News",
     "BBC World"
    ],
-   "verifiedAt": 1797982266910,
+   "verifiedAt": 1797982566022,
    "matches": 2,
    "world": true,
    "realImg": "https://media.assettype.com/gulfnews%2F2026-12-19%2Fqy3h3n9r%2Fpreview.jpg?w=1200&amp;ar=40%3A21&amp;auto=format%2Ccompress&amp;ogImage=true&amp;mode=crop&amp;enlarge=true&amp;overlay=false&amp;overlay_position=bottom&amp;overlay_width=100",
@@ -259,12 +259,12 @@
    "ts": 1797979915000,
    "cat": "عربي",
    "country": "إسرائيل",
-   "score": 60.56717911111111,
+   "score": 60.38470316666667,
    "verifiedBy": [
     "سكاي نيوز عربية",
     "الجزيرة نت"
    ],
-   "verifiedAt": 1797982266910,
+   "verifiedAt": 1797982566022,
    "matches": 2,
    "world": true,
    "realImg": "https://www.skynewsarabia.com/images/v1/2026/12/23/1913009/1200/630/1-1913009.jpg",
@@ -300,13 +300,13 @@
    "ts": 1797979873000,
    "cat": "سياسة",
    "country": "إيران",
-   "score": 64.54151244444444,
+   "score": 64.3590365,
    "verifiedBy": [
     "القدس العربي دولي",
     "الجزيرة نت",
     "الشرق الأوسط"
    ],
-   "verifiedAt": 1797982266910,
+   "verifiedAt": 1797982566021,
    "matches": 3,
    "world": true,
    "realImg": "https://cdn.alquds.com/uploads/ef1078e089daee08c7bdc1405dea2ad5.jpg",
@@ -342,12 +342,12 @@
    "ts": 1797979806000,
    "cat": "رياضة",
    "country": "الجزائر",
-   "score": 41.500568,
+   "score": 41.31809205555555,
    "verifiedBy": [
     "الأناضول",
     "الجزيرة نت"
    ],
-   "verifiedAt": 1797982266912,
+   "verifiedAt": 1797982566025,
    "matches": 2,
    "world": true,
    "realImg": "https://web-cdnprod.aa.com.tr/uploads/Contents/2026/12/23/thumbs_b_c_d270e2ebb069d97d604807052cc0f202.jpg",
@@ -425,12 +425,12 @@
    "ts": 1797979131000,
    "cat": "عربي",
    "country": "بريطانيا",
-   "score": 58.088068,
+   "score": 57.90559205555556,
    "verifiedBy": [
     "عربي21",
     "الأناضول"
    ],
-   "verifiedAt": 1797982266910,
+   "verifiedAt": 1797982566022,
    "matches": 2,
    "world": true,
    "realImg": "",
@@ -468,11 +468,11 @@
    "ts": 1797978991000,
    "cat": "عالمي",
    "country": "أمريكا",
-   "score": 62.00251244444444,
+   "score": 61.8200365,
    "verifiedBy": [
     "Al Jazeera English"
    ],
-   "verifiedAt": 1797982266910,
+   "verifiedAt": 1797982566022,
    "matches": 1,
    "world": true,
    "realImg": "https://www.aljazeera.com/wp-content/uploads/2026/12/ap_6b2acfbc8b913-1797967804.jpg?resize=1920%2C1440",
@@ -714,11 +714,11 @@
    "ts": 1797977826000,
    "cat": "عالمي",
    "country": "",
-   "score": 61.290568,
+   "score": 61.10809205555555,
    "verifiedBy": [
     "Al Jazeera English"
    ],
-   "verifiedAt": 1797982266910,
+   "verifiedAt": 1797982566022,
    "matches": 1,
    "world": false,
    "realImg": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1797977795.jpg?resize=1920%2C1080&amp;quality=80",
@@ -837,7 +837,7 @@
    "ts": 1797977754000,
    "cat": "سياسة",
    "country": "أمريكا",
-   "score": 83.246568,
+   "score": 83.06409205555556,
    "verifiedBy": [
     "Egyptian Gazette",
     "Al Jazeera English",
@@ -846,7 +846,7 @@
     "Egypt Independent",
     "Euronews"
    ],
-   "verifiedAt": 1797982266908,
+   "verifiedAt": 1797982566020,
    "matches": 7,
    "world": true,
    "realImg": "https://egyptian-gazette.com/wp-content/uploads/2026/12/PHOTO-2026-12-23-00-18-50.webp",
@@ -1044,11 +1044,11 @@
    "ts": 1797977193000,
    "cat": "سياسة",
    "country": "",
-   "score": 63.903734666666665,
+   "score": 63.721258722222224,
    "verifiedBy": [
     "CNN عربي"
    ],
-   "verifiedAt": 1797982266910,
+   "verifiedAt": 1797982566021,
    "matches": 1,
    "world": false,
    "realImg": "https://media.cnn.com/api/v1/images/stellar/prod/353413.jpg?c=16x9&q=w_800,c_fill",
@@ -1290,11 +1290,11 @@
    "ts": 1797976556000,
    "cat": "اقتصاد",
    "country": "",
-   "score": 61.51445688888889,
+   "score": 61.331980944444446,
    "verifiedBy": [
     "الأناضول"
    ],
-   "verifiedAt": 1797982266910,
+   "verifiedAt": 1797982566022,
    "matches": 1,
    "world": false,
    "realImg": "https://web-cdnprod.aa.com.tr/uploads/Contents/2026/12/23/thumbs_b_c_a148e975bce846480123b48599741d8c.jpg",
@@ -1370,12 +1370,12 @@
    "ts": 1797976006000,
    "cat": "سياسة",
    "country": "",
-   "score": 62.17834577777778,
+   "score": 61.99586983333333,
    "verifiedBy": [
     "القدس العربي دولي",
     "الشرق الأوسط"
    ],
-   "verifiedAt": 1797982266910,
+   "verifiedAt": 1797982566021,
    "matches": 2,
    "world": false,
    "realImg": "https://cdn.alquds.com/uploads/baac6cace9c3751817e0353cf094275e.jpg",
@@ -1411,12 +1411,12 @@
    "ts": 1797975924000,
    "cat": "عالمي",
    "country": "",
-   "score": 58.128234666666664,
+   "score": 57.94575872222222,
    "verifiedBy": [
     "France 24 English",
     "BBC World"
    ],
-   "verifiedAt": 1797982266910,
+   "verifiedAt": 1797982566022,
    "matches": 2,
    "world": false,
    "realImg": "https://s.france24.com/media/display/81cf152a-fe4b-11f1-b855-b345180e84f4/w:1280/p:16x9/DL00006260-VOD-00023722-01.jpg",
@@ -1533,12 +1533,12 @@
    "ts": 1797975123000,
    "cat": "سياسة",
    "country": "روسيا",
-   "score": 65.63873466666666,
+   "score": 65.45625872222223,
    "verifiedBy": [
     "BBC World",
     "DW English"
    ],
-   "verifiedAt": 1797982266909,
+   "verifiedAt": 1797982566021,
    "matches": 2,
    "world": true,
    "realImg": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/ced0/live/b602eb20-fe1c-11f1-857b-116d6e26972c.jpg",
@@ -1574,14 +1574,14 @@
    "ts": 1797975006000,
    "cat": "سياسة",
    "country": "أمريكا",
-   "score": 81.56723466666666,
+   "score": 81.38475872222222,
    "verifiedBy": [
     "Egyptian Gazette",
     "BBC World",
     "Al Jazeera English",
     "Euronews"
    ],
-   "verifiedAt": 1797982266908,
+   "verifiedAt": 1797982566020,
    "matches": 4,
    "world": true,
    "realImg": "https://egyptian-gazette.com/wp-content/uploads/2026/12/images-31.webp",
@@ -1617,11 +1617,11 @@
    "ts": 1797974933000,
    "cat": "سياسة",
    "country": "روسيا",
-   "score": 61.522623555555555,
+   "score": 61.34014761111111,
    "verifiedBy": [
     "فرانس 24 عربي"
    ],
-   "verifiedAt": 1797982266910,
+   "verifiedAt": 1797982566022,
    "matches": 2,
    "world": true,
    "realImg": "https://s.france24.com/media/display/f597fc00-fe51-11f1-b17e-c96e65c7c051/w:1280/p:16x9/AP26350583113004.jpg",
@@ -1698,12 +1698,12 @@
    "ts": 1797974626000,
    "cat": "سياسة",
    "country": "",
-   "score": 81.33501244444444,
+   "score": 81.1525365,
    "verifiedBy": [
     "Egyptian Gazette",
     "Al Jazeera English"
    ],
-   "verifiedAt": 1797982266909,
+   "verifiedAt": 1797982566020,
    "matches": 2,
    "world": false,
    "realImg": "https://egyptian-gazette.com/wp-content/uploads/2026/12/PHOTO-2026-12-22-23-20-11.webp",
@@ -1741,12 +1741,12 @@
    "ts": 1797974611000,
    "cat": "عربي",
    "country": "ليبيا",
-   "score": 58.32584577777778,
+   "score": 58.14336983333333,
    "verifiedBy": [
     "BBC عربي",
     "سكاي نيوز عربية"
    ],
-   "verifiedAt": 1797982266910,
+   "verifiedAt": 1797982566022,
    "matches": 2,
    "world": true,
    "realImg": "https://ichef.bbci.co.uk/news/1200/branded_arabic/91e2/live/08bdd330-fe21-11f1-b462-6bbda1ac84cb.png",
@@ -1782,11 +1782,11 @@
    "ts": 1797974506000,
    "cat": "اقتصاد",
    "country": "",
-   "score": 65.2616791111111,
+   "score": 65.07920316666667,
    "verifiedBy": [
     "Al Jazeera English"
    ],
-   "verifiedAt": 1797982266909,
+   "verifiedAt": 1797982566021,
    "matches": 1,
    "world": false,
    "realImg": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1797974464.jpg?resize=1920%2C1080&amp;quality=80",
@@ -1865,11 +1865,11 @@
    "ts": 1797974342000,
    "cat": "عالمي",
    "country": "",
-   "score": 77.16145688888889,
+   "score": 76.97898094444444,
    "verifiedBy": [
     "Al Jazeera English"
    ],
-   "verifiedAt": 1797982266909,
+   "verifiedAt": 1797982566021,
    "matches": 1,
    "world": false,
    "realImg": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1797973887.jpg?resize=1920%2C1080&amp;quality=80",
@@ -1992,11 +1992,11 @@
    "ts": 1797973428000,
    "cat": "سياسة",
    "country": "لبنان",
-   "score": 59.602901333333335,
+   "score": 59.42042538888889,
    "verifiedBy": [
     "الأناضول"
    ],
-   "verifiedAt": 1797982266910,
+   "verifiedAt": 1797982566022,
    "matches": 1,
    "world": true,
    "realImg": "https://web-cdnprod.aa.com.tr/uploads/Contents/2026/12/23/thumbs_b_c_8ca312883c7925efdec3d1e256041a3f.jpg",
@@ -2032,11 +2032,11 @@
    "ts": 1797973422000,
    "cat": "سياسة",
    "country": "إيران",
-   "score": 59.59923466666667,
+   "score": 59.41675872222222,
    "verifiedBy": [
     "الأناضول"
    ],
-   "verifiedAt": 1797982266910,
+   "verifiedAt": 1797982566022,
    "matches": 1,
    "world": true,
    "realImg": "https://web-cdnprod.aa.com.tr/uploads/Contents/2026/12/23/thumbs_b_c_9c92f31eef53f06e01c9baf0a82d7b90.jpg",
@@ -2114,11 +2114,11 @@
    "ts": 1797973205000,
    "cat": "تكنولوجيا",
    "country": "إيران",
-   "score": 57.46662355555556,
+   "score": 57.28414761111111,
    "verifiedBy": [
     "NYT World"
    ],
-   "verifiedAt": 1797982266911,
+   "verifiedAt": 1797982566022,
    "matches": 1,
    "world": true,
    "realImg": "",
@@ -2396,11 +2396,11 @@
    "ts": 1797972060000,
    "cat": "سياسة",
    "country": "",
-   "score": 61.76690133333334,
+   "score": 61.58442538888889,
    "verifiedBy": [
     "DW English"
    ],
-   "verifiedAt": 1797982266910,
+   "verifiedAt": 1797982566022,
    "matches": 1,
    "world": false,
    "realImg": "",
@@ -3033,11 +3033,11 @@
    "ts": 1797969228000,
    "cat": "صحة",
    "country": "",
-   "score": 52.036234666666665,
+   "score": 51.853758722222224,
    "verifiedBy": [
     "الشرق الأوسط"
    ],
-   "verifiedAt": 1797982266911,
+   "verifiedAt": 1797982566023,
    "matches": 1,
    "world": false,
    "realImg": "https://static.srpcdigital.com/styles/1200x600/public/2026-12/1921829.jpeg.webp?VersionId=ZYdkiRhH_.UARFqRtAhIcZRZ0LIUT_Zs",
@@ -3073,13 +3073,13 @@
    "ts": 1797969161000,
    "cat": "رياضة",
    "country": "",
-   "score": 53.99529022222222,
+   "score": 53.812814277777775,
    "verifiedBy": [
     "عربي21",
     "الجزيرة نت",
     "الشرق الأوسط"
    ],
-   "verifiedAt": 1797982266911,
+   "verifiedAt": 1797982566023,
    "matches": 3,
    "world": false,
    "realImg": "",
@@ -3197,11 +3197,11 @@
    "ts": 1797968681000,
    "cat": "سياسة",
    "country": "",
-   "score": 58.70195688888889,
+   "score": 58.519480944444446,
    "verifiedBy": [
     "الجزيرة نت"
    ],
-   "verifiedAt": 1797982266910,
+   "verifiedAt": 1797982566022,
    "matches": 1,
    "world": false,
    "realImg": "https://www.aljazeera.net/wp-content/uploads/2026/12/image-1797978722.jpg?resize=1920%2C1080&amp;quality=80",
@@ -3572,11 +3572,11 @@
    "ts": 1797967505000,
    "cat": "تكنولوجيا",
    "country": "أمريكا",
-   "score": 52.98329022222222,
+   "score": 52.800814277777775,
    "verifiedBy": [
     "France 24 English"
    ],
-   "verifiedAt": 1797982266911,
+   "verifiedAt": 1797982566023,
    "matches": 1,
    "world": true,
    "realImg": "https://s.france24.com/media/display/b04a88da-fe32-11f1-b86a-b345180e84f4/w:1280/p:16x9/nimia-vierge.jpg",
@@ -3734,12 +3734,12 @@
    "ts": 1797966888000,
    "cat": "سياسة",
    "country": "",
-   "score": 57.606234666666666,
+   "score": 57.42375872222222,
    "verifiedBy": [
     "الجزيرة نت",
     "سكاي نيوز عربية"
    ],
-   "verifiedAt": 1797982266911,
+   "verifiedAt": 1797982566022,
    "matches": 2,
    "world": false,
    "realImg": "https://www.aljazeera.net/wp-content/uploads/2026/12/gemm-1796926696.jpeg?resize=1920%2C1440",
@@ -3859,11 +3859,11 @@
    "ts": 1797965974000,
    "cat": "عربي",
    "country": "السودان",
-   "score": 68.04767911111111,
+   "score": 67.86520316666667,
    "verifiedBy": [
     "الشرق الأوسط"
    ],
-   "verifiedAt": 1797982266909,
+   "verifiedAt": 1797982566021,
    "matches": 1,
    "world": true,
    "realImg": "https://static.srpcdigital.com/styles/1200x600/public/2026-12/1921751.png.webp?VersionId=BIKlQTpNxkmWBErA5mlIeXAxJZIN4Nn8",
@@ -3939,11 +3939,11 @@
    "ts": 1797965753000,
    "cat": "عربي",
    "country": "",
-   "score": 67.91262355555556,
+   "score": 67.73014761111111,
    "verifiedBy": [
     "الشرق الأوسط"
    ],
-   "verifiedAt": 1797982266909,
+   "verifiedAt": 1797982566021,
    "matches": 1,
    "world": false,
    "realImg": "https://static.srpcdigital.com/styles/1200x600/public/2026-12/1921465.jpeg.webp?VersionId=hvhtr0DBthNnhIY8GHiqYB6fyfqi5fa6",
@@ -4966,11 +4966,11 @@
    "ts": 1797962785000,
    "cat": "عالمي",
    "country": "",
-   "score": 68.09884577777777,
+   "score": 67.91636983333333,
    "verifiedBy": [
     "سكاي نيوز عربية"
    ],
-   "verifiedAt": 1797982266909,
+   "verifiedAt": 1797982566021,
    "matches": 1,
    "world": false,
    "realImg": "https://www.skynewsarabia.com/images/v1/2026/12/22/1912970/1200/630/1-1912970.jpg",
@@ -5998,12 +5998,12 @@
    "ts": 1797959321000,
    "cat": "عربي",
    "country": "ليبيا",
-   "score": 64.98195688888889,
+   "score": 64.79948094444444,
    "verifiedBy": [
     "CNN عربي",
     "الشرق الأوسط"
    ],
-   "verifiedAt": 1797982266909,
+   "verifiedAt": 1797982566021,
    "matches": 2,
    "world": true,
    "realImg": "https://media.cnn.com/api/v1/images/stellar/prod/353408.jpg?c=16x9&q=w_800,c_fill",
@@ -7693,12 +7693,12 @@
    "ts": 1797953998000,
    "cat": "سياسة",
    "country": "",
-   "score": 66.72901244444444,
+   "score": 66.5465365,
    "verifiedBy": [
     "الشرق الأوسط",
     "سكاي نيوز عربية"
    ],
-   "verifiedAt": 1797982266909,
+   "verifiedAt": 1797982566021,
    "matches": 2,
    "world": false,
    "realImg": "https://static.srpcdigital.com/styles/1200x600/public/2026-12/1921311.jpeg.webp?VersionId=BoNDCr9ydKxu.aM_CK.wVfLBiY8pGxEA",
