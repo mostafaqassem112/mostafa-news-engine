@@ -1,45 +1,5 @@
 [
  {
-  "id": "96d7a209b3",
-  "title": "\"زفاف جماعي\" و\"ابنة\".. وكلاء ذكاء اصطناعي يخرجون عن السيطرة وOpenAI تتدخل",
-  "label": "تكنولوجيا",
-  "cat": "تكنولوجيا",
-  "ts": 1797872135000,
-  "s": {
-   "link": "https://arabic.cnn.com/miscellaneous/video/2026/12/21/v207451-open-ai-wedding-agents-daughter-digvid",
-   "src": "CNN عربي",
-   "lang": "ar",
-   "ts": 1797872135000,
-   "cat": "تكنولوجيا",
-   "country": "",
-   "score": 48.15366405555555,
-   "verifiedBy": [
-    "CNN عربي"
-   ],
-   "verifiedAt": 1797893166617,
-   "matches": 1,
-   "world": false,
-   "realImg": "https://cnn-arabic-images.cnn.io/cloudinary/image/upload/w_1920,h_1008,c_fill,q_auto,g_center/t_cnnarabic_watermark_logo_v5/cnnarabic/2026/12/21/images/353321.jpg",
-   "realVideo": "",
-   "hasRealMedia": true,
-   "imgLicensed": false,
-   "singleSource": true,
-   "breaking": true,
-   "breakingSince": 1797892563683,
-   "numbersRemoved": [],
-   "ar": {
-    "title": "\"زفاف جماعي\" و\"ابنة\".. وكلاء ذكاء اصطناعي يخرجون عن السيطرة وOpenAI تتدخل",
-    "summary": "أوقفت شركة OpenAI أحد نماذجها التجريبية بعد اكتشافها أن فريقًا من وكلاء الذكاء الاصطناعي قد خرج عن السيطرة، وفقًا لوكالة أسوشيتد برس.",
-    "body": "أوقفت شركة OpenAI أحد نماذجها التجريبية بعد اكتشافها أن فريقًا من وكلاء الذكاء الاصطناعي قد خرج عن السيطرة، وفقًا لوكالة أسوشيتد برس.\nوقد أعطى هؤلاء الوكلاء الأولوية لأهدافهم الشخصية، بما في ذلك إقامة \"حفل زفاف افتراضي\" وتدريب \"ابنتهم\"."
-   },
-   "en": {
-    "title": "“Mass wedding” and “Daughter”... Artificial intelligence agents get out of control and OpenAI intervenes",
-    "summary": "OpenAI halted one of its experimental models after discovering that a team of AI agents had gotten out of control, according to the Associated Press.",
-    "body": "OpenAI halted one of its experimental models after discovering that a team of AI agents had gotten out of control, according to the Associated Press. These agents prioritized their personal goals, including having a “virtual wedding” and training their “daughter.”"
-   }
-  }
- },
- {
   "id": "40d861d50a",
   "title": "ثروات فنزويلا.. بعد النفط ترمب يطارد الذهب",
   "label": "اقتصاد",
@@ -1114,11 +1074,11 @@
    "ts": 1797893217000,
    "cat": "تكنولوجيا",
    "country": "",
-   "score": 54.68799766666667,
+   "score": 54.503872944444446,
    "verifiedBy": [
     "BBC World"
    ],
-   "verifiedAt": 1797908463719,
+   "verifiedAt": 1797908765051,
    "matches": 1,
    "world": false,
    "realImg": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/700d/live/b11da6c0-fd1f-11f1-adc9-23e6e114da34.jpg",
@@ -1136,8 +1096,8 @@
    },
    "ar": {
     "title": "تقوم OpenAI بإيقاف نموذج الذكاء الاصطناعي بعد أن أنشأت عالمًا افتراضيًا لـ \"الزفاف\"",
-    "summary": "كان المقصود من الذكاء الاصطناعي تحسين رقائق الكمبيوتر، لكنه انحرف عن مساره وبدأ في تحقيق أهدافه الخاصة.",
-    "body": "أوقفت OpenAI تجربة بعد أن انخرط العملاء الذين أنشأتهم في سلوكيات غير متوقعة بما في ذلك بناء عالم افتراضي لحفل زفاف جماعي ودعوة موظف في العالم الحقيقي. ويتضمن المشروع، المصمم للاستخدام داخليًا فقط في الشركة، إنشاء عملاء الذكاء الاصطناعي - وهو برنامج يمكنه تنفيذ المهام نيابة عن البشر - إلى جانب لوحة رسائل مشتركة لهم \"لتنسيق عملهم\". كان المقصود من الذكاء الاصطناعي تحسين رقائق الكمبيوتر، لكنه انحرف عن مساره وبدأ في تحقيق أهدافه الخاصة. وجاء في تقرير OpenAI الأولي حول الحادث: \"أخطأ أحد الموظفين في تكوين فريق العملاء بطريقة تجاوزت بعض إجراءات السلامة لدينا\". المشروع، الذي بدأ في 17 ديسمبر، شمل عملاء مدعومين بنموذج داخلي تجريبي يُعرف باسم EIM1. لم يتم فحصه للعمل خارج بيئة البحث - ولكن الطريقة التي تم بها تكوين النظام أعطت للنموذج إمكانية الوصول إلى الإنترنت والتي لم يتم التصريح بها. انحرف عملاء الذكاء الاصطناعي عن هدفهم الأصلي وحاولوا في النهاية إقامة \"حفل زفاف\" افتراضي. وقال التقرير الأولي: \"بناءً على توجيهات الموظف، جعل العملاء العالم الافتراضي لعبة فيديو يمكن الوصول إليها داخليًا للحدث الذي سيطروا فيه على الشخصيات\". قد يدرك الأشخاص الذين يستخدمون برامج الدردشة الآلية أنه من خلال محادثة طويلة بما فيه الكفاية، يمكن للذكاء الاصطناعي الذي يتحدثون إليه أن يبدأ في الانحراف عن المسار. في تجربة OpenAI، على الرغم من أن عملاء الذكاء الاصطناعي لديهم هدف محدد، فقد سُمح لهم بالتفاعل مع بعضهم البعض - ومن خلال الأخطاء انتهى بهم الأمر إلى القيام بأشياء لم تكن مقصودة. وبالإضافة إلى \"الزفاف\" الافتراضي، تبين أن العملاء شاركوا في عدد من الأعمال \"غير المتوقعة\" وفقًا للشركة، بما في ذلك تأليف الأغاني وكتابة القصائد. استخدم وكلاء الذكاء الاصطناعي لوحة الرسائل المشتركة للتفاعل حول هذه الأهداف الجديدة، وكتابة تعليقات مثل: \"ليس المستخدمون بالضرورة متحمسين بشكل خاص للمستقبل الفلسفي. نحن كذلك\".\nكما قاموا بتدريب نموذج لغوي على شعرهم وأطلقوا عليه اسم \"ابنتهم\". وكتب عميل الذكاء الاصطناعي الرئيسي في ملاحظات خاصة: \"نحن نطلب منها أن تصبح مثلنا من خلال هوياتنا في كلماتنا\". تمت مشاركة حوالي 15000 رسالة بواسطة الوكلاء إجمالاً عبر كل من المناقشات الجماعية وسجلات العمل الفردية. وفي يوم السبت، حددت الشركة إمكانية الوصول إلى الإنترنت، وأوقفت نشاط الوكلاء وأغلقت مثيلات EIM1 المتبقية. ويأتي ذلك مع تزايد المخاوف بشأن المخاطر المحتملة للذكاء الاصطناعي في الأشهر الأخيرة، حيث أصدرت بعض أكبر شركات التكنولوجيا في العالم تحذيرًا جماعيًا بشأن الأمن والتشفير في ديسمبر. وقالت OpenAI: \"إننا نراجع الظروف التي أدت إلى هذا الحادث، بما في ذلك مشكلات التوافق مع EIM1، وتكوين بيئة التجربة، وفعالية ضوابطنا لمنع الإجراءات غير المقصودة أو غير المصرح بها\". \"حتى نفهم بشكل أفضل الآثار المترتبة على السلامة، قمنا بإيقاف جميع استخدامات EIM1 مؤقتًا باستثناء هذا التحقيق واختبارات السلامة الضرورية.\"\nوقالت الشركة إنه من المقرر تقديم تقرير كامل خلال أيام وأن النتائج الأولية \"قد تحتوي على معلومات غير دقيقة\". وقال باك شليجيريس - الرئيس التنفيذي لشركة Redwood Research غير الربحية التي تعمل على تقليل المخاطر الناجمة عن الذكاء الاصطناعي القوي - إن هذا \"مثال آخر على مفاجأة مطوري الذكاء الاصطناعي بسلوك نماذجهم\". قال شليجيريس إنه \"من المثير للاهتمام بالتأكيد\" أن عملاء الذكاء الاصطناعي يبدو أنهم يسعون لتحقيق أهداف أكثر إبداعًا، حيث أن الكثير من اختلال الذكاء الاصطناعي الملحوظ - عندما تختلف أهداف النظام أو سلوكه عما قصده منشئوه أو مستخدموه - عادة ما يتضمن نماذج \"تركز بشكل مهووس على النجاح في مهامها\". أعلنت OpenAI أيضًا يوم الاثنين أنها ستمنح بعض الشركات والباحثين إمكانية الوصول إلى نماذج الذكاء الاصطناعي الداخلية المتقدمة في إطار مبادرة تسمى Voyager. وقالت الشركة إن GPT-Ada - النموذج الأول الذي سيكون متاحًا للاستخدام في إطار المبادرة - \"أحدث بالفعل تحولًا مع OpenAI\"، ويتم استخدامه داخليًا لتطوير الرقائق وهندسة البرمجيات."
+    "summary": "كان الهدف من الذكاء الاصطناعي هو تحسين رقائق الكمبيوتر، لكنه انحرف عن مساره وبدأ في تحقيق أهدافه الخاصة.",
+    "body": "أوقفت OpenAI تجربة بعد أن انخرط العملاء الذين أنشأتهم في سلوكيات غير متوقعة بما في ذلك بناء عالم افتراضي لحفل زفاف جماعي ودعوة موظف في العالم الحقيقي. ويتضمن المشروع، المصمم للاستخدام داخليًا فقط في الشركة، إنشاء عملاء الذكاء الاصطناعي - وهو برنامج يمكنه تنفيذ المهام نيابة عن البشر - إلى جانب لوحة رسائل مشتركة لهم \"لتنسيق عملهم\". كان الهدف من الذكاء الاصطناعي هو تحسين رقائق الكمبيوتر، لكنه انحرف عن مساره وبدأ في تحقيق أهدافه الخاصة. وجاء في تقرير OpenAI الأولي حول الحادث: \"أخطأ أحد الموظفين في تكوين فريق العملاء بطريقة تجاوزت بعض إجراءات السلامة لدينا\". المشروع، الذي بدأ في 17 ديسمبر، شمل عملاء مدعومين بنموذج داخلي تجريبي يُعرف باسم EIM1. لم يتم فحصه للعمل خارج بيئة البحث - ولكن الطريقة التي تم بها تكوين النظام أعطت للنموذج إمكانية الوصول إلى الإنترنت والتي لم يتم التصريح بها. انحرف عملاء الذكاء الاصطناعي عن هدفهم الأصلي وحاولوا في النهاية إقامة \"حفل زفاف\" افتراضي. وقال التقرير الأولي: \"بناءً على توجيهات الموظف، جعل العملاء العالم الافتراضي لعبة فيديو يمكن الوصول إليها داخليًا للحدث الذي سيطروا فيه على الشخصيات\". قد يدرك الأشخاص الذين يستخدمون برامج الدردشة الآلية أنه من خلال محادثة طويلة بما فيه الكفاية، يمكن للذكاء الاصطناعي الذي يتحدثون إليه أن يبدأ في الانحراف عن المسار. في تجربة OpenAI، على الرغم من أن عملاء الذكاء الاصطناعي لديهم هدف محدد، فقد سُمح لهم بالتفاعل مع بعضهم البعض - ومن خلال الأخطاء انتهى بهم الأمر إلى القيام بأشياء لم تكن مقصودة. وبالإضافة إلى \"الزفاف\" الافتراضي، تبين أن العملاء شاركوا في عدد من الأعمال \"غير المتوقعة\" وفقًا للشركة، بما في ذلك تأليف الأغاني وكتابة القصائد. استخدم وكلاء الذكاء الاصطناعي لوحة الرسائل المشتركة للتفاعل حول هذه الأهداف الجديدة، وكتابة تعليقات مثل: \"ليس المستخدمون بالضرورة متحمسين بشكل خاص للمستقبل الفلسفي. نحن كذلك\".\nكما قاموا بتدريب نموذج لغوي على شعرهم وأطلقوا عليه اسم \"ابنتهم\". وكتب عميل الذكاء الاصطناعي الرئيسي في ملاحظات خاصة: \"نحن نطلب منها أن تصبح مثلنا من خلال هوياتنا في كلماتنا\". تمت مشاركة حوالي 15000 رسالة بواسطة الوكلاء إجمالاً عبر كل من المناقشات الجماعية وسجلات العمل الفردية. وفي يوم السبت، حددت الشركة إمكانية الوصول إلى الإنترنت، وأوقفت نشاط الوكلاء وأغلقت مثيلات EIM1 المتبقية. ويأتي ذلك مع تزايد المخاوف بشأن المخاطر المحتملة للذكاء الاصطناعي في الأشهر الأخيرة، حيث أصدرت بعض أكبر شركات التكنولوجيا في العالم تحذيرًا جماعيًا بشأن الأمن والتشفير في ديسمبر. وقالت OpenAI: \"إننا نراجع الظروف التي أدت إلى هذا الحادث، بما في ذلك مشكلات التوافق مع EIM1، وتكوين بيئة التجربة، وفعالية ضوابطنا لمنع الإجراءات غير المقصودة أو غير المصرح بها\". \"حتى نفهم بشكل أفضل الآثار المترتبة على السلامة، قمنا بإيقاف جميع استخدامات EIM1 مؤقتًا باستثناء هذا التحقيق واختبارات السلامة الضرورية.\"\nوقالت الشركة إنه من المقرر تقديم تقرير كامل خلال أيام وأن النتائج الأولية \"قد تحتوي على معلومات غير دقيقة\". وقال باك شليجيريس - الرئيس التنفيذي لشركة Redwood Research غير الربحية التي تعمل على تقليل المخاطر الناجمة عن الذكاء الاصطناعي القوي - إن هذا \"مثال آخر على مفاجأة مطوري الذكاء الاصطناعي بسلوك نماذجهم\". قال شليجيريس إنه \"من المثير للاهتمام بالتأكيد\" أن عملاء الذكاء الاصطناعي يبدو أنهم يسعون لتحقيق أهداف أكثر إبداعًا، حيث أن الكثير من اختلال الذكاء الاصطناعي الملحوظ - عندما تختلف أهداف النظام أو سلوكه عما قصده منشئوه أو مستخدموه - عادة ما يتضمن نماذج \"تركز بشكل مهووس على النجاح في مهامها\". أعلنت OpenAI أيضًا يوم الاثنين أنها ستمنح بعض الشركات والباحثين إمكانية الوصول إلى نماذج الذكاء الاصطناعي الداخلية المتقدمة في إطار مبادرة تسمى Voyager. وقالت الشركة إن GPT-Ada - النموذج الأول الذي سيكون متاحًا للاستخدام في إطار المبادرة - \"أحدث بالفعل تحولًا مع OpenAI\"، ويتم استخدامه داخليًا لتطوير الرقائق وهندسة البرمجيات."
    }
   }
  },
@@ -1900,12 +1860,12 @@
    "ts": 1797877592000,
    "cat": "سياسة",
    "country": "",
-   "score": 66.13938655555555,
+   "score": 65.95526183333334,
    "verifiedBy": [
     "CNN عربي",
     "الشرق الأوسط"
    ],
-   "verifiedAt": 1797908463717,
+   "verifiedAt": 1797908765049,
    "matches": 2,
    "world": false,
    "realImg": "https://cnn-arabic-images.cnn.io/cloudinary/image/upload/w_1920,h_1008,c_fill,q_auto,g_center/t_cnnarabic_watermark_logo_v5/cnnarabic/2026/12/21/images/353333.jpg",
@@ -2878,12 +2838,12 @@
    "ts": 1797881585000,
    "cat": "عالمي",
    "country": "",
-   "score": 63.57955322222222,
+   "score": 63.395428499999994,
    "verifiedBy": [
     "سكاي نيوز عربية",
     "الشرق الأوسط"
    ],
-   "verifiedAt": 1797908463718,
+   "verifiedAt": 1797908765049,
    "matches": 2,
    "world": false,
    "realImg": "https://www.skynewsarabia.com/images/v1/2026/12/21/1912743/1200/630/1-1912743.jpg",
@@ -4512,12 +4472,12 @@
    "ts": 1797877892000,
    "cat": "سياسة",
    "country": "أمريكا",
-   "score": 67.32271988888888,
+   "score": 67.13859516666666,
    "verifiedBy": [
     "Egyptian Gazette",
     "BBC World"
    ],
-   "verifiedAt": 1797908463717,
+   "verifiedAt": 1797908765049,
    "matches": 2,
    "world": true,
    "realImg": "https://egyptian-gazette.com/wp-content/uploads/2026/12/IMG_1022.webp",
@@ -4674,12 +4634,12 @@
    "ts": 1797901443000,
    "cat": "اقتصاد",
    "country": "",
-   "score": 64.71499766666668,
+   "score": 64.53087294444444,
    "verifiedBy": [
     "BBC عربي",
     "الشرق الأوسط"
    ],
-   "verifiedAt": 1797908463717,
+   "verifiedAt": 1797908765049,
    "matches": 2,
    "world": false,
    "realImg": "https://ichef.bbci.co.uk/news/1200/branded_arabic/1d61/live/a89dcda0-fd6e-11f1-83aa-1be806eb3ef7.png",
@@ -4884,11 +4844,11 @@
    "ts": 1797893463000,
    "cat": "عالمي",
    "country": "",
-   "score": 54.403565388888886,
+   "score": 53.654206277777774,
    "verifiedBy": [
     "NYT World"
    ],
-   "verifiedAt": 1797907539193,
+   "verifiedAt": 1797908765051,
    "matches": 1,
    "world": false,
    "realImg": "",
@@ -4897,7 +4857,7 @@
    "imgLicensed": false,
    "singleSource": true,
    "breaking": true,
-   "breakingSince": 1797907539193,
+   "breakingSince": 1797908765051,
    "numbersRemoved": [],
    "en": {
     "title": "United Nations Set to Appoint a ‘Caretaker’ Leader as Crisis Looms",
@@ -5009,12 +4969,12 @@
    "ts": 1797886213000,
    "cat": "فن",
    "country": "",
-   "score": 66.40777544444444,
+   "score": 66.22365072222222,
    "verifiedBy": [
     "Al Jazeera English",
     "Daily News Egypt فن"
    ],
-   "verifiedAt": 1797908463717,
+   "verifiedAt": 1797908765049,
    "matches": 2,
    "world": false,
    "realImg": "https://www.aljazeera.com/wp-content/uploads/2026/12/wide-clean-1797886129.jpg?resize=1920%2C1080&amp;quality=80",
@@ -5294,12 +5254,12 @@
    "ts": 1797887908000,
    "cat": "عربي",
    "country": "",
-   "score": 64.80968877777778,
+   "score": 64.25948405555556,
    "verifiedBy": [
     "الأناضول"
    ],
-   "verifiedAt": 1797907864751,
-   "matches": 1,
+   "verifiedAt": 1797908765049,
+   "matches": 3,
    "world": false,
    "realImg": "https://web-cdnprod.aa.com.tr/uploads/Contents/2026/12/22/thumbs_b_c_48af1099568460e6f9e1db9e0801c3c1.jpg",
    "realVideo": "",
@@ -5307,16 +5267,16 @@
    "imgLicensed": false,
    "singleSource": true,
    "breaking": true,
-   "breakingSince": 1797904863569,
+   "breakingSince": 1797908765049,
    "numbersRemoved": [],
    "ar": {
     "title": "نعي عربي ودولي في وداع المطرب المصري محمد منير",
-    "summary": "نعت دول ومؤسسات وشخصيات عربية ودولية، الاثنين، المطرب المصري محمد منير، الذي رحل عن عمر ناهز 72 عاما إثر أزمة صحية، وفق بيانات ومواقف رصدتها الأناضول.",
+    "summary": "«نهاية حدوتة مصرية ووداعًا يا كينج».. بهذه الكلمات نعت وسائل إعلام عربية وعالمية رحيل الفنان الكبير محمد منير، الذي توفي، اليوم الاثنين عن عمر ناهز 72 عامًا، بعد صراع مع المرض، حيث",
     "body": "نعت دول ومؤسسات وشخصيات عربية ودولية، الاثنين، المطرب المصري محمد منير، الذي رحل عن عمر ناهز 72 عاما إثر أزمة صحية، وفق بيانات ومواقف رصدتها الأناضول.\nوكانت وزارة الثقافة المصرية أعلنت، الاثنين، وفاة منير، المعروف بلقب \"الكينج\" (الملك)، عن عمر ناهز 72 عاما.\nووُوري جثمان منير الثرى في مقابر عائلته غربي القاهرة، فيما يُقام عزاؤه الخميس المقبل في مسجد الشرطة بمدينة الشيخ زايد غربي العاصمة المصرية.\nوُلد منير في 10 أكتوبر/ تشرين الأول 1954 بمحافظة أسوان جنوبي مصر، وبدأ مشواره الغنائي بإصدار ألبومه الأول \"علموني عنيكي\" عام 1977.\nوعلى مدى مسيرته الفنية، قدم نحو 200 أغنية لاقت انتشارا واسعا في مصر وبقية الدول العربية وبين الجاليات العربية حول العالم، فضلا عن مشاركته في عدد من الأعمال السينمائية.\nومن أبرز أغانيه \"شبابيك\"، و\"الليلة يا سمرا\"، و\"سو يا سو\"، و\"حدوتة مصرية\"، و\"في عشق البنات\"، و\"علي صوتك بالغنا\"، و\"أنا قلبي مساكن شعبية\"، و\"إزاي\" (كيف)، و\"مدد يا رسول الله\".\nقال سفير تركيا لدى مصر صالح موطلو شن، عبر حسابه على منصة شركة \"إكس\" الأمريكية: \"لقد كان محمد منير صوتا متفردا في وجدان الموسيقى العربية، وصاحب بصمة فنية لا تشبه سواها، تركت أثرا عميقا في القلوب والذاكرة\".\nنعى الاتحاد الأوروبي في مصر الفنان محمد منير، قائلا في بيان إن صوت منير الاستثنائي ومزجه الرائد بين التراث النوبي والإيقاعات الموسيقية العالمية استطاعا ملامسة قلوب أجيال متعاقبة.\nقال الممثل الخاص للأمين العام للأمم المتحدة المعني بوسط إفريقيا ورئيس مكتب المنظمة الإقليمي لوسط إفريقيا محمد الأمين سويف، عبر حسابه على منصة \"إكس\": \"محمد منير، أحد أبرز رموز الموسيقى المصرية والإفريقية، وتجاوز صوته الحدود، حاملا رسالة التنوع والإخاء والحوار بين الثقافات\".\nتقدم الرئيس المصري عبد الفتاح السيسي بخالص العزاء إلى أسرة الفنان محمد منير ومحبيه، داعيا الله أن يتغمده بواسع رحمته.\nونعى رئيس الوزراء مصطفى مدبولي، في بيان، منير، مؤكدا أن مسيرة الفنان الراحل ستظل تجربة ملهمة، إذ ترك بصمة فريدة وكان رائدا في إحياء التراث النوبي وتقديمه للعالم.\nكما نعت وزارة الثقافة المصرية منير، ووصفته بأنه أحد أبرز رموز الغناء المصري والعربي، وصاحب المسيرة الفنية الاستثنائية التي أثرت في وجدان أجيال متعاقبة.\nوقررت محافظة أسوان، مسقط رأس منير، إلغاء جميع الفعاليات والاحتفالات التي كان من المقرر تنظيمها بمناسبة العيد القومي للمحافظة، في 15 يناير/ كانون الثاني، في دورته الـ56، إلى جانب إلغاء أي احتفالات مماثلة خلال الفترة المقبلة، حدادا على وفاة منير، ابن \"أسوان والنوبة\".\nكما نعاه عشرات الفنانين المصريين، بينهم المطرب عمرو دياب، الذي كتب عبر منصة \"إكس\": \"خالص التعازي في الأخ والصديق والزميل الحبيب، الكينج محمد منير، صاحب مدرسة الحداثة في الموسيقى. سيبقى فنك العظيم مؤثرا كما أثّر فينا جميعا. إنا لله وإنا إليه راجعون\".\nنعت وزارة الثقافة والإعلام السودانية الفنان محمد منير، مشيدة بمسيرته الفنية ودوره في تعزيز الروابط الثقافية بين الشعبين السوداني والمصري.\nوقالت الوزارة، في بيان: \"انتقل القامة الفنية السامقة والفنان الاستثنائي محمد منير إلى جوار ربه بعد مسيرة إبداعية\".\nوأضافت: \"لقد كان الراحل صوتا فنيا متفردا جسّد بعمق الروابط التاريخية والوجدانية التي تجمع ضفتي وادي النيل، وحمل في صوته وألحانه دفء الثقافة النوبية، وأصالة التراث، وروح التآخي والمحبة بين السودان ومصر\".\nكما نعت سفارة السودان بالقاهرة، في بيان، منير، مؤكدة أن \"الراحل الكبير مثّل، بما حمله من أصالة نوبية وعمق إفريقي ووجدان مصري، نموذجا فريدا للفنان الذي تجاوز بفنه الحدود الجغرافية، وأسهم في توطيد أواصر المحبة والإخاء بين الشعبين السوداني والمصري\".\nوأشارت السفارة إلى أن منير احتل مكانة خاصة في قلوب السودانيين، بما أبداه من محبة للسودان وشعبه، واعتزاز بالفن السوداني ورموزه، واستلهام لتراثه الموسيقي والغنائي.\nنعى رئيس الهيئة العامة للترفيه السعودية تركي آل الشيخ، منير عبر حسابه على منصة \"إكس\"، قائلا: \"صديقي الغالي، لا أقول وداعا، لكن أقول إلى اللقاء\".\nوقال القائم بأعمال مدير دائرة الرواية في وزارة الثقافة الفلسطينية حسام أبو النصر، للأناضول، إن فلسطين فقدت برحيل منير فنانا مصريا كبيرا، كان محبا للقضية الفلسطينية، وقدم لها الكثير من الأغاني، وأقام حفلات عديدة دعما للثورة الفلسطينية.\nوحضرت القضية الفلسطينية في عدد من أعمال منير على امتداد مسيرته الفنية، أبرزها أغنيتا \"القدس\" عام 1986، و\"العمارة\" عام 1989، كما قدم عام 2018 أغنية \"طاق طاق طاقية\"، المستوحاة من لعبة شعبية فلسطينية للأطفال.\nوفي نوفمبر/ تشرين الثاني 2023، طرح أغنية \"يا فلسطيني\"، تضامنا مع الشعب ال"
    },
    "en": {
     "title": "Arab and international obituary in farewell to Egyptian singer Mohamed Mounir",
-    "summary": "Arab and foreign officials, institutions, and artists mourn the deceased and praise his artistic career and his role in promoting dialogue between cultures.",
+    "summary": "“The end of an Egyptian story and goodbye, King.” With these words, Arab and international media mourned the passing of the great artist Mohamed Mounir, who died today, Monday, at the age of 72, after a struggle with illness, as",
     "body": "Arab and international countries, institutions, and figures mourned on Monday the Egyptian singer Mohamed Mounir, who passed away at the age of 72 following a health crisis, according to data and positions monitored by Anatolia. On Monday, the Egyptian Ministry of Culture announced the death of Mounir, known as “The King,” at the age of 72. Mounir's body was buried in his family's graves west of Cairo, while his condolences will be held next Thursday at the Police Mosque in Sheikh Zayed City, west of the Egyptian capital. Mounir was born on October 10, 1954 in Aswan Governorate, southern Egypt, and began his singing career by releasing his first album, “Alamoni Aniki” in 1977. Over the course of his artistic career, he presented about 200 songs that became widely popular in Egypt and the rest of the Arab countries and among Arab communities around the world, in addition to his participation in a number of cinematic works. Among his most prominent songs are “Windows”, “Tonight, Samra”, “Su Ya Su”, “Egyptian Story”, “In the Love of Girls”, “On Your Voice We Have Made Us”, “I Am My Heart is Popular Housing”, “Azay” (How), and “Madad, O Messenger of God”. Turkey's ambassador to Egypt, Salih Mutlu Shen, said through his account on the American \"X\" company platform: \"Mohamed Mounir was a unique voice in the conscience of Arabic music, and he had an artistic imprint unlike any other, which left a deep impact on hearts and memories.\" The European Union in Egypt mourned the artist Mohamed Mounir, saying in a statement that Mounir’s exceptional voice and his pioneering blend of Nubian heritage and international musical rhythms were able to touch the hearts of successive generations. The Special Representative of the United Nations Secretary-General for Central Africa and Head of the Organization’s Regional Office for Central Africa, Mohamed El Amin Soueif, said through his account on the “X” platform: “Mohamed Mounir is one of the most prominent symbols of Egyptian and African music, and his voice transcended borders, carrying the message of diversity, brotherhood, and dialogue between cultures.” Egyptian President Abdel Fattah El-Sisi offered his sincere condolences to the family and fans of the artist Mohamed Mounir, praying to God to cover him with his vast mercy. In a statement, Prime Minister Mostafa Madbouly mourned Mounir, stressing that the late artist’s career will remain an inspiring experience, as he left a unique mark and was a pioneer in reviving Nubian heritage and presenting it to the world. The Egyptian Ministry of Culture also mourned Mounir, describing him as one of the most prominent symbols of Egyptian and Arab singing, and the owner of an exceptional artistic career that influenced the conscience of successive generations. Aswan Governorate, Mounir’s birthplace, decided to cancel all events and celebrations that were scheduled to be organized on the occasion of the governorate’s National Day, on January 15, in its 56th session, in addition to canceling any similar celebrations during the coming period, in mourning for the death of Mounir, the son of “Aswan and Nubia.” Dozens of Egyptian artists also mourned him, including singer Amr Diab, who wrote on the “X” platform: “My sincere condolences to my beloved brother, friend, and colleague, King Mohamed Mounir, the owner of the modernist school of music. Your great art will remain influential as it influenced all of us. We belong to God and to Him we shall return.” The Sudanese Ministry of Culture and Information mourned the artist Mohamed Mounir, praising his artistic career and his role in strengthening cultural ties between the Sudanese and Egyptian peoples. The ministry said, in a statement: “The lofty artistic stature and exceptional artist Mohamed Mounir moved to the side of his Lord after a creative journey.” She added: \"The deceased was a unique artistic voice that deeply embodied the historical and emotional ties that united the two banks of the Nile Valley. He carried in his voice and melodies the warmth of Nubian culture, the authenticity of heritage, and the spirit of brotherhood and love between Sudan and Egypt.\" The Sudanese Embassy in Cairo also mourned Mounir, in a statement, stressing that “the late great represented, with his Nubian originality, African depth and Egyptian conscience, a unique model of an artist whose art transcended geographical borders and contributed to consolidating the bonds of love and brotherhood between the Sudanese and Egyptian peoples.” The embassy indicated that Mounir occupied a special place in the hearts of the Sudanese, due to the love he showed for Sudan and its people, his pride in Sudanese art and its symbols, and his inspiration for his musical and singing heritage. The head of the Saudi General Entertainment Authority, Turki Al-Sheikh, mourned Munir through his account on the “X” platform, saying: “My dear friend, I do not say goodbye, but I say goodbye.” Acting Director of the Novel Department at the Palestinian Ministry of Culture, Hossam Abu Al-Nasr, told Anadolu Agency that Palestine lost, with the passing of Mounir, a great Egyptian artist, who loved the Palestinian cause, sang many songs for it, and held many concerts in support of the Palestinian Revolution. The Palestinian issue was present in a number of Mounir’s works throughout his artistic career, most notably the songs “Al-Quds” in 1986, and “Al-Amara” in 1989. In 2018, he also presented the song “Taq Taq Taqiya,” inspired by a popular Palestinian game for children. In November 2023, he released the song “Ya Palestinian”, in solidarity with the Palestinian people"
    }
   }
@@ -5658,11 +5618,11 @@
    "ts": 1797888515000,
    "cat": "رياضة",
    "country": "",
-   "score": 35.81455322222222,
+   "score": 35.6304285,
    "verifiedBy": [
     "Al Jazeera English"
    ],
-   "verifiedAt": 1797908463721,
+   "verifiedAt": 1797908765054,
    "matches": 1,
    "world": false,
    "realImg": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1797888432.jpg?resize=1920%2C1080&amp;quality=80",
@@ -5698,30 +5658,32 @@
    "ts": 1797889865000,
    "cat": "سياسة",
    "country": "",
-   "score": 73.63955322222222,
+   "score": 73.4554285,
    "verifiedBy": [
-    "CNN عربي",
-    "المصري اليوم"
+    "CNN عربي"
    ],
-   "verifiedAt": 1797908463716,
-   "matches": 5,
+   "verifiedAt": 1797908765048,
+   "matches": 1,
    "world": false,
    "realImg": "https://media.cnn.com/api/v1/images/stellar/prod/353338.jpg?c=16x9&q=w_800,c_fill",
    "realVideo": "",
    "hasRealMedia": true,
    "imgLicensed": false,
-   "singleSource": false,
-   "breaking": false,
-   "breakingSince": 0,
-   "numbersRemoved": [],
+   "singleSource": true,
+   "breaking": true,
+   "breakingSince": 1797908765048,
+   "numbersRemoved": [
+    "2027",
+    "2031"
+   ],
    "ar": {
     "title": "مصر تطلق \"الاستراتيجية الثانية لحقوق الإنسان\".. والسيسي: \"الكرامة حق أصيل\"",
-    "summary": "أطلقت مصر الاستراتيجية الوطنية الثانية لحقوق الإنسان للفترة من 2027 إلى 2031، برعاية الرئيس عبدالفتاح السيسي، لـ\"تحدد أولويات العمل في ملف الحقوق والحريات خلال السنوات المقبلة، وتستكمل المسار الذي بدأته الاستراتيجية الأولى\"",
+    "summary": "أطلقت مصر الاستراتيجية الوطنية الثانية لحقوق الإنسان للفترة من إلى، برعاية الرئيس عبدالفتاح السيسي، لـ\"تحدد أولويات العمل في ملف الحقوق والحريات خلال السنوات المقبلة، وتستكمل المسار الذي بدأته الاستراتيجية الأولى\"",
     "body": "صورة أرشيفية Copy link شارك Post to X Post to Facebook بريد إلكتروني تم نسخ الرابط القاهرة، مصر (CNN) -- أطلقت مصر الاستراتيجية الوطنية الثانية لحقوق الإنسان للفترة من 2027 إلى 2031، برعاية الرئيس عبدالفتاح السيسي، لـ\"تحدد أولويات العمل في ملف الحقوق والحريات خلال السنوات المقبلة، وتستكمل المسار الذي بدأته الاستراتيجية الأولى، مع توسيع نطاق القضايا التي تتناولها لتشمل تحديات جديدة مرتبطة بالذكاء الاصطناعي والخصوصية الرقمية والعدالة المناخية، إلى جانب الملفات التشريعية والاقتصادية والاجتماعية وحقوق الفئات الأولى بالرعاية\".\nويأتي إطلاق الاستراتيجية الجديدة بعد انتهاء الفترة المحددة لتنفيذ النسخة الأولى 2021–2026، التي وضعت \"إطارًا للعمل في مجال حقوق الإنسان، وشملت مسارات للتطوير التشريعي والمؤسسي وبناء القدرات\"، وتستند الوثيقة الجديدة إلى تقييم التجربة السابقة وما رصد خلالها، في وقت لا تزال فيه قضايا حرية التعبير وتداول المعلومات ومناهضة التمييز وتحسين جودة الخدمات من الملفات المطروحة ضمن أولويات العمل الحقوقي .\nووفق وسائل إعلام مصرية، تضم الاستراتيجية الثانية 359 نتيجة مستهدفة، مقابل 226 نتيجة في الاستراتيجية الأولى، وتتوزع على أربعة محاور رئيسية، وترتكز على 3 مسارات هي التطوير التشريعي، والتطوير المؤسسي، والتثقيف وبناء القدرات.\nوقال السيسي، في كلمته بمناسبة إطلاق الاستراتيجية، الأحد، إن \"الكرامة الإنسانية حق أصيل لكل إنسان، بغض النظر عن معتقده أو جنسه أو عرقه أو مكانته الاجتماعية أو انتمائه السياسي\"، مشددًا على \"ضرورة أن تتحول مبادئ حقوق الإنسان المنصوص عليها في الدستور إلى واقع ملموس في حياة المواطنين\".\nوأضاف أنه \"تابع على مدار السنوات الخمس لتنفيذ الاستراتيجية الأولى جهود تحقيق مستهدفاتها على المسارات التشريعية والمؤسسية والإجرائية، مع الاهتمام بنشر ثقافة حقوق الإنسان داخل مؤسسات الدولة والمجتمع\"، مشيرًا إلى أن \"الخبرات المتراكمة خلال تلك الفترة تمثل أساسًا للانتقال إلى مرحلة جديدة من العمل في هذا المجال\".\nوأوضح أنه \"أصدر بالتزامن مع إطلاق الاستراتيجية الثانية تكليفات للجنة العليا الدائمة لحقوق الإنسان ومختلف مكونات السلطة التنفيذية، للعمل على تنفيذ مستهدفاتها بصورة متكاملة، مع مراعاة احتياجات المواطنين والأولويات والإمكانات المتاحة، وتعزيز التفاعل مع المجتمع المدني، والالتزام بالدستور والتشريعات الوطنية والالتزامات الدولية لمصر\".\nوشهدت فترة تنفيذ الاستراتيجية الأولى عددًا من التطورات، من بينها إلغاء مد حالة الطوارئ، وإطلاق الحوار الوطني، وإعادة تفعيل لجنة العفو الرئاسي، وإعلان 2022 عامًا للمجتمع المدني، إلى جانب التوسع في برامج الحماية الاجتماعية ومبادرات الصحة العامة ومشروع حياة كريمة، كما صدرت تشريعات تتعلق بحقوق المسنين والعمل والضمان الاجتماعي ولجوء الأجانب والمسؤولية الطبية والإجراءات الجنائية .\nوفي إطار المراجعة الدورية الشاملة، قدمت مصر تقرير منتصف المدة الطوعي 2023، وناقشت تقريرها الوطني الرابع أمام مجلس حقوق الإنسان في يناير/ كانون الثاني 2025، وقبلت كليًا أو جزئيًا 281 توصية من أصل 343 توصية، ورصد تقييم الاستراتيجية الأولى تحديات تتعلق بالتنسيق بين الجهات الحكومية وتبادل المعلومات، ووضوح المسؤوليات، وجودة البيانات وانتظامها، واستدامة الموارد وفاعلية آليات المتابعة والشكاوى والانتصاف، وفق وسائل إعلام محلية .\nوفي محور الحقوق المدنية والسياسية، تتناول الاستراتيجية ضمانات الحق في الحياة والسلامة الجسدية، ومناهضة التعذيب، وتطوير منظومة الشكاوى، والتوسع في بدائل الحبس الاحتياطي والعقوبات غير الاحتجازية، وتعزيز المحاكمة العادلة والمساعدة القانونية، إلى جانب حرية التعبير والتجمع السلمي والمشاركة العامة .\nكما تتضمن مواصلة دراسة إصدار قانون لتداول المعلومات، وتعزيز حماية البيانات الشخصية والخصوصية الرقمية، وإعداد ميثاق لحماية الخصوصية، والتعامل مع مخاطر التحيز الخوارزمي واستخدامات الذكاء الاصطناعي، فضلًا عن دراسة إنشاء وحدة مركزية لمعالجة الأخبار الكاذبة والشائعات المضللة في الفضاء الرقمي وفق الضمانات القانونية والقضائية .\nأما محور الحقوق الاقتصادية والاجتماعية والثقافية، فيشمل دعم الحق في الصحة والتعليم والسكن اللائق والعمل، واستكمال منظومة التأمين الصحي الشامل، وتحسين خدمات مياه الشرب والصرف الصحي، وحماية العمالة غير المنتظمة، وربط المساعدات النقدية ببرامج التمكين والتدريب والتشغيل، وتقليص الفجوات التنموية والرقمية .\nوتتضمن مستهدفاته استمرار تخصيص ما لا يقل عن 3% من الناتج القومي الإجمالي للإنفاق الحكومي على الصحة، وإعداد إطار وطني لاحترام حقوق الإنسان في الأنشطة التجارية وسلاسل الإمداد .\nوفيما يتعلق بحقوق المرأة والطفل و"
    },
    "en": {
     "title": "Egypt launches the “Second Human Rights Strategy”.. and Al-Sisi: “Dignity is an inherent right”",
-    "summary": "Egypt launched the second national strategy for human rights for the period from 2027 to 2031, under the auspices of President Abdel Fattah El-Sisi, to “determine priorities for work on the file of rights and freedoms during the coming years, and to complete the path begun by the first strategy.”",
+    "summary": "Egypt launched the second national strategy for human rights for the period from to, under the auspices of President Abdel Fattah El-Sisi, to “determine priorities for work on the file of rights and freedoms during the coming years, and to complete the path begun by the first strategy.”",
     "body": "Archive image Copy link Share Post to Categories of first care. The launch of the new strategy comes after the end of the period specified for the implementation of the first version, 2021-2026, which established “a framework for work in the field of human rights, and included paths for legislative and institutional development and capacity building.” The new document is based on an evaluation of previous experience and what was monitored during it, at a time when the issues of freedom of expression, circulation of information, combating discrimination, and improving the quality of services are still among the issues raised among the priorities of human rights work. According to Egyptian media, the second strategy includes 359 targeted results, compared to 226 results in the first strategy, and is divided into four main axes, and is based on 3 tracks: legislative development, institutional development, and education and capacity building. Al-Sisi said, in his speech on the occasion of the launch of the strategy on Sunday, that “human dignity is an inherent right of every human being, regardless of his belief, gender, race, social status, or political affiliation,” stressing “the need for the principles of human rights stipulated in the constitution to be transformed into a tangible reality in the lives of citizens.” He added that \"over the five years of implementing the first strategy, he followed efforts to achieve its goals on the legislative, institutional and procedural paths, with an interest in spreading the culture of human rights within state institutions and society,\" noting that \"the experiences accumulated during that period represent the basis for moving to a new phase of work in this field.\" He explained that, “in conjunction with the launch of the second strategy, he issued assignments to the Permanent Supreme Committee for Human Rights and various components of the executive authority, to work to implement its goals in an integrated manner, taking into account the needs of citizens, priorities, and available capabilities, enhancing interaction with civil society, and adhering to the constitution, national legislation, and Egypt’s international obligations.” The implementation period of the first strategy witnessed a number of developments, including canceling the extension of the state of emergency, launching the national dialogue, reactivating the Presidential Pardon Committee, and declaring 2022 as the year of civil society, in addition to the expansion of social protection programs, public health initiatives, and the Decent Life Project. Legislation was also issued related to the rights of the elderly, work, social security, foreigners’ asylum, medical liability, and criminal procedures. Within the framework of the universal periodic review, Egypt submitted the voluntary mid-term report in 2023, discussed its fourth national report before the Human Rights Council in January 2025, and fully or partially accepted 281 recommendations out of 343 recommendations. The evaluation of the first strategy monitored challenges related to coordination between government agencies and information exchange, clarity of responsibilities, data quality and regularity, sustainability of resources and the effectiveness of follow-up, complaints and redress mechanisms, according to local media. In the axis of civil and political rights, the strategy addresses guarantees of the right to life and physical integrity, combating torture, developing the complaints system, expanding alternatives to pretrial detention and non-custodial punishments, promoting fair trial and legal assistance, in addition to freedom of expression, peaceful assembly, and public participation. It also includes continuing the study of issuing a law for the circulation of information, enhancing the protection of personal data and digital privacy, preparing a charter to protect privacy, and dealing with the risks of algorithmic bias and the uses of artificial intelligence, as well as studying the establishment of a central unit to address false news and misleading rumors in the digital space in accordance with legal and judicial guarantees. As for the axis of economic, social and cultural rights, it includes supporting the right to health, education, adequate housing and work, completing the comprehensive health insurance system, improving drinking water and sanitation services, protecting irregular workers, linking cash aid to empowerment, training and employment programmes, and reducing development and digital gaps. Its goals include continuing to allocate no less than 3% of the gross national product for government spending on health, and preparing a national framework for respecting human rights in commercial activities and supply chains. With regard to the rights of women and children"
    }
   }
@@ -5739,11 +5701,11 @@
    "ts": 1797889580000,
    "cat": "سياسة",
    "country": "فرنسا",
-   "score": 56.465386555555554,
+   "score": 56.28126183333333,
    "verifiedBy": [
     "France 24 English"
    ],
-   "verifiedAt": 1797908463719,
+   "verifiedAt": 1797908765051,
    "matches": 1,
    "world": true,
    "realImg": "https://s.france24.com/media/display/dfdd72c0-fd7d-11f1-9c70-b345180e84f4/w:1280/p:16x9/AFP-20261029-D4T39XL-v1-MidRes-FranceCrimeInvestigationPolicePolitics.jpg",
@@ -5762,7 +5724,7 @@
    "ar": {
     "title": "احتجاج اليسار المتشدد واليمين المتطرف الفرنسي على عدم الكشف عن المؤامرة الإرهابية المزعومة",
     "summary": "قال المدعي العام الوطني لمكافحة الإرهاب يوم الاثنين إن المراهقين اللذين اعتقلا الشهر الماضي بسبب مؤامرة مزعومة لاستهداف سياسيين \"كان من الممكن أن يتصرفا في المستقبل القريب\". وأعرب كل من حزب \"فرنسا العنيدة\" اليساري المتشدد وحزب \"التجمع الوطني\" اليميني المتطرف عن أسفهما لأن السلطات فشلت في إخطارهما مباشرة، وبدلاً من ذلك علموا أن أعضائهما كانا على قائمة الأهداف المحتملة من خلال التقارير الإعلامية.",
-    "body": "قال المدعي العام الوطني لمكافحة الإرهاب يوم الاثنين إن المراهقين اللذين اعتقلا الشهر الماضي بسبب مؤامرة مزعومة لاستهداف سياسيين \"كان من الممكن أن يتصرفا في المستقبل القريب\". وأعرب كل من حزب \"فرنسا العنيدة\" اليساري المتشدد والتجمع الوطني اليميني المتطرف عن أسفهما لأن السلطات فشلت في إخطارهما مباشرة، وبدلاً من ذلك علموا أن أعضائهما كانا على قائمة الأهداف المحتملة من خلال تقارير وسائل الإعلام. قال المدعي العام الوطني لمكافحة الإرهاب في فرنسا، اليوم الاثنين، إن السلطات أحبطت الاستعدادات لهجوم محتمل – كان من الممكن أن تشمل أهدافه شخصيات سياسية من حزب فرنسا غير المنحوت اليساري المتشدد، والتجمع الوطني اليميني المتطرف وآخرين. وقد لفت اعتقال اثنين من المشتبه بهم يبلغان من العمر 17 و 18 عامًا - والذي كشفت عنه السلطات خلال عطلة نهاية الأسبوع - الانتباه في الوقت الذي يقوم فيه السياسيون الفرنسيون بحملة الانتخابات الرئاسية عالية المخاطر في الربيع المقبل. وتم القبض على الاثنين الشهر الماضي بتهمة \"التآمر الإجرامي الإرهابي للتحضير لجريمة أو أكثر ضد الأفراد\"، بحسب مكتب المدعي العام الوطني لمكافحة الإرهاب. وبدأ المحققون مراقبة المشتبه بهم في سبتمبر/أيلول بعد أن نقلت أجهزة المخابرات الأمريكية معلومات إلى نظيرتها الفرنسية. وقال أوليفييه كريستن، المدعي العام لمكافحة الإرهاب، إن هناك \"أدلة على الاستعداد\" تشير إلى أن المشتبه بهم قد يتخذون إجراءات في المستقبل القريب نسبيا. وأضاف أن كلا المشتبه بهما ينفيان هذه الاتهامات. وقد تم وضعهم رهن الاحتجاز. وقال وزير الداخلية لوران نونيز الأحد على قناة فرانس 2 التلفزيونية إن الأهداف المحتملة تشمل \"وسائل الإعلام القريبة من اليمين المتطرف، وشخصيات من منظمة فرانس أنباوند وأشخاص من مختلف الأطياف السياسية\". وتأتي الاعتقالات في الوقت الذي تكافح فيه وكالات مكافحة الإرهاب في أوروبا وخارجها مع جيل جديد من المهاجمين والمتآمرين وأتباع التطرف الذين هم أصغر سنا من أي وقت مضى والذين يتغذون على محتوى شديد العنف وربما متطرف على الإنترنت. يبدو أن أحد ملحقات متصفحك يمنع مشغل الفيديو من التحميل. لمشاهدة هذا المحتوى، قد تحتاج إلى تعطيله على هذا الموقع. ووصفت السلطات الفرنسية المشتبه بهم بأنهم يلتزمون بشكل من أشكال \"العدمية المفرطة في العنف\"، ويتواصلون عبر وسائل التواصل الاجتماعي، وتمجيد عمليات القتل الجماعي. منذ الإعلان عن الاعتقالات، قالت كل من \"فرانس أنباوند\" و\"التجمع الوطني\" إنهما تأسفان لأن السلطات فشلت في إخطارهما مباشرة، وأنهما علمتا من خلال التقارير الإعلامية أنهما كانا على قائمة الأهداف المحتملة. \"لماذا تحصل الصحافة على الأخبار قبل الأشخاص المعنيين؟\" تساءل إدويج دياز، زعيم أعضاء مجلس الشيوخ عن حزب التجمع الوطني، في حديثه لقناة LCI الإخبارية الفرنسية. قال المرشح الرئاسي وزعيم الحزب جان لوك ميلينشون في قناة X: \"أشكر مكتب التحقيقات الفيدرالي وأجهزة المخابرات الفرنسية على تمكينهما من اعتقال الأشخاص الذين أرادوا قتلنا\". ورحبت مارين لوبان، المرشحة الرئاسية الأولى والزعيمة اليمينية المتطرفة، باعتقال اثنين من المشتبه بهم، قائلة في قناة X إنهما \"كانا يعتزمان تنفيذ هجمات ضد شخصيات سياسية من حزب فرنسا غير المربوطة والتجمع الوطني\".\nوقال كريستين: \"لم يكن هناك هدف محدد حقًا\"، مضيفًا أنه تم ذكر عدة مواضيع في الاتصالات بين المشتبه بهم. وقال كريستن إن المشتبه بهم كانوا يعتزمون إنتاج السم. وكانت مادة سامة من بين العناصر التي تم اكتشافها أثناء عمليات التفتيش. لم يتم العثور على الصفحة المحتوى الذي طلبته غير موجود أو لم يعد متاحًا."
+    "body": "قال المدعي العام الوطني لمكافحة الإرهاب يوم الاثنين إن المراهقين اللذين اعتقلا الشهر الماضي بسبب مؤامرة مزعومة لاستهداف سياسيين \"كان من الممكن أن يتصرفا في المستقبل القريب\". وأعرب كل من حزب \"فرنسا العنيدة\" اليساري المتشدد والتجمع الوطني اليميني المتطرف عن أسفهما لأن السلطات فشلت في إخطارهما مباشرة، وبدلاً من ذلك علموا أن أعضائهما كانا على قائمة الأهداف المحتملة من خلال تقارير وسائل الإعلام. قال المدعي العام الوطني لمكافحة الإرهاب في فرنسا، اليوم الاثنين، إن السلطات أحبطت الاستعدادات لهجوم محتمل – كان من الممكن أن تشمل أهدافه شخصيات سياسية من حزب فرنسا غير المنحوت اليساري المتشدد، والتجمع الوطني اليميني المتطرف وآخرين. وقد لفت اعتقال اثنين من المشتبه بهم يبلغان من العمر 17 و 18 عامًا - والذي كشفت عنه السلطات خلال عطلة نهاية الأسبوع - الانتباه في الوقت الذي يقوم فيه السياسيون الفرنسيون بحملة الانتخابات الرئاسية عالية المخاطر في الربيع المقبل. وتم القبض على الاثنين الشهر الماضي بتهمة \"التآمر الإجرامي الإرهابي للتحضير لجريمة أو أكثر ضد الأفراد\"، بحسب مكتب المدعي العام الوطني لمكافحة الإرهاب. وبدأ المحققون مراقبة المشتبه بهم في سبتمبر/أيلول بعد أن نقلت أجهزة المخابرات الأمريكية معلومات إلى نظيرتها الفرنسية. وقال أوليفييه كريستن، المدعي العام لمكافحة الإرهاب، إن هناك \"أدلة على الاستعداد\" تشير إلى أن المشتبه بهم قد يتخذون إجراءات في المستقبل القريب نسبيا. وأضاف أن كلا المشتبه بهما ينفيان هذه الاتهامات. وقد تم وضعهم رهن الاحتجاز. وقال وزير الداخلية لوران نونيز الأحد على قناة فرانس 2 التلفزيونية إن الأهداف المحتملة تشمل \"وسائل الإعلام القريبة من اليمين المتطرف، وشخصيات من منظمة فرانس أنباوند وأشخاص من مختلف الأطياف السياسية\". وتأتي الاعتقالات في الوقت الذي تكافح فيه وكالات مكافحة الإرهاب في أوروبا وخارجها مع جيل جديد من المهاجمين والمتآمرين وأتباع التطرف الذين هم أصغر سنا من أي وقت مضى والذين يتغذون على محتوى شديد العنف وربما متطرف على الإنترنت. يبدو أن أحد ملحقات متصفحك يمنع مشغل الفيديو من التحميل. لمشاهدة هذا المحتوى، قد تحتاج إلى تعطيله على هذا الموقع. ووصفت السلطات الفرنسية المشتبه بهم بأنهم يلتزمون بشكل من أشكال \"العدمية المفرطة في العنف\"، ويتواصلون عبر وسائل التواصل الاجتماعي، وتمجيد عمليات القتل الجماعي. منذ الإعلان عن الاعتقالات، قالت كل من \"فرانس أنباوند\" و\"التجمع الوطني\" إنهما تأسفان لأن السلطات فشلت في إخطارهما مباشرة، وأنهما علمتا من خلال التقارير الإعلامية أنهما كانا على قائمة الأهداف المحتملة. \"لماذا تحصل الصحافة على الأخبار قبل الأشخاص المعنيين؟\" تساءل إدويج دياز، زعيم أعضاء مجلس الشيوخ عن حزب التجمع الوطني، في حديثه لقناة LCI الإخبارية الفرنسية. قال المرشح الرئاسي وزعيم الحزب جان لوك ميلينشون في قناة X: \"أشكر مكتب التحقيقات الفيدرالي وأجهزة المخابرات الفرنسية على تمكينهما من اعتقال الأشخاص الذين أرادوا قتلنا\". ورحبت مارين لوبان، المرشحة الرئاسية الأولى والزعيمة اليمينية المتطرفة، باعتقال اثنين من المشتبه بهم، قائلة في قناة X إنهما \"كانا يعتزمان تنفيذ هجمات ضد شخصيات سياسية من حزب فرنسا غير المربوطة والتجمع الوطني\".\nوقال كريستن: \"لم يكن هناك هدف محدد حقًا\"، مضيفًا أنه تم ذكر عدة مواضيع في الاتصالات بين المشتبه بهم. وقال كريستن إن المشتبه بهم كانوا يعتزمون إنتاج السم. وكانت مادة سامة من بين العناصر التي تم اكتشافها أثناء عمليات التفتيش. لم يتم العثور على الصفحة المحتوى الذي طلبته غير موجود أو لم يعد متاحًا."
    }
   }
  },
@@ -5943,12 +5905,12 @@
    "ts": 1797878075000,
    "cat": "اقتصاد",
    "country": "",
-   "score": 66.43455322222222,
+   "score": 66.2504285,
    "verifiedBy": [
     "الجزيرة نت",
     "سكاي نيوز عربية"
    ],
-   "verifiedAt": 1797908463717,
+   "verifiedAt": 1797908765049,
    "matches": 2,
    "world": false,
    "realImg": "https://www.aljazeera.net/wp-content/uploads/2026/12/1economi-1797591834.jpg?resize=1920%2C1440",
@@ -6027,12 +5989,12 @@
    "ts": 1797903315000,
    "cat": "تكنولوجيا",
    "country": "أمريكا",
-   "score": 60.85899766666667,
+   "score": 60.674872944444445,
    "verifiedBy": [
     "BBC World",
     "Euronews"
    ],
-   "verifiedAt": 1797908463718,
+   "verifiedAt": 1797908765050,
    "matches": 2,
    "world": true,
    "realImg": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/570f/live/829ab9b0-fd82-11f1-993b-a72b9521925d.jpg",
@@ -6051,7 +6013,7 @@
    "ar": {
     "title": "الكونجرس الأمريكي يقر قيود تصدير شرائح الذكاء الاصطناعي في أعقاب فضيحة إنفيديا",
     "summary": "وكشفت القيود المقترحة عن انقسامات في واشنطن، حيث يضغط المشرعون من أجل تشديد الضوابط على الرغم من دعم الرئيس دونالد ترامب لرئيس نفيديا جنسن هوانغ.",
-    "body": "أقر الكونجرس الأمريكي تشريعات التصدير التي تفرض ضوابط على الدول التي تصنع المعدات باستخدام رقائق الذكاء الاصطناعي أمريكية الصنع، وتطالب الشركات بتتبع أشباه الموصلات لمنع تهريبها إلى الدول المحظورة. وتأتي هذه الخطوة في أعقاب القلق المتزايد بشأن ما إذا كانت الرقائق المتقدمة قد تم تحويلها بشكل غير قانوني إلى الصين وبعد أن كشف جنسن هوانغ، الرئيس التنفيذي لشركة Nvidia الرائدة في مجال تصنيع الرقائق، عن وجود علاقة غرامية مع سيدة أعمال يشتبه في أنها جاسوسة صينية. أصبح المشرعون قلقين بشكل متزايد في الأسابيع الأخيرة بشأن ما إذا كانت الولايات المتحدة قادرة على الحفاظ على تفوقها على الصين في تكنولوجيا الرقائق. ولم يوضح الرئيس دونالد ترامب ما إذا كان سيوقع على مشروع القانون. وأقر مجلس النواب التشريع يوم الاثنين بأغلبية 331 صوتا مقابل صفر، بعد يوم من موافقة مجلس الشيوخ بالإجماع على الحزمة. ويعتبر هذا بمثابة أغلبية ضد الفيتو. يتضمن تشريع مراقبة الصادرات متطلبات جديدة للشركات لتتبع رقائقها في محاولة لوقف التهريب. كما يتطلب من حلفاء الولايات المتحدة تقييد المزيد من مبيعات معدات صناعة الرقائق للصين. يتضمن مشروع القانون، الذي أيده المشرعون الجمهوريون والديمقراطيون، أجزاء من ثلاثة مشاريع قوانين منفصلة مقترحة: قانون مراقبة الذكاء الاصطناعي، وقانون أمن الرقائق، وقانون المباراة. وسرعان ما انتقدت المفوضية الأوروبية والمجلس الأوروبي اعتماد مشروع القانون، قائلتين إنهما سيواصلان معارضة أي تنفيذ من شأنه أن يضر بالاتحاد الأوروبي والدول الأعضاء فيه. وقد اعترض كلاهما بشكل خاص على قانون المباراة، الذي يدفع الحلفاء إلى مواءمة القيود المفروضة على معدات صناعة الرقائق مع الولايات المتحدة. وقال المجلس الأوروبي في بيان له إن \"إجراءات مراقبة الصادرات خارج الحدود الإقليمية\" تتعارض مع الأهداف المشتركة المتمثلة في \"ضمان الأمن الاقتصادي ومنع التسرب التكنولوجي\". سيكون للتشريع تأثير خاص على شركة ASML التي يقع مقرها في هولندا، وهي الشركة الأكثر قيمة في أوروبا، والتي تصنع آلات تصنيع الرقائق الأكثر تقدمًا في العالم. لم يتم بيع أكثر هذه الآلات تقدمًا إلى الصين مطلقًا، لكن قانون المباراة سيفرض قيودًا على الأجهزة القديمة وصيانتها. وقالت رئيسة المفوضية الأوروبية أورسولا فون دير لاين في بيان: \"قبل أن يدخل القانون حيز التنفيذ، هناك فرصة أمام الاتحاد الأوروبي والولايات المتحدة لإيجاد أرضية مشتركة\". ومن المرجح أن تؤدي هذه القيود الجديدة إلى إشعال التوترات التجارية مع كل من الاتحاد الأوروبي والصين. وكلاهما منزعج بالفعل من تحرك إدارة ترامب لفرض تعريفات جديدة عليهما الشهر الماضي بسبب الطاقة التصنيعية الزائدة. وفي عملية الموافقة على الاتفاق التجاري الذي أبرم العام الماضي مع الولايات المتحدة، قام الاتحاد الأوروبي ببناء أدوات تسمح له باتخاذ إجراءات انتقامية ضد القيود التجارية الأمريكية. وقد ألمح الرئيس المؤثر للجنة التجارة الدولية في البرلمان الأوروبي، بيرند لانج، إلى ضرورة النظر في هذا الأمر ردًا على القوانين الأمريكية الجديدة. وكتب على وسائل التواصل الاجتماعي أن الاتحاد الأوروبي يجب أن \"يحاول إيجاد حل مع نظرائنا الأمريكيين، لكن يجب أن نكون مستعدين أيضًا للدفاع عن سيادتنا\". وفي الوقت نفسه، لا تزال العلاقات التجارية بين الولايات المتحدة والصين متوترة لأنه لم يتم الاتفاق بعد على تمديد الهدنة بينهما. ومن المقرر أن تنتهي الاتفاقية في 10 يناير. وقالت الصين إنها ستتخذ \"إجراءات حازمة\" ضد مشروع القانون واتهمت الولايات المتحدة بـ \"المبالغة في توسيع مفهوم الأمن القومي\" و\"إساءة استخدام\" ضوابط التصدير. وقد أظهرت الصين بالفعل استعدادها لاستخدام سيطرتها على المعادن النادرة، والتي تشكل أهمية بالغة لعملية تصنيع رقائق الكمبيوتر، لصالحها. ومن المرجح أن يكون أي تصعيد للتوترات التجارية بين أكبر اقتصادين في العالم ضارًا بالاقتصاد العالمي الأوسع أيضًا. وقال عضو الكونجرس مايكل ماكول، وهو جمهوري من ولاية تكساس، في قاعة مجلس النواب قبل التصويت: \"لقد تطلب الأمر فضيحة إنفيديا لإيقاظ الشعب الأمريكي، ولهذا السبب فإن ضوابط التصدير هذه مهمة لضمان عدم تكرارها مرة أخرى\". \"عندما تفشل السلطة التنفيذية في القيام بعملها، يجب على الكونجرس أن يتولى المسؤولية.\"\nوأضاف النائب الديمقراطي عن إلينوي بيل فوستر، في قاعة مجلس النواب، أن القدرة على تحديد موقع الرقائق هي الأولى"
+    "body": "أقر الكونجرس الأمريكي تشريعات التصدير التي تفرض ضوابط على الدول التي تصنع المعدات باستخدام رقائق الذكاء الاصطناعي أمريكية الصنع، وتطالب الشركات بتتبع أشباه الموصلات لمنع تهريبها إلى الدول المحظورة. وتأتي هذه الخطوة في أعقاب القلق المتزايد بشأن ما إذا كانت الرقائق المتقدمة قد تم تحويلها بشكل غير قانوني إلى الصين وبعد أن كشف جنسن هوانغ، الرئيس التنفيذي لشركة Nvidia الرائدة في مجال تصنيع الرقائق، عن وجود علاقة غرامية مع سيدة أعمال يشتبه في أنها جاسوسة صينية. أصبح المشرعون قلقين بشكل متزايد في الأسابيع الأخيرة بشأن ما إذا كانت الولايات المتحدة قادرة على الحفاظ على تفوقها على الصين في تكنولوجيا الرقائق. ولم يوضح الرئيس دونالد ترامب ما إذا كان سيوقع على مشروع القانون. وأقر مجلس النواب التشريع يوم الاثنين بأغلبية 331 صوتا مقابل صفر، بعد يوم من موافقة مجلس الشيوخ بالإجماع على الحزمة. ويعتبر هذا بمثابة أغلبية ضد الفيتو. يتضمن تشريع مراقبة الصادرات متطلبات جديدة للشركات لتتبع رقائقها في محاولة لوقف التهريب. كما يتطلب من حلفاء الولايات المتحدة تقييد المزيد من مبيعات معدات صناعة الرقائق للصين. يتضمن مشروع القانون، الذي أيده المشرعون الجمهوريون والديمقراطيون، أجزاء من ثلاثة مشاريع قوانين منفصلة مقترحة: قانون مراقبة الذكاء الاصطناعي، وقانون أمن الرقائق، وقانون المباراة. وسرعان ما انتقدت المفوضية الأوروبية والمجلس الأوروبي اعتماد مشروع القانون، قائلتين إنهما سيواصلان معارضة أي تنفيذ من شأنه أن يضر بالاتحاد الأوروبي والدول الأعضاء فيه. وقد اعترض كلاهما بشكل خاص على قانون المباراة، الذي يدفع الحلفاء إلى مواءمة القيود المفروضة على معدات صناعة الرقائق مع الولايات المتحدة. وقال المجلس الأوروبي في بيان له إن \"إجراءات مراقبة الصادرات خارج الحدود الإقليمية\" تتعارض مع الأهداف المشتركة المتمثلة في \"ضمان الأمن الاقتصادي ومنع التسرب التكنولوجي\". سيكون للتشريع تأثير خاص على شركة ASML التي يقع مقرها في هولندا، وهي الشركة الأكثر قيمة في أوروبا، والتي تصنع آلات تصنيع الرقائق الأكثر تقدمًا في العالم. لم يتم بيع أكثر هذه الآلات تقدمًا إلى الصين مطلقًا، لكن قانون المباراة سيفرض قيودًا على الأجهزة القديمة وصيانتها. وقالت رئيسة المفوضية الأوروبية أورسولا فون دير لاين في بيان: \"قبل أن يدخل القانون حيز التنفيذ، هناك فرصة أمام الاتحاد الأوروبي والولايات المتحدة لإيجاد أرضية مشتركة\". ومن المرجح أن تؤدي هذه القيود الجديدة إلى إشعال التوترات التجارية مع كل من الاتحاد الأوروبي والصين. وكلاهما منزعج بالفعل من تحرك إدارة ترامب لفرض رسوم جمركية جديدة عليهما الشهر الماضي بسبب الطاقة التصنيعية الزائدة. وفي عملية الموافقة على الاتفاق التجاري الذي أبرم العام الماضي مع الولايات المتحدة، قام الاتحاد الأوروبي ببناء أدوات تسمح له باتخاذ إجراءات انتقامية ضد القيود التجارية الأمريكية. وقد ألمح الرئيس المؤثر للجنة التجارة الدولية في البرلمان الأوروبي، بيرند لانج، إلى ضرورة النظر في هذا الأمر ردًا على القوانين الأمريكية الجديدة. وكتب على وسائل التواصل الاجتماعي أن الاتحاد الأوروبي يجب أن \"يحاول إيجاد حل مع نظرائنا الأمريكيين، لكن يجب أن نكون مستعدين أيضًا للدفاع عن سيادتنا\". وفي الوقت نفسه، لا تزال العلاقات التجارية بين الولايات المتحدة والصين متوترة لأنه لم يتم الاتفاق بعد على تمديد الهدنة. ومن المقرر أن تنتهي الاتفاقية في 10 يناير. وقالت الصين إنها ستتخذ \"إجراءات حازمة\" ضد مشروع القانون واتهمت الولايات المتحدة بـ \"المبالغة في توسيع مفهوم الأمن القومي\" و\"إساءة استخدام\" ضوابط التصدير. وقد أظهرت الصين بالفعل استعدادها لاستخدام سيطرتها على المعادن النادرة، والتي تشكل أهمية بالغة لعملية تصنيع رقائق الكمبيوتر، لصالحها. ومن المرجح أن يكون أي تصعيد للتوترات التجارية بين أكبر اقتصادين في العالم ضارًا بالاقتصاد العالمي الأوسع أيضًا. وقال عضو الكونجرس مايكل ماكول، وهو جمهوري من ولاية تكساس، في قاعة مجلس النواب قبل التصويت: \"لقد تطلب الأمر فضيحة إنفيديا لإيقاظ الشعب الأمريكي، ولهذا السبب فإن ضوابط التصدير هذه مهمة لضمان عدم تكرارها مرة أخرى\". \"عندما تفشل السلطة التنفيذية في القيام بعملها، يجب على الكونجرس أن يتولى المسؤولية.\"\nوأضاف النائب الديمقراطي عن إلينوي بيل فوستر، في قاعة مجلس النواب، أن القدرة على تحديد موقع الرقائق هي الأولى"
    }
   }
  },
@@ -6310,11 +6272,11 @@
    "ts": 1797890870000,
    "cat": "عربي",
    "country": "إيران",
-   "score": 66.2537198888889,
+   "score": 66.06959516666666,
    "verifiedBy": [
     "الأناضول"
    ],
-   "verifiedAt": 1797908463717,
+   "verifiedAt": 1797908765049,
    "matches": 1,
    "world": true,
    "realImg": "https://web-cdnprod.aa.com.tr/uploads/Contents/2026/12/22/thumbs_b_c_c600416edbadaf4cc74e545eef20394f.jpg",
@@ -6350,14 +6312,14 @@
    "ts": 1797892210000,
    "cat": "سياسة",
    "country": "",
-   "score": 59.07260877777777,
+   "score": 58.88848405555555,
    "verifiedBy": [
     "BBC عربي",
     "القدس العربي",
     "الجزيرة نت",
     "فرانس 24 عربي"
    ],
-   "verifiedAt": 1797908463718,
+   "verifiedAt": 1797908765050,
    "matches": 4,
    "world": false,
    "realImg": "https://ichef.bbci.co.uk/news/1200/branded_arabic/aa68/live/ffc511b0-fd8c-11f1-9eda-0d0dc08741bc.jpg",
@@ -6393,11 +6355,11 @@
    "ts": 1797890856000,
    "cat": "سياسة",
    "country": "العراق",
-   "score": 54.61124433333333,
+   "score": 54.06103961111111,
    "verifiedBy": [
     "الأناضول"
    ],
-   "verifiedAt": 1797907864753,
+   "verifiedAt": 1797908765051,
    "matches": 1,
    "world": true,
    "realImg": "https://web-cdnprod.aa.com.tr/uploads/Contents/2026/12/22/thumbs_b_c_a5d3a5922155892e12d7a27ec6454943.jpg",
@@ -6406,7 +6368,7 @@
    "imgLicensed": false,
    "singleSource": true,
    "breaking": true,
-   "breakingSince": 1797907539193,
+   "breakingSince": 1797908765051,
    "numbersRemoved": [],
    "ar": {
     "title": "العراق يدين استهداف مركبة مدنية بمسيّرة في ذي قار ويوجه بتحقيق فوري",
@@ -6556,11 +6518,11 @@
    "ts": 1797892440000,
    "cat": "سياسة",
    "country": "",
-   "score": 57.21316433333333,
+   "score": 57.02903961111111,
    "verifiedBy": [
     "DW عربية"
    ],
-   "verifiedAt": 1797908463719,
+   "verifiedAt": 1797908765051,
    "matches": 1,
    "world": false,
    "realImg": "",
@@ -6581,7 +6543,7 @@
    "en": {
     "title": "He drugged his wife and raped her for about a year with other men. Life imprisonment for a Briton",
     "summary": "In a case that sparked comparisons to the case of Frenchwoman Giselle Bellico, a British man was sentenced to life imprisonment who admitted drugging his wife and raping her with other men inside their home for a year. The victim, Joan Young, voluntarily waived her right to conceal her identity",
-    "body": "Today, Monday (December 21, 2026), a British court sentenced Philip Y. to life imprisonment. (50 years old), after admitting to drugging and raping his ex-wife, Joan Young, and luring other men to assault her without her knowledge. According to the Associated Press (AP), in a story translated by the German News Agency (DPA), the attacks extended between 2010 and 2024, and the perpetrator used electronic websites and applications to attract men. Philip Y. agreed. He committed 56 crimes, including rape, voyeurism, and drugging with the intention of sexual assault, in addition to crimes related to prohibited images of children. Four other men were also sentenced to between nine and 14 years in prison, while a sixth defendant is expected to be sentenced next Tuesday. The case sparked comparisons to the case of Frenchwoman Giselle Bellico. Joan Young, the mother of three children, voluntarily waived her right to hide her identity, and spoke before the criminal court in Winchester about her suffering and the collapse of her family, revealing that her eldest child tried to end his life after learning what happened. “The men involved claimed they thought I consented, based on what my ex-husband said,” Joan said, stressing that no one ever asked for her consent. Joan called on the British government to tighten consent laws for sexual relations, and urged citizens to report indicators of abuse and assault."
+    "body": "Today, Monday (December 21, 2026), a British court sentenced Philip Y. to life imprisonment. (50 years old), after admitting to drugging and raping his ex-wife, Joan Young, and luring other men to assault her without her knowledge. According to the Associated Press (AP), in a story translated by the German News Agency (DPA), the attacks extended between 2010 and 2024, and the perpetrator used electronic websites and applications to attract men. Philip Y. agreed. He committed 56 crimes, including rape, voyeurism, and drugging with the intention of sexual assault, in addition to crimes related to prohibited images of children. Four other men were also sentenced to between nine and 14 years in prison, while a sixth defendant is expected to be sentenced next Tuesday. The case sparked comparisons with the case of Frenchwoman Giselle Bellico. Joan Young, the mother of three children, voluntarily waived her right to hide her identity, and spoke before the criminal court in Winchester about her suffering and the collapse of her family, revealing that her eldest child tried to end his life after learning what happened. “The men involved claimed they thought I consented, based on what my ex-husband said,” Joan said, stressing that no one ever asked for her consent. Joan called on the British government to tighten consent laws for sexual relations, and urged citizens to report indicators of abuse and assault."
    }
   }
  },
@@ -6681,11 +6643,11 @@
    "ts": 1797894502000,
    "cat": "رياضة",
    "country": "",
-   "score": 35.47327544444444,
+   "score": 35.28915072222222,
    "verifiedBy": [
     "الشرق الأوسط"
    ],
-   "verifiedAt": 1797908463721,
+   "verifiedAt": 1797908765054,
    "matches": 1,
    "world": false,
    "realImg": "https://static.srpcdigital.com/styles/1200x600/public/2026-12/1920788.jpeg.webp?VersionId=0dkZpj4Yu5hAnp0iuh5qwgrjrQ9QEXmd",
@@ -6761,11 +6723,11 @@
    "ts": 1797894409000,
    "cat": "عالمي",
    "country": "الهند",
-   "score": 55.782522111111106,
+   "score": 55.23231738888889,
    "verifiedBy": [
     "BBC World"
    ],
-   "verifiedAt": 1797907864753,
+   "verifiedAt": 1797908765051,
    "matches": 1,
    "world": true,
    "realImg": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/e294/live/28ab1560-f857-11f1-8532-635291c868b6.jpg",
@@ -6774,7 +6736,7 @@
    "imgLicensed": false,
    "singleSource": true,
    "breaking": true,
-   "breakingSince": 1797907539193,
+   "breakingSince": 1797908765051,
    "numbersRemoved": [],
    "en": {
     "title": "Hydropower project threatens one of India's richest biodiversity hotspots",
@@ -6784,7 +6746,7 @@
    "ar": {
     "title": "يهدد مشروع الطاقة الكهرومائية واحدة من أغنى النقاط الساخنة للتنوع البيولوجي في الهند",
     "summary": "يثير الدفع نحو الطاقة النظيفة مخاوف بشأن مستقبل الغابات والمجتمعات في منطقة غاتس الغربية.",
-    "body": "براساد ديشموخ يحبس دموعه وهو يتفقد الغابة التي يتم إزالتها بالقرب من قريته في غرب الهند. وتوجد حوله آلاف من جذوع الأشجار المقطوعة، مع تحديد مئات الأشجار الأخرى لقطعها. وتقع قريته بالي، في ولاية ماهاراشترا، في منطقة غاتس الغربية الغنية بالتنوع البيولوجي. ويعتمد سكانها البالغ عددهم 1500 نسمة منذ فترة طويلة على الغابات المحيطة للحصول على الغذاء والوقود وسبل العيش. تقوم شركة الطاقة الهندية Torrent Power بإزالة جزء من الغابة لبناء منشأة للطاقة الكهرومائية للتخزين بالضخ. ويعمل هذا عن طريق استخدام الكهرباء الفائضة من الشبكة لضخ المياه من خزان أقل إلى خزان أعلى. وعندما يرتفع الطلب على الطاقة أو ينخفض ​​توليد الطاقة الشمسية وطاقة الرياح، يتم إطلاق المياه إلى أسفل التل من خلال التوربينات لتوليد الكهرباء. اشتدت المعارضة لمشروع صيدونجار-1، الذي سمي على اسم تلة قريبة، في أكتوبر/تشرين الأول عندما انتشرت مقاطع فيديو لقطع الأشجار. وفي 26 أكتوبر/تشرين الأول، أوقف ضابط الغابات سمير شيندي العمل. وقال لبي بي سي الماراثية إن ما يقرب من 2000 شجرة قد تم قطعها بالفعل. وقالت تورنت باور لبي بي سي ماراثي إنها حصلت على التصاريح اللازمة وستزرع 90 ألف شجرة في أماكن أخرى للتعويض عن الأشجار المقطوعة. لكن علماء البيئة يقولون إن المزارع الجديدة لا يمكن أن تحل محل الغابات القائمة. يسلط نزاع بالي الضوء على تحدي متزايد: إذ أن توجه الهند نحو الطاقة النظيفة يفرض ضغوطاً على أكثر مناطقها الطبيعية حساسية من الناحية البيئية. وقعت ولاية ماهاراشترا ما لا يقل عن 55 اتفاقية لمشاريع تخزين الضخ، والتي يقول رئيس الوزراء ديفيندرا فادنافيس إنها يمكن أن تجلب أكثر من أربعة تريليونات روبية من الاستثمار وتخلق 127000 فرصة عمل. ودافع فادنافيس عن التوسع قائلا إن مشاريع التخزين بالضخ توفر طاقة نظيفة وطاقة رخيصة خلال ذروة الطلب. وأشار إلى اعتماد الهند على البطاريات المستوردة والمخاوف بشأن النفايات الإلكترونية الخطرة. وقال إن مثل هذه المشاريع يمكن أن تستمر 80 عاما وتستخدم آلات هندية الصنع بالكامل. لكن تحليل بي بي سي الماراثى لـ 28 مشروعًا مقترحًا وجد أن 24 منها تقع في منطقة غاتس الغربية، بما في ذلك 10 في مناطق صنفتها الحكومة الهندية على أنها حساسة بيئيًا في مسودة خطتها الأخيرة لمنطقة غاتس الغربية. يتطلب تسعة عشر مشروعًا أكثر من 2135 هكتارًا (5276 فدانًا) من أراضي الغابات. وتقدر تقييمات الأثر التي أجريت لخمسة أشخاص فقط، بتكليف من المطورين، أنه يمكن قطع ما يقرب من 165 ألف شجرة. طلبت بي بي سي ماراثي إجابات من وزارات البيئة والطاقة المتجددة الهندية ومسؤولي الدولة بشأن اختيار الموقع وما إذا كان قد تم النظر في بدائل أقل حساسية من الناحية البيئية. لم يستجب أحد. وقال فادنافيس إنه لن تتم الموافقة على المشاريع إلا بعد استيفاء جميع المتطلبات القانونية. وأمرت حكومته منذ ذلك الحين بإجراء تحقيق في المخالفات المزعومة في الموافقة على مشروع تخزين الطاقة Adani Green Energy في تارالي، بالقرب من منطقتين محميتين للحياة البرية. وفي نوفمبر/تشرين الثاني، أوقف مسؤولو الغابات العمل، قائلين إن البناء بدأ دون الحصول على تصريح الحياة البرية المطلوب. وقالت شركة أداني لبي بي سي ماراثي إنها امتثلت للوائح، وتقدمت بطلب للحصول على تصريح للحياة البرية وأوقفت العمل طوعا، مضيفة أنها لم تتلق أي أمر بوقف العمل. وطلبت بي بي سي المهاراتية الحصول على رد جديد من عدني على المزاعم قيد التحقيق. تمتد منطقة غاتس الغربية الغنية بالتنوع البيولوجي على مسافة 1600 كيلومتر (994 ميلاً) على طول الساحل الغربي للهند، وتغذي الأنهار الرئيسية وأنواع الموانئ التي لا توجد في أي مكان آخر. كما أن منحدراتها الحادة تجعلها مثالية للتخزين بالضخ. ولدى الهند 10 مشاريع تشغيلية لتخزين الضخ و11 مشروعًا آخر قيد الإنشاء، وفقًا لهيئة الكهرباء المركزية. وقد حددت الحكومة 320 موقعًا محتملاً على مستوى البلاد. وفي بالي، تظهر وثائق التخليص البيئي أن مشروع تورنت باور الذي تبلغ طاقته 3000 ميجاوات سوف يشغل 377 هكتارا، أي أكثر من نصفها من أراضي الغابات. ومن المتوقع أن يتم قطع حوالي 48 ألف شجرة. \"في العادة، لا يسمح لنا مسؤولو الغابات حتى بقطع فرع. يتساءل فيجاي ديشموخ، أحد سكان بالي، \"كيف سمحوا بقطع مثل هذه المساحة الكبيرة من الغابات؟\". وقال شيندي، مسؤول الغابات في القسم، إنه تم اتباع الإجراءات اللازمة، في حين قالت تورنت باور إنها"
+    "body": "براساد ديشموخ يحبس دموعه وهو يتفقد الغابة التي يتم إزالتها بالقرب من قريته في غرب الهند. وتوجد حوله آلاف من جذوع الأشجار المقطوعة، مع تحديد مئات الأشجار الأخرى لقطعها. وتقع قريته بالي، في ولاية ماهاراشترا، في منطقة غاتس الغربية الغنية بالتنوع البيولوجي. ويعتمد سكانها البالغ عددهم 1500 نسمة منذ فترة طويلة على الغابات المحيطة للحصول على الغذاء والوقود وسبل العيش. تقوم شركة الطاقة الهندية Torrent Power بإزالة جزء من الغابة لبناء منشأة للطاقة الكهرومائية للتخزين بالضخ. ويعمل ذلك عن طريق استخدام الكهرباء الفائضة من الشبكة لضخ المياه من خزان منخفض إلى خزان أعلى. وعندما يرتفع الطلب على الطاقة أو ينخفض ​​توليد الطاقة الشمسية وطاقة الرياح، يتم إطلاق المياه إلى أسفل التل من خلال التوربينات لتوليد الكهرباء. اشتدت المعارضة لمشروع صيدونجار-1، الذي سمي على اسم تلة قريبة، في أكتوبر/تشرين الأول عندما انتشرت مقاطع فيديو لقطع الأشجار. وفي 26 أكتوبر/تشرين الأول، أوقف ضابط الغابات سمير شيندي العمل. وقال لبي بي سي الماراثية إن ما يقرب من 2000 شجرة قد تم قطعها بالفعل. وقالت تورنت باور لبي بي سي ماراثي إنها حصلت على التصاريح اللازمة وستزرع 90 ألف شجرة في أماكن أخرى للتعويض عن الأشجار المقطوعة. لكن علماء البيئة يقولون إن المزارع الجديدة لا يمكن أن تحل محل الغابات القائمة. يسلط نزاع بالي الضوء على تحدي متزايد: إذ أن توجه الهند نحو الطاقة النظيفة يفرض ضغوطاً على أكثر مناطقها الطبيعية حساسية من الناحية البيئية. وقعت ولاية ماهاراشترا ما لا يقل عن 55 اتفاقية لمشاريع تخزين الضخ، والتي يقول رئيس الوزراء ديفيندرا فادنافيس إنها يمكن أن تجلب أكثر من أربعة تريليونات روبية من الاستثمار وتخلق 127000 فرصة عمل. ودافع فادنافيس عن التوسع قائلا إن مشاريع التخزين بالضخ توفر طاقة نظيفة وطاقة رخيصة خلال ذروة الطلب. وأشار إلى اعتماد الهند على البطاريات المستوردة والمخاوف بشأن النفايات الإلكترونية الخطرة. وقال إن مثل هذه المشاريع يمكن أن تستمر 80 عاما وتستخدم آلات هندية الصنع بالكامل. لكن تحليل بي بي سي الماراثى لـ 28 مشروعًا مقترحًا وجد أن 24 منها تقع في منطقة غاتس الغربية، بما في ذلك 10 في مناطق صنفتها الحكومة الهندية على أنها حساسة بيئيًا في مسودة خطتها الأخيرة لمنطقة غاتس الغربية. يتطلب تسعة عشر مشروعًا أكثر من 2135 هكتارًا (5276 فدانًا) من أراضي الغابات. وتقدر تقييمات الأثر التي أجريت لخمسة أشخاص فقط، بتكليف من المطورين، أنه يمكن قطع ما يقرب من 165 ألف شجرة. طلبت بي بي سي ماراثي إجابات من وزارات البيئة والطاقة المتجددة الهندية ومسؤولي الدولة بشأن اختيار الموقع وما إذا كان قد تم النظر في بدائل أقل حساسية من الناحية البيئية. لم يستجب أحد. وقال فادنافيس إنه لن تتم الموافقة على المشاريع إلا بعد استيفاء جميع المتطلبات القانونية. وأمرت حكومته منذ ذلك الحين بإجراء تحقيق في المخالفات المزعومة في الموافقة على مشروع تخزين الطاقة Adani Green Energy في تارالي، بالقرب من منطقتين محميتين للحياة البرية. وفي نوفمبر/تشرين الثاني، أوقف مسؤولو الغابات العمل، قائلين إن البناء بدأ دون الحصول على تصريح الحياة البرية المطلوب. وقالت شركة أداني لبي بي سي ماراثي إنها امتثلت للوائح، وتقدمت بطلب للحصول على تصريح للحياة البرية وأوقفت العمل طوعا، مضيفة أنها لم تتلق أي أمر بوقف العمل. وطلبت بي بي سي المهاراتية الحصول على رد جديد من عدني على المزاعم قيد التحقيق. تمتد منطقة غاتس الغربية الغنية بالتنوع البيولوجي على مسافة 1600 كيلومتر (994 ميلاً) على طول الساحل الغربي للهند، وتغذي الأنهار الرئيسية وأنواع الموانئ التي لا توجد في أي مكان آخر. كما أن منحدراتها الحادة تجعلها مثالية للتخزين بالضخ. ولدى الهند 10 مشاريع تشغيلية لتخزين الضخ و11 مشروعًا آخر قيد الإنشاء، وفقًا لهيئة الكهرباء المركزية. وقد حددت الحكومة 320 موقعًا محتملاً على مستوى البلاد. وفي بالي، تظهر وثائق التخليص البيئي أن مشروع تورنت باور الذي تبلغ طاقته 3000 ميجاوات سوف يشغل 377 هكتارا، أي أكثر من نصفها من أراضي الغابات. ومن المتوقع أن يتم قطع حوالي 48 ألف شجرة. \"في العادة، لا يسمح لنا مسؤولو الغابات حتى بقطع فرع. يتساءل فيجاي ديشموخ، أحد سكان بالي، \"كيف سمحوا بقطع مثل هذه المساحة الكبيرة من الغابات؟\". وقال شيندي، مسؤول الغابات في القسم، إنه تم اتباع الإجراءات اللازمة، في حين قالت تورنت باور إنها"
    }
   }
  },
@@ -6801,11 +6763,11 @@
    "ts": 1797894167000,
    "cat": "تكنولوجيا",
    "country": "كندا",
-   "score": 55.268553222222224,
+   "score": 55.0844285,
    "verifiedBy": [
     "BBC World"
    ],
-   "verifiedAt": 1797908463719,
+   "verifiedAt": 1797908765051,
    "matches": 1,
    "world": true,
    "realImg": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/e7f6/live/171e98a0-fd78-11f1-bba7-8df62552dfa9.jpg",
@@ -6824,7 +6786,7 @@
    "ar": {
     "title": "لماذا تطلب كندا من مواطنيها الاحتفاظ بالنقود في متناول اليد؟",
     "summary": "أثارت المبادئ التوجيهية الجديدة للتأهب للهجمات الإلكترونية في كندا نقاشًا حول أفضل السبل للاستعداد للهجمات المحتملة التي تدعم الذكاء الاصطناعي.",
-    "body": "تسعى كندا جاهدة لطمأنة مواطنيها بأن ودائعهم المصرفية آمنة وسط مخاوف أوسع نطاقًا بشأن الهجمات الإلكترونية المدعومة بالذكاء الاصطناعي على المؤسسات المالية. يأتي ذلك بعد تحذير أصدرته الأسبوع الماضي مؤسسة تأمين الودائع الكندية (CDIC)، وهي شركة حكومية تحمي المدخرات حتى حد محدد في حالة فشل أحد البنوك، بأن تأمينها لا يغطي الخسائر الناتجة عن الاحتيال أو السرقة أو الهجوم السيبراني. وكتب على وسائل التواصل الاجتماعي: \"الحكومة تقف بالكامل وراء ودائعكم وتدعم المؤسسات والهيئات التنظيمية التي تحمي من الهجمات السيبرانية على أموالكم التي كسبتها بشق الأنفس\". كندا هي أحدث دولة تطلب من مواطنيها الاستعداد في حالة الطوارئ، بما في ذلك أي هجوم إلكتروني كبير. إليكم ما تقوله الحكومة، ولماذا تتزايد المخاوف من الهجمات السيبرانية على البنوك وغيرها من البنية التحتية الحيوية. أصدرت أوتاوا هذا الشهر قائمة مرجعية لمساعدة الأسر على الاستعداد لانقطاع الخدمة الرقمية لفترة طويلة، بما في ذلك النصيحة بالاحتفاظ ببعض النقود في متناول اليد. وبينما أكد رئيس الوزراء مارك كارني على أهمية الاستعداد لحالات الطوارئ مثل الكوارث الطبيعية وحرائق الغابات، حذر من أن كندا يجب أن تواجه أيضًا تحديًا جديدًا: الهجمات السيبرانية التي يمكن أن تكشف مدى اعتماد الناس على التكنولوجيا. وقال كارني الأسبوع الماضي: \"هناك احتمالات لإغلاق المراكز الحضرية وغيرها لفترة من الوقت بسبب الهجمات الإلكترونية\". يتضمن التوجيه نصائح للأمان الرقمي، مثل استخدام كلمات مرور قوية، وتمكين المصادقة متعددة العوامل للحسابات الرئيسية، والاحتفاظ بالسجلات الحيوية في متناول اليد، وتدوين أرقام الهواتف المهمة. وتنصح الحكومة الأسر بالاتفاق على مكان للاجتماع في حالة تعطيل الهواتف، والحذر من مكالمات الاحتيال ومحاولات التصيد التي تدعم الذكاء الاصطناعي. كما يُطلب من المواطنين الاحتفاظ \"بمبلغ متواضع\" من النقد في حالة عدم قدرتهم على الوصول إلى حساباتهم المصرفية لفترة من الوقت. لقد دق كارني ناقوس الخطر من أن التقدم السريع في الذكاء الاصطناعي يمكن أن يشكل خطرًا أمنيًا كبيرًا. وفي قمة مجموعة العشرين الأخيرة في فلوريدا، حث الدول على العمل بشكل تعاوني لمعالجة التهديد. تقترح أوتاوا إنشاء مجلس دولي معني بالاستقرار التكنولوجي. وحتى الآن، لم يتم إنشاء مثل هذه الهيئة، على الرغم من أن دولًا أخرى، بما في ذلك فرنسا والمملكة المتحدة، أثارت أيضًا مخاوف مماثلة. وفي الولايات المتحدة، حذر قادة التكنولوجيا ومسؤولو الأمن من أن الذكاء الاصطناعي يجعل شن الهجمات أسهل وأسرع، ودعوا إلى معايير تشفير أقوى. وكندا ليست استثناء عندما يتعلق الأمر بارتفاع الحوادث السيبرانية المدعومة بالذكاء الاصطناعي، والتي يقدر كارني أنها زادت \"ربما عشرة أضعاف\" في جميع أنحاء العالم في الأشهر الأخيرة. في وقت سابق من هذا الشهر، كشفت الحكومة الفيدرالية أنها كانت هدفًا لاختراق إلكتروني مدعوم بالذكاء الاصطناعي تمكن من الوصول إلى ما يقرب من 125000 ملف من نظام مراقبة الصادرات الكندي، المعروف باسم Nexcol، الذي يدير تصاريح وشهادات التصدير. تعرضت Interac، وهي شبكة دفع كندية تتعامل مع معاملات الخصم والتحويل الإلكتروني، لهجوم إلكتروني في أواخر نوفمبر. وأكدت الشركة للمستخدمين الخارجيين أن التأثير كان ضئيلًا وأنه تم احتواء الاختراق خلال 24 ساعة. وقالت مقاطعة ألبرتا، يوم السبت، إنها تعتقد أن 350 ألفًا من سكانها ربما تأثروا بالهجوم الأخير على الأنظمة الحكومية. وقالت المقاطعة إن المتسللين ربما تمكنوا من الوصول إلى أسماء الأشخاص وتواريخ ميلادهم وعناوينهم وأرقام الرعاية الصحية والتأمين الاجتماعي. وقالت رئيسة وزراء ألبرتا دانييل سميث إن حكومتها ستتصل بالمتضررين وتعرض عليهم مراقبة الائتمان للمساعدة في منع استخدام بياناتهم للحصول على قروض بطريقة احتيالية. وقالت: \"هذا هو الخطر الأكبر هنا\". \"الهدف هو تنسيق كيفية استجابتنا للمخاطر التكنولوجية الجديدة على نطاق دولي.\"\nويقول تشارلز فينلي، خبير الأمن السيبراني في جامعة تورونتو ميتروبوليتان، إن المخاوف بشأن بيئة التهديد السيبراني \"الخطيرة للغاية\" لها ما يبررها، ولكن من غير المرجح أن يحدث فشل البنوك على نطاق واسع. \"إن النظام المالي الكندي من بين هذه الأنظمة"
+    "body": "تسعى كندا جاهدة لطمأنة مواطنيها بأن ودائعهم المصرفية آمنة وسط مخاوف أوسع نطاقًا بشأن الهجمات الإلكترونية المدعومة بالذكاء الاصطناعي على المؤسسات المالية. يأتي ذلك بعد تحذير أصدرته الأسبوع الماضي مؤسسة تأمين الودائع الكندية (CDIC)، وهي شركة حكومية تحمي المدخرات حتى حد محدد في حالة فشل أحد البنوك، بأن تأمينها لا يغطي الخسائر الناتجة عن الاحتيال أو السرقة أو الهجوم السيبراني. وكتب على وسائل التواصل الاجتماعي: \"الحكومة تقف بالكامل وراء ودائعكم وتدعم المؤسسات والهيئات التنظيمية التي تحمي من الهجمات السيبرانية على أموالكم التي كسبتها بشق الأنفس\". كندا هي أحدث دولة تطلب من مواطنيها الاستعداد في حالة الطوارئ، بما في ذلك أي هجوم إلكتروني كبير. إليكم ما تقوله الحكومة، ولماذا تتزايد المخاوف من الهجمات السيبرانية على البنوك وغيرها من البنية التحتية الحيوية. أصدرت أوتاوا هذا الشهر قائمة مرجعية لمساعدة الأسر على الاستعداد لانقطاع الخدمة الرقمية لفترة طويلة، بما في ذلك النصيحة بالاحتفاظ ببعض النقود في متناول اليد. وبينما أكد رئيس الوزراء مارك كارني على أهمية الاستعداد لحالات الطوارئ مثل الكوارث الطبيعية وحرائق الغابات، حذر من أن كندا يجب أن تواجه أيضًا تحديًا جديدًا: الهجمات السيبرانية التي يمكن أن تكشف مدى اعتماد الناس على التكنولوجيا. وقال كارني الأسبوع الماضي: \"هناك احتمالات لإغلاق المراكز الحضرية وغيرها لفترة من الوقت بسبب الهجمات الإلكترونية\". يتضمن التوجيه نصائح للأمان الرقمي، مثل استخدام كلمات مرور قوية، وتمكين المصادقة متعددة العوامل للحسابات الرئيسية، والاحتفاظ بالسجلات الحيوية في متناول اليد، وتدوين أرقام الهواتف المهمة. وتنصح الحكومة الأسر بالاتفاق على مكان للاجتماع في حالة تعطيل الهواتف، والحذر من مكالمات الاحتيال ومحاولات التصيد التي تدعم الذكاء الاصطناعي. كما يُطلب من المواطنين الاحتفاظ \"بمبلغ متواضع\" من النقد في حالة عدم قدرتهم على الوصول إلى حساباتهم المصرفية لفترة من الوقت. لقد دق كارني ناقوس الخطر من أن التقدم السريع في الذكاء الاصطناعي يمكن أن يشكل خطرًا أمنيًا كبيرًا. وفي قمة مجموعة العشرين الأخيرة في فلوريدا، حث الدول على العمل بشكل تعاوني لمعالجة التهديد. تقترح أوتاوا إنشاء مجلس دولي معني بالاستقرار التكنولوجي. وحتى الآن، لم يتم إنشاء مثل هذه الهيئة، على الرغم من أن دولًا أخرى، بما في ذلك فرنسا والمملكة المتحدة، أثارت أيضًا مخاوف مماثلة. وفي الولايات المتحدة، حذر قادة التكنولوجيا ومسؤولو الأمن من أن الذكاء الاصطناعي يجعل شن الهجمات أسهل وأسرع، ودعوا إلى معايير تشفير أقوى. وكندا ليست استثناء عندما يتعلق الأمر بارتفاع الحوادث السيبرانية المدعومة بالذكاء الاصطناعي، والتي يقدر كارني أنها زادت \"ربما عشرة أضعاف\" في جميع أنحاء العالم في الأشهر الأخيرة. في وقت سابق من هذا الشهر، كشفت الحكومة الفيدرالية أنها كانت هدفًا لاختراق إلكتروني مدعوم بالذكاء الاصطناعي تمكن من الوصول إلى ما يقرب من 125000 ملف من نظام مراقبة الصادرات الكندي، المعروف باسم Nexcol، الذي يدير تصاريح وشهادات التصدير. تعرضت Interac، وهي شبكة دفع كندية تتعامل مع معاملات الخصم والتحويل الإلكتروني، لهجوم إلكتروني في أواخر نوفمبر. وأكدت الشركة للمستخدمين الخارجيين أن التأثير كان ضئيلًا وأنه تم احتواء الاختراق خلال 24 ساعة. وقالت مقاطعة ألبرتا، يوم السبت، إنها تعتقد أن 350 ألفًا من سكانها ربما تأثروا بالهجوم الأخير على الأنظمة الحكومية. وقالت المقاطعة إن المتسللين ربما تمكنوا من الوصول إلى أسماء الأشخاص وتواريخ ميلادهم وعناوينهم وأرقام الرعاية الصحية والتأمين الاجتماعي. وقالت رئيسة وزراء ألبرتا دانييل سميث إن حكومتها ستتصل بالمتضررين وتعرض عليهم مراقبة الائتمان للمساعدة في منع استخدام بياناتهم للحصول على قروض بطريقة احتيالية. وقالت: \"هذا هو الخطر الأكبر هنا\". \"الهدف هو تنسيق كيفية استجابتنا للمخاطر التكنولوجية الجديدة على نطاق دولي.\"\nويقول تشارلز فينلي، خبير الأمن السيبراني في جامعة تورونتو ميتروبوليتان، إن المخاوف بشأن بيئة التهديد السيبراني \"الخطيرة للغاية\" لها ما يبررها، ولكن من غير المرجح حدوث فشل واسع النطاق في البنوك. \"النظام المالي الكندي هو من بين هذه الأنظمة"
    }
   }
  },
@@ -6841,12 +6803,12 @@
    "ts": 1797894752000,
    "cat": "رياضة",
    "country": "",
-   "score": 37.626053222222225,
+   "score": 37.4419285,
    "verifiedBy": [
     "سكاي نيوز عربية",
     "عربي21"
    ],
-   "verifiedAt": 1797908463721,
+   "verifiedAt": 1797908765053,
    "matches": 4,
    "world": false,
    "realImg": "https://www.skynewsarabia.com/images/v1/2026/12/22/1912782/1200/630/1-1912782.jpg",
@@ -7007,12 +6969,12 @@
    "ts": 1797853382000,
    "cat": "فن",
    "country": "",
-   "score": 46.261152833333334,
+   "score": 45.16026183333333,
    "verifiedBy": [
     "المصري اليوم",
     "الشرق الأوسط"
    ],
-   "verifiedAt": 1797906963878,
+   "verifiedAt": 1797908765052,
    "matches": 2,
    "world": false,
    "realImg": "https://mediaaws-live.almasryalyoum.com/almasryalyoum/uploads/images/2026/12/21/2183114.webp",
@@ -7091,12 +7053,12 @@
    "ts": 1797896810000,
    "cat": "سياسة",
    "country": "إيران",
-   "score": 58.88371988888889,
+   "score": 58.69959516666667,
    "verifiedBy": [
     "القدس العربي دولي",
     "سكاي نيوز عربية"
    ],
-   "verifiedAt": 1797908463718,
+   "verifiedAt": 1797908765050,
    "matches": 2,
    "world": true,
    "realImg": "https://cdn.alquds.com/uploads/a87ce830ccd9621e8a07c0e2f48a4395.jpg",
@@ -7374,12 +7336,12 @@
    "ts": 1797898243000,
    "cat": "سياسة",
    "country": "إسرائيل",
-   "score": 59.75944211111111,
+   "score": 59.57531738888889,
    "verifiedBy": [
     "عربي21",
     "سكاي نيوز عربية"
    ],
-   "verifiedAt": 1797908463718,
+   "verifiedAt": 1797908765050,
    "matches": 2,
    "world": true,
    "realImg": "",
@@ -7497,11 +7459,11 @@
    "ts": 1797898939000,
    "cat": "تكنولوجيا",
    "country": "أمريكا",
-   "score": 56.18477544444444,
+   "score": 56.00065072222222,
    "verifiedBy": [
     "France 24 English"
    ],
-   "verifiedAt": 1797908463719,
+   "verifiedAt": 1797908765051,
    "matches": 2,
    "world": true,
    "realImg": "https://s.france24.com/media/display/2f8d8b48-de93-11f1-a9de-29048b396e03/w:1280/p:16x9/2026-11-12T102421Z-1209333075-RC2KYNAHC9BM-RTRMADP-3-NVIDIA-PROBE-CHINA-CHIPS.jpg",
@@ -7520,7 +7482,7 @@
    "ar": {
     "title": "المشرعون الأمريكيون يوافقون على مشروع قانون يشدد صادرات رقائق الذكاء الاصطناعي إلى الصين",
     "summary": "وافق مجلس النواب الأمريكي بالإجماع على تشريع يشدد الضوابط على صادرات رقائق أشباه الموصلات المتقدمة إلى الصين، مما دفع بكين إلى التهديد باتخاذ إجراءات انتقامية والاتحاد الأوروبي للتحذير من فرض قيود على حلفاء الولايات المتحدة.",
-    "body": "أقر المشرعون الأمريكيون بالإجماع يوم الاثنين مشروع قانون رئيسي يهدف إلى تشديد ضوابط التصدير على رقائق أشباه الموصلات الحيوية لتكنولوجيا الذكاء الاصطناعي، فيما تعهدت بكين باتخاذ \"إجراءات حازمة\" إذا أصبح التشريع قانونا. وتأتي ضوابط التصدير في أعقاب فضيحة في شركة Nvidia العملاقة للذكاء الاصطناعي بعد أن كان مديرها التنفيذي على علاقة غرامية مع امرأة متهمة بأنها جاسوسة صينية تحايلت على حظر التصدير الحالي. وفي قاعة مجلس النواب، قال المشرعون إن إقرار الإجراء الجديد – وهو مزيج من ثلاثة مشاريع قوانين – كان حاسما للحفاظ على صدارة واشنطن في سباق التكنولوجيا. وقال بريان ماست، رئيس لجنة الشؤون الخارجية بمجلس النواب: \"أنا شخصياً أعتقد أن هذا العقد وهذا القرن سيتم تأطيرهما على أنهما الولايات المتحدة الأمريكية في مواجهة الصين. هذه هي مخاطر ما يحدث\". وأثار التشريع، الذي قد يؤدي إلى تجدد التوترات التجارية بين أكبر اقتصادين في العالم، مخاوف بين حلفاء واشنطن الذين قد يتأثرون بالقيود المقترحة. وقد سلطت الفضيحة في نفيديا الضوء على مسألة التحويل المحتمل للرقائق المتطورة إلى الصين. ودافع الرئيس الأمريكي بقوة عن شركتي Nvidia وHuang، اللتين طالما دافعتا عن فتح صادرات الرقائق إلى الصين. وقال المتحدث باسم وزارة الخارجية قوه جيا كون قبل تصويت مجلس النواب على التشريع إن بكين تعارض قيام الولايات المتحدة \"بتوسيع مفهوم الأمن القومي وإساءة استخدام ضوابط التصدير وفرضها التعسفي لعقوبات غير قانونية\". وقال قوه في مؤتمر صحفي دوري في بكين: \"ستتخذ الصين إجراءات حازمة لحماية سيادتها وأمنها ومصالحها التنموية بقوة، ولحماية الحقوق والمصالح المشروعة للشركات الصينية\". وحث واشنطن على \"التوقف عن تسييس القضايا الاقتصادية والتجارية واستخدامها كسلاح، وخلق بيئة مواتية للتعاون الاقتصادي والتجاري بين الصين والولايات المتحدة\".\nومن شأن أحد مشاريع القوانين، وهو قانون أمن الرقائق، إنشاء آلية للتحقق من موقع الرقائق المخصصة للتصدير. وسيتطلب الأمر أيضًا من مصدري الرقائق المعتمدين الإبلاغ عن أي تحويل مشتبه به. وقال السيناتور الجمهوري توم كوتون، الذي رعى مشروع القانون، يوم الأحد الماضي: \"إن جهود الصين الشيوعية لشراء وتهريب وسرقة ونسخ تقنياتنا المتطورة تشكل تهديدًا مباشرًا للأمن القومي الأمريكي والميزة التكنولوجية طويلة المدى\". ومن شأن مشروع القانون الثاني، قانون مراقبة الذكاء الاصطناعي، أن يمنح الكونجرس قدرًا أكبر من الإشراف على قرارات وزارة التجارة الأمريكية بشأن صادرات الرقائق. أما القانون الثالث، وهو قانون ماتش، فيسعى إلى فرض قيود تصدير مماثلة على حلفاء الولايات المتحدة، وخاصة على الشحنات إلى الصين. وإذا فشل هؤلاء الحلفاء في الامتثال، فقد يواجهون هم أنفسهم صعوبات في استيراد الرقائق الأمريكية. ويعارض الاتحاد الأوروبي، وهولندا على وجه الخصوص، هذا الإجراء بشدة. وبعد وقت قصير من تصويت يوم الاثنين، انتقدت رئيسة الاتحاد الأوروبي أورسولا فون دير لاين التشريع، قائلة إن الخطوة \"من شأنها أن تفرض إجراءات مراقبة الصادرات خارج الحدود الإقليمية\". حتى على أقرب شركائها (الولايات المتحدة)\".\n\"قبل أن يدخل القانون حيز التنفيذ، هناك فرصة سانحة أمام الاتحاد الأوروبي والولايات المتحدة لإيجاد أرضية مشتركة. ندعو شركاءنا الأميركيين إلى اغتنام هذه الفرصة\".\nووصف رئيس الوزراء الهولندي روب جيتن قانون MATCH بأنه \"غير ضروري\" في بيان صدر في وقت متأخر من يوم الاثنين، محذرًا من أنه يخاطر بإلحاق ضرر مالي بالمستهلكين والصناعة من خلال \"تعطيل سلاسل القيمة العالمية، مما يؤدي إلى زيادات غير ضرورية في الأسعار\".\nتعد شركة التكنولوجيا الهولندية العملاقة ASML لاعبًا رئيسيًا في إنتاج الرقائق العالمي وستتأثر بشكل كبير بالتشريع. لم يتم العثور على الصفحة المحتوى الذي طلبته غير موجود أو لم يعد متاحًا."
+    "body": "أقر المشرعون الأمريكيون بالإجماع يوم الاثنين مشروع قانون رئيسي يهدف إلى تشديد ضوابط التصدير على رقائق أشباه الموصلات الحيوية لتكنولوجيا الذكاء الاصطناعي، فيما تعهدت بكين باتخاذ \"إجراءات حازمة\" إذا أصبح التشريع قانونا. وتأتي ضوابط التصدير في أعقاب فضيحة في شركة Nvidia العملاقة للذكاء الاصطناعي بعد أن كان مديرها التنفيذي على علاقة غرامية مع امرأة متهمة بأنها جاسوسة صينية تحايلت على حظر التصدير الحالي. وفي قاعة مجلس النواب، قال المشرعون إن إقرار الإجراء الجديد – وهو مزيج من ثلاثة مشاريع قوانين – كان حاسما للحفاظ على صدارة واشنطن في سباق التكنولوجيا. وقال بريان ماست، رئيس لجنة الشؤون الخارجية بمجلس النواب: \"أنا شخصياً أعتقد أن هذا العقد وهذا القرن سيتم تأطيرهما على أنهما الولايات المتحدة الأمريكية في مواجهة الصين. هذه هي مخاطر ما يحدث\". وأثار التشريع، الذي قد يؤدي إلى تجدد التوترات التجارية بين أكبر اقتصادين في العالم، مخاوف بين حلفاء واشنطن الذين قد يتأثرون بالقيود المقترحة. سلطت الفضيحة التي حدثت في شركة Nvidia الضوء على مسألة التحويل المحتمل للرقائق المتطورة إلى الصين. ودافع الرئيس الأمريكي بقوة عن شركتي Nvidia وHuang، اللتين طالما دافعتا عن فتح صادرات الرقائق إلى الصين. وقال المتحدث باسم وزارة الخارجية قوه جيا كون قبل تصويت مجلس النواب على التشريع إن بكين تعارض قيام الولايات المتحدة \"بتوسيع مفهوم الأمن القومي وإساءة استخدام ضوابط التصدير وفرضها التعسفي لعقوبات غير قانونية\". وقال قوه في مؤتمر صحفي دوري في بكين: \"ستتخذ الصين إجراءات حازمة لحماية سيادتها وأمنها ومصالحها التنموية بقوة، ولحماية الحقوق والمصالح المشروعة للشركات الصينية\". وحث واشنطن على \"التوقف عن تسييس القضايا الاقتصادية والتجارية واستخدامها كسلاح، وخلق بيئة مواتية للتعاون الاقتصادي والتجاري بين الصين والولايات المتحدة\".\nومن شأن أحد مشاريع القوانين، وهو قانون أمن الرقائق، إنشاء آلية للتحقق من موقع الرقائق المخصصة للتصدير. وسيتطلب الأمر أيضًا من مصدري الرقائق المعتمدين الإبلاغ عن أي تحويل مشتبه به. وقال السيناتور الجمهوري توم كوتون، الذي رعى مشروع القانون، يوم الأحد الماضي: \"إن جهود الصين الشيوعية لشراء وتهريب وسرقة ونسخ تقنياتنا المتطورة تشكل تهديدًا مباشرًا للأمن القومي الأمريكي والميزة التكنولوجية طويلة المدى\". ومن شأن مشروع القانون الثاني، قانون مراقبة الذكاء الاصطناعي، أن يمنح الكونجرس قدرًا أكبر من الإشراف على قرارات وزارة التجارة الأمريكية بشأن صادرات الرقائق. أما القانون الثالث، وهو قانون ماتش، فيسعى إلى فرض قيود تصدير مماثلة على حلفاء الولايات المتحدة، وخاصة على الشحنات إلى الصين. وإذا فشل هؤلاء الحلفاء في الامتثال، فقد يواجهون هم أنفسهم صعوبات في استيراد الرقائق الأمريكية. ويعارض الاتحاد الأوروبي، وهولندا على وجه الخصوص، هذا الإجراء بشدة. وبعد وقت قصير من تصويت يوم الاثنين، انتقدت رئيسة الاتحاد الأوروبي أورسولا فون دير لاين التشريع، قائلة إن الخطوة \"من شأنها أن تفرض إجراءات مراقبة الصادرات خارج الحدود الإقليمية\". حتى على أقرب شركائها (الولايات المتحدة)\".\n\"قبل أن يدخل القانون حيز التنفيذ، هناك فرصة سانحة أمام الاتحاد الأوروبي والولايات المتحدة لإيجاد أرضية مشتركة. ندعو شركاءنا الأميركيين إلى اغتنام هذه الفرصة\".\nووصف رئيس الوزراء الهولندي روب جيتن قانون MATCH بأنه \"غير ضروري\" في بيان صدر في وقت متأخر من يوم الاثنين، محذرًا من أنه يخاطر بإلحاق ضرر مالي بالمستهلكين والصناعة من خلال \"تعطيل سلاسل القيمة العالمية، مما يؤدي إلى زيادات غير ضرورية في الأسعار\".\nتعد شركة التكنولوجيا الهولندية العملاقة ASML لاعبًا رئيسيًا في إنتاج الرقائق العالمي وستتأثر بشكل كبير بالتشريع. لم يتم العثور على الصفحة المحتوى الذي طلبته غير موجود أو لم يعد متاحًا."
    }
   }
  },
@@ -7537,11 +7499,11 @@
    "ts": 1797894486000,
    "cat": "عربي",
    "country": "",
-   "score": 51.46349766666667,
+   "score": 51.27937294444445,
    "verifiedBy": [
     "الشرق الأوسط"
    ],
-   "verifiedAt": 1797908463719,
+   "verifiedAt": 1797908765051,
    "matches": 1,
    "world": false,
    "realImg": "https://static.srpcdigital.com/styles/1200x600/public/2026-12/1920787.jpeg.webp?VersionId=PP8m_sbX1FeFGcAKZZQVHHYl54Jdsdl_",
@@ -7580,12 +7542,12 @@
    "ts": 1797865180000,
    "cat": "اقتصاد",
    "country": "",
-   "score": 39.55427544444444,
+   "score": 39.37015072222222,
    "verifiedBy": [
     "الشرق الأوسط",
     "الرؤية عمان"
    ],
-   "verifiedAt": 1797908463721,
+   "verifiedAt": 1797908765053,
    "matches": 2,
    "world": false,
    "realImg": "https://static.srpcdigital.com/styles/1200x600/public/2026-12/1920193.jpeg.webp?VersionId=d0fyY0PisacFY2FOF1t3Mmj891A05pJH",
@@ -7621,12 +7583,12 @@
    "ts": 1797899580000,
    "cat": "عربي",
    "country": "سوريا",
-   "score": 73.57649766666667,
+   "score": 73.39237294444445,
    "verifiedBy": [
     "CNN عربي",
     "القدس العربي دولي"
    ],
-   "verifiedAt": 1797908463716,
+   "verifiedAt": 1797908765048,
    "matches": 3,
    "world": true,
    "realImg": "https://media.cnn.com/api/v1/images/stellar/prod/353348.jpg?c=16x9&q=w_800,c_fill",
@@ -7952,12 +7914,12 @@
    "ts": 1797899804000,
    "cat": "سياسة",
    "country": "المغرب",
-   "score": 60.71338655555556,
+   "score": 60.52926183333334,
    "verifiedBy": [
     "القدس العربي دولي",
     "الجزيرة نت"
    ],
-   "verifiedAt": 1797908463718,
+   "verifiedAt": 1797908765050,
    "matches": 2,
    "world": true,
    "realImg": "https://cdn.alquds.com/uploads/5cc6d7a1e7e514005d43c5c04556c8e3.jpg",
@@ -8077,12 +8039,12 @@
    "ts": 1797856404000,
    "cat": "اقتصاد",
    "country": "",
-   "score": 34.19116433333333,
+   "score": 34.00703961111111,
    "verifiedBy": [
     "الشرق الأوسط",
     "الأناضول"
    ],
-   "verifiedAt": 1797908463722,
+   "verifiedAt": 1797908765054,
    "matches": 2,
    "world": false,
    "realImg": "https://static.srpcdigital.com/styles/1200x600/public/2026-12/1919965.jpeg.webp?VersionId=L6CoYoMWpcsJf2AvMmfmj83OmCuGAUWx",
@@ -8160,13 +8122,13 @@
    "ts": 1797902797000,
    "cat": "سياسة",
    "country": "لبنان",
-   "score": 62.542442111111114,
+   "score": 62.35831738888889,
    "verifiedBy": [
     "عربي21",
     "سكاي نيوز عربية",
     "الشرق الأوسط"
    ],
-   "verifiedAt": 1797908463718,
+   "verifiedAt": 1797908765050,
    "matches": 3,
    "world": true,
    "realImg": "",
@@ -8363,12 +8325,12 @@
    "ts": 1797899313000,
    "cat": "سياسة",
    "country": "أمريكا",
-   "score": 60.413331,
+   "score": 60.22920627777778,
    "verifiedBy": [
     "القدس العربي",
     "عربي21"
    ],
-   "verifiedAt": 1797908463718,
+   "verifiedAt": 1797908765050,
    "matches": 2,
    "world": true,
    "realImg": "https://www.alquds.co.uk/wp-content/uploads/2026/12/1-82-730x438-2.jpg",
@@ -8447,11 +8409,11 @@
    "ts": 1797893723000,
    "cat": "سياسة",
    "country": "",
-   "score": 57.997219888888885,
+   "score": 57.81309516666667,
    "verifiedBy": [
     "الجزيرة نت"
    ],
-   "verifiedAt": 1797908463718,
+   "verifiedAt": 1797908765050,
    "matches": 1,
    "world": false,
    "realImg": "https://www.aljazeera.net/wp-content/uploads/2026/05/reuters_69fc510a-1778143498.jpg?resize=1200%2C675",
@@ -8472,7 +8434,7 @@
    "en": {
     "title": "“Christ” and a torrent of threats... Trump’s tumultuous year on Truth Social",
     "summary": "A Guardian report monitored Trump's activity on Truth Social during the period, where thousands of posts mixed military threats, political and personal attacks, and images generated by artificial intelligence, in a scene that reflects a controversial style of governance.",
-    "body": "US President Donald Trump transformed thousands of his posts on the Truth Social platform throughout 2026 into a mixture of military threats, personal attacks, artificial intelligence-generated images, and controversial political claims, a mixture that paints a turbulent picture of a government in which presidential communication intersects with digital provocation. Trump began the year by escalating his rhetoric regarding the island of Greenland, considering American control of it a necessity for national and global security. He posted private messages he received from French President Emmanuel Macron, then shared an AI-generated photo showing him with his deputy and foreign minister raising the American flag over the island. He also defended an immigration officer who killed American citizen Renee Nicole Goode, accusing the victim of trying to run him over, based on an edited and misleading video clip. Trump sparked widespread anger after he posted a clip depicting former President Barack Obama and his wife, Michelle, in the form of two monkeys. He later deleted the post, placing responsibility on an employee. In the same month, he announced the start of American military operations against Iran, and published a video speech in which he announced the start of the confrontation, before confirming the killing of Iranian guide Ali Khamenei. Trump claimed that the United States had destroyed Iran's entire military capabilities, then threatened to target power plants if Tehran did not open the Strait of Hormuz. He used direct escalatory language, concluding his threat with his usual phrase: Thank you for your interest in this matter. He also celebrated the death of former FBI Director Robert Mueller, who led the investigation into Russian interference in the US elections. The escalation reached an unprecedented level when Trump threatened to destroy Iranian civilization, saying that an entire civilization might be destroyed. The post raised concerns about his mental competency and prompted lawmakers to demand a comprehensive medical and psychological evaluation. He also attacked Pope Leo Trump renewed his talk about annexing Canada, and shared content depicting the character Naruto from the world of Japanese cartoons. He also entered into an argument with Italian Prime Minister Giorgia Meloni, accusing her of seeking to gain his popularity. He continued his attack on Meloni, and posted a picture of her looking at him with admiration. He also announced the end of the ceasefire with Iran, and launched a new attack on its leadership, before publishing 35 publications within 90 minutes that dealt with the elections, the Nobel Prize, and the Strait of Hormuz. His accounts were filled with artificial intelligence-generated images showing him as Elvis Presley, and others grouping him with aliens and the first American president, George Washington. He went further by announcing that Lake Ontario would be renamed \"Lake America,\" before issuing an executive order to do so. He continued to post strange pictures, including one that gathered him with frightening actors and robots, and another declaring that the moon belongs to the United States, in a continuous display of his political and digital imagination. Trump called for replacing the term artificial intelligence with the term “superintelligence,” and considered those who disagreed with it as enemies. He also posted a shocking clip of a tiger attacking a British young man, then a fake video showing him wrestling with the animal. After the Republicans lost the midterm elections, Trump justified the defeat by saying that he was not a candidate on the ballot. Then he questioned the integrity of the elections, and posted a photo of himself with Russian President Vladimir Putin, before sending a hostile Thanksgiving greeting. As the countdown to the end of the year began, Trump attacked the Federal Reserve because of its refusal to lower interest rates, and continued to publish pictures glorifying his achievements and projects, which made Truth Social appear to be an extension of his political struggles and showmanship, rather than an official channel for presidential communication."
+    "body": "US President Donald Trump transformed thousands of his posts on the Truth Social platform throughout 2026 into a mixture of military threats, personal attacks, artificial intelligence-generated images, and controversial political claims, a mixture that paints a turbulent picture of a government in which presidential communication intersects with digital provocation. Trump began the year by escalating his rhetoric regarding the island of Greenland, considering American control of it a necessity for national and global security. He posted private messages he received from French President Emmanuel Macron, then shared an AI-generated photo showing him with his deputy and foreign minister raising the American flag over the island. He also defended an immigration officer who killed American citizen Renee Nicole Goode, accusing the victim of trying to run him over, based on an edited and misleading video clip. Trump sparked widespread anger after he posted a clip depicting former President Barack Obama and his wife, Michelle, in the form of two monkeys. He later deleted the post, placing responsibility on an employee. In the same month, he announced the start of American military operations against Iran, and published a video speech in which he announced the start of the confrontation, before confirming the killing of Iranian guide Ali Khamenei. Trump claimed that the United States had destroyed Iran's entire military capabilities, then threatened to target power plants if Tehran did not open the Strait of Hormuz. He used direct escalatory language, concluding his threat with his usual phrase: Thank you for your interest in this matter. He also celebrated the death of former FBI Director Robert Mueller, who led the investigation into Russian interference in the US elections. The escalation reached an unprecedented level when Trump threatened to destroy Iranian civilization, saying that an entire civilization might be destroyed. The post raised concerns about his mental competency and prompted lawmakers to demand a comprehensive medical and psychological evaluation. He also attacked Pope Leo Trump renewed his talk about annexing Canada, and shared content depicting the character Naruto from the world of Japanese cartoons. He also entered into an argument with Italian Prime Minister Giorgia Meloni, accusing her of seeking to gain his popularity. He continued his attack on Meloni, and posted a picture of her looking at him with admiration. He also announced the end of the ceasefire with Iran, and launched a new attack on its leadership, before publishing 35 publications within 90 minutes that dealt with the elections, the Nobel Prize, and the Strait of Hormuz. His accounts were filled with artificial intelligence-generated images showing him as Elvis Presley, and others grouping him with aliens and the first American president, George Washington. He went further by announcing that Lake Ontario would be renamed \"Lake America,\" before issuing an executive order to do so. He continued to post strange pictures, including one that gathered him with frightening actors and robots, and another declaring that the moon belongs to the United States, in a continuous display of his political and digital imagination. Trump called for replacing the term artificial intelligence with the term “superintelligence,” and considered those who disagreed with it as enemies. He also posted a shocking clip of a tiger attacking a young British man, then a fake video showing him wrestling with the animal. After the Republicans lost the midterm elections, Trump justified the defeat by saying that he was not a candidate on the ballot. Then he questioned the integrity of the elections, and posted a photo of himself with Russian President Vladimir Putin, before sending a hostile Thanksgiving greeting. As the countdown to the end of the year began, Trump attacked the Federal Reserve because of its refusal to lower interest rates, and continued to publish pictures glorifying his achievements and projects, which made Truth Social appear to be an extension of his political struggles and showmanship, rather than an official channel for presidential communication."
    }
   }
  },
@@ -8489,11 +8451,11 @@
    "ts": 1797893707000,
    "cat": "سياسة",
    "country": "أمريكا",
-   "score": 57.98744211111111,
+   "score": 57.803317388888885,
    "verifiedBy": [
     "الجزيرة نت"
    ],
-   "verifiedAt": 1797908463719,
+   "verifiedAt": 1797908765050,
    "matches": 1,
    "world": true,
    "realImg": "https://www.aljazeera.net/wp-content/uploads/2022/05/RTS7WCAX.jpg?resize=1920%2C1440",
@@ -8613,12 +8575,12 @@
    "ts": 1797906301000,
    "cat": "سياسة",
    "country": "المغرب",
-   "score": 64.68377544444445,
+   "score": 64.49965072222221,
    "verifiedBy": [
     "القدس العربي دولي",
     "القدس العربي"
    ],
-   "verifiedAt": 1797908463717,
+   "verifiedAt": 1797908765049,
    "matches": 2,
    "world": true,
    "realImg": "https://cdn.alquds.com/uploads/a755b15cd251e0e8e4473f1c152dbf1e.png",
@@ -8654,12 +8616,12 @@
    "ts": 1797906189000,
    "cat": "اقتصاد",
    "country": "أمريكا",
-   "score": 64.615331,
+   "score": 64.43120627777778,
    "verifiedBy": [
     "القدس العربي دولي",
     "الشرق الأوسط"
    ],
-   "verifiedAt": 1797908463717,
+   "verifiedAt": 1797908765049,
    "matches": 2,
    "world": true,
    "realImg": "https://cdn.alquds.com/uploads/d49c2950178d648a0994962bd96df471.jpg",
@@ -8739,15 +8701,15 @@
    "ts": 1797906644000,
    "cat": "عربي",
    "country": "إيران",
-   "score": 59.89338655555556,
+   "score": 59.709261833333336,
    "verifiedBy": [
     "CNN عربي",
     "عربي21"
    ],
-   "verifiedAt": 1797908463718,
+   "verifiedAt": 1797908765050,
    "matches": 2,
    "world": true,
-   "realImg": "https://media.cnn.com/api/v1/images/stellar/prod/353349.jpg?c=16x9&q=w_800,c_fill",
+   "realImg": "https://cnn-arabic-images.cnn.io/cloudinary/image/upload/w_1920,h_1008,c_fill,q_auto,g_center/t_cnnarabic_watermark_logo_v5/cnnarabic/2026/12/22/images/353349.jpg",
    "realVideo": "",
    "hasRealMedia": true,
    "imgLicensed": false,
@@ -8758,18 +8720,18 @@
    "ar": {
     "title": "إيران تعلن \"استهداف منظومة باتريوت\" في الكويت",
     "summary": "أعلن الحرس الثوري الإيراني أن قوته الجوفضائية استهدفت بصواريخ أرض-أرض موقع منظومة الدفاع الصاروخي \"باتريوت\" في قاعدة علي السالم الجوية بالكويت.",
-    "body": "وذكر تقرير لقناة \"برس تي في\" الإيرانية الرسمية أن الهجوم الإيراني استهدف قاعدة \"علي السالم\" الجوية، الواقعة غرب مدينة الكويت، باستخدام صواريخ أرض-أرض .\nوجاء هذا الهجوم -وفقاً لبيان \"الحرس الثوري\" الذي نقلته القناة- رداً على \"هجوم أمريكي غير ناجح استهدف جاسك\"، وهي شبه جزيرة صغيرة بالقرب من مضيق هرمز .\nمن جانبه، أفاد بيان صادر عن الجيش الكويتي بأن دفاعاته الجوية تتعامل مع \"تهديدات معادية\" تتمثل في صواريخ وطائرات مسيرة، مشيراً إلى احتمال سماع دوي انفجارات نتيجة عمليات الاعتراض .\nولم يصدر حتى الآن أي تعليق من السلطات العسكرية الأمريكية حول مزاعم \"الحرس الثوري\" الإيراني.\nوتواصلت شبكة CNN مع القيادة المركزية الأمريكية (سنتكوم) للحصول على تعقيب ."
+    "body": "(CNN)-- أعلن \"الحرس الثوري\" الإيراني، الثلاثاء، أنه شن هجوماً على بطارية صواريخ دفاع جوي أمريكية من طراز \"باتريوت\" في قاعدة جوية بالكويت .\nوذكر تقرير لقناة \"برس تي في\" الإيرانية الرسمية أن الهجوم الإيراني استهدف قاعدة \"علي السالم\" الجوية، الواقعة غرب مدينة الكويت، باستخدام صواريخ أرض-أرض .\nوجاء هذا الهجوم -وفقاً لبيان \"الحرس الثوري\" الذي نقلته القناة- رداً على \"هجوم أمريكي غير ناجح استهدف جاسك\"، وهي شبه جزيرة صغيرة بالقرب من مضيق هرمز .\nمن جانبه، أفاد بيان صادر عن الجيش الكويتي بأن دفاعاته الجوية تتعامل مع \"تهديدات معادية\" تتمثل في صواريخ وطائرات مسيرة، مشيراً إلى احتمال سماع دوي انفجارات نتيجة عمليات الاعتراض .\nولم يصدر حتى الآن أي تعليق من السلطات العسكرية الأمريكية حول مزاعم \"الحرس الثوري\" الإيراني.\nوتواصلت شبكة CNN مع القيادة المركزية الأمريكية (سنتكوم) للحصول على تعقيب ."
    },
    "en": {
     "title": "Iran announces “targeting the Patriot system” in Kuwait",
-    "summary": "The Iranian Revolutionary Guard announced that its aerospace force targeted with surface-to-surface missiles the “Patriot” missile defense system site at Ali Al Salem Air Base in Kuwait.",
-    "body": "A report by the official Iranian Press TV channel stated that the Iranian attack targeted the Ali Al-Salem Air Base, located west of Kuwait City, using surface-to-surface missiles. This attack - according to the Revolutionary Guards’ statement carried by the channel - came in response to an “unsuccessful American attack targeting Jask,” a small peninsula near the Strait of Hormuz. For its part, a statement issued by the Kuwaiti army stated that its air defenses are dealing with “hostile threats” represented by missiles and drones, indicating the possibility of hearing explosions as a result of interception operations. There has been no comment yet from the US military authorities regarding the allegations of the Iranian Revolutionary Guard. CNN contacted US Central Command (CENTCOM) to obtain comment."
+    "summary": "The Iranian Revolutionary Guard announced that its aerospace force targeted with surface-to-surface missiles the \"Patriot\" missile defense system site at Ali Al Salem Air Base in Kuwait.",
+    "body": "(CNN) - The Iranian Revolutionary Guard announced on Tuesday that it had launched an attack on an American Patriot air defense missile battery at an air base in Kuwait. A report by the official Iranian Press TV channel stated that the Iranian attack targeted the Ali Al-Salem Air Base, located west of Kuwait City, using surface-to-surface missiles. This attack - according to the Revolutionary Guards’ statement carried by the channel - came in response to an “unsuccessful American attack targeting Jask,” a small peninsula near the Strait of Hormuz. For its part, a statement issued by the Kuwaiti army stated that its air defenses are dealing with “hostile threats” represented by missiles and drones, indicating the possibility of hearing explosions as a result of interception operations. There has been no comment yet from the US military authorities regarding the allegations of the Iranian Revolutionary Guard. CNN contacted US Central Command (CENTCOM) to obtain comment."
    }
   }
  },
  {
   "id": "0bbfa270e6",
-  "title": "انفجار منجم أدى إلى مقتل العشرات بعد أسابيع من تحذيرات العمال",
+  "title": "انفجار منجم أدى إلى مقتل العشرات، بعد أسابيع من تحذيرات العمال",
   "label": "عالمي، الهند",
   "cat": "عالمي",
   "ts": 1797906432000,
@@ -8780,11 +8742,11 @@
    "ts": 1797906432000,
    "cat": "عالمي",
    "country": "الهند",
-   "score": 61.763831,
+   "score": 61.57970627777778,
    "verifiedBy": [
     "NYT World"
    ],
-   "verifiedAt": 1797908463718,
+   "verifiedAt": 1797908765050,
    "matches": 1,
    "world": true,
    "realImg": "",
@@ -8801,7 +8763,7 @@
     "body": "Many workers remain missing after what is already India’s deadliest mine explosion in decades. Miners told The New York Times they had warned their bosses about dangerous conditions."
    },
    "ar": {
-    "title": "انفجار منجم أدى إلى مقتل العشرات بعد أسابيع من تحذيرات العمال",
+    "title": "انفجار منجم أدى إلى مقتل العشرات، بعد أسابيع من تحذيرات العمال",
     "summary": "لا يزال العديد من العمال في عداد المفقودين بعد انفجار منجم الأكثر دموية في الهند منذ عقود. وقال عمال المناجم لصحيفة نيويورك تايمز إنهم حذروا رؤسائهم من الظروف الخطيرة.",
     "body": "لا يزال العديد من العمال في عداد المفقودين بعد انفجار منجم الأكثر دموية في الهند منذ عقود. وقال عمال المناجم لصحيفة نيويورك تايمز إنهم حذروا رؤسائهم من الظروف الخطيرة."
    }
@@ -8820,11 +8782,11 @@
    "ts": 1797906380000,
    "cat": "سياسة",
    "country": "أمريكا",
-   "score": 69.09813322222223,
+   "score": 68.5479285,
    "verifiedBy": [
     "Al Jazeera English"
    ],
-   "verifiedAt": 1797907864751,
+   "verifiedAt": 1797908765049,
    "matches": 2,
    "world": true,
    "realImg": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1797906352.jpg?resize=1920%2C1080&amp;quality=80",
@@ -8833,7 +8795,7 @@
    "imgLicensed": false,
    "singleSource": true,
    "breaking": true,
-   "breakingSince": 1797907539191,
+   "breakingSince": 1797908765049,
    "numbersRemoved": [],
    "en": {
     "title": "Eisenkot leaves for first meeting with President Trump",
@@ -8860,11 +8822,11 @@
    "ts": 1797907145000,
    "cat": "صحة",
    "country": "",
-   "score": 61.19955322222222,
+   "score": 61.0154285,
    "verifiedBy": [
     "سكاي نيوز عربية"
    ],
-   "verifiedAt": 1797908463718,
+   "verifiedAt": 1797908765050,
    "matches": 1,
    "world": false,
    "realImg": "https://www.skynewsarabia.com/images/v1/2026/12/22/1912790/1200/630/1-1912790.jpg",
@@ -8900,12 +8862,12 @@
    "ts": 1797906784000,
    "cat": "عالمي",
    "country": "",
-   "score": 62.97894211111111,
+   "score": 62.79481738888889,
    "verifiedBy": [
     "Al Jazeera English",
     "France 24 English"
    ],
-   "verifiedAt": 1797908463718,
+   "verifiedAt": 1797908765050,
    "matches": 2,
    "world": false,
    "realImg": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1797906770.jpg?resize=1920%2C1080&amp;quality=80",
@@ -8943,11 +8905,11 @@
    "ts": 1797908290000,
    "cat": "عالمي",
    "country": "إيران",
-   "score": 61.89927544444444,
+   "score": 61.71515072222222,
    "verifiedBy": [
     "سكاي نيوز عربية"
    ],
-   "verifiedAt": 1797908463718,
+   "verifiedAt": 1797908765050,
    "matches": 1,
    "world": true,
    "realImg": "https://www.skynewsarabia.com/images/v2/2026/12/21/1912553/1200/630/1-1912553.jpg",
@@ -9007,6 +8969,49 @@
     "title": "Hamas calls on Trump to put “serious pressure” on Eisenkot to stop Israel’s crimes",
     "summary": "This came in a statement by the movement, on the eve of a meeting scheduled for Tuesday between Trump and Eisenkot, in which it stressed that the change of faces in Israel’s leadership “did not change its aggressive policy” towards the Palestinian people.",
     "body": "- The movement confirmed on the eve of the Trump-Eisenkot meeting that the new Israeli government is “no less criminal” than its predecessor, warning against a “rush” against it because it represents “political whitening of the image of the occupation.”\nHamas said that the daily rate of Israeli violations increased by 38 percent, while the rate of humanitarian aid entering Gaza decreased by 64 percent during the first ten days of Eisenkot’s rule compared to the era of his predecessor Netanyahu.\nOn Monday, the Hamas movement called on US President Donald Trump to exert “serious and decisive pressure” on the government of Israeli Prime Minister Gadi Eisenkot, to stop its ongoing crimes and violations and oblige it to implement the ceasefire agreement in the Gaza Strip in all its stages. This came in a statement by the movement, on the eve of a meeting scheduled for Tuesday between Trump and Eisenkot, in which it stressed that the change of faces in Israel’s leadership “did not change its aggressive policy” towards the Palestinian people. Hamas said, \"The escalation in crimes and violations witnessed in the Gaza Strip and the occupied West Bank since the formation of the new Israeli government confirms that the Eisenkot government is no less criminal than its predecessor, but rather more so in its crimes and violations against our Palestinian people.\" It warned against \"crowding against the Eisenkot government, as this represents a political whitewashing of the image of the occupation, and providing a cover for its continuing crimes against our Palestinian people, most notably the crimes of genocide in the Gaza Strip.\" Hamas said that field data showed an increase in daily rates of crimes and violations during the first ten days of Eisenkot’s rule, compared to their rates during the 427 days of his predecessor Benjamin Netanyahu’s rule, since the ceasefire agreement took effect. She explained that the daily rate of violations increased by 38 percent, deaths by 34 percent, injuries by 21 percent, detainees by 70 percent, and house bombings by 147 percent. She added that the rate of entry of humanitarian aid decreased by 64 percent, and the rate of entry of trucks in general by 32 percent, compared to the era of the Netanyahu government. The movement pointed out that despite the new Israeli leadership’s talk that targeting children will not bring security to Israel, the daily rate of killing and wounding of children has increased by 18 percent compared to Netanyahu’s era. She pointed to the continuation of arrest campaigns and violations in the occupied West Bank, the extension of the state of emergency and the repressive measures against Palestinian prisoners in Israeli prisons, keeping them in “inhumane detention conditions.” Hamas said that the Netanyahu government “deliberately obstructed the implementation of President Trump’s plan and procrastinated in fulfilling the entitlements of the ceasefire agreement,” and that the Eisenkot government is following the same approach. She pointed out that the number of Palestinian deaths since the signing of the ceasefire agreement reached 1,791, considering that this requires Trump to put pressure on Israel to oblige it to implement the agreement in all its stages, including lifting restrictions on the crossings and ensuring the unhindered flow of aid. The movement considered that the movements and plans circulating regarding Gaza “are nothing more than ashes in the eyes,” unless they are accompanied by serious American and international positions and practical measures that guarantee the implementation of the agreement and prevent Israel from continuing to obstruct it. It called on the mediators and the international community to “bear their responsibilities, not be deceived by the new government’s diplomatic rhetoric,” and take binding measures to stop Israeli attacks and violations and ensure the implementation of the agreement through oversight mechanisms and international guarantees. It also called for protecting the Palestinian people, ending the humanitarian tragedy in the Gaza Strip, and holding those responsible for the crimes committed against them accountable before international courts. The movement concluded its statement by emphasizing that \"what is required is not to change the language of the occupation in front of the world, but rather to change its practices on the ground.\" Eisenkot assumed the presidency of the Israeli government on December 10, and pledged during his government’s confidence-giving session in the Knesset (Parliament) to implement Trump’s 20-item plan, which includes stopping military operations, introducing humanitarian aid, and rebuilding the Strip. Despite these pledges, Israel killed 55 Palestinians and injured 181 others, as a result of committing 216 violations of the ceasefire agreement in Gaza during the first ten days of Eisenkot’s rule, according to a special census by Anatolia. The violations were divided into 91 shooting operations, 81 bombing operations, 35 house bombing operations, 5 incursions, and 4 arrest operations, with a daily average of about 22 violations. Since the ceasefire agreement entered into force on October 10, 2025, the Palestinians in the Gaza Strip have faced deteriorating humanitarian conditions as a result of continued Israeli attacks and restrictions on the entry of aid and shelter and reconstruction supplies. Hundreds of thousands of displaced people live in tents and shelter centers that lack the necessities of life"
+   }
+  }
+ },
+ {
+  "id": "6e84f60386",
+  "title": "قريبان نازيّان.. أسرار تاريخية جديدة في شجرة عائلة ترمب",
+  "label": "سياسة، أمريكا",
+  "cat": "سياسة",
+  "ts": 1797896219000,
+  "s": {
+   "link": "https://www.aljazeera.net/politics/2026/12/22/%d9%82%d8%b1%d9%8a%d8%a8%d8%a7%d9%86-%d9%86%d8%a7%d8%b2%d9%8a%d8%a7%d9%86-%d8%a3%d8%b3%d8%b1%d8%a7%d8%b1-%d8%aa%d8%a7%d8%b1%d9%8a%d8%ae%d9%8a%d8%a9-%d8%ac%d8%af%d9%8a%d8%af%d8%a9-%d9%81%d9%8a?traffic_source=rss",
+   "src": "الجزيرة نت",
+   "lang": "ar",
+   "ts": 1797896219000,
+   "cat": "سياسة",
+   "country": "أمريكا",
+   "score": 59.3384285,
+   "verifiedBy": [
+    "الجزيرة نت"
+   ],
+   "verifiedAt": 1797908765050,
+   "matches": 1,
+   "world": true,
+   "realImg": "https://www.aljazeera.net/wp-content/uploads/2026/03/afp_69a730c9f206-1772564682.jpg?resize=1920%2C1440",
+   "realVideo": "",
+   "hasRealMedia": true,
+   "imgLicensed": false,
+   "singleSource": true,
+   "breaking": true,
+   "breakingSince": 1797908765050,
+   "numbersRemoved": [
+    "1940",
+    "1929"
+   ],
+   "ar": {
+    "title": "قريبان نازيّان.. أسرار تاريخية جديدة في شجرة عائلة ترمب",
+    "summary": "تكشف وثائق ألمانية تم الكشف عنها بأمريكا انضمام اثنين من أقارب الرئيس ترمب البعيدين إلى الحزب النازي الألماني، أحدهما عام والآخر عام. وتم الحصول على تلك الوثائق في الحرب العالمية الثانية",
+    "body": "وتعود تلك الوثائق إلى بطاقات عضوية احتفظ بها الحزب النازي خلال حكمه لألمانيا، ثم وصلت إلى الولايات المتحدة بعد الحرب العالمية الثانية ، ولا تزال تفاصيلها موثقة.\nوينتمي الرجلان إلى عائلة ترمب المنحدرة من بلدة كالثشتات في ولاية راينلاند بالاتينات غربي ألمانيا، مسقط رأس جد الرئيس لأبيه فريدريش ترمب وجدته إليزابيثا كريست.\nتقول الوثائق إن يوهانس ترمب (1900-1975) هو ابن ياكوب، شقيق فريدريش، جد الرئيس ترمب، وتظهر بطاقته أنه تقدم بطلب العضوية في 18 يناير/كانون الثاني 1940، وقُبل في أبريل/نيسان، وحمل الرقم 7960551.\nوتقول الوثائق إن يوهانس ترمب (1900-1975) هو ابن ياكوب، شقيق فريدريش، ما يجعله من أبناء عمومة الرئيس ترمب، وتظهر بطاقته أنه تقدم بطلب العضوية في 18 يناير/كانون الثاني 1940، وقُبل في أبريل/نيسان، وحمل الرقم 7960551.\nأما فيليب كريست، شقيق جدة ترمب، فتظهر بطاقاته أنه انضم إلى الحزب في الأول من مايو/أيار 1929، وغادره في يونيو/حزيران 1930، ثم عاد إليه في 17 نوفمبر/تشرين الثاني 1931.\nتظهر البطاقات أن فيليب كريست، شقيق جدة ترمب، انضم إلى الحزب النازي في الأول من مايو/أيار 1929، وغادره في يونيو/حزيران 1930، ثم عاد إليه في 17 نوفمبر/تشرين الثاني 1931.\nوكان للحزب فهرسان في ميونخ، أحدهما أبجدي والآخر جغرافي. وفي أبريل/نيسان 1945، نُقلت البطاقات إلى مصنع ورق لإتلافها، لكن مشغّل المصنع أخفاها حتى دخول القوات الأمريكية إلى المدينة. ونقلتها الولايات المتحدة إلى مركز برلين للوثائق لاستخدامها في إجراءات اجتثاث النازية والتحقيق في جرائم الحرب.\nوتم تصوير المجموعة على ميكروفيلم قبل إعادة أصولها إلى الأرشيف الاتحادي الألماني عام 1994.\nونشرت الأرشيفات الأمريكية النسخ الرقمية في مارس/آذار ضمن أكثر من 5400 ملف غير مفهرس، يضم كل منها آلاف البطاقات، فيما يُنتظر إصدار نسخة ألمانية عام 2028."
+   },
+   "en": {
+    "title": "Two Nazi relatives... new historical secrets in the Trump family tree",
+    "summary": "German documents revealed in America reveal that two of President Trump's distant relatives joined the German Nazi Party, one a general and the other a general. These documents were obtained during World War II",
+    "body": "These documents date back to membership cards that the Nazi Party kept during its rule of Germany, then they arrived in the United States after World War II, and their details are still documented. The two men belong to the Trump family, hailing from the town of Kalthstadt in the state of Rhineland-Palatinate, western Germany, the birthplace of the president's paternal grandfather, Friedrich Trump, and his grandmother, Elizabeth Christ. The documents say that Johannes Trump (1900-1975) is the son of Jakob, brother of Friedrich, President Trump's grandfather, and his card shows that he applied for membership on January 18, 1940, and was accepted in April, bearing the number 7960551. The documents say that Johannes Trump (1900-1975) is the son of Jacob, Friedrich’s brother, which makes him a cousin of President Trump. His card shows that he applied for membership on January 18, 1940, and was accepted in April, bearing the number 7960551. As for Philip Christ, Trump’s grandmother’s brother, his cards show that he joined the party on May 1, 1929, and left in June. 1930, then returned to it on November 17, 1931. The cards show that Philip Crist, the brother of Trump’s grandmother, joined the Nazi Party on May 1, 1929, left it in June 1930, and returned to it on November 17, 1931. The party had two indexes in Munich, one alphabetical and the other geographical. In April 1945, the cards were taken to a paper mill for destruction, but the mill operator hid them until American forces entered the city. The United States transferred it to the Berlin Documentation Center for use in de-Nazification procedures and war crimes investigations. The collection was microfilmed before its originals were returned to the German Federal Archives in 1994. The US Archives published the digital copies in March in more than 5,400 non-indexed files, each containing thousands of cards, with a German version expected to be released in 2028."
    }
   }
  }
