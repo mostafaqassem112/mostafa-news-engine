@@ -12,12 +12,12 @@
    "ts": 1797968040000,
    "cat": "اقتصاد",
    "country": "",
-   "score": 66.92880311111111,
+   "score": 66.78430466666666,
    "verifiedBy": [
     "Splash247",
     "Hellenic Shipping News"
    ],
-   "verifiedAt": 1797968165594,
+   "verifiedAt": 1797968402785,
    "matches": 2,
    "world": false,
    "realImg": "https://splash247.com/wp-content/uploads/2025/10/Kuang-Ming-Shipping.jpg",
@@ -57,11 +57,11 @@
    "ts": 1797967692000,
    "cat": "عالمي",
    "country": "",
-   "score": 62.716136444444444,
+   "score": 62.571638,
    "verifiedBy": [
     "NYT World"
    ],
-   "verifiedAt": 1797968165594,
+   "verifiedAt": 1797968402785,
    "matches": 1,
    "world": false,
    "realImg": "",
@@ -85,6 +85,50 @@
   }
  },
  {
+  "id": "e1fb6494c4",
+  "title": "يبدو أن الطائرات بدون طيار أشعلت مصنع أسلحة صربيًا بناءً على أوامر روسية",
+  "label": "عالمي، روسيا",
+  "cat": "عالمي",
+  "ts": 1797967684000,
+  "s": {
+   "link": "https://www.nytimes.com/2026/12/22/world/europe/serbia-explosions-russia-drones.html",
+   "src": "NYT World",
+   "lang": "en",
+   "ts": 1797967684000,
+   "cat": "عالمي",
+   "country": "روسيا",
+   "score": 62.56674911111111,
+   "verifiedBy": [
+    "NYT World"
+   ],
+   "verifiedAt": 1797968402785,
+   "matches": 1,
+   "world": true,
+   "realImg": "",
+   "realVideo": "",
+   "hasRealMedia": false,
+   "imgLicensed": false,
+   "singleSource": true,
+   "breaking": true,
+   "breakingSince": 1797968402785,
+   "numbersRemoved": [
+    "12",
+    "20",
+    "700"
+   ],
+   "en": {
+    "title": "Drones Appear to Have Ignited Serbian Arms Plant on Russian Orders",
+    "summary": "The Dec. explosions near Belgrade killed at least people and injured over 1,. Western intelligence officials said they appeared to be part of Moscow’s sabotage campaign in Europe",
+    "body": "The Dec. explosions near Belgrade killed at least people and injured over 1,. Western intelligence officials said they appeared to be part of Moscow’s sabotage campaign in Europe"
+   },
+   "ar": {
+    "title": "يبدو أن الطائرات بدون طيار أشعلت مصنع أسلحة صربيًا بناءً على أوامر روسية",
+    "summary": "وأدت الانفجارات التي وقعت في ديسمبر بالقرب من بلغراد إلى مقتل ما لا يقل عن شخص وإصابة أكثر من 1. وقال مسؤولو مخابرات غربيون إنهم يبدو أنهم جزء من حملة التخريب التي تشنها موسكو في أوروبا",
+    "body": "وأدت الانفجارات التي وقعت في ديسمبر بالقرب من بلغراد إلى مقتل ما لا يقل عن شخص وإصابة أكثر من 1. وقال مسؤولو مخابرات غربيون إنهم يبدو أنهم جزء من حملة التخريب التي تشنها موسكو في أوروبا"
+   }
+  }
+ },
+ {
   "id": "8d5d2ff388",
   "title": "كيف هزت فضيحة إنفيديا الولايات المتحدة في سباق الذكاء الاصطناعي مع الصين؟",
   "label": "تكنولوجيا، أمريكا",
@@ -97,11 +141,11 @@
    "ts": 1797967505000,
    "cat": "تكنولوجيا",
    "country": "أمريكا",
-   "score": 61.601858666666665,
+   "score": 61.45736022222222,
    "verifiedBy": [
     "France 24 English"
    ],
-   "verifiedAt": 1797968165594,
+   "verifiedAt": 1797968402786,
    "matches": 1,
    "world": true,
    "realImg": "https://s.france24.com/media/display/b04a88da-fe32-11f1-b86a-b345180e84f4/w:1280/p:16x9/nimia-vierge.jpg",
@@ -137,11 +181,11 @@
    "ts": 1797967400000,
    "cat": "سياسة",
    "country": "إسرائيل",
-   "score": 67.53769199999999,
+   "score": 67.39319355555556,
    "verifiedBy": [
     "سكاي نيوز عربية"
    ],
-   "verifiedAt": 1797968165594,
+   "verifiedAt": 1797968402785,
    "matches": 1,
    "world": true,
    "realImg": "https://www.skynewsarabia.com/images/v1/2026/12/22/1912984/1200/630/1-1912984.jpeg",
@@ -177,13 +221,13 @@
    "ts": 1797966721000,
    "cat": "سياسة",
    "country": "",
-   "score": 65.12274755555555,
+   "score": 64.97824911111111,
    "verifiedBy": [
     "عربي21",
     "الشرق الأوسط",
     "فرانس 24 عربي"
    ],
-   "verifiedAt": 1797968165594,
+   "verifiedAt": 1797968402785,
    "matches": 3,
    "world": false,
    "realImg": "",
@@ -219,11 +263,11 @@
    "ts": 1797966328000,
    "cat": "سياسة",
    "country": "لبنان",
-   "score": 67.43165872222222,
+   "score": 66.73808244444444,
    "verifiedBy": [
     "سكاي نيوز عربية"
    ],
-   "verifiedAt": 1797967268681,
+   "verifiedAt": 1797968402785,
    "matches": 1,
    "world": true,
    "realImg": "https://www.skynewsarabia.com/images/v1/2026/12/22/1912981/1200/630/1-1912981.jpeg",
@@ -232,7 +276,7 @@
    "imgLicensed": false,
    "singleSource": true,
    "breaking": true,
-   "breakingSince": 1797966669975,
+   "breakingSince": 1797968402785,
    "numbersRemoved": [],
    "ar": {
     "title": "مرفأ بيروت.. برلمانية لبنانية تثير تساؤلات بشأن دور حزب الله",
@@ -259,20 +303,20 @@
    "ts": 1797965975000,
    "cat": "عالمي",
    "country": "",
-   "score": 63.2159365,
+   "score": 62.522360222222225,
    "verifiedBy": [
     "BBC World"
    ],
-   "verifiedAt": 1797967268682,
+   "verifiedAt": 1797968402785,
    "matches": 2,
    "world": false,
-   "realImg": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/31c1/live/54116960-fdf8-11f1-aeca-836e7cd560a6.jpg",
+   "realImg": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/3cc5/live/256f4ca0-fe3c-11f1-956f-bf3173795f07.jpg",
    "realVideo": "",
    "hasRealMedia": true,
    "imgLicensed": false,
    "singleSource": true,
    "breaking": true,
-   "breakingSince": 1797965761330,
+   "breakingSince": 1797968402785,
    "numbersRemoved": [
     "25"
    ],
@@ -284,7 +328,7 @@
    "ar": {
     "title": "ترامب يؤكد صفقة بيع مبنى تاريخي بالقرب من البيت الأبيض لمؤسسة مكتبته",
     "summary": "يقول النقاد إن سعر المليون دولار يمثل جزءًا صغيرًا من قيمة مقر الصليب الأحمر، بينما تقول إدارة ترامب إنها اتبعت القانون",
-    "body": "قال الرئيس دونالد ترامب إن إدارته وافقت على بيع المقر التاريخي للصليب الأحمر الأمريكي في واشنطن العاصمة لمؤسسة مكتبة ترامب الرئاسية. وفي بيان يوم الثلاثاء، قال الرئيس إن الهدف الرئيسي هو توسيع البيت الأبيض، لكن الصفقة أثارت أسئلة قانونية وأخلاقية. وتخطط إدارة الخدمات العامة لبيع العقار لمؤسسة ترامب مقابل 25 مليون دولار، وهو أقل من ربع قيمته المقدرة، وفقا لشبكة سي بي إس نيوز، شريكة بي بي سي في الولايات المتحدة. وتعهد الديمقراطيون بمنع عملية البيع، واصفين إياها بأنها \"التعريف الكلاسيكي للتعامل الفاسد مع الذات\". وقالت GSA إنها \"اتبعت جميع القوانين المعمول بها\". وقال الرئيس إنه خطط لجعل المبنى التاريخي \"جزءا من مجمع البيت الأبيض المجاور\". وقال ترامب في بيان على وسائل التواصل الاجتماعي: \"من خلال إتمام هذه الصفقة، لن نضطر إلى تغيير الهيكل المادي للبيت الأبيض بأي شكل من الأشكال\". وأضاف: \"عندما أتت هذه الفرصة من المهنيين ذوي المهارات العالية في GSA، اقترحت على ابني، إريك ترامب، أن هذا سيكون أمرًا رائعًا للرؤساء المستقبليين، والبيت الأبيض، وبلدنا نفسه!\". ويرأس وكالة GSA، التي تشرف على العقارات الفيدرالية، أحد المعينين من قبل ترامب. نجل الرئيس، إريك، عضو في مجلس إدارة مؤسسة مكتبته، التي أعلنت بالفعل عن خطط لبناء مكتبة ترامب الرئاسية الرسمية في ناطحة سحاب في ميامي. ولم يكن من الواضح لماذا ستحتاج الإدارة إلى بيع ممتلكاتها الخاصة لتوسيع البيت الأبيض، وهو في حد ذاته مبنى مملوك للحكومة. وقال الصليب الأحمر الأمريكي في البداية يوم الاثنين إنه لم يكن على اتصال مع أي شخص من إدارة ترامب بشأن البيع. وفي بيان محدث تمت مشاركته مع بي بي سي يوم الثلاثاء، قال الرئيس التنفيذي للمنظمة الإنسانية غير الربحية، كليف هولتز، إن أي عملية بيع \"ستكون مخيبة للآمال للغاية لأننا لم نتمكن بعد من إجراء محادثة مع أي شخص في GSA أو البيت الأبيض حول هذا الموضوع\". وقال بيان هولتز المحدث إن وكالة الأمن العام والبيت الأبيض \"استجابا الآن لطلباتنا للاجتماع، ونحن نعمل على جدولة تلك المحادثات. وفي الأسبوع الماضي، أخبر ترامب صحيفة واشنطن بوست أن هناك عدة خيارات لمستقبل المبنى، قائلاً \"قد يكون توسعة للجناح الغربي، أو يمكن أن يكون متحفًا للمكتبات، أو متحف مكتبة ترامب\". وتعهد الديمقراطيون باستخدام أغلبيتهم الجديدة في الكونجرس لوقف البيع. وانتقد الزعيم الديمقراطي في مجلس الشيوخ تشاك شومر الصفقة ووصفها بأنها \"شائنة وغير قانونية\"، وكتب في منشور على وسائل التواصل الاجتماعي أن \"الكونغرس وحده يمكنه تغيير القانون\" الذي يمنح الصليب الأحمر استخدام المبنى. وكتب النائب الديمقراطي جيمس والكينشو على وسائل التواصل الاجتماعي بعد تقارير عن البيع: \"الفساد مذهل\".\nواتهم إدارة الخدمات العامة ببيع العقار بأقل من ربع قيمته المقدرة، وقال: \"هذا لن يستمر وسيحاسب المسؤولون عن هذه الصفقة الفاسدة - هذه السرقة من الشعب الأمريكي -\".\nوقال المسؤول في بيان لبي بي سي: \"سعر البيع هو 25 مليون دولار، أي ما لا يقل عن 45% أعلى من القيمة المقدرة (بدءًا من التقييم البالغ 17.2 مليون دولار)، وهو عرض استباقي يضمن أن إدارة الخدمات العامة ستحقق عائدًا مجديًا لدافعي الضرائب\". ولم تتحقق بي بي سي بشكل مستقل من القيمة المقدرة للعقار، والتي قال والكينشو وصحيفة واشنطن بوست الخارجية، التي كانت أول من نشر الصفقة، إنها تبلغ 111 مليون دولار. وقال جيمي راسكين، الرئيس القادم للجنة القضائية بمجلس النواب، إن الديمقراطيين سيبذلون كل ما في وسعهم لمنع البيع عندما يسيطرون على الكونجرس في العام الجديد. وقال: \"سنستخدم سلطة الاعتمادات، وسلطة الإشراف، وسلطتنا التشريعية لإغلاق هذا الأمر. ولن يقف عند أي مستوى\".\nوفي بيان تمت مشاركته مع بي بي سي، قال المتحدث باسم GSA، مايكل تاميرو، إن الصفقة \"اتبعت جميع القوانين المعمول بها التي تحكم التصرف في الممتلكات الفيدرالية، واحتفظت بالقانون الموجود مسبقًا لعام 1913 والذي يحافظ على المنشأة كمنشأة دائمة للطاقة\"."
+    "body": "قال الرئيس دونالد ترامب إن إدارته وافقت على بيع المقر التاريخي للصليب الأحمر الأمريكي في واشنطن العاصمة لمؤسسة مكتبة ترامب الرئاسية. وفي بيان يوم الثلاثاء، قال الرئيس إن الهدف الرئيسي هو توسيع البيت الأبيض، لكن الصفقة أثارت أسئلة قانونية وأخلاقية. وتخطط إدارة الخدمات العامة لبيع العقار لمؤسسة ترامب مقابل 25 مليون دولار، وهو أقل من ربع قيمته المقدرة، وفقا لشبكة سي بي إس نيوز، شريكة بي بي سي في الولايات المتحدة. وتعهد الديمقراطيون بمنع عملية البيع، واصفين إياها بأنها \"التعريف الكلاسيكي للتعامل الفاسد مع الذات\". وقالت GSA إنها \"اتبعت جميع القوانين المعمول بها\". وقال الرئيس إنه خطط لجعل المبنى التاريخي \"جزءا من مجمع البيت الأبيض المجاور\". وقال ترامب في بيان على وسائل التواصل الاجتماعي: \"من خلال إتمام هذه الصفقة، لن نضطر إلى تغيير الهيكل المادي للبيت الأبيض بأي شكل من الأشكال\". وأضاف: \"عندما أتت هذه الفرصة من المهنيين ذوي المهارات العالية في GSA، اقترحت على ابني، إريك ترامب، أن هذا سيكون أمرًا رائعًا للرؤساء المستقبليين، والبيت الأبيض، وبلدنا نفسه!\". ويرأس وكالة GSA، التي تشرف على العقارات الفيدرالية، أحد المعينين من قبل ترامب. نجل الرئيس، إريك، عضو في مجلس إدارة مؤسسة مكتبته، التي أعلنت بالفعل عن خطط لبناء مكتبة ترامب الرئاسية الرسمية في ناطحة سحاب في ميامي. ولم يكن من الواضح لماذا ستحتاج الإدارة إلى بيع ممتلكاتها الخاصة لتوسيع البيت الأبيض، وهو في حد ذاته مبنى مملوك للحكومة. وقال الصليب الأحمر الأمريكي في البداية يوم الاثنين إنه لم يكن على اتصال مع أي شخص من إدارة ترامب بشأن البيع. وفي بيان محدث تمت مشاركته مع بي بي سي يوم الثلاثاء، قال الرئيس التنفيذي للمنظمة الإنسانية غير الربحية، كليف هولتز، إن أي عملية بيع \"ستكون مخيبة للآمال للغاية لأننا لم نتمكن بعد من إجراء محادثة مع أي شخص في GSA أو البيت الأبيض حول هذا الموضوع\". وقال بيان هولتز المحدث إن وكالة الأمن العام والبيت الأبيض \"استجابا الآن لطلباتنا للاجتماع، ونحن نعمل على جدولة تلك المحادثات. وفي الأسبوع الماضي، أخبر ترامب صحيفة واشنطن بوست أن هناك عدة خيارات لمستقبل المبنى، قائلاً \"قد يكون توسعة للجناح الغربي، أو يمكن أن يكون متحفًا للمكتبات، أو متحف مكتبة ترامب\". وتعهد الديمقراطيون باستخدام أغلبيتهم الجديدة في الكونجرس لوقف البيع. وانتقد الزعيم الديمقراطي في مجلس الشيوخ تشاك شومر الصفقة ووصفها بأنها \"شائنة وغير قانونية\"، وكتب في منشور على وسائل التواصل الاجتماعي أن \"الكونغرس وحده يمكنه تغيير القانون\" الذي يمنح الصليب الأحمر استخدام المبنى. وكتب النائب الديمقراطي جيمس والكينشو على وسائل التواصل الاجتماعي بعد تقارير عن البيع: \"الفساد مذهل\".\nواتهم إدارة الخدمات العامة ببيع العقار بأقل من ربع قيمته المقدرة، وقال: \"هذا لن يستمر وسيحاسب المسؤولون عن هذه الصفقة الفاسدة - هذه السرقة من الشعب الأمريكي -\".\nوقال المسؤول في بيان لبي بي سي: \"سعر البيع هو 25 مليون دولار، أي ما لا يقل عن 45% أعلى من القيمة المقدرة (بدءًا من التقييم البالغ 17.2 مليون دولار)، وهو عرض استباقي يضمن أن إدارة الخدمات العامة ستحقق عائدًا مجديًا لدافعي الضرائب\". ولم تتحقق بي بي سي بشكل مستقل من القيمة المقدرة للعقار، والتي قال والكينشو وصحيفة واشنطن بوست الخارجية، التي كانت أول من نشر الصفقة، إنها تبلغ 111 مليون دولار. وقال جيمي راسكين، الرئيس القادم للجنة القضائية بمجلس النواب، إن الديمقراطيين سيبذلون كل ما في وسعهم لمنع البيع عندما يسيطرون على الكونجرس في العام الجديد. وقال: \"سنستخدم سلطة الاعتمادات، وسلطة الإشراف، وسلطتنا التشريعية لإغلاق هذا الأمر. ولن يقف عند أي مستوى.\"\nوفي بيان تمت مشاركته مع بي بي سي، قال المتحدث باسم GSA، مايكل تاميرو، إن الصفقة \"اتبعت جميع القوانين المعمول بها التي تحكم التصرف في الممتلكات الفيدرالية، واحتفظت بالقانون الموجود مسبقًا لعام 1913 والذي يحافظ على المنشأة كمنشأة دائمة للطاقة\"."
    }
   }
  },
@@ -301,11 +345,11 @@
    "ts": 1797965974000,
    "cat": "عربي",
    "country": "السودان",
-   "score": 76.66624755555556,
+   "score": 76.52174911111112,
    "verifiedBy": [
     "الشرق الأوسط"
    ],
-   "verifiedAt": 1797968165593,
+   "verifiedAt": 1797968402785,
    "matches": 1,
    "world": true,
    "realImg": "https://static.srpcdigital.com/styles/1200x600/public/2026-12/1921751.png.webp?VersionId=BIKlQTpNxkmWBErA5mlIeXAxJZIN4Nn8",
@@ -325,6 +369,46 @@
     "title": "Egyptian meetings in Moscow address developments in Gaza, Sudan and Libya",
     "summary": "Egyptian meetings were held on the sidelines of the “Seventh Session of the Arab-Russian Ministerial Forum” to discuss developments in Gaza, Sudan and Libya.",
     "body": "Egyptian meetings were held on the sidelines of the “Seventh Session of the Arab-Russian Ministerial Forum” to discuss developments in Gaza, Sudan, and Libya, during which Foreign Minister Badr Abdel Ati warned of the danger of unilateral measures that undermine the chances of realizing the “two-state solution,” and expressed “deep concern” about the threats facing Sudan on its eastern borders. Abdel Ati participates in the “Arab-Russian Forum” in Moscow, where he holds a number of bilateral meetings with foreign ministers and senior officials participating in the forum’s work to discuss ways to strengthen bilateral relations and discuss the latest developments in regional and international situations. On Tuesday evening, the Egyptian Foreign Minister met with his Palestinian counterpart, Farsin Aghabekian Shaheen, stressing “Egypt’s support for the Palestinian Authority and enabling it to carry out its responsibilities in all the occupied Palestinian territories.” According to the official spokesman for the Egyptian Ministry of Foreign Affairs, Nader Zaki, the meeting discussed efforts to reform the Palestinian Authority and enhance its institutional capabilities, and the importance of holding Palestinian elections and strengthening Palestinian unity. He also touched on the latest developments in the situation in the West Bank, where Abdel Ati expressed “deep concern about the continuation of settler violence and settlement expansion.” The Egyptian Foreign Ministry spokesman added that the meeting discussed developments following the formation of the new Israeli government, where Abdel Ati stressed “the importance of advancing the peace process,” stressing the necessity of fully implementing US President Donald Trump’s peace plan and Security Council Resolution No. 2803, ensuring full access to humanitarian aid, moving forward with early recovery and reconstruction efforts, preserving the geographical and political unity of the West Bank and Gaza Strip, and creating conditions for launching a serious political path that leads to the establishment of an independent Palestinian state on the fourth lines. Since June 1967, its capital is East Jerusalem. Cairo is counting on Washington's role in order to implement the rest of the benefits of the “Gaza Peace Plan,” which was signed at the “Sharm El-Sheikh Summit” in October 2025. Trump's plan includes 20 points to end the conflict in Gaza, and moves from a ceasefire to disarmament, technocratic rule, reconstruction, and Israeli withdrawal from the Strip. There was also a phone call, on Tuesday, between the Egyptian Foreign Minister and Palestinian Vice President Hussein Al-Sheikh, to discuss developments in the situation in the occupied Palestinian territories. Abdel Ati reiterated Egypt's support for the Palestinian Authority, reform efforts, and strengthening its institutional capabilities, stressing \"the importance of strengthening the unity of the Palestinian ranks.\" He also condemned the continued acts of violence committed by settlers in the West Bank, stressing the importance of the new Israeli government assuming its responsibilities in stopping these attacks, settlement activities and unilateral measures that undermine the chances of achieving peace and embodying the two-state solution. He reviewed the ongoing efforts to implement the transitional arrangements in the Gaza Strip, including the deployment of the International Stabilization Force and enabling the National Committee for the Administration of Gaza to carry out its tasks, as temporary arrangements until the Palestinian Authority returns to exercising its full responsibilities in the Gaza Strip, in a way that preserves the geographical and political unity of the Palestinian territories and paves the way for the establishment of an independent Palestinian state. On the sidelines of the “Seventh Session of the Arab-Russian Ministerial Forum,” Abdel-Ati met with his Sudanese counterpart, Mohieddin Salem. The Egyptian Foreign Ministry spokesman stated that he pointed to “the importance of continuing to build on the results of the visit of Sudanese Prime Minister Kamel Idris to Cairo last month,” stressing his country’s interest in supporting recovery and reconstruction efforts, infrastructure and energy projects, road construction, and port development in Sudan. Minister Abdel-Ati also reaffirmed “Egypt’s firm position in support of Sudan’s unity, sovereignty, territorial integrity, and the preservation of its national institutions,” warning that any “compromise on Sudan’s unity and territorial integrity will have serious repercussions on the security of the entire region.” He also stressed the importance of respecting the principle of Sudanese ownership of the political solution, supporting international efforts, and continuing the efforts made by Egypt with partners to end the conflict and restore security and stability, in a way that contributes to reaching a comprehensive political settlement that preserves Sudan’s sovereignty and meets the aspirations of its people. For his part, the Sudanese Foreign Minister expressed his deep appreciation for Egypt's positions in support of Sudan's unity, sovereignty, and territorial integrity, praising Egypt's continued efforts to mobilize regional and international support for Sudan, and coordinating moves aimed at containing the escalation and preserving its security and stability. In a third meeting in Moscow, on Tuesday evening, Abdel Ati and the Minister of Foreign Affairs, Immigration, and Tunisians Abroad, Mohamed Ali Al-Nafti, exchanged views on regional developments."
+   }
+  }
+ },
+ {
+  "id": "e0ac2e41a1",
+  "title": "يوم المجتمع اليهودي في برلين: تصاعد القلق من معاداة السامية",
+  "label": "عربي، ألمانيا",
+  "cat": "عربي",
+  "ts": 1797965820000,
+  "s": {
+   "link": "https://www.dw.com/ar/يوم-المجتمع-اليهودي-في-برلين-تصاعد-القلق-من-معاداة-السامية/a-80270744?maca=ara-rss-ar-cul-1039-rdf",
+   "src": "DW عربية",
+   "lang": "ar",
+   "ts": 1797965820000,
+   "cat": "عربي",
+   "country": "ألمانيا",
+   "score": 59.427638,
+   "verifiedBy": [
+    "DW عربية"
+   ],
+   "verifiedAt": 1797968402786,
+   "matches": 1,
+   "world": true,
+   "realImg": "",
+   "realVideo": "",
+   "hasRealMedia": false,
+   "imgLicensed": true,
+   "singleSource": true,
+   "breaking": true,
+   "breakingSince": 1797968402786,
+   "numbersRemoved": [],
+   "ar": {
+    "title": "يوم المجتمع اليهودي في برلين: تصاعد القلق من معاداة السامية",
+    "summary": "يُعد \"يوم المجتمع اليهودي\" أكبر ملتقى لليهود في ألمانيا. وقد تعرض كثير من المشاركين فيه لتجارب كراهية اليهود.",
+    "body": "\"إنه لأمر لا يطاق أن يتعرض اليهود في ألمانيا حاليا لمثل هذا القدر من الكراهية والعنف، وأنا أشعر بالخجل من ذلك\". بهذه الكلمات، افتتح وزير الدفاع الألماني بوريس بيستوريوس مساء الخميس (17 ديسمبر/ كانون الأول) في برلين \"يوم المجتمع اليهودي لعام 2026\"، الذي يُعد أكبر ملتقى لليهود في ألمانيا.\nوأعرب السياسي المنتمي إلى الحزب الاشتراكي الديمقراطي (SPD) عن استيائه الشديد من معاداة السامية في ألمانيا. وندد بكراهية اليهود التي يمارسها حزب \"البديل من أجل ألمانيا \" اليميني، الذي ينتمي جزء منه إلى اليمين المتطرف. وانتقد بشدة حزب اليسار في برلين وطريقة تعامله مع كراهية اليهود والمشاعر المعادية لإسرائيل.\nوقال إنه لا يفهم الرغبة في تشكيل ائتلاف مع هذا الحزب، وهو ما يسعى إليه الحزب الاشتراكي الديمقراطي في برلين حاليا. \"حيثما يتعرض اليهود للهجوم تكون الديمقراطية في خطر، منذ زمن بعيد\"، هكذا قال بيستوريوس. وتكررت مقاطعته بالتصفيق مرارا.\nوشارك أكثر من ألف يهودي ويهودية في هذا اللقاء الذي استمر أربعة أيام (17-20 ديسمبر/ كانون الأول) في أحد الفنادق الكبرى بالعاصمة الألمانية . ويقع الفندق على بعد دقائق قليلة سيرا على الأقدام من ساحة برايتشايدبلاتس التي كانت قبل عشر سنوات مسرحا لهجوم إرهابي إسلاموي أودى بحياة 13 شخصا.\nويبدو مجمع المباني محاطا بإجراءات أمنية أكثر صرامة مقارنة بالاجتماعات السابقة في عامي 2019 و2023. وعندما تم إغلاق جزء من ردهة الفندق لفترة وجيزة قبل الافتتاح وقامت شرطية برفقة كلب مدرب على كشف المتفجرات بتفتيش مناطق معينة في المكان؛ انتظر الجميع بصبر.\nمعظم الحاضرين هنا على دراية بالحوادث المعادية للسامية ، سواء أكانت تُعاقب بموجب القانون الألماني أم لا، وذلك إمّا من خلال تجاربهم الشخصية أو من خلال روايات الأصدقاء. ويشعر الكثيرون بالقلق ويغيرون سلوكهم. \"هل ترى قلادتي التي عليها نجمة داود؟\"، تسأل إحدى المشاركات في مقابلة مع شبكة DW. \"خلعتها ليومين بعد السابع من أكتوبر/تشرين الأول. لكنها جزء مني\"، تضيف السيدة التي تقيم في برلين ولا ترغب في ذكر اسمها. وتابعت: \"عندما أركب مترو الأنفاق أو قطار الضواحي هذه الأيام أو عندما أسمع اللغة العربية في أي مكان تتجه يدي تلقائيا إلى السلسلة وأخفيها\".\nإيغور فولودارسكي هو رئيس الجمعية اليهودية في ولاية شليزفيغ هولشتاين باقصى شمالي ألمانيا. وردا على سؤال حول كيفية تعامله مع معاداة السامية في الوقت الحالي، قال إن المرء يضطر إلى التكيف لأسباب أمنية، مضيفاً: \"من البديهي أننا يجب أن نكون أكثر حذرا دائما. للأسف\".\nلكن، هل لدى فولودارسكي أمثلة ملموسة على معاداة السامية؟ يجيب على الفور: \"الحادثة الأخيرة، التي لم أعلم بها إلا أمس\". فقد تم إلقاء رأسي خنزيرين بريين في حديقة عائلة يهودية في قرية يبلغ عدد سكانها 1100 نسمة تقع جنوب مدينة لوبيك.\nويُعتبر الخنزير في الديانة اليهودية من الحيوانات النجسة. \"هذه معاداة سامية تقليدية، نمط يمكن التعرف عليه\"، مشيراً إلى أن مثل هذه الأمور تحدث بانتظام.\nبعد 7 أكتوبر/ تشرين الأول 2023، وهو تاريخ الهجوم الإرهابي، الذي شنته حركة حماس الإسلاموية على إسرائيل، وأسفر عن مقتل 1250 شخصا واختطاف 251 رهينة إلى غزة؛ ارتفعت أعداد حوادث معاداة السامية في ألمانيا بشكل حاد.\nويقول ماركو سيغموند لـ DW إنه حتى في عام 2026 \"لم يُلاحظ أي تراجع في حوادث معاداة السامية \". ويشغل سيغموند منصب المتحدث الرسمي باسم الاتحاد الفيدرالي لمراكز البحث والمعلومات حول معاداة السامية (RIAS). ويصف الوضع بالنسبة لليهود في ألمانيا بأنه \"لا يزال متوترا للغاية\". وقد أصبح هذا الشعور بالقلق بالنسبة للكثيرين \"جزءاً من واقع جديد مثقل\".\nكما تحدث الوزير بيستوريوس والمستشار الألماني فريدريش ميرتس عن \"الوضع الطبيعي الجديد\". وخاطب ميرتس المجتمع اليهودي في ألمانيا في ليلة الافتتاح عبر مقطع فيديو مدته أربع دقائق تقريبا مستذكرا زيارته إلى الكنيس الرئيسي في ميونيخ في أوائل نوفمبر/ تشرين الثاني. \"يخبرني العديد من اليهود واليهوديات أنهم يواجهون في كثير من الأحيان تجربة الشعور بأنهم يُتركون وحدهم في مواجهة معاداة السامية والتهميش\"، هكذا قال المستشار.\nكما تطرق ميرتس إلى شعار يوم المجتمع اليهودي \"معًا من أجل بعضنا البعض\". وأشار إلى أنه على اليهود واليهوديات أن يكونوا معًا \"أقوياء من أجل بعضهم البعض\"، لأنهم \"يواجهون عداءً من الخارج أو لامبالاة تجاه معاداة السامية المتزايدة\". وشدد المستشار على أن ما يُعرف بـ\"مجتمع الأغلبية\" يجب أن يتصدى لذلك.\nوتشارك كاتارينا فون شنورباين ، المندوبة الجديدة للحكومة الاتحادية لشؤون الحياة اليهودية في ألمانيا ومكافحة معاداة السامية والتي تولت منصبها منذ نهاية أكتوبر/ تشرين الأول في حلقة نقاش استمرت 90 دقيقة. وفي مر"
+   },
+   "en": {
+    "title": "Jewish Community Day in Berlin: Concern over anti-Semitism rises",
+    "summary": "“Jewish Community Day” is the largest meeting place for Jews in Germany. Many of its participants were exposed to experiences of hatred for Jews.",
+    "body": "“It is unbearable that Jews in Germany are currently being subjected to such hatred and violence, and I am ashamed of it.” With these words, German Defense Minister Boris Pistorius opened on Thursday evening (December 17) in Berlin the “Jewish Community Day 2026”, the largest meeting of Jews in Germany. The politician belonging to the Social Democratic Party (SPD) expressed his strong dissatisfaction with anti-Semitism in Germany. He denounced the hatred of Jews practiced by the right-wing Alternative for Germany party, part of which belongs to the extreme right. He strongly criticized the Left Party in Berlin and its handling of Jew hatred and anti-Israel sentiment. He said that he does not understand the desire to form a coalition with this party, which is what the Social Democratic Party in Berlin is currently seeking. “Where Jews are under attack, democracy has been in danger, for a long time,” Pistorius said. He was repeatedly interrupted by applause. More than a thousand Jews, male and female, participated in this meeting, which lasted four days (December 17-20) in one of the major hotels in the German capital. The hotel is located a few minutes' walk from Breichscheidplatz Square, which ten years ago was the scene of an Islamist terrorist attack that killed 13 people. The building complex appears to be surrounded by stricter security measures compared to previous meetings in 2019 and 2023. When part of the hotel lobby was closed for a short period before opening, and a policewoman accompanied by a dog trained to detect explosives searched certain areas of the place; Everyone waited patiently. Most of those here are aware of anti-Semitic incidents, whether or not they are punished under German law, either through their own personal experiences or through accounts from friends. Many people feel anxious and change their behavior. “Do you see my necklace with the Star of David on it?” asked one of the participants in an interview with DW. “I took it off for two days after October 7th. But it is part of me,” adds the woman who lives in Berlin and does not wish to give her name. She continued: \"When I ride the subway or the suburban train these days, or when I hear Arabic anywhere, my hand automatically goes to the chain and hides it.\" Igor Volodarsky is the head of the Jewish Association in the state of Schleswig-Holstein in the far north of Germany. In response to a question about how he deals with anti-Semitism at the present time, he said that one has to adapt for security reasons, adding: “It is self-evident that we must always be more careful. Unfortunately.” But does Volodarsky have concrete examples of anti-Semitism? He answers immediately: “The latest incident, which I did not know about until yesterday.” The heads of two wild boars were thrown into the garden of a Jewish family in a village with a population of 1,100 located south of the city of Lübeck. In the Jewish religion, pigs are considered an unclean animal. “This is classic anti-Semitism, a recognizable pattern,” he said, noting that such things happen regularly. After October 7, 2023, the date of the terrorist attack launched by the Islamist Hamas movement on Israel, which resulted in the killing of 1,250 people and the kidnapping of 251 hostages to Gaza; The number of anti-Semitic incidents in Germany has risen sharply. Marco Sigmund tells DW that even in 2026 \"no decline in anti-Semitic incidents has been observed.\" Sigmund serves as the spokesperson for the Federal Association of Research and Information Centers on Anti-Semitism (RIAS). He describes the situation for Jews in Germany as \"still very tense.\" For many, this feeling of anxiety has become “part of a burdensome new reality.” Minister Pistorius and German Chancellor Friedrich Merz also spoke about the \"new normal\". Mertz addressed Germany's Jewish community on opening night via a nearly four-minute video, recalling his visit to the main synagogue in Munich in early November. “Many Jewish men and women tell me that they often have the experience of feeling left alone in the face of anti-Semitism and marginalization,” the counselor said. Meretz also touched on the Jewish Community Day slogan, “Together for Each Other.” He noted that Jews and Jewish women must be \"strong for each other\" because they \"face hostility from abroad or indifference to growing anti-Semitism.\" The advisor stressed that what is known as the “majority community” must confront this. Katharina von Schnurbein, the new Federal Government delegate for Jewish life in Germany and the fight against anti-Semitism, who has been in office since the end of October, participated in a 90-minute panel discussion. And in bitterness"
    }
   }
  },
@@ -381,11 +465,11 @@
    "ts": 1797965288000,
    "cat": "سياسة",
    "country": "إيران",
-   "score": 65.24702533333334,
+   "score": 65.10252688888889,
    "verifiedBy": [
     "CNN عربي"
    ],
-   "verifiedAt": 1797968165594,
+   "verifiedAt": 1797968402785,
    "matches": 1,
    "world": true,
    "realImg": "https://media.cnn.com/api/v1/images/stellar/prod/353411.jpg?c=16x9&q=w_800,c_fill",
@@ -421,11 +505,11 @@
    "ts": 1797965279000,
    "cat": "سياسة",
    "country": "",
-   "score": 68.24152533333333,
+   "score": 68.09702688888889,
    "verifiedBy": [
     "Al Jazeera English"
    ],
-   "verifiedAt": 1797968165594,
+   "verifiedAt": 1797968402785,
    "matches": 1,
    "world": false,
    "realImg": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b2ab64f50ba-1797961295.jpg?resize=1920%2C1440",
@@ -541,11 +625,11 @@
    "ts": 1797965140000,
    "cat": "رياضة",
    "country": "",
-   "score": 42.15658088888889,
+   "score": 42.012082444444445,
    "verifiedBy": [
     "الشرق الأوسط"
    ],
-   "verifiedAt": 1797968165597,
+   "verifiedAt": 1797968402788,
    "matches": 1,
    "world": false,
    "realImg": "https://static.srpcdigital.com/styles/1200x600/public/2026-12/1921830.jpeg.webp?VersionId=h5irfk2ttTNfhMG435HEiMmvk1LuU1Qv",
@@ -581,11 +665,11 @@
    "ts": 1797965100000,
    "cat": "رياضة",
    "country": "إسبانيا",
-   "score": 43.13213644444444,
+   "score": 42.987638,
    "verifiedBy": [
     "DW عربية"
    ],
-   "verifiedAt": 1797968165597,
+   "verifiedAt": 1797968402788,
    "matches": 1,
    "world": true,
    "realImg": "",
@@ -663,13 +747,13 @@
    "ts": 1797964800000,
    "cat": "عربي",
    "country": "ألمانيا",
-   "score": 76.94880311111112,
+   "score": 76.80430466666667,
    "verifiedBy": [
     "DW عربية",
     "عربي21",
     "الجزيرة نت"
    ],
-   "verifiedAt": 1797968165593,
+   "verifiedAt": 1797968402784,
    "matches": 4,
    "world": true,
    "realImg": "",
@@ -705,12 +789,12 @@
    "ts": 1797964457000,
    "cat": "عالمي",
    "country": "أمريكا",
-   "score": 61.739192,
+   "score": 61.59469355555556,
    "verifiedBy": [
     "Al Jazeera English"
    ],
-   "verifiedAt": 1797968165594,
-   "matches": 1,
+   "verifiedAt": 1797968402786,
+   "matches": 2,
    "world": true,
    "realImg": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b2a8b751916-1797950325.jpg?resize=1920%2C1440",
    "realVideo": "",
@@ -747,12 +831,12 @@
    "ts": 1797964433000,
    "cat": "اقتصاد",
    "country": "",
-   "score": 63.72452533333333,
+   "score": 63.58002688888889,
    "verifiedBy": [
     "عربي21",
     "فرانس 24 عربي"
    ],
-   "verifiedAt": 1797968165594,
+   "verifiedAt": 1797968402785,
    "matches": 2,
    "world": false,
    "realImg": "",
@@ -908,11 +992,11 @@
    "ts": 1797963940000,
    "cat": "سياسة",
    "country": "اليمن",
-   "score": 62.423247555555555,
+   "score": 62.27874911111111,
    "verifiedBy": [
     "الأناضول"
    ],
-   "verifiedAt": 1797968165594,
+   "verifiedAt": 1797968402785,
    "matches": 1,
    "world": true,
    "realImg": "https://web-cdnprod.aa.com.tr/uploads/Contents/2026/12/22/thumbs_b_c_00c9e371b261127f7ab4aa25115ec15e.jpg",
@@ -921,7 +1005,7 @@
    "imgLicensed": false,
    "singleSource": true,
    "breaking": true,
-   "breakingSince": 1797968165594,
+   "breakingSince": 1797968402785,
    "numbersRemoved": [
     "10",
     "30"
@@ -951,12 +1035,12 @@
    "ts": 1797963933000,
    "cat": "عربي",
    "country": "ليبيا",
-   "score": 74.41896977777778,
+   "score": 74.27447133333334,
    "verifiedBy": [
     "الأناضول",
     "CNN عربي"
    ],
-   "verifiedAt": 1797968165593,
+   "verifiedAt": 1797968402785,
    "matches": 2,
    "world": true,
    "realImg": "https://web-cdnprod.aa.com.tr/uploads/Contents/2026/12/22/thumbs_b_c_b9e6e61a0e7c434af83cf0871a1e673b.jpg",
@@ -976,6 +1060,48 @@
     "title": "The Egyptian army congratulates Saddam Haftar on his new position and confirms continued cooperation",
     "summary": "On Tuesday, the Egyptian Army congratulated Lieutenant General Saddam Haftar on assuming the position of Commander-in-Chief of the forces in eastern Libya (the National Army), succeeding his father, Field Marshal Khalifa Haftar.",
     "body": "The Egyptian Army, on Tuesday, congratulated Saddam Khalifa Haftar on the occasion of his assumption of the position of Commander-in-Chief of the forces of eastern Libya, the “Libyan National Army,” stressing its keenness to continue relations of cooperation and coordination between the two countries. The Egyptian army said, in a statement, “The Egyptian Armed Forces extend their sincere congratulations to Saddam Khalifa Haftar on the occasion of his assuming the position of Commander-in-Chief of the Libyan Army,” expressing its sincere wishes for him for success in carrying out his duties. The army affirmed its appreciation for “the depth of the historical relations and fraternal ties that bring Egypt and Libya together, and its keenness to continue relations of cooperation and coordination between the two brotherly countries, in a way that supports common interests and contributes to consolidating the foundations of security and stability in the region.” On Monday, the Libyan House of Representatives announced the appointment of Saddam Haftar as Commander-in-Chief of the Libyan National Army, succeeding his father, Field Marshal Khalifa Haftar. House of Representatives spokesman Abdullah Belhaq said in a statement that the appointment decision was issued by the Speaker of the House in his capacity as the Supreme Commander of the Armed Forces, based on the nomination of Khalifa Haftar. On August 11, 2025, Haftar appointed his son Saddam as his deputy, after he had served as Chief of Staff of the Land Forces of the National Army. On Monday, the United States welcomed the appointment of Saddam Haftar to his new position, considering the step an “important opportunity” to enhance dialogue and unify the country’s institutions. Washington is leading efforts to unify Libyan institutions, as part of an initiative announced by the US President’s senior advisor, Massad Boulos, last June. The initiative, according to circulating reports, is based on merging the national unity government headed by Abdul Hamid Dabaiba, which runs the west of the country, and the government appointed by the House of Representatives, headed by Osama Hammad, which runs the east and south, into a unified government headed by Dabaiba, and the formation of a new presidential council headed by Saddam Haftar. In parallel, the United Nations Support Mission in Libya is leading dialogues between the Libyan parties, with the aim of ending the political and institutional division and creating conditions for holding presidential and parliamentary elections."
+   }
+  }
+ },
+ {
+  "id": "3a88c04b15",
+  "title": "سلام يطلب من ماكرون دعما للجيش اللبناني وقوى الأمن الداخلي",
+  "label": "سياسة، إسرائيل",
+  "cat": "سياسة",
+  "ts": 1797963880000,
+  "s": {
+   "link": "https://www.aa.com.tr/ar/%D8%A7%D9%84%D8%AF%D9%88%D9%84-%D8%A7%D9%84%D8%B9%D8%B1%D8%A8%D9%8A%D8%A9/%D8%B3%D9%84%D8%A7%D9%85-%D9%8A%D8%B7%D9%84%D8%A8-%D9%85%D9%86-%D9%85%D8%A7%D9%83%D8%B1%D9%88%D9%86-%D8%AF%D8%B9%D9%85%D8%A7-%D9%84%D9%84%D8%AC%D9%8A%D8%B4-%D8%A7%D9%84%D9%84%D8%A8%D9%86%D8%A7%D9%86%D9%8A-%D9%88%D9%82%D9%88%D9%89-%D8%A7%D9%84%D8%A3%D9%85%D9%86-%D8%A7%D9%84%D8%AF%D8%A7%D8%AE%D9%84%D9%8A-/4167735",
+   "src": "الأناضول",
+   "lang": "ar",
+   "ts": 1797963880000,
+   "cat": "سياسة",
+   "country": "إسرائيل",
+   "score": 62.24208244444444,
+   "verifiedBy": [
+    "الأناضول"
+   ],
+   "verifiedAt": 1797968402785,
+   "matches": 1,
+   "world": true,
+   "realImg": "https://web-cdnprod.aa.com.tr/uploads/Contents/2026/12/22/thumbs_b_c_bfa6f26af0c1fa54bb5fa1c8cd0f6660.jpg",
+   "realVideo": "",
+   "hasRealMedia": true,
+   "imgLicensed": false,
+   "singleSource": true,
+   "breaking": true,
+   "breakingSince": 1797968402785,
+   "numbersRemoved": [
+    "2844"
+   ],
+   "ar": {
+    "title": "سلام يطلب من ماكرون دعما للجيش اللبناني وقوى الأمن الداخلي",
+    "summary": "طلب رئيس الحكومة اللبنانية نواف سلام، الثلاثاء، من الرئيس الفرنسي إيمانويل ماكرون دعم الجيش اللبناني وقوى الأمن الداخلي، مؤكدا أن ذلك يمثل أولوية ملحة لبلاده.",
+    "body": "طلب رئيس الحكومة اللبنانية نواف سلام، الثلاثاء، من الرئيس الفرنسي إيمانويل ماكرون دعم الجيش اللبناني وقوى الأمن الداخلي، مؤكدا أن ذلك يمثل أولوية ملحة لبلاده.\nجاء ذلك خلال اتصال هاتفي أجراه ماكرون بسلام قبيل اختتام زيارته إلى لبنان التي استمرت يومين، فيما بحث في اتصال مماثل مع رئيس البرلمان نبيه بري مسألة الانسحاب الإسرائيلي من جنوب البلاد والقرار الدولي 2844، وفق بيانين منفصلين لرئاسة الحكومة ومكتب بري.\nووصف سلام الاتصال بأنه \"بنّاء جدا\"، معربا عن شكره لفرنسا على دعمها المستمر للبنان.\nوأكد أن \"الأولوية الملحة لنا اليوم هي تأمين الدعم للجيش اللبناني وقوى الأمن الداخلي، إلى جانب دعم مشاريع الحكومة الاجتماعية وجهود التعافي المبكر في الجنوب\".\nوأشار إلى أهمية مواصلة العمل في هذا الاتجاه، في إطار متابعة نتائج الاجتماع الذي عقد في باريس في 17 سبتمبر/ أيلول الماضي.\nوأضاف سلام: \"كان لفرنسا دور كبير في إصدار القرار الأخير لمجلس الأمن الدولي، وعلينا الآن أن نستمر في العمل معا على مرحلة ما بعد اليونيفيل\".\nوفي اتصال هاتفي منفصل مع ماكرون، أعرب رئيس البرلمان اللبناني نبيه بري عن تمنيه لو تضمن قرار مجلس الأمن رقم 2844 دعوة لإسرائيل للانسحاب من الأراضي التي تحتلها جنوبي لبنان، وفق بيان لمكتبه الإعلامي.\nواعتبر بري أن اتفاق وقف إطلاق النار المبرم في نوفمبر/ تشرين الثاني 2024 برعاية أمريكية وفرنسية، أفضل مما أقر في الصيغة النهائية للقرار الجديد.\nبدوره، أكد ماكرون ضرورة التعاون بين فرنسا ولبنان والدول العربية لاستبعاد أي دور لشركات الأمن الخاصة في عملية التحقق، مفضلا قوات متعددة الجنسيات تحت لواء الأمم المتحدة.\nووصل ماكرون، الاثنين، إلى العاصمة بيروت، مستهلا زيارته بتفقد الكتيبة الفرنسية العاملة ضمن قوة الأمم المتحدة المؤقتة في لبنان \"يونيفيل\".\nوجاءت الزيارة بعد 3 أيام من اعتماد مجلس الأمن القرار 2844، الذي قدمت فرنسا مشروعه، وينظم الانسحاب التدريجي لقوات اليونيفيل خلال عام 2027، مع تكليفها بمهام إضافية لدعم الجيش اللبناني، دون تمديد ولايتها التي تنتهي في 31 ديسمبر/ كانون الأول الجاري.\nوتشارك فرنسا في اليونيفيل بـ608 عناصر من أصل 7 آلاف و485 عنصرا ينتمون إلى 45 دولة، وفق بيانات القوة الأممية الصادرة في 4 نوفمبر الماضي.\nوتنتشر اليونيفيل جنوبي لبنان منذ عام 1978، وتوسعت مهامها بموجب القرار 1701 الصادر عام 2006، لتشمل مراقبة وقف الأعمال العدائية ودعم انتشار الجيش اللبناني جنوب نهر الليطاني.\nوفي 26 يونيو/ حزيران الماضي، وقع لبنان وإسرائيل، بوساطة أمريكية، \"صيغة الإطار\" التي تنص على انسحاب إسرائيلي تدريجي من الأراضي المحتلة، بالتزامن مع انتشار الجيش اللبناني ونزع سلاح \"حزب الله\".\nوتأتي هذه التطورات وسط استمرار الاعتداءات الإسرائيلية على لبنان واحتلال تل أبيب نحو 60 بلدة جنوبي البلاد، رغم اتفاق وقف إطلاق النار الساري منذ 27 نوفمبر 2024."
+   },
+   "en": {
+    "title": "Salam asks Macron for support for the Lebanese army and internal security forces",
+    "summary": "On Tuesday, Lebanese Prime Minister Nawaf Salam asked French President Emmanuel Macron to support the Lebanese army and internal security forces, stressing that this represents an urgent priority for his country. This came during a phone ca",
+    "body": "On Tuesday, Lebanese Prime Minister Nawaf Salam asked French President Emmanuel Macron to support the Lebanese army and internal security forces, stressing that this represents an urgent priority for his country. This came during a phone call that Macron made peacefully before concluding his two-day visit to Lebanon, while in a similar call he discussed with Parliament Speaker Nabih Berri the issue of the Israeli withdrawal from the south of the country and International Resolution 2844, according to two separate statements by the Prime Minister and Berri’s office. Salam described the call as “very constructive,” expressing his thanks to France for its continued support for Lebanon. He stressed that \"our urgent priority today is to secure support for the Lebanese Army and the Internal Security Forces, in addition to supporting the government's social projects and early recovery efforts in the south.\" He pointed out the importance of continuing work in this direction, within the framework of following up on the results of the meeting held in Paris on September 17th. Salam added: \"France had a major role in issuing the recent UN Security Council resolution, and now we must continue to work together on the post-UNIFIL phase.\" In a separate phone call with Macron, Lebanese Parliament Speaker Nabih Berri expressed his wish that Security Council Resolution No. 2844 would include a call for Israel to withdraw from the territories it occupies in southern Lebanon, according to a statement from his media office. Berri considered that the ceasefire agreement concluded in November 2024, under American and French sponsorship, is better than what was approved in the final version of the new resolution. In turn, Macron stressed the need for cooperation between France, Lebanon and the Arab countries to exclude any role for private security companies in the verification process, preferring multinational forces under the banner of the United Nations. Macron arrived on Monday in the capital, Beirut, beginning his visit by inspecting the French battalion operating within the United Nations Interim Force in Lebanon (UNIFIL). The visit came three days after the Security Council adopted Resolution 2844, a draft of which was submitted by France, and regulates the gradual withdrawal of UNIFIL forces during the year 2027, assigning them additional tasks to support the Lebanese army, without extending their mandate, which ends on December 31 of this year. France participates in UNIFIL with 608 members out of 7,485 members from 45 countries, according to UN force data issued last November 4. UNIFIL has been deployed in southern Lebanon since 1978, and its tasks expanded pursuant to Resolution 1701 issued in 2006, to include monitoring the cessation of hostilities and supporting the deployment of the Lebanese army south of the Litani River. On June 26, Lebanon and Israel signed, with American mediation, the “Framework Formula,” which stipulates a gradual Israeli withdrawal from the occupied territories, coinciding with the deployment of the Lebanese army and the disarmament of Hezbollah. These developments come amid the continuation of Israeli attacks on Lebanon and Tel Aviv’s occupation of about 60 towns in the south of the country, despite the ceasefire agreement in force since November 27, 2024."
    }
   }
  },
@@ -1032,12 +1158,12 @@
    "ts": 1797963756000,
    "cat": "رياضة",
    "country": "",
-   "score": 59.31080311111111,
+   "score": 59.16630466666666,
    "verifiedBy": [
     "الشرق الأوسط",
     "CNN عربي"
    ],
-   "verifiedAt": 1797968165595,
+   "verifiedAt": 1797968402786,
    "matches": 2,
    "world": false,
    "realImg": "https://static.srpcdigital.com/styles/1200x600/public/2026-12/1921824.jpeg.webp?VersionId=rnNvpXk_.KtL4gdcGMBb_iuK_HW_U7Hx",
@@ -1103,50 +1229,6 @@
   }
  },
  {
-  "id": "e1fb6494c4",
-  "title": "يبدو أن الطائرات بدون طيار أشعلت مصنع أسلحة صربيًا بناءً على أوامر روسية",
-  "label": "عالمي، روسيا",
-  "cat": "عالمي",
-  "ts": 1797963495000,
-  "s": {
-   "link": "https://www.nytimes.com/2026/12/22/world/europe/serbia-explosions-russia-drones.html",
-   "src": "NYT World",
-   "lang": "en",
-   "ts": 1797963495000,
-   "cat": "عالمي",
-   "country": "روسيا",
-   "score": 62.70794938888889,
-   "verifiedBy": [
-    "NYT World"
-   ],
-   "verifiedAt": 1797963982787,
-   "matches": 1,
-   "world": true,
-   "realImg": "",
-   "realVideo": "",
-   "hasRealMedia": false,
-   "imgLicensed": false,
-   "singleSource": true,
-   "breaking": true,
-   "breakingSince": 1797963982787,
-   "numbersRemoved": [
-    "12",
-    "20",
-    "700"
-   ],
-   "en": {
-    "title": "Drones Appear to Have Ignited Serbian Arms Plant on Russian Orders",
-    "summary": "The Dec. explosions near Belgrade killed at least people and injured over 1,. Western intelligence officials said they appeared to be part of Moscow’s sabotage campaign in Europe",
-    "body": "The Dec. explosions near Belgrade killed at least people and injured over 1,. Western intelligence officials said they appeared to be part of Moscow’s sabotage campaign in Europe"
-   },
-   "ar": {
-    "title": "يبدو أن الطائرات بدون طيار أشعلت مصنع أسلحة صربيًا بناءً على أوامر روسية",
-    "summary": "وأدت الانفجارات التي وقعت في ديسمبر بالقرب من بلغراد إلى مقتل ما لا يقل عن شخص وإصابة أكثر من 1. وقال مسؤولو مخابرات غربيون إنهم يبدو أنهم جزء من حملة التخريب التي تشنها موسكو في أوروبا",
-    "body": "وأدت الانفجارات التي وقعت في ديسمبر بالقرب من بلغراد إلى مقتل ما لا يقل عن شخص وإصابة أكثر من 1. وقال مسؤولو مخابرات غربيون إنهم يبدو أنهم جزء من حملة التخريب التي تشنها موسكو في أوروبا"
-   }
-  }
- },
- {
   "id": "c0d6b5f228",
   "title": "حزب الله ينتقد استنسابية القرار الاتهامي في انفجار مرفأ بيروت",
   "label": "سياسة، لبنان",
@@ -1159,14 +1241,14 @@
    "ts": 1797963347000,
    "cat": "سياسة",
    "country": "لبنان",
-   "score": 63.06085866666667,
+   "score": 62.916360222222224,
    "verifiedBy": [
     "القدس العربي دولي",
     "فرانس 24 عربي",
     "سكاي نيوز عربية",
     "الشرق الأوسط"
    ],
-   "verifiedAt": 1797968165594,
+   "verifiedAt": 1797968402785,
    "matches": 6,
    "world": true,
    "realImg": "https://cdn.alquds.com/uploads/c10e9175cd43526ad250a1d570a278b3.jpg",
@@ -1185,7 +1267,7 @@
    "en": {
     "title": "Hezbollah criticizes the discretion of the indictment in the Beirut port explosion",
     "summary": "Former Lebanese President Michel Aoun on Tuesday denounced a “settlement” at the expense of the blood of the victims of the Beirut port explosion, the day after the issuance of an indictment holding him responsible in the case and referring the related part to the House of Representatives to consider his trial. Aoun’s position comes the day after Judicial Investigator Tariq Al-Bitar issued his indictment in the case of the massive explosion that rocked the port of Beirut in 2020, and the arrest of former high-ranking security and military officials, including the former army commander.",
-    "body": "The issuance of the indictment in the Beirut Port explosion case raised questions about Hezbollah’s position and its political repercussions. This comes amid escalating disputes between the party and the Lebanese authorities. The decision brought the file back to the forefront of the political scene in Lebanon. Parliament Speaker Nabih Berri and former Lebanese President Michel Aoun objected to the course of the judicial proceedings. Hezbollah did not issue an official position on the decision, despite the political accusations it had previously faced. The development comes in the midst of an escalating political crisis. Representative Hussein Al-Haj Hassan criticized what he described as the discretion of the indictment. He expected it to have repercussions in the coming days. Hajj Hassan cited Berri's position, which affirmed that no one is above the law, but no one is above the constitution. Hajj Hassan referred to the position of former President Michel Aoun, who spoke of a quid pro quo. He considered that the objection of a former President of the Republic and a current Speaker of the House of Representatives reflects the scale of the questions. He described this with blatant and clear discretion. Hajj Hassan wondered about the reasons for excluding names that were included in the file. He indicated that he had withdrawn from arresting other people. He mentioned the possibility of interference by influential local or external parties in previous stages of the investigations. Hajj Hassan confirmed that Hezbollah was reassured from the beginning. He considered that the accusations against him over the past years were not based on evidence. He refused to consider the failure to bring charges against the party as an acquittal. Hajj Hassan defended the party's previous movements in the street against the backdrop of investigations. He considered that it came to confront attempts to hold the party responsible for something that had nothing to do with it. These movements witnessed the events of Tayouneh. Hajj Hassan confirmed that the truck involved in the Dahr al-Baydar explosives case belonged to the resistance. He considered that the judicial measures taken were aimed at criminalizing the party. He believed that the case was not isolated from a series of actions that affected institutions linked to the party. Hajj Hassan referred to the Great Prophet Hospital, the secretariat stations, and the Al-Qard Al-Hassan Foundation. He mentioned the banking restrictions imposed on a number of party representatives. He considered these measures to fall within a broader process of targeting the party. Hajj Hassan wondered whether some parties were considering going so far as to dissolve it. He justified the party's political confrontation with President Joseph Aoun and Prime Minister Nawaf Salam. He indicated their responsibility for the measures taken. Hajj Hassan explained that Hezbollah gave the Lebanese authorities opportunities to address differences. He mentioned among them the ban on his military activities last March and the framework agreement with Israel in June. He stressed that these opportunities did not lead to resolving differences. Hajj Hassan indicated that the party will not leave the street unless the government retracts its decisions. He rejected the accusations directed at the party of seeking to have veto power within state institutions. He considered that the party and its supporters are part of the Lebanese people and their institutions. Hajj Hassan stressed the possibility of conducting indirect negotiations without making concessions. He criticized linking the terms of the agreement to Israel's approval and abandoning Lebanon's right to sue it. He revealed a complete break with the President of the Republic and the Prime Minister. Hajj Hassan pointed out that there are no external efforts to communicate with the party with the aim of addressing the crisis. He pointed out that there is no existing effort led by Nabih Berri. He did not rule out the occurrence of other unforeseen events, citing the shooting incident in the Kula area. Hajj Hassan expressed his regret over the casualties among demonstrators and security forces. He held the President of the Republic and the Prime Minister responsible for the repercussions of the decisions he described as reckless."
+    "body": "The issuance of the indictment in the Beirut Port explosion case raised questions about Hezbollah’s position and its political repercussions. This comes amid escalating disputes between the party and the Lebanese authorities. The decision brought the file back to the forefront of the political scene in Lebanon. Parliament Speaker Nabih Berri and former Lebanese President Michel Aoun objected to the course of the judicial proceedings. Hezbollah did not issue an official position on the decision, despite the political accusations it had previously faced. The development comes in the midst of an escalating political crisis. Representative Hussein Al-Haj Hassan criticized what he described as the discretion of the indictment. He expected it to have repercussions in the coming days. Hajj Hassan cited Berri's position, which affirmed that no one is above the law, but no one is above the constitution. Hajj Hassan referred to the position of former President Michel Aoun, who spoke of a quid pro quo. He considered that the objection of a former President of the Republic and a current Speaker of the House of Representatives reflects the scale of the questions. He described this with blatant and clear discretion. Hajj Hassan wondered about the reasons for excluding names that were included in the file. He indicated that he had withdrawn from arresting other people. He mentioned the possibility of interference by influential local or external parties in previous stages of the investigations. Hajj Hassan confirmed that Hezbollah was reassured from the beginning. He considered that the accusations against him over the past years were not based on evidence. He refused to consider the failure to bring charges against the party as an acquittal. Hajj Hassan defended the party's previous movements in the street against the backdrop of investigations. He considered that it came to confront attempts to hold the party responsible for something that had nothing to do with it. These movements witnessed the events of Tayouneh. Hajj Hassan confirmed that the truck involved in the Dahr al-Baidar explosives case belonged to the resistance. He considered that the judicial measures taken were aimed at criminalizing the party. He believed that the case was not isolated from a series of actions that affected institutions linked to the party. Hajj Hassan referred to the Great Prophet Hospital, the secretariat stations, and the Al-Qard Al-Hassan Foundation. He mentioned the banking restrictions imposed on a number of party representatives. He considered these measures to fall within a broader process of targeting the party. Hajj Hassan wondered whether some parties were considering going so far as to dissolve it. He justified the party's political confrontation with President Joseph Aoun and Prime Minister Nawaf Salam. He indicated their responsibility for the measures taken. Hajj Hassan explained that Hezbollah gave the Lebanese authorities opportunities to address differences. He mentioned among them the ban on his military activities last March and the framework agreement with Israel in June. He stressed that these opportunities did not lead to resolving differences. Hajj Hassan indicated that the party will not leave the street unless the government retracts its decisions. He rejected the accusations directed at the party of seeking to have veto power within state institutions. He considered that the party and its supporters are part of the Lebanese people and their institutions. Hajj Hassan stressed the possibility of conducting indirect negotiations without making concessions. He criticized linking the terms of the agreement to Israel's approval and abandoning Lebanon's right to sue it. He revealed a complete break with the President of the Republic and the Prime Minister. Hajj Hassan pointed out that there are no external efforts to communicate with the party with the aim of addressing the crisis. He pointed out that there is no existing effort led by Nabih Berri. He did not rule out the occurrence of other unforeseen events, citing the shooting incident in the Kula area. Hajj Hassan expressed his regret over the casualties among demonstrators and security forces. He held the President of the Republic and the Prime Minister responsible for the repercussions of the decisions he described as reckless."
    }
   }
  },
@@ -1243,11 +1325,11 @@
    "ts": 1797962921000,
    "cat": "اقتصاد",
    "country": "",
-   "score": 65.80052533333333,
+   "score": 65.65602688888889,
    "verifiedBy": [
     "NYT World"
    ],
-   "verifiedAt": 1797968165594,
+   "verifiedAt": 1797968402785,
    "matches": 1,
    "world": false,
    "realImg": "",
@@ -1328,11 +1410,11 @@
    "ts": 1797962785000,
    "cat": "عالمي",
    "country": "",
-   "score": 76.71741422222223,
+   "score": 76.57291577777778,
    "verifiedBy": [
     "سكاي نيوز عربية"
    ],
-   "verifiedAt": 1797968165593,
+   "verifiedAt": 1797968402784,
    "matches": 1,
    "world": false,
    "realImg": "https://www.skynewsarabia.com/images/v1/2026/12/22/1912970/1200/630/1-1912970.jpg",
@@ -1615,12 +1697,12 @@
    "ts": 1797961535000,
    "cat": "سياسة",
    "country": "لبنان",
-   "score": 64.95352533333333,
+   "score": 64.8090268888889,
    "verifiedBy": [
     "BBC عربي",
     "فرانس 24 عربي"
    ],
-   "verifiedAt": 1797968165594,
+   "verifiedAt": 1797968402785,
    "matches": 2,
    "world": true,
    "realImg": "https://ichef.bbci.co.uk/news/1200/branded_arabic/c173/live/3469a7a0-fe0f-11f1-946f-6352b676968a.jpg",
@@ -1777,11 +1859,11 @@
    "ts": 1797961090000,
    "cat": "سياسة",
    "country": "",
-   "score": 65.68158088888889,
+   "score": 65.53708244444445,
    "verifiedBy": [
     "BBC World"
    ],
-   "verifiedAt": 1797968165594,
+   "verifiedAt": 1797968402785,
    "matches": 1,
    "world": false,
    "realImg": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/584a/live/4acc3850-fde2-11f1-b2ba-512104b4ad08.jpg",
@@ -2236,11 +2318,11 @@
    "ts": 1797959557000,
    "cat": "سياسة",
    "country": "إسرائيل",
-   "score": 62.744747555555556,
+   "score": 62.60024911111111,
    "verifiedBy": [
     "France 24 English"
    ],
-   "verifiedAt": 1797968165594,
+   "verifiedAt": 1797968402785,
    "matches": 1,
    "world": true,
    "realImg": "https://s.france24.com/media/display/2b737636-fe27-11f1-af8a-216aed18483f/w:1280/p:16x9/EN-20261222-170229-170545-CS.jpg",
@@ -2358,11 +2440,11 @@
    "ts": 1797959414000,
    "cat": "سياسة",
    "country": "",
-   "score": 61.65735866666667,
+   "score": 61.51286022222222,
    "verifiedBy": [
     "CNN عربي"
    ],
-   "verifiedAt": 1797968165594,
+   "verifiedAt": 1797968402786,
    "matches": 1,
    "world": false,
    "realImg": "https://media.cnn.com/api/v1/images/stellar/prod/353407.jpg?c=16x9&q=w_800,c_fill",
@@ -2371,7 +2453,7 @@
    "imgLicensed": false,
    "singleSource": true,
    "breaking": true,
-   "breakingSince": 1797968165594,
+   "breakingSince": 1797968402786,
    "numbersRemoved": [
     "10",
     "2020"
@@ -2646,11 +2728,11 @@
    "ts": 1797957982000,
    "cat": "سياسة",
    "country": "",
-   "score": 62.78224755555556,
+   "score": 62.63774911111111,
    "verifiedBy": [
     "NYT World"
    ],
-   "verifiedAt": 1797968165594,
+   "verifiedAt": 1797968402785,
    "matches": 1,
    "world": false,
    "realImg": "",
@@ -2770,12 +2852,12 @@
    "ts": 1797957668000,
    "cat": "سياسة",
    "country": "إسبانيا",
-   "score": 63.59035866666667,
+   "score": 63.44586022222222,
    "verifiedBy": [
     "BBC World",
     "Al Jazeera English"
    ],
-   "verifiedAt": 1797968165594,
+   "verifiedAt": 1797968402785,
    "matches": 2,
    "world": true,
    "realImg": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/9862/live/d5d136f0-fe21-11f1-b462-6bbda1ac84cb.jpg",
@@ -2939,12 +3021,12 @@
    "ts": 1797957318000,
    "cat": "سياسة",
    "country": "إيران",
-   "score": 63.37646977777778,
+   "score": 63.231971333333334,
    "verifiedBy": [
     "Al Jazeera English",
     "NYT World"
    ],
-   "verifiedAt": 1797968165594,
+   "verifiedAt": 1797968402785,
    "matches": 3,
    "world": true,
    "realImg": "https://www.aljazeera.com/wp-content/uploads/2026/12/2026-12-22T064638Z_669246444_RC2TCPAFC1EQ_RTRMADP_3_IRAQ-SECURITY-1797945947.jpg?resize=1920%2C1440",
@@ -2980,11 +3062,11 @@
    "ts": 1797957290000,
    "cat": "سياسة",
    "country": "العراق",
-   "score": 60.359358666666665,
+   "score": 60.21486022222222,
    "verifiedBy": [
     "CNN عربي"
    ],
-   "verifiedAt": 1797968165594,
+   "verifiedAt": 1797968402786,
    "matches": 1,
    "world": true,
    "realImg": "https://cnn-arabic-images.cnn.io/cloudinary/image/upload/w_1200,h_630,c_fill,q_auto,g_center/t_cnnarabic_watermark_logo_v5/cnnarabic/2026/12/22/images/353406.jpg",
@@ -3267,11 +3349,11 @@
    "ts": 1797956340000,
    "cat": "فن",
    "country": "",
-   "score": 50.77880311111111,
+   "score": 50.634304666666665,
    "verifiedBy": [
     "الشرق الأوسط"
    ],
-   "verifiedAt": 1797968165596,
+   "verifiedAt": 1797968402787,
    "matches": 1,
    "world": false,
    "realImg": "https://static.srpcdigital.com/styles/1200x600/public/2026-12/1921421.jpeg.webp?VersionId=rNf.rkBlqrEEsLyGKlwsqYKWx9zsEWHa",
@@ -3759,11 +3841,11 @@
    "ts": 1797954913000,
    "cat": "سياسة",
    "country": "الهند",
-   "score": 61.906747555555555,
+   "score": 61.76224911111111,
    "verifiedBy": [
     "Al Jazeera English"
    ],
-   "verifiedAt": 1797968165594,
+   "verifiedAt": 1797968402785,
    "matches": 1,
    "world": true,
    "realImg": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b2a7e61a73f-1797946977.jpg?resize=1920%2C1440",
@@ -4051,11 +4133,11 @@
    "ts": 1797953759000,
    "cat": "فن",
    "country": "",
-   "score": 50.201525333333336,
+   "score": 50.057026888888885,
    "verifiedBy": [
     "الجزيرة نت"
    ],
-   "verifiedAt": 1797968165596,
+   "verifiedAt": 1797968402787,
    "matches": 1,
    "world": false,
    "realImg": "https://www.aljazeera.net/wp-content/uploads/2026/12/1a4s68d4a-1797928517.jpg?resize=1920%2C1440",
@@ -4074,7 +4156,7 @@
    "en": {
     "title": "Santa, the thief, and the rebellious fairy...a chaotic comedy mix in “The Man with the Bag”",
     "summary": "Through a comedic adventure in the Christmas atmosphere, the movie “The Man with the Suitcase” raises a question about entitlement and acceptance, presenting a human message that mistakes should not deprive those who make them of a second chance.",
-    "body": "The film “The Man with the Bag” topped the list of Prime Video’s most watched original films globally during the week of December 7-13, 2026, despite the mixed critical reception. This does not seem strange during the holiday season, when the bright names and festive atmosphere are enough to attract the viewer to the screen. However, pressing the play button is one thing, and what remains after watching is another thing, and here the question arises about the ability of the work directed by Adam Shankman to balance adventure, comedy, and a humanitarian message. The story begins with Nadia Nice (Awkwafina), a rebellious fairy exiled from the holiday world, stealing Santa Claus's (Arnold Schwarzenegger) bag. The latter is forced to seek the help of Vance (Alan Ritchson), a professional thief who has been released from prison after 4 years and is trying to regain his place in the lives of his daughter Emma (Berkeley James) and his ex-wife. The film takes this adventure as an introduction to a deeper idea of ​​entitlement and acceptance. Santa believes that gifts are only for good children, which is why Vance was deprived of them as a child because of his naughtiness, while Nadia was banished because she spoiled the holiday celebrations. Thus, the theft goes beyond saving gifts, and becomes a clash between a vision that sets conditions for belonging to the world of the holiday, and another that rebels against those conditions. As Santa reconsiders his judgments, the film raises the idea that a mistake does not rob a person of his right to a new opportunity. 1 hour and 53 minutes for a stolen bag? The question imposes itself, especially in a work that addresses the family and children. The problem does not lie in the length of the show alone, as a movie can be long without losing the interest of its viewers, but rather in the introduction that takes up more time than it needs. In the first half, the work repeats the explanation of Vance’s stumble, his past, and his desire to start a new life, although his meeting with his ex-wife and daughter after his release from prison was enough to present his crisis and let its details unfold through his actions and relationships. The repetition appears most clearly in attempts to convince them that the man in front of them is the real Santa. It begins with Vance, then moves to his daughter, and then to the gang members, with different reactions and the basic situation remaining the same. These scenes provide opportunities for comedy, but they postpone the start of the adventure and weaken the effect of surprise. As soon as the theft begins, the rhythm changes, giving the chases and unexpected situations a liveliness that was lacking in the beginning, and the scope of the psychological conflict between the characters expands, which makes the film seem as if it wanted to address two audiences. Who is looking for a fun and light adventure, and who is waiting for a meaningful family tale, but he ended up giving each of them half a movie. If the first half revolves around itself, it is Emma who drives the story forward. It is not just an excuse to add a family line to the heist adventure, but rather the backbone of the human relationship in it, and the character who gives the father’s journey meaning beyond retrieving the bag. Through his relationship with his daughter, Vance faces the consequences of his old choices, tries to repair what he damaged, and finds a way to reconcile the child he once was, the one who continued to carry a feeling of rejection. Emma's importance increases when she enters the theft operation without prior planning, causing the characters' calculations to change, and her participation becomes a factor in the success of the mission instead of being a burden on them. The impact of performance varies between the film's protagonists. While Arnold Schwarzenegger carries his image associated with action movies and physical strength into the character of a very kind Santa, we see him dealing with crises with a cheerful spirit, and he seems to enjoy abandoning the strictness of his usual characters. The comedy comes from this contradiction more than from the written jokes, as his huge presence inside the Santa costume is enough to put a smile on the faces of the viewers. As for Alan Ritchson, he remains captive to the mold of the tough, taciturn man who relies more on his physical presence than on expressing his feelings. Although the action and adventure aspect suits him, it does not achieve the same effect when the scene requires showing Vance's fragility and inner turmoil, especially in his relationship with his daughter. On the other hand, Awkwafina adds a different energy to Nadia, with her comedic exaggeration and chaotic movements and reactions. However, the character is not without a real threat, as it is difficult to predict her actions or know what is going on in her head. This combination makes her a more interesting opponent than a traditional villain whose goal is to spoil the holiday. This diversity needs a direction that adjusts its tone, but Shankman does not restore the vitality or harmony of “Hairspray” here. The Christmas atmosphere is present in the picture, from the decorations and colors to the details of the world of Santa and his helpers, more than it is present in the music. The movement does not seem tighter, as the scenes of theft and confrontation are random but cute, combining tension with comedy without presenting an elaborate fight, and keeping the adventure in a safe space suitable for a broad family audience. However, this randomness finds its best form in..."
+    "body": "The film “The Man with the Bag” topped the list of Prime Video’s most watched original films globally during the week of December 7-13, 2026, despite the mixed critical reception. This does not seem strange during the holiday season, when the bright names and festive atmosphere are enough to attract the viewer to the screen. However, pressing the play button is one thing, and what remains after watching is another thing, and here the question arises about the ability of the work directed by Adam Shankman to balance adventure, comedy, and a humanitarian message. The story begins with Nadia Nice (Awkwafina), a rebellious fairy exiled from the holiday world, stealing Santa Claus's (Arnold Schwarzenegger) bag. The latter is forced to seek the help of Vance (Alan Ritchson), a professional thief who has been released from prison after 4 years and is trying to regain his place in the lives of his daughter Emma (Berkeley James) and his ex-wife. The film takes this adventure as an introduction to a deeper idea of ​​entitlement and acceptance. Santa believes that gifts are only for good children, which is why Vance was deprived of them as a child because of his naughtiness, while Nadia was banished because she spoiled the holiday celebrations. Thus, the theft goes beyond saving gifts, and becomes a clash between a vision that sets conditions for belonging to the world of the holiday, and another that rebels against those conditions. As Santa reconsiders his judgments, the film raises the idea that a mistake does not rob a person of his right to a new opportunity. 1 hour and 53 minutes for a stolen bag? The question imposes itself, especially in a work that addresses the family and children. The problem does not lie in the length of the show alone, as a movie can be long without losing the interest of its viewers, but rather in the introduction that takes up more time than it needs. In the first half, the work repeats the explanation of Vance’s stumble, his past, and his desire to start a new life, although his meeting with his ex-wife and daughter after his release from prison was enough to present his crisis and let its details unfold through his actions and relationships. The repetition appears most clearly in attempts to convince them that the man in front of them is the real Santa. It begins with Vance, then moves to his daughter, and then to the gang members, with different reactions and the basic situation remaining the same. These scenes provide opportunities for comedy, but they postpone the start of the adventure and weaken the effect of surprise. As soon as the theft begins, the rhythm changes, giving the chases and unexpected situations a liveliness that was lacking in the beginning, and the scope of the psychological conflict between the characters expands, which makes the film seem as if it wanted to address two audiences. Who is looking for a fun and light adventure, and who is waiting for a meaningful family tale, but he ended up giving each of them half a movie. If the first half revolves around itself, it is Emma who drives the story forward. It is not just an excuse to add a family line to the heist adventure, but rather the backbone of the human relationship in it, and the character who gives the father’s journey meaning beyond retrieving the bag. Through his relationship with his daughter, Vance faces the consequences of his old choices, tries to repair what he damaged, and finds a way to reconcile the child he once was, the one who continued to carry a feeling of rejection. Emma's importance increases when she enters the theft operation without prior planning, causing the characters' calculations to change, and her participation becomes a factor in the success of the mission instead of being a burden on them. The impact of performance varies between the film's protagonists. While Arnold Schwarzenegger carries his image associated with action movies and physical strength into the character of a very kind Santa, we see him dealing with crises with a cheerful spirit, and he seems to enjoy abandoning the strictness of his usual characters. The comedy comes from this contradiction more than from the written jokes, as his huge presence inside the Santa costume is enough to put a smile on the faces of the viewers. As for Alan Ritchson, he remains captive to the mold of the tough, taciturn man who relies more on his physical presence than on expressing his feelings. Although the action and adventure aspect suits him, it does not achieve the same effect when the scene requires showing Vance's fragility and inner turmoil, especially in his relationship with his daughter. On the other hand, Awkwafina adds a different energy to Nadia, with her comedic exaggeration and chaotic movements and reactions. However, the character is not without a real threat, as it is difficult to predict her actions or know what is going on in her head. This combination makes her a more interesting antagonist than a traditional villain whose goal is to spoil the holiday. This diversity needs a direction that adjusts its tone, but Shankman does not restore the vitality or harmony of “Hairspray” here. The Christmas atmosphere is present in the picture, from the decorations and colors to the details of the world of Santa and his helpers, more than it is present in the music. The movement does not seem tighter, as the scenes of theft and confrontation are random but cute, combining tension with comedy without presenting an elaborate fight, and keeping the adventure in a safe space suitable for a broad family audience. However, this randomness finds its best form in..."
    }
   }
  },
@@ -4378,11 +4460,11 @@
    "ts": 1797952778000,
    "cat": "تكنولوجيا",
    "country": "أمريكا",
-   "score": 52.60202533333333,
+   "score": 52.45752688888889,
    "verifiedBy": [
     "France 24 English"
    ],
-   "verifiedAt": 1797968165596,
+   "verifiedAt": 1797968402787,
    "matches": 3,
    "world": true,
    "realImg": "https://s.france24.com/media/display/dc01f430-fe1a-11f1-b3c5-216aed18483f/w:1280/p:16x9/Nvidia-EN-vignette.jpg",
@@ -4458,11 +4540,11 @@
    "ts": 1797952658000,
    "cat": "اقتصاد",
    "country": "كندا",
-   "score": 58.528692,
+   "score": 58.384193555555555,
    "verifiedBy": [
     "سكاي نيوز عربية"
    ],
-   "verifiedAt": 1797968165595,
+   "verifiedAt": 1797968402786,
    "matches": 1,
    "world": true,
    "realImg": "https://www.skynewsarabia.com/images/v1/2026/12/22/1912956/1200/630/1-1912956.JPG",
@@ -4625,11 +4707,11 @@
    "ts": 1797952268000,
    "cat": "اقتصاد",
    "country": "",
-   "score": 57.47254311111111,
+   "score": 57.145860222222225,
    "verifiedBy": [
     "Euronews"
    ],
-   "verifiedAt": 1797967866743,
+   "verifiedAt": 1797968402786,
    "matches": 1,
    "world": false,
    "realImg": "https://images.euronews.com/articles/stories/10/04/51/73/1200x675_cmsv2_5fbb87a3-fcea-5f61-911d-3d5faa047835-10045173.jpg",
@@ -4871,12 +4953,12 @@
    "ts": 1797951969000,
    "cat": "اقتصاد",
    "country": "",
-   "score": 75.10763644444444,
+   "score": 74.963138,
    "verifiedBy": [
     "الجزيرة نت",
     "الشرق الأوسط"
    ],
-   "verifiedAt": 1797968165593,
+   "verifiedAt": 1797968402785,
    "matches": 2,
    "world": false,
    "realImg": "https://www.aljazeera.net/wp-content/uploads/2026/12/egypt_dollar_22_12_26-1797960221.jpg?resize=1920%2C1440",
@@ -5775,11 +5857,11 @@
    "ts": 1797950308000,
    "cat": "تكنولوجيا",
    "country": "أمريكا",
-   "score": 53.09258088888889,
+   "score": 52.948082444444445,
    "verifiedBy": [
     "BBC World"
    ],
-   "verifiedAt": 1797968165596,
+   "verifiedAt": 1797968402787,
    "matches": 1,
    "world": true,
    "realImg": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/9283/live/4fd835b0-fdba-11f1-b2a6-1bb9d5928d38.jpg",
@@ -6850,12 +6932,12 @@
    "ts": 1797946578000,
    "cat": "سياسة",
    "country": "",
-   "score": 74.81313644444444,
+   "score": 74.668638,
    "verifiedBy": [
     "Egypt Independent",
     "Al Jazeera English"
    ],
-   "verifiedAt": 1797968165593,
+   "verifiedAt": 1797968402785,
    "matches": 2,
    "world": false,
    "realImg": "https://amayei.nyc3.digitaloceanspaces.com/2026/12/gettyimages-2310167797_jpg.jpg",
@@ -7432,12 +7514,12 @@
    "ts": 1797945823000,
    "cat": "عالمي",
    "country": "",
-   "score": 65.35174755555556,
+   "score": 65.20724911111111,
    "verifiedBy": [
     "CNN عربي",
     "الشرق الأوسط"
    ],
-   "verifiedAt": 1797968165594,
+   "verifiedAt": 1797968402785,
    "matches": 2,
    "world": false,
    "realImg": "https://media.cnn.com/api/v1/images/stellar/prod/353393.jpg?c=16x9&q=w_800,c_fill",
@@ -7845,12 +7927,12 @@
    "ts": 1797944435000,
    "cat": "عالمي",
    "country": "",
-   "score": 65.50352533333333,
+   "score": 65.35902688888889,
    "verifiedBy": [
     "France 24 English",
     "BBC Middle East"
    ],
-   "verifiedAt": 1797968165594,
+   "verifiedAt": 1797968402785,
    "matches": 2,
    "world": false,
    "realImg": "https://s.france24.com/media/display/4d8327b4-fe02-11f1-8ed5-c96e65c7c051/w:1280/p:16x9/vignette-11.jpg",
@@ -8971,90 +9053,6 @@
     "title": "Moscow.. Lavrov confirms Russia's support for settling the conflict in Sudan",
     "summary": "During a meeting in Moscow with his Sudanese counterpart, Mohieldin Salem, on the sidelines of the seventh session of the Russian-Arab Cooperation Forum",
     "body": "Russian Foreign Minister Sergei Lavrov affirmed, on Tuesday, his country's support for reaching a settlement of the conflict in Sudan as soon as possible, in a way that preserves its sovereignty, unity and territorial integrity. This came during his meeting with Sudanese Foreign Minister Mohieldin Salem, on the sidelines of the seventh session of the Russian-Arab Cooperation Forum, held in Moscow on Tuesday and Wednesday, according to a statement by the Russian Foreign Ministry. The statement stated that the two sides exchanged views on the crisis in Sudan, in light of the continuing armed clashes between the army and the Rapid Support Forces. Lavrov affirmed Russia's position in support of reaching a solution to the conflict as soon as possible, ensuring the preservation of Sudan's sovereignty, unity and territorial integrity. The two ministers also discussed ways to develop bilateral cooperation in the trade, economic and humanitarian fields. Since April 2023, the Sudanese army and the Rapid Support Forces have been fighting a war that broke out following a dispute over the latter’s integration into the military institution. The war left one of the worst humanitarian crises in the world, causing the displacement of millions of Sudanese inside and outside the country, widespread destruction of infrastructure, disruption of basic services, food insecurity, and some areas reaching famine levels."
-   }
-  }
- },
- {
-  "id": "8137f4096d",
-  "title": "مصر.. إطلاق برنامج \"سفراء المياه العرب\" بمشاركة دولة",
-  "label": "سياسة",
-  "cat": "سياسة",
-  "ts": 1797942274000,
-  "s": {
-   "link": "https://www.aa.com.tr/ar/%D8%A7%D9%84%D8%AF%D9%88%D9%84-%D8%A7%D9%84%D8%B9%D8%B1%D8%A8%D9%8A%D8%A9/%D9%85%D8%B5%D8%B1-%D8%A5%D8%B7%D9%84%D8%A7%D9%82-%D8%A8%D8%B1%D9%86%D8%A7%D9%85%D8%AC-%D8%B3%D9%81%D8%B1%D8%A7%D8%A1-%D8%A7%D9%84%D9%85%D9%8A%D8%A7%D9%87-%D8%A7%D9%84%D8%B9%D8%B1%D8%A8-%D8%A8%D9%85%D8%B4%D8%A7%D8%B1%D9%83%D8%A9-17-%D8%AF%D9%88%D9%84%D8%A9-/4167318",
-   "src": "الأناضول",
-   "lang": "ar",
-   "ts": 1797942274000,
-   "cat": "سياسة",
-   "country": "",
-   "score": 70.27597,
-   "verifiedBy": [
-    "الأناضول"
-   ],
-   "verifiedAt": 1797963102141,
-   "matches": 1,
-   "world": false,
-   "realImg": "https://web-cdnprod.aa.com.tr/uploads/Contents/2026/12/22/thumbs_b_c_f3d5589d5acb6373e55aff368b19e0e4.jpg",
-   "realVideo": "",
-   "hasRealMedia": true,
-   "imgLicensed": false,
-   "singleSource": true,
-   "breaking": true,
-   "breakingSince": 1797962176253,
-   "numbersRemoved": [
-    "17"
-   ],
-   "ar": {
-    "title": "مصر.. إطلاق برنامج \"سفراء المياه العرب\" بمشاركة دولة",
-    "summary": "أعلنت مصر، الثلاثاء، إطلاق النسخة الأولى من برنامج \"سفراء المياه العرب\"، بهدف التعريف دوليا بقضايا الشح المائي في المنطقة العربية، بمشاركة نحو 200 شخص من 17 دولة عربية.",
-    "body": "أعلنت مصر، الثلاثاء، إطلاق النسخة الأولى من برنامج \"سفراء المياه العرب\"، بهدف التعريف دوليا بقضايا الشح المائي في المنطقة العربية، بمشاركة نحو 200 شخص من 17 دولة عربية.\nجاء ذلك في بيان لوزارة الموارد المائية والري المصرية، عقب مشاركة وزيرها هاني سويلم في الجلسة الافتتاحية للبرنامج.\nوينظم البرنامج مركز التدريب الإقليمي للموارد المائية والري المصري، بالتعاون مع جامعة الدول العربية والمجلس العربي للمياه والأكاديمية العربية للمياه، وفق البيان الذي لم يحدد مدة البرنامج أو أسماء أبرز المشاركين فيه.\nوفي كلمته بالجلسة الافتتاحية، أشار سويلم إلى أن \"المنطقة العربية تُعد من أكثر مناطق العالم التي تواجه تحديات مائية، حيث يقل متوسط نصيب الفرد من المياه في 13 دولة عربية عن 500 متر مكعب سنويا\".\nولفت إلى أن ذلك \"يتزامن مع تزايد حدة التحديات الناتجة عن التغيرات المناخية، وما ينتج عنها من تفاقم ظواهر الفيضانات والجفاف وتغير أنماط سقوط الأمطار، فضلا عن تزايد الطلب على المياه نتيجة النمو السكاني والتنمية الاقتصادية\".\nورحب سويلم بالمشاركين في البرنامج، الذي يستهدف تنمية قدرات الكوادر العربية في مجال إدارة الموارد المائية، وتبادل الخبرات بشأن التحديات المائية المشتركة.\nوأشار إلى أن برنامج \"سفراء المياه العرب\" يمثل مبادرة نوعية لإعداد جيل من الشباب والمتخصصين يمتلكون المعرفة الفنية والقدرة على التواصل وصياغة الرسائل، ليكونوا صوتا واعيا لقضايا المياه في بلدانهم وفي المحافل الإقليمية والدولية.\nوأكد أن المشاركين في البرنامج \"ليسوا مجرد متدربين، وإنما سفراء لقضية مصيرية\".\nوأوضح الوزير المصري أن \"نهر النيل يمثل شريان الحياة لمصر، وأن الدولة المصرية تضع قضية المياه في صدارة أولوياتها\".\nوأكد سويلم أن تحديات المياه لا تعرف حدودا سياسية، ولا يمكن لأي دولة مواجهتها بمفردها، ما يبرز أهمية تعزيز العمل العربي المشترك وبناء القدرات وتبادل الخبرات ونقل المعرفة.\nوالاثنين، وقعت الحكومة المصرية 4 مذكرات تفاهم لتطوير مشروعات تحلية مياه البحر باستخدام الطاقة المتجددة، باستثمارات تقدر بنحو ملياري دولار، بحضور رئيس الوزراء مصطفى مدبولي وممثلين عن شركات \"سكاتك\" النرويجية و\"نانو إتش تو أو\" الكورية و\"فيوليا\" الفرنسية.\nوتبدي مصر مخاوف بشأن حصتها من مياه نهر النيل، البالغة 55.5 مليار متر مكعب سنويا، جراء التأثيرات المحتملة لسد النهضة الذي بنته إثيوبيا على النيل الأزرق.\nولم تسفر مفاوضات استمرت نحو 13 عاما بين مصر والسودان وإثيوبيا عن التوصل إلى اتفاق بشأن ملء السد وتشغيله، وسط خلافات بين القاهرة وأديس أبابا."
-   },
-   "en": {
-    "title": "Egypt.. Launching the “Arab Water Ambassadors” program with the participation of a country",
-    "summary": "The Egyptian Minister of Irrigation confirmed that the Arab region is one of the regions in the world that faces the most water challenges",
-    "body": "On Tuesday, Egypt announced the launch of the first edition of the “Arab Water Ambassadors” program, with the aim of raising awareness internationally about water scarcity issues in the Arab region, with the participation of about 200 people from 17 Arab countries. This came in a statement by the Egyptian Ministry of Water Resources and Irrigation, following the participation of its Minister Hani Sweilem in the opening session of the program. The program is organized by the Egyptian Regional Training Center for Water Resources and Irrigation, in cooperation with the League of Arab States, the Arab Water Council and the Arab Water Academy, according to the statement, which did not specify the duration of the program or the names of its most prominent participants. In his speech at the opening session, Sweilem pointed out that “the Arab region is one of the regions in the world that faces the most water challenges, as the average per capita share of water in 13 Arab countries is less than 500 cubic meters annually.” He pointed out that this \"coincides with the increasing severity of the challenges resulting from climate change, and the resulting exacerbation of flood and drought phenomena and changing rainfall patterns, as well as the increasing demand for water as a result of population growth and economic development.\" Sweilem welcomed the participants in the program, which aims to develop the capabilities of Arab cadres in the field of water resources management and exchange experiences on common water challenges. He pointed out that the \"Arab Water Ambassadors\" program represents a qualitative initiative to prepare a generation of young people and specialists who possess the technical knowledge and the ability to communicate and formulate messages, to be a conscious voice for water issues in their countries and in regional and international forums. He stressed that the participants in the program \"are not just trainees, but ambassadors for a vital cause.\" The Egyptian minister explained that \"the Nile River represents the lifeline of Egypt, and that the Egyptian state places the water issue at the top of its priorities.\" Sweilem stressed that water challenges know no political borders, and no country can confront them alone, which highlights the importance of strengthening joint Arab action, building capabilities, exchanging experiences, and transferring knowledge. On Monday, the Egyptian government signed 4 memorandums of understanding to develop seawater desalination projects using renewable energy, with investments estimated at about two billion dollars, in the presence of Prime Minister Mostafa Madbouly and representatives of the Norwegian “Scatec”, the Korean “Nano H2O” and the French “Veolia”. Egypt expresses concerns about its share of the Nile River’s water, amounting to 55.5 billion cubic meters annually, due to the potential effects of the Renaissance Dam that Ethiopia built on the Blue Nile. Negotiations that lasted for about 13 years between Egypt, Sudan, and Ethiopia did not result in reaching an agreement on filling and operating the dam, amid disagreements between Cairo and Addis Ababa."
-   }
-  }
- },
- {
-  "id": "6dc1c14a82",
-  "title": "صحيفة: سام ألتمان ينفق مليون دولار على مجمع تحسبا لسيناريو كارثي",
-  "label": "اقتصاد",
-  "cat": "اقتصاد",
-  "ts": 1797942267000,
-  "s": {
-   "link": "https://www.aa.com.tr/ar/%D8%AF%D9%88%D9%84%D9%8A/%D8%B5%D8%AD%D9%8A%D9%81%D8%A9-%D8%B3%D8%A7%D9%85-%D8%A3%D9%84%D8%AA%D9%85%D8%A7%D9%86-%D9%8A%D9%86%D9%81%D9%82-30-%D9%85%D9%84%D9%8A%D9%88%D9%86-%D8%AF%D9%88%D9%84%D8%A7%D8%B1-%D8%B9%D9%84%D9%89-%D9%85%D8%AC%D9%85%D8%B9-%D8%AA%D8%AD%D8%B3%D8%A8%D8%A7-%D9%84%D8%B3%D9%8A%D9%86%D8%A7%D8%B1%D9%8A%D9%88-%D9%83%D8%A7%D8%B1%D8%AB%D9%8A/4167317",
-   "src": "الأناضول",
-   "lang": "ar",
-   "ts": 1797942267000,
-   "cat": "اقتصاد",
-   "country": "",
-   "score": 60.1478615,
-   "verifiedBy": [
-    "الأناضول"
-   ],
-   "verifiedAt": 1797950213763,
-   "matches": 1,
-   "world": false,
-   "realImg": "https://web-cdnprod.aa.com.tr/uploads/Contents/2026/12/22/thumbs_b_c_b312ca7686ee9afa6e0f7352b516664d.jpg",
-   "realVideo": "",
-   "hasRealMedia": true,
-   "imgLicensed": false,
-   "singleSource": true,
-   "breaking": true,
-   "breakingSince": 1797950213763,
-   "numbersRemoved": [
-    "30"
-   ],
-   "ar": {
-    "title": "صحيفة: سام ألتمان ينفق مليون دولار على مجمع تحسبا لسيناريو كارثي",
-    "summary": "المجمع في ولاية كاليفورنيا يضم منظومة طاقة شمسية مستقلة وما يُعتقد أنه ملجأ تحت الأرض، وفق صحيفة \"كاليفورنيا بوست\"",
-    "body": "قالت صحيفة \"كاليفورنيا بوست\" إن سام ألتمان، أحد مؤسسي شركة الذكاء الاصطناعي الأمريكية \"أوبن إيه آي\" ورئيسها التنفيذي، أنفق نحو 30 مليون دولار على مجمع في ولاية كاليفورنيا تحسبا لـ\"سيناريو كارثي محتمل\".\nوذكرت الصحيفة، الاثنين، استنادا إلى تصاريح بناء صادرة في كاليفورنيا، أن المبلغ يشمل تكاليف شراء عقار يمتد على نحو 3845 دونما في وادي نابا بالولاية وتجديده وتدعيمه.\nوأشارت إلى أن تكاليف أعمال البناء بلغت نحو 14 مليون دولار، بينها 8.5 ملايين دولار لتشييد قصر.\nويضم المجمع منظومة مستقلة للطاقة الشمسية بتكلفة 1.42 مليون دولار، ومولدا احتياطيا للطوارئ بتكلفة 350 ألف دولار.\nوأظهرت صور حصلت عليها الصحيفة ما يبدو أنه مدخل لمنشأة تحت الأرض داخل المجمع.\nوقال مسؤول في شركة متخصصة في بناء الملاجئ إن المدخل يبدو مزودا بأبواب مقاومة للانفجارات ونظام تهوية، معتبرا أن ذلك يجعل المنشأة، من الناحية التقنية، ملجأ للوقاية من التساقط الإشعاعي، بحسب المصدر ذاته."
-   },
-   "en": {
-    "title": "Newspaper: Sam Altman spends a million dollars on a complex in anticipation of a catastrophic scenario",
-    "summary": "The complex in California includes an independent solar energy system and what is believed to be an underground shelter, according to the California Post.",
-    "body": "The California Post said that Sam Altman, one of the founders and CEO of the American artificial intelligence company OpenAI, spent about $30 million on a complex in California in anticipation of a \"potential catastrophic scenario.\" The newspaper reported on Monday, based on building permits issued in California, that the amount includes the costs of purchasing a property extending over about 3,845 acres in the state’s Napa Valley, and renovating and strengthening it. She indicated that the costs of construction work amounted to about 14 million dollars, including 8.5 million dollars for the construction of a palace. The complex includes an independent solar energy system at a cost of $1.42 million, and an emergency backup generator at a cost of $350,000. Pictures obtained by the newspaper showed what appeared to be the entrance to an underground facility inside the complex. An official at a company specialized in building shelters said that the entrance appears to be equipped with explosion-proof doors and a ventilation system, considering that this makes the facility, from a technical standpoint, a shelter to prevent radioactive fallout, according to the same source."
    }
   }
  }
