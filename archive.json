@@ -12,13 +12,13 @@
    "ts": 1797970116000,
    "cat": "سياسة",
    "country": "لبنان",
-   "score": 65.33739483333333,
+   "score": 64.99315411111111,
    "verifiedBy": [
     "القدس العربي",
     "سكاي نيوز عربية",
     "الشرق الأوسط"
    ],
-   "verifiedAt": 1797971209434,
+   "verifiedAt": 1797971773796,
    "matches": 4,
    "world": true,
    "realImg": "https://www.alquds.co.uk/wp-content/uploads/2026/12/image_730x438-730x438-1.jpg",
@@ -45,6 +45,47 @@
   }
  },
  {
+  "id": "0155d2bec0",
+  "title": "ما نعرفه عن الصاروخ الباليستي الجديد في أوكرانيا",
+  "label": "سياسة، روسيا",
+  "cat": "سياسة",
+  "ts": 1797969843000,
+  "s": {
+   "link": "https://www.bbc.co.uk/news/videos/c9lyylzgen4xo?at_medium=RSS&at_campaign=rss",
+   "src": "BBC World",
+   "lang": "en",
+   "ts": 1797969843000,
+   "cat": "سياسة",
+   "country": "روسيا",
+   "score": 68.82632077777778,
+   "verifiedBy": [
+    "BBC World",
+    "NYT World"
+   ],
+   "verifiedAt": 1797971773796,
+   "matches": 4,
+   "world": true,
+   "realImg": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/c52d/live/4c430a20-fe40-11f1-b462-6bbda1ac84cb.jpg",
+   "realVideo": "",
+   "hasRealMedia": true,
+   "imgLicensed": false,
+   "singleSource": false,
+   "breaking": false,
+   "breakingSince": 0,
+   "numbersRemoved": [],
+   "en": {
+    "title": "What we know about Ukraine's new ballistic missile",
+    "summary": "As Russia and Ukraine intensify their attacks on bridges ahead of the first of three 48-hour ceasefires, Ukrainian president Zelensky claimed a domestically-produced ballistic missile had successfully hit a Russian target for the first time",
+    "body": "As Russia and Ukraine intensify their attacks on bridges ahead of the first of three 48-hour ceasefires, Ukrainian president Zelensky claimed a domestically-produced ballistic missile had successfully hit a Russian target for the first time.\nPosting on X, Zelensky said \"Ukraine's FP-7 - our ballistic missile - was used against a Russian military target today. Sucessfully.\"\nBBC correspondent Paul Adams explains why this development is so important in Ukraine's war against Russia."
+   },
+   "ar": {
+    "title": "ما نعرفه عن الصاروخ الباليستي الجديد في أوكرانيا",
+    "summary": "مع تكثيف روسيا وأوكرانيا هجماتهما على الجسور قبل أول وقف لإطلاق النار من بين ثلاث وقف إطلاق نار مدته 48 ساعة، ادعى الرئيس الأوكراني زيلينسكي أن صاروخًا باليستيًا محلي الصنع نجح في ضرب هدف روسي للمرة الأولى. وقال زيلينسكي في منشور على موقع X",
+    "body": "مع تكثيف روسيا وأوكرانيا هجماتهما على الجسور قبل أول وقف لإطلاق النار من بين ثلاث وقف إطلاق نار مدته 48 ساعة، ادعى الرئيس الأوكراني زيلينسكي أن صاروخًا باليستيًا محلي الصنع نجح في ضرب هدف روسي للمرة الأولى. وقال زيلينسكي في منشور على موقع X: \"تم استخدام صاروخنا الباليستي FP-7 الأوكراني ضد هدف عسكري روسي اليوم. بنجاح\".\nويشرح مراسل بي بي سي بول آدامز سبب أهمية هذا التطور في حرب أوكرانيا ضد روسيا."
+   }
+  }
+ },
+ {
   "id": "7f135e0813",
   "title": "محمد منير… تاريخ سيظل حياً",
   "label": "عربي",
@@ -57,7 +98,7 @@
    "ts": 1797969604000,
    "cat": "عربي",
    "country": "",
-   "score": 77.02450594444444,
+   "score": 76.68026522222223,
    "verifiedBy": [
     "القدس العربي",
     "DW عربية",
@@ -68,7 +109,7 @@
     "الجزيرة نت",
     "الشرق الأوسط"
    ],
-   "verifiedAt": 1797971209433,
+   "verifiedAt": 1797971773795,
    "matches": 12,
    "world": false,
    "realImg": "https://www.alquds.co.uk/wp-content/uploads/2026/12/Untitled-7-19.jpg",
@@ -107,11 +148,11 @@
    "ts": 1797969471000,
    "cat": "عالمي",
    "country": "",
-   "score": 62.943228166666664,
+   "score": 62.59898744444445,
    "verifiedBy": [
     "Al Jazeera English"
    ],
-   "verifiedAt": 1797971209435,
+   "verifiedAt": 1797971773797,
    "matches": 1,
    "world": false,
    "realImg": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b2acf18b729-1797967640.jpg?resize=1200%2C675",
@@ -132,7 +173,7 @@
    "ar": {
     "title": "قُتل على الأقل بعد أن أدى انهيار أرضي في بيرو إلى جرف المركبات إلى النهر",
     "summary": "وهذا هو ثاني انهيار أرضي كبير يضرب البلاد خلال أسبوعين، بعد هطول أمطار غزيرة مرتبطة بظاهرة النينيو",
-    "body": "لقي ما لا يقل عن 23 شخصًا مصرعهم بعد انهيار أرضي في سان غابان بمقاطعة بونو جنوب بيرو. وأصيب نحو 100 آخرين بعد أن جرف الانهيار الطيني أكثر من 200 متر (656 قدمًا) من الطريق السريع الذي يربط بين بيرو والبرازيل عبر جبال الأنديز يوم الاثنين. وسقطت عدة مركبات في مجرى النهر بسبب سيل من الطين والصخور. وأكد وزير النقل في بيرو أن نحو خمسة من القتلى أطفال، وقال إن 100 آخرين أصيبوا. وقال وزير التنمية الزراعية ماركو فينيللي رويز في مؤتمر صحفي يوم الثلاثاء: \"للأسف فقد 23 شخصًا حياتهم، وما زلنا نبحث عن المزيد من الأشخاص\". وقال أنطونيو إسكوبا، عمدة سان غابان، لوسائل الإعلام المحلية، إن بعض الناجين تمكنوا من الفرار عن طريق تحطيم نوافذ الحافلات التي كانوا يستقلونها. وجرف تيار النهر آخرين. والانهيار الأرضي الذي وقع يوم الاثنين هو الثاني خلال عدة أسابيع الذي يضرب البلاد، بعد هطول أمطار غزيرة ربطتها السلطات بظاهرة ارتفاع درجة حرارة المحيطات \"النينو\". وتعرض جزء كبير من بيرو، بما في ذلك الساحل الشمالي القاحل، لأقوى ظاهرة النينو على الإطلاق، مما أدى إلى فيضانات غزيرة وارتفاع درجات الحرارة بشكل غير عادي. وأعلنت السلطات حالة الطوارئ على مستوى البلاد نتيجة لذلك. وفي الأسبوع الماضي، تسببت الأمطار الغزيرة في حدوث انهيار أرضي أدى إلى مقتل ما لا يقل عن 25 شخصًا، من بينهم ثمانية أطفال في منطقة هوانكافيليكا في جبال الأنديز في بيرو. وقالت المنظمة العالمية للأرصاد الجوية التابعة للأمم المتحدة إنه من المتوقع أن تستمر ظاهرة النينيو حتى العام المقبل، مما يزيد من احتمال تفاقم حالات الجفاف والفيضانات والحرارة الشديدة في جميع أنحاء العالم. وحذر وزير مالية بيرو إلمر كوبا من أن التأثير الاقتصادي لظاهرة النينيو قد يصل إلى 1.5 بالمئة من الناتج المحلي الإجمالي العام المقبل."
+    "body": "لقي ما لا يقل عن 23 شخصًا مصرعهم بعد انهيار أرضي في مدينة سان غابان بمقاطعة بونو جنوب بيرو. وأصيب نحو 100 آخرين بعد أن جرف الانهيار الطيني أكثر من 200 متر (656 قدمًا) من الطريق السريع الذي يربط بين بيرو والبرازيل عبر جبال الأنديز يوم الاثنين. وسقطت عدة مركبات في مجرى النهر بسبب سيل من الطين والصخور. وأكد وزير النقل في بيرو أن نحو خمسة من القتلى أطفال، وقال إن 100 آخرين أصيبوا. وقال وزير التنمية الزراعية ماركو فينيللي رويز في مؤتمر صحفي يوم الثلاثاء: \"للأسف فقد 23 شخصًا حياتهم، وما زلنا نبحث عن المزيد من الأشخاص\". وقال أنطونيو إسكوبا، عمدة سان غابان، لوسائل الإعلام المحلية، إن بعض الناجين تمكنوا من الفرار عن طريق تحطيم نوافذ الحافلات التي كانوا يستقلونها. وجرف تيار النهر آخرين. والانهيار الأرضي الذي وقع يوم الاثنين هو الثاني خلال عدة أسابيع الذي يضرب البلاد، بعد هطول أمطار غزيرة ربطتها السلطات بظاهرة ارتفاع درجة حرارة المحيطات \"النينو\". وتعرض جزء كبير من بيرو، بما في ذلك الساحل الشمالي القاحل، لأقوى ظاهرة النينو على الإطلاق، مما أدى إلى فيضانات غزيرة وارتفاع درجات الحرارة بشكل غير عادي. وأعلنت السلطات حالة الطوارئ على مستوى البلاد نتيجة لذلك. وفي الأسبوع الماضي، تسببت الأمطار الغزيرة في حدوث انهيار أرضي أدى إلى مقتل ما لا يقل عن 25 شخصًا، من بينهم ثمانية أطفال في منطقة هوانكافيليكا في جبال الأنديز في بيرو. وقالت المنظمة العالمية للأرصاد الجوية التابعة للأمم المتحدة إنه من المتوقع أن تستمر ظاهرة النينيو حتى العام المقبل، مما يزيد من احتمال تفاقم حالات الجفاف والفيضانات والحرارة الشديدة في جميع أنحاء العالم. وحذر وزير مالية بيرو إلمر كوبا من أن التأثير الاقتصادي لظاهرة النينيو قد يصل إلى 1.5 بالمئة من الناتج المحلي الإجمالي العام المقبل."
    }
   }
  },
@@ -149,11 +190,11 @@
    "ts": 1797969228000,
    "cat": "صحة",
    "country": "",
-   "score": 58.794728166666665,
+   "score": 58.45048744444444,
    "verifiedBy": [
     "الشرق الأوسط"
    ],
-   "verifiedAt": 1797971209436,
+   "verifiedAt": 1797971773798,
    "matches": 1,
    "world": false,
    "realImg": "https://static.srpcdigital.com/styles/1200x600/public/2026-12/1921829.jpeg.webp?VersionId=ZYdkiRhH_.UARFqRtAhIcZRZ0LIUT_Zs",
@@ -172,7 +213,7 @@
    "en": {
     "title": "From improving digestion to supporting heart health... 7 potential benefits of ginger tea",
     "summary": "Drinking a warm cup of ginger tea may help improve digestion, relieve nausea, and reduce inflammation, thanks to the natural compounds it contains.",
-    "body": "Drinking a warm cup of ginger tea may help improve digestion, relieve nausea, and reduce inflammation, thanks to the natural compounds it contains that have antioxidant and anti-inflammatory properties. This drink, with its soothing properties, may be a useful addition to your daily routine, as it may provide various health benefits, according to the “Health” website. Ginger contains more than 100 compounds, including “gingerol,” which is a plant compound that helps facilitate the movement of food through the stomach and other parts of the digestive system. The smoother the food moves, the less likely it is that gases will accumulate and you will feel bloated. Food does not stay in the intestine for long periods. Ginger tea may also help relieve gas and bloating, thanks to ginger's ability to reduce the fermentation process, that is, the breakdown of undigested nutrients in the intestine, in addition to its potential role in alleviating constipation. Excessive fermentation and constipation are common causes of uncomfortable digestive symptoms. Some research also indicates that ginger may contribute to alleviating the symptoms of some digestive disorders, such as irritable bowel syndrome (IBS) and inflammatory bowel disease (IBD). Drinking ginger tea regularly may be beneficial for people who suffer from frequent bouts of nausea. Research suggests that ginger may help relieve nausea associated with pregnancy, motion sickness, or chemotherapy. Ginger may even be an effective alternative to anti-nausea medications for pregnant women or people undergoing chemotherapy. Chronic, or long-term, inflammation occurs when the body continues to send inflammatory signals even when its defense mechanisms are not activated. Over time, chronic inflammation may contribute to or worsen a number of health problems, including diabetes, heart disease and arthritis. Ginger contains key compounds, most notably “gingerol” and “shogaol,” which may help reduce inflammation and reduce the risk of associated health problems. Some research also indicates that ginger's anti-inflammatory properties may contribute to alleviating inflammatory responses associated with a number of autoimmune and inflammatory diseases, including:\nGinger's anti-inflammatory properties may help relieve pain and stiffness, as well as its potential role in relieving menstrual pain. Some studies indicate that the effectiveness of ginger in relieving menstrual pain may be comparable to the effectiveness of some non-steroidal anti-inflammatory drugs (NSAIDs). A review of a number of studies concluded that eating up to two grams of ginger daily, whether in powder or root form, may be a safe way to relieve menstrual cramps. This amount may be equivalent to what is contained in a cup or two of ginger tea, depending on the method of preparation and concentration. Ginger may also help relieve stiffness associated with osteoarthritis (joint roughness). In this context, researchers studied the effect of a mixture of ginger, turmeric, and black pepper on people with osteoarthritis of the knee. One study found that this herbal mixture showed an effectiveness similar to the effectiveness of the drug “Aleve” (naproxen) in reducing levels of an inflammatory marker associated with pain in these patients. Despite the promising results of this research, more studies are still needed to better understand how ginger, or tea made from it, can help relieve pain. Ginger tea is naturally free of sugar, unless it is added to it when preparing it. It is also characterized by its low calorie content, which makes it a suitable choice for those who want to control their weight. Research on the role of ginger in weight loss is still limited. However, a review that included studies conducted on humans and animals indicated that ginger may contribute to weight control by influencing the body's fat storage mechanism, in addition to its potential role in suppressing appetite. Thanks to its sugar-free and low-calorie content, unsweetened ginger tea is a suitable choice for people seeking to avoid sharp spikes in blood sugar levels. Some scientific evidence indicates that ginger may help control blood sugar levels in people with type 2 diabetes and people who suffer from obesity. In this context, one scientific review concluded that eating ginger may contribute to reducing body weight and insulin levels during fasting. Ginger's potential benefits for heart health are likely due to its antioxidant and anti-inflammatory properties. It may help lower cholesterol levels, as well"
+    "body": "Drinking a warm cup of ginger tea may help improve digestion, relieve nausea, and reduce inflammation, thanks to the natural compounds it contains that have antioxidant and anti-inflammatory properties. This drink, with its soothing properties, may be a useful addition to your daily routine, as it may provide various health benefits, according to the “Health” website. Ginger contains more than 100 compounds, including “gingerol,” which is a plant compound that helps facilitate the movement of food through the stomach and other parts of the digestive system. The smoother the food moves, the less likely it is that gases will accumulate and you will feel bloated. Food does not stay in the intestine for long periods. Ginger tea may also help relieve gas and bloating, thanks to ginger's ability to reduce the fermentation process, that is, the breakdown of undigested nutrients in the intestine, in addition to its potential role in alleviating constipation. Excessive fermentation and constipation are common causes of uncomfortable digestive symptoms. Some research also indicates that ginger may contribute to alleviating the symptoms of some digestive disorders, such as irritable bowel syndrome (IBS) and inflammatory bowel disease (IBD). Drinking ginger tea regularly may be beneficial for people who suffer from frequent bouts of nausea. Research suggests that ginger may help relieve nausea associated with pregnancy, motion sickness, or chemotherapy. Ginger may even be an effective alternative to anti-nausea medications for pregnant women or people undergoing chemotherapy. Chronic, or long-term, inflammation occurs when the body continues to send inflammatory signals even when its defense mechanisms are not activated. Over time, chronic inflammation may contribute to or worsen a number of health problems, including diabetes, heart disease and arthritis. Ginger contains key compounds, most notably “gingerol” and “shogaol,” which may help reduce inflammation and reduce the risk of associated health problems. Some research also indicates that ginger's anti-inflammatory properties may contribute to alleviating inflammatory responses associated with a number of autoimmune and inflammatory diseases, including:\nGinger's anti-inflammatory properties may help relieve pain and stiffness, as well as its potential role in relieving menstrual pain. Some studies indicate that the effectiveness of ginger in relieving menstrual pain may be comparable to the effectiveness of some non-steroidal anti-inflammatory drugs (NSAIDs). A review of a number of studies concluded that eating up to two grams of ginger daily, whether in powder or root form, may be a safe way to relieve menstrual cramps. This amount may be equivalent to what is contained in a cup or two of ginger tea, depending on the method of preparation and concentration. Ginger may also help relieve stiffness associated with osteoarthritis (joint roughness). In this context, researchers studied the effect of a mixture of ginger, turmeric, and black pepper on people with osteoarthritis of the knee. One study found that this herbal mixture showed an effectiveness similar to the effectiveness of the drug “Aleve” (naproxen) in reducing levels of an inflammatory marker associated with pain in these patients. Despite the promising results of this research, more studies are still needed to better understand how ginger, or tea made from it, can help relieve pain. Ginger tea is naturally free of sugar, unless it is added to it when preparing it. It is also characterized by its low calorie content, which makes it a suitable choice for those who want to control their weight. Research on the role of ginger in weight loss is still limited. However, a review that included studies conducted on humans and animals indicated that ginger may contribute to weight control by influencing the body's fat storage mechanism, in addition to its potential role in suppressing appetite. Thanks to its sugar-free and low-calorie content, unsweetened ginger tea is a suitable choice for people seeking to avoid sharp spikes in blood sugar levels. Some scientific evidence indicates that ginger may help control blood sugar levels in people with type 2 diabetes and people who suffer from obesity. In this context, one scientific review concluded that eating ginger may contribute to reducing body weight and insulin levels during fasting. Ginger's potential benefits for heart health are likely due to its antioxidant and anti-inflammatory properties; It may help lower cholesterol levels, as well"
    }
   }
  },
@@ -189,12 +230,12 @@
    "ts": 1797969161000,
    "cat": "رياضة",
    "country": "",
-   "score": 60.753783722222224,
+   "score": 60.409543,
    "verifiedBy": [
     "عربي21",
     "الشرق الأوسط"
    ],
-   "verifiedAt": 1797971209435,
+   "verifiedAt": 1797971773797,
    "matches": 2,
    "world": false,
    "realImg": "",
@@ -230,12 +271,12 @@
    "ts": 1797969112000,
    "cat": "فن",
    "country": "",
-   "score": 56.72383927777778,
+   "score": 56.37959855555555,
    "verifiedBy": [
     "القدس العربي دولي",
     "الجزيرة نت"
    ],
-   "verifiedAt": 1797971209436,
+   "verifiedAt": 1797971773799,
    "matches": 2,
    "world": false,
    "realImg": "https://cdn.alquds.com/uploads/1dfe86ed754129eaf8d920ea9c29b8d2.jpg",
@@ -313,12 +354,12 @@
    "ts": 1797968925000,
    "cat": "عربي",
    "country": "",
-   "score": 58.6095615,
+   "score": 58.26532077777778,
    "verifiedBy": [
     "فرانس 24 عربي",
     "الشرق الأوسط"
    ],
-   "verifiedAt": 1797971209436,
+   "verifiedAt": 1797971773798,
    "matches": 2,
    "world": false,
    "realImg": "https://s.france24.com/media/display/10a2ccb8-a22d-11f1-9ab1-005056a97e36/w:1280/p:16x9/Foto-El-Nino.jpg",
@@ -354,11 +395,11 @@
    "ts": 1797968751000,
    "cat": "عالمي",
    "country": "إسرائيل",
-   "score": 61.503228166666666,
+   "score": 61.15898744444444,
    "verifiedBy": [
     "BBC عربي"
    ],
-   "verifiedAt": 1797971209435,
+   "verifiedAt": 1797971773797,
    "matches": 1,
    "world": true,
    "realImg": "https://ichef.bbci.co.uk/news/1200/branded_arabic/c2a4/live/6f1c8800-fe22-11f1-8a12-ff4890b186c7.png",
@@ -394,13 +435,13 @@
    "ts": 1797968432000,
    "cat": "سياسة",
    "country": "أمريكا",
-   "score": 66.30828372222223,
+   "score": 65.964043,
    "verifiedBy": [
     "Daily News Egypt",
     "Egypt Independent",
     "BBC World"
    ],
-   "verifiedAt": 1797971209434,
+   "verifiedAt": 1797971773796,
    "matches": 3,
    "world": true,
    "realImg": "https://images.dailynewsegypt.com/2026/12/XhEYwDOejO_1797951371.webp",
@@ -436,11 +477,11 @@
    "ts": 1797968363000,
    "cat": "سياسة",
    "country": "فرنسا",
-   "score": 68.26611705555555,
+   "score": 67.92187633333333,
    "verifiedBy": [
     "Al Jazeera English"
    ],
-   "verifiedAt": 1797971209434,
+   "verifiedAt": 1797971773796,
    "matches": 1,
    "world": true,
    "realImg": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1797968349.jpg?resize=1920%2C1080&amp;quality=80",
@@ -476,12 +517,12 @@
    "ts": 1797968040000,
    "cat": "اقتصاد",
    "country": "",
-   "score": 65.06872816666666,
+   "score": 64.72448744444443,
    "verifiedBy": [
     "Splash247",
     "Hellenic Shipping News"
    ],
-   "verifiedAt": 1797971209434,
+   "verifiedAt": 1797971773796,
    "matches": 2,
    "world": false,
    "realImg": "https://splash247.com/wp-content/uploads/2025/10/Kuang-Ming-Shipping.jpg",
@@ -601,11 +642,11 @@
    "ts": 1797967684000,
    "cat": "عالمي",
    "country": "روسيا",
-   "score": 62.56674911111111,
+   "score": 60.506931888888886,
    "verifiedBy": [
     "NYT World"
    ],
-   "verifiedAt": 1797968402785,
+   "verifiedAt": 1797971773797,
    "matches": 1,
    "world": true,
    "realImg": "",
@@ -614,7 +655,7 @@
    "imgLicensed": false,
    "singleSource": true,
    "breaking": true,
-   "breakingSince": 1797968402785,
+   "breakingSince": 1797971773797,
    "numbersRemoved": [
     "12",
     "20",
@@ -645,11 +686,11 @@
    "ts": 1797967515000,
    "cat": "سياسة",
    "country": "أمريكا",
-   "score": 67.74789483333333,
+   "score": 67.40365411111111,
    "verifiedBy": [
     "Al Jazeera English"
    ],
-   "verifiedAt": 1797971209434,
+   "verifiedAt": 1797971773796,
    "matches": 1,
    "world": true,
    "realImg": "https://www.aljazeera.com/wp-content/uploads/2026/12/reuters_6b2abe74-1797963380.jpg?resize=1920%2C1440",
@@ -668,7 +709,7 @@
    "ar": {
     "title": "تستأنف لجنة الاتصالات الفيدرالية الأمريكية (FCC) حكم المحكمة في نزاع تجديد ترخيص ديزني",
     "summary": "رفعت لجنة الاتصالات الفيدرالية الأمريكية (FCC) مستوى الصوت في معركتها القانونية مع والت ديزني. استأنفت لجنة الاتصالات الفيدرالية (FCC) حكمًا قضائيًا منعها من إجراء مراجعة مبكرة لتراخيص البث لمحطات التلفزيون المحلية التي تملكها وتديرها شبكة ",
-    "body": "رفعت لجنة الاتصالات الفيدرالية الأمريكية (FCC) مستوى الصوت في معركتها القانونية مع والت ديزني. استأنفت لجنة الاتصالات الفيدرالية (FCC) حكمًا قضائيًا منعها من إجراء مراجعة مبكرة لتراخيص البث لمحطات التلفزيون المحلية التي تملكها وتديرها شبكة ABC في جميع أنحاء الولايات المتحدة، وفقًا لملف المحكمة الذي تم نشره يوم الثلاثاء. رفعت لجنة الاتصالات الفيدرالية معركتها إلى محكمة الاستئناف الأمريكية لدائرة مقاطعة كولومبيا، سعيًا لإلغاء الحكم الذي أصدره القاضي لورين علي خان في أواخر نوفمبر/تشرين الثاني، والذي أدى فعليًا إلى استبعاد إجراءات تجديد الترخيص المعجلة للوكالة. يمثل هذا الاستئناف أحدث تطور في معركة أوسع حول حرية الصحافة في الولايات المتحدة، حيث تواجه لجنة الاتصالات الفيدرالية اتهامات باستخدام سلطتها التنظيمية كسلاح لدفع حملة انتقامية يشنها الرئيس الأمريكي دونالد ترامب ضد شبكة انتقد تغطيتها مرارا وتكرارا. وقد ضربت هذه الانتكاسة القانونية على وتر حساس لدى العضوة الديمقراطية الوحيدة في لجنة الاتصالات الفيدرالية، المفوضة آنا جوميز، التي ظهرت كمنتقدة صريحة لزملائها الجمهوريين وأشادت بقرار المحكمة الصادر في 25 نوفمبر/تشرين الثاني. وقال جوميز في ذلك الوقت: \"على مدى عامين تقريبًا، استخدمت الوكالة سلطة الترخيص الخاصة بها كسلاح للانتقام من المذيعين لممارستهم حقهم في حرية التعبير، والآن تدخلت محكمة فيدرالية لفحص هذا السلوك\". وأضافت: \"هذا يؤدي إلى المساءلة التي تشتد الحاجة إليها أمام اللجنة والإدارة التي قامت بتسييس آلية الحكومة في حملة مستمرة من الرقابة والسيطرة\". في قلب المواجهة القانونية، توجد محطات التلفزيون الثماني التي تملكها وتديرها شركة ديزني، والتي تبث برامجها إلى بعض أكبر الأسواق الإعلامية في البلاد، بما في ذلك نيويورك ولوس أنجلوس وشيكاغو وسان فرانسيسكو وهيوستن. ولم يكن من المقرر تجديد ترخيص أي من المحطات قبل عام 2028. ويمثل الضغط من أجل قرار التجديد المبكر المرة الأولى منذ نصف قرن تقريبًا التي سعت فيها الوكالة إلى تسريع إجراءات تجديد ترخيص هيئة البث. ظلت التوترات بين شبكة ABC وبيت ترامب الأبيض تتصاعد منذ أشهر، حيث وجدت الشبكة نفسها مرارًا وتكرارًا في مرمى الإدارة. كثف البيت الأبيض ضغوطه على شبكة ABC لإقالة مضيفه جيمي كيميل في وقت متأخر من الليل بسبب تعليقاته حول السيدة الأولى ميلانيا ترامب، بعد عاصفة نارية سابقة بسبب تصريحات أدلى بها الممثل الكوميدي حول تشارلي كيرك، الناشط اليميني الذي قُتل بالرصاص في سبتمبر 2025. كما ركز ترامب أنظاره على قسم الأخبار في شبكة ABC، بما في ذلك تغطيته للجدل الدائر حول تجديد المسبح العاكس في المركز التجاري الوطني في واشنطن العاصمة. على عكس شبكات الأخبار الكبلية مثل CNN وقناة Fox News وMS NOW، تعتمد محطات التلفزيون المحلية التابعة لمحطات البث مثل ABC وCBS وNBC على موجات الأثير العامة للوصول إلى الجماهير، مما يضعها تحت السلطة التنظيمية للحكومة الفيدرالية. ومع ذلك، فإن إلغاء تراخيص البث أمر نادر للغاية. وقال بريندان كار، رئيس لجنة الاتصالات الفيدرالية (FCC)، للصحفيين الأسبوع الماضي، إن الوكالة اعترضت على اختصاص المحكمة الجزئية للنظر في دعوى ديزني القضائية. قال كار: “كان الكونجرس واضحًا في أن ادعاءات مثل هذه التي تحاول بشكل فعال إيقاف أو تنظيم أمر لجنة الاتصالات الفيدرالية يجب أن يتم الاستماع إليها في محكمة الاستئناف”. \"نأمل أن نحصل على حل سريع لذلك.\"\nتعود جذور الصراع القانوني إلى التحقيق الذي أجري في مارس 2025 حول ممارسات التنوع والمساواة والشمول (DEI) في ديزني وABC، والتي يزعم كار أنها قد تتعارض مع قوانين تكافؤ فرص العمل الأمريكية. سعى كار إلى جعل التدقيق في ABC جزءًا من حملة تنظيمية أوسع بدلاً من حملة مستهدفة ضد الشبكة المملوكة لشركة ديزني. وقال كار الأسبوع الماضي: \"نحن نعمل أيضًا عبر عشرات الجبهات المختلفة في الوقت الحالي على الكثير من محطات البث المختلفة في محاولة للتأكد من أنهم يلتزمون بنهاية الصفقة مع الشعب الأمريكي الذي يعمل من أجل المصلحة العامة\". لقد استخدم كار في السابق نغمة مختلفة بشكل ملحوظ عندما قام المذيعون ذوو الميول المحافظة بذلك"
+    "body": "رفعت لجنة الاتصالات الفيدرالية الأمريكية (FCC) مستوى الصوت في معركتها القانونية مع والت ديزني. استأنفت لجنة الاتصالات الفيدرالية (FCC) حكمًا قضائيًا منعها من إجراء مراجعة مبكرة لتراخيص البث لمحطات التلفزيون المحلية التي تملكها وتديرها شبكة ABC في جميع أنحاء الولايات المتحدة، وفقًا لملف المحكمة الذي تم نشره يوم الثلاثاء. رفعت لجنة الاتصالات الفيدرالية معركتها إلى محكمة الاستئناف الأمريكية لدائرة مقاطعة كولومبيا، سعيًا لإلغاء الحكم الذي أصدره القاضي لورين علي خان في أواخر نوفمبر/تشرين الثاني، والذي أدى فعليًا إلى استبعاد إجراءات تجديد الترخيص المعجلة للوكالة. يمثل هذا الاستئناف أحدث تطور في معركة أوسع حول حرية الصحافة في الولايات المتحدة، حيث تواجه لجنة الاتصالات الفيدرالية اتهامات باستخدام سلطتها التنظيمية كسلاح لدفع حملة انتقامية يشنها الرئيس الأمريكي دونالد ترامب ضد شبكة انتقد تغطيتها مرارا وتكرارا. وقد ضربت هذه الانتكاسة القانونية على وتر حساس لدى العضوة الديمقراطية الوحيدة في لجنة الاتصالات الفيدرالية، المفوضة آنا جوميز، التي ظهرت كمنتقدة صريحة لزملائها الجمهوريين وأشادت بقرار المحكمة الصادر في 25 نوفمبر/تشرين الثاني. وقال جوميز في ذلك الوقت: \"على مدى عامين تقريبًا، استخدمت الوكالة سلطة الترخيص الخاصة بها كسلاح للانتقام من المذيعين لممارستهم حقهم في حرية التعبير، والآن تدخلت محكمة فيدرالية لفحص هذا السلوك\". وأضافت: \"هذا يؤدي إلى المساءلة التي تشتد الحاجة إليها أمام اللجنة والإدارة التي قامت بتسييس آلية الحكومة في حملة مستمرة من الرقابة والسيطرة\". في قلب المواجهة القانونية، توجد محطات التلفزيون الثماني التي تملكها وتديرها شركة ديزني، والتي تبث برامجها إلى بعض أكبر الأسواق الإعلامية في البلاد، بما في ذلك نيويورك ولوس أنجلوس وشيكاغو وسان فرانسيسكو وهيوستن. ولم يكن من المقرر تجديد ترخيص أي من المحطات قبل عام 2028. ويمثل الضغط من أجل قرار التجديد المبكر المرة الأولى منذ نصف قرن تقريبًا التي سعت فيها الوكالة إلى تسريع إجراءات تجديد ترخيص هيئة البث. ظلت التوترات بين شبكة ABC وبيت ترامب الأبيض تتصاعد منذ أشهر، حيث وجدت الشبكة نفسها مرارًا وتكرارًا في مرمى الإدارة. كثف البيت الأبيض ضغوطه على شبكة ABC لإقالة مضيفه جيمي كيميل في وقت متأخر من الليل بسبب تعليقاته حول السيدة الأولى ميلانيا ترامب، بعد عاصفة نارية سابقة بسبب تصريحات أدلى بها الممثل الكوميدي حول تشارلي كيرك، الناشط اليميني الذي قُتل بالرصاص في سبتمبر 2025. كما ركز ترامب أنظاره على قسم الأخبار في شبكة ABC، بما في ذلك تغطيته للجدل الدائر حول تجديد المسبح العاكس في المركز التجاري الوطني في واشنطن العاصمة. على عكس شبكات الأخبار الكبلية مثل CNN وقناة Fox News وMS NOW، تعتمد محطات التلفزيون المحلية التابعة لمحطات البث مثل ABC وCBS وNBC على موجات الأثير العامة للوصول إلى الجماهير، مما يضعها تحت السلطة التنظيمية للحكومة الفيدرالية. ومع ذلك، فإن إلغاء تراخيص البث أمر نادر للغاية. وقال بريندان كار، رئيس لجنة الاتصالات الفيدرالية (FCC)، للصحفيين الأسبوع الماضي، إن الوكالة اعترضت على اختصاص محكمة المقاطعة للنظر في دعوى ديزني القضائية. قال كار: “كان الكونجرس واضحًا في أن ادعاءات مثل هذه التي تحاول بشكل فعال إيقاف أو تنظيم أمر لجنة الاتصالات الفيدرالية يجب أن يتم الاستماع إليها في محكمة الاستئناف”. \"نأمل أن نحصل على حل سريع لذلك.\"\nتعود جذور الصراع القانوني إلى التحقيق الذي أجري في مارس 2025 حول ممارسات التنوع والمساواة والشمول (DEI) في ديزني وABC، والتي يزعم كار أنها قد تتعارض مع قوانين تكافؤ فرص العمل الأمريكية. سعى كار إلى جعل التدقيق في ABC جزءًا من حملة تنظيمية أوسع بدلاً من حملة مستهدفة ضد الشبكة المملوكة لشركة ديزني. وقال كار الأسبوع الماضي: \"نحن نعمل أيضًا عبر عشرات الجبهات المختلفة في الوقت الحالي على الكثير من محطات البث المختلفة في محاولة للتأكد من أنهم يلتزمون بنهاية الصفقة مع الشعب الأمريكي الذي يعمل من أجل المصلحة العامة\". لقد استخدم كار في السابق لهجة مختلفة بشكل ملحوظ عندما قام المذيعون ذوو الميول المحافظة بذلك"
    }
   }
  },
@@ -753,6 +794,48 @@
   }
  },
  {
+  "id": "fd7022d2da",
+  "title": "يقول المدعون إن رواية مصاصي الدماء ألهمت جريمة قتل. واعتقلوا مؤلفها",
+  "label": "عالمي",
+  "cat": "عالمي",
+  "ts": 1797967300000,
+  "s": {
+   "link": "https://www.nytimes.com/2026/12/22/world/americas/mexico-novel-killing-author-arrested.html",
+   "src": "NYT World",
+   "lang": "en",
+   "ts": 1797967300000,
+   "cat": "عالمي",
+   "country": "",
+   "score": 60.272265222222224,
+   "verifiedBy": [
+    "NYT World"
+   ],
+   "verifiedAt": 1797971773797,
+   "matches": 1,
+   "world": false,
+   "realImg": "",
+   "realVideo": "",
+   "hasRealMedia": false,
+   "imgLicensed": false,
+   "singleSource": true,
+   "breaking": true,
+   "breakingSince": 1797971773797,
+   "numbersRemoved": [
+    "2013"
+   ],
+   "en": {
+    "title": "Prosecutors Say a Vampire Novel Inspired a Murder. They Arrested Its Author",
+    "summary": "The Mexican authorities charged the author of a novel with inspiring a crime that took place last year",
+    "body": "The Mexican authorities charged the author of a novel with inspiring a crime that took place last year"
+   },
+   "ar": {
+    "title": "يقول المدعون إن رواية مصاصي الدماء ألهمت جريمة قتل. واعتقلوا مؤلفها",
+    "summary": "اتهمت السلطات المكسيكية مؤلف الرواية بالتحريض على جريمة وقعت العام الماضي",
+    "body": "اتهمت السلطات المكسيكية مؤلف الرواية بالتحريض على جريمة وقعت العام الماضي"
+   }
+  }
+ },
+ {
   "id": "0afae339ee",
   "title": "يقول مسؤول كبير في المحكمة الجنائية الدولية إنه يجب على الدول أن تتحرك \"الآن\" للحماية من العقوبات الأمريكية",
   "label": "سياسة، أمريكا",
@@ -805,13 +888,13 @@
    "ts": 1797966721000,
    "cat": "سياسة",
    "country": "",
-   "score": 63.262672611111114,
+   "score": 62.91843188888889,
    "verifiedBy": [
     "عربي21",
     "الشرق الأوسط",
     "فرانس 24 عربي"
    ],
-   "verifiedAt": 1797971209435,
+   "verifiedAt": 1797971773797,
    "matches": 3,
    "world": false,
    "realImg": "",
@@ -847,11 +930,11 @@
    "ts": 1797966328000,
    "cat": "سياسة",
    "country": "لبنان",
-   "score": 65.5972425,
+   "score": 64.67826522222222,
    "verifiedBy": [
     "سكاي نيوز عربية"
    ],
-   "verifiedAt": 1797970272165,
+   "verifiedAt": 1797971773796,
    "matches": 1,
    "world": true,
    "realImg": "https://www.skynewsarabia.com/images/v1/2026/12/22/1912981/1200/630/1-1912981.jpeg",
@@ -860,7 +943,7 @@
    "imgLicensed": false,
    "singleSource": true,
    "breaking": true,
-   "breakingSince": 1797968402785,
+   "breakingSince": 1797971773796,
    "numbersRemoved": [],
    "ar": {
     "title": "مرفأ بيروت.. برلمانية لبنانية تثير تساؤلات بشأن دور حزب الله",
@@ -887,11 +970,11 @@
    "ts": 1797965974000,
    "cat": "عربي",
    "country": "السودان",
-   "score": 74.80617261111111,
+   "score": 74.4619318888889,
    "verifiedBy": [
     "الشرق الأوسط"
    ],
-   "verifiedAt": 1797971209434,
+   "verifiedAt": 1797971773796,
    "matches": 1,
    "world": true,
    "realImg": "https://static.srpcdigital.com/styles/1200x600/public/2026-12/1921751.png.webp?VersionId=BIKlQTpNxkmWBErA5mlIeXAxJZIN4Nn8",
@@ -1047,11 +1130,11 @@
    "ts": 1797965288000,
    "cat": "سياسة",
    "country": "إيران",
-   "score": 63.38695038888889,
+   "score": 63.04270966666667,
    "verifiedBy": [
     "CNN عربي"
    ],
-   "verifiedAt": 1797971209434,
+   "verifiedAt": 1797971773797,
    "matches": 1,
    "world": true,
    "realImg": "https://media.cnn.com/api/v1/images/stellar/prod/353411.jpg?c=16x9&q=w_800,c_fill",
@@ -1070,7 +1153,7 @@
    "en": {
     "title": "Trump on the war with Iran: “A perfect attack” and our most successful naval blockade in history",
     "summary": "US President Donald Trump responded to media coverage of his administration's foreign policy through a lengthy post on the \"Truth Social\" platform, on Tuesday, in which he praised what he called the \"perfect attack\" against Iran, at a time when the war is approaching the completion of its tenth month.",
-    "body": "“Dealing with Iran was a ‘perfect attack,’ especially since the naval blockade was considered the most successful in naval history,” Trump wrote. “In fact, the military confrontations were only a tiny fraction of the eight months during which we succeeded in crippling Iran economically.” It appears that Trump was responding to a New York Times analysis of his foreign policy over the past year. Trump singled out the newspaper's David Sanger (also a CNN contributor), who wrote that Trump's efforts to project American power abroad \"mostly backfired\" in 2026. Despite Trump's claims, the war with Iran has remained a heavy burden on his administration. Earlier Tuesday, Jack Reed, the incoming chairman of the Senate Armed Services Committee, sent a letter to Defense Secretary Pete Hegseth asking him to appear before Congress to testify about the war. This is an approach that is expected to continue under the new Democratic majority. For his part, Vice President J.D. Vance held Iran responsible for the Republican Party's disappointing performance in the midterm elections, just one day after his party lost control of Congress. Trump said: “I got Greenland, I got Venezuela, and I am very close to resolving the Iran issue,” without providing any additional details."
+    "body": "“Dealing with Iran was a ‘perfect attack,’ especially since the naval blockade was considered the most successful in naval history,” Trump wrote. “In fact, the military confrontations were only a tiny fraction of the eight months during which we succeeded in crippling Iran economically.” It appears that Trump was responding to a New York Times analysis of his foreign policy over the past year. Trump singled out the newspaper's David Sanger (also a CNN contributor), who wrote that Trump's efforts to project American power abroad \"mostly backfired\" in 2026. Despite Trump's claims, the war with Iran has remained a heavy burden on his administration. Earlier Tuesday, Jack Reed, the incoming chairman of the Senate Armed Services Committee, sent a letter to Defense Secretary Pete Hegseth asking him to appear before Congress to testify about the war. This is an approach that is expected to continue under the new Democratic majority. For his part, Vice President J.D. Vance held Iran responsible for the Republican Party's disappointing performance in the midterm elections, just one day after his party lost control of Congress. Trump said: “I got Greenland, I got Venezuela, and I am very close to resolving the Iran file,” without providing any additional details."
    }
   }
  },
@@ -1207,11 +1290,11 @@
    "ts": 1797965140000,
    "cat": "رياضة",
    "country": "",
-   "score": 40.29650594444445,
+   "score": 39.95226522222222,
    "verifiedBy": [
     "الشرق الأوسط"
    ],
-   "verifiedAt": 1797971209439,
+   "verifiedAt": 1797971773801,
    "matches": 1,
    "world": false,
    "realImg": "https://static.srpcdigital.com/styles/1200x600/public/2026-12/1921830.jpeg.webp?VersionId=h5irfk2ttTNfhMG435HEiMmvk1LuU1Qv",
@@ -1247,11 +1330,11 @@
    "ts": 1797965100000,
    "cat": "رياضة",
    "country": "إسبانيا",
-   "score": 41.2720615,
+   "score": 40.927820777777775,
    "verifiedBy": [
     "DW عربية"
    ],
-   "verifiedAt": 1797971209439,
+   "verifiedAt": 1797971773801,
    "matches": 1,
    "world": true,
    "realImg": "",
@@ -1271,48 +1354,6 @@
     "title": "“Finally it's over.” Hermoso celebrates Rubiales’ final conviction because of the kiss",
     "summary": "“I have become stronger and more at peace with myself.” With these words, Spanish national team player Jenny Hermoso expressed her relief at the Spanish Supreme Court’s upholding of Luis Rubiales’ conviction on charges of sexual assault against her, and obliging him to compensate her for moral damages.",
     "body": "After more than three years, I can finally say that it is over.” With these words, Spanish national team player Jenny Hermoso commented on the decision of the Spanish Supreme Court, on Tuesday (December 22, 2026), to uphold the conviction of Luis Rubiales, the former president of the Spanish Football Federation, on charges of sexual assault against her. The court made that ruling final, confirming the fine imposed on Rubiales amounting to 10,800 euros, on the grounds that he kissed Hermoso without her consent during the coronation ceremony. The Women's World Cup in 2023. Hermoso, the Atletico Madrid player, expressed her satisfaction with the ruling on her Instagram account, using the same photo that she published two years ago, when she thought the case was over, before the judicial procedures continued. \"Today, after more than three years, I can finally say, and we can all say, loud and clear: It's over. I am now stronger, calmer, more at peace with myself, and most importantly, I feel so much more proud,\" she wrote. She added, according to the Spanish news agency Efe, that some battles go beyond the individual scope, considering that this day is a day to “feel proud.” Hermoso is the Spanish national team's all-time top scorer, with 57 goals in 125 international matches. In addition to the fine, the court upheld Rubiales' obligation to pay Hermoso three thousand euros in compensation for the moral damages she suffered, and banned him from approaching her for a distance of less than 200 meters or communicating with her for a year. In the merits of its ruling, the court stressed that “a woman is not obligated to tolerate being kissed on the mouth by those with whom she has friendly relations, without her consent, just because they feel happy.” The court rejected Rubiales' appeal, who maintained that the kiss was consensual, but in return affirmed his acquittal and other defendants of coercion charges. The incident dates back to August 20, 2023, when Rubiales kissed Hermoso on the mouth during the coronation ceremony of the Spanish national team in the Women’s World Cup in Sydney. The spread of the video clip sparked a global wave of condemnation, and the issue turned into a symbol of the fight against sexual discrimination in sports. Although Rubiales held on to his position at first, he was forced to resign in September 2023, after he was suspended from the International Federation of Association Football (FIFA) and mounting demands for his departure. With the final ruling, Hermoso's legal battle ended, which she now sees, according to her statements, as an issue that goes beyond her personal experience."
-   }
-  }
- },
- {
-  "id": "fd7022d2da",
-  "title": "يقول المدعون إن رواية مصاصي الدماء ألهمت جريمة قتل. واعتقلوا مؤلفها",
-  "label": "عالمي",
-  "cat": "عالمي",
-  "ts": 1797964859000,
-  "s": {
-   "link": "https://www.nytimes.com/2026/12/22/world/americas/mexico-novel-killing-author-arrested.html",
-   "src": "NYT World",
-   "lang": "en",
-   "ts": 1797964859000,
-   "cat": "عالمي",
-   "country": "",
-   "score": 62.8129175,
-   "verifiedBy": [
-    "NYT World"
-   ],
-   "verifiedAt": 1797965177668,
-   "matches": 1,
-   "world": false,
-   "realImg": "",
-   "realVideo": "",
-   "hasRealMedia": false,
-   "imgLicensed": false,
-   "singleSource": true,
-   "breaking": true,
-   "breakingSince": 1797965177668,
-   "numbersRemoved": [
-    "2013"
-   ],
-   "en": {
-    "title": "Prosecutors Say a Vampire Novel Inspired a Murder. They Arrested Its Author",
-    "summary": "The Mexican authorities charged the author of a novel with inspiring a crime that took place last year",
-    "body": "The Mexican authorities charged the author of a novel with inspiring a crime that took place last year"
-   },
-   "ar": {
-    "title": "يقول المدعون إن رواية مصاصي الدماء ألهمت جريمة قتل. واعتقلوا مؤلفها",
-    "summary": "اتهمت السلطات المكسيكية مؤلف الرواية بالتحريض على جريمة وقعت العام الماضي",
-    "body": "اتهمت السلطات المكسيكية مؤلف الرواية بالتحريض على جريمة وقعت العام الماضي"
    }
   }
  },
@@ -1413,12 +1454,12 @@
    "ts": 1797964433000,
    "cat": "اقتصاد",
    "country": "",
-   "score": 61.86445038888889,
+   "score": 61.520209666666666,
    "verifiedBy": [
     "عربي21",
     "فرانس 24 عربي"
    ],
-   "verifiedAt": 1797971209435,
+   "verifiedAt": 1797971773797,
    "matches": 2,
    "world": false,
    "realImg": "",
@@ -1617,12 +1658,12 @@
    "ts": 1797963933000,
    "cat": "عربي",
    "country": "ليبيا",
-   "score": 72.55889483333334,
+   "score": 72.21465411111112,
    "verifiedBy": [
     "الأناضول",
     "CNN عربي"
    ],
-   "verifiedAt": 1797971209434,
+   "verifiedAt": 1797971773796,
    "matches": 2,
    "world": true,
    "realImg": "https://web-cdnprod.aa.com.tr/uploads/Contents/2026/12/22/thumbs_b_c_b9e6e61a0e7c434af83cf0871a1e673b.jpg",
@@ -1700,11 +1741,11 @@
    "ts": 1797963874000,
    "cat": "اقتصاد",
    "country": "الكويت",
-   "score": 60.52283927777778,
+   "score": 60.17859855555555,
    "verifiedBy": [
     "الأناضول"
    ],
-   "verifiedAt": 1797971209435,
+   "verifiedAt": 1797971773798,
    "matches": 1,
    "world": true,
    "realImg": "https://web-cdnprod.aa.com.tr/uploads/Contents/2026/12/22/thumbs_b_c_d42033fe874de38afccba0cfbfc64d8e.jpg",
@@ -1744,11 +1785,11 @@
    "ts": 1797963862000,
    "cat": "صحة",
    "country": "إسرائيل",
-   "score": 54.51550594444444,
+   "score": 54.17126522222222,
    "verifiedBy": [
     "الأناضول"
    ],
-   "verifiedAt": 1797971209437,
+   "verifiedAt": 1797971773799,
    "matches": 1,
    "world": true,
    "realImg": "https://web-cdnprod.aa.com.tr/uploads/Contents/2026/12/22/thumbs_b_c_fc530bd5ac4cc9420c77eb32cd65bf29.jpg",
@@ -2036,11 +2077,11 @@
    "ts": 1797962785000,
    "cat": "عالمي",
    "country": "",
-   "score": 74.85733927777778,
+   "score": 74.51309855555556,
    "verifiedBy": [
     "سكاي نيوز عربية"
    ],
-   "verifiedAt": 1797971209433,
+   "verifiedAt": 1797971773796,
    "matches": 1,
    "world": false,
    "realImg": "https://www.skynewsarabia.com/images/v1/2026/12/22/1912970/1200/630/1-1912970.jpg",
@@ -2323,12 +2364,12 @@
    "ts": 1797961535000,
    "cat": "سياسة",
    "country": "لبنان",
-   "score": 63.09345038888889,
+   "score": 62.749209666666665,
    "verifiedBy": [
     "BBC عربي",
     "فرانس 24 عربي"
    ],
-   "verifiedAt": 1797971209435,
+   "verifiedAt": 1797971773797,
    "matches": 2,
    "world": true,
    "realImg": "https://ichef.bbci.co.uk/news/1200/branded_arabic/c173/live/3469a7a0-fe0f-11f1-946f-6352b676968a.jpg",
@@ -2485,11 +2526,11 @@
    "ts": 1797961090000,
    "cat": "سياسة",
    "country": "",
-   "score": 63.821505944444446,
+   "score": 63.47726522222222,
    "verifiedBy": [
     "BBC World"
    ],
-   "verifiedAt": 1797971209434,
+   "verifiedAt": 1797971773797,
    "matches": 1,
    "world": false,
    "realImg": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/584a/live/4acc3850-fde2-11f1-b2ba-512104b4ad08.jpg",
@@ -2944,11 +2985,11 @@
    "ts": 1797959557000,
    "cat": "سياسة",
    "country": "إسرائيل",
-   "score": 60.884672611111114,
+   "score": 60.54043188888889,
    "verifiedBy": [
     "France 24 English"
    ],
-   "verifiedAt": 1797971209435,
+   "verifiedAt": 1797971773797,
    "matches": 1,
    "world": true,
    "realImg": "https://s.france24.com/media/display/2b737636-fe27-11f1-af8a-216aed18483f/w:1280/p:16x9/EN-20261222-170229-170545-CS.jpg",
@@ -2984,11 +3025,11 @@
    "ts": 1797959511000,
    "cat": "سياسة",
    "country": "السعودية",
-   "score": 62.8565615,
+   "score": 62.512320777777774,
    "verifiedBy": [
     "BBC World"
    ],
-   "verifiedAt": 1797971209435,
+   "verifiedAt": 1797971773797,
    "matches": 1,
    "world": true,
    "realImg": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/b897/live/9c697230-fe24-11f1-857b-116d6e26972c.jpg",
@@ -3026,11 +3067,11 @@
    "ts": 1797959460000,
    "cat": "سياسة",
    "country": "إيران",
-   "score": 60.825394833333334,
+   "score": 60.48115411111111,
    "verifiedBy": [
     "DW English"
    ],
-   "verifiedAt": 1797971209435,
+   "verifiedAt": 1797971773797,
    "matches": 1,
    "world": true,
    "realImg": "",
@@ -3066,11 +3107,11 @@
    "ts": 1797959414000,
    "cat": "سياسة",
    "country": "",
-   "score": 59.79728372222222,
+   "score": 59.453043,
    "verifiedBy": [
     "CNN عربي"
    ],
-   "verifiedAt": 1797971209435,
+   "verifiedAt": 1797971773798,
    "matches": 1,
    "world": false,
    "realImg": "https://media.cnn.com/api/v1/images/stellar/prod/353407.jpg?c=16x9&q=w_800,c_fill",
@@ -3214,6 +3255,50 @@
     "title": "Greece and Saudi Arabia discuss bilateral relations and regional developments",
     "summary": "During a meeting between Greek Prime Minister Kyriakos Mitsotakis and Saudi Defense Minister Prince Khalid bin Salman in the capital, Athens..",
     "body": "Greek Prime Minister Kyriakos Mitsotakis discussed, with Saudi Defense Minister Prince Khalid bin Salman, bilateral relations and regional developments. This came during a meeting that took place in the capital, Athens, on Tuesday, according to a statement issued by the Greek Prime Minister’s Office. The statement explained that the two sides discussed bilateral relations between the two countries and regional developments. Before the meeting, Mitsotakis expressed his condemnation of the attacks targeting Saudi Arabia, stressing that renewed tensions in the region would not serve the interests of any party. For his part, the Saudi Defense Minister expressed his hope for the continuation of strong relations between the two countries. On Monday, Saudi Arabia announced that one person was killed and two others were injured as a result of targeting the port of Jizan with a “hostile” projectile. These developments come in light of a military escalation between Saudi Arabia and the Houthi group since last July, which included attacks with missiles and drones targeting sites in the Kingdom, including civilian airports and energy facilities. On December 5, the Coalition to Support Legitimacy in Yemen announced the start of a “firm military response” operation against the Houthis, against the backdrop of their targeting of civilians and civilian objects in Saudi Arabia. Since March 2015, Saudi Arabia has been leading a military coalition to support the Yemeni government against the Houthis, who have controlled the capital, Sanaa, and other governorates since September 2014."
+   }
+  }
+ },
+ {
+  "id": "f510627f26",
+  "title": "الإنفاق العسكري يهدد برفع ديون إسرائيل إلى % من حجم اقتصادها",
+  "label": "سياسة، إسرائيل",
+  "cat": "سياسة",
+  "ts": 1797958679000,
+  "s": {
+   "link": "https://www.aljazeera.net/ebusiness/2026/12/22/%d8%a7%d9%84%d8%a5%d9%86%d9%81%d8%a7%d9%82-%d8%a7%d9%84%d8%b9%d8%b3%d9%83%d8%b1%d9%8a-%d9%8a%d9%87%d8%af%d8%af-%d8%a8%d8%b1%d9%81%d8%b9-%d8%af%d9%8a%d9%88%d9%86?traffic_source=rss",
+   "src": "الجزيرة نت",
+   "lang": "ar",
+   "ts": 1797958679000,
+   "cat": "سياسة",
+   "country": "إسرائيل",
+   "score": 59.00387633333333,
+   "verifiedBy": [
+    "الجزيرة نت"
+   ],
+   "verifiedAt": 1797971773798,
+   "matches": 1,
+   "world": true,
+   "realImg": "https://www.aljazeera.net/wp-content/uploads/2026/10/bank-1-1792933216.jpg?resize=1920%2C1440",
+   "realVideo": "",
+   "hasRealMedia": true,
+   "imgLicensed": false,
+   "singleSource": true,
+   "breaking": true,
+   "breakingSince": 1797971773798,
+   "numbersRemoved": [
+    "93",
+    "2035",
+    "2027"
+   ],
+   "ar": {
+    "title": "الإنفاق العسكري يهدد برفع ديون إسرائيل إلى % من حجم اقتصادها",
+    "summary": "حذر محافظ بنك إسرائيل من أن زيادة الإنفاق العسكري قد ترفع الدين العام إلى % من الناتج المحلي بحلول، داعيا إلى خفض النفقات وزيادة الضرائب اعتبارا من",
+    "body": "قال محافظ بنك إسرائيل المركزي أمير يارون إن خطط الحكومة الإسرائيلية الجديدة لزيادة الإنفاق العسكري تضع الاقتصاد الإسرائيلي على مسار غير مستدام للديون، وتفرض على الحكومة اللجوء إلى خفض النفقات وزيادة الضرائب اعتبارا من عام 2027.\nوأظهرت محاكاة اقتصادية أجراها البنك المركزي الإسرائيلي أن اعتماد ميزانية عسكرية سنوية بقيمة 185 مليار شيكل (نحو 56 مليار دولار) قد يرفع نسبة الدين العام إلى الناتج المحلي الإجمالي (حجم اقتصادها) من نحو 70% حاليا إلى 93% بحلول عام 2035، وفقا لصحيفة \"غلوبس\" الاقتصادية الإسرائيلية.\nوانتقد يارون، اليوم الثلاثاء، خلال مؤتمر نظمه البنك المركزي لعرض خطته الاقتصادية للحكومة الجديدة، اتفاق الائتلاف الحاكم بشأن مخصصات الدفاع لعام 2027، التي تزيد بنحو 20% عن مستويات عام 2026، وتتجاوز مثلي مستوياتها قبل الحرب على غزة.\nحذر يارون من أن التوسع في الإنفاق العسكري قد يرفع عجز الموازنة إلى 6% من الناتج المحلي الإجمالي أو أكثر، مرجحا أن تكون ردود فعل الأسواق المالية تجاه ارتفاع المديونية أشد مما تفترضه النماذج الاقتصادية للبنك المركزي.\nوأظهرت تقديرات البنك أن إعادة نسبة الدين العام إلى نحو 70% من الناتج المحلي الإجمالي بحلول عام 2030، في ظل الإنفاق العسكري المقترح، ستتطلب إجراءات مالية تعادل في أثرها رفع ضريبة القيمة المضافة بنسبة 7%، وفق \"غلوبس\".\nوتعليقا على حجم الإنفاق العسكري المقترح، قال يارون \"عند إدراج مبلغ 185 مليار شيكل (55.58 مليار دولار)، لا تستقيم الحسابات، ولا يمكن المصادقة على التقرير\".\nويسعى البنك المركزي إلى حصر الإنفاق العسكري السنوي عند 125 مليار شيكل (37.55 مليار دولار)، للحفاظ على نسبة الدين العام عند نحو 70% من الناتج المحلي الإجمالي حتى عام 2030.\nويرى يارون أن الالتزام بهذا المستوى ضروري للحفاظ على ثقة الأسواق وخفض أعباء الديون ومدفوعات الفائدة، وإتاحة هامش مالي لمواجهة الأزمات المستقبلية، مع استهداف خفض نسبة الدين إلى 60% خلال عقد.\nدعا محافظ البنك المركزي الحكومة إلى تنفيذ سلسلة من التخفيضات في الإنفاق العام وزيادة الضرائب اعتبارا من العام المقبل، للحد من الضغوط المتزايدة على المالية العامة.\nوتتضمن خطة البنك زيادة الإنفاق المدني بما يعادل 2.5% من الناتج المحلي الإجمالي، خصوصا في قطاعي التعليم والبنية التحتية، على أن يجري تمويلها عبر خفض مخصصات القطاعات التي لا تسهم في النمو وفرض زيادات ضريبية تعادل 1.75% من الناتج المحلي الإجمالي.\nوطالب يارون بوقف تمويل المدارس الدينية التي لا تدرس المناهج الأساسية، مشددا على ضرورة دمج اليهود المتشددين \" الحريديم \" في سوق العمل لضمان استمرار النمو الاقتصادي وتعزيز قدرة الاقتصاد على الصمود."
+   },
+   "en": {
+    "title": "Military spending threatens to raise Israel's debt to 100% of the size of its economy",
+    "summary": "The Governor of the Bank of Israel warned that increasing military spending could raise public debt to 1% of GDP by, calling for cutting expenditures and increasing taxes as of",
+    "body": "Governor of the Central Bank of Israel, Amir Yaron, said that the Israeli government's new plans to increase military spending put the Israeli economy on an unsustainable debt path, and force the government to resort to reducing expenditures and increasing taxes starting in 2027. An economic simulation conducted by the Israeli Central Bank showed that adopting an annual military budget worth 185 billion shekels (about 56 billion dollars) may raise the ratio of public debt to gross domestic product (the size of its economy) from about 70% currently to 93% by 2035, according to the newspaper. \"Globus\", the Israeli economic newspaper. Today, Tuesday, during a conference organized by the Central Bank to present his economic plan to the new government, Yaron criticized the ruling coalition’s agreement regarding defense allocations for 2027, which are about 20% higher than 2026 levels, and more than double their levels before the war on Gaza. Yaron warned that the expansion of military spending could raise the budget deficit to 6% of GDP or more, suggesting that financial market reactions to rising debt would be more severe than what the central bank’s economic models assume. The bank's estimates showed that restoring the public debt ratio to about 70% of GDP by 2030, in light of the proposed military spending, would require financial measures whose effect would be equivalent to raising the value-added tax by 7%, according to Globes. Commenting on the size of the proposed military spending, Yaron said, “When the amount of 185 billion shekels ($55.58 billion) is included, the calculations are not correct, and the report cannot be approved.” The Central Bank seeks to limit annual military spending to 125 billion shekels ($37.55 billion), to maintain the public debt ratio at about 70% of the gross domestic product until 2030. Yaron believes that adherence to this level is necessary to maintain market confidence, reduce debt burdens and interest payments, and provide a financial margin to confront future crises, while aiming to reduce the debt ratio to 60% within a decade. The Central Bank Governor called on the government to implement a series of cuts in public spending and tax increases starting next year, to reduce the increasing pressures on public finances. The bank's plan includes increasing civil spending by the equivalent of 2.5% of the GDP, especially in the education and infrastructure sectors, to be financed by reducing allocations to sectors that do not contribute to growth and imposing tax increases equivalent to 1.75% of the GDP. Yaron called for stopping funding for religious schools that do not teach basic curricula, stressing the need to integrate ultra-Orthodox Jews into the labor market to ensure continued economic growth and enhance the economy’s ability to withstand."
    }
   }
  },
@@ -3434,11 +3519,11 @@
    "ts": 1797957972000,
    "cat": "سياسة",
    "country": "لبنان",
-   "score": 60.49079805555556,
+   "score": 59.57182077777777,
    "verifiedBy": [
     "France 24 English"
    ],
-   "verifiedAt": 1797970272166,
+   "verifiedAt": 1797971773798,
    "matches": 1,
    "world": true,
    "realImg": "https://s.france24.com/media/display/1f8842be-fe29-11f1-bbf7-216aed18483f/w:1280/p:16x9/Macron-Sot-Lebanon.jpg",
@@ -3447,7 +3532,7 @@
    "imgLicensed": false,
    "singleSource": true,
    "breaking": true,
-   "breakingSince": 1797970272166,
+   "breakingSince": 1797971773798,
    "numbersRemoved": [
     "2027"
    ],
@@ -4015,11 +4100,11 @@
    "ts": 1797956340000,
    "cat": "فن",
    "country": "",
-   "score": 48.91872816666667,
+   "score": 48.57448744444444,
    "verifiedBy": [
     "الشرق الأوسط"
    ],
-   "verifiedAt": 1797971209438,
+   "verifiedAt": 1797971773800,
    "matches": 1,
    "world": false,
    "realImg": "https://static.srpcdigital.com/styles/1200x600/public/2026-12/1921421.jpeg.webp?VersionId=rNf.rkBlqrEEsLyGKlwsqYKWx9zsEWHa",
@@ -4386,11 +4471,11 @@
    "ts": 1797955118000,
    "cat": "اقتصاد",
    "country": "",
-   "score": 58.17195038888889,
+   "score": 57.827709666666664,
    "verifiedBy": [
     "سكاي نيوز عربية"
    ],
-   "verifiedAt": 1797971209436,
+   "verifiedAt": 1797971773798,
    "matches": 1,
    "world": false,
    "realImg": "https://www.skynewsarabia.com/images/v1/2025/10/31/1830770/1200/630/1-1830770.JPG",
@@ -4800,11 +4885,11 @@
    "ts": 1797953759000,
    "cat": "فن",
    "country": "",
-   "score": 48.34145038888889,
+   "score": 47.99720966666666,
    "verifiedBy": [
     "الجزيرة نت"
    ],
-   "verifiedAt": 1797971209438,
+   "verifiedAt": 1797971773800,
    "matches": 1,
    "world": false,
    "realImg": "https://www.aljazeera.net/wp-content/uploads/2026/12/1a4s68d4a-1797928517.jpg?resize=1920%2C1440",
@@ -5006,11 +5091,11 @@
    "ts": 1797953234000,
    "cat": "عربي",
    "country": "إيران",
-   "score": 66.02061705555556,
+   "score": 65.67637633333334,
    "verifiedBy": [
     "الأناضول"
    ],
-   "verifiedAt": 1797971209434,
+   "verifiedAt": 1797971773796,
    "matches": 1,
    "world": true,
    "realImg": "https://web-cdnprod.aa.com.tr/uploads/Contents/2026/12/22/thumbs_b_c_341d3a51fa9d7b438fc0f451efd959de.jpg",
@@ -5127,11 +5212,11 @@
    "ts": 1797952778000,
    "cat": "تكنولوجيا",
    "country": "أمريكا",
-   "score": 50.74195038888889,
+   "score": 50.397709666666664,
    "verifiedBy": [
     "France 24 English"
    ],
-   "verifiedAt": 1797971209438,
+   "verifiedAt": 1797971773800,
    "matches": 3,
    "world": true,
    "realImg": "https://s.france24.com/media/display/dc01f430-fe1a-11f1-b3c5-216aed18483f/w:1280/p:16x9/Nvidia-EN-vignette.jpg",
@@ -5207,11 +5292,11 @@
    "ts": 1797952658000,
    "cat": "اقتصاد",
    "country": "كندا",
-   "score": 56.66861705555556,
+   "score": 56.32437633333333,
    "verifiedBy": [
     "سكاي نيوز عربية"
    ],
-   "verifiedAt": 1797971209436,
+   "verifiedAt": 1797971773799,
    "matches": 1,
    "world": true,
    "realImg": "https://www.skynewsarabia.com/images/v1/2026/12/22/1912956/1200/630/1-1912956.JPG",
@@ -6524,11 +6609,11 @@
    "ts": 1797950308000,
    "cat": "تكنولوجيا",
    "country": "أمريكا",
-   "score": 51.23250594444444,
+   "score": 50.888265222222216,
    "verifiedBy": [
     "BBC World"
    ],
-   "verifiedAt": 1797971209437,
+   "verifiedAt": 1797971773800,
    "matches": 1,
    "world": true,
    "realImg": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/9283/live/4fd835b0-fdba-11f1-b2a6-1bb9d5928d38.jpg",
@@ -8594,12 +8679,12 @@
    "ts": 1797944435000,
    "cat": "عالمي",
    "country": "",
-   "score": 63.64345038888889,
+   "score": 63.29920966666667,
    "verifiedBy": [
     "France 24 English",
     "BBC Middle East"
    ],
-   "verifiedAt": 1797971209434,
+   "verifiedAt": 1797971773797,
    "matches": 2,
    "world": false,
    "realImg": "https://s.france24.com/media/display/4d8327b4-fe02-11f1-8ed5-c96e65c7c051/w:1280/p:16x9/vignette-11.jpg",
@@ -8989,89 +9074,6 @@
     "title": "The Saudi Council of Ministers approves the licensing of the American “Citibank”.",
     "summary": "The Cabinet approved licensing the American Citibank to open a branch in the Kingdom to practice banking business, in a development that strengthens the presence of financial institutions in the Saudi market.",
     "body": "​The Saudi Council of Ministers approved a license for the American Citibank to open a branch in the Kingdom to practice banking business, in a development that strengthens the presence of international financial institutions in the Saudi market and supports the Kingdom’s direction towards consolidating its position as a regional and international financial center. The decision comes at a time when Saudi Arabia continues to attract international financial institutions and strengthen its presence in the banking sector, supporting the diversification of financial services and increasing the sector’s contribution to achieving the goals of “Vision 2030.” The Council of Ministers issued a decision approving a license for Citibank to open a branch to practice banking business in the Kingdom. Emphasizing the stability, strength and attractiveness of the financial and banking sector in the Kingdom, and in line with SAMA’s efforts to increase the banking sector’s contributions to achieving the national goals of... https://t.co/7q0s4H5HRI\nThe decision does not represent a new entry for Citigroup into the Saudi market. Its local presence dates back to 2017, when Citigroup Saudi Arabia obtained a license from the Capital Market Authority to practice securities activities, and began its work in January 2018. The company's licensed activities include dealing in securities as principal and agent, providing advice, arrangement and custody, in addition to advisory services related to mergers and acquisitions, capital raising and financial restructuring. The new banking license differs from the previous license issued by the Capital Market Authority. It allows the bank to establish a branch to conduct banking business in the Kingdom, thus expanding the scope of the local group’s activities in addition to its existing operations in capital markets and investment banking services. Citigroup opened its offices in Riyadh in 2018, while it launched its regional headquarters in the capital in October 2025, after obtaining a regional headquarters license in November 2024."
-   }
-  }
- },
- {
-  "id": "f240f7934f",
-  "title": "إنفاق المستهلكين الأميركيين يرتفع 5 % خلال موسم العطلات",
-  "label": "عربي",
-  "cat": "عربي",
-  "ts": 1797944183000,
-  "s": {
-   "link": "https://aawsat.com/node/5355609",
-   "src": "الشرق الأوسط",
-   "lang": "ar",
-   "ts": 1797944183000,
-   "cat": "عربي",
-   "country": "",
-   "score": 59.2775255,
-   "verifiedBy": [
-    "الشرق الأوسط"
-   ],
-   "verifiedAt": 1797945376582,
-   "matches": 1,
-   "world": false,
-   "realImg": "https://static.srpcdigital.com/styles/1200x600/public/2026-12/1921138.jpeg.webp?VersionId=.yEeezZHWPr3g06J7xIESaIdNGu_y7Er",
-   "realVideo": "",
-   "hasRealMedia": true,
-   "imgLicensed": false,
-   "singleSource": true,
-   "breaking": true,
-   "breakingSince": 1797944398535,
-   "numbersRemoved": [
-    "2026"
-   ],
-   "ar": {
-    "title": "إنفاق المستهلكين الأميركيين يرتفع 5 % خلال موسم العطلات",
-    "summary": "ارتفع إنفاق المستهلكين الأميركيين خلال موسم عطلات نهاية العام بنسبة 5 % على أساس سنوي في، متجاوزاً الزيادة المسجلة العام الماضي",
-    "body": "وتستند البيانات إلى التقرير السنوي لمراقبة الإنفاق خلال موسم العطلات، الصادر عن وحدة «فيزا للاستشارات والتحليلات»، والذي يرصد عمليات الشراء عبر مختلف وسائل الدفع، وليس فحسب من خلال شبكة «فيزا»، على مدى سبعة أسابيع تبدأ في الأول من نوفمبر (تشرين الثاني)، وفق «رويترز».\nوقال مايكل براون، كبير الاقتصاديين في «فيزا» بالولايات المتحدة، إن نمو الإنفاق الإجمالي تجاوز مستوى العام الماضي، غير أن خبراء في شؤون المستهلكين يشيرون إلى أن جانباً من هذه الزيادة يُعزى إلى التضخم، الذي يبلغ معدله حالياً 3.7 في المائة.\nفي المقابل، ارتفع الإنفاق في المتاجر التقليدية بوتيرة أبطأ بلغت 3.2 في المائة، رغم استحواذه على أكثر من 70 في المائة من إجمالي الإنفاق خلال موسم العطلات.\nوبرز أداء متاجر الإلكترونيات والأجهزة المنزلية، إلى جانب متاجر الأثاث ومواد البناء ومستلزمات الحدائق، وهو ما قد يعكس توجّه المستهلكين إلى زيادة الإنفاق على منازلهم، وفق براون، خصوصاً في ظل مؤشرات سابقة إلى تراجع الإقبال على السفر، مقارنة بالمعتاد خلال العام الحالي.\nوامتد نمو الإنفاق إلى الأسواق الأخرى التي شملها التقرير، إذ ارتفع بنسبة 4.1 في المائة في المملكة المتحدة، و3.5 في المائة في كندا، و5.5 في المائة في البرازيل، و7.8 في المائة في تشيلي، و11.3 في المائة في بيرو، و6.5 في المائة في جنوب أفريقيا."
-   },
-   "en": {
-    "title": "US consumer spending rises 5% during the holiday season",
-    "summary": "US consumer spending during the end-of-year holiday season rose by 5% year over year, exceeding the increase recorded last year",
-    "body": "The data is based on the annual holiday spending monitoring report issued by the Visa Consulting and Analytics Unit, which monitors purchases through various payment methods, not just through the Visa network, over a period of seven weeks starting on November 1, according to Reuters. Michael Brown, chief economist at Visa in the United States, said that overall spending growth exceeded last year's level, but consumer experts point out that part of this increase is due to inflation, which currently stands at 3.7 percent. In contrast, spending in brick-and-mortar stores rose at a slower pace of 3.2 percent, despite accounting for more than 70 percent of total spending during the holiday season. The performance of electronics and home appliance stores was prominent, along with furniture, building materials, and garden supplies stores, which may reflect consumers’ tendency to increase spending on their homes, according to Brown, especially in light of previous indications of a decline in demand for travel, compared to usual during the current year. Spending growth extended to other markets covered in the report, rising by 4.1 percent in the United Kingdom, 3.5 percent in Canada, 5.5 percent in Brazil, 7.8 percent in Chile, 11.3 percent in Peru, and 6.5 percent in South Africa."
-   }
-  }
- },
- {
-  "id": "28a852e67e",
-  "title": "إنفانتينو يتعهد باستثمار 75 مليون دولار في غزة دون استشارة مجلس فيفا",
-  "label": "اقتصاد",
-  "cat": "اقتصاد",
-  "ts": 1797944142000,
-  "s": {
-   "link": "https://alquds.com/ar/posts/531077-fifa-chief-pledges-funds-gaza-project",
-   "src": "القدس العربي دولي",
-   "lang": "ar",
-   "ts": 1797944142000,
-   "cat": "اقتصاد",
-   "country": "",
-   "score": 62.29369483333333,
-   "verifiedBy": [
-    "القدس العربي دولي",
-    "الشرق الأوسط"
-   ],
-   "verifiedAt": 1797950213762,
-   "matches": 2,
-   "world": false,
-   "realImg": "https://cdn.alquds.com/uploads/dd53066398094b043f13ead3b3ef1502.jpg",
-   "realVideo": "",
-   "hasRealMedia": true,
-   "imgLicensed": false,
-   "singleSource": false,
-   "breaking": false,
-   "breakingSince": 0,
-   "numbersRemoved": [],
-   "ar": {
-    "title": "إنفانتينو يتعهد باستثمار 75 مليون دولار في غزة دون استشارة مجلس فيفا",
-    "summary": "قالت تقارير بريطانية إن جياني إنفانتينو، رئيس الاتحاد الدولي لكرة القدم، تعهّد بقيادة استثمار بقيمة 75 مليون دولار في مشروع «مجلس السلام».",
-    "body": "أفادت مصادر بأن رئيس الاتحاد الدولي لكرة القدم جياني إنفانتينو تعهد بقيادة استثمار بقيمة 75 مليون دولار في مشروع مجلس السلام الذي يقوده الرئيس الأميركي دونالد ترمب. جاء التعهد دون إبلاغ مجلس فيفا أو استشارة اللجان المعنية بالشؤون المالية والحوكمة. أثار هذا القرار تساؤلات حول تجاوز الإجراءات المؤسسية في خطوة تحمل أبعادا سياسية ومالية.\nأظهرت وثائق داخلية أن مسؤولين كبارا في فيفا أبدوا مخاوف من طريقة اتخاذ القرار الذي أعلن في فبراير الماضي. وافق إنفانتينو عليه شخصيا وتعهد بجمع الأموال لاستخدام كرة القدم في دعم التعافي في مناطق النزاعات. كانت غزة نقطة انطلاق المشروع حسب الخطة.\nنص الاتفاق على إنشاء 50 ملعبا مصغرا في غزة وتطوير خمسة ملاعب كاملة بالإضافة إلى بناء استاد وطني يتسع لعشرين ألف متفرج. جاء الاتفاق في شكل مذكرة تفاهم لمدة خمس سنوات وغير ملزمة قانونيا. لم يدخل المشروع حيز التنفيذ بعد مرور عشرة أشهر على إعلانه.\nلم يبلغ إنفانتينو الاتحاد الفلسطيني لكرة القدم قبل تقديم التعهد مما أثار استياء داخل الاتحاد. يستهدف المشروع إقامة منشآت رياضية على الأراضي الفلسطينية دون التشاور مع الجهة المحلية المعنية. حذر مسؤول بارز في فيفا من أن هذا التصرف يتعارض مع المنطق السليم والاحترام.\nلم يتح لمجلس فيفا التصويت على المقترح أو مناقشته من الأساس. جرى تجاوز لجان العلاقات المؤسسية والتطوير والمالية رغم التبعات المالية والسياسية للاتفاق. لم يتلق المدير المالي لفيفا إخطارا مسبقا بالتعهد.\nلم يكشف عن هوية المستثمرين المحتملين أو الجهات المنفذة للمشروع. ظلت طبيعة الالتزام المالي الذي سيتحمله الاتحاد الدولي غير واضحة حتى الآن. طلب من مجلس فيفا في ديسمبر الموافقة على إنشاء صندوق للتعافي في مناطق ما بعد النزاعات.\nاقترح إنفانتينو تسمية الصندوق بصندوق فيفا للسلام لكن الموافقة لم تطلب عند إعلان اتفاق مجلس السلام بعد شهرين. ظهر إنفانتينو في الاجتماع الافتتاحي لمجلس السلام مرتديا قبعة حمراء تحمل عبارة الولايات المتحدة. أثار ظهوره تساؤلات حول حياده السياسي.\nاتخذت الإدارة التنفيذية الخطوة دون أي مشاورات حسب مصادر مطلعة. كان ينبغي أن يخضع إعلان التمويل للحوكمة والرقابة بسبب تداعياته السياسية. لم يناقش الأمر مطلقا داخل مجلس الاتحاد الدولي.\nأسس ترمب مجلس السلام في يناير الماضي بهدف تعزيز جهود بناء السلام عالميا ويضم 28 دولة. أعلن المجلس في سبتمبر خطة بقيمة 2.45 مليار دولار للتعافي في غزة. يعزو فيفا تأخر التنفيذ إلى الأوضاع الأمنية الراهنة في غزة ويؤكد أن الأموال لم تنفق بعد."
-   },
-   "en": {
-    "title": "Infantino pledges to invest $75 million in Gaza without consulting the FIFA Council",
-    "summary": "British reports said that Gianni Infantino, President of FIFA, pledged to lead a $75 million investment in the “Peace Council” project.",
-    "body": "Sources reported that FIFA President Gianni Infantino pledged to lead a $75 million investment in the Peace Council project led by US President Donald Trump. The pledge was made without informing the FIFA Council or consulting the finance and governance committees. This decision raised questions about bypassing institutional procedures in a move that carries political and financial implications. Internal documents showed that senior FIFA officials expressed concerns about the way the decision was made, which was announced last February. Infantino personally approved it and pledged to raise funds to use football to support recovery in conflict areas. Gaza was the project's starting point according to plan. The agreement stipulated the establishment of 50 mini-stadiums in Gaza and the development of five full stadiums, in addition to the construction of a national stadium with a capacity of twenty thousand spectators. The agreement came in the form of a five-year, non-legally binding memorandum of understanding. The project has not entered into force ten months after its announcement. Infantino did not inform the Palestinian Football Association before submitting the pledge, which sparked dissatisfaction within the federation. The project aims to establish sports facilities on Palestinian lands without consulting the concerned local authority. A senior FIFA official warned that this behavior goes against common sense and respect. The FIFA Council did not have the opportunity to vote on the proposal or discuss it at all. The institutional relations, development and financial committees were bypassed despite the financial and political consequences of the agreement. FIFA's CFO did not receive prior notification of the undertaking. The identity of the potential investors or the project implementing agencies was not revealed. The nature of the financial commitment that the International Federation will bear has remained unclear so far. The FIFA Council was asked in December to approve the establishment of a recovery fund in post-conflict areas. Infantino proposed naming the fund the FIFA Peace Fund, but approval was not sought when the peace council agreement was announced two months later. Infantino appeared at the opening meeting of the Peace Council wearing a red hat bearing the words “United States.” His appearance raised questions about his political neutrality. The executive management took the step without any consultations, according to informed sources. The funding announcement should have been subject to governance and oversight due to its political implications. The matter was never discussed within the International Federation Council. Trump established the Peace Council last January with the aim of strengthening peace-building efforts globally, and it includes 28 countries. In September, the council announced a $2.45 billion plan for recovery in Gaza. FIFA attributes the delay in implementation to the current security situation in Gaza and confirms that the funds have not yet been spent."
    }
   }
  }
