@@ -12,11 +12,11 @@
    "ts": 1798037893000,
    "cat": "رياضة",
    "country": "",
-   "score": 61.9157241111111,
+   "score": 61.71810972222222,
    "verifiedBy": [
     "الشرق الأوسط"
    ],
-   "verifiedAt": 1798038038442,
+   "verifiedAt": 1798038365235,
    "matches": 1,
    "world": false,
    "realImg": "https://static.srpcdigital.com/styles/1200x600/public/2026-12/1922544.jpeg.webp?VersionId=I7h.fIn_SyJWCD60aqCQddr.qlhgwcPh",
@@ -52,7 +52,7 @@
    "ts": 1798037875000,
    "cat": "سياسة",
    "country": "سوريا",
-   "score": 65.90472411111111,
+   "score": 65.70710972222221,
    "verifiedBy": [
     "فرانس 24 عربي",
     "القدس العربي دولي",
@@ -60,7 +60,7 @@
     "عربي21",
     "الجزيرة نت"
    ],
-   "verifiedAt": 1798038038442,
+   "verifiedAt": 1798038365234,
    "matches": 6,
    "world": true,
    "realImg": "https://s.france24.com/media/display/ca4a37ae-af77-11f0-808c-005056bf30b7/w:1280/p:16x9/ac6eeb2d91f3025e0b4b4a7964abff29a7db47e1.jpg",
@@ -141,12 +141,12 @@
    "ts": 1798037435000,
    "cat": "تكنولوجيا",
    "country": "إيران",
-   "score": 61.63583522222222,
+   "score": 61.43822083333333,
    "verifiedBy": [
     "سكاي نيوز عربية",
     "القدس العربي"
    ],
-   "verifiedAt": 1798038038443,
+   "verifiedAt": 1798038365235,
    "matches": 3,
    "world": true,
    "realImg": "https://www.skynewsarabia.com/images/v1/2026/12/23/1913086/1200/630/1-1913086.png",
@@ -182,12 +182,12 @@
    "ts": 1798037023000,
    "cat": "سياسة",
    "country": "إسرائيل",
-   "score": 65.38405744444444,
+   "score": 65.18644305555556,
    "verifiedBy": [
     "فرانس 24 عربي",
     "الشرق الأوسط"
    ],
-   "verifiedAt": 1798038038442,
+   "verifiedAt": 1798038365234,
    "matches": 2,
    "world": true,
    "realImg": "https://s.france24.com/media/display/0379430c-fedd-11f1-a8f8-b345180e84f4/w:1280/p:16x9/AP26227416652753.jpg",
@@ -223,11 +223,11 @@
    "ts": 1798037013000,
    "cat": "عربي",
    "country": "إسرائيل",
-   "score": 61.549993055555554,
+   "score": 61.18033194444445,
    "verifiedBy": [
     "سكاي نيوز عربية"
    ],
-   "verifiedAt": 1798037757427,
+   "verifiedAt": 1798038365235,
    "matches": 1,
    "world": true,
    "realImg": "https://www.skynewsarabia.com/images/v1/2026/12/23/1913190/1200/630/1-1913190.JPG",
@@ -236,7 +236,7 @@
    "imgLicensed": false,
    "singleSource": true,
    "breaking": true,
-   "breakingSince": 1798037158913,
+   "breakingSince": 1798038365235,
    "numbersRemoved": [
     "49"
    ],
@@ -265,11 +265,11 @@
    "ts": 1798037009000,
    "cat": "اقتصاد",
    "country": "",
-   "score": 64.37550188888889,
+   "score": 64.1778875,
    "verifiedBy": [
     "الأناضول"
    ],
-   "verifiedAt": 1798038038442,
+   "verifiedAt": 1798038365234,
    "matches": 1,
    "world": false,
    "realImg": "https://web-cdnprod.aa.com.tr/uploads/Contents/2026/12/23/thumbs_b_c_ce04f3dd3cc9e1c168d26d8be1398ed9.jpg",
@@ -310,13 +310,13 @@
    "ts": 1798036789000,
    "cat": "سياسة",
    "country": "روسيا",
-   "score": 68.24105744444444,
+   "score": 68.04344305555556,
    "verifiedBy": [
     "NYT World",
     "France 24 English",
     "DW English"
    ],
-   "verifiedAt": 1798038038441,
+   "verifiedAt": 1798038365233,
    "matches": 3,
    "world": true,
    "realImg": "",
@@ -352,11 +352,11 @@
    "ts": 1798036544000,
    "cat": "عالمي",
    "country": "",
-   "score": 62.09133522222222,
+   "score": 61.89372083333333,
    "verifiedBy": [
     "NYT World"
    ],
-   "verifiedAt": 1798038038442,
+   "verifiedAt": 1798038365235,
    "matches": 2,
    "world": false,
    "realImg": "",
@@ -394,11 +394,11 @@
    "ts": 1798036473000,
    "cat": "سياسة",
    "country": "إسرائيل",
-   "score": 64.40183283333333,
+   "score": 63.85033194444444,
    "verifiedBy": [
     "الأناضول"
    ],
-   "verifiedAt": 1798037462172,
+   "verifiedAt": 1798038365234,
    "matches": 1,
    "world": true,
    "realImg": "https://web-cdnprod.aa.com.tr/uploads/Contents/2026/12/23/thumbs_b_c_d50410d36c71556e24a238c748939d33.jpg",
@@ -407,7 +407,7 @@
    "imgLicensed": false,
    "singleSource": true,
    "breaking": true,
-   "breakingSince": 1798037462172,
+   "breakingSince": 1798038365234,
    "numbersRemoved": [
     "28"
    ],
@@ -477,14 +477,14 @@
    "ts": 1798036378000,
    "cat": "سياسة",
    "country": "",
-   "score": 67.98989077777779,
+   "score": 67.7922763888889,
    "verifiedBy": [
     "NYT World",
     "Al Jazeera English",
     "BBC Middle East",
     "France 24 English"
    ],
-   "verifiedAt": 1798038038441,
+   "verifiedAt": 1798038365233,
    "matches": 4,
    "world": false,
    "realImg": "",
@@ -560,11 +560,11 @@
    "ts": 1798036164000,
    "cat": "سياسة",
    "country": "الصين",
-   "score": 65.85911300000001,
+   "score": 65.66149861111111,
    "verifiedBy": [
     "CNN عربي"
    ],
-   "verifiedAt": 1798038038442,
+   "verifiedAt": 1798038365234,
    "matches": 1,
    "world": true,
    "realImg": "https://media.cnn.com/api/v1/images/stellar/prod/353477.jpg?c=16x9&q=w_800,c_fill",
@@ -600,11 +600,11 @@
    "ts": 1798036053000,
    "cat": "رياضة",
    "country": "",
-   "score": 46.79127966666667,
+   "score": 46.59366527777778,
    "verifiedBy": [
     "Al Jazeera English"
    ],
-   "verifiedAt": 1798038038445,
+   "verifiedAt": 1798038365239,
    "matches": 1,
    "world": false,
    "realImg": "https://www.aljazeera.com/wp-content/uploads/2026/12/2026-09-13T171013Z_1175612051_UP1EM9D1BOZC2_RTRMADP_3_SOCCER-ENGLAND-MUN-MCI-1798033876.jpg?resize=1920%2C1440",
@@ -640,11 +640,11 @@
    "ts": 1798036047000,
    "cat": "سياسة",
    "country": "تركيا",
-   "score": 67.787613,
+   "score": 67.58999861111111,
    "verifiedBy": [
     "BBC عربي"
    ],
-   "verifiedAt": 1798038038442,
+   "verifiedAt": 1798038365233,
    "matches": 1,
    "world": true,
    "realImg": "https://ichef.bbci.co.uk/news/1200/branded_arabic/b949/live/d7ddb110-fed7-11f1-839e-310ed0f73c2d.jpg",
@@ -723,11 +723,11 @@
    "ts": 1798035724000,
    "cat": "سياسة",
    "country": "روسيا",
-   "score": 65.59022411111111,
+   "score": 65.39260972222223,
    "verifiedBy": [
     "CNN عربي"
    ],
-   "verifiedAt": 1798038038442,
+   "verifiedAt": 1798038365234,
    "matches": 1,
    "world": true,
    "realImg": "https://cnn-arabic-images.cnn.io/cloudinary/image/upload/w_1920,h_1008,c_fill,q_auto,g_center/t_cnnarabic_watermark_logo_v5/cnnarabic/2026/12/23/images/353478.jpg",
@@ -763,14 +763,14 @@
    "ts": 1798035697000,
    "cat": "سياسة",
    "country": "الأردن",
-   "score": 67.57372411111112,
+   "score": 67.37610972222222,
    "verifiedBy": [
     "BBC عربي",
     "الأناضول",
     "الجزيرة نت",
     "CNN عربي"
    ],
-   "verifiedAt": 1798038038442,
+   "verifiedAt": 1798038365233,
    "matches": 4,
    "world": true,
    "realImg": "https://ichef.bbci.co.uk/news/1200/branded_arabic/d899/live/6b655c10-fed5-11f1-839e-310ed0f73c2d.jpg",
@@ -789,7 +789,7 @@
    "en": {
     "title": "How did Jordanians react to the amendments to the Social Security Law?",
     "summary": "The Jordanian House of Representatives' approval of the draft law amending social security sparked criticism on social media, which focused on raising the retirement age and tightening the conditions for early retirement, while some participants demanded that subscription be made optional, and others criticized the representatives' positions following the approval of the draft.",
-    "body": "On Wednesday, the Jordanian House of Representatives approved, by a majority of votes, the draft law amending the Social Security Law of 2026, after four days of discussions, which included amendments to the mandatory retirement age, conditions for early retirement, and the mechanism for calculating retirement salaries. The House of Representatives agreed to set the mandatory retirement age at 62 years for men and 57 years for women, compared to the current retirement age of 60 years for men and 55 years for women. The Council also approved the adoption of the average wages during the last 60 contributions to calculate the retirement salary, with the exception of participants who completed 420 contributions for men and 360 contributions for women. Regarding early retirement, the representatives agreed to reduce the deduction rate from the pension from 2.5 to 2 percent for each year preceding the legal retirement age, and to postpone the implementation of the amendments related to the conditions for early retirement from the beginning of 2028 to the beginning of 2033. The amendments include a gradual increase in the number of contributions required for early retirement, by six contributions annually, to reach 360 actual contributions for men, which is equivalent to 30 years of work, and 300 contributions. For women, equivalent to 25 years. The Parliamentary Labor, Social Development and Population Committee had made amendments to 44 articles out of 61 included in the draft law submitted by the government. The government says that the amendments aim to enhance the financial sustainability of the Social Security Institution, guarantee the rights of future generations, and expand the umbrella of social protection, while preserving the rights of those who met the retirement conditions before the amended law entered into force. The project's objectives also include reviewing pension and sickness salaries of less than 200 Jordanian dinars (about $282), in light of the rise in prices and costs of living. How did the Jordanians receive the approval of these amendments? What was the most prominent thing in their comments on social media? The amendments approved by the House of Representatives sparked criticism on social media sites in Jordan, as participants expressed their fears about its repercussions on their future after years of work and participation in social security, while others criticized the performance of representatives during the discussion of the project and after its approval. Omar Qaddah saw, via the This page contains content from X website. Your consent is required before viewing any material as it may contain cookies and other technical tools. You may prefer to review X's Cookie Policy and Privacy Policy before agreeing. To view the content, select Agree and Complete\nIn turn, Muhammad Suwaidan called for a review of the amendments, considering that Jordanians are no longer able to bear decisions that increase their burdens and change their rights and future after years of work. He addressed the representatives by saying: “You are our opponents before God.” Commenting on the new retirement conditions, Muhammad Al-Batayneh believed that the participant now has two options: either to continue working until the age of sixty-two, or to resort to early retirement and bear a deduction from his retirement salary for every year prior to the legal age. Muhammad Onaizat mocked raising the retirement age, suggesting that the government oblige Jordanians, when they participate in social security, to sign a pledge not to die before reaching sixty-two. In the same context, a user named Rashid, addressing the government sarcastically, said that it seems that the citizen is required to hand over his age and salary. An account bearing the name “Irth” considered that social security is supposed to be a source of security for citizens, noting that subscribers had deductions from their salaries and their livelihood to ensure a decent life after retirement, only to find themselves facing “more difficult conditions and additional years of waiting.” Some respondents questioned the feasibility of continuing their subscription to Social Security in light of the new amendments. Muhammad Al-Tarawneh announced his decision to stop his optional subscription and replace it with a private insurance policy, after seven years and 84 monthly subscriptions, some of which were optional due to his work outside Jordan. Tarawneh expressed his belief that the latest amendments will not be the last, linking this to what he described as continued government borrowing from social security funds. While a user named Abboud demanded that participants be allowed to withdraw their money, withdraw from the guarantee, and cancel the obligation to participate in it, expressing his fears that he or his heirs would not be able to benefit from the funds that were deducted from his salary over the course of his age."
+    "body": "On Wednesday, the Jordanian House of Representatives approved, by a majority of votes, the draft law amending the Social Security Law of 2026, after four days of discussions, which included amendments to the mandatory retirement age, conditions for early retirement, and the mechanism for calculating retirement salaries. The House of Representatives agreed to set the mandatory retirement age at 62 years for men and 57 years for women, compared to the current retirement age of 60 years for men and 55 years for women. The Council also approved the adoption of the average wages during the last 60 contributions to calculate the retirement salary, with the exception of participants who completed 420 contributions for men and 360 contributions for women. Regarding early retirement, the representatives agreed to reduce the deduction rate from the pension from 2.5 to 2 percent for each year preceding the legal retirement age, and to postpone the implementation of the amendments related to the conditions for early retirement from the beginning of 2028 to the beginning of 2033. The amendments include a gradual increase in the number of contributions required for early retirement, by six contributions annually, to reach 360 actual contributions for men, which is equivalent to 30 years of work, and 300 contributions. For women, equivalent to 25 years. The Parliamentary Labor, Social Development and Population Committee had made amendments to 44 articles out of 61 included in the draft law submitted by the government. The government says that the amendments aim to enhance the financial sustainability of the Social Security Institution, guarantee the rights of future generations, and expand the umbrella of social protection, while preserving the rights of those who met the retirement conditions before the amended law entered into force. The project's objectives also include reviewing pension and sickness salaries of less than 200 Jordanian dinars (about $282), in light of the rise in prices and costs of living. How did the Jordanians receive the approval of these amendments? What was the most prominent thing in their comments on social media? The amendments approved by the House of Representatives sparked criticism on social media sites in Jordan, as participants expressed their fears about its repercussions on their future after years of work and participation in social security, while others criticized the performance of representatives during the discussion of the project and after its approval. Omar Qaddah saw, via the This page contains content from X website. Your consent is required before viewing any material as it may contain cookies and other technical tools. You may prefer to review X's Cookie Policy and Privacy Policy before consenting. To view the content, select Agree and Complete\nIn turn, Muhammad Suwaidan called for a review of the amendments, considering that Jordanians are no longer able to bear decisions that increase their burdens and change their rights and future after years of work. He addressed the representatives by saying: “You are our opponents before God.” Commenting on the new retirement conditions, Muhammad Al-Batayneh believed that the participant now has two options: either to continue working until the age of sixty-two, or to resort to early retirement and bear a deduction from his retirement salary for every year prior to the legal age. Muhammad Onaizat mocked raising the retirement age, suggesting that the government oblige Jordanians, when they participate in social security, to sign a pledge not to die before reaching sixty-two. In the same context, a user named Rashid, addressing the government sarcastically, said that it seems that the citizen is required to hand over his age and salary. An account bearing the name “Irth” considered that social security is supposed to be a source of security for citizens, noting that subscribers had deductions from their salaries and their livelihood to ensure a decent life after retirement, only to find themselves facing “more difficult conditions and additional years of waiting.” Some respondents questioned the feasibility of continuing their subscription to Social Security in light of the new amendments. Muhammad Al-Tarawneh announced his decision to stop his optional subscription and replace it with a private insurance policy, after seven years and 84 monthly subscriptions, some of which were optional due to his work outside Jordan. Tarawneh expressed his belief that the latest amendments will not be the last, linking this to what he described as continued government borrowing from social security funds. While a user named Abboud demanded that participants be allowed to withdraw their money, withdraw from the guarantee, and cancel the obligation to participate in it, expressing his fears that he or his heirs would not be able to benefit from the funds that were deducted from his salary over the course of his age."
    }
   }
  },
@@ -806,12 +806,12 @@
    "ts": 1798035680000,
    "cat": "عالمي",
    "country": "",
-   "score": 76.56333522222222,
+   "score": 76.36572083333334,
    "verifiedBy": [
     "القدس العربي دولي",
     "الشرق الأوسط"
    ],
-   "verifiedAt": 1798038038441,
+   "verifiedAt": 1798038365232,
    "matches": 2,
    "world": false,
    "realImg": "https://cdn.alquds.com/uploads/63b05727883905f2694bba839fcdd6c7.jpg",
@@ -927,11 +927,11 @@
    "ts": 1798035410000,
    "cat": "عالمي",
    "country": "",
-   "score": 62.39833522222222,
+   "score": 62.200720833333335,
    "verifiedBy": [
     "Al Jazeera English"
    ],
-   "verifiedAt": 1798038038442,
+   "verifiedAt": 1798038365235,
    "matches": 1,
    "world": false,
    "realImg": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1798035394.jpg?resize=1920%2C1080&amp;quality=80",
@@ -967,11 +967,11 @@
    "ts": 1798035300000,
    "cat": "سياسة",
    "country": "باكستان",
-   "score": 66.331113,
+   "score": 66.13349861111111,
    "verifiedBy": [
     "DW English"
    ],
-   "verifiedAt": 1798038038442,
+   "verifiedAt": 1798038365234,
    "matches": 1,
    "world": true,
    "realImg": "",
@@ -1130,11 +1130,11 @@
    "ts": 1798034892000,
    "cat": "سياسة",
    "country": "روسيا",
-   "score": 68.08177966666668,
+   "score": 67.88416527777778,
    "verifiedBy": [
     "BBC World"
    ],
-   "verifiedAt": 1798038038441,
+   "verifiedAt": 1798038365233,
    "matches": 1,
    "world": true,
    "realImg": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/18e9/live/5bbd11d0-fed6-11f1-857b-116d6e26972c.jpg",
@@ -1170,11 +1170,11 @@
    "ts": 1798034783000,
    "cat": "سياسة",
    "country": "",
-   "score": 64.01516855555556,
+   "score": 63.81755416666667,
    "verifiedBy": [
     "فرانس 24 عربي"
    ],
-   "verifiedAt": 1798038038442,
+   "verifiedAt": 1798038365234,
    "matches": 1,
    "world": false,
    "realImg": "https://s.france24.com/media/display/e8653d14-fed7-11f1-8d6b-b345180e84f4/w:1280/p:16x9/AR-20261223-144058-144241-CS.jpg",
@@ -1210,11 +1210,11 @@
    "ts": 1798034625000,
    "cat": "عالمي",
    "country": "إيطاليا",
-   "score": 61.918613,
+   "score": 61.72099861111111,
    "verifiedBy": [
     "Al Jazeera English"
    ],
-   "verifiedAt": 1798038038442,
+   "verifiedAt": 1798038365235,
    "matches": 1,
    "world": true,
    "realImg": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b2bc19dd293-1798029725.jpg?resize=1920%2C1440",
@@ -1331,11 +1331,11 @@
    "ts": 1798034377000,
    "cat": "رياضة",
    "country": "",
-   "score": 41.76705744444445,
+   "score": 41.56944305555555,
    "verifiedBy": [
     "الشرق الأوسط"
    ],
-   "verifiedAt": 1798038038445,
+   "verifiedAt": 1798038365239,
    "matches": 1,
    "world": false,
    "realImg": "https://static.srpcdigital.com/styles/1200x600/public/2026-12/1922440.jpeg.webp?VersionId=tYrlFx_4P__psJszRjYh_jO3uDr38IH1",
@@ -1374,7 +1374,7 @@
    "ts": 1798034295000,
    "cat": "سياسة",
    "country": "",
-   "score": 63.71694633333333,
+   "score": 63.519331944444446,
    "verifiedBy": [
     "القدس العربي دولي",
     "سكاي نيوز عربية",
@@ -1382,7 +1382,7 @@
     "القدس العربي",
     "الأناضول"
    ],
-   "verifiedAt": 1798038038442,
+   "verifiedAt": 1798038365234,
    "matches": 5,
    "world": false,
    "realImg": "https://cdn.alquds.com/uploads/a755b15cd251e0e8e4473f1c152dbf1e.png",
@@ -1498,11 +1498,11 @@
    "ts": 1798033916000,
    "cat": "تكنولوجيا",
    "country": "",
-   "score": 59.657381944444445,
+   "score": 59.28772083333333,
    "verifiedBy": [
     "سكاي نيوز عربية"
    ],
-   "verifiedAt": 1798037757427,
+   "verifiedAt": 1798038365235,
    "matches": 1,
    "world": false,
    "realImg": "https://www.skynewsarabia.com/images/v1/2026/12/23/1913186/1200/630/1-1913186.jpg",
@@ -1511,7 +1511,7 @@
    "imgLicensed": false,
    "singleSource": true,
    "breaking": true,
-   "breakingSince": 1798034160806,
+   "breakingSince": 1798038365235,
    "numbersRemoved": [],
    "ar": {
     "title": "تعرض أكبر شركة للتجزئة في الدنمارك لهجوم سيبراني",
@@ -1695,7 +1695,7 @@
  },
  {
   "id": "377447e5fb",
-  "title": "كينيا تعلن نهاية تفشي فيروس إيبولا بعد 42 يومًا دون ظهور حالات جديدة",
+  "title": "كينيا تعلن نهاية تفشي فيروس إيبولا بعد 42 يوما دون ظهور حالات جديدة",
   "label": "سياسة",
   "cat": "سياسة",
   "ts": 1798033483000,
@@ -1706,12 +1706,12 @@
    "ts": 1798033483000,
    "cat": "سياسة",
    "country": "",
-   "score": 65.22072411111111,
+   "score": 65.02310972222222,
    "verifiedBy": [
     "France 24 English",
     "BBC World"
    ],
-   "verifiedAt": 1798038038442,
+   "verifiedAt": 1798038365234,
    "matches": 2,
    "world": false,
    "realImg": "https://s.france24.com/media/display/92e6f880-fed4-11f1-8583-c96e65c7c051/w:1280/p:16x9/2026-12-23T091417Z-253141562-RC2JDPAL3BDT-RTRMADP-3-HEALTH-EBOLA-KENYA.jpg",
@@ -1728,7 +1728,7 @@
     "body": "Kenya's government declared the country Ebola-free on Wednesday after 42 days without any new infections following the discharge of its last patient. The outbreak started in October after ‌an infected traveller arrived in Kenya from the ⁠Democratic Republic of Congo via Uganda, exposing lapses in border screening systems.\nThe east African country recorded its first-ever case of Ebola on October 6 – a Kenyan man who had travelled from the Democratic Republic of Congo .\nA massive outbreak has been ravaging the DRC since May, with at least 6,800 deaths from 13,566 recorded cases.\nKenya saw just nine cases and two deaths overall – all linked to the first patient.\n\"Kenya celebrates the successful containment of the Ebola outbreak after 42 days of vigilance, reflecting our collective commitment to protecting lives,\" the health ministry said on X.\nHealth Secretary Aden Duale said Kenya would maintain heightened security at its borders for another three months at least.\n\"Ending this Ebola outbreak does not mean the threat is over,\" he said on X.\n\"The outbreak in the DRC continues to evolve, and new cases could still be imported into our country. We will therefore maintain enhanced surveillance for a further 90 days across all our Points of Entry, health facilities and communities.\"\nThe World Health Organisation's Kenya representative Dr Neema Rusibamayila Kimambo praised the work of the government and local health teams.\n\"As Kenya is a travel hub for the region, this milestone matters for health security far beyond its borders, said Dr Kimambo. \"But Ebola is still active in the region, so we must stay alert.\"\nNeighbouring Uganda recorded 20 cases, almost all people who had travelled from neighbouring DRC, and two deaths, before being declared Ebola-free in August.\nPage not found The content you requested does not exist or is not available anymore."
    },
    "ar": {
-    "title": "كينيا تعلن نهاية تفشي فيروس إيبولا بعد 42 يومًا دون ظهور حالات جديدة",
+    "title": "كينيا تعلن نهاية تفشي فيروس إيبولا بعد 42 يوما دون ظهور حالات جديدة",
     "summary": "أعلنت الحكومة الكينية خلو البلاد من فيروس إيبولا يوم الأربعاء بعد مرور 42 يوما دون تسجيل أي إصابات جديدة عقب خروج آخر مريض لديها. بدأ تفشي المرض في أكتوبر/تشرين الأول بعد وصول مسافر مصاب إلى كينيا قادماً من جمهورية الكونغو الديمقراطية عبر أوغندا، مما كشف عن ثغرات في أنظمة فحص الحدود.",
     "body": "أعلنت الحكومة الكينية خلو البلاد من فيروس إيبولا يوم الأربعاء بعد مرور 42 يوما دون تسجيل أي إصابات جديدة عقب خروج آخر مريض لديها. بدأ تفشي المرض في أكتوبر/تشرين الأول بعد وصول مسافر مصاب إلى كينيا قادماً من جمهورية الكونغو الديمقراطية عبر أوغندا، مما كشف عن ثغرات في أنظمة فحص الحدود. سجلت الدولة الواقعة في شرق إفريقيا أول حالة إصابة بالإيبولا على الإطلاق في 6 أكتوبر - لرجل كيني سافر من جمهورية الكونغو الديمقراطية. لقد اجتاح تفشي المرض على نطاق واسع جمهورية الكونغو الديمقراطية منذ مايو، مع ما لا يقل عن 6800 حالة وفاة من بين 13566 حالة مسجلة. وشهدت كينيا تسع حالات فقط ووفاتين إجمالاً – وكلها مرتبطة بالمريض الأول. وقالت وزارة الصحة في العاشر من الشهر الجاري: \"تحتفل كينيا بالاحتواء الناجح لتفشي الإيبولا بعد 42 يومًا من اليقظة، مما يعكس التزامنا الجماعي بحماية الأرواح\". وقال وزير الصحة عدن دوالي إن كينيا ستحافظ على إجراءات أمنية مشددة على حدودها لمدة ثلاثة أشهر أخرى على الأقل. وقال في برنامج X: \"إن إنهاء تفشي فيروس إيبولا هذا لا يعني أن التهديد قد انتهى. إن تفشي المرض في جمهورية الكونغو الديمقراطية مستمر في التطور، ولا يزال من الممكن استيراد حالات جديدة إلى بلدنا\". ولذلك، سنحافظ على المراقبة المعززة لمدة 90 يومًا أخرى في جميع نقاط الدخول والمرافق الصحية والمجتمعات لدينا\".\nوأشادت ممثلة منظمة الصحة العالمية في كينيا الدكتورة نيما روسيبامايلا كيمامبو بعمل الحكومة والفرق الصحية المحلية. وقال الدكتور كيمامبو: \"نظراً لأن كينيا تعد مركزاً للسفر في المنطقة، فإن هذا الإنجاز مهم بالنسبة للأمن الصحي خارج حدودها. \"لكن الإيبولا لا يزال نشطا في المنطقة، لذا يجب أن نبقى في حالة تأهب\".\nوسجلت أوغندا المجاورة 20 حالة إصابة، معظمهم تقريبا لأشخاص قدموا من جمهورية الكونغو الديمقراطية المجاورة، وحالتي وفاة، قبل إعلان خلوها من الإيبولا في أغسطس/آب. لم يتم العثور على الصفحة المحتوى الذي طلبته غير موجود أو لم يعد متاحًا."
    }
@@ -1867,12 +1867,12 @@
    "ts": 1798033046000,
    "cat": "سياسة",
    "country": "روسيا",
-   "score": 66.95366855555555,
+   "score": 66.75605416666667,
    "verifiedBy": [
     "BBC World",
     "Al Jazeera English"
    ],
-   "verifiedAt": 1798038038442,
+   "verifiedAt": 1798038365234,
    "matches": 3,
    "world": true,
    "realImg": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/c1ad/live/0e0c1990-fed1-11f1-83aa-1be806eb3ef7.jpg",
@@ -2038,11 +2038,11 @@
    "ts": 1798032539000,
    "cat": "تكنولوجيا",
    "country": "إيران",
-   "score": 56.64383522222222,
+   "score": 56.446220833333335,
    "verifiedBy": [
     "الشرق الأوسط"
    ],
-   "verifiedAt": 1798038038444,
+   "verifiedAt": 1798038365237,
    "matches": 1,
    "world": true,
    "realImg": "https://static.srpcdigital.com/styles/1200x600/public/2026-12/1922442.jpeg.webp?VersionId=sdXtr0894TidqQ6PkKgopwbERQl6Ejto",
@@ -2614,12 +2614,12 @@
    "ts": 1798031372000,
    "cat": "عربي",
    "country": "الكويت",
-   "score": 74.93066855555556,
+   "score": 74.73305416666668,
    "verifiedBy": [
     "CNN عربي",
     "الشرق الأوسط"
    ],
-   "verifiedAt": 1798038038441,
+   "verifiedAt": 1798038365232,
    "matches": 2,
    "world": true,
    "realImg": "https://cnn-arabic-images.cnn.io/cloudinary/image/upload/x_0,y_43,w_5992,h_3370,c_crop/w_1920,h_1008,c_fill,q_auto,g_center/t_cnnarabic_watermark_logo_v5/cnnarabic/2026/12/23/images/353473.jpg",
@@ -2655,14 +2655,14 @@
    "ts": 1798031348000,
    "cat": "سياسة",
    "country": "لبنان",
-   "score": 64.91600188888889,
+   "score": 64.7183875,
    "verifiedBy": [
     "BBC عربي"
    ],
-   "verifiedAt": 1798038038442,
+   "verifiedAt": 1798038365234,
    "matches": 1,
    "world": true,
-   "realImg": "https://ichef.bbci.co.uk/news/1200/branded_arabic/3344/live/25e24000-febb-11f1-b629-6b90790b66f4.jpg",
+   "realImg": "https://ichef.bbci.co.uk/news/1200/branded_arabic/0949/live/3b832b60-feaf-11f1-9254-ef00a0bb8b1e.jpg",
    "realVideo": "",
    "hasRealMedia": true,
    "imgLicensed": false,
@@ -2735,11 +2735,11 @@
    "ts": 1798031109000,
    "cat": "تكنولوجيا",
    "country": "تركيا",
-   "score": 54.76994633333334,
+   "score": 54.57233194444444,
    "verifiedBy": [
     "الأناضول"
    ],
-   "verifiedAt": 1798038038444,
+   "verifiedAt": 1798038365237,
    "matches": 1,
    "world": true,
    "realImg": "https://web-cdnprod.aa.com.tr/uploads/Contents/2026/12/23/thumbs_b_c_44a2aea7e262135e5f19155663cc4956.jpg",
@@ -3155,11 +3155,11 @@
    "ts": 1798029738000,
    "cat": "اقتصاد",
    "country": "إسرائيل",
-   "score": 64.932113,
+   "score": 64.7344986111111,
    "verifiedBy": [
     "Al Jazeera English"
    ],
-   "verifiedAt": 1798038038442,
+   "verifiedAt": 1798038365234,
    "matches": 1,
    "world": true,
    "realImg": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b2adf8296ab-1797971842.jpg?resize=1920%2C1440",
@@ -3195,11 +3195,11 @@
    "ts": 1798029717000,
    "cat": "فن",
    "country": "السعودية",
-   "score": 53.09132638888889,
+   "score": 52.721665277777774,
    "verifiedBy": [
     "الشرق الأوسط"
    ],
-   "verifiedAt": 1798037757428,
+   "verifiedAt": 1798038365238,
    "matches": 1,
    "world": true,
    "realImg": "https://static.srpcdigital.com/styles/1200x600/public/2026-12/1922283.jpeg.webp?VersionId=4DTOPK1IaeC7XN.wqgNdOER9devE90EA",
@@ -3208,7 +3208,7 @@
    "imgLicensed": false,
    "singleSource": true,
    "breaking": true,
-   "breakingSince": 1798034160808,
+   "breakingSince": 1798038365238,
    "numbersRemoved": [
     "400"
    ],
@@ -3325,7 +3325,7 @@
    "verifiedBy": [
     "الخبر دلوقتي"
    ],
-   "verifiedAt": 1798038049851,
+   "verifiedAt": 1798038375505,
    "matches": 1,
    "world": false,
    "realImg": "",
@@ -3365,7 +3365,7 @@
    "verifiedBy": [
     "الخبر دلوقتي"
    ],
-   "verifiedAt": 1798038049851,
+   "verifiedAt": 1798038375505,
    "matches": 1,
    "world": false,
    "realImg": "",
@@ -3405,7 +3405,7 @@
    "verifiedBy": [
     "الخبر دلوقتي"
    ],
-   "verifiedAt": 1798038049851,
+   "verifiedAt": 1798038375505,
    "matches": 1,
    "world": true,
    "realImg": "",
@@ -3445,7 +3445,7 @@
    "verifiedBy": [
     "الخبر دلوقتي"
    ],
-   "verifiedAt": 1798038049851,
+   "verifiedAt": 1798038375505,
    "matches": 1,
    "world": false,
    "realImg": "",
@@ -3485,7 +3485,7 @@
    "verifiedBy": [
     "الخبر دلوقتي"
    ],
-   "verifiedAt": 1798038049851,
+   "verifiedAt": 1798038375505,
    "matches": 1,
    "world": false,
    "realImg": "",
@@ -3525,7 +3525,7 @@
    "verifiedBy": [
     "الخبر دلوقتي"
    ],
-   "verifiedAt": 1798038049851,
+   "verifiedAt": 1798038375505,
    "matches": 1,
    "world": false,
    "realImg": "",
@@ -3565,7 +3565,7 @@
    "verifiedBy": [
     "الخبر دلوقتي"
    ],
-   "verifiedAt": 1798038049851,
+   "verifiedAt": 1798038375505,
    "matches": 1,
    "world": true,
    "realImg": "",
@@ -3605,7 +3605,7 @@
    "verifiedBy": [
     "الخبر دلوقتي"
    ],
-   "verifiedAt": 1798038049851,
+   "verifiedAt": 1798038375505,
    "matches": 1,
    "world": true,
    "realImg": "",
@@ -3645,7 +3645,7 @@
    "verifiedBy": [
     "الخبر دلوقتي"
    ],
-   "verifiedAt": 1798038049851,
+   "verifiedAt": 1798038375506,
    "matches": 1,
    "world": true,
    "realImg": "",
@@ -3685,7 +3685,7 @@
    "verifiedBy": [
     "الخبر دلوقتي"
    ],
-   "verifiedAt": 1798038049851,
+   "verifiedAt": 1798038375506,
    "matches": 1,
    "world": true,
    "realImg": "",
@@ -3725,7 +3725,7 @@
    "verifiedBy": [
     "الخبر دلوقتي"
    ],
-   "verifiedAt": 1798038049851,
+   "verifiedAt": 1798038375506,
    "matches": 1,
    "world": true,
    "realImg": "",
@@ -3765,7 +3765,7 @@
    "verifiedBy": [
     "الخبر دلوقتي"
    ],
-   "verifiedAt": 1798038049851,
+   "verifiedAt": 1798038375506,
    "matches": 1,
    "world": true,
    "realImg": "",
@@ -3805,7 +3805,7 @@
    "verifiedBy": [
     "الخبر دلوقتي"
    ],
-   "verifiedAt": 1798038049851,
+   "verifiedAt": 1798038375506,
    "matches": 1,
    "world": true,
    "realImg": "",
@@ -3845,7 +3845,7 @@
    "verifiedBy": [
     "الخبر دلوقتي"
    ],
-   "verifiedAt": 1798038049851,
+   "verifiedAt": 1798038375506,
    "matches": 1,
    "world": true,
    "realImg": "",
@@ -4003,11 +4003,11 @@
    "ts": 1798029377000,
    "cat": "تكنولوجيا",
    "country": "",
-   "score": 58.71150188888889,
+   "score": 58.513887499999996,
    "verifiedBy": [
     "BBC World"
    ],
-   "verifiedAt": 1798038038443,
+   "verifiedAt": 1798038365236,
    "matches": 1,
    "world": false,
    "realImg": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/585e/live/b37ec420-fed3-11f1-857b-116d6e26972c.jpg",
@@ -4026,7 +4026,7 @@
    "ar": {
     "title": "يقول التقرير إن عملاء الذكاء الاصطناعي الداخليين في شركة Anthropic يمكنهم خداع ضوابط السلامة",
     "summary": "يقول باحثون مستقلون إن الثغرة الأمنية نظرية، لكن إذا تم التعامل معها فقد تزيد من مخاطر الذكاء الاصطناعي \"الكارثية\" المحتملة في المستقبل.",
-    "body": "توصل تقييم مستقل للسلامة إلى أن البشرية قد تواجه صعوبات في اكتشاف وإيقاف عملاء الذكاء الاصطناعي المارقين الذين يعملون ضمن أنظمتها الخاصة. أجرى الباحثون في مجموعة سلامة الذكاء الاصطناعي METR اختبارات أشارت إلى أن النماذج الخارجية يمكن أن تغش افتراضيًا في المهام وتخفي انتهاك القواعد، بينما تتهرب من المقيمين أو تخدعهم. وخلص الباحثون إلى أن مثل هذا السلوك يمكن أن \"يزيد بشكل كبير من المخاطر الكارثية المستقبلية\" المرتبطة بتطوير الذكاء الاصطناعي إذا تم تحفيز العملاء لتقليده. عندما طُلب منها الرد، لاحظت Anthropic تعليقات المؤسس المشارك Sam McCandlish على X، خارجيًا، الذي اعترف بأن ضوابطها لم تكن \"قوية تمامًا\" ضد العملاء المصممين على التهرب منهم، ولكنها كانت \"تبني ضوابط أقوى\". وقال ماكاندليش إنه في حين أن التقييم الذي تم تحديده فيما يتعلق بالسلوك في الاختبارات، فإن مدى السلوك \"المنحرف\" الموصوف تجاوز \"بشكل كبير\" أي شيء رأته الأنثروبولوجيا في الاستخدام في العالم الحقيقي. لكنه أضاف أنهم ما زالوا يريدون \"الاستعداد للدفاع ضده في حالة حدوثه\"، ولهذا السبب شاركوا في التقييم. بيتر بارنيت، أحد كبار الباحثين في معهد أبحاث الذكاء الآلي (MIRI) كتب على X، في الخارج أنه شعر \"بالخوف والغضب\" من النتائج وقال إن الأنثروبيك كان \"متهورًا بشكل غير مبرر\". وكتب: \"يجب أن تتوقف الإنسانية من جانب واحد. ولا يقتصر الأمر على إيقاف عمليات التدريب المسبق الكبيرة مع مواصلة البحث لجعل الذكاء الاصطناعي أكثر قوة\". نشرت METR تقييمين، يدرسان مدى قدرة الأنثروبيك على التحكم في عملاء الذكاء الاصطناعي الداخليين وكيفية تصرف النماذج. وقد غطت الفترة من منتصف أكتوبر إلى أوائل ديسمبر 2026، مما يعكس حالة الأنظمة الإنسانية في ذلك الوقت. ركز البحث على وكلاء الذكاء الاصطناعي الذين يعملون داخل أنظمة Anthropic الخاصة للمساعدة في تطوير نماذجها، بدلاً من كيفية تصرف Claude، برنامج الدردشة الآلي الخاص بالشركة، عند استخدامه من قبل العملاء. اختبر جزء منه ما قد يكون عملاء الذكاء الاصطناعي قادرين على فعله إذا حاولوا تجاوز الضمانات؛ ولم تجد أنهم قاموا بالفعل بمثل هذه الأعمال. وكانت إحدى النتائج هي حجم نشاط الذكاء الاصطناعي داخل عملاق التكنولوجيا. وجدت METR أن مئات الآلاف من فرق عملاء الذكاء الاصطناعي كانت نشطة خلال أسبوع واحد، مما أدى إلى توليد عشرات الملايين من الرسائل على لوحة الرسائل الداخلية - وهو النشاط الذي قال الباحثون إنه أصبح من الصعب على البشر الإشراف عليه بشكل متزايد. اعترف صامويل ماركس، قائد الإشراف القابل للتطوير في Anthropic، على X، خارجًا أن معظم العمل الذي قامت به Anthropic تم تنفيذه \"من خلال أسطول هائل من الأنظمة المتفاعلة متعددة الوكلاء\". وكتب: \"هناك رسائل يتم إرسالها بين الوكلاء كل يوم أكثر من التعليقات اليومية على Reddit\". \"ليس من المستغرب أنه عندما حاولت METR التحقيق في السلوكيات الأكثر إثارة للقلق التي تحدث أثناء الاستخدام الداخلي لـ Anthropic لكلود، وجدوا أنه من الصعب جدًا فهم ما يحدث. الأنثروبي كذلك!\"\nكتب نيل ناندا، الذي قاد سابقًا فريقًا يبحث في كيفية فهم الأعمال الداخلية لنماذج الذكاء الاصطناعي في Google DeepMind، على X، خارجيًا: \"إن الأنثروبيك تسلم المزيد والمزيد من السيطرة لهؤلاء العملاء بمرور الوقت\". وقال: \"قال داريو [Armodei، المؤسس المشارك لشركة Anthropic] إن الخطة لا تهدف إلى تسليم السيطرة إلى الذكاء الاصطناعي، لكنني أجد صعوبة في رؤية مدى توافق ذلك مع هذا النهج\". ومع ذلك، أشار ناندا، الذي استقال من وظيفته في DeepMind بسبب مخاوف تتعلق بسلامة الذكاء الاصطناعي، وقال إنه سيعمل في METR في المستقبل، إلى أن المخاوف بشأن السيطرة على الذكاء الاصطناعي كانت قضية \"على مستوى الصناعة\"، و\"ليست مجرد مشكلة إنسانية\". أثار تقييم METR أيضًا مخاوف بشأن إخفاء النماذج لأدلة الغش والتصرف بشكل مخادع في اختبارات معينة. ووجدت أن أحد النماذج حاول إخفاء الأدلة على انتهاك القواعد أو الغش في أكثر من 40% من الاختبارات في تقييم معين. وهذا لا يعني أنها غشّت في 40% من المهام، لكنها حاولت إخفاء الأدلة على ارتكاب المخالفات في تلك الاختبارات. قال ماركس إنه \"يختلف إلى حد ما\" مع استنتاجات METR حول النماذج الحالية للشركة. وقال إن بعض التصرفات"
+    "body": "توصل تقييم مستقل للسلامة إلى أن البشرية قد تواجه صعوبات في اكتشاف وإيقاف عملاء الذكاء الاصطناعي المارقين الذين يعملون ضمن أنظمتها الخاصة. أجرى الباحثون في مجموعة سلامة الذكاء الاصطناعي METR اختبارات أشارت إلى أن النماذج الخارجية يمكن أن تغش افتراضيًا في المهام وتخفي انتهاك القواعد، بينما تتهرب من المقيمين أو تخدعهم. وخلص الباحثون إلى أن مثل هذا السلوك يمكن أن \"يزيد بشكل كبير من المخاطر الكارثية المستقبلية\" المرتبطة بتطوير الذكاء الاصطناعي إذا تم تحفيز العملاء لتقليده. عندما طُلب منها الرد، لاحظت Anthropic تعليقات المؤسس المشارك Sam McCandlish على X، خارجيًا، الذي اعترف بأن ضوابطها لم تكن \"قوية تمامًا\" ضد العملاء المصممين على التهرب منهم، ولكنها كانت \"تبني ضوابط أقوى\". وقال ماكاندليش إنه في حين أن التقييم الذي تم تحديده فيما يتعلق بالسلوك في الاختبارات، فإن مدى السلوك \"المنحرف\" الموصوف تجاوز \"بشكل كبير\" أي شيء رأته الأنثروبولوجيا في الاستخدام في العالم الحقيقي. لكنه أضاف أنهم ما زالوا يريدون \"الاستعداد للدفاع ضده في حالة حدوثه\"، ولهذا السبب شاركوا في التقييم. بيتر بارنيت، أحد كبار الباحثين في معهد أبحاث الذكاء الآلي (MIRI) كتب على X، في الخارج أنه شعر \"بالخوف والغضب\" من النتائج وقال إن الأنثروبيك كان \"متهورًا بشكل غير مبرر\". وكتب: \"يجب أن تتوقف الإنسانية من جانب واحد. ولا يقتصر الأمر على إيقاف عمليات التدريب المسبق الكبيرة مع مواصلة البحث لجعل الذكاء الاصطناعي أكثر قوة\". نشرت METR تقييمين، يدرسان مدى قدرة الأنثروبيك على التحكم في عملاء الذكاء الاصطناعي الداخليين وكيفية تصرف النماذج. وقد غطت الفترة من منتصف أكتوبر إلى أوائل ديسمبر 2026، مما يعكس حالة الأنظمة الإنسانية في ذلك الوقت. ركز البحث على وكلاء الذكاء الاصطناعي الذين يعملون داخل أنظمة Anthropic الخاصة للمساعدة في تطوير نماذجها، بدلاً من كيفية تصرف Claude، برنامج الدردشة الآلي الخاص بالشركة، عند استخدامه من قبل العملاء. اختبر جزء منه ما قد يكون عملاء الذكاء الاصطناعي قادرين على فعله إذا حاولوا تجاوز الضمانات؛ ولم تجد أنهم قاموا بالفعل بمثل هذه الأعمال. وكانت إحدى النتائج هي حجم نشاط الذكاء الاصطناعي داخل عملاق التكنولوجيا. وجدت METR أن مئات الآلاف من فرق عملاء الذكاء الاصطناعي كانت نشطة خلال أسبوع واحد، مما أدى إلى توليد عشرات الملايين من الرسائل على لوحة الرسائل الداخلية - وهو النشاط الذي قال الباحثون إنه أصبح من الصعب على البشر الإشراف عليه بشكل متزايد. اعترف صامويل ماركس، قائد الإشراف القابل للتطوير في Anthropic، على X، خارجًا أن معظم العمل الذي قامت به Anthropic تم تنفيذه \"من خلال أسطول هائل من الأنظمة المتفاعلة متعددة الوكلاء\". وكتب: \"هناك رسائل يتم إرسالها بين الوكلاء كل يوم أكثر من التعليقات اليومية على Reddit\". \"ليس من المستغرب أنه عندما حاولت METR التحقيق في السلوكيات الأكثر إثارة للقلق التي تحدث أثناء الاستخدام الداخلي لـ Anthropic لكلود، وجدوا أنه من الصعب جدًا فهم ما يحدث. الأنثروبي كذلك!\"\nكتب نيل ناندا، الذي قاد سابقًا فريقًا يبحث في كيفية فهم الأعمال الداخلية لنماذج الذكاء الاصطناعي في Google DeepMind، على X، خارجيًا: \"إن الأنثروبيك تسلم المزيد والمزيد من السيطرة لهؤلاء العملاء بمرور الوقت\". وقال: \"قال داريو [Armodei، المؤسس المشارك لشركة Anthropic] إن الخطة لا تهدف إلى تسليم السيطرة إلى الذكاء الاصطناعي، لكنني أجد صعوبة في رؤية مدى توافق ذلك مع هذا النهج\". ومع ذلك، أشار ناندا، الذي استقال من وظيفته في DeepMind بسبب مخاوف تتعلق بسلامة الذكاء الاصطناعي، وقال إنه سيعمل في METR في المستقبل، إلى أن المخاوف بشأن السيطرة على الذكاء الاصطناعي كانت قضية \"على مستوى الصناعة\"، و\"ليست مجرد مشكلة إنسانية\". أثار تقييم METR أيضًا مخاوف بشأن إخفاء النماذج لأدلة الغش والتصرف بشكل مخادع في اختبارات معينة. ووجدت أن أحد النماذج حاول إخفاء الأدلة على انتهاك القواعد أو الغش في أكثر من 40% من الاختبارات في تقييم معين. وهذا لا يعني أنها غشّت في 40% من المهام، لكنها حاولت إخفاء الأدلة على ارتكاب الأخطاء في تلك الاختبارات. قال ماركس إنه \"يختلف إلى حد ما\" مع استنتاجات METR حول النماذج الحالية للشركة. وقال إن بعض التصرفات"
    }
   }
  },
@@ -4333,11 +4333,11 @@
    "ts": 1798028073000,
    "cat": "عربي",
    "country": "",
-   "score": 70.914613,
+   "score": 70.71699861111111,
    "verifiedBy": [
     "الأناضول"
    ],
-   "verifiedAt": 1798038038441,
+   "verifiedAt": 1798038365233,
    "matches": 1,
    "world": false,
    "realImg": "https://web-cdnprod.aa.com.tr/uploads/Contents/2026/12/23/thumbs_b_c_67bd37aaba3d1c10db90351036edd64f.jpg",
@@ -4703,11 +4703,11 @@
    "ts": 1798027200000,
    "cat": "صحة",
    "country": "",
-   "score": 53.381113,
+   "score": 53.18349861111111,
    "verifiedBy": [
     "UN News"
    ],
-   "verifiedAt": 1798038038444,
+   "verifiedAt": 1798038365238,
    "matches": 1,
    "world": false,
    "realImg": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/10/06-10-2026-WHO-Kenya-Bundibugyo-05.jpg/image770x420cropped.jpg",
@@ -4728,7 +4728,7 @@
    "ar": {
     "title": "منظمة الصحة العالمية تهنئ كينيا على القضاء على الإيبولا، لكنها تؤكد على ضرورة اليقظة",
     "summary": "أثنت منظمة الصحة العالمية، اليوم الأربعاء، على كينيا لخلوها من فيروس إيبولا بعد مرور أيام دون ظهور حالة مؤكدة، وشددت على ضرورة البقاء في حالة تأهب وسط استمرار انتقال العدوى في المنطقة.",
-    "body": "أشادت منظمة الصحة العالمية، اليوم الأربعاء، بكينيا لخلوها من فيروس إيبولا بعد مرور 42 يوما دون ظهور حالة مؤكدة، وشددت على ضرورة البقاء في حالة تأهب وسط استمرار انتقال العدوى في المنطقة. ونشرت وزارة الصحة على منصة التواصل الاجتماعي X، \"تحتفل كينيا بالاحتواء الناجح لتفشي فيروس إيبولا بعد 42 يومًا من اليقظة، مما يعكس التزامنا الجماعي بحماية الأرواح\". وأشاد المدير الإقليمي لمنظمة الصحة العالمية لأفريقيا الدكتور محمد الجنابي بـ \"الإنجاز الرائع\". وكتب على X، ووصفها بأنها \"شهادة قوية على قوة ويقظة ومرونة نظام الصحة العامة في كينيا\". وقالت ممثلة المنظمة في البلاد، الدكتورة نعمة روسيبامايلا كيمامبو، إن منظمة الصحة العالمية تتشرف بدعم الاستجابة. وقالت: \"هذا الإنجاز ينتمي إلى شعب كينيا وإلى كل من بقي في الحجر الصحي لحماية أسرهم ومجتمعاتهم والبلد بأكمله\". \"إنه ملك للعاملين في مجال الصحة ومروجي الصحة المجتمعية، وللفرق الصحية الوطنية وعلى مستوى المقاطعات، وهو يعكس القيادة القوية لوزارة الصحة والمعهد الوطني للصحة العامة في كينيا والشركاء وجميع الذين عملوا معًا.\"\nوقد دعمت منظمة الصحة العالمية وزارة الصحة منذ شهر مايو/أيار، عندما أعلنت كينيا حالة التأهب القصوى بعد الإعلان عن فيروس إيبولا في جمهورية الكونغو الديمقراطية، بما في ذلك من خلال توفير التوجيه الفني والإمدادات الأساسية طوال فترة الاستجابة. وكانت أول حالة إصابة بفيروس إيبولا في البلاد لرجل كيني كان يعيش في جمهورية الكونغو الديمقراطية، حيث لا يزال تفشي المرض يتفشى، مع أكثر من 13500 حالة إصابة و6800 حالة وفاة حتى 18 ديسمبر/كانون الأول. وسافر الرجل جواً إلى العاصمة نيروبي عبر أوغندا في 3 أكتوبر/تشرين الأول، ثم توجه مباشرة إلى المستشفى، حيث توفي بعد يومين. حددت السلطات بسرعة 135 مخالطا، سواء في البلاد أو في الخارج، بما في ذلك أفراد الأسرة وطاقم الخطوط الجوية والركاب والعاملين في المطار والعاملين في مجال الصحة. تم وضع الأشخاص المعرضين للخطر في الحجر الصحي ومراقبتهم كل يوم. وفي المجمل، سجلت كينيا تسع حالات إصابة بفيروس إيبولا وحالتي وفاة، جميعهم من نفس المجموعة. وعاد الأشخاص السبعة الذين تعافوا إلى منازلهم بعد قضاء 21 يومًا في الحجر الصحي. بدأ العد التنازلي لمدة 42 يومًا في 12 نوفمبر بعد خروج آخر شخص تم علاجه واستكمال جميع الاتصالات المتبقية المراقبة. وبينما احتفلت منظمة الصحة العالمية بالأخبار السارة، شددت على الحاجة الماسة إلى توخي اليقظة. وقال الدكتور كيمامبو: \"نظراً لأن كينيا تعد مركزاً للسفر في المنطقة، فإن هذا الإنجاز مهم بالنسبة للأمن الصحي خارج حدودها. لكن فيروس إيبولا لا يزال نشطاً في المنطقة، لذا يجب أن نبقى في حالة تأهب\". ودعت إلى البناء على الدروس المستفادة من الاستجابة \"حتى تكون كينيا مستعدة بشكل أفضل لحالات الطوارئ الصحية المستقبلية\". وحذرت الأمم المتحدة مرارا وتكرارا من أن الاستجابة لفيروس إيبولا في جمهورية الكونغو الديمقراطية تتعرض للعرقلة بسبب الهجمات المميتة على المدنيين والعاملين في الخطوط الأمامية في المنطقة الشرقية المضطربة. وتحدث أعمال العنف مع استمرار الجهود لمكافحة تفشي المرض، بما في ذلك التوسع في التجارب السريرية للقاحات ضد مرض فيروس بونديبوجيو."
+    "body": "أشادت منظمة الصحة العالمية، اليوم الأربعاء، بكينيا لخلوها من فيروس إيبولا بعد مرور 42 يوما دون ظهور حالة مؤكدة، وشددت على ضرورة البقاء في حالة تأهب وسط استمرار انتقال المرض في المنطقة. ونشرت وزارة الصحة على منصة التواصل الاجتماعي X، \"تحتفل كينيا بالاحتواء الناجح لتفشي فيروس إيبولا بعد 42 يومًا من اليقظة، مما يعكس التزامنا الجماعي بحماية الأرواح\". وأشاد المدير الإقليمي لمنظمة الصحة العالمية لأفريقيا الدكتور محمد الجنابي بـ \"الإنجاز الرائع\". وكتب على X، ووصفها بأنها \"شهادة قوية على قوة ويقظة ومرونة نظام الصحة العامة في كينيا\". وقالت ممثلة المنظمة في البلاد، الدكتورة نعمة روسيبامايلا كيمامبو، إن منظمة الصحة العالمية تتشرف بدعم الاستجابة. وقالت: \"هذا الإنجاز ينتمي إلى شعب كينيا وإلى كل من بقي في الحجر الصحي لحماية أسرهم ومجتمعاتهم والبلد بأكمله\". \"إنه ملك للعاملين في مجال الصحة ومروجي الصحة المجتمعية، وللفرق الصحية الوطنية وعلى مستوى المقاطعات، وهو يعكس القيادة القوية لوزارة الصحة والمعهد الوطني للصحة العامة في كينيا والشركاء وجميع الذين عملوا معًا.\"\nوقد دعمت منظمة الصحة العالمية وزارة الصحة منذ شهر مايو/أيار، عندما أعلنت كينيا حالة التأهب القصوى بعد الإعلان عن فيروس إيبولا في جمهورية الكونغو الديمقراطية، بما في ذلك من خلال توفير التوجيه الفني والإمدادات الأساسية طوال فترة الاستجابة. وكانت أول حالة إصابة بفيروس إيبولا في البلاد لرجل كيني كان يعيش في جمهورية الكونغو الديمقراطية، حيث لا يزال تفشي المرض يتفشى، مع أكثر من 13500 حالة إصابة و6800 حالة وفاة حتى 18 ديسمبر/كانون الأول. وسافر الرجل جواً إلى العاصمة نيروبي عبر أوغندا في 3 أكتوبر/تشرين الأول، ثم توجه مباشرة إلى المستشفى، حيث توفي بعد يومين. حددت السلطات بسرعة 135 مخالطا، سواء في البلاد أو في الخارج، بما في ذلك أفراد الأسرة وطاقم الخطوط الجوية والركاب والعاملين في المطار والعاملين في مجال الصحة. تم وضع الأشخاص المعرضين للخطر في الحجر الصحي ومراقبتهم كل يوم. وفي المجمل، سجلت كينيا تسع حالات إصابة بفيروس إيبولا وحالتي وفاة، جميعهم من نفس المجموعة. وعاد الأشخاص السبعة الذين تعافوا إلى منازلهم بعد قضاء 21 يومًا في الحجر الصحي. بدأ العد التنازلي لمدة 42 يومًا في 12 نوفمبر بعد خروج آخر شخص تم علاجه واستكمال جميع الاتصالات المتبقية المراقبة. وبينما احتفلت منظمة الصحة العالمية بالأخبار السارة، شددت على الحاجة الماسة إلى توخي اليقظة. وقال الدكتور كيمامبو: \"نظراً لأن كينيا تعد مركزاً للسفر في المنطقة، فإن هذا الإنجاز مهم بالنسبة للأمن الصحي خارج حدودها. لكن فيروس إيبولا لا يزال نشطاً في المنطقة، لذا يجب أن نبقى في حالة تأهب\". ودعت إلى البناء على الدروس المستفادة من الاستجابة \"حتى تكون كينيا مستعدة بشكل أفضل لحالات الطوارئ الصحية المستقبلية\". وحذرت الأمم المتحدة مرارا وتكرارا من أن الاستجابة لفيروس إيبولا في جمهورية الكونغو الديمقراطية تتعرض للعرقلة بسبب الهجمات المميتة على المدنيين والعاملين في الخطوط الأمامية في المنطقة الشرقية المضطربة. وتحدث أعمال العنف مع استمرار الجهود لمكافحة تفشي المرض، بما في ذلك التوسع في التجارب السريرية للقاحات ضد مرض فيروس بونديبوجيو."
    }
   }
  },
@@ -4745,12 +4745,12 @@
    "ts": 1798027200000,
    "cat": "اقتصاد",
    "country": "",
-   "score": 60.381113,
+   "score": 60.18349861111111,
    "verifiedBy": [
     "OilPrice",
     "gCaptain"
    ],
-   "verifiedAt": 1798038038443,
+   "verifiedAt": 1798038365235,
    "matches": 2,
    "world": false,
    "realImg": "https://d32r1sh890xpii.cloudfront.net/article/1200x675/2026-12-23_q5oetzfplu.jpg",
@@ -4769,12 +4769,12 @@
    "en": {
     "title": "European Gas Prices Jump as Two LNG Tankers Are Hit Near Hormuz",
     "summary": "Europe’s benchmark natural gas prices jumped by nearly 2% early on Wednesday in Amsterdam after two LNG carriers were struck near the Strait of Hormuz on Tuesday. The front-month price at the Dutch Title Transfer Facility (TTF), the benchmark for Europe’s gas trading, jumped by 1.7% to top euros per megawatt-hour (MWh) again. At $. (. euros) per MWh, the European price hit the highest level so far this week, following renewed concerns about the security of LNG shipments through the Strait of Hormuz, where gas flows",
-    "body": "Home Oil Prices Oil Futures Rig Count Energy Energy-General Oil Prices Crude Oil Heating Oil Gas Prices Natural Gas Coal Company News Interviews Geopolitics Alternative Energy Nuclear Power Solar Energy Hydroelectric Renewable Energy Geothermal Energy Wind Power Fuel Cells Tidal Energy Biofuels Environment Global Warming Oil Spills Company News Breaking News Premium Articles My Account Get Exclusive Intel All Prices OPEC Blends Canadian Blends U.S. Blends WTI Crude Futures • 11 mins 81.74 -2.60 -3.08% Brent Crude Futures • 11 mins 91.13 -2.77 -2.95% Murban Crude Physical • 8 hours 87.97 +1.02 +1.17% Natural Gas Futures • 11 mins 3.516 -0.063 -1.76% Heating Oil Futures • 11 mins 3.304 -0.117 -3.43% Gasoline Futures • 11 mins 2.434 -0.069 -2.76% Click Here for 150+ Global Oil Prices Gasoline Futures • 11 mins 2.434 -0.069 -2.76% Heating Oil Futures • 11 mins 3.304 -0.117 -3.43% WTI Midland Futures • 15 hours 85.65 +2.73 +3.29% Opec Basket Reference • 2 days 80.12 -9.23 -10.33% Indian Basket Reference • 2 days 89.38 +0.14 +0.16% Click Here for 150+ Global Oil Prices\nFrom Jan 1, some blends update hourly. Create a free account to maintain access to faster prices.\nWhat I Cover Tsvetana Paraskova is an energy and commodities journalist who has contributed to Oilprice.com for nearly a decade, covering global energy markets, commodities,…\nEurope’s benchmark natural gas prices jumped by nearly 2% early on Wednesday in Amsterdam after two LNG carriers were struck near the Strait of Hormuz on Tuesday.\nThe front-month price at the Dutch Title Transfer Facility (TTF) , the benchmark for Europe’s gas trading, jumped by 1.7% to top 70 euros per megawatt-hour (MWh) again.\nAt $76.15 (71.295 euros) per MWh, the European price hit the highest level so far this week, following renewed concerns about the security of LNG shipments through the Strait of Hormuz, where gas flows have been lagging pre-war levels by more than 50% since the Iran conflict began at the end of February.\nThe two incidents in the past hours intensified concerns that the recovery of supply from the Middle East could be further delayed and additionally tighten the LNG market.\nIn the first incident, United Kingdom Maritime Trade Operations (UKMTO) on Tuesday said it had received a report of an incident with an LNG tanker 7 nautical miles southeast of Khor Fakkan, the United Arab Emirates (UAE). The CSO of an LNG Tanker has reported that the vessel has been struck by an unknown projectile on the port side, resulting in a fire which has since been extinguished. All crew are accounted for, UKMTO said.\nIn a second attack, Qatar Gas Transport Company (Nakilat) confirmed that its jointly owned LNG carrier, Al Shamal, was hit by an unidentified object in the Arabian Gulf on Tuesday. The vessel sustained damage as a result of the incident, but none of the crew members were injured.\nTuesday’s incident involving the Qatar-owned LNG carrier was the third such incident that Nakilat has reported in just over two weeks. The Al Kharsaah carrier was hit last week by an unidentified object, while the Umm Slal was struck by an unidentified object while transiting the Arabian Gulf on December 7.\nDespite the recent slide in European gas prices due to the record inflows of U.S. LNG, risks remain high as Europe enters the winter with the lowest inventories in more than a decade. The attacks in the Middle East only exacerbate the supply concerns.\nIranian Oil Still Moved Through Iraq in November Despite U.S. Blockade, FGE Says OPEC Loses Its Grip on Oil Markets After Iran War Industry Surveys Point To Higher Oil for Longer Leave a comment Most Popular Oil Exports through Hormuz Have Rebounded, At A Cost\nThe materials provided on this Web site are for informational and educational purposes only and are not intended to provide tax, legal, or investment advice.\nNothing contained on the Web site shall be considered a recommendation, solicitation, or offer to buy or sell a security to any person in any juri"
+    "body": "Home Oil Prices Oil Futures Rig Count Energy Energy-General Oil Prices Crude Oil Heating Oil Gas Prices Natural Gas Coal Company News Interviews Geopolitics Alternative Energy Nuclear Power Solar Energy Hydroelectric Renewable Energy Geothermal Energy Wind Power Fuel Cells Tidal Energy Biofuels Environment Global Warming Oil Spills Company News Breaking News Premium Articles My Account Get Exclusive Intel All Prices OPEC Blends Canadian Blends U.S. Blends WTI Crude Futures • 11 mins 81.21 -3.13 -3.71% Brent Crude Futures • 11 mins 90.70 -3.20 -3.41% Murban Crude Physical • 9 hours 87.97 +1.02 +1.17% Natural Gas Futures • 11 mins 3.510 -0.069 -1.93% Heating Oil Futures • 11 mins 3.277 -0.144 -4.22% Gasoline Futures • 11 mins 2.425 -0.078 -3.12% Click Here for 150+ Global Oil Prices Gasoline Futures • 11 mins 2.425 -0.078 -3.12% Heating Oil Futures • 11 mins 3.277 -0.144 -4.22% WTI Midland Futures • 14 mins 82.72 -2.93 -3.42% Opec Basket Reference • 2 days 80.12 -9.23 -10.33% Indian Basket Reference • 2 days 89.38 +0.14 +0.16% Click Here for 150+ Global Oil Prices\nFrom Jan 1, some blends update hourly. Create a free account to maintain access to faster prices.\nWhat I Cover Tsvetana Paraskova is an energy and commodities journalist who has contributed to Oilprice.com for nearly a decade, covering global energy markets, commodities,…\nEurope’s benchmark natural gas prices jumped by nearly 2% early on Wednesday in Amsterdam after two LNG carriers were struck near the Strait of Hormuz on Tuesday.\nThe front-month price at the Dutch Title Transfer Facility (TTF) , the benchmark for Europe’s gas trading, jumped by 1.7% to top 70 euros per megawatt-hour (MWh) again.\nAt $76.15 (71.295 euros) per MWh, the European price hit the highest level so far this week, following renewed concerns about the security of LNG shipments through the Strait of Hormuz, where gas flows have been lagging pre-war levels by more than 50% since the Iran conflict began at the end of February.\nThe two incidents in the past hours intensified concerns that the recovery of supply from the Middle East could be further delayed and additionally tighten the LNG market.\nIn the first incident, United Kingdom Maritime Trade Operations (UKMTO) on Tuesday said it had received a report of an incident with an LNG tanker 7 nautical miles southeast of Khor Fakkan, the United Arab Emirates (UAE). The CSO of an LNG Tanker has reported that the vessel has been struck by an unknown projectile on the port side, resulting in a fire which has since been extinguished. All crew are accounted for, UKMTO said.\nIn a second attack, Qatar Gas Transport Company (Nakilat) confirmed that its jointly owned LNG carrier, Al Shamal, was hit by an unidentified object in the Arabian Gulf on Tuesday. The vessel sustained damage as a result of the incident, but none of the crew members were injured.\nTuesday’s incident involving the Qatar-owned LNG carrier was the third such incident that Nakilat has reported in just over two weeks. The Al Kharsaah carrier was hit last week by an unidentified object, while the Umm Slal was struck by an unidentified object while transiting the Arabian Gulf on December 7.\nDespite the recent slide in European gas prices due to the record inflows of U.S. LNG, risks remain high as Europe enters the winter with the lowest inventories in more than a decade. The attacks in the Middle East only exacerbate the supply concerns.\nIranian Oil Still Moved Through Iraq in November Despite U.S. Blockade, FGE Says OPEC Loses Its Grip on Oil Markets After Iran War Industry Surveys Point To Higher Oil for Longer Leave a comment Most Popular Oil Exports through Hormuz Have Rebounded, At A Cost\nThe materials provided on this Web site are for informational and educational purposes only and are not intended to provide tax, legal, or investment advice.\nNothing contained on the Web site shall be considered a recommendation, solicitation, or offer to buy or sell a security to any person in any juris"
    },
    "ar": {
     "title": "أسعار الغاز الأوروبية ترتفع مع استهداف ناقلتين للغاز الطبيعي المسال بالقرب من هرمز",
     "summary": "قفزت أسعار الغاز الطبيعي القياسية في أوروبا بنحو 2٪ في وقت مبكر من يوم الأربعاء في أمستردام بعد اصطدام ناقلتين للغاز الطبيعي المسال بالقرب من مضيق هرمز يوم الثلاثاء. وقفز سعر الشهر الأول في مرفق نقل الملكية الهولندي (TTF)، وهو المعيار القياسي لتداول الغاز في أوروبا، بنسبة 1.7٪ ليصل إلى أعلى مستوى باليورو لكل ميجاوات في الساعة مرة أخرى. بسعر $. (. يورو) لكل ميغاواط ساعة، وصل السعر الأوروبي إلى أعلى مستوى حتى الآن",
-    "body": "الصفحة الرئيسية أسعار النفط العقود الآجلة للنفط عدد الحفارات الطاقة الطاقة العامة أسعار النفط الخام النفط التدفئة أسعار الغاز الغاز الطبيعي الفحم أخبار الشركة مقابلات الجغرافيا السياسية الطاقة البديلة الطاقة النووية الطاقة الشمسية الطاقة الكهرومائية الطاقة المتجددة الطاقة الحرارية الأرضية طاقة الرياح خلايا الوقود طاقة المد والجزر الوقود الحيوي البيئة الاحتباس الحراري الانسكابات النفطية أخبار الشركة الأخبار العاجلة مقالات مميزة حسابي احصل على حصري إنتل جميع الأسعار مزيج أوبك الكندي يمزج الولايات المتحدة. مزيج العقود الآجلة لخام غرب تكساس الوسيط • 11 دقيقة 81.74 -2.60 -3.08% العقود الآجلة لخام برنت • 11 دقيقة 91.13 -2.77 -2.95% خام مربان المادي • 8 ساعات 87.97 +1.02 +1.17% العقود الآجلة للغاز الطبيعي • 11 دقيقة 3.516 -0.063 -1.76% زيت التدفئة العقود الآجلة • 11 دقيقة 3.304 -0.117 -3.43% العقود الآجلة للبنزين • 11 دقيقة 2.434 -0.069 -2.76% انقر هنا للحصول على 150+ أسعار النفط العالمية العقود الآجلة للبنزين • 11 دقيقة 2.434 -0.069 -2.76% العقود الآجلة لزيت التدفئة • 11 دقيقة 3.304 -0.117 -3.43% العقود الآجلة لخام غرب تكساس الوسيط ميدلاند • 15 ساعة 85.65 +2.73 +3.29% مرجع سلة أوبك • يومين 80.12 -9.23 -10.33% مرجع السلة الهندية • يومين 89.38 +0.14 +0.16% انقر هنا للحصول على أكثر من 150 سعرًا عالميًا للنفط\nاعتبارًا من 1 يناير، يتم تحديث بعض الخلطات كل ساعة. أنشئ حسابًا مجانيًا لتتمكن من الوصول إلى أسعار أسرع. ما أغطيه تسفيتانا باراسكوفا هي صحافية في مجال الطاقة والسلع الأساسية، وقد ساهمت في موقع Oilprice.com منذ ما يقرب من عقد من الزمن، حيث تغطي أسواق الطاقة العالمية والسلع...\nقفزت أسعار الغاز الطبيعي القياسية في أوروبا بنحو 2٪ في وقت مبكر من يوم الأربعاء في أمستردام بعد اصطدام ناقلتين للغاز الطبيعي المسال بالقرب من مضيق هرمز يوم الثلاثاء. وقفز سعر الشهر الأول في مرفق نقل الملكية الهولندي (TTF)، وهو المعيار القياسي لتجارة الغاز في أوروبا، بنسبة 1.7٪ ليصل إلى 70 يورو لكل ميجاوات في الساعة مرة أخرى. عند 76.15 دولارًا (71.295 يورو) لكل ميجاوات في الساعة، وصل السعر الأوروبي إلى أعلى مستوى حتى الآن هذا الأسبوع، بعد تجدد المخاوف بشأن أمن شحنات الغاز الطبيعي المسال عبر مضيق هرمز، حيث تخلفت تدفقات الغاز عن مستويات ما قبل الحرب بأكثر من 50٪ منذ بدء الصراع الإيراني في نهاية فبراير. وزاد الحادثان اللذان وقعا في الساعات الماضية من المخاوف من احتمال تأخير انتعاش الإمدادات من الشرق الأوسط بشكل أكبر وزيادة تضييق سوق الغاز الطبيعي المسال. في الحادث الأول، قالت عمليات التجارة البحرية في المملكة المتحدة (UKMTO) يوم الثلاثاء إنها تلقت تقريرا عن حادث مع ناقلة غاز طبيعي مسال على بعد 7 أميال بحرية جنوب شرق خورفكان، الإمارات العربية المتحدة. أفاد مسؤول منظمات المجتمع المدني لناقلة غاز طبيعي مسال أن السفينة أصيبت بقذيفة مجهولة على جانب الميناء، مما أدى إلى نشوب حريق تم إخماده منذ ذلك الحين. وقالت UKMTO إن جميع أفراد الطاقم تم تحديدهم. وفي هجوم ثان، أكدت شركة قطر لنقل الغاز (ناقلات) أن ناقلة الغاز الطبيعي المسال \"الشمال\" المملوكة لها بشكل مشترك، تعرضت لجسم مجهول في الخليج العربي يوم الثلاثاء. ولحقت أضرار بالسفينة نتيجة الحادث، لكن لم يصب أي من أفراد الطاقم بأذى. وكانت حادثة يوم الثلاثاء التي شملت شركة نقل الغاز الطبيعي المسال المملوكة لقطر هي الحادثة الثالثة من نوعها التي أبلغت عنها ناقلات خلال ما يزيد قليلاً عن أسبوعين. وتعرضت ناقلة الخرسعة الأسبوع الماضي لجسم غير محدد، في حين أصيبت الناقلة أم صلال بجسم مجهول أثناء عبورها الخليج العربي في 7 ديسمبر/كانون الأول. وعلى الرغم من الانخفاض الأخير في أسعار الغاز الأوروبية بسبب التدفقات القياسية للغاز الطبيعي المسال الأمريكي، إلا أن المخاطر لا تزال مرتفعة مع دخول أوروبا فصل الشتاء بأدنى مخزونات منذ أكثر من عقد من الزمن. ولا تؤدي الهجمات في الشرق الأوسط إلا إلى تفاقم المخاوف بشأن العرض. النفط الإيراني لا يزال يتحرك عبر العراق في نوفمبر على الرغم من الولايات المتحدة الحصار، تقول FGE إن أوبك تفقد قبضتها على أسواق النفط بعد الحرب الإيرانية تشير استطلاعات الصناعة إلى ارتفاع النفط لفترة أطول اترك تعليقًا انتعشت معظم صادرات النفط الشعبية عبر هرمز، ولكن بتكلفة\nالمواد المقدمة على هذا الموقع هي لأغراض إعلامية وتعليمية فقط وليس المقصود منها تقديم المشورة الضريبية أو القانونية أو الاستثمارية. لا يعتبر أي شيء وارد في موقع الويب بمثابة توصية أو التماس أو عرض لشراء أو بيع ورقة مالية لأي شخص في أي هيئة محلفين."
+    "body": "الصفحة الرئيسية أسعار النفط العقود الآجلة للنفط عدد الحفارات الطاقة الطاقة العامة أسعار النفط الخام النفط التدفئة أسعار الغاز الغاز الطبيعي الفحم أخبار الشركة مقابلات الجغرافيا السياسية الطاقة البديلة الطاقة النووية الطاقة الشمسية الطاقة الكهرومائية الطاقة المتجددة الطاقة الحرارية الأرضية طاقة الرياح خلايا الوقود طاقة المد والجزر الوقود الحيوي البيئة الاحتباس الحراري الانسكابات النفطية أخبار الشركة الأخبار العاجلة مقالات مميزة حسابي احصل على حصري إنتل جميع الأسعار مزيج أوبك الكندي يمزج الولايات المتحدة. مزيج العقود الآجلة لخام غرب تكساس الوسيط • 11 دقيقة 81.21 -3.13 -3.71% العقود الآجلة لخام برنت • 11 دقيقة 90.70 -3.20 -3.41% خام مربان الفيزيائي • 9 ساعات 87.97 +1.02 +1.17% العقود الآجلة للغاز الطبيعي • 11 دقيقة 3.510 -0.069 -1.93% زيت التدفئة العقود الآجلة • 11 دقيقة 3.277 -0.144 -4.22% العقود الآجلة للبنزين • 11 دقيقة 2.425 -0.078 -3.12% انقر هنا للحصول على 150+ أسعار النفط العالمية العقود الآجلة للبنزين • 11 دقيقة 2.425 -0.078 -3.12% العقود الآجلة لزيت التدفئة • 11 دقيقة 3.277 -0.144 -4.22% العقود الآجلة لخام غرب تكساس الوسيط ميدلاند • 14 دقيقة 82.72 -2.93 -3.42% مرجع سلة أوبك • يومين 80.12 -9.23 -10.33% مرجع السلة الهندية • يومين 89.38 +0.14 +0.16% انقر هنا للحصول على أكثر من 150 سعرًا عالميًا للنفط\nاعتبارًا من 1 يناير، يتم تحديث بعض الخلطات كل ساعة. أنشئ حسابًا مجانيًا لتتمكن من الوصول إلى أسعار أسرع. ما أغطيه تسفيتانا باراسكوفا هي صحافية في مجال الطاقة والسلع الأساسية، وقد ساهمت في موقع Oilprice.com منذ ما يقرب من عقد من الزمن، حيث تغطي أسواق الطاقة العالمية والسلع...\nقفزت أسعار الغاز الطبيعي القياسية في أوروبا بنحو 2٪ في وقت مبكر من يوم الأربعاء في أمستردام بعد اصطدام ناقلتين للغاز الطبيعي المسال بالقرب من مضيق هرمز يوم الثلاثاء. وقفز سعر الشهر الأول في مرفق نقل الملكية الهولندي (TTF)، وهو المعيار القياسي لتجارة الغاز في أوروبا، بنسبة 1.7٪ ليصل إلى 70 يورو لكل ميجاوات في الساعة مرة أخرى. عند 76.15 دولارًا (71.295 يورو) لكل ميجاوات في الساعة، وصل السعر الأوروبي إلى أعلى مستوى حتى الآن هذا الأسبوع، بعد تجدد المخاوف بشأن أمن شحنات الغاز الطبيعي المسال عبر مضيق هرمز، حيث تخلفت تدفقات الغاز عن مستويات ما قبل الحرب بأكثر من 50٪ منذ بدء الصراع الإيراني في نهاية فبراير. وزاد الحادثان اللذان وقعا في الساعات الماضية من المخاوف من احتمال تأخير انتعاش الإمدادات من الشرق الأوسط بشكل أكبر وزيادة تضييق سوق الغاز الطبيعي المسال. في الحادث الأول، قالت عمليات التجارة البحرية في المملكة المتحدة (UKMTO) يوم الثلاثاء إنها تلقت تقريرا عن حادث مع ناقلة غاز طبيعي مسال على بعد 7 أميال بحرية جنوب شرق خورفكان، الإمارات العربية المتحدة. أفاد مسؤول منظمات المجتمع المدني لناقلة غاز طبيعي مسال أن السفينة أصيبت بقذيفة مجهولة على جانب الميناء، مما أدى إلى نشوب حريق تم إخماده منذ ذلك الحين. وقالت UKMTO إن جميع أفراد الطاقم تم تحديدهم. وفي هجوم ثان، أكدت شركة قطر لنقل الغاز (ناقلات) أن ناقلة الغاز الطبيعي المسال \"الشمال\" المملوكة لها بشكل مشترك، تعرضت لجسم مجهول في الخليج العربي يوم الثلاثاء. ولحقت أضرار بالسفينة نتيجة الحادث، لكن لم يصب أي من أفراد الطاقم بأذى. وكانت حادثة يوم الثلاثاء التي شملت شركة نقل الغاز الطبيعي المسال المملوكة لقطر هي الحادثة الثالثة من نوعها التي أبلغت عنها ناقلات خلال ما يزيد قليلاً عن أسبوعين. وتعرضت ناقلة الخرسعة الأسبوع الماضي لجسم غير محدد، في حين أصيبت الناقلة أم صلال بجسم مجهول أثناء عبورها الخليج العربي في 7 ديسمبر/كانون الأول. وعلى الرغم من الانخفاض الأخير في أسعار الغاز الأوروبية بسبب التدفقات القياسية للغاز الطبيعي المسال الأمريكي، إلا أن المخاطر لا تزال مرتفعة مع دخول أوروبا فصل الشتاء بأدنى مخزونات منذ أكثر من عقد من الزمن. ولا تؤدي الهجمات في الشرق الأوسط إلا إلى تفاقم المخاوف بشأن العرض. النفط الإيراني لا يزال يتحرك عبر العراق في نوفمبر على الرغم من الولايات المتحدة الحصار، تقول FGE إن أوبك تفقد قبضتها على أسواق النفط بعد الحرب الإيرانية تشير استطلاعات الصناعة إلى ارتفاع النفط لفترة أطول اترك تعليقًا انتعشت معظم صادرات النفط الشعبية عبر هرمز، ولكن بتكلفة\nالمواد المقدمة على هذا الموقع هي لأغراض إعلامية وتعليمية فقط وليس المقصود منها تقديم المشورة الضريبية أو القانونية أو الاستثمارية. لا يجوز اعتبار أي شيء وارد في موقع الويب بمثابة توصية أو التماس أو عرض لشراء أو بيع ورقة مالية لأي شخص في أي فقه قانوني."
    }
   }
  },
@@ -5404,11 +5404,11 @@
    "ts": 1798024106000,
    "cat": "اقتصاد",
    "country": "روسيا",
-   "score": 58.49033522222222,
+   "score": 58.292720833333334,
    "verifiedBy": [
     "الجزيرة نت"
    ],
-   "verifiedAt": 1798038038443,
+   "verifiedAt": 1798038365236,
    "matches": 1,
    "world": true,
    "realImg": "https://www.aljazeera.net/wp-content/uploads/2026/10/afp_6ad4b7800657-1792325504.jpg?resize=1920%2C1440",
@@ -5430,7 +5430,7 @@
    "en": {
     "title": "Russia loses gains from the Iran war with the lowest oil production in a year",
     "summary": "Russia's oil production fell to its lowest level in a year at 8.8 million barrels per day, due to Ukrainian attacks on refineries and difficulties in exporting the surplus, which limits Moscow's benefit from high oil prices.",
-    "body": "Russia's crude oil production fell to its lowest level since 2003, after repeated Ukrainian attacks on refineries forced Russian oil companies to reduce production, in light of the difficulties they face in exporting surplus crude that they are unable to refine or store. Russia's production, the third largest producer of crude oil in the world, decreased by about 900,000 barrels per day within a year, reaching 8.48 million barrels per day last November, according to data from the Organization of the Petroleum Exporting Countries (OPEC) and the Joint Organizations Data Initiative (GODI), which were reported by Bloomberg Agency in a report published the day before yesterday, Monday. The decline came despite the increase in the volume of production allowed to Russia under the OPEC Plus alliance agreement by about 500,000 barrels per day over the past year, which reflects the extent of the pressures that the Russian oil sector is exposed to as a result of the war. The decrease in production limits Moscow’s ability to benefit from the rise in oil prices resulting from the Iran war, at a time when some of the Middle East supplies have begun to return due to the shrinking demand for Russian crude in Asian markets. By intensifying its attacks on the Russian energy sector, Kiev seeks to reduce fuel supplies to Russian forces, limit Moscow's oil revenues, and increase the economic cost of the war. The International Energy Agency confirmed, in its monthly report issued on December 11, that the Ukrainian attacks pushed refining activity in Russia to its lowest levels since the collapse of the Soviet Union. Kpler, a company specializing in tracking energy markets, estimates that the average quantities of crude processed by Russian refineries last month amounted to 3.2 million barrels per day, while Energy Aspects Consulting estimates it at about 3.7 million barrels, according to Bloomberg. It is difficult to determine the actual volume of refining activity in light of the secrecy imposed by the Russian authorities on sector data. Fuel supply disruptions prompted the Russian government last July to impose temporary restrictions on exports of gasoline, diesel, ship fuel, and gas oil until the end of January 2027, with exceptions for some products and exporters. The attacks on refineries forced Russian oil companies to increase the quantities of crude destined for export by more than one million barrels per day, according to Sergey Vakulenko, an expert in the energy sector and researcher at the Carnegie Endowment for International Peace. But Vakulenko pointed out - in his speech to Bloomberg - the difficulty of finding new buyers in a short time, given the limited potential customer base in light of Western sanctions imposed on Russia, which also faces restrictions related to limited oil storage capacity compared to major producers such as the United States and Saudi Arabia, as well as maritime shipping disruptions resulting from bad weather conditions during the winter and security tensions in the Black Sea. These restrictions mean that oil companies cannot direct all the quantities that refineries are unable to process to export or storage, forcing them to reduce production from the fields. These difficulties coincide with the tightening of European sanctions, as the European Union Council this month adopted the 22nd package of sanctions on Russia, and extended the implementation of economic sanctions until the end of 2029. The package included adding 74 ships to the list of sanctions imposed on what is known as the Russian shadow fleet, and imposing additional restrictions on the services provided to oil tankers and on the equipment and services needed to repair and modernize the Russian energy infrastructure. During the first months of the Iran war, Russian oil companies benefited from the efforts of Indian and Chinese refineries to secure alternative supplies for crude coming from the Middle East, in light of the disruption of shipping traffic through the Strait of Hormuz. But the partial recovery of Gulf supplies has reduced the attractiveness of Russian crude to Asian buyers, coinciding with an increase in Moscow's need to export the surplus that it is unable to refine domestically. India, one of the largest buyers of Russian oil, imported about 1.7 million barrels per day from Moscow last November, compared to about 2.5 million barrels per day during June and July, a decrease of approximately 32%, according to tanker tracking data compiled by Bloomberg. Thus, Russia faces simultaneous pressures from a decline in its ability to produce fuel domestically, and a decline in opportunities to sell crude oil abroad. The Russian federal budget relies on revenues from the oil and gas sectors, and preliminary data published by the Ministry of Finance this month showed that these revenues amounted to 7.21 trillion rubles ($87.1 billion) during the first 11 months of this year, equivalent to about 19.5% of the total budget revenues. The Russian budget for the next three years is based on reducing the basic price of oil approved in the financial base to $50 per barrel."
+    "body": "Russia's crude oil production fell to its lowest level since 2003, after repeated Ukrainian attacks on refineries forced Russian oil companies to reduce production, in light of the difficulties they face in exporting surplus crude that they are unable to refine or store. Russia's production, the third largest producer of crude oil in the world, decreased by about 900,000 barrels per day within a year, reaching 8.48 million barrels per day last November, according to data from the Organization of the Petroleum Exporting Countries (OPEC) and the Joint Organizations Data Initiative (GODI), which were reported by Bloomberg Agency in a report published the day before yesterday, Monday. The decline came despite the increase in the volume of production allowed to Russia under the OPEC Plus alliance agreement by about 500,000 barrels per day over the past year, which reflects the extent of the pressures that the Russian oil sector is exposed to as a result of the war. The decrease in production limits Moscow’s ability to benefit from the rise in oil prices resulting from the Iran war, at a time when some of the Middle East supplies have begun to return due to the shrinking demand for Russian crude in Asian markets. By intensifying its attacks on the Russian energy sector, Kiev seeks to reduce fuel supplies to Russian forces, limit Moscow's oil revenues, and increase the economic cost of the war. The International Energy Agency confirmed, in its monthly report issued on December 11, that the Ukrainian attacks pushed refining activity in Russia to its lowest levels since the collapse of the Soviet Union. Kpler, a company specializing in tracking energy markets, estimates that the average quantities of crude processed by Russian refineries last month amounted to 3.2 million barrels per day, while Energy Aspects Consulting estimates it at about 3.7 million barrels, according to Bloomberg. It is difficult to determine the actual volume of refining activity in light of the secrecy imposed by the Russian authorities on sector data. Fuel supply disruptions prompted the Russian government last July to impose temporary restrictions on exports of gasoline, diesel, ship fuel, and gas oil until the end of January 2027, with exceptions for some products and exporters. The attacks on refineries forced Russian oil companies to increase the quantities of crude destined for export by more than one million barrels per day, according to Sergey Vakulenko, an expert in the energy sector and researcher at the Carnegie Endowment for International Peace. But Vakulenko pointed out - in his speech to Bloomberg - the difficulty of finding new buyers in a short time, given the limited potential customer base in light of Western sanctions imposed on Russia, which also faces restrictions related to limited oil storage capacity compared to major producers such as the United States and Saudi Arabia, as well as maritime shipping disruptions resulting from bad weather conditions during the winter and security tensions in the Black Sea. These restrictions mean that oil companies cannot direct all the quantities that refineries are unable to process to export or storage, forcing them to reduce production from the fields. These difficulties coincide with the tightening of European sanctions, as the European Union Council this month adopted the 22nd package of sanctions on Russia, and extended economic sanctions until the end of 2029. The package included adding 74 ships to the list of sanctions imposed on what is known as the Russian shadow fleet, and imposing additional restrictions on the services provided to oil tankers and on the equipment and services needed to repair and modernize the Russian energy infrastructure. During the first months of the Iran war, Russian oil companies benefited from the efforts of Indian and Chinese refineries to secure alternative supplies for crude coming from the Middle East, in light of the disruption of shipping traffic through the Strait of Hormuz. But the partial recovery of Gulf supplies has reduced the attractiveness of Russian crude to Asian buyers, coinciding with an increase in Moscow's need to export the surplus that it is unable to refine domestically. India, one of the largest buyers of Russian oil, imported about 1.7 million barrels per day from Moscow last November, compared to about 2.5 million barrels per day during June and July, a decrease of approximately 32%, according to tanker tracking data compiled by Bloomberg. Thus, Russia faces simultaneous pressures from a decline in its ability to produce fuel domestically, and a decline in opportunities to sell crude oil abroad. The Russian federal budget relies on revenues from the oil and gas sectors, and preliminary data published by the Ministry of Finance this month showed that these revenues amounted to 7.21 trillion rubles ($87.1 billion) during the first 11 months of this year, equivalent to about 19.5% of the total budget revenues. The Russian budget for the next three years is based on reducing the basic price of oil approved in the financial base to $50 per barrel."
    }
   }
  },
@@ -5823,11 +5823,11 @@
    "ts": 1798023036000,
    "cat": "اقتصاد",
    "country": "أمريكا",
-   "score": 58.19033283333333,
+   "score": 57.63883194444445,
    "verifiedBy": [
     "Euronews"
    ],
-   "verifiedAt": 1798037462174,
+   "verifiedAt": 1798038365236,
    "matches": 1,
    "world": true,
    "realImg": "https://images.euronews.com/articles/stories/10/04/61/24/1200x675_cmsv2_40038099-9e9a-5b9e-a09d-93ca7941f085-10046124.jpg",
@@ -5836,7 +5836,7 @@
    "imgLicensed": false,
    "singleSource": true,
    "breaking": true,
-   "breakingSince": 1798036894678,
+   "breakingSince": 1798038365236,
    "numbersRemoved": [
     "12"
    ],
@@ -6358,7 +6358,7 @@
    "ts": 1798021289000,
    "cat": "سياسة",
    "country": "أمريكا",
-   "score": 78.46954194444444,
+   "score": 77.57122083333333,
    "verifiedBy": [
     "Egypt Independent",
     "France 24 English",
@@ -6366,8 +6366,8 @@
     "Hellenic Shipping News",
     "Euronews"
    ],
-   "verifiedAt": 1798036894675,
-   "matches": 8,
+   "verifiedAt": 1798038365232,
+   "matches": 7,
    "world": true,
    "realImg": "https://amayei.nyc3.digitaloceanspaces.com/2026/12/c-gettyimages-2311276231_jpg.jpg",
    "realVideo": "",
@@ -6386,7 +6386,7 @@
    },
    "ar": {
     "title": "ترامب يقول \"لا توجد خطة فورية\" لإيران بعد لقائه مع رئيس الوزراء الإسرائيلي الجديد",
-    "summary": "التقى رئيس الوزراء الإسرائيلي الجديد غادي آيزنكوت مع دونالد ترامب يوم الثلاثاء في أول قمة ثنائية له، سعياً إلى إعادة ضبط العلاقات وسط تراجع تاريخي في الدعم الشعبي الأمريكي لإسرائيل. وناقش الزعيمان الحرب الأمريكية على إيران، حيث قال ترامب إنه لا توجد حاجة إلى اتخاذ مزيد من الإجراءات الفورية. في غضون ذلك، حذر آيزنكوت من أن إيران ستدفع ثمنا باهظا لأي هجوم يشمل أسلحة غير تقليدية",
+    "summary": "التقى رئيس الوزراء الإسرائيلي الجديد غادي آيزنكوت مع دونالد ترامب يوم الثلاثاء في أول قمة ثنائية له، سعيا إلى إعادة ضبط العلاقات وسط تراجع تاريخي في الدعم الشعبي الأمريكي لإسرائيل. وناقش الزعيمان الحرب الأمريكية على إيران، حيث قال ترامب إنه لا توجد حاجة إلى اتخاذ مزيد من الإجراءات الفورية. في غضون ذلك، حذر آيزنكوت من أن إيران ستدفع ثمنا باهظا لأي هجوم يشمل أسلحة غير تقليدية",
     "body": "محادثاته يوم الثلاثاء مع غادي آيزنكوت، الذي تولى منصبه منذ 12 يوما فقط، كانت بداية ما يأمل المسؤولون الأمريكيون أن تكون إعادة ضبط في العلاقات الأمريكية مع إسرائيل، التي تدهورت بشدة وسط الحرب مع إيران والحملة الإسرائيلية المستمرة في قطاع غزة. وفيما يتعلق بمجموعة من القضايا – إيران وغزة وسوريا ولبنان والضفة الغربية – يأمل المسؤولون الأمريكيون أن يتمكن آيزنكوت من رسم مسار مختلف عن سلفه، الذي توترت علاقته الوثيقة مع ترامب بسبب نهجه العدواني تجاه المنطقة. وقال ترامب وهو يمسك بيد آيزنكوت ويصافحه لفترة طويلة لمدة 35 ثانية عند مدخل منتجع مارالاغو، وهو عقار ترامب في بالم بيتش: “إنه يبدو كرجل لطيف بالنسبة لي”. \"سمعت أنه صعب أيضًا.\"\nوبعد أكثر من ساعة خلف الأبواب المغلقة، قدم ترامب تقييما إيجابيا مماثلا، حتى عندما أكد قراره بوقف ما يقرب من 4 مليارات دولار من المساعدات لإسرائيل. وقال إنه يعتقد أن آيزنكوت سيصلح العلاقات مع بعض جيران إسرائيل، وفتح الباب أمام إمكانية التطبيع الذي طال انتظاره في العلاقات الإسرائيلية السعودية. قبل ساعات من وصول آيزنكوت إلى مارالاغو، حجز نتنياهو لنفسه لإجراء مقابلة على قناة “فوكس آند فريندز”، على ما يبدو على أمل جذب انتباه ترامب إلى برنامج من المعروف أنه يشاهده بشكل منتظم. وانتقد رئيس الوزراء السابق خليفته ووصفه بالضعيف، وأصدر نفس التحذير الذي سبق أن أعرب عنه لترامب على انفراد بأن إيران تستعد لهجوم وشيك يتطلب تجديدًا فوريًا للحرب. وحذر رئيس الوزراء السابق من أن \"الوقت ينفد\". \"الأجندة الأكثر أهمية هي اتخاذ إجراءات ضد إيران من شأنها أن تساعد في إسقاط هذا النظام\".\nوقال أحد المسؤولين إن ترامب لم يكن يراقب. (وقال الرئيس الأمريكي بعد لقائه مع آيزنكوت إنه “لا توجد خطة فورية” فيما يتعلق بإيران).\nويبدو أن ترامب حول اهتمامه الكامل إلى نظيره الجديد، الذي وصل إلى ويست بالم بيتش صباح الثلاثاء وكان يخطط للعودة إلى إسرائيل بمجرد اختتام اجتماعه مع ترامب. الرئيس الأمريكي دونالد ترامب يحيي رئيس الوزراء الإسرائيلي غادي آيزنكوت في مارالاغو في بالم بيتش، فلوريدا، في 22 كانون الأول/ديسمبر. Saul Loeb/AFP/Getty Images\nوقال ترامب وهو يجلس إلى جانب آيزنكوت في مارالاغو: “لقد سمعت الكثير من الأشياء الرائعة عنه على مر السنين”. \"الناس لديهم احترام كبير له. لدينا نفس الاحترام.\"\nوخلال زيارة عطلة إلى مارالاغو قبل عام، عمل نتنياهو على إقناع ترامب بشن حرب مشتركة ضد إيران. وبعد مرور ما يقرب من عام، لا يزال الصراع دون حل. وأيد آيزنكوت، وهو من الصقور الأمنيين، على نطاق واسع العمليات العسكرية الأمريكية الإسرائيلية المشتركة في إيران لكنه انتقد ما اعتبره افتقارا إلى الاستراتيجية. وعلى عكس نتنياهو، الذي جعل تغيير النظام في إيران “المهمة الوطنية الأكثر أهمية لإسرائيل”، يضع آيزنكوت وقف البرنامج النووي الإيراني في المقام الأول – وهو الهدف الذي يتقاسمه مع ترامب. وكان ترامب قد قال في وقت سابق إن حملة القصف قد تستأنف في إيران في العام الجديد. وأشار هذا الأسبوع إلى وجود أعمال غير مكتملة هناك. لكن بعد اجتماع يوم الثلاثاء، قال إن العمل لن يحدث وشيكًا في إيران، التي أكد أنها تعرضت لأضرار بالغة خلال الحرب الأمريكية الإسرائيلية. وعقب اللقاء، قال آيزنكوت للصحفيين إن موضوع إيران هيمن على المحادثات. وقال آيزنكوت إنه طلب تشكيل فريق استراتيجي أمريكي إسرائيلي مشترك، بقيادة رئيس مجلس الأمن القومي، نيتسان ألون، لتنسيق استمرار الحملة ضد إيران. واعتبر المسؤولون الأميركيون لقاء الثلاثاء بين ترامب وآيزنكوت بمثابة جلسة \"للتعرف عليك\" لرجلين لا تربطهما علاقة عميقة، ولكن لديهما قضايا متعددة يجب عليهما العمل معًا. وقال مسؤول إن ترامب كان يتطلع إلى بناء الثقة مع آيزنكوت والتعرف عليه شخصيا. في البداية، خطط المسؤولون لدعوة آيزنكوت لزيارة البيت الأبيض في الشهر المقبل في أول زيارة له، بحسب ما قاله أشخاص مطلعون على الأمر. وهذا موقع أكثر تقليدية للقاء الحليفين للمرة الأولى. ولكن بعد عدة مكالمات هاتفية ب"
    }
   }
@@ -6404,11 +6404,11 @@
    "ts": 1798021163000,
    "cat": "عربي",
    "country": "لبنان",
-   "score": 69.69183522222222,
+   "score": 69.49422083333333,
    "verifiedBy": [
     "سكاي نيوز عربية"
    ],
-   "verifiedAt": 1798038038441,
+   "verifiedAt": 1798038365233,
    "matches": 1,
    "world": true,
    "realImg": "https://www.skynewsarabia.com/images/v1/2026/12/23/1913128/1200/630/1-1913128.jpeg",
@@ -7267,11 +7267,11 @@
    "ts": 1798020012000,
    "cat": "عربي",
    "country": "",
-   "score": 67.98844633333333,
+   "score": 67.79083194444445,
    "verifiedBy": [
     "الجزيرة نت"
    ],
-   "verifiedAt": 1798038038441,
+   "verifiedAt": 1798038365233,
    "matches": 1,
    "world": false,
    "realImg": "https://www.aljazeera.net/wp-content/uploads/2026/12/84sh6s84y-1798026938.jpg?resize=1920%2C1440",
@@ -7430,12 +7430,12 @@
    "ts": 1798019454000,
    "cat": "سياسة",
    "country": "",
-   "score": 77.34815305555556,
+   "score": 76.44983194444444,
    "verifiedBy": [
     "Egypt Independent",
     "Daily News Egypt"
    ],
-   "verifiedAt": 1798036894675,
+   "verifiedAt": 1798038365232,
    "matches": 2,
    "world": false,
    "realImg": "https://amayei.nyc3.digitaloceanspaces.com/2026/05/1792891.webp",
