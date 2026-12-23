@@ -1,5 +1,45 @@
 [
  {
+  "id": "dd3080d74b",
+  "title": "المرأة اليابانية في مهمة وطنية لإنجاب المزيد من الأطفال",
+  "label": "عالمي، اليابان",
+  "cat": "عالمي",
+  "ts": 1798002067000,
+  "s": {
+   "link": "https://www.nytimes.com/2026/12/23/world/asia/japan-fertility-population.html",
+   "src": "NYT World",
+   "lang": "en",
+   "ts": 1798002067000,
+   "cat": "عالمي",
+   "country": "اليابان",
+   "score": 62.820896166666664,
+   "verifiedBy": [
+    "NYT World"
+   ],
+   "verifiedAt": 1798002367978,
+   "matches": 1,
+   "world": true,
+   "realImg": "",
+   "realVideo": "",
+   "hasRealMedia": false,
+   "imgLicensed": false,
+   "singleSource": true,
+   "breaking": true,
+   "breakingSince": 1798002367978,
+   "numbersRemoved": [],
+   "en": {
+    "title": "The Japanese Women on a Patriotic Mission to Have More Babies",
+    "summary": "With the population in rapid decline, conservative activists want young people to have more children and “preserve Japan’s traditional culture.”",
+    "body": "With the population in rapid decline, conservative activists want young people to have more children and “preserve Japan’s traditional culture.”"
+   },
+   "ar": {
+    "title": "المرأة اليابانية في مهمة وطنية لإنجاب المزيد من الأطفال",
+    "summary": "ومع الانخفاض السريع في عدد السكان، يريد الناشطون المحافظون أن ينجب الشباب المزيد من الأطفال وأن \"يحافظوا على الثقافة اليابانية التقليدية\".",
+    "body": "ومع الانخفاض السريع في عدد السكان، يريد الناشطون المحافظون أن ينجب الشباب المزيد من الأطفال وأن \"يحافظوا على الثقافة اليابانية التقليدية\"."
+   }
+  }
+ },
+ {
   "id": "1eed4044c1",
   "title": "هذه الكثبان الرملية في أبوظبي لا تتحرّك فحسب.. بل تغني أيضًا",
   "label": "عالمي",
@@ -12,11 +52,11 @@
    "ts": 1798001955000,
    "cat": "عالمي",
    "country": "",
-   "score": 60.93678911111111,
+   "score": 60.75245172222222,
    "verifiedBy": [
     "CNN عربي"
    ],
-   "verifiedAt": 1798002065461,
+   "verifiedAt": 1798002367978,
    "matches": 1,
    "world": false,
    "realImg": "https://media.cnn.com/api/v1/images/stellar/prod/353297.jpg?c=16x9&q=w_800,c_fill",
@@ -87,8 +127,48 @@
   }
  },
  {
+  "id": "182a0b3e1e",
+  "title": "ترامب يقول إنه لا عملية فورية ضد إيران ويرجح انسحاب إسرائيل من أراض احتلتها بسوريا",
+  "label": "سياسة، إيران",
+  "cat": "سياسة",
+  "ts": 1798001636000,
+  "s": {
+   "link": "https://www.aa.com.tr/ar/%D8%AF%D9%88%D9%84%D9%8A/%D8%AA%D8%B1%D8%A7%D9%85%D8%A8-%D9%8A%D9%82%D9%88%D9%84-%D8%A5%D9%86%D9%87-%D9%84%D8%A7-%D8%B9%D9%85%D9%84%D9%8A%D8%A9-%D9%81%D9%88%D8%B1%D9%8A%D8%A9-%D8%B6%D8%AF-%D8%A5%D9%8A%D8%B1%D8%A7%D9%86-%D9%88%D9%8A%D8%B1%D8%AC%D8%AD-%D8%A7%D9%86%D8%B3%D8%AD%D8%A7%D8%A8-%D8%A5%D8%B3%D8%B1%D8%A7%D8%A6%D9%8A%D9%84-%D9%85%D9%86-%D8%A3%D8%B1%D8%A7%D8%B6-%D8%A7%D8%AD%D8%AA%D9%84%D8%AA%D9%87%D8%A7-%D8%A8%D8%B3%D9%88%D8%B1%D9%8A%D8%A7/4167965",
+   "src": "الأناضول",
+   "lang": "ar",
+   "ts": 1798001636000,
+   "cat": "سياسة",
+   "country": "إيران",
+   "score": 64.55750727777777,
+   "verifiedBy": [
+    "الأناضول"
+   ],
+   "verifiedAt": 1798002367977,
+   "matches": 1,
+   "world": true,
+   "realImg": "https://web-cdnprod.aa.com.tr/uploads/Contents/2026/12/23/thumbs_b_c_837b5ee3a174e9d5f00c8d047a2959e9.jpg",
+   "realVideo": "",
+   "hasRealMedia": true,
+   "imgLicensed": false,
+   "singleSource": true,
+   "breaking": true,
+   "breakingSince": 1798002367977,
+   "numbersRemoved": [],
+   "ar": {
+    "title": "ترامب يقول إنه لا عملية فورية ضد إيران ويرجح انسحاب إسرائيل من أراض احتلتها بسوريا",
+    "summary": "- وصف آيزنكوت الرئيس الأمريكي بأنه \"أفضل صديق\" لإسرائيل، وقال: \"لقد أجرينا لقاء جيدا جدا\".",
+    "body": "- وصف آيزنكوت الرئيس الأمريكي بأنه \"أفضل صديق\" لإسرائيل، وقال: \"لقد أجرينا لقاء جيدا جدا\".\nقال الرئيس الأمريكي دونالد ترامب، الأربعاء، إنه لا توجد خطة فورية لتنفيذ عملية عسكرية جديدة ضد إيران، مرجحا انسحاب إسرائيل من أراض احتلتها في سوريا عقب سقوط نظام بشار الأسد.\nجاء ذلك خلال أول لقاء له مع رئيس الوزراء الإسرائيلي غادي آيزنكوت، في منتجع مارالاغو بولاية فلوريدا الأمريكية، بحسب قناة الحرة الأمريكية.\nوقال ترامب في تصريحات للصحفيين وإلى جانبه آيزنكوت: \"سوف نرى ما سيحدث. لا توجد خطة فورية (بشأن التعامل مع إيران). نحن لا نسعى لأي شيء فوري. إيران في وضع سيئ جدا\".\nوسبق أن أوضح آيزنكوت أنه لا يرى تغيير النظام الإيراني هدفا واقعيا يمكن تحقيقه من خلال حملة جوية وحدها، معتبرا أن الأولوية تتمثل في معالجة التهديد النووي الإيراني.\nوفي تصريحاته خلال اللقاء، تطرق الرئيس الأمريكي أيضا إلى العلاقات الإسرائيلية السورية، مشيرا إلى أن دمشق عاملت إسرائيل بطريقة \"جيدة جدا\"، مرجحا بأن إسرائيل ستعيد الأراضي التي احتلتها بعد سقوط بشار الأسد إلى سوريا.\nكما ذكّر بأن واشنطن رفعت العقوبات عن دمشق، \"ما منحهم فرصة للتنفس\"، معتبرا أن سوريا تبلي \"بلاء حسنا الآن\".\nوفيما يتعلق بملف غزة، قال ترامب إن كيفية التعامل مع حركة حماس متروكة لآيزنكوت، مضيفا أنه سيدعم قراره بالدخول إلى القطاع ونزع سلاح الحركة الفلسطينية، إذا ما وصل الأمر إلى ذلك.\nوفيما بدا دعما لضيفه الذي تولى الحكم في 10 ديسمبر، تطرق ترامب إلى الوضع الداخلي في إسرائيل، مشيرا إلى أن الاحتجاجات هناك ستهدأ.\nوشهدت إسرائيل مؤخرا موجة احتجاجات نظمها أنصار اليمين الإسرائيلي المتطرف ضد الحكومة الجديدة، فيما سبق أن تعهد رئيس الوزراء الإسرائيلي السابق بنيامين نتنياهو بمواصلة التحرك في الشارع والكنيست حتى إسقاطها.\nمن جانبه، وصف آيزنكوت الرئيس الأمريكي بأنه \"أفضل صديق\" لإسرائيل، معتبرا أنه \"شرف حقيقي أن أكون هنا مع الرئيس ترامب\".\nووجّه رئيس الوزراء الإسرائيلي الشكر لترامب على مساهمته في أمن إسرائيل القومي وازدهارها، قائلا: \"لقد أجرينا لقاء جيدا جدا\".\nوكانت إدارة ترامب قد مضت قدما، قبل أيام، في إجراءات إقرار صفقات أسلحة مقترحة لإسرائيل بقيمة سبعة مليارات دولار.\nومن جهة أخرى، لم ترد معلومات فورية بشأن ما تضمنه اللقاء حول مستقبل المساعدات العسكرية الأمريكية لإسرائيل، التي تبلغ قيمتها 3.8 مليارات دولار سنويا بموجب مذكرة تفاهم.\nوكان ترامب قد أعلن في نوفمبر اتفاقه مع نتنياهو على إنهاء هذا التمويل بنهاية العام الحالي."
+   },
+   "en": {
+    "title": "Trump says there is no immediate operation against Iran and suggests that Israel will likely withdraw from the lands it occupied in Syria",
+    "summary": "Eisenkot described the American president as Israel's \"best friend\" and said: \"We had a very good meeting.\" US President Donald Trump said on Wednesday that there is no immediate plan to carry out a new military operation against Iran, sugg",
+    "body": "Eisenkot described the American president as Israel's \"best friend\" and said: \"We had a very good meeting.\" US President Donald Trump said on Wednesday that there is no immediate plan to carry out a new military operation against Iran, suggesting that Israel will withdraw from lands it occupied in Syria following the fall of Bashar al-Assad's regime. This came during his first meeting with Israeli Prime Minister Gadi Eisenkot, at the Mar-a-Lago resort in the American state of Florida, according to the American Al Hurra channel. Trump said in statements to reporters, with Eisenkot at his side: “We will see what happens. There is no immediate plan (regarding dealing with Iran). We are not seeking anything immediate. Iran is in a very bad situation.” Eisenkot has previously made clear that he does not see changing the Iranian regime as a realistic goal that can be achieved through an air campaign alone, considering that the priority is to address the Iranian nuclear threat. In his statements during the meeting, the American President also touched on Israeli-Syrian relations, noting that Damascus treated Israel in a “very good” manner, suggesting that Israel would return the lands it occupied after the fall of Bashar al-Assad to Syria. He also recalled that Washington lifted sanctions on Damascus, “which gave them a chance to breathe,” considering that Syria is doing “well now.” Regarding the Gaza file, Trump said that how to deal with Hamas is up to Eisenkot, adding that he will support his decision to enter the Gaza Strip and disarm the Palestinian movement, if it comes to that. While appearing to support his guest, who took office on December 10, Trump touched on the internal situation in Israel, indicating that the protests there would calm down. Israel recently witnessed a wave of protests organized by supporters of the Israeli extreme right against the new government, while former Israeli Prime Minister Benjamin Netanyahu previously pledged to continue the movement in the street and the Knesset until its overthrow. For his part, Eisenkot described the US President as Israel's \"best friend,\" considering it \"a true honor to be here with President Trump.\" The Israeli Prime Minister thanked Trump for his contribution to Israel's national security and prosperity, saying: \"We had a very good meeting.\" A few days ago, the Trump administration moved forward with procedures to approve proposed arms deals to Israel worth seven billion dollars. On the other hand, there was no immediate information about what the meeting included about the future of US military aid to Israel, which amounts to $3.8 billion annually according to a memorandum of understanding. In November, Trump announced his agreement with Netanyahu to end this funding by the end of this year."
+   }
+  }
+ },
+ {
   "id": "50cbb5778e",
-  "title": "مقتل ثمانية أشخاص على الأقل بينهم أطفال في ضربات باكستانية شرق أفغانستان",
+  "title": "ضربات باكستانية على شرق أفغانستان توقع قتلى بينهم أطفال",
   "label": "عربي، باكستان",
   "cat": "عربي",
   "ts": 1798001622000,
@@ -99,11 +179,11 @@
    "ts": 1798001622000,
    "cat": "عربي",
    "country": "باكستان",
-   "score": 59.73328911111111,
+   "score": 59.54895172222222,
    "verifiedBy": [
     "فرانس 24 عربي"
    ],
-   "verifiedAt": 1798002065461,
+   "verifiedAt": 1798002367978,
    "matches": 1,
    "world": true,
    "realImg": "https://s.france24.com/media/display/24b2147c-f2cb-11f1-85f9-dbc46eed09f8/w:1280/p:16x9/pakistan-afghanistan-1.jpg",
@@ -118,12 +198,12 @@
     "20"
    ],
    "ar": {
-    "title": "مقتل ثمانية أشخاص على الأقل بينهم أطفال في ضربات باكستانية شرق أفغانستان",
+    "title": "ضربات باكستانية على شرق أفغانستان توقع قتلى بينهم أطفال",
     "summary": "وسط تصاعد التوتر بين باكستان وأفغانستان، أسفرت ضربات باكستانية استهدفت منزلا تقيم فيه ثلاث عائلات بولاية باكتيكا شرقي أفغانستان عن مقتل ثمانية أشخاص على الأقل، وفق أحد السكان. وأعلنت حكومة طالبان مقتل مدنيا وإصابة آخرين، معظم القتلى من النساء والأطفال",
     "body": "وسط تصاعد التوتر بين باكستان وأفغانستان، أسفرت ضربات باكستانية استهدفت منزلا تقيم فيه ثلاث عائلات بولاية باكتيكا شرقي أفغانستان عن مقتل ثمانية أشخاص على الأقل، وفق أحد السكان. وأعلنت حكومة طالبان مقتل 12 مدنيا وإصابة 20 آخرين، معظم القتلى من النساء والأطفال.\nإعداد: فرانس24 قُتل ثمانية أشخاص على الأقل، بينهم أطفال، في ضربات باكستانية استهدفت شرق أفغانستان ليل الثلاثاء الأربعاء، وفق ما أفاد أحد السكان ومسؤولون في حركة طالبان، وسط استمرار التوتر بين البلدين وتبادل الاتهامات بشأن الهجمات المسلحة.\nواستهدفت الضربات منطقة بارمال في ولاية باكتيكا الجبلية، حيث أفاد أحد السكان بأن القصف طال منزلا تقيم فيه ثلاث عائلات، مشيرا إلى مقتل ثمانية أشخاص.\nفي المقابل، أعلنت حكومة طالبان حصيلة أعلى، إذ قال نائب المتحدث باسمها حمد الله فطرت، في منشور على منصة إكس، إن \"12 مدنيا استشهدوا في هذه الجريمة النكراء ضد الإنسانية، غالبيتهم من النساء والأطفال\"، مشيرا إلى إصابة 20 مدنيا آخرين.\nمن جهته، تحدث المتحدث باسم حاكم ولاية باكتيكا حافظ مايوند عن مقتل تسعة أشخاص، موضحا أن من بينهم \"أربع أو خمس فتيات وفتيين\".\nوتأتي هذه التطورات في ظل تصاعد التوتر بين إسلام أباد وكابول، بعدما شنت باكستان هجمات متكررة داخل الأراضي الأفغانية خلال الأشهر الأخيرة.\nوتتهم إسلام أباد حكومة طالبان بدعم مسلحين نفذوا هجمات داخل باكستان أسفرت عن مقتل مئات الأشخاص، فيما تنفي السلطات الأفغانية هذه الاتهامات.\nوكانت باكستان قد نفذت في وقت سابق من كانون الأول/ديسمبر هجوما في جنوب غرب أفغانستان، قالت سلطات طالبان إنه أدى إلى مقتل ثلاثة من عناصر قوات الأمن.\nوفي المقابل، أعلنت إسلام أباد مقتل 36 شخصا على الأقل في ذلك الهجوم، مؤكدة أنهم كانوا على صلة بهجوم وقع داخل باكستان .\nالصفحة غير متوفرة المحتوى الذي تريدون تصفحه لم يعد في الخدمة أو غير متوفر حاليا."
    },
    "en": {
-    "title": "At least eight people, including children, were killed in Pakistani strikes in eastern Afghanistan",
+    "title": "Pakistani strikes on eastern Afghanistan cause deaths, including children",
     "summary": "Amid escalating tensions between Pakistan and Afghanistan, Pakistani strikes targeted a house where three families resided in Paktika Province, eastern Afghanistan, killing at least eight people, according to a resident. The Taliban government announced the killing of a civilian and the injury of others, most of the dead being women and children",
     "body": "Amid escalating tensions between Pakistan and Afghanistan, Pakistani strikes targeted a house where three families resided in Paktika Province, eastern Afghanistan, killing at least eight people, according to a resident. The Taliban government announced that 12 civilians were killed and 20 others wounded, most of the dead were women and children. Prepared by: France 24 At least eight people, including children, were killed in Pakistani strikes targeting eastern Afghanistan on Tuesday night, according to a resident and Taliban officials, amid continuing tension between the two countries and the exchange of accusations over armed attacks. The strikes targeted the Barmal area in the mountainous state of Paktika, where a resident reported that the bombing hit a house in which three families lived, noting that eight people were killed. On the other hand, the Taliban government announced a higher toll, as its deputy spokesman, Hamdullah Fitrat, said in a post on the For his part, spokesman for the governor of Paktika state, Hafiz Maywand, spoke about the killing of nine people, explaining that among them were \"four or five girls and two boys.\" These developments come in light of escalating tension between Islamabad and Kabul, after Pakistan launched repeated attacks inside Afghan territory in recent months. Islamabad accuses the Taliban government of supporting militants who carried out attacks inside Pakistan that killed hundreds of people, while the Afghan authorities deny these accusations. Earlier in December, Pakistan carried out an attack in southwestern Afghanistan, which Taliban authorities said led to the killing of three members of the security forces. On the other hand, Islamabad announced that at least 36 people were killed in that attack, confirming that they were linked to an attack that occurred inside Pakistan. The page is not available. The content you want to browse is no longer in service or is currently unavailable."
    }
@@ -142,11 +222,11 @@
    "ts": 1798001450000,
    "cat": "صحة",
    "country": "",
-   "score": 78.62817799999999,
+   "score": 78.44384061111111,
    "verifiedBy": [
     "CNN عربي"
    ],
-   "verifiedAt": 1798002065459,
+   "verifiedAt": 1798002367976,
    "matches": 1,
    "world": false,
    "realImg": "https://cnn-arabic-images.cnn.io/cloudinary/image/upload/x_0,y_631,w_6016,h_3384,c_crop/w_1920,h_1008,c_fill,q_auto,g_center/t_cnnarabic_watermark_logo_v5/cnnarabic/2026/12/23/images/353425.jpg",
@@ -182,12 +262,12 @@
    "ts": 1798000972000,
    "cat": "سياسة",
    "country": "إسرائيل",
-   "score": 65.3360668888889,
+   "score": 65.1517295,
    "verifiedBy": [
     "القدس العربي",
     "سكاي نيوز عربية"
    ],
-   "verifiedAt": 1798002065460,
+   "verifiedAt": 1798002367977,
    "matches": 2,
    "world": true,
    "realImg": "https://www.alquds.co.uk/wp-content/uploads/2026/12/20261222235046afpp-afp_e39p4dl.h.jpg",
@@ -226,12 +306,12 @@
    "ts": 1798000912000,
    "cat": "سياسة",
    "country": "",
-   "score": 65.8451963888889,
+   "score": 65.11506283333333,
    "verifiedBy": [
     "القدس العربي دولي",
     "الجزيرة نت"
    ],
-   "verifiedAt": 1798001192928,
+   "verifiedAt": 1798002367977,
    "matches": 2,
    "world": false,
    "realImg": "https://cdn.alquds.com/uploads/2eb1625363ecabe4d11702fe5a8b4907.jpg",
@@ -296,6 +376,48 @@
   }
  },
  {
+  "id": "fbcd63e898",
+  "title": "رجل بريطاني يُصور وهو يهدد \"بالذهاب إلى المسجد والقتل\"",
+  "label": "سياسة",
+  "cat": "سياسة",
+  "ts": 1798000698000,
+  "s": {
+   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/23/uk-man-filmed-threatening-to-go-to-mosque-and?traffic_source=rss",
+   "src": "Al Jazeera English",
+   "lang": "en",
+   "ts": 1798000698000,
+   "cat": "سياسة",
+   "country": "",
+   "score": 68.98428505555555,
+   "verifiedBy": [
+    "Al Jazeera English"
+   ],
+   "verifiedAt": 1798002367977,
+   "matches": 1,
+   "world": false,
+   "realImg": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1798000685.jpg?resize=1920%2C1080&amp;quality=80",
+   "realVideo": "",
+   "hasRealMedia": true,
+   "imgLicensed": false,
+   "singleSource": true,
+   "breaking": true,
+   "breakingSince": 1798002367977,
+   "numbersRemoved": [
+    "41"
+   ],
+   "en": {
+    "title": "UK man filmed threatening to ‘go to mosque and kill’",
+    "summary": "UK police have arrested a -year-old man after he was filmed threatening to ‘go to a mosque and kill as many as I can’",
+    "body": "UK police have arrested a 41-year-old man after he was filmed threatening to ‘go to a mosque and kill as many as I can’. The man made the threat while protesting a pro-refugee rally in the city of Northampton. He remains in police custody."
+   },
+   "ar": {
+    "title": "رجل بريطاني يُصور وهو يهدد \"بالذهاب إلى المسجد والقتل\"",
+    "summary": "ألقت شرطة المملكة المتحدة القبض على رجل يبلغ من العمر عامًا بعد أن تم تصويره وهو يهدد \"بالذهاب إلى المسجد وقتل أكبر عدد ممكن من الأشخاص\"",
+    "body": "ألقت الشرطة البريطانية القبض على رجل يبلغ من العمر 41 عامًا بعد أن تم تصويره وهو يهدد \"بالذهاب إلى المسجد وقتل أكبر عدد ممكن من الأشخاص\". ووجه الرجل هذا التهديد أثناء احتجاجه على مسيرة مؤيدة للاجئين في مدينة نورثهامبتون. ولا يزال رهن الاحتجاز لدى الشرطة."
+   }
+  }
+ },
+ {
   "id": "de184dc59a",
   "title": "وفاة كلينت إيستوود عن عمر يناهز 96 عاماً",
   "label": "فن",
@@ -308,14 +430,14 @@
    "ts": 1798000454000,
    "cat": "فن",
    "country": "",
-   "score": 61.019511333333334,
+   "score": 60.83517394444444,
    "verifiedBy": [
     "Al Jazeera English",
     "DW English",
     "Gulf News",
     "France 24 English"
    ],
-   "verifiedAt": 1798002065461,
+   "verifiedAt": 1798002367978,
    "matches": 5,
    "world": false,
    "realImg": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1798000410.jpg?resize=1893%2C1080&amp;quality=80",
@@ -351,11 +473,11 @@
    "ts": 1798000280000,
    "cat": "عربي",
    "country": "أمريكا",
-   "score": 59.913178,
+   "score": 59.72884061111111,
    "verifiedBy": [
     "CNN عربي"
    ],
-   "verifiedAt": 1798002065461,
+   "verifiedAt": 1798002367978,
    "matches": 1,
    "world": true,
    "realImg": "https://media.cnn.com/api/v1/images/stellar/prod/353420.jpg?c=16x9&q=w_800,c_fill",
@@ -391,13 +513,13 @@
    "ts": 1798000239000,
    "cat": "سياسة",
    "country": "",
-   "score": 65.88812244444443,
+   "score": 65.70378505555556,
    "verifiedBy": [
     "CNN عربي",
     "الشرق الأوسط",
     "سكاي نيوز عربية"
    ],
-   "verifiedAt": 1798002065460,
+   "verifiedAt": 1798002367977,
    "matches": 4,
    "world": false,
    "realImg": "https://media.cnn.com/api/v1/images/stellar/prod/353421.jpg?c=16x9&q=w_800,c_fill",
@@ -474,12 +596,12 @@
    "ts": 1797999598000,
    "cat": "اقتصاد",
    "country": "",
-   "score": 64.49640022222222,
+   "score": 64.31206283333333,
    "verifiedBy": [
     "القدس العربي",
     "الشرق الأوسط"
    ],
-   "verifiedAt": 1798002065460,
+   "verifiedAt": 1798002367977,
    "matches": 4,
    "world": false,
    "realImg": "https://www.alquds.co.uk/wp-content/uploads/2026/12/20260723131559reu-dollar-3.jpg",
@@ -558,11 +680,11 @@
    "ts": 1797999127000,
    "cat": "عالمي",
    "country": "",
-   "score": 60.20856688888889,
+   "score": 60.0242295,
    "verifiedBy": [
     "سكاي نيوز عربية"
    ],
-   "verifiedAt": 1798002065461,
+   "verifiedAt": 1798002367978,
    "matches": 2,
    "world": false,
    "realImg": "https://www.skynewsarabia.com/images/v1/2023/07/04/1634357/1200/630/1-1634357.jpg",
@@ -852,12 +974,12 @@
    "ts": 1797996569000,
    "cat": "عربي",
    "country": "",
-   "score": 70.64534466666666,
+   "score": 70.46100727777778,
    "verifiedBy": [
     "Gulf News",
     "Egyptian Gazette"
    ],
-   "verifiedAt": 1798002065460,
+   "verifiedAt": 1798002367977,
    "matches": 2,
    "world": false,
    "realImg": "https://media.assettype.com/gulfnews%2F2026-12-23%2Fwc2rngzx%2FCairo-Airport.webp?w=1200&amp;ar=40%3A21&amp;auto=format%2Ccompress&amp;ogImage=true&amp;mode=crop&amp;enlarge=true&amp;overlay=false&amp;overlay_position=bottom&amp;overlay_width=100",
@@ -893,11 +1015,11 @@
    "ts": 1797996065000,
    "cat": "سياسة",
    "country": "إسرائيل",
-   "score": 62.33734466666667,
+   "score": 62.153007277777775,
    "verifiedBy": [
     "الشرق الأوسط"
    ],
-   "verifiedAt": 1798002065461,
+   "verifiedAt": 1798002367978,
    "matches": 1,
    "world": true,
    "realImg": "https://static.srpcdigital.com/styles/1200x600/public/2026-12/1921953_0.jpeg.webp?VersionId=1zW.6UqqawFVdbSTmItjNQCMADfU3ipA",
@@ -933,12 +1055,12 @@
    "ts": 1797995795000,
    "cat": "عربي",
    "country": "إيران",
-   "score": 58.72084972222222,
+   "score": 55.988007277777776,
    "verifiedBy": [
     "الشرق الأوسط",
     "سكاي نيوز عربية"
    ],
-   "verifiedAt": 1797997906268,
+   "verifiedAt": 1798002367979,
    "matches": 2,
    "world": true,
    "realImg": "https://static.srpcdigital.com/styles/1200x600/public/2026-12/1921952_0.jpeg.webp?VersionId=9RUR0gbufDwfzYIF0zvb35w._XtFID7G",
@@ -1014,11 +1136,11 @@
    "ts": 1797995428000,
    "cat": "سياسة",
    "country": "أمريكا",
-   "score": 61.94806688888889,
+   "score": 61.7637295,
    "verifiedBy": [
     "الشرق الأوسط"
    ],
-   "verifiedAt": 1798002065461,
+   "verifiedAt": 1798002367978,
    "matches": 1,
    "world": true,
    "realImg": "https://static.srpcdigital.com/styles/1200x600/public/2026-12/1921951_0.jpeg.webp?VersionId=6q4wPwI.QOXdZWZ3tVQFeB1N8N73r6pT",
@@ -1054,12 +1176,12 @@
    "ts": 1797995410000,
    "cat": "تكنولوجيا",
    "country": "إيران",
-   "score": 51.937066888888886,
+   "score": 51.7527295,
    "verifiedBy": [
     "Gulf News",
     "NYT World"
    ],
-   "verifiedAt": 1798002065462,
+   "verifiedAt": 1798002367979,
    "matches": 2,
    "world": true,
    "realImg": "https://media.assettype.com/gulfnews%2F2026-12-03%2Fe1vchq53%2Fnvidai.jpg?w=1200&amp;ar=40%3A21&amp;auto=format%2Ccompress&amp;ogImage=true&amp;mode=crop&amp;enlarge=true&amp;overlay=false&amp;overlay_position=bottom&amp;overlay_width=100",
@@ -1219,11 +1341,11 @@
    "ts": 1797994523000,
    "cat": "تكنولوجيا",
    "country": "",
-   "score": 59.395011333333336,
+   "score": 59.210673944444444,
    "verifiedBy": [
     "Al Jazeera English"
    ],
-   "verifiedAt": 1798002065461,
+   "verifiedAt": 1798002367978,
    "matches": 1,
    "world": false,
    "realImg": "https://www.aljazeera.com/wp-content/uploads/2026/12/AP26323662108468-1-1797986052_e17b39-1797992793.jpg?resize=1200%2C630&amp;quality=80",
@@ -1259,13 +1381,13 @@
    "ts": 1797994100000,
    "cat": "سياسة",
    "country": "أمريكا",
-   "score": 61.13651133333333,
+   "score": 60.952173944444446,
    "verifiedBy": [
     "الشرق الأوسط",
     "القدس العربي",
     "القدس العربي دولي"
    ],
-   "verifiedAt": 1798002065461,
+   "verifiedAt": 1798002367978,
    "matches": 4,
    "world": true,
    "realImg": "https://static.srpcdigital.com/styles/1200x600/public/2026-12/1921946.jpeg.webp?VersionId=3HU9505CKFqZfkQgykyPcZ.ns666szyd",
@@ -1301,12 +1423,12 @@
    "ts": 1797993769000,
    "cat": "سياسة",
    "country": "أمريكا",
-   "score": 60.93423355555556,
+   "score": 60.749896166666666,
    "verifiedBy": [
     "القدس العربي",
     "الشرق الأوسط"
    ],
-   "verifiedAt": 1798002065461,
+   "verifiedAt": 1798002367978,
    "matches": 2,
    "world": true,
    "realImg": "https://www.alquds.co.uk/wp-content/uploads/2026/12/5-730x438-1.jpg",
@@ -1342,12 +1464,12 @@
    "ts": 1797993226000,
    "cat": "رياضة",
    "country": "",
-   "score": 38.60240022222222,
+   "score": 38.41806283333333,
    "verifiedBy": [
     "القدس العربي دولي",
     "الجزيرة نت"
    ],
-   "verifiedAt": 1798002065463,
+   "verifiedAt": 1798002367981,
    "matches": 2,
    "world": false,
    "realImg": "https://cdn.alquds.com/uploads/1aa0d07ebad44437e026a25323b3398f.jpg",
@@ -1387,11 +1509,11 @@
    "ts": 1797993182000,
    "cat": "سياسة",
    "country": "الهند",
-   "score": 63.57551133333333,
+   "score": 63.391173944444446,
    "verifiedBy": [
     "NYT World"
    ],
-   "verifiedAt": 1798002065460,
+   "verifiedAt": 1798002367977,
    "matches": 1,
    "world": true,
    "realImg": "",
@@ -1469,12 +1591,12 @@
    "ts": 1797992544000,
    "cat": "سياسة",
    "country": "أمريكا",
-   "score": 62.18562244444445,
+   "score": 62.001285055555556,
    "verifiedBy": [
     "France 24 English",
     "Euronews"
    ],
-   "verifiedAt": 1798002065461,
+   "verifiedAt": 1798002367978,
    "matches": 2,
    "world": true,
    "realImg": "https://s.france24.com/media/display/438e3526-fe72-11f1-a31a-dda51d11c6f2/w:1280/p:16x9/AP26301648763243.jpg",
@@ -1510,13 +1632,13 @@
    "ts": 1797992444000,
    "cat": "عربي",
    "country": "إيران",
-   "score": 57.309579,
+   "score": 56.940173944444446,
    "verifiedBy": [
     "BBC عربي",
     "CNN عربي",
     "فرانس 24 عربي"
    ],
-   "verifiedAt": 1798001764209,
+   "verifiedAt": 1798002367978,
    "matches": 6,
    "world": true,
    "realImg": "https://ichef.bbci.co.uk/news/1200/branded_arabic/8013/live/2b212fe0-fe75-11f1-b47d-9fa1cadb0892.jpg",
@@ -1593,12 +1715,12 @@
    "ts": 1797991502000,
    "cat": "تكنولوجيا",
    "country": "إيران",
-   "score": 53.54884466666667,
+   "score": 53.364507277777776,
    "verifiedBy": [
     "القدس العربي دولي",
     "الجزيرة نت"
    ],
-   "verifiedAt": 1798002065462,
+   "verifiedAt": 1798002367979,
    "matches": 2,
    "world": true,
    "realImg": "https://cdn.alquds.com/uploads/f7aeb434ec5a88eb8aa90e1e6f479575.jpg",
@@ -1677,11 +1799,11 @@
    "ts": 1797990847000,
    "cat": "عالمي",
    "country": "",
-   "score": 55.14856688888889,
+   "score": 54.9642295,
    "verifiedBy": [
     "France 24 English"
    ],
-   "verifiedAt": 1798002065461,
+   "verifiedAt": 1798002367979,
    "matches": 1,
    "world": false,
    "realImg": "https://s.france24.com/media/display/8a2c52d4-fe4e-11f1-afdf-c96e65c7c051/w:1280/p:16x9/1869f64c43500a73a3b402c2784a3557b4c0c2e6.jpg",
@@ -1720,11 +1842,11 @@
    "ts": 1797990838000,
    "cat": "اقتصاد",
    "country": "",
-   "score": 79.32813455555555,
+   "score": 78.9587295,
    "verifiedBy": [
     "سكاي نيوز عربية"
    ],
-   "verifiedAt": 1798001764208,
+   "verifiedAt": 1798002367976,
    "matches": 1,
    "world": false,
    "realImg": "https://www.skynewsarabia.com/images/v1/2026/12/23/1913019/1200/630/1-1913019.jpg",
@@ -1733,7 +1855,7 @@
    "imgLicensed": false,
    "singleSource": true,
    "breaking": true,
-   "breakingSince": 1798000573866,
+   "breakingSince": 1798002367975,
    "numbersRemoved": [
     "30"
    ],
@@ -1969,11 +2091,11 @@
    "ts": 1797988346000,
    "cat": "اقتصاد",
    "country": "العراق",
-   "score": 58.620177999999996,
+   "score": 58.43584061111111,
    "verifiedBy": [
     "الجزيرة نت"
    ],
-   "verifiedAt": 1798002065461,
+   "verifiedAt": 1798002367978,
    "matches": 1,
    "world": true,
    "realImg": "https://www.aljazeera.net/wp-content/uploads/2026/12/reuters_6b2410ca-1797525706.jpg?resize=1200%2C675",
@@ -2137,11 +2259,11 @@
    "ts": 1797986008000,
    "cat": "رياضة",
    "country": "",
-   "score": 38.19140022222222,
+   "score": 38.007062833333336,
    "verifiedBy": [
     "Al Jazeera English"
    ],
-   "verifiedAt": 1798002065463,
+   "verifiedAt": 1798002367981,
    "matches": 1,
    "world": false,
    "realImg": "https://www.aljazeera.com/wp-content/uploads/2026/10/2018-05-10T201735Z_1742953727_RC1198B7E170_RTRMADP_3_ARGENTINA-IMF-1792651017.jpg?resize=1920%2C1440",
@@ -2340,11 +2462,11 @@
    "ts": 1797984573000,
    "cat": "تكنولوجيا",
    "country": "إيران",
-   "score": 51.31445577777778,
+   "score": 51.13011838888889,
    "verifiedBy": [
     "سكاي نيوز عربية"
    ],
-   "verifiedAt": 1798002065462,
+   "verifiedAt": 1798002367979,
    "matches": 1,
    "world": true,
    "realImg": "https://www.skynewsarabia.com/images/v1/2026/12/23/1913013/1200/630/1-1913013.jpg",
@@ -2501,13 +2623,13 @@
    "ts": 1797983880000,
    "cat": "رياضة",
    "country": "الجزائر",
-   "score": 32.890955777777776,
+   "score": 32.706618388888884,
    "verifiedBy": [
     "القدس العربي دولي",
     "الأناضول",
     "الجزيرة نت"
    ],
-   "verifiedAt": 1798002065463,
+   "verifiedAt": 1798002367981,
    "matches": 3,
    "world": true,
    "realImg": "https://cdn.alquds.com/uploads/2b887b493a030eeacf2d04f72bc019bc.jpg",
@@ -2833,11 +2955,11 @@
    "ts": 1797981692000,
    "cat": "سياسة",
    "country": "إسرائيل",
-   "score": 56.55384466666666,
+   "score": 56.36950727777778,
    "verifiedBy": [
     "NYT World"
    ],
-   "verifiedAt": 1798002065461,
+   "verifiedAt": 1798002367979,
    "matches": 1,
    "world": true,
    "realImg": "",
@@ -3574,7 +3696,7 @@
    "ts": 1797977754000,
    "cat": "سياسة",
    "country": "إيران",
-   "score": 71.1472891111111,
+   "score": 70.96295172222221,
    "verifiedBy": [
     "Egyptian Gazette",
     "Euronews",
@@ -3584,7 +3706,7 @@
     "BBC World",
     "Daily News Egypt"
    ],
-   "verifiedAt": 1798002065460,
+   "verifiedAt": 1798002367977,
    "matches": 10,
    "world": true,
    "realImg": "https://egyptian-gazette.com/wp-content/uploads/2026/12/PHOTO-2026-12-23-00-18-50.webp",
@@ -4230,12 +4352,12 @@
    "ts": 1797975684000,
    "cat": "سياسة",
    "country": "لبنان",
-   "score": 69.8822891111111,
+   "score": 69.69795172222223,
    "verifiedBy": [
     "Egyptian Gazette",
     "Al Jazeera English"
    ],
-   "verifiedAt": 1798002065460,
+   "verifiedAt": 1798002367977,
    "matches": 2,
    "world": true,
    "realImg": "https://egyptian-gazette.com/wp-content/uploads/2026/12/PHOTO-2026-12-22-23-40-24.webp",
@@ -4352,13 +4474,13 @@
    "ts": 1797975006000,
    "cat": "سياسة",
    "country": "أمريكا",
-   "score": 69.46795577777777,
+   "score": 69.2836183888889,
    "verifiedBy": [
     "Egyptian Gazette",
     "BBC World",
     "Euronews"
    ],
-   "verifiedAt": 1798002065460,
+   "verifiedAt": 1798002367977,
    "matches": 3,
    "world": true,
    "realImg": "https://egyptian-gazette.com/wp-content/uploads/2026/12/images-31.webp",
@@ -4476,12 +4598,12 @@
    "ts": 1797974626000,
    "cat": "سياسة",
    "country": "",
-   "score": 69.23573355555556,
+   "score": 69.05139616666666,
    "verifiedBy": [
     "Egyptian Gazette",
     "Al Jazeera English"
    ],
-   "verifiedAt": 1798002065460,
+   "verifiedAt": 1798002367977,
    "matches": 2,
    "world": false,
    "realImg": "https://egyptian-gazette.com/wp-content/uploads/2026/12/PHOTO-2026-12-22-23-20-11.webp",
@@ -5175,12 +5297,12 @@
    "ts": 1797972460000,
    "cat": "اقتصاد",
    "country": "",
-   "score": 48.91206688888889,
+   "score": 48.727729499999995,
    "verifiedBy": [
     "الجزيرة نت",
     "الشرق الأوسط"
    ],
-   "verifiedAt": 1798002065462,
+   "verifiedAt": 1798002367980,
    "matches": 2,
    "world": false,
    "realImg": "https://www.aljazeera.net/wp-content/uploads/2026/10/doc-d3qn9wf-1793382286.jpg?resize=1920%2C1440",
@@ -7161,12 +7283,12 @@
    "ts": 1797964800000,
    "cat": "عربي",
    "country": "ألمانيا",
-   "score": 56.23095577777778,
+   "score": 56.04661838888889,
    "verifiedBy": [
     "DW عربية",
     "الشرق الأوسط"
    ],
-   "verifiedAt": 1798002065461,
+   "verifiedAt": 1798002367979,
    "matches": 2,
    "world": true,
    "realImg": "",
@@ -8964,127 +9086,6 @@
     "title": "Maradona's doctor was sentenced to years in prison for his conviction in the case of his death",
     "summary": "A years-long prison sentence was issued, Tuesday, against Diego Armando Maradona's doctor, after he was found guilty of criminal responsibility for the crime of ordinary murder with possible premeditation, against the backdrop of the Argentine legend's death in 2017.",
     "body": "Copy link Share Post to Agostina Kosachov, sentenced to 9 years in prison on the same charges. The sentences issued in these cases also included medical coordinator Nancy Forlini, who was sentenced to eight years in prison, and psychologist Carlos Diaz, who was sentenced to four years in prison. At the same time, a three-year suspended prison sentence was issued against the nursing supervisor, Mariano Perrone, and the nurse, Ricardo Almiron, on charges of manslaughter. As for the seventh accused, doctor Pedro de Spain, the court had acquitted him in a previous session. Maradona's death on 25 November 2020 sparked an investigation in which the decisions and circumstances surrounding his medical care during his final days were subject to intense scrutiny. Maradona's death occurred while he was receiving home medical care in a closed residential complex in the province of Buenos Aires. Two weeks earlier, the former football star had undergone surgery to treat a subdural hematoma in his brain. He died as a result of heart failure. The judicial investigation sought to uncover the circumstances of the period between his surgery and his death, and whether those responsible for his care had acted appropriately. A new trial began in April of this year, after the initial procedures were invalidated in May 2025. The judicial proceedings centered on the care that Maradona received, the decisions taken by members of his medical team, and possible criminal liability for his death. Maradona was born into a humble family in Buenos Aires, and reached legendary status after leading the Argentine national team to win the World Cup in 1986 in Mexico."
-   }
-  }
- },
- {
-  "id": "300f765aed",
-  "title": "الجيش المصري يهنئ صدام حفتر لتوليه منصب القائد العام لـ\"الجيش الوطني الليبي\"",
-  "label": "عربي، ليبيا",
-  "cat": "عربي",
-  "ts": 1797959321000,
-  "s": {
-   "link": "https://arabic.cnn.com/middle-east/article/2026/12/22/the-egyptian-army-congratulates-saddam-hafta-commander-in-chief-libyan-army",
-   "src": "CNN عربي",
-   "lang": "ar",
-   "ts": 1797959321000,
-   "cat": "عربي",
-   "country": "ليبيا",
-   "score": 54.163972666666666,
-   "verifiedBy": [
-    "CNN عربي",
-    "الشرق الأوسط"
-   ],
-   "verifiedAt": 1797999974198,
-   "matches": 2,
-   "world": true,
-   "realImg": "https://media.cnn.com/api/v1/images/stellar/prod/353408.jpg?c=16x9&q=w_800,c_fill",
-   "realVideo": "",
-   "hasRealMedia": true,
-   "imgLicensed": false,
-   "singleSource": false,
-   "breaking": false,
-   "breakingSince": 0,
-   "numbersRemoved": [],
-   "ar": {
-    "title": "الجيش المصري يهنئ صدام حفتر لتوليه منصب القائد العام لـ\"الجيش الوطني الليبي\"",
-    "summary": "صوّت مجلس النواب الليبي في جلسة مغلقة، أمس، على تكليف صدام حفتر قائداً عاماً لـ«الجيش الوطني»، خلفاً لوالده المشير خليفة حفتر، وإلغاء منصب نائب القائد العام.",
-    "body": "Copy link شارك Post to X Post to Facebook بريد إلكتروني تم نسخ الرابط ( CNN )-- هنأ الجيش المصري، الثلاثاء، الفريق صدام حفتر بتوليه منصب القائد العام للقوات في شرق ليبيا (الجيش الوطني) ، خلفاً لوالده المشير خليفة حفتر.\nوأعرب بيان للقوات المسلحة المصرية عن \"أصدق تمنياتها له بالتوفيق والسداد في الاضطلاع بمهامه ومسؤولياته\".\nوأكد البيان تقدير الجيش المصري لعمق العلاقات التاريخية والروابط الأخوية التي تجمع مصر وليبيا، وحرصها على استمرار علاقات التعاون والتنسيق بين البلدين الشقيقين، بما يدعم المصالح المشتركة ويسهم في ترسيخ دعائم الأمن والاستقرار في المنطقة\".\nوأجرى صدام حفتر زيارة إلى مصر، الأربعاء الماضي، أي قبل أيام من صدور قرار تسميته قائداً لـ\"الجيش الوطني\"، الاثنين، من جانب مجلس النواب الليبي، الاثنين.\nوكانت زيارة صدام إلى القاهرة هي الثالثة في غضون شهرين. وفي زيارته الأخيرة، عقد مباحثات مع رئيس جهاز المخابرات العامة المصرية اللواء حسن رشاد.\nوقال صدام إن اللقاء \"عكس مجددًا رسوخ الموقف المصري في مساندة الثوابت الوطنية الليبية، وفي مقدمتها وحدة البلاد وسيادتها واستقرارها، وضرورة توحيد مؤسسات الدولة وإنهاء حالة الانقسام\"."
-   },
-   "en": {
-    "title": "The Egyptian Army congratulates Saddam Haftar on assuming the position of Commander-in-Chief of the “Libyan National Army”",
-    "summary": "The Libyan House of Representatives voted in a closed session yesterday to appoint Saddam Haftar as Commander-in-Chief of the National Army, succeeding his father, Field Marshal Khalifa Haftar, and to abolish the position of Deputy Commander-in-Chief.",
-    "body": "Copy link Share Post to A statement by the Egyptian Armed Forces expressed its \"sincere wishes for him for success in carrying out his duties and responsibilities.\" The statement affirmed the Egyptian Army’s appreciation for the depth of the historical relations and fraternal ties that bring Egypt and Libya together, and its keenness to continue relations of cooperation and coordination between the two brotherly countries, in a way that supports common interests and contributes to consolidating the foundations of security and stability in the region. Saddam Haftar visited Egypt last Wednesday, days before the Libyan House of Representatives issued a decision naming him commander of the National Army on Monday. Saddam's visit to Cairo was the third within two months. During his last visit, he held discussions with the head of the Egyptian General Intelligence Service, Major General Hassan Rashad. Saddam said that the meeting \"reflected once again the firmness of the Egyptian position in supporting Libyan national constants, foremost of which is the country's unity, sovereignty and stability, and the necessity of unifying state institutions and ending the state of division.\""
-   }
-  }
- },
- {
-  "id": "9d35cf227a",
-  "title": "وزير خارجية السودان يبحث مع لافروف تعزيز العلاقات وتطوير التعاون",
-  "label": "سياسة، السودان",
-  "cat": "سياسة",
-  "ts": 1797959160000,
-  "s": {
-   "link": "https://www.aa.com.tr/ar/%D8%A7%D9%84%D8%AF%D9%88%D9%84-%D8%A7%D9%84%D8%B9%D8%B1%D8%A8%D9%8A%D8%A9/%D9%88%D8%B2%D9%8A%D8%B1-%D8%AE%D8%A7%D8%B1%D8%AC%D9%8A%D8%A9-%D8%A7%D9%84%D8%B3%D9%88%D8%AF%D8%A7%D9%86-%D9%8A%D8%A8%D8%AD%D8%AB-%D9%85%D8%B9-%D9%84%D8%A7%D9%81%D8%B1%D9%88%D9%81-%D8%AA%D8%B9%D8%B2%D9%8A%D8%B2-%D8%A7%D9%84%D8%B9%D9%84%D8%A7%D9%82%D8%A7%D8%AA-%D9%88%D8%AA%D8%B7%D9%88%D9%8A%D8%B1-%D8%A7%D9%84%D8%AA%D8%B9%D8%A7%D9%88%D9%86/4167665",
-   "src": "الأناضول",
-   "lang": "ar",
-   "ts": 1797959160000,
-   "cat": "سياسة",
-   "country": "السودان",
-   "score": 62.05878272222222,
-   "verifiedBy": [
-    "الأناضول"
-   ],
-   "verifiedAt": 1797963982787,
-   "matches": 1,
-   "world": true,
-   "realImg": "https://web-cdnprod.aa.com.tr/uploads/Contents/2026/12/22/thumbs_b_c_825f9ca5ca7e6b22acf0b8d0c14e1f8e.jpg",
-   "realVideo": "",
-   "hasRealMedia": true,
-   "imgLicensed": false,
-   "singleSource": true,
-   "breaking": true,
-   "breakingSince": 1797963667938,
-   "numbersRemoved": [],
-   "ar": {
-    "title": "وزير خارجية السودان يبحث مع لافروف تعزيز العلاقات وتطوير التعاون",
-    "summary": "سلّمه رسالة خطية من البرهان إلى بوتين بشأن تطوير العلاقات الثنائية ومتابعة تنفيذ مخرجات قمة موسكو، وفق وكالة الأنباء السودانية..",
-    "body": "بحث وزير الخارجية السوداني محي الدين سالم، الثلاثاء، مع نظيره الروسي سيرغي لافروف، سبل تعزيز العلاقات الثنائية وتطوير التعاون المشترك في مختلف المجالات.\nجاء ذلك خلال لقاء جمعهما بمقر وزارة الخارجية الروسية في موسكو، على هامش أعمال المنتدى العربي الروسي، المنعقد يومي 22 و23 ديسمبر/ كانون الأول الجاري، بحسب وكالة الأنباء السودانية \"سونا\".\nوأفادت الوكالة بأن سالم سلّم لافروف رسالة خطية من رئيس مجلس السيادة السوداني عبد الفتاح البرهان إلى الرئيس الروسي فلاديمير بوتين.\nوتتعلق الرسالة، وفق الوكالة، \"بتطوير العلاقات الثنائية ومتابعة تنفيذ مخرجات القمة التي جمعت البرهان وبوتين في موسكو خلال أكتوبر/ تشرين الأول الماضي، إلى جانب المشاريع المطروحة والنتائج التي أسفرت عنها الزيارات المتبادلة بين البلدين مؤخرا\".\nوأعرب سالم عن \"تقدير حكومة السودان وشعبه لمواقف روسيا الداعمة لسيادة البلاد ووحدة أراضيها وسلامتها وشرعية مؤسساتها، ومساندتها في المحافل الدولية، وفي مقدمتها مجلس الأمن الدولي\".\nوأكد \"حرص السودان على الارتقاء بالعلاقات مع روسيا في المجالات السياسية والاقتصادية والعسكرية والفنية والثقافية، وصولا إلى مستوى الشراكة الاستراتيجية الشاملة، بما يخدم المصالح المشتركة ويسهم في تعزيز الأمن والاستقرار بالمنطقة\".\nوأشارت الوكالة إلى أن اللقاء \"تناول تفعيل آليات التعاون المشترك، وفي مقدمتها اللجنة الحكومية المشتركة للتعاون التجاري والاقتصادي، ولجنة التشاور السياسي، ومقترح رفع مستوى التمثيل في الأخيرة إلى المستوى الوزاري\".\nكما تناول اللقاء \"تسريع تنفيذ الاتفاقيات ومذكرات التفاهم الموقعة بين البلدين، خاصة في مجالات الطاقة والتعدين والزراعة والأمن الغذائي والبنية التحتية والنقل، إلى جانب مشروع إنشاء منطقة اقتصادية حرة على ساحل البحر الأحمر\".\nمن جانبه، جدد لافروف، وفق المصدر ذاته، تأكيد \"دعم بلاده لسيادة السودان ووحدة أراضيه، وحرصها على تطوير التعاون معه في مختلف المجالات، ومواصلة التنسيق والتشاور بشأن القضايا ذات الاهتمام المشترك على المستويين الإقليمي والدولي\".\nواتفق الجانبان على \"مواصلة التنسيق الوثيق بين وزارتي الخارجية لمتابعة تنفيذ ما تم الاتفاق عليه، والإعداد للاستحقاقات المقبلة في مسار العلاقات السودانية الروسية، وفق الوكالة\".\nوفي 30 أكتوبر/ تشرين الأول الماضي، أعلن البرهان أن السودان مستعد لمنح روسيا مواقع للاستثمار في استخراج الذهب والنحاس ومعادن أخرى.\nجاء ذلك خلال لقائه بوتين في الكرملين، على هامش مشاركته في أعمال القمة الروسية الإفريقية الثالثة بموسكو.\nومنذ أبريل/ نيسان 2023، يخوض الجيش السوداني و\"قوات الدعم السريع\" حربا اندلعت إثر خلافات بشأن توحيد المؤسسة العسكرية، وأسفرت عن مقتل عشرات الآلاف ونزوح نحو 13 مليون شخص، وسط تفاقم المجاعة والأزمة الإنسانية في البلاد."
-   },
-   "en": {
-    "title": "The Sudanese Foreign Minister discusses with Lavrov strengthening relations and developing cooperation",
-    "summary": "He delivered a written message from Al-Burhan to Putin regarding developing bilateral relations and following up on the implementation of the outcomes of the Moscow Summit, according to the Sudanese News Agency.",
-    "body": "On Tuesday, Sudanese Foreign Minister Mohieldin Salem discussed with his Russian counterpart, Sergei Lavrov, ways to strengthen bilateral relations and develop joint cooperation in various fields. This came during a meeting between them at the headquarters of the Russian Foreign Ministry in Moscow, on the sidelines of the Arab-Russian Forum, held on December 22 and 23, according to the Sudanese News Agency, “SUNA.” The agency reported that Salem delivered to Lavrov a written message from the head of the Sudanese Sovereignty Council, Abdel Fattah al-Burhan, to Russian President Vladimir Putin.  The agency indicated that the meeting \"dealt with activating joint cooperation mechanisms, most notably the Joint Governmental Committee for Trade and Economic Cooperation, the Political Consultation Committee, and the proposal to raise the level of representation in the latter to the ministerial level.\" The meeting also discussed \"accelerating the implementation of agreements and memorandums of understanding signed between the two countries, especially in the fields of energy, mining, agriculture, food security, infrastructure and transportation, in addition to the project to establish a free economic zone on the Red Sea coast.\" For his part, Lavrov, according to the same source, reaffirmed “his country’s support for Sudan’s sovereignty and territorial integrity, and its keenness to develop cooperation with it in various fields, and to continue coordination and consultation on issues of common interest at the regional and international levels.” The two sides agreed to \"continue close coordination between the two foreign ministries to follow up on the implementation of what was agreed upon, and to prepare for future benefits in the course of Sudanese-Russian relations, according to the agency.\" On October 30, Al-Burhan announced that Sudan was ready to give Russia sites to invest in extracting gold, copper, and other minerals. This came during his meeting with Putin in the Kremlin, on the sidelines of his participation in the third Russian-African summit in Moscow. Since April 2023, the Sudanese army and the Rapid Support Forces have been waging a war that broke out following disagreements over the unification of the military establishment, resulting in the deaths of tens of thousands and the displacement of about 13 million people, amid the worsening famine and humanitarian crisis in the country."
-   }
-  }
- },
- {
-  "id": "5dfd39536d",
-  "title": "اليونان والسعودية تبحثان العلاقات الثنائية والتطورات الإقليمية",
-  "label": "سياسة، السعودية",
-  "cat": "سياسة",
-  "ts": 1797959156000,
-  "s": {
-   "link": "https://www.aa.com.tr/ar/%D8%AF%D9%88%D9%84%D9%8A/%D8%A7%D9%84%D9%8A%D9%88%D9%86%D8%A7%D9%86-%D9%88%D8%A7%D9%84%D8%B3%D8%B9%D9%88%D8%AF%D9%8A%D8%A9-%D8%AA%D8%A8%D8%AD%D8%AB%D8%A7%D9%86-%D8%A7%D9%84%D8%B9%D9%84%D8%A7%D9%82%D8%A7%D8%AA-%D8%A7%D9%84%D8%AB%D9%86%D8%A7%D8%A6%D9%8A%D8%A9-%D9%88%D8%A7%D9%84%D8%AA%D8%B7%D9%88%D8%B1%D8%A7%D8%AA-%D8%A7%D9%84%D8%A5%D9%82%D9%84%D9%8A%D9%85%D9%8A%D8%A9/4167664",
-   "src": "الأناضول",
-   "lang": "ar",
-   "ts": 1797959156000,
-   "cat": "سياسة",
-   "country": "السعودية",
-   "score": 62.056338277777776,
-   "verifiedBy": [
-    "الأناضول"
-   ],
-   "verifiedAt": 1797963982787,
-   "matches": 1,
-   "world": true,
-   "realImg": "https://web-cdnprod.aa.com.tr/uploads/Contents/2026/12/22/thumbs_b_c_a19fa54fbac798814fca30f311ab33e8.jpg",
-   "realVideo": "",
-   "hasRealMedia": true,
-   "imgLicensed": false,
-   "singleSource": true,
-   "breaking": true,
-   "breakingSince": 1797963982787,
-   "numbersRemoved": [],
-   "ar": {
-    "title": "اليونان والسعودية تبحثان العلاقات الثنائية والتطورات الإقليمية",
-    "summary": "بحث رئيس الوزراء اليوناني كيرياكوس ميتسوتاكيس، مع وزير الدفاع السعودي الأمير خالد بن سلمان، العلاقات الثنائية والتطورات الإقليمية.",
-    "body": "بحث رئيس الوزراء اليوناني كيرياكوس ميتسوتاكيس، مع وزير الدفاع السعودي الأمير خالد بن سلمان، العلاقات الثنائية والتطورات الإقليمية.\nجاء ذلك خلال لقاء جرى في العاصمة أثينا، الثلاثاء وفق بيان صادر عن مكتب رئيس الوزراء اليوناني.\nوأوضح البيان أن الجانبين بحثا العلاقات الثنائية بين البلدين والتطورات الإقليمية.\nوقبيل اللقاء، أعرب ميتسوتاكيس عن إدانته الهجمات التي تستهدف السعودية، مشددا على أن تجدد التوترات في المنطقة لن يخدم مصالح أي طرف.\nمن جانبه، أعرب وزير الدفاع السعودي عن أمله في استمرار العلاقات القوية بين البلدين.\nوالاثنين، أعلنت السعودية مقتل شخص وإصابة اثنين آخرين جراء استهداف ميناء جازان بمقذوف \"معاد\".\nتأتي هذه التطورات في ظل تصعيد عسكري بين السعودية وجماعة الحوثي منذ يوليو/ تموز الماضي، شمل هجمات بصواريخ وطائرات مسيرة استهدفت مواقع بالمملكة، بينها مطارات مدنية ومنشآت للطاقة.\nوفي 5 ديسمبر/ كانون الأول الجاري، أعلن تحالف دعم الشرعية في اليمن بدء عملية \"رد عسكري حازم\" ضد الحوثيين، على خلفية استهدافهم مدنيين وأعيانا مدنية في السعودية.\nوتقود السعودية منذ مارس/ آذار 2015 تحالفا عسكريا لدعم الحكومة اليمنية في مواجهة الحوثيين، الذين يسيطرون على العاصمة صنعاء ومحافظات أخرى منذ سبتمبر/ أيلول 2014."
-   },
-   "en": {
-    "title": "Greece and Saudi Arabia discuss bilateral relations and regional developments",
-    "summary": "During a meeting between Greek Prime Minister Kyriakos Mitsotakis and Saudi Defense Minister Prince Khalid bin Salman in the capital, Athens..",
-    "body": "Greek Prime Minister Kyriakos Mitsotakis discussed, with Saudi Defense Minister Prince Khalid bin Salman, bilateral relations and regional developments. This came during a meeting that took place in the capital, Athens, on Tuesday, according to a statement issued by the Greek Prime Minister’s Office. The statement explained that the two sides discussed bilateral relations between the two countries and regional developments. Before the meeting, Mitsotakis expressed his condemnation of the attacks targeting Saudi Arabia, stressing that renewed tensions in the region would not serve the interests of any party. For his part, the Saudi Defense Minister expressed his hope for the continuation of strong relations between the two countries. On Monday, Saudi Arabia announced that one person was killed and two others were injured as a result of targeting the port of Jizan with a “hostile” projectile. These developments come in light of a military escalation between Saudi Arabia and the Houthi group since last July, which included attacks with missiles and drones targeting sites in the Kingdom, including civilian airports and energy facilities. On December 5, the Coalition to Support Legitimacy in Yemen announced the start of a “firm military response” operation against the Houthis, against the backdrop of their targeting of civilians and civilian objects in Saudi Arabia. Since March 2015, Saudi Arabia has been leading a military coalition to support the Yemeni government against the Houthis, who have controlled the capital, Sanaa, and other governorates since September 2014."
    }
   }
  }
