@@ -67,8 +67,8 @@ jobs:
           REBUILD_KEY="${{ secrets.REBUILD_KEY }}" python3 media.py
           node render.js
           cp /tmp/gen/manual.json /tmp/gen/site/manual.json 2>/dev/null || echo '[]' > /tmp/gen/site/manual.json
-          node pages.js
           python3 prices.py
+          node pages.js
           python3 ogimg.py
           python3 webp.py
           cp "$GITHUB_WORKSPACE/_headers" /tmp/gen/site/_headers
