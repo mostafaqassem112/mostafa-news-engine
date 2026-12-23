@@ -12,12 +12,12 @@
    "ts": 1797987375000,
    "cat": "سياسة",
    "country": "أمريكا",
-   "score": 65.82635033333332,
+   "score": 65.45851644444444,
    "verifiedBy": [
     "القدس العربي",
     "القدس العربي دولي"
    ],
-   "verifiedAt": 1797987669053,
+   "verifiedAt": 1797988273282,
    "matches": 2,
    "world": true,
    "realImg": "https://www.alquds.co.uk/wp-content/uploads/2026/12/20251205220133reup-2025-12-05t215944z_1591206624_rc2iaia9vqdk_rtrmadp_3_usa-trump-minnesota-somalia.h-1-730x438-1.jpg",
@@ -41,6 +41,48 @@
   }
  },
  {
+  "id": "6bca0a0938",
+  "title": "أكملت شركة SpaceX عملية الالتقاط المزدوج التاريخية للصاروخ المداري",
+  "label": "عالمي",
+  "cat": "عالمي",
+  "ts": 1797986846000,
+  "s": {
+   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/23/spacex-completes-historic-double-catch-of-orbital-rocket?traffic_source=rss",
+   "src": "Al Jazeera English",
+   "lang": "en",
+   "ts": 1797986846000,
+   "cat": "عالمي",
+   "country": "",
+   "score": 63.135238666666666,
+   "verifiedBy": [
+    "Al Jazeera English",
+    "BBC World",
+    "France 24 English"
+   ],
+   "verifiedAt": 1797988273282,
+   "matches": 4,
+   "world": false,
+   "realImg": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1797986597.jpg?resize=1920%2C1067&amp;quality=80",
+   "realVideo": "",
+   "hasRealMedia": true,
+   "imgLicensed": false,
+   "singleSource": false,
+   "breaking": false,
+   "breakingSince": 0,
+   "numbersRemoved": [],
+   "en": {
+    "title": "SpaceX completes historic double-catch of orbital rocket",
+    "summary": "The catch of Starship Flight 16's upper stage marks the first time both stages of an orbital rocket have been recovered.",
+    "body": "SpaceX has successfully pulled off an historic double-catch of its Starship spacecraft. It’s the first full recovery of an orbital rocket system, advancing the company’s push for fully reusable rockets."
+   },
+   "ar": {
+    "title": "أكملت شركة SpaceX عملية الالتقاط المزدوج التاريخية للصاروخ المداري",
+    "summary": "يمثل التقاط المرحلة العليا من رحلة Starship Flight 16 المرة الأولى التي يتم فيها استرداد مرحلتي صاروخ مداري.",
+    "body": "نجحت شركة SpaceX في تحقيق عملية صيد مزدوجة تاريخية لمركبتها الفضائية Starship. إنها أول عملية استعادة كاملة لنظام الصواريخ المدارية، مما يعزز جهود الشركة لإنتاج صواريخ قابلة لإعادة الاستخدام بالكامل."
+   }
+  }
+ },
+ {
   "id": "b4bf771efa",
   "title": "صندوق النقد الدولي يوافق على قرض بقيمة ملياري دولار للسنغال بينما ينتظر العمال الأولمبيون أجورهم",
   "label": "رياضة",
@@ -53,11 +95,11 @@
    "ts": 1797986008000,
    "cat": "رياضة",
    "country": "",
-   "score": 46.990961444444444,
+   "score": 46.623127555555556,
    "verifiedBy": [
     "Al Jazeera English"
    ],
-   "verifiedAt": 1797987669056,
+   "verifiedAt": 1797988273286,
    "matches": 1,
    "world": false,
    "realImg": "https://www.aljazeera.com/wp-content/uploads/2026/10/2018-05-10T201735Z_1742953727_RC1198B7E170_RTRMADP_3_ARGENTINA-IMF-1792651017.jpg?resize=1920%2C1440",
@@ -175,12 +217,12 @@
    "ts": 1797984964000,
    "cat": "عربي",
    "country": "السعودية",
-   "score": 58.352961444444446,
+   "score": 57.98512755555556,
    "verifiedBy": [
     "عربي21",
     "الأناضول"
    ],
-   "verifiedAt": 1797987669054,
+   "verifiedAt": 1797988273283,
    "matches": 3,
    "world": true,
    "realImg": "",
@@ -216,11 +258,11 @@
    "ts": 1797984827000,
    "cat": "عالمي",
    "country": "إيران",
-   "score": 61.269239222222225,
+   "score": 60.90140533333333,
    "verifiedBy": [
     "BBC عربي"
    ],
-   "verifiedAt": 1797987669053,
+   "verifiedAt": 1797988273283,
    "matches": 2,
    "world": true,
    "realImg": "https://ichef.bbci.co.uk/news/1200/branded_arabic/c2a4/live/6f1c8800-fe22-11f1-8a12-ff4890b186c7.png",
@@ -256,11 +298,11 @@
    "ts": 1797984573000,
    "cat": "تكنولوجيا",
    "country": "إيران",
-   "score": 60.114017,
+   "score": 59.74618311111111,
    "verifiedBy": [
     "سكاي نيوز عربية"
    ],
-   "verifiedAt": 1797987669054,
+   "verifiedAt": 1797988273283,
    "matches": 1,
    "world": true,
    "realImg": "https://www.skynewsarabia.com/images/v1/2026/12/23/1913013/1200/630/1-1913013.jpg",
@@ -417,13 +459,13 @@
    "ts": 1797983880000,
    "cat": "رياضة",
    "country": "الجزائر",
-   "score": 41.690517,
+   "score": 41.32268311111111,
    "verifiedBy": [
     "القدس العربي دولي",
     "الأناضول",
     "الجزيرة نت"
    ],
-   "verifiedAt": 1797987669057,
+   "verifiedAt": 1797988273286,
    "matches": 3,
    "world": true,
    "realImg": "https://cdn.alquds.com/uploads/2b887b493a030eeacf2d04f72bc019bc.jpg",
@@ -459,12 +501,12 @@
    "ts": 1797983865000,
    "cat": "عالمي",
    "country": "",
-   "score": 57.681350333333334,
+   "score": 57.313516444444446,
    "verifiedBy": [
     "القدس العربي دولي",
     "الجزيرة نت"
    ],
-   "verifiedAt": 1797987669054,
+   "verifiedAt": 1797988273284,
    "matches": 2,
    "world": false,
    "realImg": "https://cdn.alquds.com/uploads/f9bbdab5b3ba3c357557fa03bce40bc2.jpg",
@@ -500,11 +542,11 @@
    "ts": 1797983863000,
    "cat": "عربي",
    "country": "إيران",
-   "score": 57.68012811111111,
+   "score": 57.31229422222222,
    "verifiedBy": [
     "فرانس 24 عربي"
    ],
-   "verifiedAt": 1797987669054,
+   "verifiedAt": 1797988273284,
    "matches": 1,
    "world": true,
    "realImg": "https://s.france24.com/media/display/55d0e760-d528-11f1-a626-1beafce15fea/w:1280/p:16x9/%D9%85%D8%AC%D8%AA%D8%A8%D9%89.jpg",
@@ -542,13 +584,13 @@
    "ts": 1797983182000,
    "cat": "سياسة",
    "country": "إيران",
-   "score": 65.26396144444445,
+   "score": 64.89612755555555,
    "verifiedBy": [
     "سكاي نيوز عربية",
     "CNN عربي",
     "فرانس 24 عربي"
    ],
-   "verifiedAt": 1797987669053,
+   "verifiedAt": 1797988273282,
    "matches": 6,
    "world": true,
    "realImg": "https://www.skynewsarabia.com/images/v1/2026/12/23/1913011/1200/630/1-1913011.JPG",
@@ -562,12 +604,12 @@
    "ar": {
     "title": "إيران وسوريا وغزة.. ترامب يكشف ما دار في اجتماعه مع آيزنكوت",
     "summary": "واشنطن: أعلن الرئيس الأمريكي دونالد ترامب دعمه لرئيس الوزراء الإسرائيلي الجديد غادي آيزنكوت في اتخاذ قرار بشأن التعامل مع حركة المقاومة الإسلامية الفلسطينية (حماس)، بما في ذلك دخول إسرائيل ونزع سلاح الحركة إذا اقتضى الأمر، فيما كشف أن محادثاتهما تناولت إيران وسوريا والاحتجاجات الداخلية في إسرائيل. وقال ترامب، خلال مؤتمر صحافي مشترك مع آيزنكوت عقب [",
-    "body": "كشف الرئيس الأميركي دونالد ترامب عن الملفات التي ناقشها مع رئيس الوزراء الإسرائيلي غادي آيزنكوت، في لقائهما الأول الذي عقد الثلاثاء في فلوريدا.\nوقال ترامب في تصريحات للصحفيين وإلى جانبه آيزنكوت، إنهما ناقشا ملفي إيران وحزب الله اللبناني.\nوأوضح الرئيس الأميركي: \"ليست هناك خطة فورية بخصوص إيران \"، لكنه قال إن على طهران أن \"تحسن التصرف\".\nوصرح ترامب: \"سوف نرى ما سيحدث. لا توجد خطة فورية. نحن لا نسعى لأي شيء فوري\"، مكررا التأكيد على إن \"إيران في وضع سيئ جدا\" وفقا لتعبيره.\nوكانت صحيفة \"هآرتس\" الإسرائيلية أشارت إلى أن آيزنكوت سيطرح على ترامب موقفا مفاده أنه لا ضرورة لشن هجوم فوري على إيران.\nوفي سياق متصل، أبدى ترامب اعتقاده أن \" إسرائيل ستعيد أراضي إلى سوريا\".\nوقال: \"سوريا تريد انسحاب إسرائيل من أراضيها. أعتقد أن إسرائيل ستعيد أراضي إلى سوريا\".\nواستطرد: \"رفعنا العقوبات الأميركية عن سوريا مما منحهم فرصة للتنفس، وسوريا تبلي بلاء حسنا الآن. أجل، إنهم يرغبون في أن تنسحب إسرائيل من أراضيهم\".\nوفي ملف غزة، قال ترامب إن \"ما سيتم فعله حيال حركة حماس متروك لآيزنكوت\".\nوتابع: \"سأدعم إسرائيل إذا اتخذت إجراء ضد حماس بسبب عدم إلقاء سلاحها، حتى لو كان قرارها الدخول إلى قطاع غزة ⁠ونزع ​سلاح الحركة\".\nفي المقابل، قال آيزنكوت إنه عقد \"اجتماعا جيدا جدا\" مع ترامب، و\"ناقشنا الكثير من القضايا\".\nكما وجه آيزنكوت الشكر لترامب على \"مساهمة الولايات المتحدة في أمن إسرائيل\"، ووصفه بـ\"أفضل صديق لإسرائيل\".\nوقالت هيئة البث الإسرائيلية (كان)، إن لقاء ترمب وآيزنكوت استمر نصف ساعة وحدهما، تلاه اجتماع مصغر بمشاركة وفدي الولايات المتحدة وإسرائيلي.\nوفي ختام الاجتماع الموسع، كان من المقرر أن يلتقي رئيس الوزراء الإسرائيلي وزير الدفاع الأميركي بيت هيغسيث."
+    "body": "كشف الرئيس الأميركي دونالد ترامب عن الملفات التي ناقشها مع رئيس الوزراء الإسرائيلي غادي آيزنكوت، في لقائهما الأول الذي عقد الثلاثاء في فلوريدا.\nوقال ترامب في تصريحات للصحفيين وإلى جانبه آيزنكوت، إنهما ناقشا ملفي إيران وحزب الله اللبناني.\nوأوضح الرئيس الأميركي: \"ليست هناك خطة فورية بخصوص إيران \"، لكنه قال إن على طهران أن \"تحسن التصرف\".\nوصرح ترامب: \"سوف نرى ما سيحدث. لا توجد خطة فورية. نحن لا نسعى لأي شيء فوري\"، مكررا التأكيد على إن \"إيران في وضع سيئ جدا\" وفقا لتعبيره.\nوكانت صحيفة \"هآرتس\" الإسرائيلية أشارت إلى أن آيزنكوت سيطرح على ترامب موقفا مفاده أنه لا ضرورة لشن هجوم فوري على إيران.\nوفي سياق متصل، أبدى ترامب اعتقاده أن \" إسرائيل ستعيد أراضي إلى سوريا\".\nوقال: \"سوريا تريد انسحاب إسرائيل من أراضيها. أعتقد أن إسرائيل ستعيد أراضي إلى سوريا\".\nواستطرد: \"رفعنا العقوبات الأميركية عن سوريا مما منحهم فرصة للتنفس، وسوريا تبلي بلاء حسنا الآن. أجل، إنهم يرغبون في أن تنسحب إسرائيل من أراضيهم\".\nوفي ملف غزة، أعرب ترامب عن أمله في نزع سلاح حماس ، لكنه قال إن \"ما سيتم فعله حيال الحركة متروك لآيزنكوت في حال رفضت التخلي عن سلاحها\".\nوتابع: \"سأدعم إسرائيل إذا اتخذت إجراء ضد حماس بسبب عدم إلقاء سلاحها، حتى لو كان قرارها الدخول إلى قطاع غزة ⁠ونزع ​سلاح الحركة\"، وذلك رغم إشارته إلى جهود دبلوماسية يقودها مبعوثا واشنطن ستيف ويتكوف وجاريد كوشنر.\nفي المقابل، قال آيزنكوت إنه عقد \"اجتماعا جيدا جدا\" مع ترامب، و\"ناقشنا الكثير من القضايا\".\nكما وجه آيزنكوت الشكر لترامب على \"مساهمة الولايات المتحدة في أمن إسرائيل\"، ووصفه بـ\"أفضل صديق لإسرائيل\".\nوقالت هيئة البث الإسرائيلية (كان)، إن لقاء ترمب وآيزنكوت استمر نصف ساعة وحدهما، تلاه اجتماع مصغر بمشاركة وفدي الولايات المتحدة وإسرائيلي.\nوفي ختام الاجتماع الموسع، كان من المقرر أن يلتقي رئيس الوزراء الإسرائيلي وزير الدفاع الأميركي بيت هيغسيث."
    },
    "en": {
     "title": "Iran, Syria and Gaza.. Trump reveals what happened in his meeting with Eisenkot",
     "summary": "Washington: US President Donald Trump announced his support for the new Israeli Prime Minister Gadi Eisenkot in making a decision regarding dealing with the Palestinian Islamic Resistance Movement (Hamas), including entering Israel and disarming the movement if necessary, while revealing that their talks dealt with Iran, Syria, and internal protests in Israel. Trump said, during a joint press conference with Eisenkot after [",
-    "body": "US President Donald Trump revealed the files he discussed with Israeli Prime Minister Gadi Eisenkot, in their first meeting held on Tuesday in Florida. Trump said in statements to reporters, alongside Eisenkot, that they discussed the files of Iran and Lebanese Hezbollah. The US President explained: “There is no immediate plan regarding Iran,” but he said that Tehran must “behave.” Trump stated: “We will see what happens. There is no immediate plan. We are not seeking anything immediate,” reiterating that “Iran is in a very bad situation,” as he put it. The Israeli newspaper \"Haaretz\" indicated that Eisenkot would present to Trump a position stating that there is no need to launch an immediate attack on Iran. In a related context, Trump expressed his belief that “Israel will return lands to Syria.” He said: \"Syria wants Israel to withdraw from its lands. I believe that Israel will return lands to Syria.\" He continued: \"We lifted the American sanctions on Syria, which gave them a chance to breathe, and Syria is doing well now. Yes, they want Israel to withdraw from their lands.\" Regarding the Gaza file, Trump said, “What will be done about the Hamas movement is up to Eisenkot.” He continued: \"I will support Israel if it takes action against Hamas for not laying down its weapons, even if its decision is to enter the Gaza Strip and disarm the movement.\" On the other hand, Eisenkot said that he had a “very good meeting” with Trump, and “we discussed many issues.” Eisenkot also thanked Trump for “the United States’ contribution to Israel’s security,” and described him as “Israel’s best friend.” The Israeli Broadcasting Authority (KAN) said that Trump and Eisenkot's meeting lasted half an hour alone, followed by a mini-meeting with the participation of the US and Israeli delegations. At the conclusion of the expanded meeting, the Israeli Prime Minister was scheduled to meet with US Defense Secretary Pete Hegseth."
+    "body": "US President Donald Trump revealed the files he discussed with Israeli Prime Minister Gadi Eisenkot, in their first meeting held on Tuesday in Florida. Trump said in statements to reporters, alongside Eisenkot, that they discussed the files of Iran and Lebanese Hezbollah. The US President explained: “There is no immediate plan regarding Iran,” but he said that Tehran must “behave.” Trump stated: “We will see what happens. There is no immediate plan. We are not seeking anything immediate,” reiterating that “Iran is in a very bad situation,” as he put it. The Israeli newspaper \"Haaretz\" indicated that Eisenkot would present to Trump a position stating that there is no need to launch an immediate attack on Iran. In a related context, Trump expressed his belief that “Israel will return lands to Syria.” He said: \"Syria wants Israel to withdraw from its lands. I believe that Israel will return lands to Syria.\" He continued: \"We lifted the American sanctions on Syria, which gave them a chance to breathe, and Syria is doing well now. Yes, they want Israel to withdraw from their lands.\" Regarding the Gaza file, Trump expressed his hope that Hamas would be disarmed, but he said that “what will be done about the movement is up to Eisenkot if it refuses to give up its weapons.” He continued: \"I will support Israel if it takes action against Hamas for not laying down its weapons, even if its decision is to enter the Gaza Strip and disarm the movement,\" despite his reference to diplomatic efforts led by Washington envoys Steve Witkoff and Jared Kushner. On the other hand, Eisenkot said that he had a “very good meeting” with Trump, and “we discussed many issues.” Eisenkot also thanked Trump for “the United States’ contribution to Israel’s security,” and described him as “Israel’s best friend.” The Israeli Broadcasting Authority (KAN) said that Trump and Eisenkot's meeting lasted half an hour alone, followed by a mini-meeting with the participation of the US and Israeli delegations. At the conclusion of the expanded meeting, the Israeli Prime Minister was scheduled to meet with US Defense Secretary Pete Hegseth."
    }
   }
  },
@@ -584,13 +626,13 @@
    "ts": 1797982484000,
    "cat": "سياسة",
    "country": "اليابان",
-   "score": 62.83740588888889,
+   "score": 62.469572,
    "verifiedBy": [
     "القدس العربي",
     "سكاي نيوز عربية",
     "القدس العربي دولي"
    ],
-   "verifiedAt": 1797987669053,
+   "verifiedAt": 1797988273282,
    "matches": 3,
    "world": true,
    "realImg": "https://www.alquds.co.uk/wp-content/uploads/2026/12/20261221221625reup-2026-12-21t221448z_1634847_rc2lcpafjxcg_rtrmadp_3_northkorea-politics.h-1.jpg",
@@ -626,14 +668,14 @@
    "ts": 1797981962000,
    "cat": "سياسة",
    "country": "إيران",
-   "score": 63.518405888888886,
+   "score": 63.150572,
    "verifiedBy": [
     "CNN عربي",
     "سكاي نيوز عربية",
     "الجزيرة نت",
     "الشرق الأوسط"
    ],
-   "verifiedAt": 1797987669053,
+   "verifiedAt": 1797988273282,
    "matches": 4,
    "world": true,
    "realImg": "https://cnn-arabic-images.cnn.io/cloudinary/image/upload/w_1920,h_1008,c_fill,q_auto,g_center/t_cnnarabic_watermark_logo_v5/cnnarabic/2026/12/23/images/353415.jpg",
@@ -669,11 +711,11 @@
    "ts": 1797981700000,
    "cat": "سياسة",
    "country": "أمريكا",
-   "score": 63.35829477777778,
+   "score": 62.99046088888889,
    "verifiedBy": [
     "Euronews"
    ],
-   "verifiedAt": 1797987669053,
+   "verifiedAt": 1797988273282,
    "matches": 1,
    "world": true,
    "realImg": "https://images.euronews.com/articles/stories/10/04/56/66/1200x675_cmsv2_7c63316d-c592-54f8-9f65-f03550f2c869-10045666.jpg",
@@ -709,11 +751,11 @@
    "ts": 1797981692000,
    "cat": "سياسة",
    "country": "إسرائيل",
-   "score": 65.35340588888889,
+   "score": 64.98557199999999,
    "verifiedBy": [
     "NYT World"
    ],
-   "verifiedAt": 1797987669053,
+   "verifiedAt": 1797988273282,
    "matches": 1,
    "world": true,
    "realImg": "",
@@ -791,12 +833,12 @@
    "ts": 1797980634000,
    "cat": "رياضة",
    "country": "",
-   "score": 39.706850333333335,
+   "score": 39.33901644444445,
    "verifiedBy": [
     "القدس العربي دولي",
     "الشرق الأوسط"
    ],
-   "verifiedAt": 1797987669057,
+   "verifiedAt": 1797988273286,
    "matches": 2,
    "world": false,
    "realImg": "https://cdn.alquds.com/uploads/82dc3aec08fec0fdbe9074f4c17a0104.jpg",
@@ -832,12 +874,12 @@
    "ts": 1797980473000,
    "cat": "سياسة",
    "country": "روسيا",
-   "score": 57.608461444444444,
+   "score": 57.240627555555555,
    "verifiedBy": [
     "Gulf News",
     "BBC World"
    ],
-   "verifiedAt": 1797987669054,
+   "verifiedAt": 1797988273284,
    "matches": 2,
    "world": true,
    "realImg": "https://media.assettype.com/gulfnews%2F2026-12-19%2Fqy3h3n9r%2Fpreview.jpg?w=1200&amp;ar=40%3A21&amp;auto=format%2Ccompress&amp;ogImage=true&amp;mode=crop&amp;enlarge=true&amp;overlay=false&amp;overlay_position=bottom&amp;overlay_width=100",
@@ -914,13 +956,13 @@
    "ts": 1797979873000,
    "cat": "سياسة",
    "country": "إيران",
-   "score": 61.24179477777778,
+   "score": 60.87396088888889,
    "verifiedBy": [
     "القدس العربي دولي",
     "الجزيرة نت",
     "الشرق الأوسط"
    ],
-   "verifiedAt": 1797987669053,
+   "verifiedAt": 1797988273283,
    "matches": 3,
    "world": true,
    "realImg": "https://cdn.alquds.com/uploads/ef1078e089daee08c7bdc1405dea2ad5.jpg",
@@ -997,12 +1039,12 @@
    "ts": 1797979476000,
    "cat": "سياسة",
    "country": "إسرائيل",
-   "score": 60.99918366666667,
+   "score": 60.63134977777778,
    "verifiedBy": [
     "الشرق الأوسط",
     "القدس العربي دولي"
    ],
-   "verifiedAt": 1797987669054,
+   "verifiedAt": 1797988273283,
    "matches": 2,
    "world": true,
    "realImg": "https://static.srpcdigital.com/styles/1200x600/public/2026-12/1921906.jpeg.webp?VersionId=4IVLlB2eHU_PNO6myY.YY65xOiA8bPyq",
@@ -1081,11 +1123,11 @@
    "ts": 1797978991000,
    "cat": "عالمي",
    "country": "أمريكا",
-   "score": 58.702794777777775,
+   "score": 58.33496088888889,
    "verifiedBy": [
     "Al Jazeera English"
    ],
-   "verifiedAt": 1797987669054,
+   "verifiedAt": 1797988273283,
    "matches": 1,
    "world": true,
    "realImg": "https://www.aljazeera.com/wp-content/uploads/2026/12/ap_6b2acfbc8b913-1797967804.jpg?resize=1920%2C1440",
@@ -1106,7 +1148,7 @@
    "ar": {
     "title": "الولايات المتحدة توافق على نظام إنذار باليستي بقيمة مليار دولار للمملكة العربية السعودية: ما نعرفه",
     "summary": "وقالت وزارة الخارجية إن البيع المقترح سيعزز أهداف السياسة الخارجية والأمن القومي للولايات المتحدة",
-    "body": "وافقت إدارة الرئيس الأمريكي دونالد ترامب على صفقة محتملة بقيمة 12 مليار دولار لتزويد المملكة العربية السعودية بنظام إنذار للصواريخ الباليستية ونظام اتصالات عبر الأقمار الصناعية مع استمرار صراع المملكة مع الحوثيين المدعومين من إيران في اليمن. وقالت وزارة الخارجية الأمريكية في بيان يوم الاثنين إن البيع المقترح سيسهم في تحقيق أهداف السياسة الخارجية الأمريكية وأهداف الأمن القومي من خلال تحسين أمن حليف رئيسي من خارج الناتو. ويضرب الحوثيون البنية التحتية للطاقة في المملكة العربية السعودية والأهداف المدنية والمواقع التجارية بالصواريخ والطائرات بدون طيار منذ اندلاع الصراع في يوليو. وقد أعربت واشنطن، التي هي نفسها متورطة في حرب طويلة الأمد على طهران، عن دعمها للرياض ضد الحوثيين، لكنها لم تصل إلى حد المساهمة بنشاط في المجهود الحربي للرياض. وطلبت المملكة العربية السعودية شراء أقمار صناعية للتحذير من الصواريخ الباليستية ومحطات مراقبة أرضية عبر الأقمار الصناعية وغيرها من أجهزة أمن الاتصالات ومعدات الاتصالات، وفقًا لوزارة الخارجية. كما طلبت الرياض قطع الغيار والبرمجيات والدعم الفني والأقمار الصناعية وخدمات التدريب، من بين مواد أخرى. وقالت وزارة الخارجية يوم الاثنين إنها أخطرت الكونجرس بالبيع المحتمل في 18 ديسمبر كانون الأول. وأضافت أن الحكومة الأمريكية ستختار المقاول الرئيسي من خلال المشتريات التنافسية. ويتبادل الحوثيون والتحالف العسكري الذي تقوده السعودية والذي يقاتل إلى جانب الحكومة اليمنية المعترف بها دوليا، إطلاق النار بشكل شبه يومي منذ انهيار هدنة استمرت أربع سنوات في حربهم الطويلة في يوليو/تموز. واستهدف الحوثيون المملكة بطائرات مسيرة وصواريخ، وضربوا البنية التحتية النفطية والمطارات. وفي الوقت نفسه، كثفت المملكة العربية السعودية ضرباتها الجوية على معاقل الحوثيين في اليمن. وقد استخدم التنظيم أسلحته بشكل منسق، حيث مزج طائرات بدون طيار وصواريخ بسرعات متفاوتة لإرباك الدفاعات الجوية. وقال محمد الباشا، المحلل الأمني ​​الأمريكي اليمني ومؤسس تقرير الباشا، إن الصفقة الأخيرة المحتملة ستساعد في تقليل اعتماد المملكة العربية السعودية على معدات حلفائها الغربيين الخاصة بقدرات الإنذار المبكر. وقال الباشا لقناة الجزيرة: \"هذا استثمار استراتيجي طويل الأجل في البنية الأمنية والدفاعية الوطنية للمملكة العربية السعودية. تريد الرياض تطوير اتصالاتها عبر الأقمار الصناعية السيادية وقدرات الإنذار المبكر بالصواريخ الباليستية وتقليل اعتمادها على الولايات المتحدة وشركائها الأوروبيين\". لكنه قال إن الاتفاق الجديد لن يحل احتياجات المملكة الفورية لمواجهة هجمات الحوثيين اليومية. وأدت الهجمات إلى إلغاء فعاليات كبرى في السعودية وتقليص الرحلات الجوية في مطار الرياض المغلق منذ أسابيع. كما استهدفت المجموعة اليمنية سلسلة من المباني التاريخية في الرياض التي تضم بعض أبرز الشركات السعودية، فيما يبدو أنها حملة منسقة لاختراق شعور المملكة بالأمان وتشويه أبرز رموز نجاحها. وفي الآونة الأخيرة، أدى هجوم للحوثيين في 9 ديسمبر/كانون الأول إلى تدمير برج المملكة، وهو ناطحة سحاب في الرياض تشتهر بقوسها المقلوب، مما أدى إلى إصابة 13 شخصا. وذكرت وكالة أسوشيتد برس للأنباء في سبتمبر/أيلول، نقلاً عن مسؤولين إقليميين، أن المملكة العربية السعودية تعاني من نقص في الصواريخ الاعتراضية ولجأت إلى الحلفاء الإقليميين والغربيين للحصول على المساعدة. ومنذ ذلك الحين، أظهر بعض حلفاء السعودية أشكالاً مختلفة من الدعم. وتعهدت فرنسا والمملكة المتحدة ومصر وباكستان وتركيا في أكتوبر بتقديم الدعم العسكري للسعودية. وقالت فرنسا إنها بدأت إرسال أصول إلى السعودية بعد أن تعهد الرئيس إيمانويل ماكرون بنشر قوات وأنظمة دفاع جوي للمساعدة في حماية مدينة ينبع الساحلية على البحر الأحمر والتي تعرضت لهجوم من الحوثيين. وتعهدت المملكة المتحدة بنشر طائرات مقاتلة للمساعدة في حماية المملكة من هجمات الحوثيين. وافق البرلمان المصري على تقديم الدعم العسكري للمملكة العربية السعودية مع اشتداد هجمات الحوثيين. وفي نوفمبر/تشرين الثاني، وقعت باكستان اتفاقية ثلاثية للدفاع المشترك"
+    "body": "وافقت إدارة الرئيس الأمريكي دونالد ترامب على صفقة محتملة بقيمة 12 مليار دولار لتزويد المملكة العربية السعودية بنظام إنذار للصواريخ الباليستية ونظام اتصالات عبر الأقمار الصناعية مع استمرار صراع المملكة مع الحوثيين المدعومين من إيران في اليمن. وقالت وزارة الخارجية الأمريكية في بيان يوم الاثنين إن البيع المقترح سيسهم في تحقيق أهداف السياسة الخارجية الأمريكية وأهداف الأمن القومي من خلال تحسين أمن حليف رئيسي من خارج الناتو. ويضرب الحوثيون البنية التحتية للطاقة في المملكة العربية السعودية والأهداف المدنية والمواقع التجارية بالصواريخ والطائرات بدون طيار منذ اندلاع الصراع في يوليو. وقد أعربت واشنطن، التي هي نفسها متورطة في حرب طويلة الأمد على طهران، عن دعمها للرياض ضد الحوثيين، لكنها لم تصل إلى حد المساهمة بنشاط في المجهود الحربي للرياض. وطلبت المملكة العربية السعودية شراء أقمار صناعية للتحذير من الصواريخ الباليستية ومحطات مراقبة أرضية عبر الأقمار الصناعية وغيرها من أجهزة أمن الاتصالات ومعدات الاتصالات، وفقًا لوزارة الخارجية. كما طلبت الرياض قطع الغيار والبرمجيات والدعم الفني والأقمار الصناعية وخدمات التدريب، من بين مواد أخرى. وقالت وزارة الخارجية يوم الاثنين إنها أخطرت الكونجرس بالبيع المحتمل في 18 ديسمبر كانون الأول. وأضافت أن الحكومة الأمريكية ستختار المقاول الرئيسي من خلال المشتريات التنافسية. ويتبادل الحوثيون والتحالف العسكري الذي تقوده السعودية والذي يقاتل إلى جانب الحكومة اليمنية المعترف بها دوليا، إطلاق النار بشكل شبه يومي منذ انهيار هدنة استمرت أربع سنوات في حربهم الطويلة في يوليو/تموز. واستهدف الحوثيون المملكة بطائرات مسيرة وصواريخ، وضربوا البنية التحتية النفطية والمطارات. وفي الوقت نفسه، كثفت المملكة العربية السعودية ضرباتها الجوية على معاقل الحوثيين في اليمن. وقد استخدم التنظيم أسلحته بشكل منسق، حيث مزج طائرات بدون طيار وصواريخ بسرعات متفاوتة لإرباك الدفاعات الجوية. وقال محمد الباشا، المحلل الأمني ​​الأمريكي اليمني ومؤسس تقرير الباشا، إن الصفقة الأخيرة المحتملة ستساعد في تقليل اعتماد المملكة العربية السعودية على معدات حلفائها الغربيين الخاصة بقدرات الإنذار المبكر. وقال الباشا لقناة الجزيرة: \"هذا استثمار استراتيجي طويل الأجل في البنية الأمنية والدفاعية الوطنية للمملكة العربية السعودية. تريد الرياض تطوير اتصالاتها عبر الأقمار الصناعية السيادية وقدرات الإنذار المبكر بالصواريخ الباليستية وتقليل اعتمادها على الولايات المتحدة وشركائها الأوروبيين\". لكنه قال إن الاتفاق الجديد لن يحل احتياجات المملكة الفورية لمواجهة هجمات الحوثيين اليومية. وأدت الهجمات إلى إلغاء فعاليات كبرى في السعودية وتقليص الرحلات الجوية في مطار الرياض المغلق منذ أسابيع. كما استهدفت المجموعة اليمنية سلسلة من المباني التاريخية في الرياض التي تضم بعض أبرز الشركات السعودية، فيما يبدو أنها حملة منسقة لاختراق شعور المملكة بالأمان وتشويه أبرز رموز نجاحها. وفي الآونة الأخيرة، أدى هجوم للحوثيين في 9 ديسمبر/كانون الأول إلى تدمير برج المملكة، وهو ناطحة سحاب في الرياض تشتهر بقوسها المقلوب، مما أدى إلى إصابة 13 شخصا. وذكرت وكالة أسوشيتد برس للأنباء في سبتمبر/أيلول، نقلاً عن مسؤولين إقليميين، أن المملكة العربية السعودية تعاني من نقص في الصواريخ الاعتراضية ولجأت إلى الحلفاء الإقليميين والغربيين للحصول على المساعدة. ومنذ ذلك الحين، أظهر بعض حلفاء السعودية أشكالاً مختلفة من الدعم. وتعهدت فرنسا والمملكة المتحدة ومصر وباكستان وتركيا في أكتوبر بتقديم الدعم العسكري للسعودية. وقالت فرنسا إنها بدأت إرسال أصول إلى السعودية بعد أن تعهد الرئيس إيمانويل ماكرون بنشر قوات وأنظمة دفاع جوي للمساعدة في حماية مدينة ينبع الساحلية على البحر الأحمر والتي تعرضت لهجوم من الحوثيين. وتعهدت المملكة المتحدة بنشر طائرات مقاتلة للمساعدة في حماية المملكة من هجمات الحوثيين. وافق البرلمان المصري على تقديم الدعم العسكري للسعودية مع اشتداد هجمات الحوثيين. وفي نوفمبر/تشرين الثاني، وافقت باكستان - التي وقعت على اتفاقية ثلاثية للدفاع المشترك - على التعاون"
    }
   }
  },
@@ -1410,7 +1452,7 @@
    "ts": 1797977754000,
    "cat": "سياسة",
    "country": "إيران",
-   "score": 79.94685033333333,
+   "score": 79.57901644444445,
    "verifiedBy": [
     "Egyptian Gazette",
     "France 24 English",
@@ -1418,7 +1460,7 @@
     "Daily News Egypt",
     "Al Jazeera English"
    ],
-   "verifiedAt": 1797987669051,
+   "verifiedAt": 1797988273281,
    "matches": 7,
    "world": true,
    "realImg": "https://egyptian-gazette.com/wp-content/uploads/2026/12/PHOTO-2026-12-23-00-18-50.webp",
@@ -1616,11 +1658,11 @@
    "ts": 1797977235000,
    "cat": "سياسة",
    "country": "",
-   "score": 59.629683666666665,
+   "score": 59.261849777777776,
    "verifiedBy": [
     "الشرق الأوسط"
    ],
-   "verifiedAt": 1797987669054,
+   "verifiedAt": 1797988273283,
    "matches": 1,
    "world": false,
    "realImg": "https://static.srpcdigital.com/styles/1200x600/public/2026-12/1921900.jpeg.webp?VersionId=89t4dV_.D.HM9hT7tMlwB6KvW9L4whdk",
@@ -1656,11 +1698,11 @@
    "ts": 1797977193000,
    "cat": "سياسة",
    "country": "",
-   "score": 60.604017,
+   "score": 60.23618311111111,
    "verifiedBy": [
     "CNN عربي"
    ],
-   "verifiedAt": 1797987669054,
+   "verifiedAt": 1797988273283,
    "matches": 1,
    "world": false,
    "realImg": "https://media.cnn.com/api/v1/images/stellar/prod/353413.jpg?c=16x9&q=w_800,c_fill",
@@ -1902,11 +1944,11 @@
    "ts": 1797976556000,
    "cat": "اقتصاد",
    "country": "",
-   "score": 58.21473922222222,
+   "score": 57.84690533333333,
    "verifiedBy": [
     "الأناضول"
    ],
-   "verifiedAt": 1797987669054,
+   "verifiedAt": 1797988273283,
    "matches": 1,
    "world": false,
    "realImg": "https://web-cdnprod.aa.com.tr/uploads/Contents/2026/12/23/thumbs_b_c_a148e975bce846480123b48599741d8c.jpg",
@@ -2186,13 +2228,13 @@
    "ts": 1797975006000,
    "cat": "سياسة",
    "country": "أمريكا",
-   "score": 78.267517,
+   "score": 77.8996831111111,
    "verifiedBy": [
     "Egyptian Gazette",
     "BBC World",
     "Euronews"
    ],
-   "verifiedAt": 1797987669052,
+   "verifiedAt": 1797988273281,
    "matches": 3,
    "world": true,
    "realImg": "https://egyptian-gazette.com/wp-content/uploads/2026/12/images-31.webp",
@@ -2228,11 +2270,11 @@
    "ts": 1797974933000,
    "cat": "سياسة",
    "country": "روسيا",
-   "score": 58.22290588888889,
+   "score": 57.855072,
    "verifiedBy": [
     "فرانس 24 عربي"
    ],
-   "verifiedAt": 1797987669054,
+   "verifiedAt": 1797988273283,
    "matches": 2,
    "world": true,
    "realImg": "https://s.france24.com/media/display/f597fc00-fe51-11f1-b17e-c96e65c7c051/w:1280/p:16x9/AP26350583113004.jpg",
@@ -2309,12 +2351,12 @@
    "ts": 1797974626000,
    "cat": "سياسة",
    "country": "",
-   "score": 78.03529477777778,
+   "score": 77.66746088888888,
    "verifiedBy": [
     "Egyptian Gazette",
     "Al Jazeera English"
    ],
-   "verifiedAt": 1797987669052,
+   "verifiedAt": 1797988273281,
    "matches": 2,
    "world": false,
    "realImg": "https://egyptian-gazette.com/wp-content/uploads/2026/12/PHOTO-2026-12-22-23-20-11.webp",
@@ -2476,11 +2518,11 @@
    "ts": 1797974342000,
    "cat": "عالمي",
    "country": "",
-   "score": 74.22538516666667,
+   "score": 73.49390533333333,
    "verifiedBy": [
     "Al Jazeera English"
    ],
-   "verifiedAt": 1797987075630,
+   "verifiedAt": 1797988273282,
    "matches": 1,
    "world": false,
    "realImg": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1797973887.jpg?resize=1920%2C1080&amp;quality=80",
@@ -2489,7 +2531,7 @@
    "imgLicensed": false,
    "singleSource": true,
    "breaking": true,
-   "breakingSince": 1797983773779,
+   "breakingSince": 1797988273282,
    "numbersRemoved": [
     "22",
     "23"
@@ -2603,11 +2645,11 @@
    "ts": 1797973428000,
    "cat": "سياسة",
    "country": "لبنان",
-   "score": 56.30318366666667,
+   "score": 55.93534977777777,
    "verifiedBy": [
     "الأناضول"
    ],
-   "verifiedAt": 1797987669054,
+   "verifiedAt": 1797988273284,
    "matches": 1,
    "world": true,
    "realImg": "https://web-cdnprod.aa.com.tr/uploads/Contents/2026/12/23/thumbs_b_c_8ca312883c7925efdec3d1e256041a3f.jpg",
@@ -2643,11 +2685,11 @@
    "ts": 1797973422000,
    "cat": "سياسة",
    "country": "إيران",
-   "score": 56.299517,
+   "score": 55.93168311111111,
    "verifiedBy": [
     "الأناضول"
    ],
-   "verifiedAt": 1797987669054,
+   "verifiedAt": 1797988273284,
    "matches": 1,
    "world": true,
    "realImg": "https://web-cdnprod.aa.com.tr/uploads/Contents/2026/12/23/thumbs_b_c_9c92f31eef53f06e01c9baf0a82d7b90.jpg",
@@ -2714,7 +2756,7 @@
  },
  {
   "id": "e8f49ec28f",
-  "title": "الرقائق الأمريكية زودت الطائرات بدون طيار الإيرانية التي هاجمت القوات الأمريكية",
+  "title": "الرقائق الأمريكية زودت الطائرات الإيرانية بدون طيار التي هاجمت القوات الأمريكية",
   "label": "تكنولوجيا، إيران",
   "cat": "تكنولوجيا",
   "ts": 1797973205000,
@@ -2725,11 +2767,11 @@
    "ts": 1797973205000,
    "cat": "تكنولوجيا",
    "country": "إيران",
-   "score": 54.16690588888889,
+   "score": 53.799071999999995,
    "verifiedBy": [
     "NYT World"
    ],
-   "verifiedAt": 1797987669055,
+   "verifiedAt": 1797988273284,
    "matches": 1,
    "world": true,
    "realImg": "",
@@ -2746,7 +2788,7 @@
     "body": "Nvidia chips were found this year in Iranian drones that were used to attack U.S. forces in the Middle East, as concerns over chip smuggling rise."
    },
    "ar": {
-    "title": "الرقائق الأمريكية زودت الطائرات بدون طيار الإيرانية التي هاجمت القوات الأمريكية",
+    "title": "الرقائق الأمريكية زودت الطائرات الإيرانية بدون طيار التي هاجمت القوات الأمريكية",
     "summary": "تم العثور على رقائق إنفيديا هذا العام في طائرات بدون طيار إيرانية استخدمت لمهاجمة القوات الأمريكية في الشرق الأوسط، مع تزايد المخاوف بشأن تهريب الرقائق.",
     "body": "تم العثور على رقائق إنفيديا هذا العام في طائرات بدون طيار إيرانية استخدمت لمهاجمة القوات الأمريكية في الشرق الأوسط، مع تزايد المخاوف بشأن تهريب الرقائق."
    }
@@ -2806,11 +2848,11 @@
    "ts": 1797973166000,
    "cat": "اقتصاد",
    "country": "إيران",
-   "score": 58.143072555555555,
+   "score": 57.77523866666667,
    "verifiedBy": [
     "الجزيرة نت"
    ],
-   "verifiedAt": 1797987669054,
+   "verifiedAt": 1797988273283,
    "matches": 1,
    "world": true,
    "realImg": "https://www.aljazeera.net/wp-content/uploads/2026/11/PIc-88774524-1795280966.jpg?resize=1920%2C1440",
@@ -2966,12 +3008,12 @@
    "ts": 1797972460000,
    "cat": "اقتصاد",
    "country": "",
-   "score": 57.71162811111111,
+   "score": 57.34379422222222,
    "verifiedBy": [
     "الجزيرة نت",
     "الشرق الأوسط"
    ],
-   "verifiedAt": 1797987669054,
+   "verifiedAt": 1797988273283,
    "matches": 2,
    "world": false,
    "realImg": "https://www.aljazeera.net/wp-content/uploads/2026/10/doc-d3qn9wf-1793382286.jpg?resize=1920%2C1440",
@@ -3047,12 +3089,12 @@
    "ts": 1797972096000,
    "cat": "سياسة",
    "country": "إسرائيل",
-   "score": 59.48918366666666,
+   "score": 59.12134977777778,
    "verifiedBy": [
     "NYT World",
     "BBC World"
    ],
-   "verifiedAt": 1797987669054,
+   "verifiedAt": 1797988273283,
    "matches": 4,
    "world": true,
    "realImg": "",
@@ -3088,11 +3130,11 @@
    "ts": 1797972060000,
    "cat": "سياسة",
    "country": "",
-   "score": 58.46718366666667,
+   "score": 58.099349777777775,
    "verifiedBy": [
     "DW English"
    ],
-   "verifiedAt": 1797987669054,
+   "verifiedAt": 1797988273283,
    "matches": 1,
    "world": false,
    "realImg": "",
@@ -3725,11 +3767,11 @@
    "ts": 1797969228000,
    "cat": "صحة",
    "country": "",
-   "score": 48.736517,
+   "score": 48.36868311111111,
    "verifiedBy": [
     "الشرق الأوسط"
    ],
-   "verifiedAt": 1797987669056,
+   "verifiedAt": 1797988273285,
    "matches": 1,
    "world": false,
    "realImg": "https://static.srpcdigital.com/styles/1200x600/public/2026-12/1921829.jpeg.webp?VersionId=ZYdkiRhH_.UARFqRtAhIcZRZ0LIUT_Zs",
@@ -4304,11 +4346,11 @@
    "ts": 1797967505000,
    "cat": "تكنولوجيا",
    "country": "أمريكا",
-   "score": 49.68357255555556,
+   "score": 49.31573866666667,
    "verifiedBy": [
     "France 24 English"
    ],
-   "verifiedAt": 1797987669056,
+   "verifiedAt": 1797988273285,
    "matches": 1,
    "world": true,
    "realImg": "https://s.france24.com/media/display/b04a88da-fe32-11f1-b86a-b345180e84f4/w:1280/p:16x9/nimia-vierge.jpg",
@@ -4951,12 +4993,12 @@
    "ts": 1797964800000,
    "cat": "عربي",
    "country": "ألمانيا",
-   "score": 67.59485716666666,
+   "score": 64.66268311111111,
    "verifiedBy": [
     "DW عربية",
     "المصري اليوم"
    ],
-   "verifiedAt": 1797983473483,
+   "verifiedAt": 1797988273282,
    "matches": 2,
    "world": true,
    "realImg": "",
@@ -6770,12 +6812,12 @@
    "ts": 1797959321000,
    "cat": "عربي",
    "country": "ليبيا",
-   "score": 61.68223922222222,
+   "score": 61.314405333333326,
    "verifiedBy": [
     "CNN عربي",
     "الشرق الأوسط"
    ],
-   "verifiedAt": 1797987669053,
+   "verifiedAt": 1797988273282,
    "matches": 2,
    "world": true,
    "realImg": "https://media.cnn.com/api/v1/images/stellar/prod/353408.jpg?c=16x9&q=w_800,c_fill",
@@ -8465,12 +8507,12 @@
    "ts": 1797953998000,
    "cat": "سياسة",
    "country": "",
-   "score": 63.42929477777778,
+   "score": 63.06146088888889,
    "verifiedBy": [
     "الشرق الأوسط",
     "سكاي نيوز عربية"
    ],
-   "verifiedAt": 1797987669053,
+   "verifiedAt": 1797988273282,
    "matches": 2,
    "world": false,
    "realImg": "https://static.srpcdigital.com/styles/1200x600/public/2026-12/1921311.jpeg.webp?VersionId=BoNDCr9ydKxu.aM_CK.wVfLBiY8pGxEA",
@@ -9024,46 +9066,6 @@
     "title": "Inter Milan faces Lazio in the Italian Super Cup in Milan",
     "summary": "Lazio has a golden opportunity to turn its season into something more than exceptional when it faces Inter Milan in the final of the thirty-ninth edition of the Italian Super Cup.",
     "body": "The city of Milan will host the Italian Super Cup match between Inter Milan and Lazio at the San Siro Stadium. The match begins at eleven in the evening, Mecca time. The tournament returns to the single-match system in its current version. Inter Milan will participate in the match after winning the league and cup titles last season. As for Lazio, it will compete as the cup runner-up. Lazio leads the Italian League standings with forty-two points. Inter Milan leads the standings by five points from the leaders. The team, led by its coach Christian Kefu, is seeking to win its ninth title in the tournament. Led by its coach Gennaro Gattuso, Lazio hopes to achieve its sixth title. Argentine player Lautaro Martinez stands out in the Inter Milan squad. The match has a special character for the player David Fratesi, who faces his former club with a Lazio shirt. The match will be broadcast on MBC 1, MBC Action, and the Shahid platform. The meeting comes after a period of intense competition between the two teams in the local league. The Italian fans are awaiting a strong confrontation between the two teams in San Siro."
-   }
-  }
- },
- {
-  "id": "41cecd3edb",
-  "title": "سانتا تحت الماء ينشر بهجة عيد الميلاد في حوض أسماك كوالالمبور",
-  "label": "اقتصاد",
-  "cat": "اقتصاد",
-  "ts": 1797952268000,
-  "s": {
-   "link": "https://www.euronews.com/video/2026/12/22/underwater-santa-spreads-christmas-cheer-at-kuala-lumpur-aquarium",
-   "src": "Euronews",
-   "lang": "en",
-   "ts": 1797952268000,
-   "cat": "اقتصاد",
-   "country": "",
-   "score": 54.339348333333334,
-   "verifiedBy": [
-    "Euronews"
-   ],
-   "verifiedAt": 1797972992609,
-   "matches": 1,
-   "world": false,
-   "realImg": "https://images.euronews.com/articles/stories/10/04/51/73/1200x675_cmsv2_5fbb87a3-fcea-5f61-911d-3d5faa047835-10045173.jpg",
-   "realVideo": "https://video.euronews.com/mp4/FHD/64/79/39/09/FHD_PYR_6479399_20261222121828.mp4",
-   "hasRealMedia": true,
-   "imgLicensed": false,
-   "singleSource": true,
-   "breaking": true,
-   "breakingSince": 1797972992609,
-   "numbersRemoved": [],
-   "en": {
-    "title": "Underwater Santa spreads Christmas cheer at Kuala Lumpur aquarium",
-    "summary": "Underwater Santa in a Kuala Lumpur aquarium fed fish and rays, charmed children through the glass and gave visitors a unique festive marine experience.",
-    "body": "A diver dressed as Santa Claus brought Christmas cheer to an aquarium in Kuala Lumpur, Malaysia, on Tuesday, 22 December 2026.\nVisitors expressed delight at the unusual display, with some describing it as mesmerising. Diver Wan Hamizan Wan Roslan explained that an aquarist monitors the feeding session and alerts him whenever sharks approach.\nThe show aims to offer visitors a unique Christmas experience by combining festive entertainment with the aquarium's marine life."
-   },
-   "ar": {
-    "title": "سانتا تحت الماء ينشر بهجة عيد الميلاد في حوض أسماك كوالالمبور",
-    "summary": "قام سانتا تحت الماء في حوض السمك في كوالالمبور بإطعام الأسماك والأشعة، وسحر الأطفال من خلال الزجاج، ومنح الزوار تجربة بحرية احتفالية فريدة من نوعها.",
-    "body": "جلب غواص يرتدي زي سانتا كلوز بهجة عيد الميلاد إلى حوض السمك في كوالالمبور، ماليزيا، يوم الثلاثاء 22 ديسمبر 2026. وأعرب الزوار عن سعادتهم بالعرض غير العادي، ووصفه البعض بأنه ساحر. وأوضح الغواص وان هاميزان وان رسلان أن أحد علماء الأحياء المائية يراقب جلسة التغذية وينبهه كلما اقتربت أسماك القرش. ويهدف المعرض إلى تقديم تجربة فريدة للزوار في عيد الميلاد من خلال الجمع بين الترفيه الاحتفالي والحياة البحرية في الأكواريوم."
    }
   }
  }
