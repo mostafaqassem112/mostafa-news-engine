@@ -12,11 +12,11 @@
    "ts": 1798043759000,
    "cat": "عربي",
    "country": "السودان",
-   "score": 61.81961894444444,
+   "score": 61.63567938888889,
    "verifiedBy": [
     "سكاي نيوز عربية"
    ],
-   "verifiedAt": 1798044063816,
+   "verifiedAt": 1798044365243,
    "matches": 1,
    "world": true,
    "realImg": "https://www.skynewsarabia.com/images/v1/2026/12/23/1913222/1200/630/1-1913222.jpeg",
@@ -52,11 +52,11 @@
    "ts": 1798043757000,
    "cat": "عالمي",
    "country": "",
-   "score": 62.818396722222225,
+   "score": 62.634457166666664,
    "verifiedBy": [
     "NYT World"
    ],
-   "verifiedAt": 1798044063816,
+   "verifiedAt": 1798044365243,
    "matches": 1,
    "world": false,
    "realImg": "",
@@ -94,12 +94,12 @@
    "ts": 1798043302000,
    "cat": "عربي",
    "country": "فرنسا",
-   "score": 59.540341166666664,
+   "score": 59.35640161111111,
    "verifiedBy": [
     "فرانس 24 عربي",
     "القدس العربي دولي"
    ],
-   "verifiedAt": 1798044063817,
+   "verifiedAt": 1798044365244,
    "matches": 3,
    "world": true,
    "realImg": "https://s.france24.com/media/display/73d38c44-feeb-11f1-ba4f-c96e65c7c051/w:1280/p:16x9/AR-20261223-170218-170702-CS.jpg",
@@ -177,12 +177,12 @@
    "ts": 1798043184000,
    "cat": "سياسة",
    "country": "فرنسا",
-   "score": 85.46823005555555,
+   "score": 85.2842905,
    "verifiedBy": [
     "Egyptian Gazette",
     "France 24 English"
    ],
-   "verifiedAt": 1798044063813,
+   "verifiedAt": 1798044365241,
    "matches": 3,
    "world": true,
    "realImg": "https://egyptian-gazette.com/wp-content/uploads/2026/12/IMG_1052.webp",
@@ -218,11 +218,11 @@
    "ts": 1798042834000,
    "cat": "عربي",
    "country": "اليمن",
-   "score": 58.25434116666667,
+   "score": 58.07040161111111,
    "verifiedBy": [
     "الأناضول"
    ],
-   "verifiedAt": 1798044063817,
+   "verifiedAt": 1798044365245,
    "matches": 1,
    "world": true,
    "realImg": "https://web-cdnprod.aa.com.tr/uploads/Contents/2026/12/23/thumbs_b_c_5f81c5cb13bea94c013f7c441a6b1b97.jpg",
@@ -261,11 +261,11 @@
    "ts": 1798042446000,
    "cat": "عربي",
    "country": "إسرائيل",
-   "score": 58.01723005555556,
+   "score": 57.8332905,
    "verifiedBy": [
     "الأناضول"
    ],
-   "verifiedAt": 1798044063817,
+   "verifiedAt": 1798044365245,
    "matches": 1,
    "world": true,
    "realImg": "https://web-cdnprod.aa.com.tr/uploads/Contents/2026/12/23/thumbs_b_c_9b7ba49e8a3e9c7102823df769ff2cb5.jpg",
@@ -301,11 +301,11 @@
    "ts": 1798042378000,
    "cat": "عالمي",
    "country": "إسبانيا",
-   "score": 62.9756745,
+   "score": 62.79173494444444,
    "verifiedBy": [
     "Al Jazeera English"
    ],
-   "verifiedAt": 1798044063816,
+   "verifiedAt": 1798044365243,
    "matches": 1,
    "world": true,
    "realImg": "https://www.aljazeera.com/wp-content/uploads/2026/05/getty_6a08c7c42c-1778960324.jpg?resize=1920%2C1440",
@@ -384,12 +384,12 @@
    "ts": 1798042187000,
    "cat": "اقتصاد",
    "country": "",
-   "score": 64.85895227777777,
+   "score": 64.67501272222222,
    "verifiedBy": [
     "القدس العربي دولي",
     "الشرق الأوسط"
    ],
-   "verifiedAt": 1798044063815,
+   "verifiedAt": 1798044365243,
    "matches": 2,
    "world": false,
    "realImg": "https://cdn.alquds.com/uploads/4237120d51f317372334c177c1416bbf.jpg",
@@ -425,13 +425,13 @@
    "ts": 1798041739000,
    "cat": "فن",
    "country": "",
-   "score": 60.5851745,
+   "score": 60.40123494444445,
    "verifiedBy": [
     "BBC World",
     "France 24 English",
     "DW English"
    ],
-   "verifiedAt": 1798044063816,
+   "verifiedAt": 1798044365244,
    "matches": 4,
    "world": false,
    "realImg": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/9895/live/db09fee0-fee4-11f1-9964-5fae67907ab3.jpg",
@@ -508,13 +508,13 @@
    "ts": 1798041143000,
    "cat": "صحة",
    "country": "",
-   "score": 62.220952277777776,
+   "score": 62.03701272222222,
    "verifiedBy": [
     "Al Jazeera English",
     "France 24 English",
     "BBC World"
    ],
-   "verifiedAt": 1798044063816,
+   "verifiedAt": 1798044365243,
    "matches": 3,
    "world": false,
    "realImg": "https://www.aljazeera.com/wp-content/uploads/2026/12/reuters_6b2bd06d-1798033517.jpg?resize=1920%2C1440",
@@ -550,11 +550,11 @@
    "ts": 1798040811000,
    "cat": "عالمي",
    "country": "اليابان",
-   "score": 61.01806338888889,
+   "score": 60.83412383333334,
    "verifiedBy": [
     "NYT World"
    ],
-   "verifiedAt": 1798044063816,
+   "verifiedAt": 1798044365244,
    "matches": 1,
    "world": true,
    "realImg": "",
@@ -590,11 +590,11 @@
    "ts": 1798040665000,
    "cat": "اقتصاد",
    "country": "",
-   "score": 66.92884116666667,
+   "score": 66.74490161111112,
    "verifiedBy": [
     "NYT World"
    ],
-   "verifiedAt": 1798044063815,
+   "verifiedAt": 1798044365243,
    "matches": 1,
    "world": false,
    "realImg": "",
@@ -670,13 +670,13 @@
    "ts": 1798040400000,
    "cat": "سياسة",
    "country": "الكويت",
-   "score": 80.76689672222221,
+   "score": 80.58295716666666,
    "verifiedBy": [
     "الرؤية عمان",
     "الشرق الأوسط",
     "CNN عربي"
    ],
-   "verifiedAt": 1798044063814,
+   "verifiedAt": 1798044365242,
    "matches": 3,
    "world": true,
    "realImg": "https://alroya.om/thumb/830x506/uploads/images/2026/12/gfcXc.jpeg",
@@ -712,12 +712,12 @@
    "ts": 1798040226000,
    "cat": "سياسة",
    "country": "إسرائيل",
-   "score": 63.66056338888889,
+   "score": 63.476623833333335,
    "verifiedBy": [
     "القدس العربي دولي",
     "الجزيرة نت"
    ],
-   "verifiedAt": 1798044063816,
+   "verifiedAt": 1798044365243,
    "matches": 2,
    "world": true,
    "realImg": "https://cdn.alquds.com/uploads/bd0d189f323beb45e06b352a3a9483ba.jpg",
@@ -753,11 +753,11 @@
    "ts": 1798040154000,
    "cat": "رياضة",
    "country": "",
-   "score": 45.61656338888889,
+   "score": 45.43262383333333,
    "verifiedBy": [
     "Al Jazeera English"
    ],
-   "verifiedAt": 1798044063820,
+   "verifiedAt": 1798044365248,
    "matches": 1,
    "world": false,
    "realImg": "https://www.aljazeera.com/wp-content/uploads/2026/12/2026-11-21T134933Z_1641118945_UP1EMBL12EJ9N_RTRMADP_3_SOCCER-ENGLAND-CHE-LEE-1798037702.jpg?resize=1920%2C1440",
@@ -793,14 +793,14 @@
    "ts": 1798039597000,
    "cat": "سياسة",
    "country": "أمريكا",
-   "score": 67.2761745,
+   "score": 67.09223494444444,
    "verifiedBy": [
     "BBC World",
     "France 24 English",
     "Hellenic Shipping News",
     "Euronews"
    ],
-   "verifiedAt": 1798044063815,
+   "verifiedAt": 1798044365243,
    "matches": 6,
    "world": true,
    "realImg": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/8bb3/live/841edd70-fe9a-11f1-b462-6bbda1ac84cb.jpg",
@@ -836,11 +836,11 @@
    "ts": 1798039461000,
    "cat": "عربي",
    "country": "الإمارات",
-   "score": 59.19306338888889,
+   "score": 59.009123833333334,
    "verifiedBy": [
     "سكاي نيوز عربية"
    ],
-   "verifiedAt": 1798044063817,
+   "verifiedAt": 1798044365244,
    "matches": 1,
    "world": true,
    "realImg": "https://www.skynewsarabia.com/images/v1/2023/02/15/1597438/1200/630/1-1597438.jpg",
@@ -961,11 +961,11 @@
    "ts": 1798039089000,
    "cat": "فن",
    "country": "ليبيا",
-   "score": 54.965730055555554,
+   "score": 54.7817905,
    "verifiedBy": [
     "الشرق الأوسط"
    ],
-   "verifiedAt": 1798044063818,
+   "verifiedAt": 1798044365246,
    "matches": 1,
    "world": true,
    "realImg": "https://static.srpcdigital.com/styles/1200x600/public/2026-12/1922532.jpeg.webp?VersionId=4GAA5ArzFAyKncp0QBXRpVMNRB0L1lXC",
@@ -1003,13 +1003,13 @@
    "ts": 1798038877000,
    "cat": "سياسة",
    "country": "روسيا",
-   "score": 63.8361745,
+   "score": 63.652234944444444,
    "verifiedBy": [
     "CNN عربي",
     "سكاي نيوز عربية",
     "الشرق الأوسط"
    ],
-   "verifiedAt": 1798044063815,
+   "verifiedAt": 1798044365243,
    "matches": 3,
    "world": true,
    "realImg": "https://media.cnn.com/api/v1/images/stellar/prod/353481.jpg?c=16x9&q=w_800,c_fill",
@@ -1087,14 +1087,14 @@
    "ts": 1798038600000,
    "cat": "تكنولوجيا",
    "country": "",
-   "score": 55.66689672222222,
+   "score": 55.482957166666665,
    "verifiedBy": [
     "الرؤية عمان",
     "CNN عربي",
     "الجزيرة نت",
     "الشرق الأوسط"
    ],
-   "verifiedAt": 1798044063818,
+   "verifiedAt": 1798044365246,
    "matches": 5,
    "world": false,
    "realImg": "https://alroya.om/thumb/830x506/uploads/images/2026/12/XFdSO.png",
@@ -1252,11 +1252,11 @@
    "ts": 1798037919000,
    "cat": "سياسة",
    "country": "أوكرانيا",
-   "score": 64.25073005555555,
+   "score": 64.0667905,
    "verifiedBy": [
     "France 24 English"
    ],
-   "verifiedAt": 1798044063815,
+   "verifiedAt": 1798044365243,
    "matches": 1,
    "world": true,
    "realImg": "https://s.france24.com/media/display/11060f10-fee1-11f1-9cd7-216aed18483f/w:1280/p:16x9/EN-20261223-151103-151235-CS.jpg",
@@ -1335,13 +1335,13 @@
    "ts": 1798037875000,
    "cat": "سياسة",
    "country": "سوريا",
-   "score": 62.223841166666666,
+   "score": 62.03990161111111,
    "verifiedBy": [
     "فرانس 24 عربي",
     "الشرق الأوسط",
     "الجزيرة نت"
    ],
-   "verifiedAt": 1798044063816,
+   "verifiedAt": 1798044365243,
    "matches": 4,
    "world": true,
    "realImg": "https://s.france24.com/media/display/ca4a37ae-af77-11f0-808c-005056bf30b7/w:1280/p:16x9/ac6eeb2d91f3025e0b4b4a7964abff29a7db47e1.jpg",
@@ -1422,12 +1422,12 @@
    "ts": 1798037435000,
    "cat": "تكنولوجيا",
    "country": "إيران",
-   "score": 57.95495227777778,
+   "score": 57.771012722222224,
    "verifiedBy": [
     "سكاي نيوز عربية",
     "القدس العربي"
    ],
-   "verifiedAt": 1798044063817,
+   "verifiedAt": 1798044365245,
    "matches": 3,
    "world": true,
    "realImg": "https://www.skynewsarabia.com/images/v1/2026/12/23/1913086/1200/630/1-1913086.png",
@@ -1463,13 +1463,13 @@
    "ts": 1798037023000,
    "cat": "سياسة",
    "country": "إسرائيل",
-   "score": 61.7031745,
+   "score": 61.51923494444444,
    "verifiedBy": [
     "فرانس 24 عربي",
     "القدس العربي دولي",
     "الشرق الأوسط"
    ],
-   "verifiedAt": 1798044063816,
+   "verifiedAt": 1798044365244,
    "matches": 3,
    "world": true,
    "realImg": "https://s.france24.com/media/display/0379430c-fedd-11f1-a8f8-b345180e84f4/w:1280/p:16x9/AP26227416652753.jpg",
@@ -1547,11 +1547,11 @@
    "ts": 1798037009000,
    "cat": "اقتصاد",
    "country": "",
-   "score": 60.69461894444444,
+   "score": 60.51067938888889,
    "verifiedBy": [
     "الأناضول"
    ],
-   "verifiedAt": 1798044063816,
+   "verifiedAt": 1798044365244,
    "matches": 1,
    "world": false,
    "realImg": "https://web-cdnprod.aa.com.tr/uploads/Contents/2026/12/23/thumbs_b_c_ce04f3dd3cc9e1c168d26d8be1398ed9.jpg",
@@ -1922,11 +1922,11 @@
    "ts": 1798036164000,
    "cat": "سياسة",
    "country": "الصين",
-   "score": 62.17823005555555,
+   "score": 61.9942905,
    "verifiedBy": [
     "CNN عربي"
    ],
-   "verifiedAt": 1798044063816,
+   "verifiedAt": 1798044365243,
    "matches": 1,
    "world": true,
    "realImg": "https://media.cnn.com/api/v1/images/stellar/prod/353477.jpg?c=16x9&q=w_800,c_fill",
@@ -1962,11 +1962,11 @@
    "ts": 1798036053000,
    "cat": "رياضة",
    "country": "",
-   "score": 43.11039672222222,
+   "score": 42.926457166666665,
    "verifiedBy": [
     "Al Jazeera English"
    ],
-   "verifiedAt": 1798044063821,
+   "verifiedAt": 1798044365248,
    "matches": 1,
    "world": false,
    "realImg": "https://www.aljazeera.com/wp-content/uploads/2026/12/2026-09-13T171013Z_1175612051_UP1EM9D1BOZC2_RTRMADP_3_SOCCER-ENGLAND-MUN-MCI-1798033876.jpg?resize=1920%2C1440",
@@ -2002,11 +2002,11 @@
    "ts": 1798036047000,
    "cat": "سياسة",
    "country": "تركيا",
-   "score": 64.10673005555554,
+   "score": 63.9227905,
    "verifiedBy": [
     "BBC عربي"
    ],
-   "verifiedAt": 1798044063815,
+   "verifiedAt": 1798044365243,
    "matches": 1,
    "world": true,
    "realImg": "https://ichef.bbci.co.uk/news/1200/branded_arabic/b949/live/d7ddb110-fed7-11f1-839e-310ed0f73c2d.jpg",
@@ -2085,11 +2085,11 @@
    "ts": 1798035724000,
    "cat": "سياسة",
    "country": "روسيا",
-   "score": 61.909341166666664,
+   "score": 61.72540161111111,
    "verifiedBy": [
     "CNN عربي"
    ],
-   "verifiedAt": 1798044063816,
+   "verifiedAt": 1798044365243,
    "matches": 1,
    "world": true,
    "realImg": "https://cnn-arabic-images.cnn.io/cloudinary/image/upload/w_1920,h_1008,c_fill,q_auto,g_center/t_cnnarabic_watermark_logo_v5/cnnarabic/2026/12/23/images/353478.jpg",
@@ -2207,11 +2207,11 @@
    "ts": 1798035441000,
    "cat": "رياضة",
    "country": "",
-   "score": 38.736396722222224,
+   "score": 38.55245716666667,
    "verifiedBy": [
     "الشرق الأوسط"
    ],
-   "verifiedAt": 1798044063821,
+   "verifiedAt": 1798044365248,
    "matches": 1,
    "world": false,
    "realImg": "https://static.srpcdigital.com/styles/1200x600/public/2026-12/1922492.jpeg.webp?VersionId=8V9gp6BXSLu3fP0P_8J6OHxnCh6qsc..",
@@ -2407,11 +2407,11 @@
    "ts": 1798035300000,
    "cat": "اقتصاد",
    "country": "باكستان",
-   "score": 62.650230055555554,
+   "score": 62.4662905,
    "verifiedBy": [
     "DW English"
    ],
-   "verifiedAt": 1798044063816,
+   "verifiedAt": 1798044365243,
    "matches": 1,
    "world": true,
    "realImg": "",
@@ -2613,11 +2613,11 @@
    "ts": 1798034892000,
    "cat": "سياسة",
    "country": "روسيا",
-   "score": 64.5859485,
+   "score": 64.21695716666667,
    "verifiedBy": [
     "BBC World"
    ],
-   "verifiedAt": 1798043761303,
+   "verifiedAt": 1798044365243,
    "matches": 1,
    "world": true,
    "realImg": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/18e9/live/5bbd11d0-fed6-11f1-857b-116d6e26972c.jpg",
@@ -2626,7 +2626,7 @@
    "imgLicensed": false,
    "singleSource": true,
    "breaking": true,
-   "breakingSince": 1798040457626,
+   "breakingSince": 1798044365243,
    "numbersRemoved": [],
    "en": {
     "title": "Deadly Russian strike on Kyiv damages residential buildings and a school",
@@ -2653,11 +2653,11 @@
    "ts": 1798034783000,
    "cat": "سياسة",
    "country": "",
-   "score": 60.33428561111111,
+   "score": 60.15034605555555,
    "verifiedBy": [
     "فرانس 24 عربي"
    ],
-   "verifiedAt": 1798044063816,
+   "verifiedAt": 1798044365244,
    "matches": 1,
    "world": false,
    "realImg": "https://s.france24.com/media/display/e8653d14-fed7-11f1-8d6b-b345180e84f4/w:1280/p:16x9/AR-20261223-144058-144241-CS.jpg",
@@ -3023,11 +3023,11 @@
    "ts": 1798033916000,
    "cat": "تكنولوجيا",
    "country": "",
-   "score": 55.80445227777778,
+   "score": 55.62051272222222,
    "verifiedBy": [
     "سكاي نيوز عربية"
    ],
-   "verifiedAt": 1798044063818,
+   "verifiedAt": 1798044365246,
    "matches": 1,
    "world": false,
    "realImg": "https://www.skynewsarabia.com/images/v1/2026/12/23/1913186/1200/630/1-1913186.jpg",
@@ -3063,11 +3063,11 @@
    "ts": 1798033874000,
    "cat": "اقتصاد",
    "country": "",
-   "score": 58.77878561111111,
+   "score": 58.59484605555556,
    "verifiedBy": [
     "الأناضول"
    ],
-   "verifiedAt": 1798044063817,
+   "verifiedAt": 1798044365244,
    "matches": 1,
    "world": false,
    "realImg": "https://web-cdnprod.aa.com.tr/uploads/Contents/2026/12/23/thumbs_b_c_59309b06aae8aca3e1c82a194ddaa614.jpg",
@@ -3271,11 +3271,11 @@
    "ts": 1798033260000,
    "cat": "صحة",
    "country": "",
-   "score": 55.40356338888889,
+   "score": 55.21962383333333,
    "verifiedBy": [
     "DW English"
    ],
-   "verifiedAt": 1798044063818,
+   "verifiedAt": 1798044365246,
    "matches": 1,
    "world": false,
    "realImg": "",
@@ -3433,7 +3433,7 @@
    "ts": 1798032909000,
    "cat": "سياسة",
    "country": "أمريكا",
-   "score": 81.18906338888888,
+   "score": 81.00512383333333,
    "verifiedBy": [
     "Egypt Independent",
     "BBC Middle East",
@@ -3441,7 +3441,7 @@
     "BBC World",
     "Daily News Egypt"
    ],
-   "verifiedAt": 1798044063814,
+   "verifiedAt": 1798044365242,
    "matches": 5,
    "world": true,
    "realImg": "https://amayei.nyc3.digitaloceanspaces.com/2026/12/c-gettyimages-2310524792_jpg.jpg",
@@ -3562,11 +3562,11 @@
    "ts": 1798032539000,
    "cat": "تكنولوجيا",
    "country": "إيران",
-   "score": 52.962952277777774,
+   "score": 52.77901272222222,
    "verifiedBy": [
     "الشرق الأوسط"
    ],
-   "verifiedAt": 1798044063819,
+   "verifiedAt": 1798044365247,
    "matches": 1,
    "world": true,
    "realImg": "https://static.srpcdigital.com/styles/1200x600/public/2026-12/1922442.jpeg.webp?VersionId=sdXtr0894TidqQ6PkKgopwbERQl6Ejto",
@@ -3912,6 +3912,46 @@
     "title": "جيك بول وفكه المصنوع من التيتانيوم جاهزان للعودة إلى الملاكمة",
     "summary": "قال جيك بول إنه سيعتزل الملاكمة إذا خسر نزاله يوم الخميس أمام الفرنسي سيدريك دومبي. تم كسر فك بول على يد أنتوني جوشوا خلال نوبته الأخيرة وهو الآن متماسك بواسطة صفيحة من التيتانيوم. تصدر الأمريكي المعركة الأكثر بثًا في التاريخ عندما واجه ماي",
     "body": "قال جيك بول إنه سيعتزل الملاكمة إذا خسر نزاله يوم الخميس أمام الفرنسي سيدريك دومبي. تم كسر فك بول على يد أنتوني جوشوا خلال نوبته الأخيرة وهو الآن متماسك بواسطة صفيحة من التيتانيوم. تصدر الأمريكي المعركة الأكثر بثًا في التاريخ عندما واجه مايك تايسون قبل عامين."
+   }
+  }
+ },
+ {
+  "id": "9ba6a46872",
+  "title": "غرامات باهظة ومهلة محددة.. تفاصيل قرار تهجير عائلة غيث المقدسية من منزلها",
+  "label": "سياسة، إسرائيل",
+  "cat": "سياسة",
+  "ts": 1798031861000,
+  "s": {
+   "link": "https://www.aljazeera.net/politics/2026/12/23/%d9%85%d9%86%d8%b2%d9%84-%d8%b9%d8%a7%d8%a6%d9%84%d8%a9-%d8%ba%d9%8a%d8%ab-%d8%a7%d9%84%d9%82%d8%af%d8%b3-%d8%b3%d9%84%d9%88%d8%a7%d9%86-%d8%a8%d8%b7%d9%86-%d8%a7%d9%84%d9%87%d9%88%d9%89?traffic_source=rss",
+   "src": "الجزيرة نت",
+   "lang": "ar",
+   "ts": 1798031861000,
+   "cat": "سياسة",
+   "country": "إسرائيل",
+   "score": 59.36467938888889,
+   "verifiedBy": [
+    "الجزيرة نت"
+   ],
+   "verifiedAt": 1798044365244,
+   "matches": 1,
+   "world": true,
+   "realImg": "https://www.aljazeera.net/wp-content/uploads/2024/12/656%D9%8A-1733335073.jpg?resize=1920%2C1080&amp;quality=80",
+   "realVideo": "",
+   "hasRealMedia": true,
+   "imgLicensed": false,
+   "singleSource": true,
+   "breaking": true,
+   "breakingSince": 1798044365244,
+   "numbersRemoved": [],
+   "ar": {
+    "title": "غرامات باهظة ومهلة محددة.. تفاصيل قرار تهجير عائلة غيث المقدسية من منزلها",
+    "summary": "تواجه عائلة غيث ببلدة سلوان بالقدس إجراء إسرائيليا يستهدف وجودها ويرمي لتهجيرها، حيث قضت محكمة الصلح الإسرائيلية بإخلاء العائلة من منزلها وألزمتها بدفع مبالغ مالية، ضمن مخطط استيطاني يبتلع المكان كله.",
+    "body": "القدس المحتلة- شمس مشرقة ووجوه ضاحكة وعيون محدقة، تلك لوحات فنية رُسمت بألوان زاهية فوق جدران المنازل الفلسطينية في حي بطن الهوى في بلدة سلوان جنوب المسجد الأقصى بمدينة القدس لتمنح أصحابها بعض التفاؤل والأمل.\nلكن سلطة الاحتلال الإسرائيلي وأذرعها الأمنية والاستيطانية تطل اليوم برأسها أكثر، لا سيما أن الوجود الفلسطيني بحد ذاته يقلقها ويفشل مخططاتها، فكان القرار هو الهيمنة والاقتلاع في ظل ظروف استثنائية يعيشها الفلسطينيون في القدس أسوة ببقية الضفة الغربية وقطاع غزة والداخل الفلسطيني.\nما عاشته عائلة غيث المقدسية على مدى 11 عاما كان مؤلما وجاء قرار إخلاء سكانه يوم أمس ليشكل ضربة أخرى لصمود استمر عقودا.\nيتكون منزل عائلة غيث المستهدف من طابقين، مساحة كل منهما 50 مترا مربعا، ويؤوي 30 شخصا، وهم عائلة سالم إضافة إلى عائلتي ابنيه و4 بنات، وكلهم متزوجون، وفيما يلي تسلسل زمني للاستيلاء عليه:\nفبراير/شباط 2016: رفعت الجمعية الاستيطانية دعوى قضائية لإخلاء العائلة من المبنى المقام على القطعتين 95 و96 في سلوان، وصدر حينها حكم غيابي ضد العائلة لعدم تقديمها لائحة دفاع، قبل أن تنجح في إلغائه وإعادة فتح الملف.\nسبتمبر/أيلول 2024: تلقت عائلة سالم غيث قرارا نهائيا من المحكمة العليا الإسرائيلية بالطرد من منزلها في حي بطن الهوى وتسليمه للمستوطنين. وجاء قرار المحكمة آنذاك ردا على استئناف تقدمت به العائلة ضد قرار سابق بـ\"إخلائها\"، لكنها لم تحدد موعد الإخلاء، الذي ترك لسلطات الاحتلال.\n4 ديسمبر/كانون الأول 2024: اقتحم جيش الاحتلال المنزل، وأخطر المواطن سالم غيث، صاحب المنزل، بضرورة إخلائه، ليقوم المستوطنون -بحسب مدير دائرة الإعلام بمحافظة القدس عمر الرجوب للجزيرة نت- وبعد أقل من أسبوع وبدعم كبير من شرطة الاحتلال باقتحام المنزل والسيطرة على أجزاء منه (السطح وغرفة الغسيل) \"بحجة ملكية الأرض المقام عليها العقار\".\nمايو/أيار 2025: قدّم المستوطنون لائحة دعوى معدلة طالبوا فيها بإخلاء المنزل والحصول على 195 ألف شيكل بدل استخدام. وخلال جلسات المحاكمة، أكدت العائلة أن مريم غيث اشترت المنزل والأرض في أكتوبر/تشرين الأول 1978، وأنها تقيم فيه منذ ذلك الحين، نافية أي صلة للعقار بما يسمى \"وقف بنفنيشتي\".\nديسمبر/كانون الأول 2026: قررت محكمة الصلح إخلاء العائلة من منزلها لصالح جمعية استيطانية تُعرف باسم \"أمناء وقف بنفنيشتي\".\nبعد الاستيلاء على سطح المنزل عام 2024، واصل المستوطنون انتهاكاتهم للضغط على العائلة وتهجيرها، فأحدثوا تغييرات في طبيعة البناء سواء في البلاط، أو تركيب أنابيب لتصريف المياه من السطح، ووجهوها بشكل متعمد على نوافذ منزل العائلة.\nكما ركّبوا بوابة إلكترونية ومنعوا العائلة من استخدامها رغم أنها تؤدي إلى السطح المسلوب، وأحدثوا ثغرة في الجدار من جهة المنزل المستولى عليه للوصول إلى السطح.\nولاحقا، ورغم تمكن محامي عائلة غيث، مدحت ديبة، من الحصول على أمر من محكمة الصلح بإخلاء المستوطنين المتعدين وإزالة كل ما أضافوه وإعادة الوضع إلى ما كان عليه، وتمكين العائلة من المرور عبر البوابة للوصول إلى سطح منزلها واستخدامه. لكن المستوطنين -يقول ديبة في حديث سابق للجزيرة نت- لم ينفذوا قرار المحكمة، بل توجهوا للمحكمة المركزية واستأنفوا ضد ذلك.\nيقول سالم غيث، أحد سكان المنزل، إن أطماع المستوطنين بدأت في عام 2015 في المنزل الذي بني الطابق الأول منه في عام 1962 وبعد 22 عاما شيد الطابق الثاني. ونفى سالم، في تصريح سابق للجزيرة نت، أن يكون هناك للمستوطنين أي أراض، مؤكدا أنها \"أراضي وقف إسلامي عثماني\".\nوتواصل مؤسسات احتلالية مثل \"عطيرت كوهانيم\" التي تعد إحدى أبرز الأذرع الاستيطانية، مساعيها في تهويد العقارات الفلسطينية في القدس والاستيلاء عليها، بادعاء وجود ملكيات يهودية قديمة تعود إلى ما قبل عام 1948، \"رغم أنها لا تملك أي صفة رسمية تخولها تمثيل تلك الادعاءات\" بحسب الرجوب.\nوسبق أن استولت سلطات الاحتلال الإسرائيلي على منزل لعائلة جواد أبو ناب، فيما تلقت عائلات أخرى مثل أبو شحادة والرجبي أوامر بالإخلاء الذي يهدد 87 عائلة في حي بطن الهوى، تضم حوالي 700 شخص، بحسب بيان مشترك لمركز معلومات وادي حلوة ولجنة الحي.\nولا تقتصر إجراءات الاحتلال ومحاولاته على تطويع القوانين لصالحه، أو غير ذلك، للسيطرة على منازل الفلسطينيين في بطن الهوى ، بل يشمل ذلك أحياء كثيرة في بلدة سلوان التي يقطنها حوالي 60 ألف مقدسي، موزعون على 12 حيا. وفي أكثر من مكان في القدس، يستهدف فيه الاحتلال مئات المنازل، ما يهدد آلاف المقدسيين بفقدان مساكنهم.\nوفي إجراء لا يقل خطورة، يواصل الاحتلال استهداف بلدة سلوان بحفريات تهويدية وتوظيف المكتشفات الأثرية، التي كان آخرها الإعلان قبل أسبوع عن اكتشاف قناة مائية في المكان، \"لترسيخ رواية تور"
+   },
+   "en": {
+    "title": "Heavy fines and a specific deadline... Details of the decision to displace the Jerusalemite Ghaith family from their home",
+    "summary": "The Ghaith family in the town of Silwan in Jerusalem is facing an Israeli measure that targets their existence and aims to displace them, as the Israeli Magistrate Court ruled that the family be evacuated from their home and obligated them to pay sums of money, as part of a settlement plan that would swallow the entire place.",
+    "body": "Occupied Jerusalem - A bright sun, smiling faces, and staring eyes. These are artistic paintings painted in bright colors on the walls of Palestinian homes in the Batn al-Hawa neighborhood in the town of Silwan, south of Al-Aqsa Mosque in the city of Jerusalem, to give their owners some optimism and hope. But the Israeli occupation authority and its security and settlement arms are now more prominent today, especially since the Palestinian presence itself worries it and thwarts its plans, so the decision was to dominate and uproot under the exceptional circumstances that the Palestinians in Jerusalem are experiencing, similar to the rest of the West Bank, the Gaza Strip, and the Palestinian interior. What the Ghaith family in Jerusalem went through for 11 years was painful, and the decision to evacuate its residents yesterday came as another blow to a steadfastness that lasted for decades. The targeted Ghaith family house consists of two floors, each with an area of 50 square metres, and houses 30 people, the Salem family, in addition to the families of his two sons and four daughters, all of whom are married. The following is a timeline of its seizure:\nFebruary 2016: The settlement association filed a lawsuit to evict the family from the building located on plots 95 and 96 in Silwan. At that time, a ruling was issued in absentia against the family for not submitting a defense statement, before it succeeded in canceling it and reopening the file. September 2024: Salem Ghaith’s family received a final decision from the Israeli Supreme Court to evict them from their home in the Batn al-Hawa neighborhood and hand it over to settlers. The court's decision at that time came in response to an appeal filed by the family against a previous decision to \"evacuate\" it, but it did not specify the date of the evacuation, which was left to the occupation authorities. December 4, 2024: The occupation army stormed the house, and notified the citizen Salem Ghaith, the owner of the house, of the need to evacuate it, so the settlers - according to the director of the Jerusalem Governorate’s Information Department, Omar Rajoub, told Al Jazeera Net - and less than a week later, with great support from the occupation police, they stormed the house and took control of parts of it (the roof and the laundry room) “under the pretext of ownership of the land on which the property is located.” May 2025: The settlers submitted an amended statement of claim in which they demanded to vacate the house and receive 195,000 shekels in housing allowance. During the trial sessions, the family confirmed that Maryam Ghaith bought the house and land in October 1978, and that she has been residing there since then, denying any connection to the property with the so-called “Benfenishti Endowment.” December 2026: The Magistrate Court decided to evacuate the family from their home in favor of a settlement association known as the “Trustees of the Benvenishti Endowment.” After seizing the roof of the house in 2024, the settlers continued their violations to pressure the family and displace them. They made changes in the nature of the construction, whether in the tiles, or installed pipes to drain water from the roof, and deliberately directed it at the windows of the family house. They also installed an electronic gate and prevented the family from using it, even though it leads to the stolen roof, and they made a hole in the wall on the side of the seized house to reach the roof. Later, despite the fact that the Ghaith family’s lawyer, Medhat Diba, was able to obtain an order from the magistrate court to evacuate the encroaching settlers, remove everything they added, restore the situation to what it was, and enable the family to pass through the gate to reach the roof of their house and use it. But the settlers - Diba said in a previous interview with Al Jazeera Net - did not implement the court’s decision, but rather went to the Central Court and appealed against it. Salem Ghaith, a resident of the house, says that the settlers’ ambitions began in 2015 in the house, the first floor of which was built in 1962, and 22 years later the second floor was built. Salem denied, in a previous statement to Al Jazeera Net, that the settlers had any lands, stressing that they were \"Ottoman Islamic endowment lands.\" Occupying institutions such as Ateret Cohanim, which is one of the most prominent settlement arms, continue their efforts to Judaize and seize Palestinian real estate in Jerusalem, claiming the existence of old Jewish properties dating back to before 1948, “although they do not have any official status that would enable them to represent these claims,” according to Rajoub. The Israeli occupation authorities had previously seized a house for the Jawad Abu Nab family, while other families such as Abu Shehadeh and Al-Rajabi received eviction orders, which threatens 87 families in the Batn al-Hawa neighborhood, which includes about 700 people, according to a joint statement by the Wadi Hilweh Information Center and the Neighborhood Committee. The occupation's measures and attempts are not limited to bending the laws in its favor, or otherwise, to control the homes of Palestinians in Batn al-Hawa. Rather, this includes many neighborhoods in the town of Silwan, which is inhabited by about 60,000 Jerusalemites, distributed among 12 neighborhoods. In more than one place in Jerusalem, the occupation targets hundreds of homes, threatening thousands of Jerusalemites with the loss of their homes. In a measure no less dangerous, the occupation continues to target the town of Silwan with Judaizing excavations and employing archaeological discoveries, the latest of which was the announcement a week ago of the discovery of a water canal in the place, “to consolidate the story of Tor.”"
    }
   }
  },
@@ -4679,11 +4719,11 @@
    "ts": 1798029717000,
    "cat": "فن",
    "country": "السعودية",
-   "score": 49.23839672222222,
+   "score": 49.054457166666666,
    "verifiedBy": [
     "الشرق الأوسط"
    ],
-   "verifiedAt": 1798044063820,
+   "verifiedAt": 1798044365248,
    "matches": 1,
    "world": true,
    "realImg": "https://static.srpcdigital.com/styles/1200x600/public/2026-12/1922283.jpeg.webp?VersionId=4DTOPK1IaeC7XN.wqgNdOER9devE90EA",
@@ -4809,7 +4849,7 @@
    "verifiedBy": [
     "الخبر دلوقتي"
    ],
-   "verifiedAt": 1798044071949,
+   "verifiedAt": 1798044371360,
    "matches": 1,
    "world": false,
    "realImg": "",
@@ -4849,7 +4889,7 @@
    "verifiedBy": [
     "الخبر دلوقتي"
    ],
-   "verifiedAt": 1798044071949,
+   "verifiedAt": 1798044371360,
    "matches": 1,
    "world": false,
    "realImg": "",
@@ -4889,7 +4929,7 @@
    "verifiedBy": [
     "الخبر دلوقتي"
    ],
-   "verifiedAt": 1798044071949,
+   "verifiedAt": 1798044371360,
    "matches": 1,
    "world": true,
    "realImg": "",
@@ -4929,7 +4969,7 @@
    "verifiedBy": [
     "الخبر دلوقتي"
    ],
-   "verifiedAt": 1798044071949,
+   "verifiedAt": 1798044371360,
    "matches": 1,
    "world": false,
    "realImg": "",
@@ -4969,7 +5009,7 @@
    "verifiedBy": [
     "الخبر دلوقتي"
    ],
-   "verifiedAt": 1798044071949,
+   "verifiedAt": 1798044371360,
    "matches": 1,
    "world": false,
    "realImg": "",
@@ -5009,7 +5049,7 @@
    "verifiedBy": [
     "الخبر دلوقتي"
    ],
-   "verifiedAt": 1798044071949,
+   "verifiedAt": 1798044371360,
    "matches": 1,
    "world": false,
    "realImg": "",
@@ -5049,7 +5089,7 @@
    "verifiedBy": [
     "الخبر دلوقتي"
    ],
-   "verifiedAt": 1798044071949,
+   "verifiedAt": 1798044371360,
    "matches": 1,
    "world": true,
    "realImg": "",
@@ -5089,7 +5129,7 @@
    "verifiedBy": [
     "الخبر دلوقتي"
    ],
-   "verifiedAt": 1798044071949,
+   "verifiedAt": 1798044371360,
    "matches": 1,
    "world": true,
    "realImg": "",
@@ -5129,7 +5169,7 @@
    "verifiedBy": [
     "الخبر دلوقتي"
    ],
-   "verifiedAt": 1798044071949,
+   "verifiedAt": 1798044371360,
    "matches": 1,
    "world": true,
    "realImg": "",
@@ -5169,7 +5209,7 @@
    "verifiedBy": [
     "الخبر دلوقتي"
    ],
-   "verifiedAt": 1798044071949,
+   "verifiedAt": 1798044371360,
    "matches": 1,
    "world": true,
    "realImg": "",
@@ -5209,7 +5249,7 @@
    "verifiedBy": [
     "الخبر دلوقتي"
    ],
-   "verifiedAt": 1798044071949,
+   "verifiedAt": 1798044371360,
    "matches": 1,
    "world": true,
    "realImg": "",
@@ -5249,7 +5289,7 @@
    "verifiedBy": [
     "الخبر دلوقتي"
    ],
-   "verifiedAt": 1798044071949,
+   "verifiedAt": 1798044371360,
    "matches": 1,
    "world": true,
    "realImg": "",
@@ -5289,7 +5329,7 @@
    "verifiedBy": [
     "الخبر دلوقتي"
    ],
-   "verifiedAt": 1798044071949,
+   "verifiedAt": 1798044371360,
    "matches": 1,
    "world": true,
    "realImg": "",
@@ -5329,7 +5369,7 @@
    "verifiedBy": [
     "الخبر دلوقتي"
    ],
-   "verifiedAt": 1798044071949,
+   "verifiedAt": 1798044371360,
    "matches": 1,
    "world": true,
    "realImg": "",
@@ -5487,11 +5527,11 @@
    "ts": 1798029418000,
    "cat": "اقتصاد",
    "country": "",
-   "score": 58.0556745,
+   "score": 57.87173494444444,
    "verifiedBy": [
     "الجزيرة نت"
    ],
-   "verifiedAt": 1798044063817,
+   "verifiedAt": 1798044365245,
    "matches": 1,
    "world": false,
    "realImg": "https://www.aljazeera.net/wp-content/uploads/2026/10/ap_6ad9926f4267a-1792643695.jpg?resize=1920%2C1440",
@@ -5531,11 +5571,11 @@
    "ts": 1798029377000,
    "cat": "تكنولوجيا",
    "country": "",
-   "score": 55.03061894444444,
+   "score": 54.84667938888889,
    "verifiedBy": [
     "BBC World"
    ],
-   "verifiedAt": 1798044063818,
+   "verifiedAt": 1798044365246,
    "matches": 1,
    "world": false,
    "realImg": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/585e/live/b37ec420-fed3-11f1-857b-116d6e26972c.jpg",
@@ -9026,53 +9066,6 @@
     "title": "China responds to US chip restrictions with rare metals paper",
     "summary": "China is considering imposing new restrictions on exports of rare earth metals, which could amount to a complete ban, in response to US legislation aimed at restricting its access to advanced artificial intelligence chips and manufacturing equipment.",
     "body": "China is considering imposing new broad restrictions on the export of rare earth metals, which may include a total ban, in response to US legislation aimed at preventing it from obtaining advanced artificial intelligence chips and semiconductor manufacturing equipment, according to what Reuters reported, citing two sources it described as “insiders.” One of the sources said that Beijing is also considering expanding the scope of restrictions to include chip manufacturing equipment produced abroad, which contains rare earth metals originating from China, in a move that may give it influence over semiconductor manufacturing companies around the world, including companies operating in the United States. These discussions - which have not been previously announced - indicate Beijing's continued tendency to use its dominance over critical minerals in response to escalating US restrictions on the technology sector, which increases the possibility that Washington's efforts to hinder the Chinese chip industry will disrupt semiconductor supply chains within the United States and among its allies. On Monday, the US Congress approved legislation that pressures Washington’s allies, including the Netherlands and Japan, to tighten restrictions on sales of chip manufacturing equipment to China, otherwise they will face unilateral US restrictions. US President Donald Trump refused on Tuesday to say whether he would sign the bill. Reuters quoted a third source who said it was \"familiar with the discussions\" that Chinese officials had warned European chip manufacturing equipment suppliers - in talks dating back to last October - that they might be exposed to consequences if they comply with US restrictions that harm Chinese companies. Any such retaliatory step “would significantly raise the risks surrounding the implementation of the Match Act,” said Paul Triolo, a partner at the Washington-based DGA Consulting Group, adding that this exposes Washington and its allies to the possibility that efforts to restrict China’s semiconductor manufacturing capabilities will directly undermine their own capabilities. In April, China issued regulations allowing it to punish foreign companies that help impose external restrictions it considers illegal, through measures that include asset freezes, trade embargoes, and fines. Yesterday, Tuesday, the Chinese Ministry of Commerce threatened to take countermeasures, the nature of which was not specified, while the country's Semiconductor Industry Association called for the imposition of sanctions on foreign companies that \"promote unilateral restrictions\", and the re-evaluation of customs duties on American chips."
-   }
-  }
- },
- {
-  "id": "f1b55e6c69",
-  "title": "روسيا تقصف أوكرانيا قبيل وقف إطلاق النار",
-  "label": "سياسة، روسيا",
-  "cat": "سياسة",
-  "ts": 1798019165000,
-  "s": {
-   "link": "https://egyptian-gazette.com/world/russia-strikes-ukraine-ahead-of-ceasefire/",
-   "src": "Egyptian Gazette",
-   "lang": "en",
-   "ts": 1798019165000,
-   "cat": "سياسة",
-   "country": "روسيا",
-   "score": 82.52667116666666,
-   "verifiedBy": [
-    "Egyptian Gazette",
-    "NYT World",
-    "BBC World",
-    "Al Jazeera English",
-    "France 24 English",
-    "DW English"
-   ],
-   "verifiedAt": 1798024859923,
-   "matches": 6,
-   "world": true,
-   "realImg": "https://egyptian-gazette.com/wp-content/uploads/2026/12/Russia.webp",
-   "realVideo": "",
-   "hasRealMedia": true,
-   "imgLicensed": false,
-   "singleSource": false,
-   "breaking": false,
-   "breakingSince": 0,
-   "numbersRemoved": [
-    "12"
-   ],
-   "en": {
-    "title": "Russia strikes Ukraine ahead of ceasefire",
-    "summary": "Russian forces attacked the Ukrainian capital Kyiv and other cities with ballistic missiles and drones overnight, killing at least people, injuring ‌dozens, and striking infrastructure and residential buildings, officials said, two days before a ‌holiday ceasefire takes effect. In the southeastern city of Zaporizhzhia, under increasingly ferocious attack in recent weeks, seven people were [",
-    "body": "Russian forces attacked the Ukrainian capital Kyiv and other cities with ballistic missiles and drones overnight, killing at least 12 people, injuring ‌dozens, and striking infrastructure and residential buildings, officials said, two days before a ‌holiday ceasefire takes effect.\nIn the southeastern city of Zaporizhzhia, under increasingly ferocious attack in recent weeks, seven people were ​killed in a barrage of nearly three hours by Russian forces, the emergency services said. The city is relatively close to the war’s 1,250-km (775-mile) front line.\nIn Kyiv, Mayor Vitali Klitschko said the body of one person was found in the courtyard of a badly damaged apartment block. ‌In total, two people were killed and eighteen more injured in the capital, Ukraine’s emergency services said.\nKlitschko said emergency crews were trying to rescue people blocked in an apartment. A school was also hit in the attack while power and water supplies were disrupted in the city of 3 million people, he said.\nReuters witnesses said they heard several explosions in a ​series ​of waves across different parts of the city.\nThe Egyptian Gazette is the oldest English-language daily newspaper in the Middle East. It was first published on January 26, 1880 and it is part of El Tahrir Printing and Publishing House.\nCopyrights for © Egyptian Gazette - Administered by Digital Transformation Management."
-   },
-   "ar": {
-    "title": "روسيا تقصف أوكرانيا قبيل وقف إطلاق النار",
-    "summary": "قال مسؤولون إن القوات الروسية هاجمت العاصمة الأوكرانية كييف ومدن أخرى بالصواريخ الباليستية والطائرات بدون طيار خلال الليل، مما أسفر عن مقتل ما لا يقل عن أشخاص وإصابة العشرات، وضرب البنية التحتية والمباني السكنية، قبل يومين من سريان وقف إطلاق النار. وفي مدينة زابوريزهيا بجنوب شرق البلاد، والتي تعرضت لهجوم شرس على نحو متزايد في الأسابيع الأخيرة، قُتل سبعة أشخاص [",
-    "body": "قال مسؤولون إن القوات الروسية هاجمت العاصمة الأوكرانية كييف ومدن أخرى بالصواريخ الباليستية والطائرات بدون طيار خلال الليل، مما أسفر عن مقتل 12 شخصًا على الأقل وإصابة العشرات، وضرب البنية التحتية والمباني السكنية، قبل يومين من سريان وقف إطلاق النار بمناسبة العطلة. وقالت خدمات الطوارئ إن سبعة أشخاص قتلوا في مدينة زابوريزهيا بجنوب شرق البلاد، التي تعرضت لهجوم شرس بشكل متزايد في الأسابيع الأخيرة، في وابل من القصف شنته القوات الروسية لمدة ثلاث ساعات تقريبًا. والمدينة قريبة نسبيا من خط المواجهة في الحرب الذي يبلغ طوله 1250 كيلومترا. وفي كييف، قال عمدة المدينة فيتالي كليتشكو إنه تم العثور على جثة شخص في باحة مبنى سكني تعرض لأضرار بالغة. وقالت خدمات الطوارئ الأوكرانية إن شخصين قتلا وأصيب ثمانية عشر آخرون في العاصمة. وقال كليتشكو إن فرق الطوارئ تحاول إنقاذ الأشخاص المحاصرين في إحدى الشقق. وأضاف أن مدرسة أصيبت أيضا في الهجوم بينما تعطلت إمدادات الكهرباء والمياه في المدينة التي يبلغ عدد سكانها ثلاثة ملايين نسمة. وقال شهود من رويترز إنهم سمعوا عدة انفجارات في سلسلة من الأمواج في أنحاء مختلفة من المدينة. تعد صحيفة إيجيبشيان جازيت أقدم صحيفة يومية تصدر باللغة الإنجليزية في الشرق الأوسط. تم نشره لأول مرة في 26 يناير 1880 وهو جزء من دار التحرير للطباعة والنشر. حقوق الطبع والنشر © للجريدة المصرية - تحت إدارة إدارة التحول الرقمي."
    }
   }
  }
