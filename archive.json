@@ -1,22 +1,62 @@
 [
  {
+  "id": "7cd674bf44",
+  "title": "مقتل شخصين على الأقل بانفجار في مصنع مواد كيميائية في الصين",
+  "label": "عربي، الصين",
+  "cat": "عربي",
+  "ts": 1798069142000,
+  "s": {
+   "link": "https://aawsat.com/node/5356271",
+   "src": "الشرق الأوسط",
+   "lang": "ar",
+   "ts": 1798069142000,
+   "cat": "عربي",
+   "country": "الصين",
+   "score": 59.93387655555556,
+   "verifiedBy": [
+    "الشرق الأوسط"
+   ],
+   "verifiedAt": 1798069257567,
+   "matches": 1,
+   "world": true,
+   "realImg": "https://aawsat.com/s3/files/styles/1200x600/public/2026-12/1923242.jpeg.webp",
+   "realVideo": "",
+   "hasRealMedia": true,
+   "imgLicensed": false,
+   "singleSource": true,
+   "breaking": true,
+   "breakingSince": 1798069257567,
+   "numbersRemoved": [],
+   "ar": {
+    "title": "مقتل شخصين على الأقل بانفجار في مصنع مواد كيميائية في الصين",
+    "summary": "أسفر انفجار في مصنع للمواد الكيميائية في شمال الصين، ليل الأربعاء، عن مقتل شخصين على الأقل واندلاع «حريق كبير»، وفق ما ذكرت وكالة أنباء «شينخوا» الرسمية.",
+    "body": "أسفر انفجار في مصنع للمواد الكيميائية في شمال الصين، ليل الأربعاء، عن مقتل شخصين على الأقل واندلاع «حريق كبير»، وفق ما ذكرت وكالة أنباء «شينخوا» الرسمية.\nووقع الانفجار قرابة العاشرة مساءً في مدينة يونتشنغ، البالغ عدد سكانها أربعة ملايين نسمة، في مقاطعة شانشي، وفق «شينخوا».\nوأوضحت الوكالة أن «الانفجار تسبب في اندلاع حريق كبير وتصاعد أعمدة كثيفة من الدخان في الهواء، كما أدى إلى تحطم نوافذ في عدد من المباني المجاورة».\nوأرسلت أجهزة الطوارئ أفراداً إضافيين من بلدات مجاورة إلى موقع الانفجار، بحسب الوكالة الصينية.\nوذكر مستخدمون لمنصة التواصل الاجتماعي الصينية «دويين» أنهم شعروا بهزات على مسافة عشرات الكيلومترات من الموقع.\nوأظهرت مقاطع فيديو نُشرت على الإنترنت، لم يتسنّ لوكالة «فرانس برس» التحقق من صحتها على الفور، كرة لهب تضيء السماء وزجاجاً متناثراً في غرف."
+   },
+   "en": {
+    "title": "At least two people were killed in an explosion at a chemical factory in China",
+    "summary": "An explosion at a chemical factory in northern China on Wednesday night killed at least two people and caused a “major fire,” according to the official Xinhua News Agency.",
+    "body": "An explosion at a chemical factory in northern China on Wednesday night killed at least two people and caused a “major fire,” according to the official Xinhua News Agency. The explosion occurred at around 10 p.m. in the city of Yuncheng, with a population of four million people, in Shaanxi Province, according to “Xinhua.” The agency explained that “the explosion caused a large fire and thick columns of smoke rising into the air, and also led to the shattering of windows in a number of nearby buildings.” Emergency services sent additional personnel from neighboring towns to the site of the explosion, according to the Chinese agency. Users of the Chinese social media platform Douyin reported that they felt tremors dozens of kilometers from the site. Video clips posted on the Internet, whose authenticity could not be immediately verified by Agence France-Presse, showed a ball of flame lighting up the sky and glass scattered in rooms."
+   }
+  }
+ },
+ {
   "id": "8caaace77c",
   "title": "بينما يدفع ترامب كوبا لزعيم جديد، يتقدم وريث كاسترو إلى الأمام",
   "label": "سياسة",
   "cat": "سياسة",
-  "ts": 1798068804000,
+  "ts": 1798069043000,
   "s": {
    "link": "https://www.nytimes.com/2026/12/23/world/americas/cuba-trump-castro-heir-oscar-perez-oliva.html",
    "src": "NYT World",
    "lang": "en",
-   "ts": 1798068804000,
+   "ts": 1798069043000,
    "cat": "سياسة",
    "country": "",
-   "score": 68.91243205555556,
+   "score": 68.87337655555555,
    "verifiedBy": [
     "NYT World"
    ],
-   "verifiedAt": 1798068955220,
+   "verifiedAt": 1798069257566,
    "matches": 1,
    "world": false,
    "realImg": "",
@@ -40,6 +80,46 @@
   }
  },
  {
+  "id": "ade2742df1",
+  "title": "يجتاح الطقس القاسي الولايات المتحدة في أكثر أيام السفر ازدحامًا قبل عيد الميلاد",
+  "label": "عالمي، أمريكا",
+  "cat": "عالمي",
+  "ts": 1798068936000,
+  "s": {
+   "link": "https://www.bbc.co.uk/news/articles/ckgjj77x61neo?at_medium=RSS&at_campaign=rss",
+   "src": "BBC World",
+   "lang": "en",
+   "ts": 1798068936000,
+   "cat": "عالمي",
+   "country": "أمريكا",
+   "score": 63.80798766666667,
+   "verifiedBy": [
+    "BBC World"
+   ],
+   "verifiedAt": 1798069257567,
+   "matches": 1,
+   "world": true,
+   "realImg": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/f175/live/d9634b90-ff17-11f1-aebd-79a7a320d3e1.jpg",
+   "realVideo": "",
+   "hasRealMedia": true,
+   "imgLicensed": false,
+   "singleSource": true,
+   "breaking": true,
+   "breakingSince": 1798069257567,
+   "numbersRemoved": [],
+   "en": {
+    "title": "Severe weather sweeps across US on busiest travel day before Christmas",
+    "summary": "Blizzard warnings are in place across large parts of the central US, with the threat of flash flooding and tornadoes in the south.",
+    "body": "Severe storms are sweeping across parts of the US, disrupting Christmas travel plans for millions of Americans, with Wednesday expected to be among the busiest travel days of the year.\nBlizzard warnings are in effect across large parts of the central US, while the south faces the threat of flash flooding and tornadoes. Heavy snow is hitting Minnesota and Iowa, where hazardous conditions have forced the closure of some highways.\nThe East Coast is braced for strong winds and heavy rain. New Jersey's governor has declared a state of emergency beginning 22:00 local time (03:00GMT).\nMore than 7,000 flights have been cancelled or delayed, according to flight tracking site FlightAware.\nSeveral airlines, including American, Southwest, Delta, and JetBlue are offering many passengers the option to change or cancel their flights.\nThe Federal Aviation Administration (FAA) said last week there would be more than 305,000 flights scheduled between 21-27 December - and Wednesday was expected to be the busiest with 49,297 flights.\nThe FAA warned bad weather was likely to be the \"leading cause of flight delays\" - and it urged passengers to check their flight status before heading to the airport.\n\"Travelers should do their part and plan ahead, be patient and treat fellow passengers and airport personnel with respect,\" Transport Secretary Sean Duffy said.\nHeavy snow is sweeping across parts of Minnesota, Wisconsin, Iowa, Nebraska and western upstate New York.\nIn Minneapolis, 32-year-old mother Kate Cleary said she had been holed up in her house all day Wednesday since the storm started dumping snow in the morning.\nEven though she grew up in Minnesota, Cleary says this storm \"feels bigger than usual\".\nThe region got its first snow of the year just over a week ago, setting a new record for the latest first snowfall of the season in recorded history.\n\"So it's an abnormal year in the sense that it's been unseasonably warm,\" Cleary said.\nDes Moines, Iowa resident Kate Garner, who hosts a Christmas music show on a local radio station, says the highways being closed causes \"immense chaos\".\n\"Listeners to the show - and friends of mine - are getting in touch to say they are cancelling their Christmas travel plans,\" she said.\nMeanwhile, New York, New Jersey, and Connecticut are under a flood watch with heavy rains and high winds forecast.\nNew Jersey Governor Mikie Sherrill has issued a state of emergency over the next few days as the severe weather could lead to road closures and power outages, in addition to flooding.\nSeveral different types of inclement weather are expected across the US in the coming days, but it's all linked.\nZach Taylor, a meteorologist at the National Weather Service (NWS), told the BBC that the US was experiencing a two-sided storm system.\n\"There's this warm, moist air that's surging from the Gulf up through the East Coast, and then the colder air is racing behind the system,\" he said. \"Those competing air masses are causing all this weather.\"\nThe cold side of the system produces snow, high winds and blizzard conditions, while the warmer side brings thunderstorms, heavy rain and potential flooding.\nBy Christmas Eve, the most severe weather will move across the Great Lakes, Northeast and Eastern Seaboard, where many of the major airports including Chicago and New York are likely to be impacted by snow, ice, rain and wind, BBC Weather forecasts.\nNearly 40 states will be impacted by severe weather, the BBC forecast says.\nTornado risk alerts are in effect in parts of Florida, Georgia, Mississippi, Alabama, South Carolina, and Louisiana. A tornado ripped through eastern Texas on Tuesday night, killing a woman working at a paper mill and injuring some of her colleagues.\nIn Alabama, three people have been safely rescued from \"rising water\" in a creek in Mobile county, local police said.\nThis part of Alabama suffered heavy rain and severe winds on Wednesday, according to the NWS, with an ongoing risk of flash flooding.\nHigh winds are also f"
+   },
+   "ar": {
+    "title": "يجتاح الطقس القاسي الولايات المتحدة في أكثر أيام السفر ازدحامًا قبل عيد الميلاد",
+    "summary": "تم إطلاق تحذيرات من عاصفة ثلجية في أجزاء كبيرة من وسط الولايات المتحدة، مع خطر حدوث فيضانات مفاجئة وأعاصير في الجنوب.",
+    "body": "تجتاح العواصف الشديدة أجزاء من الولايات المتحدة، مما عطل خطط السفر لملايين الأمريكيين في عيد الميلاد، ومن المتوقع أن يكون يوم الأربعاء من بين أكثر أيام السفر ازدحامًا خلال العام. وتسري التحذيرات من عاصفة ثلجية في أجزاء كبيرة من وسط الولايات المتحدة، بينما يواجه الجنوب خطر الفيضانات والأعاصير. تضرب الثلوج الكثيفة ولايتي مينيسوتا وأيوا، حيث أجبرت الظروف الخطرة على إغلاق بعض الطرق السريعة. ويستعد الساحل الشرقي لرياح قوية وأمطار غزيرة. أعلن حاكم ولاية نيوجيرسي حالة الطوارئ ابتداءً من الساعة 22:00 بالتوقيت المحلي (03:00 بتوقيت جرينتش). وتم إلغاء أو تأخير أكثر من 7000 رحلة جوية، وفقا لموقع تتبع الرحلات الجوية FlightAware. تقدم العديد من شركات الطيران، بما في ذلك American وSouthwest وDelta وJetBlue، للعديد من الركاب خيار تغيير أو إلغاء رحلاتهم. قالت إدارة الطيران الفيدرالية (FAA) الأسبوع الماضي إنه سيكون هناك أكثر من 305000 رحلة جوية مقررة في الفترة من 21 إلى 27 ديسمبر – ومن المتوقع أن يكون يوم الأربعاء هو الأكثر ازدحامًا بـ 49297 رحلة جوية. وحذرت إدارة الطيران الفيدرالية من أن سوء الأحوال الجوية من المرجح أن يكون \"السبب الرئيسي لتأخير الرحلات\" وحثت الركاب على التحقق من حالة رحلاتهم قبل التوجه إلى المطار. وقال وزير النقل شون دافي: \"يجب على المسافرين القيام بدورهم والتخطيط للمستقبل والتحلي بالصبر ومعاملة زملائهم الركاب وموظفي المطار باحترام\". تجتاح الثلوج الكثيفة أجزاء من ولايات مينيسوتا وويسكونسن وأيوا ونبراسكا وغرب ولاية نيويورك. وفي مينيابوليس، قالت الأم كيت كليري البالغة من العمر 32 عاماً، إنها ظلت متحصنة في منزلها طوال يوم الأربعاء منذ أن بدأت العاصفة تتساقط الثلوج في الصباح. وعلى الرغم من أنها نشأت في ولاية مينيسوتا، إلا أن كليري تقول إن هذه العاصفة \"تبدو أكبر من المعتاد\". حصلت المنطقة على أول تساقط للثلوج هذا العام منذ ما يزيد قليلاً عن أسبوع، مسجلة رقماً قياسياً جديداً لأحدث تساقط للثلوج هذا الموسم في التاريخ المسجل. وقال كليري \"لذا فهو عام غير طبيعي بمعنى أنه كان دافئا على غير العادة.\" وتقول كيت غارنر، المقيمة في دي موين بولاية أيوا، والتي تستضيف عرضًا موسيقيًا لعيد الميلاد على محطة إذاعية محلية، إن إغلاق الطرق السريعة يسبب \"فوضى هائلة\". وقالت: \"إن مستمعي العرض - وأصدقائي - يتواصلون معي ليقولوا إنهم يلغون خطط سفرهم لعيد الميلاد\". وفي الوقت نفسه، تخضع نيويورك ونيوجيرسي وكونيتيكت لمراقبة الفيضانات مع توقع هطول أمطار غزيرة ورياح شديدة. أصدر حاكم ولاية نيوجيرسي، ميكي شيريل، حالة الطوارئ خلال الأيام القليلة المقبلة، حيث قد يؤدي الطقس القاسي إلى إغلاق الطرق وانقطاع التيار الكهربائي، بالإضافة إلى الفيضانات. من المتوقع حدوث عدة أنواع مختلفة من الطقس العاصف في جميع أنحاء الولايات المتحدة في الأيام المقبلة، ولكن كل ذلك مرتبط ببعضه البعض. وقال زاك تايلور، خبير الأرصاد الجوية في هيئة الأرصاد الجوية الوطنية، لبي بي سي، إن الولايات المتحدة تشهد عاصفة من الجانبين. وقال: \"هناك هواء دافئ ورطب يتدفق من الخليج إلى الساحل الشرقي، ثم يتسابق الهواء البارد خلف النظام\". \"تلك الكتل الهوائية المتنافسة هي التي تسبب كل هذا الطقس.\"\nينتج الجانب البارد من النظام ثلوجًا ورياحًا شديدة وعواصف ثلجية، بينما يجلب الجانب الأكثر دفئًا عواصف رعدية وأمطارًا غزيرة وفيضانات محتملة. وبحلول ليلة عيد الميلاد، ستتحرك أشد الأحوال الجوية قسوة عبر منطقة البحيرات العظمى والشمال الشرقي والساحل الشرقي، حيث من المحتمل أن تتأثر العديد من المطارات الرئيسية بما في ذلك شيكاغو ونيويورك بالثلوج والجليد والأمطار والرياح، حسبما تتوقع توقعات بي بي سي للطقس. وتقول توقعات بي بي سي إن ما يقرب من 40 ولاية ستتأثر بالطقس القاسي. تسري تنبيهات مخاطر الإعصار في أجزاء من فلوريدا وجورجيا وميسيسيبي وألاباما وكارولينا الجنوبية ولويزيانا. اجتاح إعصار شرق ولاية تكساس مساء الثلاثاء، مما أسفر عن مقتل امرأة تعمل في مصنع للورق وإصابة بعض زملائها. وفي ولاية ألاباما، تم إنقاذ ثلاثة أشخاص بأمان من \"ارتفاع المياه\" في جدول بمقاطعة موبايل، حسبما ذكرت الشرطة المحلية. وتعرض هذا الجزء من ولاية ألاباما لأمطار غزيرة ورياح شديدة يوم الأربعاء، وفقًا للهيئة الوطنية للأرصاد الجوية، مع استمرار خطر حدوث فيضانات مفاجئة. الرياح العاتية هي أيضا ف"
+   }
+  }
+ },
+ {
   "id": "0dd01ad35e",
   "title": "السعودية تعترض مسيّرات للحوثيين وبغداد تنفي انطلاق الهجمات على ناقلات النفط من أراضيها",
   "label": "سياسة، إيران",
@@ -52,12 +132,12 @@
    "ts": 1798068785000,
    "cat": "سياسة",
    "country": "إيران",
-   "score": 65.90082094444445,
+   "score": 65.71570988888888,
    "verifiedBy": [
     "فرانس 24 عربي",
     "الشرق الأوسط"
    ],
-   "verifiedAt": 1798068955220,
+   "verifiedAt": 1798069257566,
    "matches": 2,
    "world": true,
    "realImg": "https://s.france24.com/media/display/62144c4a-fbef-11f1-a117-216aed18483f/w:1280/p:16x9/2026-12-19T083615Z-1287303194-RC2UAPAA9XCU-RTRMADP-3-IRAN-CRISIS-YEMEN-AIRSTRIKES.jpg",
@@ -93,13 +173,13 @@
    "ts": 1798068330000,
    "cat": "عربي",
    "country": "",
-   "score": 59.62276538888889,
+   "score": 59.437654333333334,
    "verifiedBy": [
     "القدس العربي",
     "الشرق الأوسط",
     "سكاي نيوز عربية"
    ],
-   "verifiedAt": 1798068955221,
+   "verifiedAt": 1798069257567,
    "matches": 3,
    "world": false,
    "realImg": "https://media.alquds.co.uk/2026/12/20261223173808reup-2026-12-23t173629z_1886934473_rc261pa8yw66_rtrmadp_3_brazil-politics.h-1.jpg",
@@ -135,12 +215,12 @@
    "ts": 1798068262000,
    "cat": "سياسة",
    "country": "إيران",
-   "score": 68.58120983333333,
+   "score": 68.39609877777778,
    "verifiedBy": [
     "BBC عربي",
     "فرانس 24 عربي"
    ],
-   "verifiedAt": 1798068955220,
+   "verifiedAt": 1798069257566,
    "matches": 3,
    "world": true,
    "realImg": "https://ichef.bbci.co.uk/news/1200/branded_arabic/c7b1/live/7eead650-ff1d-11f1-857b-116d6e26972c.jpg",
@@ -159,7 +239,7 @@
    "en": {
     "title": "Trump after his meeting with Eisenkot: There are no immediate plans for further military operations in Iran",
     "summary": "Israeli Prime Minister Gadi Eisenkot said that he informed US President Donald Trump during talks on Tuesday that Israel agreed to hold a dialogue regarding Syria, although it was unclear whether this would include direct talks with Damascus. He stressed that Iran will pay a \"heavy price\" for any attack using chemical weapons or any other non-conventional weapons.",
-    "body": "US President Donald Trump said there are no immediate plans to take additional military measures against Iran, following talks he held with new Israeli Prime Minister Gadi Eisenkot. It was expected that the conflicts in Iran and Gaza would top the agenda of the first meeting between the two leaders, which was held on Tuesday at the US President's Mar-a-Lago resort in Florida. Trump was asked after the meeting about how Israel should deal with the issue of disarming Hamas, which is one of the conditions of his peace plan in Gaza, and he said that this decision is up to Eisenkot. He added: \"I will not have to support that, but I will support their intervention to deal with Hamas if that actually happens.\" “I would like to thank you for your contribution to our national security and prosperity,” the Israeli Prime Minister said after the meeting, which he described as “very good.” Former Israeli Prime Minister Benjamin Netanyahu had said that he was preparing to launch another large-scale attack on Iran on the eve of handing over power to Eisenkot two weeks ago. But Trump said after his meeting with Eisenkot: “We are not seeking to do anything immediately.” The United States and Israel launched a joint attack on Iran in February, killing the Supreme Leader, Ayatollah Ali Khamenei, and igniting a war that quickly spread across the Middle East and claimed the lives of thousands of people. It also led to a sharp rise in oil prices and caused a shock to the global economy. But despite the end of all-out hostilities, the United States and Iran continue to exchange blows intermittently. Eisenkot, who previously served as chief of staff of the Israeli army, said that his top priority was to prevent Iran from possessing a nuclear weapon, pointing out that making regime change a military goal of the war was a \"strategic mistake.\" He added that he agreed with Trump not to allow Iran to develop chemical weapons and other “non-conventional” weapons. He stressed that \"the chemical threat is neither direct nor imminent,\" but warned, \"If anyone uses a weapon of this type, he will pay a very high price.\" An Iranian Ministry of Defense spokesman said on Wednesday that the accusations related to chemical weapons are an attempt by Iran's enemies \"to justify their hostility and failed efforts to ignite wars, and to divert public attention from their internal crises.\" Regarding Gaza, Eisenkot renewed his commitment to fully implementing Trump’s peace plan, which consists of 20 items, which stipulates that Hamas will give up its weapons, the withdrawal of Israeli forces, and the reconstruction of the Strip. The plan has largely faltered since Israel and Hamas agreed to a ceasefire in October 2025. Violence has also continued, with Israel launching almost daily strikes, while living conditions for about 2.1 million Palestinians in the Strip remain extremely poor. Eisenkot stressed that Hamas will be dismantled “either by agreement or by force,” adding: “Under no circumstances can Hamas remain a military and ruling force in the Gaza Strip.” The Palestinian movement agreed to give up its weapons in exchange for a gradual Israeli withdrawal from the areas currently occupied by Israeli forces, which constitute more than 60 percent of the area of ​​the Gaza Strip. However, Israel insisted on the necessity of completely disarming the movement before any withdrawal. In his statements after the meeting, Trump briefly touched on Syria. He said that he expects its relations with Israel to be good under the leadership of interim President Ahmed Al-Sharaa. “I think they... you know, with regard to the Syrian territory, I think Israel will return it,” Trump said. He did not specify whether he was referring to the lands seized by Israel in 2024, or to the occupied Golan Heights, which Israel controlled in 1967 and later annexed, in a move that was not recognized internationally except by the United States and Colombia. Trump has repeatedly and openly expressed his support for Sharaa, whom he described as \"one of the great success stories in the Middle East\" since he led opposition forces that overthrew dictator Bashar al-Assad two years ago, ending a 13-year civil war. Israel responded to the fall of Assad by sending its forces to the demilitarized buffer zone between the occupied Golan and Syria, as well as several neighboring areas. The previous Israeli government pledged to maintain what it called a \"security zone\" there indefinitely, to prevent armed groups from launching attacks on Israeli civilians, and Israeli forces also repeatedly carry out strikes and incursions into Syria. The United States is seeking to resume stalled negotiations on security arrangements that Syria hopes will lead to the reactivation of the 1974 Disengagement Agreement, under which the buffer zone was established and led to the withdrawal of Israeli forces. Eisenkot told reporters after the meeting: “We agreed to hold a dialogue about..."
+    "body": "US President Donald Trump said there are no immediate plans to take additional military measures against Iran, following talks he held with new Israeli Prime Minister Gadi Eisenkot. It was expected that the conflicts in Iran and Gaza would top the agenda of the first meeting between the two leaders, which was held on Tuesday at the US President's Mar-a-Lago resort in Florida. Trump was asked after the meeting about how Israel should deal with the issue of disarming Hamas, which is one of the conditions of his peace plan in Gaza, and he said that this decision is up to Eisenkot. He added: \"I will not have to support that, but I will support their intervention to deal with Hamas if that actually happens.\" “I would like to thank you for your contribution to our national security and prosperity,” the Israeli Prime Minister said after the meeting, which he described as “very good.” Former Israeli Prime Minister Benjamin Netanyahu had said that he was preparing to launch another large-scale attack on Iran on the eve of handing over power to Eisenkot two weeks ago. But Trump said after his meeting with Eisenkot: “We are not seeking to do anything immediately.” The United States and Israel launched a joint attack on Iran in February, killing the Supreme Leader, Ayatollah Ali Khamenei, and igniting a war that quickly spread across the Middle East and claimed the lives of thousands of people. It also led to a sharp rise in oil prices and caused a shock to the global economy. But despite the end of all-out hostilities, the United States and Iran continue to exchange blows intermittently. Eisenkot, who previously served as chief of staff of the Israeli army, said that his top priority was to prevent Iran from possessing a nuclear weapon, pointing out that making regime change a military goal of the war was a \"strategic mistake.\" He added that he agreed with Trump not to allow Iran to develop chemical weapons and other “non-conventional” weapons. He stressed that \"the chemical threat is neither direct nor imminent,\" but warned, \"If anyone uses a weapon of this type, he will pay a very high price.\" An Iranian Ministry of Defense spokesman said on Wednesday that the accusations related to chemical weapons are an attempt by Iran's enemies \"to justify their hostility and failed efforts to ignite wars, and to divert public attention from their internal crises.\" Regarding Gaza, Eisenkot renewed his commitment to fully implementing Trump’s peace plan, which consists of 20 items, which stipulates that Hamas will give up its weapons, the withdrawal of Israeli forces, and the reconstruction of the Strip. The plan has largely faltered since Israel and Hamas agreed to a ceasefire in October 2025. Violence has also continued, with Israel launching almost daily strikes, while living conditions for about 2.1 million Palestinians in the Strip remain extremely poor. Eisenkot stressed that Hamas will be dismantled “either by agreement or by force,” adding: “Under no circumstances can Hamas remain a military and ruling force in the Gaza Strip.” The Palestinian movement agreed to give up its weapons in exchange for a gradual Israeli withdrawal from the areas currently occupied by Israeli forces, which constitute more than 60 percent of the area of ​​the Gaza Strip. However, Israel insisted on the necessity of completely disarming the movement before any withdrawal. In his statements after the meeting, Trump briefly touched on Syria. He said that he expects its relations with Israel to be good under the leadership of interim President Ahmed Al-Sharaa. “I think they... you know, with regard to the Syrian territory, I think Israel will return it,” Trump said. He did not specify whether he was referring to the territories seized by Israel in 2024, or to the occupied Golan Heights, which Israel controlled in 1967 and later annexed, in a move that was not recognized internationally except by the United States and Colombia. Trump has repeatedly and openly expressed his support for Sharaa, whom he described as \"one of the great success stories in the Middle East\" since he led opposition forces that overthrew dictator Bashar al-Assad two years ago, ending a 13-year civil war. Israel responded to the fall of Assad by sending its forces to the demilitarized buffer zone between the occupied Golan and Syria, as well as several neighboring areas. The previous Israeli government pledged to maintain what it called a \"security zone\" there indefinitely, to prevent armed groups from launching attacks on Israeli civilians, and Israeli forces also repeatedly carry out strikes and incursions into Syria. The United States is seeking to resume stalled negotiations on security arrangements that Syria hopes will lead to the reactivation of the 1974 Disengagement Agreement, under which the buffer zone was established and led to the withdrawal of Israeli forces. Eisenkot told reporters after the meeting: “We agreed to hold a dialogue about..."
    }
   }
  },
@@ -217,13 +297,14 @@
    "ts": 1798068113000,
    "cat": "سياسة",
    "country": "أمريكا",
-   "score": 85.49015427777778,
+   "score": 85.30504322222222,
    "verifiedBy": [
     "Egyptian Gazette",
+    "France 24 English",
     "Al Jazeera English",
     "BBC World"
    ],
-   "verifiedAt": 1798068955219,
+   "verifiedAt": 1798069257565,
    "matches": 5,
    "world": true,
    "realImg": "https://egyptian-gazette.com/wp-content/uploads/2026/12/IMG_8592-scaled.webp",
@@ -233,17 +314,15 @@
    "singleSource": false,
    "breaking": false,
    "breakingSince": 0,
-   "numbersRemoved": [
-    "48"
-   ],
+   "numbersRemoved": [],
    "en": {
     "title": "Christmas ceasefire takes effect after Russian strikes on Ukraine",
-    "summary": "A US-brokered Christmas ceasefire between Russia and Ukraine took effect on Wednesday, hours after Kyiv said a major Russian missile and drone attack had targeted the country. The two sides have pledged to pause fighting for hours in the first of three planned holiday ceasefires. Ukrainian President Volodymyr Zelensky said recovery efforts were underway [",
+    "summary": "A US-brokered Christmas ceasefire between Russia and Ukraine took effect on Wednesday, hours after Kyiv said a major Russian missile and drone attack had targeted the country. The two sides have pledged to pause fighting for 48 hours in the first of three planned holiday ceasefires. Ukrainian President Volodymyr Zelensky said recovery efforts were underway [",
     "body": "A US-brokered Christmas ceasefire between Russia and Ukraine took effect on Wednesday, hours after Kyiv said a major Russian missile and drone attack had targeted the country.\nThe two sides have pledged to pause fighting for 48 hours in the first of three planned holiday ceasefires.\nUkrainian President Volodymyr Zelensky said recovery efforts were underway after an attack involving 36 ballistic missiles, 40 cruise and air-launched missiles and more than 240 attack drones.\nRussia’s defence ministry said its forces were observing the ceasefire but would respond to any Ukrainian violations.\nUkraine’s General Staff had earlier pledged to observe the truce and expressed hope that Russian forces would do the same.\nRussian forces have intensified attacks in recent days, targeting energy and civilian infrastructure and killing dozens of people, according to the account of the fighting. A hydroelectric power plant was also reportedly targeted on Wednesday.\nThe Egyptian Gazette is the oldest English-language daily newspaper in the Middle East. It was first published on January 26, 1880 and it is part of El Tahrir Printing and Publishing House.\nCopyrights for © Egyptian Gazette - Administered by Digital Transformation Management."
    },
    "ar": {
     "title": "وقف إطلاق النار في عيد الميلاد يدخل حيز التنفيذ بعد الضربات الروسية على أوكرانيا",
-    "summary": "بدأ سريان اتفاق عيد الميلاد الذي توسطت فيه الولايات المتحدة بين روسيا وأوكرانيا يوم الأربعاء، بعد ساعات من إعلان كييف أن هجومًا صاروخيًا روسيًا كبيرًا وطائرات بدون طيار استهدف البلاد. وتعهد الجانبان بوقف القتال لساعات في أول اتفاق من بين ثلاث اتفاقات وقف إطلاق نار مقررة خلال العطلة. وقال الرئيس الأوكراني فولوديمير زيلينسكي إن جهود التعافي جارية [",
+    "summary": "بدأ سريان اتفاق عيد الميلاد الذي توسطت فيه الولايات المتحدة بين روسيا وأوكرانيا يوم الأربعاء، بعد ساعات من إعلان كييف أن هجومًا صاروخيًا روسيًا كبيرًا وطائرات بدون طيار استهدف البلاد. وتعهد الجانبان بوقف القتال لمدة 48 ساعة في أول اتفاق من بين ثلاث اتفاقات وقف إطلاق نار مقررة خلال العطلة. وقال الرئيس الأوكراني فولوديمير زيلينسكي إن جهود التعافي جارية [",
     "body": "بدأ سريان اتفاق عيد الميلاد الذي توسطت فيه الولايات المتحدة بين روسيا وأوكرانيا يوم الأربعاء، بعد ساعات من إعلان كييف أن هجومًا صاروخيًا روسيًا كبيرًا وطائرات بدون طيار استهدف البلاد. وتعهد الجانبان بوقف القتال لمدة 48 ساعة في أول اتفاق من بين ثلاث اتفاقات وقف إطلاق نار مقررة خلال العطلة. وقال الرئيس الأوكراني فولوديمير زيلينسكي إن جهود التعافي جارية بعد هجوم استخدم 36 صاروخا باليستيا و40 صاروخا كروز وصاروخا تطلق من الجو وأكثر من 240 طائرة هجومية بدون طيار. وقالت وزارة الدفاع الروسية إن قواتها تلتزم بوقف إطلاق النار لكنها سترد على أي انتهاكات أوكرانية. وكانت هيئة الأركان العامة الأوكرانية تعهدت في وقت سابق باحترام الهدنة وأعربت عن أملها في أن تفعل القوات الروسية الشيء نفسه. وكثفت القوات الروسية هجماتها في الأيام الأخيرة، واستهدفت البنية التحتية للطاقة والمدنية وقتلت العشرات، بحسب رواية القتال. وبحسب ما ورد تم استهداف محطة للطاقة الكهرومائية يوم الأربعاء. تعد صحيفة إيجيبشيان جازيت أقدم صحيفة يومية تصدر باللغة الإنجليزية في الشرق الأوسط. تم نشره لأول مرة في 26 يناير 1880 وهو جزء من دار التحرير للطباعة والنشر. حقوق الطبع والنشر © للجريدة المصرية - تحت إدارة إدارة التحول الرقمي."
    }
   }
@@ -301,11 +380,11 @@
    "ts": 1798067304000,
    "cat": "عالمي",
    "country": "",
-   "score": 62.99576538888889,
+   "score": 62.81065433333333,
    "verifiedBy": [
     "Al Jazeera English"
    ],
-   "verifiedAt": 1798068955221,
+   "verifiedAt": 1798069257567,
    "matches": 1,
    "world": false,
    "realImg": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1798067279.jpg?resize=1920%2C1080&amp;quality=80",
@@ -341,11 +420,11 @@
    "ts": 1798066852000,
    "cat": "عالمي",
    "country": "اليابان",
-   "score": 62.71954316666667,
+   "score": 62.53443211111111,
    "verifiedBy": [
     "BBC World"
    ],
-   "verifiedAt": 1798068955221,
+   "verifiedAt": 1798069257567,
    "matches": 1,
    "world": true,
    "realImg": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/aa94/live/b1960f40-faa7-11f1-85a8-35c443523bff.jpg",
@@ -421,11 +500,11 @@
    "ts": 1798066483000,
    "cat": "صحة",
    "country": "الهند",
-   "score": 62.494043166666664,
+   "score": 62.30893211111111,
    "verifiedBy": [
     "BBC World"
    ],
-   "verifiedAt": 1798068955221,
+   "verifiedAt": 1798069257567,
    "matches": 1,
    "world": true,
    "realImg": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/7432/live/350b4a70-fd41-11f1-ad09-436e17b59a2d.jpg",
@@ -444,7 +523,7 @@
    "ar": {
     "title": "الطبيب يواجه عمالقة الرعاية الصحية في الهند لإنقاذ الأطفال",
     "summary": "أصبح طبيب أطفال هندي شخصية عامة من خلال توليه شركات الأدوية القوية.",
-    "body": "خارج مصعد أحد الفنادق في دلهي مؤخرًا، تفاجأ الدكتور سيفارانجاني سانتوش. تعرف عليها رجل برفقة ابنه وصديق وأوقفها. أخبرها أنه هو نفسه طبيب. هناك تحيات وأحاديث متحمسة وطلبات لالتقاط صور شخصية. وهذا ليس الاستقبال الذي يتوقعه المرء من طبيب أطفال متواضع. لكن الدكتور سانتوش لم يعد مجرد طبيب يعالج الأطفال. أصبحت السيدة البالغة من العمر 49 عامًا شخصية عامة، مع مليون متابع على إنستغرام وحملة استمرت ثماني سنوات ضد التسويق المضلل لمنتجات معالجة الجفاف عن طريق الفم، الأمر الذي جعلها في مواجهة مع بعض أكبر شركات الرعاية الصحية الاستهلاكية في الهند. نشأت الدكتورة سانتوش في عائلة من الأطباء في مدينة حيدر أباد الجنوبية، حيث كان جدها ووالدها يمارسان الطب. بدا أن اتباع خطاهم أمر لا مفر منه تقريبًا، على الرغم من أنها فكرت لفترة وجيزة في مسارات أخرى. قالت لي: \"عندما كنت أشاهد الأفلام التي يقوم فيها مفتش بعمل جيد حقًا أو محامٍ يقاتل من أجل قضية جيدة ويفوز، اعتدت أن ألهمني لكي أصبح ضابطة شرطة أو محامية\". \"أنا دائمًا هذا النوع المثالي من الأشخاص.\"\nبدأت حملتها منذ حوالي 10 سنوات، عندما سألت إحدى الأمهات عما إذا كان مشروب الفاكهة المعبأ الشهير هو نفس أملاح معالجة الجفاف عن طريق الفم، أو ORS، التي تستخدم لعلاج الجفاف. \"قلت:\" يجب أن يكون هو نفسه \". تتذكر قائلة: \"لم أفكر في الأمر أبدًا\". لكن الدكتور سانتوش بدأ يلاحظ أن بعض الأطفال المصابين بالإسهال لم يتحسنوا على الرغم من أن والديهم أعطوهم ما يعتقدون أنه أملاح الإماهة الفموية. وكان البعض يزداد سوءًا ويحتاجون إلى دخول المستشفى. طلبت من الآباء إحضار الحزم التي كانوا يستخدمونها. ما أذهلها هو أن ORSL، وهو مشروب إلكتروليت قائم على الفاكهة، يحتوي على ما يقرب من 10 أضعاف كمية السكر التي توصي بها منظمة الصحة العالمية، كما تقول، ومع ذلك تم تسويقه بطريقة يمكن أن \"تسبب الارتباك\". وتوضح أن السكر الزائد يمكن أن يسحب الماء إلى الأمعاء بدلاً من مساعدة الجسم على امتصاصه، مما قد يؤدي إلى تفاقم الإسهال والجفاف. بدأت الدكتورة سانتوش باستجواب الممثلين الطبيين الذين زاروا عيادتها: لماذا كانوا يبيعون المشروب على أنه أملاح الإماهة الفموية؟ وتقول إنه سرعان ما ظهر إخلاء المسؤولية على العبوة: \"لا تعطيه أثناء الإسهال\".\nوتقدر أنه في وقت ما، كان ما يقرب من 90٪ من الآباء الذين استشاروها بشأن معالجة الجفاف يستخدمون هذه المشروبات السكرية. غالبًا ما كانت أكياس أملاح الإماهة الفموية الأصلية غير متوفرة في الصيدليات. وتقول إن الحافز التجاري كان واضحًا: \"هامش الربح أقل جدًا بالنسبة لهذه الأكياس\".\nأدركت الدكتورة سانتوش أنها بحاجة إلى نقل المعركة إلى ما هو أبعد من عيادتها، لكن لم يكن لديها أدنى فكرة عن كيفية القيام بذلك. وفي عام 2018، لجأت إلى شقيقها وابن عمها للحصول على المشورة. وتقول: \"لقد قالوا إن الطريقة الوحيدة التي يمكنك من خلالها القيام بذلك هي من خلال وسائل التواصل الاجتماعي\". وساعد أقاربها في فتح حساباتها. \"حتى ذلك الحين لم أكن أعرف ما هو تويتر، ولم أكن أعرف ما هو إنستغرام.\"\nووضعتها الحملة في مواجهة شركات قوية وعرّضتها للإساءة عبر الإنترنت. وحذرت إحدى الرسائل: \"سوف تُقتل. ألا تعلم أن الأشخاص الطيبين يُقتلون؟\"\nوكانت عائلتها تخشى على سلامتها، لكن الدكتورة سانتوش كانت أكثر انزعاجًا بسبب بطء وتيرة العملية التنظيمية. \"كم عدد الأطفال الذين يجب أن يموتوا؟ كم عدد الأطفال الذين سيدخلون المستشفى؟ لماذا تستغرق هذه الحالة وقتا طويلا؟\" تقول. لكن تقريرًا إخباريًا أشار إلى أنه لا يزال بإمكان الشركات استخدام أملاح الإماهة الفموية في علامتها التجارية مع إخلاء المسؤولية. غاضبة، سجلت مقطع فيديو تنتقد فيه هيئة سلامة الغذاء. لقد قامت بفحص الموقع الإلكتروني للهيئة التنظيمية وأدركت أنها حققت انتصارًا تاريخيًا. سحب الأمر الصادر في 14 أكتوبر الأذونات السابقة، مما سمح للعلامات التجارية باستخدام \"ORS\" في أسمائهم. وحظر توضيح خارجي في اليوم التالي استخدامه في العلامات التجارية وأسماء المنتجات، بما في ذلك كبادئة أو لاحقة، للمنتجات - بما في ذلك المشروبات القائمة على الفاكهة - التي لا تستوفي معايير منظمة الصحة العالمية. قالت له: \"لا\". \"هذه المشاعر التي أشعر بها، الكثير من الأمهات في الهند اللاتي دعمنني، سيشعرن بنفس الشعور. لذلك أريد أن أشاركهن إياها.\"\nوقال Kenvue، صانع ORSL، في بيان"
+    "body": "خارج مصعد أحد الفنادق في دلهي مؤخرًا، تفاجأ الدكتور سيفارانجاني سانتوش. تعرف عليها رجل برفقة ابنه وصديق وأوقفها. أخبرها أنه هو نفسه طبيب. هناك تحيات وأحاديث متحمسة وطلبات لالتقاط صور شخصية. وهذا ليس الاستقبال الذي يتوقعه المرء من طبيب أطفال متواضع. لكن الدكتور سانتوش لم يعد مجرد طبيب يعالج الأطفال. أصبحت السيدة البالغة من العمر 49 عامًا شخصية عامة، مع مليون متابع على إنستغرام وحملة استمرت ثماني سنوات ضد التسويق المضلل لمنتجات معالجة الجفاف عن طريق الفم، الأمر الذي جعلها في مواجهة مع بعض أكبر شركات الرعاية الصحية الاستهلاكية في الهند. نشأت الدكتورة سانتوش في عائلة من الأطباء في مدينة حيدر أباد الجنوبية، حيث كان جدها ووالدها يمارسان الطب. بدا أن اتباع خطاهم أمر لا مفر منه تقريبًا، على الرغم من أنها فكرت لفترة وجيزة في مسارات أخرى. قالت لي: \"عندما كنت أشاهد الأفلام التي يقوم فيها مفتش بعمل جيد حقًا أو محامٍ يقاتل من أجل قضية جيدة ويفوز، اعتدت أن ألهمني لكي أصبح ضابطة شرطة أو محامية\". \"أنا دائمًا هذا النوع المثالي من الأشخاص.\"\nبدأت حملتها منذ حوالي 10 سنوات، عندما سألت إحدى الأمهات عما إذا كان مشروب الفاكهة المعبأ الشهير هو نفس أملاح معالجة الجفاف عن طريق الفم، أو ORS، التي تستخدم لعلاج الجفاف. \"قلت:\" يجب أن يكون هو نفسه \". وتتذكر قائلة: \"لم أفكر في الأمر أبدًا\". لكن الدكتور سانتوش بدأ يلاحظ أن بعض الأطفال المصابين بالإسهال لم يتحسنوا على الرغم من أن والديهم أعطوهم ما يعتقدون أنه أملاح الإماهة الفموية. وكان البعض يزداد سوءًا ويحتاجون إلى دخول المستشفى. طلبت من الآباء إحضار الحزم التي كانوا يستخدمونها. ما أذهلها هو أن ORSL، وهو مشروب إلكتروليت قائم على الفاكهة، يحتوي على ما يقرب من 10 أضعاف كمية السكر التي توصي بها منظمة الصحة العالمية، كما تقول، ومع ذلك تم تسويقه بطريقة يمكن أن \"تسبب الارتباك\". وتوضح أن السكر الزائد يمكن أن يسحب الماء إلى الأمعاء بدلاً من مساعدة الجسم على امتصاصه، مما قد يؤدي إلى تفاقم الإسهال والجفاف. بدأت الدكتورة سانتوش باستجواب الممثلين الطبيين الذين زاروا عيادتها: لماذا كانوا يبيعون المشروب على أنه أملاح الإماهة الفموية؟ وتقول إنه سرعان ما ظهر إخلاء المسؤولية على العبوة: \"لا تعطيه أثناء الإسهال\".\nوتقدر أنه في وقت ما، كان ما يقرب من 90٪ من الآباء الذين استشاروها بشأن معالجة الجفاف يستخدمون هذه المشروبات السكرية. غالبًا ما كانت أكياس أملاح الإماهة الفموية الأصلية غير متوفرة في الصيدليات. وتقول إن الحافز التجاري كان واضحًا: \"هامش الربح أقل جدًا بالنسبة لهذه الأكياس\".\nأدركت الدكتورة سانتوش أنها بحاجة إلى نقل المعركة إلى ما هو أبعد من عيادتها، لكن لم يكن لديها أدنى فكرة عن كيفية القيام بذلك. وفي عام 2018، لجأت إلى شقيقها وابن عمها للحصول على المشورة. وتقول: \"لقد قالوا إن الطريقة الوحيدة التي يمكنك من خلالها القيام بذلك هي من خلال وسائل التواصل الاجتماعي\". وساعد أقاربها في فتح حساباتها. \"حتى ذلك الحين لم أكن أعرف ما هو تويتر، ولم أكن أعرف ما هو إنستغرام.\"\nووضعتها الحملة في مواجهة شركات قوية وعرّضتها للإساءة عبر الإنترنت. وحذرت إحدى الرسائل: \"سوف تُقتل. ألا تعلم أن الأشخاص الطيبين يُقتلون؟\"\nوكانت عائلتها تخشى على سلامتها، لكن الدكتورة سانتوش كانت أكثر انزعاجًا بسبب بطء وتيرة العملية التنظيمية. \"كم عدد الأطفال الذين يجب أن يموتوا؟ كم عدد الأطفال الذين سيدخلون المستشفى؟ لماذا تستغرق هذه الحالة وقتا طويلا؟\" تقول. لكن تقريرًا إخباريًا أشار إلى أنه لا يزال بإمكان الشركات استخدام أملاح الإماهة الفموية في علامتها التجارية مع إخلاء المسؤولية. غاضبة، سجلت مقطع فيديو تنتقد فيه هيئة سلامة الغذاء. لقد قامت بفحص الموقع الإلكتروني للهيئة التنظيمية وأدركت أنها حققت انتصارًا تاريخيًا. سحب الأمر الصادر في 14 أكتوبر الأذونات السابقة، مما سمح للعلامات التجارية باستخدام \"ORS\" في أسمائها. وحظر توضيح خارجي في اليوم التالي استخدامه في العلامات التجارية وأسماء المنتجات، بما في ذلك كبادئة أو لاحقة، للمنتجات - بما في ذلك المشروبات القائمة على الفاكهة - التي لا تستوفي معايير منظمة الصحة العالمية. قالت له: \"لا\". \"هذه المشاعر التي أشعر بها، الكثير من الأمهات في الهند اللاتي دعمنني، سيشعرن بنفس الشعور. لذلك أريد أن أشاركهن إياها.\"\nوقال Kenvue، صانع ORSL، في بيان"
    }
   }
  },
@@ -461,11 +540,11 @@
    "ts": 1798066348000,
    "cat": "صحة",
    "country": "",
-   "score": 60.41154316666667,
+   "score": 60.22643211111111,
    "verifiedBy": [
     "سكاي نيوز عربية"
    ],
-   "verifiedAt": 1798068955221,
+   "verifiedAt": 1798069257567,
    "matches": 1,
    "world": false,
    "realImg": "https://www.skynewsarabia.com/images/v1/2026/12/24/1913263/1200/630/1-1913263.jpg",
@@ -503,11 +582,11 @@
    "ts": 1798065655000,
    "cat": "عالمي",
    "country": "العراق",
-   "score": 77.98804316666667,
+   "score": 77.80293211111112,
    "verifiedBy": [
     "سكاي نيوز عربية"
    ],
-   "verifiedAt": 1798068955220,
+   "verifiedAt": 1798069257566,
    "matches": 2,
    "world": true,
    "realImg": "https://www.skynewsarabia.com/images/v1/2026/12/24/1913261/1200/630/1-1913261.jpg",
@@ -543,11 +622,11 @@
    "ts": 1798065638000,
    "cat": "عالمي",
    "country": "",
-   "score": 58.97765427777778,
+   "score": 58.79254322222222,
    "verifiedBy": [
     "Euronews"
    ],
-   "verifiedAt": 1798068955221,
+   "verifiedAt": 1798069257567,
    "matches": 1,
    "world": false,
    "realImg": "https://images.euronews.com/articles/stories/10/04/68/50/1200x675_cmsv2_f9c68eda-e40d-56f6-93f5-4fba97e6f07f-10046850.jpg",
@@ -623,11 +702,11 @@
    "ts": 1798064607000,
    "cat": "سياسة",
    "country": "أمريكا",
-   "score": 64.34759872222222,
+   "score": 64.16248766666666,
    "verifiedBy": [
     "Euronews"
    ],
-   "verifiedAt": 1798068955220,
+   "verifiedAt": 1798069257567,
    "matches": 1,
    "world": true,
    "realImg": "https://images.euronews.com/articles/stories/10/04/68/49/1200x675_cmsv2_61f169f4-b4b0-58dc-8b67-93d6513f8d9e-10046849.jpg",
@@ -655,46 +734,6 @@
   }
  },
  {
-  "id": "ade2742df1",
-  "title": "يجتاح الطقس القاسي الولايات المتحدة في أكثر أيام السفر ازدحامًا قبل عيد الميلاد",
-  "label": "عالمي، أمريكا",
-  "cat": "عالمي",
-  "ts": 1798064180000,
-  "s": {
-   "link": "https://www.bbc.co.uk/news/articles/ckgjj77x61neo?at_medium=RSS&at_campaign=rss",
-   "src": "BBC World",
-   "lang": "en",
-   "ts": 1798064180000,
-   "cat": "عالمي",
-   "country": "أمريكا",
-   "score": 62.36845311111111,
-   "verifiedBy": [
-    "BBC World"
-   ],
-   "verifiedAt": 1798066857795,
-   "matches": 1,
-   "world": true,
-   "realImg": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/f175/live/d9634b90-ff17-11f1-aebd-79a7a320d3e1.jpg",
-   "realVideo": "",
-   "hasRealMedia": true,
-   "imgLicensed": false,
-   "singleSource": true,
-   "breaking": true,
-   "breakingSince": 1798065144938,
-   "numbersRemoved": [],
-   "en": {
-    "title": "Severe weather sweeps across US on busiest travel day before Christmas",
-    "summary": "Blizzard warnings are in place across large parts of the central US, with the threat of flash flooding and tornadoes in the south.",
-    "body": "Severe storms are sweeping through parts of the US, throwing Christmas travel plans into chaos for millions, as Wednesday is forecast to be among the busiest travel days of the year.\nBlizzard warnings are in place across large parts of the central US, with the threat of flash flooding and tornadoes in the south. Heavy snow is falling in Minnesota and Iowa, where some highways are closed due to the conditions.\nThe East Coast is braced for strong winds and heavy rain. New Jersey's governor has declared a state of emergency beginning 22:00 local time (03:00GMT).\nMore than 7,000 flights within, into, or out of the US have been cancelled or delayed, according to flight tracking site FlightAware.\nSeveral airlines, including American, Southwest, Delta, and JetBlue are offering many passengers the option to change or cancel their flights.\nThe Federal Aviation Administration (FAA) said last week there would be more than 305,000 flights scheduled between 21-27 December - and Wednesday was expected to be the busiest with 49,297 flights.\nThe FAA warned bad weather was likely to be the \"leading cause of flight delays\" - and it urged passengers to check their flight status before heading to the airport.\n\"Travelers should do their part and plan ahead, be patient and treat fellow passengers and airport personnel with respect,\" Transport Secretary Sean Duffy said.\nThe storm system is bringing different kinds of severe weather to various parts of the country.\nTornado risk alerts are in effect in parts of Florida, Georgia, Mississippi, Alabama, South Carolina, and Louisiana. A tornado ripped through eastern Texas on Tuesday night, killing a woman working at a paper mill and injuring some of her colleagues.\nHeavy snow is sweeping across parts of Minnesota, Wisconsin, Iowa, Nebraska and western upstate New York.\nNew York, New Jersey, and Connecticut are under a flood watch with heavy rains and high winds forecast.\nNew Jersey Governor Mikie Sherrill has issued a state of emergency over the next few days as the severe weather could lead to road closures and power outages, in addition to flooding.\nHigh winds are also forecast in parts of Alaska, western Washington state, Oregon, northern California, Wyoming, western and northern Nebraska, Tennessee, western Pennsylvania, northern West Virginia, Vermont, Massachusetts and Maine."
-   },
-   "ar": {
-    "title": "يجتاح الطقس القاسي الولايات المتحدة في أكثر أيام السفر ازدحامًا قبل عيد الميلاد",
-    "summary": "تم إطلاق تحذيرات من عاصفة ثلجية في أجزاء كبيرة من وسط الولايات المتحدة، مع خطر حدوث فيضانات مفاجئة وأعاصير في الجنوب.",
-    "body": "تجتاح العواصف الشديدة أجزاء من الولايات المتحدة، مما يتسبب في فوضى لملايين خطط السفر لعيد الميلاد، حيث من المتوقع أن يكون يوم الأربعاء من بين أكثر أيام السفر ازدحامًا خلال العام. تم إطلاق تحذيرات من عاصفة ثلجية في أجزاء كبيرة من وسط الولايات المتحدة، مع خطر حدوث فيضانات مفاجئة وأعاصير في الجنوب. وتتساقط الثلوج بكثافة في مينيسوتا وأيوا، حيث تم إغلاق بعض الطرق السريعة بسبب الظروف. ويستعد الساحل الشرقي لرياح قوية وأمطار غزيرة. أعلن حاكم ولاية نيوجيرسي حالة الطوارئ ابتداءً من الساعة 22:00 بالتوقيت المحلي (03:00 بتوقيت جرينتش). تم إلغاء أو تأخير أكثر من 7000 رحلة جوية داخل أو من أو إلى الولايات المتحدة، وفقًا لموقع تتبع الرحلات الجوية FlightAware. تقدم العديد من شركات الطيران، بما في ذلك American وSouthwest وDelta وJetBlue، للعديد من الركاب خيار تغيير أو إلغاء رحلاتهم. قالت إدارة الطيران الفيدرالية (FAA) الأسبوع الماضي إنه سيكون هناك أكثر من 305000 رحلة جوية مقررة في الفترة من 21 إلى 27 ديسمبر – ومن المتوقع أن يكون يوم الأربعاء هو الأكثر ازدحامًا بـ 49297 رحلة جوية. وحذرت إدارة الطيران الفيدرالية من أن سوء الأحوال الجوية من المرجح أن يكون \"السبب الرئيسي لتأخير الرحلات\" وحثت الركاب على التحقق من حالة رحلاتهم قبل التوجه إلى المطار. وقال وزير النقل شون دافي: \"يجب على المسافرين القيام بدورهم والتخطيط للمستقبل والتحلي بالصبر ومعاملة زملائهم الركاب وموظفي المطار باحترام\". يجلب نظام العواصف أنواعًا مختلفة من الطقس القاسي إلى أجزاء مختلفة من البلاد. تسري تنبيهات مخاطر الإعصار في أجزاء من فلوريدا وجورجيا وميسيسيبي وألاباما وكارولينا الجنوبية ولويزيانا. اجتاح إعصار شرق ولاية تكساس مساء الثلاثاء، مما أسفر عن مقتل امرأة تعمل في مصنع للورق وإصابة بعض زملائها. تجتاح الثلوج الكثيفة أجزاء من ولايات مينيسوتا وويسكونسن وأيوا ونبراسكا وغرب ولاية نيويورك. وتخضع نيويورك ونيوجيرسي وكونيتيكت لمراقبة الفيضانات مع توقع هطول أمطار غزيرة ورياح عاتية. أصدر حاكم ولاية نيوجيرسي، ميكي شيريل، حالة الطوارئ خلال الأيام القليلة المقبلة، حيث قد يؤدي الطقس القاسي إلى إغلاق الطرق وانقطاع التيار الكهربائي، بالإضافة إلى الفيضانات. ومن المتوقع أيضًا هبوب رياح عاتية في أجزاء من ألاسكا وغرب ولاية واشنطن وأوريجون وشمال كاليفورنيا ووايومنغ وغرب وشمال نبراسكا وتينيسي وغرب بنسلفانيا وشمال وست فرجينيا وفيرمونت وماساتشوستس وماين."
-   }
-  }
- },
- {
   "id": "dc624ecddc",
   "title": "أشار لدور رونالدو وماني.. رئيس \"فيفا\" يعلق على فوز النصر بكأس السوبر السعودي",
   "label": "رياضة",
@@ -707,12 +746,12 @@
    "ts": 1798063684000,
    "cat": "رياضة",
    "country": "",
-   "score": 41.78354316666667,
+   "score": 41.59843211111111,
    "verifiedBy": [
     "CNN عربي",
     "الأناضول"
    ],
-   "verifiedAt": 1798068955223,
+   "verifiedAt": 1798069257569,
    "matches": 3,
    "world": false,
    "realImg": "https://media.cnn.com/api/v1/images/stellar/prod/353502.jpg?c=16x9&q=w_800,c_fill",
@@ -748,13 +787,13 @@
    "ts": 1798063596000,
    "cat": "فن",
    "country": "",
-   "score": 54.729765388888886,
+   "score": 54.544654333333334,
    "verifiedBy": [
     "القدس العربي دولي",
     "الشرق الأوسط",
     "DW عربية"
    ],
-   "verifiedAt": 1798068955222,
+   "verifiedAt": 1798069257568,
    "matches": 3,
    "world": false,
    "realImg": "https://alquds.com/community/covers/pieces/5530/share.png?site=alquds&amp;v=05db7d081e3c77bfd594f372de7c3cf060b11c2efcbdbf5dd81d4b0c8a62c225",
@@ -776,7 +815,7 @@
    "en": {
     "title": "American actor and director Clint Eastwood in brief",
     "summary": "Four-time Oscar-winning star actor and director Clint Eastwood grew up in the Depression and experienced financial hardship as a child. He was born in San Francisco, and his parents worked in different jobs, forcing the family to change places of residence frequently. Eastwood attended Oakland Technical High School, worked various jobs himself, including working as a firefighter, and developed his talent as a pianist. He joined the army in general during the Korean War. Ka",
-    "body": "Four-time Oscar-winning star actor and director Clint Eastwood grew up in the Depression and experienced financial hardship as a child. He was born in San Francisco, and his parents worked in different jobs, forcing the family to change places of residence frequently. Eastwood attended Oakland Technical High School, worked various jobs himself, including working as a firefighter, and developed his talent as a pianist. He joined the army in 1951 during the Korean War. Eastwood struggled to establish a career in acting. In 1955, he played the role of a laboratory technician in the film “Revenge of the Creature.” Then a comedic role in the movie “Francis in the Navy” (also in 1955). Film director Arthur Lupine recognized his potential and helped him get work and a contract with Universal. His luck changed after four years of working poorly paid jobs. His roles became completely different from the roles of silent, introverted characters that he portrayed in the first Western films. He landed the role of \"Rowdy Yates\" in the Western series \"Rawhide,\" which quickly became one of the top ten television shows and kept Eastwood busy until 1965. By then he was feeling more financially secure and looking forward to new horizons. When several actors turned down the role of the Man with No Name in Sergio Leone's For a Fistful of Dollars (1964), an Italian Western, Eastwood accepted the $15,000 fee and the opportunity to travel with his wife to Europe and take a summer vacation from Rawhide. The film - a remake of Akira Kurosawa's Yojimbo (1961) - was a hit in Europe, although it was not initially released in the United States. The following year, Eastwood was brought back to star in the sequel, “For a Fistful of Dollars.” This time his salary was fifty thousand dollars, a small percentage of the profits, and a red Ferrari. In 1966, after Rawhide ended, Eastwood left to film the much better-financed The Good, the Bad, and the Ugly, co-starring Lee Van Cleef and Eli Wallach. His fee at the time amounted to a quarter of a million dollars, with the promise of 10% of the profits. However, the two films were not shown in his country. He was an international star, but he needed a local hit movie. This came in the form of a rather dark Western, Hang Them High (1968), directed by Ted Post, who had previously worked on Rawhide. The success of this film, combined with the late and profitable run of the Dollars trilogy in the United States, made Eastwood, as he approached forty, a superstar, and thanks to his investments in the lands around Carmel south of Monterey he became even richer. He founded his own production company, Malpaso, which strengthened his financial situation for the future. Clint Eastwood was also an outspoken political figure, a Republican and then a Libertarian, and briefly served as mayor of Carmel in his native California. This ascension speaks far beyond Eastwood's quiet charm, handsomeness and sly smile. His ambition and enormous energy were backed by a ruthlessness usually attributed to Hollywood moguls. After being a minor actor in Hollywood in the mid-1950s, Eastwood became an award-winning director. He directed 45 films, including the Oscar-winning Unforgiven (1992) and Million Dollar Girl (2004). Before his passing, he was the most famous star in the world and an influential businessman with a fortune estimated at hundreds of millions of dollars. Clint Eastwood, actor, director, and producer, was born on May 31, 1930, and died on December 22, 2026."
+    "body": "Four-time Oscar-winning star actor and director Clint Eastwood grew up in the Depression and experienced financial hardship as a child. He was born in San Francisco, and his parents worked in different jobs, forcing the family to change places of residence frequently. Eastwood attended Oakland Technical High School, worked various jobs himself, including working as a firefighter, and developed his talent as a pianist. He joined the army in 1951 during the Korean War. Eastwood struggled to establish a career in acting. In 1955, he played the role of a laboratory technician in the film “Revenge of the Creature.” Then a comedic role in the movie “Francis in the Navy” (also in 1955). Film director Arthur Lupine recognized his potential and helped him get work and a contract with Universal. His luck changed after four years of working poorly paid jobs. His roles became completely different from the roles of silent, introverted characters that he portrayed in the first Western films. He landed the role of \"Rowdy Yates\" in the Western series \"Rawhide,\" which quickly became one of the top ten television shows and kept Eastwood busy until 1965. By then he was feeling more financially secure and looking forward to new horizons. When several actors turned down the role of the Man with No Name in Sergio Leone's For a Fistful of Dollars (1964), an Italian Western, Eastwood accepted the $15,000 fee and the opportunity to travel with his wife to Europe and take a summer vacation from Rawhide. The film - a remake of Akira Kurosawa's Yojimbo (1961) - was a hit in Europe, although it was not initially released in the United States. The following year, Eastwood was brought back to star in the sequel, “For a Fistful of Dollars.” This time his salary was fifty thousand dollars, a small percentage of the profits, and a red Ferrari. In 1966, after Rawhide ended, Eastwood left to film the much better-financed The Good, the Bad, and the Ugly, co-starring Lee Van Cleef and Eli Wallach. His fee at the time amounted to a quarter of a million dollars, with the promise of 10% of the profits. However, both films were not shown in his country. He was an international star, but he needed a local hit. This came in the form of a rather dark Western, Hang Them High (1968), directed by Ted Post, who had previously worked on Rawhide. The success of this film, combined with the late and profitable run of the Dollars trilogy in the United States, made Eastwood, as he approached forty, a superstar, and thanks to his investments in the lands around Carmel south of Monterey he became even richer. He founded his own production company, Malpaso, which strengthened his financial situation for the future. Clint Eastwood was also an outspoken political figure, a Republican and then a Libertarian, and briefly served as mayor of Carmel in his native California. This ascension speaks far beyond Eastwood's quiet charm, handsomeness and sly smile. His ambition and enormous energy were backed by a ruthlessness usually attributed to Hollywood moguls. After being a minor actor in Hollywood in the mid-1950s, Eastwood became an award-winning director. He directed 45 films, including the Oscar-winning Unforgiven (1992) and Million Dollar Girl (2004). Before his passing, he was the most famous star in the world and an influential businessman with a fortune estimated at hundreds of millions of dollars. Clint Eastwood, actor, director, and producer, was born on May 31, 1930, and died on December 22, 2026."
    }
   }
  },
@@ -793,11 +832,11 @@
    "ts": 1798063561000,
    "cat": "رياضة",
    "country": "",
-   "score": 40.7083765,
+   "score": 40.52326544444445,
    "verifiedBy": [
     "الشرق الأوسط"
    ],
-   "verifiedAt": 1798068955224,
+   "verifiedAt": 1798069257569,
    "matches": 1,
    "world": false,
    "realImg": "https://static.srpcdigital.com/styles/1200x600/public/2026-12/1923194.jpeg.webp?VersionId=lbzU2kGPWgcNPTXU4VTxu2y04OT74_qo",
@@ -833,11 +872,11 @@
    "ts": 1798063552000,
    "cat": "سياسة",
    "country": "العراق",
-   "score": 81.7028765,
+   "score": 81.51776544444445,
    "verifiedBy": [
     "CNN عربي"
    ],
-   "verifiedAt": 1798068955220,
+   "verifiedAt": 1798069257566,
    "matches": 1,
    "world": true,
    "realImg": "https://media.cnn.com/api/v1/images/stellar/prod/353503.jpg?c=16x9&q=w_800,c_fill",
@@ -955,11 +994,11 @@
    "ts": 1798062493000,
    "cat": "عالمي",
    "country": "إيران",
-   "score": 59.05570983333333,
+   "score": 58.87059877777778,
    "verifiedBy": [
     "BBC عربي"
    ],
-   "verifiedAt": 1798068955221,
+   "verifiedAt": 1798069257567,
    "matches": 2,
    "world": true,
    "realImg": "https://ichef.bbci.co.uk/news/1200/branded_arabic/5d30/live/61ac5590-fef6-11f1-b2da-2b3f653cd9b4.jpg",
@@ -1115,12 +1154,12 @@
    "ts": 1798061950000,
    "cat": "سياسة",
    "country": "لبنان",
-   "score": 61.7238765,
+   "score": 61.538765444444444,
    "verifiedBy": [
     "القدس العربي دولي",
     "عربي21"
    ],
-   "verifiedAt": 1798068955221,
+   "verifiedAt": 1798069257567,
    "matches": 2,
    "world": true,
    "realImg": "https://cdn.alquds.com/uploads/17a65655adba25bb69841205b74523f0.jpg",
@@ -1197,13 +1236,13 @@
    "ts": 1798061755000,
    "cat": "سياسة",
    "country": "أمريكا",
-   "score": 61.60470983333333,
+   "score": 61.41959877777778,
    "verifiedBy": [
     "فرانس 24 عربي",
     "القدس العربي دولي",
     "الشرق الأوسط"
    ],
-   "verifiedAt": 1798068955221,
+   "verifiedAt": 1798069257567,
    "matches": 4,
    "world": true,
    "realImg": "https://s.france24.com/media/display/05f5497e-ff13-11f1-b0f5-c96e65c7c051/w:1280/p:16x9/b2855516afaa8d16e5dcb2c5f230fa9a3507abf6w.jpg",
@@ -1370,7 +1409,7 @@
    "verifiedBy": [
     "الخبر دلوقتي"
    ],
-   "verifiedAt": 1798068961845,
+   "verifiedAt": 1798069265512,
    "matches": 1,
    "world": false,
    "realImg": "",
@@ -1658,11 +1697,11 @@
    "ts": 1798059895000,
    "cat": "رياضة",
    "country": "",
-   "score": 56.46804316666666,
+   "score": 56.28293211111111,
    "verifiedBy": [
     "الشرق الأوسط"
    ],
-   "verifiedAt": 1798068955221,
+   "verifiedAt": 1798069257568,
    "matches": 1,
    "world": false,
    "realImg": "https://static.srpcdigital.com/styles/1200x600/public/2026-12/1923133.jpeg.webp?VersionId=arQkqZ_mtRTd_uaca9ebKs5MP6XJKwhj",
@@ -1862,7 +1901,7 @@
    "ts": 1798058831000,
    "cat": "سياسة",
    "country": "",
-   "score": 79.81782094444443,
+   "score": 79.63270988888888,
    "verifiedBy": [
     "Egyptian Gazette",
     "Egypt Independent",
@@ -1870,7 +1909,7 @@
     "France 24 English",
     "UN News"
    ],
-   "verifiedAt": 1798068955220,
+   "verifiedAt": 1798069257566,
    "matches": 5,
    "world": false,
    "realImg": "https://egyptian-gazette.com/wp-content/uploads/2026/12/IMG_8583.webp",
@@ -2033,11 +2072,11 @@
    "ts": 1798058226000,
    "cat": "سياسة",
    "country": "إيران",
-   "score": 61.628933833333335,
+   "score": 61.26298766666667,
    "verifiedBy": [
     "سكاي نيوز عربية"
    ],
-   "verifiedAt": 1798068660297,
+   "verifiedAt": 1798069257567,
    "matches": 4,
    "world": true,
    "realImg": "https://www.skynewsarabia.com/images/v1/2026/12/23/1913247/1200/630/1-1913247.JPG",
@@ -2046,7 +2085,7 @@
    "imgLicensed": false,
    "singleSource": true,
    "breaking": true,
-   "breakingSince": 1798067161982,
+   "breakingSince": 1798069257567,
    "numbersRemoved": [],
    "ar": {
     "title": "بعد لقاء فلوريدا.. ترامب وآيزنكوت يرسمان 3 خطوط حمراء لإيران",
@@ -2155,11 +2194,11 @@
    "ts": 1798058060000,
    "cat": "سياسة",
    "country": "",
-   "score": 59.99449216666667,
+   "score": 58.16154322222222,
    "verifiedBy": [
     "الأناضول"
    ],
-   "verifiedAt": 1798066263098,
+   "verifiedAt": 1798069257567,
    "matches": 1,
    "world": false,
    "realImg": "https://web-cdnprod.aa.com.tr/uploads/Contents/2026/12/23/thumbs_b_c_bb70926c3ddab5f322035660e34ccc05.jpg",
@@ -2168,7 +2207,7 @@
    "imgLicensed": false,
    "singleSource": true,
    "breaking": true,
-   "breakingSince": 1798065965470,
+   "breakingSince": 1798069257567,
    "numbersRemoved": [],
    "ar": {
     "title": "الخارجية التركية تعزي بيرو في ضحايا الانهيارات الأرضية",
@@ -2400,14 +2439,14 @@
    "ts": 1798057524000,
    "cat": "سياسة",
    "country": "",
-   "score": 62.019098722222225,
+   "score": 61.833987666666665,
    "verifiedBy": [
     "NYT World",
     "Gulf News",
     "BBC World",
     "France 24 English"
    ],
-   "verifiedAt": 1798068955221,
+   "verifiedAt": 1798069257567,
    "matches": 4,
    "world": false,
    "realImg": "",
@@ -2523,12 +2562,12 @@
    "ts": 1798056890000,
    "cat": "سياسة",
    "country": "باكستان",
-   "score": 78.63165427777778,
+   "score": 78.44654322222223,
    "verifiedBy": [
     "Egyptian Gazette",
     "Euronews"
    ],
-   "verifiedAt": 1798068955220,
+   "verifiedAt": 1798069257566,
    "matches": 2,
    "world": true,
    "realImg": "https://egyptian-gazette.com/wp-content/uploads/2026/12/IMG_8580.webp",
@@ -2604,11 +2643,11 @@
    "ts": 1798056452000,
    "cat": "سياسة",
    "country": "",
-   "score": 59.36398761111111,
+   "score": 59.178876555555554,
    "verifiedBy": [
     "الجزيرة نت"
    ],
-   "verifiedAt": 1798068955221,
+   "verifiedAt": 1798069257567,
    "matches": 2,
    "world": false,
    "realImg": "https://www.aljazeera.net/wp-content/uploads/2026/12/ap_6b27421411bf9-1797734932.jpg?resize=1920%2C1440",
@@ -2806,11 +2845,11 @@
    "ts": 1798056067000,
    "cat": "اقتصاد",
    "country": "أمريكا",
-   "score": 62.30954494444445,
+   "score": 61.94359877777778,
    "verifiedBy": [
     "Al Jazeera English"
    ],
-   "verifiedAt": 1798068660296,
+   "verifiedAt": 1798069257567,
    "matches": 1,
    "world": true,
    "realImg": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1798056040.jpg?resize=1920%2C1080&amp;quality=80",
@@ -2819,7 +2858,7 @@
    "imgLicensed": false,
    "singleSource": true,
    "breaking": true,
-   "breakingSince": 1798065144938,
+   "breakingSince": 1798069257567,
    "numbersRemoved": [
     "13"
    ],
@@ -2888,11 +2927,11 @@
    "ts": 1798055440000,
    "cat": "اقتصاد",
    "country": "العراق",
-   "score": 61.745543166666664,
+   "score": 61.56043211111111,
    "verifiedBy": [
     "Al Jazeera English"
    ],
-   "verifiedAt": 1798068955221,
+   "verifiedAt": 1798069257567,
    "matches": 1,
    "world": true,
    "realImg": "https://www.aljazeera.com/wp-content/uploads/2026/12/reuters_6b2c0ecf-1798049487.jpg?resize=1920%2C1440",
@@ -3549,11 +3588,11 @@
    "ts": 1798053718000,
    "cat": "اقتصاد",
    "country": "السعودية",
-   "score": 55.693209833333334,
+   "score": 55.508098777777775,
    "verifiedBy": [
     "الأناضول"
    ],
-   "verifiedAt": 1798068955222,
+   "verifiedAt": 1798069257568,
    "matches": 1,
    "world": true,
    "realImg": "https://web-cdnprod.aa.com.tr/uploads/Contents/2026/12/23/thumbs_b_c_37013ef626e509112da4b9d7bcab20b6.jpg",
@@ -3673,11 +3712,11 @@
    "ts": 1798053475000,
    "cat": "سياسة",
    "country": "إسرائيل",
-   "score": 59.725544944444444,
+   "score": 59.35959877777778,
    "verifiedBy": [
     "NYT World"
    ],
-   "verifiedAt": 1798068660297,
+   "verifiedAt": 1798069257567,
    "matches": 1,
    "world": true,
    "realImg": "",
@@ -3686,7 +3725,7 @@
    "imgLicensed": false,
    "singleSource": true,
    "breaking": true,
-   "breakingSince": 1798065144938,
+   "breakingSince": 1798069257567,
    "numbersRemoved": [],
    "en": {
     "title": "Eisenkot Strikes a New Tone to Reset Israel’s Relationship With the U.S",
@@ -4035,11 +4074,11 @@
    "ts": 1798052349000,
    "cat": "اقتصاد",
    "country": "اليمن",
-   "score": 58.33678361111111,
+   "score": 54.671487666666664,
    "verifiedBy": [
     "الأناضول"
    ],
-   "verifiedAt": 1798063262599,
+   "verifiedAt": 1798069257568,
    "matches": 1,
    "world": true,
    "realImg": "https://web-cdnprod.aa.com.tr/uploads/Contents/2026/12/23/thumbs_b_c_34732a0e2ca4985c775919ffc24e44c1.jpg",
@@ -4048,7 +4087,7 @@
    "imgLicensed": false,
    "singleSource": true,
    "breaking": true,
-   "breakingSince": 1798063262599,
+   "breakingSince": 1798069257568,
    "numbersRemoved": [
     "75",
     "2026",
@@ -4165,11 +4204,11 @@
    "ts": 1798052045000,
    "cat": "سياسة",
    "country": "سوريا",
-   "score": 59.40162488888889,
+   "score": 58.48570988888889,
    "verifiedBy": [
     "BBC Middle East"
    ],
-   "verifiedAt": 1798067759313,
+   "verifiedAt": 1798069257567,
    "matches": 1,
    "world": true,
    "realImg": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/7772/live/8ca5f230-fefe-11f1-9fa6-cf13276c3d88.jpg",
@@ -4178,7 +4217,7 @@
    "imgLicensed": false,
    "singleSource": true,
    "breaking": true,
-   "breakingSince": 1798064458873,
+   "breakingSince": 1798069257567,
    "numbersRemoved": [],
    "en": {
     "title": "Ex-Syrian military police chief sentenced to death over Saydnaya prison torture",
@@ -4289,11 +4328,11 @@
    "ts": 1798051987000,
    "cat": "اقتصاد",
    "country": "أمريكا",
-   "score": 59.6353765,
+   "score": 59.45026544444444,
    "verifiedBy": [
     "Al Jazeera English"
    ],
-   "verifiedAt": 1798068955221,
+   "verifiedAt": 1798069257567,
    "matches": 1,
    "world": true,
    "realImg": "https://www.aljazeera.com/wp-content/uploads/2026/12/reuters_6b2c0f10-1798049552.jpg?resize=1920%2C1440",
@@ -4782,11 +4821,11 @@
    "ts": 1798050717000,
    "cat": "اقتصاد",
    "country": "",
-   "score": 58.0401005,
+   "score": 57.674154333333334,
    "verifiedBy": [
     "NYT World"
    ],
-   "verifiedAt": 1798068660297,
+   "verifiedAt": 1798069257567,
    "matches": 1,
    "world": false,
    "realImg": "",
@@ -4795,7 +4834,7 @@
    "imgLicensed": false,
    "singleSource": true,
    "breaking": true,
-   "breakingSince": 1798065144938,
+   "breakingSince": 1798069257567,
    "numbersRemoved": [],
    "en": {
     "title": "That Name-Brand Jewelry Under the Christmas Tree Might Be Pawnshop Gold",
@@ -5599,11 +5638,11 @@
    "ts": 1798048577000,
    "cat": "عربي",
    "country": "",
-   "score": 65.55148761111111,
+   "score": 65.36637655555555,
    "verifiedBy": [
     "الشرق الأوسط"
    ],
-   "verifiedAt": 1798068955220,
+   "verifiedAt": 1798069257567,
    "matches": 1,
    "world": false,
    "realImg": "https://static.srpcdigital.com/styles/1200x600/public/2026-12/1922873.jpeg.webp?VersionId=Vq9N4m4Q2M3X2OQCqv1AAXT0Kurd6N2m",
@@ -5763,11 +5802,11 @@
    "ts": 1798047850000,
    "cat": "عربي",
    "country": "إسرائيل",
-   "score": 66.10720983333333,
+   "score": 65.92209877777778,
    "verifiedBy": [
     "الجزيرة نت"
    ],
-   "verifiedAt": 1798068955220,
+   "verifiedAt": 1798069257566,
    "matches": 1,
    "world": true,
    "realImg": "https://www.aljazeera.net/wp-content/uploads/2026/12/afp_6b2c27b8c7fd-1798055864.jpg?resize=1920%2C1440",
@@ -7949,13 +7988,13 @@
    "ts": 1798041739000,
    "cat": "فن",
    "country": "",
-   "score": 45.37270983333333,
+   "score": 45.18759877777778,
    "verifiedBy": [
     "BBC World",
     "France 24 English",
     "DW English"
    ],
-   "verifiedAt": 1798068955223,
+   "verifiedAt": 1798069257569,
    "matches": 3,
    "world": false,
    "realImg": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/31e9/live/b5fc1c30-feff-11f1-83aa-1be806eb3ef7.jpg",
@@ -8276,13 +8315,13 @@
    "ts": 1798040400000,
    "cat": "سياسة",
    "country": "الكويت",
-   "score": 65.55443205555555,
+   "score": 65.369321,
    "verifiedBy": [
     "الرؤية عمان",
     "الشرق الأوسط",
     "CNN عربي"
    ],
-   "verifiedAt": 1798068955220,
+   "verifiedAt": 1798069257567,
    "matches": 3,
    "world": true,
    "realImg": "https://alroya.om/thumb/830x506/uploads/images/2026/12/gfcXc.jpeg",
@@ -8782,12 +8821,12 @@
    "ts": 1798038600000,
    "cat": "تكنولوجيا",
    "country": "",
-   "score": 40.45443205555556,
+   "score": 40.269321,
    "verifiedBy": [
     "الرؤية عمان",
     "الشرق الأوسط"
    ],
-   "verifiedAt": 1798068955224,
+   "verifiedAt": 1798069257569,
    "matches": 2,
    "world": false,
    "realImg": "https://alroya.om/thumb/830x506/uploads/images/2026/12/XFdSO.png",
@@ -8823,13 +8862,13 @@
    "ts": 1798038576000,
    "cat": "عالمي",
    "country": "",
-   "score": 62.72156422222222,
+   "score": 61.254654333333335,
    "verifiedBy": [
     "سكاي نيوز عربية",
     "CNN عربي",
     "الشرق الأوسط"
    ],
-   "verifiedAt": 1798066857795,
+   "verifiedAt": 1798069257567,
    "matches": 3,
    "world": false,
    "realImg": "https://www.skynewsarabia.com/images/v1/2026/12/23/1913199/1200/630/1-1913199.jpg",
@@ -9012,49 +9051,6 @@
     "title": "Wall Street is little changed following inflation data and artificial intelligence concerns persist",
     "summary": "D. Atef bin Muhammad Al Zadjali Artificial intelligence is no longer just a technology that we talk about at conferences, but rather it has become present in the details of our daily lives, and in governmental and private institutions, universities and training centers.",
     "body": "The main indices on Wall Street opened their trading today without major changes after recent inflation data reinforced expectations for further tightening of monetary policy over the next year at a time when markets are evaluating the possibilities of achieving gains at the end of the year."
-   }
-  }
- },
- {
-  "id": "6b8234329d",
-  "title": "\"كارول الأجراس\" تعود إلى كييف",
-  "label": "سياسة، أوكرانيا",
-  "cat": "سياسة",
-  "ts": 1798037919000,
-  "s": {
-   "link": "https://www.france24.com/en/carol-of-the-bells-returns-to-kyiv",
-   "src": "France 24 English",
-   "lang": "en",
-   "ts": 1798037919000,
-   "cat": "سياسة",
-   "country": "أوكرانيا",
-   "score": 59.85011955555555,
-   "verifiedBy": [
-    "France 24 English"
-   ],
-   "verifiedAt": 1798051265035,
-   "matches": 1,
-   "world": true,
-   "realImg": "https://s.france24.com/media/display/11060f10-fee1-11f1-9cd7-216aed18483f/w:1280/p:16x9/EN-20261223-151103-151235-CS.jpg",
-   "realVideo": "",
-   "hasRealMedia": true,
-   "imgLicensed": false,
-   "singleSource": true,
-   "breaking": true,
-   "breakingSince": 1798051265035,
-   "numbersRemoved": [
-    "1920",
-    "1921"
-   ],
-   "en": {
-    "title": "\"Carol of the bells\" returns to Kyiv",
-    "summary": "In Ukraine, one Christmas tune has taken on a special significance. Carol of the Bells was written by Ukrainian composer Mykola Leontovych, who based it on a traditional folk chant sung to wish families prosperity in the new year. The melody reached American audiences in the s and was later given the English lyrics many of us know today. But Leontovych never lived to see his composition become a Christmas classic: he was shot dead in by an agent of the Soviet secret police. More than a century later, the melody has taken on a new meaning, becoming a symbol of Ukraine's cultural identity and resistance. Here's Ellen Gainsford",
-    "body": "One of your browser extensions seems to be blocking the video player from loading. To watch this content, you may need to disable it on this site.\nIn Ukraine, one Christmas tune has taken on a special significance. Carol of the Bells was written by Ukrainian composer Mykola Leontovych, who based it on a traditional folk chant sung to wish families prosperity in the new year. The melody reached American audiences in the 1920s and was later given the English lyrics many of us know today. But Leontovych never lived to see his composition become a Christmas classic: he was shot dead in 1921 by an agent of the Soviet secret police. More than a century later, the melody has taken on a new meaning, becoming a symbol of Ukraine's cultural identity and resistance. Here's Ellen Gainsford."
-   },
-   "ar": {
-    "title": "\"كارول الأجراس\" تعود إلى كييف",
-    "summary": "في أوكرانيا، اكتسبت إحدى لحنات عيد الميلاد أهمية خاصة. \"ترنيمة الأجراس\" كتبها الملحن الأوكراني ميكولا ليونتوفيتش، الذي اعتمدها على ترنيمة شعبية تقليدية تُغنى لتمني الرخاء للعائلات في العام الجديد. وصل اللحن إلى الجماهير الأمريكية في عشرينيات القرن الماضي وتم إعطاؤه لاحقًا الكلمات الإنجليزية التي يعرفها الكثير منا اليوم. لكن ليونتوفيتش لم يعش قط ليرى تكوينه يصبح C",
-    "body": "يبدو أن أحد ملحقات متصفحك يمنع مشغل الفيديو من التحميل. لمشاهدة هذا المحتوى، قد تحتاج إلى تعطيله على هذا الموقع. في أوكرانيا، اكتسبت إحدى لحنات عيد الميلاد أهمية خاصة. \"ترنيمة الأجراس\" كتبها الملحن الأوكراني ميكولا ليونتوفيتش، الذي اعتمدها على ترنيمة شعبية تقليدية تُغنى لتمني الرخاء للعائلات في العام الجديد. وصل اللحن إلى الجماهير الأمريكية في عشرينيات القرن العشرين، ثم أُعطي لاحقًا الكلمات الإنجليزية التي يعرفها الكثير منا اليوم. لكن ليونتوفيتش لم يعش قط ليرى أن مؤلفاته أصبحت من كلاسيكيات عيد الميلاد: فقد قُتل بالرصاص في عام 1921 على يد عميل للشرطة السرية السوفيتية. وبعد أكثر من قرن من الزمان، اتخذ اللحن معنى جديدا، ليصبح رمزا للهوية الثقافية والمقاومة في أوكرانيا. هنا إلين جينسفورد."
    }
   }
  }
