@@ -260,6 +260,7 @@ const oldPages = arch.filter(a => !curIds.has(a.id));
 const groups = {};
 d.stories.slice().sort((a, b) => b.ts - a.ts).forEach(s => { const k = dayKey(s.ts); (groups[k] = groups[k] || []).push(s); });
 fs.writeFileSync(SITE + "/archive.html", page({
+  noindex: true,
   title: "أرشيف الأخبار | الخبر دلوقتي", desc: "أرشيف كل الأخبار المنشورة على الخبر دلوقتي، مرتبة باليوم والتصنيف.", path: "/archive",
   ld: { "@context": "https://schema.org", "@type": "CollectionPage", name: "أرشيف الأخبار", url: BASE + "/archive", inLanguage: "ar" },
   body: `<h1>الأرشيف</h1><p class="date">${d.stories.length + oldPages.length} صفحة خبر · مرتبة بالأحدث</p>
@@ -290,6 +291,10 @@ const urls = [
   ...d.stories.filter(s => s.manual).map(s => ["/s/" + sid(s.link), s.ts])
 ];
 const iso = ts => new Date(ts).toISOString().slice(0, 10);
+fs.writeFileSync(SITE + "/404.html", page({
+  title: "الصفحة غير موجودة | الخبر دلوقتي", desc: "الصفحة اللي بتدور عليها مش موجودة.", path: "/404", noindex: true,
+  body: `<h1>الصفحة مش موجودة</h1><p class="lead">اللينك اللي فتحته مش موجود أو اتشال. الأخبار الحالية على <a href="/">الصفحة الرئيسية</a>.</p>
+<p><a class="back" href="/">← كل الأخبار</a></p>` }));
 fs.writeFileSync(SITE + "/sitemap.xml", `<?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
 ${urls.map(([p, ts]) => `  <url><loc>${BASE}${p}</loc><lastmod>${iso(ts)}</lastmod><changefreq>${p === "/" || p === "/world" || p === "/archive" ? "hourly" : "weekly"}</changefreq></url>`).join("\n")}
