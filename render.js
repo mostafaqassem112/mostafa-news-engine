@@ -183,7 +183,7 @@ figure.hero figcaption{font-size:11.5px;color:#8b95a7;margin-top:6px}
 <h1>${esc(s.ar.title)}</h1>
 <div class="meta"><span>${esc(dt(s.ts))}</span></div>
 ${(s.verifiedBy&&s.verifiedBy.length>=2&&!s.singleSource)?'<div class="ver">✓ خبر مؤكد</div>':(s.breaking?'<div class="brk">عاجل — بانتظار تأكيد مصدر تاني خلال ٦٠ دقيقة</div>':'')}
-<figure class="hero"><img src="/assets/sections/${CATSLUG[s.cat]||"news"}.webp" alt="${esc(s.ar.title)}" width="1200" height="630" loading="lazy"><figcaption><span class="ai">رسم توضيحي</span> رسم من إعداد الموقع، مش صورة من الحدث</figcaption></figure>
+${(s.manualImage||s.realImg)?`<figure class="hero"><img src="${s.manualImage?("/"+s.manualImage):s.realImg}" alt="${esc(s.ar.title)}" loading="lazy">${s.imageCredit?`<figcaption>${esc(s.imageCredit)}</figcaption>`:""}</figure>`:`<figure class="hero"><img src="/assets/sections/${CATSLUG[s.cat]||"news"}.webp" alt="${esc(s.ar.title)}" width="1200" height="630" loading="lazy"><figcaption><span class="ai">رسم توضيحي</span> رسم من إعداد الموقع، مش صورة من الحدث</figcaption></figure>`}
 ${s.ar.summary?`<p class="lede">${esc(s.ar.summary)}</p>`:""}
 ${(s.en.summary||"").trim()?`<div class="en"><h2 class="sec">English</h2><p>${esc(s.en.summary)}</p></div>`:""}
 <nav class="fn"><a href="/c/${CATSLUG[s.cat]||"news"}">المزيد في ${esc(s.cat)} ←</a><a href="/today">ملخص اليوم</a><a href="/archive">الأرشيف</a><a href="/">كل الأخبار</a></nav>
