@@ -12,13 +12,13 @@
    "ts": 1798051562000,
    "cat": "سياسة",
    "country": "فرنسا",
-   "score": 65.99614327777778,
+   "score": 65.82294338888889,
    "verifiedBy": [
     "القدس العربي",
     "فرانس 24 عربي",
     "الجزيرة نت"
    ],
-   "verifiedAt": 1798051575318,
+   "verifiedAt": 1798051861393,
    "matches": 4,
    "world": true,
    "realImg": "https://media.alquds.co.uk/2026/12/1822.jpg",
@@ -44,6 +44,46 @@
   }
  },
  {
+  "id": "113e7435e8",
+  "title": "\"نهج عبثي\".. قطر تتهم إيران باستهداف ناقلة الغاز \"الشمال\" في الخليج",
+  "label": "عربي، إيران",
+  "cat": "عربي",
+  "ts": 1798051505000,
+  "s": {
+   "link": "https://arabic.cnn.com/middle-east/article/2026/12/23/qatar-accuses-iran-targeting-gas-tanker-al-shamal-gulf",
+   "src": "CNN عربي",
+   "lang": "ar",
+   "ts": 1798051505000,
+   "cat": "عربي",
+   "country": "إيران",
+   "score": 60.788110055555556,
+   "verifiedBy": [
+    "CNN عربي"
+   ],
+   "verifiedAt": 1798051861393,
+   "matches": 1,
+   "world": true,
+   "realImg": "https://media.cnn.com/api/v1/images/stellar/prod/353488.jpg?c=16x9&q=w_800,c_fill",
+   "realVideo": "",
+   "hasRealMedia": true,
+   "imgLicensed": false,
+   "singleSource": true,
+   "breaking": true,
+   "breakingSince": 1798051861393,
+   "numbersRemoved": [],
+   "ar": {
+    "title": "\"نهج عبثي\".. قطر تتهم إيران باستهداف ناقلة الغاز \"الشمال\" في الخليج",
+    "summary": "أدانت قطر، الأربعاء، بأشد العبارات، ما قالت إنه استهداف إيران لناقلة الغاز الطبيعي المسال القطرية \"الشمال\"، أثناء إبحارها في الخليج، معتبرةً ذلك \"عملا عدائياً وانتهاكاً صارخاً للقانون الدولي وميثاق الأمم المتحدة\".",
+    "body": "وقالت وزارة الخارجية القطرية، في بيان، إن استهداف الناقلة المملوكة ملكية مشتركة لشركة قطر لنقل الغاز المحدودة \"ناقلات\"، يمثل \"تهديداً خطيراً لأمن الملاحة البحرية وحرية التجارة الدولية واستقرار إمدادات الطاقة العالمية\".\nوأضافت الوزارة أن \"تكرار هذه الاعتداءات يمثل تصعيداً خطيراً ويعكس إصراراً على مواصلة نهج عبثي يتنافى مع مبادئ حسن الجوار، ويقوض الجهود الرامية إلى خفض التصعيد وتعزيز الأمن والاستقرار في المنطقة\".\nوجدّدت الخارجية القطرية مطالبتها إيران بـ\"الوقف الفوري لكافة الأعمال العدائية التي تستهدف دول الجوار ومقدراتها ومصالحها\".\nوأكدت الوزارة احتفاظ قطر بحقها في \"اتخاذ كافة التدابير اللازمة لحماية أمنها ومصالحها ومقدراتها، وفقا للقانون الدولي وميثاق الأمم المتحدة\".\nولم يتضمن البيان تفاصيل بشأن طبيعة الاستهداف أو حجم الأضرار المحتملة بالناقلة، أو ما إذا كان الاستهداف قد أسفر عن إصابات بين أفراد طاقمها.\nوفي وقت سابق الأربعاء، قالت القوات البحرية للجيش الإيراني إن \"سفينة مخالفة تحمل الغاز الطبيعي اصطدمت، في الساعة 14:27 من اليوم، بلغم بحري عند أقصى الطرف الشرقي لمضيق هرمز (مدخل بحر عُمان)، ما أدى إلى اندلاع حريق فيها\"، بحسب وكالة الأنباء الإيرانية الرسمية (إرنا).\nوأكدت القوات البحرية أن \"تكرار اندلاع الحرائق في ناقلات النفط وغيرها من السفن المخالفة يعكس الواقع الميداني في مضيق هرمز\"، داعيةً مالكي السفن إلى أخذ التحذيرات على محمل الجد.\nولم يحدد البيان الإيراني هوية السفينة، ولم يتضح ما إذا كانت هي الناقلة القطرية \"الشمال\"."
+   },
+   "en": {
+    "title": "“An absurd approach.” Qatar accuses Iran of targeting the “Al-Shamal” gas tanker in the Gulf",
+    "summary": "On Wednesday, Qatar condemned in the strongest terms what it said was Iran’s targeting of the Qatari liquefied natural gas tanker “Al Shamal” while it was sailing in the Gulf, considering it “a hostile act and a flagrant violation of international law and the Charter of the United Nations.”",
+    "body": "The Qatari Ministry of Foreign Affairs said, in a statement, that targeting the tanker jointly owned by Qatar Gas Transport Company Limited “Nakilat” represents “a serious threat to the security of maritime navigation, freedom of international trade, and the stability of global energy supplies.” The ministry added, \"The repetition of these attacks represents a dangerous escalation and reflects an insistence on continuing an absurd approach that is inconsistent with the principles of good neighborliness, and undermines efforts aimed at reducing the escalation and enhancing security and stability in the region.\" The Qatari Foreign Ministry renewed its call on Iran to \"immediately stop all hostilities targeting neighboring countries, their capabilities and interests.\" The Ministry affirmed that Qatar reserves the right to \"take all necessary measures to protect its security, interests and capabilities, in accordance with international law and the Charter of the United Nations.\" The statement did not include details regarding the nature of the targeting, the extent of potential damage to the tanker, or whether the targeting resulted in injuries among its crew members. Earlier Wednesday, the Iranian Army Naval Forces said that “an illegal ship carrying natural gas collided, at 14:27 today, with a sea mine at the easternmost end of the Strait of Hormuz (entrance to the Sea of ​​Oman), which led to a fire breaking out in it,” according to the official Iranian News Agency (IRNA). The Navy confirmed that \"the repeated outbreak of fires in oil tankers and other violating ships reflects the field reality in the Strait of Hormuz,\" calling on ship owners to take the warnings seriously. The Iranian statement did not specify the identity of the ship, and it was not clear whether it was the Qatari tanker Al-Shamal."
+   }
+  }
+ },
+ {
   "id": "3a15f60ae4",
   "title": "الضربات الروسية تقتل على الأقل في أوكرانيا مع اقتراب وقف إطلاق النار في عيد الميلاد",
   "label": "سياسة، روسيا",
@@ -56,11 +96,11 @@
    "ts": 1798051395000,
    "cat": "سياسة",
    "country": "روسيا",
-   "score": 69.89408772222222,
+   "score": 69.72088783333334,
    "verifiedBy": [
     "BBC World"
    ],
-   "verifiedAt": 1798051575317,
+   "verifiedAt": 1798051861392,
    "matches": 1,
    "world": true,
    "realImg": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/0cfd/live/29ff7320-feec-11f1-83aa-1be806eb3ef7.jpg",
@@ -98,12 +138,12 @@
    "ts": 1798051298000,
    "cat": "سياسة",
    "country": "أمريكا",
-   "score": 85.83480994444444,
+   "score": 85.66161005555556,
    "verifiedBy": [
     "Egyptian Gazette",
     "Al Jazeera English"
    ],
-   "verifiedAt": 1798051575316,
+   "verifiedAt": 1798051861391,
    "matches": 2,
    "world": true,
    "realImg": "https://egyptian-gazette.com/wp-content/uploads/2026/12/MOHX6ESQ5JK4TL7RNWJGVFQQXM.webp",
@@ -139,14 +179,14 @@
    "ts": 1798051292000,
    "cat": "سياسة",
    "country": "",
-   "score": 68.83114327777778,
+   "score": 68.6579433888889,
    "verifiedBy": [
     "NYT World",
     "BBC World",
     "Al Jazeera English",
     "France 24 English"
    ],
-   "verifiedAt": 1798051575317,
+   "verifiedAt": 1798051861392,
    "matches": 4,
    "world": false,
    "realImg": "",
@@ -263,11 +303,11 @@
    "ts": 1798050717000,
    "cat": "اقتصاد",
    "country": "",
-   "score": 68.47975438888889,
+   "score": 68.3065545,
    "verifiedBy": [
     "NYT World"
    ],
-   "verifiedAt": 1798051575317,
+   "verifiedAt": 1798051861392,
    "matches": 1,
    "world": false,
    "realImg": "",
@@ -303,12 +343,12 @@
    "ts": 1798050713000,
    "cat": "رياضة",
    "country": "السعودية",
-   "score": 45.47730994444444,
+   "score": 45.304110055555554,
    "verifiedBy": [
     "سكاي نيوز عربية",
     "الرؤية عمان"
    ],
-   "verifiedAt": 1798051575321,
+   "verifiedAt": 1798051861396,
    "matches": 2,
    "world": true,
    "realImg": "https://www.skynewsarabia.com/images/v1/2026/12/23/1913246/1200/630/1-1913246.jpg",
@@ -344,11 +384,11 @@
    "ts": 1798050648000,
    "cat": "عربي",
    "country": "الإمارات",
-   "score": 62.43758772222222,
+   "score": 62.26438783333333,
    "verifiedBy": [
     "BBC عربي"
    ],
-   "verifiedAt": 1798051575318,
+   "verifiedAt": 1798051861393,
    "matches": 1,
    "world": true,
    "realImg": "https://ichef.bbci.co.uk/news/1200/branded_arabic/6241/live/9a72dba0-fecf-11f1-b462-6bbda1ac84cb.jpg",
@@ -512,11 +552,11 @@
    "ts": 1798050453000,
    "cat": "رياضة",
    "country": "",
-   "score": 43.318421055555554,
+   "score": 43.145221166666666,
    "verifiedBy": [
     "الشرق الأوسط"
    ],
-   "verifiedAt": 1798051575321,
+   "verifiedAt": 1798051861397,
    "matches": 1,
    "world": false,
    "realImg": "https://static.srpcdigital.com/styles/1200x600/public/2026-12/1923043.jpeg.webp?VersionId=hXx1sSEKEamLES.u4h1tAiqLSxMp7xNk",
@@ -554,17 +594,17 @@
    "ts": 1798050307000,
    "cat": "رياضة",
    "country": "",
-   "score": 43.229198833333335,
+   "score": 43.05599894444445,
    "verifiedBy": [
     "عربي21",
     "الشرق الأوسط"
    ],
-   "verifiedAt": 1798051575321,
+   "verifiedAt": 1798051861397,
    "matches": 2,
    "world": false,
-   "realImg": "https://i.arabi21.com/arabi21/1200x630/12202623181428626992855.jpg",
+   "realImg": "",
    "realVideo": "",
-   "hasRealMedia": true,
+   "hasRealMedia": false,
    "imgLicensed": false,
    "singleSource": false,
    "breaking": false,
@@ -573,12 +613,52 @@
    "ar": {
     "title": "السطو على منزل نجم تشيلسي بالمر وسرقة مجوهرات وساعة ثمينة",
     "summary": "تعرّض منزل نجم تشيلسي الإنجليزي كول بالمر لعملية سطو، خلال مباراة فريقه أمام أستون فيلا مطلع الأسبوع الجاري، أسفرت، وفق التقارير، عن سرقة مجوهرات وساعة ثمينة.",
-    "body": "The home of Chelsea star Cole Palmer was broken into while he was playing a match, with jewellery and a watch reported stolen. Surrey Police said it was investigating reports of a burglary at a property in Cobham at about 20:30 GMT on Monday, with the midfielder featuring as a substitute in Chelsea's 2-0 loss to Aston Villa at Stamford Bridge on the same day."
+    "body": "تعرّض منزل نجم تشيلسي الإنجليزي كول بالمر لعملية سطو، خلال مباراة فريقه أمام أستون فيلا مطلع الأسبوع الجاري، أسفرت، وفق التقارير، عن سرقة مجوهرات وساعة ثمينة."
    },
    "en": {
     "title": "Star Chelsea Palmer's home was burgled and jewelry and a valuable watch were stolen",
     "summary": "The home of Chelsea star Cole Palmer was robbed during his team's match against Aston Villa earlier this week, which according to reports resulted in the theft of jewelry and a valuable watch.",
-    "body": "The home of Chelsea star Cole Palmer was broken into while he was playing a match, with jewelery and a watch reported stolen. Surrey Police said it was investigating reports of a burglary at a property in Cobham at about 20:30 GMT on Monday, with the midfielder featuring as a substitute in Chelsea's 2-0 loss to Aston Villa at Stamford Bridge on the same day."
+    "body": "The home of Chelsea star Cole Palmer was robbed during his team's match against Aston Villa earlier this week, which according to reports resulted in the theft of jewelry and a valuable watch."
+   }
+  }
+ },
+ {
+  "id": "d9541268aa",
+  "title": "مكتب الهجرة الألماني أراد تعليم الناس فن النقاش حول اللجوء فوقع بالفخ!",
+  "label": "عربي، ألمانيا",
+  "cat": "عربي",
+  "ts": 1798050240000,
+  "s": {
+   "link": "https://www.dw.com/ar/مكتب-الهجرة-الألماني-أراد-تعليم-الناس-فن-النقاش-حول-اللجوء-فوقع-بالفخ/a-80289689?maca=ara-rss-ar-cul-1039-rdf",
+   "src": "DW عربية",
+   "lang": "ar",
+   "ts": 1798050240000,
+   "cat": "عربي",
+   "country": "ألمانيا",
+   "score": 60.0150545,
+   "verifiedBy": [
+    "DW عربية"
+   ],
+   "verifiedAt": 1798051861393,
+   "matches": 1,
+   "world": true,
+   "realImg": "",
+   "realVideo": "",
+   "hasRealMedia": false,
+   "imgLicensed": false,
+   "singleSource": true,
+   "breaking": true,
+   "breakingSince": 1798051861393,
+   "numbersRemoved": [],
+   "ar": {
+    "title": "مكتب الهجرة الألماني أراد تعليم الناس فن النقاش حول اللجوء فوقع بالفخ!",
+    "summary": "أصدر المكتب الاتحادي للهجرة واللاجئين في ألمانيا \"دليلًا\" مصغرا لتجنب الخلافات العائلية بشأن الهجرة خلال النقاشات المعتادة في عيد الميلاد. لكن توصياته اللغوية أثارت انتقادات سياسية، قبل أن يختفي المنشور من على إنستغرام.",
+    "body": "أراد المكتب الاتحادي للهجرة واللاجئين في ألمانيا (BAMF) المساهمة في تهدئة النقاشات العائلية حول الهجرة واللجوء خلال احتفالات عيد الميلاد، لكنه وجد نفسه وسط جدل سياسي بسبب توصياته بشأن الكلمات التي يُفضّل استخدامها أو تجنبها عند الحديث عن اللاجئين. ولم يتوقف الأمر عند الانتقادات، إذ اختفى المنشور من حساب المكتب على إنستغرام، بحسب، ما ذكر موقع \"فيلت\" الألماني.\nوكان المكتب قد نشر، الثلاثاء (22 ديسمبر/ كانون الأول 2026)، ما وصفه بـ\"ورقة إرشادية\" (Spickzettel) ، تتضمن نصائح لإدارة النقاشات بشأن الهجرة واللجوء خلال التجمعات العائلية بمناسبة عيد الميلاد .\nوأوضح المكتب أن الهدف هو \"تقديم مقترحات لإجراء حوارات حتى حول الموضوعات الحساسة، دون الادعاء بوجود رأي واحد صحيح\"، بحسب وكالة الأنباء الألمانية \"د ب أ\".\nواقترح المكتب أن يحاول المشاركون في النقاش فهم الأسباب التي تقف وراء مواقف الآخرين، بدلًا من المسارعة إلى الرد عليها أو رفضها .\nوبحسب تقارير إعلامية، استلهم المكتب هذه المبادرة من منشور للمفوضية السامية للأمم المتحدة لشؤون اللاجئين ( UNHCR ).\nلكن الورقة لم تقتصر على قواعد الحوار، بل تضمنت أيضًا توصيات لغوية بشأن عدد من المصطلحات المستخدمة في النقاشات المتعلقة بالهجرة واللجوء.\nومن بينها كلمة \" Asylant \"، التي تُستخدم للإشارة إلى طالب اللجوء، لكنها قد تحمل دلالات سلبية في اللغة الألمانية .\nوأوضح المكتب أن هذا المصطلح يُستخدم غالبًا في سياقات يُنظر فيها إلى اللاجئين باعتبارهم تهديدًا أو عبئًا، بدلًا من النظر إليهم بوصفهم أشخاصًا يبحثون عن الحماية .\nواستند المكتب في تفسيراته إلى مواد أعدتها منظمة \"صانعو/ صانعات الإعلام الألمان الجدد\" ( Die Neuen deutschen Medienmacher*innen )، التي تعمل من أجل تعزيز التنوع ومكافحة التمييز في التغطيات الإعلامية.\nوتناولت الورقة أيضًا مصطلح \" Asylmissbrauch \"، أي \"إساءة استخدام حق اللجوء\"، واعتبرته شعارًا سياسيًا يُستخدم خصوصًا في النقاشات الداعية إلى تقييد حق اللجوء .\nوجاء في المنشور أن المصطلح يُستخدم أيضًا بوصفه \"مصطلحًا نضاليًا من جانب اليمينيين المتشددين والمتطرفين الذين يسعون إلى التشكيك في حق اللجوء بحد ذاته\".\nوشدد المكتب على أن المطالبة بحق أو التقدم بطلب للحصول عليه لا يمثلان في حد ذاتهما إساءة استخدام، مضيفًا: \"ما يُعد إساءة استخدام هو محاولة الاحتيال\"، بحسب ما ذكر موقع صحيفة \"أوغسبورغر ألغماينه\".\nومن أبرز النقاط التي أثارت الانتباه أن الورقة تناولت أيضًا كلمة \" Flüchtling \"، أي \"لاجئ\"، رغم أنها جزء من الاسم الرسمي للمكتب الاتحادي للهجرة واللاجئين نفسه .\nوأوضح المنشور أن الكلمة تتعرض لانتقادات لغوية بسبب اللاحقة الألمانية \" ling \"، التي قد تحمل دلالات انتقاصية، فضلًا عن أنها تختزل الشخص في تجربة فراره .\nواقترح المكتب استخدام كلمتي \" Geflüchtete \" أي الأشخاص الذين فروا من أوطانهم، و \" Schutzsuchende \" أي الباحثين عن الحماية، بديلًا عنها.\nلكن هذا التقييم لا يعني أن كلمة \" Flüchtling \" تُعد في حد ذاتها إهانة في اللغة الألمانية . فبحسب قاموس اللغة الألمانية المعاصرة (WDG) ، تشير الكلمة إلى \"شخص فرّ من شخص ما أو شيء ما وفقد كل شيء أثناء ذلك\". وهو تعريف وصفي لا يتضمن في ذاته حكمًا سلبيًا على الشخص المعني.\nأثارت توصيات المكتب انتقادات من جانب الحزب الاجتماعي المسيحي البافاري (CSU) ، الشقيق البافاري للحزب المسيحي الديمقراط (CDU). .\nووصف رئيس الكتلة البرلمانية للحزب في برلمان ولاية بافاريا، كلاوس هوليتشيك، المبادرة بأنها \"هراء\".\nوقال في تصريحات لقناة \"فيلت تي في\" ( Welt TV ) : \"بصراحة الناس لا يحتاجون إلى توصيات. فهم يعرفون بأنفسهم كيف يتعاملون مع هذه الموضوعات\".\nوانتقد هوليتشيك ما اعتبره تدخلًا حكوميًا في النقاشات الخاصة، مضيفًا: \"لسنا بحاجة أيضًا إلى مواعظ أخلاقية مستمرة من أي جهة كانت\".\nوتابع: \"تجري النقاشات داخل الأسرة بالطريقة التي تجري بها، ولا حاجة إلى توجيهات أو تعليمات حكومية بشأن ذلك\".\nوفي تطور لافت، اختفى المنشور من حساب المكتب الاتحادي للهجرة واللاجئين على إنستغرام، بعد الجدل الذي أثارته توصياته .\nوذكرت صحيفة \"دي فيلت\" الألمانية، الأربعاء (23 ديسمبر/ كانون الأول)، أن المنشور لم يعد متاحًا على حساب المكتب، مشيرة إلى أنها وجهت استفسارًا إلى الهيئة بشأن ذلك، لكنها لم تتلق ردًا حتى موعد نشر تقريرها .\nولم يتضح ما إذا كان حذف المنشور مرتبطًا مباشرة بالانتقادات السياسية والإعلامية التي تعرض لها.\nوهكذا، تحولت مبادرة هدفت إلى تشجيع الحوار الهادئ والمحترم بشأن الهجرة خلال عيد الميلاد إلى موضوع خلاف سياسي حول حدود دور المؤسسات الحكومية في تقديم توصيات لغوية للمواطنين ."
+   },
+   "en": {
+    "title": "The German Immigration Office wanted to teach people the art of discussing asylum, but it fell into a trap!",
+    "summary": "Germany's Federal Office for Migration and Refugees has issued a mini \"guide\" to avoiding family disputes over immigration during the usual Christmas debates. But his linguistic recommendations sparked political criticism, before the post disappeared from Instagram.",
+    "body": "Germany's Federal Office for Migration and Refugees (BAMF) wanted to help calm family discussions about immigration and asylum during Christmas celebrations, but found itself in the middle of a political controversy due to its recommendations on which words to use or avoid when talking about refugees. The matter did not stop at the criticism, as the post disappeared from the office’s Instagram account, according to what the German “Welt” website reported. On Tuesday (December 22, 2026), the office published what it described as a “guidance paper” (Spickzettel), which includes tips for managing discussions on immigration and asylum during family gatherings on the occasion of Christmas. The office explained that the goal is to \"present proposals for holding dialogues even on sensitive topics, without claiming that there is one correct opinion,\" according to the German news agency DPA. The office suggested that participants in the discussion try to understand the reasons behind others' positions, rather than rushing to respond or reject them. According to media reports, the office was inspired by this initiative from a publication of the United Nations High Commissioner for Refugees (UNHCR). But the paper was not limited to the rules of dialogue, but also included linguistic recommendations on a number of terms used in discussions related to migration and asylum. Among them is the word \"Asylant\", which is used to refer to an asylum seeker, but it may carry negative connotations in the German language. The office explained that this term is often used in contexts where refugees are viewed as a threat or burden, rather than as people seeking protection. The office based its interpretations on materials prepared by the “New German Media Makers” (Die Neuen deutschen Medienmacher*innen), which works to promote diversity and combat discrimination in media coverage. The paper also addressed the term “Asylmissbrauch,” meaning “abuse of the right to asylum,” and considered it a political slogan used especially in discussions calling for restricting the right to asylum. The term is also used as a \"term of struggle by right-wing extremists and extremists who seek to question the right to asylum itself,\" the post said. The office stressed that claiming or applying for a right does not in itself constitute abuse, adding: “What constitutes abuse is an attempt to defraud,” according to what the Augsburger Allgemeine newspaper website reported. One of the most notable points that attracted attention is that the paper also addressed the word “Flüchtling,” meaning “refugee,” even though it is part of the official name of the Federal Office for Migration and Refugees itself. The publication explained that the word is subject to linguistic criticism because of the German suffix “ling,” which may carry derogatory connotations, as well as it reduces the person to the experience of his escape. The office suggested using the words \"Geflüchtete\", meaning people who have fled their homelands, and \"Schutzsuchende\", meaning those seeking protection, as an alternative. But this assessment does not mean that the word \"Flüchtling\" is in itself an insult in the German language. According to the Contemporary German Dictionary (WDG), the word refers to “a person who has fled from someone or something and lost everything in the process.” It is a descriptive definition that does not in itself include a negative judgment about the person in question. The office's recommendations sparked criticism from the Bavarian Christian Social Party (CSU), the Bavarian sister party of the Christian Democrats (CDU). . The head of the party's parliamentary group in the Bavarian state parliament, Klaus Holicek, described the initiative as \"nonsense.\" He said in statements to Welt TV: “Frankly, people do not need recommendations. They know for themselves how to deal with these issues.” Holicek criticized what he saw as government interference in private discussions, adding: \"We also do not need constant moralizing from any party.\" He continued: \"Discussions take place within the family the way they do, and there is no need for government directives or instructions regarding that.\" In a remarkable development, the post disappeared from the Instagram account of the Federal Office for Migration and Refugees, after the controversy raised by its recommendations. The German newspaper \"Die Welt\" reported on Wednesday (December 23) that the publication was no longer available on the office's account, noting that it had directed an inquiry to the authority regarding this, but had not received a response until the time of publishing its report. It was not clear whether deleting the post was directly related to the political and media criticism to which it was subjected. Thus, an initiative aimed at encouraging calm and respectful dialogue on immigration over Christmas has become the subject of a political dispute over the limits of the role of government institutions in providing linguistic recommendations to citizens."
    }
   }
  },
@@ -595,11 +675,11 @@
    "ts": 1798049712000,
    "cat": "سياسة",
    "country": "إيران",
-   "score": 65.86558772222222,
+   "score": 65.69238783333333,
    "verifiedBy": [
     "Euronews"
    ],
-   "verifiedAt": 1798051575318,
+   "verifiedAt": 1798051861393,
    "matches": 1,
    "world": true,
    "realImg": "https://images.euronews.com/articles/stories/10/04/65/29/1200x675_cmsv2_506c2785-48b4-5228-8b61-b6bd6fe236c2-10046529.jpg",
@@ -635,12 +715,12 @@
    "ts": 1798049705000,
    "cat": "سياسة",
    "country": "",
-   "score": 84.86130994444444,
+   "score": 84.68811005555555,
    "verifiedBy": [
     "Daily News Egypt",
     "Egypt Independent"
    ],
-   "verifiedAt": 1798051575316,
+   "verifiedAt": 1798051861391,
    "matches": 2,
    "world": false,
    "realImg": "https://images.dailynewsegypt.com/2026/12/WhatsApp-Image-2026-12-23-at-9.01.19-AM.jpeg",
@@ -676,11 +756,11 @@
    "ts": 1798049418000,
    "cat": "سياسة",
    "country": "لبنان",
-   "score": 67.68592105555555,
+   "score": 67.51272116666667,
    "verifiedBy": [
     "BBC عربي"
    ],
-   "verifiedAt": 1798051575317,
+   "verifiedAt": 1798051861392,
    "matches": 1,
    "world": true,
    "realImg": "https://ichef.bbci.co.uk/news/1200/branded_arabic/6371/live/5d773530-fee7-11f1-b9c5-a5d8fb8034de.jpg",
@@ -756,17 +836,17 @@
    "ts": 1798049353000,
    "cat": "صحة",
    "country": "",
-   "score": 58.64619883333333,
+   "score": 58.47299894444444,
    "verifiedBy": [
     "عربي21",
     "الجزيرة نت"
    ],
-   "verifiedAt": 1798051575319,
+   "verifiedAt": 1798051861394,
    "matches": 2,
    "world": false,
-   "realImg": "https://i.arabi21.com/arabi21/1200x630/3202415223928337589680.jpg",
+   "realImg": "",
    "realVideo": "",
-   "hasRealMedia": true,
+   "hasRealMedia": false,
    "imgLicensed": false,
    "singleSource": false,
    "breaking": false,
@@ -838,11 +918,11 @@
    "ts": 1798049081000,
    "cat": "صحة",
    "country": "",
-   "score": 58.47997661111111,
+   "score": 58.306776722222224,
    "verifiedBy": [
     "الشرق الأوسط"
    ],
-   "verifiedAt": 1798051575319,
+   "verifiedAt": 1798051861394,
    "matches": 1,
    "world": false,
    "realImg": "https://static.srpcdigital.com/styles/1200x600/public/2026-12/1923004.jpeg.webp?VersionId=uVGiJ93dAZy5y_sFSFuwpd8nK7_j41bX",
@@ -999,12 +1079,12 @@
    "ts": 1798048683000,
    "cat": "سياسة",
    "country": "أمريكا",
-   "score": 64.2367543888889,
+   "score": 64.06355450000001,
    "verifiedBy": [
     "القدس العربي",
     "فرانس 24 عربي"
    ],
-   "verifiedAt": 1798051575318,
+   "verifiedAt": 1798051861393,
    "matches": 2,
    "world": true,
    "realImg": "https://media.alquds.co.uk/2026/12/3-84.jpg",
@@ -1042,11 +1122,11 @@
    "ts": 1798048624000,
    "cat": "عالمي",
    "country": "",
-   "score": 61.200698833333334,
+   "score": 61.027498944444446,
    "verifiedBy": [
     "NYT World"
    ],
-   "verifiedAt": 1798051575318,
+   "verifiedAt": 1798051861393,
    "matches": 2,
    "world": false,
    "realImg": "",
@@ -1122,11 +1202,11 @@
    "ts": 1798048511000,
    "cat": "سياسة",
    "country": "",
-   "score": 66.13164327777778,
+   "score": 65.9584433888889,
    "verifiedBy": [
     "France 24 English"
    ],
-   "verifiedAt": 1798051575318,
+   "verifiedAt": 1798051861392,
    "matches": 1,
    "world": false,
    "realImg": "https://s.france24.com/media/display/0c714da2-feb4-11f1-aa9d-dda51d11c6f2/w:1280/p:16x9/Cover-image.jpg",
@@ -1206,11 +1286,11 @@
    "ts": 1798047415000,
    "cat": "تكنولوجيا",
    "country": "",
-   "score": 61.4618655,
+   "score": 61.288665611111114,
    "verifiedBy": [
     "Al Jazeera English"
    ],
-   "verifiedAt": 1798051575318,
+   "verifiedAt": 1798051861393,
    "matches": 1,
    "world": false,
    "realImg": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b2bed57c680-1798040919.jpg?resize=1920%2C1440",
@@ -1246,12 +1326,12 @@
    "ts": 1798047290000,
    "cat": "اقتصاد",
    "country": "إيران",
-   "score": 63.38547661111111,
+   "score": 63.21227672222222,
    "verifiedBy": [
     "القدس العربي دولي",
     "الأناضول"
    ],
-   "verifiedAt": 1798051575318,
+   "verifiedAt": 1798051861393,
    "matches": 2,
    "world": true,
    "realImg": "https://cdn.alquds.com/uploads/023f86c8ff6da601aab0d6aa3caf93d7.jpg",
@@ -1412,18 +1492,18 @@
    "ts": 1798046683000,
    "cat": "اقتصاد",
    "country": "أمريكا",
-   "score": 63.01453216666667,
+   "score": 62.84133227777778,
    "verifiedBy": [
     "عربي21",
     "الأناضول",
     "الشرق الأوسط"
    ],
-   "verifiedAt": 1798051575318,
+   "verifiedAt": 1798051861393,
    "matches": 3,
    "world": true,
-   "realImg": "https://i.arabi21.com/arabi21/1200x630/8202622164152587451045.jpg",
+   "realImg": "",
    "realVideo": "",
-   "hasRealMedia": true,
+   "hasRealMedia": false,
    "imgLicensed": false,
    "singleSource": false,
    "breaking": false,
@@ -1454,12 +1534,12 @@
    "ts": 1798046610000,
    "cat": "عالمي",
    "country": "",
-   "score": 59.96992105555555,
+   "score": 59.796721166666664,
    "verifiedBy": [
     "NYT World",
     "France 24 English"
    ],
-   "verifiedAt": 1798051575318,
+   "verifiedAt": 1798051861393,
    "matches": 2,
    "world": false,
    "realImg": "",
@@ -1952,11 +2032,11 @@
    "ts": 1798045194000,
    "cat": "سياسة",
    "country": "",
-   "score": 61.10458772222222,
+   "score": 60.93138783333333,
    "verifiedBy": [
     "الأناضول"
    ],
-   "verifiedAt": 1798051575318,
+   "verifiedAt": 1798051861393,
    "matches": 1,
    "world": false,
    "realImg": "https://web-cdnprod.aa.com.tr/uploads/Contents/2026/12/23/thumbs_b_c_60c0ac47ef9a2fc47db76ec2969782c3.jpg",
@@ -2075,11 +2155,11 @@
    "ts": 1798044876000,
    "cat": "عالمي",
    "country": "روسيا",
-   "score": 59.91025438888889,
+   "score": 59.7370545,
    "verifiedBy": [
     "BBC World"
    ],
-   "verifiedAt": 1798051575318,
+   "verifiedAt": 1798051861393,
    "matches": 1,
    "world": true,
    "realImg": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/4382/live/facc99a0-fee3-11f1-9f6b-0f12987c0a22.jpg",
@@ -2115,11 +2195,11 @@
    "ts": 1798044850000,
    "cat": "عالمي",
    "country": "",
-   "score": 74.89436549999999,
+   "score": 74.7211656111111,
    "verifiedBy": [
     "CNN عربي"
    ],
-   "verifiedAt": 1798051575317,
+   "verifiedAt": 1798051861392,
    "matches": 1,
    "world": false,
    "realImg": "https://media.cnn.com/api/v1/images/stellar/prod/353483.jpg?c=16x9&q=w_800,c_fill",
@@ -2360,12 +2440,12 @@
    "ts": 1798043882000,
    "cat": "اقتصاد",
    "country": "اليابان",
-   "score": 63.30280994444445,
+   "score": 63.12961005555555,
    "verifiedBy": [
     "gCaptain",
     "OilPrice"
    ],
-   "verifiedAt": 1798051575318,
+   "verifiedAt": 1798051861393,
    "matches": 2,
    "world": true,
    "realImg": "https://gcaptain.com/wp-content/uploads/2026/12/woodside_home_banner_scarborough-first-cargo-1_3840x1520_1_0.tmb-hero.jpg",
@@ -2483,13 +2563,13 @@
    "ts": 1798043691000,
    "cat": "سياسة",
    "country": "إيران",
-   "score": 61.186087722222226,
+   "score": 61.01288783333333,
    "verifiedBy": [
     "فرانس 24 عربي",
     "سكاي نيوز عربية",
     "الرؤية عمان"
    ],
-   "verifiedAt": 1798051575318,
+   "verifiedAt": 1798051861393,
    "matches": 4,
    "world": true,
    "realImg": "https://s.france24.com/media/display/63e98a94-feec-11f1-91fe-b345180e84f4/w:1280/p:16x9/AR-20261223-170742-170915-CS.jpg",
@@ -2525,11 +2605,11 @@
    "ts": 1798043663000,
    "cat": "اقتصاد",
    "country": "إسرائيل",
-   "score": 65.1689766111111,
+   "score": 64.99577672222222,
    "verifiedBy": [
     "Al Jazeera English"
    ],
-   "verifiedAt": 1798051575318,
+   "verifiedAt": 1798051861393,
    "matches": 1,
    "world": true,
    "realImg": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b2beba002f4-1798040480.jpg?resize=1920%2C1440",
@@ -2649,12 +2729,12 @@
    "ts": 1798043184000,
    "cat": "سياسة",
    "country": "فرنسا",
-   "score": 80.8762543888889,
+   "score": 80.70305450000001,
    "verifiedBy": [
     "Egyptian Gazette",
     "France 24 English"
    ],
-   "verifiedAt": 1798051575317,
+   "verifiedAt": 1798051861391,
    "matches": 3,
    "world": true,
    "realImg": "https://egyptian-gazette.com/wp-content/uploads/2026/12/IMG_1052.webp",
@@ -2897,13 +2977,13 @@
    "ts": 1798041739000,
    "cat": "فن",
    "country": "",
-   "score": 55.99319883333333,
+   "score": 55.81999894444444,
    "verifiedBy": [
     "BBC World",
     "France 24 English",
     "DW English"
    ],
-   "verifiedAt": 1798051575320,
+   "verifiedAt": 1798051861395,
    "matches": 3,
    "world": false,
    "realImg": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/31e9/live/b5fc1c30-feff-11f1-83aa-1be806eb3ef7.jpg",
@@ -3143,11 +3223,11 @@
    "ts": 1798040585000,
    "cat": "سياسة",
    "country": "أمريكا",
-   "score": 63.28797661111111,
+   "score": 63.114776722222224,
    "verifiedBy": [
     "Al Jazeera English"
    ],
-   "verifiedAt": 1798051575318,
+   "verifiedAt": 1798051861393,
    "matches": 1,
    "world": true,
    "realImg": "https://www.aljazeera.com/wp-content/uploads/2026/12/reuters_6b2bab53-1798024019.jpg?resize=1920%2C1440",
@@ -3183,13 +3263,13 @@
    "ts": 1798040400000,
    "cat": "سياسة",
    "country": "الكويت",
-   "score": 76.17492105555556,
+   "score": 76.00172116666667,
    "verifiedBy": [
     "الرؤية عمان",
     "الشرق الأوسط",
     "CNN عربي"
    ],
-   "verifiedAt": 1798051575317,
+   "verifiedAt": 1798051861392,
    "matches": 3,
    "world": true,
    "realImg": "https://alroya.om/thumb/830x506/uploads/images/2026/12/gfcXc.jpeg",
@@ -3306,13 +3386,13 @@
    "ts": 1798039597000,
    "cat": "سياسة",
    "country": "أمريكا",
-   "score": 62.68419883333333,
+   "score": 62.510998944444445,
    "verifiedBy": [
     "BBC World",
     "France 24 English",
     "Euronews"
    ],
-   "verifiedAt": 1798051575318,
+   "verifiedAt": 1798051861393,
    "matches": 4,
    "world": true,
    "realImg": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/8bb3/live/841edd70-fe9a-11f1-b462-6bbda1ac84cb.jpg",
@@ -3473,11 +3553,11 @@
    "ts": 1798039089000,
    "cat": "فن",
    "country": "ليبيا",
-   "score": 50.37375438888889,
+   "score": 50.2005545,
    "verifiedBy": [
     "الشرق الأوسط"
    ],
-   "verifiedAt": 1798051575321,
+   "verifiedAt": 1798051861396,
    "matches": 1,
    "world": true,
    "realImg": "https://static.srpcdigital.com/styles/1200x600/public/2026-12/1922532.jpeg.webp?VersionId=4GAA5ArzFAyKncp0QBXRpVMNRB0L1lXC",
@@ -3686,13 +3766,13 @@
    "ts": 1798038576000,
    "cat": "عالمي",
    "country": "",
-   "score": 72.0602543888889,
+   "score": 71.8870545,
    "verifiedBy": [
     "سكاي نيوز عربية",
     "CNN عربي",
     "الشرق الأوسط"
    ],
-   "verifiedAt": 1798051575317,
+   "verifiedAt": 1798051861392,
    "matches": 3,
    "world": false,
    "realImg": "https://www.skynewsarabia.com/images/v1/2026/12/23/1913199/1200/630/1-1913199.jpg",
@@ -3769,11 +3849,11 @@
    "ts": 1798038333000,
    "cat": "سياسة",
    "country": "",
-   "score": 61.91175438888889,
+   "score": 61.7385545,
    "verifiedBy": [
     "Al Jazeera English"
    ],
-   "verifiedAt": 1798051575318,
+   "verifiedAt": 1798051861393,
    "matches": 1,
    "world": false,
    "realImg": "https://www.aljazeera.com/wp-content/uploads/2026/12/2026-01-08T005020Z_1895976435_UP1EM1802BV7X_RTRMADP_3_CRICKET-ASHES-1798036841.jpg?resize=1920%2C1440",
@@ -3976,11 +4056,11 @@
    "ts": 1798037788000,
    "cat": "عربي",
    "country": "",
-   "score": 70.57869883333333,
+   "score": 70.40549894444445,
    "verifiedBy": [
     "الجزيرة نت"
    ],
-   "verifiedAt": 1798051575317,
+   "verifiedAt": 1798051861392,
    "matches": 1,
    "world": false,
    "realImg": "https://www.aljazeera.net/wp-content/uploads/2026/12/image-1798048452.jpg?resize=1920%2C1080&amp;quality=80",
@@ -4061,11 +4141,11 @@
    "ts": 1798037435000,
    "cat": "تكنولوجيا",
    "country": "إيران",
-   "score": 53.36297661111111,
+   "score": 53.18977672222222,
    "verifiedBy": [
     "سكاي نيوز عربية"
    ],
-   "verifiedAt": 1798051575320,
+   "verifiedAt": 1798051861395,
    "matches": 2,
    "world": true,
    "realImg": "https://www.skynewsarabia.com/images/v1/2026/12/23/1913086/1200/630/1-1913086.png",
@@ -5084,11 +5164,11 @@
    "ts": 1798035300000,
    "cat": "اقتصاد",
    "country": "باكستان",
-   "score": 58.058254388888884,
+   "score": 57.8850545,
    "verifiedBy": [
     "DW English"
    ],
-   "verifiedAt": 1798051575319,
+   "verifiedAt": 1798051861394,
    "matches": 1,
    "world": true,
    "realImg": "",
@@ -5700,11 +5780,11 @@
    "ts": 1798033916000,
    "cat": "تكنولوجيا",
    "country": "",
-   "score": 51.212476611111114,
+   "score": 51.03927672222222,
    "verifiedBy": [
     "سكاي نيوز عربية"
    ],
-   "verifiedAt": 1798051575320,
+   "verifiedAt": 1798051861396,
    "matches": 1,
    "world": false,
    "realImg": "https://www.skynewsarabia.com/images/v1/2026/12/23/1913186/1200/630/1-1913186.jpg",
@@ -6113,14 +6193,14 @@
    "ts": 1798032909000,
    "cat": "سياسة",
    "country": "أمريكا",
-   "score": 76.59708772222223,
+   "score": 76.42388783333334,
    "verifiedBy": [
     "Egypt Independent",
     "BBC Middle East",
     "France 24 English",
     "BBC World"
    ],
-   "verifiedAt": 1798051575317,
+   "verifiedAt": 1798051861392,
    "matches": 4,
    "world": true,
    "realImg": "https://amayei.nyc3.digitaloceanspaces.com/2026/12/c-gettyimages-2310524792_jpg.jpg",
@@ -6287,11 +6367,11 @@
    "ts": 1798032539000,
    "cat": "تكنولوجيا",
    "country": "إيران",
-   "score": 48.37097661111111,
+   "score": 48.19777672222222,
    "verifiedBy": [
     "الشرق الأوسط"
    ],
-   "verifiedAt": 1798051575321,
+   "verifiedAt": 1798051861396,
    "matches": 1,
    "world": true,
    "realImg": "https://static.srpcdigital.com/styles/1200x600/public/2026-12/1922442.jpeg.webp?VersionId=sdXtr0894TidqQ6PkKgopwbERQl6Ejto",
@@ -6447,12 +6527,12 @@
    "ts": 1798032276000,
    "cat": "عربي",
    "country": "",
-   "score": 67.21025438888888,
+   "score": 67.0370545,
    "verifiedBy": [
     "الجزيرة نت",
     "الشرق الأوسط"
    ],
-   "verifiedAt": 1798051575318,
+   "verifiedAt": 1798051861392,
    "matches": 2,
    "world": false,
    "realImg": "https://www.aljazeera.net/wp-content/uploads/2026/07/cabfbdalftah-1785231078.jpg?resize=1870%2C1080",
@@ -7617,7 +7697,7 @@
    "verifiedBy": [
     "الخبر دلوقتي"
    ],
-   "verifiedAt": 1798051580451,
+   "verifiedAt": 1798051868518,
    "matches": 1,
    "world": false,
    "realImg": "",
@@ -7657,7 +7737,7 @@
    "verifiedBy": [
     "الخبر دلوقتي"
    ],
-   "verifiedAt": 1798051580451,
+   "verifiedAt": 1798051868518,
    "matches": 1,
    "world": false,
    "realImg": "",
@@ -7697,7 +7777,7 @@
    "verifiedBy": [
     "الخبر دلوقتي"
    ],
-   "verifiedAt": 1798051580451,
+   "verifiedAt": 1798051868518,
    "matches": 1,
    "world": true,
    "realImg": "",
@@ -7737,7 +7817,7 @@
    "verifiedBy": [
     "الخبر دلوقتي"
    ],
-   "verifiedAt": 1798051580451,
+   "verifiedAt": 1798051868518,
    "matches": 1,
    "world": false,
    "realImg": "",
@@ -7777,7 +7857,7 @@
    "verifiedBy": [
     "الخبر دلوقتي"
    ],
-   "verifiedAt": 1798051580451,
+   "verifiedAt": 1798051868519,
    "matches": 1,
    "world": false,
    "realImg": "",
@@ -7817,7 +7897,7 @@
    "verifiedBy": [
     "الخبر دلوقتي"
    ],
-   "verifiedAt": 1798051580451,
+   "verifiedAt": 1798051868519,
    "matches": 1,
    "world": false,
    "realImg": "",
@@ -7857,7 +7937,7 @@
    "verifiedBy": [
     "الخبر دلوقتي"
    ],
-   "verifiedAt": 1798051580451,
+   "verifiedAt": 1798051868519,
    "matches": 1,
    "world": true,
    "realImg": "",
@@ -7897,7 +7977,7 @@
    "verifiedBy": [
     "الخبر دلوقتي"
    ],
-   "verifiedAt": 1798051580451,
+   "verifiedAt": 1798051868519,
    "matches": 1,
    "world": true,
    "realImg": "",
@@ -7937,7 +8017,7 @@
    "verifiedBy": [
     "الخبر دلوقتي"
    ],
-   "verifiedAt": 1798051580451,
+   "verifiedAt": 1798051868519,
    "matches": 1,
    "world": true,
    "realImg": "",
@@ -7977,7 +8057,7 @@
    "verifiedBy": [
     "الخبر دلوقتي"
    ],
-   "verifiedAt": 1798051580451,
+   "verifiedAt": 1798051868519,
    "matches": 1,
    "world": true,
    "realImg": "",
@@ -8017,7 +8097,7 @@
    "verifiedBy": [
     "الخبر دلوقتي"
    ],
-   "verifiedAt": 1798051580451,
+   "verifiedAt": 1798051868519,
    "matches": 1,
    "world": true,
    "realImg": "",
@@ -8057,7 +8137,7 @@
    "verifiedBy": [
     "الخبر دلوقتي"
    ],
-   "verifiedAt": 1798051580451,
+   "verifiedAt": 1798051868519,
    "matches": 1,
    "world": true,
    "realImg": "",
@@ -8097,7 +8177,7 @@
    "verifiedBy": [
     "الخبر دلوقتي"
    ],
-   "verifiedAt": 1798051580451,
+   "verifiedAt": 1798051868519,
    "matches": 1,
    "world": true,
    "realImg": "",
@@ -8137,7 +8217,7 @@
    "verifiedBy": [
     "الخبر دلوقتي"
    ],
-   "verifiedAt": 1798051580451,
+   "verifiedAt": 1798051868519,
    "matches": 1,
    "world": true,
    "realImg": "",
@@ -8981,88 +9061,6 @@
     "title": "In response to US chip legislation, China is considering imposing broad restrictions on exports of rare earth elements",
     "summary": "On Monday, the US Congress passed legislation that would pressure allies, including the Netherlands and Japan, to tighten restrictions on sales of chip-making equipment to China or face US restrictions.",
     "body": "China is considering broad new restrictions on the export of rare earth elements, which may amount to a complete ban, in response to US legislation targeting its access to advanced artificial intelligence chips and manufacturing equipment, according to informed sources. Ongoing discussions also include the possibility of expanding controls to include foreign-made chipmaking equipment that contains Chinese rare earth elements, which could give it leverage over semiconductor manufacturers around the world, including in the United States. The discussions also indicate that China continues to use its dominance over critical minerals as a weapon in the face of mounting technological restrictions from Washington. The possibility is also increasing that US efforts to disrupt the Chinese chip industry will disrupt semiconductor supply chains within the country and among its allies. On Monday, the US Congress passed legislation that would put pressure on allies, including the Netherlands and Japan, to tighten restrictions on sales of chip-making equipment to China or face US restrictions. On the other hand, last October, Chinese officials warned European chip-making equipment suppliers that they could face consequences for complying with US restrictions that harm Chinese companies, according to a person familiar with the discussions. Paul Triolo, a partner at the Washington-based consulting firm DGA Group, believes that any such retaliatory step “would significantly raise the risks surrounding law enforcement, and confront Washington and its allies with the possibility that efforts to restrict China’s semiconductor manufacturing capabilities will directly undermine their own capabilities.” Current Chinese export controls are limited in targeting, as they require licenses for seven of the 17 rare earth elements, in addition to some related products. Chinese customs data analyzed by Reuters last May showed that exports of three rare earth elements crucial to advanced manufacturing - yttrium, dysprosium and terbium - had fallen by about 50% since the restrictions took effect in April 2025. Beijing went much further in October 2025, announcing sweeping restrictions that would require licenses for some products made abroad that contain no more than 0.1% of its value. The rules, which also subjected advanced chip manufacturing and related equipment to heightened scrutiny, mirrored Washington's restrictions on foreign-made products destined for China. According to the International Energy Agency, China accounted for 91% of global refined production of rare earth elements used in magnets, and 94% of production of high-performance sintered permanent magnets in 2024. A number of US companies are waiting to renew one-year general licenses for Chinese rare earth magnets and related products, many of which expired in November, according to a US official and two other people familiar with the matter. The US official said that Washington expects Beijing to evaluate how to implement the new legislation before deciding how to respond to it. Last April, China introduced regulations that allow it to punish foreign companies that help enforce foreign restrictions that Beijing considers illegal, including asset freezes, trade bans and fines. On Tuesday, China's Commerce Ministry threatened unspecified countermeasures, and the country's Semiconductor Industry Association urged Beijing to impose sanctions on foreign companies promoting unilateral restrictions and reassess tariffs on US chips. The association later removed its statement from its website. The legislation also sparked fierce opposition from the Netherlands, with Prime Minister Rob Jetten saying he told Trump last week that it was a “bad, very bad bill.” Japan’s trade minister also raised concerns on Tuesday about its implications for national control over export decisions. The European Union Chamber of Commerce in China said the legislation could make its members face US sanctions for non-compliance or Chinese retaliation for compliance. “European companies may once again find themselves stuck between a rock and a hard place,” the business lobby group said. The draft law imposes restrictions on the export of the most advanced chips to China, and also includes monitoring their shipments to prevent their smuggling to countries subject to American restrictions."
-   }
-  }
- },
- {
-  "id": "e9c8bc0ff4",
-  "title": "أسطورة يونايتد يستحضر كارثة ويحذر من سيناريو الهبوط",
-  "label": "رياضة",
-  "cat": "رياضة",
-  "ts": 1798027447000,
-  "s": {
-   "link": "https://aawsat.com/node/5355990",
-   "src": "الشرق الأوسط",
-   "lang": "ar",
-   "ts": 1798027447000,
-   "cat": "رياضة",
-   "country": "",
-   "score": 43.750369666666664,
-   "verifiedBy": [
-    "الشرق الأوسط"
-   ],
-   "verifiedAt": 1798027864498,
-   "matches": 1,
-   "world": false,
-   "realImg": "https://static.srpcdigital.com/styles/1200x600/public/2026-12/1922286.jpeg.webp?VersionId=IiNsqn.C0dUyk4PFyU1.jp4_wi7TUBKG",
-   "realVideo": "",
-   "hasRealMedia": true,
-   "imgLicensed": false,
-   "singleSource": true,
-   "breaking": true,
-   "breakingSince": 1798027554946,
-   "numbersRemoved": [
-    "1974"
-   ],
-   "ar": {
-    "title": "أسطورة يونايتد يستحضر كارثة ويحذر من سيناريو الهبوط",
-    "summary": "حذّر سامي ماكلروي لاعب مانشستر يونايتد السابق من أن هبوط النادي إلى دوري الدرجة الثانية الإنجليزي ليس أمراً مستحيلاً رغم تاريخه العريق ومكانته",
-    "body": "حذّر سامي ماكلروي، لاعب مانشستر يونايتد السابق، من أن هبوط النادي إلى دوري الدرجة الثانية الإنجليزي ليس أمراً مستحيلاً، رغم تاريخه العريق ومكانته بين أكبر أندية العالم، مستعيداً تجربة الهبوط المؤلمة التي عاشها الفريق عام 1974، ومؤكداً أن ما حدث قبل أكثر من خمسة عقود يمكن أن يتكرر في كرة القدم الحديثة إذا لم يتحسن أداء اللاعبين.\nوجاء تحذير ماكلروي في وقت يعيش فيه مانشستر يونايتد واحدة من أسوأ فتراته، بعدما بات مهدداً بإنهاء يوم عيد الميلاد في المركز الأخير بجدول ترتيب الدوري الإنجليزي الممتاز، علماً بأن 30 فريقاً من أصل 34 سبق لهم احتلال المركز الأخير في هذه المناسبة انتهى بهم المطاف إلى الهبوط.\nوحسب شبكة «بي بي سي» البريطانية، كان برونو فرنانديز، قائد الفريق، قد رفض عقب الخسارة أمام آرسنال بنتيجة 3 - 2 فكرة هبوط مانشستر يونايتد، مؤكداً أن ذلك لن يحدث، لكن ماكلروي، الذي تابع تصريحات اللاعب عبر شبكة «سكاي سبورتس»، أبدى تحفظه على هذه الثقة، وقال: «آمل أن يكون محقاً. من السهل قول ذلك، لكن عليهم تقديم مستويات جيدة في الملعب لضمان عدم حدوثه».\nويعرف ماكلروي جيداً مرارة الهبوط، بعدما خاض 419 مباراة بقميص مانشستر يونايتد خلال 11 عاماً بدأت في 1971، وكان أحد أفراد الفريق الذي سقط إلى الدرجة الثانية عام 1974، في واحدة من أكثر المحطات إيلاماً في تاريخ النادي، بعد ست سنوات فقط من تتويجه بكأس أوروبا.\nواستعاد اللاعب الآيرلندي الشمالي مشاعر تلك المرحلة، قائلاً إن الهبوط كان أسوأ إحساس عاشه خلال مسيرته، مضيفاً: «كان مانشستر يونايتد قد فاز بكأس أوروبا قبل ست سنوات، وفجأة وجدنا أنفسنا في الدرجة الثانية. صعدنا إلى المدرجات ونظرنا إلى أرض الملعب ورأينا الجماهير، ولم نكن نصدق أننا هبطنا».\nوكان لو نفسه يعتقد أنه تسبب في هبوط ناديه السابق، وغادر الملعب متجهاً مباشرة إلى غرفة الملابس قبل استئناف المباراة، في آخر ظهور له خلال مباراة على مستوى الأندية في مسيرته. وقال ماكلروي إن زميله السابق لم يحتفل بالهدف مطلقاً، بل اكتفى بمغادرة أرض الملعب.\nواختلفت أسباب تعثر يونايتد في موسم 1973 - 1974 عن مشكلاته الحالية؛ فبينما يعاني الفريق الراهن من صعوبات دفاعية واستقبال الأهداف، كان فريق المدرب تومي دوكرتي يعاني عجزاً هجومياً واضحاً. ورغم حفاظه على نظافة شباكه في 14 مباراة بالدوري، فإنه فشل في التسجيل خلال 19 مباراة من أصل 42، ولم يتجاوز رصيده 38 هدفاً طوال الموسم.\nوكان ماكلروي هداف الفريق في الدوري برصيد ستة أهداف فقط، فيما وصل حارس المرمى أليكس ستيبني إلى صدارة هدافي يونايتد بالشراكة معه بهدفين بحلول 26 ديسمبر (كانون الأول)، بعدما اعتاد تنفيذ ركلات الجزاء.\nوأضاف ماكلروي أن الفريق ظل يعتقد بقدرته على تفادي الهبوط، في ظل تقارب المنافسة مع نوريتش وبرمنغهام ووست هام وساوثهامبتون، لكنه عجز عن تسجيل الأهداف في مباريات كثيرة خسرها بفارق هدف واحد. وتلقى يونايتد 16 هزيمة بفارق هدف، بينها ثماني مباريات انتهت بنتيجة 1 - 0، كما جاءت خسائره الخمس الأخيرة بالنتيجة ذاتها، بما في ذلك مبارياته الثلاث الختامية.\nويرى اللاعب السابق أن جذور الأزمة تعود إلى رحيل دينيس لو وبوبي تشارلتون في صيف 1973، في الوقت الذي كان فيه المدرب دوكرتي يحاول إعادة بناء الفريق، بينما لم يتمكن جورج بست من استعادة استقراره، قبل إنهاء عقده في يناير (كانون الثاني) بسبب مشكلات انضباطية متكررة.\nوقال ماكلروي إن تعويض لاعبين من الطراز العالمي مثل لو وتشارلتون كان مهمة بالغة الصعوبة، مشيراً إلى أن دوكرتي استعان بعدد كبير من اللاعبين أصحاب الخبرة في محاولة لإنقاذ الفريق، لكن كثرة التغييرات جعلت من الصعب معرفة التشكيلة التي ستخوض المباريات، وأثرت في استقرار المجموعة.\nوأضاف مستعيداً أجواء غرفة الملابس عقب مواجهة مانشستر سيتي: «كان بإمكانك تخيل ما شعرنا به بعد المباراة. الجميع وضع رأسه بين يديه، وجلسوا من دون أن يتحدث أحد. كان المدرب يحاول دائماً تحفيزنا، ويؤكد ضرورة النهوض وإظهار شخصية النادي، لكن لم يكن كثيرون يستوعبون ما يقوله. كنا محبطين تماماً».\nورغم اعترافه بأن الهبوط منح النادي فرصة لإعادة ترتيب أوراقه، وفتح الطريق أمام مرحلة كروية ممتعة عاشها لاحقاً، فإنه لا يتبنى فكرة أن السقوط كان أمراً إيجابياً. فقد عاد يونايتد إلى الدرجة الأولى في الموسم التالي مباشرة بطلاً للدرجة الثانية، وأنهى موسم 1975 - 1976 ثالثاً، ووصل إلى نهائي كأس إنجلترا قبل خسارته أمام ساوثهامبتون، ثم عاد إلى النهائي في العام التالي وتغلب على ليفربول المرشح للفوز باللقب.\nولا يرى ماكلروي أن التحولات المالية الهائلة التي شهدتها كرة القدم خلال نصف القرن الماضي تجعل هبوط نادٍ بحجم مانشستر يونايتد أمراً مستبعداً، مؤكداً أن مكانة الأندية وتاريخها لا"
-   },
-   "en": {
-    "title": "The United legend conjures a disaster and warns of a relegation scenario",
-    "summary": "Former Manchester United player Sammy McIlroy warned that the club's relegation to the English second division is not impossible, despite its long history and status.",
-    "body": "Sammy McIlroy, the former Manchester United player, warned that the club's relegation to the English second division is not impossible, despite its long history and its position among the largest clubs in the world, recalling the painful relegation experience that the team went through in 1974, and stressing that what happened more than five decades ago could be repeated in modern football if the players' performance does not improve. McIlroy's warning came at a time when Manchester United was experiencing one of its worst periods, after it threatened to end Christmas Day in last place in the English Premier League table, knowing that 30 out of 34 teams that had previously occupied last place on this occasion ended up being relegated. According to the British BBC network, after the 3-2 loss to Arsenal, Bruno Fernandes, the team’s captain, rejected the idea of ​​Manchester United relegating, stressing that this would not happen, but McIlroy, who followed the player’s statements on Sky Sports, expressed his reservations about this confidence, and said: “I hope he is right.” \"It's easy to say, but they have to perform well on the field to ensure it doesn't happen.\" McIlroy knows well the bitterness of relegation, having played 419 matches with Manchester United during 11 years starting in 1971, and was a member of the team that fell to the second division in 1974, in one of the most painful periods in the club’s history, only six years after winning the European Cup. The Northern Irish player recalled the feelings of that stage, saying that relegation was the worst feeling he experienced during his career, adding: “Manchester United had won the European Cup six years ago, and suddenly we found ourselves in the second division. “We went up to the stands and looked at the field and saw the fans, and we couldn’t believe we were relegated.” Law himself believed that he had caused his former club to be relegated, and he left the field and headed directly to the dressing room before the match resumed, in his last appearance during a club-level match in his career. McIlroy said that his former colleague did not celebrate the goal at all, but merely left the field. The reasons for United's failure in the 1973-1974 season differed from its current problems. While the current team suffers from defensive difficulties and receiving goals, coach Tommy Docherty's team was suffering from a clear offensive deficit. Despite keeping a clean sheet in 14 league matches, he failed to score in 19 out of 42 matches, and his score did not exceed 38 goals throughout the season. McIlroy was the team's top scorer in the league with only six goals, while goalkeeper Alex Stepney reached the top of United's top scorers with two goals by December 26, after he became accustomed to taking penalty kicks. McIlroy added that the team continued to believe in its ability to avoid relegation, in light of the close competition with Norwich, Birmingham, West Ham and Southampton, but it was unable to score goals in many matches, losing by one goal. United suffered 16 defeats by a goal difference, including eight matches that ended with a score of 1-0, and its last five losses were by the same score, including its final three matches. The former player believes that the roots of the crisis go back to the departure of Denis Law and Bobby Charlton in the summer of 1973, at a time when coach Docherty was trying to rebuild the team, while George Best was unable to regain stability, before his contract was terminated in January due to recurring disciplinary problems. McIlroy said that replacing world-class players like Law and Charlton was an extremely difficult task, noting that Docherty used a large number of experienced players in an attempt to save the team, but the large number of changes made it difficult to know the lineup that would play the matches, and affected the stability of the group. He added, recalling the atmosphere of the dressing room after the confrontation with Manchester City: “You could imagine how we felt after the match. Everyone put their heads in their hands and sat without anyone speaking. The coach was always trying to motivate us, stressing the need to rise up and show the club's character, but not many people understood what he was saying. “We were completely disappointed.” Although he admits that the drop gave the club an opportunity to rearrange its cards, and opened the way for an enjoyable football phase that he later lived through, he does not embrace the idea that the fall was a positive thing. United returned to the first division the very next season as champions of the second division, and finished the 1975-1976 season third, and reached the final of the FA Cup before losing to Southampton, then returned to the final the following year and defeated Liverpool, the favorites to win the title. McIlroy does not believe that the massive financial transformations that football has witnessed over the past half century make the decline of a club the size of Manchester United unlikely, stressing that the clubs’ status and history do not..."
-   }
-  }
- },
- {
-  "id": "793be431e9",
-  "title": "أوكرانيا: متطوعون يقومون بإجلاء السكان من مدن \"حزام الحصن\".",
-  "label": "عالمي، أوكرانيا",
-  "cat": "عالمي",
-  "ts": 1798027431000,
-  "s": {
-   "link": "https://www.france24.com/en/tv-shows/the-observers/20261223-ukraine-volunteers-evacuate-residents-from-fortress-belt-cities",
-   "src": "France 24 English",
-   "lang": "en",
-   "ts": 1798027431000,
-   "cat": "عالمي",
-   "country": "أوكرانيا",
-   "score": 59.175688888888885,
-   "verifiedBy": [
-    "France 24 English"
-   ],
-   "verifiedAt": 1798032061848,
-   "matches": 1,
-   "world": true,
-   "realImg": "https://s.france24.com/media/display/92927412-f89f-11f1-b038-93f4f5b28d02/w:1280/p:16x9/cover-donbass.jpg",
-   "realVideo": "",
-   "hasRealMedia": true,
-   "imgLicensed": false,
-   "singleSource": true,
-   "breaking": true,
-   "breakingSince": 1798031473723,
-   "numbersRemoved": [],
-   "en": {
-    "title": "Ukraine: Volunteers evacuate residents from 'fortress belt' cities",
-    "summary": "Evacuations are intensifying from the Ukrainian cities of Sloviansk and Kramatorsk with volunteers and humanitarian workers taking enormous risks to evacuate civilians living just a few kilometres from the front line. However, despite the danger, some residents are still reluctant to leave their homes.",
-    "body": "One of your browser extensions seems to be blocking the video player from loading. To watch this content, you may need to disable it on this site.\nFrom the show Reading time 1 min Evacuations are intensifying from the Ukrainian cities of Sloviansk and Kramatorsk with volunteers and humanitarian workers taking enormous risks to evacuate civilians living just a few kilometres from the front line. However, despite the danger, some residents are still reluctant to leave their homes.\nThe Ukrainian cities of Sloviansk and Kramatorsk are located just a few miles from the front line. Both cities are part of the so-called “fortress belt”, a strategic defensive line stretching roughly 50 kilometres across the Donetsk region. In this part of the Donbas, Ukrainian forces are mounting counter-offensives to reclaim territory. Launched in early September, Operation Vivaldi has enabled them to recapture an area north of Sloviansk.\nMeanwhile, Russian forces are stepping up their attacks on the cities of the “fortress belt”. Daily strikes are driving more and more residents to flee. As fighting intensifies and winter sets in, evacuations have become increasingly frequent in recent months. Volunteers and humanitarian workers are taking considerable risks to bring the most vulnerable residents to safety, particularly elderly people, those with reduced mobility and families with children.\nOleg Tkachenko founded the “Breath of Hope” mission, a volunteer group that has been helping Ukrainian authorities evacuate civilians since 2014. On November 23, a vehicle belonging to his organisation was struck by a Russian drone as it was evacuating residents in Kramatorsk. The explosion killed a 77-year-old woman and a 68-year-old man, and injured two others.\nDespite the attack, Oleg Tkachenko and his teams have resumed their evacuation operations. But they sometimes encounter resistance from residents reluctant to leave their homes, including families with children.\nPage not found The content you requested does not exist or is not available anymore."
-   },
-   "ar": {
-    "title": "أوكرانيا: متطوعون يقومون بإجلاء السكان من مدن \"حزام الحصن\".",
-    "summary": "تتكثف عمليات الإجلاء من مدينتي سلوفيانسك وكراماتورسك الأوكرانيتين، حيث يتحمل المتطوعون والعاملون في المجال الإنساني مخاطر هائلة لإجلاء المدنيين الذين يعيشون على بعد بضعة كيلومترات من خط المواجهة. ومع ذلك، وعلى الرغم من الخطر، لا يزال بعض السكان مترددين في مغادرة منازلهم.",
-    "body": "يبدو أن أحد ملحقات متصفحك يمنع مشغل الفيديو من التحميل. لمشاهدة هذا المحتوى، قد تحتاج إلى تعطيله على هذا الموقع. من العرض مدة القراءة دقيقة واحدة تتزايد عمليات الإجلاء من مدينتي سلوفيانسك وكراماتورسك الأوكرانيتين، حيث يتحمل المتطوعون والعاملون في المجال الإنساني مخاطر هائلة لإجلاء المدنيين الذين يعيشون على بعد بضعة كيلومترات فقط من خط المواجهة. ومع ذلك، وعلى الرغم من الخطر، لا يزال بعض السكان مترددين في مغادرة منازلهم. وتقع مدينتا سلوفيانسك وكراماتورسك الأوكرانيتان على بعد أميال قليلة من خط المواجهة. كلتا المدينتين جزء من ما يسمى \"حزام القلعة\"، وهو خط دفاعي استراتيجي يمتد حوالي 50 كيلومترًا عبر منطقة دونيتسك. وفي هذا الجزء من دونباس، تشن القوات الأوكرانية هجمات مضادة لاستعادة الأراضي. وقد مكنتهم عملية فيفالدي، التي تم إطلاقها في أوائل سبتمبر، من استعادة منطقة شمال سلوفيانسك. في هذه الأثناء، تكثف القوات الروسية هجماتها على مدن “حزام الحصن”. وتدفع الضربات الجوية اليومية المزيد والمزيد من السكان إلى الفرار. ومع اشتداد القتال وحلول فصل الشتاء، أصبحت عمليات الإجلاء متكررة بشكل متزايد في الأشهر الأخيرة. ويتحمل المتطوعون والعاملون في المجال الإنساني مخاطر كبيرة لإيصال السكان الأكثر ضعفاً إلى بر الأمان، ولا سيما كبار السن وذوي القدرة المحدودة على الحركة والأسر التي لديها أطفال. أسس أوليغ تكاتشينكو مهمة \"نفس الأمل\"، وهي مجموعة تطوعية تساعد السلطات الأوكرانية على إجلاء المدنيين منذ عام 2014. في 23 نوفمبر/تشرين الثاني، ضربت طائرة روسية بدون طيار مركبة تابعة لمنظمته بينما كانت تقوم بإجلاء السكان في كراماتورسك. وأدى الانفجار إلى مقتل امرأة تبلغ من العمر 77 عاما ورجل يبلغ من العمر 68 عاما، وإصابة اثنين آخرين. وعلى الرغم من الهجوم، استأنف أوليغ تكاتشينكو وفرقته عمليات الإخلاء. لكنهم يواجهون في بعض الأحيان مقاومة من السكان الذين يترددون في مغادرة منازلهم، بما في ذلك الأسر التي لديها أطفال. لم يتم العثور على الصفحة المحتوى الذي طلبته غير موجود أو لم يعد متاحًا."
    }
   }
  }
