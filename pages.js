@@ -60,7 +60,7 @@ const foot = `<footer><div class="in">
 
 function page({ title, desc, path, body, ld, noindex }) {
   const url = BASE + path;
-  return `<!doctype html><html lang="ar" dir="rtl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+  return `<!doctype html><html lang="ar" dir="rtl"><head><meta charset="utf-8"><script async src='https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-1567113628245960' crossorigin='anonymous'></script><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>${esc(title)}</title><meta name="description" content="${esc(desc)}">
 <link rel="canonical" href="${url}">${noindex ? '<meta name="robots" content="noindex,follow">' : '<meta name="robots" content="index,follow">'}
 <meta property="og:type" content="website"><meta property="og:site_name" content="الخبر دلوقتي | NEWS NOW"><meta property="og:title" content="${esc(title)}"><meta property="og:description" content="${esc(desc)}"><meta property="og:image" content="${BASE}/assets/og.png"><meta property="og:url" content="${url}">
@@ -270,11 +270,7 @@ ${catsNav()}`
 }));
 
 /* ---------------- ads.txt, robots.txt, sitemap.xml ---------------- */
-fs.writeFileSync(SITE + "/ads.txt", `# ads.txt — الخبر دلوقتي
-# لا يوجد ناشر إعلاني معتمد حالياً، والموقع مش بيعرض إعلانات.
-# لما يبقى في حساب AdSense معتمد، شيل علامة # من السطر اللي تحت وحط رقم الناشر (pub-...) بدل الأصفار.
-# google.com, pub-0000000000000000, DIRECT, f08c47fec0942fa0
-`);
+fs.writeFileSync(SITE + "/ads.txt", "google.com, pub-1567113628245960, DIRECT, f08c47fec0942fa0\n");
 
 fs.writeFileSync(SITE + "/robots.txt", `User-agent: *
 Allow: /
