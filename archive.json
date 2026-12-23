@@ -1,5 +1,86 @@
 [
  {
+  "id": "4235e8bda2",
+  "title": "قتل شخصان على الأقل في انفجار بمصنع للكيماويات في شمال الصين، بحسب وسائل الإعلام الرسمية",
+  "label": "عالمي، الصين",
+  "cat": "عالمي",
+  "ts": 1798047938000,
+  "s": {
+   "link": "https://www.euronews.com/2026/12/23/at-least-two-killed-in-explosion-at-chemical-plant-in-northern-china-according-to-state-me",
+   "src": "Euronews",
+   "lang": "en",
+   "ts": 1798047938000,
+   "cat": "عالمي",
+   "country": "الصين",
+   "score": 60.80734538888889,
+   "verifiedBy": [
+    "Euronews",
+    "Gulf News"
+   ],
+   "verifiedAt": 1798048261533,
+   "matches": 2,
+   "world": true,
+   "realImg": "https://images.euronews.com/articles/stories/10/04/67/47/1200x675_cmsv2_f9aac08d-cbb3-54a7-b0d0-e69daadddd59-10046747.jpg",
+   "realVideo": "",
+   "hasRealMedia": true,
+   "imgLicensed": false,
+   "singleSource": false,
+   "breaking": false,
+   "breakingSince": 0,
+   "numbersRemoved": [],
+   "en": {
+    "title": "At least two killed in explosion at chemical plant in northern China according to state media",
+    "summary": "At least two people were killed after an explosion tore through a chemical plant in northern China on Wednesday evening, state media reported.",
+    "body": "At least two people were killed after an explosion tore through a chemical plant in northern China on Wednesday evening, state media reported.\nThe blast occurred at around 10 pm local time (14:00 GMT) in Yuncheng, a city of around four million people in Shanxi province, according to China's state-run Xinhua news agency.\n\"The explosion triggered a major fire and sent thick plumes of smoke into the air. Windows in several nearby buildings were shattered by the blast,\" Xinhua reported.\nAdditional emergency crews from neighbouring towns were sent to the scene to assist with the response.\nSome users of the Chinese social media platform Douyin reported feeling tremors dozens of kilometres away from the plant.\nFootage that has not yet been verified and was shared on social media appeared to show a large fireball illuminating the night sky, while other images showed shattered glass strewn across rooms."
+   },
+   "ar": {
+    "title": "قتل شخصان على الأقل في انفجار بمصنع للكيماويات في شمال الصين، بحسب وسائل الإعلام الرسمية",
+    "summary": "وأدى الانفجار إلى نشوب حريق كبير وتهشم نوافذ المباني المجاورة، فيما أبلغ السكان عن هزات أرضية على بعد عشرات الكيلومترات.",
+    "body": "ذكرت وسائل إعلام رسمية أن شخصين على الأقل لقيا حتفهما بعد أن وقع انفجار في مصنع للكيماويات في شمال الصين مساء الأربعاء. ووقع الانفجار حوالي الساعة 10 مساء بالتوقيت المحلي (14:00 بتوقيت جرينتش) في مدينة يونتشنغ التي يبلغ عدد سكانها حوالي أربعة ملايين نسمة في مقاطعة شانشي، وفقا لوكالة أنباء شينخوا الحكومية الصينية. وذكرت شينخوا أن \"الانفجار تسبب في نشوب حريق كبير وتسبب في تصاعد أعمدة كثيفة من الدخان في الهواء. وتحطمت النوافذ في العديد من المباني المجاورة بسبب الانفجار\". وتم إرسال فرق طوارئ إضافية من البلدات المجاورة إلى مكان الحادث للمساعدة في الاستجابة. أفاد بعض مستخدمي منصة التواصل الاجتماعي الصينية Douyin أنهم شعروا بالهزات على بعد عشرات الكيلومترات من المصنع. وأظهرت لقطات لم يتم التحقق منها بعد، وتمت مشاركتها على وسائل التواصل الاجتماعي، كرة نارية كبيرة تضيء سماء الليل، بينما أظهرت صور أخرى زجاجًا محطمًا متناثرًا في الغرف."
+   }
+  }
+ },
+ {
+  "id": "bebc1d6940",
+  "title": "الأرجنتين توافق على إعفاءات ضريبية لجذب الاستثمار في مراكز بيانات الذكاء الاصطناعي",
+  "label": "تكنولوجيا",
+  "cat": "تكنولوجيا",
+  "ts": 1798047415000,
+  "s": {
+   "link": "https://www.aljazeera.com/economy/2026/12/23/argentina-approves-tax-breaks-to-attract-ai-data-centre-investment?traffic_source=rss",
+   "src": "Al Jazeera English",
+   "lang": "en",
+   "ts": 1798047415000,
+   "cat": "تكنولوجيا",
+   "country": "",
+   "score": 63.487734277777776,
+   "verifiedBy": [
+    "Al Jazeera English"
+   ],
+   "verifiedAt": 1798048261533,
+   "matches": 1,
+   "world": false,
+   "realImg": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b2bed57c680-1798040919.jpg?resize=1920%2C1440",
+   "realVideo": "",
+   "hasRealMedia": true,
+   "imgLicensed": false,
+   "singleSource": true,
+   "breaking": true,
+   "breakingSince": 1798048261533,
+   "numbersRemoved": [],
+   "en": {
+    "title": "Argentina approves tax breaks to attract AI data centre investment",
+    "summary": "Argentina’s Congress has passed legislation offering tax breaks for investments of at least $1bn in artificial intelligence data centres and other emerging industries, as President Javier Milei looks to turn Argentina into a global AI hub a",
+    "body": "Argentina’s Congress has passed legislation offering tax breaks for investments of at least $1bn in artificial intelligence data centres and other emerging industries, as President Javier Milei looks to turn Argentina into a global AI hub and boost the country’s economy ahead of next year’s elections.\nThe Chamber of Deputies approved the Incentive Regime for Large Investments in New Industries – also known as the “super RIGI” bill – on Tuesday, after it passed the Senate last week.\nThe legislation builds on a framework introduced in 2024 to attract investment in sectors such as mining and energy. But the new incentives target industries that have yet to develop in Argentina or are still in experimental stages.\nThose include AI data centres, semiconductors, biotechnology and lithium batteries.\nMilei argued earlier this month that there was little sense in imposing high taxes on an industry that did not yet exist.\n“If we lower the tax burden and that industry emerges, jobs are created, exports begin, and economic activity expands significantly,” he said.\nThe president, who is expected to seek re-election next October , has seen his approval ratings fall this year as unemployment has overtaken inflation as voters’ top concern.\nUnder the new legislation, companies would pay a corporate income tax rate of 15 percent, compared with 25 percent under the existing investment incentive framework, and up to 35 percent under Argentina’s standard tax regime.\nThey would also benefit from exemptions from import and export duties and guarantees of tax and foreign exchange stability for 30 years. Three years after they begin exporting, companies would be free to keep all their export earnings abroad.\nIn return, companies would have to invest at least $200m within the first two years and source at least 20 percent of their purchases of goods that can be imported or exported from local suppliers.\nThe legislation has drawn criticism from opposition lawmakers and environmental groups, who point to a lack of clear limits on water and electricity use by data centres .\nThe legislation requires companies to submit plans for how they will meet their own power needs for projects with especially high electricity consumption, but does not explicitly set out limits on water consumption.\nThe Argentine Association of Environmental Lawyers said on Friday that a coalition of civil society groups planned to challenge the law in court, arguing that Congress failed to adequately consult the public or weigh how such projects would impact local communities, regional economies and the environment before approving it.\n“They speak of a transformative impact, but they do not tell us what will be transformed, at what cost or who will pay for it. A decision that commits water, energy and land for 30 years cannot be made blindly,” said Barbara Bertola, a lawyer involved in the legal challenges."
+   },
+   "ar": {
+    "title": "الأرجنتين توافق على إعفاءات ضريبية لجذب الاستثمار في مراكز بيانات الذكاء الاصطناعي",
+    "summary": "أقر الكونجرس الأرجنتيني تشريعا يقدم إعفاءات ضريبية لاستثمارات لا تقل عن مليار دولار في مراكز بيانات الذكاء الاصطناعي وغيرها من الصناعات الناشئة، حيث يتطلع الرئيس خافيير مايلي إلى تحويل الأرجنتين إلى مركز عالمي للذكاء الاصطناعي وتعزيز اقتصاد",
+    "body": "أقر الكونجرس الأرجنتيني تشريعا يقدم إعفاءات ضريبية لاستثمارات لا تقل عن مليار دولار في مراكز بيانات الذكاء الاصطناعي وغيرها من الصناعات الناشئة، حيث يتطلع الرئيس خافيير مايلي إلى تحويل الأرجنتين إلى مركز عالمي للذكاء الاصطناعي وتعزيز اقتصاد البلاد قبل انتخابات العام المقبل. وافق مجلس النواب على نظام الحوافز للاستثمارات الكبيرة في الصناعات الجديدة - المعروف أيضًا باسم مشروع قانون \"سوبر ريجي\" - يوم الثلاثاء، بعد أن أقره مجلس الشيوخ الأسبوع الماضي. يعتمد التشريع على إطار تم تقديمه في عام 2024 لجذب الاستثمار في قطاعات مثل التعدين والطاقة. لكن الحوافز الجديدة تستهدف الصناعات التي لم تتطور بعد في الأرجنتين أو التي لا تزال في مراحل تجريبية. وتشمل هذه المراكز مراكز بيانات الذكاء الاصطناعي، وأشباه الموصلات، والتكنولوجيا الحيوية، وبطاريات الليثيوم. وجادل مايلي في وقت سابق من هذا الشهر بأنه ليس هناك أي معنى في فرض ضرائب مرتفعة على صناعة لم تكن موجودة بعد. وقال: \"إذا خفضنا العبء الضريبي وظهرت هذه الصناعة، فسيتم خلق فرص العمل، وتبدأ الصادرات، ويتوسع النشاط الاقتصادي بشكل كبير\". وشهد الرئيس، الذي من المتوقع أن يسعى لإعادة انتخابه في أكتوبر المقبل، انخفاض معدلات قبوله هذا العام حيث تجاوزت البطالة التضخم باعتباره مصدر قلق كبير للناخبين. وبموجب التشريع الجديد، ستدفع الشركات معدل ضريبة دخل على الشركات بنسبة 15%، مقارنة بنسبة 25% بموجب إطار حوافز الاستثمار الحالي، وما يصل إلى 35% بموجب النظام الضريبي القياسي في الأرجنتين. كما ستستفيد من الإعفاءات من رسوم الاستيراد والتصدير وضمانات استقرار الضرائب والعملات الأجنبية لمدة 30 عاما. وبعد ثلاث سنوات من بدء التصدير، ستكون الشركات حرة في الاحتفاظ بجميع عائدات صادراتها في الخارج. وفي المقابل، يتعين على الشركات استثمار ما لا يقل عن 200 مليون دولار خلال العامين الأولين، وتوفير ما لا يقل عن 20% من مشترياتها من السلع التي يمكن استيرادها أو تصديرها من الموردين المحليين. وقد أثار هذا التشريع انتقادات من المشرعين المعارضين والجماعات البيئية، الذين يشيرون إلى عدم وجود حدود واضحة لاستخدام المياه والكهرباء من قبل مراكز البيانات. ويتطلب التشريع من الشركات تقديم خطط لكيفية تلبية احتياجاتها من الطاقة للمشاريع ذات الاستهلاك العالي للكهرباء بشكل خاص، لكنه لا يحدد صراحة حدود استهلاك المياه. وقالت الرابطة الأرجنتينية لمحامي البيئة يوم الجمعة إن ائتلافًا من جماعات المجتمع المدني يعتزم الطعن في القانون في المحكمة، بحجة أن الكونجرس فشل في التشاور مع الجمهور بشكل مناسب أو تقييم كيفية تأثير مثل هذه المشاريع على المجتمعات المحلية والاقتصادات الإقليمية والبيئة قبل الموافقة عليها. وقالت باربرا برتولا، وهي محامية مشاركة في الطعون القانونية: \"إنهم يتحدثون عن تأثير تحويلي، لكنهم لا يخبروننا بما سيتم تحويله، وبأي تكلفة، ومن سيدفع ثمنه. ولا يمكن اتخاذ قرار يقضي بإلزام المياه والطاقة والأرض لمدة 30 عامًا بشكل أعمى\"."
+   }
+  }
+ },
+ {
   "id": "c6c17a486a",
   "title": "تحذير من استمرار تداعيات أزمة الطاقة الناجمة عن الحرب على إيران لـ عاما",
   "label": "اقتصاد، إيران",
@@ -12,12 +93,12 @@
    "ts": 1798047290000,
    "cat": "اقتصاد",
    "country": "إيران",
-   "score": 65.59305744444444,
+   "score": 65.41134538888889,
    "verifiedBy": [
     "القدس العربي دولي",
     "الأناضول"
    ],
-   "verifiedAt": 1798047964749,
+   "verifiedAt": 1798048261532,
    "matches": 2,
    "world": true,
    "realImg": "https://cdn.alquds.com/uploads/023f86c8ff6da601aab0d6aa3caf93d7.jpg",
@@ -38,7 +119,7 @@
    "en": {
     "title": "A warning that the repercussions of the energy crisis resulting from the war on Iran will continue for a year",
     "summary": "The Executive Director of the International Energy Agency warned that the effects of the disruption to oil and gas supplies caused by the war on Iran could last for a quarter of a century",
-    "body": "The Executive Director of the International Energy Agency warned that the repercussions of the disruption of oil and gas supplies due to the war on Iran may continue for up to 25 years, even after the crisis ends and navigation returns to normal. The official explained that the restrictions imposed on oil flows through the Strait of Hormuz have caused a profound transformation in global energy markets and redrawn the priorities of importing countries, which have now placed security of supplies at the top of their concerns. He pointed out that growing concerns about energy security are pushing countries to accelerate investment in domestic production, nuclear and renewable energy while reducing dependence on fossil fuel imports. He expected that the features of the new energy system would gradually become clear during the year 2027, stressing that the end of the crisis would not erase its long-term effects on government policies and investment decisions. He pointed out that the current supply shocks will push countries to develop local alternatives and enhance their ability to confront energy disturbances in the future. Nuclear and renewable energy are likely to gain increasing importance alongside coal, with the number of nuclear projects under construction recording the highest number in four decades. He added that the crisis may lead to a re-evaluation of traditional partnerships in the energy field and the emergence of new alliances as countries seek to diversify sources of supplies and reduce risks."
+    "body": "The Executive Director of the International Energy Agency warned that the repercussions of the disruption of oil and gas supplies due to the war on Iran may continue for up to 25 years, even after the crisis ends and navigation returns to normal. The official explained that the restrictions imposed on oil flows through the Strait of Hormuz have caused a profound transformation in global energy markets and redrawn the priorities of importing countries, which have now placed security of supplies at the top of their concerns. He pointed out that growing concerns about energy security are pushing countries to accelerate investment in domestic production, nuclear and renewable energy while reducing dependence on fossil fuel imports. He expected that the features of the new energy system would gradually become clear during the year 2027, stressing that the end of the crisis would not erase its long-term effects on government policies and investment decisions. He pointed out that the current supply shocks will push countries to develop local alternatives and enhance their ability to confront energy disruptions in the future. Nuclear and renewable energy are likely to gain increasing importance alongside coal, with the number of nuclear projects under construction recording the highest number in four decades. He added that the crisis may lead to a re-evaluation of traditional partnerships in the energy field and the emergence of new alliances as countries seek to diversify sources of supplies and reduce risks."
    }
   }
  },
@@ -55,14 +136,14 @@
    "ts": 1798047214000,
    "cat": "سياسة",
    "country": "",
-   "score": 68.54661300000001,
+   "score": 68.36490094444444,
    "verifiedBy": [
     "NYT World",
     "BBC World",
     "Al Jazeera English",
     "France 24 English"
    ],
-   "verifiedAt": 1798047964749,
+   "verifiedAt": 1798048261532,
    "matches": 4,
    "world": false,
    "realImg": "",
@@ -98,11 +179,11 @@
    "ts": 1798047056000,
    "cat": "عالمي",
    "country": "",
-   "score": 62.45005744444445,
+   "score": 62.26834538888889,
    "verifiedBy": [
     "NYT World"
    ],
-   "verifiedAt": 1798047964750,
+   "verifiedAt": 1798048261533,
    "matches": 2,
    "world": false,
    "realImg": "",
@@ -138,13 +219,13 @@
    "ts": 1798047045000,
    "cat": "عربي",
    "country": "الكويت",
-   "score": 59.443335222222224,
+   "score": 59.261623166666666,
    "verifiedBy": [
     "القدس العربي دولي",
     "CNN عربي",
     "الأناضول"
    ],
-   "verifiedAt": 1798047964750,
+   "verifiedAt": 1798048261533,
    "matches": 5,
    "world": true,
    "realImg": "https://cdn.alquds.com/uploads/931fd3fd02c830c01feddd602ee94b25.jpg",
@@ -180,12 +261,12 @@
    "ts": 1798046889000,
    "cat": "سياسة",
    "country": "",
-   "score": 83.34800188888889,
+   "score": 83.16628983333334,
    "verifiedBy": [
     "القدس العربي",
     "الشرق الأوسط"
    ],
-   "verifiedAt": 1798047964747,
+   "verifiedAt": 1798048261530,
    "matches": 2,
    "world": false,
    "realImg": "https://media.alquds.co.uk/2026/12/10-17.jpg",
@@ -261,13 +342,13 @@
    "ts": 1798046683000,
    "cat": "اقتصاد",
    "country": "أمريكا",
-   "score": 65.22211300000001,
+   "score": 65.04040094444444,
    "verifiedBy": [
     "عربي21",
     "الأناضول",
     "الشرق الأوسط"
    ],
-   "verifiedAt": 1798047964749,
+   "verifiedAt": 1798048261532,
    "matches": 3,
    "world": true,
    "realImg": "",
@@ -303,12 +384,12 @@
    "ts": 1798046610000,
    "cat": "عالمي",
    "country": "",
-   "score": 62.17750188888889,
+   "score": 61.99578983333333,
    "verifiedBy": [
     "NYT World",
     "France 24 English"
    ],
-   "verifiedAt": 1798047964750,
+   "verifiedAt": 1798048261533,
    "matches": 2,
    "world": false,
    "realImg": "",
@@ -344,12 +425,12 @@
    "ts": 1798046571000,
    "cat": "سياسة",
    "country": "إسرائيل",
-   "score": 64.15366855555556,
+   "score": 63.9719565,
    "verifiedBy": [
     "الأناضول",
     "فرانس 24 عربي"
    ],
-   "verifiedAt": 1798047964749,
+   "verifiedAt": 1798048261532,
    "matches": 2,
    "world": true,
    "realImg": "https://web-cdnprod.aa.com.tr/uploads/Contents/2026/12/23/thumbs_b_c_f1c6dd40ba7aaae14fb622c059228e90.jpg",
@@ -674,11 +755,11 @@
    "ts": 1798045483000,
    "cat": "عربي",
    "country": "المغرب",
-   "score": 57.488779666666666,
+   "score": 57.30706761111111,
    "verifiedBy": [
     "الأناضول"
    ],
-   "verifiedAt": 1798047964751,
+   "verifiedAt": 1798048261534,
    "matches": 1,
    "world": true,
    "realImg": "https://web-cdnprod.aa.com.tr/uploads/Contents/2026/12/23/thumbs_b_c_fc60d9823cece632267772eb2f6eac13.jpg",
@@ -758,11 +839,11 @@
    "ts": 1798045319000,
    "cat": "عالمي",
    "country": "",
-   "score": 61.388557444444444,
+   "score": 61.20684538888889,
    "verifiedBy": [
     "BBC عربي"
    ],
-   "verifiedAt": 1798047964750,
+   "verifiedAt": 1798048261533,
    "matches": 1,
    "world": false,
    "realImg": "https://ichef.bbci.co.uk/news/1200/branded_arabic/e22a/live/5aa29bd0-fdff-11f1-857b-116d6e26972c.jpg",
@@ -882,11 +963,11 @@
    "ts": 1798045194000,
    "cat": "سياسة",
    "country": "",
-   "score": 63.31216855555556,
+   "score": 63.1304565,
    "verifiedBy": [
     "الأناضول"
    ],
-   "verifiedAt": 1798047964749,
+   "verifiedAt": 1798048261533,
    "matches": 1,
    "world": false,
    "realImg": "https://web-cdnprod.aa.com.tr/uploads/Contents/2026/12/23/thumbs_b_c_60c0ac47ef9a2fc47db76ec2969782c3.jpg",
@@ -905,7 +986,7 @@
    "en": {
     "title": "Abbas and Macron discuss by telephone developments in the situation in Palestine and the region",
     "summary": "Palestinian President Mahmoud Abbas, on Wednesday, discussed with his French counterpart, Emmanuel Macron, the latest political developments and the situation in Palestine and the region, during a phone call. The official Palestinian News A",
-    "body": "Palestinian President Mahmoud Abbas, on Wednesday, discussed with his French counterpart, Emmanuel Macron, the latest political developments and the situation in Palestine and the region, during a phone call. The official Palestinian News Agency, Wafa, said that Abbas appreciated Paris’s positions in support of the rights of the Palestinian people and its assistance to the State of Palestine, stressing the importance of continuing the French and European role to achieve peace and stability. Abbas expressed his hope that the formation of the new Israeli government headed by Gadi Eisenkot would contribute to accelerating the implementation of UN Security Council Resolution 2803 and US President Donald Trump’s plan regarding Gaza, thus stopping the daily killing and ensuring the entry of humanitarian aid without obstacles. Eisenkot assumed the presidency of the Israeli government on December 10, succeeding Benjamin Netanyahu. Abbas called for the implementation of the second phase of US President Donald Trump's plan, including enabling the Palestinian police to assume their responsibilities, handing over the factions' weapons, withdrawing Israeli forces, and immediately starting reconstruction. He stressed the need for the Palestinian government to assume its full responsibilities in Gaza, as it is an integral part of the State of Palestine, in a way that guarantees the unity of Palestinian territories and institutions. He pointed out the continued provision of educational and health services to the residents of the Gaza Strip, and the allocation of more than two billion dollars from the government budget to support it during the last three years. In the occupied West Bank, Abbas called on the international community to work with the Israeli government to change its previous policies, stop settlement expansion, especially the “E1” project, which aims to connect the Maale Adumim settlement to West Jerusalem, and remove military barriers. He called for an end to settler attacks, the release of the withheld Palestinian clearance funds, which he said amounted to about $7 billion, and a guarantee of their regular transfer without deductions. The clearing funds are tax revenues collected by Israel on behalf of the Palestinian Authority. Abbas stressed that resuming the political track requires adherence to international law and stopping unilateral measures on both sides, leading to ending the occupation, implementing the two-state solution, and establishing the independent State of Palestine with East Jerusalem as its capital. Regarding the reform file, Abbas said that the Palestinian side had fulfilled its obligations in full, appreciating the support of France and the European Union for these efforts. He renewed his commitment to holding legislative and presidential elections in 2027, and his readiness to bring their date closer in coordination with France and the European Union if the necessary conditions are available. Abbas issued a decree last October postponing the elections to September 11, 2027, to be held simultaneously. The call discussed regional developments and the importance of maintaining stability, preventing the expansion of the circle of tension, and continuing consultation and coordination between the two sides. Abbas praised the political and diplomatic achievements achieved in partnership with France, Saudi Arabia and international partners, most notably the New York Declaration and recognition of the State of Palestine, expressing his aspiration to continue joint work to achieve just and comprehensive peace. On Sunday, French Foreign Minister Jean-Noel Barrot made a visit to Israel, the first since Gadi Eisenkot assumed the presidency of the government, during which he discussed with his counterpart Yair Lapid ways to improve bilateral relations, and condemned the continued settlement expansion in the occupied West Bank and the Israeli bombing of Gaza. Barrow also met with Palestinian Vice President Hussein Al-Sheikh in Ramallah in the central West Bank, and discussed with him the establishment of a ceasefire in Gaza, the file of reforms, and preparations for holding the Palestinian presidential and legislative elections."
+    "body": "Palestinian President Mahmoud Abbas, on Wednesday, discussed with his French counterpart, Emmanuel Macron, the latest political developments and the situation in Palestine and the region, during a phone call. The official Palestinian News Agency, Wafa, said that Abbas appreciated Paris’s positions in support of the rights of the Palestinian people and its assistance to the State of Palestine, stressing the importance of continuing the French and European role to achieve peace and stability. Abbas expressed his hope that the formation of the new Israeli government headed by Gadi Eisenkot would contribute to accelerating the implementation of UN Security Council Resolution 2803 and US President Donald Trump’s plan regarding Gaza, thus stopping the daily killing and ensuring the entry of humanitarian aid without obstacles. Eisenkot assumed the presidency of the Israeli government on December 10, succeeding Benjamin Netanyahu. Abbas called for the implementation of the second phase of US President Donald Trump's plan, including enabling the Palestinian police to assume their responsibilities, handing over the factions' weapons, withdrawing Israeli forces, and immediately starting reconstruction. He stressed the need for the Palestinian government to assume its full responsibilities in Gaza, as it is an integral part of the State of Palestine, in a way that guarantees the unity of Palestinian lands and institutions. He pointed out the continued provision of educational and health services to the residents of the Gaza Strip, and the allocation of more than two billion dollars from the government budget to support it during the last three years. In the occupied West Bank, Abbas called on the international community to work with the Israeli government to change its previous policies, stop settlement expansion, especially the “E1” project, which aims to connect the Maale Adumim settlement to West Jerusalem, and remove military barriers. He called for an end to settler attacks, the release of the withheld Palestinian clearance funds, which he said amounted to about $7 billion, and a guarantee of their regular transfer without deductions. The clearing funds are tax revenues collected by Israel on behalf of the Palestinian Authority. Abbas stressed that resuming the political track requires adherence to international law and stopping unilateral measures on both sides, leading to ending the occupation, implementing the two-state solution, and establishing the independent State of Palestine with East Jerusalem as its capital. Regarding the reform file, Abbas said that the Palestinian side had fulfilled its obligations in full, appreciating the support of France and the European Union for these efforts. He renewed his commitment to holding legislative and presidential elections in 2027, and his readiness to bring their date closer in coordination with France and the European Union if the necessary conditions are available. Abbas issued a decree last October postponing the elections to September 11, 2027, to be held simultaneously. The call discussed regional developments and the importance of maintaining stability, preventing the expansion of the circle of tension, and continuing consultation and coordination between the two sides. Abbas praised the political and diplomatic achievements achieved in partnership with France, Saudi Arabia and international partners, most notably the New York Declaration and recognition of the State of Palestine, expressing his aspiration to continue joint work to achieve just and comprehensive peace. On Sunday, French Foreign Minister Jean-Noel Barrot made a visit to Israel, the first since Gadi Eisenkot assumed the presidency of the government, during which he discussed with his counterpart Yair Lapid ways to improve bilateral relations, and condemned the continued settlement expansion in the occupied West Bank and the Israeli bombing of Gaza. Barrow also met with Palestinian Vice President Hussein Al-Sheikh in Ramallah in the central West Bank, and discussed with him the establishment of a ceasefire in Gaza, the file of reforms, and preparations for holding the Palestinian presidential and legislative elections."
    }
   }
  },
@@ -1005,11 +1086,11 @@
    "ts": 1798044876000,
    "cat": "عالمي",
    "country": "روسيا",
-   "score": 62.11783522222222,
+   "score": 61.93612316666667,
    "verifiedBy": [
     "BBC World"
    ],
-   "verifiedAt": 1798047964750,
+   "verifiedAt": 1798048261533,
    "matches": 1,
    "world": true,
    "realImg": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/4382/live/facc99a0-fee3-11f1-9f6b-0f12987c0a22.jpg",
@@ -1045,12 +1126,12 @@
    "ts": 1798044850000,
    "cat": "عالمي",
    "country": "",
-   "score": 77.10194633333333,
+   "score": 76.92023427777778,
    "verifiedBy": [
     "CNN عربي",
     "الشرق الأوسط"
    ],
-   "verifiedAt": 1798047964748,
+   "verifiedAt": 1798048261531,
    "matches": 2,
    "world": false,
    "realImg": "https://media.cnn.com/api/v1/images/stellar/prod/353483.jpg?c=16x9&q=w_800,c_fill",
@@ -1069,7 +1150,7 @@
    "en": {
     "title": "Asala responds to the “cruel campaign” after the death of Muhammad Mounir, and Jannat disclaims responsibility",
     "summary": "On Wednesday, Asala responded to the “cruel campaign” against her since the death of Mohamed Mounir, affirming her love and respect for him and for Egypt, “my homeland and the source of my talent.” In parallel, Jannat disclaimed her responsibility in a statement, denying that she had heard from Assala any reference to the deceased.",
-    "body": "Copy link Share Post to In parallel, the Moroccan artist Jannat, who participated in the clip, issued a statement disclaiming her responsibility for what was stated in the episode, denying that she had heard any reference to the late Mounir. The Syrian artist wrote a long post, which she began by talking about her relationship with Egypt, saying: “I respect Egypt, its people, art, and artists very much, and I chose Egypt as a homeland and a stable because I love it, and just as its people sang for it, I sang, and for more than thirty years I have sung for the farmer, the worker, the police, the army, and the struggler, and I have sung about the Egyptian woman whom I see as the greatest mother in existence.” In the same context, she added: \"I adore every street in Egypt. People are attached to me and I am attached to them. My children think they are Egyptians and speak Egyptian. We are Egyptians in spirit and heart.\" Asala went on to talk about her relationship with the late artist Mohamed Mounir, explaining: “I do not love and respect him just because he is a great artist and a good person and I love good people, but because Mounir is an unparalleled artist, talented, honest and respectful.” She recalled the scenes of their meeting, referring to the photo she published, saying: “I met him on one occasion, and it was a meeting full of love, respect, and laughter. We promised that we would have a joint work, but it was delayed due to busyness and his illness, and unfortunately it did not happen, and our close photo is evidence of great love, respect, and appreciation.” Asala considered that the Egyptian art scene has been an incubator for everyone throughout the generations, noting: “If it were not for Egypt, there would be no art, and art in Egypt is just and supportive, and just as there was Umm Kulthum, there was Asmahan, Abdel Halim, Farid, Laila Murad, and Najat, as well as Angham, Sherine, and Asala, all with the same belonging to the beloved homeland, which is the Egypt of art. Egypt is the cure for all the horrors of the world and there is compensation.” She reaffirmed her emotional connection to Egypt with the phrase: “I am an Egyptian without papers, like my children, like every lover of Egypt and its people, and all the people in Egypt, my family, my friends, and my loved ones.” Regarding the criticism that has been directed at her recently, the Syrian artist commented: “Nothing in the world shakes the love of Egypt in my heart, even this cruel campaign, the likes of which I have almost become accustomed to, and I find a justification for it to continue with the least psychological damage, and I say the truth will emerge no matter how long the story is.” She revealed her psychological impact on what she described as “injustice,” continuing: “Egypt does not need my opinion because it is Egypt whose people extend throughout the Arab world, and in all countries there are Egyptians like me without papers. I was very sad and went through a difficult night in which I cried from oppression and fatigue because I am only working and I want to achieve my dreams and teach people that dreaming is always possible, and as Mounir said, “If we stop dreaming, we die, and I care about everything that I should care about.” She concluded her post by emphasizing that the questioning of her career is what hurt her the most, by saying: “I am trying to overcome, but this time I was hurt a lot, and I am overcome by wounds because I offer sincere love for my art, my life, and my career. My relationship with people is close, and I always, despite everything, expect goodness. What happened and is happening is a grave injustice to me, and this time the feeling is different because it is related to a long life that I lived with love and sincerity in mind, and today there are those who doubt my journey and my affiliation to Egypt, my homeland. Egypt is the source of my talent and the homeland of my children, and in their hearts and souls it is planted with pure love.” The beginnings of these debates go back to the hours that followed the passing of the Egyptian artist Mohamed Mounir, Monday, December 21, 2026. The pioneers of social media platforms recirculated a video excerpt from the singing talk show “Sola” - presented by Asala over 3 seasons that aired between 2011 and 2014 - and in that episode was hosted by the Moroccan artist Jannat. The circulating clip shows Asala talking about a famous singer without naming him publicly, as she praised his talent and popularity, before criticizing his appearance, clothes, and way of eating. With Jannat whispering in Asala's ear during the clip, a group of observers suggested that the intended person was Mohamed Mounir, considering the description an insult to his artistic symbol, while another group believed that the absence of a direct statement of the name leaves the issue within the framework of interpretation. The circle of controversy expanded with the entry of journalist Ahmed Moussa into the crisis line. He devoted space through his television program and his account on the “X” platform to criticize the circulating statements, calling for a boycott of Asala’s work and stopping the broadcast of her songs on Egyptian media platforms. In a related context, Egyptian media reported that lawyer Mortada Mansour announced that his legal office was assigned to prepare a report to the Public Prosecutor and address the competent authorities to demand the cancellation of Asala’s artistic work permits and prevent her from entering the country."
+    "body": "Copy link Share Post to In parallel, the Moroccan artist Jannat, who participated in the clip, issued a statement disclaiming her responsibility for what was stated in the episode, denying that she had heard any reference to the late Mounir. The Syrian artist wrote a long post, which she began by talking about her relationship with Egypt, saying: “I respect Egypt, its people, art, and artists very much, and I chose Egypt as a homeland and a stable because I love it, and just as its people sang for it, I sang, and for more than thirty years I have sung for the farmer, the worker, the police, the army, and the struggler, and I have sung about the Egyptian woman whom I see as the greatest mother in existence.” In the same context, she added: \"I adore every street in Egypt. People are attached to me and I am attached to them. My children think they are Egyptians and speak Egyptian. We are Egyptians in spirit and heart.\" Asala went on to talk about her relationship with the late artist Mohamed Mounir, explaining: “I do not love and respect him just because he is a great artist and a good person and I love good people, but because Mounir is an unparalleled artist, talented, honest and respectful.” She recalled the scenes of their meeting, referring to the photo she published, saying: “I met him on one occasion, and it was a meeting full of love, respect, and laughter. We promised that we would have a joint work, but it was delayed due to busyness and his illness, and unfortunately it did not happen, and our close photo is evidence of great love, respect, and appreciation.” Asala considered that the Egyptian art scene has been an incubator for everyone throughout the generations, noting: “If it were not for Egypt, there would be no art, and art in Egypt is just and supportive, and just as there was Umm Kulthum, there was Asmahan, Abdel Halim, Farid, Laila Murad, and Najat, as well as Angham, Sherine, and Asala, all with the same belonging to the beloved homeland, which is the Egypt of art. Egypt is the cure for all the horrors of the world and there is compensation.” She reaffirmed her emotional connection to Egypt with the phrase: “I am an Egyptian without papers, like my children, like every lover of Egypt and its people, and all the people in Egypt, my family, my friends, and my loved ones.” Regarding the criticism that has been directed at her recently, the Syrian artist commented: “Nothing in the world shakes the love of Egypt in my heart, even this cruel campaign, the likes of which I have almost become accustomed to, and I find a justification for it to continue with the least psychological damage, and I say the truth will emerge no matter how long the story is.” She revealed her psychological impact on what she described as “injustice,” continuing: “Egypt does not need my opinion because it is Egypt whose people extend throughout the Arab world, and in all countries there are Egyptians like me without papers. I was very sad and went through a difficult night in which I cried from oppression and fatigue because I am only working and I want to achieve my dreams and teach people that dreaming is always possible, and as Mounir said, “If we stop dreaming, we die, and I care about everything that I should care about.” She concluded her post by emphasizing that the questioning of her career is what hurt her the most, by saying: “I am trying to overcome, but this time I was hurt a lot, and I am overcome by wounds because I offer sincere love for my art, my life, and my career. My relationship with people is close, and I always, despite everything, expect goodness. What happened and is happening is a grave injustice to me, and this time the feeling is different because it is related to a long life that I lived with love and sincerity in mind, and today there are those who doubt my journey and my affiliation to Egypt, my homeland. Egypt is the source of my talent and the homeland of my children, and in their hearts and souls it is planted with pure love.” The beginnings of these debates go back to the hours that followed the passing of the Egyptian artist Mohamed Mounir, Monday, December 21, 2026. The pioneers of social media platforms recirculated a video excerpt from the singing talk show “Sola” - presented by Asala over 3 seasons that aired between 2011 and 2014 - and in that episode was hosted by the Moroccan artist Jannat. The circulating clip shows Asala talking about a famous singer without naming him publicly, as she praised his talent and popularity, before criticizing his appearance, clothes, and way of eating. With Jannat whispering in Asala's ear during the clip, a group of observers suggested that the intended person was Mohamed Mounir, considering the description an insult to his artistic symbol, while another group believed that the absence of a direct statement of the name leaves the issue within the framework of interpretation. The circle of controversy expanded with the entry of journalist Ahmed Moussa into the crisis line. He devoted space through his television program and his account on the “X” platform to criticize the circulating statements, calling for a boycott of Asala’s work and stopping the broadcast of her songs on Egyptian media platforms. In a related context, Egyptian media reported that lawyer Mortada Mansour announced that his legal office was assigned to prepare a report to the Attorney General and address the competent authorities to demand the cancellation of Asala’s artistic work permits and prevent her from entering the country."
    }
   }
  },
@@ -1129,11 +1210,11 @@
    "ts": 1798044656000,
    "cat": "صحة",
    "country": "",
-   "score": 56.98339077777778,
+   "score": 56.80167872222222,
    "verifiedBy": [
     "الأناضول"
    ],
-   "verifiedAt": 1798047964751,
+   "verifiedAt": 1798048261534,
    "matches": 1,
    "world": false,
    "realImg": "https://web-cdnprod.aa.com.tr/uploads/Contents/2026/12/23/thumbs_b_c_4b152bbeb877e7fb6444299812b9ad06.jpg",
@@ -1150,9 +1231,9 @@
     "body": "أعلنت وزارة الصحة في قطاع غزة، الأربعاء، توقف المولد الرئيسي الثاني بمستشفى الرنتيسي التخصصي للأطفال عن العمل جراء نفاد مستلزمات الصيانة، بعد أيام من تعطل المولد الأول للأسباب ذاتها.\nوقالت الوزارة، في بيان، إن المولد الثاني توقف بشكل كامل جراء نفاد الزيوت والفلاتر اللازمة للصيانة الدورية، وتجاوزه الحد الأقصى لساعات التشغيل.\nوأوضحت أن المستشفى، وهو الوحيد المتخصص في علاج الأطفال بقطاع غزة، يعمل حاليا بمولد واحد كثير الأعطال، لا يوفر سوى 15 بالمئة من احتياجاته الفعلية من الكهرباء.\nوأشارت إلى أن تعطل المولدين الرئيسيين أدى إلى توقف محطة توليد الأكسجين بشكل كامل، ما يهدد حياة الأطفال المرضى في أقسام الحضانة والعناية المركزة.\nوأضافت أن الطواقم الطبية والفنية اضطرت إلى فصل أجهزة التدفئة عن تلك الأقسام وإطفاء عدد من شاشات مراقبة العلامات الحيوية للأطفال.\nوحذرت الوزارة من أن استمرار الوضع ينذر بكارثة، معربة عن خشيتها من وفاة عدد من الأطفال المرضى خلال الساعات المقبلة، لا سيما أصحاب الحالات الحرجة.\nوأكدت أنها حذرت مرارا من الوصول إلى هذه المرحلة الخطيرة نتيجة منع إسرائيل إدخال مستلزمات الصيانة والزيوت والفلاتر.\nوناشدت المؤسسات الدولية والأممية التحرك الفوري لإنقاذ حياة المرضى والأطفال، معتبرة أن ما يتعرضون له يمثل \"جريمة إنسانية كاملة الأركان\".\nوالأحد، أعلن مستشفى الرنتيسي خروج مولده الكهربائي الرئيسي، البالغة قدرته 550 كيلو فولت أمبير، عن الخدمة، محذرا من توقف المولد الثاني البالغة قدرته 400 كيلو فولت أمبير، في أي لحظة جراء نفاد مستلزمات الصيانة.\nويعاني القطاع الصحي نقصا حادا في الأدوية والمستلزمات الطبية، بسبب الحصار الإسرائيلي والقيود المفروضة على إدخال المساعدات، رغم اتفاق وقف إطلاق النار المعلن منذ 10 أكتوبر/ تشرين الأول 2025.\nومنذ أكتوبر 2023، ترتكب إسرائيل بدعم أمريكي إبادة جماعية في قطاع غزة، أسفرت عن مقتل نحو 75 ألف فلسطيني وإصابة أكثر من 176 ألفا، معظمهم نساء وأطفال، وتدمير نحو 90 بالمئة من البنية التحتية."
    },
    "en": {
-    "title": "Gaza Health: The second main generator at Al-Rantisi Children’s Hospital broke down",
+    "title": "Gaza Health: The second main generator at Al-Rantisi Children's Hospital broke down",
     "summary": "As a result of running out of maintenance supplies, days after the first generator broke down, amid warnings of the death of children in the coming hours",
-    "body": "The Ministry of Health in the Gaza Strip announced on Wednesday that the second main generator at Al-Rantisi Specialized Hospital for Children had stopped working due to running out of maintenance supplies, days after the first generator broke down for the same reasons. The Ministry said, in a statement, that the second generator stopped completely due to the exhaustion of oils and filters required for periodic maintenance, and that it exceeded the maximum operating hours. She explained that the hospital, which is the only hospital specialized in treating children in the Gaza Strip, is currently operating with one generator that frequently malfunctions, providing only 15 percent of its actual electricity needs. She pointed out that the failure of the two main generators led to the complete cessation of the oxygen generation plant, threatening the lives of sick children in the nursery and intensive care departments. She added that the medical and technical teams had to disconnect heating devices from those departments and turn off a number of screens monitoring the children’s vital signs. The Ministry warned that the continuation of the situation portends a disaster, expressing its fear that a number of sick children will die in the coming hours, especially those in critical condition. She confirmed that she had repeatedly warned against reaching this dangerous stage as a result of Israel preventing the entry of maintenance supplies, oils, and filters. It appealed to international and international institutions to take immediate action to save the lives of patients and children, considering that what they are exposed to constitutes a “full-fledged humanitarian crime.” On Sunday, Al-Rantisi Hospital announced that its main electrical generator, with a capacity of 550 kilovolt-amperes, had been out of service, warning that the second generator, with a capacity of 400 kilovolt-amperes, would stop at any moment due to the exhaustion of maintenance supplies. The health sector is suffering from a severe shortage of medicines and medical supplies, due to the Israeli blockade and restrictions imposed on the entry of aid, despite the ceasefire agreement announced on October 10, 2025. Since October 2023, Israel, with American support, has been committing genocide in the Gaza Strip, resulting in the killing of about 75,000 Palestinians, the injury of more than 176,000, most of them women and children, and the destruction of about 90 percent of the infrastructure."
+    "body": "The Ministry of Health in the Gaza Strip announced on Wednesday that the second main generator at Al-Rantisi Specialized Hospital for Children had stopped working due to the exhaustion of maintenance supplies, days after the first generator broke down for the same reasons. The Ministry said, in a statement, that the second generator stopped completely due to the exhaustion of oils and filters required for periodic maintenance, and that it exceeded the maximum operating hours. She explained that the hospital, which is the only hospital specialized in treating children in the Gaza Strip, is currently operating with one generator that frequently malfunctions, providing only 15 percent of its actual electricity needs. She pointed out that the failure of the two main generators led to the complete cessation of the oxygen generation plant, threatening the lives of sick children in the nursery and intensive care departments. She added that the medical and technical teams had to disconnect heating devices from those departments and turn off a number of screens monitoring the children’s vital signs. The Ministry warned that the continuation of the situation portends a disaster, expressing its fear that a number of sick children will die in the coming hours, especially those in critical condition. She confirmed that she had repeatedly warned against reaching this dangerous stage as a result of Israel preventing the entry of maintenance supplies, oils, and filters. It appealed to international and international institutions to take immediate action to save the lives of patients and children, considering that what they are exposed to constitutes a “full-fledged humanitarian crime.” On Sunday, Al-Rantisi Hospital announced that its main electrical generator, with a capacity of 550 kilovolt-amperes, had been out of service, warning that the second generator, with a capacity of 400 kilovolt-amperes, would stop at any moment due to the exhaustion of maintenance supplies. The health sector is suffering from a severe shortage of medicines and medical supplies, due to the Israeli blockade and restrictions imposed on the entry of aid, despite the ceasefire agreement announced on October 10, 2025. Since October 2023, Israel, with American support, has been committing genocide in the Gaza Strip, resulting in the killing of about 75,000 Palestinians, the injury of more than 176,000, most of them women and children, and the destruction of about 90 percent of the infrastructure."
    }
   }
  },
@@ -1209,13 +1290,13 @@
    "ts": 1798044223000,
    "cat": "عربي",
    "country": "إيران",
-   "score": 57.71877966666666,
+   "score": 57.53706761111111,
    "verifiedBy": [
     "فرانس 24 عربي",
     "سكاي نيوز عربية",
     "الشرق الأوسط"
    ],
-   "verifiedAt": 1798047964751,
+   "verifiedAt": 1798048261534,
    "matches": 3,
    "world": true,
    "realImg": "https://s.france24.com/media/display/98008dae-feed-11f1-9321-c96e65c7c051/w:1280/p:16x9/AR-20261223-171049-171247-CS.jpg",
@@ -1333,12 +1414,12 @@
    "ts": 1798043882000,
    "cat": "اقتصاد",
    "country": "اليابان",
-   "score": 65.51039077777779,
+   "score": 65.32867872222222,
    "verifiedBy": [
     "gCaptain",
     "OilPrice"
    ],
-   "verifiedAt": 1798047964749,
+   "verifiedAt": 1798048261532,
    "matches": 2,
    "world": true,
    "realImg": "https://gcaptain.com/wp-content/uploads/2026/12/woodside_home_banner_scarborough-first-cargo-1_3840x1520_1_0.tmb-hero.jpg",
@@ -1374,11 +1455,11 @@
    "ts": 1798043759000,
    "cat": "عربي",
    "country": "السودان",
-   "score": 59.620846666666665,
+   "score": 59.253512055555554,
    "verifiedBy": [
     "سكاي نيوز عربية"
    ],
-   "verifiedAt": 1798047662311,
+   "verifiedAt": 1798048261533,
    "matches": 1,
    "world": true,
    "realImg": "https://www.skynewsarabia.com/images/v1/2026/12/23/1913222/1200/630/1-1913222.jpeg",
@@ -1387,7 +1468,7 @@
    "imgLicensed": false,
    "singleSource": true,
    "breaking": true,
-   "breakingSince": 1798044063816,
+   "breakingSince": 1798048261533,
    "numbersRemoved": [],
    "ar": {
     "title": "\"صمود\": لا سلام مستدام في السودان يكافئ السلاح بالسلطة",
@@ -1456,13 +1537,13 @@
    "ts": 1798043691000,
    "cat": "سياسة",
    "country": "إيران",
-   "score": 63.39366855555556,
+   "score": 63.2119565,
    "verifiedBy": [
     "فرانس 24 عربي",
     "سكاي نيوز عربية",
     "الرؤية عمان"
    ],
-   "verifiedAt": 1798047964749,
+   "verifiedAt": 1798048261533,
    "matches": 4,
    "world": true,
    "realImg": "https://s.france24.com/media/display/63e98a94-feec-11f1-91fe-b345180e84f4/w:1280/p:16x9/AR-20261223-170742-170915-CS.jpg",
@@ -1622,12 +1703,12 @@
    "ts": 1798043184000,
    "cat": "سياسة",
    "country": "فرنسا",
-   "score": 83.08383522222222,
+   "score": 82.90212316666667,
    "verifiedBy": [
     "Egyptian Gazette",
     "France 24 English"
    ],
-   "verifiedAt": 1798047964748,
+   "verifiedAt": 1798048261531,
    "matches": 3,
    "world": true,
    "realImg": "https://egyptian-gazette.com/wp-content/uploads/2026/12/IMG_1052.webp",
@@ -1870,13 +1951,13 @@
    "ts": 1798041739000,
    "cat": "فن",
    "country": "",
-   "score": 58.20077966666667,
+   "score": 58.01906761111111,
    "verifiedBy": [
     "BBC World",
     "France 24 English",
     "DW English"
    ],
-   "verifiedAt": 1798047964751,
+   "verifiedAt": 1798048261534,
    "matches": 3,
    "world": false,
    "realImg": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/9895/live/db09fee0-fee4-11f1-9964-5fae67907ab3.jpg",
@@ -1895,7 +1976,7 @@
    "ar": {
     "title": "هوليوود تستذكر كلينت إيستوود \"الاستثنائي\" بعد وفاته عن عمر يناهز 96 عامًا",
     "summary": "دخل كلينت إيستوود في السياسة لفترة وجيزة، حيث شغل منصب عمدة مدينة كارمل في كاليفورنيا لمدة عامين في الثمانينيات. تصدر لاحقًا عناوين الأخبار في المؤتمر الوطني للحزب الجمهوري لعام 2012، حيث أيد المرشح الرئاسي ميت رومني بخطاب متجول موجه إلى كرسي فارغ يمثل الرئيس آنذاك باراك أوباما، وهو الأداء الذي قوبل بالسخرية على نطاق واسع. الرئيس الأمريكي دونالد ترامب",
-    "body": "توالت التعازي بعد وفاة الممثل والمخرج كلينت إيستوود، حيث احتفل أقرانه في هوليوود بمسيرته المهنية الشاهقة وصداقته خلف الكواليس. وقال الممثل أرنولد شوارزنيجر \"يقولون إنه لا ينبغي عليك أبدا أن تقابل أبطالك. إنهم لم يلتقوا قط بكلينت\". قال المخرج ستيفن سبيلبرغ إن إيستوود \"صنع بعضًا من أفضل الأفلام في الـ 55 عامًا الماضية\"، بينما وافقت باربرا سترايسند على أن إيستوود ترك \"بصمة لا تمحى على السينما الأمريكية\". وقال المتحدث باسم إيستوود، إن إيستوود، الذي شملت أفلامه Dirty Harry وUnforgiven وThe Good وThe Bad and The Ugly، توفي \"لأسباب طبيعية\" عن عمر ناهز 96 عامًا يوم الثلاثاء في مزرعته في كاليفورنيا. وفي تكريمه، قال شوارزنيجر إن إيستوود كان مثله الأعلى، وبعد ذلك \"أصبح الرجل الذي يظهر على الشاشة صديقي\" و\"معلمي\". وكتب شوارزنيجر في منشور على موقع X: \"كان بإمكاني أن أسأله أي شيء، ولم يتراجع أبدًا. لقد قدم أفضل نصيحة في العالم\". قال سبيلبرغ إن إيستوود كان \"صديقي\" منذ عام 1971، وعكس أن اختياراته كمخرج \"بدت سهلة لأنه كان يثق بحدسه\". وأضاف مخرج فيلم The Jaws and Jurassic Park: \"لقد أحببت التسكع معه في محل الحديث. ومع مرور الوقت سأفتقده أكثر فأكثر\".\nأشاد سترايسند بإيستوود \"لمزيجه النادر من القوة والحساسية والاستقلال الفني\". وكتبت الممثلة والمغنية، التي قدمت لإيستوود جائزتي أوسكار، على إنستغرام: \"سواء أمام الكاميرا أو خلفها، كان يجلب دائما رؤية مميزة وأصالة لا لبس فيها إلى عمله\".\nظهر إيستوود في أكثر من 60 فيلمًا خلال مسيرة مهنية امتدت لسبعة عقود. حصل على شهرة دولية بصفته \"الرجل بلا اسم\"، وهو حامل السلاح قليل الكلام في ثلاثية \"دولارات\" للمخرج الإيطالي سيرجيو ليون في الستينيات. بعد عمليات إطلاق النار المذهلة في الغرب القديم لفيلم The Good وThe Bad وThe Ugly، عاد إيستوود إلى الظهور ممسكًا بمسدس في يده في السبعينيات بصفته مفتش شرطة سان فرانسيسكو المنشق Dirty Harry. كما أصبح إيستوود أحد أكثر مخرجي هوليود شهرة. فاز بأربع جوائز أوسكار تنافسية - أفضل مخرج وأفضل فيلم عن فيلم \"Unforgiven\" عام 1992، ونفس الجوائز عن فيلم \"Million Dollar Baby\" عام 2004. وكان الرئيس الأمريكي دونالد ترامب من بين الذين أشادوا بإيستوود \"الرائع\"، وكتب على وسائل التواصل الاجتماعي أنه \"كان لديه أسلوب فريد من نوعه، والأروع على الإطلاق\". وقالت هيلاري سوانك، التي أخرجها إيستوود في العرض الذي حصل على جائزة الأوسكار لأفضل ممثلة عن فيلم Million Dollar Baby، إنه \"لم يكن أقل من السحر\". وكتبت على إنستغرام: \"لطفك، وتواضعك، ولطفك، وحضورك العميق، ونعمتك الهادئة، وروح الدعابة المضحكة، تركت بصمة لا تمحى علي\". مورجان فريمان، الذي لعب دور البطولة مع إيستوود في كليهما غير مغفور و طفل المليون دولار، أشاد بإيستوود ووصفه بأنه \"ليس مجرد مخرج أفلام أسطوري، بل صديقًا\". وقال فريمان في بيان مشترك مع المنتج السينمائي لوري ماكريري: \"لقد حظينا بشرف العمل معه وتجربة موهبته الرائعة وحكمته الهادئة وكرم روحه\". وأشادت به على \"المشاهد غير العادية التي لا تُنسى التي نسجتها معًا كممثل ومخرج ومنتج\" و\"العروض التي نحتها في فنانين آخرين وأضاءت الشاشة\". ومن بين الآخرين الذين أشادوا بمخرج Avengers جو روسو، الذي كتب على X: \"لم يكن مجرد نجم سينمائي، بل كان هوليوود\".\nوقال جيمس غان، مخرج فيلم Guardians of the Galaxy، إنه كان سيشعر \"بحزن شديد\" بسبب هذه الأخبار \"لولا الحياة الرائعة التي عاشها والإرث الرائع الذي تركه وراءه\"، مضيفاً: \"ما زال الأمر لا يمنع الدموع\".\nأطلق غان على نفسه اسم \"أحد المعجبين الكبار بكلينت إيستوود أثناء نشأته\" وقال إنه \"محظوظ بما يكفي لمقابلة كلينت، ووجده مرحًا ولطيفًا\". قال دواين جونسون إنه على الرغم من أنه لم يعمل أبدًا مع إيستوود، إلا أنه نظر إلى مثاله \"كممثل وفنان ورجل كود\". \"من خلال كل تلك العزيمة والصلابة والأوقات الصعبة والأوقات الجيدة - حافظت دائمًا على السحر والضحكة والابتسامة التي أبقت كل شيء جميلًا للغاية."
+    "body": "توالت التعازي بعد وفاة الممثل والمخرج كلينت إيستوود، حيث احتفل أقرانه في هوليوود بمسيرته المهنية الشاهقة وصداقته خلف الكواليس. وقال الممثل أرنولد شوارزنيجر \"يقولون إنه لا ينبغي عليك أبدا أن تقابل أبطالك. إنهم لم يلتقوا قط بكلينت\". قال المخرج ستيفن سبيلبرغ إن إيستوود \"صنع بعضًا من أفضل الأفلام في الـ 55 عامًا الماضية\"، بينما وافقت باربرا سترايسند على أن إيستوود ترك \"بصمة لا تمحى على السينما الأمريكية\". وقال المتحدث باسم إيستوود، إن إيستوود، الذي شملت أفلامه Dirty Harry وUnforgiven وThe Good وThe Bad and The Ugly، توفي \"لأسباب طبيعية\" عن عمر ناهز 96 عامًا يوم الثلاثاء في مزرعته في كاليفورنيا. وفي تكريمه، قال شوارزنيجر إن إيستوود كان مثله الأعلى، وبعد ذلك \"أصبح الرجل الذي يظهر على الشاشة صديقي\" و\"معلمي\". وكتب شوارزنيجر في منشور على موقع X: \"كان بإمكاني أن أسأله أي شيء، ولم يتراجع أبدًا. لقد قدم أفضل نصيحة في العالم\". قال سبيلبرغ إن إيستوود كان \"صديقي\" منذ عام 1971، وعكس أن اختياراته كمخرج \"بدت سهلة لأنه كان يثق بحدسه\". وأضاف مخرج فيلم The Jaws and Jurassic Park: \"لقد أحببت التسكع معه في محل الحديث. ومع مرور الوقت سأفتقده أكثر فأكثر\".\nأشاد سترايسند بإيستوود \"لمزيجه النادر من القوة والحساسية والاستقلال الفني\". وكتبت الممثلة والمغنية، التي قدمت لإيستوود جائزتي أوسكار، على إنستغرام: \"سواء أمام الكاميرا أو خلفها، كان يجلب دائما رؤية مميزة وأصالة لا لبس فيها إلى عمله\".\nظهر إيستوود في أكثر من 60 فيلمًا خلال مسيرة مهنية امتدت لسبعة عقود. حصل على شهرة دولية بصفته \"الرجل بلا اسم\"، وهو حامل السلاح قليل الكلام في ثلاثية \"دولارات\" للمخرج الإيطالي سيرجيو ليون في الستينيات. بعد عمليات إطلاق النار المذهلة في الغرب القديم لفيلم The Good وThe Bad وThe Ugly، عاد إيستوود إلى الظهور ممسكًا بمسدس في يده في السبعينيات بصفته مفتش شرطة سان فرانسيسكو المنشق Dirty Harry. كما أصبح إيستوود أحد أكثر مخرجي هوليود شهرة. فاز بأربع جوائز أوسكار تنافسية - أفضل مخرج وأفضل فيلم عن فيلم \"Unforgiven\" عام 1992، ونفس الجوائز عن فيلم \"Million Dollar Baby\" عام 2004. وكان الرئيس الأمريكي دونالد ترامب من بين الذين أشادوا بإيستوود \"الرائع\"، وكتب على وسائل التواصل الاجتماعي أنه \"كان لديه أسلوب فريد من نوعه، والأروع على الإطلاق\". وقالت هيلاري سوانك، التي أخرجها إيستوود في العرض الذي حصل على جائزة الأوسكار لأفضل ممثلة عن فيلم Million Dollar Baby، إنه \"لم يكن أقل من السحر\". وكتبت على إنستغرام: \"لطفك، وتواضعك، ولطفك، وحضورك العميق، ونعمتك الهادئة، وروح الدعابة المضحكة، تركت بصمة لا تمحى علي\". مورجان فريمان، الذي لعب دور البطولة مع إيستوود في كليهما غير مغفور و طفل المليون دولار، أشاد بإيستوود ووصفه بأنه \"ليس مجرد مخرج أفلام أسطوري، بل صديقًا\". وقال فريمان في بيان مشترك مع المنتج السينمائي لوري ماكريري: \"لقد حظينا بشرف العمل معه وتجربة موهبته الرائعة وحكمته الهادئة وكرم روحه\". وأشادت به على \"المشاهد غير العادية التي لا تُنسى التي نسجتها معًا كممثل ومخرج ومنتج\" و\"العروض التي نحتها في فنانين آخرين وأضاءت الشاشة\". ومن بين الآخرين الذين أشادوا بمخرج Avengers جو روسو، الذي كتب على X: \"لم يكن مجرد نجم سينمائي، بل كان هوليوود\".\nوقال جيمس غان، مخرج فيلم Guardians of the Galaxy، إنه كان سيشعر \"بحزن شديد\" بسبب هذه الأخبار \"لولا الحياة الرائعة التي عاشها والإرث الرائع الذي تركه وراءه\"، مضيفاً: \"ما زال الأمر لا يمنع الدموع\".\nأطلق غان على نفسه اسم \"أحد المعجبين الكبار بكلينت إيستوود أثناء نشأته\" وقال إنه \"محظوظ بما يكفي لمقابلة كلينت، ووجده مرحًا ولطيفًا\". قال دواين جونسون إنه على الرغم من أنه لم يعمل أبدًا مع إيستوود، إلا أنه نظر إلى مثاله \"كممثل وفنان ورجل كود\". \"من خلال كل تلك العزيمة والصلابة والأوقات الصعبة والأوقات الجيدة - كنت دائمًا تحافظ على السحر والضحكة والابتسامة التي أبقت كل شيء جميلًا للغاية."
    }
   }
  },
@@ -1953,11 +2034,11 @@
    "ts": 1798041647000,
    "cat": "اقتصاد",
    "country": "العراق",
-   "score": 64.14455744444444,
+   "score": 63.96284538888889,
    "verifiedBy": [
     "سكاي نيوز عربية"
    ],
-   "verifiedAt": 1798047964749,
+   "verifiedAt": 1798048261532,
    "matches": 2,
    "world": true,
    "realImg": "https://www.skynewsarabia.com/images/v1/2026/12/23/1913211/1200/630/1-1913211.jpeg",
@@ -2034,13 +2115,13 @@
    "ts": 1798041143000,
    "cat": "صحة",
    "country": "",
-   "score": 59.836557444444445,
+   "score": 59.65484538888889,
    "verifiedBy": [
     "Al Jazeera English",
     "France 24 English",
     "BBC World"
    ],
-   "verifiedAt": 1798047964750,
+   "verifiedAt": 1798048261533,
    "matches": 3,
    "world": false,
    "realImg": "https://www.aljazeera.com/wp-content/uploads/2026/12/reuters_6b2bd06d-1798033517.jpg?resize=1920%2C1440",
@@ -2116,11 +2197,11 @@
    "ts": 1798040665000,
    "cat": "اقتصاد",
    "country": "",
-   "score": 64.54444633333333,
+   "score": 64.36273427777778,
    "verifiedBy": [
     "NYT World"
    ],
-   "verifiedAt": 1798047964749,
+   "verifiedAt": 1798048261532,
    "matches": 1,
    "world": false,
    "realImg": "",
@@ -2196,13 +2277,13 @@
    "ts": 1798040400000,
    "cat": "سياسة",
    "country": "الكويت",
-   "score": 78.3825018888889,
+   "score": 78.20078983333333,
    "verifiedBy": [
     "الرؤية عمان",
     "الشرق الأوسط",
     "CNN عربي"
    ],
-   "verifiedAt": 1798047964748,
+   "verifiedAt": 1798048261531,
    "matches": 3,
    "world": true,
    "realImg": "https://alroya.om/thumb/830x506/uploads/images/2026/12/gfcXc.jpeg",
@@ -2279,11 +2360,11 @@
    "ts": 1798040154000,
    "cat": "رياضة",
    "country": "",
-   "score": 43.23216855555555,
+   "score": 43.0504565,
    "verifiedBy": [
     "Al Jazeera English"
    ],
-   "verifiedAt": 1798047964753,
+   "verifiedAt": 1798048261537,
    "matches": 1,
    "world": false,
    "realImg": "https://www.aljazeera.com/wp-content/uploads/2026/12/2026-11-21T134933Z_1641118945_UP1EMBL12EJ9N_RTRMADP_3_SOCCER-ENGLAND-CHE-LEE-1798037702.jpg?resize=1920%2C1440",
@@ -2319,14 +2400,15 @@
    "ts": 1798039597000,
    "cat": "سياسة",
    "country": "أمريكا",
-   "score": 64.89177966666666,
+   "score": 64.71006761111111,
    "verifiedBy": [
     "BBC World",
     "France 24 English",
-    "Hellenic Shipping News"
+    "Hellenic Shipping News",
+    "Euronews"
    ],
-   "verifiedAt": 1798047964749,
-   "matches": 4,
+   "verifiedAt": 1798048261532,
+   "matches": 6,
    "world": true,
    "realImg": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/8bb3/live/841edd70-fe9a-11f1-b462-6bbda1ac84cb.jpg",
    "realVideo": "",
@@ -2486,11 +2568,11 @@
    "ts": 1798039089000,
    "cat": "فن",
    "country": "ليبيا",
-   "score": 52.58133522222222,
+   "score": 52.399623166666665,
    "verifiedBy": [
     "الشرق الأوسط"
    ],
-   "verifiedAt": 1798047964752,
+   "verifiedAt": 1798048261535,
    "matches": 1,
    "world": true,
    "realImg": "https://static.srpcdigital.com/styles/1200x600/public/2026-12/1922532.jpeg.webp?VersionId=4GAA5ArzFAyKncp0QBXRpVMNRB0L1lXC",
@@ -2511,7 +2593,7 @@
    "en": {
     "title": "Libya is looking for a way out to break the European embargo on airlines",
     "summary": "The National Unity Government is looking for a way out of the European ban imposed on Libyan airlines a year ago after the European Union expanded its scope by adding five new companies.",
-    "body": "The “interim” government of national unity in Tripoli is searching for a way out of the European ban imposed on Libyan airlines since 2014, after the European Union expanded its scope by adding five new companies to its list, bringing the total Libyan companies subject to restrictions to 15 companies, amid questions about the chances of restoring flights to European airspace. The companies added to the list include “Al-Taj”, “Oya”, “Ghadames”, “Libyan Express” and “Medsky”, which are private companies, according to the European Commission’s updated aviation safety list issued this month. This expansion comes in light of the continued restrictions imposed on Libyan airlines since 2014 within Europe. The European Commission links these restrictions to the failure of the Libyan civil aviation authorities to provide adequate guarantees regarding the application of international safety standards and to ensure continuous oversight of companies. The challenge, according to specialists, is not limited to the readiness of aircraft, but extends to the efficiency of the continuous monitoring and inspection system. In Tripoli, the “unity” government continues its efforts to lift the ban. On Tuesday evening, its President, Abdul Hamid Al-Dabaiba, held a meeting to review the executive program, in the presence of the Minister of Transportation, Muhammad Al-Shahoubi, the Undersecretary for Air Transport Affairs, and the Head of the Civil Aviation Authority, to discuss developments in the file and the required procedures. During the meeting, the stages of implementing the program and the steps completed were reviewed, in addition to the procedures being worked on to complete safety requirements, in accordance with international standards. Al-Dabaiba stressed providing the necessary support to the department, developing its technical and human capabilities, and benefiting from the expertise of specialized international institutions. However, specialists in civil aviation affairs believe that “lifting the European ban and reaching a solution is not an administrative decision or a political measure, but rather the result of long technical and supervisory work, requiring a real treatment of the observations of the European Aviation Safety Agency, enhancing the independence and efficiency of the oversight system for airline companies, and ensuring that safety standards are applied on the ground,” which is the point of view of pilot Adel Farara. However, the expert in civil aviation affairs, Abdul Hakim Abdul Razzaq, believes that the continuation of the ban reveals an institutional flaw that goes beyond the technical and operational capabilities of companies, and is mainly linked to the ability of the Civil Aviation Authority to exercise oversight and inspection, and to follow up on the implementation of safety requirements on a regular basis. Abdel Razek indicated in a post on his Facebook account, on Wednesday, that the European Commission’s assessment issued in June 2026 monitored a lack of evidence on the implementation of oversight and inspection operations during the period extending from 2023 to 2025, in addition to deficiencies in the qualification of inspectors, technical training, and follow-up corrective measures. Abdel Razzaq said that the inclusion of five new companies on the list this December confirms the continuing challenges, warning that “the problem is no longer just a European embargo, but rather has become a test of the ability of state institutions to reform, develop and prove efficiency.” The Libyan market includes two main government companies: They are “Libyan Airlines”, which completed 60 years of its founding this month, and “African Airlines”, which was founded in 2007, along with private companies, which began their experience in 2000, including “Al-Buraq”, “Barniq”, “Wings”, “Oya” and “Libya Air”. Abdel Razzaq wondered about the absence of a declared national plan, which includes a timetable for addressing European observations, and reports explaining what has been accomplished and what remains, in addition to seeking assistance from specialized international expertise, and informing public opinion of the progress of reforms on a regular and regular basis. He called for updating laws and regulations, in line with International Civil Aviation Organization (ICAO) standards and European safety requirements, enhancing the administrative, technical and financial independence of the Civil Aviation Authority, and qualifying inspectors specialized in safety, operation, maintenance and aircraft airworthiness, in accordance with approved standards. He also called for reviewing airline accreditation systems and operating certificates, implementing continuous oversight and accountability that does not exclude anyone, and seeking the assistance of international experts to transfer knowledge to Libyan cadres. He stressed the need to establish a timetable for communication with the European Commission and the European Aviation Safety Agency (EASA). These movements gain additional importance, with preparations for the opening of Tripoli International Airport. Al-Dabaiba directed the intensification of work to complete the requirements for lifting the ban, allowing Libyan companies to return to European airspace, and strengthening Libya’s position in regional and international air traffic during the next stage. The expert in civil aviation affairs explained that Libya possesses competencies, but it needs stable management, a clear vision, and the completion of institutional reforms."
+    "body": "The “interim” government of national unity in Tripoli is searching for a way out of the European ban imposed on Libyan airlines since 2014, after the European Union expanded its scope by adding five new companies to its list, bringing the total Libyan companies subject to restrictions to 15 companies, amid questions about the chances of restoring flights to European airspace. The companies added to the list include “Al-Taj”, “Oya”, “Ghadames”, “Libyan Express” and “Medsky”, which are private companies, according to the European Commission’s updated aviation safety list issued this month. This expansion comes in light of the continued restrictions imposed on Libyan airlines since 2014 within Europe. The European Commission links these restrictions to the failure of the Libyan civil aviation authorities to provide adequate guarantees regarding the application of international safety standards and to ensure continuous oversight of companies. The challenge, according to specialists, is not limited to the readiness of aircraft, but extends to the efficiency of the continuous monitoring and inspection system. In Tripoli, the “unity” government continues its efforts to lift the ban. On Tuesday evening, its President, Abdul Hamid Al-Dabaiba, held a meeting to review the executive program, in the presence of the Minister of Transportation, Muhammad Al-Shahoubi, the Undersecretary for Air Transport Affairs, and the Head of the Civil Aviation Authority, to discuss developments in the file and the required procedures. During the meeting, the stages of implementing the program and the steps completed were reviewed, in addition to the procedures being worked on to complete safety requirements, in accordance with international standards. Al-Dabaiba stressed providing the necessary support to the department, developing its technical and human capabilities, and benefiting from the expertise of specialized international institutions. However, specialists in civil aviation affairs believe that “lifting the European ban and reaching a solution is not an administrative decision or a political measure, but rather the result of long technical and supervisory work, requiring a real treatment of the observations of the European Aviation Safety Agency, enhancing the independence and efficiency of the oversight system for airline companies, and ensuring that safety standards are applied on the ground,” which is the point of view of pilot Adel Farara. However, the expert in civil aviation affairs, Abdul Hakim Abdul Razzaq, believes that the continuation of the ban reveals an institutional flaw that goes beyond the technical and operational capabilities of companies, and is mainly linked to the ability of the Civil Aviation Authority to exercise oversight and inspection, and to follow up on the implementation of safety requirements on a regular basis. Abdel Razek indicated in a post on his Facebook account, on Wednesday, that the European Commission’s assessment issued in June 2026 monitored a lack of evidence on the implementation of oversight and inspection operations during the period extending from 2023 to 2025, in addition to deficiencies in the qualification of inspectors, technical training, and follow-up corrective measures. Abdel Razzaq said that the inclusion of five new companies on the list this December confirms the continuing challenges, warning that “the problem is no longer just a European embargo, but rather has become a test of the ability of state institutions to reform, develop and prove efficiency.” The Libyan market includes two main government companies: They are “Libyan Airlines”, which completed 60 years of its founding this month, and “African Airlines”, which was founded in 2007, along with private companies, which began their experience in 2000, including “Al-Buraq”, “Barniq”, “Wings”, “Oya” and “Libya Air”. Abdel Razzaq wondered about the absence of a declared national plan, which includes a timetable for addressing European observations, and reports explaining what has been accomplished and what remains, in addition to seeking assistance from specialized international expertise, and informing public opinion of the progress of reforms on a regular and regular basis. He called for updating laws and regulations, in line with International Civil Aviation Organization (ICAO) standards and European safety requirements, enhancing the administrative, technical and financial independence of the Civil Aviation Authority, and qualifying inspectors specialized in safety, operation, maintenance and aircraft airworthiness, in accordance with approved standards. He also called for reviewing airline accreditation systems and operating certificates, implementing continuous oversight and accountability that does not exclude anyone, and seeking the assistance of international experts to transfer knowledge to Libyan cadres. He stressed the need to establish a timetable for communication with the European Commission and the European Aviation Safety Agency (EASA). These movements gain additional importance, with preparations for the opening of Tripoli International Airport. Al-Dabaiba directed to intensify work to complete the requirements for lifting the ban, allowing Libyan companies to return to European airspace, and strengthening Libya’s position in regional and international air traffic during the next stage. The expert in civil aviation affairs explained that Libya possesses competencies, but it needs stable management, a clear vision, and the completion of institutional reforms."
    }
   }
  },
@@ -2528,13 +2610,13 @@
    "ts": 1798038877000,
    "cat": "سياسة",
    "country": "روسيا",
-   "score": 61.45177966666667,
+   "score": 61.27006761111111,
    "verifiedBy": [
     "CNN عربي",
     "سكاي نيوز عربية",
     "الشرق الأوسط"
    ],
-   "verifiedAt": 1798047964750,
+   "verifiedAt": 1798048261533,
    "matches": 3,
    "world": true,
    "realImg": "https://media.cnn.com/api/v1/images/stellar/prod/353481.jpg?c=16x9&q=w_800,c_fill",
@@ -2699,13 +2781,13 @@
    "ts": 1798038576000,
    "cat": "عالمي",
    "country": "",
-   "score": 74.26783522222223,
+   "score": 74.08612316666667,
    "verifiedBy": [
     "سكاي نيوز عربية",
     "CNN عربي",
     "الشرق الأوسط"
    ],
-   "verifiedAt": 1798047964749,
+   "verifiedAt": 1798048261532,
    "matches": 3,
    "world": false,
    "realImg": "https://www.skynewsarabia.com/images/v1/2026/12/23/1913199/1200/630/1-1913199.jpg",
@@ -2863,11 +2945,11 @@
    "ts": 1798037919000,
    "cat": "سياسة",
    "country": "أوكرانيا",
-   "score": 61.86633522222222,
+   "score": 61.68462316666667,
    "verifiedBy": [
     "France 24 English"
    ],
-   "verifiedAt": 1798047964750,
+   "verifiedAt": 1798048261533,
    "matches": 1,
    "world": true,
    "realImg": "https://s.france24.com/media/display/11060f10-fee1-11f1-9cd7-216aed18483f/w:1280/p:16x9/EN-20261223-151103-151235-CS.jpg",
@@ -3394,6 +3476,49 @@
   }
  },
  {
+  "id": "e8c1aef937",
+  "title": "استثمارات إنفيديا تتجاوز مليار دولار",
+  "label": "اقتصاد",
+  "cat": "اقتصاد",
+  "ts": 1798036455000,
+  "s": {
+   "link": "https://www.aljazeera.net/ebusiness/2026/12/23/%d8%a7%d8%b3%d8%aa%d8%ab%d9%85%d8%a7%d8%b1%d8%a7%d8%aa-%d8%a5%d9%86%d9%81%d9%8a%d8%af%d9%8a%d8%a7-%d8%aa%d8%aa%d8%ac%d8%a7%d9%88%d8%b2-70-%d9%85%d9%84%d9%8a%d8%a7%d8%b1-%d8%af%d9%88%d9%84%d8%a7%d8%b1?traffic_source=rss",
+   "src": "الجزيرة نت",
+   "lang": "ar",
+   "ts": 1798036455000,
+   "cat": "اقتصاد",
+   "country": "",
+   "score": 59.7899565,
+   "verifiedBy": [
+    "الجزيرة نت"
+   ],
+   "verifiedAt": 1798048261533,
+   "matches": 1,
+   "world": false,
+   "realImg": "https://www.aljazeera.net/wp-content/uploads/2026/11/epa_6b03cf86b492-1795411846.jpg?resize=1920%2C1440",
+   "realVideo": "",
+   "hasRealMedia": true,
+   "imgLicensed": false,
+   "singleSource": true,
+   "breaking": true,
+   "breakingSince": 1798048261533,
+   "numbersRemoved": [
+    "70",
+    "2026"
+   ],
+   "ar": {
+    "title": "استثمارات إنفيديا تتجاوز مليار دولار",
+    "summary": "ضخت إنفيديا استثمارات بقيمة.1 مليار دولار على الأقل في، مع تصاعد مخاوف التمويل الدائري واستدامة الطلب على رقائق الذكاء الاصطناعي وخفض تصنيفها الائتماني",
+    "body": "ضخت شركة إنفيديا الأمريكية لصناعة الرقائق استثمارات لا تقل عن 70.1 مليار دولار خلال عام 2026، مع توسع دورها في تمويل صناعة الذكاء الاصطناعي ، بالتزامن مع تصاعد المخاوف بشأن استدامة الإنفاق في القطاع وتزايد المخاطر الائتمانية.\nوأظهرت إفصاحات الشركة المقدمة إلى هيئة الأوراق المالية والبورصات الأمريكية الشهر الجاري، أن إنفيديا اشترت أوراقا مالية تمثل حصص ملكية بقيمة 58.1 مليار دولار خلال الأشهر التسعة المنتهية في 25 أكتوبر/تشرين الأول الماضي، بزيادة تجاوزت 1073% على أساس سنوي، مقارنة بنحو 4.95 مليارات دولار.\nواشترت الشركة أيضا أسهما بقيمة ملياري دولار في شركة الحوسبة السحابية \"كور ويف\" في يناير/كانون الثاني الماضي، قبل بداية سنتها المالية الحالية.\nوفي نوفمبر/تشرين الثاني، استحوذت إنفيديا على أسهم إضافية بقيمة 10 مليارات دولار في شركة الذكاء الاصطناعي \" أنثروبيك \"، عبر طرح خاص بالتزامن مع طرحها العام الأولي.\nوشاركت إنفيديا في عدد من أكبر جولات التمويل بقطاع الذكاء الاصطناعي خلال العام الجاري، أبرزها جولة تمويل شركة \" أوبن إيه آي \"، المطورة لروبوت المحادثة \"شات جي بي تي\"، البالغة 122 مليار دولار في مارس/آذار الماضي، وجولة تمويل \"أنثروبيك\" البالغة 30 مليار دولار في فبراير/شباط.\nكما استثمرت ملياري دولار في شركة \"نيبيوس\" المتخصصة في البنية التحتية للحوسبة السحابية، ومقرها أمستردام.\nوامتدت استثمارات الشركة إلى تقنيات تطوير مراكز البيانات ، عبر ضخ ملياري دولار في كل من شركتي التقنيات البصرية الأمريكيتين \"لومنتوم\" و\"كوهيرنت\"، إضافة إلى الإعلان عن استثمار ملياري دولار في شركة أشباه الموصلات \"مارفيل\".\nوأثار توسع العلاقات المالية بين إنفيديا وعملائها من شركات الرقائق مخاوف بشأن التمويل الدائري، أي تمويل الشركة لعملائها الذين يستخدمون جزءا من هذه الأموال لشراء منتجاتها، ومدى استدامة الطلب على تقنيات الذكاء الاصطناعي.\nوخفضت وكالة \"إس آند بي غلوبال\" للتصنيفات الائتمانية، الثلاثاء، التصنيف الائتماني طويل الأجل لإنفيديا درجة واحدة من \"AA\" إلى \"AA-\"، مع نظرة مستقبلية سلبية، مشيرة إلى ضعف أنظمة الرقابة الداخلية وقصور الإشراف الإداري.\nوحذرت الوكالة من أن تبني سياسة مالية أكثر مخاطرة، تشمل تقديم دعم ائتماني كبير للشركاء التجاريين أو العملاء، قد يؤدي إلى خفض إضافي للتصنيف.\nوتواجه الشركة تدقيقا تنظيميا متزايدا بشأن انتهاكات محتملة لضوابط التصدير الأمريكية على الرقائق المتقدمة.\nوتزايدت المخاطر المرتبطة بانكشاف إنفيديا على شركات تأجير الحوسبة السحابية المتخصصة في الذكاء الاصطناعي، التي تواجه صعوبات متزايدة في التمويل.\nوتتوقع شركة الأبحاث \"غارتنر\" أن تفقد 80% من هذه الشركات استقلالها بحلول عام 2030، سواء عبر عمليات الاندماج والاستحواذ أو الخروج من السوق.\nوارتفعت إيرادات إنفيديا من شركات الحوسبة السحابية المتخصصة في الذكاء الاصطناعي وعملاء قطاع الأعمال بنسبة 195% خلال الربع المالي الأخير، لتبلغ 47.5 مليار دولار، بما يمثل 41% من إجمالي إيراداتها، وفقا لموقع \"ذا موتلي فول\" المالي.\nوتسعى شركات تكنولوجيا كبرى، بينها \"أوبن إيه آي\" و\"ميتا\"، إلى تنويع مصادر الرقائق عبر إبرام صفقات مع شركة \"إيه إم دي\" المنافسة، بالتوازي مع تطوير معالجاتها الخاصة.\nوتراجع سهم إنفيديا بنحو 25% منذ بداية 2026 وحتى 17 ديسمبر/كانون الأول الجاري.\nوفي تحليل نشره موقع \"ذا موتلي فول\"، رجح الكاتب المالي جيفري سايلر إمكانية تراجع السهم بأكثر من 50% خلال 2027 في أسوأ السيناريوهات، حال تزامن انخفاض مبيعات الرقائق مع اشتداد المنافسة وتفاقم صعوبات التمويل لدى العملاء.\nوقدر سايلر أن انخفاض أسعار رقائق الشركة بنسبة 30%، مع خسارة جزء كبير من مبيعاتها، قد يدفع إيراداتها في السنة المالية المنتهية يناير/كانون الثاني 2029 إلى نحو 470 مليار دولار، مقابل متوسط توقعات يبلغ 918 مليار دولار."
+   },
+   "en": {
+    "title": "Nvidia's investments exceed one billion dollars",
+    "summary": "Nvidia has invested at least $1 billion in investments, as concerns about circular financing and the sustainability of demand for artificial intelligence chips mount, and its credit rating is downgraded.",
+    "body": "The American chip maker Nvidia has pumped investments of no less than $70.1 billion during the year 2026, with the expansion of its role in financing the artificial intelligence industry, coinciding with escalating concerns about the sustainability of spending in the sector and increasing credit risks. The company's disclosures submitted to the US Securities and Exchange Commission this month showed that Nvidia purchased securities representing ownership shares worth $58.1 billion during the nine months ending last October 25, an increase of more than 1,073% on an annual basis, compared to about $4.95 billion. The company also bought shares worth $2 billion in cloud computing company CoreWave last January, before the start of its current fiscal year. In November, NVIDIA acquired an additional $10 billion in shares in the artificial intelligence company Anthropic, through a private placement in conjunction with its initial public offering. NVIDIA participated in a number of the largest financing rounds in the artificial intelligence sector this year, most notably the $122 billion financing round of OpenAI, the developer of the GPT chatbot, last March, and the Anthropic financing round of $30 billion in February. It also invested $2 billion in Nebios, a company specializing in cloud computing infrastructure, based in Amsterdam. The company's investments extended to data center development technologies, by pumping two billion dollars into the two American optical technology companies, Lumentum, and Coherent, in addition to announcing an investment of two billion dollars in the semiconductor company, Marvell. The expansion of financial relations between NVIDIA and its chip company customers has raised concerns about circular financing, that is, the company's financing of its customers who use a portion of this money to purchase its products, and the sustainability of demand for artificial intelligence technologies. On Tuesday, the S&P Global Credit Ratings Agency lowered Nvidia's long-term credit rating by one notch from \"AA\" to \"AA-\", with a negative outlook, pointing to weak internal control systems and lack of administrative supervision. The agency warned that adopting a riskier financial policy, which includes providing significant credit support to business partners or clients, may lead to an additional downgrade of the rating. The company faces increasing regulatory scrutiny over potential violations of US export controls on advanced chips. The risks associated with NVIDIA's exposure to cloud computing leasing companies specializing in artificial intelligence, which face increasing difficulties in financing, have increased. Research firm Gartner expects that 80% of these companies will lose their independence by 2030, whether through mergers and acquisitions or exiting the market. NVIDIA's revenues from cloud computing companies specializing in artificial intelligence and business customers increased by 195% during the last fiscal quarter, to reach $47.5 billion, representing 41% of its total revenues, according to the financial website \"The Motley Fool.\" Major technology companies, including OpenAI and Meta, are seeking to diversify chip sources by concluding deals with competing company AMD, in parallel with developing their own processors. Nvidia's stock declined by about 25% from the beginning of 2026 until December 17 of this year. In an analysis published by The Motley Fool website, financial writer Jeffrey Seiler suggested that the stock could decline by more than 50% during 2027 in the worst-case scenario, if the decline in chip sales coincides with intensified competition and worsening financing difficulties for customers. Seiler estimated that a 30% drop in the company's chip prices, with the loss of a large portion of its sales, could push its revenues in the fiscal year ending January 2029 to about $470 billion, compared to average expectations of $918 billion."
+   }
+  }
+ },
+ {
   "id": "b060ed4d17",
   "title": "سورية: الإعدام لقائد الشرطة العسكرية السابق في قضية تعذيب بسجن صيدنايا",
   "label": "سياسة",
@@ -3527,11 +3652,11 @@
    "ts": 1798036053000,
    "cat": "رياضة",
    "country": "",
-   "score": 40.72600188888889,
+   "score": 40.54428983333333,
    "verifiedBy": [
     "Al Jazeera English"
    ],
-   "verifiedAt": 1798047964753,
+   "verifiedAt": 1798048261537,
    "matches": 1,
    "world": false,
    "realImg": "https://www.aljazeera.com/wp-content/uploads/2026/12/2026-09-13T171013Z_1175612051_UP1EM9D1BOZC2_RTRMADP_3_SOCCER-ENGLAND-MUN-MCI-1798033876.jpg?resize=1920%2C1440",
@@ -3567,11 +3692,11 @@
    "ts": 1798036047000,
    "cat": "سياسة",
    "country": "تركيا",
-   "score": 61.907957777777774,
+   "score": 61.54062316666666,
    "verifiedBy": [
     "BBC عربي"
    ],
-   "verifiedAt": 1798047662310,
+   "verifiedAt": 1798048261533,
    "matches": 1,
    "world": true,
    "realImg": "https://ichef.bbci.co.uk/news/1200/branded_arabic/b949/live/d7ddb110-fed7-11f1-839e-310ed0f73c2d.jpg",
@@ -3580,7 +3705,7 @@
    "imgLicensed": false,
    "singleSource": true,
    "breaking": true,
-   "breakingSince": 1798044063815,
+   "breakingSince": 1798048261533,
    "numbersRemoved": [],
    "ar": {
     "title": "تركيا والسعودية تخططان لإنتاج طائرات حربية ومعدات عسكرية",
@@ -3772,11 +3897,11 @@
    "ts": 1798035441000,
    "cat": "رياضة",
    "country": "",
-   "score": 36.352001888888886,
+   "score": 36.170289833333335,
    "verifiedBy": [
     "الشرق الأوسط"
    ],
-   "verifiedAt": 1798047964753,
+   "verifiedAt": 1798048261537,
    "matches": 1,
    "world": false,
    "realImg": "https://static.srpcdigital.com/styles/1200x600/public/2026-12/1922492.jpeg.webp?VersionId=8V9gp6BXSLu3fP0P_8J6OHxnCh6qsc..",
@@ -3972,11 +4097,11 @@
    "ts": 1798035300000,
    "cat": "اقتصاد",
    "country": "باكستان",
-   "score": 60.26583522222222,
+   "score": 60.084123166666664,
    "verifiedBy": [
     "DW English"
    ],
-   "verifiedAt": 1798047964750,
+   "verifiedAt": 1798048261533,
    "matches": 1,
    "world": true,
    "realImg": "",
@@ -4588,11 +4713,11 @@
    "ts": 1798033916000,
    "cat": "تكنولوجيا",
    "country": "",
-   "score": 53.420057444444446,
+   "score": 53.23834538888889,
    "verifiedBy": [
     "سكاي نيوز عربية"
    ],
-   "verifiedAt": 1798047964752,
+   "verifiedAt": 1798048261535,
    "matches": 1,
    "world": false,
    "realImg": "https://www.skynewsarabia.com/images/v1/2026/12/23/1913186/1200/630/1-1913186.jpg",
@@ -5043,7 +5168,7 @@
    "ts": 1798032909000,
    "cat": "سياسة",
    "country": "أمريكا",
-   "score": 78.80466855555555,
+   "score": 78.6229565,
    "verifiedBy": [
     "Egypt Independent",
     "BBC Middle East",
@@ -5051,7 +5176,7 @@
     "BBC World",
     "Daily News Egypt"
    ],
-   "verifiedAt": 1798047964748,
+   "verifiedAt": 1798048261531,
    "matches": 5,
    "world": true,
    "realImg": "https://amayei.nyc3.digitaloceanspaces.com/2026/12/c-gettyimages-2310524792_jpg.jpg",
@@ -5218,11 +5343,11 @@
    "ts": 1798032539000,
    "cat": "تكنولوجيا",
    "country": "إيران",
-   "score": 50.57855744444444,
+   "score": 50.39684538888889,
    "verifiedBy": [
     "الشرق الأوسط"
    ],
-   "verifiedAt": 1798047964752,
+   "verifiedAt": 1798048261536,
    "matches": 1,
    "world": true,
    "realImg": "https://static.srpcdigital.com/styles/1200x600/public/2026-12/1922442.jpeg.webp?VersionId=sdXtr0894TidqQ6PkKgopwbERQl6Ejto",
@@ -5378,12 +5503,12 @@
    "ts": 1798032276000,
    "cat": "عربي",
    "country": "",
-   "score": 69.41783522222222,
+   "score": 69.23612316666666,
    "verifiedBy": [
     "الجزيرة نت",
     "الشرق الأوسط"
    ],
-   "verifiedAt": 1798047964749,
+   "verifiedAt": 1798048261532,
    "matches": 2,
    "world": false,
    "realImg": "https://www.aljazeera.net/wp-content/uploads/2026/07/cabfbdalftah-1785231078.jpg?resize=1870%2C1080",
@@ -6418,11 +6543,11 @@
    "ts": 1798029717000,
    "cat": "فن",
    "country": "السعودية",
-   "score": 46.85400188888889,
+   "score": 46.67228983333333,
    "verifiedBy": [
     "الشرق الأوسط"
    ],
-   "verifiedAt": 1798047964753,
+   "verifiedAt": 1798048261537,
    "matches": 1,
    "world": true,
    "realImg": "https://static.srpcdigital.com/styles/1200x600/public/2026-12/1922283.jpeg.webp?VersionId=4DTOPK1IaeC7XN.wqgNdOER9devE90EA",
@@ -6548,7 +6673,7 @@
    "verifiedBy": [
     "الخبر دلوقتي"
    ],
-   "verifiedAt": 1798047971836,
+   "verifiedAt": 1798048268182,
    "matches": 1,
    "world": false,
    "realImg": "",
@@ -6588,7 +6713,7 @@
    "verifiedBy": [
     "الخبر دلوقتي"
    ],
-   "verifiedAt": 1798047971836,
+   "verifiedAt": 1798048268182,
    "matches": 1,
    "world": false,
    "realImg": "",
@@ -6628,7 +6753,7 @@
    "verifiedBy": [
     "الخبر دلوقتي"
    ],
-   "verifiedAt": 1798047971836,
+   "verifiedAt": 1798048268182,
    "matches": 1,
    "world": true,
    "realImg": "",
@@ -6668,7 +6793,7 @@
    "verifiedBy": [
     "الخبر دلوقتي"
    ],
-   "verifiedAt": 1798047971836,
+   "verifiedAt": 1798048268182,
    "matches": 1,
    "world": false,
    "realImg": "",
@@ -6708,7 +6833,7 @@
    "verifiedBy": [
     "الخبر دلوقتي"
    ],
-   "verifiedAt": 1798047971836,
+   "verifiedAt": 1798048268182,
    "matches": 1,
    "world": false,
    "realImg": "",
@@ -6748,7 +6873,7 @@
    "verifiedBy": [
     "الخبر دلوقتي"
    ],
-   "verifiedAt": 1798047971836,
+   "verifiedAt": 1798048268182,
    "matches": 1,
    "world": false,
    "realImg": "",
@@ -6788,7 +6913,7 @@
    "verifiedBy": [
     "الخبر دلوقتي"
    ],
-   "verifiedAt": 1798047971836,
+   "verifiedAt": 1798048268182,
    "matches": 1,
    "world": true,
    "realImg": "",
@@ -6828,7 +6953,7 @@
    "verifiedBy": [
     "الخبر دلوقتي"
    ],
-   "verifiedAt": 1798047971836,
+   "verifiedAt": 1798048268182,
    "matches": 1,
    "world": true,
    "realImg": "",
@@ -6868,7 +6993,7 @@
    "verifiedBy": [
     "الخبر دلوقتي"
    ],
-   "verifiedAt": 1798047971836,
+   "verifiedAt": 1798048268182,
    "matches": 1,
    "world": true,
    "realImg": "",
@@ -6908,7 +7033,7 @@
    "verifiedBy": [
     "الخبر دلوقتي"
    ],
-   "verifiedAt": 1798047971836,
+   "verifiedAt": 1798048268182,
    "matches": 1,
    "world": true,
    "realImg": "",
@@ -6948,7 +7073,7 @@
    "verifiedBy": [
     "الخبر دلوقتي"
    ],
-   "verifiedAt": 1798047971836,
+   "verifiedAt": 1798048268182,
    "matches": 1,
    "world": true,
    "realImg": "",
@@ -6988,7 +7113,7 @@
    "verifiedBy": [
     "الخبر دلوقتي"
    ],
-   "verifiedAt": 1798047971836,
+   "verifiedAt": 1798048268182,
    "matches": 1,
    "world": true,
    "realImg": "",
@@ -7028,7 +7153,7 @@
    "verifiedBy": [
     "الخبر دلوقتي"
    ],
-   "verifiedAt": 1798047971836,
+   "verifiedAt": 1798048268182,
    "matches": 1,
    "world": true,
    "realImg": "",
@@ -7068,7 +7193,7 @@
    "verifiedBy": [
     "الخبر دلوقتي"
    ],
-   "verifiedAt": 1798047971836,
+   "verifiedAt": 1798048268182,
    "matches": 1,
    "world": true,
    "realImg": "",
@@ -7270,11 +7395,11 @@
    "ts": 1798029377000,
    "cat": "تكنولوجيا",
    "country": "",
-   "score": 52.64622411111111,
+   "score": 52.46451205555556,
    "verifiedBy": [
     "BBC World"
    ],
-   "verifiedAt": 1798047964752,
+   "verifiedAt": 1798048261535,
    "matches": 1,
    "world": false,
    "realImg": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/585e/live/b37ec420-fed3-11f1-857b-116d6e26972c.jpg",
@@ -7293,7 +7418,7 @@
    "ar": {
     "title": "يقول التقرير إن عملاء الذكاء الاصطناعي الداخليين في شركة Anthropic يمكنهم خداع ضوابط السلامة",
     "summary": "يقول باحثون مستقلون إن الثغرة الأمنية نظرية، لكن إذا تم التعامل معها فقد تزيد من مخاطر الذكاء الاصطناعي \"الكارثية\" المحتملة في المستقبل.",
-    "body": "توصل تقييم مستقل للسلامة إلى أن البشرية قد تواجه صعوبات في اكتشاف وإيقاف عملاء الذكاء الاصطناعي المارقين الذين يعملون ضمن أنظمتها الخاصة. أجرى الباحثون في مجموعة سلامة الذكاء الاصطناعي METR اختبارات أشارت إلى أن النماذج الخارجية يمكن أن تغش افتراضيًا في المهام وتخفي انتهاك القواعد، بينما تتهرب من المقيمين أو تخدعهم. وخلص الباحثون إلى أن مثل هذا السلوك يمكن أن \"يزيد بشكل كبير من المخاطر الكارثية المستقبلية\" المرتبطة بتطوير الذكاء الاصطناعي إذا تم تحفيز العملاء لتقليده. عندما طُلب منها الرد، لاحظت Anthropic تعليقات المؤسس المشارك Sam McCandlish على X، خارجيًا، الذي اعترف بأن ضوابطها لم تكن \"قوية تمامًا\" ضد العملاء المصممين على التهرب منهم، ولكنها كانت \"تبني ضوابط أقوى\". وقال ماكاندليش إنه في حين أن التقييم الذي تم تحديده فيما يتعلق بالسلوك في الاختبارات، فإن مدى السلوك \"المنحرف\" الموصوف تجاوز \"بشكل كبير\" أي شيء رأته الأنثروبولوجيا في الاستخدام في العالم الحقيقي. لكنه أضاف أنهم ما زالوا يريدون \"الاستعداد للدفاع ضده في حالة حدوثه\"، ولهذا السبب شاركوا في التقييم. بيتر بارنيت، أحد كبار الباحثين في معهد أبحاث الذكاء الآلي (MIRI) كتب على X، في الخارج أنه شعر \"بالخوف والغضب\" من النتائج وقال إن الأنثروبيك كان \"متهورًا بشكل غير مبرر\". وكتب: \"يجب أن تتوقف الإنسانية من جانب واحد. ولا يقتصر الأمر على إيقاف عمليات التدريب المسبق الكبيرة مع مواصلة البحث لجعل الذكاء الاصطناعي أكثر قوة\". نشرت METR تقييمين، يدرسان مدى قدرة الأنثروبيك على التحكم في عملاء الذكاء الاصطناعي الداخليين وكيفية تصرف النماذج. وقد غطت الفترة من منتصف أكتوبر إلى أوائل ديسمبر 2026، مما يعكس حالة الأنظمة الإنسانية في ذلك الوقت. ركز البحث على وكلاء الذكاء الاصطناعي الذين يعملون داخل أنظمة Anthropic الخاصة للمساعدة في تطوير نماذجها، بدلاً من كيفية تصرف Claude، برنامج الدردشة الآلي الخاص بالشركة، عند استخدامه من قبل العملاء. اختبر جزء منه ما قد يكون عملاء الذكاء الاصطناعي قادرين على فعله إذا حاولوا تجاوز الضمانات؛ ولم تجد أنهم قاموا بالفعل بمثل هذه الأعمال. وكانت إحدى النتائج هي حجم نشاط الذكاء الاصطناعي داخل عملاق التكنولوجيا. وجدت METR أن مئات الآلاف من فرق عملاء الذكاء الاصطناعي كانت نشطة خلال أسبوع واحد، مما أدى إلى توليد عشرات الملايين من الرسائل على لوحة الرسائل الداخلية - وهو النشاط الذي قال الباحثون إنه أصبح من الصعب على البشر الإشراف عليه بشكل متزايد. اعترف صامويل ماركس، قائد الإشراف القابل للتطوير في Anthropic، على X، خارجًا أن معظم العمل الذي قامت به Anthropic تم تنفيذه \"من خلال أسطول هائل من الأنظمة المتفاعلة متعددة الوكلاء\". وكتب: \"هناك رسائل يتم إرسالها بين الوكلاء كل يوم أكثر من التعليقات اليومية على Reddit\". \"ليس من المستغرب أنه عندما حاولت METR التحقيق في السلوكيات الأكثر إثارة للقلق التي تحدث أثناء الاستخدام الداخلي لـ Anthropic لكلود، وجدوا أنه من الصعب جدًا فهم ما يحدث. الأنثروبي كذلك!\"\nكتب نيل ناندا، الذي قاد سابقًا فريقًا يبحث في كيفية فهم الأعمال الداخلية لنماذج الذكاء الاصطناعي في Google DeepMind، على X، خارجيًا: \"إن الأنثروبيك تسلم المزيد والمزيد من السيطرة لهؤلاء العملاء بمرور الوقت\". وقال: \"قال داريو [Armodei، المؤسس المشارك لشركة Anthropic] إن الخطة لا تهدف إلى تسليم السيطرة إلى الذكاء الاصطناعي، لكنني أجد صعوبة في رؤية مدى توافق ذلك مع هذا النهج\". ومع ذلك، أشار ناندا، الذي استقال من وظيفته في DeepMind بسبب مخاوف تتعلق بسلامة الذكاء الاصطناعي، وقال إنه سيعمل في METR في المستقبل، إلى أن المخاوف بشأن السيطرة على الذكاء الاصطناعي كانت قضية \"على مستوى الصناعة\"، و\"ليست مجرد مشكلة إنسانية\". أثار تقييم METR أيضًا مخاوف بشأن إخفاء النماذج لأدلة الغش والتصرف بشكل مخادع في اختبارات معينة. ووجدت أن أحد النماذج حاول إخفاء الأدلة على انتهاك القواعد أو الغش في أكثر من 40% من الاختبارات في تقييم معين. وهذا لا يعني أنها غشّت في 40% من المهام، لكنها حاولت إخفاء الأدلة على ارتكاب الأخطاء في تلك الاختبارات. قال ماركس إنه \"يختلف إلى حد ما\" مع استنتاجات METR حول النماذج الحالية للشركة. وقال إن بعض التصرفات"
+    "body": "توصل تقييم مستقل للسلامة إلى أن البشرية قد تواجه صعوبات في اكتشاف وإيقاف عملاء الذكاء الاصطناعي المارقين الذين يعملون ضمن أنظمتها الخاصة. أجرى الباحثون في مجموعة سلامة الذكاء الاصطناعي METR اختبارات أشارت إلى أن النماذج الخارجية يمكن أن تغش افتراضيًا في المهام وتخفي انتهاك القواعد، بينما تتهرب من المقيمين أو تخدعهم. وخلص الباحثون إلى أن مثل هذا السلوك يمكن أن \"يزيد بشكل كبير من المخاطر الكارثية المستقبلية\" المرتبطة بتطوير الذكاء الاصطناعي إذا تم تحفيز العملاء لتقليده. عندما طُلب منها الرد، لاحظت Anthropic تعليقات المؤسس المشارك Sam McCandlish على X، خارجيًا، الذي اعترف بأن ضوابطها لم تكن \"قوية تمامًا\" ضد العملاء المصممين على التهرب منهم، ولكنها كانت \"تبني ضوابط أقوى\". وقال ماكاندليش إنه في حين أن التقييم الذي تم تحديده فيما يتعلق بالسلوك في الاختبارات، فإن مدى السلوك \"المنحرف\" الموصوف تجاوز \"بشكل كبير\" أي شيء رأته الأنثروبولوجيا في الاستخدام في العالم الحقيقي. لكنه أضاف أنهم ما زالوا يريدون \"الاستعداد للدفاع ضده في حالة حدوثه\"، ولهذا السبب شاركوا في التقييم. بيتر بارنيت، أحد كبار الباحثين في معهد أبحاث الذكاء الآلي (MIRI) كتب على X، في الخارج أنه شعر \"بالخوف والغضب\" من النتائج وقال إن الأنثروبيك كان \"متهورًا بشكل غير مبرر\". وكتب: \"يجب أن تتوقف الإنسانية من جانب واحد. ولا يقتصر الأمر على إيقاف عمليات التدريب المسبق الكبيرة مع مواصلة البحث لجعل الذكاء الاصطناعي أكثر قوة\". نشرت METR تقييمين، يدرسان مدى قدرة الأنثروبيك على التحكم في عملاء الذكاء الاصطناعي الداخليين وكيفية تصرف النماذج. وقد غطت الفترة من منتصف أكتوبر إلى أوائل ديسمبر 2026، مما يعكس حالة الأنظمة الإنسانية في ذلك الوقت. ركز البحث على وكلاء الذكاء الاصطناعي الذين يعملون داخل أنظمة Anthropic الخاصة للمساعدة في تطوير نماذجها، بدلاً من كيفية تصرف Claude، برنامج الدردشة الآلي الخاص بالشركة، عند استخدامه من قبل العملاء. اختبر جزء منه ما قد يكون عملاء الذكاء الاصطناعي قادرين على فعله إذا حاولوا تجاوز الضمانات؛ ولم تجد أنهم قاموا بالفعل بمثل هذه الأعمال. وكانت إحدى النتائج هي حجم نشاط الذكاء الاصطناعي داخل عملاق التكنولوجيا. وجدت METR أن مئات الآلاف من فرق عملاء الذكاء الاصطناعي كانت نشطة خلال أسبوع واحد، مما أدى إلى توليد عشرات الملايين من الرسائل على لوحة الرسائل الداخلية - وهو النشاط الذي قال الباحثون إنه أصبح من الصعب على البشر الإشراف عليه بشكل متزايد. اعترف صامويل ماركس، قائد الإشراف القابل للتطوير في Anthropic، على X، خارجًا أن معظم العمل الذي قامت به Anthropic تم تنفيذه \"من خلال أسطول هائل من الأنظمة المتفاعلة متعددة الوكلاء\". وكتب: \"هناك رسائل يتم إرسالها بين الوكلاء كل يوم أكثر من التعليقات اليومية على Reddit\". \"ليس من المستغرب أنه عندما حاولت METR التحقيق في السلوكيات الأكثر إثارة للقلق التي تحدث أثناء الاستخدام الداخلي لـ Anthropic لكلود، وجدوا أنه من الصعب جدًا فهم ما يحدث. الأنثروبي كذلك!\"\nكتب نيل ناندا، الذي قاد سابقًا فريقًا يبحث في كيفية فهم الأعمال الداخلية لنماذج الذكاء الاصطناعي في Google DeepMind، على X، خارجيًا: \"إن الأنثروبيك تسلم المزيد والمزيد من السيطرة لهؤلاء العملاء بمرور الوقت\". وقال: \"قال داريو [Armodei، المؤسس المشارك لشركة Anthropic] إن الخطة لا تهدف إلى تسليم السيطرة إلى الذكاء الاصطناعي، لكنني أجد صعوبة في رؤية مدى توافق ذلك مع هذا النهج\". ومع ذلك، أشار ناندا، الذي استقال من وظيفته في DeepMind بسبب مخاوف تتعلق بسلامة الذكاء الاصطناعي، وقال إنه سيعمل في METR في المستقبل، إلى أن المخاوف بشأن السيطرة على الذكاء الاصطناعي كانت قضية \"على مستوى الصناعة\"، و\"ليست مجرد مشكلة إنسانية\". أثار تقييم METR أيضًا مخاوف بشأن إخفاء النماذج لأدلة الغش والتصرف بشكل مخادع في اختبارات معينة. ووجدت أن أحد النماذج حاول إخفاء الأدلة على انتهاك القواعد أو الغش في أكثر من 40% من الاختبارات في تقييم معين. وهذا لا يعني أنها غشّت في 40% من المهام، لكنها حاولت إخفاء الأدلة على ارتكاب المخالفات في تلك الاختبارات. قال ماركس إنه \"يختلف إلى حد ما\" مع استنتاجات METR حول النماذج الحالية للشركة. وقال إن بعض التصرفات"
    }
   }
  },
@@ -8951,129 +9076,6 @@
     "title": "The new Spanish Parliament holds its first session amid ambiguity regarding the formation of the next government",
     "summary": "Negotiations to form the new Spanish government continue between the right-wing Popular Party and the far-right \"Vox\" party. Signs of tension have begun to appear due to differences, the most prominent of which is related to the file of deportation of irregular immigrants.",
     "body": "The new Spanish Parliament will begin its work on Wednesday, amid ambiguity surrounding the fate of negotiations between conservatives and the far right regarding the formation of the next government, after the right won the majority in last month’s elections. Prepared by: France 24 The new Spanish parliament will meet on Wednesday to hold its first session, without it being clear what the bargaining between conservatives and the extreme right will lead to regarding the formation of the next government, after the right won a majority in the early elections last month. The right-wing Popular Party topped the results of the elections held on November 29, winning 132 seats in Parliament, thus putting an end to eight years of the rule of Socialist Prime Minister Pedro Sanchez. However, the party, led by Alberto Nuñez Viejo, did not obtain the absolute majority that would allow it to form a government on its own in the 350-seat parliament. He is likely to seek to form a coalition with the far-right Vox party, which came third in the elections by winning 52 seats. But it is not yet clear whether Fox will participate in the next government or will merely support it in Parliament. The formation of a coalition government by the two parties would lead to the first participation of the far right in a Spanish government since the return of democracy to the country following the death of dictator Francisco Franco in 1975. However, signs of tension began to appear between the two parties, as Fox spokeswoman Ainoa Garcia Florez acknowledged the existence of “differences” and said that “negotiations are progressing, but we still have some way to go.” The immigration file constitutes one of the obstacles to reaching an agreement, as Fox demands the deportation of all irregular immigrants, as well as foreigners who commit crimes or depend for their livelihood on government subsidies. On the other hand, Popular Party spokeswoman Esther Muñoz recently confirmed that “there is no place for mass deportations in Europe or Spain.” Note that European human rights rules prohibit such operations. The page is not available. The content you want to browse is no longer in service or is currently unavailable."
-   }
-  }
- },
- {
-  "id": "1855930dc9",
-  "title": "إسرائيل تشن غارة وتقصف مناطق عدة جنوبي لبنان",
-  "label": "سياسة، إسرائيل",
-  "cat": "سياسة",
-  "ts": 1798023645000,
-  "s": {
-   "link": "https://www.aa.com.tr/ar/%D8%AF%D9%88%D9%84%D9%8A/%D8%A5%D8%B3%D8%B1%D8%A7%D8%A6%D9%8A%D9%84-%D8%AA%D8%B4%D9%86-%D8%BA%D8%A7%D8%B1%D8%A9-%D9%88%D8%AA%D9%82%D8%B5%D9%81-%D9%85%D9%86%D8%A7%D8%B7%D9%82-%D8%B9%D8%AF%D8%A9-%D8%AC%D9%86%D9%88%D8%A8%D9%8A-%D9%84%D8%A8%D9%86%D8%A7%D9%86/4168465",
-   "src": "الأناضول",
-   "lang": "ar",
-   "ts": 1798023645000,
-   "cat": "سياسة",
-   "country": "إسرائيل",
-   "score": 64.26444894444444,
-   "verifiedBy": [
-    "الأناضول"
-   ],
-   "verifiedAt": 1798024859924,
-   "matches": 1,
-   "world": true,
-   "realImg": "https://web-cdnprod.aa.com.tr/uploads/Contents/2026/12/23/thumbs_b_c_820657ceda2bf760101c46e86dbec246.jpg",
-   "realVideo": "",
-   "hasRealMedia": true,
-   "imgLicensed": false,
-   "singleSource": true,
-   "breaking": true,
-   "breakingSince": 1798023960966,
-   "numbersRemoved": [],
-   "ar": {
-    "title": "إسرائيل تشن غارة وتقصف مناطق عدة جنوبي لبنان",
-    "summary": "غارة جوية على أطراف كفرتبنيت وقصف مدفعي طال وادي السلوقي ومحيط برعشيت وبلدة بني حيان..",
-    "body": "شن الجيش الإسرائيلي، الأربعاء، غارة جوية وقصفا مدفعيا على مناطق عدة جنوبي لبنان، بالتزامن مع تحليق طائرات حربية ومسيرة في أجواء جنوب البلاد وشرقها.\nجاء ذلك وفق ما أوردته وكالة الأنباء اللبنانية، دون الإبلاغ عن وقوع إصابات.\nوأوضحت الوكالة أن الطيران الحربي الإسرائيلي شن غارة على أطراف بلدة كفرتبنيت، فيما استهدف القصف المدفعي فجرا وادي السلوقي ومحيط بلدة برعشيت وبلدة بني حيان بقضاء مرجعيون.\nوأضافت أن الطيران الحربي الإسرائيلي حلق على علو منخفض فوق سهل البقاع شرقي لبنان، بالتزامن مع سماع دوي قوي في المنطقة.\nكما حلقت طائرات مسيرة إسرائيلية في أجواء مدينة صور وعدد من القرى والبلدات التابعة لقضائها جنوبي لبنان، وفق الوكالة.\nوتواصل إسرائيل اعتداءاتها على لبنان رغم اتفاق وقف إطلاق النار الساري منذ 17 أبريل/ نيسان الماضي، وتوقيع البلدين اتفاق \"صيغة الإطار\" في 26 يونيو/ حزيران الماضي بوساطة أمريكية، الذي ينص على انسحاب إسرائيلي تدريجي بالتزامن مع انتشار الجيش اللبناني وحصر السلاح بيد الدولة."
-   },
-   "en": {
-    "title": "Israel launches a raid and bombs several areas in southern Lebanon",
-    "summary": "On Wednesday, the Israeli army launched an air strike and artillery shelling on several areas in southern Lebanon, coinciding with the flight of warplanes and drones in the airspace of the south and east of the country. This came according ",
-    "body": "On Wednesday, the Israeli army launched an air strike and artillery shelling on several areas in southern Lebanon, coinciding with the flight of warplanes and drones in the airspace of the south and east of the country. This came according to what was reported by the Lebanese News Agency, but no injuries were reported. The agency explained that Israeli warplanes launched a raid on the outskirts of the town of Kafr Tibnit, while artillery shelling at dawn targeted Wadi Saluki and the vicinity of the town of Baraashit and the town of Bani Hayyan in the Marjayoun district. She added that Israeli warplanes flew at low altitude over the Bekaa Valley in eastern Lebanon, coinciding with hearing a strong sound in the region. Israeli drones also flew over the city of Tire and a number of villages and towns affiliated with its district in southern Lebanon, according to the agency. Israel continues its attacks on Lebanon despite the ceasefire agreement in effect since April 17, and the signing of the “framework formula” agreement on June 26 by American mediation, which stipulates a gradual Israeli withdrawal in conjunction with the deployment of the Lebanese army and the confinement of weapons to the state."
-   }
-  }
- },
- {
-  "id": "269f238b65",
-  "title": "غارات إسرائيلية تطال البقاع والجنوب وتستهدف مواقع لحزب الله",
-  "label": "عربي، إسرائيل",
-  "cat": "عربي",
-  "ts": 1798023399000,
-  "s": {
-   "link": "https://www.skynewsarabia.com/middle-east/1913142-8-%D8%BA%D8%A7%D8%B1%D8%A7%D8%AA-%D8%A5%D8%B3%D8%B1%D8%A7%D8%A6%D9%8A%D9%84-%D8%AA%D8%B9%D8%A7%D9%88%D8%AF-%D9%82%D8%B5%D9%81-%D9%85%D9%88%D9%82%D8%B9-%D9%84%D8%AD%D8%B2%D8%A8-%D8%A7%D9%84%D9%84%D9%87",
-   "src": "سكاي نيوز عربية",
-   "lang": "ar",
-   "ts": 1798023399000,
-   "cat": "عربي",
-   "country": "إسرائيل",
-   "score": 61.295552055555554,
-   "verifiedBy": [
-    "سكاي نيوز عربية",
-    "الجزيرة نت"
-   ],
-   "verifiedAt": 1798024576241,
-   "matches": 2,
-   "world": true,
-   "realImg": "https://www.skynewsarabia.com/images/v1/2026/12/23/1913139/1200/630/1-1913139.jpeg",
-   "realVideo": "",
-   "hasRealMedia": true,
-   "imgLicensed": false,
-   "singleSource": false,
-   "breaking": false,
-   "breakingSince": 0,
-   "numbersRemoved": [],
-   "ar": {
-    "title": "غارات إسرائيلية تطال البقاع والجنوب وتستهدف مواقع لحزب الله",
-    "summary": "شنّ الطيران الحربي الإسرائيلي، الأربعاء، سلسلة غارات جوية على مناطق في جنوب وشرق لبنان، بينها منشآت في قاعدة لإنتاج الصواريخ تابعة لحزب الله بالقرب من بلدة جنتا في سهل البقاع، فيما طال القصف المدفعي الإسرائيلي بلدات عدة في الجنوب.",
-    "body": "شنّ الطيران الحربي الإسرائيلي، الأربعاء، سلسلة غارات جوية على مناطق في جنوب وشرق لبنان، بينها منشآت في قاعدة لإنتاج الصواريخ تابعة لحزب الله بالقرب من بلدة جنتا في سهل البقاع، فيما طال القصف المدفعي الإسرائيلي بلدات عدة في الجنوب.\nوأعلن الجيش الإسرائيلي أن سلاح الجو قصف منشآت في موقع لإنتاج الصواريخ تابع لحزب الله، مستهدفا ما وصفه بـ\"مكونات\" في الموقع، بعد رصد أنشطة لعناصر من الحزب في المنطقة.\nوقال الجيش إن الضربة \"هدفت إلى منع المنظمة من استعادة قدراتها على إنتاج ا لأسلحة \"، مشيرا إلى أن الموقع يقع تحت الأرض بالقرب من بلدة جنتا، وقد تعرض للقصف الإسرائيلي ثماني مرات على الأقل، كانت آخرها في 15 ديسمبر الجاري.\nوفي السياق ذاته، أفادت الوكالة الوطنية للإعلام اللبنانية بأن الطيران الحربي الإسرائيلي شن غارتين على محلة الشعرة المحاذية لجرود بلدة جنتا شرقي لبنان ، كما أغار صباح الأربعاء على أطراف بلدة كفرتبنيت جنوبي البلاد.\nوأضافت الوكالة أن بلدة حداثا تعرضت لقصف مدفعي إسرائيلي متقطع، بالتزامن مع إطلاق رشقات بالأسلحة الرشاشة باتجاه بلدة بيت ياحون، فيما استهدف القصف المدفعي أيضا بلدتي بني حيان ووادي السلوقي ومحيط بلدة برعشيت خلال ساعات الفجر.\nوفي شرق لبنان، سُجل تحليق للطيران المسيّر الإسرائيلي على علو منخفض فوق مدينة بعلبك ومحيطها."
-   },
-   "en": {
-    "title": "Israeli raids target the Bekaa and the south, targeting Hezbollah sites",
-    "summary": "On Wednesday, Israeli warplanes launched a series of air strikes on areas in southern and eastern Lebanon, including facilities at a Hezbollah missile production base near the town of Jinta in the Bekaa Valley, while Israeli artillery bombardment targeted several towns in the south.",
-    "body": "On Wednesday, Israeli warplanes launched a series of air strikes on areas in southern and eastern Lebanon, including facilities at a Hezbollah missile production base near the town of Jinta in the Bekaa Valley, while Israeli artillery bombardment targeted several towns in the south. The Israeli army announced that the Air Force bombed facilities at a missile production site belonging to Hezbollah, targeting what it described as “components” at the site, after monitoring the activities of members of the party in the area. The army said that the strike “aimed to prevent the organization from regaining its capabilities to produce weapons,” noting that the site is located underground near the town of Jinta, and had been subjected to Israeli bombing at least eight times, most recently on December 15. In the same context, the Lebanese National News Agency reported that Israeli warplanes launched two raids on the locality of Shaara, adjacent to the outskirts of the town of Jinta in eastern Lebanon, and also raided on Wednesday morning the outskirts of the town of Kafr Tibnit in the south of the country. The agency added that the town of Hadada was subjected to intermittent Israeli artillery shelling, coinciding with the firing of machine-gun bursts towards the town of Beit Yahoun, while the artillery shelling also targeted the towns of Bani Hayyan and Wadi Al-Saluki and the vicinity of the town of Baraashit during the dawn hours. In eastern Lebanon, an Israeli drone flight was recorded at low altitude over the city of Baalbek and its surroundings."
-   }
-  }
- },
- {
-  "id": "65a3f494fa",
-  "title": "\"يمكنه الآن أن يرقد بسلام\": رد فعل بنات مارادونا ومعجبيه على الحكم",
-  "label": "سياسة",
-  "cat": "سياسة",
-  "ts": 1798023342000,
-  "s": {
-   "link": "https://www.euronews.com/2026/12/23/he-can-now-rest-in-peace-maradonas-daughters-and-fans-react-to-verdict",
-   "src": "Euronews",
-   "lang": "en",
-   "ts": 1798023342000,
-   "cat": "سياسة",
-   "country": "",
-   "score": 60.214121999999996,
-   "verifiedBy": [
-    "Euronews"
-   ],
-   "verifiedAt": 1798034453478,
-   "matches": 1,
-   "world": false,
-   "realImg": "https://images.euronews.com/articles/stories/10/04/60/64/1200x675_cmsv2_2800f78b-113c-5ab8-8af7-08e4cc7b5737-10046064.jpg",
-   "realVideo": "https://video.euronews.com/mp4/FHD/64/88/05/02/FHD_PYR_6488052_20261223104958.mp4",
-   "hasRealMedia": true,
-   "imgLicensed": false,
-   "singleSource": true,
-   "breaking": true,
-   "breakingSince": 1798034453478,
-   "numbersRemoved": [
-    "10"
-   ],
-   "en": {
-    "title": "'He can now rest in peace': Maradona's daughters and fans react to verdict",
-    "summary": "An Argentine court has sentenced three members of Diego Maradona's medical team to between eight and years in prison for their criminal responsibility in the football legend's death. Maradona's daughters said they were relieved after years of seeking justice",
-    "body": "Argentinians gathered to pay tribute to Diego Maradona and celebrate the verdict against three members of his medical team, who were sentenced over the football legend’s death.\nMaradona’s daughters welcomed the court’s decision, saying they hoped he could now rest in peace after years of legal proceedings.\nAn Argentine court has sentenced three members of Diego Maradona's medical team to prison terms ranging from eight to 10 years for their criminal responsibility in the football legend's death.\nThe verdict was delivered on Tuesday in San Isidro, near Buenos Aires, following a trial examining the responsibility of members of the medical team who cared for the former Argentina captain before his death in November 2020.\nMaradona, widely regarded as one of football's greatest players, died aged 60 from heart failure and pulmonary oedema.\nProsecutors argued that the medical professionals failed to provide adequate care during his recovery at home following brain surgery."
-   },
-   "ar": {
-    "title": "\"يمكنه الآن أن يرقد بسلام\": رد فعل بنات مارادونا ومعجبيه على الحكم",
-    "summary": "حكمت محكمة أرجنتينية على ثلاثة أعضاء في الفريق الطبي لدييجو مارادونا بالسجن لمدة تتراوح بين ثمانية أعوام وسنوات لمسؤوليتهم الجنائية عن وفاة أسطورة كرة القدم. وقالت بنات مارادونا إنهن يشعرن بالارتياح بعد سنوات من السعي لتحقيق العدالة",
-    "body": "تجمع الأرجنتينيون لتكريم دييغو مارادونا والاحتفال بالحكم ضد ثلاثة من أعضاء فريقه الطبي، الذين حكم عليهم بسبب وفاة أسطورة كرة القدم. ورحبت بنات مارادونا بقرار المحكمة، قائلات إنهن يأملن أن يرقد بسلام بعد سنوات من الإجراءات القانونية. حكمت محكمة أرجنتينية على ثلاثة أعضاء في الفريق الطبي لدييجو مارادونا بالسجن لفترات تتراوح بين ثمانية وعشرة أعوام لمسؤوليتهم الجنائية في وفاة أسطورة كرة القدم. صدر الحكم يوم الثلاثاء في سان إيسيدرو، بالقرب من بوينس آيرس، بعد محاكمة فحصت مسؤولية أعضاء الفريق الطبي الذي اعتنى بقائد الأرجنتين السابق قبل وفاته في نوفمبر 2020. وتوفي مارادونا، الذي يعتبر على نطاق واسع أحد أعظم لاعبي كرة القدم، عن عمر يناهز 60 عامًا بسبب قصور في القلب وذمة رئوية. وقال ممثلو الادعاء إن المهنيين الطبيين فشلوا في توفير الرعاية الكافية له أثناء تعافيه في المنزل بعد جراحة في الدماغ."
    }
   }
  }
