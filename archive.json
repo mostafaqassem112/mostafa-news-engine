@@ -12,14 +12,14 @@
    "ts": 1798024231000,
    "cat": "رياضة",
    "country": "",
-   "score": 43.98729622222222,
+   "score": 43.8039965,
    "verifiedBy": [
     "الشرق الأوسط"
    ],
-   "verifiedAt": 1798024260099,
+   "verifiedAt": 1798024576244,
    "matches": 1,
    "world": false,
-   "realImg": "https://aawsat.com/s3/files/styles/1200x600/public/2026-12/1922217.jpeg.webp",
+   "realImg": "https://static.srpcdigital.com/styles/1200x600/public/2026-12/1922217.jpeg.webp?VersionId=EYrmNrdJpVeq3O4AEYTNVcmTnZGa8E5Y",
    "realVideo": "",
    "hasRealMedia": true,
    "imgLicensed": false,
@@ -52,12 +52,12 @@
    "ts": 1798023947000,
    "cat": "رياضة",
    "country": "",
-   "score": 43.81374066666667,
+   "score": 43.630440944444445,
    "verifiedBy": [
     "القدس العربي دولي",
     "الشرق الأوسط"
    ],
-   "verifiedAt": 1798024260099,
+   "verifiedAt": 1798024576244,
    "matches": 2,
    "world": false,
    "realImg": "https://cdn.alquds.com/uploads/7a78a5bd1859866bc314e5713ca89d6b.jpg",
@@ -93,11 +93,11 @@
    "ts": 1798023933000,
    "cat": "سياسة",
    "country": "إسرائيل",
-   "score": 64.80518511111111,
+   "score": 64.6218853888889,
    "verifiedBy": [
     "الأناضول"
    ],
-   "verifiedAt": 1798024260097,
+   "verifiedAt": 1798024576240,
    "matches": 1,
    "world": true,
    "realImg": "https://web-cdnprod.aa.com.tr/uploads/Contents/2026/12/23/thumbs_b_c_914b8af4b6438f97083197b1f701537b.jpg",
@@ -133,11 +133,11 @@
    "ts": 1798023772000,
    "cat": "اقتصاد",
    "country": "",
-   "score": 64.70679622222222,
+   "score": 64.5234965,
    "verifiedBy": [
     "الأناضول"
    ],
-   "verifiedAt": 1798024260097,
+   "verifiedAt": 1798024576240,
    "matches": 1,
    "world": false,
    "realImg": "https://web-cdnprod.aa.com.tr/uploads/Contents/2026/12/23/thumbs_b_c_13d2b304c1d78caf0144ec9689d5716b.jpg",
@@ -178,11 +178,11 @@
    "ts": 1798023729000,
    "cat": "سياسة",
    "country": "",
-   "score": 65.68051844444444,
+   "score": 65.49721872222221,
    "verifiedBy": [
     "فرانس 24 عربي"
    ],
-   "verifiedAt": 1798024260097,
+   "verifiedAt": 1798024576240,
    "matches": 1,
    "world": false,
    "realImg": "https://s.france24.com/media/display/e21fc390-ae6f-11e9-a391-005056a98db9/w:1280/p:16x9/parlamento_espaol_0.jpg",
@@ -218,11 +218,11 @@
    "ts": 1798023664000,
    "cat": "عالمي",
    "country": "",
-   "score": 62.64079622222222,
+   "score": 62.4574965,
    "verifiedBy": [
     "NYT World"
    ],
-   "verifiedAt": 1798024260097,
+   "verifiedAt": 1798024576241,
    "matches": 1,
    "world": false,
    "realImg": "",
@@ -260,11 +260,11 @@
    "ts": 1798023645000,
    "cat": "سياسة",
    "country": "إسرائيل",
-   "score": 64.62918511111111,
+   "score": 64.44588538888888,
    "verifiedBy": [
     "الأناضول"
    ],
-   "verifiedAt": 1798024260097,
+   "verifiedAt": 1798024576240,
    "matches": 1,
    "world": true,
    "realImg": "https://web-cdnprod.aa.com.tr/uploads/Contents/2026/12/23/thumbs_b_c_820657ceda2bf760101c46e86dbec246.jpg",
@@ -300,15 +300,15 @@
    "ts": 1798023543000,
    "cat": "سياسة",
    "country": "أمريكا",
-   "score": 69.74926049999999,
+   "score": 69.38355205555555,
    "verifiedBy": [
     "BBC World",
+    "Euronews",
     "France 24 English",
-    "Al Jazeera English",
-    "Euronews"
+    "Al Jazeera English"
    ],
-   "verifiedAt": 1798023960966,
-   "matches": 5,
+   "verifiedAt": 1798024576240,
+   "matches": 7,
    "world": true,
    "realImg": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/8bb3/live/841edd70-fe9a-11f1-b462-6bbda1ac84cb.jpg",
    "realVideo": "",
@@ -343,12 +343,12 @@
    "ts": 1798023399000,
    "cat": "عربي",
    "country": "إسرائيل",
-   "score": 61.6612605,
+   "score": 61.295552055555554,
    "verifiedBy": [
     "سكاي نيوز عربية",
     "الجزيرة نت"
    ],
-   "verifiedAt": 1798023960967,
+   "verifiedAt": 1798024576241,
    "matches": 2,
    "world": true,
    "realImg": "https://www.skynewsarabia.com/images/v1/2026/12/23/1913139/1200/630/1-1913139.jpeg",
@@ -384,11 +384,11 @@
    "ts": 1798023342000,
    "cat": "سياسة",
    "country": "",
-   "score": 66.44401844444445,
+   "score": 66.26071872222222,
    "verifiedBy": [
     "Euronews"
    ],
-   "verifiedAt": 1798024260097,
+   "verifiedAt": 1798024576240,
    "matches": 1,
    "world": false,
    "realImg": "https://images.euronews.com/articles/stories/10/04/60/64/1200x675_cmsv2_2800f78b-113c-5ab8-8af7-08e4cc7b5737-10046064.jpg",
@@ -426,12 +426,12 @@
    "ts": 1798023294000,
    "cat": "عالمي",
    "country": "",
-   "score": 63.41468511111111,
+   "score": 63.23138538888889,
    "verifiedBy": [
     "BBC World",
     "Euronews"
    ],
-   "verifiedAt": 1798024260097,
+   "verifiedAt": 1798024576241,
    "matches": 3,
    "world": false,
    "realImg": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/bb18/live/1f293ae0-fe5f-11f1-87cb-bf3be5f69e8b.jpg",
@@ -469,11 +469,11 @@
    "ts": 1798023036000,
    "cat": "اقتصاد",
    "country": "أمريكا",
-   "score": 66.25701844444444,
+   "score": 66.07371872222222,
    "verifiedBy": [
     "Euronews"
    ],
-   "verifiedAt": 1798024260097,
+   "verifiedAt": 1798024576240,
    "matches": 1,
    "world": true,
    "realImg": "https://images.euronews.com/articles/stories/10/04/61/24/1200x675_cmsv2_40038099-9e9a-5b9e-a09d-93ca7941f085-10046124.jpg",
@@ -551,11 +551,11 @@
    "ts": 1798023000000,
    "cat": "سياسة",
    "country": "إسرائيل",
-   "score": 68.23501844444445,
+   "score": 68.05171872222222,
    "verifiedBy": [
     "NYT World"
    ],
-   "verifiedAt": 1798024260096,
+   "verifiedAt": 1798024576240,
    "matches": 1,
    "world": true,
    "realImg": "",
@@ -632,13 +632,13 @@
    "ts": 1798022913000,
    "cat": "سياسة",
    "country": "لبنان",
-   "score": 66.18185177777778,
+   "score": 65.99855205555556,
    "verifiedBy": [
     "Euronews",
     "Al Jazeera English",
     "DW English"
    ],
-   "verifiedAt": 1798024260097,
+   "verifiedAt": 1798024576240,
    "matches": 3,
    "world": true,
    "realImg": "https://images.euronews.com/articles/stories/10/04/61/27/1200x675_cmsv2_795eb799-1a10-57bc-bf50-d0b4f4fa9a17-10046127.jpg",
@@ -674,11 +674,11 @@
    "ts": 1798022388000,
    "cat": "رياضة",
    "country": "",
-   "score": 43.04342716666667,
+   "score": 42.677718722222224,
    "verifiedBy": [
     "الشرق الأوسط"
    ],
-   "verifiedAt": 1798023960969,
+   "verifiedAt": 1798024576244,
    "matches": 1,
    "world": false,
    "realImg": "https://static.srpcdigital.com/styles/1200x600/public/2026-12/1922166.jpeg.webp?VersionId=lHvkNn9_XBlwGFYSodLwTWNqe1Uj1__z",
@@ -687,7 +687,7 @@
    "imgLicensed": false,
    "singleSource": true,
    "breaking": true,
-   "breakingSince": 1798022467382,
+   "breakingSince": 1798024576244,
    "numbersRemoved": [],
    "ar": {
     "title": "غاتوزو بعد «السوبر»: سأحصل على التقدير الذي أستحقه",
@@ -714,11 +714,11 @@
    "ts": 1798022356000,
    "cat": "تكنولوجيا",
    "country": "",
-   "score": 58.84146288888889,
+   "score": 58.65816316666667,
    "verifiedBy": [
     "الشرق الأوسط"
    ],
-   "verifiedAt": 1798024260098,
+   "verifiedAt": 1798024576242,
    "matches": 1,
    "world": false,
    "realImg": "https://static.srpcdigital.com/styles/1200x600/public/2026-12/1922141.jpeg.webp?VersionId=KV_EAefnJIhvC6kNaHyW1vJ4pRBByZzb",
@@ -756,12 +756,12 @@
    "ts": 1798022172000,
    "cat": "سياسة",
    "country": "",
-   "score": 64.72901844444445,
+   "score": 64.54571872222222,
    "verifiedBy": [
     "عربي21",
     "سكاي نيوز عربية"
    ],
-   "verifiedAt": 1798024260097,
+   "verifiedAt": 1798024576240,
    "matches": 4,
    "world": false,
    "realImg": "",
@@ -797,12 +797,12 @@
    "ts": 1798021793000,
    "cat": "سياسة",
    "country": "",
-   "score": 84.49740733333334,
+   "score": 84.31410761111111,
    "verifiedBy": [
     "Egyptian Gazette",
     "BBC World"
    ],
-   "verifiedAt": 1798024260096,
+   "verifiedAt": 1798024576239,
    "matches": 2,
    "world": false,
    "realImg": "https://egyptian-gazette.com/wp-content/uploads/2026/12/Ebola.webp",
@@ -841,11 +841,11 @@
    "ts": 1798021665000,
    "cat": "سياسة",
    "country": "باكستان",
-   "score": 68.41918511111112,
+   "score": 68.23588538888889,
    "verifiedBy": [
     "Al Jazeera English"
    ],
-   "verifiedAt": 1798024260096,
+   "verifiedAt": 1798024576240,
    "matches": 1,
    "world": true,
    "realImg": "https://www.aljazeera.com/wp-content/uploads/2026/12/WIDE-THUMB-AFG-2312-1798021591.png?resize=1920%2C1080&amp;quality=80",
@@ -883,12 +883,12 @@
    "ts": 1798021656000,
    "cat": "سياسة",
    "country": "",
-   "score": 67.4136851111111,
+   "score": 67.23038538888889,
    "verifiedBy": [
     "NYT World",
     "France 24 English"
    ],
-   "verifiedAt": 1798024260096,
+   "verifiedAt": 1798024576240,
    "matches": 2,
    "world": false,
    "realImg": "",
@@ -924,12 +924,12 @@
    "ts": 1798021642000,
    "cat": "اقتصاد",
    "country": "الصين",
-   "score": 66.40512955555556,
+   "score": 66.22182983333333,
    "verifiedBy": [
     "سكاي نيوز عربية",
     "الشرق الأوسط"
    ],
-   "verifiedAt": 1798024260097,
+   "verifiedAt": 1798024576240,
    "matches": 2,
    "world": true,
    "realImg": "https://www.skynewsarabia.com/images/v1/2025/03/31/1787023/1200/630/1-1787023.png",
@@ -1050,11 +1050,11 @@
    "ts": 1798021163000,
    "cat": "عربي",
    "country": "لبنان",
-   "score": 78.11240733333332,
+   "score": 77.9291076111111,
    "verifiedBy": [
     "سكاي نيوز عربية"
    ],
-   "verifiedAt": 1798024260096,
+   "verifiedAt": 1798024576239,
    "matches": 1,
    "world": true,
    "realImg": "https://www.skynewsarabia.com/images/v1/2026/12/23/1913128/1200/630/1-1913128.jpeg",
@@ -1090,12 +1090,12 @@
    "ts": 1798021069000,
    "cat": "سياسة",
    "country": "",
-   "score": 64.23737161111112,
+   "score": 63.871663166666664,
    "verifiedBy": [
     "القدس العربي دولي",
     "الجزيرة نت"
    ],
-   "verifiedAt": 1798023960967,
+   "verifiedAt": 1798024576241,
    "matches": 3,
    "world": false,
    "realImg": "https://cdn.alquds.com/uploads/ab16ac680dc96f941238da93c0a3f100.jpg",
@@ -1131,12 +1131,12 @@
    "ts": 1798021066000,
    "cat": "اقتصاد",
    "country": "",
-   "score": 64.05312955555556,
+   "score": 63.869829833333334,
    "verifiedBy": [
     "القدس العربي دولي",
     "الشرق الأوسط"
    ],
-   "verifiedAt": 1798024260097,
+   "verifiedAt": 1798024576241,
    "matches": 2,
    "world": false,
    "realImg": "https://cdn.alquds.com/uploads/dcc962ec61f9f6c473bb9510e4dc029c.jpg",
@@ -1172,12 +1172,12 @@
    "ts": 1798021008000,
    "cat": "سياسة",
    "country": "",
-   "score": 64.20009383333334,
+   "score": 63.83438538888889,
    "verifiedBy": [
     "القدس العربي دولي",
     "CNN عربي"
    ],
-   "verifiedAt": 1798023960967,
+   "verifiedAt": 1798024576241,
    "matches": 3,
    "world": false,
    "realImg": "https://cdn.alquds.com/uploads/f2defe567efb8ce4bfa6d5c558b737ef.jpg",
@@ -1500,11 +1500,11 @@
    "ts": 1798020608000,
    "cat": "عربي",
    "country": "السعودية",
-   "score": 75.77324066666667,
+   "score": 75.58994094444444,
    "verifiedBy": [
     "الشرق الأوسط"
    ],
-   "verifiedAt": 1798024260096,
+   "verifiedAt": 1798024576239,
    "matches": 1,
    "world": true,
    "realImg": "https://static.srpcdigital.com/styles/1200x600/public/2026-12/1922177.jpeg.webp?VersionId=Uouf8fpYyDQWCgyajFudDxHAZVzubcui",
@@ -1583,12 +1583,12 @@
    "ts": 1798020585000,
    "cat": "صحة",
    "country": "إسرائيل",
-   "score": 77.75918511111111,
+   "score": 77.57588538888889,
    "verifiedBy": [
     "Egyptian Gazette",
     "Al Jazeera English"
    ],
-   "verifiedAt": 1798024260096,
+   "verifiedAt": 1798024576239,
    "matches": 2,
    "world": true,
    "realImg": "https://egyptian-gazette.com/wp-content/uploads/2026/12/Gaza11.webp",
@@ -1608,14 +1608,14 @@
    },
    "ar": {
     "title": "غارات إسرائيلية تقتل 3 فلسطينيين في غزة",
-    "summary": "استشهد ثلاثة فلسطينيين، اليوم الأربعاء، في غارات إسرائيلية على وسط قطاع غزة، بحسب ما أفاد مسؤولو الصحة الفلسطينيون. واستهدفت الغارات مخيمي المغازي والنصيرات للاجئين وبلدة الزوايدة. وتم نقل الجثث إلى مستشفى الأقصى ومستشفى العودة. وقال الجيش الإسرائيلي إنه يدرس هذه التقارير. على الأقل 1, الفلسطينيون لديهم [",
+    "summary": "استشهد ثلاثة فلسطينيين، اليوم الأربعاء، في غارات إسرائيلية على وسط قطاع غزة، بحسب ما أفاد مسؤولو الصحة الفلسطينيون. واستهدفت الغارات مخيمي المغازي والنصيرات للاجئين وبلدة الزوايدة. وتم نقل الجثث إلى مستشفى الأقصى ومستشفى العودة. وقال الجيش الإسرائيلي إنه يدرس هذه التقارير. على الأقل 1, لدى الفلسطينيين [",
     "body": "استشهد ثلاثة فلسطينيين، اليوم الأربعاء، في غارات إسرائيلية على وسط قطاع غزة، بحسب ما أفاد مسؤولو الصحة الفلسطينيون. واستهدفت الغارات مخيمي المغازي والنصيرات للاجئين وبلدة الزوايدة. وتم نقل الجثث إلى مستشفى الأقصى ومستشفى العودة. قُتل ما لا يقل عن 1817 فلسطينيًا في غزة منذ التوصل إلى وقف إطلاق النار بين إسرائيل وحماس في أكتوبر 2025، وفقًا للأرقام الصادرة يوم الثلاثاء عن وزارة الصحة في القطاع. تعد صحيفة إيجيبشيان جازيت أقدم صحيفة يومية تصدر باللغة الإنجليزية في الشرق الأوسط. تم نشره لأول مرة في 26 يناير 1880 وهو جزء من دار التحرير للطباعة والنشر. حقوق الطبع والنشر © للجريدة المصرية - تحت إدارة إدارة التحول الرقمي."
    }
   }
  },
  {
   "id": "7efb00a7e3",
-  "title": "الولايات المتحدة تدعم إسرائيل بشأن حماس: النقاط الرئيسية من اجتماع ترامب وآيزنكوت",
+  "title": "الولايات المتحدة تدعم إسرائيل بشأن حماس: النقاط الرئيسية من اجتماع ترامب وأيزنكوت",
   "label": "سياسة، أمريكا",
   "cat": "سياسة",
   "ts": 1798020414000,
@@ -1626,31 +1626,30 @@
    "ts": 1798020414000,
    "cat": "سياسة",
    "country": "أمريكا",
-   "score": 67.65468511111112,
+   "score": 67.47138538888889,
    "verifiedBy": [
-    "Al Jazeera English",
-    "France 24 English"
+    "Al Jazeera English"
    ],
-   "verifiedAt": 1798024260096,
-   "matches": 2,
+   "verifiedAt": 1798024576240,
+   "matches": 1,
    "world": true,
    "realImg": "https://www.aljazeera.com/wp-content/uploads/2026/12/reuters_6b2b9ddc-1798020572.jpg?resize=1920%2C1440",
    "realVideo": "",
    "hasRealMedia": true,
    "imgLicensed": false,
-   "singleSource": false,
-   "breaking": false,
-   "breakingSince": 0,
+   "singleSource": true,
+   "breaking": true,
+   "breakingSince": 1798024576240,
    "numbersRemoved": [],
    "en": {
     "title": "US backs Israel on Hamas: Key takeaways from Trump-Eisenkot meeting",
-    "summary": "New Israeli Prime Minister Gadi Eisenkot travelled to Florida on Tuesday for his first bilateral summit with US President Donald Trump. Seeking to rebuild ties with Washington, Eisenkot faces the challenge of reversing a historic decline in American public support for Israel. High on the agenda was the war in Iran, launched jointly by the US and Israel in February. While the conflict has failed to topple the Iranian regime, it has triggered a global energy crisis and contributed to heavy Republican losses in the recent US midterm elections. Bryan Quinn has the details.",
+    "summary": "United States President Donald Trump has said that he would support Israeli military action against Hamas if the armed group refused to disarm, as he held his first face-to-face talks with new Israeli Prime Minister Gadi Eisenkot.",
     "body": "United States President Donald Trump has said that he would support Israeli military action against Hamas if the armed group refused to disarm, as he held his first face-to-face talks with new Israeli Prime Minister Gadi Eisenkot.\nDuring the talks , held at his Mar-a-Lago estate in Florida on Tuesday, Trump said that he has “no immediate plan” on the Iran war. Active hostilities have largely ended, but the two sides have been engaged in low-scale attacks, especially on ships and bases in the Gulf region. Diplomatic efforts have stalled since the June Memorandum of Understanding, which ended the war, has expired without a permanent peace deal.\nEisenkot, who took office on December 10, spoke only briefly alongside Trump in English, calling him “the best friend of Israel”, before briefing reporters in Hebrew.\nLater, the US president said that he expected Israel to return territory to Syria. Israel, under former Prime Minister Benjamin Netanyahu, has captured more Syrian territory following the fall of President Bashar al-Assad in December 2024. Israel already occupies the Syrian Golan Heights, an illegal occupation not recognised by the United Nations and the international community.\nBut what did the meeting really tell us? Here is what you need to know:\nTrump said the next step was up to Eisenkot, but that he would support Israel “going in and taking care of Hamas”.\nEisenkot was blunter. “Hamas will be dismantled”, he told reporters in Hebrew after the meeting, according to The Times of Israel, adding that he would first give Trump’s US-led “Board of Peace”, which oversees the Gaza plan, a chance to disarm the Palestinian group.\nBut the timeline is unclear. Eisenkot has spoken of 18 months, while his defence minister, Avigdor Lieberman, has given Hamas 90 days, The Times of Israel reported.\nNehru Jumhour, an expert on Israeli affairs, told Al Jazeera before the meeting that the government “will clearly not start” with military action, but would use diplomacy to legitimise a later offensive.\nEisenkot has previously shown a more cautious approach to Iran than his predecessor, Netanyahu, who told Fox News on Tuesday that the new government had “lost a very valuable window of opportunity” by not attacking Iran.\nIn a November call, Eisenkot told Trump he did not support Israel acting alone against Iran, Reuters reported, quoting three people briefed on the exchange.\nEisenkot is “an Israeli leader who will not be pushing America into war”, Dan Perry, a former Middle East editor at The Associated Press, told Al Jazeera.\nAfter the meeting, Eisenkot said his top priority was preventing Iran from developing a nuclear weapon and said he did not believe an “aerial campaign” could topple the current government.\nWhat Trump and Eisenkot said regarding Iran confirms Tehran’s assessment that the two leaders are pursuing a new strategy called “omnibalancing”, Ali Akbar Dareini, a Tehran-based political analyst, told Al Jazeera.\nThat is “focusing on internal vulnerabilities” of your enemy, which can include “provoking ethnic divisions” and “assassinations” rather than a large-scale military attack, he said.\nTrump appears to suggest that Israel should return Syrian territory, but Eisenkot was more guarded.\n“I believe that Israel will be granting that back”, Trump told reporters, without specifying which land he meant.\nIsrael has occupied the Golan Heights, which it captured in 1967, and seized additional territory amid the ongoing genocide in Gaza. It has since deployed forces on the Syrian side of the strategic heights of Mount Hermon and the UN-monitored buffer zone established under a 1974 disengagement agreement.\nAny land returned is “unlikely to be the Golan Heights”, Al Jazeera’s Alan Fisher reported from Washington.\nEisenkot said Israel had no territorial claims in ‌Syria, but he ruled out any troop withdrawal before satisfactory security arrangements were agreed.\nTrump asked about the antigovernment protests in Israel, which have seen racis"
    },
    "ar": {
-    "title": "الولايات المتحدة تدعم إسرائيل بشأن حماس: النقاط الرئيسية من اجتماع ترامب وآيزنكوت",
-    "summary": "توجه رئيس الوزراء الإسرائيلي الجديد غادي آيزنكوت إلى فلوريدا يوم الثلاثاء لعقد أول قمة ثنائية له مع الرئيس الأمريكي دونالد ترامب. وفي سعيه لإعادة بناء العلاقات مع واشنطن، يواجه آيزنكوت التحدي المتمثل في عكس التراجع التاريخي في الدعم الشعبي الأمريكي لإسرائيل. وكانت الحرب في إيران، التي شنتها الولايات المتحدة وإسرائيل بشكل مشترك في شهر فبراير/شباط الماضي، على رأس جدول الأعمال. بينما فشل الصراع في ذلك",
-    "body": "قال الرئيس الأمريكي دونالد ترامب إنه سيدعم العمل العسكري الإسرائيلي ضد حماس إذا رفضت الجماعة المسلحة نزع سلاحها، وذلك خلال أول محادثات مباشرة له مع رئيس الوزراء الإسرائيلي الجديد غادي آيزنكوت. وخلال المحادثات التي عقدت في منتجعه مارالاجو في فلوريدا يوم الثلاثاء، قال ترامب إنه ليس لديه \"خطة فورية\" بشأن حرب إيران. وانتهت الأعمال العدائية النشطة إلى حد كبير، لكن الجانبين انخرطا في هجمات محدودة النطاق، خاصة على السفن والقواعد في منطقة الخليج. وتعثرت الجهود الدبلوماسية منذ انتهاء صلاحية مذكرة التفاهم التي أنهت الحرب في يونيو/حزيران دون التوصل إلى اتفاق سلام دائم. وتحدث آيزنكوت، الذي تولى منصبه في 10 ديسمبر/كانون الأول، لفترة وجيزة فقط إلى جانب ترامب باللغة الإنجليزية، واصفا إياه بأنه “أفضل صديق لإسرائيل”، قبل أن يتحدث للصحفيين باللغة العبرية. وفي وقت لاحق، قال الرئيس الأمريكي إنه يتوقع أن تعيد إسرائيل الأراضي إلى سوريا. واستولت إسرائيل، في عهد رئيس الوزراء السابق بنيامين نتنياهو، على المزيد من الأراضي السورية بعد سقوط الرئيس بشار الأسد في ديسمبر/كانون الأول 2024. وتحتل إسرائيل بالفعل مرتفعات الجولان السورية، وهو احتلال غير قانوني لم تعترف به الأمم المتحدة والمجتمع الدولي. لكن ماذا أخبرنا الاجتماع حقًا؟ إليك ما تحتاج إلى معرفته:\nوقال ترامب إن الخطوة التالية تعود إلى آيزنكوت، لكنه سيدعم إسرائيل “في الدخول والاعتناء بحماس”. وكان آيزنكوت أكثر وضوحا. وقال للصحفيين باللغة العبرية بعد الاجتماع: “سيتم تفكيك حماس”، مضيفًا أنه سيعطي أولاً “مجلس السلام” الذي تقوده الولايات المتحدة، والذي يشرف على خطة غزة، فرصة لنزع سلاح الجماعة الفلسطينية. لكن الجدول الزمني غير واضح. وتحدث آيزنكوت عن 18 شهرا، في حين منح وزير دفاعه، أفيغدور ليبرمان، حماس 90 يوما، حسبما ذكرت صحيفة تايمز أوف إسرائيل. وقال نهرو جمهور، الخبير في الشؤون الإسرائيلية، لقناة الجزيرة قبل الاجتماع إن الحكومة “لن تبدأ بوضوح” بالعمل العسكري، لكنها ستستخدم الدبلوماسية لإضفاء الشرعية على هجوم لاحق. وأظهر آيزنكوت في السابق نهجا أكثر حذرا تجاه إيران من سلفه نتنياهو، الذي قال لشبكة فوكس نيوز يوم الثلاثاء إن الحكومة الجديدة “خسرت فرصة ثمينة للغاية” بعدم مهاجمة إيران. وفي مكالمة هاتفية في نوفمبر، قال آيزنكوت لترامب إنه لا يؤيد تحرك إسرائيل بمفردها ضد إيران، حسبما ذكرت رويترز نقلا عن ثلاثة أشخاص مطلعين على المحادثة. وقال دان بيري، محرر شؤون الشرق الأوسط السابق في وكالة أسوشيتد برس، لقناة الجزيرة إن آيزنكوت هو “زعيم إسرائيلي لن يدفع أمريكا إلى الحرب”. بعد اللقاء، قال آيزنكوت إن أولويته القصوى هي منع إيران من تطوير سلاح نووي، وقال إنه لا يعتقد أن “الحملة الجوية” يمكن أن تطيح بالحكومة الحالية. وقال علي أكبر الدريني، المحلل السياسي المقيم في طهران، لقناة الجزيرة إن ما قاله ترامب وآيزنكوت بشأن إيران يؤكد تقييم طهران بأن الزعيمين يتبعان استراتيجية جديدة تسمى “التوازن الشامل”. وأضاف أن ذلك يعني \"التركيز على نقاط الضعف الداخلية\" لدى عدوك، والتي يمكن أن تشمل \"إثارة الانقسامات العرقية\" و\"الاغتيالات\" بدلاً من شن هجوم عسكري واسع النطاق. ويبدو أن ترامب يقترح على إسرائيل إعادة الأراضي السورية، لكن آيزنكوت كان أكثر حذرا. وقال ترامب للصحافيين: “أعتقد أن إسرائيل ستعيد تلك الأرض”، دون أن يحدد الأرض التي يقصدها. لقد احتلت إسرائيل مرتفعات الجولان، التي استولت عليها في عام 1967، واستولت على مناطق إضافية وسط الإبادة الجماعية المستمرة في غزة. ومنذ ذلك الحين، نشرت قواتها على الجانب السوري من مرتفعات جبل الشيخ الاستراتيجية والمنطقة العازلة التي تراقبها الأمم المتحدة والتي أنشئت بموجب اتفاق فض الاشتباك المبرم عام 1974. أفاد آلان فيشر مراسل الجزيرة من واشنطن أن أي أرض يتم إعادتها \"من غير المرجح أن تكون مرتفعات الجولان\". وقال آيزنكوت إن إسرائيل ليس لديها مطالبات إقليمية في سوريا، لكنه استبعد أي انسحاب للقوات قبل الاتفاق على ترتيبات أمنية مرضية. وسأل ترامب عن الاحتجاجات المناهضة للحكومة في إسرائيل، والتي شهدت عنصرية"
+    "title": "الولايات المتحدة تدعم إسرائيل بشأن حماس: النقاط الرئيسية من اجتماع ترامب وأيزنكوت",
+    "summary": "قال الرئيس الأمريكي إنه ليس لديه \"خطة فورية\" بشأن حرب إيران، وذلك خلال لقائه برئيس الوزراء الإسرائيلي في منتجعه في مارالاجو.",
+    "body": "قال الرئيس الأمريكي دونالد ترامب إنه سيدعم العمل العسكري الإسرائيلي ضد حماس إذا رفضت الجماعة المسلحة نزع سلاحها، وذلك خلال أول محادثات مباشرة له مع رئيس الوزراء الإسرائيلي الجديد غادي آيزنكوت. وخلال المحادثات التي عقدت في منتجعه مارالاجو في فلوريدا يوم الثلاثاء، قال ترامب إنه ليس لديه \"خطة فورية\" بشأن حرب إيران. وانتهت الأعمال العدائية النشطة إلى حد كبير، لكن الجانبين انخرطا في هجمات محدودة النطاق، خاصة على السفن والقواعد في منطقة الخليج. وتعثرت الجهود الدبلوماسية منذ انتهاء صلاحية مذكرة التفاهم التي أنهت الحرب في يونيو/حزيران دون التوصل إلى اتفاق سلام دائم. وتحدث آيزنكوت، الذي تولى منصبه في 10 ديسمبر/كانون الأول، لفترة وجيزة فقط إلى جانب ترامب باللغة الإنجليزية، واصفا إياه بأنه “أفضل صديق لإسرائيل”، قبل أن يتحدث للصحفيين باللغة العبرية. وفي وقت لاحق، قال الرئيس الأمريكي إنه يتوقع أن تعيد إسرائيل الأراضي إلى سوريا. واستولت إسرائيل، في عهد رئيس الوزراء السابق بنيامين نتنياهو، على المزيد من الأراضي السورية بعد سقوط الرئيس بشار الأسد في ديسمبر/كانون الأول 2024. وتحتل إسرائيل بالفعل مرتفعات الجولان السورية، وهو احتلال غير قانوني لم تعترف به الأمم المتحدة والمجتمع الدولي. لكن ماذا أخبرنا الاجتماع حقًا؟ إليك ما تحتاج إلى معرفته:\nوقال ترامب إن الخطوة التالية تعود إلى آيزنكوت، لكنه سيدعم إسرائيل “في الدخول والاعتناء بحماس”. وكان آيزنكوت أكثر وضوحا. وقال للصحفيين باللغة العبرية بعد الاجتماع: “سيتم تفكيك حماس”، مضيفًا أنه سيعطي أولاً “مجلس السلام” الذي تقوده الولايات المتحدة، والذي يشرف على خطة غزة، فرصة لنزع سلاح الجماعة الفلسطينية. لكن الجدول الزمني غير واضح. وتحدث آيزنكوت عن 18 شهرا، في حين منح وزير دفاعه، أفيغدور ليبرمان، حماس 90 يوما، حسبما ذكرت صحيفة تايمز أوف إسرائيل. وقال نهرو جمهور، الخبير في الشؤون الإسرائيلية، لقناة الجزيرة قبل الاجتماع إن الحكومة “لن تبدأ بوضوح” بالعمل العسكري، لكنها ستستخدم الدبلوماسية لإضفاء الشرعية على هجوم لاحق. وأظهر آيزنكوت في السابق نهجا أكثر حذرا تجاه إيران من سلفه نتنياهو، الذي قال لشبكة فوكس نيوز يوم الثلاثاء إن الحكومة الجديدة “خسرت فرصة ثمينة للغاية” بعدم مهاجمة إيران. وفي مكالمة هاتفية في نوفمبر، قال آيزنكوت لترامب إنه لا يؤيد تحرك إسرائيل بمفردها ضد إيران، حسبما ذكرت رويترز نقلا عن ثلاثة أشخاص مطلعين على المحادثة. وقال دان بيري، محرر شؤون الشرق الأوسط السابق في وكالة أسوشيتد برس، لقناة الجزيرة إن آيزنكوت هو “زعيم إسرائيلي لن يدفع أمريكا إلى الحرب”. بعد اللقاء، قال آيزنكوت إن أولويته القصوى هي منع إيران من تطوير سلاح نووي، وقال إنه لا يعتقد أن “الحملة الجوية” يمكن أن تطيح بالحكومة الحالية. وقال علي أكبر الدريني، المحلل السياسي المقيم في طهران، لقناة الجزيرة إن ما قاله ترامب وآيزنكوت بشأن إيران يؤكد تقييم طهران بأن الزعيمين يتبعان استراتيجية جديدة تسمى “التوازن الشامل”. وأضاف أن ذلك يعني \"التركيز على نقاط الضعف الداخلية\" لدى عدوك، والتي يمكن أن تشمل \"إثارة الانقسامات العرقية\" و\"الاغتيالات\" بدلاً من شن هجوم عسكري واسع النطاق. ويبدو أن ترامب يقترح على إسرائيل إعادة الأراضي السورية، لكن آيزنكوت كان أكثر حذرا. وقال ترامب للصحافيين: “أعتقد أن إسرائيل ستعيد تلك الأرض”، دون أن يحدد الأرض التي يقصدها. لقد احتلت إسرائيل مرتفعات الجولان، التي استولت عليها في عام 1967، واستولت على مناطق إضافية وسط الإبادة الجماعية المستمرة في غزة. ومنذ ذلك الحين، نشرت قواتها على الجانب السوري من مرتفعات جبل الشيخ الاستراتيجية والمنطقة العازلة التي تراقبها الأمم المتحدة والتي أنشئت بموجب اتفاق فض الاشتباك المبرم عام 1974. وأفاد آلان فيشر مراسل الجزيرة من واشنطن أن أي أرض يتم إعادتها \"من غير المرجح أن تكون مرتفعات الجولان\". وقال آيزنكوت إن إسرائيل ليس لديها مطالبات إقليمية في سوريا، لكنه استبعد أي انسحاب للقوات قبل الاتفاق على ترتيبات أمنية مرضية. وسأل ترامب عن الاحتجاجات المناهضة للحكومة في إسرائيل، والتي شهدت عنصرية"
    }
   }
  },
@@ -1872,16 +1871,16 @@
    "ts": 1798019808000,
    "cat": "سياسة",
    "country": "أمريكا",
-   "score": 64.28435177777777,
+   "score": 64.10105205555556,
    "verifiedBy": [
     "Euronews"
    ],
-   "verifiedAt": 1798024260097,
+   "verifiedAt": 1798024576241,
    "matches": 1,
    "world": true,
-   "realImg": "",
+   "realImg": "https://images.euronews.com/articles/stories/10/02/47/82/1200x675_cmsv2_42c162ba-4769-5bfa-8780-9d33dd9c7560-10024782.jpg",
    "realVideo": "",
-   "hasRealMedia": false,
+   "hasRealMedia": true,
    "imgLicensed": false,
    "singleSource": true,
    "breaking": true,
@@ -1890,12 +1889,12 @@
    "en": {
     "title": "Iran will try to hold Hormuz 'for a very long time,' former US diplomat tells Euronews",
     "summary": "Former US energy diplomat Amos Hochstein told Euronews that Iran will not give up the crucial waterway, and that Hormuz is \"open\" only because of a large US military presence.",
-    "body": "Former US energy diplomat Amos Hochstein told Euronews that Iran will not give up the crucial waterway, and that Hormuz is \"open\" only because of a large US military presence."
+    "body": "Iran will seek to keep control of the Strait of Hormuz \"for a very long time,\" former US Assistant Secretary of State for Energy Resources Amos Hochstein told Euronews.\n“I said in the first two weeks of the war that I think Iran, once it sees itself as gaining control of the strait, they won’t want to give it up and that they will seek to retain control for a very long time,” Hochstein said in an interview at the Doha Forum.\nDespite some shipments of oil continuing to flow through the strait, Hochstein, who served under the Biden administration, dismissed suggestions that the waterway could be considered fully open, arguing that its continued operation depends on an extensive US military presence,\n“The idea that Hormuz is open is laughable because the only thing that makes it open is a massive military presence,” he said, referring to US aircraft carriers, military vessels and drones deployed to secure the shipping route.\nThe warning comes as the nearly year-long disruption continues to threaten global energy markets.\nBefore the Iran war, around 20 million barrels of oil and petroleum products passed through Hormuz daily, representing roughly a fifth of global consumption. It is also a critical route for liquefied natural gas, with about a fifth of global LNG trade passing through it.\nThe International Energy Agency (IEA) in its November World Energy Outlook described the Hormuz disruption as the largest energy shock the world has faced.\nIts latest data showed that cumulative losses had reached about 2.8 billion barrels of oil and 60 billion cubic metres of gas from the Gulf.\nThe war has exposed the vulnerability of energy supply chains, particularly in Asia, which receives most oil and LNG shipments passing through Hormuz.\nHigher energy prices have also pressured consumers and businesses worldwide.\nBut Hochstein says Americans are feeling even more pain at the pump and grocery stores, as they have to bear the additional cost of maintaining the US military operations in the Gulf.\nFor Qatar, one of the world’s largest LNG exporters, the crisis presents a particularly complex challenge. Unlike oil, LNG cannot simply be transported through alternative pipeline networks. It requires specialised infrastructure and shipping arrangements.\n“It’s a lot more complicated for a country like Qatar because you can’t simply build a pipeline for LNG. The physics and chemistry of LNG is different from oil,” Hochstein said.\nWhile Saudi Arabia and the UAE are already investing in infrastructure to bypass the Strait of Hormuz, Qatar has been exploring other options, including overseas storage facilities, to reduce its dependence on a single shipping route.\nEven with alternative routes to export oil from the Gulf, Hochstein admitted that the challenges remain significant.\nHe also suggested that Qatar’s diplomatic efforts to bring the war to an end reflected the country’s understanding of the long-term risks of a volatile Strait of Hormuz.\n“This is why I think you’re seeing Qatar spending a lot of its quite considerable mediation might, to try to bring this to a close so that is not a status quo, no peace, no war,” he said.\nBeyond the regional crisis, Hochstein also warned that the world faces a difficult task of meeting rapidly increasing energy demand, particularly as AI drives greater electricity consumption.\nBut he argued that the global energy transition should not be viewed simply as replacing fossil fuels, but as expanding renewable energy quickly enough to meet additional demand.\n“We need to bring on much more renewable power and make battery storage more efficient,” he concluded."
    },
    "ar": {
     "title": "قال دبلوماسي أمريكي سابق ليورونيوز إن إيران ستحاول الاحتفاظ بمضيق هرمز \"لفترة طويلة جدًا\".",
     "summary": "وقال دبلوماسي الطاقة الأمريكي السابق عاموس هوشستاين ليورونيوز إن إيران لن تتخلى عن الممر المائي الحيوي، وأن هرمز \"مفتوح\" فقط بسبب الوجود العسكري الأمريكي الكبير.",
-    "body": "وقال دبلوماسي الطاقة الأمريكي السابق عاموس هوشستاين ليورونيوز إن إيران لن تتخلى عن الممر المائي الحيوي، وأن هرمز \"مفتوح\" فقط بسبب الوجود العسكري الأمريكي الكبير."
+    "body": "قال مساعد وزير الخارجية الأمريكي السابق لشؤون موارد الطاقة، عاموس هوشتاين، ليورونيوز، إن إيران ستسعى إلى الحفاظ على سيطرتها على مضيق هرمز \"لفترة طويلة جدًا\". وقال هوشستاين في مقابلة في منتدى الدوحة: \"قلت في الأسبوعين الأولين من الحرب إنني أعتقد أن إيران، بمجرد أن ترى أنها تسيطر على المضيق، فإنها لن ترغب في التخلي عنه، وأنها ستسعى إلى الاحتفاظ بالسيطرة لفترة طويلة جدًا\". وعلى الرغم من استمرار بعض شحنات النفط في التدفق عبر المضيق، رفض هوشستاين، الذي خدم في عهد إدارة بايدن، الاقتراحات القائلة بأن الممر المائي يمكن اعتباره مفتوحًا بالكامل، بحجة أن استمرار تشغيله يعتمد على وجود عسكري أمريكي واسع النطاق.\nوأضاف: \"فكرة أن يكون هرمز مفتوحا مثيرة للضحك لأن الشيء الوحيد الذي يجعله مفتوحا هو الوجود العسكري الضخم\"، في إشارة إلى حاملات الطائرات والسفن العسكرية والطائرات بدون طيار الأمريكية المنتشرة لتأمين طريق الشحن. ويأتي هذا التحذير في الوقت الذي يستمر فيه الاضطراب المستمر منذ عام تقريبًا في تهديد أسواق الطاقة العالمية. قبل حرب إيران، كان يمر عبر هرمز يوميا نحو 20 مليون برميل من النفط والمنتجات النفطية، وهو ما يمثل نحو خمس الاستهلاك العالمي. وهو أيضًا طريق مهم للغاز الطبيعي المسال، حيث يمر عبره حوالي خمس تجارة الغاز الطبيعي المسال العالمية. ووصفت وكالة الطاقة الدولية في تقريرها لتوقعات الطاقة العالمية لشهر نوفمبر/تشرين الثاني انقطاع مضيق هرمز بأنه أكبر صدمة طاقة يواجهها العالم. وأظهرت أحدث بياناتها أن الخسائر التراكمية بلغت نحو 2.8 مليار برميل من النفط و60 مليار متر مكعب من الغاز من الخليج. وقد كشفت الحرب عن مدى ضعف سلاسل إمدادات الطاقة، خاصة في آسيا، التي تستقبل معظم شحنات النفط والغاز الطبيعي المسال التي تمر عبر هرمز. كما أدى ارتفاع أسعار الطاقة إلى الضغط على المستهلكين والشركات في جميع أنحاء العالم. لكن هوشستاين يقول إن الأميركيين يشعرون بمزيد من الألم في محطات الوقود ومحلات البقالة، حيث يتعين عليهم تحمل التكلفة الإضافية للحفاظ على العمليات العسكرية الأميركية في الخليج. بالنسبة لقطر، إحدى أكبر مصدري الغاز الطبيعي المسال في العالم، تمثل الأزمة تحديًا معقدًا بشكل خاص. وعلى عكس النفط، لا يمكن نقل الغاز الطبيعي المسال ببساطة عبر شبكات خطوط الأنابيب البديلة. ويتطلب بنية تحتية متخصصة وترتيبات شحن. وقال هوشستاين \"الأمر أكثر تعقيدا بالنسبة لدولة مثل قطر لأنه لا يمكنك ببساطة بناء خط أنابيب للغاز الطبيعي المسال. إن فيزياء وكيمياء الغاز الطبيعي المسال تختلف عن النفط\". وبينما تستثمر المملكة العربية السعودية والإمارات العربية المتحدة بالفعل في البنية التحتية لتجاوز مضيق هرمز، تستكشف قطر خيارات أخرى، بما في ذلك مرافق التخزين الخارجية، لتقليل اعتمادها على طريق شحن واحد. وحتى مع وجود طرق بديلة لتصدير النفط من الخليج، اعترف هوكستاين بأن التحديات لا تزال كبيرة. وأشار أيضًا إلى أن الجهود الدبلوماسية التي بذلتها قطر لإنهاء الحرب تعكس فهم البلاد للمخاطر طويلة المدى لمضيق هرمز المضطرب. وقال: \"لهذا السبب أعتقد أنك ترى قطر تنفق الكثير من وساطتها الكبيرة لمحاولة إنهاء هذا الأمر حتى لا يكون الوضع الراهن، لا سلام ولا حرب\". وبعيداً عن الأزمة الإقليمية، حذر هوشستين أيضاً من أن العالم يواجه مهمة صعبة تتمثل في تلبية الطلب المتزايد بسرعة على الطاقة، خاصة وأن الذكاء الاصطناعي يؤدي إلى زيادة استهلاك الكهرباء. ولكنه زعم أن التحول العالمي في مجال الطاقة لا ينبغي لنا أن ننظر إليه ببساطة باعتباره بديلاً للوقود الأحفوري، بل باعتباره توسيعاً للطاقة المتجددة بسرعة كافية لتلبية الطلب الإضافي. وخلص إلى القول: \"نحن بحاجة إلى جلب المزيد من الطاقة المتجددة وجعل تخزين البطاريات أكثر كفاءة\"."
    }
   }
  },
@@ -1995,7 +1994,7 @@
    "ts": 1798019165000,
    "cat": "سياسة",
    "country": "روسيا",
-   "score": 82.89140733333333,
+   "score": 82.7081076111111,
    "verifiedBy": [
     "Egyptian Gazette",
     "NYT World",
@@ -2004,7 +2003,7 @@
     "France 24 English",
     "DW English"
    ],
-   "verifiedAt": 1798024260096,
+   "verifiedAt": 1798024576239,
    "matches": 6,
    "world": true,
    "realImg": "https://egyptian-gazette.com/wp-content/uploads/2026/12/Russia.webp",
@@ -2299,11 +2298,11 @@
    "ts": 1798018790000,
    "cat": "سياسة",
    "country": "روسيا",
-   "score": 64.66224066666666,
+   "score": 64.47894094444445,
    "verifiedBy": [
     "France 24 English"
    ],
-   "verifiedAt": 1798024260097,
+   "verifiedAt": 1798024576240,
    "matches": 1,
    "world": true,
    "realImg": "https://s.france24.com/media/display/76417df6-feb4-11f1-b419-93f4f5b28d02/w:1280/p:16x9/EN-20261223-100810-100949-CS.jpg",
@@ -2471,13 +2470,13 @@
    "ts": 1798018610000,
    "cat": "سياسة",
    "country": "فرنسا",
-   "score": 64.55224066666668,
+   "score": 64.36894094444445,
    "verifiedBy": [
     "France 24 English",
     "DW English",
     "Al Jazeera English"
    ],
-   "verifiedAt": 1798024260097,
+   "verifiedAt": 1798024576240,
    "matches": 5,
    "world": true,
    "realImg": "https://s.france24.com/media/display/3ec047ca-feb1-11f1-88c7-c96e65c7c051/w:1280/p:16x9/EN-20261223-090512-090710-CS.jpg",
@@ -2889,11 +2888,11 @@
    "ts": 1798017417000,
    "cat": "عربي",
    "country": "لبنان",
-   "score": 72.82318511111112,
+   "score": 72.63988538888889,
    "verifiedBy": [
     "الأناضول"
    ],
-   "verifiedAt": 1798024260096,
+   "verifiedAt": 1798024576240,
    "matches": 1,
    "world": true,
    "realImg": "https://web-cdnprod.aa.com.tr/uploads/Contents/2026/12/23/thumbs_b_c_96e5d26aa72d362933a27cf07eb892bf.jpg",
@@ -3349,11 +3348,11 @@
    "ts": 1798016547000,
    "cat": "سياسة",
    "country": "لبنان",
-   "score": 64.29151844444445,
+   "score": 64.10821872222222,
    "verifiedBy": [
     "BBC عربي"
    ],
-   "verifiedAt": 1798024260097,
+   "verifiedAt": 1798024576241,
    "matches": 1,
    "world": true,
    "realImg": "https://ichef.bbci.co.uk/news/1200/branded_arabic/0949/live/3b832b60-feaf-11f1-9254-ef00a0bb8b1e.jpg",
@@ -3551,11 +3550,11 @@
    "ts": 1798015853000,
    "cat": "عالمي",
    "country": "",
-   "score": 73.86740733333333,
+   "score": 73.6841076111111,
    "verifiedBy": [
     "CNN عربي"
    ],
-   "verifiedAt": 1798024260096,
+   "verifiedAt": 1798024576240,
    "matches": 1,
    "world": false,
    "realImg": "https://cnn-arabic-images.cnn.io/cloudinary/image/upload/w_1920,h_1008,c_fill,q_auto,g_center/t_cnnarabic_watermark_logo_v5/cnnarabic/2026/12/23/images/353457.jpg",
@@ -3758,11 +3757,11 @@
    "ts": 1798015363000,
    "cat": "سياسة",
    "country": "إسرائيل",
-   "score": 64.56796288888889,
+   "score": 64.38466316666667,
    "verifiedBy": [
     "Al Jazeera English"
    ],
-   "verifiedAt": 1798024260097,
+   "verifiedAt": 1798024576240,
    "matches": 1,
    "world": true,
    "realImg": "https://www.aljazeera.com/wp-content/uploads/2026/12/getty_6b1e46c046-1797146304.jpg?resize=1920%2C1440",
@@ -3781,7 +3780,7 @@
    "ar": {
     "title": "“الفاحشة”: فلوريدا تضع دول الاتحاد الأوروبي على القائمة السوداء بسبب القيود المفروضة على الاستيطان الإسرائيلي",
     "summary": "أدرجت ولاية فلوريدا الأمريكية ثلاث دول أوروبية على \"القائمة السوداء\" بسبب القيود المفروضة على التجارة مع المستوطنات الإسرائيلية غير القانونية في الضفة الغربية المحتلة، في خطوة يقول خبراء قانونيون إنها تعاقب الدول على التزامها بالقانون الدول",
-    "body": "أدرجت ولاية فلوريدا الأمريكية ثلاث دول أوروبية على \"القائمة السوداء\" بسبب القيود المفروضة على التجارة مع المستوطنات الإسرائيلية غير القانونية في الضفة الغربية المحتلة، في خطوة يقول خبراء قانونيون إنها تعاقب الدول على التزامها بالقانون الدولي. في تقرير ربع سنوي نُشر في 15 ديسمبر/كانون الأول، أضاف مجلس إدارة ولاية فلوريدا أيرلندا وهولندا وبلجيكا إلى قائمته للكيانات \"الخاضعة للتدقيق\"، مستشهدا صراحة بقراراتها فرض حظر على واردات البضائع من المستوطنات الإسرائيلية. وتأتي هذه الخطوة وسط سعي الحكومة الإسرائيلية واللوبي التابع لها للضغط على الولايات الأمريكية لإدخال أو توسيع تشريعات مكافحة المقاطعة. وكانت هناك حملة متنامية للضغط الاقتصادي على الحكومة الإسرائيلية لإنهاء احتلال الأراضي الفلسطينية. حركة المقاطعة وسحب الاستثمارات وفرض العقوبات (BDS) مستوحاة من الحملة المناهضة للفصل العنصري التي ساعدت في إنهاء حكم البيض في جنوب أفريقيا في أوائل التسعينيات. وبينما استهدفت هذه القوانين تاريخيًا الشركات التي ترفض التعامل مع المستوطنات غير القانونية، فقد وسعت فلوريدا تشريعاتها في عام 2025 لتشمل الحكومات الأجنبية. وتعني السلطات الموسعة أن صندوق التقاعد الحكومي في فلوريدا، الذي يحتفظ بأصول تبلغ حوالي 229 مليار دولار، محظور من الحصول على أو الاحتفاظ بالسندات الحكومية الصادرة عن الدول الثلاث، مما يثير مخاوف بين السياسيين الأيرلنديين من أن هذا قد يمثل بداية الانتقام الاقتصادي من قبل واشنطن. وقال بول مورفي، عضو البرلمان الأيرلندي عن حزب الشعب اليساري قبل الربح، لقناة الجزيرة: “يجب على الحكومة الأيرلندية أن ترفض التخويف من التهديدات والإجراءات مثل هذه”. وأضاف: “من المشين أن تملي ولاية فلوريدا عليهم الانضمام إلى التواطؤ في الإبادة الجماعية وسرقة الأراضي الفلسطينية من خلال العنف”، في إشارة إلى الإبادة الجماعية المستمرة في غزة، حيث قُتل حوالي 75 ألف فلسطيني في الهجمات الإسرائيلية منذ أكتوبر 2023. وقدمت الولاية الأمريكية لأول مرة تشريعات مناهضة للمقاطعة في عام 2016، مما أدى إلى تقييد الاستثمارات في الشركات التي تعتبر مشاركة في حركة المقاطعة ضد إسرائيل. ولكن تم توسيع هذا في يونيو 2025، عندما وافق حاكم فلوريدا آنذاك رون ديسانتيس على تشريع يوسع نطاق القيود ليشمل الحكومات الأجنبية والجامعات والمنظمات غير الربحية والسلطات المحلية. وبموجب القانون، يُحظر على صندوق التقاعد العام في فلوريدا، وكذلك صناديق الوقف والتقاعد في جامعات الولاية، الحصول على أو الاحتفاظ بالديون الحكومية للدول المدرجة في القائمة السوداء. وتنضم أيرلندا وبلجيكا وهولندا الآن إلى إسبانيا وحكومة اسكتلندا في القائمة، إلى جانب العديد من الجامعات والسلطات المحلية، بما في ذلك ديري سيتي ومجلس مقاطعة سترابان في شمال أيرلندا. ولا تزال حكومات بريطانيا وكندا وفرنسا والنرويج \"قيد المراجعة\" لاحتمال إدراجها، حيث تعهدت أيضًا بتنفيذ مشاريع قوانين مماثلة بشأن المستوطنات غير القانونية. يشمل تعريف فلوريدا لمقاطعة إسرائيل أيضًا القيود التي تستهدف \"الأراضي التي تسيطر عليها إسرائيل\"، على الرغم من أن المستوطنات الإسرائيلية في الأراضي الفلسطينية المحتلة تعتبر غير قانونية بموجب القانون الدولي. وفي رأي استشاري تاريخي في يوليو/تموز 2024، قالت محكمة العدل الدولية إن الدول ملزمة \"باتخاذ خطوات لمنع العلاقات التجارية أو الاستثمارية التي تساعد في الحفاظ على الوضع غير القانوني الذي خلقته إسرائيل في الأرض الفلسطينية المحتلة\". في سبتمبر/أيلول 2024، اعتمدت الجمعية العامة للأمم المتحدة بأغلبية ساحقة قرارا يدعو إسرائيل إلى إنهاء احتلالها غير القانوني للأراضي المحتلة - التي يسكنها أكثر من ثلاثة ملايين فلسطيني - في غضون 12 شهرا. ويعيش أكثر من 700 ألف إسرائيلي في مستوطنات غير قانونية مبنية على الأراضي الفلسطينية. ويشكل التوسع الاستيطاني الذي دفعت به الحكومات الإسرائيلية المتعاقبة أحد أكبر العقبات أمام تشكيل دولة فلسطينية مستقلة ذات سيادة كجزء مما يسمى بحل الدولتين. \"بعبارة أخرى، قررت فلوريدا معاقبة البلدان التي ترتكب أفعالاً إرهابية"
+    "body": "أدرجت ولاية فلوريدا الأمريكية ثلاث دول أوروبية على \"القائمة السوداء\" بسبب القيود المفروضة على التجارة مع المستوطنات الإسرائيلية غير القانونية في الضفة الغربية المحتلة، في خطوة يقول خبراء قانونيون إنها تعاقب الدول على التزامها بالقانون الدولي. في تقرير ربع سنوي نُشر في 15 ديسمبر/كانون الأول، أضاف مجلس إدارة ولاية فلوريدا أيرلندا وهولندا وبلجيكا إلى قائمته للكيانات \"الخاضعة للتدقيق\"، مستشهدا صراحة بقراراتها فرض حظر على واردات البضائع من المستوطنات الإسرائيلية. وتأتي هذه الخطوة وسط سعي الحكومة الإسرائيلية واللوبي التابع لها للضغط على الولايات الأمريكية لإدخال أو توسيع تشريعات مكافحة المقاطعة. وكانت هناك حملة متنامية للضغط الاقتصادي على الحكومة الإسرائيلية لإنهاء احتلال الأراضي الفلسطينية. حركة المقاطعة وسحب الاستثمارات وفرض العقوبات (BDS) مستوحاة من الحملة المناهضة للفصل العنصري التي ساعدت في إنهاء حكم البيض في جنوب أفريقيا في أوائل التسعينيات. وبينما استهدفت هذه القوانين تاريخيًا الشركات التي ترفض التعامل مع المستوطنات غير القانونية، فقد وسعت فلوريدا تشريعاتها في عام 2025 لتشمل الحكومات الأجنبية. وتعني السلطات الموسعة أن صندوق التقاعد الحكومي في فلوريدا، الذي يحتفظ بأصول تبلغ حوالي 229 مليار دولار، محظور من الحصول على أو الاحتفاظ بالسندات الحكومية الصادرة عن الدول الثلاث، مما يثير مخاوف بين السياسيين الأيرلنديين من أن هذا قد يمثل بداية الانتقام الاقتصادي من قبل واشنطن. وقال بول مورفي، عضو البرلمان الأيرلندي عن حزب الشعب اليساري قبل الربح، لقناة الجزيرة: “يجب على الحكومة الأيرلندية أن ترفض التخويف من التهديدات والإجراءات مثل هذه”. وأضاف: “من المشين أن تملي ولاية فلوريدا عليهم الانضمام إلى التواطؤ في الإبادة الجماعية وسرقة الأراضي الفلسطينية من خلال العنف”، في إشارة إلى الإبادة الجماعية المستمرة في غزة، حيث قُتل حوالي 75 ألف فلسطيني في الهجمات الإسرائيلية منذ أكتوبر 2023. وقدمت الولاية الأمريكية لأول مرة تشريعات مناهضة للمقاطعة في عام 2016، مما أدى إلى تقييد الاستثمارات في الشركات التي تعتبر مشاركة في حركة المقاطعة ضد إسرائيل. ولكن تم توسيع هذا في يونيو 2025، عندما وافق حاكم فلوريدا آنذاك رون ديسانتيس على تشريع يوسع نطاق القيود ليشمل الحكومات الأجنبية والجامعات والمنظمات غير الربحية والسلطات المحلية. وبموجب القانون، يُحظر على صندوق التقاعد العام في فلوريدا، وكذلك صناديق الوقف والتقاعد في جامعات الولاية، الحصول على أو الاحتفاظ بالديون الحكومية للدول المدرجة في القائمة السوداء. وتنضم أيرلندا وبلجيكا وهولندا الآن إلى إسبانيا وحكومة اسكتلندا في القائمة، إلى جانب العديد من الجامعات والسلطات المحلية، بما في ذلك ديري سيتي ومجلس مقاطعة سترابان في شمال أيرلندا. ولا تزال حكومات بريطانيا وكندا وفرنسا والنرويج \"قيد المراجعة\" لاحتمال إدراجها، حيث تعهدت أيضًا بتنفيذ مشاريع قوانين مماثلة بشأن المستوطنات غير القانونية. يشمل تعريف فلوريدا لمقاطعة إسرائيل أيضًا القيود التي تستهدف \"الأراضي التي تسيطر عليها إسرائيل\"، على الرغم من أن المستوطنات الإسرائيلية في الأراضي الفلسطينية المحتلة تعتبر غير قانونية بموجب القانون الدولي. وفي رأي استشاري تاريخي في يوليو/تموز 2024، قالت محكمة العدل الدولية إن الدول ملزمة \"باتخاذ خطوات لمنع العلاقات التجارية أو الاستثمارية التي تساعد في الحفاظ على الوضع غير القانوني الذي خلقته إسرائيل في الأرض الفلسطينية المحتلة\". في سبتمبر/أيلول 2024، اعتمدت الجمعية العامة للأمم المتحدة بأغلبية ساحقة قرارا يدعو إسرائيل إلى إنهاء احتلالها غير القانوني للأراضي المحتلة - التي يسكنها أكثر من ثلاثة ملايين فلسطيني - في غضون 12 شهرا. ويعيش أكثر من 700 ألف إسرائيلي في مستوطنات غير قانونية مبنية على الأراضي الفلسطينية. ويشكل التوسع الاستيطاني الذي دفعت به الحكومات الإسرائيلية المتعاقبة أحد أكبر العقبات أمام تشكيل دولة فلسطينية مستقلة ذات سيادة كجزء مما يسمى بحل الدولتين. \"بعبارة أخرى، قررت فلوريدا معاقبة البلدان التي تفعل ذلك"
    }
   }
  },
@@ -3920,11 +3919,11 @@
    "ts": 1798014801000,
    "cat": "سياسة",
    "country": "",
-   "score": 64.22451844444444,
+   "score": 64.04121872222223,
    "verifiedBy": [
     "Al Jazeera English"
    ],
-   "verifiedAt": 1798024260097,
+   "verifiedAt": 1798024576241,
    "matches": 1,
    "world": false,
    "realImg": "https://www.aljazeera.com/wp-content/uploads/2026/12/35041-1798006017.jpg?resize=1200%2C630",
@@ -4449,11 +4448,11 @@
    "ts": 1798013066000,
    "cat": "صحة",
    "country": "",
-   "score": 57.164240666666664,
+   "score": 56.98094094444444,
    "verifiedBy": [
     "BBC World"
    ],
-   "verifiedAt": 1798024260098,
+   "verifiedAt": 1798024576242,
    "matches": 1,
    "world": false,
    "realImg": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/2bba/live/9d419830-fe70-11f1-b712-a9927e494361.jpg",
@@ -4489,11 +4488,11 @@
    "ts": 1798013026000,
    "cat": "اقتصاد",
    "country": "",
-   "score": 63.322204944444444,
+   "score": 62.9564965,
    "verifiedBy": [
     "BBC World"
    ],
-   "verifiedAt": 1798023960967,
+   "verifiedAt": 1798024576241,
    "matches": 1,
    "world": false,
    "realImg": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/31b9/live/90489140-fe36-11f1-b462-6bbda1ac84cb.jpg",
@@ -4502,7 +4501,7 @@
    "imgLicensed": false,
    "singleSource": true,
    "breaking": true,
-   "breakingSince": 1798021732553,
+   "breakingSince": 1798024576241,
    "numbersRemoved": [],
    "en": {
     "title": "Serbia's student movement finally agrees choice for PM two months after ousting Vučić",
@@ -5633,12 +5632,12 @@
    "ts": 1798010622000,
    "cat": "عالمي",
    "country": "",
-   "score": 71.67068511111111,
+   "score": 71.4873853888889,
    "verifiedBy": [
     "سكاي نيوز عربية",
     "الشرق الأوسط"
    ],
-   "verifiedAt": 1798024260096,
+   "verifiedAt": 1798024576240,
    "matches": 3,
    "world": false,
    "realImg": "https://www.skynewsarabia.com/images/v1/2026/12/23/1913069/1200/630/1-1913069.jpeg",
@@ -5658,7 +5657,7 @@
    },
    "en": {
     "title": "The departure of Mohamed Mounir.. Khaled Youssef tells the story of his companion on the journey",
-    "summary": "Friendships that spanned decades, and one day he thought about “immigrating” to them. What did Germany mean to Mohamed Mounir? Between two fleeting meetings in Frankfurt and Bonn, one of his fans tells a human story about the “King” and his relationship with Germany.",
+    "summary": "Friendships that spanned decades, and one day he thought of “immigrating” to them. What did Germany mean to Mohamed Mounir? Between two fleeting meetings in Frankfurt and Bonn, one of his fans tells a human story about the “King” and his relationship with Germany.",
     "body": "With the renewed circulation of old clips of Mohamed Mounir after his passing, Egyptian director Khaled Youssef, in an interview with Sky News Arabia from Cairo, recalled the details of a friendship that spanned more than 30 years. He talked about the artist he knew in his early days, accompanied him behind the scenes of the cinema, and heard him in their last meeting talking enthusiastically about new music that he wanted to present to a generation of 16 or 17 years old. Regarding the impact of the departure on him, Youssef said: “What I am losing is the friendly person,” considering that Mounir’s works will keep him present with his fans. He described him as a “journey companion,” which is the phrase he used in his post about him, recalling a relationship that began with an invitation to a party at the university, and extended to works in which Mounir participated in singing and acting. Khaled Youssef was a student when he met Mounir, during the period when his voice began to attract attention with the song “An Egyptian Story” for Youssef Chahine’s film of the same name. He said that the people of his generation found in Mohamed Mounir an artist who expressed them, so he invited him to perform at a concert at the university, and since that meeting their friendship began. They later worked together in the movie \"Al-Masir\", when Youssef was Youssef Chahine's assistant, while Mounir participated in acting and singing. During filming and recording songs, Youssef witnessed disagreements between Shaheen and composer Kamal Al-Tawil regarding the lyrical work. What remained in his memory was the way Mounir dealt with them. Despite his stardom, he behaved in front of them as if he were “a young student in school.” Youssef remembered Mounir's astonishment when he told him that Shaheen was considering assigning him the role of Marwan. When he explained to him that the character was a knight riding a horse and performing action scenes, Mounir asked him in astonishment: “Me? Am I doing this?”\nAccording to Youssef, Mounir saw cinema as an opportunity to serve his singing project and keep his songs present in films, and singing was the focus of his artistic experience. Behind the scenes of filming in Syria, which lasted more than three weeks, Mounir spent time with the young actors, including Hani Salama and Rogina, and with a number of technicians. Youssef narrated that he was urging them to return to their rooms early so that they would be ready to film at six in the morning. He recalled those days as a period of familiarity between Mounir and the work team, including the actors who were in their beginnings. Years later, cooperation was renewed in the series “Sara Al-Bataa”, with a song written by Mustafa Ibrahim and composed by Walid Saad. Youssef said that Mounir remained present in his experience from the time he was an assistant director until his last work, and that his participation added a lot to his career. On a personal level, he saw that fame did not change his friend, and that the Mounir he saw in the last meeting was the same person he knew during his university days, when he was at the beginning of his rise. Speaking about the impact of Mohamed Mounir on singing, Youssef believed that he introduced Nubian rhythms to a wide audience in Egypt and abroad, and mixed them with oriental music until they became part of the composition of his songs. He compared his experience, noting the difference in context, to what the composer Muhammad Al-Qasabji did when he introduced rhythms such as the waltz and the tango into Arabic music. Youssef linked Mounir's continued presence to his ability to address successive generations. After early audiences found a voice in him, he continued to develop his music to reach younger listeners. According to Youssef, this preoccupation with renewal remained present until the last time they met. The last meeting was about a week before Youssef spoke to Sky News Arabia. The director remembers that Mounir was “haunted by every possible energy of hope,” and talked about the projects he dreamed of accomplishing, and the music he wanted to present to teenagers. This conversation brought back to Youssef the image of his friend in his early days. More than three decades after their university concert, Mounir was still talking with the same enthusiasm about the upcoming song and how it could reach a new generation."
    }
   }
@@ -5797,11 +5796,11 @@
    "ts": 1798009896000,
    "cat": "عربي",
    "country": "",
-   "score": 69.22701844444444,
+   "score": 69.04371872222222,
    "verifiedBy": [
     "فرانس 24 عربي"
    ],
-   "verifiedAt": 1798024260096,
+   "verifiedAt": 1798024576240,
    "matches": 1,
    "world": false,
    "realImg": "https://s.france24.com/media/display/fe8970b6-fe9f-11f1-9d5f-b345180e84f4/w:1280/p:16x9/miniature-egypte-1.jpg",
@@ -6523,7 +6522,7 @@
  },
  {
   "id": "f586e35d5c",
-  "title": "\"الموسيقى تشفي؛ انفجارات تقتل: جندي أوكراني يستبدل الخط الأمامي بالسقاة في كييف",
+  "title": "\"الموسيقى تشفي؛ انفجارات تقتل: جندي أوكراني يستبدل الخط الأمامي بالسقاية في كييف",
   "label": "فن",
   "cat": "فن",
   "ts": 1798006892000,
@@ -6534,11 +6533,11 @@
    "ts": 1798006892000,
    "cat": "فن",
    "country": "",
-   "score": 49.39124066666667,
+   "score": 49.207940944444445,
    "verifiedBy": [
     "France 24 English"
    ],
-   "verifiedAt": 1798024260099,
+   "verifiedAt": 1798024576244,
    "matches": 1,
    "world": false,
    "realImg": "https://s.france24.com/media/display/17f4dd2a-f1ac-11f1-a2dd-bb901a9e300d/w:1280/p:16x9/C9200T01-2.jpg",
@@ -6558,7 +6557,7 @@
     "body": "From our special correspondent in Ukraine – Stan, a 35-year-old National Guard soldier, returns to bartending at Kyiv's techno festivals when on leave from the front line. A former psychology student, he says rave culture offers a sense of community and helps him reconnect with civilian life amid the war. FRANCE 24 met him at the Laboratorium festival in Kyiv. Portraits of Ukrainian ravers 3/3 .\nOne of your browser extensions seems to be blocking the video player from loading. To watch this content, you may need to disable it on this site.\nI have a degree in psychology, but I chose to become a bartender, a job I was already doing while I was studying. I often joke that being a bartender is like being a psychologist, but with better tips.\nWhen I come back home, I sometimes have the opportunity to work at festivals like this one – it was a very important part of my life. I really feel like I’m going back in time, coming home, and it warms my heart. It really calms me down, even though it’s techno.\nIn early 2023, eleven months after the war began , I returned to Kyiv for the first time. I was surprised. It looked like nothing had changed. No war at all. Everybody was partying. But I was actually glad to see that I still have places where I can come back to and I still have something to fight for.\nMy first rave was at Silke, where I was working behind the bar. It was a very unexpected experience. I thought I would never come back to Kyiv, that nothing would ever be the same again. But I realised that I still had places and people in Kyiv I could hold on to, who allowed me to feel alive again.\nBefore going to the front line, I was already used to working with very loud music. During the first explosions, the guys around me were even bleeding from their ears. But I was fine. Raves had prepared me for the sound of explosions.\nThe main difference between music and explosions on the front line is the rhythm. Techno music has a rhythm that even your heartbeat can adapt to. Explosions at the front, on the other hand, are chaotic: there is no rhythm, and they can kill you. Music heals; explosions kill.\nTechno is very aggressive music. It is becoming more popular here because there is a lot of suppressed aggression among people. We have been invaded and the only thing we can do is go to the front line.\nWhat I like about rave culture is the community. Everybody sticks together and helps each other all the time. People are joyful and you feel alive again.\nMy first raves were a little difficult because of what I had experienced on the front line. Huge crowds and loud music can cause panic attacks. But I am working with my psychotherapist and I am fine.\nWhen I come back from the front line, it really feels like two parallel worlds. Sometimes you almost forget that there is a war going on. But never for very long. Only until the next air raid alert. Everything always comes back at some point. You never know what could trigger it: a loud noise, a phrase, anything.\nFor many soldiers, coming back to a big city like Kyiv or Lviv and seeing young men hanging out, drinking and enjoying life can bring about a feeling of envy. It is difficult to come to terms with those feelings when you have to fight while others simply carry on with their lives. Not everyone is able to accept it.\nFor some people, techno and rave culture will seem wild and crazy. You shouldn't shame or reject something you don't understand. Try it once and you will see. At the heart of rave culture is always the music. It brings all kinds of people together in the light to fight the darkness.\nAfter the war, I want to resume my studies and specialise in post-traumatic stress disorder (PTSD) in the United States or in Europe. There will be a lot of work to do, not only for soldiers returning from the front line.\nAs for the first rave after the war, it will be huge. It will have to be organised outdoors, like Burning Man or Tomorrowland , and bring together around 50,000 people in one pl"
    },
    "ar": {
-    "title": "\"الموسيقى تشفي؛ انفجارات تقتل: جندي أوكراني يستبدل الخط الأمامي بالسقاة في كييف",
+    "title": "\"الموسيقى تشفي؛ انفجارات تقتل: جندي أوكراني يستبدل الخط الأمامي بالسقاية في كييف",
     "summary": "يعود ستان، وهو جندي في الحرس الوطني يبلغ من العمر عامًا، إلى العمل في مهرجانات التكنو في كييف عندما يكون في إجازة من خط المواجهة. ويقول، وهو طالب سابق في علم النفس، إن ثقافة الهذيان توفر إحساسًا بالانتماء للمجتمع وتساعده على إعادة الاتصال بالحياة المدنية وسط الحرب. التقت به فرنسا في مهرجان لابوراتوريوم في كييف. صور للرافدين الأوكرانيين 3 3",
     "body": "من مراسلنا الخاص في أوكرانيا – يعود ستان، وهو جندي في الحرس الوطني يبلغ من العمر 35 عاماً، إلى العمل في مهرجانات موسيقى التكنو في كييف عندما يكون في إجازة من خط المواجهة. ويقول، وهو طالب سابق في علم النفس، إن ثقافة الهذيان توفر إحساسًا بالانتماء للمجتمع وتساعده على إعادة الاتصال بالحياة المدنية وسط الحرب. التقته فرانس 24 في مهرجان لابوراتوريوم في كييف. صور المتسابقين الأوكرانيين 3/3 . يبدو أن أحد ملحقات متصفحك يمنع مشغل الفيديو من التحميل. لمشاهدة هذا المحتوى، قد تحتاج إلى تعطيله على هذا الموقع. لديّ شهادة في علم النفس، لكنني اخترت أن أصبح نادلًا، وهي الوظيفة التي كنت أقوم بها بالفعل أثناء دراستي. كثيرًا ما أمزح قائلًا إن كونك نادلًا يشبه أن تكون طبيبًا نفسيًا، لكن مع نصائح أفضل. عندما أعود إلى المنزل، تتاح لي أحيانًا الفرصة للعمل في مهرجانات مثل هذا - لقد كان ذلك جزءًا مهمًا جدًا من حياتي. أشعر حقًا وكأنني أعود بالزمن إلى الوراء، وأعود إلى المنزل، وهذا يدفئ قلبي. إنه يهدئني حقًا، على الرغم من أنه تكنو. في أوائل عام 2023، بعد أحد عشر شهرًا من بدء الحرب، عدت إلى كييف للمرة الأولى. لقد فوجئت. بدا وكأنه لم يتغير شيء. لا حرب على الإطلاق. كان الجميع يحتفلون. لكنني كنت سعيدًا حقًا برؤية أنه لا يزال لدي أماكن يمكنني العودة إليها وما زال لدي شيء أقاتل من أجله. كان أول احتفال لي في سيلك، حيث كنت أعمل خلف الحانة. لقد كانت تجربة غير متوقعة للغاية. اعتقدت أنني لن أعود إلى كييف أبدًا، وأن لا شيء سيكون كما كان مرة أخرى. لكنني أدركت أنه لا يزال لدي أماكن وأشخاص في كييف يمكنني التمسك بهم، والذين سمحوا لي بأن أشعر أنني على قيد الحياة مرة أخرى. قبل الذهاب إلى الخط الأمامي، كنت معتادًا على العمل مع الموسيقى الصاخبة جدًا. خلال الانفجارات الأولى، كان الرجال من حولي ينزفون من آذانهم. لكنني كنت بخير. لقد أعدني الهذيان لأصوات الانفجارات. الفرق الرئيسي بين الموسيقى والانفجارات على الخطوط الأمامية هو الإيقاع. تتميز موسيقى التكنو بإيقاع يمكن حتى لنبضات قلبك أن تتكيف معه. من ناحية أخرى، تكون الانفجارات في الجبهة فوضوية: ليس هناك إيقاع، ويمكن أن تقتلك. الموسيقى تشفي؛ الانفجارات تقتل. تكنو هي موسيقى عدوانية للغاية. لقد أصبح أكثر شعبية هنا بسبب وجود الكثير من العدوان المكبوت بين الناس. لقد تم غزونا والشيء الوحيد الذي يمكننا فعله هو الذهاب إلى خط المواجهة. ما يعجبني في ثقافة الهذيان هو المجتمع. الجميع يلتصقون ببعضهم البعض ويساعدون بعضهم البعض طوال الوقت. الناس سعداء وتشعر أنك على قيد الحياة مرة أخرى. كانت احتفالاتي الأولى صعبة بعض الشيء بسبب ما مررت به على خط المواجهة. الحشود الضخمة والموسيقى الصاخبة يمكن أن تسبب نوبات الهلع. لكني أعمل مع معالجي النفسي وأنا بخير. عندما أعود من الخط الأمامي، أشعر وكأنني في عالمين متوازيين. في بعض الأحيان تنسى تقريبًا أن هناك حربًا مستمرة. ولكن أبدا لفترة طويلة جدا. فقط حتى إنذار الغارة الجوية القادمة. كل شيء دائما يعود في مرحلة ما. أنت لا تعرف أبدًا ما الذي يمكن أن يؤدي إلى ذلك: ضجيج عالٍ، أو عبارة، أو أي شيء. بالنسبة للعديد من الجنود، فإن العودة إلى مدينة كبيرة مثل كييف أو لفيف ورؤية الشباب يتسكعون ويشربون ويستمتعون بالحياة يمكن أن يسبب شعورًا بالحسد. من الصعب أن تتصالح مع هذه المشاعر عندما يتعين عليك القتال بينما يواصل الآخرون حياتهم ببساطة. ليس كل شخص قادر على قبول ذلك. بالنسبة لبعض الناس، قد تبدو ثقافة التقنية والهذيان جامحة ومجنونة. لا يجب أن تخجل أو ترفض شيئًا لا تفهمه. جربه مرة واحدة وسوف ترى. في قلب ثقافة الهذيان توجد دائمًا الموسيقى. إنه يجمع كل أنواع الناس معًا في النور لمحاربة الظلام. بعد الحرب، أريد استئناف دراستي والتخصص في اضطراب ما بعد الصدمة (PTSD) في الولايات المتحدة أو في أوروبا. سيكون هناك الكثير من العمل الذي يتعين القيام به، ليس فقط بالنسبة للجنود العائدين من الخطوط الأمامية. أما الهذيان الأول بعد الحرب فسيكون ضخما. يجب تنظيمها في الهواء الطلق، مثل Burning Man أو Tomorrowland، وجمع حوالي 50000 شخص في مكان واحد."
    }
@@ -8541,12 +8540,12 @@
    "ts": 1797998460000,
    "cat": "فن",
    "country": "",
-   "score": 44.23835177777778,
+   "score": 44.05505205555555,
    "verifiedBy": [
     "DW English",
     "France 24 English"
    ],
-   "verifiedAt": 1798024260099,
+   "verifiedAt": 1798024576244,
    "matches": 2,
    "world": false,
    "realImg": "",
@@ -8565,7 +8564,7 @@
    "ar": {
     "title": "وفاة كلينت إيستوود، المخرج والممثل الحائز على جائزة الأوسكار، عن عمر يناهز 96 عاما",
     "summary": "من حامل السلاح الغامض في أفلام السباغيتي الغربية إلى المخرج الحائز على جائزة الأوسكار، احتل كلينت إيستوود مكانًا فريدًا في هوليوود. توفي بسلام لأسباب طبيعية.",
-    "body": "توفي المخرج والممثل الحائز على جائزة الأوسكار كلينت إيستوود عن عمر يناهز 96 عاما، حسبما أعلن متحدث باسم عائلته يوم الثلاثاء. وقالت المتحدثة باسم الشركة سوزي آرونز إنه توفي بسلام لأسباب طبيعية في مزرعته في الكرمل، كاليفورنيا. اشتهر إيستوود، الذي ظل نجمًا في هوليوود لأكثر من ستة عقود، بتجسيد دور رجل القانون القذر هاري القذر وحاملي السلاح في أفلام الغرب السباغيتي. عبارته الشهيرة: \"عليك أن تسأل نفسك سؤالًا واحدًا: هل أشعر بأنني محظوظ؟...حسنًا، هل أنت كذلك أيها الشرير؟\"، والتي تم إلقاؤها بصوت خشن وهامس ونظرة مميتة كعلامة تجارية في فيلم \"Dirty Harry\" (1971) تُصنف كواحدة من أكثر أفلام هوليود التي لا تنسى. ولد إيستوود في سان فرانسيسكو في 31 مايو 1930، وبدأ مسيرته المهنية بأدوار ثانوية في الأفلام قبل أن يحظى بالاعتراف بدور راعي البقر رودي ييتس في المسلسل التلفزيوني \"Rawhide\" في أواخر الخمسينيات. لقد كان من بين القلائل الذين نجحوا في التحول من كونه ممثلًا تلفزيونيًا في الخمسينيات إلى نجم سينمائي في الستينيات. بدأ صعوده إلى الشهرة العالمية بفيلم \"حفنة من الدولارات\" (1964). من خلال رجولة شاشة السينما، أسس نفسه في تصوير البطل الغامض المعروف باسم \"الرجل بلا اسم\" في \"For a Few Dollars More\" و\"The Good, the Bad and the Ugly\" في منتصف الستينيات. قال إيستوود ذات مرة وهو يفكر في شخصيته التي تظهر على الشاشة: \"لم أعتبر نفسي راعي بقر أبدًا لأنني لم أكن كذلك\". \"لكنني أعتقد أنه عندما ارتديت ملابس رعاة البقر، بدوت كواحد بما يكفي لإقناع الناس بذلك.\"\nأصبح إيستوود أيضًا مخرجًا محترمًا في هوليوود، وفاز بأربع جوائز أكاديمية. فاز بجائزة أفضل مخرج وأفضل فيلم عن فيلم Western \"Unforgiven\" (1992) ودراما الملاكمة \"Million Dollar Baby\" (2004). تم ترشيحه أيضًا لجائزة أفضل ممثل عن دور مدرب الملاكم المشؤوم في الأخير. ومن بين الأفلام البارزة الأخرى التي أخرجها \"النهر الغامض\" (2003)، \"أعلام آبائنا\" (2006)، \"رسائل من إيو جيما\" (2006)، \"جران تورينو\" (2008) و\"قناص أمريكي\" (2014). بعيدًا عن صناعة الأفلام، خدم إيستوود لفترة واحدة كرئيس مستقل لبلدية الكرمل من عام 1986 إلى عام 1988. غالبًا ما كانت آراء إيستوود السياسية تتحدى التصنيف السهل. لقد دعم المرشحين من الحزبين الديمقراطي والجمهوري، وأيد زواج المثليين. تزوج إيستوود مرتين، من دينا إيستوود وماجي جونسون، وأنجبا ثمانية أطفال. كما كانت لديه علاقة طويلة الأمد مع سوندرا لوك، التي لعبت معه دور البطولة في عدة أفلام. وفي تكريم للعبقري الراحل، كتب صديقه والممثل أرنولد شوارزنيجر: \"لم يكن هناك كلينت إيستوود آخر\"."
+    "body": "توفي المخرج والممثل الحائز على جائزة الأوسكار كلينت إيستوود عن عمر يناهز 96 عاما، حسبما أعلن متحدث باسم عائلته يوم الثلاثاء. وقالت المتحدثة باسم الشركة سوزي آرونز إنه توفي بسلام لأسباب طبيعية في مزرعته في الكرمل، كاليفورنيا. اشتهر إيستوود، الذي ظل نجمًا في هوليوود لأكثر من ستة عقود، بتجسيد دور رجل القانون القذر هاري القذر وحاملي السلاح في أفلام الغرب السباغيتي. عبارته الشهيرة: \"عليك أن تسأل نفسك سؤالًا واحدًا: هل أشعر بأنني محظوظ؟...حسنًا، هل أنت كذلك أيها الشرير؟\"، والتي تم إلقاؤها بصوت خشن وهامس ونظرة مميتة كعلامة تجارية في فيلم \"Dirty Harry\" (1971) تُصنف كواحدة من أكثر أفلام هوليود التي لا تنسى. ولد إيستوود في سان فرانسيسكو في 31 مايو 1930، وبدأ مسيرته المهنية بأدوار ثانوية في الأفلام قبل أن يحظى بالاعتراف بدور راعي البقر رودي ييتس في المسلسل التلفزيوني \"Rawhide\" في أواخر الخمسينيات. لقد كان من بين القلائل الذين نجحوا في التحول من كونه ممثلًا تلفزيونيًا في الخمسينيات إلى نجم سينمائي في الستينيات. بدأ صعوده إلى الشهرة العالمية بفيلم \"حفنة من الدولارات\" (1964). من خلال رجولة شاشة السينما، أسس نفسه في تصوير البطل الغامض المعروف باسم \"الرجل بلا اسم\" في \"For a Few Dollars More\" و\"The Good, the Bad and the Ugly\" في منتصف الستينيات. قال إيستوود ذات مرة وهو يفكر في شخصيته التي تظهر على الشاشة: \"لم أعتبر نفسي راعي بقر أبدًا لأنني لم أكن كذلك\". \"لكن أعتقد أنه عندما ارتديت ملابس رعاة البقر، بدوت كواحد بما يكفي لإقناع الناس بذلك.\"\nأصبح إيستوود أيضًا مخرجًا محترمًا في هوليوود، وفاز بأربع جوائز أكاديمية. فاز بجائزة أفضل مخرج وأفضل فيلم عن فيلم Western \"Unforgiven\" (1992) ودراما الملاكمة \"Million Dollar Baby\" (2004). تم ترشيحه أيضًا لجائزة أفضل ممثل عن دور مدرب الملاكم المشؤوم في الأخير. ومن بين الأفلام البارزة الأخرى التي أخرجها \"النهر الغامض\" (2003)، \"أعلام آبائنا\" (2006)، \"رسائل من إيو جيما\" (2006)، \"جران تورينو\" (2008) و\"قناص أمريكي\" (2014). بعيدًا عن صناعة الأفلام، خدم إيستوود لفترة واحدة كرئيس مستقل لبلدية الكرمل من عام 1986 إلى عام 1988. غالبًا ما كانت آراء إيستوود السياسية تتحدى التصنيف السهل. لقد دعم المرشحين من الحزبين الديمقراطي والجمهوري، وأيد زواج المثليين. تزوج إيستوود مرتين، من دينا إيستوود وماجي جونسون، وأنجبا ثمانية أطفال. كان لديه أيضًا علاقة طويلة الأمد مع سوندرا لوك، التي لعبت معه دور البطولة في العديد من الأفلام. وفي تكريم للعبقري الراحل، كتب صديقه والممثل أرنولد شوارزنيجر: \"لم يكن هناك كلينت إيستوود آخر\"."
    }
   }
  },
