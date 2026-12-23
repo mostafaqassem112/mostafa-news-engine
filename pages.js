@@ -7,6 +7,8 @@ const d = JSON.parse(fs.readFileSync("/tmp/gen/feed.json", "utf8"));
 let arch = [];
 try { arch = JSON.parse(fs.readFileSync("/tmp/gen/archive.json", "utf8")); } catch (e) {}
 let daily = { editions: [] };
+let prices = null;
+try { prices = JSON.parse(fs.readFileSync("/tmp/gen/prices.json", "utf8")); } catch (e) {}
 try { daily = JSON.parse(fs.readFileSync("/tmp/gen/daily.json", "utf8")); } catch (e) {}
 const EMAIL = "ghairqabillilhall@proton.me";
 
@@ -50,7 +52,7 @@ footer a{color:#dfe5f1}footer .mail{color:#c9a227;font-weight:700}
 @media(max-width:520px){.card{padding:18px 16px}h1{font-size:21px}.srow img{width:104px;height:58px}}`;
 
 const nav = `<div class="top"><div class="in"><a href="/"><img src="/assets/wordmark.png" alt="الخبر دلوقتي"></a>
-<div class="nav"><a href="/">الرئيسية</a><a href="/today">يوميات</a><a href="/archive">أرشيف</a><a href="/about">من نحن</a><a href="/contact">اتصل بنا</a></div></div></div>`;
+<div class="nav"><a href="/">الرئيسية</a><a href="/today">يوميات</a><a href="/prices">الذهب والعملات</a><a href="/archive">أرشيف</a><a href="/about">من نحن</a><a href="/contact">اتصل بنا</a></div></div></div>`;
 
 const foot = `<footer><div class="in">
 <div>الخبر دلوقتي — NEWS NOW<br><span style="font-size:13px;color:#8b95a7">أخبار عربية وعالمية، مترجمة ومؤكدة</span></div>
@@ -269,6 +271,39 @@ ${oldPages.length ? `<div class="dgroup"><h2>صفحات سابقة</h2>${oldPage
 ${catsNav()}`
 }));
 
+
+/* ---------------- gold & currency prices ---------------- */
+if (prices) {
+  const T = ts => new Date(ts).toLocaleString("ar-EG", { timeZone: "Africa/Cairo", dateStyle: "short", timeStyle: "short" });
+  const GOLD_LABEL = { "24": "جرام الذهب عيار ٢٤", "21": "جرام الذهب عيار ٢١", "18": "جرام الذهب عيار ١٨", pound: "الجنيه الذهب" };
+  const FX_LABEL = { USD: "الدولار الأمريكي", EUR: "اليورو", SAR: "الريال السعودي", AED: "الدرهم الإماراتي" };
+  const fmt = v => v.toLocaleString("ar-EG", { maximumFractionDigits: 2 });
+  const goldRows = Object.keys(GOLD_LABEL).filter(k => prices.gold && prices.gold[k]).map(k => {
+    const g = prices.gold[k];
+    const range = g.low === g.high ? fmt(g.low) : fmt(g.low) + " — " + fmt(g.high);
+    const many = g.low !== g.high;
+    return `<tr><td>${GOLD_LABEL[k]}</td><td style="font-weight:800">${range} جنيه</td><td style="font-size:12.5px;color:#7a8496">${many ? "المدى بين المصدرين" : "حسب المصدر"}</td></tr>`;
+  }).join("");
+  const fxRows = Object.keys(FX_LABEL).filter(k => prices.fx && prices.fx[k]).map(k =>
+    `<tr><td>${FX_LABEL[k]}</td><td style="font-weight:800">${fmt(prices.fx[k])} جنيه</td><td style="font-size:12.5px;color:#7a8496">سعر السوق</td></tr>`).join("");
+  const goldStamp = prices.stale_gold ? `آخر قراءة ناجحة للذهب: ${T(prices.gold_read_at)}` : `آخر تحديث لأسعار الذهب: ${T(prices.gold_read_at)}`;
+  const fxStamp = prices.stale_fx ? `آخر قراءة ناجحة للعملات: ${T(prices.fx_read_at)}` : `آخر تحديث لأسعار العملات: ${T(prices.fx_read_at)}`;
+  fs.writeFileSync(SITE + "/prices.html", page({
+    title: "أسعار الذهب والعملات في مصر | الخبر دلوقتي",
+    desc: "أسعار جرام الذهب عيار ٢٤ و٢١ و١٨ والجنيه الذهب، والدولار واليورو والريال والدرهم بالجنيه المصري، محدَّثة كل ساعة من مصادر السوق.",
+    path: "/prices",
+    body: `<h1>الذهب والعملات</h1><p class="date">${goldStamp} · ${fxStamp}</p>
+<p class="lead">الأسعار دي بتتقرأ من مصادر السوق كل ساعة، وبتظهر هنا زي ما هي. لو المصدرين اختلفوا، بنكتب المدى بدل رقم واحد.</p>
+<table style="width:100%;border-collapse:collapse;margin:14px 0">
+<thead><tr><th style="text-align:right;padding:8px 0;border-bottom:1px solid #e6e9f0">الذهب</th><th style="text-align:right;border-bottom:1px solid #e6e9f0">السعر</th><th style="text-align:right;border-bottom:1px solid #e6e9f0">ملاحظة</th></tr></thead>
+<tbody>${goldRows}</tbody></table>
+<table style="width:100%;border-collapse:collapse;margin:14px 0">
+<thead><tr><th style="text-align:right;padding:8px 0;border-bottom:1px solid #e6e9f0">العملة</th><th style="text-align:right;border-bottom:1px solid #e6e9f0">بالجنيه</th><th style="text-align:right;border-bottom:1px solid #e6e9f0">ملاحظة</th></tr></thead>
+<tbody>${fxRows}</tbody></table>
+<p style="font-size:14px;color:#7a8496">أسعار استرشادية، بتتغير على مدار اليوم، وقد تختلف من تاجر لآخر.</p>
+${(prices.notes && prices.notes.length) ? `<p style="font-size:13px;color:#9a5b5b">ملاحظة تشغيلية: ${esc(prices.notes.join(" · "))}</p>` : ""}` }));
+}
+
 /* ---------------- ads.txt, robots.txt, sitemap.xml ---------------- */
 fs.writeFileSync(SITE + "/ads.txt", "google.com, pub-1567113628245960, DIRECT, f08c47fec0942fa0\n");
 
@@ -281,7 +316,7 @@ Sitemap: ${BASE}/sitemap.xml
 
 const urls = [
   ["/", d.updated], ["/world", d.updated], ["/today", d.updated], ["/archive", d.updated],
-  ["/about", d.updated], ["/contact", d.updated], ["/privacy", d.updated], ["/terms", d.updated],
+  ["/about", d.updated], ["/contact", d.updated], ["/privacy", d.updated], ["/terms", d.updated], ["/prices", d.updated],
   ...catList.map(c => ["/c/" + slug(c), d.updated]),
   ...editions.map(e => ["/today/" + e.date, Date.parse(e.date + "T06:00:00+02:00")]),
   ...d.stories.filter(s => s.manual).map(s => ["/s/" + sid(s.link), s.ts])
