@@ -12,12 +12,12 @@
    "ts": 1797984964000,
    "cat": "عربي",
    "country": "السعودية",
-   "score": 59.45330611111111,
+   "score": 59.26821705555555,
    "verifiedBy": [
     "عربي21",
     "الأناضول"
    ],
-   "verifiedAt": 1797985867175,
+   "verifiedAt": 1797986173118,
    "matches": 3,
    "world": true,
    "realImg": "",
@@ -53,12 +53,12 @@
    "ts": 1797984827000,
    "cat": "عالمي",
    "country": "إيران",
-   "score": 62.36958388888889,
+   "score": 62.18449483333333,
    "verifiedBy": [
     "BBC عربي",
     "الشرق الأوسط"
    ],
-   "verifiedAt": 1797985867175,
+   "verifiedAt": 1797986173118,
    "matches": 3,
    "world": true,
    "realImg": "https://ichef.bbci.co.uk/news/1200/branded_arabic/c2a4/live/6f1c8800-fe22-11f1-8a12-ff4890b186c7.png",
@@ -94,11 +94,11 @@
    "ts": 1797984573000,
    "cat": "تكنولوجيا",
    "country": "إيران",
-   "score": 61.21436166666667,
+   "score": 61.02927261111111,
    "verifiedBy": [
     "سكاي نيوز عربية"
    ],
-   "verifiedAt": 1797985867175,
+   "verifiedAt": 1797986173118,
    "matches": 1,
    "world": true,
    "realImg": "https://www.skynewsarabia.com/images/v1/2026/12/23/1913013/1200/630/1-1913013.jpg",
@@ -134,11 +134,11 @@
    "ts": 1797984267000,
    "cat": "عربي",
    "country": "",
-   "score": 59.027361666666664,
+   "score": 58.84227261111111,
    "verifiedBy": [
     "فرانس 24 عربي"
    ],
-   "verifiedAt": 1797985867175,
+   "verifiedAt": 1797986173118,
    "matches": 1,
    "world": false,
    "realImg": "https://s.france24.com/media/display/6ee571dc-1c59-11f0-af00-005056bf30b7/w:1280/p:16x9/000_9NR9W8-1.jpg",
@@ -174,11 +174,11 @@
    "ts": 1797983914000,
    "cat": "عربي",
    "country": "إيران",
-   "score": 61.811639444444445,
+   "score": 61.62655038888889,
    "verifiedBy": [
     "BBC عربي"
    ],
-   "verifiedAt": 1797985867175,
+   "verifiedAt": 1797986173118,
    "matches": 1,
    "world": true,
    "realImg": "https://ichef.bbci.co.uk/news/1200/branded_arabic/a04b/live/69065de0-fe5b-11f1-857b-116d6e26972c.jpg",
@@ -214,13 +214,13 @@
    "ts": 1797983880000,
    "cat": "رياضة",
    "country": "الجزائر",
-   "score": 42.790861666666665,
+   "score": 42.605772611111114,
    "verifiedBy": [
     "القدس العربي دولي",
     "الأناضول",
     "الجزيرة نت"
    ],
-   "verifiedAt": 1797985867177,
+   "verifiedAt": 1797986173121,
    "matches": 3,
    "world": true,
    "realImg": "https://cdn.alquds.com/uploads/2b887b493a030eeacf2d04f72bc019bc.jpg",
@@ -297,11 +297,11 @@
    "ts": 1797983863000,
    "cat": "عربي",
    "country": "إيران",
-   "score": 58.780472777777774,
+   "score": 58.59538372222222,
    "verifiedBy": [
     "فرانس 24 عربي"
    ],
-   "verifiedAt": 1797985867175,
+   "verifiedAt": 1797986173119,
    "matches": 1,
    "world": true,
    "realImg": "https://s.france24.com/media/display/55d0e760-d528-11f1-a626-1beafce15fea/w:1280/p:16x9/%D9%85%D8%AC%D8%AA%D8%A8%D9%89.jpg",
@@ -339,13 +339,13 @@
    "ts": 1797983182000,
    "cat": "سياسة",
    "country": "إيران",
-   "score": 66.36430611111112,
+   "score": 66.17921705555555,
    "verifiedBy": [
     "سكاي نيوز عربية",
     "CNN عربي",
     "فرانس 24 عربي"
    ],
-   "verifiedAt": 1797985867175,
+   "verifiedAt": 1797986173118,
    "matches": 5,
    "world": true,
    "realImg": "https://www.skynewsarabia.com/images/v1/2026/12/23/1913011/1200/630/1-1913011.JPG",
@@ -381,18 +381,18 @@
    "ts": 1797982484000,
    "cat": "سياسة",
    "country": "اليابان",
-   "score": 63.93775055555555,
+   "score": 63.7526615,
    "verifiedBy": [
     "القدس العربي",
     "سكاي نيوز عربية",
     "القدس العربي دولي"
    ],
-   "verifiedAt": 1797985867175,
+   "verifiedAt": 1797986173118,
    "matches": 3,
    "world": true,
-   "realImg": "",
+   "realImg": "https://www.alquds.co.uk/wp-content/uploads/2026/12/20261221221625reup-2026-12-21t221448z_1634847_rc2lcpafjxcg_rtrmadp_3_northkorea-politics.h-1.jpg",
    "realVideo": "",
-   "hasRealMedia": false,
+   "hasRealMedia": true,
    "imgLicensed": false,
    "singleSource": false,
    "breaking": false,
@@ -401,12 +401,12 @@
    "ar": {
     "title": "كوريا الشمالية تهدد باستهداف اليابان بسبب تعزيز قدراتها العسكرية",
     "summary": "سيول: اتّهمت بيونغ يانغ طوكيو بتصعيد التوترات العسكرية في المنطقة، وحذّرت بأن اليابان قد تصبح هدفا بسبب تعزيزاتها العسكرية “المتهوّرة”، وفق ما أفادت وكالة الأنباء المركزية الكورية الرسمية الأربعاء. نقلت وكالة الأنباء عن ناطق باسم وزارة الخارجية قوله “في ما يتعلق بالتحركات العسكرية اليابانية المتهوّرة، كانت جمهورية كوريا الشعبية الديمقراطية قد حذّرت بأنها ستضطر حتما [",
-    "body": "سيول: اتّهمت بيونغ يانغ طوكيو بتصعيد التوترات العسكرية في المنطقة، وحذّرت بأن اليابان قد تصبح هدفا بسبب تعزيزاتها العسكرية “المتهوّرة”، وفق ما أفادت وكالة الأنباء المركزية الكورية الرسمية الأربعاء. نقلت وكالة الأنباء عن ناطق باسم وزارة الخارجية قوله “في ما يتعلق بالتحركات العسكرية اليابانية المتهوّرة، كانت جمهورية كوريا الشعبية الديمقراطية قد حذّرت بأنها ستضطر حتما […]"
+    "body": "سيول: اتّهمت بيونغ يانغ طوكيو بتصعيد التوترات العسكرية في المنطقة، وحذّرت بأن اليابان قد تصبح هدفا بسبب تعزيزاتها العسكرية “المتهوّرة”، وفق ما أفادت وكالة الأنباء المركزية الكورية الرسمية الأربعاء.\nنقلت وكالة الأنباء عن ناطق باسم وزارة الخارجية قوله “في ما يتعلق بالتحركات العسكرية اليابانية المتهوّرة، كانت جمهورية كوريا الشعبية الديمقراطية قد حذّرت بأنها ستضطر حتما لاعتبار المناطق التي تُنشر فيها أسلحة هجومية بعيدة المدى… أهدافا رئيسية لأنظمة الأسلحة الاستراتيجية التابعة للبلاد”.\nوتابعت “إذا ما استمرت اليابان، وهي دولة ارتكبت جرائم حرب، في السعي لتحقيق أحلام يقظة عفا عليها الزمن، وعملت على تصعيد التوتر العسكري في المنطقة، متجاهلة الواقع الموضوعي وتغير الظروف، فإن النتيجة الحتمية ستكون تحوّل الأرخبيل الياباني بأسره إلى هدف لجمهورية كوريا الشعبية الديمقراطية”.\nويأتي هذا التصريح بعد أيام من إعلان اليابان أنها بصدد إجراء مراجعة شاملة لاستراتيجيتها للأمن القومي، وأنها أقرّت زيادات كبيرة في ميزانية الدفاع.\nويهدف المخطط إلى تعزيز قدرة اليابان على القتال في صراع طويل في وقت تتزايد الاحتكاكات في المنطقة.\nكما تعهدت طوكيو بدرس إمكان الحصول على غواصات تعمل بالطاقة النووية، ومن المتوقع اتخاذ قرار بهذا الشأن بحلول مارس/ آذار 2028.\nوتعمل اليابان على تعزيز إنفاقها الدفاعي وتوسيع تعاونها الأمني في آسيا، استجابة لفتور علاقاتها مع بكين، فيما تعمل دول أخرى مثل كوريا الشمالية وروسيا على توسيع قدراتها العسكرية.\nكما تنشر طوكيو منصات إطلاق صواريخ في جزر نائية وهي بصدد تخفيف القيود المفروضة على تصدير الأسلحة، في الوقت الذي تتخلى تدريجا عن نهجها السلمي التقليدي الذي كان يحصر استخدام القوة في أغراض الدفاع عن النفس داخل أراضيها فقط.\nوفي معرض تعليقه على استراتيجية اليابان الأمنية الجديدة، قال الناطق “لقد انكشفت مجددا بوضوح محاولة اليابان الخطيرة لإعادة الغزو، في وقت تثير التحركات الوقحة للقوى العسكرية الجديدة الرامية إلى تحويل اليابان إلى عملاق عسكري رئيسي قلقا بالغا في المنطقة”."
    },
    "en": {
     "title": "North Korea threatens to target Japan due to enhancing its military capabilities",
     "summary": "Seoul: Pyongyang accused Tokyo of escalating military tensions in the region, and warned that Japan could become a target due to its “reckless” military reinforcements, the official Korean Central News Agency reported on Wednesday. The news agency quoted a Foreign Ministry spokesman as saying, “With regard to Japan’s reckless military moves, the Democratic People’s Republic of Korea had warned that it would inevitably have to [",
-    "body": "Seoul: Pyongyang accused Tokyo of escalating military tensions in the region, and warned that Japan could become a target due to its “reckless” military reinforcements, the official Korean Central News Agency reported on Wednesday. The news agency quoted a Foreign Ministry spokesman as saying, “With regard to Japan’s reckless military moves, the Democratic People’s Republic of Korea had warned that it would inevitably have to […]"
+    "body": "Seoul: Pyongyang accused Tokyo of escalating military tensions in the region, and warned that Japan could become a target due to its “reckless” military reinforcements, the official Korean Central News Agency reported on Wednesday. “With regard to Japan’s reckless military moves, the Democratic People’s Republic of Korea has warned that it will inevitably have to consider areas where long-range offensive weapons are deployed... as prime targets for the country’s strategic weapons systems,” the news agency quoted a Foreign Ministry spokesman as saying. She continued, “If Japan, a country that has committed war crimes, continues to pursue outdated daydreams and works to escalate military tension in the region, ignoring objective reality and changing circumstances, the inevitable result will be that the entire Japanese archipelago becomes a target for the Democratic People’s Republic of Korea.” This statement comes days after Japan announced that it was conducting a comprehensive review of its national security strategy, and that it had approved significant increases in the defense budget. The plan aims to strengthen Japan's ability to fight in a prolonged conflict at a time of increasing friction in the region. Tokyo has also pledged to study the possibility of obtaining nuclear-powered submarines, and a decision on this matter is expected by March 2028. Japan is working to enhance its defense spending and expand its security cooperation in Asia, in response to the cooling of its relations with Beijing, while other countries such as North Korea and Russia are working to expand their military capabilities. Tokyo is also deploying missile launchers on remote islands and is in the process of easing restrictions on arms exports, while gradually abandoning its traditional peaceful approach, which limited the use of force to self-defense purposes only within its territory. Commenting on Japan's new security strategy, the spokesman said, \"Japan's dangerous attempt to re-invade has once again been clearly exposed, at a time when the brazen moves of the new military powers aimed at turning Japan into a major military giant raise grave concern in the region.\""
    }
   }
  },
@@ -423,14 +423,14 @@
    "ts": 1797981962000,
    "cat": "سياسة",
    "country": "إيران",
-   "score": 64.61875055555555,
+   "score": 64.4336615,
    "verifiedBy": [
     "CNN عربي",
     "سكاي نيوز عربية",
     "الجزيرة نت",
     "الشرق الأوسط"
    ],
-   "verifiedAt": 1797985867175,
+   "verifiedAt": 1797986173118,
    "matches": 4,
    "world": true,
    "realImg": "https://cnn-arabic-images.cnn.io/cloudinary/image/upload/w_1920,h_1008,c_fill,q_auto,g_center/t_cnnarabic_watermark_logo_v5/cnnarabic/2026/12/23/images/353415.jpg",
@@ -466,11 +466,11 @@
    "ts": 1797981700000,
    "cat": "سياسة",
    "country": "أمريكا",
-   "score": 64.45863944444444,
+   "score": 64.27355038888888,
    "verifiedBy": [
     "Euronews"
    ],
-   "verifiedAt": 1797985867175,
+   "verifiedAt": 1797986173118,
    "matches": 1,
    "world": true,
    "realImg": "https://images.euronews.com/articles/stories/10/04/56/66/1200x675_cmsv2_7c63316d-c592-54f8-9f65-f03550f2c869-10045666.jpg",
@@ -506,11 +506,11 @@
    "ts": 1797981692000,
    "cat": "سياسة",
    "country": "إسرائيل",
-   "score": 66.63657544444445,
+   "score": 66.26866150000001,
    "verifiedBy": [
     "NYT World"
    ],
-   "verifiedAt": 1797985569284,
+   "verifiedAt": 1797986173118,
    "matches": 1,
    "world": true,
    "realImg": "",
@@ -519,7 +519,7 @@
    "imgLicensed": false,
    "singleSource": true,
    "breaking": true,
-   "breakingSince": 1797981969968,
+   "breakingSince": 1797986173118,
    "numbersRemoved": [],
    "en": {
     "title": "On Israeli Streets and U.S. Media, Netanyahu Pushes to Topple New Government",
@@ -588,12 +588,12 @@
    "ts": 1797980634000,
    "cat": "رياضة",
    "country": "",
-   "score": 40.807195,
+   "score": 40.62210594444444,
    "verifiedBy": [
     "القدس العربي دولي",
     "الشرق الأوسط"
    ],
-   "verifiedAt": 1797985867177,
+   "verifiedAt": 1797986173121,
    "matches": 2,
    "world": false,
    "realImg": "https://cdn.alquds.com/uploads/82dc3aec08fec0fdbe9074f4c17a0104.jpg",
@@ -629,12 +629,12 @@
    "ts": 1797980473000,
    "cat": "سياسة",
    "country": "روسيا",
-   "score": 58.70880611111111,
+   "score": 58.52371705555556,
    "verifiedBy": [
     "Gulf News",
     "BBC World"
    ],
-   "verifiedAt": 1797985867175,
+   "verifiedAt": 1797986173119,
    "matches": 2,
    "world": true,
    "realImg": "https://media.assettype.com/gulfnews%2F2026-12-19%2Fqy3h3n9r%2Fpreview.jpg?w=1200&amp;ar=40%3A21&amp;auto=format%2Ccompress&amp;ogImage=true&amp;mode=crop&amp;enlarge=true&amp;overlay=false&amp;overlay_position=bottom&amp;overlay_width=100",
@@ -711,13 +711,13 @@
    "ts": 1797979873000,
    "cat": "سياسة",
    "country": "إيران",
-   "score": 62.34213944444444,
+   "score": 62.15705038888889,
    "verifiedBy": [
     "القدس العربي دولي",
     "الجزيرة نت",
     "الشرق الأوسط"
    ],
-   "verifiedAt": 1797985867175,
+   "verifiedAt": 1797986173118,
    "matches": 3,
    "world": true,
    "realImg": "https://cdn.alquds.com/uploads/ef1078e089daee08c7bdc1405dea2ad5.jpg",
@@ -879,11 +879,11 @@
    "ts": 1797978991000,
    "cat": "عالمي",
    "country": "أمريكا",
-   "score": 59.80313944444445,
+   "score": 59.61805038888889,
    "verifiedBy": [
     "Al Jazeera English"
    ],
-   "verifiedAt": 1797985867175,
+   "verifiedAt": 1797986173118,
    "matches": 1,
    "world": true,
    "realImg": "https://www.aljazeera.com/wp-content/uploads/2026/12/ap_6b2acfbc8b913-1797967804.jpg?resize=1920%2C1440",
@@ -1085,11 +1085,11 @@
    "ts": 1797977826000,
    "cat": "عالمي",
    "country": "",
-   "score": 59.091195,
+   "score": 58.90610594444444,
    "verifiedBy": [
     "Al Jazeera English"
    ],
-   "verifiedAt": 1797985867175,
+   "verifiedAt": 1797986173118,
    "matches": 1,
    "world": false,
    "realImg": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1797977795.jpg?resize=1920%2C1080&amp;quality=80",
@@ -1208,13 +1208,13 @@
    "ts": 1797977754000,
    "cat": "سياسة",
    "country": "إيران",
-   "score": 81.047195,
+   "score": 80.86210594444444,
    "verifiedBy": [
     "Egyptian Gazette",
     "BBC World",
     "Daily News Egypt"
    ],
-   "verifiedAt": 1797985867174,
+   "verifiedAt": 1797986173116,
    "matches": 5,
    "world": true,
    "realImg": "https://egyptian-gazette.com/wp-content/uploads/2026/12/PHOTO-2026-12-23-00-18-50.webp",
@@ -1452,11 +1452,11 @@
    "ts": 1797977193000,
    "cat": "سياسة",
    "country": "",
-   "score": 61.704361666666664,
+   "score": 61.51927261111111,
    "verifiedBy": [
     "CNN عربي"
    ],
-   "verifiedAt": 1797985867175,
+   "verifiedAt": 1797986173118,
    "matches": 1,
    "world": false,
    "realImg": "https://media.cnn.com/api/v1/images/stellar/prod/353413.jpg?c=16x9&q=w_800,c_fill",
@@ -1658,11 +1658,11 @@
    "ts": 1797976561000,
    "cat": "رياضة",
    "country": "",
-   "score": 38.31813944444444,
+   "score": 38.13305038888889,
    "verifiedBy": [
     "الشرق الأوسط"
    ],
-   "verifiedAt": 1797985867178,
+   "verifiedAt": 1797986173121,
    "matches": 1,
    "world": false,
    "realImg": "https://static.srpcdigital.com/styles/1200x600/public/2026-12/1921882.jpeg.webp?VersionId=P0n4SH15q3FRluwsI1EGCh.MeB4fImkg",
@@ -1698,11 +1698,11 @@
    "ts": 1797976556000,
    "cat": "اقتصاد",
    "country": "",
-   "score": 59.315083888888886,
+   "score": 59.129994833333335,
    "verifiedBy": [
     "الأناضول"
    ],
-   "verifiedAt": 1797985867175,
+   "verifiedAt": 1797986173118,
    "matches": 1,
    "world": false,
    "realImg": "https://web-cdnprod.aa.com.tr/uploads/Contents/2026/12/23/thumbs_b_c_a148e975bce846480123b48599741d8c.jpg",
@@ -1778,12 +1778,12 @@
    "ts": 1797976006000,
    "cat": "سياسة",
    "country": "",
-   "score": 59.97897277777778,
+   "score": 59.79388372222222,
    "verifiedBy": [
     "القدس العربي دولي",
     "الشرق الأوسط"
    ],
-   "verifiedAt": 1797985867175,
+   "verifiedAt": 1797986173118,
    "matches": 2,
    "world": false,
    "realImg": "https://cdn.alquds.com/uploads/baac6cace9c3751817e0353cf094275e.jpg",
@@ -1982,15 +1982,14 @@
    "ts": 1797975006000,
    "cat": "سياسة",
    "country": "أمريكا",
-   "score": 79.36786166666667,
+   "score": 79.18277261111112,
    "verifiedBy": [
     "Egyptian Gazette",
     "BBC World",
-    "Al Jazeera English",
     "Euronews"
    ],
-   "verifiedAt": 1797985867174,
-   "matches": 4,
+   "verifiedAt": 1797986173117,
+   "matches": 3,
    "world": true,
    "realImg": "https://egyptian-gazette.com/wp-content/uploads/2026/12/images-31.webp",
    "realVideo": "",
@@ -2025,11 +2024,11 @@
    "ts": 1797974933000,
    "cat": "سياسة",
    "country": "روسيا",
-   "score": 59.50607544444444,
+   "score": 59.1381615,
    "verifiedBy": [
     "فرانس 24 عربي"
    ],
-   "verifiedAt": 1797985569284,
+   "verifiedAt": 1797986173118,
    "matches": 2,
    "world": true,
    "realImg": "https://s.france24.com/media/display/f597fc00-fe51-11f1-b17e-c96e65c7c051/w:1280/p:16x9/AP26350583113004.jpg",
@@ -2038,7 +2037,7 @@
    "imgLicensed": false,
    "singleSource": true,
    "breaking": true,
-   "breakingSince": 1797982266910,
+   "breakingSince": 1797986173118,
    "numbersRemoved": [],
    "ar": {
     "title": "هجمات روسية دامية على أوكرانيا وانقطاع الكهرباء والتدفئة في كييف قبيل هدنة عيد الميلاد",
@@ -2106,12 +2105,12 @@
    "ts": 1797974626000,
    "cat": "سياسة",
    "country": "",
-   "score": 79.13563944444445,
+   "score": 78.95055038888889,
    "verifiedBy": [
     "Egyptian Gazette",
     "Al Jazeera English"
    ],
-   "verifiedAt": 1797985867174,
+   "verifiedAt": 1797986173117,
    "matches": 2,
    "world": false,
    "realImg": "https://egyptian-gazette.com/wp-content/uploads/2026/12/PHOTO-2026-12-22-23-20-11.webp",
@@ -2190,11 +2189,11 @@
    "ts": 1797974506000,
    "cat": "اقتصاد",
    "country": "",
-   "score": 63.245131,
+   "score": 62.877217055555555,
    "verifiedBy": [
     "Al Jazeera English"
    ],
-   "verifiedAt": 1797985569284,
+   "verifiedAt": 1797986173118,
    "matches": 1,
    "world": false,
    "realImg": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1797974464.jpg?resize=1920%2C1080&amp;quality=80",
@@ -2203,7 +2202,7 @@
    "imgLicensed": false,
    "singleSource": true,
    "breaking": true,
-   "breakingSince": 1797981969968,
+   "breakingSince": 1797986173118,
    "numbersRemoved": [],
    "en": {
     "title": "Blackouts and high prices dim Christmas in Cuba",
@@ -2273,11 +2272,11 @@
    "ts": 1797974342000,
    "cat": "عالمي",
    "country": "",
-   "score": 74.96208388888888,
+   "score": 74.77699483333333,
    "verifiedBy": [
     "Al Jazeera English"
    ],
-   "verifiedAt": 1797985867175,
+   "verifiedAt": 1797986173117,
    "matches": 1,
    "world": false,
    "realImg": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1797973887.jpg?resize=1920%2C1080&amp;quality=80",
@@ -2400,11 +2399,11 @@
    "ts": 1797973428000,
    "cat": "سياسة",
    "country": "لبنان",
-   "score": 57.403528333333334,
+   "score": 57.218439277777776,
    "verifiedBy": [
     "الأناضول"
    ],
-   "verifiedAt": 1797985867176,
+   "verifiedAt": 1797986173119,
    "matches": 1,
    "world": true,
    "realImg": "https://web-cdnprod.aa.com.tr/uploads/Contents/2026/12/23/thumbs_b_c_8ca312883c7925efdec3d1e256041a3f.jpg",
@@ -2440,11 +2439,11 @@
    "ts": 1797973422000,
    "cat": "سياسة",
    "country": "إيران",
-   "score": 57.399861666666666,
+   "score": 57.21477261111111,
    "verifiedBy": [
     "الأناضول"
    ],
-   "verifiedAt": 1797985867176,
+   "verifiedAt": 1797986173119,
    "matches": 1,
    "world": true,
    "realImg": "https://web-cdnprod.aa.com.tr/uploads/Contents/2026/12/23/thumbs_b_c_9c92f31eef53f06e01c9baf0a82d7b90.jpg",
@@ -2522,11 +2521,11 @@
    "ts": 1797973205000,
    "cat": "تكنولوجيا",
    "country": "إيران",
-   "score": 55.267250555555556,
+   "score": 55.0821615,
    "verifiedBy": [
     "NYT World"
    ],
-   "verifiedAt": 1797985867176,
+   "verifiedAt": 1797986173119,
    "matches": 1,
    "world": true,
    "realImg": "",
@@ -2603,11 +2602,11 @@
    "ts": 1797973166000,
    "cat": "اقتصاد",
    "country": "إيران",
-   "score": 59.42624211111111,
+   "score": 59.05832816666667,
    "verifiedBy": [
     "الجزيرة نت"
    ],
-   "verifiedAt": 1797985569284,
+   "verifiedAt": 1797986173118,
    "matches": 1,
    "world": true,
    "realImg": "https://www.aljazeera.net/wp-content/uploads/2026/11/PIc-88774524-1795280966.jpg?resize=1920%2C1440",
@@ -2616,7 +2615,7 @@
    "imgLicensed": false,
    "singleSource": true,
    "breaking": true,
-   "breakingSince": 1797984967862,
+   "breakingSince": 1797986173118,
    "numbersRemoved": [],
    "ar": {
     "title": "من إنفيديا لمسيّرات إيران.. عندما تتحول الرقائق الأمريكية لتهديد ذاتي",
@@ -2763,12 +2762,12 @@
    "ts": 1797972460000,
    "cat": "اقتصاد",
    "country": "",
-   "score": 58.811972777777775,
+   "score": 58.62688372222222,
    "verifiedBy": [
     "الجزيرة نت",
     "الشرق الأوسط"
    ],
-   "verifiedAt": 1797985867175,
+   "verifiedAt": 1797986173119,
    "matches": 2,
    "world": false,
    "realImg": "https://www.aljazeera.net/wp-content/uploads/2026/10/doc-d3qn9wf-1793382286.jpg?resize=1920%2C1440",
@@ -2844,12 +2843,12 @@
    "ts": 1797972096000,
    "cat": "سياسة",
    "country": "إسرائيل",
-   "score": 60.589528333333334,
+   "score": 60.404439277777776,
    "verifiedBy": [
     "NYT World",
     "BBC World"
    ],
-   "verifiedAt": 1797985867175,
+   "verifiedAt": 1797986173118,
    "matches": 4,
    "world": true,
    "realImg": "",
@@ -2885,11 +2884,11 @@
    "ts": 1797972060000,
    "cat": "سياسة",
    "country": "",
-   "score": 59.56752833333333,
+   "score": 59.38243927777778,
    "verifiedBy": [
     "DW English"
    ],
-   "verifiedAt": 1797985867175,
+   "verifiedAt": 1797986173118,
    "matches": 1,
    "world": false,
    "realImg": "",
@@ -2910,7 +2909,7 @@
    "ar": {
     "title": "عملية وقف إطلاق النار في مجلس السلام في غزة تتعثر وسط جمود سياسي",
     "summary": "تحدد خطة وقف إطلاق النار التي طرحها دونالد ترامب مسارًا للمضي قدمًا في غزة، لكن تنفيذها يواجه عقبات أمنية وإدارية كبيرة",
-    "body": "بينما يستعد الرئيس الأمريكي دونالد ترامب لاستضافة رئيس الوزراء الإسرائيلي الجديد، غادي آيزنكوت، على بعد آلاف الأميال في فلوريدا، يظل الفلسطينيون في غزة في طي النسيان مع تعثر عملية وقف إطلاق النار. \"الحياة بائسة بكل معنى الكلمة. من المستحيل وصف ما نمر به الآن. نحن نعيش في حالة من الارتباك التام\"، يقول أيمن عماد لـ DW عبر الهاتف من مدينة غزة. يعمل خريج علوم الكمبيوتر البالغ من العمر 24 عامًا في متجر القرطاسية الخاص بشقيقه ليتمكن من تدبر أموره. لقد دُمر منزل عائلته في الحرب، ويعتبر نفسه محظوظاً لاستئجار شقة في مدينة غزة مع والده وإخوته بدلاً من العيش في خيمة، كما يفعل معظم النازحين في غزة هذا الشتاء. وقال: \"حتى مشاهدة مشاهد المخيمات أمر صعب بالنسبة لنا، لذا تخيل كيف يكون الأمر بالنسبة لأولئك الذين يعيشون هناك بالفعل\". إن ما يثقل كاهله، وعلى الفلسطينيين الآخرين في غزة، هو أنه لا يبدو أن هناك أي مخرج من هذا الوضع. يقول عماد: \"كل المقترحات التي يتحدثون عنها حبر على ورق، ولا يوجد شيء على الأرض. لقد وقعوا اتفاق وقف إطلاق النار، لكن لا يوجد وقف لإطلاق النار، والقصف مستمر. تحدثوا عن قوة دولية، لكن لا يوجد شيء هنا. تحدثوا عن المساعدات، لكن ما بالكاد يصل بالكاد يساعد\". لدى الناس في غزة أسباب وجيهة للحذر بشأن الحكومة الإسرائيلية الجديدة، بقيادة رئيس الأركان العسكري السابق غادي آيزنكوت، الذي تولى منصبه في 10 ديسمبر/كانون الأول. وقد بدأ وقف إطلاق النار بين إسرائيل وحماس منذ أكتوبر/تشرين الأول 2025، ومع ذلك فإن إسرائيل تضرب المنطقة بشكل شبه يومي، قائلة إنها تستهدف المسلحين. وكثيراً ما يكون المدنيون بين القتلى والجرحى. وقُتل أكثر من 1700 شخص منذ بدء وقف إطلاق النار، منهم العشرات منذ تولت الحكومة الجديدة مهامها، وفقاً لوزارة الصحة في غزة. ولا يزال محمد الحلو يعمل نجاراً، ولكن بشكل مختلف تماماً عن ذي قبل. \"أنا أصنع أشياء من خشب البليت، لأنه لا يدخل أي خشب إلى غزة. اعتدت أن أصنع خزائن وأسرة. وقال عبر الهاتف من غزة لـ DW: \"الآن نصنع إطارات النوافذ بحيث يمكن تثبيت القماش عليها\". الدخل محدود، كما يقول، لأن قلة من الناس يستطيعون شراء الكثير. \"هناك الكثير من الشائعات حول دور القوة الدولية، والكثير من الشائعات عن أن مرحلة جديدة على وشك البدء، وأن الحكومة الإسرائيلية ستجري تغييرات في غزة. وقال الحلو: \"إلى أن يحدث شيء فعليًا على الأرض، كل هذا مجرد كلام فارغ\". وبعد مرور أكثر من عام على إعلانها، لا تزال خطة إدارة ترامب المكونة من 20 نقطة لوقف إطلاق النار عالقة. ودعت حماس إلى نزع سلاحها، وانسحاب الجيش الإسرائيلي، ودخول المزيد من المساعدات والسلع إلى غزة، والبدء في إعادة الإعمار. هناك ثلاثة لاعبين يحملون المفتاح: إسرائيل، التي تحتل معظم الأراضي؛ وحماس التي تسيطر على الباقي؛ ومجلس السلام المكلف بالإشراف على وقف إطلاق النار. ووصل بنيامين نتنياهو والمجلس إلى طريق مسدود بشأن تسلسل الخطوات، حيث انتقد مسؤولون أمريكيون رئيس الوزراء السابق لعدم المضي قدما في العملية. لقد التزمت حكومة آيزنكوت بتنفيذ خطة ترامب مع الولايات المتحدة والمجلس، لكن مبادئها التوجيهية تجعل إعادة الإعمار مشروطة بنزع سلاح حماس، وتجريد القطاع من السلاح و\"نزع التطرف\".\nيوم الأحد، قال وزير الدفاع أفيغدور ليبرمان لمسؤولي مجلس السلام أن أمامهم ثلاثة أشهر لضمان نزع سلاح حماس، وإلا فإن \"إسرائيل ستتحرك لنزع سلاحها بكل الوسائل المتاحة لها\".\nوبعد لقاء الممثل الأعلى لمجلس السلام في غزة، نيكولاي ملادينوف، مع آيزنكوت يوم الاثنين، قال المجلس في بيان له إن \"نزع السلاح من خلال الوسائل الدبلوماسية\" لديه فرصة \"محددة زمنيا\" للنجاح. \"الناس يعيشون على أمل لم يتحقق. ورحبوا بوقف إطلاق النار قبل عام وأعربوا عن أملهم في أن يكون خبرا جيدا. لكن داخل غزة، أدركوا أن الأمور كانت صعبة وستستغرق وقتا طويلا. وقال مصطفى إبراهيم، المحلل السياسي، في اتصال هاتفي مع DW: \"لقد تلاشى هذا الأمل بعد أشهر من عجز الوسطاء عن التحرك واصطفاف الإدارة الأمريكية مع وجهة النظر الإسرائيلية\"."
+    "body": "بينما يستعد الرئيس الأمريكي دونالد ترامب لاستضافة رئيس الوزراء الإسرائيلي الجديد، غادي آيزنكوت، على بعد آلاف الأميال في فلوريدا، يظل الفلسطينيون في غزة في طي النسيان مع تعثر عملية وقف إطلاق النار. \"الحياة بائسة بكل معنى الكلمة. من المستحيل وصف ما نمر به الآن. نحن نعيش في حالة من الارتباك التام\"، يقول أيمن عماد لـ DW عبر الهاتف من مدينة غزة. يعمل خريج علوم الكمبيوتر البالغ من العمر 24 عامًا في متجر القرطاسية الخاص بشقيقه ليتمكن من تدبر أموره. لقد دُمر منزل عائلته في الحرب، ويعتبر نفسه محظوظاً لاستئجار شقة في مدينة غزة مع والده وإخوته بدلاً من العيش في خيمة، كما يفعل معظم النازحين في غزة هذا الشتاء. وقال: \"حتى مشاهدة مشاهد المخيمات أمر صعب بالنسبة لنا، لذا تخيل كيف يكون الأمر بالنسبة لأولئك الذين يعيشون هناك بالفعل\". إن ما يثقل كاهله، وعلى الفلسطينيين الآخرين في غزة، هو أنه لا يبدو أن هناك أي مخرج من هذا الوضع. يقول عماد: \"كل المقترحات التي يتحدثون عنها حبر على ورق، ولا يوجد شيء على الأرض. لقد وقعوا اتفاق وقف إطلاق النار، لكن لا يوجد وقف لإطلاق النار، والقصف مستمر. تحدثوا عن قوة دولية، لكن لا يوجد شيء هنا. تحدثوا عن المساعدات، لكن ما بالكاد يصل بالكاد يساعد\". لدى الناس في غزة أسباب وجيهة للحذر بشأن الحكومة الإسرائيلية الجديدة، بقيادة رئيس الأركان العسكري السابق غادي آيزنكوت، الذي تولى منصبه في 10 ديسمبر/كانون الأول. وقد بدأ وقف إطلاق النار بين إسرائيل وحماس منذ أكتوبر/تشرين الأول 2025، ومع ذلك فإن إسرائيل تضرب المنطقة بشكل شبه يومي، قائلة إنها تستهدف المسلحين. وكثيراً ما يكون المدنيون بين القتلى والجرحى. وقُتل أكثر من 1700 شخص منذ بدء وقف إطلاق النار، منهم العشرات منذ تولت الحكومة الجديدة مهامها، وفقاً لوزارة الصحة في غزة. ولا يزال محمد الحلو يعمل نجاراً، ولكن بشكل مختلف تماماً عن ذي قبل. \"أصنع أشياء من خشب البليت، لأنه لا يدخل أي خشب إلى غزة. اعتدت أن أصنع خزائن وأسرة. وقال عبر الهاتف من غزة لـ DW: \"الآن نصنع إطارات النوافذ بحيث يمكن تثبيت القماش عليها\". الدخل محدود، كما يقول، لأن قلة من الناس يستطيعون شراء الكثير. \"هناك الكثير من الشائعات حول دور القوة الدولية، والكثير من الشائعات عن أن مرحلة جديدة على وشك البدء، وأن الحكومة الإسرائيلية ستجري تغييرات في غزة. وقال الحلو: \"إلى أن يحدث شيء فعليًا على الأرض، كل هذا مجرد كلام فارغ\". وبعد مرور أكثر من عام على إعلانها، لا تزال خطة إدارة ترامب المكونة من 20 نقطة لوقف إطلاق النار عالقة. ودعت حماس إلى نزع سلاحها، وانسحاب الجيش الإسرائيلي، ودخول المزيد من المساعدات والسلع إلى غزة، والبدء في إعادة الإعمار. هناك ثلاثة لاعبين يحملون المفتاح: إسرائيل، التي تحتل معظم الأراضي؛ وحماس التي تسيطر على الباقي؛ ومجلس السلام المكلف بالإشراف على وقف إطلاق النار. ووصل بنيامين نتنياهو والمجلس إلى طريق مسدود بشأن تسلسل الخطوات، حيث انتقد مسؤولون أمريكيون رئيس الوزراء السابق لعدم المضي قدما في العملية. لقد التزمت حكومة آيزنكوت بتنفيذ خطة ترامب مع الولايات المتحدة والمجلس، لكن مبادئها التوجيهية تجعل إعادة الإعمار مشروطة بنزع سلاح حماس، وتجريد القطاع من السلاح و\"نزع التطرف\".\nيوم الأحد، قال وزير الدفاع أفيغدور ليبرمان لمسؤولي مجلس السلام أن أمامهم ثلاثة أشهر لضمان نزع سلاح حماس، وإلا فإن \"إسرائيل ستتحرك لنزع سلاحها بكل الوسائل المتاحة لها\".\nوبعد لقاء الممثل الأعلى لمجلس السلام في غزة، نيكولاي ملادينوف، مع آيزنكوت يوم الاثنين، قال المجلس في بيان له إن \"نزع السلاح من خلال الوسائل الدبلوماسية\" لديه فرصة \"محددة زمنيا\" للنجاح. \"الناس يعيشون على أمل لم يتحقق. ورحبوا بوقف إطلاق النار قبل عام وأعربوا عن أملهم في أن يكون خبرا جيدا. لكن داخل غزة، أدركوا أن الأمور كانت صعبة وستستغرق وقتا طويلا. وقال مصطفى إبراهيم، المحلل السياسي، في اتصال هاتفي مع DW: \"لقد تلاشى هذا الأمل بعد أشهر من عجز الوسطاء عن التحرك واصطفاف الإدارة الأمريكية مع وجهة النظر الإسرائيلية\"."
    }
   }
  },
@@ -3522,11 +3521,11 @@
    "ts": 1797969228000,
    "cat": "صحة",
    "country": "",
-   "score": 49.836861666666664,
+   "score": 49.65177261111111,
    "verifiedBy": [
     "الشرق الأوسط"
    ],
-   "verifiedAt": 1797985867177,
+   "verifiedAt": 1797986173120,
    "matches": 1,
    "world": false,
    "realImg": "https://static.srpcdigital.com/styles/1200x600/public/2026-12/1921829.jpeg.webp?VersionId=ZYdkiRhH_.UARFqRtAhIcZRZ0LIUT_Zs",
@@ -4101,11 +4100,11 @@
    "ts": 1797967505000,
    "cat": "تكنولوجيا",
    "country": "أمريكا",
-   "score": 50.96674211111111,
+   "score": 50.598828166666664,
    "verifiedBy": [
     "France 24 English"
    ],
-   "verifiedAt": 1797985569286,
+   "verifiedAt": 1797986173120,
    "matches": 1,
    "world": true,
    "realImg": "https://s.france24.com/media/display/b04a88da-fe32-11f1-b86a-b345180e84f4/w:1280/p:16x9/nimia-vierge.jpg",
@@ -4114,7 +4113,7 @@
    "imgLicensed": false,
    "singleSource": true,
    "breaking": true,
-   "breakingSince": 1797981969970,
+   "breakingSince": 1797986173120,
    "numbersRemoved": [],
    "en": {
     "title": "How the Nvidia scandal rattled the US in the AI race with China",
@@ -4388,11 +4387,11 @@
    "ts": 1797965974000,
    "cat": "عربي",
    "country": "السودان",
-   "score": 66.031131,
+   "score": 65.66321705555555,
    "verifiedBy": [
     "الشرق الأوسط"
    ],
-   "verifiedAt": 1797985569284,
+   "verifiedAt": 1797986173118,
    "matches": 1,
    "world": true,
    "realImg": "https://static.srpcdigital.com/styles/1200x600/public/2026-12/1921751.png.webp?VersionId=BIKlQTpNxkmWBErA5mlIeXAxJZIN4Nn8",
@@ -4401,7 +4400,7 @@
    "imgLicensed": false,
    "singleSource": true,
    "breaking": true,
-   "breakingSince": 1797981969968,
+   "breakingSince": 1797986173118,
    "numbersRemoved": [],
    "ar": {
     "title": "لقاءات مصرية في موسكو تتناول مستجدات غزة والسودان وليبيا",
@@ -4468,11 +4467,11 @@
    "ts": 1797965753000,
    "cat": "عربي",
    "country": "",
-   "score": 65.71325055555556,
+   "score": 65.5281615,
    "verifiedBy": [
     "الشرق الأوسط"
    ],
-   "verifiedAt": 1797985867175,
+   "verifiedAt": 1797986173118,
    "matches": 1,
    "world": false,
    "realImg": "https://static.srpcdigital.com/styles/1200x600/public/2026-12/1921465.jpeg.webp?VersionId=hvhtr0DBthNnhIY8GHiqYB6fyfqi5fa6",
@@ -6567,12 +6566,12 @@
    "ts": 1797959321000,
    "cat": "عربي",
    "country": "ليبيا",
-   "score": 62.78258388888889,
+   "score": 62.59749483333333,
    "verifiedBy": [
     "CNN عربي",
     "الشرق الأوسط"
    ],
-   "verifiedAt": 1797985867175,
+   "verifiedAt": 1797986173118,
    "matches": 2,
    "world": true,
    "realImg": "https://media.cnn.com/api/v1/images/stellar/prod/353408.jpg?c=16x9&q=w_800,c_fill",
