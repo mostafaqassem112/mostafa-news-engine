@@ -28,8 +28,8 @@ for (const m of list) {
   const sourceName = String(m.source_name || "");
   if (!titleAr) continue;
   const key = norm(titleAr);
-  if (have.has(key)) continue;                                  // same headline already on the site
-  if (sourceUrl && haveUrl.has(sourceUrl.toLowerCase())) continue; // same source link already used
+  if (have.has(key) && !m.force) continue;                       // same headline already on the site (force: newsroom rewrite)
+  if (sourceUrl && haveUrl.has(sourceUrl.toLowerCase()) && !m.force) continue; // same source link already used
   const id = m.id ? String(m.id).replace(/[^a-z0-9-]/gi, "") : crypto.createHash("md5").update(key).digest("hex").slice(0, 10);
   const link = "manual:" + id;
   const rawTs = m.published_at || m.ts || "";
