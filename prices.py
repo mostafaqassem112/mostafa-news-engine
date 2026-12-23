@@ -71,7 +71,7 @@ def fx():
         v = r.get(code)
         if v:
             out[code] = round(1 / v, 2)   # 1 unit of currency in EGP
-    return out, d.get("time_last_update_utc", "")
+    return out, d.get("time_last_update_utc", ""), d.get("time_last_update_unix")
 
 
 def merge(a, b):
@@ -103,14 +103,16 @@ def main():
             print("source failed", name, e)
 
     gold = merge(srcs.get("isagha", {}), srcs.get("goldrate", {}))
-    rates, fx_ts = {}, ""
+    rates, fx_ts, fx_ts_unix = {}, "", None
     try:
-        rates, fx_ts = fx()
+        rates, fx_ts, fx_ts_unix = fx()
     except Exception as e:
         notes.append("fx: فشل الاتصال")
         print("fx failed", e)
 
-    data = {"read_at": now, "gold": gold, "fx": rates, "fx_updated": fx_ts, "notes": notes}
+    data = {"read_at": now, "gold": gold, "fx": rates, "fx_updated": fx_ts,
+            "fx_source_at": (int(fx_ts_unix) * 1000) if fx_ts_unix else None,
+            "notes": notes}
 
     # keep the last good reading so a bad hour never shows a stale number as current
     prev = {}
@@ -124,12 +126,14 @@ def main():
         data["gold"] = prev["gold"]
         data["stale_gold"] = True
         data["gold_read_at"] = prev.get("gold_read_at") or prev.get("read_at")
+        data["gold_source_at"] = prev.get("gold_source_at")
     else:
         data["gold_read_at"] = now
     if not rates and prev.get("fx"):
         data["fx"] = prev["fx"]
         data["stale_fx"] = True
         data["fx_read_at"] = prev.get("fx_read_at") or prev.get("read_at")
+        data["fx_source_at"] = prev.get("fx_source_at")
     else:
         data["fx_read_at"] = now
 
