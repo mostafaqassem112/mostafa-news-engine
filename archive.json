@@ -12,12 +12,12 @@
    "ts": 1798033483000,
    "cat": "سياسة",
    "country": "",
-   "score": 67.91205072222222,
+   "score": 67.86778427777779,
    "verifiedBy": [
     "France 24 English",
     "BBC World"
    ],
-   "verifiedAt": 1798033635245,
+   "verifiedAt": 1798033717745,
    "matches": 2,
    "world": false,
    "realImg": "https://s.france24.com/media/display/92e6f880-fed4-11f1-8583-c96e65c7c051/w:1280/p:16x9/2026-12-23T091417Z-253141562-RC2JDPAL3BDT-RTRMADP-3-HEALTH-EBOLA-KENYA.jpg",
@@ -41,6 +41,48 @@
   }
  },
  {
+  "id": "8441c19ddc",
+  "title": "المملكة المتحدة تدعو إلى إطلاق سراح جيمي لاي، قطب الإعلام المؤيد للديمقراطية في هونج كونج",
+  "label": "صحة",
+  "cat": "صحة",
+  "ts": 1798033404000,
+  "s": {
+   "link": "https://www.nytimes.com/2026/12/23/world/asia/jimmy-lai-hong-kong.html",
+   "src": "NYT World",
+   "lang": "en",
+   "ts": 1798033404000,
+   "cat": "صحة",
+   "country": "",
+   "score": 62.8195065,
+   "verifiedBy": [
+    "NYT World"
+   ],
+   "verifiedAt": 1798033717747,
+   "matches": 2,
+   "world": false,
+   "realImg": "",
+   "realVideo": "",
+   "hasRealMedia": false,
+   "imgLicensed": false,
+   "singleSource": true,
+   "breaking": true,
+   "breakingSince": 1798033717747,
+   "numbersRemoved": [
+    "79"
+   ],
+   "en": {
+    "title": "UK Calls for Release of Jimmy Lai, the Hong Kong Pro-Democracy Media Tycoon",
+    "summary": "News media reports have renewed concern about the health of Mr. Lai, , a Chinese-born British national, who is serving a two-decade sentence under the city’s national security law",
+    "body": "News media reports have renewed concern about the health of Mr. Lai, , a Chinese-born British national, who is serving a two-decade sentence under the city’s national security law"
+   },
+   "ar": {
+    "title": "المملكة المتحدة تدعو إلى إطلاق سراح جيمي لاي، قطب الإعلام المؤيد للديمقراطية في هونج كونج",
+    "summary": "جددت تقارير وسائل الإعلام الإخبارية القلق بشأن صحة السيد لاي، وهو مواطن بريطاني من أصل صيني، يقضي عقوبة بالسجن لمدة عقدين بموجب قانون الأمن القومي في المدينة.",
+    "body": "جددت تقارير وسائل الإعلام الإخبارية القلق بشأن صحة السيد لاي، وهو مواطن بريطاني من أصل صيني، يقضي عقوبة بالسجن لمدة عقدين بموجب قانون الأمن القومي في المدينة."
+   }
+  }
+ },
+ {
   "id": "872bcd886c",
   "title": "إسرائيل تبحث سبل تنفيذ الممر الاقتصادي بين الهند والشرق الأوسط وأوروبا",
   "label": "سياسة، الهند",
@@ -53,11 +95,11 @@
    "ts": 1798033242000,
    "cat": "سياسة",
    "country": "الهند",
-   "score": 64.76477294444445,
+   "score": 64.7205065,
    "verifiedBy": [
     "الأناضول"
    ],
-   "verifiedAt": 1798033635245,
+   "verifiedAt": 1798033717746,
    "matches": 1,
    "world": true,
    "realImg": "https://web-cdnprod.aa.com.tr/uploads/Contents/2026/12/23/thumbs_b_c_e10e096006ab245846edd2290465541b.jpg",
@@ -93,13 +135,13 @@
    "ts": 1798033205000,
    "cat": "سياسة",
    "country": "روسيا",
-   "score": 68.74216183333334,
+   "score": 68.6978953888889,
    "verifiedBy": [
     "NYT World",
     "France 24 English",
     "DW English"
    ],
-   "verifiedAt": 1798033635245,
+   "verifiedAt": 1798033717745,
    "matches": 3,
    "world": true,
    "realImg": "",
@@ -135,17 +177,17 @@
    "ts": 1798033155000,
    "cat": "سياسة",
    "country": "أمريكا",
-   "score": 65.71160627777778,
+   "score": 65.66733983333333,
    "verifiedBy": [
     "فرانس 24 عربي",
     "الرؤية عمان"
    ],
-   "verifiedAt": 1798033635245,
+   "verifiedAt": 1798033717746,
    "matches": 2,
    "world": true,
-   "realImg": "",
+   "realImg": "https://s.france24.com/media/display/e916c426-fecd-11f1-afcf-93f4f5b28d02/w:1280/p:16x9/AR-20261223-131713-131849-CS.jpg",
    "realVideo": "",
-   "hasRealMedia": false,
+   "hasRealMedia": true,
    "imgLicensed": false,
    "singleSource": false,
    "breaking": false,
@@ -157,8 +199,8 @@
     "body": "أكد الحرس الثوري الإيراني الثلاثاء \"ضرورة الرد الحاسم والقاسي\" عقب هجوم في العراق أسفر عن مقتل ثلاثة إيرانيين وقيادي في كتائب حزب الله العراقية المدعومة من طهران. وجاء في بيان للحرس الثوري \"ينبغي على القادة الأمريكيين أن يعلموا أن مسؤولية عواقب هذا العمل ستقع مباشرة على عاتق الآمرين به ومنفذيه\". كما حمل الحكومة العراقية \"مسؤولية جادة\" لمحاكمة ومعاقبة مرتكبي الهجوم. ولم يؤكد البيان ما إذا كان الإيرانيون الثلاثة ينتمون إلى الحرس الثوري، وهو ما ذكرته ثلاثة مصادر عراقية."
    },
    "en": {
-    "title": "Three Iranians killed in Iraq: Iran threatens the United States with a “decisive response”",
-    "summary": "The Iranian Revolutionary Guards stressed on Tuesday “the necessity of a decisive and harsh response” following an attack in Iraq that killed three Iranians and a leader in the Tehran-backed Iraqi Hezbollah Brigades. The Revolutionary Guards said in a statement: “American leaders should know that responsibility for the consequences of this action will fall directly on those who ordered it and carried it out.” He also held the Iraqi government \"serious responsibility\" to prosecute and punish the perpetrators of the attack. The statement did not confirm whether the Ir",
+    "title": "مقتل ثلاثة إيرانيين في العراق: إيران تتوعد الولايات المتحدة بـ \"رد حاسم\"",
+    "summary": "The Iranian Revolutionary Guards stressed on Tuesday “the necessity of a decisive and harsh response” following an attack in Iraq that killed three Iranians and a leader in the Tehran-backed Iraqi Hezbollah Brigades. The Revolutionary Guard",
     "body": "The Iranian Revolutionary Guards stressed on Tuesday “the necessity of a decisive and harsh response” following an attack in Iraq that killed three Iranians and a leader in the Tehran-backed Iraqi Hezbollah Brigades. The Revolutionary Guards said in a statement: “American leaders should know that responsibility for the consequences of this action will fall directly on those who ordered it and carried it out.” He also held the Iraqi government \"serious responsibility\" to prosecute and punish the perpetrators of the attack. The statement did not confirm whether the three Iranians belonged to the Revolutionary Guard, as three Iraqi sources reported."
    }
   }
@@ -176,12 +218,12 @@
    "ts": 1798033046000,
    "cat": "سياسة",
    "country": "روسيا",
-   "score": 69.64499516666666,
+   "score": 69.60072872222221,
    "verifiedBy": [
     "BBC World",
     "Al Jazeera English"
    ],
-   "verifiedAt": 1798033635245,
+   "verifiedAt": 1798033717745,
    "matches": 3,
    "world": true,
    "realImg": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/c1ad/live/0e0c1990-fed1-11f1-83aa-1be806eb3ef7.jpg",
@@ -219,12 +261,12 @@
    "ts": 1798032842000,
    "cat": "رياضة",
    "country": "الكويت",
-   "score": 43.5203285,
+   "score": 43.47606205555556,
    "verifiedBy": [
     "القدس العربي دولي",
     "الشرق الأوسط"
    ],
-   "verifiedAt": 1798033635248,
+   "verifiedAt": 1798033717751,
    "matches": 7,
    "world": true,
    "realImg": "https://cdn.alquds.com/uploads/c5300a902fbcb027a2487c1466d9d2ac.jpg",
@@ -260,12 +302,12 @@
    "ts": 1798032621000,
    "cat": "سياسة",
    "country": "",
-   "score": 65.38527294444444,
+   "score": 65.34100649999999,
    "verifiedBy": [
     "القدس العربي دولي",
     "الأناضول"
    ],
-   "verifiedAt": 1798033635245,
+   "verifiedAt": 1798033717746,
    "matches": 2,
    "world": false,
    "realImg": "https://cdn.alquds.com/uploads/fdf22597141fd49fe6a764bea4ebda9d.jpg",
@@ -301,12 +343,12 @@
    "ts": 1798032539000,
    "cat": "تكنولوجيا",
    "country": "إيران",
-   "score": 59.33516183333333,
+   "score": 59.29089538888889,
    "verifiedBy": [
     "الشرق الأوسط",
     "القدس العربي"
    ],
-   "verifiedAt": 1798033635246,
+   "verifiedAt": 1798033717748,
    "matches": 2,
    "world": true,
    "realImg": "https://static.srpcdigital.com/styles/1200x600/public/2026-12/1922442.jpeg.webp?VersionId=sdXtr0894TidqQ6PkKgopwbERQl6Ejto",
@@ -342,11 +384,11 @@
    "ts": 1798032335000,
    "cat": "سياسة",
    "country": "قطر",
-   "score": 64.21049516666668,
+   "score": 64.16622872222223,
    "verifiedBy": [
     "الأناضول"
    ],
-   "verifiedAt": 1798033635245,
+   "verifiedAt": 1798033717746,
    "matches": 1,
    "world": true,
    "realImg": "https://web-cdnprod.aa.com.tr/uploads/Contents/2026/12/23/thumbs_b_c_21098087e9dfbca33533a819dc2ee133.jpg",
@@ -355,7 +397,7 @@
    "imgLicensed": false,
    "singleSource": true,
    "breaking": true,
-   "breakingSince": 1798032965297,
+   "breakingSince": 1798033717746,
    "numbersRemoved": [],
    "ar": {
     "title": "غولر يستقبل وزير الدولة القطري السابق لشؤون الدفاع خالد العطية",
@@ -422,11 +464,11 @@
    "ts": 1798032295000,
    "cat": "رياضة",
    "country": "",
-   "score": 43.18605072222222,
+   "score": 43.14178427777778,
    "verifiedBy": [
     "الشرق الأوسط"
    ],
-   "verifiedAt": 1798033635248,
+   "verifiedAt": 1798033717751,
    "matches": 1,
    "world": false,
    "realImg": "https://static.srpcdigital.com/styles/1200x600/public/2026-12/1922375.jpeg.webp?VersionId=cJYxCKkaMFXGV7S17o_zW2EraJ.YBi9q",
@@ -462,12 +504,12 @@
    "ts": 1798032182000,
    "cat": "سياسة",
    "country": "إسرائيل",
-   "score": 66.11699516666667,
+   "score": 66.07272872222222,
    "verifiedBy": [
     "CNN عربي",
     "عربي21"
    ],
-   "verifiedAt": 1798033635245,
+   "verifiedAt": 1798033717746,
    "matches": 2,
    "world": true,
    "realImg": "https://media.cnn.com/api/v1/images/stellar/prod/353474.jpg?c=16x9&q=w_800,c_fill",
@@ -505,11 +547,11 @@
    "ts": 1798032110000,
    "cat": "عالمي",
    "country": "",
-   "score": 63.072995166666665,
+   "score": 63.02872872222222,
    "verifiedBy": [
     "Al Jazeera English"
    ],
-   "verifiedAt": 1798033635245,
+   "verifiedAt": 1798033717747,
    "matches": 1,
    "world": false,
    "realImg": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1798032102.jpg?resize=1200%2C675",
@@ -518,7 +560,7 @@
    "imgLicensed": false,
    "singleSource": true,
    "breaking": true,
-   "breakingSince": 1798033635245,
+   "breakingSince": 1798033717747,
    "numbersRemoved": [],
    "en": {
     "title": "Kenya’s all-female biker group raise road safety awareness",
@@ -545,11 +587,11 @@
    "ts": 1798032097000,
    "cat": "عربي",
    "country": "السعودية",
-   "score": 77.06505072222222,
+   "score": 77.02078427777778,
    "verifiedBy": [
     "الشرق الأوسط"
    ],
-   "verifiedAt": 1798033635244,
+   "verifiedAt": 1798033717745,
    "matches": 1,
    "world": true,
    "realImg": "https://static.srpcdigital.com/styles/1200x600/public/2026-12/1922295.jpeg.webp?VersionId=hnLUrYpGKm8sYC9dr6uWk0_wwBtNTuvt",
@@ -558,7 +600,7 @@
    "imgLicensed": false,
    "singleSource": true,
    "breaking": true,
-   "breakingSince": 1798033635244,
+   "breakingSince": 1798033717745,
    "numbersRemoved": [],
    "ar": {
     "title": "السعودية تعيد رسم حوكمة المنتجات البنكية... ضوابط جديدة تعزز الاستقرار المصرفي",
@@ -628,11 +670,11 @@
    "ts": 1798031948000,
    "cat": "عالمي",
    "country": "فرنسا",
-   "score": 62.97399516666667,
+   "score": 62.92972872222222,
    "verifiedBy": [
     "Al Jazeera English"
    ],
-   "verifiedAt": 1798033635245,
+   "verifiedAt": 1798033717747,
    "matches": 2,
    "world": true,
    "realImg": "https://www.aljazeera.com/wp-content/uploads/2026/12/jake-paul-wide-thummb-2312-1798031859.png?resize=1920%2C1080&amp;quality=80",
@@ -641,7 +683,7 @@
    "imgLicensed": false,
    "singleSource": true,
    "breaking": true,
-   "breakingSince": 1798033635245,
+   "breakingSince": 1798033717747,
    "numbersRemoved": [],
    "en": {
     "title": "Jake Paul and his titanium jaw ready for boxing return",
@@ -710,11 +752,11 @@
    "ts": 1798031650000,
    "cat": "اقتصاد",
    "country": "",
-   "score": 66.79188405555556,
+   "score": 66.74761761111111,
    "verifiedBy": [
     "سكاي نيوز عربية"
    ],
-   "verifiedAt": 1798033635245,
+   "verifiedAt": 1798033717746,
    "matches": 1,
    "world": false,
    "realImg": "https://www.skynewsarabia.com/images/v1/2024/03/16/1700234/1200/630/1-1700234.jpg",
@@ -752,13 +794,13 @@
    "ts": 1798031594000,
    "cat": "اقتصاد",
    "country": "الصين",
-   "score": 64.75766183333333,
+   "score": 64.7133953888889,
    "verifiedBy": [
     "عربية تكنولوجيا",
     "سكاي نيوز عربية",
     "الشرق الأوسط"
    ],
-   "verifiedAt": 1798033635245,
+   "verifiedAt": 1798033717746,
    "matches": 4,
    "world": true,
    "realImg": "https://aitnews.com/wp-content/uploads/2026/12/china-rare-earth-magnets-chipmaking-771b015fc47f.webp",
@@ -794,11 +836,11 @@
    "ts": 1798031446000,
    "cat": "عالمي",
    "country": "",
-   "score": 62.667217388888886,
+   "score": 62.62295094444445,
    "verifiedBy": [
     "Al Jazeera English"
    ],
-   "verifiedAt": 1798033635246,
+   "verifiedAt": 1798033717747,
    "matches": 1,
    "world": false,
    "realImg": "https://www.aljazeera.com/wp-content/uploads/2026/12/AFP__20261223__2311317109__v1__HighRes__DallasMavericksVGoldenStateWarriors-1798029053.jpg?resize=1920%2C1440",
@@ -818,7 +860,7 @@
    },
    "ar": {
     "title": "كوبر فلاج يقود مافريكس لتجاوز واريورز بينما يغيب ستيفن كاري",
-    "summary": "المحاربون القدامى ستيفن كاري ودرايموند جرين وآل هورفورد يستريحون مع ووريورز بينما يسجل كوبر فلاج نقاطًا لمافريكس",
+    "summary": "وسجل كوبر فلاج 29 نقطة وسبع متابعات وسبع تمريرات حاسمة في اليوم بعد الاحتفال بعيد ميلاده العشرين. وأحرز زاكاري ريشاخر 20 هدفا ليقود دالاس مافريكس للفوز على غولدن ستايت واريورز 128-118. فلاج، الذي خرج من تحفته المكونة من 48 نقطة في فوز 128-1",
     "body": "وسجل كوبر فلاج 29 نقطة وسبع متابعات وسبع تمريرات حاسمة في اليوم بعد الاحتفال بعيد ميلاده العشرين. وأحرز زاكاري ريشاخر 20 هدفا ليقود دالاس مافريكس للفوز على غولدن ستايت واريورز 128-118. فلاج، الذي خرج من تحفته المكونة من 48 نقطة في فوز 128-107 على شيكاغو يوم السبت، سدد 9 مقابل 17 وتطابقت رميات النجم الثلاث ثلاثية يوم الثلاثاء مع أكبر عدد له هذا الموسم. كان عمره 5 مقابل 8 برصيد 14 نقطة في الشوط الأول، عندما تقدم فريق مافز بنتيجة 66-58. وخرج ماكس كريستي من مقاعد البدلاء مسجلا 22 نقطة وساهم كاليب مارتن بأعلى مستوى له هذا الموسم بـ16 نقطة لدالاس. فاز مافريكس للمرة الخامسة في ست مباريات. وسجل براندين بودزيمسكي 29 نقطة وصنع 11 تمريرة حاسمة لصالح فريق ووريورز، الذي نجح في التغلب على قدامى المحاربين كاري ودرايموند جرين وآل هورفورد للحفاظ على صحتهم من خلال مباراة على الطريق بعد 24 ساعة في لوس أنجلوس، في مواجهة كليبرز. الكاري يتعامل مع التهاب المرفق الأيمن. وقد أدى ذلك إلى ظهور بريق أقل قليلاً في المباراة التي طال انتظارها مع فلاج. ويحتل كاري المركز الخامس في الدوري الاميركي للمحترفين بتسجيله 28.9 نقطة في المباراة الواحدة بينما يحتل فلاج المركز التاسع بمتوسط ​​26.7 نقطة. بالإضافة إلى ذلك، غاب دالاس عن كايري إيرفينغ للمباراة الثالثة على التوالي حيث أراح ركبته اليسرى المزعجة. وسجل تشارلز باسي 13 نقطة واستحوذ على 13 كرة مرتدة ليحقق ثنائيته المزدوجة الثانية على التوالي، بينما سجل بودزيمسكي بأرقام مزدوجة للمرة 21 في آخر 24 مباراة. ويمتلك كاري، متصدر الدوري الأميركي للمحترفين برصيد 3 نقاط على الإطلاق، 26990 نقطة وسيصبح اللاعب الخامس عشر في تاريخ الدوري الذي يصل إلى 27000 نقطة مع 10 نقاط أخرى. لقد غاب عن مباراته الثالثة عشرة بشكل عام هذا الموسم وتراجع غولدن ستايت إلى 4-9 بدونه. استخدم Golden State تشكيلته الأساسية السادسة عشرة المختلفة، حيث بدأ المهاجم ثنائي الاتجاه Malevy Leons بدايته المهنية الثالثة والأولى هذا الموسم. ويزور مافريكس سكرامنتو مساء الأربعاء، بينما يتوجه فريق واريورز إلى لوس أنجلوس كليبرز. سجل دنكان روبنسون 22 نقطة ليقود فريق ديترويت بيستونز للفوز على مضيفه أوكلاهوما سيتي ثاندر 127-117. حقق ديترويت أعلى مستوى له هذا الموسم بـ 20 رميات ثلاثية، وتعادل أعلى مستوى له في الموسم بـ 36 تمريرة حاسمة ⁠ ليفوز للمرة الثانية فقط في ست مباريات. تم تسديد روبنسون مقابل 8 من خارج القوس بينما أنهى زميله أوسار طومسون ⁠ برصيد 12 نقطة و 13 تمريرة حاسمة. وأضاف دانيس جنكينز 21 نقطة. وأنهى شاي جيلجوس ألكسندر 31 نقطة لصالح الرعد الذي فاز بأربع من مبارياته الخمس الماضية. وسجل أشعيا هارتنشتاين 19 نقطة و12 كرة مرتدة. وسجل كيشون جورج 11 نقطة من أصل 23 نقطة له في الربع الرابع ليتغلب على مضيفه واشنطن الذي يعاني من نقص عدد اللاعبين في تورونتو. وسجل الصاعد إيه جي ديبانتسا 23 نقطة وأضاف أنطوني ديفيس 15 نقطة واستحوذ على 16 كرة مرتدة وثلاث كتل لصالح ويزاردز الذي خسر أربع من مبارياته الخمس السابقة. وعادل إيمانويل كويكلي أعلى مستوى له في مسيرته برصيد 40 نقطة ⁠ لصالح رابتورز، الذي أهدر تقدمه بسبع نقاط في الفترة الأخيرة. وكان تورنتو بدون سكوتي بارنز (الركبة) وجاكوب بولتل (المائل)، بالإضافة إلى كوهي ليونارد (الركبة)."
    }
   }
@@ -878,13 +920,13 @@
    "ts": 1798031372000,
    "cat": "عربي",
    "country": "الكويت",
-   "score": 77.62199516666666,
+   "score": 77.57772872222222,
    "verifiedBy": [
     "CNN عربي",
     "الشرق الأوسط",
     "عربي21"
    ],
-   "verifiedAt": 1798033635244,
+   "verifiedAt": 1798033717744,
    "matches": 3,
    "world": true,
    "realImg": "https://cnn-arabic-images.cnn.io/cloudinary/image/upload/x_0,y_43,w_5992,h_3370,c_crop/w_1920,h_1008,c_fill,q_auto,g_center/t_cnnarabic_watermark_logo_v5/cnnarabic/2026/12/23/images/353473.jpg",
@@ -920,11 +962,11 @@
    "ts": 1798031348000,
    "cat": "سياسة",
    "country": "لبنان",
-   "score": 67.6073285,
+   "score": 67.56306205555555,
    "verifiedBy": [
     "BBC عربي"
    ],
-   "verifiedAt": 1798033635245,
+   "verifiedAt": 1798033717745,
    "matches": 1,
    "world": true,
    "realImg": "https://ichef.bbci.co.uk/news/1200/branded_arabic/0949/live/3b832b60-feaf-11f1-9254-ef00a0bb8b1e.jpg",
@@ -1000,11 +1042,11 @@
    "ts": 1798031109000,
    "cat": "تكنولوجيا",
    "country": "تركيا",
-   "score": 57.461272944444445,
+   "score": 57.4170065,
    "verifiedBy": [
     "الأناضول"
    ],
-   "verifiedAt": 1798033635247,
+   "verifiedAt": 1798033717748,
    "matches": 1,
    "world": true,
    "realImg": "https://web-cdnprod.aa.com.tr/uploads/Contents/2026/12/23/thumbs_b_c_44a2aea7e262135e5f19155663cc4956.jpg",
@@ -1124,12 +1166,12 @@
    "ts": 1798030669000,
    "cat": "رياضة",
    "country": "",
-   "score": 42.19238405555556,
+   "score": 42.14811761111111,
    "verifiedBy": [
     "القدس العربي دولي",
     "الشرق الأوسط"
    ],
-   "verifiedAt": 1798033635248,
+   "verifiedAt": 1798033717751,
    "matches": 2,
    "world": false,
    "realImg": "https://cdn.alquds.com/uploads/2607161898f33a954a221a9593927409.jpg",
@@ -1211,12 +1253,12 @@
    "ts": 1798030552000,
    "cat": "سياسة",
    "country": "الأردن",
-   "score": 64.12088405555556,
+   "score": 64.07661761111112,
    "verifiedBy": [
     "القدس العربي",
     "الأناضول"
    ],
-   "verifiedAt": 1798033635245,
+   "verifiedAt": 1798033717746,
    "matches": 2,
    "world": true,
    "realImg": "https://media.alquds.co.uk/2026/12/10ipj-18.jpg",
@@ -1237,7 +1279,7 @@
    "en": {
     "title": "The Jordanian Parliament approves amendments to the Social Security Law amid criticism",
     "summary": "Amman: On Wednesday, the Jordanian House of Representatives approved a draft law amending the Social Security Law for the year, amid parliamentary criticism of amendments related to the retirement age and conditions for entitlement to pension salaries. This came during a council session in which the discussion of the draft law’s articles, which numbered one article, was completed, according to the Jordanian News Agency, Petra. According to the official Al-Mamlaka TV, the Council approved, by a majority, raising the retirement age [",
-    "body": "Amman: On Wednesday, the Jordanian House of Representatives approved a draft law amending the Social Security Law of 2026, amid parliamentary criticism of amendments related to the retirement age and conditions for entitlement to pension salaries. This came during a council session in which the discussion of the draft law’s 61 articles was completed, according to the Jordanian News Agency, Petra. According to the official Al-Mamlaka TV, the Council approved, by a majority, raising the mandatory retirement age from 60 to 62 years for men, and from 55 to 57 years for women, instead of raising it to 65 and 60 years, respectively, according to the government proposal. It was also approved to calculate the retirement salary based on the average wage for the last 60 monthly contributions (5 years) instead of 84 contributions. The Council reduced the annual discount factor for early retirement to 2 percent instead of 2.5 percent, which is the percentage recommended by the Parliamentary Work Committee, in addition to postponing the start of implementing the early retirement amendments from the beginning of 2028 to the beginning of 2033. The discussions, which began on Sunday, witnessed parliamentary objections that focused on the mechanism of calculating salaries and deducting part of the high salaries for the benefit of a solidarity fund, amid demands not to prejudice the acquired rights of subscribers. Speaker of the House of Representatives, Ibrahim Tarawneh, said on Wednesday that the law affects all Jordanian families, stressing the Council’s keenness to achieve a balance between the sustainability of the Guarantee Fund for future generations and alleviating the burdens on subscribers. For his part, Prime Minister Jaafar Hassan stressed that the amendments are necessary to protect the rights of future generations. Meanwhile, Director General of the Social Security Corporation, Hazem Al-Rahahla, explained that the amendments exclude about 700,000 subscribers from the new conditions for early retirement, and improve their eligibility conditions for about 565,000. The draft law will be moved to the Senate, in preparation for completing the procedures for its approval and submitting it to King Abdullah II for ratification, then publishing it in the Official Gazette, and it will come into effect 90 days after its publication."
+    "body": "Amman: On Wednesday, the Jordanian House of Representatives approved a draft law amending the Social Security Law of 2026, amid parliamentary criticism of amendments related to the retirement age and conditions for entitlement to pension salaries. This came during a council session in which the discussion of the draft law’s 61 articles was completed, according to the Jordanian News Agency, Petra. According to the official Al-Mamlaka TV, the Council approved, by a majority, raising the mandatory retirement age from 60 to 62 years for men, and from 55 to 57 years for women, instead of raising it to 65 and 60 years, respectively, according to the government proposal. It was also approved to calculate the retirement salary based on the average wage for the last 60 monthly contributions (5 years) instead of 84 contributions.  Meanwhile, Director General of the Social Security Corporation, Hazem Al-Rahahla, explained that the amendments exclude about 700,000 subscribers from the new conditions for early retirement, and improve their eligibility conditions for about 565,000. The draft law will be moved to the Senate, in preparation for completing the procedures for its approval and submitting it to King Abdullah II for ratification, then publishing it in the Official Gazette, and it will come into effect 90 days after its publication."
    }
   }
  },
@@ -1335,13 +1377,13 @@
    "ts": 1798030198000,
    "cat": "سياسة",
    "country": "",
-   "score": 66.90455072222223,
+   "score": 66.86028427777778,
    "verifiedBy": [
     "NYT World",
     "Al Jazeera English",
     "France 24 English"
    ],
-   "verifiedAt": 1798033635245,
+   "verifiedAt": 1798033717746,
    "matches": 3,
    "world": false,
    "realImg": "",
@@ -1377,12 +1419,12 @@
    "ts": 1798029838000,
    "cat": "سياسة",
    "country": "أمريكا",
-   "score": 63.68455072222222,
+   "score": 63.64028427777778,
    "verifiedBy": [
     "فرانس 24 عربي",
     "سكاي نيوز عربية"
    ],
-   "verifiedAt": 1798033635245,
+   "verifiedAt": 1798033717747,
    "matches": 5,
    "world": true,
    "realImg": "https://s.france24.com/media/display/ef85fc1a-fecc-11f1-86af-b345180e84f4/w:1280/p:16x9/AR-20261223-130718-131307-CS.jpg",
@@ -1399,8 +1441,8 @@
     "body": "بين المجاملات والضحكات المتبادلة، برزت خلافات في وجهات النظر خلال اللقاء الأول الذي جمع الرئيس الأميركي دونالد ترامب ورئيس الوزراء الإسرائيلي غادي آيزنكوت في منتجع مارالاغو، إذ كشفت تصريحات الجانبين عن تباينات بشأن ملفات إقليمية حساسة، في مقدمتها مستقبل الوجود العسكري الإسرائيلي في سوريا، والعلاقات مع تركيا، والتعامل مع التهديد الإيراني، فضلا عن المساعدات العسكرية الأميركية لإسرائيل."
    },
    "en": {
-    "title": "Trump and Eisenkot meeting: agreement on Gaza and disagreements regarding Iran",
-    "summary": "Among the pleasantries and mutual laughter, differences in viewpoints emerged during the first meeting between US President Donald Trump and Israeli Prime Minister Gadi Eisenkot at the Mar-a-Lago resort, as statements from both sides revealed discrepancies regarding sensitive regional issues, most notably the future of the Israeli military presence in Syria, relations with Turkey, and dealing with the Iranian threat, as well as US military aid to Israel.",
+    "title": "لقاء ترامب وآيزنكوت: اتفاق على غزة وخلافات بشأن إيران",
+    "summary": "Among the pleasantries and mutual laughter, differences in viewpoints emerged during the first meeting between US President Donald Trump and Israeli Prime Minister Gadi Eisenkot at the Mar-a-Lago resort, as statements from both sides reveal",
     "body": "Among the pleasantries and mutual laughter, differences in viewpoints emerged during the first meeting between US President Donald Trump and Israeli Prime Minister Gadi Eisenkot at the Mar-a-Lago resort, as statements from both sides revealed discrepancies regarding sensitive regional issues, most notably the future of the Israeli military presence in Syria, relations with Turkey, and dealing with the Iranian threat, as well as US military aid to Israel."
    }
   }
@@ -1462,11 +1504,11 @@
    "ts": 1798029738000,
    "cat": "اقتصاد",
    "country": "إسرائيل",
-   "score": 67.62343961111111,
+   "score": 67.57917316666666,
    "verifiedBy": [
     "Al Jazeera English"
    ],
-   "verifiedAt": 1798033635245,
+   "verifiedAt": 1798033717745,
    "matches": 1,
    "world": true,
    "realImg": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b2adf8296ab-1797971842.jpg?resize=1920%2C1440",
@@ -1544,11 +1586,11 @@
    "ts": 1798029650000,
    "cat": "اقتصاد",
    "country": "",
-   "score": 65.56966183333333,
+   "score": 65.52539538888888,
    "verifiedBy": [
     "سكاي نيوز عربية"
    ],
-   "verifiedAt": 1798033635245,
+   "verifiedAt": 1798033717746,
    "matches": 1,
    "world": false,
    "realImg": "https://www.skynewsarabia.com/images/v1/2026/12/23/1913169/1200/630/1-1913169.jpg",
@@ -1568,8 +1610,8 @@
    },
    "en": {
     "title": "The biggest winners and losers in the stock markets",
-    "summary": "During the year, global stock markets witnessed sharp transformations that redrew the map of winners and losers, with an exceptional rise in the shares of memory chip companies, cybersecurity, and American oil refineries, in exchange for major losses for cryptocurrency companies, cars, and luxury goods.",
-    "body": "During the year 2026, global stock markets witnessed sharp transformations that redrew the map of winners and losers, with an exceptional rise in the shares of memory chip companies, cybersecurity, and American oil refineries, in exchange for major losses for cryptocurrency companies, cars, and luxury goods. According to a report published by the Financial Times, the artificial intelligence boom and the US-Israeli war with Iran played a pivotal role in determining market trends, while concerns about the sustainability of spending on technology and high US borrowing costs led to a strong selling wave during the second half of the year. Despite the sharp decline that technology stocks have witnessed in recent months, some companies related to artificial intelligence infrastructure have maintained their position among the largest global gainers. In contrast, cryptocurrency companies, luxury goods, and the automobile industry have come under increasing pressure, as consumer behavior changes, costs rise, and competition intensifies. The US-Israeli war with Iran caused widespread turmoil in global markets during March, after oil and gas prices jumped and affected the movement of trade and energy. But stocks later regained their momentum, driven by the rise of semiconductor companies, especially in the United States and South Korea, with continued huge investments in artificial intelligence. As the end of the year approaches, concerns are beginning to grow about companies' ability to generate returns that justify massive spending on data centers and infrastructure. The American biotechnology company Moderna topped the list of major gainers, after its stock jumped by 745 percent during the year. The company, which was famous for developing a vaccine based on messenger RNA technology during the Corona pandemic, had faced difficult years after demand for vaccines declined. By 2023, Moderna began to drain cash, while its stock came under additional pressure after the re-election of Donald Trump and the appointment of Robert F. Kennedy Jr., known for his vaccine skepticism, as Secretary of Health. In 2025, Moderna stock became the most short-sold within the Standard & Poor's 500 index. But the equation changed in August 2026, when the company announced positive results for an experimental cancer treatment vaccine. The stock jumped by 177 percent during August alone, causing huge losses to investors who bet on its decline. The gains continued in December after additional positive results related to cancer treatments were announced, with the stock trading at its highest levels since December 2021. The American company Micron Technology achieved gains amounting to 171 percent during 2026, benefiting from the increasing demand for memory chips used in artificial intelligence data centers. The strong rise during the first half of the year pushed the company into the club of companies whose market value exceeds a trillion dollars. Investors are betting that the shortage of memory chips will become one of the most prominent bottlenecks facing the expansion of artificial intelligence infrastructure. Other companies benefited from the same trend, including SanDisk and Western Digital in the United States.\nSK Hynix and Samsung Electronics in South Korea. Despite the sharp selling wave that hit the sector during the fall, memory companies remained among the most notable gainers during the year. The cybersecurity sector has emerged as one of the biggest beneficiaries of the artificial intelligence boom, even as other technology stocks decline. Palo Alto Networks stock jumped 168 percent during the year, with investors anticipating increased spending by companies and governments to protect their systems from cyber threats powered by artificial intelligence. The shares of the American company Okta also rose by 161 percent, while the shares of CrowdStrike achieved gains of 116 percent. These gains reflect the growing demand for digital protection technologies as the development of artificial intelligence tools accelerates. US oil refiners were among the most prominent beneficiaries of the energy market turmoil during the year. Marathon Petroleum shares jumped by 126 percent, after the war with Iran and Ukrainian drone attacks on Russian refineries led to global fuel prices rising to near-record levels. Valero's market capitalization more than doubled, while Phillips 66 stock rose 95 percent. This represents a major transformation for a sector that has suffered for years from narrow profit margins and intense competition from refineries in the Middle East and Asia. Despite the decline in oil prices from levels exceeding $100 to"
+    "summary": "During the year 2026, global stock markets witnessed sharp transformations that redrew the map of winners and losers, with an exceptional rise in the shares of memory chip companies, cybersecurity, and American oil refineries, in exchange f",
+    "body": "During the year 2026, global stock markets witnessed sharp transformations that redrew the map of winners and losers, with an exceptional rise in the shares of memory chip companies, cybersecurity, and American oil refineries, in exchange for major losses for cryptocurrency companies, cars, and luxury goods. According to a report published by the Financial Times, the artificial intelligence boom and the US-Israeli war with Iran played a pivotal role in determining market trends, while concerns about the sustainability of spending on technology and high US borrowing costs led to a strong selling wave during the second half of the year. Despite the sharp decline that technology stocks have witnessed in recent months, some companies related to artificial intelligence infrastructure have maintained their position among the largest global gainers. In contrast, cryptocurrency companies, luxury goods, and the automobile industry have come under increasing pressure, as consumer behavior changes, costs rise, and competition intensifies. The US-Israeli war with Iran caused widespread turmoil in global markets during March, after oil and gas prices jumped and affected the movement of trade and energy. But stocks later regained their momentum, driven by the rise of semiconductor companies, especially in the United States and South Korea, with continued huge investments in artificial intelligence. As the end of the year approaches, concerns are beginning to grow about companies' ability to generate returns that justify massive spending on data centers and infrastructure. The American biotechnology company Moderna topped the list of major gainers, after its stock jumped by 745 percent during the year. The company, which was famous for developing a vaccine based on messenger RNA technology during the Corona pandemic, had faced difficult years after demand for vaccines declined. By 2023, Moderna began to drain cash, while its stock came under additional pressure after the re-election of Donald Trump and the appointment of Robert F. Kennedy Jr., known for his vaccine skepticism, as Secretary of Health. In 2025, Moderna stock became the most short-sold within the Standard & Poor's 500 index. But the equation changed in August 2026, when the company announced positive results for an experimental cancer treatment vaccine.  Other companies benefited from the same trend, including SanDisk and Western Digital in the United States.\nSK Hynix and Samsung Electronics in South Korea. Despite the sharp selling wave that hit the sector during the fall, memory companies remained among the most notable gainers during the year. The cybersecurity sector has emerged as one of the biggest beneficiaries of the artificial intelligence boom, even as other technology stocks decline. Palo Alto Networks stock jumped 168 percent during the year, with investors anticipating increased spending by companies and governments to protect their systems from cyber threats powered by artificial intelligence. The shares of the American company Okta also rose by 161 percent, while the shares of CrowdStrike achieved gains of 116 percent. These gains reflect the growing demand for digital protection technologies as the development of artificial intelligence tools accelerates. US oil refiners were among the most prominent beneficiaries of the energy market turmoil during the year. Marathon Petroleum shares jumped by 126 percent, after the war with Iran and Ukrainian drone attacks on Russian refineries led to global fuel prices rising to near-record levels. Valero's market capitalization more than doubled, while Phillips 66 stock rose 95 percent. This represents a major transformation for a sector that has suffered for years from narrow profit margins and intense competition from refineries in the Middle East and Asia. Despite the decline in oil prices from levels exceeding $100 to"
    }
   }
  },
@@ -1794,12 +1836,12 @@
    "ts": 1798028641000,
    "cat": "سياسة",
    "country": "إيران",
-   "score": 62.95305072222222,
+   "score": 62.90878427777778,
    "verifiedBy": [
     "فرانس 24 عربي",
     "سكاي نيوز عربية"
    ],
-   "verifiedAt": 1798033635246,
+   "verifiedAt": 1798033717747,
    "matches": 2,
    "world": true,
    "realImg": "https://s.france24.com/media/display/6819cc8a-fec6-11f1-bafd-93f4f5b28d02/w:1280/p:16x9/AR-20261223-100635-100816-CS.jpg",
@@ -1835,12 +1877,12 @@
    "ts": 1798028473000,
    "cat": "سياسة",
    "country": "إيران",
-   "score": 63.11765411111111,
+   "score": 62.80611761111111,
    "verifiedBy": [
     "فرانس 24 عربي",
     "سكاي نيوز عربية"
    ],
-   "verifiedAt": 1798033196840,
+   "verifiedAt": 1798033717747,
    "matches": 2,
    "world": true,
    "realImg": "https://s.france24.com/media/display/e1899b54-fec6-11f1-b8e8-b345180e84f4/w:1280/p:16x9/AR-20261223-100907-101038-CS.jpg",
@@ -1999,12 +2041,12 @@
    "ts": 1798028073000,
    "cat": "عربي",
    "country": "",
-   "score": 73.60593961111111,
+   "score": 73.56167316666667,
    "verifiedBy": [
     "الأناضول",
     "الشرق الأوسط"
    ],
-   "verifiedAt": 1798033635244,
+   "verifiedAt": 1798033717745,
    "matches": 2,
    "world": false,
    "realImg": "https://web-cdnprod.aa.com.tr/uploads/Contents/2026/12/23/thumbs_b_c_67bd37aaba3d1c10db90351036edd64f.jpg",
@@ -2080,11 +2122,11 @@
    "ts": 1798027955000,
    "cat": "سياسة",
    "country": "أمريكا",
-   "score": 64.5338285,
+   "score": 64.48956205555555,
    "verifiedBy": [
     "France 24 English"
    ],
-   "verifiedAt": 1798033635245,
+   "verifiedAt": 1798033717746,
    "matches": 2,
    "world": true,
    "realImg": "https://s.france24.com/media/display/cce5d2c8-fec9-11f1-baee-93f4f5b28d02/w:1280/p:16x9/EN-20261223-120700-120854-CS.jpg",
@@ -2120,12 +2162,12 @@
    "ts": 1798027899000,
    "cat": "سياسة",
    "country": "باكستان",
-   "score": 63.49960627777778,
+   "score": 63.45533983333333,
    "verifiedBy": [
     "Euronews",
     "Al Jazeera English"
    ],
-   "verifiedAt": 1798033635245,
+   "verifiedAt": 1798033717747,
    "matches": 2,
    "world": true,
    "realImg": "https://images.euronews.com/articles/stories/10/04/59/60/1200x675_cmsv2_9b713348-9841-5ed8-9cc3-a75e046279a3-10045960.jpg",
@@ -2370,11 +2412,11 @@
    "ts": 1798027200000,
    "cat": "صحة",
    "country": "",
-   "score": 56.07243961111111,
+   "score": 56.02817316666667,
    "verifiedBy": [
     "UN News"
    ],
-   "verifiedAt": 1798033635247,
+   "verifiedAt": 1798033717749,
    "matches": 1,
    "world": false,
    "realImg": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/10/06-10-2026-WHO-Kenya-Bundibugyo-05.jpg/image770x420cropped.jpg",
@@ -2412,12 +2454,12 @@
    "ts": 1798027200000,
    "cat": "اقتصاد",
    "country": "",
-   "score": 63.07243961111111,
+   "score": 63.02817316666667,
    "verifiedBy": [
     "OilPrice",
     "gCaptain"
    ],
-   "verifiedAt": 1798033635245,
+   "verifiedAt": 1798033717747,
    "matches": 2,
    "world": false,
    "realImg": "https://d32r1sh890xpii.cloudfront.net/article/1200x675/2026-12-23_q5oetzfplu.jpg",
@@ -2458,11 +2500,11 @@
    "ts": 1798027200000,
    "cat": "سياسة",
    "country": "إيران",
-   "score": 62.07243961111111,
+   "score": 62.02817316666667,
    "verifiedBy": [
     "UN News"
    ],
-   "verifiedAt": 1798033635246,
+   "verifiedAt": 1798033717747,
    "matches": 1,
    "world": true,
    "realImg": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Embargoed/26-03-2026-Iran-04.jpg/image770x420cropped.jpg",
@@ -2580,11 +2622,11 @@
    "ts": 1798026034000,
    "cat": "تكنولوجيا",
    "country": "الإمارات",
-   "score": 57.359884055555554,
+   "score": 57.31561761111111,
    "verifiedBy": [
     "سكاي نيوز عربية"
    ],
-   "verifiedAt": 1798033635247,
+   "verifiedAt": 1798033717749,
    "matches": 1,
    "world": true,
    "realImg": "https://www.skynewsarabia.com/images/v1/2025/08/18/1814420/1200/630/1-1814420.jpg",
@@ -3732,11 +3774,11 @@
    "ts": 1798022356000,
    "cat": "تكنولوجيا",
    "country": "",
-   "score": 53.11221738888889,
+   "score": 53.06795094444444,
    "verifiedBy": [
     "الشرق الأوسط"
    ],
-   "verifiedAt": 1798033635247,
+   "verifiedAt": 1798033717750,
    "matches": 1,
    "world": false,
    "realImg": "https://static.srpcdigital.com/styles/1200x600/public/2026-12/1922141.jpeg.webp?VersionId=KV_EAefnJIhvC6kNaHyW1vJ4pRBByZzb",
@@ -3757,7 +3799,7 @@
    "en": {
     "title": "The strangest technical experiments... while science fiction turns into laboratory research",
     "summary": "The year witnessed extraordinary technological experiments, including biocomputing, the digitization of smells, cell manufacturing, quantum teleportation, and the development of self-repairing materials",
-    "body": "Could it be possible to transmit the smell of coffee over the Internet, use living brain tissue to recognize letters, or develop a robot that moves using muscles rather than electric motors? These were some of the ideas that scientists tested during 2026, as part of research that combines engineering, biology, physics and computer science. Some of these experiments have gone beyond the stage of theoretical concepts to laboratory models that have shown measurable results, while their practical applications still require further research and development. Here are eight unusual scientific and technical experiments witnessed this year. At the University of Bristol in Britain, researchers tested the possibility of employing human nervous tissue grown in the laboratory to process information derived from the sense of touch, in an experiment whose results were published on October 16. The team used miniature brain organoids, containing about 10,000 neurons, and connected them to an electronic system that receives information from an artificial touch sensor that was used to recognize the prominent patterns that make up Braille letters. This does not mean that nervous tissue can read words or understand language, but rather that it has demonstrated the ability to process signals that carry information that can be classified. The experiment falls within Biohybrid Computing research, which explores the possibility of combining electronic components with living neurons to develop more energy-efficient computing systems. In July, researchers at the University of Minnesota announced the development of an artificial cell they called “SpudCell,” which can carry out basic stages of the life cycle of biological cells, including growth, duplication of their genetic material, and division. Division represents one of the challenges facing researchers in the field of cell manufacturing, as natural cells depend on internal structures that help them divide and distribute their components. The team relied on a different mechanism, which uses proteins that accumulate on the surface of the cell membrane and generate mechanical pressure that leads to its division, without the need for the supportive structure that normal cells use in this process. Through these experiments, researchers are exploring the possibilities of building biological systems from specific components, instead of relying exclusively on modifying cells found in nature, a path that may open new fields in biological engineering and biomanufacturing in the future. However, the achievement does not represent the manufacture of an integrated organism, as artificial cells still face significant functional limitations, as the results were announced in July in a research draft that was not subject to scientific review at the time. Instead of using electric motors to generate movement, researchers at the Swiss Federal Institute of Technology in Zurich (ETH Zurich) used muscle cells taken from mice to develop small robots that can walk, jump, swim and grasp objects. The team combined muscle tissue design with flexible artificial structures made of hydrogels, so that muscle contractions are transformed into mechanical movement. One model managed to walk at a speed of 6.2 millimeters per second, a speed that the researchers described as the highest speed, relative to body length, of any hybrid walking biobot reported to that time. This technology differs from attempts that are inspired by the mechanism of muscle action to design artificial motors, as it relies directly on living muscle tissue to generate movement. The models developed by the team are still limited in size and capabilities, but they allow researchers to test new ways to move flexible robotic systems, using the natural properties of biological tissue. In an effort to add the sense of smell to digital experiences, researchers at Ohio State University have developed a system called “Scentronic,” which combines electronic sensors, artificial intelligence technologies, and wearable devices to release scents. The technology, the results of which were published in the journal Science Advances, relies on using an electronic nose to monitor and analyze smells, then classifying the data derived from it using machine learning algorithms, and sending digital signals to a device that reproduces specific smells. The researchers trained the system on five scents, including coffee, orange, and chocolate cake, and tests showed that participants were able to recognize individual scents at a rate of about 73 percent, and on a mixture of two scents at a rate of about 71 percent. The team developed different forms of the device, including a bracelet that can be brought close to the nose, and a necklace equipped with five channels to release scents when receiving signals. The technology does not transmit the scent molecules themselves across networks, but rather the digital information needed to release scents"
+    "body": "The team used miniature brain organoids, containing about 10,000 neurons, and connected them to an electronic system that receives information from an artificial touch sensor that was used to recognize the prominent patterns that make up Braille letters. This does not mean that nervous tissue can read words or understand language, but rather that it has demonstrated the ability to process signals that carry information that can be classified. The experiment falls within Biohybrid Computing research, which explores the possibility of combining electronic components with living neurons to develop more energy-efficient computing systems. In July, researchers at the University of Minnesota announced the development of an artificial cell they called “SpudCell,” which can carry out basic stages of the life cycle of biological cells, including growth, duplication of their genetic material, and division. Division represents one of the challenges facing researchers in the field of cell manufacturing, as natural cells depend on internal structures that help them divide and distribute their components. The team relied on a different mechanism, which uses proteins that accumulate on the surface of the cell membrane and generate mechanical pressure that leads to its division, without the need for the supportive structure that normal cells use in this process. Through these experiments, researchers are exploring the possibilities of building biological systems from specific components, instead of relying exclusively on modifying cells found in nature, a path that may open new fields in biological engineering and biomanufacturing in the future. However, the achievement does not represent the manufacture of an integrated organism, as artificial cells still face significant functional limitations, as the results were announced in July in a research draft that was not subject to scientific review at the time. Instead of using electric motors to generate movement, researchers at the Swiss Federal Institute of Technology in Zurich (ETH Zurich) used muscle cells taken from mice to develop small robots that can walk, jump, swim and grasp objects. The team combined muscle tissue design with flexible artificial structures made of hydrogels, so that muscle contractions are transformed into mechanical movement. One model managed to walk at a speed of 6.2 millimeters per second, a speed that the researchers described as the highest speed, relative to body length, of any hybrid walking biobot reported to that time. This technology differs from attempts that are inspired by the mechanism of muscle action to design artificial motors, as it relies directly on living muscle tissue to generate movement. The models developed by the team are still limited in size and capabilities, but they allow researchers to test new ways to move flexible robotic systems, using the natural properties of biological tissue. In an effort to add the sense of smell to digital experiences, researchers at Ohio State University have developed a system called “Scentronic,” which combines electronic sensors, artificial intelligence technologies, and wearable devices to release scents. The technology, the results of which were published in the journal Science Advances, relies on using an electronic nose to monitor and analyze smells, then classifying the data derived from it using machine learning algorithms, and sending digital signals to a device that reproduces specific smells. The researchers trained the system on five scents, including coffee, orange, and chocolate cake, and tests showed that participants were able to recognize individual scents at a rate of about 73 percent, and on a mixture of two scents at a rate of about 71 percent. The team developed different forms of the device, including a bracelet that can be brought close to the nose, and a necklace equipped with five channels to release scents when receiving signals. The technology does not transmit the scent molecules themselves across networks, but rather the digital information needed to release scents"
    }
   }
  },
@@ -4023,7 +4065,7 @@
    "ts": 1798021289000,
    "cat": "سياسة",
    "country": "أمريكا",
-   "score": 80.46016183333333,
+   "score": 80.41589538888888,
    "verifiedBy": [
     "Egypt Independent",
     "France 24 English",
@@ -4031,7 +4073,7 @@
     "Hellenic Shipping News",
     "Euronews"
    ],
-   "verifiedAt": 1798033635244,
+   "verifiedAt": 1798033717744,
    "matches": 8,
    "world": true,
    "realImg": "https://amayei.nyc3.digitaloceanspaces.com/2026/12/c-gettyimages-2311276231_jpg.jpg",
@@ -4069,11 +4111,11 @@
    "ts": 1798021163000,
    "cat": "عربي",
    "country": "لبنان",
-   "score": 72.65043188888889,
+   "score": 72.33889538888889,
    "verifiedBy": [
     "سكاي نيوز عربية"
    ],
-   "verifiedAt": 1798033196839,
+   "verifiedAt": 1798033717745,
    "matches": 1,
    "world": true,
    "realImg": "https://www.skynewsarabia.com/images/v1/2026/12/23/1913128/1200/630/1-1913128.jpeg",
@@ -4082,7 +4124,7 @@
    "imgLicensed": false,
    "singleSource": true,
    "breaking": true,
-   "breakingSince": 1798029659978,
+   "breakingSince": 1798033717745,
    "numbersRemoved": [],
    "ar": {
     "title": "بعد 3 عقود.. القاهرة تستقبل أولى رحلات القليعات",
@@ -4851,11 +4893,11 @@
    "ts": 1798020061000,
    "cat": "تكنولوجيا",
    "country": "",
-   "score": 52.70971738888889,
+   "score": 52.665450944444444,
    "verifiedBy": [
     "الجزيرة نت"
    ],
-   "verifiedAt": 1798033635247,
+   "verifiedAt": 1798033717750,
    "matches": 1,
    "world": false,
    "realImg": "https://www.aljazeera.net/wp-content/uploads/2026/12/1fywlyt-1798017487.png?resize=1920%2C1440",
@@ -4932,11 +4974,11 @@
    "ts": 1798020012000,
    "cat": "عربي",
    "country": "",
-   "score": 70.67977294444444,
+   "score": 70.63550649999999,
    "verifiedBy": [
     "الجزيرة نت"
    ],
-   "verifiedAt": 1798033635244,
+   "verifiedAt": 1798033717745,
    "matches": 1,
    "world": false,
    "realImg": "https://www.aljazeera.net/wp-content/uploads/2026/12/84sh6s84y-1798026938.jpg?resize=1920%2C1440",
@@ -4955,7 +4997,7 @@
    "en": {
     "title": "Egypt reveals details of preventing Syria from entering the country through Hurghada Airport",
     "summary": "After a woman spoke about being detained and deprived of food and water at Hurghada Airport, the Egyptian Interior Ministry reveals the details of the incident, speaking about forged travel documents and previous attempts to enter the country.",
-    "body": "The Egyptian Ministry of Interior revealed the circumstances of preventing a woman who “holds the nationality of one of the countries” from entering the country through Hurghada International Airport, after a video clip of her spread in which she accuses the authorities of unlawfully detaining her, returning her to the country of arrival, and depriving her of food and water while she was waiting at the airport. The woman said that she holds German documents, while media reports indicated that she is of Syrian origin. She narrated in the video that she arrived at Hurghada Airport after midnight with her husband and three daughters for a tourist vacation, and that the authorities allowed them to enter, while she remained at the airport. She added that she visited Cairo 3 months ago, and that her travel documents were in order. She stated that she spent more than 12 hours at the airport without having a place to rest or a cover to protect her from the cold, noting that the authorities eventually asked her to book a return ticket on the first available flight, and that she returned to Germany via Frankfurt. The Egyptian Interior Ministry said, in a statement issued on Wednesday, that the audit revealed that the woman had previously been deported to the country from which she came, after she entered Egypt with a forged passport and entry visa. She added that she returned to the country on August 16, 2026, carrying a foreign passport in which one part of her name had been changed, and she was able to enter before discovering the matter later. According to the Ministry of Interior’s statement, the woman arrived again at Hurghada Airport on December 20, accompanied by her husband and children, without obtaining prior entry visas, with the possibility of obtaining emergency visas upon arrival, in accordance with the regulating rules, if there is no objection to that. The authorities decided to prevent her from entering the country, while allowing her husband and children to enter based on their wish, because there was nothing preventing that, noting that they are still in Egypt after extending their stay for the purpose of tourism. The ministry added that the woman chose the city she wanted to return to, which required her to stay for hours at the airport waiting for the available flight to the destination she chose. The Ministry of Interior denied the validity of the woman’s accusations against the authorities of unlawfully detaining her, ill-treating her, and depriving her of food and water. It said that surveillance camera recordings showed her moving inside the airport lounge and using her mobile phone, while a person approached her to hand her food and water, stressing that the recordings did not record her being subjected to harassment or abuse."
+    "body": "The Egyptian Ministry of Interior revealed the circumstances of preventing a woman who “holds the nationality of one of the countries” from entering the country through Hurghada International Airport, after a video clip of her spread in which she accuses the authorities of unlawfully detaining her, returning her to the country of arrival, and depriving her of food and water while she was waiting at the airport. The woman said that she holds German documents, while media reports indicated that she is of Syrian origin. She narrated in the video that she arrived at Hurghada Airport after midnight with her husband and three daughters for a tourist vacation, and that the authorities allowed them to enter, while she remained at the airport. She added that she visited Cairo 3 months ago, and that her travel documents were in order. She stated that she spent more than 12 hours at the airport without having a place to rest or a cover to protect her from the cold, noting that the authorities eventually asked her to book a return ticket on the first available flight, and that she returned to Germany via Frankfurt. The Egyptian Interior Ministry said, in a statement issued on Wednesday, that the audit revealed that the woman had previously been deported to the country from which she came, after she entered Egypt with a forged passport and entry visa. She added that she returned to the country on August 16, 2026, carrying a foreign passport in which one part of her name had been changed, and she was able to enter before discovering the matter later.  The Ministry of Interior denied the validity of the woman’s accusations against the authorities of unlawfully detaining her, ill-treating her, and depriving her of food and water. It said that surveillance camera recordings showed her moving inside the airport lounge and using her mobile phone, while a person approached her to hand her food and water, stressing that the recordings did not record her being subjected to harassment or abuse."
    }
   }
  },
@@ -6690,11 +6732,11 @@
    "ts": 1798015853000,
    "cat": "عالمي",
    "country": "",
-   "score": 68.13816183333333,
+   "score": 68.09389538888888,
    "verifiedBy": [
     "CNN عربي"
    ],
-   "verifiedAt": 1798033635245,
+   "verifiedAt": 1798033717745,
    "matches": 1,
    "world": false,
    "realImg": "https://cnn-arabic-images.cnn.io/cloudinary/image/upload/w_1920,h_1008,c_fill,q_auto,g_center/t_cnnarabic_watermark_logo_v5/cnnarabic/2026/12/23/images/353457.jpg",
@@ -9001,169 +9043,6 @@
     "title": "Yemen: An army commander and 6 soldiers were killed during confrontations with the Houthis in Taiz",
     "summary": "Yemen: The Yemeni authorities announced the killing of an army commander and 6 individuals, during clashes with the Houthi group in Taiz Governorate, southwest of the country. The information office of the local authority in Taiz Governorate said in a statement: “The funeral of the body of Colonel Muwaffaq Al-Sabai, Chief of Staff of the Fifth Presidential Brigade, and six of his comrades, who fell in the Battle of Sabr, while performing their duty in their positions in defense [",
     "body": "Yemen: The Yemeni authorities announced the killing of an army commander and 6 individuals, during clashes with the Houthi group in Taiz Governorate, southwest of the country. The information office of the local authority in Taiz Governorate said in a statement: “The funeral of the body of Colonel Muwaffaq Al-Sabai, Chief of Staff of the Fifth Presidential Brigade, and six of his comrades, who fell in the Battle of Sabr, while performing their duty in their positions in defense of Taiz and the Republic.” The statement added on Tuesday evening that the funeral ceremony took place with the participation of a number of military, security and political leaders and social figures. On the sidelines of the funeral ceremony, the First Undersecretary of Taiz Governorate, Abdul Qawi Al-Mekhlafi, said, “The national battle to restore the state, end the rebellion and coup, and liberate the land is moving toward achieving its set goals.” The statement did not address further details regarding the circumstances of the killing of the soldiers or the timing. On October 5, Alimi announced the launch of Operation “Yemen Dawn,” with the aim of restoring state institutions and areas under the control of the Houthis, most notably the capital, Sana’a. The operation came after renewed confrontations between government forces and the Houthis in July, and is considered the largest since the beginning of the relative calm that Yemen witnessed following the April 2022 truce under UN auspices. While the humanitarian crisis continued and the suffering of the population worsened as a result of continuing confrontations and displacement."
-   }
-  }
- },
- {
-  "id": "4c127003a6",
-  "title": "تصعيد بحري في الخليج: هجمات قبالة العراق وواشنطن تستهدف سفينة في خليج عُمان",
-  "label": "عربي، إيران",
-  "cat": "عربي",
-  "ts": 1798009572000,
-  "s": {
-   "link": "https://www.bbc.com/arabic/articles/c84gg90910lqo?at_medium=RSS&at_campaign=rss",
-   "src": "BBC عربي",
-   "lang": "ar",
-   "ts": 1798009572000,
-   "cat": "عربي",
-   "country": "إيران",
-   "score": 59.339341166666664,
-   "verifiedBy": [
-    "BBC عربي"
-   ],
-   "verifiedAt": 1798015572168,
-   "matches": 1,
-   "world": true,
-   "realImg": "https://ichef.bbci.co.uk/news/1200/branded_arabic/430c/live/25518270-fe9f-11f1-a986-a1980be45793.jpg",
-   "realVideo": "",
-   "hasRealMedia": true,
-   "imgLicensed": false,
-   "singleSource": true,
-   "breaking": true,
-   "breakingSince": 1798014377296,
-   "numbersRemoved": [],
-   "ar": {
-    "title": "تصعيد بحري في الخليج: هجمات قبالة العراق وواشنطن تستهدف سفينة في خليج عُمان",
-    "summary": "رجّح خبراء في الملاحة البحرية وقوف إيران وراء هجمات استهدفت سبع ناقلات نفط على الأقل قبالة العراق خلال نحو أسبوع، في مسعى للضغط على بغداد وواشنطن، فيما أعلن الجيش الأمريكي تعطيل سفينة تجارية في خليج عُمان قال إنها حاولت خرق الحصار البحري المفروض على الموانئ الإيرانية.",
-    "body": "أعلنت هيئة عمليات التجارة البحرية البريطانية، مساء الثلاثاء، تلقيها بلاغاً متأخراً عن إصابة ناقلة بمقذوف مجهول قرب ميناء البصرة النفطي في العراق، في وقت رجّح خبراء ملاحة بحرية وقوف إيران وراء سلسلة هجمات استهدفت ناقلات نفط قبالة السواحل العراقية خلال الأيام الماضية.\nوفي تطور منفصل، أعلن الجيش الأمريكي تعطيل سفينة تجارية في خليج عُمان، قال إنها حاولت خرق الحصار البحري الذي تفرضه واشنطن على الموانئ الإيرانية.\nوقالت هيئة عمليات التجارة البحرية البريطانية إن المقذوف أصاب الجانب الأيمن من الناقلة قرب ميناء البصرة النفطي، دون الإبلاغ عن وقوع إصابات أو أضرار بيئية.\nولم يتضح على الفور ما إذا كان البلاغ يتعلق بإحدى الناقلتين اللتين أعلنت السلطات العراقية ومصادر أمنية تعرضهما لهجمات بطائرات مسيّرة في وقت سابق الثلاثاء.\nو بحسب ما نقلته وكالة فرانس برس فإنه خلال نحو أسبوع، تعرضت سبع ناقلات نفط على الأقل لهجمات قبالة سواحل العراق، الواقع عند الطرف الشمالي من الخليج، ويشكّل منفذه البحري الوحيد ويؤدي إلى مضيق هرمز.\nولم تعلن أي جهة مسؤوليتها عن الهجمات، بينما قالت السلطات العراقية إنها لم تحدد بعد الجهة التي تقف وراءها.\nوتأتي هذه التطورات في ظل تعثّر المحادثات بين واشنطن وطهران، وتصاعد الهجمات على السفن في مضيق هرمز ومحيطه، وسط استمرار الحصار البحري الأمريكي المفروض على الموانئ الإيرانية.\nقالت القيادة المركزية الأمريكية \"سنتكوم\"، في بيان الثلاثاء، إن طائرة عسكرية أمريكية استهدفت سفينة تجارية ترفع علم بنما في خليج عُمان، بعد محاولتها خرق الحصار البحري المفروض على إيران.\nوأضافت أن \"طائرة عسكرية أمريكية استهدفت مؤخرة السفينة كين جي بذخائر دقيقة التوجيه، ما أدى إلى تعطيل نظام الدفع فيها بالكامل، دون إلحاق أذى بأفراد طاقمها\".\nوبحسب القيادة المركزية الأمريكية، حاولت السفينة الإفلات من القوات الأمريكية مرات عدة، بعدما غادرت ميناء بندر عباس الإيراني.\nوأوضحت أن القوات الأمريكية كانت قد اعترضت السفينة في وقت سابق أثناء محاولتها خرق الحصار، ورافقتها إلى خليج عُمان، قبل أن تحاول مجدداً مغادرة مياه المنطقة.\nوقالت القيادة المركزية الأمريكية إنها أجبرت 175 سفينة تجارية على تغيير مسارها، وعطّلت ثماني سفن منذ يوليو/تموز الماضي، في إطار عملياتها لفرض الحصار البحري على إيران.\nفي العراق، أعلن الناطق باسم القائد العام للقوات المسلحة صباح النعمان، الأربعاء، تشكيل لجنتين لمتابعة الهجمات التي تستهدف ناقلات النفط في المياه العراقية، إحداهما برئاسة الأمين العام لمنظمة بدر هادي العامري، الذي كلف بإجراء زيارة إلى إيران للوقوف على أسباب هذه الاعتداءات ودوافعها.\nوقال مصدر أمني عراقي لوكالة فرانس برس إن \"مسيّرتين قادمتين من الجانب الإيراني\" أصابتا ناقلة النفط \"أوفيليا 1\"، التي سبق أن سقط عليها حطام مسيّرة في هجوم آخر قبالة السواحل العراقية، الأحد الماضي.\nوترفع الناقلة علم بنما، بحسب موقع \"مارين ترافيك\" المتخصص في تتبّع حركة السفن.\nوفي حادث آخر، أعلنت خلية الإعلام الأمني العراقية أن الناقلة \"إم تي ترايدنت 9\" تعرضت لهجوم بطائرة مسيّرة أثناء وجودها في المياه الإقليمية العراقية، عند الساعة 12:36 ظهراً بالتوقيت المحلي، التاسعة و36 دقيقة صباحاً بتوقيت غرينتش.\nوقالت الخلية إن الهجوم استهدف الجانب الأيمن من جسر قيادة الناقلة، التي ترفع علم جزر مارشال، بحسب موقع \"مارين ترافيك\".\nوأضافت أن الكشف الميداني أسفر عن \"العثور على جسم مشبوه يُعتقد أنه قنبلة لم تنفجر على سطح السفينة\"، مؤكدة استمرار التحقيقات للوقوف على ملابسات الحادث وتحديد الجهة المسؤولة عنه.\nقال خبراء في شؤون الملاحة البحرية لوكالة فرانس برس إن طبيعة الهجمات التي استهدفت السفن قبالة السواحل العراقية تتسق مع نمط الهجمات الإيرانية في مناطق أخرى من الخليج.\nوقال فيليب بيلشر، المدير البحري للرابطة الدولية لمالكي ناقلات النفط المستقلين \"إنترتانكو\"، إنه \" لم تعلن أي جهة مسؤوليتها عن الهجمات، لكنها تتماشى مع نمط الهجمات الإيرانية التي تستهدف الملاحة البحرية، التي نراها في مناطق أخرى من الخليج ومضيق هرمز\".\nورجّح بارون غوبتا، المحلل المتخصص في شؤون الأمن البحري لدى شركة \"فانغارد\" البريطانية، أن تكون إيران نفسها وراء هذه الهجمات، مستبعداً أن تكون الفصائل العراقية المدعومة منها هي المسؤولة عنها.\nولفتت آنا سوباسيتش، محللة مخاطر التجارة لدى شركة \"كبلر\" المتخصصة في تتبّع حركة الملاحة البحرية، إلى أن الهجمات، التي وقعت على بُعد مئات الكيلومترات من مضيق هرمز، تتركز بشكل ملحوظ بالقرب من الموقع الذي تُحمّل فيه صادرات النفط العراقية.\nوقال غوبتا إن \"القاسم المشترك بين هذه السفن هو ارتباطها بعمليات تصدير النفط العراقي\".\nوأضاف أنه \"في ظل القيود "
-   },
-   "en": {
-    "title": "Naval escalation in the Gulf: Attacks off Iraq and Washington target a ship in the Gulf of Oman",
-    "summary": "Maritime experts suggested that Iran was behind attacks that targeted at least seven oil tankers off Iraq within about a week, in an effort to put pressure on Baghdad and Washington, while the US military announced the disruption of a commercial ship in the Gulf of Oman that it said had tried to break the naval blockade imposed on Iranian ports.",
-    "body": "The British Maritime Trade Operations Authority announced, on Tuesday evening, that it had received a late report that a tanker had been hit by an unknown projectile near the Basra oil port in Iraq, at a time when maritime experts suggested that Iran was behind a series of attacks that targeted oil tankers off the Iraqi coast during the past days. In a separate development, the US military announced the disruption of a commercial ship in the Gulf of Oman, which it said attempted to violate the naval blockade imposed by Washington on Iranian ports. The British Maritime Trade Operations Authority said that the projectile hit the right side of the tanker near the Basra Oil Port, without any injuries or environmental damage reported. It was not immediately clear whether the report related to one of the two tankers that the Iraqi authorities and security sources announced had been attacked by drones earlier Tuesday. According to what was reported by Agence France-Presse, within about a week, at least seven oil tankers were attacked off the coast of Iraq, which is located at the northern end of the Gulf, its only sea outlet and leads to the Strait of Hormuz. No party has claimed responsibility for the attacks, while the Iraqi authorities said they have not yet determined who is behind them. These developments come in light of the faltering talks between Washington and Tehran, and the escalation of attacks on ships in the Strait of Hormuz and its surroundings, amid the continued US naval blockade imposed on Iranian ports. US Central Command, Centcom, said in a statement on Tuesday that a US military aircraft targeted a Panamanian-flagged commercial ship in the Gulf of Oman, after it attempted to violate the naval blockade imposed on Iran. She added, \"An American military aircraft targeted the stern of the Ken G ship with precision-guided munitions, which led to the complete disruption of its propulsion system, without harming its crew members.\" According to US Central Command, the ship tried to evade US forces several times after leaving the Iranian port of Bandar Abbas. She explained that the American forces had previously intercepted the ship while it was trying to break the blockade, and accompanied it to the Gulf of Oman, before it tried again to leave the region’s waters. US Central Command said it had forced 175 commercial ships to change course, and disabled eight ships since last July, as part of its operations to impose the naval blockade on Iran. In Iraq, the spokesman for the Commander-in-Chief of the Armed Forces, Sabah Al-Numan, announced on Wednesday the formation of two committees to follow up on the attacks targeting oil tankers in Iraqi waters, one of which is headed by the Secretary-General of the Badr Organization, Hadi Al-Amiri, who was assigned to conduct a visit to Iran to find out the causes and motives of these attacks. An Iraqi security source told Agence France-Presse that \"two drones coming from the Iranian side\" hit the oil tanker \"Ophelia 1\", on which drone debris had previously fallen in another attack off the Iraqi coast, last Sunday. The tanker flies the flag of Panama, according to the Marine Traffic website, which specializes in tracking ship movements. In another incident, the Iraqi Security Media Cell announced that the tanker MT Trident 9 was attacked by a drone while it was in Iraqi territorial waters, at 12:36 p.m. local time, 9:36 a.m. GMT. The cell said that the attack targeted the right side of the command bridge of the tanker, which flies the flag of the Marshall Islands, according to the Marine Traffic website. She added that the field examination resulted in “finding a suspicious object believed to be an unexploded bomb on the deck of the ship,” stressing that investigations are continuing to determine the circumstances of the incident and determine the party responsible for it. Experts in maritime affairs told Agence France-Presse that the nature of the attacks that targeted ships off the Iraqi coast is consistent with the pattern of Iranian attacks in other areas of the Gulf. Philip Belcher, maritime director of the International Association of Independent Oil Tanker Owners (Intertanco), said, “No party has claimed responsibility for the attacks, but they are in line with the pattern of Iranian attacks targeting maritime navigation that we see in other areas of the Gulf and the Strait of Hormuz.” Baron Gupta, an analyst specializing in maritime security affairs at the British company Vanguard, suggested that Iran itself was behind these attacks, ruling out that the Iraqi factions it supports were responsible for them. Anna Subasic, a trade risk analyst at Kpler, a company that specializes in tracking maritime traffic, pointed out that the attacks, which occurred hundreds of kilometers from the Strait of Hormuz, are significantly concentrated near the site where Iraqi oil exports are loaded. Gupta said, \"The common denominator between these ships is their connection to Iraqi oil export operations.\" He added, \"Under the restrictions"
-   }
-  }
- },
- {
-  "id": "66d5c32809",
-  "title": "باكستان تشن غارات جوية قاتلة على أفغانستان",
-  "label": "سياسة، باكستان",
-  "cat": "سياسة",
-  "ts": 1798009553000,
-  "s": {
-   "link": "https://www.aljazeera.com/news/2026/12/23/afghan-taliban-says-12-killed-in-pakistani-air-strike?traffic_source=rss",
-   "src": "Al Jazeera English",
-   "lang": "en",
-   "ts": 1798009553000,
-   "cat": "سياسة",
-   "country": "باكستان",
-   "score": 63.359412444444445,
-   "verifiedBy": [
-    "Al Jazeera English"
-   ],
-   "verifiedAt": 1798020656026,
-   "matches": 1,
-   "world": true,
-   "realImg": "https://www.aljazeera.com/wp-content/uploads/2026/02/AFP__20260227__996M9W9__v1__HighRes__AfghanistanPakistanConflict-1772188583.jpg?resize=1920%2C1440",
-   "realVideo": "",
-   "hasRealMedia": true,
-   "imgLicensed": false,
-   "singleSource": true,
-   "breaking": true,
-   "breakingSince": 1798018272016,
-   "numbersRemoved": [
-    "19"
-   ],
-   "en": {
-    "title": "Pakistan launches deadly air raids on Afghanistan",
-    "summary": "Pakistan says military hit two sites in Afghanistan’s Paktika province, killing members of armed groups",
-    "body": "Pakistani air attacks have killed at least 12 people in Afghanistan and injured 20, a deputy spokesperson for the Afghan Taliban government said, as Pakistan claimed the attacks killed 19 fighters.\nThe overnight attacks hit the Barmal district of the mountainous Paktika province in Afghanistan.\nMost of the casualties were women and children, deputy spokesperson Hamdullah Fitra said in a post on X on Wednesday.\n“The Islamic Emirate of Afghanistan considers this aggression and atrocity an act that runs contrary to all humanitarian principles,” Fitra said.\n“The perpetrators will be held accountable for this cowardly act,” he added.\nHafiz Maiwand, a spokesperson for the governor of Paktika, said “four or five girls, two boys” were among the nine dead.\nIn a statement on X, Attaullah Tarar, Pakistan’s federal minister for information and broadcasting, said the military had carried out targeted attacks at two locations in Afghanistan’s Paktika province, killing 19 fighters, including wanted commanders.\n“The persistent use of Afghan soil as a base for cross-border terrorism poses an unacceptable threat [to Pakistan].\n“Consequently, our targeted strikes were focused with precision exclusively on [fighter] hideouts, with every possible precaution taken to ensure zero collateral damage,” he added.\nIn recent months, Pakistan has carried out repeated attacks in Afghanistan, alleging that armed groups operating from the country had launched attacks in Pakistan. Afghanistan’s Taliban authorities have rejected claims that they support the attackers.\nThe latest hits come days after Pakistan’s military said it had evidence that a December 4 attack on the Reko Diq copper-gold mine that killed eight people was orchestrated in Afghanistan .\nPakistan also launched air raids earlier this month that it said killed more than three dozen people allegedly linked to the Reko Diq incident.\nAfghanistan retaliated with a drone attack that it said killed or wounded 24 Pakistani personnel, a claim rejected by Islamabad.\nRelations between Pakistan and Afghanistan have been fraught since the Taliban took power in Afghanistan for a second time in 2021.\nMediation from several countries has failed to produce a lasting resolution between the neighbours, and the frontier has been largely closed since cross-border violence more than a year ago."
-   },
-   "ar": {
-    "title": "باكستان تشن غارات جوية قاتلة على أفغانستان",
-    "summary": "قالت باكستان إن الجيش ضرب موقعين في إقليم باكتيكا الأفغاني، مما أسفر عن مقتل أعضاء في الجماعات المسلحة",
-    "body": "قال نائب المتحدث باسم حكومة طالبان الأفغانية إن الهجمات الجوية الباكستانية أسفرت عن مقتل ما لا يقل عن 12 شخصًا في أفغانستان وإصابة 20 آخرين، بينما زعمت باكستان أن الهجمات أسفرت عن مقتل 19 مقاتلاً. ووقعت الهجمات خلال الليل في منطقة بارمال بإقليم باكتيكا الجبلي في أفغانستان. وقال نائب المتحدث باسم المتحدث حمد الله فطرة في منشور على موقع X يوم الأربعاء إن معظم الضحايا كانوا من النساء والأطفال. وقالت فطرة: \"إن إمارة أفغانستان الإسلامية تعتبر هذا العدوان وهذه الفظائع عملاً يتنافى مع كافة المبادئ الإنسانية\". وأضاف أنه سيتم محاسبة مرتكبي هذا العمل الجبان. وقال حافظ مايواند، المتحدث باسم حاكم ولاية باكتيكا، إن \"أربع أو خمس فتيات وصبيان\" كانوا من بين القتلى التسعة. وفي بيان على قناة X، قال عطاء الله ترار، الوزير الاتحادي الباكستاني للإعلام والإذاعة، إن الجيش نفذ هجمات مستهدفة على موقعين في إقليم باكتيكا بأفغانستان، مما أسفر عن مقتل 19 مقاتلا، بينهم قادة مطلوبون. وأضاف: \"إن الاستخدام المستمر للأراضي الأفغانية كقاعدة للإرهاب عبر الحدود يشكل تهديدًا غير مقبول [لباكستان]. ونتيجة لذلك، ركزت ضرباتنا المستهدفة بدقة حصريًا على مخابئ [المقاتلين]، مع اتخاذ كل الاحتياطات الممكنة لضمان عدم حدوث أضرار جانبية\".  وردت أفغانستان بهجوم بطائرة بدون طيار قالت إنه أسفر عن مقتل أو جرح 24 جنديا باكستانيا، وهو ادعاء نفته إسلام آباد. وكانت العلاقات بين باكستان وأفغانستان مشحونة منذ استولت حركة طالبان على السلطة في أفغانستان للمرة الثانية في عام 2021. وفشلت الوساطة من عدة دول في التوصل إلى حل دائم بين الجارتين، وتم إغلاق الحدود إلى حد كبير منذ أعمال العنف عبر الحدود قبل أكثر من عام."
-   }
-  }
- },
- {
-  "id": "7d7eb0a52a",
-  "title": "الجيش الأمريكي يعلن استهداف سفينة شحن وتعطيلها بخليج عمان",
-  "label": "اقتصاد، إيران",
-  "cat": "اقتصاد",
-  "ts": 1798009342000,
-  "s": {
-   "link": "https://www.aa.com.tr/ar/%D8%A7%D9%84%D8%AF%D9%88%D9%84-%D8%A7%D9%84%D8%B9%D8%B1%D8%A8%D9%8A%D8%A9/%D8%A7%D9%84%D8%AC%D9%8A%D8%B4-%D8%A7%D9%84%D8%A3%D9%85%D8%B1%D9%8A%D9%83%D9%8A-%D9%8A%D8%B9%D9%84%D9%86-%D8%A7%D8%B3%D8%AA%D9%87%D8%AF%D8%A7%D9%81-%D8%B3%D9%81%D9%8A%D9%86%D8%A9-%D8%B4%D8%AD%D9%86-%D9%88%D8%AA%D8%B9%D8%B7%D9%8A%D9%84%D9%87%D8%A7-%D8%A8%D8%AE%D9%84%D9%8A%D8%AC-%D8%B9%D9%85%D8%A7%D9%86/4168025",
-   "src": "الأناضول",
-   "lang": "ar",
-   "ts": 1798009342000,
-   "cat": "اقتصاد",
-   "country": "إيران",
-   "score": 56.795835777777775,
-   "verifiedBy": [
-    "الأناضول"
-   ],
-   "verifiedAt": 1798022773519,
-   "matches": 1,
-   "world": true,
-   "realImg": "https://web-cdnprod.aa.com.tr/uploads/Contents/2026/12/23/thumbs_b_c_ac745fce22ed10305df29a5a337397d2.jpg",
-   "realVideo": "",
-   "hasRealMedia": true,
-   "imgLicensed": false,
-   "singleSource": true,
-   "breaking": true,
-   "breakingSince": 1798022773519,
-   "numbersRemoved": [],
-   "ar": {
-    "title": "الجيش الأمريكي يعلن استهداف سفينة شحن وتعطيلها بخليج عمان",
-    "summary": "القيادة المركزية الأمريكية قالت إن السفينة ترفع علم بنما وإنها حاولت خرق الحصار البحري المفروض على إيران..",
-    "body": "أعلنت القيادة المركزية الأمريكية \"سنتكوم\"، الثلاثاء، تعطيل سفينة شحن تجارية في خليج عمان، بدعوى محاولتها خرق الحصار البحري المفروض على إيران.\nوقال البيان إن سفينة الشحن التجارية \"إم في كين جي\" التي ترفع علم بنما غادرت ميناء إيرانيا و\"حاولت الفرار مرارا\" من القوات الأمريكية في المنطقة.\nوأضاف أن طائرة عسكرية أمريكية استهدفت السفينة بذخيرة دقيقة التوجيه، ما أدى إلى تعطيلها.\nوتشهد الملاحة البحرية في المنطقة اضطرابات متواصلة منذ اندلاع الحرب الأمريكية الإسرائيلية على إيران في 28 فبراير/ شباط الماضي، فيما أعادت طهران إغلاق مضيق هرمز في يوليو/ تموز عقب تعثر تفاهم مع واشنطن بوساطة باكستانية."
-   },
-   "en": {
-    "title": "The US Army announces the targeting and disabling of a cargo ship in the Gulf of Oman",
-    "summary": "US Central Command said that the ship was flying the Panama flag and that it attempted to violate the naval blockade imposed on Iran.",
-    "body": "The US Central Command, Centcom, announced on Tuesday that it had disabled a commercial cargo ship in the Gulf of Oman, claiming it was trying to violate the naval blockade imposed on Iran. The statement said that the Panamanian-flagged commercial cargo ship MV Ken G left an Iranian port and \"repeatedly attempted to flee\" from US forces in the region. He added that an American military aircraft targeted the ship with a precision-guided munition, which disabled it. Maritime navigation in the region has witnessed continuous disturbances since the outbreak of the US-Israeli war on Iran on February 28, while Tehran reopened the closure of the Strait of Hormuz in July following a faltering understanding with Washington, mediated by Pakistan."
-   }
-  }
- },
- {
-  "id": "a30ffe78aa",
-  "title": "الجيش الأمريكي يعلن استهداف سفينة شحن وتعطيلها في خليج عمان",
-  "label": "اقتصاد، إيران",
-  "cat": "اقتصاد",
-  "ts": 1798009102000,
-  "s": {
-   "link": "https://www.alquds.co.uk/%d8%a7%d9%84%d8%ac%d9%8a%d8%b4-%d8%a7%d9%84%d8%a3%d9%85%d8%b1%d9%8a%d9%83%d9%8a-%d9%8a%d8%b9%d9%84%d9%86-%d8%a7%d8%b3%d8%aa%d9%87%d8%af%d8%a7%d9%81-%d8%b3%d9%81%d9%8a%d9%86%d8%a9-%d8%b4%d8%ad%d9%86/",
-   "src": "القدس العربي",
-   "lang": "ar",
-   "ts": 1798009102000,
-   "cat": "اقتصاد",
-   "country": "إيران",
-   "score": 60.768296722222225,
-   "verifiedBy": [
-    "القدس العربي",
-    "الأناضول"
-   ],
-   "verifiedAt": 1798017670805,
-   "matches": 2,
-   "world": true,
-   "realImg": "https://www.alquds.co.uk/wp-content/uploads/2026/12/4-68.jpg",
-   "realVideo": "",
-   "hasRealMedia": true,
-   "imgLicensed": false,
-   "singleSource": false,
-   "breaking": false,
-   "breakingSince": 0,
-   "numbersRemoved": [],
-   "ar": {
-    "title": "الجيش الأمريكي يعلن استهداف سفينة شحن وتعطيلها في خليج عمان",
-    "summary": "أنقرة: أعلنت القيادة المركزية الأمريكية “سنتكوم”، الثلاثاء، تعطيل سفينة شحن تجارية في خليج عمان، بدعوى محاولتها خرق الحصار البحري المفروض على إيران. وقالت القيادة في بيان نشرته عبر منصة “إكس” إن سفينة الشحن التجارية “إم في كين جي” التي ترفع علم بنما غادرت ميناء إيرانيا و”حاولت الفرار مرارا” من القوات الأمريكية في المنطقة. وأضاف أن طائرة [",
-    "body": "أنقرة: أعلنت القيادة المركزية الأمريكية “سنتكوم”، الثلاثاء، تعطيل سفينة شحن تجارية في خليج عمان، بدعوى محاولتها خرق الحصار البحري المفروض على إيران.\nوقالت القيادة في بيان نشرته عبر منصة “إكس” إن سفينة الشحن التجارية “إم في كين جي” التي ترفع علم بنما غادرت ميناء إيرانيا و”حاولت الفرار مرارا” من القوات الأمريكية في المنطقة.\nوأضاف أن طائرة عسكرية أمريكية استهدفت السفينة بذخيرة دقيقة التوجيه، ما أدى إلى تعطيلها.\nوتشهد الملاحة البحرية في المنطقة اضطرابات متواصلة منذ اندلاع الحرب الأمريكية الإسرائيلية على إيران في 28 فبراير/ شباط الماضي، فيما أعادت طهران إغلاق مضيق هرمز في يوليو/ تموز عقب تعثر تفاهم مع واشنطن بوساطة باكستانية."
-   },
-   "en": {
-    "title": "The US Army announces the targeting and disabling of a cargo ship in the Gulf of Oman",
-    "summary": "Ankara: The US Central Command, Centcom, announced on Tuesday that it had disabled a commercial cargo ship in the Gulf of Oman, claiming it was trying to violate the naval blockade imposed on Iran. The command said in a statement published on the “X” platform that the commercial cargo ship “MV Ken G,” flying the Panama flag, left an Iranian port and “repeatedly attempted to flee” from American forces in the region. He added that the plane [",
-    "body": "Ankara: The US Central Command, Centcom, announced on Tuesday that it had disabled a commercial cargo ship in the Gulf of Oman, claiming it was trying to violate the naval blockade imposed on Iran. The command said in a statement published on the “X” platform that the commercial cargo ship “MV Ken G,” flying the Panama flag, left an Iranian port and “repeatedly attempted to flee” from American forces in the region. He added that an American military aircraft targeted the ship with a precision-guided munition, which disabled it. Maritime navigation in the region has witnessed continuous disturbances since the outbreak of the US-Israeli war on Iran on February 28, while Tehran reopened the closure of the Strait of Hormuz in July following a faltering understanding with Washington, mediated by Pakistan."
    }
   }
  }
