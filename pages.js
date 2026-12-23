@@ -273,7 +273,7 @@ ${catsNav()}`
 
 
 /* ---------------- gold & currency prices ---------------- */
-if (prices) {
+if (true) { prices = prices || { gold:{}, fx:{}, notes:["الأسعار قيد التحديث، جرّب تحديث الصفحة بعد دقايق"], gold_read_at: Date.now(), fx_read_at: Date.now() };
   const T = ts => new Date(ts).toLocaleString("ar-EG", { timeZone: "Africa/Cairo", dateStyle: "short", timeStyle: "short" });
   const GOLD_LABEL = { "24": "جرام الذهب عيار ٢٤", "21": "جرام الذهب عيار ٢١", "18": "جرام الذهب عيار ١٨", pound: "الجنيه الذهب" };
   const FX_LABEL = { USD: "الدولار الأمريكي", EUR: "اليورو", SAR: "الريال السعودي", AED: "الدرهم الإماراتي" };
