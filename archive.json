@@ -12,14 +12,14 @@
    "ts": 1798035441000,
    "cat": "رياضة",
    "country": "",
-   "score": 43.99294166666667,
+   "score": 43.86991644444444,
    "verifiedBy": [
     "الشرق الأوسط"
    ],
-   "verifiedAt": 1798035461387,
+   "verifiedAt": 1798035662996,
    "matches": 1,
    "world": false,
-   "realImg": "https://aawsat.com/s3/files/styles/1200x600/public/2026-12/1922492.jpeg.webp",
+   "realImg": "https://static.srpcdigital.com/styles/1200x600/public/2026-12/1922492.jpeg.webp?VersionId=8V9gp6BXSLu3fP0P_8J6OHxnCh6qsc..",
    "realVideo": "",
    "hasRealMedia": true,
    "imgLicensed": false,
@@ -40,6 +40,46 @@
   }
  },
  {
+  "id": "58ba414c6b",
+  "title": "إسرائيل تعلن القضاء على قيادي بحركة الجهاد في غزة",
+  "label": "عربي، إسرائيل",
+  "cat": "عربي",
+  "ts": 1798035414000,
+  "s": {
+   "link": "https://www.skynewsarabia.com/middle-east/1913189-%D8%A5%D8%B3%D8%B1%D8%A7%D8%A6%D9%8A%D9%84-%D8%AA%D8%B9%D9%84%D9%86-%D8%A7%D9%84%D9%82%D8%B6%D8%A7%D8%A1-%D9%82%D9%8A%D8%A7%D8%AF%D9%8A-%D8%A8%D8%AD%D8%B1%D9%83%D8%A9-%D8%A7%D9%84%D8%AC%D9%87%D8%A7%D8%AF-%D8%BA%D8%B2%D8%A9",
+   "src": "سكاي نيوز عربية",
+   "lang": "ar",
+   "ts": 1798035414000,
+   "cat": "عربي",
+   "country": "إسرائيل",
+   "score": 61.85341644444444,
+   "verifiedBy": [
+    "سكاي نيوز عربية"
+   ],
+   "verifiedAt": 1798035662992,
+   "matches": 1,
+   "world": true,
+   "realImg": "https://www.skynewsarabia.com/images/v1/2026/12/23/1913188/1200/630/1-1913188.jpeg",
+   "realVideo": "",
+   "hasRealMedia": true,
+   "imgLicensed": false,
+   "singleSource": true,
+   "breaking": true,
+   "breakingSince": 1798035662992,
+   "numbersRemoved": [],
+   "ar": {
+    "title": "إسرائيل تعلن القضاء على قيادي بحركة الجهاد في غزة",
+    "summary": "أعلن الجيش الإسرائيلي، الأربعاء، القضاء على قيادي في حركة الجهاد الفلسطينية، قال إنه استهدفه أمس الثلاثاء شمالي قطاع غزة، مشيرا إلى أنه كان مسؤولا عن التشكيل البحري للحركة.",
+    "body": "أعلن الجيش الإسرائيلي، الأربعاء، القضاء على قيادي في حركة الجهاد الفلسطينية، قال إنه استهدفه أمس الثلاثاء شمالي قطاع غزة، مشيرا إلى أنه كان مسؤولا عن التشكيل البحري للحركة.\nوأوضح الجيش، في بيان، أن عايد منصور عبد الله عابد، الذي وصفه بأنه رئيس التشكيل البحري لحركة \" الجهاد الإسلامي \"، شغل سابقا منصب نائب قائد منطقة مدينة غزة ، كما تولى مسؤولية الشؤون المالية للحركة في شمال القطاع .\nوأضاف البيان أن عابد عمل، خلال الحرب ولا سيما في الفترة الأخيرة، على وضع خطط لتنفيذ هجمات تستهدف مدنيين إسرائيليين وجنودا في الجيش الإسرائيلي، إلى جانب العمل على استعادة قدرات التنظيمات المسلحة، في ما وصفه بـ\"انتهاك ممنهج لاتفاق وقف إطلاق النار\" .\nوأشار الجيش الإسرائيلي إلى أن استهداف القيادي جاء بهدف إزالة التهديد الذي قال إنه كان يشكله ."
+   },
+   "en": {
+    "title": "Israel announces the elimination of a leader of the jihad movement in Gaza",
+    "summary": "The Israeli army announced, on Wednesday, the elimination of a leader in the Palestinian Jihad movement, whom it said had targeted yesterday, Tuesday, in the northern Gaza Strip, noting that he was responsible for the movement’s naval formation.",
+    "body": "The Israeli army announced, on Wednesday, the elimination of a leader in the Palestinian Jihad movement, whom it said had targeted yesterday, Tuesday, in the northern Gaza Strip, noting that he was responsible for the movement’s naval formation. The army explained, in a statement, that Ayed Mansour Abdullah Abed, whom it described as the head of the naval formation of the “Islamic Jihad” movement, previously held the position of deputy commander of the Gaza City region, and also assumed responsibility for the movement’s financial affairs in the northern Gaza Strip. The statement added that Abed worked, during the war, especially in the recent period, to develop plans to carry out attacks targeting Israeli civilians and soldiers in the Israeli army, in addition to working to restore the capabilities of armed organizations, in what he described as a “systematic violation of the ceasefire agreement.” The Israeli army indicated that targeting the leader was aimed at removing the threat that it said he posed."
+   }
+  }
+ },
+ {
   "id": "8441c19ddc",
   "title": "المملكة المتحدة تدعو إلى إطلاق سراح جيمي لاي، قطب الإعلام المؤيد للديمقراطية في هونج كونج",
   "label": "صحة",
@@ -52,11 +92,11 @@
    "ts": 1798034977000,
    "cat": "صحة",
    "country": "",
-   "score": 62.70938611111111,
+   "score": 62.58636088888889,
    "verifiedBy": [
     "NYT World"
    ],
-   "verifiedAt": 1798035461384,
+   "verifiedAt": 1798035662992,
    "matches": 2,
    "world": false,
    "realImg": "",
@@ -94,11 +134,11 @@
    "ts": 1798034967000,
    "cat": "سياسة",
    "country": "",
-   "score": 64.70327499999999,
+   "score": 64.58024977777778,
    "verifiedBy": [
     "الأناضول"
    ],
-   "verifiedAt": 1798035461383,
+   "verifiedAt": 1798035662991,
    "matches": 1,
    "world": false,
    "realImg": "https://web-cdnprod.aa.com.tr/uploads/Contents/2026/12/23/thumbs_b_c_22c9b66c18234e18892ea5073ffe66a2.jpg",
@@ -175,11 +215,11 @@
    "ts": 1798034377000,
    "cat": "رياضة",
    "country": "",
-   "score": 43.34271944444444,
+   "score": 43.21969422222222,
    "verifiedBy": [
     "الشرق الأوسط"
    ],
-   "verifiedAt": 1798035461387,
+   "verifiedAt": 1798035662996,
    "matches": 1,
    "world": false,
    "realImg": "https://static.srpcdigital.com/styles/1200x600/public/2026-12/1922440.jpeg.webp?VersionId=tYrlFx_4P__psJszRjYh_jO3uDr38IH1",
@@ -218,15 +258,15 @@
    "ts": 1798034295000,
    "cat": "سياسة",
    "country": "",
-   "score": 65.29260833333333,
+   "score": 65.16958311111111,
    "verifiedBy": [
     "القدس العربي دولي",
     "سكاي نيوز عربية",
     "الشرق الأوسط",
-    "الأناضول",
-    "القدس العربي"
+    "القدس العربي",
+    "الأناضول"
    ],
-   "verifiedAt": 1798035461383,
+   "verifiedAt": 1798035662991,
    "matches": 5,
    "world": false,
    "realImg": "https://cdn.alquds.com/uploads/a755b15cd251e0e8e4473f1c152dbf1e.png",
@@ -239,13 +279,13 @@
    "numbersRemoved": [],
    "ar": {
     "title": "هجوم بطائرات مسيرة على ناقلتي نفط جنوب ميناء البصرة",
-    "summary": "أعلن مكتب الإعلام الأمني التابع لمكتب القائد العام للقوات المسلحة العراقية، الأربعاء، استهداف ناقلتي نفط في المياه الإقليمية العراقية، خلال حادثين منفصلين وقعا في أقل من ساعتين جنوب ميناء البصرة النفطي.",
-    "body": "أعلن مكتب الإعلام الأمني التابع لمكتب القائد العام للقوات المسلحة العراقية، الأربعاء، استهداف ناقلتي نفط في المياه الإقليمية العراقية، خلال حادثين منفصلين وقعا في أقل من ساعتين جنوب ميناء البصرة النفطي."
+    "summary": "بغداد: أعلن العراق، الأربعاء، تعرض ناقلتي نفط لهجومين خلال أقل من ساعتين، جنوب ميناء البصرة النفطي في المياه الإقليمية للبلاد. جاء ذلك في بيان صادر عن الإعلام الأمني التابع لمكتب القائد العام للقوات المسلحة العراقية. وأوضح البيان أن ناقلة النفط “فلوريا” تعرضت للاستهداف بطائرة مسيّرة عند الساعة 13:45 بالتوقيت المحلي (10:45 ت.غ)، أثناء وجودها في منطقة [",
+    "body": "بغداد: أعلن العراق، الأربعاء، تعرض ناقلتي نفط لهجومين خلال أقل من ساعتين، جنوب ميناء البصرة النفطي في المياه الإقليمية للبلاد. جاء ذلك في بيان صادر عن الإعلام الأمني التابع لمكتب القائد العام للقوات المسلحة العراقية. وأوضح البيان أن ناقلة النفط “فلوريا” تعرضت للاستهداف بطائرة مسيّرة عند الساعة 13:45 بالتوقيت المحلي (10:45 ت.غ)، أثناء وجودها في منطقة […]"
    },
    "en": {
     "title": "Drone attack on two oil tankers south of Basra port",
-    "summary": "The Security Media Office of the Office of the Commander-in-Chief of the Iraqi Armed Forces announced, on Wednesday, the targeting of two oil tankers in Iraqi territorial waters, during two separate incidents that occurred less than two hours south of the Basra oil port.",
-    "body": "The Security Media Office of the Office of the Commander-in-Chief of the Iraqi Armed Forces announced, on Wednesday, the targeting of two oil tankers in Iraqi territorial waters, during two separate incidents that occurred less than two hours south of the Basra oil port."
+    "summary": "Baghdad: Iraq announced, on Wednesday, that two oil tankers were attacked within less than two hours, south of the Basra oil port in the country’s territorial waters. This came in a statement issued by the security media affiliated with the Office of the Commander-in-Chief of the Iraqi Armed Forces. The statement explained that the oil tanker “Floria” was targeted by a drone at 1:45 p.m. local time (10:45 GMT), while it was in the [",
+    "body": "Baghdad: Iraq announced, on Wednesday, that two oil tankers were attacked within less than two hours, south of the Basra oil port in the country’s territorial waters. This came in a statement issued by the security media affiliated with the Office of the Commander-in-Chief of the Iraqi Armed Forces. The statement explained that the oil tanker “Floria” was targeted by a drone at 1:45 p.m. local time (10:45 GMT), while it was in the […]"
    }
   }
  },
@@ -302,11 +342,11 @@
    "ts": 1798033916000,
    "cat": "تكنولوجيا",
    "country": "",
-   "score": 61.06099722222222,
+   "score": 60.937972,
    "verifiedBy": [
     "سكاي نيوز عربية"
    ],
-   "verifiedAt": 1798035461384,
+   "verifiedAt": 1798035662992,
    "matches": 1,
    "world": false,
    "realImg": "https://www.skynewsarabia.com/images/v1/2026/12/23/1913186/1200/630/1-1913186.jpg",
@@ -342,11 +382,11 @@
    "ts": 1798033874000,
    "cat": "اقتصاد",
    "country": "",
-   "score": 64.03533055555556,
+   "score": 63.912305333333336,
    "verifiedBy": [
     "الأناضول"
    ],
-   "verifiedAt": 1798035461383,
+   "verifiedAt": 1798035662991,
    "matches": 1,
    "world": false,
    "realImg": "https://web-cdnprod.aa.com.tr/uploads/Contents/2026/12/23/thumbs_b_c_59309b06aae8aca3e1c82a194ddaa614.jpg",
@@ -428,11 +468,11 @@
    "ts": 1798033667000,
    "cat": "عالمي",
    "country": "فرنسا",
-   "score": 62.908830555555554,
+   "score": 62.785805333333336,
    "verifiedBy": [
     "Al Jazeera English"
    ],
-   "verifiedAt": 1798035461384,
+   "verifiedAt": 1798035662991,
    "matches": 1,
    "world": true,
    "realImg": "https://www.aljazeera.com/wp-content/uploads/2026/12/AFP__20260719__C2KZ74L__v1__HighRes__PalestinianIsraelConflict-1-1798033497.jpg?resize=1920%2C1440",
@@ -510,12 +550,12 @@
    "ts": 1798033483000,
    "cat": "سياسة",
    "country": "",
-   "score": 66.7963861111111,
+   "score": 66.67336088888888,
    "verifiedBy": [
     "France 24 English",
     "BBC World"
    ],
-   "verifiedAt": 1798035461383,
+   "verifiedAt": 1798035662990,
    "matches": 2,
    "world": false,
    "realImg": "https://s.france24.com/media/display/92e6f880-fed4-11f1-8583-c96e65c7c051/w:1280/p:16x9/2026-12-23T091417Z-253141562-RC2JDPAL3BDT-RTRMADP-3-HEALTH-EBOLA-KENYA.jpg",
@@ -551,11 +591,11 @@
    "ts": 1798033260000,
    "cat": "صحة",
    "country": "",
-   "score": 60.66010833333333,
+   "score": 60.53708311111111,
    "verifiedBy": [
     "DW English"
    ],
-   "verifiedAt": 1798035461384,
+   "verifiedAt": 1798035662992,
    "matches": 1,
    "world": false,
    "realImg": "",
@@ -631,13 +671,13 @@
    "ts": 1798033205000,
    "cat": "سياسة",
    "country": "روسيا",
-   "score": 67.62649722222221,
+   "score": 67.503472,
    "verifiedBy": [
     "NYT World",
     "France 24 English",
     "DW English"
    ],
-   "verifiedAt": 1798035461383,
+   "verifiedAt": 1798035662990,
    "matches": 3,
    "world": true,
    "realImg": "",
@@ -673,11 +713,11 @@
    "ts": 1798033155000,
    "cat": "سياسة",
    "country": "أمريكا",
-   "score": 64.59594166666668,
+   "score": 64.47291644444445,
    "verifiedBy": [
     "فرانس 24 عربي"
    ],
-   "verifiedAt": 1798035461383,
+   "verifiedAt": 1798035662991,
    "matches": 1,
    "world": true,
    "realImg": "https://s.france24.com/media/display/e916c426-fecd-11f1-afcf-93f4f5b28d02/w:1280/p:16x9/AR-20261223-131713-131849-CS.jpg",
@@ -713,12 +753,12 @@
    "ts": 1798033046000,
    "cat": "سياسة",
    "country": "روسيا",
-   "score": 68.52933055555556,
+   "score": 68.40630533333334,
    "verifiedBy": [
     "BBC World",
     "Al Jazeera English"
    ],
-   "verifiedAt": 1798035461383,
+   "verifiedAt": 1798035662990,
    "matches": 3,
    "world": true,
    "realImg": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/c1ad/live/0e0c1990-fed1-11f1-83aa-1be806eb3ef7.jpg",
@@ -756,7 +796,7 @@
    "ts": 1798032909000,
    "cat": "سياسة",
    "country": "أمريكا",
-   "score": 86.49422100000001,
+   "score": 86.3225831111111,
    "verifiedBy": [
     "Egypt Independent",
     "France 24 English",
@@ -764,7 +804,7 @@
     "BBC World",
     "Daily News Egypt"
    ],
-   "verifiedAt": 1798035379954,
+   "verifiedAt": 1798035662989,
    "matches": 5,
    "world": true,
    "realImg": "https://amayei.nyc3.digitaloceanspaces.com/2026/12/c-gettyimages-2310524792_jpg.jpg",
@@ -802,13 +842,13 @@
    "ts": 1798032842000,
    "cat": "رياضة",
    "country": "الكويت",
-   "score": 42.40466388888889,
+   "score": 42.281638666666666,
    "verifiedBy": [
     "القدس العربي دولي",
     "الشرق الأوسط",
     "الجزيرة نت"
    ],
-   "verifiedAt": 1798035461387,
+   "verifiedAt": 1798035662996,
    "matches": 8,
    "world": true,
    "realImg": "https://cdn.alquds.com/uploads/c5300a902fbcb027a2487c1466d9d2ac.jpg",
@@ -844,12 +884,12 @@
    "ts": 1798032621000,
    "cat": "سياسة",
    "country": "",
-   "score": 64.26960833333334,
+   "score": 64.14658311111111,
    "verifiedBy": [
     "القدس العربي دولي",
     "الأناضول"
    ],
-   "verifiedAt": 1798035461383,
+   "verifiedAt": 1798035662991,
    "matches": 2,
    "world": false,
    "realImg": "https://cdn.alquds.com/uploads/fdf22597141fd49fe6a764bea4ebda9d.jpg",
@@ -885,12 +925,12 @@
    "ts": 1798032539000,
    "cat": "تكنولوجيا",
    "country": "إيران",
-   "score": 58.21949722222222,
+   "score": 58.096472,
    "verifiedBy": [
     "الشرق الأوسط",
     "القدس العربي"
    ],
-   "verifiedAt": 1798035461385,
+   "verifiedAt": 1798035662993,
    "matches": 2,
    "world": true,
    "realImg": "https://static.srpcdigital.com/styles/1200x600/public/2026-12/1922442.jpeg.webp?VersionId=sdXtr0894TidqQ6PkKgopwbERQl6Ejto",
@@ -1046,12 +1086,12 @@
    "ts": 1798032182000,
    "cat": "سياسة",
    "country": "إسرائيل",
-   "score": 65.00133055555555,
+   "score": 64.87830533333333,
    "verifiedBy": [
     "CNN عربي",
     "عربي21"
    ],
-   "verifiedAt": 1798035461383,
+   "verifiedAt": 1798035662991,
    "matches": 2,
    "world": true,
    "realImg": "https://media.cnn.com/api/v1/images/stellar/prod/353474.jpg?c=16x9&q=w_800,c_fill",
@@ -1089,11 +1129,11 @@
    "ts": 1798032110000,
    "cat": "عالمي",
    "country": "",
-   "score": 61.95733055555556,
+   "score": 61.83430533333333,
    "verifiedBy": [
     "Al Jazeera English"
    ],
-   "verifiedAt": 1798035461384,
+   "verifiedAt": 1798035662992,
    "matches": 1,
    "world": false,
    "realImg": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1798032102.jpg?resize=1200%2C675",
@@ -1212,11 +1252,11 @@
    "ts": 1798031948000,
    "cat": "عالمي",
    "country": "فرنسا",
-   "score": 61.858330555555554,
+   "score": 61.735305333333336,
    "verifiedBy": [
     "Al Jazeera English"
    ],
-   "verifiedAt": 1798035461384,
+   "verifiedAt": 1798035662992,
    "matches": 2,
    "world": true,
    "realImg": "https://www.aljazeera.com/wp-content/uploads/2026/12/jake-paul-wide-thummb-2312-1798031859.png?resize=1920%2C1080&amp;quality=80",
@@ -1462,13 +1502,13 @@
    "ts": 1798031372000,
    "cat": "عربي",
    "country": "الكويت",
-   "score": 76.50633055555556,
+   "score": 76.38330533333334,
    "verifiedBy": [
     "CNN عربي",
     "الشرق الأوسط",
     "عربي21"
    ],
-   "verifiedAt": 1798035461382,
+   "verifiedAt": 1798035662990,
    "matches": 3,
    "world": true,
    "realImg": "https://cnn-arabic-images.cnn.io/cloudinary/image/upload/x_0,y_43,w_5992,h_3370,c_crop/w_1920,h_1008,c_fill,q_auto,g_center/t_cnnarabic_watermark_logo_v5/cnnarabic/2026/12/23/images/353473.jpg",
@@ -1504,11 +1544,11 @@
    "ts": 1798031348000,
    "cat": "سياسة",
    "country": "لبنان",
-   "score": 66.4916638888889,
+   "score": 66.36863866666667,
    "verifiedBy": [
     "BBC عربي"
    ],
-   "verifiedAt": 1798035461383,
+   "verifiedAt": 1798035662990,
    "matches": 1,
    "world": true,
    "realImg": "https://ichef.bbci.co.uk/news/1200/branded_arabic/0949/live/3b832b60-feaf-11f1-9254-ef00a0bb8b1e.jpg",
@@ -1522,12 +1562,12 @@
    "ar": {
     "title": "إعادة فتح الطرقات في العاصمة اللبنانية عقب انسحاب أنصار حزب الله",
     "summary": "ينظم حزب الله، احتجاجات يومية منذ الأول من ديسمبر/كانون الأول، عندما قررت الحكومة إحالة ملف قضية متفجرات المعروفة بقضية \"ضهر البيدر\" إلى المجلس العدلي.",
-    "body": "أعُيد فتح الطرقات المغلقة في العاصمة اللبنانية بيروت في تمام الساعة الثانية عشرة من ظهر الأربعاء، عقب انسحاب المتظاهرين منها.\nوكان مناصرو حزب الله اللبناني، قد أغلقوا في وقت مبكر من صباح اليوم، عدة طرقات في العاصمة اللبنانية بيروت بما في ذلك الطريق الرئيسي المؤدي إلى مطار بيروت الدولي، عبر حرق الإطارات والنفايات وتعطيل الحركة.\nورغم أن الاحتجاجات شهدت انتشاراً أمنياً مكثفاً على مداخل العاصمة، فقد أكدت مراسلة بي بي سي عربي في بيروت كارين طربيه أن الطرقات لم تفتح بالقوة، بل بانسحاب المتظاهرين.\nوقال متظاهرون لبي بي سي، إنهم سيعودون في وقت لاحق، لكن في ما يتعلق بهذه الإغلاقات \"فانتهى\".\nوفي شأن الإغلاقات لليوم الثالث والعشرين على التوالي، وصفت طربيه إغلاقات الطرق بـ\"الكبيرة\" وأنها أدت إلى شل الحركة في مناطق عدة. وقالت إن سحابة سوداء غطّت سماء العاصمة نتيجة حرق الإطارات.\nوشوهدت ازدحامات مرورية خانقة خصوصاً على طريق المطار حيث أفرغت شاحنات أتربة لتشكيل سواتر. كما شوهدت كذلك حاويات نفايات مقلوبة وركاماً يسدّ بعض الطرق.\nوتداول مناصرون للحزب دعوة عبر منصات التواصل الاجتماعي إلى \"اعتصامات وتحركات احتجاجية في عدد من المناطق اللبنانية.. استنكاراً لمحاولات السلطة طمس جريمة الاعتداء على المتظاهرين\".\nوفي معلومات لم يتسنَّ لبي بي سي التأكد منها، فإن حزب الله قد يُعلن نوعاً من الهدنة لمدة يومين تزامناً مع عيد الميلاد المجيد، دون أي تأكيدات رسمية حتى الآن.\nأمّا بالنسبة لحركة الطيران، فلم ترد تقارير عن إلغاء أو تأجيل للرحلات، رغم إغلاق الطرقات المؤدية للمطار.\nوقالت مراسلة بي بي سي عربي، إن بعض المسافرين عمدوا إلى النزول في آخر نقطة يمكن الوصول إليها بالسيارة، ثم أكملوا مسيرهم مشياً على الأقدام وهم يجرّون أمتعتهم إلى المطار.\nوكانت الاحتجاجات بلغت ذروتها الأحد بتظاهرة في وسط بيروت قرب مقر رئاسة الحكومة، تخللتها كلمة عبر الشاشة للأمين العام للحزب نعيم قاسم، وأفاد مصدر أمني في حينها بمشاركة نحو 200 ألف شخص.\nوقُتل شخص أثناء إطلاق نار استهدف محتجين كانوا في طريق العودة من التظاهرة، بحسب ما أفاد الجيش اللبناني. وهذه أول حالة وفاة في صفوف مناصري حزب الله منذ بدء التحركات.\nويحتج أنصار الحزب منذ أن قرّرت الحكومة في الأول من ديسمبر/كانون الأول، إحالة قضية شحنة من المتفجرات تزن نصف طن، ضُبطت في أكتوبر/تشرين الأول أثناء نقلها من شرق لبنان باتجاه بيروت، على المجلس العدلي، وهي أعلى هيئة قضائية جزائية استثنائية في البلاد.\nوشدّد الحزب في وقت سابق على أن الشحنة جزء من ترسانته المخصصة لمواجهة إسرائيل، وطالب الحكومة بالتراجع عن قرارها، إلى جانب قرار اتخذته في مارس/آذار بحظر الأنشطة العسكرية للحزب.\nفي حين تؤكد الحكومة أنها لن تتراجع عن القرارين، في إطار مساعيها لحصر السلاح بيد الدولة.\nوبالتزامن مع الاحتجاجات، أُضرمت النيران في شجرة عيد الميلاد في ساحة الشهداء ببيروت خلال الليل. في حين، نفى منظمو الاحتجاجات في بيان، أي صلة لهم بالحادث، مؤكدين أنه وقع قبل بدء اعتصامهم الأربعاء.\nوأظهرت مقاطع فيديو متداولة على منصات التواصل الاجتماعي، عدداً من الشبان يقومون بإضرام النيران في شجرة الميلاد، من خلال حرقها بمواد قابلة للاشتعال.\nوفي حادثة منفصلة، انتشرت أيضاً مقاطع فيديو متداولة لشبان يقومون بحرق أشجار زيتون في مناطق مختلفة من العاصمة، بنفس الطريقة.\nوعلّق رئيس الحكومة اللبنانية نواف سلام على المشهد في لبنان بقوله إن \"إغلاق طرق بيروت وحرق شجرة الميلاد وشجر الزيتون، لن يعيد لنا شبراً محتلاً، بل يزرع بذور الفتنة\".\nواعتبر سمير جعجع، رئيس حزب القوات اللبنانية أحد أكبر الأحزاب المسيحية، في بيان، أن الأحداث التي جرت في مناطق ذات غالبية مسيحية \"مرفوضة بالمقاييس كلها\".\nودعا الجيش والقوى الأمنية إلى \"توقيف كل من عمد إلى تعطيل حياة الناس، وذلك على بُعد يومين من عيد الميلاد\"، وإلى \"اتخاذ تدابير استباقية لمنع تكرار هذه الأعمال\"."
+    "body": "أعُيد فتح الطرقات المغلقة في العاصمة اللبنانية بيروت في تمام الساعة الثانية عشر من ظهر يوم الأربعاء، عقب انسحاب المتظاهرين منها.\nوكان مناصرو حزب الله اللبناني، قد أغلقوا في وقت مبكر من صباح اليوم، عدة طرقات في العاصمة اللبنانية بيروت بما في ذلك الطريق الرئيسي المؤدي إلى مطار بيروت الدولي، عبر حرق الإطارات والنفايات وتعطيل الحركة.\nورغم أن الاحتجاجات شهدت انتشاراً أمنياً مكثفاً على مداخل العاصمة، إلّا أن مراسلة بي بي سي عربي في بيروت كارين طربيه أكدت أن الطرقات لم تفتح بالقوة، بل بانسحاب المتظاهرين.\nوقال متظاهرون لبي بي سي، إنهم سيعودون في وقت لاحق، لكن فيما يتعلق بهذه الإغلاقات \"فانتهى\".\nوفيما يتعلق بالإغلاقات لليوم الثالث والعشرين على التوالي، وصفت طربيه إغلاقات الطرق بـ\"الكبيرة\" وأنها أدت إلى شل الحركة في مناطق عدة. وقالت إن سحابة سوداء غطّت سماء العاصمة نتيجة حرق الإطارات.\nوشوهدت ازدحامات مرورية خانقة خصوصاً على طريق المطار حيث أفرغت شاحنات أتربة لتشكيل سواتر. كما شوهدت كذلك حاويات نفايات مقلوبة وركاماً يسدّ بعض الطرق.\nوتداول مناصرون للحزب دعوة عبر منصات التواصل الاجتماعي إلى \"اعتصامات وتحركات احتجاجية في عدد من المناطق اللبنانية.. استنكارا لمحاولات السلطة طمس جريمة الاعتداء على المتظاهرين\".\nوفي معلومات لم يتسنَ لبي بي سي التأكد منها، فإن حزب الله قد يُعلن نوعاً من الهدنة لمدة يومين تزامناً مع عيد الميلاد المجيد، دون أي تأكيدات رسمية حتى الآن.\nأمّا بالنسبة لحركة الطيران، فلم يرد تقارير عن إلغاء أو تأجيل للرحلات، رغم إغلاق الطرقات المؤدية للمطار.\nوقالت مراسلة بي بي سي عربي، إن بعض المسافرين عمدوا إلى النزول في آخر نقطة يمكن الوصول إليها بالسيارة، ثم أكملوا مسيرهم مشياً على الأقدام وهم يجرّون أمتعتهم إلى المطار.\nوكانت الاحتجاجات بلغت ذروتها الأحد بتظاهرة في وسط بيروت قرب مقر رئاسة الحكومة، تخللتها كلمة عبر الشاشة للأمين العام للحزب نعيم قاسم، أفاد مصدر أمني في حينها بمشاركة نحو 200 ألف شخص.\nوقُتل شخص أثناء إطلاق نار استهدف محتجين كانوا في طريق العودة من التظاهرة، بحسب ما أفاد الجيش اللبناني. وهذه أول حالة وفاة في صفوف مناصري حزب الله منذ بدء التحركات.\nويحتج أنصار الحزب منذ أن قرّرت الحكومة في الأول من ديسمبر/ كانون الأول، إحالة قضية شحنة من المتفجرات تزن نصف طن، ضُبطت في أكتوبر/تشرين الأول أثناء نقلها من شرق لبنان باتجاه بيروت، على المجلس العدلي، وهي أعلى هيئة قضائية جزائية استثنائية في البلاد.\nوشدّد الحزب في وقت سابق على أن الشحنة جزء من ترسانته المخصصة لمواجهة إسرائيل، وطالب الحكومة بالتراجع عن قرارها، إلى جانب قرار اتخذته في مارس/آذار بحظر الأنشطة العسكرية للحزب.\nفي حين تؤكد الحكومة أنها لن تتراجع عن القرارين، في إطار مساعيها لحصر السلاح بيد الدولة.\nوبالتزامن مع الاحتجاجات، أُضرمت النيران في شجرة عيد الميلاد في ساحة الشهداء ببيروت خلال الليل. في حين، نفى منظمو الاحتجاجات في بيان، أي صلة لهم بالحادث، مؤكدين أنه وقع قبل بدء اعتصامهم الأربعاء.\nوأظهرت مقاطع فيديو متداولة على منصات التواصل الاجتماعي، عدد من الشبان يقومون بإضرام النيران بشجرة الميلاد، من خلال حرقها بمواد قابلة للاشتعال.\nوفي حادثة منفصلة، انتشر أيضاً مقاطع فيديو متداول لشبان يقومون بحرق أشجار زيتون في مناطق مختلفة من العاصمة، بنفس الطريقة.\nوعلّق رئيس الحكومة اللبنانية نواف سلام على المشهد في لبنان بقوله إن \"إغلاق طرق بيروت وحرق شجرة الميلاد وشجر الزيتون، لن يعيد لنا شبراً محتلاً، بل يزرع بذور الفتنة\"."
    },
    "en": {
     "title": "Roads reopened in the Lebanese capital following the withdrawal of Hezbollah supporters",
     "summary": "Hezbollah has been organizing daily protests since December 1, when the government decided to refer the explosives case file known as the “Dahr al-Baydar” case to the Judicial Council.",
-    "body": "The closed roads in the Lebanese capital, Beirut, were reopened at 12 noon on Wednesday, after the demonstrators withdrew from them. Early this morning, Lebanese Hezbollah supporters closed several roads in the Lebanese capital, Beirut, including the main road leading to Beirut International Airport, by burning tires and waste and disrupting movement. Although the protests witnessed an intense security deployment at the entrances to the capital, BBC Arabic correspondent in Beirut, Karen Tarabay, confirmed that the roads were not opened by force, but rather by the withdrawal of the demonstrators. Demonstrators told the BBC that they would return later, but regarding these closures, \"it's over.\" Regarding the closures for the twenty-third day in a row, Tarabay described the road closures as “major” and that they paralyzed movement in several areas. She said that a black cloud covered the sky of the capital as a result of burning tires. Stifling traffic jams were seen, especially on the airport road, where trucks emptied dirt to form barriers. Overturned waste containers and rubble were also seen blocking some roads. Party supporters circulated a call on social media platforms for “sit-ins and protest movements in a number of Lebanese regions... in denunciation of the authorities’ attempts to obscure the crime of assaulting demonstrators.” In information that the BBC could not confirm, Hezbollah may announce a kind of truce for two days coinciding with Christmas, without any official confirmations yet. As for air traffic, there were no reports of cancellation or postponement of flights, despite the closure of the roads leading to the airport. A BBC Arabic correspondent said that some travelers intended to get off at the last point that could be reached by car, then continued their journey on foot while dragging their luggage to the airport. The protests reached their peak on Sunday with a demonstration in central Beirut near the Prime Minister’s Office, which included a speech via screen from the party’s Secretary-General, Naeem Qassem, and a security source reported at the time that about 200,000 people participated. One person was killed during shooting targeting protesters who were on their way back from the demonstration, according to the Lebanese army. This is the first death among Hezbollah supporters since the start of the movements. Party supporters have been protesting since the government decided on December 1 to refer the case of a shipment of explosives weighing half a ton, which was seized in October while being transported from eastern Lebanon towards Beirut, to the Judicial Council, which is the highest exceptional criminal judicial body in the country. The party had previously stressed that the shipment was part of its arsenal designated to confront Israel, and called on the government to reverse its decision, in addition to a decision it took in March to ban the party’s military activities. While the government confirms that it will not back down from the two decisions, as part of its efforts to confine weapons to the state. In conjunction with the protests, a Christmas tree was set on fire in Beirut's Martyrs' Square overnight. Meanwhile, the protest organizers denied in a statement any connection to the incident, stressing that it occurred before the start of their sit-in on Wednesday. Video clips circulating on social media platforms showed a number of young men setting fire to the Christmas tree, by burning it with flammable materials. In a separate incident, video clips were also circulated of young men burning olive trees in different areas of the capital, in the same way. Lebanese Prime Minister Nawaf Salam commented on the scene in Lebanon by saying, “Closing Beirut’s roads and burning the Christmas tree and olive trees will not give us back an occupied inch, but rather sow the seeds of strife.” Samir Geagea, head of the Lebanese Forces Party, one of the largest Christian parties, said in a statement that the events that took place in areas with a Christian majority are “unacceptable by all standards.” He called on the army and security forces to \"arrest everyone who intended to disrupt people's lives, two days away from Christmas,\" and to \"take proactive measures to prevent the recurrence of these actions.\""
+    "body": "The closed roads in the Lebanese capital, Beirut, were reopened at 12 noon on Wednesday, after the demonstrators withdrew from them. Early this morning, Lebanese Hezbollah supporters closed several roads in the Lebanese capital, Beirut, including the main road leading to Beirut International Airport, by burning tires and waste and disrupting movement. Although the protests witnessed an intense security deployment at the entrances to the capital, BBC Arabic correspondent in Beirut, Karen Tarabay, confirmed that the roads were not opened by force, but rather by the withdrawal of the demonstrators. Demonstrators told the BBC that they would return later, but regarding these closures, \"it's over.\" Regarding the closures for the twenty-third day in a row, Tarabay described the road closures as “major” and that they paralyzed movement in several areas. She said that a black cloud covered the sky of the capital as a result of burning tires. Stifling traffic jams were seen, especially on the airport road, where trucks emptied dirt to form barriers. Overturned waste containers and rubble were also seen blocking some roads. Party supporters circulated a call on social media platforms for “sit-ins and protest movements in a number of Lebanese regions... in denunciation of the authorities’ attempts to obscure the crime of assaulting demonstrators.” In information that the BBC could not confirm, Hezbollah may announce a kind of truce for two days coinciding with Christmas, without any official confirmations yet. As for air traffic, there were no reports of cancellation or postponement of flights, despite the closure of the roads leading to the airport. A BBC Arabic correspondent said that some travelers intended to get off at the last point that could be reached by car, then continued their journey on foot while dragging their luggage to the airport. The protests reached their peak on Sunday with a demonstration in central Beirut near the Prime Minister’s Office, which included a speech via screen from the party’s Secretary-General, Naeem Qassem. A security source reported at the time that about 200,000 people participated. One person was killed during shooting targeting protesters who were on their way back from the demonstration, according to the Lebanese army. This is the first death among Hezbollah supporters since the start of the movements. Party supporters have been protesting since the government decided on December 1 to refer the case of a shipment of explosives weighing half a ton, which was seized in October while being transported from eastern Lebanon towards Beirut, to the Judicial Council, which is the highest exceptional criminal judicial body in the country. The party had previously stressed that the shipment was part of its arsenal designated to confront Israel, and called on the government to reverse its decision, in addition to a decision it took in March to ban the party’s military activities. While the government confirms that it will not back down from the two decisions, as part of its efforts to confine weapons to the state. In conjunction with the protests, a Christmas tree was set on fire in Beirut's Martyrs' Square overnight. Meanwhile, the protest organizers denied in a statement any connection to the incident, stressing that it occurred before the start of their sit-in on Wednesday. Video clips circulating on social media platforms showed a number of young men setting fire to the Christmas tree, by burning it with flammable materials. In a separate incident, video clips were also circulated of young men burning olive trees in different areas of the capital, in the same way. Lebanese Prime Minister Nawaf Salam commented on the scene in Lebanon by saying, “Closing Beirut’s roads and burning the Christmas tree and olive trees will not give us back an occupied inch, but rather sow the seeds of strife.”"
    }
   }
  },
@@ -1584,11 +1624,11 @@
    "ts": 1798031109000,
    "cat": "تكنولوجيا",
    "country": "تركيا",
-   "score": 56.34560833333333,
+   "score": 56.22258311111111,
    "verifiedBy": [
     "الأناضول"
    ],
-   "verifiedAt": 1798035461385,
+   "verifiedAt": 1798035662994,
    "matches": 1,
    "world": true,
    "realImg": "https://web-cdnprod.aa.com.tr/uploads/Contents/2026/12/23/thumbs_b_c_44a2aea7e262135e5f19155663cc4956.jpg",
@@ -1795,13 +1835,13 @@
    "ts": 1798030552000,
    "cat": "سياسة",
    "country": "الأردن",
-   "score": 63.00521944444444,
+   "score": 62.882194222222225,
    "verifiedBy": [
     "القدس العربي",
     "الأناضول",
     "الجزيرة نت"
    ],
-   "verifiedAt": 1798035461384,
+   "verifiedAt": 1798035662991,
    "matches": 3,
    "world": true,
    "realImg": "https://media.alquds.co.uk/2026/12/10ipj-18.jpg",
@@ -1920,14 +1960,14 @@
    "ts": 1798030198000,
    "cat": "سياسة",
    "country": "",
-   "score": 65.78888611111111,
+   "score": 65.66586088888889,
    "verifiedBy": [
     "NYT World",
     "Al Jazeera English",
     "BBC Middle East",
     "France 24 English"
    ],
-   "verifiedAt": 1798035461383,
+   "verifiedAt": 1798035662990,
    "matches": 4,
    "world": false,
    "realImg": "",
@@ -1963,12 +2003,12 @@
    "ts": 1798029838000,
    "cat": "سياسة",
    "country": "أمريكا",
-   "score": 62.56888611111111,
+   "score": 62.44586088888889,
    "verifiedBy": [
     "فرانس 24 عربي",
     "سكاي نيوز عربية"
    ],
-   "verifiedAt": 1798035461384,
+   "verifiedAt": 1798035662992,
    "matches": 5,
    "world": true,
    "realImg": "https://s.france24.com/media/display/ef85fc1a-fecc-11f1-86af-b345180e84f4/w:1280/p:16x9/AR-20261223-130718-131307-CS.jpg",
@@ -2048,11 +2088,11 @@
    "ts": 1798029738000,
    "cat": "اقتصاد",
    "country": "إسرائيل",
-   "score": 66.50777500000001,
+   "score": 66.38474977777778,
    "verifiedBy": [
     "Al Jazeera English"
    ],
-   "verifiedAt": 1798035461383,
+   "verifiedAt": 1798035662990,
    "matches": 1,
    "world": true,
    "realImg": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b2adf8296ab-1797971842.jpg?resize=1920%2C1440",
@@ -2088,11 +2128,11 @@
    "ts": 1798029717000,
    "cat": "فن",
    "country": "السعودية",
-   "score": 54.49494166666667,
+   "score": 54.371916444444444,
    "verifiedBy": [
     "الشرق الأوسط"
    ],
-   "verifiedAt": 1798035461386,
+   "verifiedAt": 1798035662994,
    "matches": 1,
    "world": true,
    "realImg": "https://static.srpcdigital.com/styles/1200x600/public/2026-12/1922283.jpeg.webp?VersionId=4DTOPK1IaeC7XN.wqgNdOER9devE90EA",
@@ -2218,7 +2258,7 @@
    "verifiedBy": [
     "الخبر دلوقتي"
    ],
-   "verifiedAt": 1798035471113,
+   "verifiedAt": 1798035670175,
    "matches": 1,
    "world": false,
    "realImg": "",
@@ -2258,7 +2298,7 @@
    "verifiedBy": [
     "الخبر دلوقتي"
    ],
-   "verifiedAt": 1798035471113,
+   "verifiedAt": 1798035670175,
    "matches": 1,
    "world": false,
    "realImg": "",
@@ -2298,7 +2338,7 @@
    "verifiedBy": [
     "الخبر دلوقتي"
    ],
-   "verifiedAt": 1798035471113,
+   "verifiedAt": 1798035670175,
    "matches": 1,
    "world": true,
    "realImg": "",
@@ -2338,7 +2378,7 @@
    "verifiedBy": [
     "الخبر دلوقتي"
    ],
-   "verifiedAt": 1798035471113,
+   "verifiedAt": 1798035670175,
    "matches": 1,
    "world": false,
    "realImg": "",
@@ -2378,7 +2418,7 @@
    "verifiedBy": [
     "الخبر دلوقتي"
    ],
-   "verifiedAt": 1798035471113,
+   "verifiedAt": 1798035670175,
    "matches": 1,
    "world": false,
    "realImg": "",
@@ -2418,7 +2458,7 @@
    "verifiedBy": [
     "الخبر دلوقتي"
    ],
-   "verifiedAt": 1798035471113,
+   "verifiedAt": 1798035670175,
    "matches": 1,
    "world": false,
    "realImg": "",
@@ -2458,7 +2498,7 @@
    "verifiedBy": [
     "الخبر دلوقتي"
    ],
-   "verifiedAt": 1798035471113,
+   "verifiedAt": 1798035670175,
    "matches": 1,
    "world": true,
    "realImg": "",
@@ -2498,7 +2538,7 @@
    "verifiedBy": [
     "الخبر دلوقتي"
    ],
-   "verifiedAt": 1798035471113,
+   "verifiedAt": 1798035670175,
    "matches": 1,
    "world": true,
    "realImg": "",
@@ -2538,7 +2578,7 @@
    "verifiedBy": [
     "الخبر دلوقتي"
    ],
-   "verifiedAt": 1798035471113,
+   "verifiedAt": 1798035670175,
    "matches": 1,
    "world": true,
    "realImg": "",
@@ -2578,7 +2618,7 @@
    "verifiedBy": [
     "الخبر دلوقتي"
    ],
-   "verifiedAt": 1798035471113,
+   "verifiedAt": 1798035670175,
    "matches": 1,
    "world": true,
    "realImg": "",
@@ -2618,7 +2658,7 @@
    "verifiedBy": [
     "الخبر دلوقتي"
    ],
-   "verifiedAt": 1798035471113,
+   "verifiedAt": 1798035670175,
    "matches": 1,
    "world": true,
    "realImg": "",
@@ -2658,7 +2698,7 @@
    "verifiedBy": [
     "الخبر دلوقتي"
    ],
-   "verifiedAt": 1798035471113,
+   "verifiedAt": 1798035670175,
    "matches": 1,
    "world": true,
    "realImg": "",
@@ -2698,7 +2738,7 @@
    "verifiedBy": [
     "الخبر دلوقتي"
    ],
-   "verifiedAt": 1798035471113,
+   "verifiedAt": 1798035670175,
    "matches": 1,
    "world": true,
    "realImg": "",
@@ -2738,7 +2778,7 @@
    "verifiedBy": [
     "الخبر دلوقتي"
    ],
-   "verifiedAt": 1798035471113,
+   "verifiedAt": 1798035670175,
    "matches": 1,
    "world": true,
    "realImg": "",
@@ -2981,12 +3021,12 @@
    "ts": 1798028641000,
    "cat": "سياسة",
    "country": "إيران",
-   "score": 61.83738611111111,
+   "score": 61.71436088888889,
    "verifiedBy": [
     "فرانس 24 عربي",
     "سكاي نيوز عربية"
    ],
-   "verifiedAt": 1798035461384,
+   "verifiedAt": 1798035662992,
    "matches": 2,
    "world": true,
    "realImg": "https://s.france24.com/media/display/6819cc8a-fec6-11f1-bafd-93f4f5b28d02/w:1280/p:16x9/AR-20261223-100635-100816-CS.jpg",
@@ -3186,12 +3226,12 @@
    "ts": 1798028073000,
    "cat": "عربي",
    "country": "",
-   "score": 72.490275,
+   "score": 72.36724977777777,
    "verifiedBy": [
     "الأناضول",
     "الشرق الأوسط"
    ],
-   "verifiedAt": 1798035461382,
+   "verifiedAt": 1798035662990,
    "matches": 2,
    "world": false,
    "realImg": "https://web-cdnprod.aa.com.tr/uploads/Contents/2026/12/23/thumbs_b_c_67bd37aaba3d1c10db90351036edd64f.jpg",
@@ -3267,11 +3307,11 @@
    "ts": 1798027955000,
    "cat": "سياسة",
    "country": "أمريكا",
-   "score": 63.41816388888889,
+   "score": 63.295138666666666,
    "verifiedBy": [
     "France 24 English"
    ],
-   "verifiedAt": 1798035461383,
+   "verifiedAt": 1798035662991,
    "matches": 2,
    "world": true,
    "realImg": "https://s.france24.com/media/display/cce5d2c8-fec9-11f1-baee-93f4f5b28d02/w:1280/p:16x9/EN-20261223-120700-120854-CS.jpg",
@@ -3390,13 +3430,13 @@
    "ts": 1798027880000,
    "cat": "سياسة",
    "country": "فرنسا",
-   "score": 63.42094322222222,
+   "score": 63.24930533333333,
    "verifiedBy": [
     "France 24 English",
     "BBC World",
     "Hellenic Shipping News"
    ],
-   "verifiedAt": 1798035379955,
+   "verifiedAt": 1798035662991,
    "matches": 3,
    "world": true,
    "realImg": "https://s.france24.com/media/display/9bfac1d2-fec9-11f1-815e-216aed18483f/w:1280/p:16x9/EN-20261223-120201-120638-CS.jpg",
@@ -3599,12 +3639,12 @@
    "ts": 1798027200000,
    "cat": "اقتصاد",
    "country": "",
-   "score": 61.956775,
+   "score": 61.833749777777776,
    "verifiedBy": [
     "OilPrice",
     "gCaptain"
    ],
-   "verifiedAt": 1798035461384,
+   "verifiedAt": 1798035662992,
    "matches": 2,
    "world": false,
    "realImg": "https://d32r1sh890xpii.cloudfront.net/article/1200x675/2026-12-23_q5oetzfplu.jpg",
@@ -3623,12 +3663,12 @@
    "en": {
     "title": "European Gas Prices Jump as Two LNG Tankers Are Hit Near Hormuz",
     "summary": "Europe’s benchmark natural gas prices jumped by nearly 2% early on Wednesday in Amsterdam after two LNG carriers were struck near the Strait of Hormuz on Tuesday. The front-month price at the Dutch Title Transfer Facility (TTF), the benchmark for Europe’s gas trading, jumped by 1.7% to top euros per megawatt-hour (MWh) again. At $. (. euros) per MWh, the European price hit the highest level so far this week, following renewed concerns about the security of LNG shipments through the Strait of Hormuz, where gas flows",
-    "body": "Home Oil Prices Oil Futures Rig Count Energy Energy-General Oil Prices Crude Oil Heating Oil Gas Prices Natural Gas Coal Company News Interviews Geopolitics Alternative Energy Nuclear Power Solar Energy Hydroelectric Renewable Energy Geothermal Energy Wind Power Fuel Cells Tidal Energy Biofuels Environment Global Warming Oil Spills Company News Breaking News Premium Articles My Account Get Exclusive Intel All Prices OPEC Blends Canadian Blends U.S. Blends WTI Crude Futures • 11 mins 81.87 -2.47 -2.93% Brent Crude Futures • 11 mins 91.33 -2.57 -2.74% Murban Crude Physical • 8 hours 87.97 +1.02 +1.17% Natural Gas Futures • 11 mins 3.543 -0.036 -1.01% Heating Oil Futures • 11 mins 3.319 -0.103 -3.00% Gasoline Futures • 13 mins 2.443 -0.060 -2.40% Click Here for 150+ Global Oil Prices Gasoline Futures • 13 mins 2.443 -0.060 -2.40% Heating Oil Futures • 11 mins 3.319 -0.103 -3.00% WTI Midland Futures • 15 hours 85.65 +2.73 +3.29% Opec Basket Reference • 2 days 80.12 -9.23 -10.33% Indian Basket Reference • 2 days 89.38 +0.14 +0.16% Click Here for 150+ Global Oil Prices\nFrom Jan 1, some blends update hourly. Create a free account to maintain access to faster prices.\nWhat I Cover Tsvetana Paraskova is an energy and commodities journalist who has contributed to Oilprice.com for nearly a decade, covering global energy markets, commodities,…\nEurope’s benchmark natural gas prices jumped by nearly 2% early on Wednesday in Amsterdam after two LNG carriers were struck near the Strait of Hormuz on Tuesday.\nThe front-month price at the Dutch Title Transfer Facility (TTF) , the benchmark for Europe’s gas trading, jumped by 1.7% to top 70 euros per megawatt-hour (MWh) again.\nAt $76.15 (71.295 euros) per MWh, the European price hit the highest level so far this week, following renewed concerns about the security of LNG shipments through the Strait of Hormuz, where gas flows have been lagging pre-war levels by more than 50% since the Iran conflict began at the end of February.\nThe two incidents in the past hours intensified concerns that the recovery of supply from the Middle East could be further delayed and additionally tighten the LNG market.\nIn the first incident, United Kingdom Maritime Trade Operations (UKMTO) on Tuesday said it had received a report of an incident with an LNG tanker 7 nautical miles southeast of Khor Fakkan, the United Arab Emirates (UAE). The CSO of an LNG Tanker has reported that the vessel has been struck by an unknown projectile on the port side, resulting in a fire which has since been extinguished. All crew are accounted for, UKMTO said.\nIn a second attack, Qatar Gas Transport Company (Nakilat) confirmed that its jointly owned LNG carrier, Al Shamal, was hit by an unidentified object in the Arabian Gulf on Tuesday. The vessel sustained damage as a result of the incident, but none of the crew members were injured.\nTuesday’s incident involving the Qatar-owned LNG carrier was the third such incident that Nakilat has reported in just over two weeks. The Al Kharsaah carrier was hit last week by an unidentified object, while the Umm Slal was struck by an unidentified object while transiting the Arabian Gulf on December 7.\nDespite the recent slide in European gas prices due to the record inflows of U.S. LNG, risks remain high as Europe enters the winter with the lowest inventories in more than a decade. The attacks in the Middle East only exacerbate the supply concerns.\nIranian Oil Still Moved Through Iraq in November Despite U.S. Blockade, FGE Says OPEC Loses Its Grip on Oil Markets After Iran War Industry Surveys Point To Higher Oil for Longer Leave a comment Most Popular Oil Exports through Hormuz Have Rebounded, At A Cost\nThe materials provided on this Web site are for informational and educational purposes only and are not intended to provide tax, legal, or investment advice.\nNothing contained on the Web site shall be considered a recommendation, solicitation, or offer to buy or sell a security to any person in any juri"
+    "body": "Home Oil Prices Oil Futures Rig Count Energy Energy-General Oil Prices Crude Oil Heating Oil Gas Prices Natural Gas Coal Company News Interviews Geopolitics Alternative Energy Nuclear Power Solar Energy Hydroelectric Renewable Energy Geothermal Energy Wind Power Fuel Cells Tidal Energy Biofuels Environment Global Warming Oil Spills Company News Breaking News Premium Articles My Account Get Exclusive Intel All Prices OPEC Blends Canadian Blends U.S. Blends WTI Crude Futures • 11 mins 81.89 -2.45 -2.90% Brent Crude Futures • 11 mins 91.24 -2.66 -2.83% Murban Crude Physical • 8 hours 87.97 +1.02 +1.17% Natural Gas Futures • 11 mins 3.565 -0.014 -0.39% Heating Oil Futures • 11 mins 3.317 -0.105 -3.06% Gasoline Futures • 11 mins 2.439 -0.064 -2.57% Click Here for 150+ Global Oil Prices Gasoline Futures • 11 mins 2.439 -0.064 -2.57% Heating Oil Futures • 11 mins 3.317 -0.105 -3.06% WTI Midland Futures • 15 hours 85.65 +2.73 +3.29% Opec Basket Reference • 2 days 80.12 -9.23 -10.33% Indian Basket Reference • 2 days 89.38 +0.14 +0.16% Click Here for 150+ Global Oil Prices\nFrom Jan 1, some blends update hourly. Create a free account to maintain access to faster prices.\nWhat I Cover Tsvetana Paraskova is an energy and commodities journalist who has contributed to Oilprice.com for nearly a decade, covering global energy markets, commodities,…\nEurope’s benchmark natural gas prices jumped by nearly 2% early on Wednesday in Amsterdam after two LNG carriers were struck near the Strait of Hormuz on Tuesday.\nThe front-month price at the Dutch Title Transfer Facility (TTF) , the benchmark for Europe’s gas trading, jumped by 1.7% to top 70 euros per megawatt-hour (MWh) again.\nAt $76.15 (71.295 euros) per MWh, the European price hit the highest level so far this week, following renewed concerns about the security of LNG shipments through the Strait of Hormuz, where gas flows have been lagging pre-war levels by more than 50% since the Iran conflict began at the end of February.\nThe two incidents in the past hours intensified concerns that the recovery of supply from the Middle East could be further delayed and additionally tighten the LNG market.\nIn the first incident, United Kingdom Maritime Trade Operations (UKMTO) on Tuesday said it had received a report of an incident with an LNG tanker 7 nautical miles southeast of Khor Fakkan, the United Arab Emirates (UAE). The CSO of an LNG Tanker has reported that the vessel has been struck by an unknown projectile on the port side, resulting in a fire which has since been extinguished. All crew are accounted for, UKMTO said.\nIn a second attack, Qatar Gas Transport Company (Nakilat) confirmed that its jointly owned LNG carrier, Al Shamal, was hit by an unidentified object in the Arabian Gulf on Tuesday. The vessel sustained damage as a result of the incident, but none of the crew members were injured.\nTuesday’s incident involving the Qatar-owned LNG carrier was the third such incident that Nakilat has reported in just over two weeks. The Al Kharsaah carrier was hit last week by an unidentified object, while the Umm Slal was struck by an unidentified object while transiting the Arabian Gulf on December 7.\nDespite the recent slide in European gas prices due to the record inflows of U.S. LNG, risks remain high as Europe enters the winter with the lowest inventories in more than a decade. The attacks in the Middle East only exacerbate the supply concerns.\nIranian Oil Still Moved Through Iraq in November Despite U.S. Blockade, FGE Says OPEC Loses Its Grip on Oil Markets After Iran War Industry Surveys Point To Higher Oil for Longer Leave a comment Most Popular Oil Exports through Hormuz Have Rebounded, At A Cost\nThe materials provided on this Web site are for informational and educational purposes only and are not intended to provide tax, legal, or investment advice.\nNothing contained on the Web site shall be considered a recommendation, solicitation, or offer to buy or sell a security to any person in any juri"
    },
    "ar": {
     "title": "أسعار الغاز الأوروبية ترتفع مع استهداف ناقلتين للغاز الطبيعي المسال بالقرب من هرمز",
     "summary": "قفزت أسعار الغاز الطبيعي القياسية في أوروبا بنحو 2٪ في وقت مبكر من يوم الأربعاء في أمستردام بعد اصطدام ناقلتين للغاز الطبيعي المسال بالقرب من مضيق هرمز يوم الثلاثاء. وقفز سعر الشهر الأول في مرفق نقل الملكية الهولندي (TTF)، وهو المعيار القياسي لتداول الغاز في أوروبا، بنسبة 1.7٪ ليصل إلى أعلى مستوى باليورو لكل ميجاوات في الساعة مرة أخرى. بسعر $. (. يورو) لكل ميغاواط ساعة، وصل السعر الأوروبي إلى أعلى مستوى حتى الآن",
-    "body": "الصفحة الرئيسية أسعار النفط العقود الآجلة للنفط عدد الحفارات الطاقة الطاقة العامة أسعار النفط الخام النفط التدفئة أسعار الغاز الغاز الطبيعي الفحم أخبار الشركة مقابلات الجغرافيا السياسية الطاقة البديلة الطاقة النووية الطاقة الشمسية الطاقة الكهرومائية الطاقة المتجددة الطاقة الحرارية الأرضية طاقة الرياح خلايا الوقود طاقة المد والجزر الوقود الحيوي البيئة الاحتباس الحراري الانسكابات النفطية أخبار الشركة الأخبار العاجلة مقالات مميزة حسابي احصل على حصري إنتل جميع الأسعار مزيج أوبك الكندي يمزج الولايات المتحدة. مزيج العقود الآجلة لخام غرب تكساس الوسيط • 11 دقيقة 81.87 -2.47 -2.93% العقود الآجلة لخام برنت • 11 دقيقة 91.33 -2.57 -2.74% خام مربان الفيزيائي • 8 ساعات 87.97 +1.02 +1.17% العقود الآجلة للغاز الطبيعي • 11 دقيقة 3.543 -0.036 -1.01% زيت التدفئة العقود الآجلة • 11 دقيقة 3.319 -0.103 -3.00% العقود الآجلة للبنزين • 13 دقيقة 2.443 -0.060 -2.40% انقر هنا للحصول على 150+ أسعار النفط العالمية العقود الآجلة للبنزين • 13 دقيقة 2.443 -0.060 -2.40% العقود الآجلة لزيت التدفئة • 11 دقيقة 3.319 -0.103 -3.00% العقود الآجلة لخام غرب تكساس الوسيط ميدلاند • 15 ساعة 85.65 +2.73 +3.29% مرجع سلة أوبك • يومين 80.12 -9.23 -10.33% مرجع السلة الهندي • 2 يوم 89.38 +0.14 +0.16% انقر هنا للحصول على أكثر من 150 سعرًا عالميًا للنفط\nاعتبارًا من 1 يناير، يتم تحديث بعض الخلطات كل ساعة. أنشئ حسابًا مجانيًا لتتمكن من الوصول إلى أسعار أسرع. ما أغطيه تسفيتانا باراسكوفا هي صحافية في مجال الطاقة والسلع الأساسية، وقد ساهمت في موقع Oilprice.com منذ ما يقرب من عقد من الزمن، حيث تغطي أسواق الطاقة العالمية والسلع...\nقفزت أسعار الغاز الطبيعي القياسية في أوروبا بنحو 2٪ في وقت مبكر من يوم الأربعاء في أمستردام بعد اصطدام ناقلتين للغاز الطبيعي المسال بالقرب من مضيق هرمز يوم الثلاثاء. وقفز سعر الشهر الأول في مرفق نقل الملكية الهولندي (TTF)، وهو المعيار القياسي لتجارة الغاز في أوروبا، بنسبة 1.7٪ ليصل إلى 70 يورو لكل ميجاوات في الساعة مرة أخرى. عند 76.15 دولارًا (71.295 يورو) لكل ميجاوات في الساعة، وصل السعر الأوروبي إلى أعلى مستوى حتى الآن هذا الأسبوع، بعد تجدد المخاوف بشأن أمن شحنات الغاز الطبيعي المسال عبر مضيق هرمز، حيث تخلفت تدفقات الغاز عن مستويات ما قبل الحرب بأكثر من 50٪ منذ بدء الصراع الإيراني في نهاية فبراير. وزاد الحادثان اللذان وقعا في الساعات الماضية من المخاوف من احتمال تأخير انتعاش الإمدادات من الشرق الأوسط بشكل أكبر وزيادة تضييق سوق الغاز الطبيعي المسال. في الحادث الأول، قالت عمليات التجارة البحرية في المملكة المتحدة (UKMTO) يوم الثلاثاء إنها تلقت تقريرا عن حادث مع ناقلة غاز طبيعي مسال على بعد 7 أميال بحرية جنوب شرق خورفكان، الإمارات العربية المتحدة. أفاد مسؤول منظمات المجتمع المدني لناقلة غاز طبيعي مسال أن السفينة أصيبت بقذيفة مجهولة على جانب الميناء، مما أدى إلى نشوب حريق تم إخماده منذ ذلك الحين. وقالت UKMTO إن جميع أفراد الطاقم تم تحديدهم. وفي هجوم ثان، أكدت شركة قطر لنقل الغاز (ناقلات) أن ناقلة الغاز الطبيعي المسال \"الشمال\" المملوكة لها بشكل مشترك، تعرضت لجسم مجهول في الخليج العربي يوم الثلاثاء. ولحقت أضرار بالسفينة نتيجة الحادث، لكن لم يصب أي من أفراد الطاقم بأذى. وكانت حادثة يوم الثلاثاء التي شملت شركة نقل الغاز الطبيعي المسال المملوكة لقطر هي الحادثة الثالثة من نوعها التي أبلغت عنها ناقلات خلال ما يزيد قليلاً عن أسبوعين. وتعرضت ناقلة الخرسعة الأسبوع الماضي لجسم غير محدد، في حين أصيبت الناقلة أم صلال بجسم مجهول أثناء عبورها الخليج العربي في 7 ديسمبر/كانون الأول. وعلى الرغم من الانخفاض الأخير في أسعار الغاز الأوروبية بسبب التدفقات القياسية للغاز الطبيعي المسال الأمريكي، إلا أن المخاطر لا تزال مرتفعة مع دخول أوروبا فصل الشتاء بأدنى مخزونات منذ أكثر من عقد من الزمن. ولا تؤدي الهجمات في الشرق الأوسط إلا إلى تفاقم المخاوف بشأن العرض. النفط الإيراني لا يزال يتحرك عبر العراق في نوفمبر على الرغم من الولايات المتحدة الحصار، تقول FGE إن أوبك تفقد قبضتها على أسواق النفط بعد الحرب الإيرانية تشير استطلاعات الصناعة إلى ارتفاع النفط لفترة أطول اترك تعليقًا انتعشت معظم صادرات النفط الشعبية عبر هرمز، ولكن بتكلفة\nالمواد المقدمة على هذا الموقع هي لأغراض إعلامية وتعليمية فقط وليس المقصود منها تقديم المشورة الضريبية أو القانونية أو الاستثمارية. لا يجوز اعتبار أي شيء وارد في موقع الويب بمثابة توصية أو التماس أو عرض لشراء أو بيع ورقة مالية لأي شخص في أي هيئة محلفين."
+    "body": "الصفحة الرئيسية أسعار النفط العقود الآجلة للنفط عدد الحفارات الطاقة الطاقة العامة أسعار النفط الخام النفط التدفئة أسعار الغاز الغاز الطبيعي الفحم أخبار الشركة مقابلات الجغرافيا السياسية الطاقة البديلة الطاقة النووية الطاقة الشمسية الطاقة الكهرومائية الطاقة المتجددة الطاقة الحرارية الأرضية طاقة الرياح خلايا الوقود طاقة المد والجزر الوقود الحيوي البيئة الاحتباس الحراري الانسكابات النفطية أخبار الشركة الأخبار العاجلة مقالات مميزة حسابي احصل على حصري إنتل جميع الأسعار مزيج أوبك الكندي يمزج الولايات المتحدة. مزيج العقود الآجلة لخام غرب تكساس الوسيط • 11 دقيقة 81.89 -2.45 -2.90% العقود الآجلة لخام برنت • 11 دقيقة 91.24 -2.66 -2.83% خام مربان الفيزيائي • 8 ساعات 87.97 +1.02 +1.17% العقود الآجلة للغاز الطبيعي • 11 دقيقة 3.565 -0.014 -0.39% زيت التدفئة العقود الآجلة • 11 دقيقة 3.317 -0.105 -3.06% العقود الآجلة للبنزين • 11 دقيقة 2.439 -0.064 -2.57% انقر هنا للحصول على 150+ أسعار النفط العالمية العقود الآجلة للبنزين • 11 دقيقة 2.439 -0.064 -2.57% العقود الآجلة لزيت التدفئة • 11 دقيقة 3.317 -0.105 -3.06% العقود الآجلة لخام غرب تكساس الوسيط ميدلاند • 15 ساعة 85.65 +2.73 +3.29% مرجع سلة أوبك • يومين 80.12 -9.23 -10.33% مرجع السلة الهندية • يومين 89.38 +0.14 +0.16% انقر هنا للحصول على أكثر من 150 سعرًا عالميًا للنفط\nاعتبارًا من 1 يناير، يتم تحديث بعض الخلطات كل ساعة. أنشئ حسابًا مجانيًا لتتمكن من الوصول إلى أسعار أسرع. ما أغطيه تسفيتانا باراسكوفا هي صحافية في مجال الطاقة والسلع الأساسية، وقد ساهمت في موقع Oilprice.com منذ ما يقرب من عقد من الزمن، حيث تغطي أسواق الطاقة العالمية والسلع...\nقفزت أسعار الغاز الطبيعي القياسية في أوروبا بنحو 2٪ في وقت مبكر من يوم الأربعاء في أمستردام بعد اصطدام ناقلتين للغاز الطبيعي المسال بالقرب من مضيق هرمز يوم الثلاثاء. وقفز سعر الشهر الأول في مرفق نقل الملكية الهولندي (TTF)، وهو المعيار القياسي لتجارة الغاز في أوروبا، بنسبة 1.7٪ ليصل إلى 70 يورو لكل ميجاوات في الساعة مرة أخرى. عند 76.15 دولارًا (71.295 يورو) لكل ميجاوات في الساعة، وصل السعر الأوروبي إلى أعلى مستوى حتى الآن هذا الأسبوع، بعد تجدد المخاوف بشأن أمن شحنات الغاز الطبيعي المسال عبر مضيق هرمز، حيث تخلفت تدفقات الغاز عن مستويات ما قبل الحرب بأكثر من 50٪ منذ بدء الصراع الإيراني في نهاية فبراير. وزاد الحادثان اللذان وقعا في الساعات الماضية من المخاوف من احتمال تأخير انتعاش الإمدادات من الشرق الأوسط بشكل أكبر وزيادة تضييق سوق الغاز الطبيعي المسال. في الحادث الأول، قالت عمليات التجارة البحرية في المملكة المتحدة (UKMTO) يوم الثلاثاء إنها تلقت تقريرا عن حادث مع ناقلة غاز طبيعي مسال على بعد 7 أميال بحرية جنوب شرق خورفكان، الإمارات العربية المتحدة. أفاد مسؤول منظمات المجتمع المدني لناقلة غاز طبيعي مسال أن السفينة أصيبت بقذيفة مجهولة على جانب الميناء، مما أدى إلى نشوب حريق تم إخماده منذ ذلك الحين. وقالت UKMTO إن جميع أفراد الطاقم تم تحديدهم. وفي هجوم ثان، أكدت شركة قطر لنقل الغاز (ناقلات) أن ناقلة الغاز الطبيعي المسال \"الشمال\" المملوكة لها بشكل مشترك، تعرضت لجسم مجهول في الخليج العربي يوم الثلاثاء. ولحقت أضرار بالسفينة نتيجة الحادث، لكن لم يصب أي من أفراد الطاقم بأذى. وكانت حادثة يوم الثلاثاء التي شملت شركة نقل الغاز الطبيعي المسال المملوكة لقطر هي الحادثة الثالثة من نوعها التي أبلغت عنها ناقلات خلال ما يزيد قليلاً عن أسبوعين. وتعرضت ناقلة الخرسعة الأسبوع الماضي لجسم غير محدد، في حين أصيبت الناقلة أم صلال بجسم مجهول أثناء عبورها الخليج العربي في 7 ديسمبر/كانون الأول. وعلى الرغم من الانخفاض الأخير في أسعار الغاز الأوروبية بسبب التدفقات القياسية للغاز الطبيعي المسال الأمريكي، إلا أن المخاطر لا تزال مرتفعة مع دخول أوروبا فصل الشتاء بأدنى مخزونات منذ أكثر من عقد من الزمن. ولا تؤدي الهجمات في الشرق الأوسط إلا إلى تفاقم المخاوف بشأن العرض. النفط الإيراني لا يزال يتحرك عبر العراق في نوفمبر على الرغم من الولايات المتحدة الحصار، تقول FGE إن أوبك تفقد قبضتها على أسواق النفط بعد الحرب الإيرانية تشير استطلاعات الصناعة إلى ارتفاع النفط لفترة أطول اترك تعليقًا انتعشت معظم صادرات النفط الشعبية عبر هرمز، ولكن بتكلفة\nالمواد المقدمة على هذا الموقع هي لأغراض إعلامية وتعليمية فقط وليس المقصود منها تقديم المشورة الضريبية أو القانونية أو الاستثمارية. لا يجوز اعتبار أي شيء وارد في موقع الويب بمثابة توصية أو التماس أو عرض لشراء أو بيع ورقة مالية لأي شخص في أي هيئة محلفين."
    }
   }
  },
@@ -3767,11 +3807,11 @@
    "ts": 1798026034000,
    "cat": "تكنولوجيا",
    "country": "الإمارات",
-   "score": 56.24421944444445,
+   "score": 56.12119422222222,
    "verifiedBy": [
     "سكاي نيوز عربية"
    ],
-   "verifiedAt": 1798035461385,
+   "verifiedAt": 1798035662994,
    "matches": 1,
    "world": true,
    "realImg": "https://www.skynewsarabia.com/images/v1/2025/08/18/1814420/1200/630/1-1814420.jpg",
@@ -4674,11 +4714,11 @@
    "ts": 1798023036000,
    "cat": "اقتصاد",
    "country": "أمريكا",
-   "score": 59.412108333333336,
+   "score": 59.28908311111111,
    "verifiedBy": [
     "Euronews"
    ],
-   "verifiedAt": 1798035461384,
+   "verifiedAt": 1798035662993,
    "matches": 1,
    "world": true,
    "realImg": "https://images.euronews.com/articles/stories/10/04/61/24/1200x675_cmsv2_40038099-9e9a-5b9e-a09d-93ca7941f085-10046124.jpg",
@@ -5255,11 +5295,11 @@
    "ts": 1798021163000,
    "cat": "عربي",
    "country": "لبنان",
-   "score": 71.26749722222222,
+   "score": 71.14447200000001,
    "verifiedBy": [
     "سكاي نيوز عربية"
    ],
-   "verifiedAt": 1798035461382,
+   "verifiedAt": 1798035662990,
    "matches": 1,
    "world": true,
    "realImg": "https://www.skynewsarabia.com/images/v1/2026/12/23/1913128/1200/630/1-1913128.jpeg",
@@ -6037,11 +6077,11 @@
    "ts": 1798020061000,
    "cat": "تكنولوجيا",
    "country": "",
-   "score": 51.594052777777776,
+   "score": 51.47102755555555,
    "verifiedBy": [
     "الجزيرة نت"
    ],
-   "verifiedAt": 1798035461386,
+   "verifiedAt": 1798035662995,
    "matches": 1,
    "world": false,
    "realImg": "https://www.aljazeera.net/wp-content/uploads/2026/12/1fywlyt-1798017487.png?resize=1920%2C1440",
@@ -6118,11 +6158,11 @@
    "ts": 1798020012000,
    "cat": "عربي",
    "country": "",
-   "score": 69.56410833333334,
+   "score": 69.44108311111111,
    "verifiedBy": [
     "الجزيرة نت"
    ],
-   "verifiedAt": 1798035461382,
+   "verifiedAt": 1798035662990,
    "matches": 1,
    "world": false,
    "realImg": "https://www.aljazeera.net/wp-content/uploads/2026/12/84sh6s84y-1798026938.jpg?resize=1920%2C1440",
@@ -7876,11 +7916,11 @@
    "ts": 1798015853000,
    "cat": "عالمي",
    "country": "",
-   "score": 67.02249722222223,
+   "score": 66.899472,
    "verifiedBy": [
     "CNN عربي"
    ],
-   "verifiedAt": 1798035461383,
+   "verifiedAt": 1798035662990,
    "matches": 1,
    "world": false,
    "realImg": "https://cnn-arabic-images.cnn.io/cloudinary/image/upload/w_1920,h_1008,c_fill,q_auto,g_center/t_cnnarabic_watermark_logo_v5/cnnarabic/2026/12/23/images/353457.jpg",
@@ -9042,46 +9082,6 @@
     "title": "NVIDIA chips in Iranian parades.. How did they arrive?",
     "summary": "The New York Times revealed that American-made electronic chips were found inside Iranian drones that were used to attack US forces’ positions in the Middle East.",
     "body": "American officials traced the Jetson units to intermediaries in China and Southeast Asia, including those who operated through Malaysia. No evidence of direct sales by the company to Tehran has been published. American analysts found computing units produced by “NVIDIA” inside Iranian marches that were used against American forces in the Middle East this year, according to what was published by the “New York Times” on December 22. The discovery came after examining unexploded drones that were recovered almost intact, last August. The discovered components are from the \"Jetson Orin\" models, launched in 2022, and \"Jetson Thor\", launched in 2025. The family was originally designed to operate artificial intelligence in robots and autonomous machines. Washington has banned the sale of chips to Iran since 1995. However, the officials, whose names were not revealed, said that networks of intermediaries brought the units into Iran during 2026 through China and Southeast Asia, and that most of them passed through countries such as Malaysia. The names of the intermediaries or transit cities were not published, nor was the number of drones examined. Therefore, the narrative remains within the general path, and does not specify who bought the units first or who resold them. Jetson units fall below the level that requires a US license to export to most buyers, and are widely sold in China, according to reports that addressed the issue. But that does not make its transfer to Iran legitimate; US guidelines make clear that low-tech commercial components may remain restricted if their destination is Iran. The guidelines themselves warn against recurring tactics: front companies, shipping through known transit points, third-party payments, and removing serial numbers from components. The indirect route appeared on a larger scale in Russia. An investigation by the Finnish broadcaster Yle, based on customs data and published on December 5, showed that more than 300 companies have sold Nvidia products to Russian buyers since February 2022, with a value exceeding 100 million euros. Most of these companies appeared only once, and about 80 of them are listed on American or European sanctions lists. According to the investigation, the mediators were distributed among several countries, including China, Thailand, and Serbia. Ukrainian military intelligence announced that \"Jetson Oren\" units were found in the V2U drone, in an upgraded version of the \"Shahed\", and in the S-71M missile. How does the deal go through without the seller knowing? A US indictment unsealed in December 2023 provides an example. Between June and September 2015, according to the claim, an American company sold signal converters to a French company that did not know the destination, then they were shipped to Hong Kong and re-exported to Iran. Iranian Hossein Hatfi Ardakani and Chinese Gary Lam face charges in the case, and are considered innocent unless proven guilty. In a second case announced in January 2024, Washington accused 4 Chinese of using front companies to convince American companies that the goods would remain in China. The two cases concern other components, and do not prove the defendants’ involvement in transferring the newly discovered “NVIDIA” units. The company said it opposes the use of its products by any hostile military, and supports anti-diversion efforts. It was reported, in the context of the Finnish investigation, that it cannot track products after they are sold, and that it will stop supplying any distributor proven to have violated US export controls. Its CEO, Jensen Huang, acknowledged that smuggling had occurred and said he should have been more careful. The CIA and the Office of the Director of National Intelligence did not comment, and the Iranian Foreign Ministry did not respond to the newspaper’s request. The presence of a unit capable of operating artificial intelligence is not alone enough to prove that the drone chose its target itself. This requires an analysis of the software and the system within which it worked, details that have not been published. Politically, on December 21, the US House of Representatives approved, by a majority of 331 votes without opposition, legislation tightening semiconductor export controls. However, the published coverage does not clarify whether units of this category will be prevented from arriving in Iran."
-   }
-  }
- },
- {
-  "id": "1a26911ea1",
-  "title": "طرابلس تستعيد سيرتها بتقنية «الهولوغرام»",
-  "label": "عربي",
-  "cat": "عربي",
-  "ts": 1798012810000,
-  "s": {
-   "link": "https://aawsat.com/node/5355903",
-   "src": "الشرق الأوسط",
-   "lang": "ar",
-   "ts": 1798012810000,
-   "cat": "عربي",
-   "country": "",
-   "score": 59.4153225,
-   "verifiedBy": [
-    "الشرق الأوسط"
-   ],
-   "verifiedAt": 1798013775637,
-   "matches": 1,
-   "world": false,
-   "realImg": "https://static.srpcdigital.com/styles/1200x600/public/2026-12/1921531.jpeg.webp?VersionId=IgYStvrNdU0FjwxDZfBfle7c5.OxI6ZA",
-   "realVideo": "",
-   "hasRealMedia": true,
-   "imgLicensed": false,
-   "singleSource": true,
-   "breaking": true,
-   "breakingSince": 1798013182174,
-   "numbersRemoved": [],
-   "ar": {
-    "title": "طرابلس تستعيد سيرتها بتقنية «الهولوغرام»",
-    "summary": "نادراً ما تكتظّ صالة المسرح في مركز «بيت الفن» في طرابلس، حتى لا يجد الروّاد مكاناً يجلسون فيه. هذه المرّة كان الإقبال كبيراً على «هولوسيوم طرابلس»، طوال 3 أيام نهاية الأسبوع الماضي. وهو معرض يستعيد سيرة المدينة من العصر الفينيقي إلى اليوم،",
-    "body": "نادراً ما تكتظّ صالة المسرح في مركز «بيت الفن» في طرابلس، حتى لا يجد الروّاد مكاناً يجلسون فيه. هذه المرّة كان الإقبال كبيراً على «هولوسيوم طرابلس»، طوال 3 أيام نهاية الأسبوع الماضي. وهو معرض يستعيد سيرة المدينة من العصر الفينيقي إلى اليوم، بتقنيات تفاعلية تعتمد الهولوغرام بشكل أساسي، لتجسيد ماضٍ بعضه فُقد وبعضه الآخر موجود في متاحف متفرّقة خارج البلاد.\nمن جميع الأعمار جاؤوا، يكتشفون التكنولوجيات الحديثة وحكايتهم من خلالها. وإن كنت تظنّ أنّ الهولوغرام هو فقط تجسيد لشخص أو شيء ما واستنطاقه، وكأنّه حيّ أمامك، فهذا شكل واحد من أشكال عدّة استُخدمت لجذب الزوّار وإثارة دهشتهم.\n«نايا»، السيّدة الهولوغرامية، وقفت تستقبل الزوّار وتجيب عن أسئلتهم. بدت وكأنّها مجرّد مقدّمة لتحضير الروّاد للولوج إلى عالم جديد، لم يعتادوه بعد، ممّا جعلهم يقفون عند كلّ محطة، يجرّبون، ويضغطون على الأزرار، ويستمعون ويتفاعلون، ويتحاورون حول ما يرونه.\nصور الشخصيات الطرابلسية التي عُلّقت في إطارات تقليدية، يمكنها هي أيضاً أن تتكلّم. ما عليك سوى أن تصوّر الرمز الموجود على كلّ صورة بجوالك، حتى تطلّ الشخصية التي اخترتها من شاشتك وتروي قصّتها، ثم تسألك إن كنت تريد أن تتصوّر معها. وإذا ما التقطت الصورة بعد أن يطلّ وجهك إلى جانبها على شاشة الجوال، فإنّها تسألك إن كنت تريد مشاركتها مع أحد ما. يمكنك أن تقوم بالتجربة مع روز اليوسف، الصحافية الطرابلسية التي هاجرت طفلةً إلى مصر، وصحافية أخرى رائدة هي هند نوفل، وعبد الحميد كرامي، أحد رجال الاستقلال، وآخرين.\nثم تكتشف، من خلال مجسّمات ثلاثية البُعد، آثاراً من طرابلس عُثر عليها في متاحف ومكتبات موزّعة في أنحاء العالم، ولم يكن أهل المدينة يعرفون شيئاً عنها أو عن وجودها.\nيقول صاحب فكرة المعرض ومنفّذه، وسيم ياسين، لـ«الشرق الأوسط»: «صُدمنا بكمّ الأشياء الفينيقية الموثّقة بأنّها أُخذت من طرابلس، وكذلك من عصور أخرى، وجدناها في اللوفر في باريس، وفي تركيا وأماكن أخرى».\nهكذا تكتشف مطبعة قديمة يوم كانت طرابلس مركزاً للطباعة، وورقة مكتوبة بخطّ اليد، هي آخر ما تبقّى من مكتبة بني عمّار التي أُحرقت بأكملها في إسطنبول، وعملة معدنية عُثر عليها في إسطنبول، إضافة إلى أدوات فينيقية وتماثيل. هذه الآثار النادرة الموزّعة في العالم كان يصعب نقلها واستعادتها، لكن بات من الممكن معاينتها وكأنّها موجودة بالفعل، لا بالصورة الصمّاء، بل بالتجسيد الثلاثي البُعد، وهي تتحرّك لنرى مختلف جهاتها وزواياها.\nالمفارقة أنّ المعرض الذي يستخدم أحدث التقنيات لضخّ الحياة في التاريخ، استُضيف في مركز ثقافي مشيّد بالحجر القديم، وأسقفه مزيّنة بالقناطر، إذ إنّ التزاوج بين الأزمنة في حدّ ذاته متعة للزائرين الذين استفادوا من المناسبة لتجريب الملابس التراثية المعروضة، ومنها الطرابيش والعباءات، وتعرّفوا إلى المصنوعات النحاسية. فقد خلط في كلّ محطّاته بين الواقعي والافتراضي بأسلوب أضفى ظرفاً وعذوبة.\nفي إحدى الزوايا، يمكنك أن تضغط على زرّ لتختار ما إذا كنت تريد أن تتعرّف إلى معالم أثرية، أم مأكولات، أم مؤسسات، أم شخصيات طرابلسية معروفة. تختار المَعْلم الذي تريد، ويظهر لك مجسّم يتحرّك أمامك، بينما يقصّ عليك الصوت حكايته. القصص تتوالى في هذه المناسبة، وأنت هنا لتسمع وتتعلّم. والفائدة لا تقتصر على معرفة التاريخ، فتشمل قراءة الحاضر، إذ تكتشف أنّ الجيل الجديد لا يعرف حتى معالم شهيرة في المدينة، مثل قصر نوفل الذي قالت إحدى الحاضرات، وهي تعاينه مجسّماً ثلاثي البُعد، إنّها سمعت عنه فقط، فيما حكت أخرى أنّها تمرّ بقربه ولم تدخله أبداً، رغم أنّ هذا القصر أصبح مكتبة عامة تديرها البلدية منذ عشرات السنوات، وهو مفتوح للعموم.\nيمكنك أيضاً، في لعبة هولوغرامية أخرى، أن ترى ظلّك ينعكس أمامك، وحركاتك تتردّد وكأنّها في مرآة، فيما تستطيع، حين ترفع يدك، أن ترسم بها من بعيد إشعاعات مضيئة.\nباللعب والتفاعل، تجعلك التكنولوجيا تتعلّم وأنت في حال من المرح. وقبل أن تُنهي رحلتك بفيلم قصير، تلتقي بصندوق زجاجي هرمي كبير، مزوّد بجهاز استشعار، يكفي أن تضع يدك أمامه حتى ترى المشهد الموجود في الصندوق يتغيّر، وتظهر لائحة أماكن تختار من بينها ما تشاء، لتأخذك في زيارة شيّقة إلى منطقة النهر أو الأسواق القديمة في طرابلس، بمشاهد حيّة وصوت جهوري.\nالرحلة تنتهي بفيلم أو عرض ضوئي، سمِّه ما شئت. هو عرض بالضوء والصوت، صُمّم ليكون ثلاثي البُعد، وخضع لمعالجة رقمية ومؤثّرات رسومية، وأضفى عليه مُعدّوه حيوية واقعية، فشاهدنا الممثّلة نور صابونة يمتزج حضورها الحيّ على المسرح بالمشهديات، إذ يصعب، حتى آخر العرض، معرفة ما إذا كانت جزءاً مصوّراً أم وجوداً حقيقياً.\nالفيلم يسرد تاريخ طرابلس منذ اكتسبت اسمها اليوناني الذي يعني المدن الثلاث، يوم"
-   },
-   "en": {
-    "title": "Tripoli regains its history with “hologram” technology",
-    "summary": "The theater hall at the “Beit El Fan” Center in Tripoli is rarely crowded, so that patrons do not find a place to sit. This time, there was a large turnout for the “Holoceum Tripoli” for 3 days last weekend. It is an exhibition that recalls",
-    "body": "The theater hall at the “Beit El Fan” Center in Tripoli is rarely crowded, so that patrons do not find a place to sit. This time, there was a large turnout for the “Holoceum Tripoli” for 3 days last weekend. It is an exhibition that recalls the history of the city from the Phoenician era to today, using interactive techniques that mainly rely on holograms, to embody a past, some of which has been lost and some of which is present in various museums outside the country. People of all ages come, discovering new technologies and telling their stories through them. If you think that a hologram is just an embodiment of a person or thing and interrogating it, as if it were alive in front of you, then this is one of many forms used to attract visitors and arouse their amazement. “Naya,” the holographic lady, stood receiving visitors and answering their questions. It seemed like it was just an introduction to prepare the pioneers to enter a new world, which they were not yet accustomed to, which made them stop at every station, experiment, press buttons, listen, interact, and have a dialogue about what they see. Pictures of Tripoli figures hung in traditional frames can also speak. All you have to do is shoot the symbol on each picture with your phone, until the character you chose appears from your screen and tells her story, then asks you if you want to take a picture with her. If the photo is taken after your face appears next to it on the mobile screen, it asks you if you want to share it with someone. You can do the experiment with Rose Al-Youssef, the Tripoli journalist who immigrated to Egypt as a child, another pioneering journalist, Hind Nofal, Abdel Hamid Karami, one of the independence men, and others. Then you discover, through three-dimensional models, antiquities from Tripoli that were found in museums and libraries distributed around the world, and the people of the city knew nothing about them or their existence. The owner of the idea of ​​the exhibition and its executor, Wassim Yassin, told Asharq Al-Awsat: “We were shocked by the amount of Phoenician objects documented as having been taken from Tripoli, as well as from other eras. We found them in the Louvre in Paris, in Türkiye and other places.” Thus, you discover an old printing press from the time Tripoli was a center for printing, and a handwritten piece of paper, which is the last thing remaining from the Beni Ammar library, which was completely burned in Istanbul, and a coin found in Istanbul, in addition to Phoenician tools and statues. These rare antiquities distributed throughout the world were difficult to transport and restore, but it has become possible to view them as if they actually existed, not in a blind image, but in a three-dimensional embodiment, as they move so that we can see their various directions and angles. The irony is that the exhibition, which uses the latest technologies to inject life into history, was hosted in a cultural center built of ancient stone, and its ceilings are decorated with arches, as the marriage between the times in itself is a pleasure for the visitors, who took advantage of the occasion to try on the traditional clothes on display, including fezzes and abayas, and were introduced to copper artifacts. In all his stations, he mixed the real and the virtual in a way that added wit and sweetness. In one of the corners, you can press a button to choose whether you want to learn about monuments, food, institutions, or famous Tripoli figures. You choose the landmark you want, and a figure appears moving in front of you, while the voice tells you its story. The stories keep coming on this occasion, and you are here to listen and learn. The benefit is not limited to knowing history, it includes reading the present, as you discover that the new generation does not even know famous landmarks in the city, such as the Nofal Palace, which one of the attendees said, while examining a three-dimensional model, that she had only heard about it, while another said that she had passed by it and had never entered it, despite the fact that this palace has become a public library run by the municipality for decades, and is open to the public. You can also, in another holographic game, see your shadow reflected in front of you, and your movements echo as if in a mirror, while you can, when you raise your hand, draw luminous rays with it from afar. By playing and interacting, technology makes you learn while having fun. Before you end your trip with a short film, you encounter a large pyramidal glass box equipped with a sensor. Simply put your hand in front of it to see the scene in the box change, and a list of places appears from which you can choose whatever you want, taking you on an exciting visit to the river area or the old markets in Tripoli, with live scenes and loud sound. The journey ends with a movie, light show, you name it. It is a light and sound show, designed to be three-dimensional, and subjected to digital processing and graphic effects, and its creators gave it realistic vitality. We saw actress Nour Sabouna’s live presence on stage mixing with the scenes, as it is difficult, until the end of the show, to know whether she is a filmed part or a real presence. The film narrates the history of Tripoli since it acquired its Greek name, which means the Three Cities"
    }
   }
  }
