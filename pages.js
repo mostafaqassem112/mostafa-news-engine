@@ -277,7 +277,7 @@ if (true) { prices = prices || { gold:{}, fx:{}, notes:["الأسعار قيد �
   const T = ts => new Date(ts).toLocaleString("ar-EG", { timeZone: "Africa/Cairo", dateStyle: "short", timeStyle: "short" });
   const GOLD_LABEL = { "24": "جرام الذهب عيار ٢٤", "21": "جرام الذهب عيار ٢١", "18": "جرام الذهب عيار ١٨", pound: "الجنيه الذهب" };
   const FX_LABEL = { USD: "الدولار الأمريكي", EUR: "اليورو", SAR: "الريال السعودي", AED: "الدرهم الإماراتي" };
-  const fmt = v => v.toLocaleString("ar-EG", { maximumFractionDigits: 2 });
+  const fmt = v => v.toLocaleString("en-US", { maximumFractionDigits: 2 });
   const goldRows = Object.keys(GOLD_LABEL).filter(k => prices.gold && prices.gold[k]).map(k => {
     const g = prices.gold[k];
     const range = g.low === g.high ? fmt(g.low) : fmt(g.low) + " — " + fmt(g.high);
@@ -288,6 +288,7 @@ if (true) { prices = prices || { gold:{}, fx:{}, notes:["الأسعار قيد �
     `<tr><td>${FX_LABEL[k]}</td><td style="font-weight:800">${fmt(prices.fx[k])} جنيه</td><td style="font-size:12.5px;color:#7a8496">سعر السوق</td></tr>`).join("");
   const goldStamp = prices.stale_gold ? `آخر قراءة ناجحة للذهب: ${T(prices.gold_read_at)}` : `آخر تحديث لأسعار الذهب: ${T(prices.gold_read_at)}`;
   const fxStamp = prices.stale_fx ? `آخر قراءة ناجحة للعملات: ${T(prices.fx_read_at)}` : `آخر تحديث لأسعار العملات: ${T(prices.fx_read_at)}`;
+  fs.writeFileSync(SITE + "/prices.json", JSON.stringify(prices));
   fs.writeFileSync(SITE + "/prices.html", page({
     title: "أسعار الذهب والعملات في مصر | الخبر دلوقتي",
     desc: "أسعار جرام الذهب عيار ٢٤ و٢١ و١٨ والجنيه الذهب، والدولار واليورو والريال والدرهم بالجنيه المصري، محدَّثة كل ساعة من مصادر السوق.",
