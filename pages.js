@@ -286,14 +286,26 @@ if (true) { prices = prices || { gold:{}, fx:{}, notes:["الأسعار قيد �
   }).join("");
   const fxRows = Object.keys(FX_LABEL).filter(k => prices.fx && prices.fx[k]).map(k =>
     `<tr><td>${FX_LABEL[k]}</td><td style="font-weight:800">${fmt(prices.fx[k])} جنيه</td><td style="font-size:12.5px;color:#7a8496">سعر السوق</td></tr>`).join("");
-  const goldStamp = prices.stale_gold ? `آخر قراءة ناجحة للذهب: ${T(prices.gold_read_at)}` : `آخر تحديث لأسعار الذهب: ${T(prices.gold_read_at)}`;
-  const fxStamp = prices.stale_fx ? `آخر قراءة ناجحة للعملات: ${T(prices.fx_read_at)}` : `آخر تحديث لأسعار العملات: ${T(prices.fx_read_at)}`;
+  const nowTs = Date.now();
+  const ageMin = ts => (ts ? Math.round((nowTs - ts) / 60000) : null);
+  const goldAge = ageMin(prices.gold_read_at);
+  const fxSrc = prices.fx_source_at || null;
+  const fxAge = ageMin(fxSrc);
+  const goldStamp = prices.stale_gold
+    ? `الذهب — آخر قراءة ناجحة: ${T(prices.gold_read_at)} (المصادر مش متاحة في القراءة الأخيرة)`
+    : `الذهب — آخر قراءة: ${T(prices.gold_read_at)}${goldAge !== null && goldAge < 60 ? " · لحظي" : ""}`;
+  const fxStamp = fxSrc
+    ? `العملات — سعر المصدر: ${T(fxSrc)} · آخر قراءة: ${T(prices.fx_read_at)}`
+    : `العملات — آخر قراءة: ${T(prices.fx_read_at)}`;
+  const fxWarn = (fxAge !== null && fxAge >= 60)
+    ? `<p style="font-size:13.5px;color:#9a5b5b;margin:8px 0 0">سعر العملات فوق مصدره منشور الساعة ${T(fxSrc)}${fxAge >= 120 ? " (قبل " + Math.round(fxAge / 60) + " ساعة تقريبًا)" : ""}، وده مش سعر لحظي. بنكتبه بوقته الحقيقي لحد ما المصدر ينشر تحديث جديد.</p>`
+    : "";
   fs.writeFileSync(SITE + "/prices.json", JSON.stringify(prices));
   fs.writeFileSync(SITE + "/prices.html", page({
     title: "أسعار الذهب والعملات في مصر | الخبر دلوقتي",
-    desc: "أسعار جرام الذهب عيار ٢٤ و٢١ و١٨ والجنيه الذهب، والدولار واليورو والريال والدرهم بالجنيه المصري، محدَّثة كل ساعة من مصادر السوق.",
+    desc: "أسعار جرام الذهب عيار ٢٤ و٢١ و١٨ والجنيه الذهب، والدولار واليورو والريال والدرهم بالجنيه المصري، بنقرأها كل ساعة من مصادر السوق وبنكتب وقت سعر المصدر ووقت القراءة.",
     path: "/prices",
-    body: `<h1>الذهب والعملات</h1><p class="date">${goldStamp} · ${fxStamp}</p>
+    body: `<h1>الذهب والعملات</h1><p class="date">${goldStamp}</p><p class="date">${fxStamp}</p>${fxWarn}
 <p class="lead">الأسعار دي بتتقرأ من مصادر السوق كل ساعة، وبتظهر هنا زي ما هي. لو المصدرين اختلفوا، بنكتب المدى بدل رقم واحد.</p>
 <table style="width:100%;border-collapse:collapse;margin:14px 0">
 <thead><tr><th style="text-align:right;padding:8px 0;border-bottom:1px solid #e6e9f0">الذهب</th><th style="text-align:right;border-bottom:1px solid #e6e9f0">السعر</th><th style="text-align:right;border-bottom:1px solid #e6e9f0">ملاحظة</th></tr></thead>
