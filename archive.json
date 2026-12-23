@@ -1,5 +1,45 @@
 [
  {
+  "id": "bc724873f0",
+  "title": "الحرب والجفاف يؤديان إلى تفاقم أزمة انتحار المزارعين في الهند",
+  "label": "سياسة، الهند",
+  "cat": "سياسة",
+  "ts": 1797993182000,
+  "s": {
+   "link": "https://www.nytimes.com/video/world/asia/100000011295555/india-farmer-suicide-drought-el-nino.html",
+   "src": "NYT World",
+   "lang": "en",
+   "ts": 1797993182000,
+   "cat": "سياسة",
+   "country": "الهند",
+   "score": 68.70190611111111,
+   "verifiedBy": [
+    "NYT World"
+   ],
+   "verifiedAt": 1797993679849,
+   "matches": 1,
+   "world": true,
+   "realImg": "",
+   "realVideo": "",
+   "hasRealMedia": false,
+   "imgLicensed": false,
+   "singleSource": true,
+   "breaking": true,
+   "breakingSince": 1797993679849,
+   "numbersRemoved": [],
+   "en": {
+    "title": "War and Drought Escalate India’s Farmer Suicide Crisis",
+    "summary": "A record-breaking El Niño and the war in Iran have devastated farmers in India’s agricultural hub of Maharashtra, driving many into deep debt and a mental health crisis.",
+    "body": "A record-breaking El Niño and the war in Iran have devastated farmers in India’s agricultural hub of Maharashtra, driving many into deep debt and a mental health crisis."
+   },
+   "ar": {
+    "title": "الحرب والجفاف يؤديان إلى تفاقم أزمة انتحار المزارعين في الهند",
+    "summary": "أدت ظاهرة النينيو التي حطمت الأرقام القياسية والحرب في إيران إلى تدمير المزارعين في المركز الزراعي في الهند في ولاية ماهاراشترا، مما دفع الكثيرين إلى الديون العميقة وأزمة الصحة العقلية.",
+    "body": "أدت ظاهرة النينيو التي حطمت الأرقام القياسية والحرب في إيران إلى تدمير المزارعين في المركز الزراعي في الهند في ولاية ماهاراشترا، مما دفع الكثيرين إلى الديون العميقة وأزمة الصحة العقلية."
+   }
+  }
+ },
+ {
   "id": "536f1b52b3",
   "title": "تصعيد في آسيا.. كوريا الشمالية تهدد بضرب اليابان",
   "label": "عربي، اليابان",
@@ -12,14 +52,14 @@
    "ts": 1797992590000,
    "cat": "عربي",
    "country": "اليابان",
-   "score": 59.71120416666667,
+   "score": 59.34012833333333,
    "verifiedBy": [
     "عربي21",
     "القدس العربي",
     "سكاي نيوز عربية",
     "القدس العربي دولي"
    ],
-   "verifiedAt": 1797993072586,
+   "verifiedAt": 1797993679850,
    "matches": 4,
    "world": true,
    "realImg": "",
@@ -55,12 +95,12 @@
    "ts": 1797992544000,
    "cat": "سياسة",
    "country": "أمريكا",
-   "score": 67.68309305555556,
+   "score": 67.31201722222222,
    "verifiedBy": [
     "France 24 English",
     "Euronews"
    ],
-   "verifiedAt": 1797993072586,
+   "verifiedAt": 1797993679849,
    "matches": 2,
    "world": true,
    "realImg": "https://s.france24.com/media/display/438e3526-fe72-11f1-a31a-dda51d11c6f2/w:1280/p:16x9/AP26301648763243.jpg",
@@ -84,6 +124,48 @@
   }
  },
  {
+  "id": "abaec486f8",
+  "title": "من إيران إلى غزة وسوريا، ما الذي حمله أول لقاء بين آيزنكوت وترامب؟",
+  "label": "عربي، إيران",
+  "cat": "عربي",
+  "ts": 1797992444000,
+  "s": {
+   "link": "https://www.bbc.com/arabic/articles/cw333v1k4187o?at_medium=RSS&at_campaign=rss",
+   "src": "BBC عربي",
+   "lang": "ar",
+   "ts": 1797992444000,
+   "cat": "عربي",
+   "country": "إيران",
+   "score": 62.250906111111114,
+   "verifiedBy": [
+    "BBC عربي",
+    "CNN عربي",
+    "فرانس 24 عربي"
+   ],
+   "verifiedAt": 1797993679849,
+   "matches": 5,
+   "world": true,
+   "realImg": "https://ichef.bbci.co.uk/news/1200/branded_arabic/8013/live/2b212fe0-fe75-11f1-b47d-9fa1cadb0892.jpg",
+   "realVideo": "",
+   "hasRealMedia": true,
+   "imgLicensed": false,
+   "singleSource": false,
+   "breaking": false,
+   "breakingSince": 0,
+   "numbersRemoved": [],
+   "ar": {
+    "title": "من إيران إلى غزة وسوريا، ما الذي حمله أول لقاء بين آيزنكوت وترامب؟",
+    "summary": "واشنطن: أعلن الرئيس الأمريكي دونالد ترامب دعمه لأي تحرك عسكري إسرائيلي ضد حركة المقاومة الإسلامية الفلسطينية (حماس) في قطاع غزة إذا رفضت إلقاء سلاحها، معربا عن توقعه أن تعيد إسرائيل أراضي سورية تسيطر عليها، وذلك عقب أول لقاء مباشر له مع رئيس الوزراء الإسرائيلي الجديد غادي آيزنكوت، تناول أيضا ملفات إيران والمساعدات العسكرية الأمريكية لإسرائيل [",
+    "body": "التقى رئيس الوزراء الإسرائيلي الجديد، غادي آيزنكوت، في ولاية فلوريدا، بالرئيس الأمريكي دونالد ترامب للمرة الأولى منذ توليه السلطة قبل 12 يوماً.\nويأتي اللقاء في ظل تصاعد التوتر في الشرق الأوسط، إذ تتصدر احتمالية شن ضربات جديدة ضد إيران جدول الأعمال.\nويبدو أن آيزنكوت، شأنه شأن ترامب، أقل حماساً من سلفه بنيامين نتنياهو لاستئناف الهجمات سريعاً.\nلكن رئيس الوزراء الجديد أوضح قبل الزيارة أنه لن يكون هناك تغيير في السياسة العامة تجاه إيران.\nوقال إن \"موقفي الذي لا مساومة عليه منذ عقود هو أنه يجب ألا تمتلك إيران أسلحة نووية، وسنبذل كل ما في وسعنا لمنعها من حيازة أسلحة نووية وغير تقليدية\".\nولا تُعد هذه زيارة رسمية إلى البيت الأبيض، ولا اجتماعاً ثنائياً على هامش قمة دولية. بل إن آيزنكوت لن يقضي حتى ليلته في فلوريدا، إذ يعتزم العودة إلى إسرائيل فور انتهاء الاجتماع في منتجع ترامب \"مارالاغو\".\nيرى الزعيمان فرصاً لتوسيع نطاق الاتفاقيات الإبراهيمية، إذ يشكل تطبيع العلاقات مع السعودية مكسباً دبلوماسياً كبيراً.\nلكن إصرار الرياض على وجود مسار نحو إقامة دولة فلسطينية لا يزال يشكل عقبة، في ظل معارضة آيزنكوت استئناف المفاوضات بشأن حل الدولتين.\nويبدو أن هناك رغبة لدى الجانبين في فتح صفحة جديدة في العلاقات الأمريكية الإسرائيلية.\nوقال ترامب للصحفيين أثناء مصافحته لآيزنكوت في منتجعه \"مارالاغو\" في ولاية فلوريدا \"يبدو لي رجلاً طيباً، كما سمعت أنه يتمتع بصلابة كبيرة أيضاً\".\nفي حين قال آيزنكوت إنه \"شرف حقيقي أن أكون هنا مع الرئيس ترامب، أفضل صديق لإسرائيل. أريد أن أشكرك على مساهمتك في أمننا القومي وفي ازدهارنا. لقد أجرينا لقاء جيداً جداً\".\nوقال ترامب إنه يعتقد أن الاحتجاجات في إسرائيل ضد الحكومة الجديدة التي دعا إليها رئيس الوزراء السابق بنيامين نتنياهو \"ستهدأ\".\nوقال ترامب إنه ناقش أمر الاحتجاجات مع آيزنكوت لبعض الوقت، وأنه لا يعتقد أن \"رئيس الوزراء يوليها اهتماماً كبيراً\" مضيفاً \"بيبي (نتنياهو) رجل يحظى باحترام. وأتصور أن الأمور ستهدأ في نهاية المطاف\".\nوفيما يتعلق بالملف السوري قال ترامب إن سوريا ترغب في أن تنسحب القوات الإسرائيلية من أراضيها، آملاً أن يقيم آيزنكوت، علاقات جيدة مع دمشق.\nوصرح ترامب للصحفيين: \"رفعنا العقوبات (الأمريكية)، مما منحهم فرصة لالتقاط أنفاسهم، وسوريا تبلي بلاءً حسناً في الوقت الراهن. نعم، إنهم يرغبون في أن تنسحب إسرائيل من أراضيهم\".\nوكان ترامب قد صرح قبل اللقاء بأنه سيحُث آيزنكوت على التوصل لاتفاق مع دمشق.\nونقل موقع أكسيوس عن ترامب قبل لقائه مع آيزنكوت قوله: \"أعتقد أنه يرغب في ذلك ... أشعر باستحسان إزاء الاجتماع. ثمة قدر كبير من الروح الطبية\"، حسبما\nوأعرب رئيس الوزراء الإسرائيلي عن انفتاحه بشأن محادثات أمنية مع النظام في سوريا، لكن دون التعهد بسحب قوات إسرائيلية.\nوبعد سقوط نظام الأسد في ديسمبر/كانون الأول 2024، توغلت إسرائيل في الأراضي السورية، إذ احتلت المنطقة العازلة التي تسيطرعليها الأمم المتحدة وأراض سورية أخرى.\nويسعى آيزنكوت من خلال هذه الزيارة السريعة إلى تعافي الدعم الأمريكي لبلاده واكتساب صداقة الرئيس ترامب الذي يعدّ هذا هو اللقاء المباشر الأول بينهما، كما أن هذه هي أولى الرحلات الخارجية التي يقوم بها رئيس الوزراء الإسرائيلي الجديد منذ توليه المنصب في وقت سابق من الشهر الجاري.\nوتأتي الزيارة في الشهر العاشر من الحرب مع إيران، وبعد ثلاث سنوات من الاضطراب في الشرق الأوسط، وسط تدّني الدعم الحزبي الأمريكي (الجمهوري والديمقراطي) لإسرائيل إلى أدنى مستوياته منذ عقود.\nوغادر آيزنكوت إسرائيل في ليل الاثنين-الثلاثاء، وفي المطار قال للصحفيين إن هذه الزيارة للقاء \"أعظم أصدقاء دولة إسرائيل – الرئيس ترامب\".\nوقال رئيس الوزراء الإسرائيلي إن أجندة اللقاء بترامب، تتضمن ملف إيران وغزة وسوريا ولبنان.\nوبحسب مراقبين، سيحاول آيزنكوت أن يقنع ترامب بالإبقاء على المساعدات العسكرية الأمريكية السنوية لإسرائيل، التي تقدّر بنحو 3.8 مليار دولار حتى عام 2028. وكان الرئيس الأمريكي قال إن هذه المساعدات ستنتهي العام الجاري.\nمن جهته، قال مسؤول في البيت الأبيض إن ترامب يتطلع للاستماع مباشرة \"لخطط رئيس الوزراء آيزنكوت بشأن تعزيز أمن إسرائيل ودفع الاستقرار الإقليمي قُدماً، والبناء على الشراكة التاريخية بين البلدين\".\nوأضاف المسؤول لوكالة فرانس برس أنه \"من المتوقع أن يناقش الزعيمان مسألة منع إيران من امتلاك سلاح نووي، والدفع بخطة الرئيس ترامب للسلام في غزة ... والحفاظ على الاستقرار في الضفة الغربية، وتعزيز فرص تحقيق السلام الإقليمي بين إسرائيل وجيرانها\".\nوحمل آيزنكوت هدية إلى ترامب، عبارة عن منحوتة حجرية، جُلبتْ مادتها من منطقة جباليا شمالي قطاع غزة، تخليداً لذكرى نجل"
+   },
+   "en": {
+    "title": "From Iran to Gaza and Syria, what did the first meeting between Eisenkot and Trump entail?",
+    "summary": "Washington: US President Donald Trump announced his support for any Israeli military action against the Palestinian Islamic Resistance Movement (Hamas) in the Gaza Strip if it refuses to lay down its arms, expressing his expectation that Israel will return Syrian lands it controls, following his first direct meeting with the new Israeli Prime Minister Gadi Eisenkot, who also discussed the Iranian files and American military aid to Israel [",
+    "body": "The new Israeli Prime Minister, Gadi Eisenkot, met in Florida with US President Donald Trump for the first time since he took power 12 days ago. The meeting comes in light of escalating tension in the Middle East, as the possibility of launching new strikes against Iran tops the agenda. Eisenkot, like Trump, appears to be less enthusiastic than his predecessor Benjamin Netanyahu about resuming attacks quickly. But the new prime minister made it clear before the visit that there would be no change in general policy towards Iran. He said, \"My uncompromising position for decades is that Iran should not possess nuclear weapons, and we will do everything in our power to prevent it from possessing nuclear and non-conventional weapons.\" This is not an official visit to the White House, nor a bilateral meeting on the sidelines of an international summit. In fact, Eisenkot will not even spend the night in Florida, as he intends to return to Israel immediately after the meeting at Trump's Mar-a-Lago resort ends. The two leaders see opportunities to expand the scope of the Abraham Accords, as normalizing relations with Saudi Arabia represents a major diplomatic gain. But Riyadh's insistence on the existence of a path towards establishing a Palestinian state remains an obstacle, in light of Eisenkot's opposition to resuming negotiations on a two-state solution. There appears to be a desire on both sides to open a new page in American-Israeli relations. Trump told reporters while shaking hands with Eisenkot at his Mar-a-Lago resort in Florida, \"He seems to me to be a good man, and I've heard that he has great toughness as well.\" While Eisenkot said, “It is a true honor to be here with President Trump, Israel’s best friend. I want to thank you for your contribution to our national security and our prosperity. We had a very good meeting.” Trump said he believed the protests in Israel against the new government called for by former Prime Minister Benjamin Netanyahu “will subside.” Trump said he had discussed the protests with Eisenkot for some time, and that he did not think “the prime minister was paying much attention to them,” adding, “Bibi (Netanyahu) is a respected man.” I imagine that things will calm down in the end.” Regarding the Syrian file, Trump said that Syria wants the Israeli forces to withdraw from its lands, hoping that Eisenkot will establish good relations with Damascus. Trump told reporters: “We lifted the (American) sanctions, which gave them a chance to catch their breath, and Syria is doing well at the present time.” Yes, they want Israel to withdraw from their lands.” Trump had stated before the meeting that he would urge Eisenkot to reach an agreement with Damascus. Axios quoted Trump before his meeting with Eisenkot as saying: “I think he would like that... I feel good about the meeting.” There is a lot of medical spirit,” he said\nThe Israeli Prime Minister expressed his openness about security talks with the regime in Syria, but without pledging to withdraw Israeli forces. After the fall of the Assad regime in December 2024, Israel entered Syrian territory, occupying the buffer zone controlled by the United Nations and other Syrian territory. Through this quick visit, Eisenkot seeks to restore American support for his country and gain the friendship of President Trump, as this is the first direct meeting between them, and this is the first foreign trip undertaken by the new Israeli prime minister since he took office earlier this month. The visit comes in the tenth month of the war with Iran, and after three years of turmoil in the Middle East, amid a decline in American partisan support (Republican and Democratic) for Israel to its lowest levels in decades. Eisenkot left Israel on the night of Monday-Tuesday, and at the airport he told reporters that this visit was to meet “the greatest friend of the State of Israel - President Trump.” The Israeli Prime Minister said that the agenda for the meeting with Trump includes Iran, Gaza, Syria and Lebanon. According to observers, Eisenkot will try to convince Trump to maintain annual US military aid to Israel, estimated at about $3.8 billion, until 2028. The US President had said that this aid would end this year. For his part, a White House official said that Trump looks forward to hearing directly “Prime Minister Eisenkot’s plans to strengthen Israel’s security, advance regional stability, and build on the historic partnership between the two countries.” The official added to Agence France-Presse, \"The two leaders are expected to discuss the issue of preventing Iran from possessing a nuclear weapon, advancing President Trump's peace plan in Gaza... maintaining stability in the West Bank, and enhancing the chances of achieving regional peace between Israel and its neighbors.\" Eisenkot brought a gift to Trump, which was a stone sculpture, the material of which was brought from the Jabalia region in the northern Gaza Strip, in memory of the son of"
+   }
+  }
+ },
+ {
   "id": "a3ed861f5d",
   "title": "توفي نجم هوليوود والمخرج الحائز على جائزة الأوسكار كلينت إيستوود عن عمر يناهز 96 عاما",
   "label": "عالمي",
@@ -96,12 +178,12 @@
    "ts": 1797991852000,
    "cat": "عالمي",
    "country": "",
-   "score": 57.26020416666667,
+   "score": 56.88912833333333,
    "verifiedBy": [
     "France 24 English",
     "Gulf News"
    ],
-   "verifiedAt": 1797993072586,
+   "verifiedAt": 1797993679850,
    "matches": 2,
    "world": false,
    "realImg": "https://s.france24.com/media/display/1d88bda0-fe73-11f1-81e9-93f4f5b28d02/w:1280/p:16x9/AP20149804255157.jpg",
@@ -137,12 +219,12 @@
    "ts": 1797991502000,
    "cat": "تكنولوجيا",
    "country": "إيران",
-   "score": 59.04631527777778,
+   "score": 58.67523944444444,
    "verifiedBy": [
     "القدس العربي دولي",
     "الجزيرة نت"
    ],
-   "verifiedAt": 1797993072586,
+   "verifiedAt": 1797993679850,
    "matches": 2,
    "world": true,
    "realImg": "https://cdn.alquds.com/uploads/f7aeb434ec5a88eb8aa90e1e6f479575.jpg",
@@ -178,13 +260,13 @@
    "ts": 1797991499000,
    "cat": "عالمي",
    "country": "",
-   "score": 61.04448194444444,
+   "score": 60.67340611111111,
    "verifiedBy": [
     "سكاي نيوز عربية",
     "CNN عربي",
     "القدس العربي"
    ],
-   "verifiedAt": 1797993072586,
+   "verifiedAt": 1797993679849,
    "matches": 3,
    "world": false,
    "realImg": "https://www.skynewsarabia.com/images/v1/2026/12/23/1913021/1200/630/1-1913021.JPG",
@@ -220,11 +302,11 @@
    "ts": 1797990847000,
    "cat": "عالمي",
    "country": "",
-   "score": 60.6460375,
+   "score": 60.27496166666667,
    "verifiedBy": [
     "France 24 English"
    ],
-   "verifiedAt": 1797993072586,
+   "verifiedAt": 1797993679850,
    "matches": 1,
    "world": false,
    "realImg": "https://s.france24.com/media/display/8a2c52d4-fe4e-11f1-afdf-c96e65c7c051/w:1280/p:16x9/1869f64c43500a73a3b402c2784a3557b4c0c2e6.jpg",
@@ -245,8 +327,8 @@
    },
    "ar": {
     "title": "السنغال تحصل على قرض من صندوق النقد الدولي بقيمة ملياري دولار مع اقتراب إعادة هيكلة الديون",
-    "summary": "حصلت السنغال يوم الاثنين على برنامج إنقاذ بقيمة ملياري دولار من صندوق النقد الدولي في الوقت الذي تواجه فيه أزمة ديون تغذيها سنوات من الاقتراض غير المعلن. ويتعين على الدولة الواقعة في غرب أفريقيا الآن أن تتفاوض على 6 دولارات. مليار دولار من المساعدات للدائنين للمساعدة في سد فجوة التمويل البالغة 3 مليار دولار واستعادة القدرة على تحمل الديون",
-    "body": "حصلت السنغال يوم الاثنين على برنامج إنقاذ بقيمة ملياري دولار من صندوق النقد الدولي في الوقت الذي تواجه فيه أزمة ديون تغذيها سنوات من الاقتراض غير المعلن. ويتعين على الدولة الواقعة في غرب إفريقيا أن تتفاوض الآن على 6.55 مليار دولار لتخفيف الدائنين للمساعدة في سد فجوة تمويلية بقيمة 11.3 مليار دولار واستعادة القدرة على تحمل الديون. حصلت السنغال على برنامج إنقاذ بقيمة ملياري دولار من صندوق النقد الدولي يوم الاثنين، مما يمهد الطريق لإعادة هيكلة شاملة للديون في الوقت الذي تسعى فيه الدولة الواقعة في غرب إفريقيا للخروج من أزمة ناجمة عن ديون تم الإبلاغ عنها بشكل خاطئ. أظهرت وثائق صندوق النقد الدولي والبنك الدولي أن السنغال تحتاج إلى نحو 6.55 مليار دولار من الدائنين للمساعدة في سد فجوة تمويلية بقيمة 11.3 مليار دولار خلال الفترة 2026-2029، مما يوضح حجم إعادة هيكلة الديون التي تواجه الدولة الواقعة في غرب إفريقيا. وقال صندوق النقد الدولي إن القرض الذي مدته ثلاث سنوات، في إطار التسهيل الائتماني الممدد الذي يقدمه صندوق النقد الدولي للدول منخفضة الدخل، يفتح المجال لصرف فوري بقيمة 365.6 مليون دولار لتمويل الميزانية. وتتوقع السنغال دعما للميزانية بنحو ثلاثة مليارات دولار من المقرضين متعددي الأطراف والحكومات الأجنبية خلال البرنامج. وقال الصندوق إن برنامجه سيساعد في إطلاق التمويل من شركاء التنمية الآخرين، وقد وافق البنك الدولي منذ ذلك الحين على تقديم 400 مليون دولار لتعزيز الانتعاش الاقتصادي وخلق فرص العمل، كجزء من حزمة تمويل متوقعة بقيمة 1.1 مليار دولار للسنغال، وفقًا لوزارة المالية. ووجد تقرير موظفي صندوق النقد الدولي والتحليل المشترك لتحمل الديون بين صندوق النقد الدولي والبنك الدولي أن ديون السنغال غير قابلة للاستدامة دون تخفيف الدائنين. وأظهرت الوثائق أن إجمالي ديون القطاع العام بلغ 49.6 مليار دولار، أو 112.4% من الناتج المحلي الإجمالي، في نهاية عام 2025. وقال نائب المدير العام لصندوق النقد الدولي كينجي أوكامورا: \"بالإضافة إلى الجهود المالية، طلبت السلطات معالجة الديون بموجب الإطار المشترك لمجموعة العشرين لاستعادة القدرة على تحمل الديون\". الإطار المشترك هو عملية أطلقتها مجموعة العشرين خلال جائحة فيروس كورونا لمحاولة تنسيق عمليات إعادة هيكلة الديون للبلدان منخفضة الدخل. وتهدف السنغال إلى خفض ديونها الخارجية، التي تشكل حوالي ثلثي الإجمالي، إلى 55% من الناتج المحلي الإجمالي بحلول نهاية عام 2031 من حيث القيمة الحالية، وهي طريقة لحساب قيمة المبلغ المستقبلي من المال اليوم. ويهدف أيضًا إلى خفض الأقساط والفوائد على هذا الدين إلى 24% من الإيرادات و22% من الصادرات. وقال التحليل إنه بدون التخفيف، ستظل نسبة الديون أعلى من عتبة المخاطر التي حددها صندوق النقد الدولي حتى عام 2035، وستتجاوز مدفوعات الديون حدودها للعقد المقبل. وقال ليو موراويكي، متخصص الاستثمار في فريق الدخل الثابت في أبردين، إن الأرقام \"تستبعد أي احتمال لتمديد فترة الاستحقاق أو تخفيض القسائم كما كان يدافع عنها البعض\". يبدو أن أحد ملحقات متصفحك يمنع مشغل الفيديو من التحميل. لمشاهدة هذا المحتوى، قد تحتاج إلى تعطيله على هذا الموقع. وقال إن الانتهاكات كانت خطيرة على مدى السنوات العشر التالية، خاصة في مدفوعات الديون الخارجية كحصة من الإيرادات. وارتفعت سندات السنغال المقومة بالدولار واليورو يوم الثلاثاء. وارتفع إصدار مايو 2033 بمقدار 3.26 سنتًا إلى 52.01 سنتًا للدولار، وفقًا لبيانات LSEG. وتشهد السنغال أزمة ديون منذ عام 2024، عندما كشفت حكومة منتخبة حديثا عن ديون أخفتها الحكومة السابقة. وأظهرت عمليات التدقيق أن الدين العام في نهاية عام 2023 بلغ 105.4% من الناتج المحلي الإجمالي، وليس 71.5% المعلن عنها سابقًا. وأدى الكشف عن ذلك إلى خروج برنامج صندوق النقد الدولي عن مساره، وأدى إلى خفض التصنيف الائتماني وأغلق السنغال فعليا خارج أسواق السندات الدولية. ومنح المجلس التنفيذي لصندوق النقد الدولي إعفاءات بشأن التقارير الخاطئة، التي قال إنها \"استثنائية من حيث حجمها ومدتها، ومتعمدة ومنسقة بطبيعتها\". وهذا القرار يعفي السنغال من الاضطرار إلى السداد المبكر لحوالي 882 مليون دولار، بأسعار الصرف الحالية، تم صرفها على أساس معلومات غير دقيقة. السنغال لديها 5.2 مليار دولار من سندات اليورو المستحقة. وحتى منتصف نوفمبر/تشرين الثاني، كان لديها 1.23 مليار دولار من المدفوعات الخارجية المتأخرة، بما في ذلك 731 مليون دولار مستحقة لدائنين من القطاع الخاص و313 مليون دولار لحكومات أجنبية. تخطط السنغال لاستبعاد الديون المحلية من إعادة الهيكلة"
+    "summary": "حصلت السنغال يوم الاثنين على برنامج إنقاذ من صندوق النقد الدولي بقيمة ملياري دولار في الوقت الذي تواجه فيه أزمة ديون تغذيها سنوات من الاقتراض غير المعلن. ويتعين على الدولة الواقعة في غرب أفريقيا الآن أن تتفاوض على 6 دولارات. مليار دولار من المساعدات للدائنين للمساعدة في سد فجوة التمويل البالغة 3 مليار دولار واستعادة القدرة على تحمل الديون",
+    "body": "حصلت السنغال يوم الاثنين على برنامج إنقاذ من صندوق النقد الدولي بقيمة ملياري دولار في الوقت الذي تواجه فيه أزمة ديون تغذيها سنوات من الاقتراض غير المعلن. ويتعين على الدولة الواقعة في غرب إفريقيا أن تتفاوض الآن على 6.55 مليار دولار لتخفيف الدائنين للمساعدة في سد فجوة تمويلية بقيمة 11.3 مليار دولار واستعادة القدرة على تحمل الديون. حصلت السنغال على برنامج إنقاذ بقيمة ملياري دولار من صندوق النقد الدولي يوم الاثنين، مما يمهد الطريق لإعادة هيكلة شاملة للديون في الوقت الذي تسعى فيه الدولة الواقعة في غرب إفريقيا للخروج من أزمة ناجمة عن ديون تم الإبلاغ عنها بشكل خاطئ. أظهرت وثائق صندوق النقد الدولي والبنك الدولي أن السنغال تحتاج إلى نحو 6.55 مليار دولار من الدائنين للمساعدة في سد فجوة تمويلية بقيمة 11.3 مليار دولار خلال الفترة 2026-2029، مما يوضح حجم إعادة هيكلة الديون التي تواجه الدولة الواقعة في غرب إفريقيا. وقال صندوق النقد الدولي إن القرض الذي مدته ثلاث سنوات، في إطار التسهيل الائتماني الممدد الذي يقدمه صندوق النقد الدولي للدول منخفضة الدخل، يفتح المجال لصرف فوري بقيمة 365.6 مليون دولار لتمويل الميزانية. وتتوقع السنغال دعما للميزانية بنحو ثلاثة مليارات دولار من المقرضين متعددي الأطراف والحكومات الأجنبية خلال البرنامج. وقال الصندوق إن برنامجه سيساعد في إطلاق التمويل من شركاء التنمية الآخرين، وقد وافق البنك الدولي منذ ذلك الحين على تقديم 400 مليون دولار لتعزيز الانتعاش الاقتصادي وخلق فرص العمل، كجزء من حزمة تمويل متوقعة بقيمة 1.1 مليار دولار للسنغال، وفقًا لوزارة المالية. ووجد تقرير موظفي صندوق النقد الدولي والتحليل المشترك لتحمل الديون بين صندوق النقد الدولي والبنك الدولي أن ديون السنغال غير قابلة للاستدامة دون تخفيف الدائنين. وأظهرت الوثائق أن إجمالي ديون القطاع العام بلغ 49.6 مليار دولار، أو 112.4% من الناتج المحلي الإجمالي، في نهاية عام 2025. وقال نائب المدير العام لصندوق النقد الدولي كينجي أوكامورا: \"بالإضافة إلى الجهود المالية، طلبت السلطات معالجة الديون بموجب الإطار المشترك لمجموعة العشرين لاستعادة القدرة على تحمل الديون\". الإطار المشترك هو عملية أطلقتها مجموعة العشرين خلال جائحة فيروس كورونا لمحاولة تنسيق عمليات إعادة هيكلة الديون للبلدان منخفضة الدخل. وتهدف السنغال إلى خفض ديونها الخارجية، التي تشكل حوالي ثلثي الإجمالي، إلى 55% من الناتج المحلي الإجمالي بحلول نهاية عام 2031 من حيث القيمة الحالية، وهي طريقة لحساب قيمة المبلغ المستقبلي من المال اليوم. ويهدف أيضًا إلى خفض الأقساط والفوائد على هذا الدين إلى 24% من الإيرادات و22% من الصادرات. وقال التحليل إنه بدون التخفيف، ستظل نسبة الديون أعلى من عتبة المخاطر التي حددها صندوق النقد الدولي حتى عام 2035، وستتجاوز مدفوعات الديون حدودها للعقد المقبل. وقال ليو موراويكي، متخصص الاستثمار في فريق الدخل الثابت في أبردين، إن الأرقام \"تستبعد أي احتمال لتمديد فترة الاستحقاق أو تخفيض القسائم كما كان يدافع عنها البعض\". يبدو أن أحد ملحقات متصفحك يمنع مشغل الفيديو من التحميل. لمشاهدة هذا المحتوى، قد تحتاج إلى تعطيله على هذا الموقع. وقال إن الانتهاكات كانت خطيرة على مدى السنوات العشر التالية، خاصة في مدفوعات الديون الخارجية كحصة من الإيرادات. وارتفعت سندات السنغال المقومة بالدولار واليورو يوم الثلاثاء. وارتفع إصدار مايو 2033 بمقدار 3.26 سنتًا إلى 52.01 سنتًا للدولار، وفقًا لبيانات LSEG. وتشهد السنغال أزمة ديون منذ عام 2024، عندما كشفت حكومة منتخبة حديثا عن ديون أخفتها الحكومة السابقة. وأظهرت عمليات التدقيق أن الدين العام في نهاية عام 2023 بلغ 105.4% من الناتج المحلي الإجمالي، وليس 71.5% المعلن عنها سابقًا. وأدى الكشف عن ذلك إلى خروج برنامج صندوق النقد الدولي عن مساره، وأدى إلى خفض التصنيف الائتماني وأغلق السنغال فعليا خارج أسواق السندات الدولية. ومنح المجلس التنفيذي لصندوق النقد الدولي إعفاءات بشأن التقارير الخاطئة، التي قال إنها \"استثنائية من حيث حجمها ومدتها، ومتعمدة ومنسقة بطبيعتها\". وهذا القرار يعفي السنغال من الاضطرار إلى السداد المبكر لحوالي 882 مليون دولار، بأسعار الصرف الحالية، تم صرفها على أساس معلومات غير دقيقة. السنغال لديها 5.2 مليار دولار من سندات اليورو المستحقة. وحتى منتصف نوفمبر/تشرين الثاني، كان لديها 1.23 مليار دولار من المدفوعات الخارجية المتأخرة، بما في ذلك 731 مليون دولار مستحقة لدائنين من القطاع الخاص و313 مليون دولار لحكومات أجنبية. تخطط السنغال لاستبعاد الديون المحلية من إعادة الهيكلة"
    }
   }
  },
@@ -263,11 +345,11 @@
    "ts": 1797990838000,
    "cat": "اقتصاد",
    "country": "",
-   "score": 84.6405375,
+   "score": 84.26946166666667,
    "verifiedBy": [
     "سكاي نيوز عربية"
    ],
-   "verifiedAt": 1797993072585,
+   "verifiedAt": 1797993679848,
    "matches": 1,
    "world": false,
    "realImg": "https://www.skynewsarabia.com/images/v1/2026/12/23/1913019/1200/630/1-1913019.jpg",
@@ -430,12 +512,12 @@
    "ts": 1797987375000,
    "cat": "سياسة",
    "country": "أمريكا",
-   "score": 62.52425972222222,
+   "score": 62.15318388888889,
    "verifiedBy": [
     "القدس العربي",
     "القدس العربي دولي"
    ],
-   "verifiedAt": 1797993072586,
+   "verifiedAt": 1797993679849,
    "matches": 2,
    "world": true,
    "realImg": "https://www.alquds.co.uk/wp-content/uploads/2026/12/20251205220133reup-2025-12-05t215944z_1591206624_rc2iaia9vqdk_rtrmadp_3_usa-trump-minnesota-somalia.h-1-730x438-1.jpg",
@@ -471,13 +553,13 @@
    "ts": 1797986846000,
    "cat": "عالمي",
    "country": "",
-   "score": 60.20098194444444,
+   "score": 59.829906111111114,
    "verifiedBy": [
     "Al Jazeera English",
     "BBC World",
     "France 24 English"
    ],
-   "verifiedAt": 1797993072586,
+   "verifiedAt": 1797993679850,
    "matches": 4,
    "world": false,
    "realImg": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1797986597.jpg?resize=1920%2C1067&amp;quality=80",
@@ -513,11 +595,11 @@
    "ts": 1797986008000,
    "cat": "رياضة",
    "country": "",
-   "score": 43.68887083333333,
+   "score": 43.317795,
    "verifiedBy": [
     "Al Jazeera English"
    ],
-   "verifiedAt": 1797993072588,
+   "verifiedAt": 1797993679852,
    "matches": 1,
    "world": false,
    "realImg": "https://www.aljazeera.com/wp-content/uploads/2026/10/2018-05-10T201735Z_1742953727_RC1198B7E170_RTRMADP_3_ARGENTINA-IMF-1792651017.jpg?resize=1920%2C1440",
@@ -635,12 +717,12 @@
    "ts": 1797984964000,
    "cat": "عربي",
    "country": "السعودية",
-   "score": 55.050870833333335,
+   "score": 54.679795,
    "verifiedBy": [
     "عربي21",
     "الأناضول"
    ],
-   "verifiedAt": 1797993072587,
+   "verifiedAt": 1797993679850,
    "matches": 3,
    "world": true,
    "realImg": "",
@@ -664,42 +746,42 @@
   }
  },
  {
-  "id": "abaec486f8",
-  "title": "آيزنكوت يلتقي ترامب، وإيران تتصدر المحادثات بينهما",
-  "label": "عالمي، إيران",
-  "cat": "عالمي",
-  "ts": 1797984827000,
+  "id": "280529b66b",
+  "title": "ترامب عقب لقائه آيزنكوت: لا خطة فورية بشأن إيران وسندعم إسرائيل إذا تحركت ضد حماس",
+  "label": "عربي، إيران",
+  "cat": "عربي",
+  "ts": 1797984803000,
   "s": {
-   "link": "https://www.bbc.com/arabic/articles/cw333v1k4187o?at_medium=RSS&at_campaign=rss",
-   "src": "BBC عربي",
+   "link": "https://www.france24.com/ar/%D8%A7%D9%84%D8%B4%D8%B1%D9%82-%D8%A7%D9%84%D8%A3%D9%88%D8%B3%D8%B7/20261223-%D8%AA%D8%B1%D8%A7%D9%85%D8%A8-%D8%BA%D8%A7%D8%AF%D9%8A-%D8%A2%D9%8A%D8%B2%D9%86%D9%83%D9%88%D8%AA-%D9%84%D9%82%D8%A7%D8%A1-%D9%81%D9%84%D9%88%D8%B1%D9%8A%D8%AF%D8%A7-%D8%A5%D9%8A%D8%B1%D8%A7%D9%86-%D8%A5%D8%B3%D8%B1%D8%A7%D8%A6%D9%8A%D9%84-%D8%BA%D8%B2%D8%A9-%D9%86%D8%B2%D8%B9-%D8%B3%D9%84%D8%A7%D8%AD-%D8%AD%D9%85%D8%A7%D8%B3-%D8%B3%D9%88%D8%B1%D9%8A%D8%A7-%D8%A7%D9%84%D8%B3%D8%B9%D9%88%D8%AF%D9%8A%D8%A9-%D8%A7%D8%AA%D9%81%D8%A7%D9%82%D9%8A%D8%A7%D8%AA-%D8%A5%D8%A8%D8%B1%D8%A7%D9%87%D8%A7%D9%85",
+   "src": "فرانس 24 عربي",
    "lang": "ar",
-   "ts": 1797984827000,
-   "cat": "عالمي",
+   "ts": 1797984803000,
+   "cat": "عربي",
    "country": "إيران",
-   "score": 58.332269777777775,
+   "score": 54.58140611111111,
    "verifiedBy": [
-    "BBC عربي"
+    "فرانس 24 عربي"
    ],
-   "verifiedAt": 1797992473871,
-   "matches": 2,
+   "verifiedAt": 1797993679850,
+   "matches": 1,
    "world": true,
-   "realImg": "https://ichef.bbci.co.uk/news/1200/branded_arabic/c2a4/live/6f1c8800-fe22-11f1-8a12-ff4890b186c7.png",
+   "realImg": "https://s.france24.com/media/display/8eb3839a-fe62-11f1-bf63-93f4f5b28d02/w:1280/p:16x9/AP26356857620487.jpg",
    "realVideo": "",
    "hasRealMedia": true,
    "imgLicensed": false,
    "singleSource": true,
    "breaking": true,
-   "breakingSince": 1797992161169,
+   "breakingSince": 1797993679850,
    "numbersRemoved": [],
    "ar": {
-    "title": "آيزنكوت يلتقي ترامب، وإيران تتصدر المحادثات بينهما",
-    "summary": "يرجح مراقبون أن يسعى آيزنكوت إلى تدشين علاقة قوية مع ترامب، في محاولة لطمأنة الإسرائيليين بأن رحيل نتنياهو عن السلطة لم يضرّ بعلاقة دولتهم بأهم شركائها الاستراتيجيين.",
-    "body": "التقى رئيس الوزراء الإسرائيلي غادي آيزنكوت بالرئيس الأمريكي دونالد ترامب للمرة الأولى الثلاثاء، وتصدرت إيران جدول أعمال المحادثات بين الجانبين.\nوقال ترامب للصحفيين أثناء مصافحته لآيزنكوت في منتجعه \"مارالاغو\" في ولاية فلوريدا \"يبدو لي رجلاً طيباً، كما سمعت أنه يتمتع بصلابة كبيرة أيضاً\".\nفي حين قال آيزنكوت إنه \"شرف حقيقي أن أكون هنا مع الرئيس ترامب، أفضل صديق لإسرائيل. أريد أن أشكرك على مساهمتك في أمننا القومي وفي ازدهارنا. لقد أجرينا لقاء جيداً جداً\".\nوقال ترامب إنه يعتقد أن الاحتجاجات في إسرائيل ضد الحكومة الجديدة التي دعا إليها رئيس الوزراء السابق بنيامين نتنياهو \"ستهدأ\".\nوقال ترامب إنه ناقش أمر الاحتجاجات مع آيزنكوت لبعض الوقت، وأنه لا يعتقد أن \"رئيس الوزراء يوليها اهتماماً كبيراً\" مضيفاً \"بيبي (نتنياهو) رجل يحظى باحترام. وأتصور أن الأمور ستهدأ في نهاية المطاف\".\nوفيما يتعلق بالملف السوري قال ترامب إن سوريا ترغب في أن تنسحب القوات الإسرائيلية من أراضيها، آملاً أن آيزنكوت، علاقات جيدة مع دمشق.\nوصرح ترامب للصحفيين: \"رفعنا العقوبات (الأمريكية)، مما منحهم فرصة لالتقاط أنفاسهم، وسوريا تبلي بلاءً حسناً في الوقت الراهن. نعم، إنهم يرغبون في أن تنسحب إسرائيل من أراضيهم\".\nوكان ترامب قد صرح قبل اللقاء بأنه سيحُث آيزنكوت على التوصل لاتفاق مع دمشق.\nونقل موقع أكسيوس عن ترامب قبل لقائه مع آيزنكوت قوله: \"أعتقد أنه يرغب في ذلك ... أشعر باستحسان إزاء الاجتماع. ثمة قدر كبير من الروح الطبية\"، حسبما\nوأعرب رئيس الوزراء الإسرائيلي عن انفتاحه بشأن محادثات أمنية مع النظام في سوريا، لكن دون التعهد بسحب قوات إسرائيلية.\nوبعد سقوط نظام الأسد في ديسمبر/كانون الأول 2024، توغلت إسرائيل في الأراضي السورية، إذ احتلت المنطقة العازلة التي تسيطرعليها الأمم المتحدة وأراض سورية أخرى.\nووصل آيزنكوت إلى فلوريدا حيث ترامب في مقر إقامته، قبل العودة إلى إسرائيل في وقت لاحق من اليوم.\nويسعى آيزنكوت من خلال هذه الزيارة السريعة إلى تعافي الدعم الأمريكي لبلاده واكتساب صداقة الرئيس ترامب الذي يعدّ هذا هو اللقاء المباشر الأول بينهما، كما أن هذه هي أولى الرحلات الخارجية التي يقوم بها رئيس الوزراء الإسرائيلي الجديد منذ توليه المنصب في وقت سابق من الشهر الجاري.\nوتأتي الزيارة في الشهر العاشر من الحرب مع إيران، وبعد ثلاث سنوات من الاضطراب في الشرق الأوسط، وسط تدّني الدعم الحزبي الأمريكي (الجمهوري والديمقراطي) لإسرائيل إلى أدنى مستوياته منذ عقود.\nوغادر آيزنكوت إسرائيل في ليل الاثنين-الثلاثاء، وفي المطار قال للصحفيين إن هذه الزيارة للقاء \"أعظم أصدقاء دولة إسرائيل – الرئيس ترامب\".\nوقال رئيس الوزراء الإسرائيلي إن أجندة اللقاء بترامب، تتضمن ملف إيران وغزة وسوريا ولبنان.\nوبحسب مراقبين، سيحاول آيزنكوت أن يقنع ترامب بالإبقاء على المساعدات العسكرية الأمريكية السنوية لإسرائيل والتي تقدّر بنحو 3.8 مليار دولار حتى عام 2028. وكان الرئيس الأمريكي قال إن هذه المساعدات ستنتهي العام الجاري.\nمن جهته، قال مسؤول في البيت الأبيض إن ترامب يتطلع للاستماع مباشرة \"لخطط رئيس الوزراء آيزنكوت بشأن تعزيز أمن إسرائيل ودفع الاستقرار الإقليمي قُدماً، والبناء على الشراكة التاريخية بين البلدين\".\nوأضاف المسؤول لوكالة فرانس برس أنه \"من المتوقع أن يناقش الزعيمان مسألة منع إيران من امتلاك سلاح نووي، والدفع بخطة الرئيس ترامب للسلام في غزة ... والحفاظ على الاستقرار في الضفة الغربية، وتعزيز فرص تحقيق السلام الإقليمي بين إسرائيل وجيرانها\".\nوحمل آيزنكوت هدية إلى ترامب، عبارة عن منحوتة حجرية، جُلبتْ مادتها من منطقة جباليا شمالي قطاع غزة، تخليداً لذكرى نجله غال الذي قُتل في القطاع خلال الحرب.\nووفقاً لبيان مكتب رئيس الوزراء الإسرائيلي، فإن المنحوتة الحجرية تنبُت فيها شجرة زيتون مصنوعة من شظايا صواريخ أطلقتْها حركة حماس باتجاه إسرائيل.\nونُقش على الهدية: \"سيدي الرئيس ... بفضل قيادتكم الحازمة التي لا هوادة فيها، اكتملتْ مهمّة ابننا الحبيب غال\".\nوقُتل نجل آيزنكوت عام 2023 خلال عمليات عسكرية إسرائيلية كانت تهدف إلى استعادة رهائن احتُجزوا في أعقاب هجوم السابع من أكتوبر/ تشرين الأول.\nوعلى الصعيد الإيراني، كشف آيزنكوت أنه سيركز على مخاطر امتلاك طهران سلاحاً نووياً، أكثر من تركيزه على تغيير النظام الإيراني.\nوقال آيزنكوت في نوفمبر/تشرين الثاني الماضي، إن الخطر الأكبر الإيراني يتمثل في مخزونها من اليورانيوم المخصّب.\nوجاء تركيز الإدارة الأمريكية مؤخراً على خنق إيران اقتصادياً عبر العقوبات وتشديد الحصار البحري على الموانئ الإيرانية، على أمل إخضاع طهران لمطالب واشنطن.\nويرى مراقبون أن حرب إيران كانت من العوامل التي أدت إلى هزيمة ترامب والجمه"
+    "title": "ترامب عقب لقائه آيزنكوت: لا خطة فورية بشأن إيران وسندعم إسرائيل إذا تحركت ضد حماس",
+    "summary": "أكد الرئيس الأمريكي دونالد ترامب الثلاثاء، عقب لقائه الأول برئيس الوزراء الإسرائيلي الجديد غادي آيزنكوت في فلوريدا، أن واشنطن لا تملك خطة فورية بشأن إيران، مبديا استعداده لدعم إسرائيل إذا اتخذت إجراءات ضد حماس بسبب عدم إلقائها السلاح. كما أعرب عن اعتقاده بأن إسرائيل ستعيد أراضي إلى سوريا، وأن السعودية تقترب من الانضمام إلى اتفاقيات إبراهام.",
+    "body": "أكد الرئيس الأمريكي دونالد ترامب الثلاثاء، عقب لقائه الأول برئيس الوزراء الإسرائيلي الجديد غادي آيزنكوت في فلوريدا، أن واشنطن لا تملك خطة فورية بشأن إيران، مبديا استعداده لدعم إسرائيل إذا اتخذت إجراءات ضد حماس بسبب عدم إلقائها السلاح. كما أعرب عن اعتقاده بأن إسرائيل ستعيد أراضي إلى سوريا، وأن السعودية تقترب من الانضمام إلى اتفاقيات إبراهام.\nإعداد: فرانس24 بحث الرئيس الأمريكي دونالد ترامب ورئيس الوزراء الإسرائيلي غادي آيزنكوت الثلاثاء في منتجع مارالاغو بولاية فلوريدا عددا من القضايا الإقليمية، في أول لقاء بينهما منذ تولي آيزنكوت منصبه خلفا لبنيامين نتانياهو.\nوقال ترامب بشأن إيران: \"سوف نرى ما سيحدث. لا توجد خطة فورية. نحن لا نسعى لأي شيء فوري. إيران في وضع سيئ جدا\"، مشيرا إلى أنه بحث أيضا ملف حزب الله مع رئيس الوزراء الإسرائيلي.\nوكان آيزنكوت قد أكد الإثنين أن إيران ستتصدر جدول أعمال محادثاته مع ترامب. ويتخذ رئيس الوزراء الإسرائيلي الجديد موقفا أكثر حذرا من سلفه حيال طهران، إذ أفادت ثلاثة مصادر مطلعة بأنه أبلغ ترامب خلال مكالمة هاتفية في 30 تشرين الثاني/نوفمبر بأنه لا يؤيد تحركا عسكريا إسرائيليا منفردا ضد إيران، ولا يعتبر تغيير النظام فيها هدفا واقعيا للحرب.\nوأكد ترامب أنه سيدعم إسرائيل إذا قررت اتخاذ إجراءات ضد حماس بسبب عدم إلقائها السلاح، مشيرا إلى أن القرار في هذا الشأن متروك لآيزنكوت.\nوكان رئيس الوزراء الإسرائيلي قد ألزم حكومته بخطة ترامب بشأن غزة، المؤلفة من 20 بندا، والتي تدعو إلى نزع سلاح حماس وانسحاب القوات الإسرائيلية وإعادة إعمار القطاع.\nوقال مجلس السلام الذي شكله ترامب الإثنين إن الجهود الدبلوماسية الرامية إلى نزع سلاح حماس قد تحظى بفرصة محددة زمنيا للنجاح، مؤكدا أن انسحاب القوات الإسرائيلية وإعادة إعمار القطاع مرهونان بنزع السلاح على نحو يمكن التحقق منه.\nوأعرب ترامب عن اعتقاده بأن إسرائيل ستعيد أراضي إلى سوريا، مؤكدا أن دمشق ترغب في انسحاب القوات الإسرائيلية من أراضيها.\nوقال الرئيس الأمريكي: \"لقد رفعنا العقوبات (الأمريكية)، ما منحهم فرصة للتنفس، وسوريا تبلي بلاء حسنا الآن. أجل، إنهم يرغبون في أن تنسحب إسرائيل من أراضيهم\".\nوقد يتيح تغيير القيادة الإسرائيلية فرصة لإحياء المفاوضات المتوقفة بين دمشق وتل أبيب، إذ سبق أن أكد المبعوث الأمريكي توماس برّاك رغبة واشنطن في استئناف المحادثات في عهد آيزنكوت.\nوأعرب ترامب أيضا عن اعتقاده بأن السعودية تقترب من الانضمام إلى اتفاقيات إبراهام.\nووصف آيزنكوت ترامب بأنه \"أفضل صديق لإسرائيل\"، مؤكدا أن الاجتماع كان جيدا جدا وتناول العديد من القضايا، وشاكرا الرئيس الأمريكي على مساهمة بلاده في أمن إسرائيل.\nوتولى آيزنكوت منصبه هذا الشهر بعد إزاحة نتانياهو عقب انتخابات تشرين الأول/أكتوبر، وهو أول رئيس وزراء إسرائيلي يتعامل معه ترامب منذ توليه الرئاسة بخلاف نتانياهو.\nوأفاد مصدر مطلع بأن من بين أولويات آيزنكوت كسب ثقة ترامب وضمان استمرار المساعدات العسكرية الأمريكية السنوية لإسرائيل، البالغة 3,8 مليارات دولار حتى عام 2028، بعدما أعلن الرئيس الأمريكي في تشرين الثاني/نوفمبر أنه اتفق مع نتانياهو على إنهاء هذا التمويل العام الجاري.\nوفي مقابلة مع موقع \"أكسيوس\" الثلاثاء، اتهم ترامب نتانياهو بمحاولة تقويض الحكومة الإسرائيلية الجديدة عبر تشجيع مظاهرات مناهضة لها، تحول بعضها إلى أعمال عنف.\nلكن الرئيس الأمريكي أعرب عقب لقائه آيزنكوت عن اعتقاده بأن هذه المظاهرات ستهدأ، قائلا إن نتانياهو رجل يحظى بالاحترام وإن الأمور ستهدأ في نهاية المطاف.\nالصفحة غير متوفرة المحتوى الذي تريدون تصفحه لم يعد في الخدمة أو غير متوفر حاليا."
    },
    "en": {
-    "title": "Eisenkot meets Trump, and Iran is at the forefront of their talks",
-    "summary": "Observers believe that Eisenkot will seek to establish a strong relationship with Trump, in an attempt to reassure the Israelis that Netanyahu's departure from power has not harmed their country's relationship with its most important strategic partners.",
-    "body": "Israeli Prime Minister Gadi Eisenkot met US President Donald Trump for the first time on Tuesday, and Iran topped the agenda of the talks between the two sides. Trump told reporters while shaking hands with Eisenkot at his Mar-a-Lago resort in Florida, \"He seems to me to be a good man, and I've heard that he has great toughness as well.\" While Eisenkot said, \"It is a true honor to be here with President Trump, Israel's best friend. I want to thank you for your contribution to our national security and our prosperity. We had a very good meeting.\" Trump said he believes the protests in Israel against the new government called for by former Prime Minister Benjamin Netanyahu will \"calm down.\" Trump said that he had discussed the protests with Eisenkot for some time, and that he did not think “the prime minister was paying much attention to them,” adding, “Bibi (Netanyahu) is a respected man. I imagine things will calm down eventually.” Regarding the Syrian file, Trump said that Syria wants Israeli forces to withdraw from its territory, hoping that Eisenkot will have good relations with Damascus. Trump told reporters: “We lifted the (US) sanctions, which gave them a chance to catch their breath, and Syria is doing well at the moment. Yes, they want Israel to withdraw from their lands.” Trump had stated before the meeting that he would urge Eisenkot to reach an agreement with Damascus. Axios quoted Trump before his meeting with Eisenkot as saying: “I think he would like that... I feel good about the meeting. There is a lot of medical spirit,” he said\nThe Israeli Prime Minister expressed his openness about security talks with the regime in Syria, but without pledging to withdraw Israeli forces. After the fall of the Assad regime in December 2024, Israel entered Syrian territory, occupying the buffer zone controlled by the United Nations and other Syrian territory. Eisenkot arrived in Florida, where Trump is at his residence, before returning to Israel later in the day. Through this quick visit, Eisenkot seeks to restore American support for his country and gain the friendship of President Trump, as this is the first direct meeting between them, and this is the first foreign trip undertaken by the new Israeli prime minister since he took office earlier this month. The visit comes in the tenth month of the war with Iran, and after three years of turmoil in the Middle East, amid a decline in American partisan support (Republican and Democratic) for Israel to its lowest levels in decades. Eisenkot left Israel on the night of Monday-Tuesday, and at the airport he told reporters that this visit was to meet “the greatest friend of the State of Israel - President Trump.” The Israeli Prime Minister said that the agenda for the meeting with Trump includes Iran, Gaza, Syria and Lebanon. According to observers, Eisenkot will try to convince Trump to maintain annual US military aid to Israel, estimated at about $3.8 billion, until 2028. The US President had said that this aid would end this year. For his part, a White House official said that Trump looks forward to hearing directly “Prime Minister Eisenkot’s plans to strengthen Israel’s security, advance regional stability, and build on the historic partnership between the two countries.” The official added to Agence France-Presse, \"The two leaders are expected to discuss the issue of preventing Iran from possessing a nuclear weapon, advancing President Trump's peace plan in Gaza... maintaining stability in the West Bank, and enhancing the chances of achieving regional peace between Israel and its neighbors.\" Eisenkot brought a gift to Trump, which was a stone sculpture, the material of which was brought from the Jabalia region in the northern Gaza Strip, in memory of his son Gal, who was killed in the Strip during the war. According to a statement from the Israeli Prime Minister's Office, the stone sculpture shows an olive tree made from fragments of rockets launched by Hamas towards Israel. The gift was inscribed: “Mr. President... Thanks to your resolute and uncompromising leadership, the mission of our beloved son Gal has been completed.” Eisenkot's son was killed in 2023 during Israeli military operations aimed at recovering hostages taken following the October 7 attack. On the Iranian level, Eisenkot revealed that he will focus on the dangers of Tehran possessing a nuclear weapon, more than on changing the Iranian regime. Eisenkot said last November that Iran's greatest danger is its stockpile of enriched uranium. The US administration's recent focus has been on strangling Iran economically through sanctions and tightening the naval blockade of Iranian ports, in the hope of subjecting Tehran to Washington's demands. Observers believe that the Iran war was one of the factors that led to the defeat of Trump and his group"
+    "title": "Trump after his meeting with Eisenkot: There is no immediate plan regarding Iran, and we will support Israel if it moves against Hamas",
+    "summary": "US President Donald Trump confirmed on Tuesday, following his first meeting with new Israeli Prime Minister Gadi Eisenkot in Florida, that Washington does not have an immediate plan regarding Iran, expressing his readiness to support Israel if it takes measures against Hamas due to it not laying down its weapons. He also expressed his belief that Israel would return lands to Syria, and that Saudi Arabia was close to joining the Abraham Accords.",
+    "body": "US President Donald Trump confirmed on Tuesday, following his first meeting with new Israeli Prime Minister Gadi Eisenkot in Florida, that Washington does not have an immediate plan regarding Iran, expressing his readiness to support Israel if it takes measures against Hamas due to it not laying down its weapons. He also expressed his belief that Israel would return lands to Syria, and that Saudi Arabia was close to joining the Abraham Accords. Prepared by: France 24 US President Donald Trump and Israeli Prime Minister Gadi Eisenkot discussed a number of regional issues on Tuesday at the Mar-a-Lago resort in Florida, in their first meeting since Eisenkot took office as successor to Benjamin Netanyahu. On Iran, Trump said: “We'll see what happens. There's no immediate plan. We're not looking for anything immediate. Iran is in a very bad situation,” he said, noting that he also discussed the Hezbollah file with the Israeli Prime Minister. Eisenkot had confirmed on Monday that Iran would top the agenda of his talks with Trump. The new Israeli Prime Minister takes a more cautious stance than his predecessor towards Tehran, as three informed sources reported that he informed Trump during a phone call on November 30 that he does not support unilateral Israeli military action against Iran, and does not consider regime change there a realistic goal of war. Trump stressed that he will support Israel if it decides to take measures against Hamas because of Not to drop her weapons, indicating that the decision in this regard is up to Eisenkot. The Israeli Prime Minister had committed his government to Trump's plan for Gaza, which consists of 20 clauses, which calls for the disarmament of Hamas, the withdrawal of Israeli forces, and the reconstruction of the Strip. The peace council formed by Trump said on Monday that diplomatic efforts aimed at disarming Hamas may have a time-bound chance of success, stressing that the withdrawal of Israeli forces and the reconstruction of the Gaza Strip are contingent on disarmament in a verifiable manner. Trump expressed his belief that Israel will return lands to Syria, stressing that Damascus desires the withdrawal of Israeli forces from its lands. The US President said: “We lifted the (US) sanctions, which gave them a chance to breathe, and Syria is doing well now. Yes, they want Israel to withdraw from their lands.” The change in the Israeli leadership may provide an opportunity to revive the stalled negotiations between Damascus and Tel Aviv, as US envoy Thomas Barrack had previously confirmed Washington’s desire to resume talks during the Eisenkot era. Trump also expressed his belief that Saudi Arabia is close to joining the Abraham Accords. Eisenkot described Trump as \"Israel's best friend,\" stressing that the meeting was very good and addressed many issues, and thanked the American president for his country's contribution to Israel's security. Eisenkot took office this month after Netanyahu was removed following the October elections, and he is the first Israeli prime minister that Trump has dealt with since assuming the presidency, other than Netanyahu. An informed source said that among Eisenkot's priorities is to gain Trump's trust and ensure the continuation of annual US military aid to Israel, amounting to $3.8 billion until 2028, after the US President announced in November that he had agreed with Netanyahu to end this funding this year. In an interview with Axios on Tuesday, Trump accused Netanyahu of trying to undermine the new Israeli government by encouraging anti-demonstrations, some of which turned into violence. However, after his meeting with Eisenkot, the American President expressed his belief that these demonstrations would calm down, saying that Netanyahu is a respected man and that things will eventually calm down. The page is not available. The content you want to browse is no longer in service or is currently unavailable."
    }
   }
  },
@@ -716,11 +798,11 @@
    "ts": 1797984573000,
    "cat": "تكنولوجيا",
    "country": "إيران",
-   "score": 57.17704755555555,
+   "score": 56.440850555555556,
    "verifiedBy": [
     "سكاي نيوز عربية"
    ],
-   "verifiedAt": 1797992473871,
+   "verifiedAt": 1797993679850,
    "matches": 1,
    "world": true,
    "realImg": "https://www.skynewsarabia.com/images/v1/2026/12/23/1913013/1200/630/1-1913013.jpg",
@@ -729,7 +811,7 @@
    "imgLicensed": false,
    "singleSource": true,
    "breaking": true,
-   "breakingSince": 1797989169088,
+   "breakingSince": 1797993679850,
    "numbersRemoved": [],
    "ar": {
     "title": "تقرير: إيران استخدمت رقائق أميركية لتشغيل مسيّراتها في الحرب",
@@ -756,11 +838,11 @@
    "ts": 1797984267000,
    "cat": "عربي",
    "country": "",
-   "score": 54.62492638888889,
+   "score": 54.25385055555556,
    "verifiedBy": [
     "فرانس 24 عربي"
    ],
-   "verifiedAt": 1797993072587,
+   "verifiedAt": 1797993679851,
    "matches": 1,
    "world": false,
    "realImg": "https://s.france24.com/media/display/6ee571dc-1c59-11f0-af00-005056bf30b7/w:1280/p:16x9/000_9NR9W8-1.jpg",
@@ -837,11 +919,11 @@
    "ts": 1797983914000,
    "cat": "عربي",
    "country": "إيران",
-   "score": 57.40920416666667,
+   "score": 57.03812833333333,
    "verifiedBy": [
     "BBC عربي"
    ],
-   "verifiedAt": 1797993072586,
+   "verifiedAt": 1797993679850,
    "matches": 1,
    "world": true,
    "realImg": "https://ichef.bbci.co.uk/news/1200/branded_arabic/a04b/live/69065de0-fe5b-11f1-857b-116d6e26972c.jpg",
@@ -877,13 +959,13 @@
    "ts": 1797983880000,
    "cat": "رياضة",
    "country": "الجزائر",
-   "score": 38.38842638888889,
+   "score": 38.01735055555555,
    "verifiedBy": [
     "القدس العربي دولي",
     "الأناضول",
     "الجزيرة نت"
    ],
-   "verifiedAt": 1797993072589,
+   "verifiedAt": 1797993679853,
    "matches": 3,
    "world": true,
    "realImg": "https://cdn.alquds.com/uploads/2b887b493a030eeacf2d04f72bc019bc.jpg",
@@ -960,11 +1042,11 @@
    "ts": 1797983863000,
    "cat": "عربي",
    "country": "إيران",
-   "score": 54.3780375,
+   "score": 54.00696166666667,
    "verifiedBy": [
     "فرانس 24 عربي"
    ],
-   "verifiedAt": 1797993072587,
+   "verifiedAt": 1797993679851,
    "matches": 1,
    "world": true,
    "realImg": "https://s.france24.com/media/display/55d0e760-d528-11f1-a626-1beafce15fea/w:1280/p:16x9/%D9%85%D8%AC%D8%AA%D8%A8%D9%89.jpg",
@@ -1086,14 +1168,14 @@
    "ts": 1797981962000,
    "cat": "سياسة",
    "country": "إيران",
-   "score": 60.21631527777778,
+   "score": 59.845239444444445,
    "verifiedBy": [
     "CNN عربي",
     "سكاي نيوز عربية",
     "الجزيرة نت",
     "الشرق الأوسط"
    ],
-   "verifiedAt": 1797993072586,
+   "verifiedAt": 1797993679850,
    "matches": 4,
    "world": true,
    "realImg": "https://cnn-arabic-images.cnn.io/cloudinary/image/upload/w_1920,h_1008,c_fill,q_auto,g_center/t_cnnarabic_watermark_logo_v5/cnnarabic/2026/12/23/images/353415.jpg",
@@ -1129,11 +1211,11 @@
    "ts": 1797981700000,
    "cat": "سياسة",
    "country": "أمريكا",
-   "score": 60.421325333333336,
+   "score": 59.68512833333333,
    "verifiedBy": [
     "Euronews"
    ],
-   "verifiedAt": 1797992473871,
+   "verifiedAt": 1797993679850,
    "matches": 1,
    "world": true,
    "realImg": "https://images.euronews.com/articles/stories/10/04/56/66/1200x675_cmsv2_7c63316d-c592-54f8-9f65-f03550f2c869-10045666.jpg",
@@ -1142,7 +1224,7 @@
    "imgLicensed": false,
    "singleSource": true,
    "breaking": true,
-   "breakingSince": 1797989169088,
+   "breakingSince": 1797993679850,
    "numbersRemoved": [],
    "en": {
     "title": "US warns hostilities with Iran may “escalate rapidly” as Iranian attacks and Hormuz clashes intensify",
@@ -1169,11 +1251,11 @@
    "ts": 1797981692000,
    "cat": "سياسة",
    "country": "إسرائيل",
-   "score": 62.051315277777775,
+   "score": 61.680239444444446,
    "verifiedBy": [
     "NYT World"
    ],
-   "verifiedAt": 1797993072586,
+   "verifiedAt": 1797993679849,
    "matches": 1,
    "world": true,
    "realImg": "",
@@ -1293,12 +1375,12 @@
    "ts": 1797980634000,
    "cat": "رياضة",
    "country": "",
-   "score": 36.76988088888889,
+   "score": 36.03368388888889,
    "verifiedBy": [
     "القدس العربي دولي",
     "الشرق الأوسط"
    ],
-   "verifiedAt": 1797992473873,
+   "verifiedAt": 1797993679853,
    "matches": 2,
    "world": false,
    "realImg": "https://cdn.alquds.com/uploads/82dc3aec08fec0fdbe9074f4c17a0104.jpg",
@@ -1334,12 +1416,12 @@
    "ts": 1797980473000,
    "cat": "سياسة",
    "country": "روسيا",
-   "score": 54.671492,
+   "score": 53.935294999999996,
    "verifiedBy": [
     "Gulf News",
     "BBC World"
    ],
-   "verifiedAt": 1797992473871,
+   "verifiedAt": 1797993679851,
    "matches": 2,
    "world": true,
    "realImg": "https://media.assettype.com/gulfnews%2F2026-12-19%2Fqy3h3n9r%2Fpreview.jpg?w=1200&amp;ar=40%3A21&amp;auto=format%2Ccompress&amp;ogImage=true&amp;mode=crop&amp;enlarge=true&amp;overlay=false&amp;overlay_position=bottom&amp;overlay_width=100",
@@ -1416,12 +1498,12 @@
    "ts": 1797979873000,
    "cat": "سياسة",
    "country": "إيران",
-   "score": 57.939704166666665,
+   "score": 57.568628333333336,
    "verifiedBy": [
     "القدس العربي دولي",
     "الشرق الأوسط"
    ],
-   "verifiedAt": 1797993072586,
+   "verifiedAt": 1797993679850,
    "matches": 2,
    "world": true,
    "realImg": "https://cdn.alquds.com/uploads/ef1078e089daee08c7bdc1405dea2ad5.jpg",
@@ -1498,11 +1580,11 @@
    "ts": 1797979671000,
    "cat": "عربي",
    "country": "",
-   "score": 70.81625972222221,
+   "score": 70.44518388888889,
    "verifiedBy": [
     "الجزيرة نت"
    ],
-   "verifiedAt": 1797993072585,
+   "verifiedAt": 1797993679849,
    "matches": 1,
    "world": false,
    "realImg": "https://www.aljazeera.net/wp-content/uploads/2026/05/egypt-dollar-5-05-26-1777985748.jpg?resize=1920%2C1440",
@@ -1521,7 +1603,7 @@
    "en": {
     "title": "Prices in Egypt...an attempt at an objective reading",
     "summary": "The article traces price and purchasing power shifts in Egypt over more than half a century, and discusses the cost of economic reform and support policies, considering the imbalance between production and consumption at the core of the crisis.",
-    "body": "On August 18, 2016, I met, with a group of Egyptian newspaper editors, the late Prime Minister, Engineer Sherif Ismail. Before the official meeting, he asked me in a general chat about the prices of fava beans and falafel sandwiches, and I answered him with the answer of an expert who frequents their shops, that the price varies according to the place, region, and reputation of the restaurant, or even the “bean cart” that stands in front of or behind establishments for hours and then disappears. I told him that the fava beans sandwich was no less than a pound, and the falafel sandwich might cost half a pound. Two days later, Al-Shorouk newspaper published an article about that chat entitled “The Prime Minister Asks How Much Does Beans Cost?” He was not happy with it, because he thought it showed him not knowing the prices of the most important meal for the majority of Egyptians. So I apologized to him, and I did not mean that at all. I loved him, respected him, and appreciated his great effort, and his role as Minister of Petroleum, during which his reign witnessed the discovery of the Zohr field. Forty-six years before that, when I was in the first grade of primary school in one of the villages of Assiut Governorate in Upper Egypt, my father, may God have mercy on him, would give me a white aluminum penny when I left school, equal to a hundredth of a pound, and he would buy two falafel or fava beans sandwiches at the prices of the first half of the seventies. Less than three months after meeting the Prime Minister, on November 3, 2016, the government began a comprehensive economic reform process, which included beginning to reduce the subsidies provided to many goods and services, especially energy and food supplies. As a result, the prices of most commodities rose. A fava bean or falafel sandwich costs no less than five pounds in popular areas, and its price may double in upscale areas. Thus, the price rose from half a penny in the early seventies to five pounds now, or about a thousand times. This is an approximate example of the most important aspect in the lives of many Egyptians, of what has changed in the prices of many goods and services in about 56 years, since 1970, in which former President Gamal Abdel Nasser passed away. It is common in discussions, especially in the countryside and popular areas, for someone to tell you that the shark, or the smaller dime - both of which went out of service years ago - used to buy 10 eggs. I remember one of the famous chants at the end of the era of President Anwar Sadat: “Mr. Marei, Mr. Bey... a kilo of meat is worth a pound.” Sayed Merhi was then Speaker of the People's Assembly and a relative of Sadat. In my opinion, the analogy with what the shark was buying is completely unscientific and incorrect, because the speaker does not complete the statement, which is that the average salary of a regular employee in the early 1970s was only 18 pounds, while the minimum wage in the government has now reached 8 thousand pounds, and the government has pledged to raise it to 15 thousand by the year 2030. The correct and objective calculation is what the citizen’s income can buy, whether it is 18 pounds, 8 thousand, or 80 thousand. Perhaps the condition of the person who received 18 pounds was much better than the condition of the person who now earns 8,000. This leads us directly to inflation. What matters is not how much you earn, but rather whether your income meets the basic needs of water, food, housing, education, and health, or not? I think that a large number of Egyptians are excused, because previous governments accustomed them to subsidizing most goods to varying degrees, based on an unwritten rule, which is “buying political loyalty with economic support.”\nMy direct and frank opinion is that this issue should not be dealt with in a black-and-white logic, or “either my family or Zamalek,” but rather with a calm and objective reading that diagnoses the issue correctly first, and then searches for solutions, not to prove that one party is right and the other is wrong. I fully understand and excuse the citizen who is not accustomed to terms such as growth, inflation, deficit, and macro indicators. He only understands that his income does not enable him to buy his basic needs when he goes to the markets. I also understand the government's logic when it says that there is no escape from economic reform, and that it has a price that will be borne by everyone, especially the consumer, because all previous patchwork policies have only exacerbated the problem. Where is the correct way out of this cycle that has become inflamed by the majority of Egyptians? About 36.6% of them live below the poverty line, according to World Bank estimates for the years 2021-2022, while the Central Agency for Public Mobilization and Statistics estimated the percentage at 29.7% in 2019-2020, and therefore it can be said that approximately a third of Egyptians live below the poverty line. Some opponents of the government believe that the percentage increased due to inflation and the decline in the value of the pound, which resulted in the high cost of food, housing, and services, and the decline in real incomes for the majority of the middle class. There are no recent official Egyptian figures to confirm this, but the World Bank estimates that the percentage of people living on less than $4.2 per day, in purchasing power parity terms, rose from 7.1% in 2021-2022 to 12.6% in 2023-2024. I think that a large number of Egyptians are excused, because previous governments accustomed them to subsidizing most goods to varying degrees."
+    "body": "On August 18, 2016, I met, with a group of Egyptian newspaper editors, the late Prime Minister, Engineer Sherif Ismail. Before the official meeting, he asked me in a general chat about the prices of fava beans and falafel sandwiches, and I answered him with the answer of an expert who frequents their shops, that the price varies according to the place, region, and reputation of the restaurant, or even the “bean cart” that stands in front of or behind establishments for hours and then disappears. I told him that the fava beans sandwich was no less than a pound, and the falafel sandwich might cost half a pound. Two days later, Al-Shorouk newspaper published an article about that chat entitled “The Prime Minister Asks How Much Does Beans Cost?” He was not happy with it, because he thought it showed him not knowing the prices of the most important meal for the majority of Egyptians. So I apologized to him, and I did not mean that at all. I loved him, respected him, and appreciated his great effort, and his role as Minister of Petroleum, during which his reign witnessed the discovery of the Zohr field. Forty-six years before that, when I was in the first grade of primary school in one of the villages of Assiut Governorate in Upper Egypt, my father, may God have mercy on him, would give me a white aluminum penny when I left school, equal to a hundredth of a pound, and he would buy two falafel or fava beans sandwiches at the prices of the first half of the seventies. Less than three months after meeting the Prime Minister, on November 3, 2016, the government began a comprehensive economic reform process, which included beginning to reduce the subsidies provided to many goods and services, especially energy and food supplies. As a result, the prices of most commodities rose. A fava bean or falafel sandwich costs no less than five pounds in popular areas, and its price may double in upscale areas. Thus, the price rose from half a penny in the early seventies to five pounds now, or about a thousand times. This is an approximate example of the most important aspect in the lives of many Egyptians, of what has changed in the prices of many goods and services in about 56 years, since 1970, in which former President Gamal Abdel Nasser passed away. It is common in discussions, especially in the countryside and popular areas, for someone to tell you that the shark, or the smaller dime - both of which went out of service years ago - used to buy 10 eggs. I remember one of the famous chants at the end of the era of President Anwar Sadat: “Mr. Marei, Mr. Bey... a kilo of meat is worth a pound.” Sayed Merhi was then Speaker of the People's Assembly and a relative of Sadat. In my opinion, the analogy with what the shark was buying is completely unscientific and incorrect, because the speaker does not complete the statement, which is that the average salary of a regular employee in the early 1970s was only 18 pounds, while the minimum wage in the government has now reached 8 thousand pounds, and the government has pledged to raise it to 15 thousand by the year 2030. The correct and objective calculation is what the citizen’s income can buy, whether it is 18 pounds, 8 thousand, or 80 thousand. Perhaps the condition of the person who received 18 pounds was much better than the condition of the person who now earns 8,000. This leads us directly to inflation. What matters is not how much you earn, but rather whether your income meets the basic needs of water, food, housing, education, and health, or not? I think that a large number of Egyptians are excused, because previous governments accustomed them to subsidizing most goods to varying degrees, based on an unwritten rule, which is “buying political loyalty with economic support.”\nMy direct and frank opinion is that this issue should not be dealt with in a black-and-white logic, or “either my family or Zamalek,” but rather with a calm and objective reading that diagnoses the issue correctly first, and then searches for solutions, not to prove that one party is right and the other is wrong. I fully understand and excuse the citizen who is not accustomed to terms such as growth, inflation, deficit, and macro indicators. He only understands that his income does not enable him to buy his basic needs when he goes to the markets. I also understand the government's logic when it says that there is no escape from economic reform, and that it has a price that will be borne by everyone, especially the consumer, because all previous patchwork policies have only exacerbated the problem. So where is the correct way out of this cycle that has become inflamed by the majority of Egyptians? About 36.6% of them live below the poverty line, according to World Bank estimates for the years 2021-2022, while the Central Agency for Public Mobilization and Statistics estimated the percentage at 29.7% in 2019-2020, and therefore it can be said that approximately a third of Egyptians live below the poverty line. Some opponents of the government believe that the percentage increased due to inflation and the decline in the value of the pound, which resulted in the high cost of food, housing, and services, and the decline in real incomes for the majority of the middle class. There are no recent official Egyptian figures to confirm this, but the World Bank estimates that the percentage of people living on less than $4.2 per day, in purchasing power parity terms, rose from 7.1% in 2021-2022 to 12.6% in 2023-2024. I think that a large number of Egyptians are excused, because previous governments accustomed them to subsidizing most goods to varying degrees."
    }
   }
  },
@@ -1538,12 +1620,12 @@
    "ts": 1797979476000,
    "cat": "سياسة",
    "country": "إسرائيل",
-   "score": 58.062214222222224,
+   "score": 57.32601722222222,
    "verifiedBy": [
     "الشرق الأوسط",
     "الجزيرة نت"
    ],
-   "verifiedAt": 1797992473871,
+   "verifiedAt": 1797993679850,
    "matches": 2,
    "world": true,
    "realImg": "https://static.srpcdigital.com/styles/1200x600/public/2026-12/1921906.jpeg.webp?VersionId=4IVLlB2eHU_PNO6myY.YY65xOiA8bPyq",
@@ -1910,7 +1992,7 @@
    "ts": 1797977754000,
    "cat": "سياسة",
    "country": "إيران",
-   "score": 76.64475972222222,
+   "score": 76.27368388888888,
    "verifiedBy": [
     "Egyptian Gazette",
     "Al Jazeera English",
@@ -1918,7 +2000,7 @@
     "BBC World",
     "Daily News Egypt"
    ],
-   "verifiedAt": 1797993072585,
+   "verifiedAt": 1797993679848,
    "matches": 8,
    "world": true,
    "realImg": "https://egyptian-gazette.com/wp-content/uploads/2026/12/PHOTO-2026-12-23-00-18-50.webp",
@@ -1937,7 +2019,7 @@
    "ar": {
     "title": "ترامب: لا توجد خطة فورية مع آيزنكوت لضربات جديدة على إيران",
     "summary": "قال الرئيس الأمريكي دونالد ترامب يوم الثلاثاء إنه والزعيم الإسرائيلي الجديد غادي آيزنكوت ليس لديهما “خطة فورية” للقيام بعمل عسكري جديد ضد إيران. وأدلى ترامب بهذه التصريحات بعد اجتماعه لأكثر من ساعة من المحادثات مع آيزنكوت، الذي حل محل رئيس الوزراء الإسرائيلي بنيامين نتنياهو منذ فترة طويلة. وأكد الرئيس أن إيران في طريقها إلى",
-    "body": "قال الرئيس الأمريكي دونالد ترامب يوم الثلاثاء إنه والزعيم الإسرائيلي الجديد غادي آيزنكوت ليس لديهما “خطة فورية” للقيام بعمل عسكري جديد ضد إيران. وأدلى ترامب بهذه التصريحات بعد اجتماعه لأكثر من ساعة من المحادثات مع آيزنكوت، الذي حل محل رئيس الوزراء الإسرائيلي بنيامين نتنياهو منذ فترة طويلة. وأكد الرئيس أن إيران في أعقابها عسكريًا واقتصاديًا، وأنه ليست هناك حاجة إلى إجراء جديد في الوقت الحالي. وجاءت تصريحاته بعد أن حث نتنياهو في وقت سابق من يوم الثلاثاء ترامب وآيزنكوت على تنفيذ ضربات جديدة ضد إيران. وقال ترامب إنه يعتقد أن إسرائيل وسوريا ستتوصلان إلى تفاهم، مما يشير إلى أن إسرائيل قد تعيد الأراضي التي تحتلها حاليا في سوريا. وقال ترامب للصحفيين: \"إسرائيل ستنسجم بشكل جيد مع سوريا. أنا متأكد من ذلك، وأعتقد أنهم سوف يستعيدون الأراضي التي تقع عليها سوريا، وأعتقد أن إسرائيل ستعيدها\". إن التغيير في القيادة الإسرائيلية يمكن أن يوفر لترامب فرصة لإحياء المفاوضات المتوقفة بين إسرائيل وسوريا. وتحتل القوات الإسرائيلية أراض في الجزء الذي تسيطر عليه سوريا من مرتفعات الجولان، خارج المناطق التي تسيطر عليها إسرائيل منذ عام 1967. ولم تحقق المفاوضات السابقة تقدما يذكر. وتزايدت التوترات الأسبوع الماضي عندما قتلت نيران المدفعية الإسرائيلية أربعة من قوات حفظ السلام النيبالية التابعة للأمم المتحدة في سوريا. وقالت إسرائيل إنها لم تكن تنوي مهاجمة المنشأة التابعة للأمم المتحدة. ويجب على آيزنكوت أن يقرر ما إذا كانت إسرائيل قادرة على تحقيق أهدافها الأمنية من خلال المفاوضات بدلاً من مواصلة الاستراتيجية العسكرية المتبعة في عهد نتنياهو. كما بدا أن الزعيمين متفقان بشكل وثيق فيما يتعلق بغزة والحاجة إلى نزع سلاح حماس. وردا على سؤال عما إذا كان يتفق مع تصريحات آيزنكوت السابقة بأن إسرائيل ستتخذ إجراء عسكريا ضد حماس إذا رفضت الجماعة نزع سلاحها، أعرب ترامب عن أمله في إمكانية تحقيق نزع السلاح. وقد تبنى آيزنكوت علناً خطة ترامب لغزة، بما في ذلك الجهود التي بذلها مجلس السلام التابع للرئيس لنزع سلاح حماس وإعادة بناء المنطقة. وذكرت صحيفة التايمز أن آيزنكوت ووزير الدفاع الإسرائيلي أفيغدور ليبرمان تعهدا بالعمل مع المجلس، مما قد يخفف بعض التوترات التي ميزت العلاقات بين حكومتي ترامب ونتنياهو بشأن غزة. وقال ترامب للصحفيين إنه يعتقد أن المملكة العربية السعودية قريبة من الانضمام إلى اتفاقيات إبراهيم، وهي مجموعة من الاتفاقيات التي توسطت فيها الولايات المتحدة لتطبيع العلاقات مع إسرائيل. ولم توقع السعودية على الاتفاقيات لأنها تريد طريقا لا رجعة فيه نحو إقامة دولة فلسطينية قبل الاعتراف بإسرائيل. وبدأ ترامب محادثاته المباشرة الأولى مع آيزنكوت يوم الثلاثاء، ليفتح فصلا جديدا في العلاقات بين الحليفين يمكن أن يوفر لواشنطن مجالا أكبر للتعاون في دبلوماسية غزة وإيران والشرق الأوسط. وآيزنكوت، الذي تولى منصبه هذا الشهر بعد الإطاحة ببنيامين نتنياهو عقب انتخابات أكتوبر، هو أول رئيس وزراء إسرائيلي يعمل ترامب معه غير نتنياهو. واستقبل ترامب آيزنكوت عند مدخل منزله في مارالاغو في فلوريدا، وقال للصحفيين إن الزعيم الإسرائيلي الجديد “يبدو كرجل لطيف بالنسبة لي”. وأضاف ترامب عن القائد العسكري الإسرائيلي السابق: “سمعت أنه صارم للغاية أيضًا”. بالنسبة لترامب، فإن التغيير في القيادة الإسرائيلية يوفر فرصة للعمل مع رئيس وزراء قد يكون أكثر استعدادًا من نتنياهو لتعزيز أولوياته، بما في ذلك خطة ترامب للسلام في غزة. وعلى الرغم من أن نتنياهو كان حليفا وثيقا، إلا أن الرجلين اصطدما في بعض الأحيان بشأن غزة وقضايا أخرى. وحضر اجتماع يوم الثلاثاء العديد من كبار المسؤولين في الإدارة، بما في ذلك نائب الرئيس جيه دي فانس، ووزير الخارجية ماركو روبيو، ووزير الخزانة سكوت بيسينت، ووزير الحرب بيت هيجسيث، ومدير وكالة المخابرات المركزية جون راتكليف، ورئيس أركان البيت الأبيض ستيفن ميلر، والمبعوث الخاص ستيف ويتكوف. تعد صحيفة إيجيبشيان جازيت أقدم صحيفة يومية تصدر باللغة الإنجليزية في الشرق الأوسط. تم نشره لأول مرة في 26 يناير 1880 وهو جزء من دار التحرير للطباعة والنشر. حقوق الطبع والنشر © للجريدة المصرية - تحت إدارة إدارة التحول الرقمي."
+    "body": "قال الرئيس الأمريكي دونالد ترامب يوم الثلاثاء إنه والزعيم الإسرائيلي الجديد غادي آيزنكوت ليس لديهما “خطة فورية” للقيام بعمل عسكري جديد ضد إيران. وأدلى ترامب بهذه التصريحات بعد اجتماعه لأكثر من ساعة من المحادثات مع آيزنكوت، الذي حل محل رئيس الوزراء الإسرائيلي بنيامين نتنياهو منذ فترة طويلة. وأكد الرئيس أن إيران في أعقابها عسكريًا واقتصاديًا، وأنه ليست هناك حاجة إلى إجراء جديد في الوقت الحالي. وجاءت تصريحاته بعد أن حث نتنياهو في وقت سابق من يوم الثلاثاء ترامب وآيزنكوت على تنفيذ ضربات جديدة ضد إيران. وقال ترامب إنه يعتقد أن إسرائيل وسوريا ستتوصلان إلى تفاهم، مما يشير إلى أن إسرائيل قد تعيد الأراضي التي تحتلها حاليا في سوريا. وقال ترامب للصحفيين: \"إسرائيل ستنسجم بشكل جيد مع سوريا. أنا متأكد من ذلك، وأعتقد أنهم سوف يستعيدون الأراضي التي تقع عليها سوريا، وأعتقد أن إسرائيل ستعيدها\". إن التغيير في القيادة الإسرائيلية يمكن أن يوفر لترامب فرصة لإحياء المفاوضات المتوقفة بين إسرائيل وسوريا. وتحتل القوات الإسرائيلية أراض في الجزء الذي تسيطر عليه سوريا من مرتفعات الجولان، خارج المناطق التي تسيطر عليها إسرائيل منذ عام 1967. ولم تحقق المفاوضات السابقة تقدما يذكر. وتزايدت التوترات الأسبوع الماضي عندما قتلت نيران المدفعية الإسرائيلية أربعة من قوات حفظ السلام النيبالية التابعة للأمم المتحدة في سوريا. وقالت إسرائيل إنها لم تكن تنوي مهاجمة المنشأة التابعة للأمم المتحدة. ويجب على آيزنكوت أن يقرر ما إذا كانت إسرائيل قادرة على تحقيق أهدافها الأمنية من خلال المفاوضات بدلاً من مواصلة الاستراتيجية العسكرية المتبعة في عهد نتنياهو. كما بدا أن الزعيمين متفقان بشكل وثيق فيما يتعلق بغزة والحاجة إلى نزع سلاح حماس. وردا على سؤال عما إذا كان يتفق مع تصريحات آيزنكوت السابقة بأن إسرائيل ستتخذ إجراء عسكريا ضد حماس إذا رفضت الجماعة نزع سلاحها، أعرب ترامب عن أمله في إمكانية تحقيق نزع السلاح. وقد تبنى آيزنكوت علناً خطة ترامب لغزة، بما في ذلك الجهود التي بذلها مجلس السلام التابع للرئيس لنزع سلاح حماس وإعادة بناء المنطقة. وذكرت صحيفة التايمز أن آيزنكوت ووزير الدفاع الإسرائيلي أفيغدور ليبرمان تعهدا بالعمل مع المجلس، مما قد يخفف بعض التوترات التي ميزت العلاقات بين حكومتي ترامب ونتنياهو بشأن غزة. وقال ترامب للصحفيين إنه يعتقد أن المملكة العربية السعودية قريبة من الانضمام إلى اتفاقيات إبراهيم، وهي مجموعة من الاتفاقيات التي توسطت فيها الولايات المتحدة لتطبيع العلاقات مع إسرائيل. ولم توقع السعودية على الاتفاقيات لأنها تريد طريقا لا رجعة فيه نحو إقامة دولة فلسطينية قبل الاعتراف بإسرائيل. وبدأ ترامب محادثاته المباشرة الأولى مع آيزنكوت يوم الثلاثاء، ليفتح فصلا جديدا في العلاقات بين الحليفين يمكن أن يوفر لواشنطن مجالا أكبر للتعاون في دبلوماسية غزة وإيران والشرق الأوسط. وآيزنكوت، الذي تولى منصبه هذا الشهر بعد الإطاحة ببنيامين نتنياهو عقب انتخابات أكتوبر، هو أول رئيس وزراء إسرائيلي يعمل ترامب معه غير نتنياهو. واستقبل ترامب آيزنكوت عند مدخل منزله في مارالاغو في فلوريدا، وقال للصحفيين إن الزعيم الإسرائيلي الجديد “يبدو كرجل لطيف بالنسبة لي”. وأضاف ترامب عن القائد العسكري الإسرائيلي السابق: “سمعت أنه صارم للغاية أيضًا”. بالنسبة لترامب، فإن التغيير في القيادة الإسرائيلية يوفر فرصة للعمل مع رئيس وزراء قد يكون أكثر استعدادًا من نتنياهو لتعزيز أولوياته، بما في ذلك خطة ترامب للسلام في غزة. وعلى الرغم من أن نتنياهو كان حليفا وثيقا، إلا أن الرجلين اختلفا في بعض الأحيان حول غزة وقضايا أخرى. وحضر اجتماع يوم الثلاثاء العديد من كبار المسؤولين في الإدارة، بما في ذلك نائب الرئيس جيه دي فانس، ووزير الخارجية ماركو روبيو، ووزير الخزانة سكوت بيسينت، ووزير الحرب بيت هيجسيث، ومدير وكالة المخابرات المركزية جون راتكليف، ورئيس أركان البيت الأبيض ستيفن ميلر، والمبعوث الخاص ستيف ويتكوف. تعد صحيفة إيجيبشيان جازيت أقدم صحيفة يومية تصدر باللغة الإنجليزية في الشرق الأوسط. تم نشره لأول مرة في 26 يناير 1880 وهو جزء من دار التحرير للطباعة والنشر. حقوق الطبع والنشر © للجريدة المصرية - تحت إدارة إدارة التحول الرقمي."
    }
   }
  },
@@ -2116,11 +2198,11 @@
    "ts": 1797977235000,
    "cat": "سياسة",
    "country": "",
-   "score": 56.32759305555555,
+   "score": 55.95651722222222,
    "verifiedBy": [
     "الشرق الأوسط"
    ],
-   "verifiedAt": 1797993072587,
+   "verifiedAt": 1797993679850,
    "matches": 1,
    "world": false,
    "realImg": "https://static.srpcdigital.com/styles/1200x600/public/2026-12/1921900.jpeg.webp?VersionId=89t4dV_.D.HM9hT7tMlwB6KvW9L4whdk",
@@ -2564,12 +2646,12 @@
    "ts": 1797975684000,
    "cat": "سياسة",
    "country": "لبنان",
-   "score": 75.37975972222222,
+   "score": 75.0086838888889,
    "verifiedBy": [
     "Egyptian Gazette",
     "Al Jazeera English"
    ],
-   "verifiedAt": 1797993072585,
+   "verifiedAt": 1797993679848,
    "matches": 2,
    "world": true,
    "realImg": "https://egyptian-gazette.com/wp-content/uploads/2026/12/PHOTO-2026-12-22-23-40-24.webp",
@@ -2686,13 +2768,13 @@
    "ts": 1797975006000,
    "cat": "سياسة",
    "country": "أمريكا",
-   "score": 74.96542638888889,
+   "score": 74.59435055555555,
    "verifiedBy": [
     "Egyptian Gazette",
     "BBC World",
     "Euronews"
    ],
-   "verifiedAt": 1797993072585,
+   "verifiedAt": 1797993679848,
    "matches": 3,
    "world": true,
    "realImg": "https://egyptian-gazette.com/wp-content/uploads/2026/12/images-31.webp",
@@ -2728,12 +2810,12 @@
    "ts": 1797974933000,
    "cat": "سياسة",
    "country": "روسيا",
-   "score": 54.92081527777778,
+   "score": 54.54973944444444,
    "verifiedBy": [
     "فرانس 24 عربي",
     "الشرق الأوسط"
    ],
-   "verifiedAt": 1797993072587,
+   "verifiedAt": 1797993679850,
    "matches": 3,
    "world": true,
    "realImg": "https://s.france24.com/media/display/f597fc00-fe51-11f1-b17e-c96e65c7c051/w:1280/p:16x9/AP26350583113004.jpg",
@@ -2810,12 +2892,12 @@
    "ts": 1797974626000,
    "cat": "سياسة",
    "country": "",
-   "score": 74.73320416666667,
+   "score": 74.36212833333333,
    "verifiedBy": [
     "Egyptian Gazette",
     "Al Jazeera English"
    ],
-   "verifiedAt": 1797993072585,
+   "verifiedAt": 1797993679849,
    "matches": 2,
    "world": false,
    "realImg": "https://egyptian-gazette.com/wp-content/uploads/2026/12/PHOTO-2026-12-22-23-20-11.webp",
@@ -2894,11 +2976,11 @@
    "ts": 1797974506000,
    "cat": "اقتصاد",
    "country": "",
-   "score": 58.65987083333333,
+   "score": 58.288795,
    "verifiedBy": [
     "Al Jazeera English"
    ],
-   "verifiedAt": 1797993072586,
+   "verifiedAt": 1797993679850,
    "matches": 1,
    "world": false,
    "realImg": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1797974464.jpg?resize=1920%2C1080&amp;quality=80",
@@ -2977,11 +3059,11 @@
    "ts": 1797974342000,
    "cat": "عالمي",
    "country": "",
-   "score": 70.55964861111111,
+   "score": 70.18857277777778,
    "verifiedBy": [
     "Al Jazeera English"
    ],
-   "verifiedAt": 1797993072585,
+   "verifiedAt": 1797993679849,
    "matches": 1,
    "world": false,
    "realImg": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1797973887.jpg?resize=1920%2C1080&amp;quality=80",
@@ -3104,13 +3186,13 @@
    "ts": 1797973439000,
    "cat": "سياسة",
    "country": "الكويت",
-   "score": 54.37293644444444,
+   "score": 53.636739444444444,
    "verifiedBy": [
     "الشرق الأوسط",
     "الأناضول",
     "الجزيرة نت"
    ],
-   "verifiedAt": 1797992473871,
+   "verifiedAt": 1797993679851,
    "matches": 6,
    "world": true,
    "realImg": "https://static.srpcdigital.com/styles/1200x600/public/2026-12/1921877.jpeg.webp?VersionId=PsKiQC4sz4lI6Xapy3K0uy5WGKY9ugVR",
@@ -3146,11 +3228,11 @@
    "ts": 1797973428000,
    "cat": "سياسة",
    "country": "لبنان",
-   "score": 54.10011588888889,
+   "score": 52.63001722222222,
    "verifiedBy": [
     "الأناضول"
    ],
-   "verifiedAt": 1797991271578,
+   "verifiedAt": 1797993679851,
    "matches": 1,
    "world": true,
    "realImg": "https://web-cdnprod.aa.com.tr/uploads/Contents/2026/12/23/thumbs_b_c_8ca312883c7925efdec3d1e256041a3f.jpg",
@@ -3159,7 +3241,7 @@
    "imgLicensed": false,
    "singleSource": true,
    "breaking": true,
-   "breakingSince": 1797990668815,
+   "breakingSince": 1797993679851,
    "numbersRemoved": [],
    "ar": {
     "title": "لبنان.. مواجهات بين أنصار \"حزب الله\" والقوى الأمنية في بيروت",
@@ -3509,12 +3591,12 @@
    "ts": 1797972460000,
    "cat": "اقتصاد",
    "country": "",
-   "score": 54.4095375,
+   "score": 54.03846166666666,
    "verifiedBy": [
     "الجزيرة نت",
     "الشرق الأوسط"
    ],
-   "verifiedAt": 1797993072587,
+   "verifiedAt": 1797993679851,
    "matches": 2,
    "world": false,
    "realImg": "https://www.aljazeera.net/wp-content/uploads/2026/10/doc-d3qn9wf-1793382286.jpg?resize=1920%2C1440",
@@ -3527,7 +3609,7 @@
    "numbersRemoved": [],
    "ar": {
     "title": "قيود تصدير الرقائق تهبط بأسهم التكنولوجيا الأمريكية عند الإغلاق",
-    "summary": "تراجعت مؤشرات وول ستريت بعد إقرار مجلس النواب الأمريكي تشريعا لتشديد قيود تصدير الرقائق وخفض التصنيف الائتماني لإنفيديا، لتنتهي موجة صعود استمرت 4 جلسات.",
+    "summary": "تراجعت مؤشرات وول ستريت بعد إقرار مجلس النواب الأميركي تشريعا لتشديد قيود تصدير الرقائق وخفض التصنيف الائتماني لإنفيديا، لتنتهي موجة صعود استمرت 4 جلسات.",
     "body": "أغلقت مؤشرات الأسهم الأمريكية الرئيسية على تراجع اليوم الثلاثاء، مع تجدد المخاوف بشأن قطاع الذكاء الاصطناعي، بعدما أقر مجلس النواب الأمريكي مشروع قانون لتشديد الرقابة على صادرات الرقائق الإلكترونية المتطورة، ما أنهى موجة صعود استمرت 4 جلسات.\nوزاد خفض وكالة ستاندرد آند بورز للتصنيفات الائتمانية تصنيف شركة إنفيديا من الضغوط على أسهم التكنولوجيا، وسط مخاوف بشأن تكاليف تمويل قطاع الذكاء الاصطناعي.\nتراجع سهم شركة إنفيديا، عملاق صناعة رقائق الذكاء الاصطناعي، بعدما خفضت وكالة ستاندرد آند بورز تصنيفها الائتماني إلى \"إيه إيه سالب \" (AA-)، لكنه قلص بعض خسائره المبكرة.\nونقلت رويترز عن المحلل لدى شركة \"يوركفيل آيفز آند كو\" دان آيفز توقعه أن يكون تأثير خفض التصنيف محدودا، وأن تنظر الأسواق إلى الخطوة باعتبارها رد فعل متسرعا رغم التوتر السائد.\nومن المستبعد أن يؤدي خفض التصنيف، الذي يأتي في أعقاب الفضيحة التي طالت الرئيس التنفيذي لإنفيديا جنسن هوانغ ، إلى تعطيل ترتيبات تمويل الشركة على الفور، لكن أي تخفيضات إضافية قد تزيد تكاليف اقتراضها وتمتد تداعياتها إلى الشركات التي تعتمد على دعمها المالي.\nومن شأن مشروع القانون، حال توقيع الرئيس الأمريكي دونالد ترمب عليه، منح الكونغرس سلطة الرقابة على صادرات الرقائق المتطورة، وفرض متطلبات جديدة على الشركات لتتبع رقائقها بهدف مكافحة عمليات التهريب.\nكما يتضمن التشريع إلزام حلفاء الولايات المتحدة بفرض مزيد من القيود على مبيعات معدات تصنيع أشباه الموصلات إلى الصين، في خطوة تزيد الضغوط على القطاع في ظل احتدام المنافسة التكنولوجية بين واشنطن وبكين."
    },
    "en": {
@@ -4135,13 +4217,13 @@
    "ts": 1797969843000,
    "cat": "سياسة",
    "country": "روسيا",
-   "score": 55.81025972222222,
+   "score": 55.43918388888889,
    "verifiedBy": [
     "BBC World",
     "Al Jazeera English",
     "NYT World"
    ],
-   "verifiedAt": 1797993072587,
+   "verifiedAt": 1797993679850,
    "matches": 4,
    "world": true,
    "realImg": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/c52d/live/4c430a20-fe40-11f1-b462-6bbda1ac84cb.jpg",
@@ -7314,12 +7396,12 @@
    "ts": 1797959321000,
    "cat": "عربي",
    "country": "ليبيا",
-   "score": 58.38014861111111,
+   "score": 58.009072777777774,
    "verifiedBy": [
     "CNN عربي",
     "الشرق الأوسط"
    ],
-   "verifiedAt": 1797993072586,
+   "verifiedAt": 1797993679850,
    "matches": 2,
    "world": true,
    "realImg": "https://media.cnn.com/api/v1/images/stellar/prod/353408.jpg?c=16x9&q=w_800,c_fill",
@@ -8993,87 +9075,6 @@
     "title": "They are believed to be Rohingya and Bangladeshis. Hundreds rescued from camps in the jungles of Thailand, suspected of being victims of human trafficking.",
     "summary": "Two suspected victims of human trafficking have been rescued from camps in Thailand's jungles, where authorities believe they are Rohingya Muslims from Myanmar and Bangladeshi nationals lured with promises of work in Malaysia. CNN correspondent Hanako Montgomery reviews the details in this report",
     "body": "Video Ad Feedback They are believed to be Rohingya and Bangladeshis.. Hundreds rescued from camps in the jungles of Thailand who are suspected to be victims of human trafficking Published December 22, 2026 Copy link Share Post to CNN correspondent Hanako Montgomery reviews the details in this report."
-   }
-  }
- },
- {
-  "id": "840fd0a5c5",
-  "title": "تساؤلات في مصر عن عدم تنظيم جنازة شعبية لمنير",
-  "label": "سياسة",
-  "cat": "سياسة",
-  "ts": 1797953998000,
-  "s": {
-   "link": "https://aawsat.com/node/5355691",
-   "src": "الشرق الأوسط",
-   "lang": "ar",
-   "ts": 1797953998000,
-   "cat": "سياسة",
-   "country": "",
-   "score": 60.127204166666665,
-   "verifiedBy": [
-    "الشرق الأوسط",
-    "سكاي نيوز عربية"
-   ],
-   "verifiedAt": 1797993072586,
-   "matches": 2,
-   "world": false,
-   "realImg": "https://static.srpcdigital.com/styles/1200x600/public/2026-12/1921311.jpeg.webp?VersionId=BoNDCr9ydKxu.aM_CK.wVfLBiY8pGxEA",
-   "realVideo": "",
-   "hasRealMedia": true,
-   "imgLicensed": false,
-   "singleSource": false,
-   "breaking": false,
-   "breakingSince": 0,
-   "numbersRemoved": [],
-   "ar": {
-    "title": "تساؤلات في مصر عن عدم تنظيم جنازة شعبية لمنير",
-    "summary": "نفت الداخلية المصرية، الثلاثاء، الأنباء المتداولة على مواقع التواصل الاجتماعي بشأن منع تنظيم جنازة شعبية للفنان الراحل محمد منير، الذي توفي عن عمر ناهز 72 عاما.",
-    "body": "لم تكد مراسم دفن الفنان المصري محمد منير تنتهي حتى تصاعدت التساؤلات بشأن عدم تنظيم جنازة شعبية له تليق بمسيرته الطويلة ومكانته بين المصريين، عقب مشهد وداعه الهادئ.\nوشُيّع جثمان منير، الذي رحل صباح الاثنين عن عمر ناهز 72 عاماً، من مسجد الشرطة بمدينة الشيخ زايد، غرب القاهرة، إلى مقابر الواحات بمدينة السادس من أكتوبر، بحضور عدد كبير من الفنانين والإعلاميين ومحبيه، فيما اتخذت مشاركة جانب من الجمهور شكل موكب من السيارات التي حملت صور الراحل، من دون أن تشهد الجنازة مسيرة جماهيرية سيراً على الأقدام، على غرار ما عرفته مصر في وداع عدد من كبار فنانيها.\nوعاتبت الفنانة رانيا فريد شوقي المسؤولين ونقابة المهن الموسيقية على طريقة تنظيم جنازة محمد منير، معتبرة أن مكانته الفنية والشعبية كانت تستدعي إقامة جنازة رسمية وشعبية، على غرار جنازة عبد الحليم حافظ. وأشارت إلى أن منير نجح في بناء علاقة وجدانية مع أجيال متعاقبة، وجسّد انتماءه لمصر عبر مسيرته الغنائية.\nوانتقد رئيس قطاع الإعلام المرئي والمسموع الخاص بوزارة الدولة للإعلام، الكاتب الصحافي محمد صلاح، إخفاق الجهات المنظمة في تقدير حجم الحدث، وحرمان الجمهور من المشاركة في التشييع، فضلاً عن الفوضى خلال الصلاة والدفن. فيما اعتبر رئيس تحرير موقع «تليجراف مصر»، الكاتب الصحافي سامي عبد الراضي، أن منير «تعرض للظلم منذ فترة مرضه وحتى إعلان وفاته وتشييع جثمانه»، مشدداً على أنه كان يستحق وداعاً يتناسب مع تاريخه الفني ومكانته لدى المصريين.\nوتقديراً لمسيرة منير الفنية المتميزة وإسهاماته في إثراء الغناء المصري والعربي والتعريف بالتراث النوبي، أصدر الرئيس المصري عبد الفتاح السيسي، الثلاثاء، توجيهاً إلى محافظ أسوان بإطلاق اسم الفنان الراحل على أحد الشوارع المهمة بمدينة أسوان (جنوب مصر)، مسقط رأسه.\nواستعاد محبو منير عناوين أغنياته وكلماتها للتعبير عن مرارة افتقادهم فرصة الوداع، مستحضرين أعمالاً من بينها «شبابيك» و«لما النسيم» و«في شتا»، وما ارتبط بها من ذكريات شخصية وجماعية، فيما انصبت انتقاداتهم على المفارقة بين حضور الجمهور في الخطاب الغنائي لمنير طوال مسيرته ومحدودية مشاركته في المشهد الأخير من حياته.\nواستدعى الجدل صوراً من الذاكرة المصرية لجنازتي أم كلثوم وعبد الحليم حافظ، اللتين تجاوزتا في سبعينات القرن الماضي نطاق مراسم الدفن، وتحولتا إلى حدثين جماهيريين احتفظت بهما الذاكرة العامة باعتبارهما جزءاً من تاريخ الفنانين الراحلين.\nونفت وزارة الداخلية المصرية، في بيان أمس، «جملة وتفصيلاً صحة ما تم تداوله بعدد من الصفحات بمواقع التواصل الاجتماعي، والذي تضمن الزعم بمنع تنظيم جنازة شعبية للفنان القدير الراحل»، مشددة على أن «جميع الإجراءات تمت في الإطار الطبيعي ومن دون تدخل».\nوقال فتحي منيب، نجل الفنان أحمد منيب وأحد المقربين من محمد منير، لـ«الشرق الأوسط»، إن ترتيبات الجنازة جاءت استجابة لرغبة الأسرة في إتمام مراسم الدفن، موضحاً أنه مع بدء الإجراءات عقب الوفاة، كان أقرب موعد لإقامة صلاة الجنازة هو عصر اليوم نفسه، فجرى ترتيب انتقال الجثمان من المستشفى إلى المسجد، ومنه إلى المقابر مباشرة.\nوبحسب أحد أصدقاء منير المقربين، في تصريح لـ«الشرق الأوسط»، فإن الإجراءات الأمنية التي رافقت الجنازة سهّلت الكثير من الأمور على من سارعوا إلى الحضور، مع وجود أقماع إرشادية على الطريق من المسجد إلى المقابر، حتى يتمكن أي شخص من الوصول إليها، في ظل وصول الآلاف بسياراتهم التي امتدت لأكثر من خمسة كيلومترات في محيط المقابر من جميع الاتجاهات.\nوقال الناقد الفني محمد عبد الرحمن لـ«الشرق الأوسط» إن مراسم العزاء ربما تعوّض جانبا مما افتقده الجمهور في جنازة منير، التي لم تحظَ، في تقديره، بترتيبات تتناسب مع مكانة الفنان وحجم محبة المصريين له، خصوصاً أن تدهور حالته الصحية خلال الفترة الأخيرة كان معروفاً، وهو ما كان يسمح بوضع تصورات مسبقة لتنظيم التشييع، وإتاحة الفرصة أمام أعداد أكبر من محبيه للمشاركة فيه.\nوأوضح عبد الرحمن أن إعلان الوفاة سبق موعد الجنازة بنحو ثلاث ساعات فقط، وهي مهلة لم تكن كافية لوصول كثير من الراغبين في حضورها، مشيراً إلى أن الغضب الذي أعقب مراسم الدفن يعكس في جوهره قيمة منير لدى المصريين، وأن غياب مشهد الوداع بالصورة التي تمناها جمهوره لن ينتقص من مكانته، مؤكداً أن جنازته ستظل حاضرة في قلوب محبيه، حتى ممن لم يتمكنوا من المشاركة فيها.\nوتستقبل أسرة الفنان المعزين، الخميس، في مسجد الشرطة بمدينة الشيخ زايد، الذي شهد الصلاة على جثمانه. وأعلن محافظ أسوان، المهندس عمرو لاشين، في تصريحات تلفزيونية، بدء الاستعدادات لإقامة عزاء شعبي للراحل، بعدما تواصل مع إبراهيم، نجل شقيق منير، وحصل على موافقة عائلته، في خطوة تتيح لأبناء المحافظة، خصوص"
-   },
-   "en": {
-    "title": "Questions in Egypt about not organizing a popular funeral for Mounir",
-    "summary": "On Tuesday, the Egyptian Interior Ministry denied reports circulating on social media regarding preventing the organization of a popular funeral for the late artist Mohamed Mounir, who died at the age of 72.",
-    "body": "The burial ceremony of the Egyptian artist Mohamed Mounir had hardly ended when questions rose about the failure to organize a popular funeral for him that befits his long career and his standing among Egyptians, following the scene of his quiet farewell. The funeral of Mounir, who passed away on Monday morning at the age of 72, took place from the Police Mosque in Sheikh Zayed City, west of Cairo, to the oasis cemeteries in 6th of October City, in the presence of a large number of artists, media figures, and his fans, while the participation of a part of the public took the form of a procession of cars carrying pictures of the deceased, without the funeral witnessing a mass march on foot, similar to what Egypt has known in the farewell of a number of its major artists. Actress Rania Farid Shawqi blamed the officials and the Syndicate of Musical Professions for the way Mohamed Mounir’s funeral was organized, considering that his artistic and popular status required holding an official and popular funeral, similar to the funeral of Abdel Halim Hafez. She pointed out that Mounir succeeded in building an emotional relationship with successive generations, and embodied his belonging to Egypt through his singing career. The head of the audiovisual media sector of the Ministry of State for Information, journalist Mohamed Salah, criticized the failure of the organizing authorities to estimate the scale of the event, depriving the public of participating in the funeral, as well as the chaos during prayer and burial. While the editor-in-chief of the “Telegraph Egypt” website, journalist Sami Abdel Rady, considered that Mounir “was subjected to injustice from the time of his illness until the announcement of his death and the funeral of his body,” stressing that he deserved a farewell commensurate with his artistic history and his status among Egyptians. In appreciation of Mounir’s distinguished artistic career and his contributions to enriching Egyptian and Arab singing and introducing the Nubian heritage, Egyptian President Abdel Fattah El-Sisi, on Tuesday, issued a directive to the Governor of Aswan to name one of the important streets in the city of Aswan (southern Egypt), his birthplace, after the late artist. Mounir’s fans recalled the titles and lyrics of his songs to express the bitterness of missing the opportunity to say goodbye, recalling works including “Windows,” “Lama El-Nassim,” and “In Winter,” and the personal and collective memories associated with them, while their criticism focused on the paradox between the audience’s presence in Mounir’s lyrical discourse throughout his career and the limited participation in the last scene of his life. The controversy recalled images from Egyptian memory of the funerals of Umm Kulthum and Abdel Halim Hafez, which in the 1970s went beyond the scope of burial ceremonies and turned into two public events preserved in public memory as part of the history of the late artists. In a statement yesterday, the Egyptian Ministry of Interior denied “entirely and in detail the validity of what was circulated on a number of pages on social networking sites, which included the claim of preventing the organization of a popular funeral for the late great artist,” stressing that “all procedures were carried out within the normal framework and without interference.” Fathi Munib, the son of the artist Ahmed Munib and one of those close to Muhammad Munir, told Asharq Al-Awsat that the funeral arrangements came in response to the family’s desire to complete the burial ceremonies, explaining that with the start of the procedures following the death, the earliest time for the funeral prayer to be held was the afternoon of the same day, so arrangements were made to transport the body from the hospital to the mosque, and from there directly to the cemetery. According to one of Mounir's close friends, in a statement to Asharq Al-Awsat, the security measures that accompanied the funeral made many things easier for those who rushed to attend, with guidance cones on the road from the mosque to the cemeteries, so that anyone could reach them, in light of the arrival of thousands in their cars, which extended for more than five kilometers in the vicinity of the cemeteries from all directions. Art critic Mohamed Abdel Rahman told Asharq Al-Awsat that the condolence ceremony may make up for part of what the public missed at Mounir’s funeral, which, in his estimation, did not receive arrangements commensurate with the artist’s status and the extent of the Egyptians’ love for him, especially since the deterioration of his health during the recent period was known, which allowed for setting preconceptions about organizing the funeral, and providing the opportunity for larger numbers of his fans to participate in it. Abdel Rahman explained that the announcement of the death preceded the funeral by only about three hours, which was not enough time for the arrival of many of those wishing to attend. He pointed out that the anger that followed the burial ceremony essentially reflects Mounir’s value to Egyptians, and that the absence of the farewell scene in the way his fans hoped would not detract from his status, stressing that his funeral will remain present in the hearts of his fans, even those who were unable to participate in it. On Thursday, the artist’s family receives mourners at the Police Mosque in Sheikh Zayed City, where prayers were held over his body. The Governor of Aswan, Engineer Amr Lashin, announced in television statements that preparations had begun to hold a public funeral for the deceased, after he contacted Ibrahim, Mounir’s brother’s son, and obtained the approval of his family, in a step that allows the people of the governorate, in particular, to"
-   }
-  }
- },
- {
-  "id": "119c9cae44",
-  "title": "سانتا واللص والجنية المتمردة.. خلطة كوميدية فوضوية في \"الرجل ذو الحقيبة\"",
-  "label": "فن",
-  "cat": "فن",
-  "ts": 1797953759000,
-  "s": {
-   "link": "https://www.aljazeera.net/arts/2026/12/22/%d8%b3%d8%a7%d9%86%d8%aa%d8%a7-%d9%88%d8%a7%d9%84%d9%84%d8%b5-%d9%88%d8%a7%d9%84%d8%ac%d9%86%d9%8a%d8%a9-%d8%a7%d9%84%d9%85%d8%aa%d9%85%d8%b1%d8%af%d8%a9-%d8%ae%d9%84%d8%b7%d8%a9?traffic_source=rss",
-   "src": "الجزيرة نت",
-   "lang": "ar",
-   "ts": 1797953759000,
-   "cat": "فن",
-   "country": "",
-   "score": 46.34866105555555,
-   "verifiedBy": [
-    "الجزيرة نت"
-   ],
-   "verifiedAt": 1797974483295,
-   "matches": 1,
-   "world": false,
-   "realImg": "https://www.aljazeera.net/wp-content/uploads/2026/12/1a4s68d4a-1797928517.jpg?resize=1920%2C1440",
-   "realVideo": "",
-   "hasRealMedia": true,
-   "imgLicensed": false,
-   "singleSource": true,
-   "breaking": true,
-   "breakingSince": 1797974483295,
-   "numbersRemoved": [],
-   "ar": {
-    "title": "سانتا واللص والجنية المتمردة.. خلطة كوميدية فوضوية في \"الرجل ذو الحقيبة\"",
-    "summary": "يطرح فيلم \"الرجل ذو الحقيبة\" عبر مغامرة كوميدية في أجواء الكريسماس سؤالا عن الاستحقاق والقبول، مقدّما رسالة إنسانية مفادها أن الأخطاء لا ينبغي أن تحرم أصحابها من فرصة ثانية.",
-    "body": "تصدر فيلم \" الرجل ذو الحقيبة \" (The Man with the Bag) قائمة أفلام برايم فيديو الأصلية الأكثر مشاهدة عالميا خلال أسبوع 7-13 ديسمبر/كانون الأول 2026، رغم التباين في استقباله النقدي.\nولا يبدو ذلك غريبا في موسم الأعياد، حين تكفي الأسماء اللامعة وأجواء الاحتفال لجذب المشاهد إلى الشاشة. غير أن الضغط على زر التشغيل شيء، وما يبقى بعد المشاهدة شيء آخر، وهنا يُطرح السؤال عن قدرة العمل الذي أخرجه آدم شانكمان على الموازنة بين المغامرة والكوميديا والرسالة الإنسانية.\nتبدأ الحكاية بسرقة نادية نايس (أوكوافينا)، الجنية المتمردة المنفية من عالم العيد، حقيبة سانتا كلوز (أرنولد شوارزنيغر)، ليضطر الأخير إلى الاستعانة بفانس (آلان ريتشسون)، وهو لص محترف خرج من السجن بعد 4 سنوات ويحاول استعادة مكانه في حياة ابنته إيما (بيركلي جيمس) وزوجته السابقة.\nيتخذ الفيلم من هذه المغامرة مدخلا إلى فكرة أعمق تتعلق بالاستحقاق والقبول. فسانتا يؤمن بأن الهدايا للأطفال الطيبين وحدهم، ولهذا حُرم منها فانس في طفولته بسبب شقاوته، بينما نُفيت نادية لأنها تفسد احتفالات العيد.\nوهكذا تتجاوز السرقة إنقاذ الهدايا، لتصبح صداما بين رؤية تضع شروطا للانتماء إلى عالم العيد، وأخرى تتمرد على تلك الشروط. ومع إعادة سانتا النظر في أحكامه، يطرح الفيلم فكرة أن الخطأ لا يسلب الإنسان حقه في فرصة جديدة.\nساعة و53 دقيقة من أجل حقيبة مسروقة؟ يفرض السؤال نفسه، خصوصا في عمل يخاطب العائلة والأطفال. ولا تكمن المشكلة في طول العرض وحده، إذ قد يطول فيلم دون أن يفقد اهتمام مشاهديه، وإنما في تمهيد يستنفد وقتا أكبر مما يحتاج إليه.\nففي النصف الأول، يكرر العمل شرح تعثر فانس وماضيه ورغبته في بدء حياة جديدة، رغم أن لقاءه بزوجته السابقة وابنته بعد خروجه من السجن كان كافيا لتقديم أزمته وترك تفاصيلها تتكشف عبر تصرفاته وعلاقاته.\nويظهر التكرار بصورة أوضح في محاولات الإقناع بأن الرجل الذي أمامهم هو سانتا الحقيقي. إذ تبدأ مع فانس، ثم تنتقل إلى ابنته، وبعدها إلى أفراد العصابة، مع اختلاف ردود الفعل وبقاء الموقف الأساسي على حاله. وتتيح هذه المشاهد فرصا للكوميديا، لكنها تؤجل انطلاق المغامرة وتضعف أثر المفاجأة.\nوما إن تبدأ السرقة حتى يتبدل الإيقاع، لتمنح المطاردات والمواقف غير المتوقعة الأحداث حيوية افتقدتها البداية، وتتسع مساحة الصراع النفسي بين الشخصيات، وهو ما يجعل الفيلم يبدو كما لو أنه أراد مخاطبة جمهورين؛ من يبحث عن مغامرة مرحة وخفيفة، ومن ينتظر حكاية عائلية ذات معنى، لكنه انتهى إلى منح كل منهما نصف فيلم.\nوإذا كان النصف الأول يدور حول نفسه، فإن إيما هي من تدفع الحكاية إلى الأمام. فهي ليست مجرد ذريعة لإضافة خط عائلي إلى مغامرة السرقة، وإنما عصب العلاقة الإنسانية فيها، والشخصية التي تمنح رحلة الأب معنى يتجاوز استعادة الحقيبة.\nفمن خلال علاقته بابنته يواجه فانس نتائج اختياراته القديمة، ويحاول إصلاح ما أفسده، ويجد طريقا لمصالحة الطفل الذي كانه يوما، ذلك الذي ظل يحمل شعورا بالرفض. وتزداد أهمية إيما عندما تدخل عملية السرقة من دون تخطيط مسبق، لتتغير حسابات الشخصيات، وتصبح مشاركتها عاملا في نجاح المهمة بدلا من أن تكون عبئا عليها.\nيتفاوت أثر الأداء بين أبطال الفيلم. ففي حين يحمل أرنولد شوارزنيغر صورته المرتبطة بأفلام الحركة والقوة الجسدية إلى شخصية سانتا شديدة الطيبة، نشاهده يتعامل مع الأزمات بروح مرحة، ويبدو مستمتعا بالتخلي عن صرامة شخصياته المعتادة. وتأتي الكوميديا من هذا التناقض أكثر مما تأتي من النكات المكتوبة، إذ يكفي حضوره الضخم داخل زي سانتا لخلق البسمة على وجوه المشاهدين.\nأما آلان ريتشسون، فيظل أسير قالب الرجل الصلب قليل الكلام، الذي يعتمد على حضوره الجسدي أكثر من التعبير عن مشاعره. وإن كان جانب الحركة والمغامرة يناسبه، لكنه لا يحقق الأثر نفسه حين يتطلب المشهد إظهار هشاشة فانس واضطرابه الداخلي، خصوصا في علاقته بابنته.\nفي المقابل، تضيف أوكوافينا إلى نادية طاقة مختلفة، بمبالغتها الكوميدية وحركاتها وردود أفعالها المليئة بالفوضى. ومع ذلك، لا تخلو الشخصية من تهديد حقيقي، إذ يصعب توقع تصرفاتها أو معرفة ما يدور في رأسها. هذا المزيج يجعلها خصما أكثر إثارة للاهتمام من شريرة تقليدية هدفها إفساد العيد.\nيحتاج هذا التنوع إلى إخراج يضبط نبرته، غير أن شانكمان لا يستعيد هنا حيوية \"هيرسبراي\" ولا تناغمها. وتحضر أجواء الكريسماس في الصورة، من الزينة والألوان إلى تفاصيل عالم سانتا ومساعديه، أكثر مما تحضر في الموسيقى.\nولا تبدو الحركة أكثر إحكاما، إذ تأتي مشاهد السرقة والمواجهة عشوائية لكنها ظريفة، تجمع التوتر بالكوميديا دون أن تقدم قتالا متقنا، وتبقي المغامرة في مساحة آمنة تناسب جمهورا عائليا واسعا.\nعلى أن هذه العشوائية تجد أفضل صورها في"
-   },
-   "en": {
-    "title": "Santa, the thief, and the rebellious fairy...a chaotic comedy mix in “The Man with the Bag”",
-    "summary": "Through a comedic adventure in the Christmas atmosphere, the movie “The Man with the Suitcase” raises a question about entitlement and acceptance, presenting a human message that mistakes should not deprive those who make them of a second chance.",
-    "body": "The film “The Man with the Bag” topped the list of Prime Video’s most watched original films globally during the week of December 7-13, 2026, despite the mixed critical reception. This does not seem strange during the holiday season, when the bright names and festive atmosphere are enough to attract the viewer to the screen. However, pressing the play button is one thing, and what remains after watching is another thing, and here the question arises about the ability of the work directed by Adam Shankman to balance adventure, comedy, and a humanitarian message. The story begins with Nadia Nice (Awkwafina), a rebellious fairy exiled from the holiday world, stealing Santa Claus's (Arnold Schwarzenegger) bag. The latter is forced to seek the help of Vance (Alan Ritchson), a professional thief who has been released from prison after 4 years and is trying to regain his place in the lives of his daughter Emma (Berkeley James) and his ex-wife. The film takes this adventure as an introduction to a deeper idea of ​​entitlement and acceptance. Santa believes that gifts are only for good children, which is why Vance was deprived of them as a child because of his naughtiness, while Nadia was banished because she spoiled the holiday celebrations. Thus, the theft goes beyond saving gifts, and becomes a clash between a vision that sets conditions for belonging to the world of the holiday, and another that rebels against those conditions. As Santa reconsiders his judgments, the film raises the idea that a mistake does not rob a person of his right to a new opportunity. 1 hour and 53 minutes for a stolen bag? The question imposes itself, especially in a work that addresses the family and children. The problem does not lie in the length of the show alone, as a movie can be long without losing the interest of its viewers, but rather in the introduction that takes up more time than it needs. In the first half, the work repeats the explanation of Vance’s stumble, his past, and his desire to start a new life, although his meeting with his ex-wife and daughter after his release from prison was enough to present his crisis and let its details unfold through his actions and relationships. The repetition appears most clearly in attempts to convince them that the man in front of them is the real Santa. It begins with Vance, then moves to his daughter, and then to the gang members, with different reactions and the basic situation remaining the same. These scenes provide opportunities for comedy, but they postpone the start of the adventure and weaken the effect of surprise. As soon as the theft begins, the rhythm changes, giving the chases and unexpected situations a liveliness that was lacking in the beginning, and the scope of the psychological conflict between the characters expands, which makes the film seem as if it wanted to address two audiences. Who is looking for a fun and light adventure, and who is waiting for a meaningful family tale, but he ended up giving each of them half a movie. If the first half revolves around itself, it is Emma who drives the story forward. It is not just an excuse to add a family line to the heist adventure, but rather the backbone of the human relationship in it, and the character who gives the father’s journey meaning beyond retrieving the bag. Through his relationship with his daughter, Vance faces the consequences of his old choices, tries to repair what he damaged, and finds a way to reconcile the child he once was, the one who continued to carry a feeling of rejection. Emma's importance increases when she enters the theft operation without prior planning, causing the characters' calculations to change, and her participation becomes a factor in the success of the mission instead of being a burden on them. The impact of performance varies between the film's protagonists. While Arnold Schwarzenegger carries his image associated with action movies and physical strength into the character of a very kind Santa, we see him dealing with crises with a cheerful spirit, and he seems to enjoy abandoning the strictness of his usual characters. The comedy comes from this contradiction more than from the written jokes, as his huge presence inside the Santa costume is enough to put a smile on the faces of the viewers. As for Alan Ritchson, he remains captive to the mold of the tough, taciturn man who relies more on his physical presence than on expressing his feelings. Although the action and adventure aspect suits him, it does not achieve the same effect when the scene requires showing Vance's fragility and inner turmoil, especially in his relationship with his daughter. On the other hand, Awkwafina adds a different energy to Nadia, with her comedic exaggeration and chaotic movements and reactions. However, the character is not without a real threat, as it is difficult to predict her actions or know what is going on in her head. This combination makes her a more interesting opponent than a traditional villain whose goal is to spoil the holiday. This diversity needs a direction that adjusts its tone, but Shankman does not restore the vitality or harmony of “Hairspray” here. The Christmas atmosphere is present in the picture, from the decorations and colors to the details of the world of Santa and his helpers, more than it is present in the music. The movement does not seem tighter, as the scenes of theft and confrontation are random but cute, combining tension with comedy without presenting an elaborate fight, and keeping the adventure in a safe space suitable for a broad family audience. However, this randomness finds its best form in..."
    }
   }
  }
