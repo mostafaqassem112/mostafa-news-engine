@@ -1,5 +1,88 @@
 [
  {
+  "id": "087d84c193",
+  "title": "المدعون يسقطون التهم ضد المؤلف الذي يقولون إن روايته عن مصاص الدماء ألهمت جريمة قتل",
+  "label": "عالمي",
+  "cat": "عالمي",
+  "ts": 1798048624000,
+  "s": {
+   "link": "https://www.nytimes.com/2026/12/23/world/americas/mexico-novel-killing-author-released.html",
+   "src": "NYT World",
+   "lang": "en",
+   "ts": 1798048624000,
+   "cat": "عالمي",
+   "country": "",
+   "score": 62.86098444444445,
+   "verifiedBy": [
+    "NYT World"
+   ],
+   "verifiedAt": 1798048860364,
+   "matches": 2,
+   "world": false,
+   "realImg": "",
+   "realVideo": "",
+   "hasRealMedia": false,
+   "imgLicensed": false,
+   "singleSource": true,
+   "breaking": true,
+   "breakingSince": 1798047662310,
+   "numbersRemoved": [],
+   "en": {
+    "title": "Prosecutors Drop Charges Against Author Whose Vampire Novel They Say Inspired a Murder",
+    "summary": "After a review of the case, Mexican state prosecutors decided to drop their pursuit of charges against the author, Sergio-Jesús Rodríguez.",
+    "body": "After a review of the case, Mexican state prosecutors decided to drop their pursuit of charges against the author, Sergio-Jesús Rodríguez."
+   },
+   "ar": {
+    "title": "المدعون يسقطون التهم ضد المؤلف الذي يقولون إن روايته عن مصاص الدماء ألهمت جريمة قتل",
+    "summary": "وبعد مراجعة القضية، قرر المدعون العامون المكسيكيون إسقاط التهم الموجهة ضد صاحب البلاغ، سيرجيو خيسوس رودريغيز.",
+    "body": "وبعد مراجعة القضية، قرر المدعون العامون المكسيكيون إسقاط التهم الموجهة ضد صاحب البلاغ، سيرجيو خيسوس رودريغيز."
+   }
+  }
+ },
+ {
+  "id": "da77e52b44",
+  "title": "\"لقد رسم منجلًا\": تصاعد التوترات في بنغلاديش بعد أكثر من عامين من الثورة",
+  "label": "سياسة",
+  "cat": "سياسة",
+  "ts": 1798048511000,
+  "s": {
+   "link": "https://www.france24.com/en/asia-pacific/20261223-he-drew-a-machete-rising-tensions-in-bangladesh-more-than-2-years-after-revolution",
+   "src": "France 24 English",
+   "lang": "en",
+   "ts": 1798048511000,
+   "cat": "سياسة",
+   "country": "",
+   "score": 67.79192888888889,
+   "verifiedBy": [
+    "France 24 English"
+   ],
+   "verifiedAt": 1798048860364,
+   "matches": 1,
+   "world": false,
+   "realImg": "",
+   "realVideo": "",
+   "hasRealMedia": false,
+   "imgLicensed": false,
+   "singleSource": true,
+   "breaking": true,
+   "breakingSince": 1798048860364,
+   "numbersRemoved": [
+    "2024",
+    "24"
+   ],
+   "en": {
+    "title": "‘He drew a machete’: Rising tensions in Bangladesh more than 2 years after revolution",
+    "summary": "Tensions are high in Bangladesh as former Prime Minister Sheikh Hasina, who fled the country following student protests against her autocratic rule in , announced her desire to return. Violent clashes involving Hasina’s supporters have broken out and leaders of the July protest movement tell FRANCE they have been the target of chilling attacks",
+    "body": "Tensions are high in Bangladesh as former Prime Minister Sheikh Hasina, who fled the country following student protests against her autocratic rule in , announced her desire to return. Violent clashes involving Hasina’s supporters have broken out and leaders of the July protest movement tell FRANCE they have been the target of chilling attacks"
+   },
+   "ar": {
+    "title": "\"لقد رسم منجلًا\": تصاعد التوترات في بنغلاديش بعد أكثر من عامين من الثورة",
+    "summary": "تصاعدت التوترات في بنجلاديش حيث أعلنت رئيسة الوزراء السابقة الشيخة حسينة، التي فرت من البلاد بعد احتجاجات طلابية ضد حكمها الاستبدادي في , رغبتها في العودة. اندلعت اشتباكات عنيفة شارك فيها أنصار حسينة، وقال قادة حركة احتجاج يوليو لفرنسا إنهم كانوا هدفًا لهجمات مروعة",
+    "body": "تصاعدت التوترات في بنجلاديش حيث أعلنت رئيسة الوزراء السابقة الشيخة حسينة، التي فرت من البلاد بعد احتجاجات طلابية ضد حكمها الاستبدادي في , رغبتها في العودة. اندلعت اشتباكات عنيفة شارك فيها أنصار حسينة، وقال قادة حركة احتجاج يوليو لفرنسا إنهم كانوا هدفًا لهجمات مروعة"
+   }
+  }
+ },
+ {
   "id": "4235e8bda2",
   "title": "قتل شخصان على الأقل في انفجار بمصنع للكيماويات في شمال الصين، بحسب وسائل الإعلام الرسمية",
   "label": "عالمي، الصين",
@@ -12,12 +95,12 @@
    "ts": 1798047938000,
    "cat": "عالمي",
    "country": "الصين",
-   "score": 60.80734538888889,
+   "score": 60.44176222222222,
    "verifiedBy": [
     "Euronews",
     "Gulf News"
    ],
-   "verifiedAt": 1798048261533,
+   "verifiedAt": 1798048860365,
    "matches": 2,
    "world": true,
    "realImg": "https://images.euronews.com/articles/stories/10/04/67/47/1200x675_cmsv2_f9aac08d-cbb3-54a7-b0d0-e69daadddd59-10046747.jpg",
@@ -53,11 +136,11 @@
    "ts": 1798047415000,
    "cat": "تكنولوجيا",
    "country": "",
-   "score": 63.487734277777776,
+   "score": 63.12215111111111,
    "verifiedBy": [
     "Al Jazeera English"
    ],
-   "verifiedAt": 1798048261533,
+   "verifiedAt": 1798048860364,
    "matches": 1,
    "world": false,
    "realImg": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b2bed57c680-1798040919.jpg?resize=1920%2C1440",
@@ -93,12 +176,12 @@
    "ts": 1798047290000,
    "cat": "اقتصاد",
    "country": "إيران",
-   "score": 65.22361144444444,
+   "score": 65.04576222222222,
    "verifiedBy": [
     "القدس العربي دولي",
     "الأناضول"
    ],
-   "verifiedAt": 1798048574406,
+   "verifiedAt": 1798048860364,
    "matches": 2,
    "world": true,
    "realImg": "https://cdn.alquds.com/uploads/023f86c8ff6da601aab0d6aa3caf93d7.jpg",
@@ -117,9 +200,9 @@
     "body": "حذر المدير التنفيذي لوكالة الطاقة الدولية من أن تداعيات اضطراب إمدادات النفط والغاز بسبب الحرب على إيران قد تستمر لمدة تصل إلى 25 عاما حتى بعد انتهاء الأزمة وعودة الملاحة إلى طبيعتها.\nأوضح المسؤول أن القيود المفروضة على تدفقات النفط عبر مضيق هرمز أحدثت تحولا عميقا في أسواق الطاقة العالمية وأعادت رسم أولويات الدول المستوردة التي باتت تضع أمن الإمدادات في صدارة اهتماماتها.\nأشار إلى أن المخاوف المتزايدة بشأن أمن الطاقة تدفع الدول إلى تسريع الاستثمار في الإنتاج المحلي والطاقة النووية والمتجددة مع تقليص الاعتماد على واردات الوقود الأحفوري.\nتوقع أن تتضح ملامح النظام الجديد للطاقة تدريجيا خلال عام 2027 مؤكدا أن انتهاء الأزمة لن يمحو آثارها المديدة على السياسات الحكومية والقرارات الاستثمارية.\nلفت إلى أن صدمات الإمدادات الحالية ستدفع الدول إلى تطوير بدائل محلية وتعزيز قدرتها على مواجهة اضطرابات الطاقة في المستقبل.\nرجح أن تكتسب الطاقة النووية والمتجددة أهمية متزايدة إلى جانب الفحم مع تسجيل عدد من المشروعات النووية قيد الإنشاء هو الأعلى منذ أربعة عقود.\nأضاف أن الأزمة قد تؤدي إلى إعادة تقييم الشراكات التقليدية في مجال الطاقة وظهور تحالفات جديدة في ظل سعي الدول إلى تنويع مصادر الإمدادات وتقليص المخاطر."
    },
    "en": {
-    "title": "تحذير من استمرار تداعيات أزمة الطاقة الناجمة عن الحرب على إيران لـ عاما",
-    "summary": "",
-    "body": ""
+    "title": "A warning that the repercussions of the energy crisis resulting from the war on Iran will continue for a year",
+    "summary": "The Executive Director of the International Energy Agency warned that the effects of the disruption to oil and gas supplies caused by the war on Iran could last for a quarter of a century",
+    "body": "The Executive Director of the International Energy Agency warned that the repercussions of the disruption of oil and gas supplies due to the war on Iran may continue for up to 25 years, even after the crisis ends and navigation returns to normal. The official explained that the restrictions imposed on oil flows through the Strait of Hormuz have caused a profound transformation in global energy markets and redrawn the priorities of importing countries, which have now placed security of supplies at the top of their concerns. He pointed out that growing concerns about energy security are pushing countries to accelerate investment in domestic production, nuclear and renewable energy while reducing dependence on fossil fuel imports. He expected that the features of the new energy system would gradually become clear during the year 2027, stressing that the end of the crisis would not erase its long-term effects on government policies and investment decisions. He pointed out that the current supply shocks will push countries to develop local alternatives and enhance their ability to confront energy disruptions in the future. Nuclear and renewable energy are likely to gain increasing importance alongside coal, with the number of nuclear projects under construction recording the highest number in four decades. He added that the crisis may lead to a re-evaluation of traditional partnerships in the energy field and the emergence of new alliances as countries seek to diversify sources of supplies and reduce risks."
    }
   }
  },
@@ -136,14 +219,14 @@
    "ts": 1798047214000,
    "cat": "سياسة",
    "country": "",
-   "score": 68.36490094444444,
+   "score": 67.99931777777778,
    "verifiedBy": [
     "NYT World",
     "BBC World",
     "Al Jazeera English",
     "France 24 English"
    ],
-   "verifiedAt": 1798048261532,
+   "verifiedAt": 1798048860364,
    "matches": 4,
    "world": false,
    "realImg": "",
@@ -167,46 +250,6 @@
   }
  },
  {
-  "id": "087d84c193",
-  "title": "المدعون يسقطون التهم ضد المؤلف الذي يقولون إن روايته عن مصاص الدماء ألهمت جريمة قتل",
-  "label": "عالمي",
-  "cat": "عالمي",
-  "ts": 1798047056000,
-  "s": {
-   "link": "https://www.nytimes.com/2026/12/23/world/americas/mexico-novel-killing-author-released.html",
-   "src": "NYT World",
-   "lang": "en",
-   "ts": 1798047056000,
-   "cat": "عالمي",
-   "country": "",
-   "score": 62.26834538888889,
-   "verifiedBy": [
-    "NYT World"
-   ],
-   "verifiedAt": 1798048261533,
-   "matches": 2,
-   "world": false,
-   "realImg": "",
-   "realVideo": "",
-   "hasRealMedia": false,
-   "imgLicensed": false,
-   "singleSource": true,
-   "breaking": true,
-   "breakingSince": 1798047662310,
-   "numbersRemoved": [],
-   "en": {
-    "title": "Prosecutors Drop Charges Against Author Whose Vampire Novel They Say Inspired a Murder",
-    "summary": "After a review of the case, Mexican state prosecutors decided to drop their pursuit of charges against the author, Sergio-Jesús Rodríguez.",
-    "body": "After a review of the case, Mexican state prosecutors decided to drop their pursuit of charges against the author, Sergio-Jesús Rodríguez."
-   },
-   "ar": {
-    "title": "المدعون يسقطون التهم ضد المؤلف الذي يقولون إن روايته عن مصاص الدماء ألهمت جريمة قتل",
-    "summary": "وبعد مراجعة القضية، قرر المدعون العامون المكسيكيون إسقاط التهم الموجهة ضد صاحب البلاغ، سيرجيو خيسوس رودريغيز.",
-    "body": "وبعد مراجعة القضية، قرر المدعون العامون المكسيكيون إسقاط التهم الموجهة ضد صاحب البلاغ، سيرجيو خيسوس رودريغيز."
-   }
-  }
- },
- {
   "id": "46d8387466",
   "title": "الكويت تعلن إحباط مخططين إرهابيين استهدفا مناسبات دينية ومنشأة حيوية",
   "label": "عربي، الكويت",
@@ -219,13 +262,13 @@
    "ts": 1798047045000,
    "cat": "عربي",
    "country": "الكويت",
-   "score": 59.07388922222222,
+   "score": 58.89604,
    "verifiedBy": [
     "القدس العربي دولي",
     "CNN عربي",
     "الأناضول"
    ],
-   "verifiedAt": 1798048574407,
+   "verifiedAt": 1798048860365,
    "matches": 5,
    "world": true,
    "realImg": "https://cdn.alquds.com/uploads/931fd3fd02c830c01feddd602ee94b25.jpg",
@@ -242,9 +285,9 @@
     "body": "أعلنت وزارة الداخلية الكويتية إحباط مخططين إرهابيين منفصلين كانا يستهدفان مناسبات دينية ومنشأة حيوية في البلاد. وأكدت الوزارة أن العمليات جاءت ضمن جهود استباقية نفذها جهاز أمن الدولة. وأسفرت العمليات عن ضبط متهمين اثنين ينتميان إلى تنظيمي داعش والقاعدة.\nكشفت الوزارة في بيان أول عن إحباط مخطط يهدف إلى استهداف مناسبات دينية لأحد المذاهب. وتم إلقاء القبض على متهم منتم إلى تنظيم الدولة خلال هذه العملية. وأشارت إلى أن الجهود الأمنية حالت دون تنفيذ المخطط.\nأوضحت الوزارة في بيان ثان إحباط مخطط آخر يستهدف إحدى المنشآت الحيوية. وأوقفت متهما منضما إلى تنظيم القاعدة في إطار هذه العملية. ووصفت العملية بأنها ضربة استباقية جاءت ضمن التعاون الأمني الدولي.\nشددت الوزارة على أن أمن الكويت وسيادتها خط أحمر لا يمكن المساس به. وأكدت استمرار الأجهزة الأمنية في تنفيذ عمليات استباقية لحماية استقرار البلاد. وأشارت إلى أن أي محاولة للمساس بالأمن ستواجه بالحزم اللازم.\nسبق أن أعلنت الوزارة في سبتمبر الماضي ضبط مقيم عربي ينتمي إلى جماعة محظورة بتهمة التخطيط لعملية إرهابية. كما أحبطت في أغسطس مخططا إرهابيا آخر استهدف منشأة حيوية. وأكدت الوزارة أن مثل هذه العمليات تعكس يقظة الأجهزة الأمنية."
    },
    "en": {
-    "title": "الكويت تعلن إحباط مخططين إرهابيين استهدفا مناسبات دينية ومنشأة حيوية",
-    "summary": "",
-    "body": ""
+    "title": "Kuwait announces the thwarting of two terrorist plots that targeted religious events and a vital facility",
+    "summary": "The Kuwaiti Ministry of Interior announced, on Wednesday, the foiling of a terrorist plot targeting religious events of one of the sects in the country, and the arrest of a citizen affiliated with the terrorist organization ISIS.",
+    "body": "The Kuwaiti Ministry of Interior announced the foiling of two separate terrorist plots that were targeting religious events and a vital facility in the country. The Ministry confirmed that the operations were part of proactive efforts carried out by the State Security Service. The operations resulted in the arrest of two suspects belonging to ISIS and Al-Qaeda. The Ministry revealed in a first statement that it had thwarted a plan aimed at targeting religious events of one of the sects. A suspect affiliated with ISIS was arrested during this operation. She pointed out that security efforts prevented the plan from being implemented. The Ministry explained in a second statement that another plan targeting a vital facility had been thwarted. A suspect who joined Al-Qaeda was arrested as part of this operation. The operation was described as a pre-emptive strike that came within international security cooperation. The Ministry stressed that Kuwait's security and sovereignty are a red line that cannot be compromised. She stressed that the security services continue to carry out pre-emptive operations to protect the country's stability. She pointed out that any attempt to undermine security will be met with the necessary firmness. Last September, the Ministry announced the arrest of an Arab resident belonging to a banned group on charges of planning a terrorist operation. In August, it also foiled another terrorist plot that targeted a vital facility. The Ministry stressed that such operations reflect the vigilance of the security services."
    }
   }
  },
@@ -342,18 +385,18 @@
    "ts": 1798046683000,
    "cat": "اقتصاد",
    "country": "أمريكا",
-   "score": 64.852667,
+   "score": 64.67481777777778,
    "verifiedBy": [
     "عربي21",
     "الأناضول",
     "الشرق الأوسط"
    ],
-   "verifiedAt": 1798048574406,
+   "verifiedAt": 1798048860364,
    "matches": 3,
    "world": true,
-   "realImg": "https://i.arabi21.com/arabi21/1200x630/8202622164152587451045.jpg",
+   "realImg": "",
    "realVideo": "",
-   "hasRealMedia": true,
+   "hasRealMedia": false,
    "imgLicensed": false,
    "singleSource": false,
    "breaking": false,
@@ -365,9 +408,9 @@
     "body": "تسارع التضخم في البرازيل خلال ديسمبر (كانون الأول)، مدفوعاً بارتفاع أسعار المواد الغذائية، ليتجاوز المعدل السنوي 5 في المائة ويبلغ أعلى مستوياته منذ سبتمبر."
    },
    "en": {
-    "title": "التضخم الأساسي في أمريكا عند أعلى مستوى منذ 3 سنوات",
-    "summary": "",
-    "body": ""
+    "title": "Core inflation in America is at the highest level in 3 years",
+    "summary": "Inflation in Brazil, driven by higher food prices, accelerated in December, exceeding the annual rate of 5 percent and reaching its highest levels since September.",
+    "body": "Inflation in Brazil, driven by higher food prices, accelerated in December, exceeding the annual rate of 5 percent and reaching its highest levels since September."
    }
   }
  },
@@ -384,12 +427,12 @@
    "ts": 1798046610000,
    "cat": "عالمي",
    "country": "",
-   "score": 61.99578983333333,
+   "score": 61.630206666666666,
    "verifiedBy": [
     "NYT World",
     "France 24 English"
    ],
-   "verifiedAt": 1798048261533,
+   "verifiedAt": 1798048860365,
    "matches": 2,
    "world": false,
    "realImg": "",
@@ -507,11 +550,11 @@
    "ts": 1798046319000,
    "cat": "سياسة",
    "country": "لبنان",
-   "score": 67.63022255555555,
+   "score": 67.45237333333333,
    "verifiedBy": [
     "BBC عربي"
    ],
-   "verifiedAt": 1798048574405,
+   "verifiedAt": 1798048860364,
    "matches": 1,
    "world": true,
    "realImg": "https://ichef.bbci.co.uk/news/1200/branded_arabic/6371/live/5d773530-fee7-11f1-b9c5-a5d8fb8034de.jpg",
@@ -528,9 +571,9 @@
     "body": "قال رئيس الحكومة اللبنانية، نواف سلام، اليوم الأربعاء، إنه أعطى توجيهات بـ \"ضرورة إبداء مزيد من الحزم في التعامل\" مع من وصفهم بـ \"مثيري الشغب\"، و\"التشدّد في ملاحقة المرتكبين أمام القضاء المختصّ لينالوا عقابهم\"، وذلك إثر ما وصفه بالتصعيد وقطع الطرقات في بيروت.\nفيما أكد وزير الداخلية اللبناني، أحمد الحجار \"ضرورة التشدد في الإجراءات والتدابير الأمنية، والتعامل بحزم مع أي أعمال شغب أو إخلال بالنظام العام أو أي تجاوز من شأنه المساس بأمن المواطنين وسلامتهم\"، وفقاً لوسائل إعلام لبنانية.\nيأتي هذا بعدما أعُيد فتح الطرقات المغلقة في العاصمة اللبنانية بيروت في تمام الساعة الثانية عشرة من ظهر الأربعاء، عقب انسحاب مناصرين لجماعة حزب الله منها.\nوكان مؤيدو الحزب، قد أغلقوا في وقت مبكر من صباح اليوم، عدة طرقات في العاصمة اللبنانية بما في ذلك الطريق الرئيسي المؤدي إلى مطار بيروت الدولي، عبر حرق الإطارات وإلقاء النفايات وتعطيل حركة المرور عبر سواتر ترابية.\nورغم أن الاحتجاجات شهدت انتشاراً أمنياً مكثفاً على مداخل العاصمة، فقد أكدت مراسلة بي بي سي عربي في بيروت كارين طربيه أن الطرقات لم تفتح بالقوة، بل بانسحاب المتظاهرين.\nوقال متظاهرون لبي بي سي، إنهم سيعودون في وقت لاحق، لكن في ما يتعلق بهذه الإغلاقات \"فانتهى\".\nوفي شأن الإغلاقات لليوم الثالث والعشرين على التوالي، وصفت طربيه إغلاقات الطرق بـ\"الكبيرة\" وأنها أدت إلى شل الحركة في مناطق عدة. وقالت إن سحابة سوداء غطّت سماء العاصمة نتيجة حرق الإطارات.\nوشوهدت ازدحامات مرورية خانقة خصوصاً على طريق المطار حيث أفرغت شاحنات أتربة لتشكيل سواتر. كما شوهدت كذلك حاويات نفايات مقلوبة وركاماً يسدّ بعض الطرق.\nوتداول مناصرون للحزب دعوة عبر منصات التواصل الاجتماعي إلى \"اعتصامات وتحركات احتجاجية في عدد من المناطق اللبنانية.. استنكاراً لمحاولات السلطة طمس جريمة الاعتداء على المتظاهرين\".\nوفي معلومات لم يتسنَّ لبي بي سي التأكد منها، فإن حزب الله قد يُعلن نوعاً من الهدنة لمدة يومين تزامناً مع عيد الميلاد المجيد، دون أي تأكيدات رسمية حتى الآن.\nأمّا بالنسبة لحركة الطيران، فلم ترد تقارير عن إلغاء أو تأجيل للرحلات، رغم إغلاق الطرقات المؤدية للمطار.\nوقالت مراسلة بي بي سي عربي، إن بعض المسافرين عمدوا إلى النزول في آخر نقطة يمكن الوصول إليها بالسيارة، ثم أكملوا مسيرهم مشياً على الأقدام وهم يجرّون أمتعتهم إلى المطار.\nووصف لبنانيون تحدثوا لبرنامج يوميات الشرق الأوسط عبر بي بي سي عربي، كيف أثر الإغلاق المستمر للطرق على حياتهم اليومية.\nوأشار شخص يعمل سائقاً لتوصيل الطلبات، إلى انخفاض دخله بشكل كبير على خلفية إغلاق الطرق، بينما تحدث آخر عن تأثر مصدر رزقه بشدة بعدما لم يتمكن من دخول العاصمة اللبنانية.\nفي حين، قالت امرأة إنها اضطرت إلى الذهاب إلى المطار سيراً على الأقدام، في ظل عدم وجود وسيلة للوصول إليه.\nفي الأثناء، أفادت قناة المنار التابعة لحزب الله، بأنها ستبث ما وصفته بـ \"رسالة شكر إلى كل المشاركين الشرفاء في التجمع الوطني للدفاع عن وجود لبنان وسيادته، الذي أقيم ظهر الأحد الماضي\" من الأمين العام لحزب الله اللبناني، نعيم قاسم، عند الساعة السابعة مساء بالتوقيت المحلي.\nوكانت الاحتجاجات بلغت ذروتها الأحد بتظاهرة في وسط بيروت قرب مقر رئاسة الحكومة، تخللتها كلمة عبر الشاشة لنعيم قاسم، وأفاد مصدر أمني في حينها بمشاركة نحو 200 ألف شخص.\nوقُتل شخص أثناء إطلاق نار استهدف محتجين كانوا في طريق العودة من التظاهرة، بحسب ما أفاد الجيش اللبناني. وهذه أول حالة وفاة في صفوف مناصري حزب الله منذ بدء التحركات.\nفي السياق، قالت السلطات اللبنانية اليوم الأربعاء، إنها أوقفت لبنانياً يشتبه بتورطه في حادثة إطلاق النار التي وقعت في منطقة الكولا في العاصمة اللبنانية، وفقاً لما نقلته وكالة الأنباء اللبنانية الرسمية عن المديرية العامة لأمن الدولة.\nويحتج أنصار الحزب منذ أن قرّرت الحكومة في الأول من ديسمبر/كانون الأول، إحالة قضية شحنة من المتفجرات تزن نصف طن، ضُبطت في أكتوبر/تشرين الأول أثناء نقلها من شرق لبنان باتجاه بيروت، على المجلس العدلي، وهي أعلى هيئة قضائية جزائية استثنائية في البلاد.\nوشدّد الحزب في وقت سابق على أن الشحنة جزء من ترسانته المخصصة لمواجهة إسرائيل، وطالب الحكومة بالتراجع عن قرارها، إلى جانب قرار اتخذته في مارس/آذار بحظر الأنشطة العسكرية للحزب.\nفي حين تؤكد الحكومة أنها لن تتراجع عن القرارين، في إطار مساعيها لحصر السلاح بيد الدولة.\nفي موازاة ذلك، رحب الرئيس اللبناني، جوزاف عون، \"بمبادرة إيطاليا واستعدادها للمشاركة في أي قوة أوروبية أو دولية يمكن أن تتولى مهام دعم الاستقرار في جنوب لبنان في مرحلة ما بعد انتهاء مهمة قوات اليونيفيل\".\nوأكد عون خلال "
    },
    "en": {
-    "title": "الحكومة اللبنانية توجّه بالتعامل بحزم أكبر مع \"مثيري الشغب\" عقب قطع طرقات في بيروت",
-    "summary": "",
-    "body": ""
+    "title": "The Lebanese government directs to deal more firmly with \"rioters\" after blocking roads in Beirut",
+    "summary": "Hezbollah has been organizing daily protests since December 1, when the government decided to refer the explosives case file known as the “Dahr al-Baydar” case to the Judicial Council.",
+    "body": "The Lebanese Prime Minister, Nawaf Salam, said today, Wednesday, that he gave directives on “the necessity of showing more firmness in dealing” with those he described as “rioters,” and “being strict in pursuing the perpetrators before the competent judiciary to obtain their punishment,” following what he described as the escalation and blocking of roads in Beirut. While the Lebanese Minister of the Interior, Ahmed Al-Hajjar, stressed “the necessity of strict security procedures and measures, and to deal firmly with any riots, disturbance of public order, or any transgression that would affect the security and safety of citizens,” according to Lebanese media. This comes after the closed roads in the Lebanese capital, Beirut, were reopened at twelve o’clock on Wednesday afternoon, following the withdrawal of supporters of the Hezbollah group from them. Early this morning, the party's supporters closed several roads in the Lebanese capital, including the main road leading to Beirut International Airport, by burning tires, throwing waste, and disrupting traffic through dirt barriers. Although the protests witnessed an intense security deployment at the entrances to the capital, BBC Arabic correspondent in Beirut, Karen Tarabay, confirmed that the roads were not opened by force, but rather by the withdrawal of the demonstrators. Demonstrators told the BBC that they would return later, but regarding these closures, \"it's over.\" Regarding the closures for the twenty-third day in a row, Tarabay described the road closures as “major” and that they paralyzed movement in several areas. She said that a black cloud covered the sky of the capital as a result of burning tires. Stifling traffic jams were seen, especially on the airport road, where trucks emptied dirt to form barriers. Overturned waste containers and rubble were also seen blocking some roads. Party supporters circulated a call on social media platforms for “sit-ins and protest movements in a number of Lebanese regions... in denunciation of the authorities’ attempts to obscure the crime of assaulting demonstrators.” In information that the BBC could not confirm, Hezbollah may announce a kind of truce for two days coinciding with Christmas, without any official confirmations yet. As for air traffic, there were no reports of cancellation or postponement of flights, despite the closure of the roads leading to the airport. A BBC Arabic correspondent said that some travelers intended to get off at the last point that could be reached by car, then continued their journey on foot while dragging their luggage to the airport. Lebanese who spoke to the Middle East Diary program on BBC Arabic described how the ongoing road closures affected their daily lives. A person who works as a driver to deliver orders indicated that his income had decreased significantly due to the closure of roads, while another spoke of how his source of livelihood was severely affected after he was unable to enter the Lebanese capital. Meanwhile, a woman said that she had to go to the airport on foot, as there was no way to reach it. Meanwhile, Hezbollah's Al-Manar channel reported that it would broadcast what it described as \"a message of thanks to all the honorable participants in the National Rally to Defend Lebanon's Existence and Sovereignty, which was held at noon last Sunday\" from the Secretary-General of Lebanese Hezbollah, Naeem Qassem, at seven in the evening, local time. The protests reached their peak on Sunday with a demonstration in central Beirut near the Prime Minister’s Office, which included a speech via screen by Naeem Qassem, and a security source reported at the time that about 200,000 people participated. One person was killed during shooting targeting protesters who were on their way back from the demonstration, according to the Lebanese army. This is the first death among Hezbollah supporters since the start of the movements. In this context, the Lebanese authorities said on Wednesday that they had arrested a Lebanese man suspected of involvement in the shooting incident that occurred in the Al-Kula area in the Lebanese capital, according to what the official Lebanese News Agency reported from the General Directorate of State Security. Party supporters have been protesting since the government decided on December 1 to refer the case of a shipment of explosives weighing half a ton, which was seized in October while being transported from eastern Lebanon towards Beirut, to the Judicial Council, which is the highest exceptional criminal judicial body in the country. The party had previously stressed that the shipment was part of its arsenal designated to confront Israel, and called on the government to reverse its decision, in addition to a decision it took in March to ban the party’s military activities. While the government confirms that it will not back down from the two decisions, as part of its efforts to confine weapons to the state. In parallel, Lebanese President Joseph Aoun welcomed \"Italy's initiative and its readiness to participate in any European or international force that could assume the tasks of supporting stability in southern Lebanon in the period after the end of the UNIFIL mission.\" Aoun confirmed during"
    }
   }
  },
@@ -755,11 +798,11 @@
    "ts": 1798045483000,
    "cat": "عربي",
    "country": "المغرب",
-   "score": 57.30706761111111,
+   "score": 56.94148444444444,
    "verifiedBy": [
     "الأناضول"
    ],
-   "verifiedAt": 1798048261534,
+   "verifiedAt": 1798048860366,
    "matches": 1,
    "world": true,
    "realImg": "https://web-cdnprod.aa.com.tr/uploads/Contents/2026/12/23/thumbs_b_c_fc60d9823cece632267772eb2f6eac13.jpg",
@@ -768,7 +811,7 @@
    "imgLicensed": false,
    "singleSource": true,
    "breaking": true,
-   "breakingSince": 1798047662312,
+   "breakingSince": 1798048860366,
    "numbersRemoved": [
     "2027",
     "26"
@@ -839,11 +882,11 @@
    "ts": 1798045319000,
    "cat": "عالمي",
    "country": "",
-   "score": 61.20684538888889,
+   "score": 60.84126222222222,
    "verifiedBy": [
     "BBC عربي"
    ],
-   "verifiedAt": 1798048261533,
+   "verifiedAt": 1798048860365,
    "matches": 1,
    "world": false,
    "realImg": "https://ichef.bbci.co.uk/news/1200/branded_arabic/e22a/live/5aa29bd0-fdff-11f1-857b-116d6e26972c.jpg",
@@ -852,7 +895,7 @@
    "imgLicensed": false,
    "singleSource": true,
    "breaking": true,
-   "breakingSince": 1798045562330,
+   "breakingSince": 1798048860365,
    "numbersRemoved": [
     "1973",
     "1974",
@@ -963,11 +1006,11 @@
    "ts": 1798045194000,
    "cat": "سياسة",
    "country": "",
-   "score": 62.942722555555555,
+   "score": 62.764873333333334,
    "verifiedBy": [
     "الأناضول"
    ],
-   "verifiedAt": 1798048574406,
+   "verifiedAt": 1798048860364,
    "matches": 1,
    "world": false,
    "realImg": "https://web-cdnprod.aa.com.tr/uploads/Contents/2026/12/23/thumbs_b_c_60c0ac47ef9a2fc47db76ec2969782c3.jpg",
@@ -984,9 +1027,9 @@
     "body": "بحث الرئيس الفلسطيني محمود عباس، الأربعاء، مع نظيره الفرنسي إيمانويل ماكرون، آخر المستجدات السياسية والأوضاع في فلسطين والمنطقة، خلال اتصال هاتفي.\nوقالت وكالة الأنباء الفلسطينية الرسمية \"وفا\"، إن عباس ثمن مواقف باريس الداعمة لحقوق الشعب الفلسطيني ومساعداتها لدولة فلسطين، مشددا على أهمية مواصلة الدور الفرنسي والأوروبي لتحقيق السلام والاستقرار.\nوأعرب عباس عن أمله في أن يسهم تشكيل الحكومة الإسرائيلية الجديدة برئاسة غادي آيزنكوت في تسريع تنفيذ قرار مجلس الأمن الدولي 2803 وخطة الرئيس الأمريكي دونالد ترامب بشأن غزة، بما يوقف القتل اليومي ويضمن إدخال المساعدات الإنسانية دون عوائق.\nوتولى آيزنكوت رئاسة الحكومة الإسرائيلية في 10 ديسمبر/ كانون الأول الجاري، خلفا لبنيامين نتنياهو.\nودعا عباس إلى تنفيذ المرحلة الثانية من خطة الرئيس الأمريكي دونالد ترامب، بما يشمل تمكين الشرطة الفلسطينية من تولي مسؤولياتها، وتسليم سلاح الفصائل، وانسحاب القوات الإسرائيلية، والبدء فورا بإعادة الإعمار.\nوشدد على ضرورة تسلم الحكومة الفلسطينية كامل مسؤولياتها في غزة باعتبارها جزءا لا يتجزأ من دولة فلسطين، بما يضمن وحدة الأراضي والمؤسسات الفلسطينية.\nوأشار إلى استمرار تقديم الخدمات التعليمية والصحية لسكان القطاع، وتخصيص أكثر من ملياري دولار من موازنة الحكومة لدعمه خلال السنوات الثلاث الأخيرة.\nوفي الضفة الغربية المحتلة، دعا عباس المجتمع الدولي إلى العمل مع الحكومة الإسرائيلية لتغيير سياسات سابقتها، ووقف التوسع الاستيطاني، خصوصا مشروع \"إي1\" الذي يهدف إلى ربط مستوطنة معاليه أدوميم بالقدس الغربية، وإزالة الحواجز العسكرية.\nوطالب بوقف اعتداءات المستوطنين، والإفراج عن أموال المقاصة الفلسطينية المحتجزة، التي قال إنها تبلغ نحو 7 مليارات دولار، وضمان تحويلها بانتظام ودون اقتطاعات.\nوأموال المقاصة إيرادات ضريبية تجبيها إسرائيل نيابة عن السلطة الفلسطينية.\nوأكد عباس أن استئناف المسار السياسي يتطلب الالتزام بالقانون الدولي ووقف الإجراءات الأحادية من الجانبين، وصولا إلى إنهاء الاحتلال وتنفيذ حل الدولتين، وإقامة دولة فلسطين المستقلة وعاصمتها القدس الشرقية.\nوفي ملف الإصلاحات، قال عباس إن الجانب الفلسطيني أوفى بالتزاماته كاملة، مثمنا دعم فرنسا والاتحاد الأوروبي لهذه الجهود.\nوجدد التزامه بإجراء الانتخابات التشريعية والرئاسية خلال 2027، واستعداده لتقريب موعدها بالتنسيق مع فرنسا والاتحاد الأوروبي حال توفر الظروف اللازمة.\nوكان عباس أصدر مرسوما في أكتوبر/ تشرين الأول الماضي بتأجيل الانتخابات إلى 11 سبتمبر/ أيلول 2027 لتُجرى بالتزامن.\nوتناول الاتصال التطورات الإقليمية وأهمية الحفاظ على الاستقرار ومنع اتساع دائرة التوتر، ومواصلة التشاور والتنسيق بين الجانبين.\nوأشاد عباس بالإنجازات السياسية والدبلوماسية المحققة بالشراكة مع فرنسا والسعودية والشركاء الدوليين، وفي مقدمتها إعلان نيويورك والاعتراف بدولة فلسطين، معربا عن تطلعه إلى مواصلة العمل المشترك لتحقيق السلام العادل والشامل.\nوكان وزير الخارجية الفرنسي جان نويل بارو أجرى، الأحد، زيارة إلى إسرائيل هي الأولى منذ تولي غادي آيزنكوت رئاسة الحكومة، بحث خلالها مع نظيره يائير لابيد سبل تحسين العلاقات الثنائية، وأدان استمرار التوسع الاستيطاني بالضفة الغربية المحتلة والقصف الإسرائيلي على غزة.\nكما التقى بارو نائب الرئيس الفلسطيني حسين الشيخ في رام الله وسط الضفة الغربية، وبحث معه تثبيت وقف إطلاق النار في غزة وملف الإصلاحات والتحضيرات لإجراء الانتخابات الرئاسية والتشريعية الفلسطينية."
    },
    "en": {
-    "title": "عباس وماكرون يبحثان هاتفيا تطورات الأوضاع في فلسطين والمنطقة",
-    "summary": "",
-    "body": ""
+    "title": "Abbas and Macron discuss by telephone developments in the situation in Palestine and the region",
+    "summary": "Palestinian President Mahmoud Abbas, on Wednesday, discussed with his French counterpart, Emmanuel Macron, the latest political developments and the situation in Palestine and the region, during a phone call. The official Palestinian News A",
+    "body": "Palestinian President Mahmoud Abbas, on Wednesday, discussed with his French counterpart, Emmanuel Macron, the latest political developments and the situation in Palestine and the region, during a phone call. The official Palestinian News Agency, Wafa, said that Abbas appreciated Paris’s positions in support of the rights of the Palestinian people and its assistance to the State of Palestine, stressing the importance of continuing the French and European role to achieve peace and stability. Abbas expressed his hope that the formation of the new Israeli government headed by Gadi Eisenkot would contribute to accelerating the implementation of UN Security Council Resolution 2803 and US President Donald Trump’s plan regarding Gaza, thus stopping the daily killing and ensuring the entry of humanitarian aid without obstacles. Eisenkot assumed the presidency of the Israeli government on December 10, succeeding Benjamin Netanyahu. Abbas called for the implementation of the second phase of US President Donald Trump's plan, including enabling the Palestinian police to assume their responsibilities, handing over the factions' weapons, withdrawing Israeli forces, and immediately starting reconstruction. He stressed the need for the Palestinian government to assume its full responsibilities in Gaza, as it is an integral part of the State of Palestine, in a way that guarantees the unity of Palestinian lands and institutions. He pointed out the continued provision of educational and health services to the residents of the Gaza Strip, and the allocation of more than two billion dollars from the government budget to support it during the last three years. In the occupied West Bank, Abbas called on the international community to work with the Israeli government to change its previous policies, stop settlement expansion, especially the “E1” project, which aims to connect the Maale Adumim settlement to West Jerusalem, and remove military barriers. He called for an end to settler attacks, the release of the withheld Palestinian clearance funds, which he said amounted to about $7 billion, and a guarantee of their regular transfer without deductions. The clearing funds are tax revenues collected by Israel on behalf of the Palestinian Authority. Abbas stressed that resuming the political track requires adherence to international law and stopping unilateral measures on both sides, leading to ending the occupation, implementing the two-state solution, and establishing the independent State of Palestine with East Jerusalem as its capital. Regarding the reform file, Abbas said that the Palestinian side had fulfilled its obligations in full, appreciating the support of France and the European Union for these efforts. He renewed his commitment to holding legislative and presidential elections in 2027, and his readiness to bring their date closer in coordination with France and the European Union if the necessary conditions are available. Abbas issued a decree last October postponing the elections to September 11, 2027, to be held simultaneously. The call discussed regional developments and the importance of maintaining stability, preventing the expansion of the circle of tension, and continuing consultation and coordination between the two sides. Abbas praised the political and diplomatic achievements achieved in partnership with France, Saudi Arabia and international partners, most notably the New York Declaration and recognition of the State of Palestine, expressing his aspiration to continue joint work to achieve just and comprehensive peace. On Sunday, French Foreign Minister Jean-Noel Barrot made a visit to Israel, the first since Gadi Eisenkot assumed the presidency of the government, during which he discussed with his counterpart Yair Lapid ways to improve bilateral relations, and condemned the continued settlement expansion in the occupied West Bank and the Israeli bombing of Gaza. Barrow also met with Palestinian Vice President Hussein Al-Sheikh in Ramallah in the central West Bank, and discussed with him the establishment of a ceasefire in Gaza, the file of reforms, and preparations for holding the Palestinian presidential and legislative elections."
    }
   }
  },
@@ -1086,11 +1129,11 @@
    "ts": 1798044876000,
    "cat": "عالمي",
    "country": "روسيا",
-   "score": 61.93612316666667,
+   "score": 61.57054,
    "verifiedBy": [
     "BBC World"
    ],
-   "verifiedAt": 1798048261533,
+   "verifiedAt": 1798048860365,
    "matches": 1,
    "world": true,
    "realImg": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/4382/live/facc99a0-fee3-11f1-9f6b-0f12987c0a22.jpg",
@@ -1126,21 +1169,20 @@
    "ts": 1798044850000,
    "cat": "عالمي",
    "country": "",
-   "score": 76.73250033333333,
+   "score": 76.55465111111111,
    "verifiedBy": [
-    "CNN عربي",
-    "الشرق الأوسط"
+    "CNN عربي"
    ],
-   "verifiedAt": 1798048574405,
-   "matches": 2,
+   "verifiedAt": 1798048860363,
+   "matches": 1,
    "world": false,
    "realImg": "https://media.cnn.com/api/v1/images/stellar/prod/353483.jpg?c=16x9&q=w_800,c_fill",
    "realVideo": "",
    "hasRealMedia": true,
    "imgLicensed": false,
-   "singleSource": false,
-   "breaking": false,
-   "breakingSince": 0,
+   "singleSource": true,
+   "breaking": true,
+   "breakingSince": 1798048860363,
    "numbersRemoved": [],
    "ar": {
     "title": "أصالة ترد على \"الحملة القاسية\" بعد وفاة محمد منير وجنات تخلي مسؤوليتها",
@@ -1148,9 +1190,9 @@
     "body": "Copy link شارك Post to X Post to Facebook بريد إلكتروني تم نسخ الرابط (CNN) -- خرجت أصالة عن صمتها، الأربعاء، لترد على ما وصفته بـ\"الحملة القاسية\" التي تعرضت لها على مواقع التواصل الاجتماعي في مصر منذ وفاة محمد منير ، ونشرت في صفحتها الرسمية عبر فيسبوك صورة جمعتها بالراحل، مؤكدةً حبها واحترامها له، ولمصر التي وصفتها قائلة: \"وطني ومنشأ موهبتي\". وبالتوازي مع ذلك، أصدرت الفنانة المغربية جنات، التي شاركتها في المقطع المتداول، بياناً أخلت فيه مسؤوليتها عما ورد في الحلقة، نافيةً سماعها أي إشارة تقصد الراحل منير.\nوكتبت الفنانة السورية تدوينة مطولة استهلتها بالحديث عن علاقتها بمصر، قائلة: \"أحترم مصر وشعبها والفن والفنانين جداً، واخترت مصر وطناً ومستقراً لأني أحبها، ومثلما غنّى لها أهلها غنيت، وأكثر من ثلاثين سنة أغني للفلاح وللعامل وللشرطة وللجيش وللمكافح، وغنيت عن الست المصرية التي أراها أعظم أم بالوجود\".\nوأردفت في السياق ذاته: \"أعشق كل شارع بمصر، والناس معلقة بي وأنا معلقة بهم، وأولادي يظنون أنفسهم مصريين ويتحدثون بالمصرية.. نحن مصريون بالروح والقلب\".\nوانتقلت أصالة للحديث عن علاقتها بالفنان الراحل محمد منير، موضحة: \"لا أحبه وأحترمه فقط لأنه فنان عظيم وإنسان طيب وأنا أحب الطيبين، بل لأن منير فنان لا مثيل له، موهوب وصادق ومحترم\".\nواستذكرت كواليس لقائهما في إشارة إلى الصورة التي نشرتها، بالقول: \"اجتمعت به في إحدى المناسبات، وكان لقاءً كله محبة واحترام وضحك، وتواعدنا أن يجمعنا عمل مشترك، لكنه تأخر بسبب الانشغال ومرضه، وللأسف لم يتم، وصورتنا القريبة دليل محبة كبيرة واحترام وتقدير\".\nواعتبرت أصالة أن الساحة الفنية المصرية كانت حاضنة للجميع على مر الأجيال، مشيرة إلى: \"لولا مصر ما كان هناك فن، والفن بمصر عادل وداعم، ومثلما كان هناك أم كلثوم، كان هناك أسمهان، وعبد الحليم، وفريد، وليلى مراد، ونجاة، وكذلك أنغام، وشيرين، وأصالة، والكل بذات الانتماء للوطن الحبيب وهو مصر الفن، مصر الدواء لكل أهوال العالم وفيها العوض\".\nوجددت التأكيد على ارتباطها الوجداني بمصر بعبارة: \"أنا مصرية من غير ورق، مثل أولادي، ومثل كل عاشق لمصر وأهلها، وكل الناس بمصر أهلي وأصحابي وأحبائي \" .\nوعلى صعيد الانتقادات التي طالتها مؤخراً، علّقت الفنانة السورية: \"لا شيء في الدنيا يزعزع حب مصر بقلبي، حتى هذه الحملة القاسية التي شبه تعودت على مثلها، وأجد لها مبرراً لأكمل بأقل الأضرار النفسية، وأقول الحق يظهر مهما طالت الحكاية \" .\nوكشفت عن تأثرها النفسي بما وصفته بـ\"الظلم\"، مستطردة: \"مصر لا تحتاج مني رأياً لأنها مصر التي يمتد شعبها حول الوطن العربي، وفي كل الأوطان مصريون مثلي من غير ورق. حزنت كثيراً ومررت بليلة صعبة بكيت فيها من القهر والتعب لأني أعمل فقط وأريد تحقيق أحلامي وتعليم الناس أن الحلم دائماً ممكن، ومثلما قال منير (لو بطلنا نحلم نموت)، وأهتم بكل ما يجب أن أهتم به\".\nواختتمت تدوينتها بالتشديد على أن التشكيك في مسيرتها هو أكثر ما آلمها، بالقول: \"أحاول التجاوز لكن هذه المرة جُرحت كثيراً، وأنا تقهرني الجروح لأني أقدم محبة خالصة بفني وحياتي ومسيرتي، وعلاقتي قريبة بالناس، ودائماً ورغم كل شيء أتوقع الخير. ما حدث ويحدث فيه ظلم بالغ عليّ، وهذه المرة الشعور مختلف لأنه متعلق بعمر طويل عشته عنوانه محبة وإخلاص، واليوم هناك مشككون بمشواري وانتمائي لمصر وطني، مصر منشأ موهبتي ووطن أولادي وبقلبهم وروحهم مزروعة محبة خالصة\".\nتعود بدايات هذه السجالات إلى الساعات التي أعقبت رحيل الفنان المصري محمد منير، الاثنين 21 ديسمبر/كانون الأول 2026؛ إذ أعاد رواد منصات التواصل الاجتماعي تداول مقتطف مصور من برنامج \"صولا\" الحواري الغنائي – قدمته أصالة عبر 3 مواسم عُرضت بين عامي 2011 و2014 – واستضافت في تلك الحلقة الفنانة المغربية جنات .\nويُظهر المقطع المتداول حديث أصالة عن مطرب شهير دون أن تسميه علناً، حيث أثنت على موهبته وشعبيته، قبل أن توجه انتقادات لمظهره وملابسه وطريقة تناوله الطعام. ومع همس جنات في أذن أصالة خلال المقطع، ذهب فريق من المتابعين إلى ترجيح أن المقصود هو محمد منير معتبرين الوصف إساءةً لرمزه الفني، فيما رأى فريق آخر أن غياب التصريح المباشر بالاسم يبقي المسألة في إطار التأويل .\nواتسعت دائرة الجدل بدخول الإعلامي أحمد موسى على خط الأزمة؛ إذ خصص مساحة عبر برنامجه التلفزيوني وحسابه على منصة \"إكس\" لانتقاد التصريحات المتداولة، داعياً إلى مقاطعة أعمال أصالة ووقف بث أغانيها عبر المنصات الإعلامية المصرية .\nوفي سياق متصل، أشارت وسائل إعلامية مصرية إلى إعلان المحامي مرتضى منصور تكليف مكتبه القانوني بإعداد بلاغ للنائب العام ومخاطبة الجهات المختصة للمطالبة بإلغاء تصاريح عمل أصالة الفنية ومنعها من دخول البلاد"
    },
    "en": {
-    "title": "أصالة ترد على \"الحملة القاسية\" بعد وفاة محمد منير وجنات تخلي مسؤوليتها",
-    "summary": "",
-    "body": ""
+    "title": "Asala responds to the “cruel campaign” after the death of Muhammad Mounir, and Jannat disclaims responsibility",
+    "summary": "On Wednesday, Asala responded to the “cruel campaign” against her since the death of Mohamed Mounir, affirming her love and respect for him and for Egypt, “my homeland and the source of my talent.” In parallel, Jannat disclaimed her responsibility in a statement, denying that she had heard from Assala any reference to the deceased.",
+    "body": "Copy link Share Post to In parallel, the Moroccan artist Jannat, who participated in the clip, issued a statement disclaiming her responsibility for what was stated in the episode, denying that she had heard any reference to the late Mounir. The Syrian artist wrote a long post, which she began by talking about her relationship with Egypt, saying: “I respect Egypt, its people, art, and artists very much, and I chose Egypt as a homeland and a stable because I love it, and just as its people sang for it, I sang, and for more than thirty years I have sung for the farmer, the worker, the police, the army, and the struggler, and I have sung about the Egyptian woman whom I see as the greatest mother in existence.” In the same context, she added: \"I adore every street in Egypt. People are attached to me and I am attached to them. My children think they are Egyptians and speak Egyptian. We are Egyptians in spirit and heart.\" Asala went on to talk about her relationship with the late artist Mohamed Mounir, explaining: “I do not love and respect him just because he is a great artist and a good person and I love good people, but because Mounir is an unparalleled artist, talented, honest and respectful.” She recalled the scenes of their meeting, referring to the photo she published, saying: “I met him on one occasion, and it was a meeting full of love, respect, and laughter. We promised that we would have a joint work, but it was delayed due to busyness and his illness, and unfortunately it did not happen, and our close photo is evidence of great love, respect, and appreciation.” Asala considered that the Egyptian art scene has been an incubator for everyone throughout the generations, noting: “If it were not for Egypt, there would be no art, and art in Egypt is just and supportive, and just as there was Umm Kulthum, there was Asmahan, Abdel Halim, Farid, Laila Murad, and Najat, as well as Angham, Sherine, and Asala, all with the same belonging to the beloved homeland, which is the Egypt of art. Egypt is the cure for all the horrors of the world and there is compensation.” She reaffirmed her emotional connection to Egypt with the phrase: “I am an Egyptian without papers, like my children, like every lover of Egypt and its people, and all the people in Egypt, my family, my friends, and my loved ones.” Regarding the criticism that has been directed at her recently, the Syrian artist commented: “Nothing in the world shakes the love of Egypt in my heart, even this cruel campaign, the likes of which I have almost become accustomed to, and I find a justification for it to continue with the least psychological damage, and I say the truth will emerge no matter how long the story is.” She revealed her psychological impact on what she described as “injustice,” continuing: “Egypt does not need my opinion because it is Egypt whose people extend throughout the Arab world, and in all countries there are Egyptians like me without papers. I was very sad and went through a difficult night in which I cried from oppression and fatigue because I am only working and I want to achieve my dreams and teach people that dreaming is always possible, and as Mounir said, “If we stop dreaming, we die, and I care about everything that I should care about.” She concluded her post by emphasizing that the questioning of her career is what hurt her the most, by saying: “I am trying to overcome, but this time I was hurt a lot, and I am overcome by wounds because I offer sincere love for my art, my life, and my career. My relationship with people is close, and I always, despite everything, expect goodness. What happened and is happening is a grave injustice to me, and this time the feeling is different because it is related to a long life that I lived with love and sincerity in mind, and today there are those who doubt my journey and my affiliation to Egypt, my homeland. Egypt is the source of my talent and the homeland of my children, and in their hearts and souls it is planted with pure love.” The beginnings of these debates go back to the hours that followed the passing of the Egyptian artist Mohamed Mounir, Monday, December 21, 2026. The pioneers of social media platforms recirculated a video excerpt from the singing talk show “Sola” - presented by Asala over 3 seasons that aired between 2011 and 2014 - and in that episode was hosted by the Moroccan artist Jannat. The circulating clip shows Asala talking about a famous singer without naming him publicly, as she praised his talent and popularity, before criticizing his appearance, clothes, and way of eating. With Jannat whispering in Asala's ear during the clip, a group of observers suggested that the intended person was Mohamed Mounir, considering the description an insult to his artistic symbol, while another group believed that the absence of a direct statement of the name leaves the issue within the framework of interpretation. The circle of controversy expanded with the entry of journalist Ahmed Moussa into the crisis line. He devoted space through his television program and his account on the “X” platform to criticize the circulating statements, calling for a boycott of Asala’s work and stopping the broadcast of her songs on Egyptian media platforms. In a related context, Egyptian media reported that lawyer Mortada Mansour announced that his legal office was assigned to prepare a report to the Attorney General and address the competent authorities to demand the cancellation of Asala’s artistic work permits and prevent her from entering the country."
    }
   }
  },
@@ -1167,11 +1209,11 @@
    "ts": 1798044754000,
    "cat": "عربي",
    "country": "تركيا",
-   "score": 58.146392666666664,
+   "score": 56.495984444444446,
    "verifiedBy": [
     "الأناضول"
    ],
-   "verifiedAt": 1798046160776,
+   "verifiedAt": 1798048860366,
    "matches": 1,
    "world": true,
    "realImg": "https://web-cdnprod.aa.com.tr/uploads/Contents/2026/12/23/thumbs_b_c_01b7c2b9b23a579d8009e69fe94ee4d5.jpg",
@@ -1180,7 +1222,7 @@
    "imgLicensed": false,
    "singleSource": true,
    "breaking": true,
-   "breakingSince": 1798045864705,
+   "breakingSince": 1798048860366,
    "numbersRemoved": [
     "121",
     "60"
@@ -1210,11 +1252,11 @@
    "ts": 1798044656000,
    "cat": "صحة",
    "country": "",
-   "score": 56.613944777777775,
+   "score": 56.43609555555555,
    "verifiedBy": [
     "الأناضول"
    ],
-   "verifiedAt": 1798048574408,
+   "verifiedAt": 1798048860366,
    "matches": 1,
    "world": false,
    "realImg": "https://web-cdnprod.aa.com.tr/uploads/Contents/2026/12/23/thumbs_b_c_4b152bbeb877e7fb6444299812b9ad06.jpg",
@@ -1231,9 +1273,9 @@
     "body": "أعلنت وزارة الصحة في قطاع غزة، الأربعاء، توقف المولد الرئيسي الثاني بمستشفى الرنتيسي التخصصي للأطفال عن العمل جراء نفاد مستلزمات الصيانة، بعد أيام من تعطل المولد الأول للأسباب ذاتها.\nوقالت الوزارة، في بيان، إن المولد الثاني توقف بشكل كامل جراء نفاد الزيوت والفلاتر اللازمة للصيانة الدورية، وتجاوزه الحد الأقصى لساعات التشغيل.\nوأوضحت أن المستشفى، وهو الوحيد المتخصص في علاج الأطفال بقطاع غزة، يعمل حاليا بمولد واحد كثير الأعطال، لا يوفر سوى 15 بالمئة من احتياجاته الفعلية من الكهرباء.\nوأشارت إلى أن تعطل المولدين الرئيسيين أدى إلى توقف محطة توليد الأكسجين بشكل كامل، ما يهدد حياة الأطفال المرضى في أقسام الحضانة والعناية المركزة.\nوأضافت أن الطواقم الطبية والفنية اضطرت إلى فصل أجهزة التدفئة عن تلك الأقسام وإطفاء عدد من شاشات مراقبة العلامات الحيوية للأطفال.\nوحذرت الوزارة من أن استمرار الوضع ينذر بكارثة، معربة عن خشيتها من وفاة عدد من الأطفال المرضى خلال الساعات المقبلة، لا سيما أصحاب الحالات الحرجة.\nوأكدت أنها حذرت مرارا من الوصول إلى هذه المرحلة الخطيرة نتيجة منع إسرائيل إدخال مستلزمات الصيانة والزيوت والفلاتر.\nوناشدت المؤسسات الدولية والأممية التحرك الفوري لإنقاذ حياة المرضى والأطفال، معتبرة أن ما يتعرضون له يمثل \"جريمة إنسانية كاملة الأركان\".\nوالأحد، أعلن مستشفى الرنتيسي خروج مولده الكهربائي الرئيسي، البالغة قدرته 550 كيلو فولت أمبير، عن الخدمة، محذرا من توقف المولد الثاني البالغة قدرته 400 كيلو فولت أمبير، في أي لحظة جراء نفاد مستلزمات الصيانة.\nويعاني القطاع الصحي نقصا حادا في الأدوية والمستلزمات الطبية، بسبب الحصار الإسرائيلي والقيود المفروضة على إدخال المساعدات، رغم اتفاق وقف إطلاق النار المعلن منذ 10 أكتوبر/ تشرين الأول 2025.\nومنذ أكتوبر 2023، ترتكب إسرائيل بدعم أمريكي إبادة جماعية في قطاع غزة، أسفرت عن مقتل نحو 75 ألف فلسطيني وإصابة أكثر من 176 ألفا، معظمهم نساء وأطفال، وتدمير نحو 90 بالمئة من البنية التحتية."
    },
    "en": {
-    "title": "صحة غزة: تعطل المولد الرئيسي الثاني بمستشفى الرنتيسي للأطفال",
-    "summary": "",
-    "body": ""
+    "title": "Gaza Health: The second main generator at Al-Rantisi Children's Hospital broke down",
+    "summary": "As a result of running out of maintenance supplies, days after the first generator broke down, amid warnings of the death of children in the coming hours",
+    "body": "The Ministry of Health in the Gaza Strip announced on Wednesday that the second main generator at Al-Rantisi Specialized Hospital for Children had stopped working due to the exhaustion of maintenance supplies, days after the first generator broke down for the same reasons. The Ministry said, in a statement, that the second generator stopped completely due to the exhaustion of oils and filters required for periodic maintenance, and that it exceeded the maximum operating hours. She explained that the hospital, which is the only hospital specialized in treating children in the Gaza Strip, is currently operating with one generator that frequently malfunctions, providing only 15 percent of its actual electricity needs. She pointed out that the failure of the two main generators led to the complete cessation of the oxygen generation plant, threatening the lives of sick children in the nursery and intensive care departments. She added that the medical and technical teams had to disconnect heating devices from those departments and turn off a number of screens monitoring the children’s vital signs. The Ministry warned that the continuation of the situation portends a disaster, expressing its fear that a number of sick children will die in the coming hours, especially those in critical condition. She confirmed that she had repeatedly warned against reaching this dangerous stage as a result of Israel preventing the entry of maintenance supplies, oils, and filters. It appealed to international and international institutions to take immediate action to save the lives of patients and children, considering that what they are exposed to constitutes a “full-fledged humanitarian crime.” On Sunday, Al-Rantisi Hospital announced that its main electrical generator, with a capacity of 550 kilovolt-amperes, had been out of service, warning that the second generator, with a capacity of 400 kilovolt-amperes, would stop at any moment due to the exhaustion of maintenance supplies. The health sector is suffering from a severe shortage of medicines and medical supplies, due to the Israeli blockade and restrictions imposed on the entry of aid, despite the ceasefire agreement announced on October 10, 2025. Since October 2023, Israel, with American support, has been committing genocide in the Gaza Strip, resulting in the killing of about 75,000 Palestinians, the injury of more than 176,000, most of them women and children, and the destruction of about 90 percent of the infrastructure."
    }
   }
  },
@@ -1414,12 +1456,12 @@
    "ts": 1798043882000,
    "cat": "اقتصاد",
    "country": "اليابان",
-   "score": 65.32867872222222,
+   "score": 64.96309555555555,
    "verifiedBy": [
     "gCaptain",
     "OilPrice"
    ],
-   "verifiedAt": 1798048261532,
+   "verifiedAt": 1798048860364,
    "matches": 2,
    "world": true,
    "realImg": "https://gcaptain.com/wp-content/uploads/2026/12/woodside_home_banner_scarborough-first-cargo-1_3840x1520_1_0.tmb-hero.jpg",
@@ -1455,11 +1497,11 @@
    "ts": 1798043759000,
    "cat": "عربي",
    "country": "السودان",
-   "score": 59.06577811111111,
+   "score": 58.88792888888889,
    "verifiedBy": [
     "سكاي نيوز عربية"
    ],
-   "verifiedAt": 1798048574407,
+   "verifiedAt": 1798048860365,
    "matches": 1,
    "world": true,
    "realImg": "https://www.skynewsarabia.com/images/v1/2026/12/23/1913222/1200/630/1-1913222.jpeg",
@@ -1476,9 +1518,9 @@
     "body": "دعا التحالف المدني الديمقراطي لقوى الثورة \"صمود\" إلى هدنة إنسانية فورية وغير مشروطة في السودان، محذراً من أن استمرار الحرب يوسع دائرة الجوع والموت بين المدنيين، ورافضاً أي تسوية سياسية تقايض وقف القتال باستمرار الحكم العسكري أو إعادة النظام السابق إلى السلطة.\nوجاء ذلك في البيان الختامي للاجتماع الثالث للمكتب التنفيذي للتحالف، الذي انعقد يومي 22 و23 ديسمبر بالعاصمة الإثيوبية أديس أبابا، برئاسة رئيس التحالف عبد الله حمدوك ، وناقش الأزمة الإنسانية والتطورات السياسية ومسارات إنهاء الحرب.\nورسم التحالف صورة قاتمة للأوضاع الإنسانية في السودان ، قائلاً إن المجاعة لم تعد خطراً يلوح في الأفق، بل أصبحت واقعاً يفتك بالمدنيين، فيما يواجه أكثر من 19 مليون شخص الجوع الحاد.\nوأشار البيان إلى استخدام التجويع سلاحاً في الحرب ، وتفاقم معاناة الأسر النازحة واللاجئة، وانهيار الخدمات الصحية والتعليمية، وتآكل معاشات ومدخرات المواطنين بفعل الغلاء وانهيار العملة الوطنية، فضلاً عن تداعيات فشل الموسم الزراعي.\nوحذر التحالف من اتساع نطاق الهجمات بالمسيّرات وسقوط الضحايا في الأحياء السكنية والأسواق، مديناً انتهاكات طرفي الحرب دون استثناء، ومطالباً بوقفها ومحاسبة مرتكبيها.\nوأكد أن الهدنة الإنسانية \"واجب إنساني وأخلاقي\"، وليست خياراً سياسياً يخضع للحسابات العسكرية أو لأطماع الأطراف المتحاربة في السلطة.\nوحذر \"صمود\" من مساعٍ لتسويق تسوية تعيد إنتاج الحكم العسكري والنظام السابق بدعوى تحقيق الاستقرار والحفاظ على مؤسسات الدولة.\nواعتبر التحالف أن تجربة السودان التاريخية أثبتت أن الحكم العسكري لم يحقق الاستقرار، بل أسهم في تعميق الحروب الأهلية وتوسيع نطاقها، فيما أدى اختراق الحركة الإسلامية للمؤسستين العسكرية والأمنية إلى إضعاف الدولة وتعدد الجيوش وتقسيم البلاد.\nوأشار إلى أن انقلاب 25 أكتوبر 2021 قطع مسار الانتقال الديمقراطي ومهّد لاندلاع الحرب الحالية، مؤكداً أن السلام المستدام يتطلب تأسيس نظام مدني ديمقراطي فيدرالي قادر على إدارة التنوع السوداني.\nوحدد التحالف خمسة خطوط حمراء لأي عملية سياسية مقبلة، وهي: الحفاظ على وحدة السودان وسيادته ورفض أي ترتيبات تمهّد لتقسيمه، ورفض الحكم العسكري بأي صيغة ولأي مدة، وإقامة سلطة انتقالية مدنية كاملة، وبناء جيش قومي مهني واحد، يخضع للسلطة المدنية وينأى عن السياسة والاقتصاد، واستبعاد المؤتمر الوطني والحركة الإسلامية وواجهاتهما من العملية السياسية وترتيبات الانتقال، وتحقيق العدالة والمساءلة وإنصاف الضحايا وضمان عدم الإفلات من العقاب.\nوجدد التحالف التزامه بالتواصل مع طرفي الحرب والقوى السياسية والمدنية المتحالفة معهما، لحثهما على قبول هدنة إنسانية عاجلة تمهّد لعملية سلام شاملة، باستثناء المؤتمر الوطني والحركة الإسلامية وواجهاتهما.\nواقترح التحالف حواراً سياسياً يقوم على تمثيل متوازن لثلاث مجموعات: القوى المدنية والسياسية المناهضة للحرب، والقوى المدنية والسياسية المتحالفة مع الجيش، ونظيرتها المتحالفة مع قوات الدعم السريع.\nورحب بمخرجات مشاورات كيغالي التي دعت إليها الآلية الخماسية، ولا سيما التوافق على أولوية الهدنة الإنسانية، داعياً إلى توسيع قاعدة التوافق لتشمل الأطراف التي لم تشارك فيها.\nوفي أعقاب انسحاب الإمارات من الآلية الرباعية، شدد التحالف على ضرورة الحفاظ على بيان الرباعية الصادر في 12 سبتمبر 2025 مرجعيةً لجهود إنهاء الحرب، بما يتضمنه من تسلسل يبدأ بهدنة إنسانية، ثم وقف إطلاق النار، وصولاً إلى انتقال مدني.\nكما دعا إلى تنسيق الجهود الإقليمية والدولية وتكامل مسارات الوساطة، حتى لا يتحول تعدد المنابر إلى وسيلة للتنصل من الالتزامات.\nوفي تطور آخر، أعرب التحالف عن قلقه البالغ إزاء التوترات الاجتماعية في شرق السودان، متهماً الحركة الإسلامية وقوى النظام السابق بتأجيج الفتن وتهديد النسيج الاجتماعي للمنطقة.\nوكلف الاجتماع رئيس التحالف عبد الله حمدوك بالتواصل مع المكونات الاجتماعية في شرق السودان للمساعدة في تهدئة الأوضاع واحتواء تداعياتها.\nوحيّا التحالف تصاعد الحراك المدني السلمي داخل البلاد، من إضرابات ووقفات ومبادرات شعبية، رغم القمع والاعتقالات، مؤكداً مواصلة جهوده لتوحيد القوى المدنية الديمقراطية وإشراك النساء والشباب والنازحين واللاجئين في صناعة السلام.\nوفي ختام اجتماعه، الذي تزامن مع الذكرى الثامنة لثورة ديسمبر، جدد \" صمود \" تمسكه بأهداف الثورة في الحرية والسلام والعدالة، معتبراً أن إنهاء الحرب لا ينبغي أن يكون مدخلاً لإعادة إنتاج الاستبداد، وإنما بدايةً لاستعادة حق السودانيين في بناء دولتهم المدنية الديمقراطية."
    },
    "en": {
-    "title": "\"صمود\": لا سلام مستدام في السودان يكافئ السلاح بالسلطة",
-    "summary": "",
-    "body": ""
+    "title": "\"Resilience\": There is no sustainable peace in Sudan that rewards weapons with power",
+    "summary": "The Democratic Civil Alliance for Revolutionary Forces, “Samoud,” called for an immediate and unconditional humanitarian truce in Sudan, warning that the continuation of the war would expand the cycle of hunger and death among civilians, and rejecting any political settlement that trades a cessation of fighting for the continuation of military rule or the return of the former regime to power.",
+    "body": "The Democratic Civil Alliance for Revolutionary Forces, “Samoud,” called for an immediate and unconditional humanitarian truce in Sudan, warning that the continuation of the war would expand the cycle of hunger and death among civilians, and rejecting any political settlement that trades a cessation of fighting for the continuation of military rule or the return of the former regime to power. This came in the final statement of the third meeting of the coalition’s executive office, which was held on December 22 and 23 in the Ethiopian capital, Addis Ababa, headed by the head of the coalition, Abdullah Hamdok, and discussed the humanitarian crisis, political developments, and paths to ending the war. The coalition painted a bleak picture of the humanitarian situation in Sudan, saying that famine is no longer a looming threat, but has become a reality that is killing civilians, while more than 19 million people face acute hunger. The statement pointed to the use of starvation as a weapon of war, the exacerbation of the suffering of displaced and refugee families, the collapse of health and educational services, the erosion of citizens’ pensions and savings due to high prices and the collapse of the national currency, in addition to the repercussions of the failure of the agricultural season. The coalition warned of the expansion of drone attacks and the fall of casualties in residential neighborhoods and markets, condemning the violations of both sides of the war without exception, and demanding that they stop and that their perpetrators be held accountable. He stressed that the humanitarian truce is a “humanitarian and moral duty,” and is not a political option subject to military calculations or the ambitions of the warring parties for power. \"Sumud\" warned of efforts to promote a settlement that reproduces military rule and the previous regime under the pretext of achieving stability and preserving state institutions. The coalition considered that Sudan’s historical experience proved that military rule did not achieve stability, but rather contributed to deepening civil wars and expanding their scope, while the Islamic Movement’s penetration of the military and security institutions led to the weakening of the state, the multiplication of armies, and the division of the country. He pointed out that the coup of October 25, 2021 cut off the path of democratic transition and paved the way for the outbreak of the current war, stressing that sustainable peace requires the establishment of a federal democratic civil system capable of managing Sudanese diversity. The coalition identified five red lines for any future political process, which are: preserving Sudan’s unity and sovereignty, rejecting any arrangements that pave the way for its division, rejecting military rule in any form and for any duration, establishing a complete civilian transitional authority, building a single professional national army, subject to civilian authority and distancing itself from politics and the economy, excluding the National Congress and the Islamic Movement and their facades from the political process and transition arrangements, achieving justice and accountability, fairness to the victims, and ensuring no impunity. The coalition renewed its commitment to communicating with both sides of the war and the political and civil forces allied with them, to urge them to accept an urgent humanitarian truce that paves the way for a comprehensive peace process, with the exception of the National Congress, the Islamic Movement and their fronts. The coalition proposed a political dialogue based on a balanced representation of three groups: the anti-war civil and political forces, the civil and political forces allied with the army, and their counterparts allied with the Rapid Support Forces. He welcomed the outcomes of the Kigali consultations called for by the Five-Year Mechanism, especially the agreement on the priority of the humanitarian truce, calling for expanding the basis of consensus to include parties that did not participate in it. Following the UAE’s withdrawal from the Quartet mechanism, the coalition stressed the need to maintain the Quartet statement issued on September 12, 2025, as a reference for efforts to end the war, including a sequence that begins with a humanitarian truce, then a ceasefire, and leads to a civilian transition. He also called for coordinating regional and international efforts and integrating mediation paths, so that the multiplicity of platforms does not turn into a means of evading obligations. In another development, the coalition expressed its deep concern about social tensions in eastern Sudan, accusing the Islamic Movement and the forces of the former regime of fueling strife and threatening the social fabric of the region. The meeting assigned the head of the coalition, Abdullah Hamdok, to communicate with the social components in eastern Sudan to help calm the situation and contain its repercussions. The coalition saluted the escalation of the peaceful civil movement inside the country, including strikes, vigils, and popular initiatives, despite the repression and arrests, stressing the continuation of its efforts to unify democratic civil forces and involve women, youth, displaced persons, and refugees in peacemaking. At the conclusion of his meeting, which coincided with the eighth anniversary of the December Revolution, “Samoud” renewed its adherence to the goals of the revolution in freedom, peace and justice, considering that ending the war should not be an introduction to reproducing tyranny, but rather the beginning of restoring the right of the Sudanese to build their civil, democratic state."
    }
   }
  },
@@ -1703,12 +1745,12 @@
    "ts": 1798043184000,
    "cat": "سياسة",
    "country": "فرنسا",
-   "score": 82.90212316666667,
+   "score": 82.53654,
    "verifiedBy": [
     "Egyptian Gazette",
     "France 24 English"
    ],
-   "verifiedAt": 1798048261531,
+   "verifiedAt": 1798048860363,
    "matches": 3,
    "world": true,
    "realImg": "https://egyptian-gazette.com/wp-content/uploads/2026/12/IMG_1052.webp",
@@ -1951,13 +1993,13 @@
    "ts": 1798041739000,
    "cat": "فن",
    "country": "",
-   "score": 58.01906761111111,
+   "score": 57.653484444444445,
    "verifiedBy": [
     "BBC World",
     "France 24 English",
     "DW English"
    ],
-   "verifiedAt": 1798048261534,
+   "verifiedAt": 1798048860366,
    "matches": 3,
    "world": false,
    "realImg": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/9895/live/db09fee0-fee4-11f1-9964-5fae67907ab3.jpg",
@@ -2115,13 +2157,13 @@
    "ts": 1798041143000,
    "cat": "صحة",
    "country": "",
-   "score": 59.65484538888889,
+   "score": 59.28926222222222,
    "verifiedBy": [
     "Al Jazeera English",
     "France 24 English",
     "BBC World"
    ],
-   "verifiedAt": 1798048261533,
+   "verifiedAt": 1798048860365,
    "matches": 3,
    "world": false,
    "realImg": "https://www.aljazeera.com/wp-content/uploads/2026/12/reuters_6b2bd06d-1798033517.jpg?resize=1920%2C1440",
@@ -2197,11 +2239,11 @@
    "ts": 1798040665000,
    "cat": "اقتصاد",
    "country": "",
-   "score": 64.36273427777778,
+   "score": 63.99715111111111,
    "verifiedBy": [
     "NYT World"
    ],
-   "verifiedAt": 1798048261532,
+   "verifiedAt": 1798048860364,
    "matches": 1,
    "world": false,
    "realImg": "",
@@ -2210,7 +2252,7 @@
    "imgLicensed": false,
    "singleSource": true,
    "breaking": true,
-   "breakingSince": 1798044960862,
+   "breakingSince": 1798048860364,
    "numbersRemoved": [],
    "en": {
     "title": "That Name-Brand Jewelry Under the Christmas Tree Might Be Pawnshop Gold",
@@ -2277,13 +2319,13 @@
    "ts": 1798040400000,
    "cat": "سياسة",
    "country": "الكويت",
-   "score": 78.01305588888889,
+   "score": 77.83520666666666,
    "verifiedBy": [
     "الرؤية عمان",
     "الشرق الأوسط",
     "CNN عربي"
    ],
-   "verifiedAt": 1798048574405,
+   "verifiedAt": 1798048860363,
    "matches": 3,
    "world": true,
    "realImg": "https://alroya.om/thumb/830x506/uploads/images/2026/12/gfcXc.jpeg",
@@ -2300,9 +2342,9 @@
     "body": "أصدرت \"محكمة الوزراء\" في الكويت، الأربعاء، حكمها بحق ويزر الدفاع السابق الشيخ أحمد الفهد ومدير مكتبه الشيخ مبارك حمود الصباح، في ما عُرف إعلامياً بقضية \"الاستيلاء على المصروفات السرية لوزارة الدفاع\"، حسبما أفادت صحيفتا \"القبس\" و\"الراي\"."
    },
    "en": {
-    "title": "الحبس 7 سنوات للشيخ أحمد الفهد",
-    "summary": "",
-    "body": ""
+    "title": "7 years imprisonment for Sheikh Ahmed Al-Fahd",
+    "summary": "On Wednesday, the “Court of Ministers” in Kuwait issued its ruling against the former Minister of Defense, Sheikh Ahmed Al-Fahd, and the director of his office, Sheikh Mubarak Hamoud Al-Sabah, in what was known in the media as the case of “seizing the secret expenses of the Ministry of Defense,” according to Al-Qabas and Al-Rai newspapers.",
+    "body": "On Wednesday, the “Court of Ministers” in Kuwait issued its ruling against the former Minister of Defense, Sheikh Ahmed Al-Fahd, and the director of his office, Sheikh Mubarak Hamoud Al-Sabah, in what was known in the media as the case of “seizing the secret expenses of the Ministry of Defense,” according to Al-Qabas and Al-Rai newspapers."
    }
   }
  },
@@ -2360,11 +2402,11 @@
    "ts": 1798040154000,
    "cat": "رياضة",
    "country": "",
-   "score": 43.0504565,
+   "score": 42.684873333333336,
    "verifiedBy": [
     "Al Jazeera English"
    ],
-   "verifiedAt": 1798048261537,
+   "verifiedAt": 1798048860369,
    "matches": 1,
    "world": false,
    "realImg": "https://www.aljazeera.com/wp-content/uploads/2026/12/2026-11-21T134933Z_1641118945_UP1EMBL12EJ9N_RTRMADP_3_SOCCER-ENGLAND-CHE-LEE-1798037702.jpg?resize=1920%2C1440",
@@ -2400,15 +2442,15 @@
    "ts": 1798039597000,
    "cat": "سياسة",
    "country": "أمريكا",
-   "score": 64.71006761111111,
+   "score": 64.34448444444445,
    "verifiedBy": [
     "BBC World",
     "France 24 English",
     "Hellenic Shipping News",
     "Euronews"
    ],
-   "verifiedAt": 1798048261532,
-   "matches": 6,
+   "verifiedAt": 1798048860364,
+   "matches": 5,
    "world": true,
    "realImg": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/8bb3/live/841edd70-fe9a-11f1-b462-6bbda1ac84cb.jpg",
    "realVideo": "",
@@ -2568,11 +2610,11 @@
    "ts": 1798039089000,
    "cat": "فن",
    "country": "ليبيا",
-   "score": 52.21188922222222,
+   "score": 52.03404,
    "verifiedBy": [
     "الشرق الأوسط"
    ],
-   "verifiedAt": 1798048574409,
+   "verifiedAt": 1798048860367,
    "matches": 1,
    "world": true,
    "realImg": "https://static.srpcdigital.com/styles/1200x600/public/2026-12/1922532.jpeg.webp?VersionId=4GAA5ArzFAyKncp0QBXRpVMNRB0L1lXC",
@@ -2591,9 +2633,9 @@
     "body": "تبحث حكومة الوحدة الوطنية «المؤقتة» في طرابلس عن مخرج للحظر الأوروبي، المفروض على شركات الطيران الليبية منذ عام 2014، بعد أن وسّع الاتحاد الأوروبي نطاقه بإضافة خمس شركات جديدة إلى قائمته، ليرتفع إجمالي الشركات الليبية المشمولة بالقيود إلى 15 شركة، وسط تساؤلات بشأن فرص استعادة الرحلات إلى الأجواء الأوروبية.\nوتشمل الشركات التي أضيفت إلى القائمة «التاج» و«أويا» و«غدامس» و«ليبيان إكسبريس» و«ميدسكاي»، وهي شركات خاصة، وفق القائمة المحدثة لسلامة الطيران التابعة للمفوضية الأوروبية الصادرة هذا الشهر. ويأتي هذا التوسع في ظل استمرار القيود المفروضة على شركات الطيران الليبية منذ عام 2014 داخل أوروبا.\nوتربط المفوضية الأوروبية هذه القيود بعدم تقديم سلطات الطيران المدني الليبية ضمانات كافية بشأن تطبيق معايير السلامة الدولية، وضمان الرقابة المستمرة على الشركات. ولا يقتصر التحدي، وفق مختصين، على جاهزية الطائرات، بل يمتد إلى كفاءة منظومة الرقابة والتفتيش بصورة مستمرة.\nوفي طرابلس، تواصل حكومة «الوحدة» مساعيها من أجل رفع الحظر؛ حيث عقد رئيسها عبد الحميد الدبيبة، مساء الثلاثاء، اجتماعاً لمراجعة البرنامج التنفيذي، بحضور وزير المواصلات محمد الشهوبي، ووكيل الوزارة لشؤون النقل الجوي، ورئيس مصلحة الطيران المدني، لمناقشة تطورات الملف والإجراءات المطلوبة.\nوتم خلال الاجتماع استعراض مراحل تنفيذ البرنامج والخطوات المنجزة، إلى جانب الإجراءات الجاري العمل عليها لاستكمال متطلبات السلامة، وفق المعايير الدولية. وشدّد الدبيبة على توفير الدعم اللازم للمصلحة، وتطوير قدراتها الفنية والبشرية، والاستفادة من خبرات المؤسسات الدولية المتخصصة.\nغير أن مختصين في شؤون الطيران المدني يرون أن «رفع الحظر الأوروبي والوصول إلى مخرج ليس قراراً إدارياً أو إجراءً سياسياً، بل هو نتيجة عمل فني ورقابي طويل، يتطلب معالجة حقيقية لملاحظات وكالة سلامة الطيران الأوروبية، وتعزيز استقلالية وكفاءة منظومة الرقابة على شركات الطيران، والتأكد من تطبيق معايير السلامة على أرض الواقع»، وهي وجهة نظر الطيار عادل فرارة.\nلكنّ الخبير في شؤون الطيران المدني، عبد الحكيم عبد الرزاق، يرى أن استمرار الحظر يكشف خللاً مؤسسياً يتجاوز الإمكانيات الفنية والتشغيلية للشركات، ويرتبط أساساً بقدرة سلطة الطيران المدني على ممارسة الرقابة والتفتيش، ومتابعة تطبيق اشتراطات السلامة بصورة منتظمة.\nوأشار عبد الرازق في منشور عبر حسابه بموقع «فيسبوك»، الأربعاء، إلى أن تقييم المفوضية الأوروبية الصادر في يونيو (حزيران) 2026 رصد نقصاً في الأدلة على تنفيذ عمليات الرقابة، والتفتيش خلال الفترة الممتدة من 2023 إلى 2025، إلى جانب أوجه قصور في تأهيل المفتشين والتدريب الفني، ومتابعة الإجراءات التصحيحية.\nوقال عبد الرزاق إن إدراج خمس شركات جديدة في القائمة خلال ديسمبر (كانون الأول) الحالي يؤكد استمرار التحديات، محذراً من أن «المشكلة لم تعد مجرد حظر أوروبي، بل أصبحت اختباراً لقدرة مؤسسات الدولة على الإصلاح والتطوير وإثبات الكفاءة».\nوتضم السوق الليبية شركتين حكوميتين رئيسيتين؛ هما «الخطوط الجوية الليبية»، التي أكملت 60 عاماً على تأسيسها هذا الشهر، و«الخطوط الجوية الأفريقية»، التي تأسست عام 2007، إلى جانب شركات خاصة، بدأت تجربتها في عام 2000، من بينها «البراق» و«برنيق» و«الأجنحة»، و«أويا» و«ليبيا للطيران».\nوتساءل عبد الرزاق عن غياب خطة وطنية معلنة، تتضمن جدولاً زمنياً لمعالجة الملاحظات الأوروبية، وتقارير توضح ما أُنجز وما تبقى، فضلاً عن الاستعانة بالخبرات الدولية المتخصصة، وإطلاع الرأي العام على تقدم الإصلاحات بصورة دورية ومنتظمة. ودعا إلى تحديث القوانين واللوائح، بما يتوافق مع معايير منظمة الطيران المدني الدولي (إيكاو) ومتطلبات السلامة الأوروبية، وتعزيز الاستقلال الإداري والفني والمالي لسلطة الطيران المدني، وتأهيل مفتشين متخصصين في السلامة والتشغيل، والصيانة وصلاحية الطائرات، وفق المعايير المعتمدة.\nكما طالب بمراجعة أنظمة اعتماد شركات الطيران وشهادات التشغيل، وتطبيق رقابة مستمرة ومحاسبة لا تستثني أحداً، والاستعانة بخبراء دوليين لنقل المعرفة إلى الكوادر الليبية. وشدّد على ضرورة وضع برنامج زمني للتواصل مع المفوضية الأوروبية، ووكالة سلامة الطيران الأوروبية (EASA).\nوتكتسب هذه التحركات أهمية إضافية، مع استعدادات افتتاح مطار طرابلس الدولي؛ إذ وجّه الدبيبة بتكثيف العمل لاستكمال متطلبات رفع الحظر، بما يتيح عودة الشركات الليبية إلى الأجواء الأوروبية، ويعزز موقع ليبيا في حركة النقل الجوي الإقليمية والدولية خلال المرحلة المقبلة.\nوأوضح الخبير في شؤون الطيران المدني أن ليبيا تمتلك كفاءات، لكنها تحتاج إلى إدارة مستقرة ورؤية واضحة، واستكمال الإصلاحات المؤسسية،"
    },
    "en": {
-    "title": "ليبيا تبحث عن مخرج لكسر الحظر الأوروبي على شركات الطيران",
-    "summary": "",
-    "body": ""
+    "title": "Libya is looking for a way out to break the European embargo on airlines",
+    "summary": "The National Unity Government is looking for a way out of the European ban imposed on Libyan airlines a year ago after the European Union expanded its scope by adding five new companies.",
+    "body": "The “interim” government of national unity in Tripoli is searching for a way out of the European ban imposed on Libyan airlines since 2014, after the European Union expanded its scope by adding five new companies to its list, bringing the total Libyan companies subject to restrictions to 15 companies, amid questions about the chances of restoring flights to European airspace. The companies added to the list include “Al-Taj”, “Oya”, “Ghadames”, “Libyan Express” and “Medsky”, which are private companies, according to the European Commission’s updated aviation safety list issued this month. This expansion comes in light of the continued restrictions imposed on Libyan airlines since 2014 within Europe. The European Commission links these restrictions to the failure of the Libyan civil aviation authorities to provide adequate guarantees regarding the application of international safety standards and to ensure continuous oversight of companies. The challenge, according to specialists, is not limited to the readiness of aircraft, but extends to the efficiency of the continuous monitoring and inspection system. In Tripoli, the “unity” government continues its efforts to lift the ban. On Tuesday evening, its President, Abdul Hamid Al-Dabaiba, held a meeting to review the executive program, in the presence of the Minister of Transportation, Muhammad Al-Shahoubi, the Undersecretary for Air Transport Affairs, and the Head of the Civil Aviation Authority, to discuss developments in the file and the required procedures. During the meeting, the stages of implementing the program and the steps completed were reviewed, in addition to the procedures being worked on to complete safety requirements, in accordance with international standards. Al-Dabaiba stressed providing the necessary support to the department, developing its technical and human capabilities, and benefiting from the expertise of specialized international institutions. However, specialists in civil aviation affairs believe that “lifting the European ban and reaching a solution is not an administrative decision or a political measure, but rather the result of long technical and supervisory work, requiring a real treatment of the observations of the European Aviation Safety Agency, enhancing the independence and efficiency of the oversight system for airline companies, and ensuring that safety standards are applied on the ground,” which is the point of view of pilot Adel Farara. However, the expert in civil aviation affairs, Abdul Hakim Abdul Razzaq, believes that the continuation of the ban reveals an institutional flaw that goes beyond the technical and operational capabilities of companies, and is mainly linked to the ability of the Civil Aviation Authority to exercise oversight and inspection, and to follow up on the implementation of safety requirements on a regular basis. Abdel Razek indicated in a post on his Facebook account, on Wednesday, that the European Commission’s assessment issued in June 2026 monitored a lack of evidence on the implementation of oversight and inspection operations during the period extending from 2023 to 2025, in addition to deficiencies in the qualification of inspectors, technical training, and follow-up corrective measures. Abdel Razzaq said that the inclusion of five new companies on the list this December confirms the continuing challenges, warning that “the problem is no longer just a European embargo, but rather has become a test of the ability of state institutions to reform, develop and prove efficiency.” The Libyan market includes two main government companies: They are “Libyan Airlines”, which completed 60 years of its founding this month, and “African Airlines”, which was founded in 2007, along with private companies, which began their experience in 2000, including “Al-Buraq”, “Barniq”, “Wings”, “Oya” and “Libya Air”. Abdel Razzaq wondered about the absence of a declared national plan, which includes a timetable for addressing European observations, and reports explaining what has been accomplished and what remains, in addition to seeking assistance from specialized international expertise, and informing public opinion of the progress of reforms on a regular and regular basis. He called for updating laws and regulations, in line with International Civil Aviation Organization (ICAO) standards and European safety requirements, enhancing the administrative, technical and financial independence of the Civil Aviation Authority, and qualifying inspectors specialized in safety, operation, maintenance and aircraft airworthiness, in accordance with approved standards. He also called for reviewing airline accreditation systems and operating certificates, implementing continuous oversight and accountability that does not exclude anyone, and seeking the assistance of international experts to transfer knowledge to Libyan cadres. He stressed the need to establish a timetable for communication with the European Commission and the European Aviation Safety Agency (EASA). These movements gain additional importance, with preparations for the opening of Tripoli International Airport. Al-Dabaiba directed to intensify work to complete the requirements for lifting the ban, allowing Libyan companies to return to European airspace, and strengthening Libya’s position in regional and international air traffic during the next stage. The expert in civil aviation affairs explained that Libya possesses competencies, but it needs stable management, a clear vision, and the completion of institutional reforms."
    }
   }
  },
@@ -2610,13 +2652,13 @@
    "ts": 1798038877000,
    "cat": "سياسة",
    "country": "روسيا",
-   "score": 61.27006761111111,
+   "score": 60.90448444444444,
    "verifiedBy": [
     "CNN عربي",
     "سكاي نيوز عربية",
     "الشرق الأوسط"
    ],
-   "verifiedAt": 1798048261533,
+   "verifiedAt": 1798048860365,
    "matches": 3,
    "world": true,
    "realImg": "https://media.cnn.com/api/v1/images/stellar/prod/353481.jpg?c=16x9&q=w_800,c_fill",
@@ -2781,13 +2823,13 @@
    "ts": 1798038576000,
    "cat": "عالمي",
    "country": "",
-   "score": 73.89838922222222,
+   "score": 73.72054,
    "verifiedBy": [
     "سكاي نيوز عربية",
     "CNN عربي",
     "الشرق الأوسط"
    ],
-   "verifiedAt": 1798048574405,
+   "verifiedAt": 1798048860363,
    "matches": 3,
    "world": false,
    "realImg": "https://www.skynewsarabia.com/images/v1/2026/12/23/1913199/1200/630/1-1913199.jpg",
@@ -2804,9 +2846,9 @@
     "body": "أعلن نادي قونيا سبور التركي، الأربعاء، قراره بالاستغناء عن مهاجمه المصري مصطفى محمد، ضمن تغييرات تشمل صفوف الفريق قبل انطلاق فترة الانتقالات الشتوية المقبلة.\nوقال الأمين العام والمتحدث الإعلامي للنادي، جينغيز يونت، في بيان، إن مجلس الإدارة والجهاز الفني قررا عدم استمرار 3 لاعبين مع الفريق، هم مصطفى محمد وإبريما كولي وديوغو غونزالفيش، مؤكدا إبلاغهم بالقرار.\nوكشف النادي التركي أن مفاوضات تمديد عقود حراس المرمى الثلاثة بهادير هان غونغوردو ودينيز إرتاش وإيغيمين أيدين لم تسفر عن اتفاق.\nوأوضح أن إدارة النادي تواصل العمل لتدعيم صفوف الفريق خلال فترة الانتقالات الشتوية المقبلة، عبر التعاقد مع لاعبين في مراكز الوسط وصناعة اللعب والجناح ورأس الحربة وحراسة المرمى.\nوأكد أن سياسة التعاقدات تراعي احتياجات الجهاز الفني والإمكانات المالية للنادي وأهدافه الرياضية، مع إعطاء الأولوية للاعبين القادرين على تقديم إضافة فورية للفريق."
    },
    "en": {
-    "title": "قونيا سبور التركي يستغنى عن المصري مصطفى محمد",
-    "summary": "",
-    "body": ""
+    "title": "Turkish Konyaspor dispense with Egyptian Mostafa Mohamed",
+    "summary": "The Turkish club Konyaspor announced, on Wednesday, its decision to dispense with its Egyptian striker Mostafa Mohamed, as part of changes that include the team’s ranks before the start of the next winter transfer period.",
+    "body": "The Turkish club Konyaspor announced, on Wednesday, its decision to dispense with its Egyptian striker Mostafa Mohamed, as part of changes that include the team’s ranks before the start of the next winter transfer period. The club's Secretary-General and media spokesman, Cengiz Yount, said in a statement that the board of directors and technical staff decided that three players, Mustafa Mohamed, Ebrima Kole, and Diogo Gonçalves, would not continue with the team, confirming that they had been informed of the decision. The Turkish club revealed that negotiations to extend the contracts of the three goalkeepers, Bahadir Han Güngurdu, Deniz Ertaş and Egemen Aydin, did not result in an agreement. He explained that the club's management continues to work to strengthen the team's ranks during the upcoming winter transfer period, by contracting players in the midfield, playmaking, winger, spearhead and goalkeeping positions. He stressed that the contracting policy takes into account the needs of the technical staff, the club’s financial capabilities and its sporting goals, while giving priority to players who are able to provide an immediate addition to the team."
    }
   }
  },
@@ -2945,16 +2987,16 @@
    "ts": 1798037919000,
    "cat": "سياسة",
    "country": "أوكرانيا",
-   "score": 61.68462316666667,
+   "score": 61.31904,
    "verifiedBy": [
     "France 24 English"
    ],
-   "verifiedAt": 1798048261533,
+   "verifiedAt": 1798048860365,
    "matches": 1,
    "world": true,
-   "realImg": "https://s.france24.com/media/display/11060f10-fee1-11f1-9cd7-216aed18483f/w:1280/p:16x9/EN-20261223-151103-151235-CS.jpg",
+   "realImg": "",
    "realVideo": "",
-   "hasRealMedia": true,
+   "hasRealMedia": false,
    "imgLicensed": false,
    "singleSource": true,
    "breaking": true,
@@ -2966,12 +3008,12 @@
    "en": {
     "title": "\"Carol of the bells\" returns to Kyiv",
     "summary": "In Ukraine, one Christmas tune has taken on a special significance. Carol of the Bells was written by Ukrainian composer Mykola Leontovych, who based it on a traditional folk chant sung to wish families prosperity in the new year. The melody reached American audiences in the s and was later given the English lyrics many of us know today. But Leontovych never lived to see his composition become a Christmas classic: he was shot dead in by an agent of the Soviet secret police. More than a century later, the melody has taken on a new meaning, becoming a symbol of Ukraine's cultural identity and resistance. Here's Ellen Gainsford",
-    "body": "One of your browser extensions seems to be blocking the video player from loading. To watch this content, you may need to disable it on this site.\nIn Ukraine, one Christmas tune has taken on a special significance. Carol of the Bells was written by Ukrainian composer Mykola Leontovych, who based it on a traditional folk chant sung to wish families prosperity in the new year. The melody reached American audiences in the 1920s and was later given the English lyrics many of us know today. But Leontovych never lived to see his composition become a Christmas classic: he was shot dead in 1921 by an agent of the Soviet secret police. More than a century later, the melody has taken on a new meaning, becoming a symbol of Ukraine's cultural identity and resistance. Here's Ellen Gainsford."
+    "body": "In Ukraine, one Christmas tune has taken on a special significance. Carol of the Bells was written by Ukrainian composer Mykola Leontovych, who based it on a traditional folk chant sung to wish families prosperity in the new year. The melody reached American audiences in the s and was later given the English lyrics many of us know today. But Leontovych never lived to see his composition become a Christmas classic: he was shot dead in by an agent of the Soviet secret police. More than a century later, the melody has taken on a new meaning, becoming a symbol of Ukraine's cultural identity and resistance. Here's Ellen Gainsford"
    },
    "ar": {
     "title": "\"كارول الأجراس\" تعود إلى كييف",
     "summary": "في أوكرانيا، اكتسبت إحدى لحنات عيد الميلاد أهمية خاصة. \"ترنيمة الأجراس\" كتبها الملحن الأوكراني ميكولا ليونتوفيتش، الذي اعتمدها على ترنيمة شعبية تقليدية تُغنى لتمني الرخاء للعائلات في العام الجديد. وصل اللحن إلى الجماهير الأمريكية في عشرينيات القرن الماضي وتم إعطاؤه لاحقًا الكلمات الإنجليزية التي يعرفها الكثير منا اليوم. لكن ليونتوفيتش لم يعش قط ليرى تكوينه يصبح C",
-    "body": "يبدو أن أحد ملحقات متصفحك يمنع مشغل الفيديو من التحميل. لمشاهدة هذا المحتوى، قد تحتاج إلى تعطيله على هذا الموقع. في أوكرانيا، اكتسبت إحدى لحنات عيد الميلاد أهمية خاصة. \"ترنيمة الأجراس\" كتبها الملحن الأوكراني ميكولا ليونتوفيتش، الذي اعتمدها على ترنيمة شعبية تقليدية تُغنى لتمني الرخاء للعائلات في العام الجديد. وصل اللحن إلى الجماهير الأمريكية في عشرينيات القرن العشرين، ثم أُعطي لاحقًا الكلمات الإنجليزية التي يعرفها الكثير منا اليوم. لكن ليونتوفيتش لم يعش قط ليرى أن مؤلفاته أصبحت من كلاسيكيات عيد الميلاد: فقد قُتل بالرصاص في عام 1921 على يد عميل للشرطة السرية السوفيتية. وبعد أكثر من قرن من الزمان، اتخذ اللحن معنى جديدا، ليصبح رمزا للهوية الثقافية والمقاومة في أوكرانيا. هنا إلين جينسفورد."
+    "body": "في أوكرانيا، اكتسبت إحدى لحنات عيد الميلاد أهمية خاصة. \"ترنيمة الأجراس\" كتبها الملحن الأوكراني ميكولا ليونتوفيتش، الذي اعتمدها على ترنيمة شعبية تقليدية تُغنى لتمني الرخاء للعائلات في العام الجديد. وصل اللحن إلى الجماهير الأمريكية في عشرينيات القرن الماضي وتم إعطاؤه لاحقًا الكلمات الإنجليزية التي يعرفها الكثير منا اليوم. لكن ليونتوفيتش لم يعش أبدًا ليرى أن مؤلفاته أصبحت من كلاسيكيات عيد الميلاد: فقد قُتل بالرصاص على يد عميل للشرطة السرية السوفيتية. وبعد أكثر من قرن من الزمان، اتخذ اللحن معنى جديدا، ليصبح رمزا للهوية الثقافية والمقاومة في أوكرانيا. هنا إلين جينسفورد"
    }
   }
  },
@@ -3114,11 +3156,11 @@
    "ts": 1798037435000,
    "cat": "تكنولوجيا",
    "country": "إيران",
-   "score": 55.20111144444444,
+   "score": 55.02326222222222,
    "verifiedBy": [
     "سكاي نيوز عربية"
    ],
-   "verifiedAt": 1798048574408,
+   "verifiedAt": 1798048860366,
    "matches": 2,
    "world": true,
    "realImg": "https://www.skynewsarabia.com/images/v1/2026/12/23/1913086/1200/630/1-1913086.png",
@@ -3135,9 +3177,9 @@
     "body": "أثار تقرير عن العثور على رقائق من إنتاج شركة \"إنفيديا\" داخل مسيّرات إيرانية سجالاً في واشنطن، إذ دعا السيناتور الجمهوري توم كوتون إلى تشديد ضوابط التصدير، فيما وصف ديفيد ساكس، مستشار الرئيس دونالد ترامب، التقرير بأنه \"مضلل\".\nوكانت صحيفة \"نيويورك تايمز\" قد نقلت، الثلاثاء، عن مسؤولين أميركيين لم تسمّهم أن الرقائق عُثر عليها في مسيّرات استُخدمت ضد قوات أميركية في الشرق الأوسط.\nوقال كوتون، رئيس لجنة الاستخبارات في مجلس الشيوخ، على منصة \"إكس\" إن ما كُشف \"مثال مقزز\" على الحاجة الملحّة إلى \"قانون تحديث ضوابط التصدير\"، لمنع وصول أفضل الرقائق الأميركية إلى \"أيدي الأعداء\".\nفي المقابل، قال ساكس، الرئيس المشارك لمجلس مستشاري الرئيس للعلوم و التكنولوجيا ، إن القطع المكتشفة منتجات تجارية تُباع على \"أمازون\" و\"إيباي\"، ولا تنطبق عليها ضوابط تصدير الرقائق المتقدمة.\nواعتبر أن القضية \"انتهاك للعقوبات\" بموجب الحظر المفروض على إيران، لا إخفاق في ضوابط التصدير.\nوجددت \"إنفيديا\" معارضتها استخدام منتجاتها من جانب أي جيش معادٍ، ودعمها جهود مكافحة تحويل وجهتها وإساءة استخدامها.\nولم ترد وزارة الخارجية الإيرانية على طلب \"نيويورك تايمز\" للتعليق، فيما تناولت وسائل إعلام إيرانية التقرير بوصفه \"ادعاءً\" أميركياً.\nيأتي السجال بعد أن أقر مجلس النواب، الاثنين، القانون بأغلبية 331 صوتاً من دون معارضة، عقب موافقة مجلس الشيوخ عليه بالإجماع.\nولم يلتزم ترامب بتوقيع القانون، وحذر في مقابلة مع صحيفة \"وول ستريت جورنال\"، الثلاثاء، من أنه قد يدفع أسهم شركات الرقائق إلى هبوط كبير.\nوفي بكين، قال المتحدث باسم الخارجية الصينية قوه جياكون، الأربعاء، رداً على سؤال عن احتمال نقض ترامب للقانون، إن بلاده أوضحت موقفها \"الصارم\" من التشريع، وإن موقفها من ملف الرقائق الأميركية \"ثابت\".\nأغلق سهم \"إنفيديا\"، الثلاثاء، منخفضاً 4.6 بالمئة عند 134.93 دولارا. وبدأ الهبوط قبل نشر تقرير المسيّرات، وربطته تقارير الأسواق بإقرار قانون التصدير."
    },
    "en": {
-    "title": "سجال أميركي بشأن رقائق إنفيديا في مسيّرات إيران",
-    "summary": "",
-    "body": ""
+    "title": "An American debate over NVIDIA chips at rallies in Iran",
+    "summary": "A report about the discovery of chips produced by the company \"NVIDIA\" inside Iranian drones sparked controversy in Washington, as Republican Senator Tom Cotton called for tightening export controls, while David Sachs, an advisor to President Donald Trump, described the report as \"misleading.\"",
+    "body": "A report about the discovery of chips produced by the company \"NVIDIA\" inside Iranian drones sparked controversy in Washington, as Republican Senator Tom Cotton called for tightening export controls, while David Sachs, an advisor to President Donald Trump, described the report as \"misleading.\" On Tuesday, the New York Times newspaper quoted unnamed American officials as saying that the chips were found in drones used against American forces in the Middle East. Cotton, Chairman of the Senate Intelligence Committee, said on the “X” platform that what was revealed was a “disgusting example” of the urgent need for the “Export Controls Modernization Act” to prevent the best American chips from reaching “enemy hands.” On the other hand, Sachs, co-chair of the President's Council of Advisors on Science and Technology, said that the discovered pieces are commercial products sold on Amazon and eBay, and do not apply to advanced chip export controls. He considered the case a “violation of sanctions” under the embargo imposed on Iran, rather than a failure in export controls. NVIDIA reiterated its opposition to the use of its products by any hostile army, and its support for efforts to combat diversion and misuse. The Iranian Ministry of Foreign Affairs did not respond to the New York Times’ request for comment, while Iranian media treated the report as an American “allegation.” The debate comes after the House of Representatives approved the law, on Monday, with a majority of 331 votes without opposition, following its unanimous approval by the Senate. Trump did not commit to signing the law, and warned in an interview with the Wall Street Journal on Tuesday that it might push the shares of chip companies to a significant decline. In Beijing, Chinese Foreign Ministry spokesman Guo Jiaqun said on Wednesday, in response to a question about the possibility of Trump vetoing the law, that his country had made clear its “strict” position on the legislation, and that its position on the American chip file was “steadfast.” Nvidia stock closed Tuesday, down 4.6 percent at $134.93. The decline began before the drone report was published, and market reports linked it to the approval of the export law."
    }
   }
  },
@@ -3488,11 +3530,11 @@
    "ts": 1798036455000,
    "cat": "اقتصاد",
    "country": "",
-   "score": 59.60222255555556,
+   "score": 59.424373333333335,
    "verifiedBy": [
     "الجزيرة نت"
    ],
-   "verifiedAt": 1798048574407,
+   "verifiedAt": 1798048860365,
    "matches": 1,
    "world": false,
    "realImg": "https://www.aljazeera.net/wp-content/uploads/2026/11/epa_6b03cf86b492-1795411846.jpg?resize=1920%2C1440",
@@ -3512,9 +3554,9 @@
     "body": "ضخت شركة إنفيديا الأمريكية لصناعة الرقائق استثمارات لا تقل عن 70.1 مليار دولار خلال عام 2026، مع توسع دورها في تمويل صناعة الذكاء الاصطناعي ، بالتزامن مع تصاعد المخاوف بشأن استدامة الإنفاق في القطاع وتزايد المخاطر الائتمانية.\nوأظهرت إفصاحات الشركة المقدمة إلى هيئة الأوراق المالية والبورصات الأمريكية الشهر الجاري، أن إنفيديا اشترت أوراقا مالية تمثل حصص ملكية بقيمة 58.1 مليار دولار خلال الأشهر التسعة المنتهية في 25 أكتوبر/تشرين الأول الماضي، بزيادة تجاوزت 1073% على أساس سنوي، مقارنة بنحو 4.95 مليارات دولار.\nواشترت الشركة أيضا أسهما بقيمة ملياري دولار في شركة الحوسبة السحابية \"كور ويف\" في يناير/كانون الثاني الماضي، قبل بداية سنتها المالية الحالية.\nوفي نوفمبر/تشرين الثاني، استحوذت إنفيديا على أسهم إضافية بقيمة 10 مليارات دولار في شركة الذكاء الاصطناعي \" أنثروبيك \"، عبر طرح خاص بالتزامن مع طرحها العام الأولي.\nوشاركت إنفيديا في عدد من أكبر جولات التمويل بقطاع الذكاء الاصطناعي خلال العام الجاري، أبرزها جولة تمويل شركة \" أوبن إيه آي \"، المطورة لروبوت المحادثة \"شات جي بي تي\"، البالغة 122 مليار دولار في مارس/آذار الماضي، وجولة تمويل \"أنثروبيك\" البالغة 30 مليار دولار في فبراير/شباط.\nكما استثمرت ملياري دولار في شركة \"نيبيوس\" المتخصصة في البنية التحتية للحوسبة السحابية، ومقرها أمستردام.\nوامتدت استثمارات الشركة إلى تقنيات تطوير مراكز البيانات ، عبر ضخ ملياري دولار في كل من شركتي التقنيات البصرية الأمريكيتين \"لومنتوم\" و\"كوهيرنت\"، إضافة إلى الإعلان عن استثمار ملياري دولار في شركة أشباه الموصلات \"مارفيل\".\nوأثار توسع العلاقات المالية بين إنفيديا وعملائها من شركات الرقائق مخاوف بشأن التمويل الدائري، أي تمويل الشركة لعملائها الذين يستخدمون جزءا من هذه الأموال لشراء منتجاتها، ومدى استدامة الطلب على تقنيات الذكاء الاصطناعي.\nوخفضت وكالة \"إس آند بي غلوبال\" للتصنيفات الائتمانية، الثلاثاء، التصنيف الائتماني طويل الأجل لإنفيديا درجة واحدة من \"AA\" إلى \"AA-\"، مع نظرة مستقبلية سلبية، مشيرة إلى ضعف أنظمة الرقابة الداخلية وقصور الإشراف الإداري.\nوحذرت الوكالة من أن تبني سياسة مالية أكثر مخاطرة، تشمل تقديم دعم ائتماني كبير للشركاء التجاريين أو العملاء، قد يؤدي إلى خفض إضافي للتصنيف.\nوتواجه الشركة تدقيقا تنظيميا متزايدا بشأن انتهاكات محتملة لضوابط التصدير الأمريكية على الرقائق المتقدمة.\nوتزايدت المخاطر المرتبطة بانكشاف إنفيديا على شركات تأجير الحوسبة السحابية المتخصصة في الذكاء الاصطناعي، التي تواجه صعوبات متزايدة في التمويل.\nوتتوقع شركة الأبحاث \"غارتنر\" أن تفقد 80% من هذه الشركات استقلالها بحلول عام 2030، سواء عبر عمليات الاندماج والاستحواذ أو الخروج من السوق.\nوارتفعت إيرادات إنفيديا من شركات الحوسبة السحابية المتخصصة في الذكاء الاصطناعي وعملاء قطاع الأعمال بنسبة 195% خلال الربع المالي الأخير، لتبلغ 47.5 مليار دولار، بما يمثل 41% من إجمالي إيراداتها، وفقا لموقع \"ذا موتلي فول\" المالي.\nوتسعى شركات تكنولوجيا كبرى، بينها \"أوبن إيه آي\" و\"ميتا\"، إلى تنويع مصادر الرقائق عبر إبرام صفقات مع شركة \"إيه إم دي\" المنافسة، بالتوازي مع تطوير معالجاتها الخاصة.\nوتراجع سهم إنفيديا بنحو 25% منذ بداية 2026 وحتى 17 ديسمبر/كانون الأول الجاري.\nوفي تحليل نشره موقع \"ذا موتلي فول\"، رجح الكاتب المالي جيفري سايلر إمكانية تراجع السهم بأكثر من 50% خلال 2027 في أسوأ السيناريوهات، حال تزامن انخفاض مبيعات الرقائق مع اشتداد المنافسة وتفاقم صعوبات التمويل لدى العملاء.\nوقدر سايلر أن انخفاض أسعار رقائق الشركة بنسبة 30%، مع خسارة جزء كبير من مبيعاتها، قد يدفع إيراداتها في السنة المالية المنتهية يناير/كانون الثاني 2029 إلى نحو 470 مليار دولار، مقابل متوسط توقعات يبلغ 918 مليار دولار."
    },
    "en": {
-    "title": "استثمارات إنفيديا تتجاوز مليار دولار",
-    "summary": "",
-    "body": ""
+    "title": "Nvidia's investments exceed one billion dollars",
+    "summary": "Nvidia has invested at least $1 billion in investments, as concerns about circular financing and the sustainability of demand for artificial intelligence chips mount, and its credit rating is downgraded.",
+    "body": "The American chip maker Nvidia has pumped investments of no less than $70.1 billion during the year 2026, with the expansion of its role in financing the artificial intelligence industry, coinciding with escalating concerns about the sustainability of spending in the sector and increasing credit risks. The company's disclosures submitted to the US Securities and Exchange Commission this month showed that Nvidia purchased securities representing ownership shares worth $58.1 billion during the nine months ending last October 25, an increase of more than 1,073% on an annual basis, compared to about $4.95 billion. The company also bought shares worth $2 billion in cloud computing company CoreWave last January, before the start of its current fiscal year. In November, NVIDIA acquired an additional $10 billion in shares in the artificial intelligence company Anthropic, through a private placement in conjunction with its initial public offering. NVIDIA participated in a number of the largest financing rounds in the artificial intelligence sector this year, most notably the $122 billion financing round of OpenAI, the developer of the GPT chatbot, last March, and the Anthropic financing round of $30 billion in February. It also invested $2 billion in Nebios, a company specializing in cloud computing infrastructure, based in Amsterdam. The company's investments extended to data center development technologies, by pumping two billion dollars into the two American optical technology companies, Lumentum, and Coherent, in addition to announcing an investment of two billion dollars in the semiconductor company, Marvell. The expansion of financial relations between NVIDIA and its chip company customers has raised concerns about circular financing, that is, the company's financing of its customers who use a portion of this money to purchase its products, and the sustainability of demand for artificial intelligence technologies. On Tuesday, the S&P Global Credit Ratings Agency lowered Nvidia's long-term credit rating by one notch from \"AA\" to \"AA-\", with a negative outlook, pointing to weak internal control systems and lack of administrative supervision. The agency warned that adopting a riskier financial policy, which includes providing significant credit support to business partners or clients, may lead to an additional downgrade of the rating. The company faces increasing regulatory scrutiny over potential violations of US export controls on advanced chips. The risks associated with NVIDIA's exposure to cloud computing leasing companies specializing in artificial intelligence, which face increasing difficulties in financing, have increased. Research firm Gartner expects that 80% of these companies will lose their independence by 2030, whether through mergers and acquisitions or exiting the market. NVIDIA's revenues from cloud computing companies specializing in artificial intelligence and business customers increased by 195% during the last fiscal quarter, to reach $47.5 billion, representing 41% of its total revenues, according to the financial website \"The Motley Fool.\" Major technology companies, including OpenAI and Meta, are seeking to diversify chip sources by concluding deals with competing company AMD, in parallel with developing their own processors. Nvidia's stock declined by about 25% from the beginning of 2026 until December 17 of this year. In an analysis published by The Motley Fool website, financial writer Jeffrey Seiler suggested that the stock could decline by more than 50% during 2027 in the worst-case scenario, if the decline in chip sales coincides with intensified competition and worsening financing difficulties for customers. Seiler estimated that a 30% drop in the company's chip prices, with the loss of a large portion of its sales, could push its revenues in the fiscal year ending January 2029 to about $470 billion, compared to average expectations of $918 billion."
    }
   }
  },
@@ -3612,11 +3654,11 @@
    "ts": 1798036164000,
    "cat": "سياسة",
    "country": "الصين",
-   "score": 60.33553694444444,
+   "score": 59.246539999999996,
    "verifiedBy": [
     "CNN عربي"
    ],
-   "verifiedAt": 1798047147671,
+   "verifiedAt": 1798048860365,
    "matches": 1,
    "world": true,
    "realImg": "https://media.cnn.com/api/v1/images/stellar/prod/353477.jpg?c=16x9&q=w_800,c_fill",
@@ -3625,7 +3667,7 @@
    "imgLicensed": false,
    "singleSource": true,
    "breaking": true,
-   "breakingSince": 1798045864704,
+   "breakingSince": 1798048860365,
    "numbersRemoved": [],
    "ar": {
     "title": "\"كونوا أقوياء لكن احترموا الصين\".. ترامب ينتقد مشروع قانون أقرّه الكونغرس لمكافحة تهريب الرقائق",
@@ -3652,11 +3694,11 @@
    "ts": 1798036053000,
    "cat": "رياضة",
    "country": "",
-   "score": 40.54428983333333,
+   "score": 40.17870666666666,
    "verifiedBy": [
     "Al Jazeera English"
    ],
-   "verifiedAt": 1798048261537,
+   "verifiedAt": 1798048860369,
    "matches": 1,
    "world": false,
    "realImg": "https://www.aljazeera.com/wp-content/uploads/2026/12/2026-09-13T171013Z_1175612051_UP1EM9D1BOZC2_RTRMADP_3_SOCCER-ENGLAND-MUN-MCI-1798033876.jpg?resize=1920%2C1440",
@@ -3665,7 +3707,7 @@
    "imgLicensed": false,
    "singleSource": true,
    "breaking": true,
-   "breakingSince": 1798045864708,
+   "breakingSince": 1798048860369,
    "numbersRemoved": [],
    "en": {
     "title": "Man United’s Lammens says Forest game is ‘most important of our lives’",
@@ -3692,11 +3734,11 @@
    "ts": 1798036047000,
    "cat": "سياسة",
    "country": "تركيا",
-   "score": 61.352889222222224,
+   "score": 61.175039999999996,
    "verifiedBy": [
     "BBC عربي"
    ],
-   "verifiedAt": 1798048574406,
+   "verifiedAt": 1798048860365,
    "matches": 1,
    "world": true,
    "realImg": "https://ichef.bbci.co.uk/news/1200/branded_arabic/b949/live/d7ddb110-fed7-11f1-839e-310ed0f73c2d.jpg",
@@ -3713,9 +3755,9 @@
     "body": "تسعى تركيا والسعودية إلى إنتاج طائرات حربية ومعدات عسكرية أخرى بشكل مشترك، حسب ما أعلنت وكالة صناعة الدفاع التركية عقب زيارة وزير سعودي لمنشآت الشركة المصنعة للمقاتلة \"قآن\".\nوقال رئيس وكالة صناعة الدفاع خلوق غورغون في بيان صدر في وقت متأخر الثلاثاء: \"نركز على مجالات التعاون التي من شأنها تعزيز القدرات الصناعية والتكنولوجية لبلدينا\".\nوجاءت تصريحاته عقب زيارة وزير الدولة السعودي بندر بن إبراهيم الخريف لمنشآت شركة الصناعات الجوية والفضائية التركية \"توساش\" في أنقرة.\nوظهر مجسّم مصغّر للمقاتلة \"قآن\" من الجيل الخامس التي طوّرتها \"توساش\"، خلال اجتماع الوفدين التركي والسعودي، في صورة نشرتها وكالة صناعة الدفاع على منصة إكس.\nوقال مصدر في قطاع الصناعات الدفاعية التركي لوكالة فرانس برس، إن المحادثات ركّزت على المقاتلة التركية، فضلاً عن مسيّرات \"أنكا\" التي تصنعها \"توساش\" أيضاً.\nوأفادت رئاسة الصناعات الدفاعية بأن الزيارة أتاحت فرصة \"لاستكشاف إمكانات الإنتاج المشترك والتعاون التي توفرها المنطقة الصناعية المتخصصة في الصناعات الجوية والفضائية في أنقرة\".\nوقال الوزير السعودي على منصة إكس إنه بحث فرص \"توسيع التعاون في مجال نقل التقنية والتوطين.. بما يسهم في دعم نمو قطاع الصناعات العسكرية في البلدين\".\nوكشفت شركة \"توساش\" للمرة الأولى في فبراير/شباط عن اهتمام السعودية بالمقاتلة \"قآن\".\nوقال الرئيس التنفيذي للشركة محمد دمير أوغلو آنذاك \"نعمل على هذا الأمر منذ فترة طويلة، وقد بلغت المحادثات الآن أعلى المستويات\".\nوأضاف \"أمّا في ما يتعلق بالخطوات المقبلة، فنأمل أن نزفّ إليكم أخباراً سارّة، ربما خلال العام الجاري أو حتى قبل ذلك\".\nوطوّرت تركيا صناعاتها الدفاعية على مدى عقود عدة، وباتت اليوم لاعباً رئيسياً في سوق الأسلحة العالمية.\nوفي أغسطس/آب، أبرمت تركيا اتفاقا دفاعياً مع باكستان والسعودية يُعرف باسم \"تحالف مكة\".\nويجمع الاتفاق بين تركيا العضو في حلف شمال الأطلسي (ناتو) والتي تمتلك ثاني أكبر جيش فيه، وباكستان الدولة الوحيدة في العالم الإسلامي التي تمتلك أسلحة نووية، والسعودية القوة الرئيسية في منطقة الخليج.\nوأكدت تركيا أن الاتفاق لا يستهدف أي دولة أخرى، وأنه يبقى مفتوحاً أمام انضمام دول أخرى، بينها مصر.\nوفي أكتوبر/تشرين الأول، وقّعت تركيا بروتوكولاً مع قطر وباكستان وإندونيسيا لتوسيع التعاون في مجال الصناعات الدفاعية.\nوالاثنين، أعلنت وزارة الخارجية الأمريكية، موافقتها على صفقة محتملة لبيع معدات دفاعية وتكنولوجيا أقمار اصطناعية للسعودية بقيمة 12 مليار دولار.\nوتشمل الصفقة أقماراً اصطناعية للإنذار المبكر من الصواريخ الباليستية، ومحطات أرضية للتحكم فيها، إلى جانب خدمات التدريب والدعم الفني واللوجستي.\nوقالت واشنطن إن الصفقة المقترحة من شأنها تعزيز أمن السعودية، التي تعد حليفاً رئيسياً للولايات المتحدة من خارج حلف شمال الأطلسي (الناتو).\nوتجددت المعارك في اليمن في يوليو/تموز الماضي، عقب انهيار هدنة كانت سارية منذ عام 2022، وازدادت حدتها إثر سيطرة حركة أنصار الله الحوثية في سبتمبر/أيلول على مناطق جديدة بمحاذاة مضيق باب المندب والساحل الغربي لليمن.\nوشن الحوثيون منذ ذلك الحين هجمات متكررة على أهداف داخل السعودية، شملت منشآت للطاقة ومطارات، فيما رد التحالف بقيادة السعودية بغارات جوية على مناطق خاضعة لسيطرة الجماعة."
    },
    "en": {
-    "title": "تركيا والسعودية تخططان لإنتاج طائرات حربية ومعدات عسكرية",
-    "summary": "",
-    "body": ""
+    "title": "Türkiye and Saudi Arabia plan to produce warplanes and military equipment",
+    "summary": "Türkiye and Saudi Arabia are seeking to jointly produce warplanes and other military equipment, according to what the Turkish Defense Industry Agency announced after a Saudi minister visited the facilities of the Qan fighter manufacturer.",
+    "body": "Türkiye and Saudi Arabia are seeking to jointly produce warplanes and other military equipment, according to what the Turkish Defense Industry Agency announced after a Saudi minister visited the facilities of the Qan fighter manufacturer. “We are focusing on areas of cooperation that will enhance the industrial and technological capabilities of our two countries,” Defense Industry Agency head Haluk Gurgun said in a statement issued late Tuesday. His statements came after the visit of Saudi Minister of State Bandar bin Ibrahim Al-Khorayef to the facilities of the Turkish Aerospace and Aerospace Industries Company \"Tusas\" in Ankara. A miniature model of the fifth-generation Qan fighter developed by TUSAŞ appeared during the meeting of the Turkish and Saudi delegations, in a photo published by the Defense Industry Agency on the X platform. A source in the Turkish defense industry told Agence France-Presse that the talks focused on the Turkish fighter, as well as the Anka drones, which are also manufactured by Tussash. The Presidency of Defense Industries stated that the visit provided an opportunity \"to explore the potential for joint production and cooperation offered by the industrial zone specialized in the aerospace and aviation industries in Ankara.\" The Saudi minister said on the X platform that he discussed opportunities to \"expand cooperation in the field of technology transfer and localization... in a way that contributes to supporting the growth of the military industries sector in the two countries.\" The Tossash company revealed for the first time in February that Saudi Arabia was interested in the Qan fighter. The company's CEO, Mehmet Demiroglu, said at the time, \"We have been working on this matter for a long time, and the talks have now reached the highest levels.\" He added, \"As for the next steps, we hope to bring you good news, perhaps during the current year or even before that.\" Türkiye has developed its defense industries over several decades, and today it has become a major player in the global arms market. In August, Türkiye concluded a defense agreement with Pakistan and Saudi Arabia known as the “Mecca Alliance.” The agreement brings together Turkey, a member of NATO, which has the second largest army, Pakistan, the only country in the Islamic world that possesses nuclear weapons, and Saudi Arabia, the main power in the Gulf region. Türkiye stressed that the agreement does not target any other country, and that it remains open to the accession of other countries, including Egypt. In October, Türkiye signed a protocol with Qatar, Pakistan, and Indonesia to expand cooperation in the field of defense industries. On Monday, the US State Department announced its approval of a potential deal to sell defense equipment and satellite technology to Saudi Arabia worth $12 billion. The deal includes satellites for early warning of ballistic missiles, ground stations to control them, in addition to training services and technical and logistical support. Washington said that the proposed deal would enhance the security of Saudi Arabia, which is a major ally of the United States outside of NATO. The fighting in Yemen was renewed last July, following the collapse of a truce that had been in effect since 2022, and its intensity increased following the Ansar Allah movement’s control in September of new areas along the Bab al-Mandab Strait and the western coast of Yemen. The Houthis have since launched repeated attacks on targets inside Saudi Arabia, including energy facilities and airports, while the Saudi-led coalition responded with air strikes on areas under the group’s control."
    }
   }
  },
@@ -3759,6 +3801,46 @@
     "title": "Egypt and Oman to enhance maritime military cooperation",
     "summary": "Bangkok - Oman, Rear Admiral Saif bin Nasser Al Rahbi, Commander of the Royal Navy of Oman, met separately yesterday with Lieutenant General Narit Wongtrakoon, Commander-in-Chief of the Royal Thai Navy, and the French.",
     "body": "Egypt and Oman are strengthening their naval military cooperation; During his official visit to the Sultanate of Oman, on Wednesday, the Commander of the Egyptian Naval Forces, Lieutenant General Mahmoud Adel Fawzi, met with the Commander of the Royal Navy of Oman, Rear Admiral Saif bin Nasser Al Rahbi, and the meeting dealt with “discussing a number of issues of common interest in light of the established relations that unite the two countries,” as well as discussing ways to enhance military cooperation between the naval forces of both sides. According to a statement by the Egyptian military spokesman, the Commander of the Egyptian Naval Forces met on the sidelines of the visit with Lieutenant General Abdullah bin Khamis al-Raisi, Chief of Staff of the Sultan’s Armed Forces, the Secretary-General of the Ministry of Defence, and the Deputy Minister of Defense and the person responsible for armaments in the Omani Army. The meetings dealt with “supporting bilateral relations and exchanging experiences in many fields between the two brotherly countries.” The visit concluded with an inspection tour of a number of educational and training facilities of the Omani Navy to learn about its advanced capabilities and capabilities. For his part, Lieutenant General Fawzi stressed “the depth of the military relations that bring together the Egyptian and Omani naval forces,” and expressed his aspiration that “the next stage will witness more cooperation in various maritime fields.” According to the Egyptian military spokesman, the visit “comes within the framework of the General Command of the Egyptian Armed Forces’ keenness to strengthen military cooperation with brotherly and friendly countries.” Meanwhile, the activities of the Tactical Leadership Course (TLP-11) were concluded, which were carried out over several days at one of the Egyptian air bases, with the participation of elements of the Egyptian and Turkish Air Forces. The activities included “the implementation of a number of theoretical lectures and practical exercises in the fields of planning and management of air operations and command and control work,” and “a number of joint air sorties were carried out, aiming to unify planning methods and develop air tactics in accordance with the latest combat concepts in aviation science, which contributes to the exchange of experiences and refining the combat skills of the participating elements, in addition to training in the work of refueling in the air.” The Egyptian military spokesman said on Wednesday that “the training activities reflected the advanced human and technical capabilities possessed by the Egyptian and Turkish Air Forces that qualify them to carry out joint tasks under various circumstances.” He also stressed that “this comes within the framework of the growing partnership and military cooperation relations between the Egyptian and Turkish armed forces, and the keenness of the General Command of the Egyptian Armed Forces to enhance aspects of cooperation and exchange of experiences with the armed forces of brotherly and friendly countries.”"
+   }
+  }
+ },
+ {
+  "id": "f7ecb5bd81",
+  "title": "الخارجية القطرية: ندين بأشد العبارات استهداف إيران ناقلة \"الشمال\" ونعتبره عملا عدائيا",
+  "label": "سياسة، إيران",
+  "cat": "سياسة",
+  "ts": 1798035977000,
+  "s": {
+   "link": "https://www.aljazeera.net/news/2026/12/23/%d8%b9%d8%a7%d8%ac%d9%84-%d8%a7%d9%84%d8%ae%d8%a7%d8%b1%d8%ac%d9%8a%d8%a9-%d8%a7%d9%84%d9%82%d8%b7%d8%b1%d9%8a%d8%a9-%d9%86%d8%af%d9%8a%d9%86-%d8%a8%d8%a3%d8%b4%d8%af-3?traffic_source=rss",
+   "src": "الجزيرة نت",
+   "lang": "ar",
+   "ts": 1798035977000,
+   "cat": "سياسة",
+   "country": "إيران",
+   "score": 59.132262222222224,
+   "verifiedBy": [
+    "الجزيرة نت"
+   ],
+   "verifiedAt": 1798048860365,
+   "matches": 1,
+   "world": true,
+   "realImg": "https://www.aljazeera.net/wp-content/uploads/2026/11/7897-1794146093.jpg?resize=1920%2C1280&amp;quality=80",
+   "realVideo": "",
+   "hasRealMedia": true,
+   "imgLicensed": false,
+   "singleSource": true,
+   "breaking": true,
+   "breakingSince": 1798048860365,
+   "numbersRemoved": [],
+   "ar": {
+    "title": "الخارجية القطرية: ندين بأشد العبارات استهداف إيران ناقلة \"الشمال\" ونعتبره عملا عدائيا",
+    "summary": "عبرت وزارة الخارجية القطرية عن إدانتها بأشد العبارات استهداف إيران ناقلة الغاز الطبيعي المسال \"الشمال\"، واعتبرته \"عملا عدائيا\".",
+    "body": "أعربت وزارة الخارجية القطرية عن إدانتها بأشد العبارات لاستهداف إيران ناقلة الغاز الطبيعي المسال \"الشمال\"، وعَدّته \"عملا عدائيا\".\nوأكدت الوزارة، في بيان اليوم الأربعاء، أن استهداف ناقلة الغاز الطبيعي المسال \"الشمال\"، المملوكة ملكية مشتركة لشركة قطر لنقل الغاز المحدودة \"ناقلات\"، أثناء إبحارها في الخليج العربي \"انتهاك صارخ للقانون الدولي، وتهديد خطير لأمن الملاحة، وحرية التجارة الدولية وإمدادات الطاقة العالمية\".\nوشددت على أن تكرار هذه الاعتداءات \"تصعيد خطير يعكس إصرارا على مواصلة نهج عبثي يتنافى مع مبادئ حسن الجوار، ويقوض جهود خفض التصعيد وتعزيز أمن المنطقة واستقرارها\".\nوطالب البيان إيران \"بالوقف الفوري لكل الأعمال العدائية التي تستهدف دول الجوار ومقدراتها ومصالحها\".\nوقال: إن قطر تحتفظ بحقها في اتخاذ التدابير اللازمة كافة لحماية أمنها ومصالحها ومقدراتها، وفقا للقانون الدولي وميثاق الأمم المتحدة.\nوأعلنت شركة قطر لنقل الغاز \"ناقلات\"، أمس الثلاثاء، إصابة ناقلة \"الشمال\" بجسم مجهول أثناء إبحارها في الخليج العربي، مما خلّف أضرارا مادية في هيكل السفينة، من دون وقوع إصابات بين طاقمها.\nوأوضحت الشركة القطرية، في بيان، أن فرقها تواصل حصر الأضرار التي لحقت بالناقلة، و\"لا يزال تقييم أي تلوث أو تأثير محتمل على البيئة نتيجة للحادث جاريا\".\nوشددت \"ناقلات\" على أن أي أعمال تهدد سلامة البحارة وحركة الملاحة التجارية هي أمر مرفوض تماما، مؤكدة استمرار التنسيق المباشر مع الشركة المشغلة للسفينة لمتابعة تطورات الموقف."
+   },
+   "en": {
+    "title": "Qatari Foreign Ministry: We condemn in the strongest terms Iran's targeting of the Al-Shamal tanker and consider it a hostile act",
+    "summary": "The Qatari Ministry of Foreign Affairs expressed its condemnation in the strongest terms of Iran's targeting of the \"Al-Shamal\" liquefied natural gas tanker, and considered it a \"hostile act.\"",
+    "body": "The Qatari Ministry of Foreign Affairs expressed its condemnation in the strongest terms of Iran's targeting of the \"Al-Shamal\" liquefied natural gas tanker, and considered it a \"hostile act.\" The Ministry confirmed, in a statement today, Wednesday, that targeting the liquefied natural gas tanker “Al-Shamal”, jointly owned by Qatar Gas Transport Company Limited “Nakilat”, while it was sailing in the Arabian Gulf “is a flagrant violation of international law, and a serious threat to the security of navigation, freedom of international trade and global energy supplies.” She stressed that the repetition of these attacks is “a dangerous escalation that reflects an insistence on continuing an absurd approach that is inconsistent with the principles of good neighborliness, and undermines efforts to reduce the escalation and enhance the security and stability of the region.” The statement called on Iran to \"immediately stop all hostilities targeting neighboring countries, their capabilities and interests.\" He said: Qatar reserves the right to take all necessary measures to protect its security, interests and capabilities, in accordance with international law and the Charter of the United Nations. Qatar Gas Transport Company \"Nakilat\" announced yesterday, Tuesday, that the \"Al-Shamal\" tanker was hit by an unknown object while sailing in the Arabian Gulf, causing material damage to the ship's hull, without any casualties among its crew. The Qatari company explained, in a statement, that its teams are continuing to assess the damage to the tanker, and “the assessment of any pollution or potential impact on the environment as a result of the accident is still ongoing.” Nakilat stressed that any actions that threaten the safety of sailors and commercial navigation are completely unacceptable, stressing the continuation of direct coordination with the company operating the ship to follow up on developments in the situation."
    }
   }
  },
@@ -3897,11 +3979,11 @@
    "ts": 1798035441000,
    "cat": "رياضة",
    "country": "",
-   "score": 36.170289833333335,
+   "score": 35.80470666666667,
    "verifiedBy": [
     "الشرق الأوسط"
    ],
-   "verifiedAt": 1798048261537,
+   "verifiedAt": 1798048860369,
    "matches": 1,
    "world": false,
    "realImg": "https://static.srpcdigital.com/styles/1200x600/public/2026-12/1922492.jpeg.webp?VersionId=8V9gp6BXSLu3fP0P_8J6OHxnCh6qsc..",
@@ -3910,7 +3992,7 @@
    "imgLicensed": false,
    "singleSource": true,
    "breaking": true,
-   "breakingSince": 1798047354611,
+   "breakingSince": 1798048860369,
    "numbersRemoved": [],
    "ar": {
     "title": "تعرض منزل كول بالمر للسطو وسرقة مجوهرات وساعة",
@@ -4097,11 +4179,11 @@
    "ts": 1798035300000,
    "cat": "اقتصاد",
    "country": "باكستان",
-   "score": 60.084123166666664,
+   "score": 59.71854,
    "verifiedBy": [
     "DW English"
    ],
-   "verifiedAt": 1798048261533,
+   "verifiedAt": 1798048860365,
    "matches": 1,
    "world": true,
    "realImg": "",
@@ -4713,11 +4795,11 @@
    "ts": 1798033916000,
    "cat": "تكنولوجيا",
    "country": "",
-   "score": 53.05061144444444,
+   "score": 52.87276222222222,
    "verifiedBy": [
     "سكاي نيوز عربية"
    ],
-   "verifiedAt": 1798048574409,
+   "verifiedAt": 1798048860367,
    "matches": 1,
    "world": false,
    "realImg": "https://www.skynewsarabia.com/images/v1/2026/12/23/1913186/1200/630/1-1913186.jpg",
@@ -4734,9 +4816,9 @@
     "body": "أعلنت شركة سالينغ غروب (Salling Group)، أكبر شركة لتجارة التجزئة في الدنمارك الأربعاء، تعرضها لهجوم سيبراني.\nوقالت الشركة إن أفرادا غير مصرح لهم تمكنوا من الوصول للبيانات الشخصية التي تتعلق بعاملين حاليين وسابقين.\nونقلت وكالة الأنباء الدنماركية عن المتحدث جاكوب نيلسين أن نحو 175 ألف موظف في الدنمارك وألمانيا وبولندا طالتهم عملية الاختراق.\nوقال نيلسين إن الاختراق نجم عن ثغرة أمنية في البنية التحتية لتكنولوجيا المعلومات بالشركة، وتم اكتشافها الأسبوع الماضي.\nوقالت الشركة إنه تم على الفور حظر الدخول غير المصرح به، وتم إبلاغ جميع العاملين الذين طالهم الاختراق بصورة مباشرة.\nوأضافت الشركة أنها تستقبل 15 مليون عميل أسبوعيا في متاجرها في الدنمارك وألمانيا وبولندا وإستونيا ولاتفيا وليتوانيا.\nوأوضحت الشركة أن شريكا خارجيا، وهي شركة سبرينتنج سوفت وير تعرضت أيضا لاختراق بياناتي منفصل، مما أضر بال لاف من العملاء في الدنمارك.\nوأوضح نيلسين أنه تم إبلاغ هيئة حماية البيانات الدنماركية والشرطة بالواقعتين."
    },
    "en": {
-    "title": "تعرض أكبر شركة للتجزئة في الدنمارك لهجوم سيبراني",
-    "summary": "",
-    "body": ""
+    "title": "Denmark's largest retailer has been subjected to a cyber attack",
+    "summary": "Salling Group, the largest retailer in Denmark, announced on Wednesday that it had been subjected to a cyber attack.",
+    "body": "Salling Group, the largest retailer in Denmark, announced on Wednesday that it had been subjected to a cyber attack. The company said that unauthorized individuals were able to access personal data related to current and former employees. The Danish News Agency quoted spokesman Jacob Nielsen as saying that about 175,000 employees in Denmark, Germany and Poland were affected by the hack. Nielsen said the breach was caused by a security flaw in the company's IT infrastructure, which was discovered last week. The company said that unauthorized access was immediately blocked, and all employees affected by the hack were directly informed. The company added that it receives 15 million customers weekly in its stores in Denmark, Germany, Poland, Estonia, Latvia and Lithuania. The company explained that an external partner, Springing Software, was also subjected to a separate data breach, affecting thousands of customers in Denmark. Nielsen explained that the Danish Data Protection Authority and the police had been informed of the two incidents."
    }
   }
  },
@@ -5168,7 +5250,7 @@
    "ts": 1798032909000,
    "cat": "سياسة",
    "country": "أمريكا",
-   "score": 78.6229565,
+   "score": 78.25737333333333,
    "verifiedBy": [
     "Egypt Independent",
     "BBC Middle East",
@@ -5176,7 +5258,7 @@
     "BBC World",
     "Daily News Egypt"
    ],
-   "verifiedAt": 1798048261531,
+   "verifiedAt": 1798048860363,
    "matches": 5,
    "world": true,
    "realImg": "https://amayei.nyc3.digitaloceanspaces.com/2026/12/c-gettyimages-2310524792_jpg.jpg",
@@ -5343,11 +5425,11 @@
    "ts": 1798032539000,
    "cat": "تكنولوجيا",
    "country": "إيران",
-   "score": 50.209111444444446,
+   "score": 50.031262222222225,
    "verifiedBy": [
     "الشرق الأوسط"
    ],
-   "verifiedAt": 1798048574409,
+   "verifiedAt": 1798048860368,
    "matches": 1,
    "world": true,
    "realImg": "https://static.srpcdigital.com/styles/1200x600/public/2026-12/1922442.jpeg.webp?VersionId=sdXtr0894TidqQ6PkKgopwbERQl6Ejto",
@@ -5364,9 +5446,9 @@
     "body": "فحصت أجهزة الاستخبارات الأميركية أخيراً طائرات مسيّرة إيرانية الصنع جرى اعتراضها في الشرق الأوسط، وعُثر بداخلها على رقائق من إنتاج شركة «إنفيديا».\nوكانت الولايات المتحدة قد حظرت بيع الرقائق إلى إيران عام 1995، فكيف حصلت إيران على هذه التكنولوجيا المتطورة لاستخدامها في مسيّراتها؟\nوتتبّع ضباط دفاع أميركيون وحلفاؤهم مصدر هذه المكونات، وصولاً إلى شبكات من الوسطاء نقلت الرقائق إلى إيران عبر جنوب شرقي آسيا والصين هذا العام، وفقاً للمسؤولين الذين لم يُصرَّح لهم بمناقشة التكنولوجيا الحساسة علناً.\nوقال هؤلاء إن إيران حصلت على «جيتسون أورين» و«جيتسون ثور» من إنتاج «إنفيديا» اللتين طُرحتا عامَي 2022 و2025، ويمكن استخدامهما لتشغيل الروبوتات والآلات ذاتية التشغيل.\nوقال مسؤولو الدفاع إن روسيا والصين حصلتا أيضاً على رقائق تنتجها شركة «إيه إم دي» الأميركية لصناعة الرقائق، عبر جنوب شرقي آسيا ومناطق أخرى.\nوأظهرت هذه النتائج مدى انتشار تهريب الرقائق. وخلال الأسابيع الأخيرة، واجهت «إنفيديا» ورئيسها التنفيذي جنسن هوانغ تدقيقاً بشأن وصول رقائق الذكاء الاصطناعي القيّمة التي تنتجها الشركة إلى الصين، في انتهاك لقوانين التجارة الأميركية.\nلكن بعد دخول هذه الرقائق إلى الصين، يمكن أن تواصل رحلتها إلى دول تخضع لقيود تجارية أشد صرامة، مثل إيران.\nوتُستخدم هذه المكونات أحياناً لتشغيل أنظمة عسكرية تستهدف القوات الأميركية، وفقاً لتقييمات استخباراتية اطلعت عليها صحيفة «نيويورك تايمز».\nوقال مسؤولو الدفاع إن إيران استخدمت الرقائق الأميركية التي حصلت عليها ضد القوات الأميركية وحلفائها هذا العام، من خلال هجمات بمسيّرات على مواقع عسكرية أميركية في الشرق الأوسط.\nوبات حجم تهريب الرقائق عالمياً أكثر وضوحاً خلال الأسابيع الأخيرة، مع استجواب جمهوريين وديمقراطيين هوانغ بشأن رقابة «إنفيديا» على الوجهات التي وصلت إليها مكوناتها.\nوأقر هوانغ بحدوث عمليات تهريب للرقائق، وقال إنه كان ينبغي أن يكون «أكثر حذراً» بشأن بيع رقائق «إنفيديا» في الخارج.\nوواجه وزير التجارة هوارد لوتنيك، الذي تتولى وزارته مسؤولية ضوابط التصدير الأميركية، أسئلة أيضاً بشأن كيفية وصول رقائق «إنفيديا» إلى الصين.\nوقال لوتنيك، خلال جلسة استماع في الكونغرس الأسبوع الماضي، إن «التهريب يحدث»، وإنه لم يشارك في القرارات التي سمحت بوصول رقائق الذكاء الاصطناعي من «إنفيديا» إلى الصين، أو أن تلك القرارات اتُّخذت في إطار عملية جماعية.\nوصوّت مجلس النواب، الاثنين، بأغلبية 331 صوتاً مقابل لا شيء، لصالح الإقرار النهائي لتشريع يهدف إلى تشديد الضوابط الأميركية على صادرات أشباه الموصلات."
    },
    "en": {
-    "title": "رقائق «إنفيديا» شغّلت مسيّرات إيرانية هاجمت القوات الأميركية",
-    "summary": "",
-    "body": ""
+    "title": "Nvidia chips powered Iranian drones that attacked American forces",
+    "summary": "US intelligence services recently examined Iranian-made drones that were intercepted in the Middle East, and chips produced by Nvidia were found inside them.",
+    "body": "US intelligence services recently examined Iranian-made drones that were intercepted in the Middle East, and chips produced by Nvidia were found inside them. The United States banned the sale of chips to Iran in 1995, so how did Iran obtain this advanced technology for use in its drones? American defense officers and their allies traced the source of these components to networks of middlemen who transported the chips to Iran via Southeast Asia and China this year, according to the officials, who were not authorized to discuss the sensitive technology publicly. They said that Iran obtained “Jetson Oren” and “Jetson Thor” produced by “NVIDIA,” which were launched in 2022 and 2025, and can be used to operate robots and autonomous machines. Defense officials said that Russia and China also obtained chips produced by the American chip maker AMD, across Southeast Asia and other regions. These results showed the extent of chip smuggling. In recent weeks, NVIDIA and its CEO, Jensen Huang, have faced scrutiny over the arrival of the company's valuable artificial intelligence chips to China, in violation of US trade laws. But after these chips enter China, they can continue their journey to countries subject to stricter trade restrictions, such as Iran. These components are sometimes used to operate military systems targeting American forces, according to intelligence assessments reviewed by the New York Times. Defense officials said that Iran used the American chips it obtained against American forces and their allies this year, through drone attacks on American military sites in the Middle East. The extent of global chip smuggling has become clearer in recent weeks, with Republicans and Democrats questioning Huang about Nvidia's oversight of the destinations of its components. Huang acknowledged that chip smuggling had occurred, and said he should have been “more careful” about selling Nvidia chips abroad. Commerce Secretary Howard Lutnick, whose department is responsible for US export controls, also faced questions about how Nvidia chips arrived in China. Lutnick said, during a congressional hearing last week, that “smuggling is happening,” and that he was not involved in the decisions that allowed Nvidia’s artificial intelligence chips to reach China, or that those decisions were made within the framework of a collective process. On Monday, the House of Representatives voted by 331 votes to none, in favor of the final approval of legislation aimed at tightening US controls on semiconductor exports."
    }
   }
  },
@@ -5503,12 +5585,12 @@
    "ts": 1798032276000,
    "cat": "عربي",
    "country": "",
-   "score": 69.04838922222223,
+   "score": 68.87054,
    "verifiedBy": [
     "الجزيرة نت",
     "الشرق الأوسط"
    ],
-   "verifiedAt": 1798048574405,
+   "verifiedAt": 1798048860363,
    "matches": 2,
    "world": false,
    "realImg": "https://www.aljazeera.net/wp-content/uploads/2026/07/cabfbdalftah-1785231078.jpg?resize=1870%2C1080",
@@ -5527,9 +5609,9 @@
     "body": "باتت الكرة المصرية على صفيح ساخن فيما يتعلق بلجنة التحكيم التي يرأسها الحكم الدولي السابق عصام عبد الفتاح، إثر مشكلة طفت على السطح منذ أيام مع الحكم السابق وعضو اللجنة محمد الصباحي.\nالبداية كانت من تصريحات إعلامية لأحمد شوبير في برنامجه الإذاعي، قال فيها إن الصباحي مستاء من بعض التوجهات داخل اللجنة، قبل أن تعقد جلسة -وفق رئيس اللجنة- مع الصباحي، وانتهت دون حل كما اتضح لاحقا.\nويوم أمس، خرج الصباحي، في تصريحات لقناة \"إم بي سي\" وعبر حساباته الشخصية أيضا، ليعلن استقالته من لجنة الحكام، مشيرا إلى أن \"الأجواء لا تساعده للعمل وفقا لمستهدفاته\" .\nكان الصباحي مختصا بمراقبة أداء حكام الفيديو وتوجيه ملاحظاتهم وتعيين طواقمهم في درجات البطولات المصرية المختلفة.\nبعدها خرج عصام عبد الفتاح في أكثر من وسيلة إعلامية ليتحدث عن \"تجميد الصباحي منذ أيام\" الأمر الذي نفاه الأخير، مشددا على أن آخر تعيين لحكام الفيديو في الدوري المصري قبل ساعات وقد أشرف عليه بنفسه.\nوأعلن الصباحي \"أنه سيأخذ حقه بالقانون من عصام عبد الفتاح\" نظير ما قاله رئيس اللجنة حول \"خيانة الأمانة\" و\"تسريب المعلومات\" من داخل اللجنة، منددا بذلك الاتهام ومشددا على أن عبد الفتاح \"يعلم جيدا من يقوم بالتسريب\".. واليوم الأربعاء، أعلن الصباحي عبر حسابه الرسمي على \"فيسبوك\" تقدمه ببلاغ للنائب العام المصري ضد عصام عبد الفتاح.\nواستعرض الصباحي واقعة من مباراة الزمالك والمصري البورسعيدي في الدوري المصري، الجولة قبل الماضية، حين طالب لاعبو الزمالك باحتساب عقوبة الطرد على كريم العراقي نظير تدخل عنيف، وفي التقرير التحكيمي الصادر عبر وسائل التواصل الاجتماعي، استعرضت اللجنة لقطة من مباراة سابقة بين ريال مدريد وبوروسيا دورتموند لدعم قرار حكم الساحة آنذاك بعدم طرد العراقي.\nلكن الصباحي قال، في تصريحاته أمس، إن \"اللجنة لم تكن تعلم بنشر تلك الواقعة ضمن تقريرها التحكيمي\" وإن \"أعضاء اللجنة وجدوا الفيديو عبر مواقع التواصل الاجتماعي قبل أن يعودوا إلى بيوتهم\" في إيماءة إلى أن عصام عبد الفتاح يعلم هوية المسرب على الأقل وأنه ليس الصباحي.\nولم تتوقف الأحداث هنا، إذ أعلن الاتحاد المصري لكرة القدم إحالة الصباحي للتحقيق \"على خلفية التصريحات التي أدلى بها وتضمنت هجوما على لجنة التحكيم الرئيسية\" وفق بيان اتحاد الكرة.\nولم يكن هذا الملف وحده الساخن في التحكيم المصري خلال 24 ساعة نارية، إذ أصدر الاتحاد المصري بيانا آخر عن تلقيه مطالبة من رئيس لجنة الحكام بالاتحاد الدولي لكرة القدم بييرلويجي كولينا، بالتحقيق في ظهور بعض الحكام المنتمين للاتحاد المصري لتحليل الحالات التحكيمية في \"دوريات محلية أخرى\" وتضرر بعض الاتحادات المحلية من تعليقات هؤلاء الحكام، مع ضرورة الحد منها.\nالإعلامي السعودي وليد الفراج أعاد نشر هذا البيان، وأكد أن \"رئيس لجنة حكام أجنبي في دولة خليجية طالب كولينا بالضغط على الحكام المصريين الذين يعملون في التحليل التلفزيوني لمباراة دوري هذه الدولة\" متسائلا: \"هل رئيس وأعضاء اتحاد الكرة لديهم علم بكل ما يفعله رئيس اللجنة الأجنبي من مخاطبات للفيفا وحث كولينا على التواصل مع الاتحاد المصري لكرة القدم للضغط على المحللين التحكيميين في البرامج التلفزيونية الخليجية؟\".\nكما أشار إلى أن بيان الاتحاد المصري \"يجعل المرء يفكر في تفسيرات كثيرة، هل الخطوة بسبب ما فات أم بسبب ما هو آت؟\".\nلا يعني الفراج بالدولة الخليجية إلا المملكة العربية السعودية، كونها الوحيدة التي يرأس لجنة الحكام بها حكم أجنبي وهو السويسري مانويل نافارو، ما يشير إلى أن كل ما ورد في هذا السياق له علاقة بمطالبة نافارو لكولينا بضبط الانتقادات الصادرة عن الحكام المصريين العاملين في التحليل التلفزيوني لمباريات دوري روشن السعودي.\nعلى كل حال، يمر التحكيم المصري بسياقات ساخنة منذ عودة عصام عبد الفتاح لرئاسة لجنة الحكام، لكن ربما كانت الساعات الـ24 الأخيرة الأكثر سخونة منذ شهور، في انتظار ما ستسفر عنه الساعات المقبلة بكل هذه الملفات."
    },
    "en": {
-    "title": "ساعة ساخنة وصل صداها إلى كولينا.. ماذا يحدث في لجنة الحكام المصرية؟",
-    "summary": "",
-    "body": ""
+    "title": "A hot hour that resonated with Colina... What is happening in the Egyptian Referees Committee?",
+    "summary": "The Egyptian Referees Committee witnessed very heated events during a fiery hour, starting with the resignation of its member, Mohamed Al-Sabahi, through the response of its president, Essam Abdel Fattah, to him and accusing him of betrayal of trust. The matter even reached Colina",
+    "body": "Egyptian football has become a hot topic regarding the arbitration committee headed by former international referee Essam Abdel Fattah, following a problem that surfaced a few days ago with former referee and committee member Mohamed Al-Sabahi. The beginning was from media statements by Ahmed Schubert on his radio program, in which he said that Al-Sabahi was dissatisfied with some trends within the committee, before a session was held - according to the head of the committee - with Al-Sabahi, and it ended without a solution, as it turned out later. Yesterday, Al-Sabahi, in statements to MBC and also through his personal accounts, came out to announce his resignation from the Referees Committee, indicating that “the atmosphere does not help him work according to his goals.” Al-Sabahi was specialized in monitoring the performance of video referees, directing their observations, and appointing their crews in the various levels of Egyptian championships. Essam Abdel Fattah then went out in more than one media outlet to talk about “freezing Al-Sabahi a few days ago,” which the latter denied, stressing that the last appointment of video referees in the Egyptian League was hours ago and he supervised it himself. Al-Sabahi announced that “he will take his rights under the law from Essam Abdel Fattah” in exchange for what the head of the committee said about “betrayal of trust” and “leaking information” from within the committee, denouncing that accusation and stressing that Abdel Fattah “knows very well who is doing the leaking.” Today, Wednesday, Al-Sabahi announced through his official Facebook account that he had submitted a report to the Egyptian Public Prosecutor against Essam Abdel Fattah. Al-Sabahi reviewed an incident from the match between Zamalek and Al-Masry Al-Port Said in the Egyptian League, the round before the last, when the Zamalek players demanded that the penalty of expulsion be imposed on Karim Al-Iraqi for violent interference, and in the arbitration report issued via social media, the committee reviewed a snapshot from a previous match between Real Madrid and Borussia Dortmund to support the arena referee’s decision at the time not to expel the Iraqi. But Al-Sabahi said, in his statements yesterday, that “the committee was not aware of the publication of that incident in its arbitration report” and that “committee members found the video on social media sites before they returned to their homes,” indicating that Essam Abdel Fattah at least knows the identity of the leaker and that he is not Al-Sabahi. The events did not stop here, as the Egyptian Football Association announced that Al-Sabahi had been referred for investigation “in light of the statements he made that included an attack on the main arbitration committee,” according to the Football Association’s statement. This issue was not the only one that was hot in Egyptian arbitration during the fiery 24 hours, as the Egyptian Federation issued another statement about receiving a request from the Chairman of the International Federation of Football Association Referees Committee, Pierluigi Collina, to investigate the appearance of some referees belonging to the Egyptian Federation to analyze arbitration cases in “other local leagues” and that some local federations were harmed by the comments of these referees, with the need to limit them. Saudi journalist Walid Al-Farraj re-published this statement, and confirmed that “a foreign head of a referees’ committee in a Gulf country asked Colina to put pressure on the Egyptian referees who are working on the television analysis of this country’s league match,” asking: “Do the president and members of the Football Association have knowledge of everything that the foreign head of the committee does in terms of addressing FIFA and urging Colina to communicate with the Egyptian Football Association to put pressure on the refereeing analysts on Gulf TV programs?” He also pointed out that the Egyptian Federation’s statement “makes one think about many explanations. Is the move due to what has passed or because of what is coming?” Al-Farraj in the Gulf state only means the Kingdom of Saudi Arabia, as it is the only one in which the referees’ committee is headed by a foreign referee, the Swiss Manuel Navarro, which indicates that everything mentioned in this context is related to Navarro’s request to Colina to control the criticism issued by the Egyptian referees working in the television analysis of the Saudi Roshen League matches. In any case, Egyptian arbitration has been going through heated contexts since Essam Abdel Fattah returned to head the referees’ committee, but the last 24 hours may have been the hottest in months, awaiting what the coming hours will produce with all these files."
    }
   }
  },
@@ -6543,11 +6625,11 @@
    "ts": 1798029717000,
    "cat": "فن",
    "country": "السعودية",
-   "score": 46.484555888888885,
+   "score": 46.30670666666666,
    "verifiedBy": [
     "الشرق الأوسط"
    ],
-   "verifiedAt": 1798048574410,
+   "verifiedAt": 1798048860368,
    "matches": 1,
    "world": true,
    "realImg": "https://static.srpcdigital.com/styles/1200x600/public/2026-12/1922283.jpeg.webp?VersionId=4DTOPK1IaeC7XN.wqgNdOER9devE90EA",
@@ -6566,9 +6648,9 @@
     "body": "أكد الشاعر والكاتب السعودي أحمد الملا، رئيس مهرجان أفلام السعودية، أن نتائج التحكيم في المهرجانات السينمائية ترتبط بذائقة أعضاء لجنة التحكيم، وأن تغيير أعضاء اللجنة قد يؤدي إلى تغيير النتائج. ولذلك، يقول دائماً لصناع الأفلام إن مجرد اختيار فيلمهم للمشاركة في المسابقة يُعد في حد ذاته تتويجاً له.\nوتحدث الملا في حوار مع «الشرق الأوسط»، على هامش مشاركته في مهرجان «وهران الدولي للفيلم العربي» رئيساً للجنة تحكيم مسابقة الأفلام الروائية الطويلة، كاشفاً أنه اتفق مع أعضاء لجنة التحكيم، خلال اجتماعهم الأول، على بروتوكول للعمل وفقه. كما أشاد بنجاح رؤية السعودية 2030، التي أسهمت في دفع صناعة السينما إلى الصعود منذ بدء تطبيقها عام 2018، في وقت تشهد فيه السينما حول العالم تراجعاً إنتاجياً، وفق قوله.\nوأكد أنه لا ينشغل حالياً بالمشاركات في الأوسكار أو المهرجانات الدولية، بل يوجه اهتمامه إلى تقديم أفلام تنبع من المجتمع السعودي وتكتسب ثقة الجمهور، على غرار فيلم «العيون الساهرة»، الذي حقق مليون تذكرة خلال أسبوعين من عرضه. وأوضح أن السينما السعودية أنتجت 400 فيلم خلال عام، بين أفلام روائية طويلة وقصيرة ووثائقية وأفلام رسوم متحركة.\nولا يرى الملا، الذي أطلق مهرجان أفلام السعودية للمرة الأولى عام 2008، أن رئاسة لجنة التحكيم تمثل مهمة شاقة، نظراً إلى ضم اللجنة عدداً من الشخصيات ذات الخبرة السينمائية. ويشدد على ضرورة تحلي المحكمين بالموضوعية وعدم التأثر بأي آراء خارجية، وأن يشمل التقييم القيمة الفنية لجميع عناصر الفيلم، لا موضوعه فحسب، مع الالتزام بلائحة المهرجان من حيث عدد الجوائز ونوعيتها.\nويرى الملا أن العبء الأكبر يقع على عاتق الإدارة الفنية للمهرجان، لأنها المسؤولة عن اختيار أفلام المسابقة، مشيراً إلى أنه قد يتقدم أكثر من 200 فيلم، لكن الإدارة تختار الأفضل منها. ويلفت إلى أن الاختيارات تخضع أيضاً لاعتبارات تتعلق بتوجه المهرجان، إذ قد تتم المفاضلة بين فيلم جيد فنياً وآخر أقل جودة، لكنه يتميز بعرضه العالمي الأول، وهي ميزة تحرص عليها المهرجانات الكبرى. ويوضح أن هذا الاعتبار لا يرتبط بالتقييم الفني بقدر ما يتعلق بالقرار الإداري، لافتاً إلى أن لكل مهرجان توجهه الخاص، فبعضها يركز مثلاً على الأفلام التجريبية.\nوعن تزايد المهرجانات العربية في ظل محدودية الإنتاج العربي الجيد، يقول الملا: «بصفتي مشاهداً عربياً، أرى أن هناك عدداً قليلاً من الدول العربية القادرة على الاستمرار في إنتاج الأفلام. والسينما في كثير من دول العالم تشهد تراجعاً إنتاجياً، لكن الوضع في السعودية مختلف. فمنذ إطلاق رؤية 2030 عام 2018، بدأنا افتتاح صالات العرض وإقامة بنية قوية لصناعة السينما، التي تشهد حالة من الصعود. كما تعددت صناديق دعم الأفلام السعودية، إلى جانب صناديق أخرى مخصصة للأفلام العربية والأفريقية والآسيوية».\nويستطرد الملا: «بشكل عام، يحتاج الفيلم العربي إلى دعم من داخل القطاع الاقتصادي في كل دولة، وفق خطط اقتصادية مهمة جداً، لأن من أخطر الأمور على صناعة الأفلام المبالغة في ميزانياتها من دون معرفة مصادر تغطيتها»، مؤكداً أهمية السينما وقيمتها في المجتمع.\nويلفت إلى ضرورة تعدد المسارات في صناعة الأفلام، وعدم حصر الإنتاج في نمط واحد، لأن أذواق الجمهور مختلفة، ومن المهم الانفتاح على مختلف التجارب والاتجاهات.\nوكشف الملا عن إغلاق باب التسجيل للدورة المقبلة من مهرجان أفلام السعودية، المقرر عقدها في أبريل (نيسان) 2027، بعد تسجيل 400 فيلم، بين روائي طويل وقصير، أُنتجت منذ ختام الدورة الماضية عام 2026. وشدد على أن صناعة السينما في السعودية تشهد نمواً متزايداً، مشيراً إلى أن فيلم «العيون الساهرة» حقق نحو مليون تذكرة خلال الأسبوعين الأولين من عرضه في شباك التذاكر على مستوى الشرق الأوسط، مشيراً إلى أن هذا الرقم يعكس تنامي الإقبال على صالات السينما واكتساب ثقة الجمهور السعودي والعربي.\nوعن خروج 9 أفلام عربية من منافسات الأوسكار في دورته الـ99، رغم الحضور العربي في المهرجانات الكبرى وحصول أفلام عربية على جوائز، يقول الملا: «هذا الأمر ليس في صدارة اهتمامي. لا يشغلنا حالياً التفكير في العالمية أو المهرجانات الكبرى، فليس هذا هدفنا الآن، لأن ذلك قد يدفعنا مع الوقت إلى صنع أفلام لإرضاء الآخر، وهذا أمر خطير. يجب أن نقدم أفلامنا وفق رؤيتنا ومجتمعنا، مع التركيز على صناعة فيلم جيد. نحن جزء من العالم، وكلمة العالمية أراها وهمية. لدينا مهرجاناتنا وصالات العرض وجمهورنا، كما أن وصول الفيلم الجيد إلى الأوسكار يحتاج إلى إدارة جيدة أيضاً، وهي خطوة لا نتعجلها»."
    },
    "en": {
-    "title": "أحمد الملا: المملكة أنتجت عمل سينمائي خلال عام",
-    "summary": "",
-    "body": ""
+    "title": "Ahmed Al-Mulla: The Kingdom produced a cinematic work within a year",
+    "summary": "The Saudi poet and writer Ahmed Al-Mulla, head of the Saudi Film Festival, confirmed that the results of arbitration in film festivals are related to the taste of the jury members, and that changing the committee members may lead to changin",
+    "body": "The Saudi poet and writer Ahmed Al-Mulla, head of the Saudi Film Festival, confirmed that the results of arbitration in film festivals are related to the taste of the jury members, and that changing the committee members may lead to changing the results. Therefore, he always tells filmmakers that the mere fact that their film is selected to participate in the competition is in itself a culmination. Al-Mulla spoke in an interview with Asharq Al-Awsat, on the sidelines of his participation in the Oran International Arab Film Festival, as Chairman of the Jury for the Feature Film Competition, revealing that he agreed with the jury members, during their first meeting, on a protocol to work according to. He also praised the success of Saudi Vision 2030, which has contributed to pushing the film industry to the rise since its implementation in 2018, at a time when cinema around the world is witnessing a decline in production, he said. He stressed that he is not currently busy participating in the Oscars or international festivals, but rather directs his attention to presenting films that emanate from Saudi society and gain the public’s trust, such as the film “The Watchful Eyes,” which achieved one million tickets within two weeks of its release. He explained that Saudi cinema produced 400 films within a year, including feature films, short films, documentaries, and animated films. Al-Mulla, who launched the Saudi Film Festival for the first time in 2008, does not see that chairing the jury represents a difficult task, given that the committee includes a number of personalities with cinematic experience. He stresses the need for arbitrators to be objective and not be influenced by any external opinions, and for the evaluation to include the artistic value of all elements of the film, not just its subject matter, while adhering to the festival regulations in terms of the number and type of awards. Al-Mulla believes that the greatest burden falls on the festival's artistic administration, because it is responsible for selecting the competition's films, noting that more than 200 films may be submitted, but the administration chooses the best ones. He points out that the choices are also subject to considerations related to the direction of the festival, as a comparison may be made between an artistically good film and another of less quality, but it is distinguished by its world premiere, which is a feature that major festivals are keen on. He explains that this consideration is not related to the artistic evaluation as much as it is related to the administrative decision, pointing out that each festival has its own orientation, as some of them focus, for example, on experimental films. Regarding the increase in Arab festivals in light of the limited quality of Arab production, Al-Mulla says: “As an Arab viewer, I see that there are a small number of Arab countries capable of continuing to produce films. Cinema in many countries of the world is witnessing a decline in production, but the situation in Saudi Arabia is different. Since the launch of Vision 2030 in 2018, we have begun opening theaters and establishing a strong structure for the film industry, which is witnessing an upward trend. There are also numerous funds to support Saudi films, in addition to other funds dedicated to Arab, African and Asian films. Al-Mulla continues: “In general, Arab film needs support from within the economic sector in each country, according to very important economic plans, because one of the most dangerous things for the film industry is exaggerating its budgets without knowing the sources of its coverage,” stressing the importance of cinema and its value in society. He points out the necessity of multiple paths in filmmaking, and not limiting production to one style, because the audience’s tastes are different, and it is important to be open to different experiences and trends. Al-Mulla revealed that registration for the next session of the Saudi Film Festival, scheduled to be held in April 2027, has been closed after registering 400 films, both long and short, produced since the end of the last session in 2026. He stressed that the film industry in Saudi Arabia is witnessing increasing growth, noting that the movie “The Watchful Eyes” achieved about one million tickets during the first two weeks of its showing at the box office in the Middle East, noting that this number reflects the growing demand for cinema halls and gaining the confidence of the Saudi and Arab public. Regarding the exclusion of 9 Arab films from the Oscars competitions in its 99th session, despite the Arab presence in major festivals and Arab films winning awards, Al-Mulla says: “This matter is not at the forefront of my concern. We are not currently thinking about internationalism or major festivals. This is not our goal now, because that may push us over time to make films to please others, and this is a dangerous matter. We must present our films according to our vision and our community, focusing on making a good film. We are part of the world, and I find the word global to be fake. We have our festivals, our showrooms, and our audience, and for a good film to reach the Oscars also needs good management, and it is a step we do not rush.”"
    }
   }
  },
@@ -6673,7 +6755,7 @@
    "verifiedBy": [
     "الخبر دلوقتي"
    ],
-   "verifiedAt": 1798048581462,
+   "verifiedAt": 1798048870714,
    "matches": 1,
    "world": false,
    "realImg": "",
@@ -6713,7 +6795,7 @@
    "verifiedBy": [
     "الخبر دلوقتي"
    ],
-   "verifiedAt": 1798048581462,
+   "verifiedAt": 1798048870714,
    "matches": 1,
    "world": false,
    "realImg": "",
@@ -6753,7 +6835,7 @@
    "verifiedBy": [
     "الخبر دلوقتي"
    ],
-   "verifiedAt": 1798048581462,
+   "verifiedAt": 1798048870714,
    "matches": 1,
    "world": true,
    "realImg": "",
@@ -6793,7 +6875,7 @@
    "verifiedBy": [
     "الخبر دلوقتي"
    ],
-   "verifiedAt": 1798048581462,
+   "verifiedAt": 1798048870714,
    "matches": 1,
    "world": false,
    "realImg": "",
@@ -6833,7 +6915,7 @@
    "verifiedBy": [
     "الخبر دلوقتي"
    ],
-   "verifiedAt": 1798048581462,
+   "verifiedAt": 1798048870714,
    "matches": 1,
    "world": false,
    "realImg": "",
@@ -6873,7 +6955,7 @@
    "verifiedBy": [
     "الخبر دلوقتي"
    ],
-   "verifiedAt": 1798048581462,
+   "verifiedAt": 1798048870714,
    "matches": 1,
    "world": false,
    "realImg": "",
@@ -6913,7 +6995,7 @@
    "verifiedBy": [
     "الخبر دلوقتي"
    ],
-   "verifiedAt": 1798048581462,
+   "verifiedAt": 1798048870714,
    "matches": 1,
    "world": true,
    "realImg": "",
@@ -6953,7 +7035,7 @@
    "verifiedBy": [
     "الخبر دلوقتي"
    ],
-   "verifiedAt": 1798048581462,
+   "verifiedAt": 1798048870714,
    "matches": 1,
    "world": true,
    "realImg": "",
@@ -6993,7 +7075,7 @@
    "verifiedBy": [
     "الخبر دلوقتي"
    ],
-   "verifiedAt": 1798048581462,
+   "verifiedAt": 1798048870714,
    "matches": 1,
    "world": true,
    "realImg": "",
@@ -7033,7 +7115,7 @@
    "verifiedBy": [
     "الخبر دلوقتي"
    ],
-   "verifiedAt": 1798048581462,
+   "verifiedAt": 1798048870714,
    "matches": 1,
    "world": true,
    "realImg": "",
@@ -7073,7 +7155,7 @@
    "verifiedBy": [
     "الخبر دلوقتي"
    ],
-   "verifiedAt": 1798048581462,
+   "verifiedAt": 1798048870714,
    "matches": 1,
    "world": true,
    "realImg": "",
@@ -7113,7 +7195,7 @@
    "verifiedBy": [
     "الخبر دلوقتي"
    ],
-   "verifiedAt": 1798048581462,
+   "verifiedAt": 1798048870714,
    "matches": 1,
    "world": true,
    "realImg": "",
@@ -7153,7 +7235,7 @@
    "verifiedBy": [
     "الخبر دلوقتي"
    ],
-   "verifiedAt": 1798048581462,
+   "verifiedAt": 1798048870714,
    "matches": 1,
    "world": true,
    "realImg": "",
@@ -7193,7 +7275,7 @@
    "verifiedBy": [
     "الخبر دلوقتي"
    ],
-   "verifiedAt": 1798048581462,
+   "verifiedAt": 1798048870714,
    "matches": 1,
    "world": true,
    "realImg": "",
@@ -7395,11 +7477,11 @@
    "ts": 1798029377000,
    "cat": "تكنولوجيا",
    "country": "",
-   "score": 52.46451205555556,
+   "score": 52.09892888888889,
    "verifiedBy": [
     "BBC World"
    ],
-   "verifiedAt": 1798048261535,
+   "verifiedAt": 1798048860367,
    "matches": 1,
    "world": false,
    "realImg": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/585e/live/b37ec420-fed3-11f1-857b-116d6e26972c.jpg",
@@ -7408,7 +7490,7 @@
    "imgLicensed": false,
    "singleSource": true,
    "breaking": true,
-   "breakingSince": 1798044960865,
+   "breakingSince": 1798048860367,
    "numbersRemoved": [],
    "en": {
     "title": "Anthropic's internal AI agents could cheat safety controls, report says",
@@ -8990,92 +9072,6 @@
     "title": "Israel launches a raid deep inside Lebanon, in the Bekaa region, east of the country",
     "summary": "On Wednesday, the Israeli army announced that it had launched an air strike deep inside Lebanon on the Jinta area in the Baalbek District in the Bekaa Valley, east of the country, under the pretext of targeting the vicinity of a Hezbollah m",
     "body": "On Wednesday, the Israeli army announced that it had launched an air strike deep inside Lebanon on the Jinta area in the Baalbek District in the Bekaa Valley, east of the country, under the pretext of targeting the vicinity of a Hezbollah military site. The army said in a statement that its air force raided, on Wednesday, what it claimed were “components in the vicinity of a Hezbollah military site” in the Janta area in the Bekaa “that had previously been used to produce missiles.” He added: \"The raid was carried out after monitoring the organization's activity in the area, to prevent the restoration of its capabilities to produce weapons.\" As of 10:40 GMT, there was no comment from Hezbollah or the Lebanese government on the Israeli army’s statement. Since last March 2, Israel has launched an aggression against Lebanon, leaving 4,393 dead, 12,441 wounded, and more than a million displaced, according to the Lebanese authorities. Israel continues its attacks despite the ceasefire agreement in effect since April 17, and the signing of the “framework formula” agreement on June 26 by American mediation, which stipulates a gradual Israeli withdrawal in conjunction with the deployment of the Lebanese army and the confinement of weapons to the state. Israel has been occupying areas of southern Lebanon, some of them for decades and others since the previous war between 2023 and 2024, while during the current aggression it has penetrated to a depth of more than 10 kilometers."
-   }
-  }
- },
- {
-  "id": "2d2d168deb",
-  "title": "برنت يهبط 3.2 بالمئة عقب تصريحات لترامب وارتفاع مخزونات النفط",
-  "label": "اقتصاد",
-  "cat": "اقتصاد",
-  "ts": 1798023772000,
-  "s": {
-   "link": "https://www.aa.com.tr/ar/%D8%A7%D9%82%D8%AA%D8%B5%D8%A7%D8%AF/%D8%A8%D8%B1%D9%86%D8%AA-%D9%8A%D9%87%D8%A8%D8%B7-32-%D8%A8%D8%A7%D9%84%D9%85%D8%A6%D8%A9-%D8%B9%D9%82%D8%A8-%D8%AA%D8%B5%D8%B1%D9%8A%D8%AD%D8%A7%D8%AA-%D9%84%D8%AA%D8%B1%D8%A7%D9%85%D8%A8-%D9%88%D8%A7%D8%B1%D8%AA%D9%81%D8%A7%D8%B9-%D9%85%D8%AE%D8%B2%D9%88%D9%86%D8%A7%D8%AA-%D8%A7%D9%84%D9%86%D9%81%D8%B7/4168470",
-   "src": "الأناضول",
-   "lang": "ar",
-   "ts": 1798023772000,
-   "cat": "اقتصاد",
-   "country": "",
-   "score": 58.22476755555556,
-   "verifiedBy": [
-    "الأناضول"
-   ],
-   "verifiedAt": 1798034865673,
-   "matches": 1,
-   "world": false,
-   "realImg": "https://web-cdnprod.aa.com.tr/uploads/Contents/2026/12/23/thumbs_b_c_13d2b304c1d78caf0144ec9689d5716b.jpg",
-   "realVideo": "",
-   "hasRealMedia": true,
-   "imgLicensed": false,
-   "singleSource": true,
-   "breaking": true,
-   "breakingSince": 1798034865673,
-   "numbersRemoved": [
-    "90",
-    "87",
-    "81",
-    "95"
-   ],
-   "ar": {
-    "title": "برنت يهبط 3.2 بالمئة عقب تصريحات لترامب وارتفاع مخزونات النفط",
-    "summary": "العقود الآجلة لخام برنت سجلت. دولارا للبرميل، فيما تراجع خام غرب تكساس الوسيط 2.8 بالمئة إلى. دولارا",
-    "body": "تراجعت أسعار النفط العالمية، الأربعاء، لتفقد جانبا كبيرا من مكاسب الجلسة السابقة، عقب تصريحات للرئيس الأمريكي دونالد ترامب خففت المخاوف من تصعيد عسكري جديد ضد إيران، بالتزامن مع ارتفاع مخزونات الخام والوقود في الولايات المتحدة.\nوبحلول الساعة 09:30 ت.غ، هبطت العقود الآجلة لخام برنت بنسبة 3.2 بالمئة إلى 90.87 دولارا للبرميل، فيما تراجعت العقود الآجلة لخام غرب تكساس الوسيط الأمريكي بنسبة 2.8 بالمئة إلى 81.95 دولارا للبرميل.\nوجاء التراجع عقب إعلان ترامب عدم وجود خطط فورية لتنفيذ عملية عسكرية جديدة ضد إيران، ما خفف مخاوف المستثمرين من اتساع رقعة الصراع وتعطل إمدادات الطاقة.\nوكانت أسعار النفط قفزت بأكثر من 3 بالمئة، الثلاثاء، إثر هجمات استهدفت ناقلات نفط ومنشآت للطاقة في المنطقة.\nوزادت الضغوط على الأسعار عقب صدور بيانات عن معهد البترول الأمريكي، أظهرت ارتفاع مخزونات النفط الخام في الولايات المتحدة بمقدار 2.48 مليون برميل خلال الأسبوع المنتهي في 18 ديسمبر/ كانون الأول الجاري، إلى جانب زيادة مخزونات البنزين ونواتج التقطير.\nورغم تراجعه الأربعاء، يحتفظ خام برنت بمكاسب تقترب من 50 بالمئة منذ بداية العام الجاري، متجها نحو تسجيل أفضل أداء سنوي له منذ عام 2021.\nوفي 28 فبراير/ شباط الماضي، بدأت الولايات المتحدة وإسرائيل حربا على إيران، ردت عليها طهران بشن هجمات على إسرائيل وما قالت إنها منشآت عسكرية أمريكية في دول بالمنطقة.\nورغم توصل واشنطن وطهران إلى مذكرة تفاهم في 18 يونيو/ حزيران الماضي، تعثر تنفيذها جراء خلافات بشأن حرية الملاحة في مضيق هرمز، فيما تتجدد المواجهات بينهما من حين لآخر، وسط مساع دبلوماسية لإنهاء النزاع."
-   },
-   "en": {
-    "title": "برنت يهبط 3.2 بالمئة عقب تصريحات لترامب وارتفاع مخزونات النفط",
-    "summary": "",
-    "body": ""
-   }
-  }
- },
- {
-  "id": "aec6c643e0",
-  "title": "البرلمان الإسباني الجديد يعقد أولى جلساته وسط غموض بشأن تشكيل الحكومة المقبلة",
-  "label": "سياسة",
-  "cat": "سياسة",
-  "ts": 1798023729000,
-  "s": {
-   "link": "https://www.france24.com/ar/%D8%A7%D9%84%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1-%D8%A7%D9%84%D9%85%D8%BA%D8%A7%D8%B1%D8%A8%D9%8A%D8%A9/20261223-%D8%A8%D8%B1%D9%84%D9%85%D8%A7%D9%86-%D8%A5%D8%B3%D8%A8%D8%A7%D9%86%D9%8A-%D8%AC%D8%AF%D9%8A%D8%AF-%D8%A3%D9%88%D9%84-%D8%AC%D9%84%D8%B3%D8%A9-%D8%BA%D9%85%D9%88%D8%B6-%D8%AA%D8%B4%D9%83%D9%8A%D9%84-%D8%AD%D9%83%D9%88%D9%85%D8%A9",
-   "src": "فرانس 24 عربي",
-   "lang": "ar",
-   "ts": 1798023729000,
-   "cat": "سياسة",
-   "country": "",
-   "score": 62.931414333333336,
-   "verifiedBy": [
-    "فرانس 24 عربي",
-    "الجزيرة نت"
-   ],
-   "verifiedAt": 1798028759297,
-   "matches": 2,
-   "world": false,
-   "realImg": "https://s.france24.com/media/display/fe0e72de-fec8-11f1-9379-b345180e84f4/w:1280/p:16x9/AP26357383906067.jpg",
-   "realVideo": "",
-   "hasRealMedia": true,
-   "imgLicensed": false,
-   "singleSource": false,
-   "breaking": false,
-   "breakingSince": 0,
-   "numbersRemoved": [],
-   "ar": {
-    "title": "البرلمان الإسباني الجديد يعقد أولى جلساته وسط غموض بشأن تشكيل الحكومة المقبلة",
-    "summary": "تستمر مفاوضات تشكيل الحكومة الإسبانية الجديدة بين الحزب الشعبي اليميني وحزب \"فوكس\" اليميني المتطرف. وقد بدأت تظهر بوادر توتر بسبب وجود خلافات أبرزها تتعلّق بملف ترحيل المهاجرين غير النظاميين.",
-    "body": "يستهل البرلمان الإسباني الجديد أعماله الأربعاء، وسط غموض يكتنف مصير المفاوضات بين المحافظين واليمين المتطرف بشأن تشكيل الحكومة المقبلة، بعدما حصد اليمين الأغلبية في انتخابات الشهر الماضي.\nإعداد: فرانس24 يجتمع البرلمان الإسباني الجديد الأربعاء لعقد أولى جلساته، دون اتضاح ما ستؤول إليه المساومات بين المحافظين واليمين المتطرف بشأن تشكيل الحكومة المقبلة، بعدما حصد اليمين غالبية في الانتخابات المبكرة الشهر الماضي.\nوتصدّر الحزب الشعبي اليميني نتائج الانتخابات التي أجريت في 29 تشرين الثاني/نوفمبر، بحصوله على 132 مقعدا في البرلمان، واضعا بذلك حدا لثماني سنوات من حكم رئيس الوزراء الاشتراكي بيدرو سانشيز .\nغير أن الحزب، الذي يتزعمه ألبرتو نونييز فييخو ، لم يحصل على الأغلبية المطلقة التي تتيح له تشكيل حكومة بمفرده في البرلمان المؤلف من 350 مقعدا. ومن المرجح أن يسعى إلى تشكيل ائتلاف مع حزب \"فوكس\" اليميني المتطرف، الذي حل ثالثا في الانتخابات بحصوله على 52 مقعدا. لكن لم يتضح بعد ما إذا كان \"فوكس\" سيشارك في الحكومة المقبلة أم سيكتفي بدعمها في البرلمان.\nومن شأن تشكيل الحزبين حكومة ائتلافية أن يؤدي إلى أول مشاركة لليمين المتطرف في حكومة إسبانية منذ عودة الديمقراطية إلى البلاد إثر وفاة الدكتاتور فرانشيسكو فرانكو عام 1975.\nإلا أن بوادر توتر بدأت تظهر بين الحزبين، إذ أقرت المتحدثة باسم \"فوكس\" أينوا غارسيا فلوريز بوجود \"خلافات\"، وقالت إن \"المفاوضات تتقدم، لكن لا يزال أمامنا شوط نقطعه\".\nويشكل ملف الهجرة إحدى العقبات أمام التوصل إلى اتفاق، إذ يطالب \"فوكس\" بترحيل جميع المهاجرين غير النظاميين، فضلا عن الأجانب الذين يرتكبون جرائم أو يعتمدون في معيشتهم على الإعانات الحكومية.\nفي المقابل، أكدت المتحدثة باسم الحزب الشعبي إستر مونيوز مؤخرا أنه \"لا مكان لعمليات الترحيل الجماعي في أوروبا أو إسبانيا \". علما أن القواعد الأوروبية المتعلقة بحقوق الإنسان تحظر مثل هذه العمليات.\nالصفحة غير متوفرة المحتوى الذي تريدون تصفحه لم يعد في الخدمة أو غير متوفر حاليا."
-   },
-   "en": {
-    "title": "The new Spanish Parliament holds its first session amid ambiguity regarding the formation of the next government",
-    "summary": "Negotiations to form the new Spanish government continue between the right-wing Popular Party and the far-right \"Vox\" party. Signs of tension have begun to appear due to differences, the most prominent of which is related to the file of deportation of irregular immigrants.",
-    "body": "The new Spanish Parliament will begin its work on Wednesday, amid ambiguity surrounding the fate of negotiations between conservatives and the far right regarding the formation of the next government, after the right won the majority in last month’s elections. Prepared by: France 24 The new Spanish parliament will meet on Wednesday to hold its first session, without it being clear what the bargaining between conservatives and the extreme right will lead to regarding the formation of the next government, after the right won a majority in the early elections last month. The right-wing Popular Party topped the results of the elections held on November 29, winning 132 seats in Parliament, thus putting an end to eight years of the rule of Socialist Prime Minister Pedro Sanchez. However, the party, led by Alberto Nuñez Viejo, did not obtain the absolute majority that would allow it to form a government on its own in the 350-seat parliament. He is likely to seek to form a coalition with the far-right Vox party, which came third in the elections by winning 52 seats. But it is not yet clear whether Fox will participate in the next government or will merely support it in Parliament. The formation of a coalition government by the two parties would lead to the first participation of the far right in a Spanish government since the return of democracy to the country following the death of dictator Francisco Franco in 1975. However, signs of tension began to appear between the two parties, as Fox spokeswoman Ainoa Garcia Florez acknowledged the existence of “differences” and said that “negotiations are progressing, but we still have some way to go.” The immigration file constitutes one of the obstacles to reaching an agreement, as Fox demands the deportation of all irregular immigrants, as well as foreigners who commit crimes or depend for their livelihood on government subsidies. On the other hand, Popular Party spokeswoman Esther Muñoz recently confirmed that “there is no place for mass deportations in Europe or Spain.” Note that European human rights rules prohibit such operations. The page is not available. The content you want to browse is no longer in service or is currently unavailable."
    }
   }
  }
