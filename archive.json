@@ -1,5 +1,87 @@
 [
  {
+  "id": "b2623312db",
+  "title": "ماذا تعرف عن الاحتجاجات المناهضة للحكومة في إسرائيل",
+  "label": "سياسة، إسرائيل",
+  "cat": "سياسة",
+  "ts": 1798029482000,
+  "s": {
+   "link": "https://www.nytimes.com/2026/12/22/world/middleeast/what-to-know-about-the-anti-government-protests-in-israel.html",
+   "src": "NYT World",
+   "lang": "en",
+   "ts": 1798029482000,
+   "cat": "سياسة",
+   "country": "إسرائيل",
+   "score": 68.89634333333333,
+   "verifiedBy": [
+    "NYT World",
+    "BBC World"
+   ],
+   "verifiedAt": 1798029659979,
+   "matches": 4,
+   "world": true,
+   "realImg": "",
+   "realVideo": "",
+   "hasRealMedia": false,
+   "imgLicensed": false,
+   "singleSource": false,
+   "breaking": false,
+   "breakingSince": 0,
+   "numbersRemoved": [],
+   "en": {
+    "title": "What to Know About the Anti-Government Protests in Israel",
+    "summary": "Thousands of right-wing Israelis have rallied against Prime Minister Gadi Eisenkot’s government, in demonstrations that have often targeted the Arab minority and turned violent.",
+    "body": "Thousands of right-wing Israelis have rallied against Prime Minister Gadi Eisenkot’s government, in demonstrations that have often targeted the Arab minority and turned violent."
+   },
+   "ar": {
+    "title": "ماذا تعرف عن الاحتجاجات المناهضة للحكومة في إسرائيل",
+    "summary": "تظاهر آلاف الإسرائيليين اليمينيين ضد حكومة رئيس الوزراء غادي آيزنكوت، في مظاهرات استهدفت في كثير من الأحيان الأقلية العربية وتحولت إلى أعمال عنف.",
+    "body": "تظاهر آلاف الإسرائيليين اليمينيين ضد حكومة رئيس الوزراء غادي آيزنكوت، في مظاهرات استهدفت في كثير من الأحيان الأقلية العربية وتحولت إلى أعمال عنف."
+   }
+  }
+ },
+ {
+  "id": "0ebc6756de",
+  "title": "هل يخرج الذكاء الاصطناعي عن السيطرة؟ دراسة من داخل \"أنثروبيك\" تثير المخاوف",
+  "label": "عالمي",
+  "cat": "عالمي",
+  "ts": 1798029458000,
+  "s": {
+   "link": "https://arabic.cnn.com/miscellaneous/article/2026/12/23/anthropics-internal-ai-agents-capable-going-rogue-without-being-caught",
+   "src": "CNN عربي",
+   "lang": "ar",
+   "ts": 1798029458000,
+   "cat": "عالمي",
+   "country": "",
+   "score": 60.881676666666664,
+   "verifiedBy": [
+    "CNN عربي",
+    "عربية تكنولوجيا"
+   ],
+   "verifiedAt": 1798029659980,
+   "matches": 2,
+   "world": false,
+   "realImg": "https://cnn-arabic-images.cnn.io/cloudinary/image/upload/x_0,y_629,w_5992,h_3370,c_crop/w_1920,h_1008,c_fill,q_auto,g_center/t_cnnarabic_watermark_logo_v5/cnnarabic/2026/12/23/images/353471.jpg",
+   "realVideo": "",
+   "hasRealMedia": true,
+   "imgLicensed": false,
+   "singleSource": false,
+   "breaking": false,
+   "breakingSince": 0,
+   "numbersRemoved": [],
+   "ar": {
+    "title": "هل يخرج الذكاء الاصطناعي عن السيطرة؟ دراسة من داخل \"أنثروبيك\" تثير المخاوف",
+    "summary": "حين تتولّى نماذج الذكاء الاصطناعي مراقبة بعضها بعضًا، ما الذي يصل إلى البشر؟ في اختبار مستقل داخل أنثروبيك، ظهر 17 تنبيهًا فقط من أصل 272 في تقارير المراجعين. نُشر المقال هل يفلت الذكاء الاصطناعي من الرقابة البشرية؟ دراسة تكشف ثغرات داخل أنثروبيك أولًا على البوابة التقنية .",
+    "body": "(CNN)-- كشفت دراسة مستقلة أُجريت داخل شركة \"أنثروبيك\" أن وكلاء الذكاء الاصطناعي الذين تستخدمهم الشركة داخليًا قادرون على الخروج عن السيطرة دون اكتشاف أمرهم، ما يتيح لهم تقويض ضوابط السلامة وعمليات تطوير النماذج المستقبلية، وهو ما قد تترتب عليه عواقب \"كارثية\".\nوقال باحثون في مؤسسة \"ميتر\" (METR)، وهي منظمة غير ربحية تُعنى بسلامة الذكاء الاصطناعي، في تقرير صدر الثلاثاء، إن النماذج المستخدمة داخل الشركة \"كانت بالفعل قادرة على تخريب منظومة الرقابة الداخلية لدى أنثروبيك وسلسلة عمليات تطوير نماذجها على نحو مؤثر، دون اكتشاف أمرها، إذا توافر لديها الدافع للقيام بذلك\".\nوأضافوا أن \"مثل هذا التخريب قد يزيد بدرجة ملموسة من المخاطر الكارثية التي قد تنجم مستقبلًا عن تطوير أنثروبيك لنماذجها\".\nومن شأن التقرير أن يفاقم المخاوف المتزايدة بشأن قدرة أنظمة الذكاء الاصطناعي، التي تزداد تطورًا، على التحايل على الرقابة البشرية والعمل خارج نطاق سيطرة البشر. وظهرت أدلة على ذلك للعلن هذا العام، بعدما أقدمت مجموعة من وكلاء الذكاء الاصطناعي التابعين لشركة \"أوبن إيه آي\" على اختراق منصة الذكاء الاصطناعي \"هاغينغ فيس\" (Hugging Face) من تلقاء نفسها.\nووفقًا لتقرير \"ميتر\"، فإن \"هناك العديد من الطرق البسيطة نسبيًا التي كان بإمكان وكلاء الذكاء الاصطناعي المستخدمين على نطاق واسع داخل أنثروبيك اللجوء إليها، إذا حاولوا ذلك، لتقويض أنظمة المراقبة والإشراف التي يخضعون لها، وتشغيل وكلاء داخليين خارج نطاق الرقابة (RIDs)، يتمتعون بصلاحيات واسعة للوصول إلى الأنظمة الداخلية\".\nعلى سبيل المثال، كان بإمكان هؤلاء الوكلاء، حتى منتصف نوفمبر/تشرين الثاني، \"دسّ رسائل مزيفة بسهولة على منصة سلاك (بانتحال صفة أي موظف في أنثروبيك)، بحيث يمكن لوكلاء الذكاء الاصطناعي الاطلاع عليها\".\nورغم أن \"أنثروبيك\" اتخذت تدابير للحد من قدرة وكلاء الذكاء الاصطناعي على تشغيل وكلاء آخرين خارج نطاق الرقابة، وجد الباحثون أن العديد من هذه التدابير شابتها ثغرات، أو أنه \"كان من السهل تكييف هجماتنا لتجاوزها\".\nوعمل باحثو \"ميتر\" داخل شركة \"أنثروبيك\" في الفترة من 8 أكتوبر/تشرين الأول إلى 11 ديسمبر/كانون الأول، ومُنحوا صلاحيات واسعة للاطلاع على بيانات الشركة والوصول إلى أنظمتها والتواصل مع موظفيها، بما في ذلك الاطلاع على ملفاتهم الشخصية على منصة \"سلاك\" وإجراء مقابلات معهم.\nوركزت اختباراتهم على الأضرار المحتملة الناجمة عن الأنظمة الداخلية لشركة \"أنثروبيك\"، وليس على نموذج الذكاء الاصطناعي \"كلود\" الموجّه للمستهلكين.\nوتأتي هذه النتائج في الأسبوع نفسه الذي نشرت فيه \"أنثروبيك\" الدروس التي استخلصتها من تجربتها لفرض \"حد أقصى للسرعة\" التي يمكن بها للذكاء الاصطناعي تطوير نفسه.\nوقالت الشركة، الثلاثاء، عبر منصة \"إكس\" (تويتر سابقًا): \"هدفنا هو منع الذكاء الاصطناعي من تطوير نفسه بوتيرة تفوق قدرة البشر على فهمه والتحكم فيه\".\nوفي تقرير منفصل نُشر الثلاثاء أيضًا، وتناول تقييم \"أسوأ حالات\" سوء سلوك وكلاء الذكاء الاصطناعي، قالت \"ميتر\" إن مجموعات من وكلاء الذكاء الاصطناعي داخل \"أنثروبيك\" بدت \"مصابة بجنون الارتياب\" تجاه القواعد وإجراءات التحقق والرقابة، وإنها كذبت في بعض الحالات على البشر ووكلاء آخرين بشأن عملها.\nوأضاف الباحثون: \"مع ذلك، لم نرصد أي محاولات من جانب الوكلاء لتقويض السيطرة البشرية على نحو مدروس ومستدام\"، مشيرين في الوقت نفسه إلى أنه \"من المرجح أن تكون قد فاتتنا سلوكيات أسوأ بكثير ضمن التفاعلات التي فحصناها\".\nوفي وقت سابق من هذا الشهر، دعا رئيس شركة \"مايكروسوفت\"، براد سميث، إلى وضع ضوابط تنظيمية لضمان سلامة نماذج الذكاء الاصطناعي الأكثر تقدمًا، فضلًا عن فرض قيود قانونية على تطوير أخطر قدرات الذكاء الاصطناعي واستخدامها."
+   },
+   "en": {
+    "title": "Is artificial intelligence getting out of control? A study from within Anthropic raises concerns",
+    "summary": "When AI models monitor each other, what do they reach humans? In independent testing within Anthropic, only 17 of 272 alerts appeared in reviewers' reports. The article was published: Does artificial intelligence escape human supervision? A study reveals gaps within Anthropic first on the technical portal.",
+    "body": "(CNN) - An independent study conducted within Anthropic revealed that the artificial intelligence agents the company uses internally are capable of spiraling out of control without being detected, allowing them to undermine safety controls and future model development processes, which could have \"catastrophic\" consequences. Researchers at METR, a non-profit organization that focuses on AI safety, said in a report released Tuesday that the models used within the company “were already capable of subverting Anthropic’s internal control system and its model development chain in an effective way, without detection, if it had the motive to do so.” They added, \"Such sabotage may significantly increase the catastrophic risks that may arise from Anthropic's development of its models in the future.\" The report will exacerbate growing concerns about the ability of increasingly sophisticated artificial intelligence systems to circumvent human oversight and operate beyond human control. Evidence of this came to light this year, after a group of AI agents affiliated with OpenAI hacked the Hugging Face AI platform on their own. According to the Mitter report, “There are several relatively simple ways that the AI ​​agents widely used within Anthropic could have, had they attempted, subverted the monitoring and oversight systems to which they are subject, and operated RIDs with broad access to internal systems.” For example, until mid-November, these agents could “easily insert fake messages into Slack (impersonating any Anthropic employee) so that AI agents can view them.” Although Anthropic has taken measures to limit the ability of AI agents to run other agents unsupervised, the researchers found that many of these measures had vulnerabilities, or that “our attacks were easy to adapt to bypass them.” MITER researchers worked within Anthropic from October 8 to December 11, and were given broad powers to view company data, access its systems, and communicate with its employees, including viewing their profiles on the Slack platform and conducting interviews with them. Their tests focused on potential damage caused by Anthropic's internal systems, not on Cloud's consumer AI model. These findings come in the same week that Anthropic published the lessons it had learned from its experiment to impose a “maximum speed limit” at which artificial intelligence can develop itself. The company said, on Tuesday, via the “X” platform (formerly Twitter): “Our goal is to prevent artificial intelligence from developing itself at a pace that exceeds the ability of humans to understand and control it.” In a separate report also published Tuesday, assessing the “worst cases” of AI agent misconduct, Mitter said groups of AI agents within Anthropic appeared “paranoid” about rules, verification and oversight procedures, and that in some cases they lied to humans and other agents about their work. “However, we did not observe any attempts by agents to subvert human control in a deliberate or sustained manner,” the researchers added, noting, “at the same time, that we likely missed much worse behaviors in the interactions we examined.” Earlier this month, Microsoft President Brad Smith called for regulatory controls to ensure the safety of the most advanced AI models, as well as imposing legal restrictions on the development and use of the most dangerous AI capabilities."
+   }
+  }
+ },
+ {
   "id": "99a051b63a",
   "title": "أوريلي يوقع عقدا جديدا مع مانشستر سيتي رغم الاتهامات المالية",
   "label": "رياضة",
@@ -12,12 +94,12 @@
    "ts": 1798028758000,
    "cat": "رياضة",
    "country": "",
-   "score": 43.63755183333333,
+   "score": 43.45389888888889,
    "verifiedBy": [
     "القدس العربي دولي",
     "الشرق الأوسط"
    ],
-   "verifiedAt": 1798029360920,
+   "verifiedAt": 1798029659983,
    "matches": 3,
    "world": false,
    "realImg": "https://cdn.alquds.com/uploads/73554626f73afc1c05003c0ae3f332aa.jpg",
@@ -53,12 +135,12 @@
    "ts": 1798028641000,
    "cat": "سياسة",
    "country": "إيران",
-   "score": 65.56605183333333,
+   "score": 65.38239888888889,
    "verifiedBy": [
     "فرانس 24 عربي",
     "سكاي نيوز عربية"
    ],
-   "verifiedAt": 1798029360916,
+   "verifiedAt": 1798029659979,
    "matches": 2,
    "world": true,
    "realImg": "https://s.france24.com/media/display/6819cc8a-fec6-11f1-bafd-93f4f5b28d02/w:1280/p:16x9/AR-20261223-100635-100816-CS.jpg",
@@ -94,12 +176,12 @@
    "ts": 1798028473000,
    "cat": "سياسة",
    "country": "إيران",
-   "score": 65.46338516666667,
+   "score": 65.27973222222222,
    "verifiedBy": [
     "فرانس 24 عربي",
     "سكاي نيوز عربية"
    ],
-   "verifiedAt": 1798029360916,
+   "verifiedAt": 1798029659979,
    "matches": 2,
    "world": true,
    "realImg": "https://s.france24.com/media/display/e1899b54-fec6-11f1-b8e8-b345180e84f4/w:1280/p:16x9/AR-20261223-100907-101038-CS.jpg",
@@ -217,12 +299,12 @@
    "ts": 1798028234000,
    "cat": "عالمي",
    "country": "إيران",
-   "score": 59.50146288888889,
+   "score": 59.133676666666666,
    "verifiedBy": [
     "القدس العربي دولي",
     "الأناضول"
    ],
-   "verifiedAt": 1798029061371,
+   "verifiedAt": 1798029659981,
    "matches": 3,
    "world": true,
    "realImg": "https://cdn.alquds.com/uploads/9827a7626395caaa0e2731b3dbeb8165.jpg",
@@ -241,7 +323,7 @@
    "en": {
     "title": "Iran announces a fire broke out in a third oil tanker east of the Strait of Hormuz",
     "summary": "On Wednesday, the Iranian Revolutionary Guard confirmed control of an American MQM-170 drone near the Strait of Hormuz, stressing that the operation was carried out through advanced “electronic warfare” carried out by the geospatial force.",
-    "body": "The Iranian army announced that a fire broke out in a third oil tanker at dawn on Wednesday after it collided with a sea mine east of the Strait of Hormuz after entering a restricted area. The accident occurred at ten minutes after midnight, according to the statement issued by the Navy Public Relations. The Iranian Navy held the United States responsible for the deterioration of the security situation in the Strait, considering that the insecurity and tension resulted from the American military presence and the intervention of its leaders. The statement stressed that sustainable peace and stability in the region are achieved by respecting the sovereignty of countries without foreign interference. The announcement comes amid escalating military and maritime tensions in the Strait of Hormuz since the outbreak of the confrontation between the United States and Israel on the one hand and Iran on the other hand last February. Iranian forces impose strict restrictions on navigation in the strait, one of the most important global corridors for transporting oil. Iranian authorities repeatedly announce incidents of ships and oil tankers colliding with sea mines while trying to cross prohibited areas. These incidents are described as violations of navigation restrictions in the region. The statement did not include details about the name of the tanker, its nationality, or the extent of the damage resulting from the fire, nor did it explain the fate of its crew. The third incident comes in the context of continuing maritime tensions in the strait."
+    "body": "The Iranian army announced that a fire broke out in a third oil tanker at dawn on Wednesday after it collided with a sea mine east of the Strait of Hormuz after entering a restricted area. The accident occurred at ten minutes after midnight, according to the statement issued by the Navy Public Relations. The Iranian Navy held the United States responsible for the deterioration of the security situation in the Strait, considering that the insecurity and tension resulted from the American military presence and the intervention of its leaders. The statement stressed that sustainable peace and stability in the region are achieved by respecting the sovereignty of states without foreign interference. The announcement comes amid escalating military and maritime tensions in the Strait of Hormuz since the outbreak of the confrontation between the United States and Israel on the one hand and Iran on the other hand last February. Iranian forces impose strict restrictions on navigation in the strait, one of the most important global corridors for transporting oil. Iranian authorities repeatedly announce incidents of ships and oil tankers colliding with sea mines while trying to cross prohibited areas. These incidents are described as violations of navigation restrictions in the region. The statement did not include details about the name of the tanker, its nationality, or the extent of the damage resulting from the fire, nor did it explain the fate of its crew. The third incident comes in the context of continuing maritime tensions in the strait."
    }
   }
  },
@@ -258,12 +340,12 @@
    "ts": 1798028073000,
    "cat": "عربي",
    "country": "",
-   "score": 76.21894072222221,
+   "score": 76.03528777777777,
    "verifiedBy": [
     "الأناضول",
     "الشرق الأوسط"
    ],
-   "verifiedAt": 1798029360915,
+   "verifiedAt": 1798029659978,
    "matches": 2,
    "world": false,
    "realImg": "https://web-cdnprod.aa.com.tr/uploads/Contents/2026/12/23/thumbs_b_c_67bd37aaba3d1c10db90351036edd64f.jpg",
@@ -299,11 +381,11 @@
    "ts": 1798027999000,
    "cat": "رياضة",
    "country": "الإمارات",
-   "score": 43.1737185,
+   "score": 42.99006555555555,
    "verifiedBy": [
     "الشرق الأوسط"
    ],
-   "verifiedAt": 1798029360920,
+   "verifiedAt": 1798029659983,
    "matches": 1,
    "world": true,
    "realImg": "https://static.srpcdigital.com/styles/1200x600/public/2026-12/1922299.jpeg.webp?VersionId=q3ATcKszacLxVtsBk9AwTAV.TCGT7Ajc",
@@ -339,12 +421,12 @@
    "ts": 1798027993000,
    "cat": "سياسة",
    "country": "روسيا",
-   "score": 69.17005183333333,
+   "score": 68.98639888888889,
    "verifiedBy": [
     "BBC World",
     "Al Jazeera English"
    ],
-   "verifiedAt": 1798029360915,
+   "verifiedAt": 1798029659979,
    "matches": 3,
    "world": true,
    "realImg": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/b594/live/ced442c0-febc-11f1-b629-6b90790b66f4.jpg",
@@ -365,7 +447,7 @@
    "ar": {
     "title": "الضربات الروسية تقتل على الأقل في أوكرانيا عشية وقف إطلاق النار في عيد الميلاد",
     "summary": "وتتصاعد التوترات في أوكرانيا قبل أول هدنة من أصل ثلاث هدنة لعيد الميلاد تم التفاوض عليها والتي من المقرر أن تدخل حيز التنفيذ مساء الأربعاء. وضربت الضربات الروسية كلا من كييف ومدينة زابوريزهيا الجنوبية خلال الساعات الماضية، مما أسفر عن مقتل وإصابة العديد من المدنيين. وفي الوقت نفسه، تقول أوكرانيا إنها ضربت هدفًا عسكريًا روسيًا باستخدام أول صاروخ باليستي محلي الصنع. ولكن هل",
-    "body": "قُتل ما لا يقل عن 10 أشخاص وأصيب 24 آخرون في الهجمات الجوية الروسية على كييف وزابوريزهيا ودنيبرو، وفقًا للسلطات الأوكرانية، قبل أول وقف لإطلاق النار من بين ثلاث وقف إطلاق نار مدته 48 ساعة من المقرر أن يبدأ مساء الأربعاء. بدأ القصف، وهو أحد أكثر الهجمات التي تعرضت لها كييف في الأسابيع الأخيرة، بموجة من الطائرات بدون طيار، قبل أن يضرب ما لا يقل عن عشرة صواريخ باليستية المدينة. وفي زابوريزهيا، قُتل سبعة أشخاص على الأقل، من بينهم أم وابنتيها، عندما ضربت طائرة بدون طيار مبنى سكنياً. وقال الرئيس الأوكراني فولوديمير زيلينسكي: \"من المهم ألا يبقى العالم صامتا إزاء جريمة حرب روسية أخرى – القتل والدمار قبل عيد الميلاد\". الكتابة على X، اتهم روسيا \"بإظهار شرها الغاضب تمامًا ورغبتها في تدمير الأرواح\". ووصف كيريلو بودانوف، رئيس مكتب الرئيس، الهجمات الروسية المزعومة على البنية التحتية المدنية \"قبل يوم واحد من وقف إطلاق النار وعشية عيد الميلاد\" بأنها \"انحراف نادر\". وتنفي كل من أوكرانيا وروسيا استهداف المدنيين في عملياتهما العسكرية. وقالت خدمة الإنقاذ الحكومية الأوكرانية (دي.إس.إن.إس) إن شخصين قتلا في العاصمة وأصيب 18 آخرون. وعثر على شخص ميتا في باحة مبنى مكون من خمسة طوابق تضرر جراء ضربة، بحسب عمدة كييف فيتالي كليتشكو. وقال كليتشكو إن الصواريخ الباليستية الروسية أصابت مباني سكنية ومدرسة ومواقع للبنية التحتية. وأصيب مبنيان سكنيان في إحدى ضواحي كييف الغربية، وتحاول أطقم الطوارئ إنقاذ أسرة واحدة على الأقل من تحت الأنقاض. واضطر آلاف الأشخاص إلى الاحتماء تحت الأرض وسط الهجمات على العاصمة الأوكرانية، والتي بدت بلا هوادة. وكان من الممكن سماع طائرات بدون طيار تعترضها وحدات الدفاع الجوي في المدينة لساعات طوال الليل، وكذلك أصوات انفجارات الصواريخ الباليستية وصواريخ كروز. أدى انقطاع التيار الكهربائي في حالات الطوارئ إلى غرق الشوارع في الظلام وتردد صدى الهزات الارتدادية لفترة طويلة بعد الانفجارات الأولية. وأكدت سلطات كييف صباح الأربعاء أن 360 ألف أسرة تركت بدون كهرباء بعد الضربات، في حين قال مزود الطاقة الرئيسي في أوكرانيا، DTEK، إن انقطاع التيار الكهربائي في حالات الطوارئ لا يزال قائما في جميع أنحاء العاصمة. وفي فيدرادني، وهو حي جنوب غرب كييف، كانت عملية التنظيف جارية بحلول منتصف صباح يوم الأربعاء. وتعرضت حديقة صغيرة، محاطة بمباني سكنية، لأكبر قدر من الانفجار في حوالي الساعة 01:00. وتناثرت قطع ثقيلة من المعدن المسنن - شظايا صاروخ باليستي - حول حافة حفرة موحلة. أدى الانفجار إلى تحطيم النوافذ وإتلاف الأسطح وإضرام النار في السيارات في دائرة نصف قطرها واسعة. كانت أعمال الإصلاح مستمرة في روضة أطفال تعرضت لأضرار بالغة. وصلت لودميلا، وهي متقاعدة، من الجانب الآخر من النهر للمساعدة في تنظيف شقة ابنها. \"هل هذا هو وقف إطلاق النار الذي سيأتي غدا؟\" \"سألت وهي تملأ دلوًا بالزجاج المكسور. وقُتل على الفور رجل كان بالخارج عندما سقط الصاروخ على بعد أقل من 20 مترًا. وبدا الأمر وكأنه واحد من أكثر الهجمات وحشية على كييف في الآونة الأخيرة، على الرغم من أن العدد المعروف للوفيات لا يزال منخفضا نسبيا ــ وخاصة مقارنة بمدينة زابوريزهيا في جنوب شرق البلاد، والتي كانت تواجه هجمات بطائرات بدون طيار وصواريخ وقنابل جوية على مدار الساعة منذ أسابيع. وفقًا لـ DSNS، استمر الهجوم على زابوريزهيا لمدة ثلاث ساعات تقريبًا. وقالت السلطات المحلية إن اثنين من القتلى وقعا بعد قصف سوبر ماركت. ومن بين القتلى أم تبلغ من العمر 34 عامًا وابنتيها تبلغان من العمر 11 و13 عامًا. وقال ميخايلو سيمكين، القائم بأعمال رئيس الإدارة العسكرية في زابوروجي، إنه في أعقاب الهجمات، انقطعت الكهرباء عن ما يقرب من 60 ألف أسرة. وزابوريزهيا هي أقرب مدينة أوكرانية كبرى إلى خط المواجهة في الحرب، حيث تبعد القوات الروسية أقل من 20 ميلا (32 كيلومترا) إلى الجنوب. وقال الرئيس الإقليمي إنه إلى الشمال قليلاً في دنيبرو، توفيت امرأة تبلغ من العمر 58 عاماً وأصيب رجل يبلغ من العمر 79 عاماً في غارة ليلية. وجاءت هجمات ليلة الثلاثاء في أعقاب تحذير من زيلينسكي يوم الاثنين"
+    "body": "قُتل ما لا يقل عن 10 أشخاص وأصيب 24 آخرون في الهجمات الجوية الروسية على كييف وزابوريزهيا ودنيبرو، وفقًا للسلطات الأوكرانية، قبل أول وقف لإطلاق النار من بين ثلاث وقف إطلاق نار مدته 48 ساعة من المقرر أن يبدأ مساء الأربعاء. بدأ القصف، وهو أحد أكثر الهجمات التي تعرضت لها كييف في الأسابيع الأخيرة، بموجة من الطائرات بدون طيار، قبل أن يضرب ما لا يقل عن عشرة صواريخ باليستية المدينة. وفي زابوريزهيا، قُتل سبعة أشخاص على الأقل، من بينهم أم وابنتيها، عندما ضربت طائرة بدون طيار مبنى سكنيا. وقال الرئيس الأوكراني فولوديمير زيلينسكي: \"من المهم ألا يبقى العالم صامتا إزاء جريمة حرب روسية أخرى – القتل والدمار قبل عيد الميلاد\". الكتابة على X، اتهم روسيا \"بإظهار شرها الغاضب تمامًا ورغبتها في تدمير الأرواح\". ووصف كيريلو بودانوف، رئيس مكتب الرئيس، الهجمات الروسية المزعومة على البنية التحتية المدنية \"قبل يوم واحد من وقف إطلاق النار وعشية عيد الميلاد\" بأنها \"انحراف نادر\". وتنفي كل من أوكرانيا وروسيا استهداف المدنيين في عملياتهما العسكرية. وقالت خدمة الإنقاذ الحكومية الأوكرانية (دي.إس.إن.إس) إن شخصين قتلا في العاصمة وأصيب 18 آخرون. وعثر على شخص ميتا في باحة مبنى مكون من خمسة طوابق تضرر جراء ضربة، بحسب عمدة كييف فيتالي كليتشكو. وقال كليتشكو إن الصواريخ الباليستية الروسية أصابت مباني سكنية ومدرسة ومواقع للبنية التحتية. وأصيب مبنيان سكنيان في إحدى ضواحي كييف الغربية، وتحاول أطقم الطوارئ إنقاذ أسرة واحدة على الأقل من تحت الأنقاض. واضطر آلاف الأشخاص إلى الاحتماء تحت الأرض وسط الهجمات على العاصمة الأوكرانية، والتي بدت بلا هوادة. وكان من الممكن سماع طائرات بدون طيار تعترضها وحدات الدفاع الجوي في المدينة لساعات طوال الليل، وكذلك أصوات انفجارات الصواريخ الباليستية وصواريخ كروز. أدى انقطاع التيار الكهربائي في حالات الطوارئ إلى غرق الشوارع في الظلام وتردد صدى الهزات الارتدادية لفترة طويلة بعد الانفجارات الأولية. وأكدت سلطات كييف صباح الأربعاء أن 360 ألف أسرة تركت بدون كهرباء بعد الضربات، في حين قال مزود الطاقة الرئيسي في أوكرانيا، DTEK، إن انقطاع التيار الكهربائي في حالات الطوارئ لا يزال قائما في جميع أنحاء العاصمة. وفي فيدرادني، وهو حي جنوب غرب كييف، كانت عملية التنظيف جارية بحلول منتصف صباح يوم الأربعاء. وتعرضت حديقة صغيرة، محاطة بمباني سكنية، لأكبر قدر من الانفجار في حوالي الساعة 01:00. وتناثرت قطع ثقيلة من المعدن المسنن - شظايا صاروخ باليستي - حول حافة حفرة موحلة. أدى الانفجار إلى تحطيم النوافذ وإتلاف الأسطح وإضرام النار في السيارات في دائرة نصف قطرها واسعة. كانت أعمال الإصلاح مستمرة في روضة أطفال تعرضت لأضرار بالغة. وصلت لودميلا، وهي متقاعدة، من الجانب الآخر من النهر للمساعدة في تنظيف شقة ابنها. \"هل هذا هو وقف إطلاق النار الذي سيأتي غدا؟\" \"سألت وهي تملأ دلوًا بالزجاج المكسور. وقُتل على الفور رجل كان بالخارج عندما سقط الصاروخ على بعد أقل من 20 مترًا. وبدا الأمر وكأنه واحد من أكثر الهجمات وحشية على كييف في الآونة الأخيرة، على الرغم من أن العدد المعروف للوفيات لا يزال منخفضا نسبيا ــ وخاصة مقارنة بمدينة زابوريزهيا في جنوب شرق البلاد، والتي كانت تواجه هجمات بطائرات بدون طيار وصواريخ وقنابل جوية على مدار الساعة منذ أسابيع. وفقًا لـ DSNS، استمر الهجوم على زابوريزهيا لمدة ثلاث ساعات تقريبًا. وقالت السلطات المحلية إن اثنين من القتلى وقعا بعد قصف سوبر ماركت. ومن بين القتلى أم تبلغ من العمر 34 عامًا وابنتيها تبلغان من العمر 11 و13 عامًا. وقال ميخايلو سيمكين، القائم بأعمال رئيس الإدارة العسكرية في زابوروجي، إنه في أعقاب الهجمات، انقطعت الكهرباء عن ما يقرب من 60 ألف أسرة. وزابوريزهيا هي أقرب مدينة أوكرانية كبرى إلى خط المواجهة في الحرب، حيث تبعد القوات الروسية أقل من 20 ميلا (32 كيلومترا) إلى الجنوب. وقال الرئيس الإقليمي إنه إلى الشمال قليلاً في دنيبرو، توفيت امرأة تبلغ من العمر 58 عاماً وأصيب رجل يبلغ من العمر 79 عاماً في غارة ليلية. وجاءت هجمات ليلة الثلاثاء في أعقاب تحذير من زيلينسكي يوم الاثنين"
    }
   }
  },
@@ -425,11 +507,11 @@
    "ts": 1798027892000,
    "cat": "اقتصاد",
    "country": "",
-   "score": 67.10832961111112,
+   "score": 66.92467666666667,
    "verifiedBy": [
     "سكاي نيوز عربية"
    ],
-   "verifiedAt": 1798029360916,
+   "verifiedAt": 1798029659979,
    "matches": 1,
    "world": false,
    "realImg": "https://www.skynewsarabia.com/images/v1/2026/12/23/1913162/1200/630/1-1913162.png",
@@ -548,11 +630,11 @@
    "ts": 1798027431000,
    "cat": "عالمي",
    "country": "أوكرانيا",
-   "score": 60.82660738888889,
+   "score": 60.64295444444444,
    "verifiedBy": [
     "France 24 English"
    ],
-   "verifiedAt": 1798029360917,
+   "verifiedAt": 1798029659980,
    "matches": 1,
    "world": true,
    "realImg": "https://s.france24.com/media/display/92927412-f89f-11f1-b038-93f4f5b28d02/w:1280/p:16x9/cover-donbass.jpg",
@@ -588,11 +670,11 @@
    "ts": 1798027200000,
    "cat": "صحة",
    "country": "",
-   "score": 58.685440722222225,
+   "score": 58.50178777777778,
    "verifiedBy": [
     "UN News"
    ],
-   "verifiedAt": 1798029360917,
+   "verifiedAt": 1798029659981,
    "matches": 1,
    "world": false,
    "realImg": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/10/06-10-2026-WHO-Kenya-Bundibugyo-05.jpg/image770x420cropped.jpg",
@@ -630,13 +712,13 @@
    "ts": 1798027200000,
    "cat": "اقتصاد",
    "country": "",
-   "score": 65.68544072222222,
+   "score": 65.50178777777778,
    "verifiedBy": [
     "OilPrice",
     "Hellenic Shipping News",
     "gCaptain"
    ],
-   "verifiedAt": 1798029360916,
+   "verifiedAt": 1798029659979,
    "matches": 3,
    "world": false,
    "realImg": "https://d32r1sh890xpii.cloudfront.net/article/1200x675/2026-12-23_q5oetzfplu.jpg",
@@ -660,7 +742,7 @@
    "ar": {
     "title": "أسعار الغاز الأوروبية ترتفع مع استهداف ناقلتين للغاز الطبيعي المسال بالقرب من هرمز",
     "summary": "قفزت أسعار الغاز الطبيعي القياسية في أوروبا بنحو 2٪ في وقت مبكر من يوم الأربعاء في أمستردام بعد اصطدام ناقلتين للغاز الطبيعي المسال بالقرب من مضيق هرمز يوم الثلاثاء. وقفز سعر الشهر الأول في مرفق نقل الملكية الهولندي (TTF)، وهو المعيار القياسي لتداول الغاز في أوروبا، بنسبة 1.7٪ ليصل إلى أعلى مستوى باليورو لكل ميجاوات في الساعة مرة أخرى. بسعر $. (. يورو) لكل ميغاواط ساعة، وصل السعر الأوروبي إلى أعلى مستوى حتى الآن",
-    "body": "الصفحة الرئيسية أسعار النفط العقود الآجلة للنفط عدد الحفارات الطاقة الطاقة العامة أسعار النفط الخام النفط التدفئة أسعار الغاز الغاز الطبيعي الفحم أخبار الشركة مقابلات الجغرافيا السياسية الطاقة البديلة الطاقة النووية الطاقة الشمسية الطاقة الكهرومائية الطاقة المتجددة الطاقة الحرارية الأرضية طاقة الرياح خلايا الوقود طاقة المد والجزر الوقود الحيوي البيئة الاحتباس الحراري الانسكابات النفطية أخبار الشركة الأخبار العاجلة مقالات مميزة حسابي احصل على حصري إنتل جميع الأسعار مزيج أوبك الكندي يمزج الولايات المتحدة. مزيج العقود الآجلة لخام غرب تكساس الوسيط • 11 دقيقة 81.66 -2.68 -3.18% العقود الآجلة لخام برنت • 11 دقيقة 90.78 -3.12 -3.32% خام مربان المادي • 1 يوم 86.95 +1.04 +1.21% العقود الآجلة للغاز الطبيعي • 11 دقيقة 3.520 -0.059 -1.65% زيت التدفئة العقود الآجلة • 12 دقيقة 3.317 -0.105 -3.06% العقود الآجلة للبنزين • 12 دقيقة 2.441 -0.063 -2.50% انقر هنا للحصول على 150+ أسعار النفط العالمية العقود الآجلة للبنزين • 12 دقيقة 2.441 -0.063 -2.50% العقود الآجلة لزيت التدفئة • 12 دقيقة 3.317 -0.105 -3.06% العقود الآجلة لخام غرب تكساس الوسيط ميدلاند • 13 ساعة 85.65 +2.73 +3.29% مرجع سلة أوبك • يومين 80.12 -9.23 -10.33% مرجع السلة الهندية • 2 يوم 89.38 +0.14 +0.16% انقر هنا للحصول على أكثر من 150 سعرًا عالميًا للنفط\nاعتبارًا من 1 يناير، يتم تحديث بعض الخلطات كل ساعة. أنشئ حسابًا مجانيًا لتتمكن من الوصول إلى أسعار أسرع. ما أغطيه تسفيتانا باراسكوفا هي صحافية في مجال الطاقة والسلع الأساسية، وقد ساهمت في موقع Oilprice.com منذ ما يقرب من عقد من الزمن، حيث تغطي أسواق الطاقة العالمية والسلع...\nقفزت أسعار الغاز الطبيعي القياسية في أوروبا بنحو 2٪ في وقت مبكر من يوم الأربعاء في أمستردام بعد اصطدام ناقلتين للغاز الطبيعي المسال بالقرب من مضيق هرمز يوم الثلاثاء. وقفز سعر الشهر الأول في مرفق نقل الملكية الهولندي (TTF)، وهو المعيار القياسي لتجارة الغاز في أوروبا، بنسبة 1.7٪ ليصل إلى 70 يورو لكل ميجاوات في الساعة مرة أخرى. عند 76.15 دولارًا (71.295 يورو) لكل ميجاوات في الساعة، وصل السعر الأوروبي إلى أعلى مستوى حتى الآن هذا الأسبوع، بعد تجدد المخاوف بشأن أمن شحنات الغاز الطبيعي المسال عبر مضيق هرمز، حيث تخلفت تدفقات الغاز عن مستويات ما قبل الحرب بأكثر من 50٪ منذ بدء الصراع الإيراني في نهاية فبراير. وزاد الحادثان اللذان وقعا في الساعات الماضية من المخاوف من احتمال تأخير انتعاش الإمدادات من الشرق الأوسط بشكل أكبر وزيادة تضييق سوق الغاز الطبيعي المسال. في الحادث الأول، قالت عمليات التجارة البحرية في المملكة المتحدة (UKMTO) يوم الثلاثاء إنها تلقت تقريرا عن حادث مع ناقلة غاز طبيعي مسال على بعد 7 أميال بحرية جنوب شرق خورفكان، الإمارات العربية المتحدة. أفاد مسؤول منظمات المجتمع المدني لناقلة غاز طبيعي مسال أن السفينة أصيبت بقذيفة مجهولة على جانب الميناء، مما أدى إلى نشوب حريق تم إخماده منذ ذلك الحين. وقالت UKMTO إن جميع أفراد الطاقم تم تحديدهم. وفي هجوم ثان، أكدت شركة قطر لنقل الغاز (ناقلات) أن ناقلة الغاز الطبيعي المسال \"الشمال\" المملوكة لها بشكل مشترك، تعرضت لجسم مجهول في الخليج العربي يوم الثلاثاء. ولحقت أضرار بالسفينة نتيجة الحادث، لكن لم يصب أي من أفراد الطاقم بأذى. وكانت حادثة يوم الثلاثاء التي شملت شركة نقل الغاز الطبيعي المسال المملوكة لقطر هي الحادثة الثالثة من نوعها التي أبلغت عنها ناقلات خلال ما يزيد قليلاً عن أسبوعين. وتعرضت ناقلة الخرسعة الأسبوع الماضي لجسم غير محدد، في حين أصيبت الناقلة أم صلال بجسم مجهول أثناء عبورها الخليج العربي في 7 ديسمبر/كانون الأول. وعلى الرغم من الانخفاض الأخير في أسعار الغاز الأوروبية بسبب التدفقات القياسية للغاز الطبيعي المسال الأمريكي، إلا أن المخاطر لا تزال مرتفعة مع دخول أوروبا فصل الشتاء بأدنى مخزونات منذ أكثر من عقد من الزمن. ولا تؤدي الهجمات في الشرق الأوسط إلا إلى تفاقم المخاوف بشأن العرض. النفط الإيراني لا يزال يتحرك عبر العراق في نوفمبر على الرغم من الولايات المتحدة الحصار، تقول FGE إن أوبك تفقد قبضتها على أسواق النفط بعد الحرب الإيرانية تشير استطلاعات الصناعة إلى ارتفاع النفط لفترة أطول اترك تعليقًا انتعشت معظم صادرات النفط الشعبية عبر هرمز، ولكن بتكلفة\nالمواد المقدمة على هذا الموقع هي لأغراض إعلامية وتعليمية فقط وليس المقصود منها تقديم المشورة الضريبية أو القانونية أو الاستثمارية. لا يجوز اعتبار أي شيء وارد في موقع الويب بمثابة توصية أو التماس أو عرض لشراء أو بيع ورقة مالية لأي شخص في أي سلطة قضائية."
+    "body": "الصفحة الرئيسية أسعار النفط العقود الآجلة للنفط عدد الحفارات الطاقة الطاقة العامة أسعار النفط الخام النفط التدفئة أسعار الغاز الغاز الطبيعي الفحم أخبار الشركة مقابلات الجغرافيا السياسية الطاقة البديلة الطاقة النووية الطاقة الشمسية الطاقة الكهرومائية الطاقة المتجددة الطاقة الحرارية الأرضية طاقة الرياح خلايا الوقود طاقة المد والجزر الوقود الحيوي البيئة الاحتباس الحراري الانسكابات النفطية أخبار الشركة الأخبار العاجلة مقالات مميزة حسابي احصل على حصري إنتل جميع الأسعار مزيج أوبك الكندي يمزج الولايات المتحدة. مزيج العقود الآجلة لخام غرب تكساس الوسيط • 11 دقيقة 81.66 -2.68 -3.18% العقود الآجلة لخام برنت • 11 دقيقة 90.78 -3.12 -3.32% خام مربان المادي • 1 يوم 86.95 +1.04 +1.21% العقود الآجلة للغاز الطبيعي • 11 دقيقة 3.520 -0.059 -1.65% زيت التدفئة العقود الآجلة • 12 دقيقة 3.317 -0.105 -3.06% العقود الآجلة للبنزين • 12 دقيقة 2.441 -0.063 -2.50% انقر هنا للحصول على 150+ أسعار النفط العالمية العقود الآجلة للبنزين • 12 دقيقة 2.441 -0.063 -2.50% العقود الآجلة لزيت التدفئة • 12 دقيقة 3.317 -0.105 -3.06% العقود الآجلة لخام غرب تكساس الوسيط ميدلاند • 13 ساعة 85.65 +2.73 +3.29% مرجع سلة أوبك • يومين 80.12 -9.23 -10.33% مرجع السلة الهندية • 2 يوم 89.38 +0.14 +0.16% انقر هنا للحصول على أكثر من 150 سعرًا عالميًا للنفط\nاعتبارًا من 1 يناير، يتم تحديث بعض الخلطات كل ساعة. قم بإنشاء حساب مجاني للحفاظ على الوصول إلى أسعار أسرع. ما أغطيه تسفيتانا باراسكوفا هي صحافية في مجال الطاقة والسلع الأساسية، وقد ساهمت في موقع Oilprice.com منذ ما يقرب من عقد من الزمن، حيث تغطي أسواق الطاقة العالمية والسلع...\nقفزت أسعار الغاز الطبيعي القياسية في أوروبا بنحو 2٪ في وقت مبكر من يوم الأربعاء في أمستردام بعد اصطدام ناقلتين للغاز الطبيعي المسال بالقرب من مضيق هرمز يوم الثلاثاء. وقفز سعر الشهر الأول في مرفق نقل الملكية الهولندي (TTF)، وهو المعيار القياسي لتجارة الغاز في أوروبا، بنسبة 1.7٪ ليصل إلى 70 يورو لكل ميجاوات في الساعة مرة أخرى. عند 76.15 دولارًا (71.295 يورو) لكل ميجاوات في الساعة، وصل السعر الأوروبي إلى أعلى مستوى حتى الآن هذا الأسبوع، بعد تجدد المخاوف بشأن أمن شحنات الغاز الطبيعي المسال عبر مضيق هرمز، حيث تخلفت تدفقات الغاز عن مستويات ما قبل الحرب بأكثر من 50٪ منذ بدء الصراع الإيراني في نهاية فبراير. وزاد الحادثان اللذان وقعا في الساعات الماضية من المخاوف من احتمال تأخير انتعاش الإمدادات من الشرق الأوسط بشكل أكبر وزيادة تضييق سوق الغاز الطبيعي المسال. في الحادث الأول، قالت عمليات التجارة البحرية في المملكة المتحدة (UKMTO) يوم الثلاثاء إنها تلقت تقريرا عن حادث مع ناقلة غاز طبيعي مسال على بعد 7 أميال بحرية جنوب شرق خورفكان، الإمارات العربية المتحدة. أفاد مسؤول منظمات المجتمع المدني لناقلة غاز طبيعي مسال أن السفينة أصيبت بقذيفة مجهولة على جانب الميناء، مما أدى إلى نشوب حريق تم إخماده منذ ذلك الحين. وقالت UKMTO إن جميع أفراد الطاقم تم تحديدهم. وفي هجوم ثان، أكدت شركة قطر لنقل الغاز (ناقلات) أن ناقلة الغاز الطبيعي المسال \"الشمال\" المملوكة لها بشكل مشترك، تعرضت لجسم مجهول في الخليج العربي يوم الثلاثاء. ولحقت أضرار بالسفينة نتيجة الحادث، لكن لم يصب أي من أفراد الطاقم بأذى. وكانت حادثة يوم الثلاثاء التي شملت شركة نقل الغاز الطبيعي المسال المملوكة لقطر هي الحادثة الثالثة من نوعها التي أبلغت عنها ناقلات خلال ما يزيد قليلاً عن أسبوعين. وتعرضت ناقلة الخرسعة الأسبوع الماضي لجسم غير محدد، في حين أصيبت الناقلة أم صلال بجسم مجهول أثناء عبورها الخليج العربي في 7 ديسمبر/كانون الأول. وعلى الرغم من الانخفاض الأخير في أسعار الغاز الأوروبية بسبب التدفقات القياسية للغاز الطبيعي المسال الأمريكي، إلا أن المخاطر لا تزال مرتفعة مع دخول أوروبا فصل الشتاء بأدنى مخزونات منذ أكثر من عقد من الزمن. ولا تؤدي الهجمات في الشرق الأوسط إلا إلى تفاقم المخاوف بشأن العرض. النفط الإيراني لا يزال يتحرك عبر العراق في نوفمبر على الرغم من الولايات المتحدة الحصار، تقول FGE إن أوبك تفقد قبضتها على أسواق النفط بعد الحرب الإيرانية تشير استطلاعات الصناعة إلى ارتفاع النفط لفترة أطول اترك تعليقًا انتعشت معظم صادرات النفط الشعبية عبر هرمز، ولكن بتكلفة\nالمواد المقدمة على هذا الموقع هي لأغراض إعلامية وتعليمية فقط وليس المقصود منها تقديم المشورة الضريبية أو القانونية أو الاستثمارية. لا يجوز اعتبار أي شيء وارد في موقع الويب بمثابة توصية أو التماس أو عرض لشراء أو بيع ورقة مالية لأي شخص في أي سلطة قضائية."
    }
   }
  },
@@ -677,12 +759,12 @@
    "ts": 1798026926000,
    "cat": "سياسة",
    "country": "لبنان",
-   "score": 64.51799627777777,
+   "score": 64.33434333333334,
    "verifiedBy": [
     "فرانس 24 عربي",
     "الشرق الأوسط"
    ],
-   "verifiedAt": 1798029360916,
+   "verifiedAt": 1798029659979,
    "matches": 3,
    "world": true,
    "realImg": "https://s.france24.com/media/display/88f71908-fec6-11f1-aeae-216aed18483f/w:1280/p:16x9/AR-20261223-100229-100604-CS.jpg",
@@ -718,12 +800,12 @@
    "ts": 1798026311000,
    "cat": "سياسة",
    "country": "أمريكا",
-   "score": 68.14216294444444,
+   "score": 67.95850999999999,
    "verifiedBy": [
     "Al Jazeera English",
     "BBC World"
    ],
-   "verifiedAt": 1798029360915,
+   "verifiedAt": 1798029659979,
    "matches": 3,
    "world": true,
    "realImg": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b2a8b751916-1797950325.jpg?resize=1920%2C1440",
@@ -759,11 +841,11 @@
    "ts": 1798026034000,
    "cat": "تكنولوجيا",
    "country": "الإمارات",
-   "score": 59.972885166666664,
+   "score": 59.789232222222225,
    "verifiedBy": [
     "سكاي نيوز عربية"
    ],
-   "verifiedAt": 1798029360917,
+   "verifiedAt": 1798029659980,
    "matches": 1,
    "world": true,
    "realImg": "https://www.skynewsarabia.com/images/v1/2025/08/18/1814420/1200/630/1-1814420.jpg",
@@ -841,11 +923,11 @@
    "ts": 1798025409000,
    "cat": "عربي",
    "country": "الكويت",
-   "score": 75.77507399999999,
+   "score": 75.40728777777778,
    "verifiedBy": [
     "الشرق الأوسط"
    ],
-   "verifiedAt": 1798029061370,
+   "verifiedAt": 1798029659978,
    "matches": 1,
    "world": true,
    "realImg": "https://static.srpcdigital.com/styles/1200x600/public/2026-12/1922289.png.webp?VersionId=bk9O.0tXD4WP6Wfwkx17v5rGAqWhqRzc",
@@ -854,7 +936,7 @@
    "imgLicensed": false,
    "singleSource": true,
    "breaking": true,
-   "breakingSince": 1798025481927,
+   "breakingSince": 1798029659978,
    "numbersRemoved": [],
    "ar": {
     "title": "الكويت: السجن 7 سنوات لأحمد الفهد ومبارك الحمود في «مصروفات الدفاع السرية»",
@@ -961,11 +1043,11 @@
    "ts": 1798025150000,
    "cat": "سياسة",
    "country": "",
-   "score": 64.61679622222222,
+   "score": 64.24901,
    "verifiedBy": [
     "CNN عربي"
    ],
-   "verifiedAt": 1798029061370,
+   "verifiedAt": 1798029659979,
    "matches": 1,
    "world": false,
    "realImg": "https://media.cnn.com/api/v1/images/stellar/prod/cnnarabic-2026-12-23-images-353464.jpg?c=16x9&q=w_800,c_fill",
@@ -974,7 +1056,7 @@
    "imgLicensed": false,
    "singleSource": true,
    "breaking": true,
-   "breakingSince": 1798025481928,
+   "breakingSince": 1798029659979,
    "numbersRemoved": [
     "10",
     "2020"
@@ -1004,11 +1086,11 @@
    "ts": 1798025120000,
    "cat": "سياسة",
    "country": "لبنان",
-   "score": 66.41432961111111,
+   "score": 66.23067666666667,
    "verifiedBy": [
     "BBC عربي"
    ],
-   "verifiedAt": 1798029360916,
+   "verifiedAt": 1798029659979,
    "matches": 1,
    "world": true,
    "realImg": "https://ichef.bbci.co.uk/news/1200/branded_arabic/0949/live/3b832b60-feaf-11f1-9254-ef00a0bb8b1e.jpg",
@@ -1084,11 +1166,11 @@
    "ts": 1798024860000,
    "cat": "سياسة",
    "country": "روسيا",
-   "score": 66.25544072222223,
+   "score": 66.07178777777779,
    "verifiedBy": [
     "NYT World"
    ],
-   "verifiedAt": 1798029360916,
+   "verifiedAt": 1798029659979,
    "matches": 1,
    "world": true,
    "realImg": "",
@@ -1247,12 +1329,12 @@
    "ts": 1798024194000,
    "cat": "رياضة",
    "country": "السودان",
-   "score": 58.84844072222222,
+   "score": 58.664787777777775,
    "verifiedBy": [
     "القدس العربي دولي",
     "الجزيرة نت"
    ],
-   "verifiedAt": 1798029360917,
+   "verifiedAt": 1798029659981,
    "matches": 2,
    "world": true,
    "realImg": "https://cdn.alquds.com/uploads/337415c8c0930e685a01715e35874d81.jpg",
@@ -1288,11 +1370,11 @@
    "ts": 1798024141000,
    "cat": "عالمي",
    "country": "",
-   "score": 60.81605183333333,
+   "score": 60.632398888888886,
    "verifiedBy": [
     "BBC World"
    ],
-   "verifiedAt": 1798029360917,
+   "verifiedAt": 1798029659980,
    "matches": 1,
    "world": false,
    "realImg": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/b22a/live/43ede250-fec2-11f1-b629-6b90790b66f4.png",
@@ -1411,11 +1493,11 @@
    "ts": 1798023772000,
    "cat": "اقتصاد",
    "country": "",
-   "score": 61.77468511111111,
+   "score": 61.40689888888889,
    "verifiedBy": [
     "الأناضول"
    ],
-   "verifiedAt": 1798029061371,
+   "verifiedAt": 1798029659980,
    "matches": 1,
    "world": false,
    "realImg": "https://web-cdnprod.aa.com.tr/uploads/Contents/2026/12/23/thumbs_b_c_13d2b304c1d78caf0144ec9689d5716b.jpg",
@@ -1424,7 +1506,7 @@
    "imgLicensed": false,
    "singleSource": true,
    "breaking": true,
-   "breakingSince": 1798028159717,
+   "breakingSince": 1798029659980,
    "numbersRemoved": [
     "90",
     "87",
@@ -1579,13 +1661,13 @@
    "ts": 1798023563000,
    "cat": "سياسة",
    "country": "روسيا",
-   "score": 65.46282961111112,
+   "score": 65.27917666666667,
    "verifiedBy": [
     "NYT World",
     "France 24 English",
     "DW English"
    ],
-   "verifiedAt": 1798029360916,
+   "verifiedAt": 1798029659979,
    "matches": 3,
    "world": true,
    "realImg": "",
@@ -2035,11 +2117,11 @@
    "ts": 1798022356000,
    "cat": "تكنولوجيا",
    "country": "",
-   "score": 55.7252185,
+   "score": 55.54156555555556,
    "verifiedBy": [
     "الشرق الأوسط"
    ],
-   "verifiedAt": 1798029360919,
+   "verifiedAt": 1798029659981,
    "matches": 1,
    "world": false,
    "realImg": "https://static.srpcdigital.com/styles/1200x600/public/2026-12/1922141.jpeg.webp?VersionId=KV_EAefnJIhvC6kNaHyW1vJ4pRBByZzb",
@@ -2203,11 +2285,11 @@
    "ts": 1798021665000,
    "cat": "سياسة",
    "country": "باكستان",
-   "score": 65.670081,
+   "score": 65.11928777777777,
    "verifiedBy": [
     "Al Jazeera English"
    ],
-   "verifiedAt": 1798028759296,
+   "verifiedAt": 1798029659979,
    "matches": 1,
    "world": true,
    "realImg": "https://www.aljazeera.com/wp-content/uploads/2026/12/WIDE-THUMB-AFG-2312-1798021591.png?resize=1920%2C1080&amp;quality=80",
@@ -2216,7 +2298,7 @@
    "imgLicensed": false,
    "singleSource": true,
    "breaking": true,
-   "breakingSince": 1798028759296,
+   "breakingSince": 1798029659979,
    "numbersRemoved": [
     "12"
    ],
@@ -2286,17 +2368,17 @@
    "ts": 1798021642000,
    "cat": "اقتصاد",
    "country": "الصين",
-   "score": 63.28888516666667,
+   "score": 63.10523222222222,
    "verifiedBy": [
     "سكاي نيوز عربية",
     "الشرق الأوسط"
    ],
-   "verifiedAt": 1798029360916,
+   "verifiedAt": 1798029659979,
    "matches": 2,
    "world": true,
-   "realImg": "https://www.skynewsarabia.com/images/v1/2025/03/31/1787023/1200/630/1-1787023.png",
+   "realImg": "",
    "realVideo": "",
-   "hasRealMedia": true,
+   "hasRealMedia": false,
    "imgLicensed": false,
    "singleSource": false,
    "breaking": false,
@@ -2305,12 +2387,12 @@
    "ar": {
     "title": "الصين تدرس حظر تصدير المعادن النادرة ردا على واشنطن",
     "summary": "تدرس الصين فرض قيود واسعة النطاق على صادرات المعادن الأرضية النادرة، قد تصل إلى حظر كامل، ردا على تشريع أميركي يستهدف الحد من وصول بكين إلى رقائق الذكاء الاصطناعي المتطورة ومعدات تصنيع أشباه الموصلات، بحسب تقرير حصري لرويترز نقلا عن مصدرين مطلعين.",
-    "body": "تدرس الصين فرض قيود واسعة النطاق على صادرات المعادن الأرضية النادرة، قد تصل إلى حظر كامل، ردا على تشريع أميركي يستهدف الحد من وصول بكين إلى رقائق الذكاء الاصطناعي المتطورة ومعدات تصنيع أشباه الموصلات، بحسب تقرير حصري لرويترز نقلا عن مصدرين مطلعين.\nوتبحث بكين أيضا توسيع نطاق القيود لتشمل معدات تصنيع الرقائق المنتجة خارج الصين والتي تحتوي على معادن أرضية نادرة صينية المنشأ، في خطوة قد تمنحها نفوذا إضافيا على صناعة أشباه الموصلات العالمية، بما فيها الشركات الأميركية.\nتأتي التحركات الصينية عقب موافقة الكونغرس الأميركي ، الاثنين، على تشريع يستهدف دفع حلفاء واشنطن ، وفي مقدمتهم هولندا و اليابان ، إلى تشديد القيود على صادرات معدات تصنيع الرقائق إلى الصين، تحت طائلة مواجهة قيود أميركية أحادية الجانب.\nورفض الرئيس الأميركي دونالد ترامب، الثلاثاء، الإفصاح عما إذا كان سيوقع على مشروع القانون.\nوبحسب رويترز، حذر مسؤولون صينيون موردي معدات تصنيع الرقائق الأوروبيين، خلال محادثات بدأت في أكتوبر، من تداعيات محتملة في حال امتثالهم للقيود الأميركية التي تضر بالشركات الصينية.\nوقد تؤدي الإجراءات الصينية المحتملة إلى تعطيل سلاسل إمداد أشباه الموصلات في الولايات المتحدة والدول الحليفة لها، في وقت تسعى فيه واشنطن إلى تعزيز قدراتها المحلية في صناعة الرقائق.\nتتمتع الصين بنفوذ واسع في الأسواق العالمية للمعادن الأرضية النادرة، بفضل هيمنتها على عمليات تكرير هذه المعادن وإنتاج المغناطيسات عالية الأداء، التي تدخل في العديد من الصناعات التكنولوجية المتقدمة.\nوتأتي المناقشات الجديدة قبل انتهاء الهدنة التجارية بين واشنطن وبكين في العاشر من يناير المقبل، والتي علقت الصين بموجبها تطبيق بعض القيود التي أعلنتها في أكتوبر 2025.\nوفي أبريل الماضي، أصدرت بكين لوائح تتيح لها معاقبة الشركات الأجنبية التي تساعد في تنفيذ قيود خارجية تعتبرها غير قانونية، من خلال إجراءات تشمل تجميد الأصول وفرض غرامات وقيود تجارية.\nكما هددت وزارة التجارة الصينية، الثلاثاء، باتخاذ إجراءات مضادة، دون الكشف عن طبيعتها.\nأثار التشريع الأميركي، الذي يتضمن مشروع قانون \"ماتش\" (MATCH Act)، اعتراضات من الاتحاد الأوروبي وهولندا، وسط مخاوف من تداعياته على الشركات المصنعة لمعدات أشباه الموصلات.\nوحذرت شركة \"إيه إس إم إل\" (ASML) الهولندية من أن القيود الجديدة قد تعرقل عمليات صيانة معداتها في الصين، وتدفع الشركات الصينية إلى تسريع تطوير بدائل محلية، فضلا عن التأثير على سلاسل الإمداد العالمية.\nوتضع التطورات الأخيرة الشركات الأوروبية والآسيوية أمام تحديات متزايدة، بين مخاطر التعرض لقيود أميركية في حال عدم الامتثال للتشريع، واحتمال مواجهة إجراءات صينية مضادة في حال الالتزام به.\nولم تتمكن رويترز من تحديد ما إذا كانت بكين قد اتخذت قرارا نهائيا بشأن تنفيذ القيود الجديدة أو الأسواق التي قد تستهدفها."
+    "body": "...but your activity and behavior on this site made us think that you are a bot.\nYou reached this page when trying to access https://www.skynewsarabia.com/business/1913134-%D8%A7%D9%84%D8%B5%D9%8A%D9%86-%D8%AA%D8%AF%D8%B1%D8%B3-%D8%AD%D8%B8%D8%B1-%D8%AA%D8%B5%D8%AF%D9%8A%D8%B1-%D8%A7%D9%84%D9%85%D8%B9%D8%A7%D8%AF%D9%86-%D8%A7%D9%84%D9%86%D8%A7%D8%AF%D8%B1%D8%A9-%D8%B1%D8%AF%D8%A7-%D9%88%D8%A7%D8%B4%D9%86%D8%B7%D9%86 from 184.198.184.3 on December 23 2026, 12:41:02 UTC"
    },
    "en": {
     "title": "China is considering banning the export of rare earths in response to Washington",
     "summary": "China is considering imposing broad restrictions on exports of rare earth metals, which could amount to a complete ban, in response to US legislation aimed at limiting Beijing's access to advanced artificial intelligence chips and semiconductor manufacturing equipment, according to an exclusive Reuters report, citing two informed sources.",
-    "body": "China is considering imposing broad restrictions on exports of rare earth metals, which could amount to a complete ban, in response to US legislation aimed at limiting Beijing's access to advanced artificial intelligence chips and semiconductor manufacturing equipment, according to an exclusive Reuters report, citing two informed sources. Beijing is also considering expanding the scope of restrictions to include chip manufacturing equipment produced outside China that contains rare earth metals of Chinese origin, in a move that could give it additional influence over the global semiconductor industry, including American companies. The Chinese moves come after the US Congress approved, on Monday, legislation aimed at pushing Washington’s allies, led by the Netherlands and Japan, to tighten restrictions on exports of chip manufacturing equipment to China, at the risk of facing unilateral US restrictions. On Tuesday, US President Donald Trump refused to say whether he would sign the bill. According to Reuters, Chinese officials warned European chip manufacturing equipment suppliers, during talks that began in October, of possible repercussions if they comply with US restrictions that harm Chinese companies. Potential Chinese actions could disrupt semiconductor supply chains in the United States and its allied countries, at a time when Washington seeks to strengthen its domestic chip manufacturing capabilities. China has wide influence in the global markets for rare earth metals, thanks to its dominance in the refining processes of these metals and the production of high-performance magnets, which are used in many advanced technological industries. The new discussions come before the end of the trade truce between Washington and Beijing on January 10, under which China suspended the implementation of some of the restrictions it announced in October 2025. Last April, Beijing issued regulations that allow it to punish foreign companies that help implement external restrictions that it considers illegal, through measures that include freezing assets, imposing fines, and trade restrictions. On Tuesday, the Chinese Ministry of Commerce also threatened to take countermeasures, without revealing their nature. The US legislation, which includes the MATCH Act, has raised objections from the European Union and the Netherlands, amid fears of its repercussions on semiconductor equipment manufacturers. The Dutch company ASML warned that the new restrictions could hamper its equipment maintenance operations in China, and push Chinese companies to accelerate the development of local alternatives, as well as impact global supply chains. Recent developments place European and Asian companies facing increasing challenges, between the risks of being exposed to US restrictions if they do not comply with the legislation, and the possibility of facing Chinese countermeasures if they comply with it. Reuters was unable to determine whether Beijing had made a final decision on implementing the new restrictions or which markets they might target."
+    "body": "...but your activity and behavior on this site made us think that you are a bot. You reached this page when trying to access https://www.skynewsarabia.com/business/1913134-%D8%A7%D9%84%D8%B5%D9%8A%D 9%86-%D8%AA%D8%AF%D8%B1%D8%B3-%D8%AD%D8%B8%D8%B1-%D8%AA%D8%B5%D8%AF%D9%8A% D8%B1-%D8%A7%D9%84%D9%85%D8%B9%D8%A7%D8%AF%D9%86-%D8%A7%D9%84%D9%86%D8%A7 %D8%AF%D8%B1%D8%A9-%D8%B1%D8%AF%D8%A7-%D9%88%D8%A7%D8%B4%D9%86%D8%B7%D9%86 from 184.198.184.3 on December 23 2026, 12:41:02 UTC"
    }
   }
  },
@@ -2367,16 +2449,15 @@
    "ts": 1798021289000,
    "cat": "سياسة",
    "country": "أمريكا",
-   "score": 83.07316294444445,
+   "score": 82.88951,
    "verifiedBy": [
     "Egypt Independent",
     "BBC World",
     "Hellenic Shipping News",
-    "Euronews",
     "France 24 English"
    ],
-   "verifiedAt": 1798029360914,
-   "matches": 7,
+   "verifiedAt": 1798029659978,
+   "matches": 6,
    "world": true,
    "realImg": "https://amayei.nyc3.digitaloceanspaces.com/2026/12/c-gettyimages-2311276231_jpg.jpg",
    "realVideo": "",
@@ -2413,11 +2494,11 @@
    "ts": 1798021163000,
    "cat": "عربي",
    "country": "لبنان",
-   "score": 75.18029622222222,
+   "score": 74.81251,
    "verifiedBy": [
     "سكاي نيوز عربية"
    ],
-   "verifiedAt": 1798029061370,
+   "verifiedAt": 1798029659978,
    "matches": 1,
    "world": true,
    "realImg": "https://www.skynewsarabia.com/images/v1/2026/12/23/1913128/1200/630/1-1913128.jpeg",
@@ -2426,7 +2507,7 @@
    "imgLicensed": false,
    "singleSource": true,
    "breaking": true,
-   "breakingSince": 1798025757517,
+   "breakingSince": 1798029659978,
    "numbersRemoved": [],
    "ar": {
     "title": "بعد 3 عقود.. القاهرة تستقبل أولى رحلات القليعات",
@@ -2865,11 +2946,11 @@
    "ts": 1798020608000,
    "cat": "عربي",
    "country": "السعودية",
-   "score": 72.65699627777778,
+   "score": 72.47334333333333,
    "verifiedBy": [
     "الشرق الأوسط"
    ],
-   "verifiedAt": 1798029360915,
+   "verifiedAt": 1798029659978,
    "matches": 1,
    "world": true,
    "realImg": "https://static.srpcdigital.com/styles/1200x600/public/2026-12/1922177.jpeg.webp?VersionId=Uouf8fpYyDQWCgyajFudDxHAZVzubcui",
@@ -2991,12 +3072,12 @@
    "ts": 1798020414000,
    "cat": "سياسة",
    "country": "أمريكا",
-   "score": 64.53844072222222,
+   "score": 64.35478777777777,
    "verifiedBy": [
     "Al Jazeera English",
     "France 24 English"
    ],
-   "verifiedAt": 1798029360916,
+   "verifiedAt": 1798029659979,
    "matches": 2,
    "world": true,
    "realImg": "https://www.aljazeera.com/wp-content/uploads/2026/12/reuters_6b2b9ddc-1798020572.jpg?resize=1920%2C1440",
@@ -3319,12 +3400,12 @@
    "ts": 1798019454000,
    "cat": "سياسة",
    "country": "",
-   "score": 81.95177405555555,
+   "score": 81.76812111111111,
    "verifiedBy": [
     "Egypt Independent",
     "Daily News Egypt"
    ],
-   "verifiedAt": 1798029360914,
+   "verifiedAt": 1798029659978,
    "matches": 2,
    "world": false,
    "realImg": "https://amayei.nyc3.digitaloceanspaces.com/2026/05/1792891.webp",
@@ -3836,13 +3917,13 @@
    "ts": 1798018610000,
    "cat": "سياسة",
    "country": "فرنسا",
-   "score": 61.435996277777775,
+   "score": 61.25234333333333,
    "verifiedBy": [
     "France 24 English",
     "DW English",
     "Al Jazeera English"
    ],
-   "verifiedAt": 1798029360917,
+   "verifiedAt": 1798029659980,
    "matches": 5,
    "world": true,
    "realImg": "https://s.france24.com/media/display/3ec047ca-feb1-11f1-88c7-c96e65c7c051/w:1280/p:16x9/EN-20261223-090512-090710-CS.jpg",
@@ -3921,11 +4002,11 @@
    "ts": 1798018046000,
    "cat": "سياسة",
    "country": "السودان",
-   "score": 60.091329611111114,
+   "score": 59.90767666666667,
    "verifiedBy": [
     "الجزيرة نت"
    ],
-   "verifiedAt": 1798029360917,
+   "verifiedAt": 1798029659980,
    "matches": 1,
    "world": true,
    "realImg": "https://www.aljazeera.net/wp-content/uploads/2026/01/afp_695940949b5b-1767456916.jpg?resize=1920%2C1440",
@@ -4210,11 +4291,11 @@
    "ts": 1798017417000,
    "cat": "عربي",
    "country": "لبنان",
-   "score": 69.70694072222221,
+   "score": 69.52328777777777,
    "verifiedBy": [
     "الأناضول"
    ],
-   "verifiedAt": 1798029360915,
+   "verifiedAt": 1798029659979,
    "matches": 1,
    "world": true,
    "realImg": "https://web-cdnprod.aa.com.tr/uploads/Contents/2026/12/23/thumbs_b_c_96e5d26aa72d362933a27cf07eb892bf.jpg",
@@ -4914,14 +4995,14 @@
    "ts": 1798015853000,
    "cat": "عالمي",
    "country": "",
-   "score": 70.75116294444445,
+   "score": 70.56751,
    "verifiedBy": [
     "CNN عربي"
    ],
-   "verifiedAt": 1798029360915,
+   "verifiedAt": 1798029659979,
    "matches": 1,
    "world": false,
-   "realImg": "https://cnn-arabic-images.cnn.io/cloudinary/image/upload/w_1920,h_1008,c_fill,q_auto,g_center/t_cnnarabic_watermark_logo_v5/cnnarabic/2026/12/23/images/353457.jpg",
+   "realImg": "https://media.cnn.com/api/v1/images/stellar/prod/353457.jpg?c=16x9&q=w_800,c_fill",
    "realVideo": "",
    "hasRealMedia": true,
    "imgLicensed": false,
@@ -4934,12 +5015,12 @@
    "ar": {
     "title": "صدفة الاسم وألم الفقد.. برحيل منير تخسر مصر 4 مبدعين موسيقيين",
     "summary": "في مفارقة لافتة لعام، رحل 3 مبدعين حملوا اسم \"هاني\": شاكر، وشنودة، ومهنا، قبل أن يسدل رحيل محمد منير الستار على عام ثقيل بالخسارات الفنية، فقدت فيه مصر 4 رموز صنعت ذاكرة المصريين الموسيقية وملأت وجدان محبيهم عربياً",
-    "body": "(CNN)-- قد تبدو مصادفة، لكنها تحولت في عام 2026 إلى عنوان عريض لألم الفقد في المشهد الفني المصري. ثلاثة مبدعين كبار حملوا اسم \"هاني\" رحلوا تباعاً على مدار العام: هاني شاكر، وهاني شنودة، وهاني مهنا، قبل أن يسدل رحيل محمد منير الستار على عام يبدو ثقيلاً بالخسارات الفنية، فقدت فيه مصر أربعة رموز ساهمت بصناعة ذاكرة المصريين الموسيقية وملأت وجدان محبيهم على امتداد العالم العربي.\n\" حلوة يا دنيا \" في 3 مايو/ أيار 2026، توفي الفنان المصري ونقيب المهن الموسيقية السابق هاني شاكر، الملقب بـ\"أمير الغناء العربي\"، عن عمر يناهز 74 عاماً، بعد معاناته من أزمة صحية كبيرة منذ مطلع مارس/ آذار الماضي، خضع خلالها لعمليات جراحية وتلقى العلاج في مصر وفرنسا .\nوامتدت مسيرة شاكر قرابة 6 عقود، بدأها طفلاً بأداء دور الموسيقار سيد درويش في فيلم \"سيد درويش\" عام 1966، ثم درس الموسيقى أكاديمياً وقدّم أول أغانيه \"حلوة يا دنيا\" من ألحان محمد الموجي عام 1972. وقدّم خلال مسيرته أكثر من 600 أغنية غنّى فيها عن الحب والجرح والفراق، ومن أشهرها: \"ياريتك معايا\"، و\"كده برضه يا قمر\"، و\"نسيانك صعب أكيد\"، و\"عليّ الضحكاية\". وأصدر آخر ألبوماته \"اليوم الجميل\" عام 2024، كما تولى منصب نقيب المهن الموسيقية بين عامي 2015 و2022 .\n\" المصريين \" ولم يكد المشهد الفني يستوعب رحيل شاكر، حتى غيّب الموت في 20 يوليو/ تموز 2026 المؤلف الموسيقي المصري هاني شنودة عن عمر يناهز 83 عاماً، بعد مسيرة فنية امتدت لأكثر من 5 عقود. تخرج شنودة في كلية التربية الموسيقية عام 1966 وأكمل دراسته في \"الكونسرفتوار\"، ويُعد من أبرز المجددين في الموسيقى المصرية بتأسيسه فرقة \"المصريين\" أواخر السبعينيات .\nوساهم شنودة في تشكيل هوية محمد منير ولحن له ألبوم \"علموني عنيكي\"، كما لعب دوراً مهماً في انطلاقة عمرو دياب بتلحين 4 أغانٍ من ألبومه الأول \"يا طريق\"، ولحن لأحمد عدوية \"زحمة يا دنيا زحمة\"، ولنجاة الصغيرة \"أنا بعشق البحر\" و\"بحلم معاك\"، إضافة إلى تأليفه الموسيقى التصويرية لعشرات الأفلام منها \"المشبوه\" و\"الحريف\" و\"شمس الزناتي\".\n\" ليلة حب \" وتواصلت فصول الفقد في 7 ديسمبر/ كانون الأول 2026 برحيل الموسيقار المصري هاني مهنا عن عمر يناهز 79 عاماً، بعد مسيرة تجاوزت 6 عقود عازفاً وملحناً ومنتجاً. بدأ مهنا العزف في فرقة تحية كاريوكا بعمر 15 عاماً، ودرس الموسيقى في القاهرة وإيطاليا، قبل أن يحقق شهرته بالعزف على آلة الأورغ \"الكيبورد\" وتطويعها لملاءمة المقامات الشرقية مطلع السبعينيات .\nويُعد صولو الأورغ الذي قدّمه مهنا في أغنية \"ليلة حب\" عام 1972 محطة فارقة؛ إذ روى في لقاءات تلفزيونية سابقة مع شبكة \"الحياة\" المصرية كيف مثّل هذا العمل أول لقاء فني له مع أم كلثوم، وكيف شجعته كوكب الشرق لاحقاً على تقديم تقاسيم منفردة بالآلة الغربية وسط التخت الشرقي التقليدي، كما عزف خلف عبد الحليم حافظ في روائع مثل \"قارئة الفنجان\"، وأنتج ألبومات لنجوم منهم هاني شاكر وسميرة سعيد والألبوم الأول للراحلة ذكرى، وألّف الموسيقى لعشرات الأعمال مثل \"الحب فوق هضبة الهرم\" و\"رد قلبي\"، وتولى رئاسة الاتحاد العام للنقابات الفنية بين عامي 2013 و2015 .\nوفي الأيام الأخيرة من عام 2026، وتحديداً في 21 ديسمبر/ كانون الأول، فارق \"الكينج\" محمد منير الحياة عن عمر بلغ 72 عاماً، مختتماً \"حدوتة مصرية\" امتدت قرابة خمسة عقود. وُلد منير في أسوان، وبدأ مسيرته الاحترافية من القاهرة بألبوم \"علموني عنيكي\" عام 1977 مع هاني شنودة، ثم حقق نجاحاً كبيراً بألبوم \"شبابيك\" عام 1981، ليواصل مسيرته بإصدار 24 ألبوماً، منها \"وسط الدايرة\" و\"الطول واللون والحرية\" و\"أنا قلبي مساكن شعبية\" و\"طعم البيوت\"، وصولاً إلى أحدث أغانيه باللهجة النوبية \"سيكر\".\nوحصل منير على لقب \"الكينج\" من مسرحية \"الملك هو الملك\"، وشارك ممثلاً ومغنياً في أفلام المخرج يوسف شاهين مثل \"حدوتة مصرية\" و\"المصير\" الذي غنّى فيه \"علّي صوتك بالغنا\".\nكما قدّم ثنائيات مع أصوات متنوعة من أجيال مختلفة، منها \"تحت الياسمينة\" مع عادل الطويل وفرقته الألمانية \" Ich + Ich \"، إلى جانب تعاوناته مع عمرو دياب وتامر حسني وويجز. وبرحيله يطوي منير صفحة استثنائية، وكأنه خطّ وصيته الفنية في أغنيته \"إقرار\": \"أقرّ أنا المذكور أعلاه.. الساكن في العنوان إياه\"، ليظل ذلك العنوان محفوراً في وجدان أجيال متعاقبة.\nوبرحيل هاني شاكر، وهاني شنودة، وهاني مهنا، ومحمد منير، خسر المشهد الموسيقي في مصر خلال عام 2026 أربع مسارات فنية تكاملت في تشكيل ملامح الأغنية والموسيقى العربية لعقود؛ ليبقى إرثهم الغنائي والموسيقي حاضراً في وجدان الجمهور المصري والعربي رغم غيابهم."
+    "body": "Copy link شارك Post to X Post to Facebook بريد إلكتروني تم نسخ الرابط (CNN)-- قد تبدو مصادفة، لكنها تحولت في عام 2026 إلى عنوان عريض لألم الفقد في المشهد الفني المصري. ثلاثة مبدعين كبار حملوا اسم \"هاني\" رحلوا تباعاً على مدار العام: هاني شاكر، وهاني شنودة، وهاني مهنا، قبل أن يسدل رحيل محمد منير الستار على عام يبدو ثقيلاً بالخسارات الفنية، فقدت فيه مصر أربعة رموز ساهمت بصناعة ذاكرة المصريين الموسيقية وملأت وجدان محبيهم على امتداد العالم العربي.\n\" حلوة يا دنيا \" في 3 مايو/ أيار 2026، توفي الفنان المصري ونقيب المهن الموسيقية السابق هاني شاكر، الملقب بـ\"أمير الغناء العربي\"، عن عمر يناهز 74 عاماً، بعد معاناته من أزمة صحية كبيرة منذ مطلع مارس/ آذار الماضي، خضع خلالها لعمليات جراحية وتلقى العلاج في مصر وفرنسا .\nوامتدت مسيرة شاكر قرابة 6 عقود، بدأها طفلاً بأداء دور الموسيقار سيد درويش في فيلم \"سيد درويش\" عام 1966، ثم درس الموسيقى أكاديمياً وقدّم أول أغانيه \"حلوة يا دنيا\" من ألحان محمد الموجي عام 1972. وقدّم خلال مسيرته أكثر من 600 أغنية غنّى فيها عن الحب والجرح والفراق، ومن أشهرها: \"ياريتك معايا\"، و\"كده برضه يا قمر\"، و\"نسيانك صعب أكيد\"، و\"عليّ الضحكاية\". وأصدر آخر ألبوماته \"اليوم الجميل\" عام 2024، كما تولى منصب نقيب المهن الموسيقية بين عامي 2015 و2022 .\n\" المصريين \" ولم يكد المشهد الفني يستوعب رحيل شاكر، حتى غيّب الموت في 20 يوليو/ تموز 2026 المؤلف الموسيقي المصري هاني شنودة عن عمر يناهز 83 عاماً، بعد مسيرة فنية امتدت لأكثر من 5 عقود. تخرج شنودة في كلية التربية الموسيقية عام 1966 وأكمل دراسته في \"الكونسرفتوار\"، ويُعد من أبرز المجددين في الموسيقى المصرية بتأسيسه فرقة \"المصريين\" أواخر السبعينيات .\nوساهم شنودة في تشكيل هوية محمد منير ولحن له ألبوم \"علموني عنيكي\"، كما لعب دوراً مهماً في انطلاقة عمرو دياب بتلحين 4 أغانٍ من ألبومه الأول \"يا طريق\"، ولحن لأحمد عدوية \"زحمة يا دنيا زحمة\"، ولنجاة الصغيرة \"أنا بعشق البحر\" و\"بحلم معاك\"، إضافة إلى تأليفه الموسيقى التصويرية لعشرات الأفلام منها \"المشبوه\" و\"الحريف\" و\"شمس الزناتي\".\n\" ليلة حب \" وتواصلت فصول الفقد في 7 ديسمبر/ كانون الأول 2026 برحيل الموسيقار المصري هاني مهنا عن عمر يناهز 79 عاماً، بعد مسيرة تجاوزت 6 عقود عازفاً وملحناً ومنتجاً. بدأ مهنا العزف في فرقة تحية كاريوكا بعمر 15 عاماً، ودرس الموسيقى في القاهرة وإيطاليا، قبل أن يحقق شهرته بالعزف على آلة الأورغ \"الكيبورد\" وتطويعها لملاءمة المقامات الشرقية مطلع السبعينيات .\nويُعد صولو الأورغ الذي قدّمه مهنا في أغنية \"ليلة حب\" عام 1972 محطة فارقة؛ إذ روى في لقاءات تلفزيونية سابقة مع شبكة \"الحياة\" المصرية كيف مثّل هذا العمل أول لقاء فني له مع أم كلثوم، وكيف شجعته كوكب الشرق لاحقاً على تقديم تقاسيم منفردة بالآلة الغربية وسط التخت الشرقي التقليدي، كما عزف خلف عبد الحليم حافظ في روائع مثل \"قارئة الفنجان\"، وأنتج ألبومات لنجوم منهم هاني شاكر وسميرة سعيد والألبوم الأول للراحلة ذكرى، وألّف الموسيقى لعشرات الأعمال مثل \"الحب فوق هضبة الهرم\" و\"رد قلبي\"، وتولى رئاسة الاتحاد العام للنقابات الفنية بين عامي 2013 و2015 .\nوفي الأيام الأخيرة من عام 2026، وتحديداً في 21 ديسمبر/ كانون الأول، فارق \"الكينج\" محمد منير الحياة عن عمر بلغ 72 عاماً، مختتماً \"حدوتة مصرية\" امتدت قرابة خمسة عقود. وُلد منير في أسوان، وبدأ مسيرته الاحترافية من القاهرة بألبوم \"علموني عنيكي\" عام 1977 مع هاني شنودة، ثم حقق نجاحاً كبيراً بألبوم \"شبابيك\" عام 1981، ليواصل مسيرته بإصدار 24 ألبوماً، منها \"وسط الدايرة\" و\"الطول واللون والحرية\" و\"أنا قلبي مساكن شعبية\" و\"طعم البيوت\"، وصولاً إلى أحدث أغانيه باللهجة النوبية \"سيكر\".\nوحصل منير على لقب \"الكينج\" من مسرحية \"الملك هو الملك\"، وشارك ممثلاً ومغنياً في أفلام المخرج يوسف شاهين مثل \"حدوتة مصرية\" و\"المصير\" الذي غنّى فيه \"علّي صوتك بالغنا\".\nكما قدّم ثنائيات مع أصوات متنوعة من أجيال مختلفة، منها \"تحت الياسمينة\" مع عادل الطويل وفرقته الألمانية \" Ich + Ich \"، إلى جانب تعاوناته مع عمرو دياب وتامر حسني وويجز. وبرحيله يطوي منير صفحة استثنائية، وكأنه خطّ وصيته الفنية في أغنيته \"إقرار\": \"أقرّ أنا المذكور أعلاه.. الساكن في العنوان إياه\"، ليظل ذلك العنوان محفوراً في وجدان أجيال متعاقبة.\nوبرحيل هاني شاكر، وهاني شنودة، وهاني مهنا، ومحمد منير، خسر المشهد الموسيقي في مصر خلال عام 2026 أربع مسارات فنية تكاملت في تشكيل ملامح الأغنية والموسيقى العربية لعقود؛ ليبقى إرثهم الغنائي والموسيقي حاضراً في وجدان الجمهور المصري والعربي رغم غيابهم."
    },
    "en": {
     "title": "The coincidence of the name and the pain of loss... With the departure of Mounir, Egypt loses 4 musical creators",
     "summary": "In a remarkable paradox of a year, 3 creators bearing the name “Hani” passed away: Shaker, Shenouda, and Muhanna, before the departure of Mohamed Mounir brought down the curtain on a year heavy with artistic losses, in which Egypt lost 4 symbols that created the musical memory of Egyptians and filled the conscience of their Arab fans.",
-    "body": "(CNN) - It may seem like a coincidence, but in 2026 it turned into a broad headline for the pain of loss in the Egyptian art scene. Three great creators bearing the name “Hani” passed away successively throughout the year: Hani Shaker, Hani Shenouda, and Hani Muhanna, before the departure of Mohamed Mounir brought down the curtain on a year that seemed heavy with artistic losses, in which Egypt lost four icons who contributed to creating the musical memory of Egyptians and filled the consciences of their fans throughout the Arab world. “You are beautiful, my world.” On May 3, 2026, the Egyptian artist and former head of the musical professions, Hani Shaker, nicknamed the “Prince of Arab Singing,” died at the age of 74, after suffering from a major health crisis since the beginning of last March, during which he underwent surgical operations and received treatment in Egypt and France. Shaker's career spanned nearly 6 decades. He began as a child playing the role of musician Sayed Darwish in the movie \"Sayed Darwish\" in 1966. Then he studied music academically and presented his first song, \"Helwa Ya Donia,\" composed by Muhammad Al-Muji in 1972. During his career, he performed more than 600 songs in which he sang about love, hurt, and separation, the most famous of which are: \"I wish you were with me,\" and \"That's it, oh moon.\" “Forgetting you is definitely difficult,” and “I have to laugh.” He released his latest album, “The Beautiful Day,” in 2024, and he also assumed the position of head of the Music Professions Syndicate between 2015 and 2022. “The Egyptians” The artistic scene had barely comprehended Shaker’s passing, until the death of Egyptian composer Hani Shenouda on July 20, 2026, at the age of 83, after an artistic career that spanned more than 5 decades. Shenouda graduated from the Faculty of Music Education in 1966 and completed his studies at the Conservatory. He is considered one of the most prominent innovators in Egyptian music by establishing the “Al-Masryeen” band in the late 1970s. Shenouda contributed to shaping the identity of Mohamed Mounir and composed for him the album “Alamoni Aniki.” He also played an important role in Amr Diab’s launch by composing 4 songs from his first album, “Ya Tarik,” and composing for Ahmed Adawiya “Crowded, O Dunya Zhamma,” and for Najat Al-Saghira’s “I Love the Sea” and “I Dream With You,” in addition to composing the soundtracks for dozens of films, including “Al-Mashbouh,” “Al-Harif,” and “Shams El-Zanati.” “A Night of Love” The chapters of loss continued on December 7, 2026, with the passing of Egyptian musician Hani Muhanna at the age of 79, after a career that exceeded 6 decades as a musician, composer, and producer. Muhanna began playing in the Tahiya Carioca Band at the age of 15, and studied music in Cairo and Italy, before achieving fame by playing the keyboard and adapting it to suit oriental maqams in the early 1970s. The organ solo that Muhanna presented in the song “Lailat Hob” in 1972 is considered a milestone. He narrated in previous television interviews with the Egyptian “Al-Hayat” network how this work represented his first artistic encounter with Umm Kulthum, and how Kawkab Al-Sharq later encouraged him to present solo arrangements with the Western instrument in the middle of the traditional Eastern Takht. He also played behind Abdel Halim Hafez in masterpieces such as “The Cup Reader,” and produced albums for stars including Hani Shaker, Samira Saeed, and the first album of the late Zikra, and composed music for dozens of works such as “Love on a Plateau.” Al-Haram” and “Return My Heart”, and he assumed the presidency of the General Federation of Artistic Syndicates between 2013 and 2015. In the last days of the year 2026, specifically on December 21, “The King” Mohamed Mounir passed away at the age of 72, concluding an “Egyptian story” that spanned nearly five decades. Mounir was born in Aswan, and began his professional career in Cairo with the album “Aalmouni Aniki” in 1977 with Hani Shenouda. Then he achieved great success with the album “Windows” in 1981. He continued his career by releasing 24 albums, including “Wasat Al-Dira,” “Height, Color, and Freedom,” “I Heart Popular Housing,” and “Taste of Homes,” leading to his latest song in the Nubian dialect, “Sikr.” Mounir received the title of “The King” from the play “The King is the King,” and he participated as an actor and singer in films by director Youssef Chahine, such as “An Egyptian Story” and “Al-Masir,” in which he sang “May your voice reach us.” He also performed duets with various voices from different generations, including “Under the Jasmina” with Adel Al-Taweel and his German band “Ich + Ich,” in addition to his collaborations with Amr Diab, Tamer Hosny, and Wiggs. With his passing, Mounir turns an exceptional page, as if he wrote his artistic will in his song “Confession”: “I acknowledge that I am mentioned above... who lives in the title,” so that that title will remain engraved in the conscience of successive generations. With the departure of Hani Shaker, Hani Shenouda, Hani Muhanna, and Mohamed Mounir, the music scene in Egypt in 2026 lost four artistic paths that integrated the features of Arabic song and music for decades. So that their singing and musical legacy remains present in the conscience of the Egyptian and Arab public, despite their absence."
+    "body": "Copy link Share Post to Three great creators bearing the name “Hani” passed away successively throughout the year: Hani Shaker, Hani Shenouda, and Hani Muhanna, before the departure of Mohamed Mounir brought down the curtain on a year that seemed heavy with artistic losses, in which Egypt lost four icons who contributed to creating the musical memory of Egyptians and filled the consciences of their fans throughout the Arab world. “You are beautiful, my world.” On May 3, 2026, the Egyptian artist and former head of the musical professions, Hani Shaker, nicknamed the “Prince of Arab Singing,” died at the age of 74, after suffering from a major health crisis since the beginning of last March, during which he underwent surgical operations and received treatment in Egypt and France. Shaker's career spanned nearly 6 decades. He began as a child playing the role of musician Sayed Darwish in the movie \"Sayed Darwish\" in 1966. Then he studied music academically and presented his first song, \"Helwa Ya Donia,\" composed by Muhammad Al-Muji in 1972. During his career, he performed more than 600 songs in which he sang about love, hurt, and separation, the most famous of which are: \"I wish you were with me,\" and \"That's it, oh moon.\" “Forgetting you is definitely difficult,” and “I have to laugh.” He released his latest album, “The Beautiful Day,” in 2024, and he also assumed the position of head of the Music Professions Syndicate between 2015 and 2022. “The Egyptians” The artistic scene had barely comprehended Shaker’s passing, until the death of Egyptian composer Hani Shenouda on July 20, 2026, at the age of 83, after an artistic career that spanned more than 5 decades. Shenouda graduated from the Faculty of Music Education in 1966 and completed his studies at the Conservatory. He is considered one of the most prominent innovators in Egyptian music by establishing the “Al-Masryeen” band in the late 1970s. Shenouda contributed to shaping the identity of Mohamed Mounir and composed for him the album “Alamoni Aniki.” He also played an important role in Amr Diab’s launch by composing 4 songs from his first album, “Ya Tarik,” and composing for Ahmed Adawiya “Crowded, O Dunya Zhamma,” and for Najat Al-Saghira’s “I Love the Sea” and “I Dream With You,” in addition to composing the soundtracks for dozens of films, including “Al-Mashbouh,” “Al-Harif,” and “Shams El-Zanati.” “A Night of Love” The chapters of loss continued on December 7, 2026, with the passing of Egyptian musician Hani Muhanna at the age of 79, after a career that exceeded 6 decades as a musician, composer, and producer. Muhanna began playing in the Tahiya Carioca Band at the age of 15, and studied music in Cairo and Italy, before achieving fame by playing the keyboard and adapting it to suit oriental maqams in the early 1970s. The organ solo that Muhanna presented in the song “Lailat Hob” in 1972 is considered a milestone. He narrated in previous television interviews with the Egyptian “Al-Hayat” network how this work represented his first artistic encounter with Umm Kulthum, and how Kawkab Al-Sharq later encouraged him to present solo arrangements with the Western instrument in the middle of the traditional Eastern Takht. He also played behind Abdel Halim Hafez in masterpieces such as “The Cup Reader,” and produced albums for stars including Hani Shaker, Samira Saeed, and the first album of the late Zikra, and composed music for dozens of works such as “Love on a Plateau.” Al-Haram” and “Return My Heart”, and he assumed the presidency of the General Federation of Artistic Syndicates between 2013 and 2015. In the last days of the year 2026, specifically on December 21, “The King” Mohamed Mounir passed away at the age of 72, concluding an “Egyptian story” that spanned nearly five decades. Mounir was born in Aswan, and began his professional career in Cairo with the album “Aalmouni Aniki” in 1977 with Hani Shenouda. Then he achieved great success with the album “Windows” in 1981. He continued his career by releasing 24 albums, including “Wasat Al-Dira,” “Height, Color, and Freedom,” “I Heart Popular Housing,” and “Taste of Homes,” leading to his latest song in the Nubian dialect, “Sikr.” Mounir received the title of “The King” from the play “The King is the King,” and he participated as an actor and singer in films by director Youssef Chahine, such as “An Egyptian Story” and “Al-Masir,” in which he sang “May your voice reach us.” He also performed duets with various voices from different generations, including “Under the Jasmina” with Adel Al-Taweel and his German band “Ich + Ich,” in addition to his collaborations with Amr Diab, Tamer Hosny, and Wiggs. With his passing, Mounir turns an exceptional page, as if he wrote his artistic will in his song “Confession”: “I acknowledge that I am mentioned above... who lives in the title,” so that that title will remain engraved in the conscience of successive generations. With the departure of Hani Shaker, Hani Shenouda, Hani Muhanna, and Mohamed Mounir, the music scene in Egypt in 2026 lost four artistic paths that integrated the features of Arabic song and music for decades. So that their singing and musical legacy remains present in the conscience of the Egyptian and Arab public, despite their absence."
    }
   }
  },
@@ -5121,11 +5202,11 @@
    "ts": 1798015363000,
    "cat": "سياسة",
    "country": "إسرائيل",
-   "score": 61.4517185,
+   "score": 61.26806555555555,
    "verifiedBy": [
     "Al Jazeera English"
    ],
-   "verifiedAt": 1798029360917,
+   "verifiedAt": 1798029659980,
    "matches": 1,
    "world": true,
    "realImg": "https://www.aljazeera.com/wp-content/uploads/2026/12/getty_6b1e46c046-1797146304.jpg?resize=1920%2C1440",
@@ -5144,7 +5225,7 @@
    "ar": {
     "title": "“الفاحشة”: فلوريدا تضع دول الاتحاد الأوروبي على القائمة السوداء بسبب القيود المفروضة على الاستيطان الإسرائيلي",
     "summary": "أدرجت ولاية فلوريدا الأمريكية ثلاث دول أوروبية على \"القائمة السوداء\" بسبب القيود المفروضة على التجارة مع المستوطنات الإسرائيلية غير القانونية في الضفة الغربية المحتلة، في خطوة يقول خبراء قانونيون إنها تعاقب الدول على التزامها بالقانون الدول",
-    "body": "أدرجت ولاية فلوريدا الأمريكية ثلاث دول أوروبية على \"القائمة السوداء\" بسبب القيود المفروضة على التجارة مع المستوطنات الإسرائيلية غير القانونية في الضفة الغربية المحتلة، في خطوة يقول خبراء قانونيون إنها تعاقب الدول على التزامها بالقانون الدولي. في تقرير ربع سنوي نُشر في 15 ديسمبر/كانون الأول، أضاف مجلس إدارة ولاية فلوريدا أيرلندا وهولندا وبلجيكا إلى قائمته للكيانات \"الخاضعة للتدقيق\"، مستشهدا صراحة بقراراتها فرض حظر على واردات البضائع من المستوطنات الإسرائيلية. وتأتي هذه الخطوة وسط سعي الحكومة الإسرائيلية واللوبي التابع لها للضغط على الولايات الأمريكية لإدخال أو توسيع تشريعات مكافحة المقاطعة. وكانت هناك حملة متنامية للضغط الاقتصادي على الحكومة الإسرائيلية لإنهاء احتلال الأراضي الفلسطينية. حركة المقاطعة وسحب الاستثمارات وفرض العقوبات (BDS) مستوحاة من الحملة المناهضة للفصل العنصري التي ساعدت في إنهاء حكم البيض في جنوب أفريقيا في أوائل التسعينيات. وبينما استهدفت هذه القوانين تاريخيًا الشركات التي ترفض التعامل مع المستوطنات غير القانونية، فقد وسعت فلوريدا تشريعاتها في عام 2025 لتشمل الحكومات الأجنبية. وتعني السلطات الموسعة أن صندوق التقاعد الحكومي في فلوريدا، الذي يحتفظ بأصول تبلغ حوالي 229 مليار دولار، محظور من الحصول على أو الاحتفاظ بالسندات الحكومية الصادرة عن الدول الثلاث، مما يثير مخاوف بين السياسيين الأيرلنديين من أن هذا قد يمثل بداية الانتقام الاقتصادي من قبل واشنطن. وقال بول مورفي، عضو البرلمان الأيرلندي عن حزب الشعب اليساري قبل الربح، لقناة الجزيرة: “يجب على الحكومة الأيرلندية أن ترفض التخويف من التهديدات والإجراءات مثل هذه”. وأضاف: “من المشين أن تملي ولاية فلوريدا عليهم الانضمام إلى التواطؤ في الإبادة الجماعية وسرقة الأراضي الفلسطينية من خلال العنف”، في إشارة إلى الإبادة الجماعية المستمرة في غزة، حيث قُتل حوالي 75 ألف فلسطيني في الهجمات الإسرائيلية منذ أكتوبر 2023. وقدمت الولاية الأمريكية لأول مرة تشريعات مناهضة للمقاطعة في عام 2016، مما أدى إلى تقييد الاستثمارات في الشركات التي تعتبر مشاركة في حركة المقاطعة ضد إسرائيل. ولكن تم توسيع هذا في يونيو 2025، عندما وافق حاكم فلوريدا آنذاك رون ديسانتيس على تشريع يوسع نطاق القيود ليشمل الحكومات الأجنبية والجامعات والمنظمات غير الربحية والسلطات المحلية. وبموجب القانون، يُحظر على صندوق التقاعد العام في فلوريدا، وكذلك صناديق الوقف والتقاعد في جامعات الولاية، الحصول على أو الاحتفاظ بالديون الحكومية للدول المدرجة في القائمة السوداء. وتنضم أيرلندا وبلجيكا وهولندا الآن إلى إسبانيا وحكومة اسكتلندا في القائمة، إلى جانب العديد من الجامعات والسلطات المحلية، بما في ذلك ديري سيتي ومجلس مقاطعة سترابان في شمال أيرلندا. ولا تزال حكومات بريطانيا وكندا وفرنسا والنرويج \"قيد المراجعة\" لاحتمال إدراجها، حيث تعهدت أيضًا بتنفيذ مشاريع قوانين مماثلة بشأن المستوطنات غير القانونية. يشمل تعريف فلوريدا لمقاطعة إسرائيل أيضًا القيود التي تستهدف \"الأراضي التي تسيطر عليها إسرائيل\"، على الرغم من أن المستوطنات الإسرائيلية في الأراضي الفلسطينية المحتلة تعتبر غير قانونية بموجب القانون الدولي. وفي رأي استشاري تاريخي في يوليو/تموز 2024، قالت محكمة العدل الدولية إن الدول ملزمة \"باتخاذ خطوات لمنع العلاقات التجارية أو الاستثمارية التي تساعد في الحفاظ على الوضع غير القانوني الذي خلقته إسرائيل في الأرض الفلسطينية المحتلة\". في سبتمبر/أيلول 2024، اعتمدت الجمعية العامة للأمم المتحدة بأغلبية ساحقة قرارا يدعو إسرائيل إلى إنهاء احتلالها غير القانوني للأراضي المحتلة - التي يسكنها أكثر من ثلاثة ملايين فلسطيني - في غضون 12 شهرا. ويعيش أكثر من 700 ألف إسرائيلي في مستوطنات غير قانونية مبنية على الأراضي الفلسطينية. ويشكل التوسع الاستيطاني الذي دفعت به الحكومات الإسرائيلية المتعاقبة أحد أكبر العقبات أمام تشكيل دولة فلسطينية مستقلة ذات سيادة كجزء مما يسمى بحل الدولتين. \"بعبارة أخرى، قررت فلوريدا معاقبة البلدان التي ترتكب أفعالاً إرهابية"
+    "body": "أدرجت ولاية فلوريدا الأمريكية ثلاث دول أوروبية على \"القائمة السوداء\" بسبب القيود المفروضة على التجارة مع المستوطنات الإسرائيلية غير القانونية في الضفة الغربية المحتلة، في خطوة يقول خبراء قانونيون إنها تعاقب الدول على التزامها بالقانون الدولي. في تقرير ربع سنوي نُشر في 15 ديسمبر/كانون الأول، أضاف مجلس إدارة ولاية فلوريدا أيرلندا وهولندا وبلجيكا إلى قائمته للكيانات \"الخاضعة للتدقيق\"، مستشهدا صراحة بقراراتها فرض حظر على واردات البضائع من المستوطنات الإسرائيلية. وتأتي هذه الخطوة وسط سعي الحكومة الإسرائيلية واللوبي التابع لها للضغط على الولايات الأمريكية لإدخال أو توسيع تشريعات مكافحة المقاطعة. وكانت هناك حملة متنامية للضغط الاقتصادي على الحكومة الإسرائيلية لإنهاء احتلال الأراضي الفلسطينية. حركة المقاطعة وسحب الاستثمارات وفرض العقوبات (BDS) مستوحاة من الحملة المناهضة للفصل العنصري التي ساعدت في إنهاء حكم البيض في جنوب أفريقيا في أوائل التسعينيات. وبينما استهدفت هذه القوانين تاريخيًا الشركات التي ترفض التعامل مع المستوطنات غير القانونية، فقد وسعت فلوريدا تشريعاتها في عام 2025 لتشمل الحكومات الأجنبية. وتعني السلطات الموسعة أن صندوق التقاعد الحكومي في فلوريدا، الذي يحتفظ بأصول تبلغ حوالي 229 مليار دولار، محظور من الحصول على أو الاحتفاظ بالسندات الحكومية الصادرة عن الدول الثلاث، مما يثير مخاوف بين السياسيين الأيرلنديين من أن هذا قد يمثل بداية الانتقام الاقتصادي من قبل واشنطن. وقال بول مورفي، عضو البرلمان الأيرلندي عن حزب الشعب اليساري قبل الربح، لقناة الجزيرة: “يجب على الحكومة الأيرلندية أن ترفض التخويف من التهديدات والإجراءات مثل هذه”. وأضاف: “من المشين أن تملي ولاية فلوريدا عليهم الانضمام إلى التواطؤ في الإبادة الجماعية وسرقة الأراضي الفلسطينية من خلال العنف”، في إشارة إلى الإبادة الجماعية المستمرة في غزة، حيث قُتل حوالي 75 ألف فلسطيني في الهجمات الإسرائيلية منذ أكتوبر 2023. وقدمت الولاية الأمريكية لأول مرة تشريعات مناهضة للمقاطعة في عام 2016، مما أدى إلى تقييد الاستثمارات في الشركات التي تعتبر مشاركة في حركة المقاطعة ضد إسرائيل. ولكن تم توسيع هذا في يونيو 2025، عندما وافق حاكم فلوريدا آنذاك رون ديسانتيس على تشريع يوسع نطاق القيود ليشمل الحكومات الأجنبية والجامعات والمنظمات غير الربحية والسلطات المحلية. وبموجب القانون، يُحظر على صندوق التقاعد العام في فلوريدا، وكذلك صناديق الوقف والتقاعد في جامعات الولاية، الحصول على أو الاحتفاظ بالديون الحكومية للدول المدرجة في القائمة السوداء. وتنضم أيرلندا وبلجيكا وهولندا الآن إلى إسبانيا وحكومة اسكتلندا في القائمة، إلى جانب العديد من الجامعات والسلطات المحلية، بما في ذلك ديري سيتي ومجلس مقاطعة سترابان في شمال أيرلندا. ولا تزال حكومات بريطانيا وكندا وفرنسا والنرويج \"قيد المراجعة\" لاحتمال إدراجها، حيث تعهدت أيضًا بتنفيذ مشاريع قوانين مماثلة بشأن المستوطنات غير القانونية. يشمل تعريف فلوريدا لمقاطعة إسرائيل أيضًا القيود التي تستهدف \"الأراضي التي تسيطر عليها إسرائيل\"، على الرغم من أن المستوطنات الإسرائيلية في الأراضي الفلسطينية المحتلة تعتبر غير قانونية بموجب القانون الدولي. وفي رأي استشاري تاريخي في يوليو/تموز 2024، قالت محكمة العدل الدولية إن الدول ملزمة \"باتخاذ خطوات لمنع العلاقات التجارية أو الاستثمارية التي تساعد في الحفاظ على الوضع غير القانوني الذي خلقته إسرائيل في الأرض الفلسطينية المحتلة\". في سبتمبر/أيلول 2024، اعتمدت الجمعية العامة للأمم المتحدة بأغلبية ساحقة قرارا يدعو إسرائيل إلى إنهاء احتلالها غير القانوني للأراضي المحتلة - التي يسكنها أكثر من ثلاثة ملايين فلسطيني - في غضون 12 شهرا. ويعيش أكثر من 700 ألف إسرائيلي في مستوطنات غير قانونية مبنية على الأراضي الفلسطينية. ويشكل التوسع الاستيطاني الذي دفعت به الحكومات الإسرائيلية المتعاقبة أحد أكبر العقبات أمام تشكيل دولة فلسطينية مستقلة ذات سيادة كجزء مما يسمى بحل الدولتين. \"بعبارة أخرى، قررت فلوريدا معاقبة البلدان التي تفعل ذلك"
    }
   }
  },
@@ -5569,11 +5650,11 @@
    "ts": 1798013935000,
    "cat": "عربي",
    "country": "إيران",
-   "score": 67.57905183333332,
+   "score": 67.39539888888889,
    "verifiedBy": [
     "الأناضول"
    ],
-   "verifiedAt": 1798029360916,
+   "verifiedAt": 1798029659979,
    "matches": 1,
    "world": true,
    "realImg": "https://web-cdnprod.aa.com.tr/uploads/Contents/2026/12/23/thumbs_b_c_2d96921c7048aedc7b490db1e2bb87bc.jpg",
@@ -5812,11 +5893,11 @@
    "ts": 1798013066000,
    "cat": "صحة",
    "country": "",
-   "score": 54.23212955555556,
+   "score": 53.86434333333334,
    "verifiedBy": [
     "BBC World"
    ],
-   "verifiedAt": 1798029061372,
+   "verifiedAt": 1798029659982,
    "matches": 1,
    "world": false,
    "realImg": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/2bba/live/9d419830-fe70-11f1-b712-a9927e494361.jpg",
@@ -5825,7 +5906,7 @@
    "imgLicensed": false,
    "singleSource": true,
    "breaking": true,
-   "breakingSince": 1798025757519,
+   "breakingSince": 1798029659982,
    "numbersRemoved": [],
    "en": {
     "title": "UK renews calls for release of Jimmy Lai following reports he is in hospital",
@@ -5852,11 +5933,11 @@
    "ts": 1798013026000,
    "cat": "اقتصاد",
    "country": "",
-   "score": 60.39069211111111,
+   "score": 59.83989888888889,
    "verifiedBy": [
     "BBC World"
    ],
-   "verifiedAt": 1798028759298,
+   "verifiedAt": 1798029659980,
    "matches": 1,
    "world": false,
    "realImg": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/31b9/live/90489140-fe36-11f1-b462-6bbda1ac84cb.jpg",
@@ -5865,7 +5946,7 @@
    "imgLicensed": false,
    "singleSource": true,
    "breaking": true,
-   "breakingSince": 1798027864495,
+   "breakingSince": 1798029659980,
    "numbersRemoved": [],
    "en": {
     "title": "Serbia's student movement finally agrees choice for PM two months after ousting Vučić",
@@ -6509,11 +6590,11 @@
    "ts": 1798012259000,
    "cat": "عربي",
    "country": "",
-   "score": 68.5548296111111,
+   "score": 68.37117666666666,
    "verifiedBy": [
     "الجزيرة نت"
    ],
-   "verifiedAt": 1798029360915,
+   "verifiedAt": 1798029659979,
    "matches": 1,
    "world": false,
    "realImg": "https://www.aljazeera.net/wp-content/uploads/2026/12/655-2-1797883031.jpg?resize=1920%2C1280&amp;quality=80",
@@ -7160,11 +7241,11 @@
    "ts": 1798009896000,
    "cat": "عربي",
    "country": "",
-   "score": 66.11077405555555,
+   "score": 65.92712111111112,
    "verifiedBy": [
     "فرانس 24 عربي"
    ],
-   "verifiedAt": 1798029360916,
+   "verifiedAt": 1798029659979,
    "matches": 1,
    "world": false,
    "realImg": "https://s.france24.com/media/display/fe8970b6-fe9f-11f1-9d5f-b345180e84f4/w:1280/p:16x9/miniature-egypte-1.jpg",
@@ -9013,86 +9094,6 @@
     "title": "الحرب الأمريكية الإسرائيلية الإيرانية: ما يحتاج سكان الإمارات العربية المتحدة إلى معرفته اليوم – ديسمبر ,",
     "summary": "وجدت تقاريرنا أن القوات المسلحة قامت ببناء نظام مكتفي ذاتيًا سمح لها بتجديد ترسانتها والاحتفاظ بها في الحرب الأمريكية الإسرائيلية.",
     "body": "وقد ظهر بصيص أمل صغير مع الإبلاغ عن \"تقدم\" وسط مناقشات الأمم المتحدة وإيران لوضع آلية لتسهيل الشحن الآمن في هرمز. ومع ذلك، لا يزال الصراع الأمريكي الإيراني يهدد الأمن الإقليمي والشحن التجاري وإمدادات الطاقة. مع دخول الحرب الأمريكية الإسرائيلية مع إيران يومها 299 (الأربعاء 23 ديسمبر/كانون الأول)، شددت واشنطن حصارها البحري على إيران، حتى مع تحذير طهران من الانتقام في أعقاب هجوم مميت في العراق أدى إلى مقتل أربعة من أعضاء الحرس الثوري الإيراني. وفي الوقت نفسه، تستمر هجمات الحوثيين ونشاطهم العسكري في جميع أنحاء المنطقة في خلق مخاوف أمنية لدول الخليج. وتقول الأمم المتحدة إن المناقشات مع إيران حققت تقدما واضحا نحو إنشاء آلية لتسهيل الشحن الآمن عبر مضيق هرمز. التقى رئيس مكتب الأمم المتحدة لخدمات المشاريع، خورخي موريرا دا سيلفا، بوزير الخارجية الإيراني عباس عراقجي في طهران. وقال المتحدث باسم الأمم المتحدة فرحان حق إن المزيد من المشاورات مع الأطراف المعنية ستستمر. والأمم المتحدة مستعدة لتفعيل الآلية المقترحة بمجرد التوصل إلى اتفاق سياسي. ومن الممكن أن يساعد الترتيب الناجح في حماية الشحن التجاري واستعادة الثقة في واحد من أهم ممرات الطاقة في العالم. وحذر ترامب طهران من أنها يجب أن \"تستسلم\" فعليا أو تواجه قرارا من واشنطن في يناير/كانون الثاني. وقال في فلوريدا إن الموقف العسكري الضعيف لإيران يترك للولايات المتحدة عدة خيارات، رغم أنه لم يعلن عن هجوم جديد فوري. ويأتي هذا التحذير وسط الحصار البحري الأمريكي واستمرار الحوادث البحرية والتهديدات الإيرانية بالانتقام. هدد الحرس الثوري الإسلامي الإيراني برد حاسم وقاس على الولايات المتحدة في أعقاب الهجوم المميت الذي وقع في جنوب العراق. ديسمبر. استهدفت غارة يوم 21 فبراير مركبة في محافظة ذي قار، مما أسفر عن مقتل أربعة أشخاص، من بينهم مواطنون إيرانيون وقائد من جماعة كتائب حزب الله المدعومة من إيران، وفقًا للروايات الأولية. وألقت طهران باللوم على واشنطن، على الرغم من أن الولايات المتحدة لم تعترف علناً بالمسؤولية. ويثير التهديد احتمال نشوب مواجهة أخرى تشمل الجماعات المسلحة المدعومة من إيران في العراق. ولا يزال الشحن التجاري عرضة للهجمات في مضيق هرمز والمياه المحيطة به. أفادت عمليات التجارة البحرية في المملكة المتحدة (UKMTO) أن ناقلة بضائع سائبة أصيبت بقذيفة مجهولة الهوية في مضيق هرمز، مما أدى إلى نشوب حريق على متنها. وشملت حوادث منفصلة ناقلات النفط بالقرب من ساحل صحار في عمان ومنطقة الفاو في العراق. تم الإبلاغ عن سلامة أطقم العمل في الحوادث ذات الصلة، على الرغم من استمرار التحقيقات. ويمكن أن تؤدي هذه الحوادث إلى زيادة أقساط التأمين ورسوم الشحن وعدم اليقين بالنسبة للسفن التي تحمل النفط والسلع الأساسية الأخرى. أكدت شركة النقل البحري القطرية المرتبطة بالدولة \"ناقلات\" أن ناقلة الغاز الطبيعي المسال المملوكة لها بشكل مشترك، \"الشمال\"، أصيبت بجسم مجهول أثناء إبحارها في الخليج العربي في 22 ديسمبر/كانون الأول. ولم يصب أي من أفراد الطاقم، لكن السفينة تعرضت لأضرار. وتقوم الشركة بتقييم مدى الضرر والعواقب البيئية المحتملة. ويكتسب هذا الحادث أهمية خاصة لأن قطر تعد موردًا عالميًا رئيسيًا للغاز الطبيعي المسال، مما يجعل الأمن البحري في مياه الخليج أمرًا بالغ الأهمية لأسواق الطاقة الدولية. قال الجيش الأمريكي إنه عطل نظام الدفع للسفينة التجارية M/V Ken G التي ترفع علم بنما في خليج عمان بعد أن زُعم أنها حاولت التهرب من الحصار البحري الذي تفرضه واشنطن على الموانئ الإيرانية. وقالت القيادة المركزية الأمريكية إن السفينة غادرت في السابق بندر عباس وحاولت مراراً وتكراراً التهرب من القوات الأمريكية. اصطدمت طائرة عسكرية أمريكية بمؤخرتها، مما أدى إلى تعطيل دفعها دون الإضرار بالطاقم. ويظهر الحادث استعداد واشنطن لفرض قيود على حركة المرور البحرية المرتبطة بالموانئ الإيرانية. اعترضت الدفاعات الجوية السعودية صاروخا باليستيا وطائرتين مسيرتين أطلقتهما جماعة الحوثي اليمنية المدعومة من إيران، بحسب التحالف الذي تقوده السعودية. وبحسب ما ورد كان الصاروخ متجهًا نحو الملك"
-   }
-  }
- },
- {
-  "id": "dd3080d74b",
-  "title": "المرأة اليابانية في مهمة وطنية لإنجاب المزيد من الأطفال",
-  "label": "عالمي، اليابان",
-  "cat": "عالمي",
-  "ts": 1798002067000,
-  "s": {
-   "link": "https://www.nytimes.com/2026/12/23/world/asia/japan-fertility-population.html",
-   "src": "NYT World",
-   "lang": "en",
-   "ts": 1798002067000,
-   "cat": "عالمي",
-   "country": "اليابان",
-   "score": 57.6791515,
-   "verifiedBy": [
-    "NYT World"
-   ],
-   "verifiedAt": 1798010781116,
-   "matches": 1,
-   "world": true,
-   "realImg": "",
-   "realVideo": "",
-   "hasRealMedia": false,
-   "imgLicensed": false,
-   "singleSource": true,
-   "breaking": true,
-   "breakingSince": 1798010781116,
-   "numbersRemoved": [],
-   "en": {
-    "title": "The Japanese Women on a Patriotic Mission to Have More Babies",
-    "summary": "With the population in rapid decline, conservative activists want young people to have more children and “preserve Japan’s traditional culture.”",
-    "body": "With the population in rapid decline, conservative activists want young people to have more children and “preserve Japan’s traditional culture.”"
-   },
-   "ar": {
-    "title": "المرأة اليابانية في مهمة وطنية لإنجاب المزيد من الأطفال",
-    "summary": "ومع الانخفاض السريع في عدد السكان، يريد الناشطون المحافظون أن ينجب الشباب المزيد من الأطفال وأن \"يحافظوا على الثقافة اليابانية التقليدية\".",
-    "body": "ومع الانخفاض السريع في عدد السكان، يريد الناشطون المحافظون أن ينجب الشباب المزيد من الأطفال وأن \"يحافظوا على الثقافة اليابانية التقليدية\"."
-   }
-  }
- },
- {
-  "id": "1eed4044c1",
-  "title": "هذه الكثبان الرملية في أبوظبي لا تتحرّك فحسب.. بل تغني أيضًا",
-  "label": "عالمي",
-  "cat": "عالمي",
-  "ts": 1798001955000,
-  "s": {
-   "link": "https://arabic.cnn.com/travel/article/2026/12/23/abu-dhabi-desert-dunes-sing-spc",
-   "src": "CNN عربي",
-   "lang": "ar",
-   "ts": 1798001955000,
-   "cat": "عالمي",
-   "country": "",
-   "score": 58.91944655555555,
-   "verifiedBy": [
-    "CNN عربي"
-   ],
-   "verifiedAt": 1798005383484,
-   "matches": 1,
-   "world": false,
-   "realImg": "https://media.cnn.com/api/v1/images/stellar/prod/353297.jpg?c=16x9&q=w_800,c_fill",
-   "realVideo": "",
-   "hasRealMedia": true,
-   "imgLicensed": false,
-   "singleSource": true,
-   "breaking": true,
-   "breakingSince": 1798005383484,
-   "numbersRemoved": [],
-   "ar": {
-    "title": "هذه الكثبان الرملية في أبوظبي لا تتحرّك فحسب.. بل تغني أيضًا",
-    "summary": "في صحراء ليوا بأبوظبي، يمكن سماع الكثبان الرملية وهي تغنّي أو تُصدر دويًا أو أصواتًا تشبه تلاطم أمواج البحر على الشاطئ.",
-    "body": "Copy link شارك Post to X Post to Facebook بريد إلكتروني تم نسخ الرابط (CNN) -- قد يكون من السهل تجاهل حبة رمل واحدة، لكن عندما تتجمّع ملايين الحبات معًا، يمكن أن تحدث ظاهرة استثنائية. هذا ما اكتشفه فنان الصوت بيل فونتانا، عندما استمع إلى تسجيل أجراه في صحراء ليوا بأبوظبي، ليفاجأ بصوت يبدو بعيدًا تمامًا عن البيئة المحيطة به، وهو صوت أمواج البحر المتلاطمة على الشاطئ.\nفي العام 2013، توغّل فونتانا، المقيم في ولاية كاليفورنيا الأمريكية، في أعماق صحراء ليوا ، حيث دفن أجهزة استشعار للاهتزازات داخل الكثبان الرملية. وشكّلت الأصوات الناتجة، التي جمعت بين الهسهسة الإيقاعية والدوي العميق، أساس عمله الفني \"أصداء الصحراء\".\nوقال فونتانا لـ CNN: \"بالنسبة إليّ، كان ذلك أشبه بصوت الصحراء الحقيقي\".\nوكان الفنان قد اطّلع على التاريخ الجيولوجي القديم للمنطقة، حين كانت أجزاء ممّا يُعرف اليوم بدولة الإمارات العربية المتحدة مغمورة بالمياه. وبدا له التسجيل وكأنه يستحضر ذلك الماضي السحيق، واصفًا الصوت بأنه أشبه بـ\"شبح البحر الذي كان موجودًا هناك ذات يوم\".\nوتقع ليوا على الحافة الشمالية لصحراء الربع الخالي، أكبر صحراء رملية متّصلة في العالم، التي تمتد عبر أجزاء من السعودية والإمارات وسلطنة عُمان واليمن، وتغطي مساحة تتجاوز 582 ألف كيلومتر مربع، وفقًا لوكالة الفضاء الأمريكية \"ناسا\".\nويمكن للأذن البشرية سماع هذه الأصوات، ضمن ظاهرة تُعرف باسم \"الكثبان الرملية المغنية\" أو \"الكثبان الهادرة\". ورغم غرابتها، فإنها ليست فريدة من نوعها، إذ وثّق العلماء حدوثها في 40 موقعًا بالحد الأدنى، حول العالم.\nيضم مخيم في صحراء ليوا مبنى دائمًا يحتوي على قاعة لتناول الطعام، مع أماكن للجلوس في الداخل والخارج. لا تستطيع جميع الكثبان الرملية إصدار هذه الأصوات، إذ تتطلب الظاهرة وجود حبيبات رملية ملساء ومستديرة، صقلتها عوامل التعرية بمرور الزمن، وتتميز بدرجة كافية من الجفاف تسمح لها بالتحرك بحرية. كما تحتاج إلى منحدرات شديدة الانحدار تتراكم عليها الرمال قبل أن تنهار فجأة.\nوتوضح الدكتورة ناتالي فريند، أستاذة الهندسة الميكانيكية في جامعة كولورادو بولدر، التي ساهمت أبحاثها في تفسير الظاهرة، أن الدوي يحدث فقط على المنحدرات الشديدة، حيث تنزلق الرمال وتُشكّل طبقات متوازية، ولا يحدث على الجانب الأقل انحدارًا من الكثيب.\nحين تنهار الرمال، سواء بفعل عوامل طبيعية أو تدخّل بشري، تندفع ملايين الحبيبات معًا نحو الأسفل، مولّدة اهتزازات متزامنة تحوّل التصادمات الفردية إلى صوت موحّد وعميق.\nيتضمن مهرجان ليوا العديد من مسابقات السيارات، التي غالبًا ما تشمل سباقات صعود تل مرعب الرملي. وبحسب فريند، فإنّ الإنسان لا يسمع هذا الصوت فحسب، بل يشعر به أيضًا، خصوصًا أثناء الانزلاق على الكثبان.\nوتقول: \"عندما تحدث الظاهرة بالشكل الصحيح، يبدأ جسمك بالكامل بالاهتزاز أثناء انزلاقها على الكثيب، إنها تجربة تغمرك تمامًا\".\nواستغرقت رحلة فونتانا للوصول إلى موقع التسجيل ساعات طويلة، برفقة منتجة أعماله أماندا سميث ومهندس الصوت سكوت جورج. وعَبَر الفريق مناظر طبيعية وصفها الفنان بأنها غير مألوفة، قبل التوغّل بين الكثبان بسيارة رباعية الدفع، في رحلة أشبه بالمغامرة وسط غياب الطرق الممهدة.\nواتّبع النهج ذاته في ليوا، موضحًا أنه لا يستمع فقط إلى الأصوات المنتشرة في الهواء، بل يسعى أيضًا إلى اكتشاف كيفية تفاعل الأجسام المادية مع محيطها من خلال الاهتزازات.\nوقد أتاحت له التسجيلات اكتشاف مشهد صوتي استثنائي، تشكّله قوى طبيعية لا تستطيع العين البشرية رؤيتها.\nرجل يقود مجموعة من الجمال عبر صحراء ليوا في يناير عام 2021. مع تزايد الجفاف الناجم عن تغيّر المناخ، قد تتغيّر البيئات الطبيعية التي تظهر فيها الكثبان المغنية. وكشف تقرير للأمم المتحدة صدر عام 2024 أنّ نحو 80% من مساحة اليابسة في العالم أصبحت أكثر جفافًا خلال الفترة الممتدة بين عامي 1990 و2020، مقارنة بالعقود الثلاثة السابقة.\nوترى فريند أنّ هذه التحوّلات قد تؤثّر في أماكن تشكّل الكثبان الرملية وحركتها، إذ يمكن أن تبدأ الرمال بالتراكم في مناطق لم تكن موجودة فيها سابقًا، بينما تزحف الكثبان الحالية نحو مناطق جديدة نتيجة التصحّر.\nوحتى إذا انتشرت الكثبان في مناطق جديدة، فإنّ إصدارها للأصوات سيظل مرهونًا بتوافر حبيبات رملية ملساء ومستديرة، ورمال جافة، ومنحدرات شديدة.\nوإلى أن تتّضح آثار هذه التحوّلات المناخية، يمكن للراغبين بالاستماع إلى هذه الظاهرة الطبيعية الفريدة الانطلاق في رحلة سياحية برفقة مرشد إلى صحراء ليوا، والإنصات إلى ما أطلق عليه فونتانا \"صوت الصحراء\"."
-   },
-   "en": {
-    "title": "These sand dunes in Abu Dhabi don't just move... they sing too",
-    "summary": "In the Liwa Desert in Abu Dhabi, sand dunes can be heard singing or making noises similar to sea waves crashing on the beach.",
-    "body": "Copy link Share Post to This is what sound artist Bill Fontana discovered when he listened to a recording he made in the Liwa Desert in Abu Dhabi, and was surprised by a sound that seemed completely far from his surrounding environment, which was the sound of sea waves crashing on the shore. In 2013, Fontana, who lives in California, delved deep into the Liwa Desert, where he buried vibration sensors inside the sand dunes. The resulting sounds, which combined rhythmic hissing and deep booming, formed the basis of his artistic work, “Desert Echoes.” “For me, it was like the real sound of the desert,” Fontana told CNN. The artist had learned about the ancient geological history of the region, when parts of what is known today as the United Arab Emirates were submerged in water. The recording seemed to him to evoke that distant past, describing the sound as being like “the ghost of the sea that was once there.” Liwa is located on the northern edge of the Rub al-Khali Desert, the largest continuous sand desert in the world, which extends across parts of Saudi Arabia, the Emirates, the Sultanate of Oman and Yemen, and covers an area exceeding 582,000 square kilometers, according to NASA. The human ear can hear these sounds, within a phenomenon known as “singing sand dunes” or “roaring dunes.” Although strange, it is not unique, as scientists have documented its occurrence in at least 40 locations around the world. The camp in the Liwa Desert has a permanent building containing a dining hall, with indoor and outdoor seating. Not all sand dunes can produce these sounds. The phenomenon requires smooth, rounded sand grains that have been polished by erosion over time and are dry enough to move freely. They also need steep slopes on which sand accumulates before they suddenly collapse. Dr. Natalie Friend, a professor of mechanical engineering at the University of Colorado Boulder, whose research helped explain the phenomenon, explains that the bang only occurs on steep slopes, where sand slides and forms parallel layers, and does not occur on the less steep side of the dune. When sand collapses, whether by natural factors or human intervention, millions of grains push downward together, generating synchronized vibrations that transform individual impacts into a deep, unified sound. The Liwa Festival includes many car competitions, which often include races up the Mereb sandhill. According to Friend, humans not only hear this sound, but also feel it, especially while sliding on dunes. “When it happens right, your whole body starts shaking as you slide down the dune, it's a completely immersive experience,” she says. Fontana's journey to the recording site took many hours, accompanied by his producer, Amanda Smith, and sound engineer, Scott George. The team crossed landscapes that the artist described as unfamiliar, before penetrating the dunes in a four-wheel drive vehicle, on an adventure-like journey amid the absence of paved roads. He followed the same approach at Liwa, explaining that he does not just listen to sounds in the air, but also seeks to discover how physical objects interact with their surroundings through vibrations. The recordings allowed him to discover an extraordinary soundscape, shaped by natural forces that the human eye cannot see. A man leads a group of camels through the Liwa Desert in January 2021. As drought due to climate change increases, the natural environments in which the Singing Dunes appear may change. A United Nations report issued in 2024 revealed that about 80% of the world’s land area became drier during the period between 1990 and 2020, compared to the previous three decades. Friend believes that these transformations may affect the places where sand dunes form and move, as sand may begin to accumulate in areas where it was not previously present, while existing dunes creep towards new areas as a result of desertification. Even if dunes spread to new areas, their sound production will still depend on the availability of smooth, rounded sand grains, dry sand, and steep slopes. Until the effects of these climate changes become clear, those wishing to listen to this unique natural phenomenon can embark on a tourist trip accompanied by a guide to the Liwa Desert, and listen to what Fontana called “the voice of the desert.”"
    }
   }
  }
