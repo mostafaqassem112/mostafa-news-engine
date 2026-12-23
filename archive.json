@@ -1,5 +1,49 @@
 [
  {
+  "id": "3ce557c8df",
+  "title": "أعلنت كينيا خالية من الإيبولا",
+  "label": "سياسة",
+  "cat": "سياسة",
+  "ts": 1798021793000,
+  "s": {
+   "link": "https://egyptian-gazette.com/world/kenya-declared-ebola-free/",
+   "src": "Egyptian Gazette",
+   "lang": "en",
+   "ts": 1798021793000,
+   "cat": "سياسة",
+   "country": "",
+   "score": 85.96445533333333,
+   "verifiedBy": [
+    "Egyptian Gazette",
+    "BBC World"
+   ],
+   "verifiedAt": 1798021860489,
+   "matches": 2,
+   "world": false,
+   "realImg": "https://egyptian-gazette.com/wp-content/uploads/2026/12/Ebola.webp",
+   "realVideo": "",
+   "hasRealMedia": true,
+   "imgLicensed": false,
+   "singleSource": false,
+   "breaking": false,
+   "breakingSince": 0,
+   "numbersRemoved": [
+    "13",
+    "000"
+   ],
+   "en": {
+    "title": "Kenya declared Ebola-free",
+    "summary": "Kenya’s government declared the country Ebola-free Wednesday after days without any new infections following the discharge of its last patient. The outbreak has been concentrated in Congo, where more than , people have been infected since May and about half have died, according to Congolese government data. There is no approved vaccine or treatment [",
+    "body": "Kenya’s government declared the country Ebola-free Wednesday after 42 days without any new infections following the discharge of its last patient.\nThe outbreak has been concentrated in Congo, where more than 13,000 people have been infected since May and about half have died, according to Congolese government data. There is no approved vaccine or treatment for the rare Bundibugyo virus behind the outbreak, though trials for both are underway.\nTwo of Kenya’s nine Ebola patients died and seven recovered. The last patient was discharged November 11, starting a 42-day countdown — twice the virus’s maximum incubation period.\nKenya announced its first case October 6. The patient was a Kenyan living in Congo who traveled home through Uganda. The other eight cases involved close contacts of the first patient: four healthcare workers and four family members. Authorities also traced 135 contacts and quarantined those at risk.\nHealth Minister Aden Duale urged countries Wednesday to lift restrictions on Kenyans imposed due to the outbreak.\nThe Egyptian Gazette is the oldest English-language daily newspaper in the Middle East. It was first published on January 26, 1880 and it is part of El Tahrir Printing and Publishing House.\nCopyrights for © Egyptian Gazette - Administered by Digital Transformation Management."
+   },
+   "ar": {
+    "title": "أعلنت كينيا خالية من الإيبولا",
+    "summary": "أعلنت الحكومة الكينية خلو البلاد من فيروس إيبولا، الأربعاء، بعد أيام من عدم تسجيل أي إصابات جديدة بعد خروج آخر مريض لديها. وتركز تفشي المرض في الكونغو، حيث أصيب أكثر من 1000 شخص منذ مايو وتوفي حوالي نصفهم، وفقًا لبيانات الحكومة الكونغولية. لا يوجد لقاح أو علاج معتمد [",
+    "body": "أعلنت الحكومة الكينية، الأربعاء، خلو البلاد من فيروس إيبولا بعد 42 يوما دون تسجيل أي إصابات جديدة بعد خروج آخر مريض لديها. وتركز تفشي المرض في الكونغو، حيث أصيب أكثر من 13 ألف شخص منذ مايو/أيار وتوفي نصفهم تقريبا، وفقا لبيانات الحكومة الكونغولية. لا يوجد لقاح أو علاج معتمد لفيروس بونديبوجيو النادر وراء تفشي المرض، على الرغم من أن التجارب جارية على كليهما. توفي اثنان من مرضى الإيبولا التسعة في كينيا وتم شفاء سبعة منهم. وخرج آخر مريض في 11 تشرين الثاني (نوفمبر)، ليبدأ العد التنازلي لمدة 42 يومًا، أي ضعف فترة حضانة الفيروس القصوى. أعلنت كينيا عن حالتها الأولى في 6 أكتوبر. كان المريض كينيًا يعيش في الكونغو وسافر إلى وطنه عبر أوغندا. أما الحالات الثماني الأخرى فكانت على اتصال وثيق بالمريض الأول: أربعة من العاملين في مجال الرعاية الصحية وأربعة من أفراد الأسرة. كما تتبعت السلطات 135 جهة اتصال ووضعت الأشخاص المعرضين للخطر في الحجر الصحي. وحث وزير الصحة عدن دوالي الدول يوم الأربعاء على رفع القيود المفروضة على الكينيين بسبب تفشي المرض. تعد صحيفة إيجيبشيان جازيت أقدم صحيفة يومية تصدر باللغة الإنجليزية في الشرق الأوسط. تم نشره لأول مرة في 26 يناير 1880 وهو جزء من دار التحرير للطباعة والنشر. حقوق الطبع والنشر © للجريدة المصرية - تحت إدارة إدارة التحول الرقمي."
+   }
+  }
+ },
+ {
   "id": "7ca0230f4d",
   "title": "ترامب يقول \"لا توجد خطة فورية\" لإيران بعد لقائه مع رئيس الوزراء الإسرائيلي الجديد",
   "label": "سياسة، أمريكا",
@@ -59,11 +103,11 @@
    "ts": 1798021163000,
    "cat": "عربي",
    "country": "لبنان",
-   "score": 79.65742516666667,
+   "score": 79.57945533333333,
    "verifiedBy": [
     "سكاي نيوز عربية"
    ],
-   "verifiedAt": 1798021732552,
+   "verifiedAt": 1798021860490,
    "matches": 1,
    "world": true,
    "realImg": "https://www.skynewsarabia.com/images/v1/2026/12/23/1913128/1200/630/1-1913128.jpeg",
@@ -87,6 +131,47 @@
   }
  },
  {
+  "id": "771fd764ac",
+  "title": "الضفة.. جيش الاحتلال يعتقل 42 فلسطينيا بينهم أسرى محررون",
+  "label": "سياسة",
+  "cat": "سياسة",
+  "ts": 1798021069000,
+  "s": {
+   "link": "https://alquds.com/ar/posts/531546-occupation-forces-arrest-palestinians-west-bank",
+   "src": "القدس العربي دولي",
+   "lang": "ar",
+   "ts": 1798021069000,
+   "cat": "سياسة",
+   "country": "",
+   "score": 65.52201088888889,
+   "verifiedBy": [
+    "القدس العربي دولي",
+    "الجزيرة نت"
+   ],
+   "verifiedAt": 1798021860491,
+   "matches": 3,
+   "world": false,
+   "realImg": "https://cdn.alquds.com/uploads/ab16ac680dc96f941238da93c0a3f100.jpg",
+   "realVideo": "",
+   "hasRealMedia": true,
+   "imgLicensed": false,
+   "singleSource": false,
+   "breaking": false,
+   "breakingSince": 0,
+   "numbersRemoved": [],
+   "ar": {
+    "title": "الضفة.. جيش الاحتلال يعتقل 42 فلسطينيا بينهم أسرى محررون",
+    "summary": "الجيش الإسرائيلي يواصل حملة المداهمات في الضفة الغربية المحتلة ويعتقل 42 فلسطينيا على الأقل، بينهم أسرى محررون.",
+    "body": "يواصل جيش الاحتلال حملة المداهمات والاقتحامات في مناطق الضفة الغربية المحتلة. واعتقل فجر الأربعاء ما لا يقل عن 42 فلسطينيا بينهم أسرى محررون. تركزت معظم الاعتقالات في محافظة الخليل.\nجاءت هذه الاعتقالات بعد ساعات من استشهاد فتى فلسطيني برصاص قوات الاحتلال. أصيب آخرون في اقتحامات مماثلة شهدت اعتقال 49 فلسطينيا. فرض الاحتلال تشديدا على الحصار وعرقل عمل الطواقم الطبية والصحفية.\nأفادت مصادر بأن الحملة استهدفت أسرى محررين ومواطنين من فئات مختلفة. شملت المداهمات عددا من المدن والبلدات والمخيمات الفلسطينية. استمرت العمليات طوال الليل في عدة محافظات.\nتندرج هذه الحملة ضمن سياسة الاعتقالات المتكررة التي ينتهجها الاحتلال. يستهدف جيش الاحتلال الأسرى المحررين بشكل خاص. تستمر الملاحقات في مدن وبلدات الضفة الغربية بما فيها القدس المحتلة.\nنشرت حسابات فلسطينية مشاهد تظهر جنود الاحتلال وهم يقتادون عددا من الفلسطينيين معصوبي الأعين ومقيدي الأيدي. وقعت هذه المشاهد في مخيم الفوار جنوب الخليل. أثارت الصور ردود فعل واسعة على وسائل التواصل.\nتأتي الاقتحامات ضمن العمليات العسكرية المتواصلة في مدن وبلدات ومخيمات الضفة الغربية. تشمل العمليات مداهمات للمنازل واعتقالات وتحقيقات ميدانية. حذرت مصادر من مشروع جديد يهدف إلى تقطيع أوصال الضفة.\nربطت مصادر هذا التصعيد باستراتيجية الاحتلال التي تركز العمليات في منطقة واحدة مع تنفيذ عمليات موازية في أنحاء الضفة الغربية. يسعى الاحتلال من خلال هذه العمليات إلى التحكم في الممرات والطرق الرابطة بين مناطق الضفة.\nحذرت مصادر من مشروع استيطاني جديد في بلدة الولجة غرب القدس المحتلة. يهدف المشروع إلى عزل البلدة عن محيطها الجغرافي واستكمال تطويق المدينة استيطانيا من جهتها الجنوبية.\nاعتقل جيش الاحتلال نحو 600 فلسطيني في الضفة الغربية خلال الأيام الأخيرة وفق معطيات مصادر فلسطينية. تواصل قوات الاحتلال استخدام المعسكرات والمراكز العسكرية أماكن للاحتجاز والتحقيق.\nيتعرض المعتقلون لظروف احتجاز قاسية تشمل التهديد والضرب المبرح. يتركون في العراء أو في أماكن تفتقر إلى أدنى الظروف الإنسانية. يفاقم البرد الشديد من معاناتهم خلال فترة الاحتجاز."
+   },
+   "en": {
+    "title": "West Bank: The occupation army arrests 42 Palestinians, including freed prisoners",
+    "summary": "The Israeli army continues its campaign of raids in the occupied West Bank and arrests at least 42 Palestinians, including freed prisoners.",
+    "body": "The occupation army continues its campaign of raids and incursions into the occupied West Bank areas. At least 42 Palestinians were arrested at dawn on Wednesday, including freed prisoners. Most of the arrests were concentrated in Hebron Governorate. These arrests came hours after a Palestinian boy was shot dead by the occupation forces. Others were injured in similar raids that saw 49 Palestinians arrested. The occupation imposed a tightening siege and obstructed the work of medical and journalistic teams. Sources reported that the campaign targeted liberated prisoners and citizens of different categories. The raids included a number of Palestinian cities, towns and camps. Operations continued throughout the night in several governorates. This campaign falls within the policy of repeated arrests pursued by the occupation. The occupation army specifically targets liberated prisoners. Persecutions continue in cities and towns in the West Bank, including occupied Jerusalem. Palestinian accounts published scenes showing occupation soldiers leading a number of Palestinians blindfolded and handcuffed. These scenes occurred in Al-Fawwar camp, south of Hebron. The photos sparked widespread reactions on social media. The raids come as part of the ongoing military operations in cities, towns and camps in the West Bank. Operations include house raids, arrests and field investigations. Sources warned of a new project aimed at dismembering the West Bank. Sources linked this escalation to the occupation's strategy, which focuses operations in one area while implementing parallel operations throughout the West Bank. Through these operations, the occupation seeks to control the corridors and roads connecting areas of the West Bank. Sources warned of a new settlement project in the town of Al-Walaja, west of occupied Jerusalem. The project aims to isolate the town from its geographical surroundings and complete the settlement encirclement of the town from its southern side. The occupation army arrested about 600 Palestinians in the West Bank in recent days, according to data from Palestinian sources. The occupation forces continue to use military camps and centers as places of detention and investigation. Detainees are subjected to harsh detention conditions, including threats and severe beatings. They are left out in the open or in places that lack the most basic humane conditions. The extreme cold exacerbates their suffering during detention."
+   }
+  }
+ },
+ {
   "id": "6c9ad3d7dd",
   "title": "وريثة وولمارت تقود مشروعا بـ13 مليار دولار لفريق إن بي إيه في لاس فيغاس",
   "label": "اقتصاد",
@@ -99,12 +184,12 @@
    "ts": 1798021066000,
    "cat": "اقتصاد",
    "country": "",
-   "score": 65.59814738888889,
+   "score": 65.52017755555556,
    "verifiedBy": [
     "القدس العربي دولي",
     "الشرق الأوسط"
    ],
-   "verifiedAt": 1798021732553,
+   "verifiedAt": 1798021860491,
    "matches": 2,
    "world": false,
    "realImg": "https://cdn.alquds.com/uploads/dcc962ec61f9f6c473bb9510e4dc029c.jpg",
@@ -140,13 +225,13 @@
    "ts": 1798021008000,
    "cat": "سياسة",
    "country": "",
-   "score": 65.56270294444445,
+   "score": 65.48473311111111,
    "verifiedBy": [
     "القدس العربي دولي",
     "القدس العربي",
     "CNN عربي"
    ],
-   "verifiedAt": 1798021732553,
+   "verifiedAt": 1798021860491,
    "matches": 4,
    "world": false,
    "realImg": "https://cdn.alquds.com/uploads/f2defe567efb8ce4bfa6d5c558b737ef.jpg",
@@ -165,7 +250,7 @@
    "en": {
     "title": "Burning the Christmas tree in Martyrs' Square in Beirut provokes widespread reactions",
     "summary": "Beirut - “Al-Quds Al-Arabi”: The Lebanese woke up on Wednesday to widespread protest movements by Hezbollah supporters for the 23rd day in a row, as those objecting to the government’s decisions blocked a number of main roads and intersections in Matn, Beirut and the Bekaa. The blocked roads included: the Matn Expressway, Al-Fanar near the Carmelite, Sin El-Fil, Al-Saloumi, Kfarshima Bridge, Saint Therese - Hadath, Semaan Gallery, Hazmieh Bridge, [",
-    "body": "The burning of the Christmas tree in Martyrs' Square in central Beirut sparked mixed political and popular reactions. Protesters helped put out the fire that broke out in the tree, in cooperation with members of the fire brigade. The incident came during protests that saw major roads blocked in the capital and its environs. Lebanese Prime Minister Nawaf Salam warned against fueling strife following the incident. Salam stressed in a post on the X platform that closing roads and burning trees will not restore occupied lands or destroyed homes. He stressed that such actions sow the seeds of discord among the Lebanese. Hezbollah denied responsibility for burning the tree. MP Amin Sherri condemned the incident, stressing that the tree was burned before the protests began. Sheri pointed out the party's concern for the national fabric in Beirut and described the burning as a reprehensible act. A member of the Shiite community from Beirut pledged to restore the tree at his own expense. The pledge came under the supervision of Hezbollah, according to what Representative Sherri announced. The Organizing Authority for Popular Movements confirmed that the fire occurred before the start of its protests. Protesters helped put out the fires after the movements began. The organizing body stressed the peaceful nature of the movements and its rejection of attacks on public and private property. She explained that protesters intervened immediately to help control the fire. The Information Division of the Internal Security Forces opened an investigation into the incident. The investigation came based on a referral from the Public Prosecutor of Appeal in Beirut, Judge Raja Hamoush. Investigations aim to determine the perpetrators and circumstances of the arson. Security sources reported that surveillance cameras in the area would be used to uncover the circumstances. The incident came on a day that witnessed the expansion of protests against the government’s decision to refer the Dahr al-Baydar explosives truck file to the Judicial Council. The movements included cutting off Beirut Airport and major axes inside and outside the capital. The protests included the Matn Expressway in the largest movement of its kind since December 9. Protests continued to express rejection of the government decision."
+    "body": "The burning of the Christmas tree in Martyrs' Square in central Beirut sparked mixed political and popular reactions. Protesters helped put out the fire that broke out in the tree, in cooperation with members of the fire brigade. The incident came during protests that saw major roads blocked in the capital and its environs. Lebanese Prime Minister Nawaf Salam warned against fueling strife following the incident. Salam stressed in a post on the X platform that closing roads and burning trees will not restore occupied lands or destroyed homes. He stressed that such actions sow the seeds of discord among the Lebanese. Hezbollah denied responsibility for burning the tree. MP Amin Sheri condemned the incident, stressing that the tree was burned before the protests began. Sherri pointed out the party's concern for the national fabric in Beirut and described the burning as a reprehensible act. A member of the Shiite community from Beirut pledged to restore the tree at his own expense. The pledge came under the supervision of Hezbollah, according to what Representative Sherri announced. The Organizing Authority for Popular Movements confirmed that the fire occurred before the start of its protests. Protesters helped put out the fires after the movements began. The organizing body stressed the peaceful nature of the movements and its rejection of attacks on public and private property. She explained that protesters immediately intervened to help control the fire. The Information Division of the Internal Security Forces opened an investigation into the incident. The investigation came based on a referral from the Public Prosecutor of Appeal in Beirut, Judge Raja Hamoush. Investigations aim to determine the perpetrators and circumstances of the arson. Security sources reported that surveillance cameras in the area would be used to uncover the circumstances. The incident came on a day that witnessed the expansion of protests against the government’s decision to refer the Dahr al-Baydar explosives truck file to the Judicial Council. The movements included cutting off Beirut Airport and major axes inside and outside the capital. The protests included the Matn Expressway in the largest movement of its kind since December 9. Protests continued to express rejection of the government decision."
    }
   }
  },
@@ -182,11 +267,11 @@
    "ts": 1798020962000,
    "cat": "سياسة",
    "country": "إسرائيل",
-   "score": 68.53459183333334,
+   "score": 68.45662200000001,
    "verifiedBy": [
     "NYT World"
    ],
-   "verifiedAt": 1798021732553,
+   "verifiedAt": 1798021860490,
    "matches": 1,
    "world": true,
    "realImg": "",
@@ -222,11 +307,11 @@
    "ts": 1798020742000,
    "cat": "سياسة",
    "country": "روسيا",
-   "score": 68.40014738888888,
+   "score": 68.32217755555556,
    "verifiedBy": [
     "NYT World"
    ],
-   "verifiedAt": 1798021732553,
+   "verifiedAt": 1798021860490,
    "matches": 1,
    "world": true,
    "realImg": "",
@@ -385,11 +470,11 @@
    "ts": 1798020624000,
    "cat": "رياضة",
    "country": "",
-   "score": 43.32803627777778,
+   "score": 43.25006644444444,
    "verifiedBy": [
     "فرانس 24 عربي"
    ],
-   "verifiedAt": 1798021732556,
+   "verifiedAt": 1798021860494,
    "matches": 1,
    "world": false,
    "realImg": "https://s.france24.com/media/display/82e2a874-feb3-11f1-b37c-c96e65c7c051/w:1280/p:16x9/AP26356807886834.jpg",
@@ -427,11 +512,11 @@
    "ts": 1798020608000,
    "cat": "عربي",
    "country": "السعودية",
-   "score": 77.3182585,
+   "score": 77.24028866666666,
    "verifiedBy": [
     "الشرق الأوسط"
    ],
-   "verifiedAt": 1798021732552,
+   "verifiedAt": 1798021860490,
    "matches": 1,
    "world": true,
    "realImg": "https://static.srpcdigital.com/styles/1200x600/public/2026-12/1922177.jpeg.webp?VersionId=Uouf8fpYyDQWCgyajFudDxHAZVzubcui",
@@ -499,7 +584,7 @@
  },
  {
   "id": "7efb00a7e3",
-  "title": "الولايات المتحدة تدعم إسرائيل بشأن حماس: النقاط الرئيسية من اجتماع ترامب وآيزنكوت",
+  "title": "الولايات المتحدة تدعم إسرائيل بشأن حماس: النقاط الرئيسية من اجتماع ترامب وأيزنكوت",
   "label": "سياسة، أمريكا",
   "cat": "سياسة",
   "ts": 1798020414000,
@@ -510,13 +595,13 @@
    "ts": 1798020414000,
    "cat": "سياسة",
    "country": "أمريكا",
-   "score": 69.19970294444445,
+   "score": 69.12173311111111,
    "verifiedBy": [
     "Al Jazeera English",
     "France 24 English"
    ],
-   "verifiedAt": 1798021732553,
-   "matches": 2,
+   "verifiedAt": 1798021860490,
+   "matches": 3,
    "world": true,
    "realImg": "https://www.aljazeera.com/wp-content/uploads/2026/12/reuters_6b2b9ddc-1798020572.jpg?resize=1920%2C1440",
    "realVideo": "",
@@ -532,7 +617,7 @@
     "body": "United States President Donald Trump has said that he would support Israeli military action against Hamas if the armed group refused to disarm, as he held his first face-to-face talks with new Israeli Prime Minister Gadi Eisenkot.\nDuring the talks , held at his Mar-a-Lago estate in Florida on Tuesday, Trump said that he has “no immediate plan” on the Iran war. Active hostilities have largely ended, but the two sides have been engaged in low-scale attacks, especially on ships and bases in the Gulf region. Diplomatic efforts have stalled since the June Memorandum of Understanding, which ended the war, has expired without a permanent peace deal.\nEisenkot, who took office on December 10, spoke only briefly alongside Trump in English, calling him “the best friend of Israel”, before briefing reporters in Hebrew.\nLater, the US president said that he expected Israel to return territory to Syria. Israel, under former Prime Minister Benjamin Netanyahu, has captured more Syrian territory following the fall of President Bashar al-Assad in December 2024. Israel already occupies the Syrian Golan Heights, an illegal occupation not recognised by the United Nations and the international community.\nBut what did the meeting really tell us? Here is what you need to know:\nTrump said the next step was up to Eisenkot, but that he would support Israel “going in and taking care of Hamas”.\nEisenkot was blunter. “Hamas will be dismantled”, he told reporters in Hebrew after the meeting, according to The Times of Israel, adding that he would first give Trump’s US-led “Board of Peace”, which oversees the Gaza plan, a chance to disarm the Palestinian group.\nBut the timeline is unclear. Eisenkot has spoken of 18 months, while his defence minister, Avigdor Lieberman, has given Hamas 90 days, The Times of Israel reported.\nNehru Jumhour, an expert on Israeli affairs, told Al Jazeera before the meeting that the government “will clearly not start” with military action, but would use diplomacy to legitimise a later offensive.\nEisenkot has previously shown a more cautious approach to Iran than his predecessor, Netanyahu, who told Fox News on Tuesday that the new government had “lost a very valuable window of opportunity” by not attacking Iran.\nIn a November call, Eisenkot told Trump he did not support Israel acting alone against Iran, Reuters reported, quoting three people briefed on the exchange.\nEisenkot is “an Israeli leader who will not be pushing America into war”, Dan Perry, a former Middle East editor at The Associated Press, told Al Jazeera.\nAfter the meeting, Eisenkot said his top priority was preventing Iran from developing a nuclear weapon and said he did not believe an “aerial campaign” could topple the current government.\nWhat Trump and Eisenkot said regarding Iran confirms Tehran’s assessment that the two leaders are pursuing a new strategy called “omnibalancing”, Ali Akbar Dareini, a Tehran-based political analyst, told Al Jazeera.\nThat is “focusing on internal vulnerabilities” of your enemy, which can include “provoking ethnic divisions” and “assassinations” rather than a large-scale military attack, he said.\nTrump appears to suggest that Israel should return Syrian territory, but Eisenkot was more guarded.\n“I believe that Israel will be granting that back”, Trump told reporters, without specifying which land he meant.\nIsrael has occupied the Golan Heights, which it captured in 1967, and seized additional territory amid the ongoing genocide in Gaza. It has since deployed forces on the Syrian side of the strategic heights of Mount Hermon and the UN-monitored buffer zone established under a 1974 disengagement agreement.\nAny land returned is “unlikely to be the Golan Heights”, Al Jazeera’s Alan Fisher reported from Washington.\nEisenkot said Israel had no territorial claims in ‌Syria, but he ruled out any troop withdrawal before satisfactory security arrangements were agreed.\nTrump asked about the antigovernment protests in Israel, which have seen racis"
    },
    "ar": {
-    "title": "الولايات المتحدة تدعم إسرائيل بشأن حماس: النقاط الرئيسية من اجتماع ترامب وآيزنكوت",
+    "title": "الولايات المتحدة تدعم إسرائيل بشأن حماس: النقاط الرئيسية من اجتماع ترامب وأيزنكوت",
     "summary": "توجه رئيس الوزراء الإسرائيلي الجديد غادي آيزنكوت إلى فلوريدا يوم الثلاثاء لعقد أول قمة ثنائية له مع الرئيس الأمريكي دونالد ترامب. وفي سعيه لإعادة بناء العلاقات مع واشنطن، يواجه آيزنكوت التحدي المتمثل في عكس التراجع التاريخي في الدعم الشعبي الأمريكي لإسرائيل. وكانت الحرب في إيران، التي شنتها الولايات المتحدة وإسرائيل بشكل مشترك في شهر فبراير/شباط الماضي، على رأس جدول الأعمال. بينما فشل الصراع في ذلك",
     "body": "قال الرئيس الأمريكي دونالد ترامب إنه سيدعم العمل العسكري الإسرائيلي ضد حماس إذا رفضت الجماعة المسلحة نزع سلاحها، وذلك خلال أول محادثات مباشرة له مع رئيس الوزراء الإسرائيلي الجديد غادي آيزنكوت. وخلال المحادثات التي عقدت في منتجعه مارالاجو في فلوريدا يوم الثلاثاء، قال ترامب إنه ليس لديه \"خطة فورية\" بشأن حرب إيران. وانتهت الأعمال العدائية النشطة إلى حد كبير، لكن الجانبين انخرطا في هجمات محدودة النطاق، خاصة على السفن والقواعد في منطقة الخليج. وتعثرت الجهود الدبلوماسية منذ انتهاء صلاحية مذكرة التفاهم التي أنهت الحرب في يونيو/حزيران دون التوصل إلى اتفاق سلام دائم. وتحدث آيزنكوت، الذي تولى منصبه في 10 ديسمبر/كانون الأول، لفترة وجيزة فقط إلى جانب ترامب باللغة الإنجليزية، واصفا إياه بأنه “أفضل صديق لإسرائيل”، قبل أن يتحدث للصحفيين باللغة العبرية. وفي وقت لاحق، قال الرئيس الأمريكي إنه يتوقع أن تعيد إسرائيل الأراضي إلى سوريا. واستولت إسرائيل، في عهد رئيس الوزراء السابق بنيامين نتنياهو، على المزيد من الأراضي السورية بعد سقوط الرئيس بشار الأسد في ديسمبر/كانون الأول 2024. وتحتل إسرائيل بالفعل مرتفعات الجولان السورية، وهو احتلال غير قانوني لم تعترف به الأمم المتحدة والمجتمع الدولي. لكن ماذا أخبرنا الاجتماع حقًا؟ إليك ما تحتاج إلى معرفته:\nوقال ترامب إن الخطوة التالية تعود إلى آيزنكوت، لكنه سيدعم إسرائيل “في الدخول والاعتناء بحماس”. وكان آيزنكوت أكثر وضوحا. وقال للصحفيين باللغة العبرية بعد الاجتماع: “سيتم تفكيك حماس”، مضيفًا أنه سيعطي أولاً “مجلس السلام” الذي تقوده الولايات المتحدة، والذي يشرف على خطة غزة، فرصة لنزع سلاح الجماعة الفلسطينية. لكن الجدول الزمني غير واضح. وتحدث آيزنكوت عن 18 شهرا، في حين منح وزير دفاعه، أفيغدور ليبرمان، حماس 90 يوما، حسبما ذكرت صحيفة تايمز أوف إسرائيل. وقال نهرو جمهور، الخبير في الشؤون الإسرائيلية، لقناة الجزيرة قبل الاجتماع إن الحكومة “لن تبدأ بوضوح” بالعمل العسكري، لكنها ستستخدم الدبلوماسية لإضفاء الشرعية على هجوم لاحق. وأظهر آيزنكوت في السابق نهجا أكثر حذرا تجاه إيران من سلفه نتنياهو، الذي قال لشبكة فوكس نيوز يوم الثلاثاء إن الحكومة الجديدة “خسرت فرصة ثمينة للغاية” بعدم مهاجمة إيران. وفي مكالمة هاتفية في نوفمبر، قال آيزنكوت لترامب إنه لا يؤيد تحرك إسرائيل بمفردها ضد إيران، حسبما ذكرت رويترز نقلا عن ثلاثة أشخاص مطلعين على المحادثة. وقال دان بيري، محرر شؤون الشرق الأوسط السابق في وكالة أسوشيتد برس، لقناة الجزيرة إن آيزنكوت هو “زعيم إسرائيلي لن يدفع أمريكا إلى الحرب”. بعد اللقاء، قال آيزنكوت إن أولويته القصوى هي منع إيران من تطوير سلاح نووي، وقال إنه لا يعتقد أن “الحملة الجوية” يمكن أن تطيح بالحكومة الحالية. وقال علي أكبر الدريني، المحلل السياسي المقيم في طهران، لقناة الجزيرة إن ما قاله ترامب وآيزنكوت بشأن إيران يؤكد تقييم طهران بأن الزعيمين يتبعان استراتيجية جديدة تسمى “التوازن الشامل”. وأضاف أن ذلك يعني \"التركيز على نقاط الضعف الداخلية\" لدى عدوك، والتي يمكن أن تشمل \"إثارة الانقسامات العرقية\" و\"الاغتيالات\" بدلاً من شن هجوم عسكري واسع النطاق. ويبدو أن ترامب يقترح على إسرائيل إعادة الأراضي السورية، لكن آيزنكوت كان أكثر حذرا. وقال ترامب للصحافيين: “أعتقد أن إسرائيل ستعيد تلك الأرض”، دون أن يحدد الأرض التي يقصدها. لقد احتلت إسرائيل مرتفعات الجولان، التي استولت عليها في عام 1967، واستولت على مناطق إضافية وسط الإبادة الجماعية المستمرة في غزة. ومنذ ذلك الحين، نشرت قواتها على الجانب السوري من مرتفعات جبل الشيخ الاستراتيجية والمنطقة العازلة التي تراقبها الأمم المتحدة والتي أنشئت بموجب اتفاق فض الاشتباك المبرم عام 1974. وأفاد آلان فيشر مراسل الجزيرة من واشنطن أن أي أرض يتم إعادتها \"من غير المرجح أن تكون مرتفعات الجولان\". وقال آيزنكوت إن إسرائيل ليس لديها مطالبات إقليمية في سوريا، لكنه استبعد أي انسحاب للقوات قبل الاتفاق على ترتيبات أمنية مرضية. وسأل ترامب عن الاحتجاجات المناهضة للحكومة في إسرائيل، والتي شهدت عنصرية"
    }
@@ -551,15 +636,14 @@
    "ts": 1798020281000,
    "cat": "عربي",
    "country": "إيران",
-   "score": 61.11842516666667,
+   "score": 61.040455333333334,
    "verifiedBy": [
     "سكاي نيوز عربية",
     "القدس العربي دولي",
     "الأناضول",
-    "الرؤية عمان",
-    "الجزيرة نت"
+    "الرؤية عمان"
    ],
-   "verifiedAt": 1798021732553,
+   "verifiedAt": 1798021860491,
    "matches": 5,
    "world": true,
    "realImg": "https://www.skynewsarabia.com/images/v1/2026/12/23/1913131/1200/630/1-1913131.jpg",
@@ -595,11 +679,11 @@
    "ts": 1798020129000,
    "cat": "اقتصاد",
    "country": "",
-   "score": 68.02553627777777,
+   "score": 67.94756644444445,
    "verifiedBy": [
     "NYT World"
    ],
-   "verifiedAt": 1798021732553,
+   "verifiedAt": 1798021860490,
    "matches": 1,
    "world": false,
    "realImg": "",
@@ -635,12 +719,12 @@
    "ts": 1798020051000,
    "cat": "سياسة",
    "country": "أمريكا",
-   "score": 64.97786961111112,
+   "score": 64.89989977777778,
    "verifiedBy": [
     "عربي21",
     "فرانس 24 عربي"
    ],
-   "verifiedAt": 1798021732553,
+   "verifiedAt": 1798021860491,
    "matches": 3,
    "world": true,
    "realImg": "",
@@ -717,11 +801,11 @@
    "ts": 1798019808000,
    "cat": "سياسة",
    "country": "أمريكا",
-   "score": 65.8293696111111,
+   "score": 65.75139977777778,
    "verifiedBy": [
     "Euronews"
    ],
-   "verifiedAt": 1798021732553,
+   "verifiedAt": 1798021860491,
    "matches": 1,
    "world": true,
    "realImg": "https://images.euronews.com/articles/stories/10/02/47/82/1200x675_cmsv2_42c162ba-4769-5bfa-8780-9d33dd9c7560-10024782.jpg",
@@ -799,12 +883,12 @@
    "ts": 1798019454000,
    "cat": "سياسة",
    "country": "",
-   "score": 86.61303627777778,
+   "score": 86.53506644444445,
    "verifiedBy": [
     "Egypt Independent",
     "Daily News Egypt"
    ],
-   "verifiedAt": 1798021732551,
+   "verifiedAt": 1798021860488,
    "matches": 2,
    "world": false,
    "realImg": "https://amayei.nyc3.digitaloceanspaces.com/2026/05/1792891.webp",
@@ -840,7 +924,7 @@
    "ts": 1798019165000,
    "cat": "سياسة",
    "country": "روسيا",
-   "score": 84.43642516666667,
+   "score": 84.35845533333332,
    "verifiedBy": [
     "Egyptian Gazette",
     "BBC World",
@@ -848,7 +932,7 @@
     "France 24 English",
     "DW English"
    ],
-   "verifiedAt": 1798021732552,
+   "verifiedAt": 1798021860489,
    "matches": 5,
    "world": true,
    "realImg": "https://egyptian-gazette.com/wp-content/uploads/2026/12/Russia.webp",
@@ -886,12 +970,12 @@
    "ts": 1798019069000,
    "cat": "اقتصاد",
    "country": "أمريكا",
-   "score": 84.3777585,
+   "score": 84.29978866666667,
    "verifiedBy": [
     "Egyptian Gazette",
     "OilPrice"
    ],
-   "verifiedAt": 1798021732552,
+   "verifiedAt": 1798021860489,
    "matches": 2,
    "world": true,
    "realImg": "https://egyptian-gazette.com/wp-content/uploads/2026/12/Oil-1.avif",
@@ -970,11 +1054,11 @@
    "ts": 1798018994000,
    "cat": "رياضة",
    "country": "",
-   "score": 38.331925166666664,
+   "score": 38.25395533333333,
    "verifiedBy": [
     "الشرق الأوسط"
    ],
-   "verifiedAt": 1798021732556,
+   "verifiedAt": 1798021860495,
    "matches": 2,
    "world": false,
    "realImg": "https://static.srpcdigital.com/styles/1200x600/public/2026-12/1922216.jpeg.webp?VersionId=1yE9FBohIgz0hgQ3N28y6N2geenlVdfJ",
@@ -1054,7 +1138,7 @@
    "ts": 1798018961000,
    "cat": "سياسة",
    "country": "إيران",
-   "score": 84.3117585,
+   "score": 84.23378866666667,
    "verifiedBy": [
     "Egyptian Gazette",
     "NYT World",
@@ -1063,7 +1147,7 @@
     "DW English",
     "BBC World"
    ],
-   "verifiedAt": 1798021732552,
+   "verifiedAt": 1798021860489,
    "matches": 7,
    "world": true,
    "realImg": "https://egyptian-gazette.com/wp-content/uploads/2026/12/Hezbollah-Lebanon.webp",
@@ -1143,11 +1227,11 @@
    "ts": 1798018790000,
    "cat": "سياسة",
    "country": "روسيا",
-   "score": 66.2072585,
+   "score": 66.12928866666667,
    "verifiedBy": [
     "France 24 English"
    ],
-   "verifiedAt": 1798021732553,
+   "verifiedAt": 1798021860490,
    "matches": 1,
    "world": true,
    "realImg": "https://s.france24.com/media/display/76417df6-feb4-11f1-b419-93f4f5b28d02/w:1280/p:16x9/EN-20261223-100810-100949-CS.jpg",
@@ -1226,11 +1310,11 @@
    "ts": 1798018734000,
    "cat": "رياضة",
    "country": "",
-   "score": 42.173036277777776,
+   "score": 42.09506644444444,
    "verifiedBy": [
     "الشرق الأوسط"
    ],
-   "verifiedAt": 1798021732556,
+   "verifiedAt": 1798021860495,
    "matches": 1,
    "world": false,
    "realImg": "https://static.srpcdigital.com/styles/1200x600/public/2026-12/1922161.jpeg.webp?VersionId=WV5RfYYDQhzMl5UnI64t9pYVqbLMn9f2",
@@ -1315,13 +1399,13 @@
    "ts": 1798018610000,
    "cat": "سياسة",
    "country": "فرنسا",
-   "score": 66.09725850000001,
+   "score": 66.01928866666667,
    "verifiedBy": [
     "France 24 English",
     "DW English",
     "Al Jazeera English"
    ],
-   "verifiedAt": 1798021732553,
+   "verifiedAt": 1798021860490,
    "matches": 5,
    "world": true,
    "realImg": "https://s.france24.com/media/display/3ec047ca-feb1-11f1-88c7-c96e65c7c051/w:1280/p:16x9/EN-20261223-090512-090710-CS.jpg",
@@ -1738,12 +1822,12 @@
    "ts": 1798017267000,
    "cat": "عالمي",
    "country": "",
-   "score": 60.27653627777778,
+   "score": 60.198566444444445,
    "verifiedBy": [
     "BBC عربي",
     "القدس العربي دولي"
    ],
-   "verifiedAt": 1798021732554,
+   "verifiedAt": 1798021860492,
    "matches": 2,
    "world": false,
    "realImg": "https://ichef.bbci.co.uk/news/1200/branded_arabic/e7f5/live/e601cd20-fea6-11f1-9254-ef00a0bb8b1e.jpg",
@@ -1861,11 +1945,11 @@
    "ts": 1798017092000,
    "cat": "سياسة",
    "country": "روسيا",
-   "score": 64.16959183333333,
+   "score": 64.091622,
    "verifiedBy": [
     "Euronews"
    ],
-   "verifiedAt": 1798021732553,
+   "verifiedAt": 1798021860491,
    "matches": 1,
    "world": true,
    "realImg": "https://images.euronews.com/articles/stories/10/04/59/61/1200x675_cmsv2_5b8a063a-a8a3-517b-bfec-7328be595af4-10045961.jpg",
@@ -1905,11 +1989,11 @@
    "ts": 1798017090000,
    "cat": "عالمي",
    "country": "",
-   "score": 61.16836961111111,
+   "score": 61.090399777777776,
    "verifiedBy": [
     "Al Jazeera English"
    ],
-   "verifiedAt": 1798021732553,
+   "verifiedAt": 1798021860491,
    "matches": 1,
    "world": false,
    "realImg": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b2b614ccaed-1798005068.jpg?resize=1920%2C1440",
@@ -2113,11 +2197,11 @@
    "ts": 1798016547000,
    "cat": "سياسة",
    "country": "لبنان",
-   "score": 65.83653627777778,
+   "score": 65.75856644444445,
    "verifiedBy": [
     "BBC عربي"
    ],
-   "verifiedAt": 1798021732553,
+   "verifiedAt": 1798021860491,
    "matches": 1,
    "world": true,
    "realImg": "https://ichef.bbci.co.uk/news/1200/branded_arabic/0949/live/3b832b60-feaf-11f1-9254-ef00a0bb8b1e.jpg",
@@ -2153,11 +2237,11 @@
    "ts": 1798016419000,
    "cat": "سياسة",
    "country": "لبنان",
-   "score": 61.75831405555556,
+   "score": 61.680344222222224,
    "verifiedBy": [
     "الأناضول"
    ],
-   "verifiedAt": 1798021732553,
+   "verifiedAt": 1798021860491,
    "matches": 1,
    "world": true,
    "realImg": "https://web-cdnprod.aa.com.tr/uploads/Contents/2026/12/23/thumbs_b_c_839af352ccc49154b7decb5cc6885fb0.jpg",
@@ -2193,12 +2277,12 @@
    "ts": 1798016378000,
    "cat": "اقتصاد",
    "country": "إيران",
-   "score": 62.7332585,
+   "score": 62.655288666666664,
    "verifiedBy": [
     "عربي21",
     "الرؤية عمان"
    ],
-   "verifiedAt": 1798021732553,
+   "verifiedAt": 1798021860491,
    "matches": 2,
    "world": true,
    "realImg": "",
@@ -2315,14 +2399,14 @@
    "ts": 1798015853000,
    "cat": "عالمي",
    "country": "",
-   "score": 75.41242516666667,
+   "score": 75.33445533333332,
    "verifiedBy": [
     "CNN عربي"
    ],
-   "verifiedAt": 1798021732552,
+   "verifiedAt": 1798021860490,
    "matches": 1,
    "world": false,
-   "realImg": "https://cnn-arabic-images.cnn.io/cloudinary/image/upload/w_1920,h_1008,c_fill,q_auto,g_center/t_cnnarabic_watermark_logo_v5/cnnarabic/2026/12/23/images/353457.jpg",
+   "realImg": "https://media.cnn.com/api/v1/images/stellar/prod/353457.jpg?c=16x9&q=w_800,c_fill",
    "realVideo": "",
    "hasRealMedia": true,
    "imgLicensed": false,
@@ -2335,12 +2419,12 @@
    "ar": {
     "title": "صدفة الاسم وألم الفقد.. برحيل منير تخسر مصر 4 مبدعين موسيقيين",
     "summary": "في مفارقة لافتة لعام، رحل 3 مبدعين حملوا اسم \"هاني\": شاكر، وشنودة، ومهنا، قبل أن يسدل رحيل محمد منير الستار على عام ثقيل بالخسارات الفنية، فقدت فيه مصر 4 رموز صنعت ذاكرة المصريين الموسيقية وملأت وجدان محبيهم عربياً",
-    "body": "(CNN)-- قد تبدو مصادفة، لكنها تحولت في عام 2026 إلى عنوان عريض لألم الفقد في المشهد الفني المصري. ثلاثة مبدعين كبار حملوا اسم \"هاني\" رحلوا تباعاً على مدار العام: هاني شاكر، وهاني شنودة، وهاني مهنا، قبل أن يسدل رحيل محمد منير الستار على عام يبدو ثقيلاً بالخسارات الفنية، فقدت فيه مصر أربعة رموز ساهمت بصناعة ذاكرة المصريين الموسيقية وملأت وجدان محبيهم على امتداد العالم العربي.\n\" حلوة يا دنيا \" في 3 مايو/ أيار 2026، توفي الفنان المصري ونقيب المهن الموسيقية السابق هاني شاكر، الملقب بـ\"أمير الغناء العربي\"، عن عمر يناهز 74 عاماً، بعد معاناته من أزمة صحية كبيرة منذ مطلع مارس/ آذار الماضي، خضع خلالها لعمليات جراحية وتلقى العلاج في مصر وفرنسا .\nوامتدت مسيرة شاكر قرابة 6 عقود، بدأها طفلاً بأداء دور الموسيقار سيد درويش في فيلم \"سيد درويش\" عام 1966، ثم درس الموسيقى أكاديمياً وقدّم أول أغانيه \"حلوة يا دنيا\" من ألحان محمد الموجي عام 1972. وقدّم خلال مسيرته أكثر من 600 أغنية غنّى فيها عن الحب والجرح والفراق، ومن أشهرها: \"ياريتك معايا\"، و\"كده برضه يا قمر\"، و\"نسيانك صعب أكيد\"، و\"عليّ الضحكاية\". وأصدر آخر ألبوماته \"اليوم الجميل\" عام 2024، كما تولى منصب نقيب المهن الموسيقية بين عامي 2015 و2022 .\n\" المصريين \" ولم يكد المشهد الفني يستوعب رحيل شاكر، حتى غيّب الموت في 20 يوليو/ تموز 2026 المؤلف الموسيقي المصري هاني شنودة عن عمر يناهز 83 عاماً، بعد مسيرة فنية امتدت لأكثر من 5 عقود. تخرج شنودة في كلية التربية الموسيقية عام 1966 وأكمل دراسته في \"الكونسرفتوار\"، ويُعد من أبرز المجددين في الموسيقى المصرية بتأسيسه فرقة \"المصريين\" أواخر السبعينيات .\nوساهم شنودة في تشكيل هوية محمد منير ولحن له ألبوم \"علموني عنيكي\"، كما لعب دوراً مهماً في انطلاقة عمرو دياب بتلحين 4 أغانٍ من ألبومه الأول \"يا طريق\"، ولحن لأحمد عدوية \"زحمة يا دنيا زحمة\"، ولنجاة الصغيرة \"أنا بعشق البحر\" و\"بحلم معاك\"، إضافة إلى تأليفه الموسيقى التصويرية لعشرات الأفلام منها \"المشبوه\" و\"الحريف\" و\"شمس الزناتي\".\n\" ليلة حب \" وتواصلت فصول الفقد في 7 ديسمبر/ كانون الأول 2026 برحيل الموسيقار المصري هاني مهنا عن عمر يناهز 79 عاماً، بعد مسيرة تجاوزت 6 عقود عازفاً وملحناً ومنتجاً. بدأ مهنا العزف في فرقة تحية كاريوكا بعمر 15 عاماً، ودرس الموسيقى في القاهرة وإيطاليا، قبل أن يحقق شهرته بالعزف على آلة الأورغ \"الكيبورد\" وتطويعها لملاءمة المقامات الشرقية مطلع السبعينيات .\nويُعد صولو الأورغ الذي قدّمه مهنا في أغنية \"ليلة حب\" عام 1972 محطة فارقة؛ إذ روى في لقاءات تلفزيونية سابقة مع شبكة \"الحياة\" المصرية كيف مثّل هذا العمل أول لقاء فني له مع أم كلثوم، وكيف شجعته كوكب الشرق لاحقاً على تقديم تقاسيم منفردة بالآلة الغربية وسط التخت الشرقي التقليدي، كما عزف خلف عبد الحليم حافظ في روائع مثل \"قارئة الفنجان\"، وأنتج ألبومات لنجوم منهم هاني شاكر وسميرة سعيد والألبوم الأول للراحلة ذكرى، وألّف الموسيقى لعشرات الأعمال مثل \"الحب فوق هضبة الهرم\" و\"رد قلبي\"، وتولى رئاسة الاتحاد العام للنقابات الفنية بين عامي 2013 و2015 .\nوفي الأيام الأخيرة من عام 2026، وتحديداً في 21 ديسمبر/ كانون الأول، فارق \"الكينج\" محمد منير الحياة عن عمر بلغ 72 عاماً، مختتماً \"حدوتة مصرية\" امتدت قرابة خمسة عقود. وُلد منير في أسوان، وبدأ مسيرته الاحترافية من القاهرة بألبوم \"علموني عنيكي\" عام 1977 مع هاني شنودة، ثم حقق نجاحاً كبيراً بألبوم \"شبابيك\" عام 1981، ليواصل مسيرته بإصدار 24 ألبوماً، منها \"وسط الدايرة\" و\"الطول واللون والحرية\" و\"أنا قلبي مساكن شعبية\" و\"طعم البيوت\"، وصولاً إلى أحدث أغانيه باللهجة النوبية \"سيكر\".\nوحصل منير على لقب \"الكينج\" من مسرحية \"الملك هو الملك\"، وشارك ممثلاً ومغنياً في أفلام المخرج يوسف شاهين مثل \"حدوتة مصرية\" و\"المصير\" الذي غنّى فيه \"علّي صوتك بالغنا\".\nكما قدّم ثنائيات مع أصوات متنوعة من أجيال مختلفة، منها \"تحت الياسمينة\" مع عادل الطويل وفرقته الألمانية \" Ich + Ich \"، إلى جانب تعاوناته مع عمرو دياب وتامر حسني وويجز. وبرحيله يطوي منير صفحة استثنائية، وكأنه خطّ وصيته الفنية في أغنيته \"إقرار\": \"أقرّ أنا المذكور أعلاه.. الساكن في العنوان إياه\"، ليظل ذلك العنوان محفوراً في وجدان أجيال متعاقبة.\nوبرحيل هاني شاكر، وهاني شنودة، وهاني مهنا، ومحمد منير، خسر المشهد الموسيقي في مصر خلال عام 2026 أربع مسارات فنية تكاملت في تشكيل ملامح الأغنية والموسيقى العربية لعقود؛ ليبقى إرثهم الغنائي والموسيقي حاضراً في وجدان الجمهور المصري والعربي رغم غيابهم."
+    "body": "Copy link شارك Post to X Post to Facebook بريد إلكتروني تم نسخ الرابط (CNN)-- قد تبدو مصادفة، لكنها تحولت في عام 2026 إلى عنوان عريض لألم الفقد في المشهد الفني المصري. ثلاثة مبدعين كبار حملوا اسم \"هاني\" رحلوا تباعاً على مدار العام: هاني شاكر، وهاني شنودة، وهاني مهنا، قبل أن يسدل رحيل محمد منير الستار على عام يبدو ثقيلاً بالخسارات الفنية، فقدت فيه مصر أربعة رموز ساهمت بصناعة ذاكرة المصريين الموسيقية وملأت وجدان محبيهم على امتداد العالم العربي.\n\" حلوة يا دنيا \" في 3 مايو/ أيار 2026، توفي الفنان المصري ونقيب المهن الموسيقية السابق هاني شاكر، الملقب بـ\"أمير الغناء العربي\"، عن عمر يناهز 74 عاماً، بعد معاناته من أزمة صحية كبيرة منذ مطلع مارس/ آذار الماضي، خضع خلالها لعمليات جراحية وتلقى العلاج في مصر وفرنسا .\nوامتدت مسيرة شاكر قرابة 6 عقود، بدأها طفلاً بأداء دور الموسيقار سيد درويش في فيلم \"سيد درويش\" عام 1966، ثم درس الموسيقى أكاديمياً وقدّم أول أغانيه \"حلوة يا دنيا\" من ألحان محمد الموجي عام 1972. وقدّم خلال مسيرته أكثر من 600 أغنية غنّى فيها عن الحب والجرح والفراق، ومن أشهرها: \"ياريتك معايا\"، و\"كده برضه يا قمر\"، و\"نسيانك صعب أكيد\"، و\"عليّ الضحكاية\". وأصدر آخر ألبوماته \"اليوم الجميل\" عام 2024، كما تولى منصب نقيب المهن الموسيقية بين عامي 2015 و2022 .\n\" المصريين \" ولم يكد المشهد الفني يستوعب رحيل شاكر، حتى غيّب الموت في 20 يوليو/ تموز 2026 المؤلف الموسيقي المصري هاني شنودة عن عمر يناهز 83 عاماً، بعد مسيرة فنية امتدت لأكثر من 5 عقود. تخرج شنودة في كلية التربية الموسيقية عام 1966 وأكمل دراسته في \"الكونسرفتوار\"، ويُعد من أبرز المجددين في الموسيقى المصرية بتأسيسه فرقة \"المصريين\" أواخر السبعينيات .\nوساهم شنودة في تشكيل هوية محمد منير ولحن له ألبوم \"علموني عنيكي\"، كما لعب دوراً مهماً في انطلاقة عمرو دياب بتلحين 4 أغانٍ من ألبومه الأول \"يا طريق\"، ولحن لأحمد عدوية \"زحمة يا دنيا زحمة\"، ولنجاة الصغيرة \"أنا بعشق البحر\" و\"بحلم معاك\"، إضافة إلى تأليفه الموسيقى التصويرية لعشرات الأفلام منها \"المشبوه\" و\"الحريف\" و\"شمس الزناتي\".\n\" ليلة حب \" وتواصلت فصول الفقد في 7 ديسمبر/ كانون الأول 2026 برحيل الموسيقار المصري هاني مهنا عن عمر يناهز 79 عاماً، بعد مسيرة تجاوزت 6 عقود عازفاً وملحناً ومنتجاً. بدأ مهنا العزف في فرقة تحية كاريوكا بعمر 15 عاماً، ودرس الموسيقى في القاهرة وإيطاليا، قبل أن يحقق شهرته بالعزف على آلة الأورغ \"الكيبورد\" وتطويعها لملاءمة المقامات الشرقية مطلع السبعينيات .\nويُعد صولو الأورغ الذي قدّمه مهنا في أغنية \"ليلة حب\" عام 1972 محطة فارقة؛ إذ روى في لقاءات تلفزيونية سابقة مع شبكة \"الحياة\" المصرية كيف مثّل هذا العمل أول لقاء فني له مع أم كلثوم، وكيف شجعته كوكب الشرق لاحقاً على تقديم تقاسيم منفردة بالآلة الغربية وسط التخت الشرقي التقليدي، كما عزف خلف عبد الحليم حافظ في روائع مثل \"قارئة الفنجان\"، وأنتج ألبومات لنجوم منهم هاني شاكر وسميرة سعيد والألبوم الأول للراحلة ذكرى، وألّف الموسيقى لعشرات الأعمال مثل \"الحب فوق هضبة الهرم\" و\"رد قلبي\"، وتولى رئاسة الاتحاد العام للنقابات الفنية بين عامي 2013 و2015 .\nوفي الأيام الأخيرة من عام 2026، وتحديداً في 21 ديسمبر/ كانون الأول، فارق \"الكينج\" محمد منير الحياة عن عمر بلغ 72 عاماً، مختتماً \"حدوتة مصرية\" امتدت قرابة خمسة عقود. وُلد منير في أسوان، وبدأ مسيرته الاحترافية من القاهرة بألبوم \"علموني عنيكي\" عام 1977 مع هاني شنودة، ثم حقق نجاحاً كبيراً بألبوم \"شبابيك\" عام 1981، ليواصل مسيرته بإصدار 24 ألبوماً، منها \"وسط الدايرة\" و\"الطول واللون والحرية\" و\"أنا قلبي مساكن شعبية\" و\"طعم البيوت\"، وصولاً إلى أحدث أغانيه باللهجة النوبية \"سيكر\".\nوحصل منير على لقب \"الكينج\" من مسرحية \"الملك هو الملك\"، وشارك ممثلاً ومغنياً في أفلام المخرج يوسف شاهين مثل \"حدوتة مصرية\" و\"المصير\" الذي غنّى فيه \"علّي صوتك بالغنا\".\nكما قدّم ثنائيات مع أصوات متنوعة من أجيال مختلفة، منها \"تحت الياسمينة\" مع عادل الطويل وفرقته الألمانية \" Ich + Ich \"، إلى جانب تعاوناته مع عمرو دياب وتامر حسني وويجز. وبرحيله يطوي منير صفحة استثنائية، وكأنه خطّ وصيته الفنية في أغنيته \"إقرار\": \"أقرّ أنا المذكور أعلاه.. الساكن في العنوان إياه\"، ليظل ذلك العنوان محفوراً في وجدان أجيال متعاقبة.\nوبرحيل هاني شاكر، وهاني شنودة، وهاني مهنا، ومحمد منير، خسر المشهد الموسيقي في مصر خلال عام 2026 أربع مسارات فنية تكاملت في تشكيل ملامح الأغنية والموسيقى العربية لعقود؛ ليبقى إرثهم الغنائي والموسيقي حاضراً في وجدان الجمهور المصري والعربي رغم غيابهم."
    },
    "en": {
     "title": "The coincidence of the name and the pain of loss... With the departure of Mounir, Egypt loses 4 musical creators",
     "summary": "In a remarkable paradox of a year, 3 creators bearing the name “Hani” passed away: Shaker, Shenouda, and Muhanna, before the departure of Mohamed Mounir brought down the curtain on a year heavy with artistic losses, in which Egypt lost 4 symbols that created the musical memory of Egyptians and filled the conscience of their Arab fans.",
-    "body": "(CNN) - It may seem like a coincidence, but in 2026 it turned into a broad headline for the pain of loss in the Egyptian art scene. Three great creators bearing the name “Hani” passed away successively throughout the year: Hani Shaker, Hani Shenouda, and Hani Muhanna, before the departure of Mohamed Mounir brought down the curtain on a year that seemed heavy with artistic losses, in which Egypt lost four icons who contributed to creating the musical memory of Egyptians and filled the consciences of their fans throughout the Arab world. “You are beautiful, my world.” On May 3, 2026, the Egyptian artist and former head of the musical professions, Hani Shaker, nicknamed the “Prince of Arab Singing,” died at the age of 74, after suffering from a major health crisis since the beginning of last March, during which he underwent surgical operations and received treatment in Egypt and France. Shaker's career spanned nearly 6 decades. He began as a child playing the role of musician Sayed Darwish in the movie \"Sayed Darwish\" in 1966. Then he studied music academically and presented his first song, \"Helwa Ya Donia,\" composed by Muhammad Al-Muji in 1972. During his career, he performed more than 600 songs in which he sang about love, hurt, and separation, the most famous of which are: \"I wish you were with me,\" and \"That's it, oh moon.\" “Forgetting you is definitely difficult,” and “I have to laugh.” He released his latest album, “The Beautiful Day,” in 2024, and he also assumed the position of head of the Music Professions Syndicate between 2015 and 2022. “The Egyptians” The artistic scene had barely comprehended Shaker’s passing, until the death of Egyptian composer Hani Shenouda on July 20, 2026, at the age of 83, after an artistic career that spanned more than 5 decades. Shenouda graduated from the Faculty of Music Education in 1966 and completed his studies at the Conservatory. He is considered one of the most prominent innovators in Egyptian music by establishing the “Al-Masryeen” band in the late 1970s. Shenouda contributed to shaping the identity of Mohamed Mounir and composed for him the album “Alamoni Aniki.” He also played an important role in Amr Diab’s launch by composing 4 songs from his first album, “Ya Tarik,” and composing for Ahmed Adawiya “Crowded, O Dunya Zhamma,” and for Najat Al-Saghira’s “I Love the Sea” and “I Dream With You,” in addition to composing the soundtracks for dozens of films, including “Al-Mashbouh,” “Al-Harif,” and “Shams El-Zanati.” “A Night of Love” The chapters of loss continued on December 7, 2026, with the passing of Egyptian musician Hani Muhanna at the age of 79, after a career that exceeded 6 decades as a musician, composer, and producer. Muhanna began playing in the Tahiya Carioca Band at the age of 15, and studied music in Cairo and Italy, before achieving fame by playing the keyboard and adapting it to suit oriental maqams in the early 1970s. The organ solo that Muhanna presented in the song “Lailat Hob” in 1972 is considered a milestone. He narrated in previous television interviews with the Egyptian “Al-Hayat” network how this work represented his first artistic encounter with Umm Kulthum, and how Kawkab Al-Sharq later encouraged him to present solo arrangements with the Western instrument in the middle of the traditional Eastern Takht. He also played behind Abdel Halim Hafez in masterpieces such as “The Cup Reader,” and produced albums for stars including Hani Shaker, Samira Saeed, and the first album of the late Zikra, and composed music for dozens of works such as “Love on a Plateau.” Al-Haram” and “Return My Heart”, and he assumed the presidency of the General Federation of Artistic Syndicates between 2013 and 2015. In the last days of the year 2026, specifically on December 21, “The King” Mohamed Mounir passed away at the age of 72, concluding an “Egyptian story” that spanned nearly five decades. Mounir was born in Aswan, and began his professional career in Cairo with the album “Aalmouni Aniki” in 1977 with Hani Shenouda. Then he achieved great success with the album “Windows” in 1981. He continued his career by releasing 24 albums, including “Wasat Al-Dira,” “Height, Color, and Freedom,” “I Heart Popular Housing,” and “Taste of Homes,” leading to his latest song in the Nubian dialect, “Sikr.” Mounir received the title of “The King” from the play “The King is the King,” and he participated as an actor and singer in films by director Youssef Chahine, such as “An Egyptian Story” and “Al-Masir,” in which he sang “May your voice reach us.” He also performed duets with various voices from different generations, including “Under the Jasmina” with Adel Al-Taweel and his German band “Ich + Ich,” in addition to his collaborations with Amr Diab, Tamer Hosny, and Wiggs. With his passing, Mounir turns an exceptional page, as if he wrote his artistic will in his song “Confession”: “I acknowledge that I am mentioned above... who lives in the title,” so that that title will remain engraved in the conscience of successive generations. With the departure of Hani Shaker, Hani Shenouda, Hani Muhanna, and Mohamed Mounir, the music scene in Egypt in 2026 lost four artistic paths that integrated the features of Arabic song and music for decades. So that their singing and musical legacy remains present in the conscience of the Egyptian and Arab public, despite their absence."
+    "body": "Copy link Share Post to Three great creators bearing the name “Hani” passed away successively throughout the year: Hani Shaker, Hani Shenouda, and Hani Muhanna, before the departure of Mohamed Mounir brought down the curtain on a year that seemed heavy with artistic losses, in which Egypt lost four icons who contributed to creating the musical memory of Egyptians and filled the consciences of their fans throughout the Arab world. “You are beautiful, my world.” On May 3, 2026, the Egyptian artist and former head of the musical professions, Hani Shaker, nicknamed the “Prince of Arab Singing,” died at the age of 74, after suffering from a major health crisis since the beginning of last March, during which he underwent surgical operations and received treatment in Egypt and France. Shaker's career spanned nearly 6 decades. He began as a child playing the role of musician Sayed Darwish in the movie \"Sayed Darwish\" in 1966. Then he studied music academically and presented his first song, \"Helwa Ya Donia,\" composed by Muhammad Al-Muji in 1972. During his career, he performed more than 600 songs in which he sang about love, hurt, and separation, the most famous of which are: \"I wish you were with me,\" and \"That's it, oh moon.\" “Forgetting you is definitely difficult,” and “I have to laugh.” He released his latest album, “The Beautiful Day,” in 2024, and he also assumed the position of head of the Music Professions Syndicate between 2015 and 2022. “The Egyptians” The artistic scene had barely comprehended Shaker’s passing, until the death of Egyptian composer Hani Shenouda on July 20, 2026, at the age of 83, after an artistic career that spanned more than 5 decades. Shenouda graduated from the Faculty of Music Education in 1966 and completed his studies at the Conservatory. He is considered one of the most prominent innovators in Egyptian music by establishing the “Al-Masryeen” band in the late 1970s. Shenouda contributed to shaping the identity of Mohamed Mounir and composed for him the album “Alamoni Aniki.” He also played an important role in Amr Diab’s launch by composing 4 songs from his first album, “Ya Tarik,” and composing for Ahmed Adawiya “Crowded, O Dunya Zhamma,” and for Najat Al-Saghira’s “I Love the Sea” and “I Dream With You,” in addition to composing the soundtracks for dozens of films, including “Al-Mashbouh,” “Al-Harif,” and “Shams El-Zanati.” “A Night of Love” The chapters of loss continued on December 7, 2026, with the passing of Egyptian musician Hani Muhanna at the age of 79, after a career that exceeded 6 decades as a musician, composer, and producer. Muhanna began playing in the Tahiya Carioca Band at the age of 15, and studied music in Cairo and Italy, before achieving fame by playing the keyboard and adapting it to suit oriental maqams in the early 1970s. The organ solo that Muhanna presented in the song “Lailat Hob” in 1972 is considered a milestone. He narrated in previous television interviews with the Egyptian “Al-Hayat” network how this work represented his first artistic encounter with Umm Kulthum, and how Kawkab Al-Sharq later encouraged him to present solo arrangements with the Western instrument in the middle of the traditional Eastern Takht. He also played behind Abdel Halim Hafez in masterpieces such as “The Cup Reader,” and produced albums for stars including Hani Shaker, Samira Saeed, and the first album of the late Zikra, and composed music for dozens of works such as “Love on a Plateau.” Al-Haram” and “Return My Heart”, and he assumed the presidency of the General Federation of Artistic Syndicates between 2013 and 2015. In the last days of the year 2026, specifically on December 21, “The King” Mohamed Mounir passed away at the age of 72, concluding an “Egyptian story” that spanned nearly five decades. Mounir was born in Aswan, and began his professional career in Cairo with the album “Aalmouni Aniki” in 1977 with Hani Shenouda. Then he achieved great success with the album “Windows” in 1981. He continued his career by releasing 24 albums, including “Wasat Al-Dira,” “Height, Color, and Freedom,” “I Heart Popular Housing,” and “Taste of Homes,” leading to his latest song in the Nubian dialect, “Sikr.” Mounir received the title of “The King” from the play “The King is the King,” and he participated as an actor and singer in films by director Youssef Chahine, such as “An Egyptian Story” and “Al-Masir,” in which he sang “May your voice reach us.” He also performed duets with various voices from different generations, including “Under the Jasmina” with Adel Al-Taweel and his German band “Ich + Ich,” in addition to his collaborations with Amr Diab, Tamer Hosny, and Wiggs. With his passing, Mounir turns an exceptional page, as if he wrote his artistic will in his song “Confession”: “I acknowledge that I am mentioned above... who lives in the title,” so that that title will remain engraved in the conscience of successive generations. With the departure of Hani Shaker, Hani Shenouda, Hani Muhanna, and Mohamed Mounir, the music scene in Egypt in 2026 lost four artistic paths that integrated the features of Arabic song and music for decades. So that their singing and musical legacy remains present in the conscience of the Egyptian and Arab public, despite their absence."
    }
   }
  },
@@ -2480,11 +2564,11 @@
    "ts": 1798015363000,
    "cat": "سياسة",
    "country": "إسرائيل",
-   "score": 66.11298072222222,
+   "score": 66.03501088888889,
    "verifiedBy": [
     "Al Jazeera English"
    ],
-   "verifiedAt": 1798021732553,
+   "verifiedAt": 1798021860490,
    "matches": 1,
    "world": true,
    "realImg": "https://www.aljazeera.com/wp-content/uploads/2026/12/getty_6b1e46c046-1797146304.jpg?resize=1920%2C1440",
@@ -2503,7 +2587,7 @@
    "ar": {
     "title": "“الفاحشة”: فلوريدا تضع دول الاتحاد الأوروبي على القائمة السوداء بسبب القيود المفروضة على الاستيطان الإسرائيلي",
     "summary": "أدرجت ولاية فلوريدا الأمريكية ثلاث دول أوروبية على \"القائمة السوداء\" بسبب القيود المفروضة على التجارة مع المستوطنات الإسرائيلية غير القانونية في الضفة الغربية المحتلة، في خطوة يقول خبراء قانونيون إنها تعاقب الدول على التزامها بالقانون الدول",
-    "body": "أدرجت ولاية فلوريدا الأمريكية ثلاث دول أوروبية على \"القائمة السوداء\" بسبب القيود المفروضة على التجارة مع المستوطنات الإسرائيلية غير القانونية في الضفة الغربية المحتلة، في خطوة يقول خبراء قانونيون إنها تعاقب الدول على التزامها بالقانون الدولي. في تقرير ربع سنوي نُشر في 15 ديسمبر/كانون الأول، أضاف مجلس إدارة ولاية فلوريدا أيرلندا وهولندا وبلجيكا إلى قائمته للكيانات \"الخاضعة للتدقيق\"، مستشهدا صراحة بقراراتها فرض حظر على واردات البضائع من المستوطنات الإسرائيلية. وتأتي هذه الخطوة وسط سعي الحكومة الإسرائيلية واللوبي التابع لها للضغط على الولايات الأمريكية لإدخال أو توسيع تشريعات مكافحة المقاطعة. وكانت هناك حملة متنامية للضغط الاقتصادي على الحكومة الإسرائيلية لإنهاء احتلال الأراضي الفلسطينية. حركة المقاطعة وسحب الاستثمارات وفرض العقوبات (BDS) مستوحاة من الحملة المناهضة للفصل العنصري التي ساعدت في إنهاء حكم البيض في جنوب أفريقيا في أوائل التسعينيات. وبينما استهدفت هذه القوانين تاريخيًا الشركات التي ترفض التعامل مع المستوطنات غير القانونية، فقد وسعت فلوريدا تشريعاتها في عام 2025 لتشمل الحكومات الأجنبية. وتعني السلطات الموسعة أن صندوق التقاعد الحكومي في فلوريدا، الذي يحتفظ بأصول تبلغ حوالي 229 مليار دولار، محظور من الحصول على أو الاحتفاظ بالسندات الحكومية الصادرة عن الدول الثلاث، مما يثير مخاوف بين السياسيين الأيرلنديين من أن هذا قد يمثل بداية الانتقام الاقتصادي من قبل واشنطن. وقال بول مورفي، عضو البرلمان الأيرلندي عن حزب الشعب اليساري قبل الربح، لقناة الجزيرة: “يجب على الحكومة الأيرلندية أن ترفض التخويف من التهديدات والإجراءات مثل هذه”. وأضاف: “من المشين أن تملي ولاية فلوريدا عليهم الانضمام إلى التواطؤ في الإبادة الجماعية وسرقة الأراضي الفلسطينية من خلال العنف”، في إشارة إلى الإبادة الجماعية المستمرة في غزة، حيث قُتل حوالي 75 ألف فلسطيني في الهجمات الإسرائيلية منذ أكتوبر 2023. وقدمت الولاية الأمريكية لأول مرة تشريعات مناهضة للمقاطعة في عام 2016، مما أدى إلى تقييد الاستثمارات في الشركات التي تعتبر مشاركة في حركة المقاطعة ضد إسرائيل. ولكن تم توسيع هذا في يونيو 2025، عندما وافق حاكم فلوريدا آنذاك رون ديسانتيس على تشريع يوسع نطاق القيود ليشمل الحكومات الأجنبية والجامعات والمنظمات غير الربحية والسلطات المحلية. وبموجب القانون، يُحظر على صندوق التقاعد العام في فلوريدا، وكذلك صناديق الوقف والتقاعد في جامعات الولاية، الحصول على أو الاحتفاظ بالديون الحكومية للدول المدرجة في القائمة السوداء. وتنضم أيرلندا وبلجيكا وهولندا الآن إلى إسبانيا وحكومة اسكتلندا في القائمة، إلى جانب العديد من الجامعات والسلطات المحلية، بما في ذلك ديري سيتي ومجلس مقاطعة سترابان في شمال أيرلندا. ولا تزال حكومات بريطانيا وكندا وفرنسا والنرويج \"قيد المراجعة\" لاحتمال إدراجها، حيث تعهدت أيضًا بتنفيذ مشاريع قوانين مماثلة بشأن المستوطنات غير القانونية. يشمل تعريف فلوريدا لمقاطعة إسرائيل أيضًا القيود التي تستهدف \"الأراضي التي تسيطر عليها إسرائيل\"، على الرغم من أن المستوطنات الإسرائيلية في الأراضي الفلسطينية المحتلة تعتبر غير قانونية بموجب القانون الدولي. وفي رأي استشاري تاريخي في يوليو/تموز 2024، قالت محكمة العدل الدولية إن الدول ملزمة \"باتخاذ خطوات لمنع العلاقات التجارية أو الاستثمارية التي تساعد في الحفاظ على الوضع غير القانوني الذي خلقته إسرائيل في الأرض الفلسطينية المحتلة\". في سبتمبر/أيلول 2024، اعتمدت الجمعية العامة للأمم المتحدة بأغلبية ساحقة قرارا يدعو إسرائيل إلى إنهاء احتلالها غير القانوني للأراضي المحتلة - التي يسكنها أكثر من ثلاثة ملايين فلسطيني - في غضون 12 شهرا. ويعيش أكثر من 700 ألف إسرائيلي في مستوطنات غير قانونية مبنية على الأراضي الفلسطينية. ويشكل التوسع الاستيطاني الذي دفعت به الحكومات الإسرائيلية المتعاقبة أحد أكبر العقبات أمام تشكيل دولة فلسطينية مستقلة ذات سيادة كجزء مما يسمى بحل الدولتين. \"بعبارة أخرى، قررت فلوريدا معاقبة البلدان التي ترتكب أفعالاً إرهابية"
+    "body": "أدرجت ولاية فلوريدا الأمريكية ثلاث دول أوروبية على \"القائمة السوداء\" بسبب القيود المفروضة على التجارة مع المستوطنات الإسرائيلية غير القانونية في الضفة الغربية المحتلة، في خطوة يقول خبراء قانونيون إنها تعاقب الدول على التزامها بالقانون الدولي. في تقرير ربع سنوي نُشر في 15 ديسمبر/كانون الأول، أضاف مجلس إدارة ولاية فلوريدا أيرلندا وهولندا وبلجيكا إلى قائمته للكيانات \"الخاضعة للتدقيق\"، مستشهدا صراحة بقراراتها فرض حظر على واردات البضائع من المستوطنات الإسرائيلية. وتأتي هذه الخطوة وسط سعي الحكومة الإسرائيلية واللوبي التابع لها للضغط على الولايات الأمريكية لإدخال أو توسيع تشريعات مكافحة المقاطعة. وكانت هناك حملة متنامية للضغط الاقتصادي على الحكومة الإسرائيلية لإنهاء احتلال الأراضي الفلسطينية. حركة المقاطعة وسحب الاستثمارات وفرض العقوبات (BDS) مستوحاة من الحملة المناهضة للفصل العنصري التي ساعدت في إنهاء حكم البيض في جنوب أفريقيا في أوائل التسعينيات. وبينما استهدفت هذه القوانين تاريخيًا الشركات التي ترفض التعامل مع المستوطنات غير القانونية، فقد وسعت فلوريدا تشريعاتها في عام 2025 لتشمل الحكومات الأجنبية. وتعني السلطات الموسعة أن صندوق التقاعد الحكومي في فلوريدا، الذي يحتفظ بأصول تبلغ حوالي 229 مليار دولار، محظور من الحصول على أو الاحتفاظ بالسندات الحكومية الصادرة عن الدول الثلاث، مما يثير مخاوف بين السياسيين الأيرلنديين من أن هذا قد يمثل بداية الانتقام الاقتصادي من قبل واشنطن. وقال بول مورفي، عضو البرلمان الأيرلندي عن حزب الشعب اليساري قبل الربح، لقناة الجزيرة: “يجب على الحكومة الأيرلندية أن ترفض التخويف من التهديدات والإجراءات مثل هذه”. وأضاف: “من المشين أن تملي ولاية فلوريدا عليهم الانضمام إلى التواطؤ في الإبادة الجماعية وسرقة الأراضي الفلسطينية من خلال العنف”، في إشارة إلى الإبادة الجماعية المستمرة في غزة، حيث قُتل حوالي 75 ألف فلسطيني في الهجمات الإسرائيلية منذ أكتوبر 2023. وقدمت الولاية الأمريكية لأول مرة تشريعات مناهضة للمقاطعة في عام 2016، مما أدى إلى تقييد الاستثمارات في الشركات التي تعتبر مشاركة في حركة المقاطعة ضد إسرائيل. ولكن تم توسيع هذا في يونيو 2025، عندما وافق حاكم فلوريدا آنذاك رون ديسانتيس على تشريع يوسع نطاق القيود ليشمل الحكومات الأجنبية والجامعات والمنظمات غير الربحية والسلطات المحلية. وبموجب القانون، يُحظر على صندوق التقاعد العام في فلوريدا، وكذلك صناديق الوقف والتقاعد في جامعات الولاية، الحصول على أو الاحتفاظ بالديون الحكومية للدول المدرجة في القائمة السوداء. وتنضم أيرلندا وبلجيكا وهولندا الآن إلى إسبانيا وحكومة اسكتلندا في القائمة، إلى جانب العديد من الجامعات والسلطات المحلية، بما في ذلك ديري سيتي ومجلس مقاطعة سترابان في شمال أيرلندا. ولا تزال حكومات بريطانيا وكندا وفرنسا والنرويج \"قيد المراجعة\" لاحتمال إدراجها، حيث تعهدت أيضًا بتنفيذ مشاريع قوانين مماثلة بشأن المستوطنات غير القانونية. يشمل تعريف فلوريدا لمقاطعة إسرائيل أيضًا القيود التي تستهدف \"الأراضي التي تسيطر عليها إسرائيل\"، على الرغم من أن المستوطنات الإسرائيلية في الأراضي الفلسطينية المحتلة تعتبر غير قانونية بموجب القانون الدولي. وفي رأي استشاري تاريخي في يوليو/تموز 2024، قالت محكمة العدل الدولية إن الدول ملزمة \"باتخاذ خطوات لمنع العلاقات التجارية أو الاستثمارية التي تساعد في الحفاظ على الوضع غير القانوني الذي خلقته إسرائيل في الأرض الفلسطينية المحتلة\". في سبتمبر/أيلول 2024، اعتمدت الجمعية العامة للأمم المتحدة بأغلبية ساحقة قرارا يدعو إسرائيل إلى إنهاء احتلالها غير القانوني للأراضي المحتلة - التي يسكنها أكثر من ثلاثة ملايين فلسطيني - في غضون 12 شهرا. ويعيش أكثر من 700 ألف إسرائيلي في مستوطنات غير قانونية مبنية على الأراضي الفلسطينية. ويشكل التوسع الاستيطاني الذي دفعت به الحكومات الإسرائيلية المتعاقبة أحد أكبر العقبات أمام تشكيل دولة فلسطينية مستقلة ذات سيادة كجزء مما يسمى بحل الدولتين. \"بعبارة أخرى، قررت فلوريدا معاقبة البلدان التي تفعل ذلك"
    }
   }
  },
@@ -2520,12 +2604,12 @@
    "ts": 1798015346000,
    "cat": "عربي",
    "country": "لبنان",
-   "score": 74.10259183333334,
+   "score": 74.024622,
    "verifiedBy": [
     "الشرق الأوسط"
    ],
-   "verifiedAt": 1798021732552,
-   "matches": 2,
+   "verifiedAt": 1798021860490,
+   "matches": 1,
    "world": true,
    "realImg": "https://static.srpcdigital.com/styles/1200x600/public/2026-12/1922146.jpeg.webp?VersionId=4jyI8Y81gtdL4dEjymI3.lEVoNenuI1n",
    "realVideo": "",
@@ -2537,12 +2621,12 @@
    "numbersRemoved": [],
    "ar": {
     "title": "إقلاع أول رحلة تجارية رسمية من مطار القليعات بشمال لبنان",
-    "summary": "بدأ مطار رينيه معوض في شمال لبنان تشغيله التجاري مع إجراءات أول رحلة إلى القاهرة، وسط آمال بتنشيط الشمال وتوفير منفذ جوي إضافي إلى جانب مطار بيروت.",
+    "summary": "انطلقت اليوم (الأربعاء) الرحلة التجارية الرسمية الأولى من مطار القليعات في شمال لبنان إلى العاصمة المصرية القاهرة .",
     "body": "انطلقت اليوم (الأربعاء) الرحلة التجارية الرسمية الأولى من مطار القليعات في شمال لبنان إلى العاصمة المصرية القاهرة، وهو ما عدّه الرئيس جوزيف عون «إنجازاً وطنياً وإنمائياً طال انتظاره».\nوذكرت «الوكالة الوطنية للاعلام» اليوم أن الرحلة التجارية الرسمية الأولى أقلعت من مطار رينيه معوض في القليعات إلى القاهرة.\nورحّب عون ببدء الرحلات التجارية اليوم من مطار رينه معوض في القليعات، معتبراً أن هذه الخطوة تشكّل إنجازاً وطنياً وإنمائياً طال انتظاره، ومحطة أساسية على طريق إعادة التوازن إلى التنمية بين مختلف المناطق اللبنانية.\nوقال إن انطلاق العمل التجاري في هذا المرفق الحيوي ليس مجرد افتتاح لمطار، بل هو إطلاق لمرحلة جديدة من الفرص الاقتصادية والإنمائية، من شأنها أن تنعكس إيجاباً على منطقة عكار والشمال عموماً، من خلال تنشيط الحركة التجارية والسياحية، وخلق فرص عمل جديدة، وتشجيع الاستثمارات، وتسهيل تنقّل المواطنين، وتعزيز ارتباط المنطقة بلبنان والعالم، وهو يتزامن مع تفعيل العمل في معرض رشيد كرامي الدولي ومرفأ طرابلس والمنطقة الاقتصادية في طرابلس.\nوأكد الرئيس عون أن هذا الإنجاز يأتي ترجمةً لوعد قطعه لأهالي عكار والشمال، وقد حرص على متابعته والعمل من أجل تحقيقه، إيماناً منه بأن الإنماء المتوازن ليس شعاراً، بل حقّ لجميع اللبنانيين وواجب على الدولة تجاه كل مناطقها.\nوشدّد عون على أن «مطار رينه معوض يشكّل رافعة اقتصادية واجتماعية وحيوية للمنطقة، وبداية لمسار تنموي متكامل يعيد لعكار موقعها ودورها، ويفتح أمام أبنائها آفاقاً جديدة للعمل والاستثمار والاستقرار»، مؤكداً أن «الدولة ماضية في تنفيذ المشاريع التي تعزّز حضورها وتكرّس العدالة الإنمائية بين اللبنانيين. فإنماء عكار ليس خدمةً لمنطقة دون سواها، بل استثمار في لبنان كله، وفي طاقات أبنائه ومستقبل أجياله»."
    },
    "en": {
     "title": "The first official commercial flight took off from Klayaat Airport in northern Lebanon",
-    "summary": "Rene Moawad Airport in northern Lebanon began its commercial operation with the first flight to Cairo, amid hopes of revitalizing the north and providing an additional air port in addition to Beirut Airport.",
+    "summary": "Today (Wednesday), the first official commercial flight launched from Qlayaat Airport in northern Lebanon to the Egyptian capital, Cairo.",
     "body": "Today (Wednesday), the first official commercial flight was launched from Qlayaat Airport in northern Lebanon to the Egyptian capital, Cairo, which President Joseph Aoun considered “a long-awaited national and development achievement.” The National News Agency reported today that the first official commercial flight took off from Rene Moawad Airport in Qlayaat to Cairo. Aoun welcomed the start of commercial flights today from René Moawad Airport in Klayaat, considering that this step constitutes a long-awaited national and development achievement, and an essential step on the path to restoring balance to development between the various Lebanese regions. He said that the launch of commercial work in this vital facility is not just the opening of an airport, but rather the launch of a new phase of economic and development opportunities, which will reflect positively on the Akkar region and the north in general, by stimulating commercial and tourism traffic, creating new job opportunities, encouraging investments, facilitating the movement of citizens, and strengthening the region’s connection with Lebanon and the world, and it coincides with the activation of work on the Rashid Karami International Fair, the Port of Tripoli, and the Economic Zone in Tripoli. President Aoun stressed that this achievement comes as a translation of a promise he made to the people of Akkar and the North, and he was keen to follow it up and work to achieve it, out of his belief that balanced development is not a slogan, but rather a right for all Lebanese and a duty on the state towards all its regions. Aoun stressed that “Rene Moawad Airport constitutes an economic, social and vital lever for the region, and the beginning of an integrated development path that will restore Akkar’s position and role, and open new horizons for work, investment and stability for its people,” stressing that “the state is continuing to implement projects that strengthen its presence and establish developmental justice among the Lebanese.” The development of Akkar is not a service to one region alone, but rather an investment in all of Lebanon, in the energies of its people and the future of its generations.”"
    }
   }
@@ -2724,11 +2808,11 @@
    "ts": 1798014719000,
    "cat": "سياسة",
    "country": "لبنان",
-   "score": 61.71942516666667,
+   "score": 61.64145533333333,
    "verifiedBy": [
     "فرانس 24 عربي"
    ],
-   "verifiedAt": 1798021732553,
+   "verifiedAt": 1798021860491,
    "matches": 1,
    "world": true,
    "realImg": "https://s.france24.com/media/display/78b86da6-feaa-11f1-8b31-216aed18483f/w:1280/p:16x9/AR-20261223-090326-090720-CS.jpg",
@@ -2845,11 +2929,11 @@
    "ts": 1798014285000,
    "cat": "سياسة",
    "country": "الصين",
-   "score": 61.45420294444445,
+   "score": 61.37623311111111,
    "verifiedBy": [
     "فرانس 24 عربي"
    ],
-   "verifiedAt": 1798021732553,
+   "verifiedAt": 1798021860491,
    "matches": 1,
    "world": true,
    "realImg": "https://s.france24.com/media/display/22711f24-feaa-11f1-9443-93f4f5b28d02/w:1280/p:16x9/miniature-puces.jpg",
@@ -3050,11 +3134,11 @@
    "ts": 1798013556000,
    "cat": "سياسة",
    "country": "اليابان",
-   "score": 62.008702944444444,
+   "score": 61.93073311111111,
    "verifiedBy": [
     "Euronews"
    ],
-   "verifiedAt": 1798021732553,
+   "verifiedAt": 1798021860491,
    "matches": 1,
    "world": true,
    "realImg": "https://images.euronews.com/articles/stories/10/04/59/28/1200x675_cmsv2_417d18c4-82cb-55e1-8301-921137f07ca9-10045928.jpg",
@@ -3171,11 +3255,11 @@
    "ts": 1798013066000,
    "cat": "صحة",
    "country": "",
-   "score": 58.7092585,
+   "score": 58.63128866666666,
    "verifiedBy": [
     "BBC World"
    ],
-   "verifiedAt": 1798021732554,
+   "verifiedAt": 1798021860492,
    "matches": 1,
    "world": false,
    "realImg": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/2bba/live/9d419830-fe70-11f1-b712-a9927e494361.jpg",
@@ -3211,11 +3295,11 @@
    "ts": 1798013026000,
    "cat": "اقتصاد",
    "country": "",
-   "score": 64.68481405555556,
+   "score": 64.60684422222222,
    "verifiedBy": [
     "BBC World"
    ],
-   "verifiedAt": 1798021732553,
+   "verifiedAt": 1798021860491,
    "matches": 1,
    "world": false,
    "realImg": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/31b9/live/90489140-fe36-11f1-b462-6bbda1ac84cb.jpg",
@@ -3332,12 +3416,12 @@
    "ts": 1798012963000,
    "cat": "سياسة",
    "country": "إسرائيل",
-   "score": 61.64631405555556,
+   "score": 61.56834422222222,
    "verifiedBy": [
     "CNN عربي",
     "سكاي نيوز عربية"
    ],
-   "verifiedAt": 1798021732553,
+   "verifiedAt": 1798021860491,
    "matches": 2,
    "world": true,
    "realImg": "https://cnn-arabic-images.cnn.io/cloudinary/image/upload/w_1920,h_1008,c_fill,q_auto,g_center/t_cnnarabic_watermark_logo_v5/cnnarabic/2026/12/23/images/353453.jpg",
@@ -3414,12 +3498,12 @@
    "ts": 1798012811000,
    "cat": "تكنولوجيا",
    "country": "الصين",
-   "score": 56.55342516666667,
+   "score": 56.475455333333336,
    "verifiedBy": [
     "سكاي نيوز عربية",
     "عربي21"
    ],
-   "verifiedAt": 1798021732555,
+   "verifiedAt": 1798021860493,
    "matches": 2,
    "world": true,
    "realImg": "https://www.skynewsarabia.com/images/v1/2026/12/23/1913082/1200/630/1-1913082.png",
@@ -4233,12 +4317,12 @@
    "ts": 1798010622000,
    "cat": "عالمي",
    "country": "",
-   "score": 73.21570294444444,
+   "score": 73.13773311111112,
    "verifiedBy": [
     "سكاي نيوز عربية",
     "الشرق الأوسط"
    ],
-   "verifiedAt": 1798021732552,
+   "verifiedAt": 1798021860490,
    "matches": 3,
    "world": false,
    "realImg": "https://www.skynewsarabia.com/images/v1/2026/12/23/1913069/1200/630/1-1913069.jpeg",
@@ -4259,7 +4343,7 @@
    "en": {
     "title": "The departure of Mohamed Mounir.. Khaled Youssef tells the story of his companion on the journey",
     "summary": "Friendships that spanned decades, and one day he thought of “immigrating” to them. What did Germany mean to Mohamed Mounir? Between two fleeting meetings in Frankfurt and Bonn, one of his fans tells a human story about the “King” and his relationship with Germany.",
-    "body": "With the renewed circulation of old clips of Mohamed Mounir after his passing, Egyptian director Khaled Youssef, in an interview with Sky News Arabia from Cairo, recalled the details of a friendship that spanned more than 30 years. He talked about the artist he knew in his early days, accompanied him behind the scenes of the cinema, and heard him in their last meeting talking enthusiastically about new music that he wanted to present to a generation of 16 or 17 years old. Regarding the impact of the departure on him, Youssef said: “What I am losing is the friendly person,” considering that Mounir’s works will keep him present with his fans. He described him as a “journey companion,” which is the phrase he used in his post about him, recalling a relationship that began with an invitation to a party at the university, and extended to works in which Mounir participated in singing and acting. Khaled Youssef was a student when he met Mounir, during the period when his voice began to attract attention with the song “An Egyptian Story” for Youssef Chahine’s film of the same name. He said that the people of his generation found in Mohamed Mounir an artist who expressed them, so he invited him to perform at a concert at the university, and since that meeting their friendship began. They later worked together in the movie \"Al-Masir\", when Youssef was Youssef Chahine's assistant, while Mounir participated in acting and singing. During filming and recording songs, Youssef witnessed disagreements between Shaheen and composer Kamal Al-Tawil regarding the lyrical work. What remained in his memory was the way Mounir dealt with them. Despite his stardom, he behaved in front of them as if he were “a young student in school.” Youssef recalled Mounir's astonishment when he told him that Shaheen was considering assigning him the role of Marwan. When he explained to him that the character was a knight riding a horse and performing action scenes, Mounir asked him in astonishment: “Me? Am I doing this?”\nAccording to Youssef, Mounir saw cinema as an opportunity to serve his singing project and keep his songs present in films, and singing was the focus of his artistic experience. Behind the scenes of filming in Syria, which lasted more than three weeks, Mounir spent time with the young actors, including Hani Salama and Rogina, and with a number of technicians. Youssef narrated that he was urging them to return to their rooms early so that they would be ready to film at six in the morning. He recalled those days as a period of familiarity between Mounir and the work team, including the actors who were in their beginnings. Years later, cooperation was renewed in the series “Sara Al-Bataa”, with a song written by Mustafa Ibrahim and composed by Walid Saad. Youssef said that Mounir remained present in his experience from the time he was an assistant director until his last work, and that his participation added a lot to his career. On a personal level, he saw that fame did not change his friend, and that the Mounir he saw in the last meeting was the same person he knew during his university days, when he was at the beginning of his rise. Speaking about the impact of Mohamed Mounir on singing, Youssef believed that he introduced Nubian rhythms to a wide audience in Egypt and abroad, and mixed them with oriental music until they became part of the composition of his songs. He compared his experience, noting the difference in context, to what the composer Muhammad Al-Qasabji did when he introduced rhythms such as the waltz and the tango into Arabic music. Youssef linked Mounir's continued presence to his ability to address successive generations. After early audiences found a voice in him, he continued to develop his music to reach younger listeners. According to Youssef, this preoccupation with renewal remained present until the last time they met. The last meeting was about a week before Youssef spoke to Sky News Arabia. The director remembers that Mounir was “haunted by every possible energy of hope,” and talked about the projects he dreamed of accomplishing, and the music he wanted to present to teenagers. This conversation brought back to Youssef the image of his friend in his early days. More than three decades after their university concert, Mounir was still talking with the same enthusiasm about the upcoming song and how it could reach a new generation."
+    "body": "With the renewed circulation of old clips of Mohamed Mounir after his passing, Egyptian director Khaled Youssef, in an interview with Sky News Arabia from Cairo, recalled the details of a friendship that spanned more than 30 years. He talked about the artist he knew in his early days, accompanied him behind the scenes of the cinema, and heard him in their last meeting talking enthusiastically about new music that he wanted to present to a generation of 16 or 17 years old. Regarding the impact of the departure on him, Youssef said: “What I am losing is the friendly person,” considering that Mounir’s works will keep him present with his fans. He described him as a “journey companion,” which is the phrase he used in his post about him, recalling a relationship that began with an invitation to a party at the university, and extended to works in which Mounir participated in singing and acting. Khaled Youssef was a student when he met Mounir, during the period when his voice began to attract attention with the song “An Egyptian Story” for Youssef Chahine’s film of the same name. He said that the people of his generation found in Mohamed Mounir an artist who expressed them, so he invited him to perform at a concert at the university, and since that meeting their friendship began. They later worked together in the movie \"Al-Masir\", when Youssef was Youssef Chahine's assistant, while Mounir participated in acting and singing. During filming and recording songs, Youssef witnessed disagreements between Shaheen and composer Kamal Al-Tawil regarding the lyrical work. What remained in his memory was the way Mounir dealt with them. Despite his stardom, he behaved in front of them as if he were “a young student in school.” Youssef remembered Mounir's astonishment when he told him that Shaheen was considering assigning him the role of Marwan. When he explained to him that the character was a knight riding a horse and performing action scenes, Mounir asked him in astonishment: “Me? Am I doing this?”\nAccording to Youssef, Mounir saw cinema as an opportunity to serve his singing project and keep his songs present in films, and singing was the focus of his artistic experience. Behind the scenes of filming in Syria, which lasted more than three weeks, Mounir spent time with the young actors, including Hani Salama and Rogina, and with a number of technicians. Youssef narrated that he was urging them to return to their rooms early so that they would be ready to film at six in the morning. He recalled those days as a period of familiarity between Mounir and the work team, including the actors who were in their beginnings. Years later, cooperation was renewed in the series “Sara Al-Bataa”, with a song written by Mustafa Ibrahim and composed by Walid Saad. Youssef said that Mounir remained present in his experience from the time he was an assistant director until his last work, and that his participation added a lot to his career. On a personal level, he saw that fame did not change his friend, and that the Mounir he saw in the last meeting was the same person he knew during his university days, when he was at the beginning of his rise. Speaking about the impact of Mohamed Mounir on singing, Youssef believed that he introduced Nubian rhythms to a wide audience in Egypt and abroad, and mixed them with oriental music until they became part of the composition of his songs. He compared his experience, noting the difference in context, to what the composer Muhammad Al-Qasabji did when he introduced rhythms such as the waltz and the tango into Arabic music. Youssef linked Mounir's continued presence to his ability to address successive generations. After early audiences found a voice in him, he continued to develop his music to reach younger listeners. According to Youssef, this preoccupation with renewal remained present until the last time they met. The last meeting was about a week before Youssef spoke to Sky News Arabia. The director remembers that Mounir was “haunted by every possible energy of hope,” and talked about the projects he dreamed of accomplishing, and the music he wanted to present to teenagers. This conversation brought back to Youssef the image of his friend in his early days. More than three decades after their university concert, Mounir was still talking with the same enthusiasm about the upcoming song and how it could reach a new generation."
    }
   }
  },
@@ -4397,11 +4481,11 @@
    "ts": 1798009896000,
    "cat": "عربي",
    "country": "",
-   "score": 70.77203627777777,
+   "score": 70.69406644444445,
    "verifiedBy": [
     "فرانس 24 عربي"
    ],
-   "verifiedAt": 1798021732552,
+   "verifiedAt": 1798021860490,
    "matches": 1,
    "world": false,
    "realImg": "https://s.france24.com/media/display/fe8970b6-fe9f-11f1-9d5f-b345180e84f4/w:1280/p:16x9/miniature-egypte-1.jpg",
@@ -5134,11 +5218,11 @@
    "ts": 1798006892000,
    "cat": "فن",
    "country": "",
-   "score": 50.9362585,
+   "score": 50.85828866666667,
    "verifiedBy": [
     "France 24 English"
    ],
-   "verifiedAt": 1798021732555,
+   "verifiedAt": 1798021860494,
    "matches": 1,
    "world": false,
    "realImg": "https://s.france24.com/media/display/17f4dd2a-f1ac-11f1-a2dd-bb901a9e300d/w:1280/p:16x9/C9200T01-2.jpg",
@@ -7185,12 +7269,12 @@
    "ts": 1797998460000,
    "cat": "فن",
    "country": "",
-   "score": 45.78336961111111,
+   "score": 45.70539977777778,
    "verifiedBy": [
     "DW English",
     "France 24 English"
    ],
-   "verifiedAt": 1798021732556,
+   "verifiedAt": 1798021860494,
    "matches": 2,
    "world": false,
    "realImg": "",
@@ -7209,7 +7293,7 @@
    "ar": {
     "title": "وفاة كلينت إيستوود، المخرج والممثل الحائز على جائزة الأوسكار، عن عمر يناهز 96 عاما",
     "summary": "من حامل السلاح الغامض في أفلام السباغيتي الغربية إلى المخرج الحائز على جائزة الأوسكار، احتل كلينت إيستوود مكانًا فريدًا في هوليوود. توفي بسلام لأسباب طبيعية.",
-    "body": "توفي المخرج والممثل الحائز على جائزة الأوسكار كلينت إيستوود عن عمر يناهز 96 عاما، حسبما أعلن متحدث باسم عائلته يوم الثلاثاء. وقالت المتحدثة باسم الشركة سوزي آرونز إنه توفي بسلام لأسباب طبيعية في مزرعته في الكرمل، كاليفورنيا. اشتهر إيستوود، الذي ظل نجمًا في هوليوود لأكثر من ستة عقود، بتجسيد دور رجل القانون القذر هاري القذر وحاملي السلاح في أفلام الغرب السباغيتي. عبارته الشهيرة: \"عليك أن تسأل نفسك سؤالًا واحدًا: هل أشعر بأنني محظوظ؟...حسنًا، هل أنت كذلك أيها الشرير؟\"، والتي تم إلقاؤها بصوت خشن وهامس ونظرة مميتة كعلامة تجارية في فيلم \"Dirty Harry\" (1971) تُصنف كواحدة من أكثر أفلام هوليود التي لا تنسى. ولد إيستوود في سان فرانسيسكو في 31 مايو 1930، وبدأ مسيرته المهنية بأدوار ثانوية في الأفلام قبل أن يحظى بالاعتراف بدور راعي البقر رودي ييتس في المسلسل التلفزيوني \"Rawhide\" في أواخر الخمسينيات. لقد كان من بين القلائل الذين تحولوا بنجاح من كونه ممثلًا تلفزيونيًا في الخمسينيات إلى نجم سينمائي في الستينيات. بدأ صعوده إلى الشهرة العالمية بفيلم \"حفنة من الدولارات\" (1964). من خلال رجولة شاشة السينما، أسس نفسه في تصوير البطل الغامض المعروف باسم \"الرجل بلا اسم\" في \"For a Few Dollars More\" و\"The Good, the Bad and the Ugly\" في منتصف الستينيات. قال إيستوود ذات مرة وهو يفكر في شخصيته التي تظهر على الشاشة: \"لم أعتبر نفسي راعي بقر أبدًا لأنني لم أكن كذلك\". \"لكنني أعتقد أنه عندما ارتديت ملابس رعاة البقر، بدوت كواحد بما يكفي لإقناع الناس بذلك.\"\nأصبح إيستوود أيضًا مخرجًا محترمًا في هوليوود، وفاز بأربع جوائز أكاديمية. فاز بجائزة أفضل مخرج وأفضل فيلم عن فيلم Western \"Unforgiven\" (1992) ودراما الملاكمة \"Million Dollar Baby\" (2004). تم ترشيحه أيضًا لجائزة أفضل ممثل عن دور مدرب الملاكم المشؤوم في الأخير. ومن بين الأفلام البارزة الأخرى التي أخرجها \"النهر الغامض\" (2003)، \"أعلام آبائنا\" (2006)، \"رسائل من إيو جيما\" (2006)، \"جران تورينو\" (2008) و\"قناص أمريكي\" (2014). بعيدًا عن صناعة الأفلام، خدم إيستوود لفترة واحدة كرئيس مستقل لبلدية الكرمل من عام 1986 إلى عام 1988. غالبًا ما كانت آراء إيستوود السياسية تتحدى التصنيف السهل. لقد دعم المرشحين من الحزبين الديمقراطي والجمهوري، وأيد زواج المثليين. تزوج إيستوود مرتين، من دينا إيستوود وماجي جونسون، وأنجبا ثمانية أطفال. كما كانت لديه علاقة طويلة الأمد مع سوندرا لوك، التي لعبت معه دور البطولة في عدة أفلام. وفي تكريم للعبقري الراحل، كتب صديقه والممثل أرنولد شوارزنيجر: \"لم يكن هناك كلينت إيستوود آخر\"."
+    "body": "توفي المخرج والممثل الحائز على جائزة الأوسكار كلينت إيستوود عن عمر يناهز 96 عاما، حسبما أعلن متحدث باسم عائلته يوم الثلاثاء. وقالت المتحدثة باسم الشركة سوزي آرونز إنه توفي بسلام لأسباب طبيعية في مزرعته في الكرمل، كاليفورنيا. اشتهر إيستوود، الذي ظل نجمًا في هوليوود لأكثر من ستة عقود، بتجسيد دور رجل القانون القذر هاري القذر وحاملي السلاح في أفلام الغرب السباغيتي. عبارته الشهيرة: \"عليك أن تسأل نفسك سؤالًا واحدًا: هل أشعر بأنني محظوظ؟...حسنًا، هل أنت كذلك أيها الشرير؟\"، والتي تم إلقاؤها بصوت خشن وهامس ونظرة مميتة كعلامة تجارية في فيلم \"Dirty Harry\" (1971) تُصنف كواحدة من أكثر أفلام هوليود التي لا تنسى. ولد إيستوود في سان فرانسيسكو في 31 مايو 1930، وبدأ مسيرته المهنية بأدوار ثانوية في الأفلام قبل أن يحظى بالاعتراف بدور راعي البقر رودي ييتس في المسلسل التلفزيوني \"Rawhide\" في أواخر الخمسينيات. لقد كان من بين القلائل الذين نجحوا في التحول من كونه ممثلًا تلفزيونيًا في الخمسينيات إلى نجم سينمائي في الستينيات. بدأ صعوده إلى الشهرة العالمية بفيلم \"حفنة من الدولارات\" (1964). من خلال رجولة شاشة السينما، أسس نفسه في تصوير البطل الغامض المعروف باسم \"الرجل بلا اسم\" في \"For a Few Dollars More\" و\"The Good, the Bad and the Ugly\" في منتصف الستينيات. قال إيستوود ذات مرة وهو يفكر في شخصيته التي تظهر على الشاشة: \"لم أعتبر نفسي راعي بقر أبدًا لأنني لم أكن كذلك\". \"لكن أعتقد أنه عندما ارتديت ملابس رعاة البقر، بدوت كواحد بما يكفي لإقناع الناس بذلك.\"\nأصبح إيستوود أيضًا مخرجًا محترمًا في هوليوود، وفاز بأربع جوائز أكاديمية. فاز بجائزة أفضل مخرج وأفضل فيلم عن فيلم Western \"Unforgiven\" (1992) ودراما الملاكمة \"Million Dollar Baby\" (2004). تم ترشيحه أيضًا لجائزة أفضل ممثل عن دور مدرب الملاكم المشؤوم في الأخير. ومن بين الأفلام البارزة الأخرى التي أخرجها \"النهر الغامض\" (2003)، \"أعلام آبائنا\" (2006)، \"رسائل من إيو جيما\" (2006)، \"جران تورينو\" (2008) و\"قناص أمريكي\" (2014). بعيدًا عن صناعة الأفلام، خدم إيستوود لفترة واحدة كرئيس مستقل لبلدية الكرمل من عام 1986 إلى عام 1988. غالبًا ما كانت آراء إيستوود السياسية تتحدى التصنيف السهل. لقد دعم المرشحين من الحزبين الديمقراطي والجمهوري، وأيد زواج المثليين. تزوج إيستوود مرتين، من دينا إيستوود وماجي جونسون، وأنجبا ثمانية أطفال. كان لديه أيضًا علاقة طويلة الأمد مع سوندرا لوك، التي لعبت معه دور البطولة في العديد من الأفلام. وفي تكريم للعبقري الراحل، كتب صديقه والممثل أرنولد شوارزنيجر: \"لم يكن هناك كلينت إيستوود آخر\"."
    }
   }
  },
@@ -9037,91 +9121,6 @@
     "title": "أكملت شركة SpaceX عملية الالتقاط المزدوج التاريخية للصاروخ المداري",
     "summary": "يمثل التقاط المرحلة العليا من رحلة Starship Flight 16 المرة الأولى التي يتم فيها استرداد مرحلتي صاروخ مداري.",
     "body": "نجحت شركة SpaceX في تحقيق عملية صيد مزدوجة تاريخية لمركبتها الفضائية Starship. إنها أول عملية استعادة كاملة لنظام الصواريخ المدارية، مما يعزز جهود الشركة لإنتاج صواريخ قابلة لإعادة الاستخدام بالكامل."
-   }
-  }
- },
- {
-  "id": "9fe0b63e4e",
-  "title": "لا روبيو ولا فانس.. حصان أسود في معسكر ماغا لخلافة ترمب",
-  "label": "عربي، إيران",
-  "cat": "عربي",
-  "ts": 1797986031000,
-  "s": {
-   "link": "https://www.aljazeera.net/politics/2026/12/23/%d9%84%d8%a7-%d8%b1%d9%88%d8%a8%d9%8a%d9%88-%d9%88%d9%84%d8%a7-%d9%81%d8%a7%d9%86%d8%b3-%d8%a8%d9%88%d8%a7%d8%af%d8%b1-%d8%aa%d8%ad%d9%88%d9%84-%d9%85%d8%a7%d8%ba%d8%a7-%d9%86%d8%ad%d9%88?traffic_source=rss",
-   "src": "الجزيرة نت",
-   "lang": "ar",
-   "ts": 1797986031000,
-   "cat": "عربي",
-   "country": "إيران",
-   "score": 52.11755438888889,
-   "verifiedBy": [
-    "الجزيرة نت"
-   ],
-   "verifiedAt": 1798000573870,
-   "matches": 1,
-   "world": true,
-   "realImg": "https://www.aljazeera.net/wp-content/uploads/2026/12/reuters_6b2b0fab-1797984171.jpg?resize=1920%2C1440",
-   "realVideo": "",
-   "hasRealMedia": true,
-   "imgLicensed": false,
-   "singleSource": true,
-   "breaking": true,
-   "breakingSince": 1797998481797,
-   "numbersRemoved": [
-    "36",
-    "2028"
-   ],
-   "ar": {
-    "title": "لا روبيو ولا فانس.. حصان أسود في معسكر ماغا لخلافة ترمب",
-    "summary": "صعد نجم المؤثر جون ماكنتي ( عاما) بسرعة في صفوف حركة ماغا بعد انتقاده للحرب على إيران، مستقطبا الشباب المحافظين، وهو ما جعله يبدو منافسا محتملا لجيه دي فانس وروبيو في السباق لخلافة ترمب عام",
-    "body": "برز اسم جون ماكنتي، المساعد السابق للرئيس الأمريكي دونالد ترمب ، بوصفه مفاجأة جديدة في معركة الخلافة بالبيت الأبيض ، بعدما تحول خطابه الرافض للحرب على إيران إلى لحظة سياسية فارقة داخل حركة \" ماغا \" وبات يقدم نفسه بديلا عن شخصيات محافظة وازنة، أبرزها جيه دي فانس ، نائب الرئيس، ووزير الخارجية ماركو روبيو .\nلم يكن جون ماكنتي (36 عاما) معروفا خارج الدوائر المحافظة إلا بصفته مساعدا شخصيا سابقا لترمب، قبل أن يصنع لنفسه حضورا واسعا عبر منصات التواصل الاجتماعي، خصوصا تيك توك وإنستغرام، حيث جمع ملايين المتابعين بمقاطع ساخرة تتناول قضايا الهوية والسياسة والثقافة الأمريكية.\nوبحسب مجلة تايم، بدأ ماكنتي مسيرته السياسية متطوعا في حملة ترمب الانتخابية عام 2015، قبل انتقاله إلى البيت الأبيض بعد فوزه، حيث عمل مساعدا شخصيا للرئيس، ثم عاد عام 2020 ليتولى إدارة مكتب شؤون التعيينات الرئاسية.\nلكن مسيرته لم تخلُ من الجدل؛ إذ أُقيل عام 2018 وسط تقارير عن مشكلات مرتبطة بالمقامرة والضرائب، قبل أن يعاد تعيينه لاحقا. وبعد خسارة ترمب انتخابات 2020، ارتبط اسمه بمشروع \"2025\" التابع لمؤسسة هيريتيج، كما دخل عالم الأعمال الإعلامية وأسس تطبيق المواعدة المحافظ \"ذا رايت ستاف\"، بتمويل من الملياردير بيتر ثيل، قبل إغلاقه.\nجاء التحول الأبرز، الأسبوع الماضي، خلال مؤتمر \"أمريكا فيست\" السنوي، الذي تنظمه منظمة \"تيرنينغ بوينت يو إس إيه\" في ولاية أريزونا، حين وجه ماكنتي انتقادا مباشرا لقرار ترمب دخول الحرب على إيران .\nوقال ماكنتي أمام الحضور: \"الحقيقة أن الحرب على إيران كانت خطأ كبيرا وفادحا\"، مضيفا أن المشكلة لا تتعلق بالخسائر الانتخابية أو أسعار النفط أو سوء التنفيذ، بل بكون الحرب لا تخدم المصالح الأمريكية.\nوأثار الخطاب تصفيقا حارا وهتافات باسمه، في مشهد عكس اتساع الفجوة بين الإدارة الأمريكية وقاعدة شبابية محافظة باتت أكثر تشككا في التدخلات العسكرية الخارجية.\nووفق صحيفة آي بيبر البريطانية، لم تقتصر الهتافات على رفض جيه دي فانس وترديد شعار \"أنهوا الحرب\"، بل شملت اسم ماكنتي، الذي وصفه أنصار اليمين المتشدد بالحصان الأسود المحتمل للسباق الرئاسي المقبل.\nصعود جون ماكنتي في صفوف المحافظين يرتبط أيضا بدعم شخصيات مثيرة للجدل، بينها الناشط اليميني المتطرف نيك فوينتس، الذي دعا أنصاره إلى تأييده وإلى انتقاد جيه دي فانس.\nتكمن أهمية صعود ماكنتي في أنه يقدم نفسه بديلا عن وجوه بارزة داخل معسكر ترمب، أبرزها جيه دي فانس وماركو روبيو.\nوأظهر استطلاع غير رسمي خلال المؤتمر تقدم فانس بنسبة 44%، وروبيو بنسبة 30%، مقابل 7% لماكنتي، وهي نتيجة تمنح الأخير حضورا لافتا رغم محدودية خبرته الانتخابية.\nلكن صعوده يرتبط أيضا بدعم شخصيات مثيرة للجدل، بينها الناشط اليميني المتطرف نيك فوينتس، الذي دعا أنصاره إلى تأييده وانتقاد فانس. كما أثارت علاقاته السابقة بمؤسسات وشركات صينية انتقادات سياسية وإعلامية.\nووفق نيويورك تايمز، تابع ترمب خطاب ماكنتي واتصل به لاحقا، بحسب مصدرين مطلعين، لمناقشة أصداء كلمته ومواقف الشباب المحافظين من فانس وروبيو. غير أن البيت الأبيض نفى حصول الاتصال.\nوخلال الحديث، حذر ماكنتي، وفق الرواية الصحفية، من أن الناخبين الشباب يقتربون من نقطة الانفجار مع الحزب الجمهوري ، بينما أكد لترمب استمرار محبتهم له.\nولا يعني ذلك أن ماكنتي أصبح مرشحا رئاسيا مؤكدا؛ فهو لم يحسم قرار خوض انتخابات 2028. لكن قدرته على مخاطبة جيل محافظ غاضب، وتقديم خطاب قومي أقل حماسة للحروب الخارجية، قد تمنحه فرصة لمنافسة فانس وروبيو."
-   },
-   "en": {
-    "title": "Neither Rubio nor Vance...a dark horse in the MAGA camp to succeed Trump",
-    "summary": "Influencer John McEntee rose rapidly through the ranks of the MAGA movement after criticizing the war on Iran, attracting young conservatives, making him appear as a potential rival to J.D. Vance and Rubio in the race to succeed Trump in 2017.",
-    "body": "The name of John McEntee, former assistant to US President Donald Trump, emerged as a new surprise in the battle for succession to the White House, after his speech rejecting the war on Iran turned into a defining political moment within the “MAGA” movement and he began to present himself as an alternative to prominent conservative figures, most notably J.D. Vance, Vice President, and Secretary of State Marco Rubio. John McEntee (36 years old) was not known outside conservative circles except as a former personal assistant to Trump, before he created a widespread presence for himself on social media platforms, especially TikTok and Instagram, where he gathered millions of followers with sarcastic clips dealing with issues of identity, politics and American culture. According to Time magazine, McEntee began his political career as a volunteer in Trump's election campaign in 2015, before moving to the White House after his victory, where he worked as a personal assistant to the president, then returned in 2020 to manage the Office of Presidential Appointments. But his career was not without controversy. He was fired in 2018 amid reports of problems related to gambling and taxes, before he was later reappointed. After Trump lost the 2020 elections, his name was associated with the Heritage Foundation's \"2025\" project. He also entered the world of media business and founded the conservative dating app \"The Right Staff\", with funding from billionaire Peter Thiel, before closing it. The most notable shift came last week, during the annual “America Fest” conference, organized by Turning Point USA in Arizona, when McEntee directly criticized Trump’s decision to enter the war against Iran. McEntee told the audience: “The truth is that the war on Iran was a big and grave mistake,” adding that the problem is not related to electoral losses, oil prices, or poor implementation, but rather to the fact that the war does not serve American interests. The speech sparked warm applause and chants in his name, in a scene that reflected the widening gap between the American administration and a conservative youth base that has become more skeptical of foreign military interventions. According to the British newspaper iPaper, the chants were not limited to rejecting J.D. Vance and chanting the slogan “End the War,” but also included the name of McEntee, whom hard-right supporters described as a potential dark horse for the upcoming presidential race. John McEntee's rise in the conservative ranks is also linked to the support of controversial figures, including far-right activist Nick Fuentes, who called on his supporters to support him and criticize J.D. Vance. The importance of McEntee's rise lies in the fact that he presents himself as an alternative to prominent figures within Trump's camp, most notably J.D. Vance and Marco Rubio. An informal poll during the conference showed Vance leading by 44%, and Rubio by 30%, compared to 7% for McEntee, a result that gives the latter a remarkable presence despite his limited electoral experience. But his rise is also linked to the support of controversial figures, including far-right activist Nick Fuentes, who called on his supporters to support him and criticize Vance. His previous relationships with Chinese institutions and companies also sparked political and media criticism. According to the New York Times, Trump followed McEntee's speech and called him later, according to two informed sources, to discuss the echoes of his speech and the positions of young conservatives toward Vance and Rubio. However, the White House denied that the contact took place. During the conversation, McEntee warned, according to the press account, that young voters were approaching the breaking point with the Republican Party, while assuring Trump of their continued love for him. This does not mean that McEntee is a confirmed presidential candidate; He has not decided to run in the 2028 elections. But his ability to address an angry conservative generation, and offer a less enthusiastic nationalist discourse on foreign wars, may give him a chance to compete with Vance and Rubio."
-   }
-  }
- },
- {
-  "id": "b4bf771efa",
-  "title": "صندوق النقد الدولي يوافق على قرض بقيمة ملياري دولار للسنغال بينما ينتظر العمال الأولمبيون أجورهم",
-  "label": "رياضة",
-  "cat": "رياضة",
-  "ts": 1797986008000,
-  "s": {
-   "link": "https://www.aljazeera.com/economy/2026/12/23/imf-approves-2bn-loan-for-senegal-as-olympic-workers-await-pay?traffic_source=rss",
-   "src": "Al Jazeera English",
-   "lang": "en",
-   "ts": 1797986008000,
-   "cat": "رياضة",
-   "country": "",
-   "score": 36.17405766666666,
-   "verifiedBy": [
-    "Al Jazeera English"
-   ],
-   "verifiedAt": 1798005383486,
-   "matches": 1,
-   "world": false,
-   "realImg": "https://www.aljazeera.com/wp-content/uploads/2026/10/2018-05-10T201735Z_1742953727_RC1198B7E170_RTRMADP_3_ARGENTINA-IMF-1792651017.jpg?resize=1920%2C1440",
-   "realVideo": "",
-   "hasRealMedia": true,
-   "imgLicensed": false,
-   "singleSource": true,
-   "breaking": true,
-   "breakingSince": 1798003873319,
-   "numbersRemoved": [
-    "800"
-   ],
-   "en": {
-    "title": "IMF approves $2bn loan for Senegal as Olympic workers await pay",
-    "summary": "More than Olympic workers in Senegal remain unpaid despite a $2bn IMF loan",
-    "body": "Dakar, Senegal – The Youth Olympics were meant to be a moment of national pride for Senegal, proof that a country of modest means, deep in debt, could pull off an event of this scale. More than five weeks after the last medals were handed out, hundreds of people who helped make it happen were still waiting to be paid.\nFor Senegal’s government, the wait for money from Washington ended on Monday.\nThe International Monetary Fund (IMF) approved a $2bn loan and released $365.6m in initial financing that same day, Majdi Debbich, the IMF’s resident representative in Senegal, told me on Tuesday. But will any of that money reach the people who helped stage the Olympics?\nIn September, Lauriane Nembrot, the Games’ web editor, wrote that a medal rewards “years of hard work, sacrifice and perseverance”.\nNeither had Fatoumata Toure, who managed the venue where swimmers and skateboarders competed, nor Fatou Jabbi, who oversaw ticket sales. The workers’ collective said more than 800 staff were owed November wages or end-of-contract payments.\nUnder former President Macky Sall, Senegal borrowed to build the railway, which carried more than 24,000 spectators to the Youth Olympics opening ceremony. Other loans went unrecorded.\nThe Court of Auditors found that finance ministers had borrowed without parliamentary approval to pay suppliers, fund state companies and repay earlier loans.\nDebbich described one method. To borrow from a local bank, the finance minister could sign a “comfort letter” promising repayment from future budgets.\nThe IMF estimated that unreported debt exceeded $11bn by the end of 2023. It froze lending after President Bassirou Diomaye Faye’s government uncovered the borrowing in 2024.\nSenegal’s 2026 budget law banned the practice. Debbich said the government had pledged to publish details of new loans every month.\nDebbich called the agreement “very good news for the country as a whole”. He said it would restore confidence, attract other lenders and help Senegal settle overdue bills.\nInterest payments alone consume more than a quarter of the government’s tax revenues.\n“The money that is spent on interest is not spent on hospitals, on education,” Debbich said.\nBut when I spoke to economist Marieme Toure earlier this month, she argued that Senegal needed debt relief.\nThe IMF and World Bank estimate that Senegal needs $6.55bn in debt relief between 2026 and 2029.\nUnder the G20’s Common Framework, creditor governments negotiate together. On December 18, 20 countries led by China and France announced their commitment to renegotiate Senegal’s loan repayment terms.\nTheir pledge helped secure IMF approval, Debbich said. Senegal is expected to seek comparable relief from private lenders.\n“Diomaye is Sonko, Sonko is Diomaye,” supporters chanted during the 2024 election campaign.\nFaye appointed Ousmane Sonko prime minister after winning the presidency, then dismissed him in May this year. Now parliamentary speaker, Sonko opposes debt restructuring.\n“The Fund met everyone except the National Assembly,” he said in November.\nAlphonse Mane Sambou, head of the National Assembly’s finance committee, told me the government’s economic report and budget bill contained conflicting figures.\nParliament rejected the revised 2026 budget and the first part of the 2027 budget. Faye enacted both by decree.\nOn Tuesday, Guy Marius Sagna, an MP from Sonko’s Pastef party, accused the IMF of downplaying its role in the scandal.\nBefore Monday’s decision, MP Elhadji Ousmane Fall told me he feared higher petrol and food prices.\nAs Senegal cuts energy subsidies, Debbich said the programme sets minimum spending levels for cash transfers. Faye has said family grants will reach more than a million households in 2027.\nThe money went to Senegal’s treasury, he said. The government would decide which bills to pay first.\nYouth and Sports Minister Djireye Clotilde Coly promised that the workers would be paid but gave no date.\nBack at the now-empty Olympic complex, Jabbi worr"
-   },
-   "ar": {
-    "title": "صندوق النقد الدولي يوافق على قرض بقيمة ملياري دولار للسنغال بينما ينتظر العمال الأولمبيون أجورهم",
-    "summary": "لا يزال أكثر من العمال الأولمبيين في السنغال بدون رواتب على الرغم من قرض صندوق النقد الدولي بقيمة ملياري دولار",
-    "body": "داكار، السنغال – كان المقصود من دورة الألعاب الأولمبية للشباب أن تكون لحظة فخر وطني للسنغال، ودليلاً على أن دولة ذات إمكانيات متواضعة، ومثقلة بالديون، يمكنها أن تنجح في تنظيم حدث بهذا الحجم. وبعد مرور أكثر من خمسة أسابيع على تسليم الميداليات الأخيرة، لا يزال مئات الأشخاص الذين ساعدوا في تحقيق ذلك ينتظرون الحصول على أموالهم. بالنسبة للحكومة السنغالية، انتهى انتظار الأموال من واشنطن يوم الاثنين. وافق صندوق النقد الدولي (IMF) على قرض بقيمة ملياري دولار، وأصدر 365.6 مليون دولار كتمويل أولي في نفس اليوم، حسبما أخبرني مجدي الدبيش، الممثل المقيم لصندوق النقد الدولي في السنغال، يوم الثلاثاء. ولكن هل سيصل أي من هذه الأموال إلى الأشخاص الذين ساعدوا في تنظيم الألعاب الأولمبية؟ في سبتمبر/أيلول، كتبت لوريان نيمبروت، محررة موقع الألعاب على الإنترنت، أن الميدالية تكافئ \"سنوات من العمل الجاد والتضحية والمثابرة\". ولا فاتوماتا توري، التي أدارت المكان الذي تنافس فيه السباحون والمتزلجون، ولا فاتو جابي، التي أشرفت على مبيعات التذاكر. وقالت جمعية العمال إن أكثر من 800 موظف كانوا مستحقين لأجور شهر نوفمبر أو مدفوعات نهاية العقد. وفي عهد الرئيس السابق ماكي سال، اقترضت السنغال لبناء خط السكة الحديد، الذي حمل أكثر من 24 ألف متفرج إلى حفل افتتاح دورة الألعاب الأولمبية للشباب. القروض الأخرى لم يتم تسجيلها. وخلص مجلس المحاسبة إلى أن وزراء المالية اقترضوا دون موافقة البرلمان لسداد مستحقات الموردين وتمويل الشركات الحكومية وسداد قروض سابقة. وصف ديبيتش إحدى الطرق. ومن أجل الاقتراض من أحد البنوك المحلية، يمكن لوزير المالية التوقيع على \"خطاب ضمان\" يعد فيه بالسداد من الميزانيات المستقبلية. قدر صندوق النقد الدولي أن الديون غير المبلغ عنها تجاوزت 11 مليار دولار بحلول نهاية عام 2023. وقام بتجميد الإقراض بعد أن كشفت حكومة الرئيس باسيرو ديوماي فاي عن الاقتراض في عام 2024. ويحظر قانون ميزانية السنغال لعام 2026 هذه الممارسة. وقال الدبيش إن الحكومة تعهدت بنشر تفاصيل القروض الجديدة كل شهر. ووصف ديبيتش الاتفاق بأنه “أخبار جيدة للغاية للبلاد ككل”. وقال إن ذلك سيعيد الثقة ويجذب مقرضين آخرين ويساعد السنغال على تسوية الفواتير المتأخرة. وتستهلك مدفوعات الفائدة وحدها أكثر من ربع الإيرادات الضريبية للحكومة. وقال دبيش: “الأموال التي تنفق على الفوائد لا تنفق على المستشفيات وعلى التعليم”. ولكن عندما تحدثت مع الخبيرة الاقتصادية مارييم توري في وقت سابق من هذا الشهر، قالت إن السنغال تحتاج إلى تخفيف أعباء الديون. ويقدر صندوق النقد الدولي والبنك الدولي أن السنغال تحتاج إلى 6.55 مليار دولار لتخفيف عبء الديون بين عامي 2026 و2029. وبموجب الإطار المشترك لمجموعة العشرين، تتفاوض الحكومات الدائنة معا. وفي 18 ديسمبر/كانون الأول، أعلنت 20 دولة بقيادة الصين وفرنسا التزامها بإعادة التفاوض على شروط سداد قرض السنغال. وقال ديبيش إن تعهدهم ساعد في الحصول على موافقة صندوق النقد الدولي. ومن المتوقع أن تسعى السنغال إلى الحصول على إعفاء مماثل من المقرضين من القطاع الخاص. وهتف المؤيدون خلال الحملة الانتخابية لعام 2024: \"ديوماي هو سونكو، سونكو هو ديوماي\". وعين فاي عثمان سونكو رئيسا للوزراء بعد فوزه بالرئاسة، ثم أقاله في مايو من هذا العام. والآن يعارض سونكو، رئيس البرلمان، إعادة هيكلة الديون. وقال في نوفمبر/تشرين الثاني: \"لقد التقى الصندوق بالجميع باستثناء الجمعية الوطنية\". أخبرني ألفونس ماني سامبو، رئيس اللجنة المالية بالجمعية الوطنية، أن التقرير الاقتصادي للحكومة ومشروع قانون الميزانية يحتويان على أرقام متضاربة. رفض البرلمان موازنة 2026 المعدلة والجزء الأول من موازنة 2027. سنت فاي كلاهما بمرسوم. واتهم جاي ماريوس سانيا، عضو البرلمان عن حزب باستيف الذي ينتمي إليه سونكو، يوم الثلاثاء، صندوق النقد الدولي بالتقليل من دوره في الفضيحة. قبل قرار يوم الاثنين، أخبرني النائب الحاج عثمان فال أنه يخشى ارتفاع أسعار البنزين والمواد الغذائية. ومع قيام السنغال بتخفيض دعم الطاقة، قال ديبيش إن البرنامج يحدد الحد الأدنى لمستويات الإنفاق للتحويلات النقدية. وقال فاي إن المنح الأسرية ستصل إلى أكثر من مليون أسرة في عام 2027. وقال إن الأموال ذهبت إلى خزانة السنغال. ستقرر الحكومة الفواتير التي يجب دفعها أولاً. ووعد وزير الشباب والرياضة جيري كلوتيلد كولي بدفع أجور العمال لكنه لم يذكر موعدا. بالعودة إلى المجمع الأولمبي الفارغ الآن، يشعر جابي بالقلق"
    }
   }
  }
