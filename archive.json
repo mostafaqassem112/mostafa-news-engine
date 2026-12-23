@@ -1,5 +1,47 @@
 [
  {
+  "id": "8441c19ddc",
+  "title": "المملكة المتحدة تدعو إلى إطلاق سراح جيمي لاي، قطب الإعلام المؤيد للديمقراطية في هونج كونج",
+  "label": "عالمي",
+  "cat": "عالمي",
+  "ts": 1798036544000,
+  "s": {
+   "link": "https://www.nytimes.com/2026/12/23/world/asia/jimmy-lai-hong-kong.html",
+   "src": "NYT World",
+   "lang": "en",
+   "ts": 1798036544000,
+   "cat": "عالمي",
+   "country": "",
+   "score": 62.79204194444444,
+   "verifiedBy": [
+    "NYT World"
+   ],
+   "verifiedAt": 1798036894677,
+   "matches": 2,
+   "world": false,
+   "realImg": "",
+   "realVideo": "",
+   "hasRealMedia": false,
+   "imgLicensed": false,
+   "singleSource": true,
+   "breaking": true,
+   "breakingSince": 1798033717747,
+   "numbersRemoved": [
+    "79"
+   ],
+   "en": {
+    "title": "UK Calls for Release of Jimmy Lai, the Hong Kong Pro-Democracy Media Tycoon",
+    "summary": "News media reports have renewed attention on the condition of Mr. Lai, the -year-old Hong Kong media tycoon, who is serving a two-decade sentence under the city’s national security law",
+    "body": "News media reports have renewed attention on the condition of Mr. Lai, the -year-old Hong Kong media tycoon, who is serving a two-decade sentence under the city’s national security law"
+   },
+   "ar": {
+    "title": "المملكة المتحدة تدعو إلى إطلاق سراح جيمي لاي، قطب الإعلام المؤيد للديمقراطية في هونج كونج",
+    "summary": "جددت تقارير وسائل الإعلام الإخبارية الاهتمام بحالة السيد لاي، قطب الإعلام في هونج كونج، البالغ من العمر عامًا، والذي يقضي عقوبة بالسجن لمدة عقدين بموجب قانون الأمن القومي في المدينة.",
+    "body": "جددت تقارير وسائل الإعلام الإخبارية الاهتمام بحالة السيد لاي، قطب الإعلام في هونج كونج، البالغ من العمر عامًا، والذي يقضي عقوبة بالسجن لمدة عقدين بموجب قانون الأمن القومي في المدينة."
+   }
+  }
+ },
+ {
   "id": "b060ed4d17",
   "title": "سورية: الإعدام لقائد الشرطة العسكرية السابق في قضية تعذيب بسجن صيدنايا",
   "label": "سياسة",
@@ -12,12 +54,12 @@
    "ts": 1798036427000,
    "cat": "سياسة",
    "country": "",
-   "score": 65.92493966666666,
+   "score": 65.72054194444445,
    "verifiedBy": [
     "القدس العربي دولي",
     "الجزيرة نت"
    ],
-   "verifiedAt": 1798036557926,
+   "verifiedAt": 1798036894676,
    "matches": 2,
    "world": false,
    "realImg": "https://cdn.alquds.com/uploads/32ff448decbc564966bcfe324b84e18f.jpg",
@@ -41,6 +83,89 @@
   }
  },
  {
+  "id": "c878c071f3",
+  "title": "الاحتجاجات تضع بيروت على شفا طريق مسدود مع تصعيد أنصار حزب الله للمواجهة الحكومية",
+  "label": "سياسة",
+  "cat": "سياسة",
+  "ts": 1798036378000,
+  "s": {
+   "link": "https://www.nytimes.com/2026/12/23/world/middleeast/lebanon-beirut-protests-hezbollah.html",
+   "src": "NYT World",
+   "lang": "en",
+   "ts": 1798036378000,
+   "cat": "سياسة",
+   "country": "",
+   "score": 68.6905975,
+   "verifiedBy": [
+    "NYT World",
+    "Al Jazeera English",
+    "BBC Middle East",
+    "France 24 English"
+   ],
+   "verifiedAt": 1798036894676,
+   "matches": 4,
+   "world": false,
+   "realImg": "",
+   "realVideo": "",
+   "hasRealMedia": false,
+   "imgLicensed": false,
+   "singleSource": false,
+   "breaking": false,
+   "breakingSince": 0,
+   "numbersRemoved": [],
+   "en": {
+    "title": "Protests Bring Beirut to Near Standstill as Hezbollah Supporters Escalate Government Standoff",
+    "summary": "Hezbollah supporters on Wednesday blocked roads across Beirut and ramped up protests against the Lebanese government, which is seeking to disarm the Iran-backed militant movement. Roads were closed in and around the Lebanese capital including the main artery to the international airport, the state-run National News Agency (NNA) reported.",
+    "body": "Hezbollah supporters on Wednesday blocked roads across Beirut and ramped up protests against the Lebanese government, which is seeking to disarm the Iran-backed militant movement. Roads were closed in and around the Lebanese capital including the main artery to the international airport, the state-run National News Agency (NNA) reported."
+   },
+   "ar": {
+    "title": "الاحتجاجات تضع بيروت على شفا طريق مسدود مع تصعيد أنصار حزب الله للمواجهة الحكومية",
+    "summary": "أغلق أنصار حزب الله يوم الأربعاء الطرق في أنحاء بيروت وكثفوا الاحتجاجات ضد الحكومة اللبنانية التي تسعى لنزع سلاح الحركة المسلحة المدعومة من إيران. أفادت الوكالة الوطنية للإعلام أن الطرقات أُغلقت في العاصمة اللبنانية وما حولها، بما في ذلك الشريان الرئيسي المؤدي إلى المطار الدولي.",
+    "body": "أغلق أنصار حزب الله يوم الأربعاء الطرق في أنحاء بيروت وكثفوا الاحتجاجات ضد الحكومة اللبنانية التي تسعى لنزع سلاح الحركة المسلحة المدعومة من إيران. أفادت الوكالة الوطنية للإعلام أن الطرقات أُغلقت في العاصمة اللبنانية وما حولها، بما في ذلك الشريان الرئيسي المؤدي إلى المطار الدولي."
+   }
+  }
+ },
+ {
+  "id": "d177249f35",
+  "title": "قوات المخابرات الروسية تزحف نحو مدينة أوكرانية تقع على مرمى البصر من الكرملين",
+  "label": "سياسة، روسيا",
+  "cat": "سياسة",
+  "ts": 1798036335000,
+  "s": {
+   "link": "https://www.nytimes.com/2026/12/23/world/europe/ukraine-zaporizhzhia-russia.html",
+   "src": "NYT World",
+   "lang": "en",
+   "ts": 1798036335000,
+   "cat": "سياسة",
+   "country": "روسيا",
+   "score": 68.66431972222222,
+   "verifiedBy": [
+    "NYT World"
+   ],
+   "verifiedAt": 1798036894676,
+   "matches": 1,
+   "world": true,
+   "realImg": "",
+   "realVideo": "",
+   "hasRealMedia": false,
+   "imgLicensed": false,
+   "singleSource": true,
+   "breaking": true,
+   "breakingSince": 1798036260061,
+   "numbersRemoved": [],
+   "en": {
+    "title": "Russian Intelligence Troops Creep Toward a Ukrainian City in the Kremlin’s Sights",
+    "summary": "The presence of members of Russia’s military intelligence signals that Russia is turning its attention to Zaporizhzhia.",
+    "body": "The presence of members of Russia’s military intelligence signals that Russia is turning its attention to Zaporizhzhia."
+   },
+   "ar": {
+    "title": "قوات المخابرات الروسية تزحف نحو مدينة أوكرانية تقع على مرمى البصر من الكرملين",
+    "summary": "ويشير وجود أعضاء في المخابرات العسكرية الروسية إلى أن روسيا تحول انتباهها إلى زابوريزهيا.",
+    "body": "ويشير وجود أعضاء في المخابرات العسكرية الروسية إلى أن روسيا تحول انتباهها إلى زابوريزهيا."
+   }
+  }
+ },
+ {
   "id": "2b881f180f",
   "title": "\"كونوا أقوياء لكن احترموا الصين\".. ترامب ينتقد مشروع قانون أقرّه الكونغرس لمكافحة تهريب الرقائق",
   "label": "سياسة، الصين",
@@ -53,11 +178,11 @@
    "ts": 1798036164000,
    "cat": "سياسة",
    "country": "الصين",
-   "score": 66.76421744444445,
+   "score": 66.55981972222222,
    "verifiedBy": [
     "CNN عربي"
    ],
-   "verifiedAt": 1798036557926,
+   "verifiedAt": 1798036894676,
    "matches": 1,
    "world": true,
    "realImg": "https://media.cnn.com/api/v1/images/stellar/prod/353477.jpg?c=16x9&q=w_800,c_fill",
@@ -93,11 +218,11 @@
    "ts": 1798036047000,
    "cat": "سياسة",
    "country": "تركيا",
-   "score": 68.69271744444444,
+   "score": 68.48831972222223,
    "verifiedBy": [
     "BBC عربي"
    ],
-   "verifiedAt": 1798036557925,
+   "verifiedAt": 1798036894676,
    "matches": 1,
    "world": true,
    "realImg": "https://ichef.bbci.co.uk/news/1200/branded_arabic/b949/live/d7ddb110-fed7-11f1-839e-310ed0f73c2d.jpg",
@@ -121,46 +246,6 @@
   }
  },
  {
-  "id": "d177249f35",
-  "title": "قوات المخابرات الروسية تزحف نحو مدينة أوكرانية تقع على مرمى البصر من الكرملين",
-  "label": "سياسة، روسيا",
-  "cat": "سياسة",
-  "ts": 1798035913000,
-  "s": {
-   "link": "https://www.nytimes.com/2026/12/23/world/europe/ukraine-zaporizhzhia-russia.html",
-   "src": "NYT World",
-   "lang": "en",
-   "ts": 1798035913000,
-   "cat": "سياسة",
-   "country": "روسيا",
-   "score": 68.61082855555556,
-   "verifiedBy": [
-    "NYT World"
-   ],
-   "verifiedAt": 1798036557925,
-   "matches": 1,
-   "world": true,
-   "realImg": "",
-   "realVideo": "",
-   "hasRealMedia": false,
-   "imgLicensed": false,
-   "singleSource": true,
-   "breaking": true,
-   "breakingSince": 1798036260061,
-   "numbersRemoved": [],
-   "en": {
-    "title": "Russian Intelligence Troops Creep Toward a Ukrainian City in the Kremlin’s Sights",
-    "summary": "The presence of members of Russia’s military intelligence signals that Russia is turning its attention to Zaporizhzhia.",
-    "body": "The presence of members of Russia’s military intelligence signals that Russia is turning its attention to Zaporizhzhia."
-   },
-   "ar": {
-    "title": "قوات المخابرات الروسية تزحف نحو مدينة أوكرانية تقع على مرمى البصر من الكرملين",
-    "summary": "ويشير وجود أعضاء في المخابرات العسكرية الروسية إلى أن روسيا تحول انتباهها إلى زابوريزهيا.",
-    "body": "ويشير وجود أعضاء في المخابرات العسكرية الروسية إلى أن روسيا تحول انتباهها إلى زابوريزهيا."
-   }
-  }
- },
- {
   "id": "cf4467d1b7",
   "title": "روسيا تشن غارة على كييف قبل ساعات فقط من الموعد المتوقع لبدء وقف إطلاق النار",
   "label": "سياسة، روسيا",
@@ -173,11 +258,11 @@
    "ts": 1798035724000,
    "cat": "سياسة",
    "country": "روسيا",
-   "score": 66.49532855555555,
+   "score": 66.29093083333333,
    "verifiedBy": [
     "CNN عربي"
    ],
-   "verifiedAt": 1798036557926,
+   "verifiedAt": 1798036894676,
    "matches": 1,
    "world": true,
    "realImg": "https://cnn-arabic-images.cnn.io/cloudinary/image/upload/w_1920,h_1008,c_fill,q_auto,g_center/t_cnnarabic_watermark_logo_v5/cnnarabic/2026/12/23/images/353478.jpg",
@@ -213,7 +298,7 @@
    "ts": 1798035697000,
    "cat": "سياسة",
    "country": "الأردن",
-   "score": 68.47882855555557,
+   "score": 68.27443083333333,
    "verifiedBy": [
     "BBC عربي",
     "القدس العربي",
@@ -221,7 +306,7 @@
     "الجزيرة نت",
     "CNN عربي"
    ],
-   "verifiedAt": 1798036557926,
+   "verifiedAt": 1798036894676,
    "matches": 5,
    "world": true,
    "realImg": "https://ichef.bbci.co.uk/news/1200/branded_arabic/d899/live/6b655c10-fed5-11f1-839e-310ed0f73c2d.jpg",
@@ -240,7 +325,7 @@
    "en": {
     "title": "How did Jordanians react to the amendments to the Social Security Law?",
     "summary": "Amman: On Wednesday, the Jordanian House of Representatives approved a draft law amending the Social Security Law of 2026, amid parliamentary criticism of amendments related to the retirement age and conditions for entitlement to pension salaries. This came during a council session in which the discussion of the draft law’s 61 articles was completed, according to the Jordanian News Agency, Petra. According to the official Al-Mamlaka TV, the Council approved, by a majority, raising the retirement age [",
-    "body": "On Wednesday, the Jordanian House of Representatives approved, by a majority of votes, the draft law amending the Social Security Law of 2026, after four days of discussions, which included amendments to the mandatory retirement age, conditions for early retirement, and the mechanism for calculating retirement salaries. The House of Representatives agreed to set the mandatory retirement age at 62 years for men and 57 years for women, compared to the current retirement age of 60 years for men and 55 years for women. The Council also approved the adoption of the average wages during the last 60 contributions to calculate the retirement salary, with the exception of participants who completed 420 contributions for men and 360 contributions for women. Regarding early retirement, the representatives agreed to reduce the deduction rate from the pension from 2.5 to 2 percent for each year preceding the legal retirement age, and to postpone the implementation of the amendments related to the conditions for early retirement from the beginning of 2028 to the beginning of 2033. The amendments include a gradual increase in the number of contributions required for early retirement, by six contributions annually, to reach 360 actual contributions for men, which is equivalent to 30 years of work, and 300 contributions. For women, equivalent to 25 years. The Parliamentary Labor, Social Development and Population Committee had made amendments to 44 articles out of 61 included in the draft law submitted by the government. The government says that the amendments aim to enhance the financial sustainability of the Social Security Institution, guarantee the rights of future generations, and expand the umbrella of social protection, while preserving the rights of those who met the retirement conditions before the amended law entered into force. The project's objectives also include reviewing pension and sickness salaries of less than 200 Jordanian dinars (about $282), in light of the rise in prices and costs of living. How did the Jordanians receive the approval of these amendments? What was the most prominent thing in their comments on social media? The amendments approved by the House of Representatives sparked criticism on social media sites in Jordan, as participants expressed their fears about its repercussions on their future after years of work and participation in social security, while others criticized the performance of representatives during the discussion of the project and after its approval. Omar Qaddah saw, via the This page contains content from X website. Your consent is required before viewing any material as it may contain cookies and other technical tools. You may prefer to review X's Cookie Policy and Privacy Policy before consenting. To view the content, select Agree and Complete\nIn turn, Muhammad Suwaidan called for a review of the amendments, considering that Jordanians are no longer able to bear decisions that increase their burdens and change their rights and future after years of work. He addressed the representatives by saying: “You are our opponents before God.” Commenting on the new retirement conditions, Muhammad Al-Batayneh believed that the participant now has two options: either to continue working until the age of sixty-two, or to resort to early retirement and bear a deduction from his retirement salary for every year prior to the legal age. Muhammad Onaizat mocked raising the retirement age, suggesting that the government oblige Jordanians, when they participate in social security, to sign a pledge not to die before reaching sixty-two. In the same context, a user named Rashid, addressing the government sarcastically, said that it seems that the citizen is required to hand over his age and salary. An account bearing the name “Irth” considered that social security is supposed to be a source of security for citizens, noting that subscribers had deductions from their salaries and their livelihood to ensure a decent life after retirement, only to find themselves facing “more difficult conditions and additional years of waiting.” Some respondents questioned the feasibility of continuing their subscription to Social Security in light of the new amendments. Muhammad Al-Tarawneh announced his decision to stop his optional subscription and replace it with a private insurance policy, after seven years and 84 monthly subscriptions, some of which were optional due to his work outside Jordan. Tarawneh expressed his belief that the latest amendments will not be the last, linking this to what he described as continued government borrowing from social security funds. While a user named Abboud demanded that participants be allowed to withdraw their money, withdraw from the guarantee, and cancel the obligation to participate in it, expressing his fears that he or his heirs would not be able to benefit from the funds that were deducted from his salary over the course of his age."
+    "body": "On Wednesday, the Jordanian House of Representatives approved, by a majority of votes, the draft law amending the Social Security Law of 2026, after four days of discussions, which included amendments to the mandatory retirement age, conditions for early retirement, and the mechanism for calculating retirement salaries. The House of Representatives agreed to set the mandatory retirement age at 62 years for men and 57 years for women, compared to the current retirement age of 60 years for men and 55 years for women. The Council also approved the adoption of the average wages during the last 60 contributions to calculate the retirement salary, with the exception of participants who completed 420 contributions for men and 360 contributions for women. Regarding early retirement, the representatives agreed to reduce the deduction rate from the pension from 2.5 to 2 percent for each year preceding the legal retirement age, and to postpone the implementation of the amendments related to the conditions for early retirement from the beginning of 2028 to the beginning of 2033. The amendments include a gradual increase in the number of contributions required for early retirement, by six contributions annually, to reach 360 actual contributions for men, which is equivalent to 30 years of work, and 300 contributions. For women, equivalent to 25 years. The Parliamentary Labor, Social Development and Population Committee had made amendments to 44 articles out of 61 included in the draft law submitted by the government. The government says that the amendments aim to enhance the financial sustainability of the Social Security Institution, guarantee the rights of future generations, and expand the umbrella of social protection, while preserving the rights of those who met the retirement conditions before the amended law entered into force. The project's objectives also include reviewing pension and sickness salaries of less than 200 Jordanian dinars (about $282), in light of the rise in prices and costs of living. How did the Jordanians receive the approval of these amendments? What was the most prominent thing in their comments on social media? The amendments approved by the House of Representatives sparked criticism on social media sites in Jordan, as participants expressed their fears about its repercussions on their future after years of work and participation in social security, while others criticized the performance of representatives during the discussion of the project and after its approval. Omar Qaddah saw, via the This page contains content from X website. Your consent is required before viewing any material as it may contain cookies and other technical tools. You may prefer to review X's Cookie Policy and Privacy Policy before agreeing. To view the content, select Agree and Complete\nIn turn, Muhammad Suwaidan called for a review of the amendments, considering that Jordanians are no longer able to bear decisions that increase their burdens and change their rights and future after years of work. He addressed the representatives by saying: “You are our opponents before God.” Commenting on the new retirement conditions, Muhammad Al-Batayneh believed that the participant now has two options: either to continue working until the age of sixty-two, or to resort to early retirement and bear a deduction from his retirement salary for every year prior to the legal age. Muhammad Onaizat mocked raising the retirement age, suggesting that the government oblige Jordanians, when they participate in social security, to sign a pledge not to die before reaching sixty-two. In the same context, a user named Rashid, addressing the government sarcastically, said that it seems that the citizen is required to hand over his age and salary. An account bearing the name “Irth” considered that social security is supposed to be a source of security for citizens, noting that subscribers had deductions from their salaries and their livelihood to ensure a decent life after retirement, only to find themselves facing “more difficult conditions and additional years of waiting.” Some respondents questioned the feasibility of continuing their subscription to Social Security in light of the new amendments. Muhammad Al-Tarawneh announced his decision to stop his optional subscription and replace it with a private insurance policy, after seven years and 84 monthly subscriptions, some of which were optional due to his work outside Jordan. Tarawneh expressed his belief that the latest amendments will not be the last, linking this to what he described as continued government borrowing from social security funds. While a user named Abboud demanded that participants be allowed to withdraw their money, withdraw from the guarantee, and cancel the obligation to participate in it, expressing his fears that he or his heirs would not be able to benefit from the funds that were deducted from his salary over the course of his age."
    }
   }
  },
@@ -257,12 +342,12 @@
    "ts": 1798035680000,
    "cat": "عالمي",
    "country": "",
-   "score": 77.46843966666667,
+   "score": 77.26404194444444,
    "verifiedBy": [
     "القدس العربي دولي",
     "الشرق الأوسط"
    ],
-   "verifiedAt": 1798036557925,
+   "verifiedAt": 1798036894675,
    "matches": 2,
    "world": false,
    "realImg": "https://cdn.alquds.com/uploads/63b05727883905f2694bba839fcdd6c7.jpg",
@@ -338,11 +423,11 @@
    "ts": 1798035414000,
    "cat": "عربي",
    "country": "إسرائيل",
-   "score": 61.30588411111111,
+   "score": 61.10148638888889,
    "verifiedBy": [
     "سكاي نيوز عربية"
    ],
-   "verifiedAt": 1798036557927,
+   "verifiedAt": 1798036894677,
    "matches": 1,
    "world": true,
    "realImg": "https://www.skynewsarabia.com/images/v1/2026/12/23/1913188/1200/630/1-1913188.jpeg",
@@ -378,11 +463,11 @@
    "ts": 1798035410000,
    "cat": "عالمي",
    "country": "",
-   "score": 63.486168,
+   "score": 63.099041944444444,
    "verifiedBy": [
     "Al Jazeera English"
    ],
-   "verifiedAt": 1798036260062,
+   "verifiedAt": 1798036894677,
    "matches": 1,
    "world": false,
    "realImg": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1798035394.jpg?resize=1920%2C1080&amp;quality=80",
@@ -391,7 +476,7 @@
    "imgLicensed": false,
    "singleSource": true,
    "breaking": true,
-   "breakingSince": 1798035957149,
+   "breakingSince": 1798036894677,
    "numbersRemoved": [],
    "en": {
     "title": "Jerusalem Daily: Eisenkot gifts Trump olive tree made from Gaza",
@@ -402,6 +487,46 @@
     "title": "القدس ديلي: آيزنكوت يهدي ترامب شجرة زيتون مصنوعة من غزة",
     "summary": "القدس ديلي: آيزنكوت يهدي ترامب شجرة زيتون مصنوعة من غزة",
     "body": "رئيس الوزراء الإسرائيلي غادي آيزنكوت يهدي دونالد ترامب منحوتة لشجرة زيتون مصنوعة من شظايا صاروخ وحجر من غزة، أثناء مناقشة الأمن الإقليمي. وفي الوقت نفسه، تستمر الهجمات الإسرائيلية في قتل الفلسطينيين في غزة والضفة الغربية المحتلة. ريم تقي الدين من قناة الجزيرة لديها المزيد."
+   }
+  }
+ },
+ {
+  "id": "6ae6c51870",
+  "title": "هجوم بلوشستان يضرب طموحات باكستان في مجال التعدين",
+  "label": "سياسة، باكستان",
+  "cat": "سياسة",
+  "ts": 1798035300000,
+  "s": {
+   "link": "https://www.dw.com/en/balochistan-attack-hits-pakistan-s-mineral-ambitions/a-80287877?maca=en-rss-en-world-4025-rdf",
+   "src": "DW English",
+   "lang": "en",
+   "ts": 1798035300000,
+   "cat": "سياسة",
+   "country": "باكستان",
+   "score": 67.03181972222222,
+   "verifiedBy": [
+    "DW English"
+   ],
+   "verifiedAt": 1798036894676,
+   "matches": 1,
+   "world": true,
+   "realImg": "",
+   "realVideo": "",
+   "hasRealMedia": false,
+   "imgLicensed": false,
+   "singleSource": true,
+   "breaking": true,
+   "breakingSince": 1798036894676,
+   "numbersRemoved": [],
+   "en": {
+    "title": "Balochistan attack hits Pakistan s mineral ambitions",
+    "summary": "A deadly attack on Pakistan s Reko Diq copper and gold project, amid other violent incidents in Balochistan, has renewed doubts regarding Islamabad s plans to become a major player in the global minerals market.",
+    "body": "Pakistan aims to ramp up its mineral exports to $14 billion (€13.1 billion) by 2039 — an ambitious target for a country whose current volume of exported minerals is less than $1 billion.\nThese ambitions, however, were deeply shaken by this month's attack on the Reko Diq mining project which saw gunmen kill eight hostages, including foreigners . The flagship copper and gold mine in the restive Balochistan province is ‌operated by Canada's Barrick Mining, which subsequently evacuated its remaining personnel from the site.\nDespite being rich in natural resources, Balochistan remains one of Pakistan's poorest and least developed provinces. Mineral extraction there takes place against the backdrop of a decades-long conflict over political autonomy, resource ownership and representation .\n\"The economic potential of Balochistan's mineral wealth is undoubtedly considerable. However, the translation of mineral wealth into broad-based prosperity is ultimately a question of who controls these resources and benefit from them,\" Rafiullah Kakar, a political economist and researcher at the University of Cambridge, told DW.\nIslamabad has sought to reassure international investors of its commitment to protecting strategic economic projects . But some analysts, such as Saira Bano, assistant professor of political studies at Thompson Rivers University in Canada, believe there are other ways to reduce the possibility of violence.\n\"A security-led approach can protect a mining site temporarily, but it cannot guarantee the long-term viability of the investment itself,\" she told DW.\n“When mineral wealth flows out of the province and local communities see more checkpoints than schools, hospitals and employment opportunities, mining becomes synonymous with exploitation,” she added.\nAccording to Bano, armed separatist groups exploit these grievances, while projects failing to deliver tangible local benefits risk further eroding trust between the state and the residents of Balochistan.\nCountries around the world are increasingly switching to clean energy, driving the demand for rare minerals used in electric vehicles, solar panels and wind turbines. Buoyed by this global demand, Pakistan is looking to capitalize on its largely underdeveloped mineral resources and diversify its economy.\nAzghar Iqbal, head of minerals and business development at the Pakistan Mineral Development Corporation (PMDC), a federal state-owned enterprise, sees opportunities for employment, infrastructure development and local businesses. Developing domestic processing capabilities in Pakistan itself, rather than simply exporting raw minerals, could increase profits, he told DW, while warning that this transition requires additional investment and technical expertise.\nChina , the world's dominant mineral processing country, illustrates the economic potential of value addition. According to the International Energy Agency's Global Critical Minerals Outlook 2025, China's energy mineral output was valued at $35 billion from extraction and $106 billion from refining in 2024.\nAccording to Iqbal, Pakistani authorities have already laid the foundations for greater investor confidence through dedicated security arrangements, investment facilitation and improved access to geological data.\nHowever, further efforts are needed to ensure transparent licensing, consistent regulations, improved transport and energy infrastructure and visible economic benefits for local communities.\nFor Cambridge-based Kakar, much of the mining operations ' success in troubled areas depends on the institutions governing extraction, the distribution of benefits and opportunities for communities to peacefully address grievances.\n\"The relationship between natural resources and armed conflict is neither automatic nor linear,\" he told DW.\nHe points to reforms such as Pakistan's National Minerals Harmonisation Framework, unveiled in 2025. On the surface, the changes sought to resolve exactly the kind of problems flagged"
+   },
+   "ar": {
+    "title": "هجوم بلوشستان يضرب طموحات باكستان في مجال التعدين",
+    "summary": "وقد أدى الهجوم المميت على مشروع ريكو ديك للنحاس والذهب في باكستان، وسط حوادث عنف أخرى في بلوشستان، إلى تجديد الشكوك بشأن خطط إسلام أباد لتصبح لاعباً رئيسياً في سوق المعادن العالمية.",
+    "body": "تهدف باكستان إلى زيادة صادراتها المعدنية إلى 14 مليار دولار (13.1 مليار يورو) بحلول عام 2039 - وهو هدف طموح لبلد يقل حجم صادراته الحالية من المعادن عن مليار دولار. لكن هذه الطموحات اهتزت بشدة بعد الهجوم الذي وقع هذا الشهر على مشروع تعدين ريكو ديك والذي شهد قيام مسلحين بقتل ثمانية رهائن، بينهم أجانب. يتم تشغيل منجم النحاس والذهب الرئيسي في مقاطعة بلوشستان المضطربة من قبل شركة باريك للتعدين الكندية، والتي قامت بعد ذلك بإجلاء موظفيها المتبقين من الموقع. على الرغم من كونها غنية بالموارد الطبيعية، تظل بلوشستان واحدة من أفقر مقاطعات باكستان وأقلها نموًا. ويتم استخراج المعادن هناك على خلفية صراع مستمر منذ عقود حول الحكم الذاتي السياسي وملكية الموارد والتمثيل. ويقول رفيع الله كاكار، الخبير الاقتصادي السياسي والباحث في جامعة كامبريدج، لـ DW: \"إن الإمكانات الاقتصادية للثروة المعدنية في بلوشستان كبيرة بلا شك. ومع ذلك، فإن ترجمة الثروة المعدنية إلى ازدهار واسع النطاق هي في النهاية مسألة من يسيطر على هذه الموارد ويستفيد منها\". وقد سعت إسلام أباد إلى طمأنة المستثمرين الدوليين بشأن التزامها بحماية المشاريع الاقتصادية الاستراتيجية. لكن بعض المحللين، مثل سايرا بانو، الأستاذة المساعدة للدراسات السياسية في جامعة طومسون ريفرز في كندا، يعتقدون أن هناك طرقًا أخرى لتقليل احتمالات العنف. وقالت لـ DW: \"يمكن للنهج القائم على الأمن أن يحمي موقع التعدين بشكل مؤقت، لكنه لا يمكن أن يضمن استمرارية الاستثمار نفسه على المدى الطويل\". وأضافت: \"عندما تتدفق الثروة المعدنية إلى خارج المحافظة وتشهد المجتمعات المحلية نقاط تفتيش أكثر من المدارس والمستشفيات وفرص العمل، يصبح التعدين مرادفاً للاستغلال\". ووفقاً لبانو، تستغل الجماعات الانفصالية المسلحة هذه المظالم، في حين أن فشل المشاريع في تحقيق فوائد محلية ملموسة يهدد بالمزيد من تآكل الثقة بين الدولة وسكان بلوشستان. تتحول البلدان في جميع أنحاء العالم بشكل متزايد إلى الطاقة النظيفة، مما يزيد الطلب على المعادن النادرة المستخدمة في السيارات الكهربائية والألواح الشمسية وتوربينات الرياح. وبدعم من هذا الطلب العالمي، تتطلع باكستان إلى الاستفادة من مواردها المعدنية غير المستغلة إلى حد كبير وتنويع اقتصادها. يرى أزغار إقبال، رئيس قسم المعادن وتطوير الأعمال في شركة تنمية المعادن الباكستانية (PMDC)، وهي مؤسسة اتحادية مملوكة للدولة، أن هناك فرصًا للتوظيف وتطوير البنية التحتية والشركات المحلية. وقال لـ DW إن تطوير قدرات المعالجة المحلية في باكستان نفسها، بدلا من مجرد تصدير المعادن الخام، يمكن أن يزيد الأرباح، في حين حذر من أن هذا التحول يتطلب استثمارات إضافية وخبرة فنية. وتوضح الصين، الدولة المهيمنة في العالم في مجال معالجة المعادن، الإمكانات الاقتصادية للقيمة المضافة. ووفقا لتوقعات المعادن الحرجة العالمية لعام 2025 الصادرة عن الوكالة الدولية للطاقة، فقد بلغت قيمة إنتاج معادن الطاقة في الصين 35 مليار دولار من الاستخراج و106 مليار دولار من التكرير في عام 2024. ووفقا لإقبال، وضعت السلطات الباكستانية بالفعل الأسس لزيادة ثقة المستثمرين من خلال ترتيبات أمنية مخصصة، وتسهيل الاستثمار وتحسين الوصول إلى البيانات الجيولوجية. ومع ذلك، هناك حاجة إلى بذل المزيد من الجهود لضمان شفافية التراخيص، واللوائح المتسقة، وتحسين البنية التحتية للنقل والطاقة، وتحقيق فوائد اقتصادية واضحة للمجتمعات المحلية. بالنسبة لكاكار، ومقره كامبريدج، فإن الكثير من نجاح عمليات التعدين في المناطق المضطربة يعتمد على المؤسسات التي تحكم عملية الاستخراج، وتوزيع الفوائد والفرص للمجتمعات المحلية لمعالجة المظالم سلميا. وقال لـ DW: \"العلاقة بين الموارد الطبيعية والصراع المسلح ليست تلقائية ولا خطية\". ويشير إلى إصلاحات مثل إطار تنسيق المعادن الوطني في باكستان، الذي تم الكشف عنه في عام 2025. وعلى السطح، سعت التغييرات إلى حل نوع المشاكل التي تم الإبلاغ عنها بالضبط."
    }
   }
  },
@@ -444,48 +569,6 @@
     "title": "الانفجار المميت يسلط الضوء على العلاقات الإشكالية بين صربيا وروسيا",
     "summary": "أفاد تقرير إعلامي أمريكي بأن مسؤولين غربيين يشتبهون في أن روسيا أمرت بشن هجوم بطائرة بدون طيار أدى إلى تفجير مصنع متفجرات صربي، مما أسفر عن مقتل أشخاص على الأقل، قد سلط الضوء دوليًا على العلاقات الصربية الروسية المعقدة.",
     "body": "بلغراد (أ ف ب) – سلط تقرير إعلامي أميركي أفاد بأن مسؤولين غربيين يشتبهون في أن روسيا أمرت بهجوم بطائرة بدون طيار أدى إلى تفجير مصنع متفجرات صربي، مما أسفر عن مقتل 20 شخصا على الأقل، إلى تسليط الضوء دوليا على العلاقات الصربية الروسية المعقدة. ذكرت صحيفة نيويورك تايمز يوم الثلاثاء أن الأدلة الأولية تشير إلى تورط المخابرات العسكرية الروسية في استخدام طائرات بدون طيار مسلحة ضد المصنع في بلدة باريك الصغيرة في 12 ديسمبر. ولم تقدم السلطات الصربية سببًا للانفجار المميت الذي دمر البلدة القريبة من بلغراد وأدى أيضًا إلى إصابة 1800 شخص. ونفت روسيا أي تورط لها. إليكم ما نعرفه عن حالة اللعب بين صربيا وروسيا:\nغالبًا ما يتم تصوير البلدين على أنهما حليفان سلافيان. ولكن هناك شكوك على كلا الجانبين. ولم تنضم صربيا إلى العقوبات الدولية ضد روسيا منذ غزوها لأوكرانيا عام 2022 وهي محايدة عسكريا. وكان الحزب التقدمي الصربي القومي الذي يتزعمه ألكسندر فوتشيتش، والذي حكم لمدة 14 عاماً حتى أكتوبر/تشرين الأول، قريباً جداً من الكرملين. ولكن حتى قبل أن تتغلب الحركة التي يقودها الطلاب على الحزب الوطني الاشتراكي في الانتخابات، اتهمت روسيا الشركات الصربية بتزويد أوكرانيا بالذخائر. اتهمت وكالة المخابرات الخارجية الروسية SVR في مايو 2025 علنًا صناعة الدفاع الصربية بإثراء نفسها بـ \"دماء الشعوب السلافية الشقيقة\" وإطلاق النار على موسكو \"في الظهر\". وقالت وكالة الاستخبارات الخارجية إن شركات الدفاع الصربية استخدمت شهادات مزورة لإخفاء الوجهة النهائية للصادرات التي قالت إنها أرسلت عبر دول الناتو. وفي يونيو/حزيران، هاجمت المخابرات الخارجية مرة أخرى ما أسمته \"الجشع\" الصربي الذي \"دمر\" الصداقة التقليدية بين البلدين. ولطالما اتهمت الدول الغربية روسيا باستخدام صربيا، التي تريد الانضمام إلى الاتحاد الأوروبي، كقاعدة لعملياتها الاستخباراتية في أوروبا. وفي سبتمبر 2025، ألقت الشرطة الصربية القبض على شخصين يشتبه في قيامهما بتجنيد ما بين 150 و170 شخصًا لشن هجمات على الشرطة المولدوفية خلال الانتخابات في الدولة الواقعة في أوروبا الشرقية. كما سعت مولدوفا للانضمام إلى الاتحاد الأوروبي. ووفقا لإذاعة أوروبا الحرة، فإن ضابطا عسكريا روسيا معتمدا كدبلوماسي في صربيا سبق أن طردته بلغاريا لتورطه في تفجيرات في مستودعات أسلحة هناك. ولم تذكر الإذاعة التي تمولها الولايات المتحدة الدور الذي لعبه الضابط في الانفجارات. وفي 7 ديسمبر/كانون الأول، اتُهم سبعة أشخاص باستخدام صربيا لنقل متفجرات وطائرات مقاتلة بدون طيار من روسيا إلى دول الاتحاد الأوروبي بين ديسمبر/كانون الأول 2025 وأكتوبر/تشرين الأول من هذا العام. وقبل ذلك، ذكرت مجلة دير شبيغل الألمانية أن محققين ألمان يبحثون في صلات محتملة بين طائرة بدون طيار محملة بالمتفجرات تم ضبطها في مطار لايبزيغ ورجلين اعتقلا يحملان مكونات طائرة بدون طيار ومتفجرات على الحدود الصربية المجرية. كما تم الإبلاغ عن حرائق في منشآت دفاعية في بلغاريا وإستونيا وألمانيا وإيطاليا ورومانيا. لم تكن أي منها خطيرة مثل تلك التي مزقت باريك. وأدانت إستونيا ما وصفته بأنه \"عمل تخريبي\" روسي، بينما قالت رومانيا إن أجهزتها حددت شبكة تخريب روسية منسقة. وأضافت أن المخربين كانوا ينفذون \"حملة عمليات كبيرة في أوروبا\" تستهدف إنتاج الأسلحة ومواقع صناعية عسكرية. ونفت روسيا أي صلة. ويتواجد خبراء من الاتحاد الأوروبي في صربيا للمساعدة في التحقيق الذي تجريه باريك. وعرضت بريطانيا والولايات المتحدة المساعدة. وتقول السلطات الصربية إنها لا تستبعد أي احتمال، بما في ذلك وقوع حادث. لم يتم العثور على الصفحة المحتوى الذي طلبته غير موجود أو لم يعد متاحًا."
-   }
-  }
- },
- {
-  "id": "8441c19ddc",
-  "title": "المملكة المتحدة تدعو إلى إطلاق سراح جيمي لاي، قطب الإعلام المؤيد للديمقراطية في هونج كونج",
-  "label": "صحة",
-  "cat": "صحة",
-  "ts": 1798034977000,
-  "s": {
-   "link": "https://www.nytimes.com/2026/12/23/world/asia/jimmy-lai-hong-kong.html",
-   "src": "NYT World",
-   "lang": "en",
-   "ts": 1798034977000,
-   "cat": "صحة",
-   "country": "",
-   "score": 62.038828555555554,
-   "verifiedBy": [
-    "NYT World"
-   ],
-   "verifiedAt": 1798036557927,
-   "matches": 2,
-   "world": false,
-   "realImg": "",
-   "realVideo": "",
-   "hasRealMedia": false,
-   "imgLicensed": false,
-   "singleSource": true,
-   "breaking": true,
-   "breakingSince": 1798033717747,
-   "numbersRemoved": [
-    "79"
-   ],
-   "en": {
-    "title": "UK Calls for Release of Jimmy Lai, the Hong Kong Pro-Democracy Media Tycoon",
-    "summary": "News media reports have renewed concern about the health of Mr. Lai, , a Chinese-born British national, who is serving a two-decade sentence under the city’s national security law",
-    "body": "News media reports have renewed concern about the health of Mr. Lai, , a Chinese-born British national, who is serving a two-decade sentence under the city’s national security law"
-   },
-   "ar": {
-    "title": "المملكة المتحدة تدعو إلى إطلاق سراح جيمي لاي، قطب الإعلام المؤيد للديمقراطية في هونج كونج",
-    "summary": "جددت تقارير وسائل الإعلام الإخبارية القلق بشأن صحة السيد لاي، وهو مواطن بريطاني من أصل صيني، يقضي عقوبة بالسجن لمدة عقدين بموجب قانون الأمن القومي في المدينة.",
-    "body": "جددت تقارير وسائل الإعلام الإخبارية القلق بشأن صحة السيد لاي، وهو مواطن بريطاني من أصل صيني، يقضي عقوبة بالسجن لمدة عقدين بموجب قانون الأمن القومي في المدينة."
    }
   }
  },
@@ -542,11 +625,11 @@
    "ts": 1798034892000,
    "cat": "سياسة",
    "country": "روسيا",
-   "score": 68.98688411111111,
+   "score": 68.78248638888888,
    "verifiedBy": [
     "BBC World"
    ],
-   "verifiedAt": 1798036557925,
+   "verifiedAt": 1798036894675,
    "matches": 1,
    "world": true,
    "realImg": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/18e9/live/5bbd11d0-fed6-11f1-857b-116d6e26972c.jpg",
@@ -703,11 +786,11 @@
    "ts": 1798034377000,
    "cat": "رياضة",
    "country": "",
-   "score": 42.67216188888889,
+   "score": 42.46776416666667,
    "verifiedBy": [
     "الشرق الأوسط"
    ],
-   "verifiedAt": 1798036557930,
+   "verifiedAt": 1798036894681,
    "matches": 1,
    "world": false,
    "realImg": "https://static.srpcdigital.com/styles/1200x600/public/2026-12/1922440.jpeg.webp?VersionId=tYrlFx_4P__psJszRjYh_jO3uDr38IH1",
@@ -746,7 +829,7 @@
    "ts": 1798034295000,
    "cat": "سياسة",
    "country": "",
-   "score": 64.62205077777779,
+   "score": 64.41765305555555,
    "verifiedBy": [
     "القدس العربي دولي",
     "سكاي نيوز عربية",
@@ -754,7 +837,7 @@
     "القدس العربي",
     "الأناضول"
    ],
-   "verifiedAt": 1798036557926,
+   "verifiedAt": 1798036894676,
    "matches": 5,
    "world": false,
    "realImg": "https://cdn.alquds.com/uploads/a755b15cd251e0e8e4473f1c152dbf1e.png",
@@ -870,11 +953,11 @@
    "ts": 1798033916000,
    "cat": "تكنولوجيا",
    "country": "",
-   "score": 60.390439666666666,
+   "score": 60.18604194444445,
    "verifiedBy": [
     "سكاي نيوز عربية"
    ],
-   "verifiedAt": 1798036557927,
+   "verifiedAt": 1798036894678,
    "matches": 1,
    "world": false,
    "realImg": "https://www.skynewsarabia.com/images/v1/2026/12/23/1913186/1200/630/1-1913186.jpg",
@@ -910,11 +993,11 @@
    "ts": 1798033874000,
    "cat": "اقتصاد",
    "country": "",
-   "score": 63.364773,
+   "score": 63.160375277777774,
    "verifiedBy": [
     "الأناضول"
    ],
-   "verifiedAt": 1798036557926,
+   "verifiedAt": 1798036894677,
    "matches": 1,
    "world": false,
    "realImg": "https://web-cdnprod.aa.com.tr/uploads/Contents/2026/12/23/thumbs_b_c_59309b06aae8aca3e1c82a194ddaa614.jpg",
@@ -1078,12 +1161,12 @@
    "ts": 1798033483000,
    "cat": "سياسة",
    "country": "",
-   "score": 66.12582855555556,
+   "score": 65.92143083333333,
    "verifiedBy": [
     "France 24 English",
     "BBC World"
    ],
-   "verifiedAt": 1798036557926,
+   "verifiedAt": 1798036894676,
    "matches": 2,
    "world": false,
    "realImg": "https://s.france24.com/media/display/92e6f880-fed4-11f1-8583-c96e65c7c051/w:1280/p:16x9/2026-12-23T091417Z-253141562-RC2JDPAL3BDT-RTRMADP-3-HEALTH-EBOLA-KENYA.jpg",
@@ -1119,11 +1202,11 @@
    "ts": 1798033260000,
    "cat": "صحة",
    "country": "",
-   "score": 59.98955077777778,
+   "score": 59.785153055555554,
    "verifiedBy": [
     "DW English"
    ],
-   "verifiedAt": 1798036557927,
+   "verifiedAt": 1798036894678,
    "matches": 1,
    "world": false,
    "realImg": "",
@@ -1137,12 +1220,12 @@
    "en": {
     "title": "DR Congo: Fighting threatens efforts to contain Ebola",
     "summary": "As Ebola spreads in eastern DR Congo, fighting is forcing families from their homes and blocking humanitarian access. The WHO is calling for truces to help health workers contain the outbreak.",
-    "body": "The head of the World Health Organization (WHO) has called for humanitarian truces in eastern Democratic Republic of Congo (DRC) , warning that fighting is undermining efforts to contain the Ebola outbreak.\n\"The best medicine is peace,\" Tedros Adhanom Ghebreyesus said during a visit to Mabalako in North Kivu province, an Ebola hotspot. The outbreak has killed 6,800 people among 13,566 recorded cases , according to government health data.\nThe outbreak, caused by the Bundibugyo virus , has affected eight provinces. The WHO said insecurity, displacement and resource shortages have hampered efforts to track infections and trace contacts. Fighting in eastern DRC is severely hampering Ebola response efforts , the WHO noted.\nTedros urged all parties to the conflict to respect humanitarian truces, saying health workers need safe and unhindered access to affected communities.\nFor people forced from their homes, the search for safety is complicated by the threat of Ebola.\nCelestine Katumbi, 20, from Bunia in Ituri province, told DW that her family has been moving repeatedly to escape the violence.\n\"I have been moving endlessly with my family in search of safety. It's very, very tiring. We've been moving from one place to another. I'm tired and also scared of Ebola and the rebels. I'm really, really tired,\" she said.\nDisplacement can push families into crowded shelters, where limited access to health care makes it harder to prevent the spread of disease.\nIn a statement on December 22, Action Against Hunger, an international humanitarian organization, warned that escalating violence was worsening the health crisis in Ituri and neighboring Haut-Uele province.\nThe organization said at least 50,000 people were displaced in Ituri's Djugu region between November 19 and 26, citing figures from the UN Office for the Coordination of Humanitarian Affairs (OCHA).\n\"The people in Ituri and Haut-Uele are facing a double crisis,\" said Julie Drouet, Action Against Hunger's country director in the DRC. She said displaced families were facing both Ebola and increasing violence.\nAction Against Hunger says fighting has made major transport routes impassable, preventing medical supplies from reaching facilities and humanitarian teams from reaching patients.\nIn the Mongbwalu health zone in Ituri, three of 13 health areas are inaccessible to aid workers. In Pawa, in Haut-Uele, response teams cannot reach five of nine health areas, the organization said.\nSarah Chiang, country director of the Danish Refugee Council in the DRC, said renewed fighting had made contact tracing particularly difficult.\n\"When the conflict is happening, it makes it incredibly difficult for us to continue the contact tracing,\" she told DW, adding that contact tracing stood at 82%, below the government's target of 95%.\nThe violence in eastern DR Congo has multiple causes, including the legacy of the 1994 genocide in neighboring Rwanda , regional interference, armed groups and weak governance. Conflicts have persisted for decades, particularly in North and South Kivu.\nUgandan political analyst Mwambutsya Ndebesa told DW that weak governance has left the country vulnerable to outside interference. He compared the situation to a weakened immune system.\n\"So the political immunity of Congo is weak. Poor governance. And that has attracted other players,\" he said.\nEpidemiologist Anne Rimoin of the University of California, Los Angeles, said insecurity and a lack of resources are making the outbreak harder to control.\n\"When you have fear and mistrust, it's very hard to do what we really need to do with Ebola: identify cases, get them into isolation, quarantine contacts, and stop chains of transmission,\" she told DW.\nAction Against Hunger is calling for the protection of civilians and safe, unhindered access for humanitarian workers."
+    "body": "The head of the World Health Organization (WHO) has called for humanitarian truces in eastern Democratic Republic of Congo (DRC) , warning that fighting is undermining efforts to contain the Ebola outbreak.\n\"The best medicine is peace,\" Tedros Adhanom Ghebreyesus said during a visit to Mabalako in North Kivu province, an Ebola hotspot. The outbreak has killed 6,800 people among 13,566 recorded cases , according to government health data.\nThe outbreak, caused by the Bundibugyo virus , has affected eight provinces. The WHO said insecurity, displacement and resource shortages have hampered efforts to track infections and trace contacts. Fighting in eastern DRC is severely hampering Ebola response efforts , the WHO noted.\nTedros urged all parties to the conflict to respect humanitarian truces, saying health workers need safe and unhindered access to affected communities.\nFor people forced from their homes, the search for safety is complicated by the threat of Ebola.\nCelestine Katumbi, 20, from Bunia in Ituri province, told DW that her family has been moving repeatedly to escape the violence.\n\"I have been moving endlessly with my family in search of safety. It's very, very tiring. We've been moving from one place to another. I'm tired and also scared of Ebola and the rebels. I'm really, really tired,\" she said.\nDisplacement can push families into crowded shelters, where limited access to health care makes it harder to prevent the spread of disease.\nIn a statement on December 22, Action Against Hunger, an international humanitarian organization, warned that escalating violence was worsening the health crisis in Ituri and neighboring Haut-Uele province.\nThe organization said at least 50,000 people were displaced in Ituri's Djugu region between November 19 and 26, citing figures from the UN Office for the Coordination of Humanitarian Affairs (OCHA).\n\"The people in Ituri and Haut-Uele are facing a double crisis,\" said Julie Drouet, Action Against Hunger's country director in the DRC. She said displaced families were facing both Ebola and increasing violence.\nAction Against Hunger says fighting has made major transport routes impassable, preventing medical supplies from reaching facilities and humanitarian teams from reaching patients.\nIn the Mongbwalu health zone in Ituri, three of 13 health areas are inaccessible to aid workers. In Pawa, in Haut-Uele, response teams cannot reach five of nine health areas, the organization said.\nSarah Chiang, country director of the Danish Refugee Council in the DRC, said renewed fighting had made contact tracing particularly difficult.\n\"When the conflict is happening, it makes it incredibly difficult for us to continue the contact tracing,\" she told DW, adding that contact tracing stood at 82%, below the government's target of 95%.\nThe violence in eastern DR Congo has multiple causes, including the legacy of the 1994 genocide in neighboring Rwanda , regional interference, armed groups and weak governance. Conflicts have persisted for decades, particularly in North and South Kivu.\nUgandan political analyst Mwambutsya Ndebesa told DW that weak governance has left the country vulnerable to outside interference. He compared the situation to a weakened immune system.\n\"So the political immunity of Congo is weak. Poor governance. And that has attracted other players,\" he said.\nEpidemiologist Anne Rimoin of the University of California, Los Angeles, said insecurity and a lack of resources are making the outbreak harder to control.\n\"When you have fear and mistrust, it's very hard to do what we really need to do with Ebola: Identify cases, get them into isolation, quarantine contacts, and stop chains of transmission,\" she told DW.\nAction Against Hunger is calling for the protection of civilians and safe, unhindered access for humanitarian workers."
    },
    "ar": {
     "title": "جمهورية الكونغو الديمقراطية: القتال يهدد جهود احتواء الإيبولا",
     "summary": "مع انتشار فيروس إيبولا في شرق جمهورية الكونغو الديمقراطية، يجبر القتال العائلات على ترك منازلهم ويمنع وصول المساعدات الإنسانية. وتدعو منظمة الصحة العالمية إلى هدنة لمساعدة العاملين في مجال الصحة على احتواء تفشي المرض.",
-    "body": "دعا المدير العام لمنظمة الصحة العالمية إلى هدنة إنسانية في شرق جمهورية الكونغو الديمقراطية، محذرا من أن القتال يقوض الجهود المبذولة لاحتواء تفشي فيروس إيبولا. وقال تيدروس أدهانوم غيبريسوس خلال زيارة إلى مابالاكو في مقاطعة شمال كيفو، وهي نقطة ساخنة للإيبولا، إن \"أفضل دواء هو السلام\". وأدى تفشي المرض إلى مقتل 6800 شخص من بين 13566 حالة مسجلة، وفقا للبيانات الصحية الحكومية. وقد أثر تفشي المرض الناجم عن فيروس بونديبوجيو على ثماني مقاطعات. وقالت منظمة الصحة العالمية إن انعدام الأمن والنزوح ونقص الموارد أعاقت جهود تتبع الإصابات وتتبع الاتصالات. وأشارت منظمة الصحة العالمية إلى أن القتال في شرق جمهورية الكونغو الديمقراطية يعيق بشدة جهود الاستجابة لفيروس إيبولا. وحث تيدروس جميع أطراف الصراع على احترام الهدنة الإنسانية، قائلا إن العاملين في مجال الصحة يحتاجون إلى الوصول الآمن ودون عوائق إلى المجتمعات المتضررة. بالنسبة للأشخاص الذين أجبروا على ترك منازلهم، فإن البحث عن الأمان معقد بسبب تهديد فيروس إيبولا. وقالت سيليستين كاتومبي، 20 عاماً، من بونيا في مقاطعة إيتوري، لـ DW إن عائلتها تنتقل مراراً وتكراراً هرباً من العنف. وقالت: \"لقد كنت أتنقل بلا توقف مع عائلتي بحثاً عن الأمان. إنه أمر متعب للغاية. كنا ننتقل من مكان إلى آخر. أنا متعبة وخائفة أيضاً من الإيبولا والمتمردين. أنا متعبة حقاً\". يمكن أن يدفع النزوح العائلات إلى الملاجئ المزدحمة، حيث يؤدي الوصول المحدود إلى الرعاية الصحية إلى زيادة صعوبة منع انتشار المرض. وفي بيان صدر في 22 ديسمبر/كانون الأول، حذرت منظمة العمل ضد الجوع، وهي منظمة إنسانية دولية، من أن تصاعد العنف يؤدي إلى تفاقم الأزمة الصحية في إيتوري ومقاطعة هوت أويلي المجاورة. وقالت المنظمة إن ما لا يقل عن 50 ألف شخص نزحوا في منطقة دجوغو في إيتوري في الفترة من 19 إلى 26 نوفمبر/تشرين الثاني، نقلاً عن أرقام مكتب الأمم المتحدة لتنسيق الشؤون الإنسانية (أوتشا). وقالت جولي درويت، المدير القطري لمنظمة العمل ضد الجوع في جمهورية الكونغو الديمقراطية: \"يواجه الناس في إيتوري وأويلي العليا أزمة مزدوجة\". وقالت إن الأسر النازحة تواجه الإيبولا والعنف المتزايد. وتقول منظمة العمل ضد الجوع إن القتال جعل طرق النقل الرئيسية غير قابلة للعبور، مما منع الإمدادات الطبية من الوصول إلى المرافق والفرق الإنسانية من الوصول إلى المرضى. وفي منطقة مونغبوالو الصحية في إيتوري، لا يستطيع عمال الإغاثة الوصول إلى ثلاثة من أصل 13 منطقة صحية. وقالت المنظمة إن فرق الاستجابة في باوا في أوت أويلي لا تستطيع الوصول إلى خمس من المناطق الصحية التسعة. وقالت سارة شيانغ، المديرة القطرية للمجلس الدنماركي للاجئين في جمهورية الكونغو الديمقراطية، إن تجدد القتال جعل تعقب المخالطين صعباً بشكل خاص. وقالت لـ DW: \"عندما يحدث الصراع، يصعب علينا للغاية مواصلة تتبع المخالطين\"، مضيفة أن نسبة تتبع المخالطين بلغت 82%، أي أقل من هدف الحكومة البالغ 95%. يعود العنف في شرق جمهورية الكونغو الديمقراطية إلى أسباب متعددة، بما في ذلك إرث الإبادة الجماعية التي وقعت عام 1994 في رواندا المجاورة، والتدخل الإقليمي، والجماعات المسلحة، وضعف الحكم. وقد استمرت الصراعات لعقود من الزمن، ولا سيما في شمال وجنوب كيفو. وقال المحلل السياسي الأوغندي موامبوتسيا نديبيسا لـ DW إن ضعف الحكم جعل البلاد عرضة للتدخل الخارجي. وقارن الوضع بضعف جهاز المناعة. \"ولذا فإن الحصانة السياسية للكونغو ضعيفة. وسوء الإدارة. وقالت عالمة الأوبئة آن ريموين من جامعة كاليفورنيا في لوس أنجلوس، إن انعدام الأمن ونقص الموارد يزيدان من صعوبة السيطرة على تفشي المرض. وقالت لـ DW: \"عندما يكون لديك خوف وانعدام ثقة، يكون من الصعب جدًا القيام بما نحتاج إليه حقًا لمكافحة الإيبولا: تحديد الحالات، وعزلها، والحجر الصحي على الاتصالات، ووقف سلاسل انتقال العدوى\". وتدعو منظمة العمل ضد الجوع إلى حماية المدنيين والوصول الآمن دون عوائق للعاملين في المجال الإنساني."
+    "body": "دعا المدير العام لمنظمة الصحة العالمية إلى هدنة إنسانية في شرق جمهورية الكونغو الديمقراطية، محذرا من أن القتال يقوض الجهود المبذولة لاحتواء تفشي فيروس إيبولا. وقال تيدروس أدهانوم غيبريسوس خلال زيارة إلى مابالاكو في مقاطعة شمال كيفو، وهي نقطة ساخنة للإيبولا، إن \"أفضل دواء هو السلام\". وأدى تفشي المرض إلى مقتل 6800 شخص من بين 13566 حالة مسجلة، وفقا للبيانات الصحية الحكومية. وقد أثر تفشي المرض الناجم عن فيروس بونديبوجيو على ثماني مقاطعات. وقالت منظمة الصحة العالمية إن انعدام الأمن والنزوح ونقص الموارد أعاقت جهود تتبع الإصابات وتتبع الاتصالات. وأشارت منظمة الصحة العالمية إلى أن القتال في شرق جمهورية الكونغو الديمقراطية يعيق بشدة جهود الاستجابة لفيروس إيبولا. وحث تيدروس جميع أطراف الصراع على احترام الهدنة الإنسانية، قائلا إن العاملين في مجال الصحة يحتاجون إلى الوصول الآمن ودون عوائق إلى المجتمعات المتضررة. بالنسبة للأشخاص الذين أجبروا على ترك منازلهم، فإن البحث عن الأمان معقد بسبب تهديد فيروس إيبولا. وقالت سيليستين كاتومبي، 20 عاماً، من بونيا في مقاطعة إيتوري، لـ DW إن عائلتها تنتقل مراراً وتكراراً هرباً من العنف. وقالت: \"لقد كنت أتنقل بلا توقف مع عائلتي بحثاً عن الأمان. إنه أمر متعب للغاية. كنا ننتقل من مكان إلى آخر. أنا متعبة وخائفة أيضاً من الإيبولا والمتمردين. أنا متعبة حقاً\". يمكن أن يدفع النزوح العائلات إلى الملاجئ المزدحمة، حيث يؤدي الوصول المحدود إلى الرعاية الصحية إلى زيادة صعوبة منع انتشار المرض. وفي بيان صدر في 22 ديسمبر/كانون الأول، حذرت منظمة العمل ضد الجوع، وهي منظمة إنسانية دولية، من أن تصاعد العنف يؤدي إلى تفاقم الأزمة الصحية في إيتوري ومقاطعة هوت أويلي المجاورة. وقالت المنظمة إن ما لا يقل عن 50 ألف شخص نزحوا في منطقة دجوغو في إيتوري في الفترة من 19 إلى 26 نوفمبر/تشرين الثاني، نقلاً عن أرقام مكتب الأمم المتحدة لتنسيق الشؤون الإنسانية (أوتشا). وقالت جولي درويت، المدير القطري لمنظمة العمل ضد الجوع في جمهورية الكونغو الديمقراطية: \"يواجه الناس في إيتوري وأويلي العليا أزمة مزدوجة\". وقالت إن الأسر النازحة تواجه الإيبولا والعنف المتزايد. وتقول منظمة العمل ضد الجوع إن القتال جعل طرق النقل الرئيسية غير قابلة للعبور، مما منع الإمدادات الطبية من الوصول إلى المرافق والفرق الإنسانية من الوصول إلى المرضى. وفي منطقة مونغبوالو الصحية في إيتوري، لا يستطيع عمال الإغاثة الوصول إلى ثلاثة من أصل 13 منطقة صحية. وقالت المنظمة إن فرق الاستجابة في باوا في أوت أويلي لا تستطيع الوصول إلى خمس من المناطق الصحية التسعة. وقالت سارة شيانغ، المديرة القطرية للمجلس الدنماركي للاجئين في جمهورية الكونغو الديمقراطية، إن تجدد القتال جعل تعقب المخالطين صعباً بشكل خاص. وقالت لـ DW: \"عندما يحدث الصراع، يصعب علينا للغاية مواصلة تتبع المخالطين\"، مضيفة أن نسبة تتبع المخالطين بلغت 82%، أي أقل من هدف الحكومة البالغ 95%. يعود العنف في شرق جمهورية الكونغو الديمقراطية إلى أسباب متعددة، بما في ذلك إرث الإبادة الجماعية التي وقعت عام 1994 في رواندا المجاورة، والتدخل الإقليمي، والجماعات المسلحة، وضعف الحكم. وقد استمرت الصراعات لعقود من الزمن، ولا سيما في شمال وجنوب كيفو. وقال المحلل السياسي الأوغندي موامبوتسيا نديبيسا لـ DW إن ضعف الحكم جعل البلاد عرضة للتدخل الخارجي. وقارن الوضع بضعف جهاز المناعة. \"ولذا فإن الحصانة السياسية للكونغو ضعيفة. وسوء الإدارة. وقالت عالمة الأوبئة آن ريموين من جامعة كاليفورنيا في لوس أنجلوس إن انعدام الأمن ونقص الموارد يزيدان من صعوبة السيطرة على تفشي المرض. وقالت لـ DW: \"عندما يكون لديك خوف وانعدام ثقة، يكون من الصعب جدًا القيام بما نحتاج إليه حقًا لمكافحة الإيبولا: تحديد الحالات، وعزلها، وحجر الاتصالات، ووقف سلاسل انتقال العدوى\". وتدعو منظمة العمل ضد الجوع إلى حماية المدنيين والوصول الآمن دون عوائق للعاملين في المجال الإنساني."
    }
   }
  },
@@ -1281,12 +1364,12 @@
    "ts": 1798033046000,
    "cat": "سياسة",
    "country": "روسيا",
-   "score": 67.858773,
+   "score": 67.65437527777777,
    "verifiedBy": [
     "BBC World",
     "Al Jazeera English"
    ],
-   "verifiedAt": 1798036557926,
+   "verifiedAt": 1798036894676,
    "matches": 3,
    "world": true,
    "realImg": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/c1ad/live/0e0c1990-fed1-11f1-83aa-1be806eb3ef7.jpg",
@@ -1370,13 +1453,13 @@
    "ts": 1798032842000,
    "cat": "رياضة",
    "country": "الكويت",
-   "score": 41.73410633333333,
+   "score": 41.52970861111111,
    "verifiedBy": [
     "القدس العربي دولي",
     "الشرق الأوسط",
     "الجزيرة نت"
    ],
-   "verifiedAt": 1798036557930,
+   "verifiedAt": 1798036894681,
    "matches": 8,
    "world": true,
    "realImg": "https://cdn.alquds.com/uploads/c5300a902fbcb027a2487c1466d9d2ac.jpg",
@@ -1453,12 +1536,12 @@
    "ts": 1798032539000,
    "cat": "تكنولوجيا",
    "country": "إيران",
-   "score": 57.54893966666667,
+   "score": 57.344541944444444,
    "verifiedBy": [
     "الشرق الأوسط",
     "القدس العربي"
    ],
-   "verifiedAt": 1798036557928,
+   "verifiedAt": 1798036894679,
    "matches": 2,
    "world": true,
    "realImg": "https://static.srpcdigital.com/styles/1200x600/public/2026-12/1922442.jpeg.webp?VersionId=sdXtr0894TidqQ6PkKgopwbERQl6Ejto",
@@ -1574,11 +1657,11 @@
    "ts": 1798032295000,
    "cat": "رياضة",
    "country": "",
-   "score": 42.118998777777776,
+   "score": 41.19543083333333,
    "verifiedBy": [
     "الشرق الأوسط"
    ],
-   "verifiedAt": 1798035379958,
+   "verifiedAt": 1798036894681,
    "matches": 1,
    "world": false,
    "realImg": "https://static.srpcdigital.com/styles/1200x600/public/2026-12/1922375.jpeg.webp?VersionId=cJYxCKkaMFXGV7S17o_zW2EraJ.YBi9q",
@@ -1587,7 +1670,7 @@
    "imgLicensed": false,
    "singleSource": true,
    "breaking": true,
-   "breakingSince": 1798032355161,
+   "breakingSince": 1798036894681,
    "numbersRemoved": [],
    "ar": {
     "title": "برشلونة يتوصل إلى اتفاق بتمديد تعاقده مع بيرنال",
@@ -2030,12 +2113,12 @@
    "ts": 1798031372000,
    "cat": "عربي",
    "country": "الكويت",
-   "score": 75.835773,
+   "score": 75.63137527777778,
    "verifiedBy": [
     "CNN عربي",
     "الشرق الأوسط"
    ],
-   "verifiedAt": 1798036557925,
+   "verifiedAt": 1798036894675,
    "matches": 2,
    "world": true,
    "realImg": "https://cnn-arabic-images.cnn.io/cloudinary/image/upload/x_0,y_43,w_5992,h_3370,c_crop/w_1920,h_1008,c_fill,q_auto,g_center/t_cnnarabic_watermark_logo_v5/cnnarabic/2026/12/23/images/353473.jpg",
@@ -2071,11 +2154,11 @@
    "ts": 1798031348000,
    "cat": "سياسة",
    "country": "لبنان",
-   "score": 65.82110633333333,
+   "score": 65.61670861111111,
    "verifiedBy": [
     "BBC عربي"
    ],
-   "verifiedAt": 1798036557926,
+   "verifiedAt": 1798036894676,
    "matches": 1,
    "world": true,
    "realImg": "https://ichef.bbci.co.uk/news/1200/branded_arabic/3344/live/25e24000-febb-11f1-b629-6b90790b66f4.jpg",
@@ -2151,11 +2234,11 @@
    "ts": 1798031109000,
    "cat": "تكنولوجيا",
    "country": "تركيا",
-   "score": 55.67505077777778,
+   "score": 55.47065305555556,
    "verifiedBy": [
     "الأناضول"
    ],
-   "verifiedAt": 1798036557928,
+   "verifiedAt": 1798036894679,
    "matches": 1,
    "world": true,
    "realImg": "https://web-cdnprod.aa.com.tr/uploads/Contents/2026/12/23/thumbs_b_c_44a2aea7e262135e5f19155663cc4956.jpg",
@@ -2234,29 +2317,30 @@
    "ts": 1798030692000,
    "cat": "سياسة",
    "country": "إسرائيل",
-   "score": 66.42021744444445,
+   "score": 66.21581972222222,
    "verifiedBy": [
-    "Al Jazeera English"
+    "Al Jazeera English",
+    "Euronews"
    ],
-   "verifiedAt": 1798036557926,
-   "matches": 1,
+   "verifiedAt": 1798036894676,
+   "matches": 2,
    "world": true,
    "realImg": "https://www.aljazeera.com/wp-content/uploads/2026/12/2026-12-23T060355Z_1478030653_RC2IDPA5I8UJ_RTRMADP_3_SYRIA-SECURITY-ISRAEL-UN-NEPAL-1798026717.jpg?resize=1920%2C1440",
    "realVideo": "",
    "hasRealMedia": true,
    "imgLicensed": false,
-   "singleSource": true,
-   "breaking": true,
-   "breakingSince": 1798036557926,
+   "singleSource": false,
+   "breaking": false,
+   "breakingSince": 0,
    "numbersRemoved": [],
    "en": {
     "title": "Nepal receives bodies of UN peacekeepers killed by Israel in Syria",
-    "summary": "Nepal has received the bodies of four soldiers killed when Israel struck a United Nations peacekeeping position in southern Syria last week.",
+    "summary": "Israel told Nepal on Tuesday that it would change how its troops engage in Syria after the deaths of members of the peacekeeping force.",
     "body": "Nepal has received the bodies of four soldiers killed when Israel struck a United Nations peacekeeping position in southern Syria last week.\nGrieving relatives brought flowers to Kathmandu airport, where Prime Minister Balendra Shah laid national flags over the coffins on Wednesday. Eleven other peacekeepers were wounded in the December 16 attack , the deadliest for the UN Disengagement Observer Force (UNDOF) in decades.\nThe strike has drawn condemnation from the UN Security Council and demands from Nepal and Syria for an independent inquiry and accountability.\nThe bereaved families can receive up to $77,000 under UN rules and coverage of funeral costs. They may also receive benefits from the Nepalese army.\nHarendra Karki, whose uncle was among those killed, said a modest life at home was preferable to dangerous missions abroad.\nA number of bereaved relatives have called for justice and accountability , and Nepal’s government has demanded an independent investigation.\nNepali Foreign Minister Shisir Khanal visited Israel on Monday, where officials told him that the strike was unintentional and pledged to conduct an investigation. Kathmandu expects to receive the findings from Israel’s deputy foreign minister during an upcoming visit to Nepal, the ministry said on Wednesday.\nUNDOF has monitored a buffer zone between Syria and the Israeli-occupied Golan Heights in accordance with a 1974 border agreement signed by the two countries.\nAfter the fall of Bashar al-Assad’s government in December 2024, Israel expanded its occupation of Syrian territory, seizing the UN-monitored buffer zone and areas beyond it, including the Syrian side of Jabal al-Sheikh (Mount Hermon), near the site of the attack. Two years on, Israeli troops remain there despite repeated international calls for their withdrawal."
    },
    "ar": {
     "title": "نيبال تتسلم جثث جنود حفظ السلام التابعين للأمم المتحدة الذين قتلتهم إسرائيل في سوريا",
-    "summary": "رئيس الوزراء شاه يكرم الجنود الذين سقطوا في مطار كاتماندو، ويلف الأعلام الوطنية على نعوشهم.",
+    "summary": "أبلغت إسرائيل نيبال يوم الثلاثاء أنها ستغير طريقة انخراط قواتها في سوريا بعد مقتل أفراد من قوة حفظ السلام.",
     "body": "استقبلت نيبال جثث أربعة جنود قتلوا عندما قصفت إسرائيل موقعا لحفظ السلام التابع للأمم المتحدة في جنوب سوريا الأسبوع الماضي. وقدم الأقارب المكلومون الزهور إلى مطار كاتماندو حيث وضع رئيس الوزراء باليندرا شاه الأعلام الوطنية على النعوش يوم الأربعاء. وأصيب أحد عشر جنديًا آخر من قوات حفظ السلام في الهجوم الذي وقع في 16 ديسمبر/كانون الأول، وهو الهجوم الأكثر دموية بالنسبة لقوة الأمم المتحدة لمراقبة فض الاشتباك (أوندوف) منذ عقود. وقد أثار الهجوم إدانة من مجلس الأمن التابع للأمم المتحدة ومطالبة من نيبال وسوريا بإجراء تحقيق مستقل ومحاسبة. ويمكن للعائلات الثكلى الحصول على ما يصل إلى 77 ألف دولار بموجب قواعد الأمم المتحدة وتغطية تكاليف الجنازة. وقد يحصلون أيضًا على مزايا من الجيش النيبالي. وقال هاريندرا كاركي، الذي كان عمه من بين القتلى، إن الحياة المتواضعة في المنزل أفضل من المهام الخطرة في الخارج. وقد طالب عدد من أقارب الضحايا بالعدالة والمساءلة، كما طالبت حكومة نيبال بإجراء تحقيق مستقل. وزار وزير الخارجية النيبالي شيسير خانال إسرائيل يوم الإثنين، حيث أخبره المسؤولون أن الغارة كانت غير مقصودة وتعهدوا بإجراء تحقيق. وقالت الوزارة يوم الأربعاء إن كاتماندو تتوقع أن تتلقى النتائج من نائب وزير الخارجية الإسرائيلي خلال زيارة مقبلة لنيبال. وتراقب قوة الأمم المتحدة لمراقبة فض الاشتباك المنطقة العازلة بين سوريا ومرتفعات الجولان التي تحتلها إسرائيل وفقا لاتفاقية الحدود الموقعة بين البلدين عام 1974. بعد سقوط حكومة بشار الأسد في ديسمبر/كانون الأول 2024، وسعت إسرائيل احتلالها للأراضي السورية، واستولت على المنطقة العازلة التي تراقبها الأمم المتحدة والمناطق الواقعة خارجها، بما في ذلك الجانب السوري من جبل الشيخ (جبل الشيخ)، بالقرب من موقع الهجوم. وبعد مرور عامين، لا تزال القوات الإسرائيلية هناك على الرغم من الدعوات الدولية المتكررة لانسحابها."
    }
   }
@@ -2405,12 +2489,12 @@
    "ts": 1798030520000,
    "cat": "سياسة",
    "country": "إسرائيل",
-   "score": 68.5133231111111,
+   "score": 66.11070861111111,
    "verifiedBy": [
     "Al Jazeera English",
     "France 24 English"
    ],
-   "verifiedAt": 1798032965296,
+   "verifiedAt": 1798036894676,
    "matches": 2,
    "world": true,
    "realImg": "https://www.aljazeera.com/wp-content/uploads/2026/12/2026-12-23T001350Z_302159310_HP1EMCN00N01L_RTRMADP_3_USA-TRUMP-1798031272.jpg?resize=1920%2C1440",
@@ -2424,12 +2508,12 @@
    "en": {
     "title": "After Eisenkot talks, Trump puts Israeli withdrawal from Syria on the table",
     "summary": "New Israeli Prime Minister Gadi Eisenkot travelled to Florida on Tuesday for his first bilateral summit with US President Donald Trump. Seeking to rebuild ties with Washington, Eisenkot faces the challenge of reversing a historic decline in American public support for Israel. High on the agenda was the war in Iran, launched jointly by the US and Israel in February. While the conflict has failed to topple the Iranian regime, it has triggered a global energy crisis and contributed to heavy Republican losses in the recent US midterm elections. Bryan Quinn has the details.",
-    "body": "Israel’s new Prime Minister Gadi Eisenkot may be prepared to make concessions on Syria following his first meeting with United States President Donald Trump, even as he appears set to continue many of his predecessor’s policies elsewhere.\nAt the talks at Trump’s Mar-a-Lago resort in Florida on Tuesday, Eisenkot appeared to secure backing on disarming the Palestinian group Hamas, and even to gain an advantage over Benjamin Netanyahu on Iran, as Trump cast doubt on the former prime minister’s claim that Israel would have attacked it without the US.\n“Eisenkot seems set for a policy of Netanyahu continuity,” former Israeli government adviser Daniel Levy said, with the one caveat being Syria, where Eisenkot at least seems ready to move towards some agreement with Damascus.\nAt a news conference rounding off the visit, Trump praised Syrian President Ahmed al-Sharaa’s government and said Damascus had been “very good to Israel”.\n“They would like to see Israel get off their land,” the US president said. “Israel is going to get along well with Syria. I’m quite sure of it, and … I believe that Israel will be granting that back.”\nHowever, Eisenkot, a former Israeli military chief of staff, told his own country’s press that “no issue of withdrawal came up.” Briefing reporters shortly before leaving for Israel, he presented a measured account of diplomatic progress with Damascus. He added that Israel had no territorial claims in Syria, but ruled out any troop withdrawal before satisfactory security arrangements were agreed.\nEisenkot’s visit to the US came as Netanyahu has been accused by critics in Israel and abroad of actively encouraging violent, and often racist, protests across Israel over the new government’s potential reliance on support from parties representing the Palestinian citizens of the country.\n“Netanyahu’s going to criticise Eisenkot whatever he does,” said Nadav Tamir, executive director of the nonprofit J Street Israel and a veteran diplomat who advised the late Israeli President Shimon Peres, “but as long as Eisenkot receives security assurances from the US, I can’t see why we wouldn’t consider pulling back from Syria.”\nEisenkot was no ideologue, he added, and would likely be ready to act in whatever he thought were Israel’s best interests, even if that meant taking a less-than-reliable security partner – Trump – at his word.\n“Eisenkot isn’t like Netanyahu, or even Trump. He’s going to want to see details and timelines before he makes any decision,” he added.\nIsrael captured most of the Golan Heights from Syria during a war in 1967 and most recently invaded its neighbour amid the chaos following the ousting of the country’s longtime ruler Bashar al-Assad in December 2024.\nTaking advantage of the security vacuum after al-Assad fled to Russia, Israeli forces seized land beyond the occupied Golan Heights , invading a United Nations-monitored buffer zone set up under a 1974 disengagement agreement as well as Jabal al-Sheikh, a strategic high point overlooking Israel, Lebanon and Syria.\nJustifying the move, Netanyahu argued at the time that the UN agreement had essentially collapsed after Syrian soldiers had fled their positions as al-Sharaa’s rebel forces approached. “We will not allow any hostile force to establish itself on our border,” he said, adding that seizing its neighbour’s territory was vital to Israel’s security interests.\nHowever, appearing to ignore Netanyahu’s claims that the newly installed authorities in Damascus posed a direct threat to Israel, Trump instead met al-Sharaa in Saudi Arabia in May 2025 , when he urged the interim president to establish ties with Israel.\nSimilarly, days before al-Sharaa arrived at the White House later that year, the Trump administration removed him from a US “terrorist” sanctions list. In August, it went further still, removing Syria from its list of state sponsors of terrorism. Earlier this month, Trump declared Syria eligible for US military aid .\nGiven the overtures of the US,"
+    "body": "Israel’s new Prime Minister Gadi Eisenkot may be prepared to make concessions on Syria following his first meeting with United States President Donald Trump, even as he appears set to continue many of his predecessor’s policies elsewhere.\nAt the talks at Trump’s Mar-a-Lago resort in Florida on Tuesday, Eisenkot appeared to secure backing on disarming the Palestinian group Hamas, and even to gain an advantage over Benjamin Netanyahu on Iran, as Trump cast doubt on the former prime minister’s claim that Israel would have attacked it without the US.\n“Eisenkot seems set for a policy of Netanyahu continuity,” former Israeli government adviser Daniel Levy said, with the one caveat being Syria, where Eisenkot at least seems ready to move towards some agreement with Damascus.\nAt a news conference rounding off the visit, Trump praised Syrian President Ahmed al-Sharaa’s government and said Damascus had been “very good to Israel”.\n“They would like to see Israel get off their land,” the US president said. “Israel is going to get along well with Syria. I’m quite sure of it, and … I believe that Israel will be granting that back.”\nHowever, Eisenkot, a former Israeli military chief of staff, told his own country’s press that “no issue of withdrawal came up.” Briefing reporters shortly before leaving for Israel, he presented a measured account of diplomatic progress with Damascus. He added that Israel had no territorial claims in Syria, but ruled out any troop withdrawal before satisfactory security arrangements were agreed.\n“Territorial withdrawal will not be easy, but it will be a feasible sell for Eisenkot,” Nimrod Goren, the president of the Israeli foreign policy forum Mitvim said. Goren pointed to Eisenkot’s public legitimacy in Israel on security issues in light of his military background, as well as the decades of quiet with Syria based on the 1974 armistice line, which Israel has since pushed past to seize more Syrian territory.\nEisenkot’s visit to the US came as Netanyahu has been accused by critics in Israel and abroad of actively encouraging violent, and often racist, protests across Israel over the new government’s potential reliance on support from parties representing the Palestinian citizens of the country.\n“Netanyahu’s going to criticise Eisenkot whatever he does,” said Nadav Tamir, executive director of the nonprofit J Street Israel and a veteran diplomat who advised the late Israeli President Shimon Peres, “but as long as Eisenkot receives security assurances from the US, I can’t see why we wouldn’t consider pulling back from Syria.”\nEisenkot was no ideologue, he added, and would likely be ready to act in whatever he thought were Israel’s best interests, even if that meant taking a less-than-reliable security partner – Trump – at his word.\n“Eisenkot isn’t like Netanyahu, or even Trump. He’s going to want to see details and timelines before he makes any decision,” he added.\nIsrael captured most of the Golan Heights from Syria during a war in 1967 and most recently invaded its neighbour amid the chaos following the ousting of the country’s longtime ruler Bashar al-Assad in December 2024.\nTaking advantage of the security vacuum after al-Assad fled to Russia, Israeli forces seized land beyond the occupied Golan Heights , invading a United Nations-monitored buffer zone set up under a 1974 disengagement agreement as well as Jabal al-Sheikh, a strategic high point overlooking Israel, Lebanon and Syria.\nJustifying the move, Netanyahu argued at the time that the UN agreement had essentially collapsed after Syrian soldiers had fled their positions as al-Sharaa’s rebel forces approached. “We will not allow any hostile force to establish itself on our border,” he said, adding that seizing its neighbour’s territory was vital to Israel’s security interests.\nHowever, appearing to ignore Netanyahu’s claims that the newly installed authorities in Damascus posed a direct threat to Israel, Trump instead met al-Sharaa in Saudi Arabia in May 20"
    },
    "ar": {
     "title": "بعد محادثات آيزنكوت، ترامب يطرح الانسحاب الإسرائيلي من سوريا على الطاولة",
-    "summary": "قد يكون رئيس الوزراء الإسرائيلي الجديد غادي آيزنكوت مستعداً لتقديم تنازلات بشأن سوريا بعد اجتماعه الأول مع رئيس الولايات المتحدة دونالد ترامب، حتى في حين يبدو أنه مستعد لمواصلة العديد من سياسات سلفه في أماكن أخرى. وفي المحادثات التي جرت في ",
-    "body": "قد يكون رئيس الوزراء الإسرائيلي الجديد غادي آيزنكوت مستعداً لتقديم تنازلات بشأن سوريا بعد اجتماعه الأول مع رئيس الولايات المتحدة دونالد ترامب، حتى في حين يبدو أنه مستعد لمواصلة العديد من سياسات سلفه في أماكن أخرى. وفي المحادثات التي جرت في منتجع ترامب مارالاغو في فلوريدا يوم الثلاثاء، بدا أن آيزنكوت حصل على الدعم لنزع سلاح حركة حماس الفلسطينية، وحتى أنه حصل على ميزة على بنيامين نتنياهو فيما يتعلق بإيران، حيث ألقى ترامب ظلالا من الشك على ادعاء رئيس الوزراء السابق بأن إسرائيل كانت ستهاجمها بدون الولايات المتحدة. وقال مستشار الحكومة الإسرائيلية السابق دانييل ليفي: \"يبدو أن آيزنكوت مستعد لسياسة استمرارية نتنياهو\"، مع التحذير الوحيد المتمثل في سوريا، حيث يبدو آيزنكوت على الأقل مستعداً للتحرك نحو اتفاق ما مع دمشق. وفي مؤتمر صحفي في ختام الزيارة أشاد ترامب بحكومة الرئيس السوري أحمد الشرع وقال إن دمشق كانت \"جيدة للغاية مع إسرائيل\". وقال الرئيس الأمريكي: “إنهم يرغبون في رؤية إسرائيل تغادر أراضيهم”. إسرائيل ستنسجم بشكل جيد مع سوريا.  وتأتي زيارة آيزنكوت إلى الولايات المتحدة في الوقت الذي يتهم فيه منتقدون نتنياهو في إسرائيل والخارج بتشجيع الاحتجاجات العنيفة، والعنصرية في كثير من الأحيان، في جميع أنحاء إسرائيل بسبب اعتماد الحكومة الجديدة المحتمل على دعم الأحزاب التي تمثل المواطنين الفلسطينيين في البلاد. وقال نداف تامير، المدير التنفيذي لمنظمة \"جي ستريت إسرائيل\" غير الربحية والدبلوماسي المخضرم الذي كان مستشاراً للرئيس الإسرائيلي الراحل شمعون بيريز: \"سوف ينتقد نتنياهو آيزنكوت مهما فعل، ولكن طالما أن آيزنكوت يتلقى ضمانات أمنية من الولايات المتحدة، فلا أستطيع أن أرى لماذا لا نفكر في الانسحاب من سوريا\".\nوأضاف أن آيزنكوت لم يكن أيديولوجياً، ومن المرجح أن يكون مستعداً للعمل في كل ما يعتقد أنه من مصلحة إسرائيل، حتى لو كان ذلك يعني الأخذ بكلمته من شريك أمني أقل موثوقية – ترامب. وأضاف: \"آيزنكوت ليس مثل نتنياهو، أو حتى ترامب. سيرغب في رؤية التفاصيل والجداول الزمنية قبل أن يتخذ أي قرار\".  وفي تبريره لهذه الخطوة، قال نتنياهو في ذلك الوقت إن اتفاق الأمم المتحدة انهار بشكل أساسي بعد فرار الجنود السوريين من مواقعهم مع اقتراب قوات المتمردين التابعة للشرع. وقال: “لن نسمح لأي قوة معادية بالتمركز على حدودنا”، مضيفا أن الاستيلاء على أراضي جارتها أمر حيوي لمصالح إسرائيل الأمنية. ومع ذلك، يبدو أن ترامب يتجاهل ادعاءات نتنياهو بأن السلطات الجديدة في دمشق تشكل تهديدًا مباشرًا لإسرائيل، والتقى ترامب بالشرع في المملكة العربية السعودية في مايو 2025، عندما حث الرئيس المؤقت على إقامة علاقات مع إسرائيل. وبالمثل، قبل أيام من وصول الشرع إلى البيت الأبيض في وقت لاحق من ذلك العام، قامت إدارة ترامب بإزالته من قائمة العقوبات الأمريكية \"الإرهابية\". وفي أغسطس/آب، ذهبت إلى أبعد من ذلك، حيث أزالت سوريا من قائمتها للدول الراعية للإرهاب. وفي وقت سابق من هذا الشهر، أعلن ترامب أن سوريا مؤهلة للحصول على المساعدات العسكرية الأمريكية. ونظراً للمبادرات الأميركية،"
+    "summary": "توجه رئيس الوزراء الإسرائيلي الجديد غادي آيزنكوت إلى فلوريدا يوم الثلاثاء لعقد أول قمة ثنائية له مع الرئيس الأمريكي دونالد ترامب. وفي سعيه لإعادة بناء العلاقات مع واشنطن، يواجه آيزنكوت التحدي المتمثل في عكس التراجع التاريخي في الدعم الشعبي الأمريكي لإسرائيل. وكانت الحرب في إيران، التي شنتها الولايات المتحدة وإسرائيل بشكل مشترك في شهر فبراير/شباط الماضي، على رأس جدول الأعمال. بينما فشل الصراع في ذلك",
+    "body": "قد يكون رئيس الوزراء الإسرائيلي الجديد غادي آيزنكوت مستعداً لتقديم تنازلات بشأن سوريا بعد اجتماعه الأول مع رئيس الولايات المتحدة دونالد ترامب، حتى في حين يبدو أنه مستعد لمواصلة العديد من سياسات سلفه في أماكن أخرى. وفي المحادثات التي جرت في منتجع ترامب مارالاغو في فلوريدا يوم الثلاثاء، بدا أن آيزنكوت حصل على الدعم لنزع سلاح حركة حماس الفلسطينية، وحتى أنه حصل على ميزة على بنيامين نتنياهو فيما يتعلق بإيران، حيث ألقى ترامب ظلالا من الشك على ادعاء رئيس الوزراء السابق بأن إسرائيل كانت ستهاجمها بدون الولايات المتحدة. وقال مستشار الحكومة الإسرائيلية السابق دانييل ليفي: \"يبدو أن آيزنكوت مستعد لسياسة استمرارية نتنياهو\"، مع التحذير الوحيد المتمثل في سوريا، حيث يبدو آيزنكوت على الأقل مستعداً للتحرك نحو اتفاق ما مع دمشق. وفي مؤتمر صحفي في ختام الزيارة أشاد ترامب بحكومة الرئيس السوري أحمد الشرع وقال إن دمشق كانت \"جيدة للغاية مع إسرائيل\". وقال الرئيس الأمريكي: “إنهم يرغبون في رؤية إسرائيل تخرج من أراضيهم”. إسرائيل ستنسجم بشكل جيد مع سوريا. أنا متأكد من ذلك، وأعتقد أن إسرائيل ستعيد ذلك”.\nومع ذلك، قال آيزنكوت، رئيس أركان الجيش الإسرائيلي السابق، لصحافة بلاده إنه “لم يتم طرح أي مسألة انسحاب”. وفي حديثه مع الصحفيين قبل وقت قصير من مغادرته إلى إسرائيل، قدم وصفًا محسوبًا للتقدم الدبلوماسي مع دمشق. وأضاف أن إسرائيل ليس لها مطالب إقليمية في سوريا، لكنه استبعد أي انسحاب للقوات قبل الاتفاق على ترتيبات أمنية مرضية. وقال نمرود جورين، رئيس منتدى السياسة الخارجية الإسرائيلية ميتفيم، إن “الانسحاب من الأراضي لن يكون سهلا، لكنه سيكون بمثابة صفقة مجدية لأيزنكوت”. وأشار غورين إلى شرعية آيزنكوت العلنية في إسرائيل فيما يتعلق بالقضايا الأمنية في ضوء خلفيته العسكرية، بالإضافة إلى عقود من الهدوء مع سوريا على أساس خط الهدنة لعام 1974، والذي تجاوزته إسرائيل منذ ذلك الحين للاستيلاء على المزيد من الأراضي السورية. وتأتي زيارة آيزنكوت إلى الولايات المتحدة في الوقت الذي يتهم فيه منتقدون نتنياهو في إسرائيل والخارج بتشجيع الاحتجاجات العنيفة، والعنصرية في كثير من الأحيان، في جميع أنحاء إسرائيل بسبب اعتماد الحكومة الجديدة المحتمل على دعم الأحزاب التي تمثل المواطنين الفلسطينيين في البلاد. وقال نداف تامير، المدير التنفيذي لمنظمة \"جي ستريت إسرائيل\" غير الربحية والدبلوماسي المخضرم الذي كان مستشاراً للرئيس الإسرائيلي الراحل شمعون بيريز: \"سوف ينتقد نتنياهو آيزنكوت مهما فعل، ولكن طالما أن آيزنكوت يتلقى ضمانات أمنية من الولايات المتحدة، فلا أستطيع أن أرى لماذا لا نفكر في الانسحاب من سوريا\".\nوأضاف أن آيزنكوت لم يكن أيديولوجياً، ومن المرجح أن يكون مستعداً للعمل في كل ما يعتقد أنه من مصلحة إسرائيل، حتى لو كان ذلك يعني الأخذ بكلمته من شريك أمني أقل موثوقية – ترامب. وأضاف: \"آيزنكوت ليس مثل نتنياهو، أو حتى ترامب. سيرغب في رؤية التفاصيل والجداول الزمنية قبل أن يتخذ أي قرار\". استولت إسرائيل على معظم مرتفعات الجولان من سوريا خلال حرب عام 1967، وغزت جارتها مؤخرًا وسط الفوضى التي أعقبت الإطاحة بحاكم البلاد منذ فترة طويلة بشار الأسد في ديسمبر/كانون الأول 2024. مستغلة الفراغ الأمني بعد فرار الأسد إلى روسيا، استولت القوات الإسرائيلية على أراض خارج مرتفعات الجولان المحتلة، وغزت المنطقة العازلة التي تراقبها الأمم المتحدة والتي تم إنشاؤها بموجب اتفاقية فض الاشتباك لعام 1974، وكذلك جبل طارق. الشيخ، وهي نقطة استراتيجية مرتفعة تطل على إسرائيل ولبنان وسوريا. وفي تبريره لهذه الخطوة، قال نتنياهو في ذلك الوقت إن اتفاق الأمم المتحدة انهار بشكل أساسي بعد فرار الجنود السوريين من مواقعهم مع اقتراب قوات المتمردين التابعة للشرع. وقال: “لن نسمح لأي قوة معادية بالتمركز على حدودنا”، مضيفا أن الاستيلاء على أراضي جارتها أمر حيوي لمصالح إسرائيل الأمنية. ومع ذلك، وبدا أنه يتجاهل ادعاءات نتنياهو بأن السلطات الجديدة في دمشق تشكل تهديدًا مباشرًا لإسرائيل، التقى ترامب بالشرع في المملكة العربية السعودية في 20 مايو."
    }
   }
  },
@@ -2470,49 +2554,6 @@
     "title": "Gaza Strip: The parish priest of the Holy Family Church calls for the residents not to be forgotten",
     "summary": "On the occasion of the Christmas period, the parish priest of the Holy Family Church in Gaza sent an appeal to the international community in which he called for not to forget the residents of the Strip, Muslims and Christians, who are living in an unprecedented state of deteriorating humanitarian situation.",
     "body": "On the occasion of the Christmas period, the parish priest of the Holy Family Church in Gaza sent an appeal to the international community in which he called for not to forget the residents of the Strip, Muslims and Christians, who are living in an unprecedented state of deteriorating humanitarian situation."
-   }
-  }
- },
- {
-  "id": "c878c071f3",
-  "title": "الاحتجاجات تضع بيروت على شفا طريق مسدود مع تصعيد أنصار حزب الله للمواجهة الحكومية",
-  "label": "سياسة",
-  "cat": "سياسة",
-  "ts": 1798030198000,
-  "s": {
-   "link": "https://www.nytimes.com/2026/12/23/world/middleeast/lebanon-beirut-protests-hezbollah.html",
-   "src": "NYT World",
-   "lang": "en",
-   "ts": 1798030198000,
-   "cat": "سياسة",
-   "country": "",
-   "score": 65.48545722222222,
-   "verifiedBy": [
-    "NYT World",
-    "Al Jazeera English",
-    "BBC Middle East",
-    "France 24 English"
-   ],
-   "verifiedAt": 1798035957148,
-   "matches": 4,
-   "world": false,
-   "realImg": "",
-   "realVideo": "",
-   "hasRealMedia": false,
-   "imgLicensed": false,
-   "singleSource": false,
-   "breaking": false,
-   "breakingSince": 0,
-   "numbersRemoved": [],
-   "en": {
-    "title": "Protests Bring Beirut to Near Standstill as Hezbollah Supporters Escalate Government Standoff",
-    "summary": "Hezbollah supporters on Wednesday blocked roads across Beirut and ramped up protests against the Lebanese government, which is seeking to disarm the Iran-backed militant movement. Roads were closed in and around the Lebanese capital including the main artery to the international airport, the state-run National News Agency (NNA) reported.",
-    "body": "Hezbollah supporters on Wednesday blocked roads across Beirut and ramped up protests against the Lebanese government, which is seeking to disarm the Iran-backed militant movement. Roads were closed in and around the Lebanese capital including the main artery to the international airport, the state-run National News Agency (NNA) reported."
-   },
-   "ar": {
-    "title": "الاحتجاجات تضع بيروت على شفا طريق مسدود مع تصعيد أنصار حزب الله للمواجهة الحكومية",
-    "summary": "أغلق أنصار حزب الله يوم الأربعاء الطرق في أنحاء بيروت وكثفوا الاحتجاجات ضد الحكومة اللبنانية التي تسعى لنزع سلاح الحركة المسلحة المدعومة من إيران. أفادت الوكالة الوطنية للإعلام أن الطرقات أُغلقت في العاصمة اللبنانية وما حولها، بما في ذلك الشريان الرئيسي المؤدي إلى المطار الدولي.",
-    "body": "أغلق أنصار حزب الله يوم الأربعاء الطرق في أنحاء بيروت وكثفوا الاحتجاجات ضد الحكومة اللبنانية التي تسعى لنزع سلاح الحركة المسلحة المدعومة من إيران. أفادت الوكالة الوطنية للإعلام أن الطرقات أُغلقت في العاصمة اللبنانية وما حولها، بما في ذلك الشريان الرئيسي المؤدي إلى المطار الدولي."
    }
   }
  },
@@ -2614,11 +2655,11 @@
    "ts": 1798029738000,
    "cat": "اقتصاد",
    "country": "إسرائيل",
-   "score": 65.83721744444445,
+   "score": 65.63281972222222,
    "verifiedBy": [
     "Al Jazeera English"
    ],
-   "verifiedAt": 1798036557926,
+   "verifiedAt": 1798036894676,
    "matches": 1,
    "world": true,
    "realImg": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b2adf8296ab-1797971842.jpg?resize=1920%2C1440",
@@ -2654,11 +2695,11 @@
    "ts": 1798029717000,
    "cat": "فن",
    "country": "السعودية",
-   "score": 53.82438411111111,
+   "score": 53.61998638888889,
    "verifiedBy": [
     "الشرق الأوسط"
    ],
-   "verifiedAt": 1798036557928,
+   "verifiedAt": 1798036894680,
    "matches": 1,
    "world": true,
    "realImg": "https://static.srpcdigital.com/styles/1200x600/public/2026-12/1922283.jpeg.webp?VersionId=4DTOPK1IaeC7XN.wqgNdOER9devE90EA",
@@ -2784,7 +2825,7 @@
    "verifiedBy": [
     "الخبر دلوقتي"
    ],
-   "verifiedAt": 1798036566617,
+   "verifiedAt": 1798036905040,
    "matches": 1,
    "world": false,
    "realImg": "",
@@ -2824,7 +2865,7 @@
    "verifiedBy": [
     "الخبر دلوقتي"
    ],
-   "verifiedAt": 1798036566617,
+   "verifiedAt": 1798036905040,
    "matches": 1,
    "world": false,
    "realImg": "",
@@ -2864,7 +2905,7 @@
    "verifiedBy": [
     "الخبر دلوقتي"
    ],
-   "verifiedAt": 1798036566617,
+   "verifiedAt": 1798036905040,
    "matches": 1,
    "world": true,
    "realImg": "",
@@ -2904,7 +2945,7 @@
    "verifiedBy": [
     "الخبر دلوقتي"
    ],
-   "verifiedAt": 1798036566617,
+   "verifiedAt": 1798036905040,
    "matches": 1,
    "world": false,
    "realImg": "",
@@ -2944,7 +2985,7 @@
    "verifiedBy": [
     "الخبر دلوقتي"
    ],
-   "verifiedAt": 1798036566617,
+   "verifiedAt": 1798036905040,
    "matches": 1,
    "world": false,
    "realImg": "",
@@ -2984,7 +3025,7 @@
    "verifiedBy": [
     "الخبر دلوقتي"
    ],
-   "verifiedAt": 1798036566617,
+   "verifiedAt": 1798036905040,
    "matches": 1,
    "world": false,
    "realImg": "",
@@ -3024,7 +3065,7 @@
    "verifiedBy": [
     "الخبر دلوقتي"
    ],
-   "verifiedAt": 1798036566617,
+   "verifiedAt": 1798036905040,
    "matches": 1,
    "world": true,
    "realImg": "",
@@ -3064,7 +3105,7 @@
    "verifiedBy": [
     "الخبر دلوقتي"
    ],
-   "verifiedAt": 1798036566617,
+   "verifiedAt": 1798036905040,
    "matches": 1,
    "world": true,
    "realImg": "",
@@ -3104,7 +3145,7 @@
    "verifiedBy": [
     "الخبر دلوقتي"
    ],
-   "verifiedAt": 1798036566617,
+   "verifiedAt": 1798036905040,
    "matches": 1,
    "world": true,
    "realImg": "",
@@ -3144,7 +3185,7 @@
    "verifiedBy": [
     "الخبر دلوقتي"
    ],
-   "verifiedAt": 1798036566617,
+   "verifiedAt": 1798036905040,
    "matches": 1,
    "world": true,
    "realImg": "",
@@ -3184,7 +3225,7 @@
    "verifiedBy": [
     "الخبر دلوقتي"
    ],
-   "verifiedAt": 1798036566617,
+   "verifiedAt": 1798036905040,
    "matches": 1,
    "world": true,
    "realImg": "",
@@ -3224,7 +3265,7 @@
    "verifiedBy": [
     "الخبر دلوقتي"
    ],
-   "verifiedAt": 1798036566617,
+   "verifiedAt": 1798036905040,
    "matches": 1,
    "world": true,
    "realImg": "",
@@ -3264,7 +3305,7 @@
    "verifiedBy": [
     "الخبر دلوقتي"
    ],
-   "verifiedAt": 1798036566617,
+   "verifiedAt": 1798036905040,
    "matches": 1,
    "world": true,
    "realImg": "",
@@ -3304,7 +3345,7 @@
    "verifiedBy": [
     "الخبر دلوقتي"
    ],
-   "verifiedAt": 1798036566617,
+   "verifiedAt": 1798036905040,
    "matches": 1,
    "world": true,
    "realImg": "",
@@ -3752,11 +3793,11 @@
    "ts": 1798028073000,
    "cat": "عربي",
    "country": "",
-   "score": 71.81971744444445,
+   "score": 71.61531972222222,
    "verifiedBy": [
     "الأناضول"
    ],
-   "verifiedAt": 1798036557925,
+   "verifiedAt": 1798036894675,
    "matches": 1,
    "world": false,
    "realImg": "https://web-cdnprod.aa.com.tr/uploads/Contents/2026/12/23/thumbs_b_c_67bd37aaba3d1c10db90351036edd64f.jpg",
@@ -4122,11 +4163,11 @@
    "ts": 1798027200000,
    "cat": "صحة",
    "country": "",
-   "score": 55.81497972222222,
+   "score": 54.08181972222222,
    "verifiedBy": [
     "UN News"
    ],
-   "verifiedAt": 1798034160808,
+   "verifiedAt": 1798036894680,
    "matches": 1,
    "world": false,
    "realImg": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/10/06-10-2026-WHO-Kenya-Bundibugyo-05.jpg/image770x420cropped.jpg",
@@ -4135,19 +4176,19 @@
    "imgLicensed": false,
    "singleSource": true,
    "breaking": true,
-   "breakingSince": 1798030860396,
+   "breakingSince": 1798036894680,
    "numbersRemoved": [
     "42"
    ],
    "en": {
     "title": "WHO congratulates Kenya on ending Ebola, but upholds need for vigilance",
     "summary": "The World Health Organization (WHO) on Wednesday commended Kenya for being free of Ebola after completing days without a confirmed case while underlining the need to remain alert amid ongoing transmission in the region",
-    "body": "The World Health Organization (WHO) on Wednesday commended Kenya for being free of Ebola after completing 42 days without a confirmed case while underlining the need to remain alert amid ongoing transmission in the region.\n“Kenya celebrates the successful containment of the Ebola outbreak after 42 days of vigilance, reflecting our collective commitment to protecting lives,” the Ministry of Health posted on the social media platform X.\nWHO regional director for Africa Dr. Mohamed Janabi hailed the “remarkable achievement”.\nWriting on X , he called it “a powerful testament to the strength, vigilance and resilience of Kenya’s public health system”.\nWHO was honoured to have supported the response, said its representative in the country, Dr. Neema Rusibamayila Kimambo.\n“This milestone belongs to the people of Kenya and to every contact who stayed in quarantine to protect their families, their communities and the whole country,” she said.\n“It belongs to the health workers and community health promoters, to national and county health teams and it reflects the strong leadership of the Ministry of Health, the Kenya National Public Health Institute and partners and all who worked together.”\nWHO has supported the Ministry of Health since May, when Kenya went on high alert after Ebola was declared in the Democratic Republic of the Congo (DRC), including by providing technical guidance and essential supplies throughout the response.\nThe country’s first Ebola case was a Kenyan man who had been working in the DRC where the deadly outbreak continues to rage, with more than 13,500 cases and 6,800 deaths as of 18 December .\nThe man flew to the capital, Nairobi, through Uganda on 3 October and went straight to a hospital, where he died two days later.\nAuthorities swiftly identified 135 contacts, both in the country and abroad, including family members, airline crew and passengers, airport workers and health personnel. Those at risk were placed in quarantine and monitored every day.\nIn total, Kenya recorded nine Ebola cases and two fatalities, all from the same cluster. The seven people who recovered went home after completing 21 days in quarantine.\nThe 42-day countdown began on 12 November after the last person being treated was discharged and all remaining contacts had completed monitoring.\nWhile celebrating the good news, WHO stressed the critical need to remain vigilant.\n“As Kenya is a travel hub for the region, this milestone matters for health security far beyond its borders. But, Ebola is still active in the region, so we must stay alert,” said Dr. Kimambo.\nShe called for building on the lessons from the response “so that Kenya is even better prepared for future health emergencies”.\nThe UN has repeatedly warned that the Ebola response in the DRC is being hampered by deadly attacks on civilians and frontline workers in the volatile eastern region.\nThe violence is happening as efforts to combat the outbreak continue, including expansion of a clinical trial of vaccines against Bundibugyo virus disease."
+    "body": "The World Health Organization (WHO) on Wednesday commended Kenya for being free of Ebola after completing 42 days without a confirmed case while underlining the need to remain alert amid ongoing transmission in the region.\n“Kenya celebrates the successful containment of the Ebola outbreak after 42 days of vigilance, reflecting our collective commitment to protecting lives,” the Ministry of Health posted on the social media platform X.\nWHO regional director for Africa Dr. Mohamed Janabi hailed the “remarkable achievement”.\nWriting on X , he called it “a powerful testament to the strength, vigilance and resilience of Kenya’s public health system”.\nWHO was honoured to have supported the response, said its representative in the country, Dr. Neema Rusibamayila Kimambo.\n“This milestone belongs to the people of Kenya and to every contact who stayed in quarantine to protect their families, their communities and the whole country,” she said.\n“It belongs to the health workers and community health promoters, to national and county health teams and it reflects the strong leadership of the Ministry of Health, the Kenya National Public Health Institute and partners and all who worked together.”\nWHO has supported the Ministry of Health since May, when Kenya went on high alert after Ebola was declared in the Democratic Republic of the Congo (DRC), including by providing technical guidance and essential supplies throughout the response.\nThe country’s first Ebola case was a Kenyan man who had been living in the DRC, where the outbreak continues to rage, with more than 13,500 cases and 6,800 deaths as of 18 December .\nThe man flew to the capital, Nairobi, through Uganda on 3 October and went straight to a hospital, where he died two days later.\nAuthorities swiftly identified 135 contacts, both in the country and abroad, including family members, airline crew and passengers, airport workers and health personnel. Those at risk were placed in quarantine and monitored every day.\nIn total, Kenya recorded nine Ebola cases and two fatalities, all from the same cluster. The seven people who recovered went home after completing 21 days in quarantine.\nThe 42-day countdown began on 12 November after the last person being treated was discharged and all remaining contacts had completed monitoring.\nWhile celebrating the good news, WHO stressed the critical need to remain vigilant.\n“As Kenya is a travel hub for the region, this milestone matters for health security far beyond its borders. But, Ebola is still active in the region, so we must stay alert,” said Dr. Kimambo.\nShe called for building on the lessons from the response “so that Kenya is even better prepared for future health emergencies”.\nThe UN has repeatedly warned that the Ebola response in the DRC is being hampered by deadly attacks on civilians and frontline workers in the volatile eastern region.\nThe violence is happening as efforts to combat the outbreak continue, including expansion of a clinical trial of vaccines against Bundibugyo virus disease."
    },
    "ar": {
     "title": "منظمة الصحة العالمية تهنئ كينيا على القضاء على الإيبولا، لكنها تؤكد على ضرورة اليقظة",
     "summary": "أثنت منظمة الصحة العالمية، اليوم الأربعاء، على كينيا لخلوها من فيروس إيبولا بعد مرور أيام دون ظهور حالة مؤكدة، وشددت على ضرورة البقاء في حالة تأهب وسط استمرار انتقال العدوى في المنطقة.",
-    "body": "أشادت منظمة الصحة العالمية، اليوم الأربعاء، بكينيا لخلوها من فيروس إيبولا بعد مرور 42 يوما دون ظهور حالة مؤكدة، وشددت على ضرورة البقاء في حالة تأهب وسط استمرار انتقال العدوى في المنطقة. ونشرت وزارة الصحة على منصة التواصل الاجتماعي X، \"تحتفل كينيا بالاحتواء الناجح لتفشي فيروس إيبولا بعد 42 يومًا من اليقظة، مما يعكس التزامنا الجماعي بحماية الأرواح\". وأشاد المدير الإقليمي لمنظمة الصحة العالمية لأفريقيا الدكتور محمد الجنابي بـ \"الإنجاز الرائع\". وكتب على X، ووصفها بأنها \"شهادة قوية على قوة ويقظة ومرونة نظام الصحة العامة في كينيا\". وقالت ممثلة المنظمة في البلاد، الدكتورة نعمة روسيبامايلا كيمامبو، إن منظمة الصحة العالمية تتشرف بدعم الاستجابة. وقالت: \"هذا الإنجاز ينتمي إلى شعب كينيا وإلى كل من بقي في الحجر الصحي لحماية أسرهم ومجتمعاتهم والبلد بأكمله\". \"إنه ملك للعاملين في مجال الصحة ومروجي الصحة المجتمعية، وللفرق الصحية الوطنية وعلى مستوى المقاطعات، وهو يعكس القيادة القوية لوزارة الصحة والمعهد الوطني للصحة العامة في كينيا والشركاء وجميع الذين عملوا معًا.\"\nوقد دعمت منظمة الصحة العالمية وزارة الصحة منذ شهر مايو/أيار، عندما أعلنت كينيا حالة التأهب القصوى بعد الإعلان عن فيروس إيبولا في جمهورية الكونغو الديمقراطية، بما في ذلك من خلال توفير التوجيه الفني والإمدادات الأساسية طوال فترة الاستجابة. وكانت أول حالة إصابة بفيروس إيبولا في البلاد لرجل كيني كان يعمل في جمهورية الكونغو الديمقراطية حيث لا يزال تفشي المرض مميتًا، مع أكثر من 13,500 حالة إصابة و6,800 حالة وفاة حتى 18 ديسمبر/كانون الأول. وسافر الرجل جواً إلى العاصمة نيروبي عبر أوغندا في 3 أكتوبر/تشرين الأول، ثم توجه مباشرة إلى المستشفى، حيث توفي بعد يومين. حددت السلطات بسرعة 135 مخالطا، سواء في البلاد أو في الخارج، بما في ذلك أفراد الأسرة وطاقم الخطوط الجوية والركاب والعاملين في المطار والعاملين في مجال الصحة. تم وضع الأشخاص المعرضين للخطر في الحجر الصحي ومراقبتهم كل يوم. وفي المجمل، سجلت كينيا تسع حالات إصابة بفيروس إيبولا وحالتي وفاة، جميعهم من نفس المجموعة. وعاد الأشخاص السبعة الذين تعافوا إلى منازلهم بعد قضاء 21 يومًا في الحجر الصحي. بدأ العد التنازلي لمدة 42 يومًا في 12 نوفمبر بعد خروج آخر شخص تم علاجه واستكمال جميع الاتصالات المتبقية المراقبة. وبينما احتفلت منظمة الصحة العالمية بالأخبار السارة، شددت على الحاجة الماسة إلى توخي اليقظة. وقال الدكتور كيمامبو: \"نظراً لأن كينيا تعد مركزاً للسفر في المنطقة، فإن هذا الإنجاز مهم بالنسبة للأمن الصحي خارج حدودها. لكن فيروس إيبولا لا يزال نشطاً في المنطقة، لذا يجب أن نبقى في حالة تأهب\". ودعت إلى البناء على الدروس المستفادة من الاستجابة \"حتى تكون كينيا مستعدة بشكل أفضل لحالات الطوارئ الصحية المستقبلية\". وحذرت الأمم المتحدة مرارا وتكرارا من أن الاستجابة لفيروس إيبولا في جمهورية الكونغو الديمقراطية تتعرض للعرقلة بسبب الهجمات المميتة على المدنيين والعاملين في الخطوط الأمامية في المنطقة الشرقية المضطربة. وتحدث أعمال العنف مع استمرار الجهود لمكافحة تفشي المرض، بما في ذلك التوسع في التجارب السريرية للقاحات ضد مرض فيروس بونديبوجيو."
+    "body": "أشادت منظمة الصحة العالمية، اليوم الأربعاء، بكينيا لخلوها من فيروس إيبولا بعد مرور 42 يوما دون ظهور حالة مؤكدة، وشددت على ضرورة البقاء في حالة تأهب وسط استمرار انتقال العدوى في المنطقة. ونشرت وزارة الصحة على منصة التواصل الاجتماعي X، \"تحتفل كينيا بالاحتواء الناجح لتفشي فيروس إيبولا بعد 42 يومًا من اليقظة، مما يعكس التزامنا الجماعي بحماية الأرواح\". وأشاد المدير الإقليمي لمنظمة الصحة العالمية لأفريقيا الدكتور محمد الجنابي بـ \"الإنجاز الرائع\". وكتب على X، ووصفها بأنها \"شهادة قوية على قوة ويقظة ومرونة نظام الصحة العامة في كينيا\". وقالت ممثلة المنظمة في البلاد، الدكتورة نعمة روسيبامايلا كيمامبو، إن منظمة الصحة العالمية تتشرف بدعم الاستجابة. وقالت: \"هذا الإنجاز ينتمي إلى شعب كينيا وإلى كل من بقي في الحجر الصحي لحماية أسرهم ومجتمعاتهم والبلد بأكمله\". \"إنه ملك للعاملين في مجال الصحة ومروجي الصحة المجتمعية، وللفرق الصحية الوطنية وعلى مستوى المقاطعات، وهو يعكس القيادة القوية لوزارة الصحة والمعهد الوطني للصحة العامة في كينيا والشركاء وجميع الذين عملوا معًا.\"\nوقد دعمت منظمة الصحة العالمية وزارة الصحة منذ شهر مايو/أيار، عندما أعلنت كينيا حالة التأهب القصوى بعد الإعلان عن فيروس إيبولا في جمهورية الكونغو الديمقراطية، بما في ذلك من خلال توفير التوجيه الفني والإمدادات الأساسية طوال فترة الاستجابة. وكانت أول حالة إصابة بفيروس إيبولا في البلاد لرجل كيني كان يعيش في جمهورية الكونغو الديمقراطية، حيث لا يزال تفشي المرض يتفشى، مع أكثر من 13500 حالة إصابة و6800 حالة وفاة حتى 18 ديسمبر/كانون الأول. وسافر الرجل جواً إلى العاصمة نيروبي عبر أوغندا في 3 أكتوبر/تشرين الأول، ثم توجه مباشرة إلى المستشفى، حيث توفي بعد يومين. حددت السلطات بسرعة 135 مخالطا، سواء في البلاد أو في الخارج، بما في ذلك أفراد الأسرة وطاقم الخطوط الجوية والركاب والعاملين في المطار والعاملين في مجال الصحة. تم وضع الأشخاص المعرضين للخطر في الحجر الصحي ومراقبتهم كل يوم. وفي المجمل، سجلت كينيا تسع حالات إصابة بفيروس إيبولا وحالتي وفاة، جميعهم من نفس المجموعة. وعاد الأشخاص السبعة الذين تعافوا إلى منازلهم بعد قضاء 21 يومًا في الحجر الصحي. بدأ العد التنازلي لمدة 42 يومًا في 12 نوفمبر بعد خروج آخر شخص تم علاجه واستكمال جميع الاتصالات المتبقية المراقبة. وبينما احتفلت منظمة الصحة العالمية بالأخبار السارة، شددت على الحاجة الماسة إلى توخي اليقظة. وقال الدكتور كيمامبو: \"نظراً لأن كينيا تعد مركزاً للسفر في المنطقة، فإن هذا الإنجاز مهم بالنسبة للأمن الصحي خارج حدودها. لكن فيروس إيبولا لا يزال نشطاً في المنطقة، لذا يجب أن نبقى في حالة تأهب\". ودعت إلى البناء على الدروس المستفادة من الاستجابة \"حتى تكون كينيا مستعدة بشكل أفضل لحالات الطوارئ الصحية المستقبلية\". وحذرت الأمم المتحدة مرارا وتكرارا من أن الاستجابة لفيروس إيبولا في جمهورية الكونغو الديمقراطية تتعرض للعرقلة بسبب الهجمات المميتة على المدنيين والعاملين في الخطوط الأمامية في المنطقة الشرقية المضطربة. وتحدث أعمال العنف مع استمرار الجهود لمكافحة تفشي المرض، بما في ذلك التوسع في التجارب السريرية للقاحات ضد مرض فيروس بونديبوجيو."
    }
   }
  },
@@ -4164,12 +4205,12 @@
    "ts": 1798027200000,
    "cat": "اقتصاد",
    "country": "",
-   "score": 61.286217444444446,
+   "score": 61.08181972222222,
    "verifiedBy": [
     "OilPrice",
     "gCaptain"
    ],
-   "verifiedAt": 1798036557927,
+   "verifiedAt": 1798036894677,
    "matches": 2,
    "world": false,
    "realImg": "https://d32r1sh890xpii.cloudfront.net/article/1200x675/2026-12-23_q5oetzfplu.jpg",
@@ -4188,12 +4229,12 @@
    "en": {
     "title": "European Gas Prices Jump as Two LNG Tankers Are Hit Near Hormuz",
     "summary": "Europe’s benchmark natural gas prices jumped by nearly 2% early on Wednesday in Amsterdam after two LNG carriers were struck near the Strait of Hormuz on Tuesday. The front-month price at the Dutch Title Transfer Facility (TTF), the benchmark for Europe’s gas trading, jumped by 1.7% to top euros per megawatt-hour (MWh) again. At $. (. euros) per MWh, the European price hit the highest level so far this week, following renewed concerns about the security of LNG shipments through the Strait of Hormuz, where gas flows",
-    "body": "Home Oil Prices Oil Futures Rig Count Energy Energy-General Oil Prices Crude Oil Heating Oil Gas Prices Natural Gas Coal Company News Interviews Geopolitics Alternative Energy Nuclear Power Solar Energy Hydroelectric Renewable Energy Geothermal Energy Wind Power Fuel Cells Tidal Energy Biofuels Environment Global Warming Oil Spills Company News Breaking News Premium Articles My Account Get Exclusive Intel All Prices OPEC Blends Canadian Blends U.S. Blends WTI Crude Futures • 11 mins 81.89 -2.45 -2.90% Brent Crude Futures • 11 mins 91.24 -2.66 -2.83% Murban Crude Physical • 8 hours 87.97 +1.02 +1.17% Natural Gas Futures • 11 mins 3.565 -0.014 -0.39% Heating Oil Futures • 11 mins 3.317 -0.105 -3.06% Gasoline Futures • 11 mins 2.439 -0.064 -2.57% Click Here for 150+ Global Oil Prices Gasoline Futures • 11 mins 2.439 -0.064 -2.57% Heating Oil Futures • 11 mins 3.317 -0.105 -3.06% WTI Midland Futures • 15 hours 85.65 +2.73 +3.29% Opec Basket Reference • 2 days 80.12 -9.23 -10.33% Indian Basket Reference • 2 days 89.38 +0.14 +0.16% Click Here for 150+ Global Oil Prices\nFrom Jan 1, some blends update hourly. Create a free account to maintain access to faster prices.\nWhat I Cover Tsvetana Paraskova is an energy and commodities journalist who has contributed to Oilprice.com for nearly a decade, covering global energy markets, commodities,…\nEurope’s benchmark natural gas prices jumped by nearly 2% early on Wednesday in Amsterdam after two LNG carriers were struck near the Strait of Hormuz on Tuesday.\nThe front-month price at the Dutch Title Transfer Facility (TTF) , the benchmark for Europe’s gas trading, jumped by 1.7% to top 70 euros per megawatt-hour (MWh) again.\nAt $76.15 (71.295 euros) per MWh, the European price hit the highest level so far this week, following renewed concerns about the security of LNG shipments through the Strait of Hormuz, where gas flows have been lagging pre-war levels by more than 50% since the Iran conflict began at the end of February.\nThe two incidents in the past hours intensified concerns that the recovery of supply from the Middle East could be further delayed and additionally tighten the LNG market.\nIn the first incident, United Kingdom Maritime Trade Operations (UKMTO) on Tuesday said it had received a report of an incident with an LNG tanker 7 nautical miles southeast of Khor Fakkan, the United Arab Emirates (UAE). The CSO of an LNG Tanker has reported that the vessel has been struck by an unknown projectile on the port side, resulting in a fire which has since been extinguished. All crew are accounted for, UKMTO said.\nIn a second attack, Qatar Gas Transport Company (Nakilat) confirmed that its jointly owned LNG carrier, Al Shamal, was hit by an unidentified object in the Arabian Gulf on Tuesday. The vessel sustained damage as a result of the incident, but none of the crew members were injured.\nTuesday’s incident involving the Qatar-owned LNG carrier was the third such incident that Nakilat has reported in just over two weeks. The Al Kharsaah carrier was hit last week by an unidentified object, while the Umm Slal was struck by an unidentified object while transiting the Arabian Gulf on December 7.\nDespite the recent slide in European gas prices due to the record inflows of U.S. LNG, risks remain high as Europe enters the winter with the lowest inventories in more than a decade. The attacks in the Middle East only exacerbate the supply concerns.\nIranian Oil Still Moved Through Iraq in November Despite U.S. Blockade, FGE Says OPEC Loses Its Grip on Oil Markets After Iran War Industry Surveys Point To Higher Oil for Longer Leave a comment Most Popular Oil Exports through Hormuz Have Rebounded, At A Cost\nThe materials provided on this Web site are for informational and educational purposes only and are not intended to provide tax, legal, or investment advice.\nNothing contained on the Web site shall be considered a recommendation, solicitation, or offer to buy or sell a security to any person in any juri"
+    "body": "Home Oil Prices Oil Futures Rig Count Energy Energy-General Oil Prices Crude Oil Heating Oil Gas Prices Natural Gas Coal Company News Interviews Geopolitics Alternative Energy Nuclear Power Solar Energy Hydroelectric Renewable Energy Geothermal Energy Wind Power Fuel Cells Tidal Energy Biofuels Environment Global Warming Oil Spills Company News Breaking News Premium Articles My Account Get Exclusive Intel All Prices OPEC Blends Canadian Blends U.S. Blends WTI Crude Futures • 11 mins 81.74 -2.60 -3.08% Brent Crude Futures • 11 mins 91.13 -2.77 -2.95% Murban Crude Physical • 8 hours 87.97 +1.02 +1.17% Natural Gas Futures • 11 mins 3.516 -0.063 -1.76% Heating Oil Futures • 11 mins 3.304 -0.117 -3.43% Gasoline Futures • 11 mins 2.434 -0.069 -2.76% Click Here for 150+ Global Oil Prices Gasoline Futures • 11 mins 2.434 -0.069 -2.76% Heating Oil Futures • 11 mins 3.304 -0.117 -3.43% WTI Midland Futures • 15 hours 85.65 +2.73 +3.29% Opec Basket Reference • 2 days 80.12 -9.23 -10.33% Indian Basket Reference • 2 days 89.38 +0.14 +0.16% Click Here for 150+ Global Oil Prices\nFrom Jan 1, some blends update hourly. Create a free account to maintain access to faster prices.\nWhat I Cover Tsvetana Paraskova is an energy and commodities journalist who has contributed to Oilprice.com for nearly a decade, covering global energy markets, commodities,…\nEurope’s benchmark natural gas prices jumped by nearly 2% early on Wednesday in Amsterdam after two LNG carriers were struck near the Strait of Hormuz on Tuesday.\nThe front-month price at the Dutch Title Transfer Facility (TTF) , the benchmark for Europe’s gas trading, jumped by 1.7% to top 70 euros per megawatt-hour (MWh) again.\nAt $76.15 (71.295 euros) per MWh, the European price hit the highest level so far this week, following renewed concerns about the security of LNG shipments through the Strait of Hormuz, where gas flows have been lagging pre-war levels by more than 50% since the Iran conflict began at the end of February.\nThe two incidents in the past hours intensified concerns that the recovery of supply from the Middle East could be further delayed and additionally tighten the LNG market.\nIn the first incident, United Kingdom Maritime Trade Operations (UKMTO) on Tuesday said it had received a report of an incident with an LNG tanker 7 nautical miles southeast of Khor Fakkan, the United Arab Emirates (UAE). The CSO of an LNG Tanker has reported that the vessel has been struck by an unknown projectile on the port side, resulting in a fire which has since been extinguished. All crew are accounted for, UKMTO said.\nIn a second attack, Qatar Gas Transport Company (Nakilat) confirmed that its jointly owned LNG carrier, Al Shamal, was hit by an unidentified object in the Arabian Gulf on Tuesday. The vessel sustained damage as a result of the incident, but none of the crew members were injured.\nTuesday’s incident involving the Qatar-owned LNG carrier was the third such incident that Nakilat has reported in just over two weeks. The Al Kharsaah carrier was hit last week by an unidentified object, while the Umm Slal was struck by an unidentified object while transiting the Arabian Gulf on December 7.\nDespite the recent slide in European gas prices due to the record inflows of U.S. LNG, risks remain high as Europe enters the winter with the lowest inventories in more than a decade. The attacks in the Middle East only exacerbate the supply concerns.\nIranian Oil Still Moved Through Iraq in November Despite U.S. Blockade, FGE Says OPEC Loses Its Grip on Oil Markets After Iran War Industry Surveys Point To Higher Oil for Longer Leave a comment Most Popular Oil Exports through Hormuz Have Rebounded, At A Cost\nThe materials provided on this Web site are for informational and educational purposes only and are not intended to provide tax, legal, or investment advice.\nNothing contained on the Web site shall be considered a recommendation, solicitation, or offer to buy or sell a security to any person in any juri"
    },
    "ar": {
     "title": "أسعار الغاز الأوروبية ترتفع مع استهداف ناقلتين للغاز الطبيعي المسال بالقرب من هرمز",
     "summary": "قفزت أسعار الغاز الطبيعي القياسية في أوروبا بنحو 2٪ في وقت مبكر من يوم الأربعاء في أمستردام بعد اصطدام ناقلتين للغاز الطبيعي المسال بالقرب من مضيق هرمز يوم الثلاثاء. وقفز سعر الشهر الأول في مرفق نقل الملكية الهولندي (TTF)، وهو المعيار القياسي لتداول الغاز في أوروبا، بنسبة 1.7٪ ليصل إلى أعلى مستوى باليورو لكل ميجاوات في الساعة مرة أخرى. بسعر $. (. يورو) لكل ميغاواط ساعة، وصل السعر الأوروبي إلى أعلى مستوى حتى الآن",
-    "body": "الصفحة الرئيسية أسعار النفط العقود الآجلة للنفط عدد الحفارات الطاقة الطاقة العامة أسعار النفط الخام النفط التدفئة أسعار الغاز الغاز الطبيعي الفحم أخبار الشركة مقابلات الجغرافيا السياسية الطاقة البديلة الطاقة النووية الطاقة الشمسية الطاقة الكهرومائية الطاقة المتجددة الطاقة الحرارية الأرضية طاقة الرياح خلايا الوقود طاقة المد والجزر الوقود الحيوي البيئة الاحتباس الحراري الانسكابات النفطية أخبار الشركة الأخبار العاجلة مقالات مميزة حسابي احصل على حصري إنتل جميع الأسعار مزيج أوبك الكندي يمزج الولايات المتحدة. مزيج العقود الآجلة لخام غرب تكساس الوسيط • 11 دقيقة 81.89 -2.45 -2.90% العقود الآجلة لخام برنت • 11 دقيقة 91.24 -2.66 -2.83% خام مربان الفيزيائي • 8 ساعات 87.97 +1.02 +1.17% العقود الآجلة للغاز الطبيعي • 11 دقيقة 3.565 -0.014 -0.39% زيت التدفئة العقود الآجلة • 11 دقيقة 3.317 -0.105 -3.06% العقود الآجلة للبنزين • 11 دقيقة 2.439 -0.064 -2.57% انقر هنا للحصول على 150+ أسعار النفط العالمية العقود الآجلة للبنزين • 11 دقيقة 2.439 -0.064 -2.57% العقود الآجلة لزيت التدفئة • 11 دقيقة 3.317 -0.105 -3.06% العقود الآجلة لخام غرب تكساس الوسيط ميدلاند • 15 ساعة 85.65 +2.73 +3.29% مرجع سلة أوبك • يومين 80.12 -9.23 -10.33% مرجع السلة الهندية • يومين 89.38 +0.14 +0.16% انقر هنا للحصول على أكثر من 150 سعرًا عالميًا للنفط\nاعتبارًا من 1 يناير، يتم تحديث بعض الخلطات كل ساعة. أنشئ حسابًا مجانيًا لتتمكن من الوصول إلى أسعار أسرع. ما أغطيه تسفيتانا باراسكوفا هي صحافية في مجال الطاقة والسلع الأساسية، وقد ساهمت في موقع Oilprice.com منذ ما يقرب من عقد من الزمن، حيث تغطي أسواق الطاقة العالمية والسلع...\nقفزت أسعار الغاز الطبيعي القياسية في أوروبا بنحو 2٪ في وقت مبكر من يوم الأربعاء في أمستردام بعد اصطدام ناقلتين للغاز الطبيعي المسال بالقرب من مضيق هرمز يوم الثلاثاء. وقفز سعر الشهر الأول في مرفق نقل الملكية الهولندي (TTF)، وهو المعيار القياسي لتجارة الغاز في أوروبا، بنسبة 1.7٪ ليصل إلى 70 يورو لكل ميجاوات في الساعة مرة أخرى. عند 76.15 دولارًا (71.295 يورو) لكل ميجاوات في الساعة، وصل السعر الأوروبي إلى أعلى مستوى حتى الآن هذا الأسبوع، بعد تجدد المخاوف بشأن أمن شحنات الغاز الطبيعي المسال عبر مضيق هرمز، حيث تخلفت تدفقات الغاز عن مستويات ما قبل الحرب بأكثر من 50٪ منذ بدء الصراع الإيراني في نهاية فبراير. وزاد الحادثان اللذان وقعا في الساعات الماضية من المخاوف من احتمال تأخير انتعاش الإمدادات من الشرق الأوسط بشكل أكبر وزيادة تضييق سوق الغاز الطبيعي المسال. في الحادث الأول، قالت عمليات التجارة البحرية في المملكة المتحدة (UKMTO) يوم الثلاثاء إنها تلقت تقريرا عن حادث مع ناقلة غاز طبيعي مسال على بعد 7 أميال بحرية جنوب شرق خورفكان، الإمارات العربية المتحدة. أفاد مسؤول منظمات المجتمع المدني لناقلة غاز طبيعي مسال أن السفينة أصيبت بقذيفة مجهولة على جانب الميناء، مما أدى إلى نشوب حريق تم إخماده منذ ذلك الحين. وقالت UKMTO إن جميع أفراد الطاقم تم تحديدهم. وفي هجوم ثان، أكدت شركة قطر لنقل الغاز (ناقلات) أن ناقلة الغاز الطبيعي المسال \"الشمال\" المملوكة لها بشكل مشترك، تعرضت لجسم مجهول في الخليج العربي يوم الثلاثاء. ولحقت أضرار بالسفينة نتيجة الحادث، لكن لم يصب أي من أفراد الطاقم بأذى. وكانت حادثة يوم الثلاثاء التي شملت شركة نقل الغاز الطبيعي المسال المملوكة لقطر هي الحادثة الثالثة من نوعها التي أبلغت عنها ناقلات خلال ما يزيد قليلاً عن أسبوعين. وتعرضت ناقلة الخرسعة الأسبوع الماضي لجسم غير محدد، في حين أصيبت الناقلة أم صلال بجسم مجهول أثناء عبورها الخليج العربي في 7 ديسمبر/كانون الأول. وعلى الرغم من الانخفاض الأخير في أسعار الغاز الأوروبية بسبب التدفقات القياسية للغاز الطبيعي المسال الأمريكي، إلا أن المخاطر لا تزال مرتفعة مع دخول أوروبا فصل الشتاء بأدنى مخزونات منذ أكثر من عقد من الزمن. ولا تؤدي الهجمات في الشرق الأوسط إلا إلى تفاقم المخاوف بشأن العرض. النفط الإيراني لا يزال يتحرك عبر العراق في نوفمبر على الرغم من الولايات المتحدة الحصار، تقول FGE إن أوبك تفقد قبضتها على أسواق النفط بعد الحرب الإيرانية تشير استطلاعات الصناعة إلى ارتفاع النفط لفترة أطول اترك تعليقًا انتعشت معظم صادرات النفط الشعبية عبر هرمز، ولكن بتكلفة\nالمواد المقدمة على هذا الموقع هي لأغراض إعلامية وتعليمية فقط وليس المقصود منها تقديم المشورة الضريبية أو القانونية أو الاستثمارية. لا يعتبر أي شيء وارد في موقع الويب بمثابة توصية أو التماس أو عرض لشراء أو بيع ورقة مالية لأي شخص في أي هيئة محلفين."
+    "body": "الصفحة الرئيسية أسعار النفط العقود الآجلة للنفط عدد الحفارات الطاقة الطاقة العامة أسعار النفط الخام النفط التدفئة أسعار الغاز الغاز الطبيعي الفحم أخبار الشركة مقابلات الجغرافيا السياسية الطاقة البديلة الطاقة النووية الطاقة الشمسية الطاقة الكهرومائية الطاقة المتجددة الطاقة الحرارية الأرضية طاقة الرياح خلايا الوقود طاقة المد والجزر الوقود الحيوي البيئة الاحتباس الحراري الانسكابات النفطية أخبار الشركة الأخبار العاجلة مقالات مميزة حسابي احصل على حصري إنتل جميع الأسعار مزيج أوبك الكندي يمزج الولايات المتحدة. مزيج العقود الآجلة لخام غرب تكساس الوسيط • 11 دقيقة 81.74 -2.60 -3.08% العقود الآجلة لخام برنت • 11 دقيقة 91.13 -2.77 -2.95% خام مربان المادي • 8 ساعات 87.97 +1.02 +1.17% العقود الآجلة للغاز الطبيعي • 11 دقيقة 3.516 -0.063 -1.76% زيت التدفئة العقود الآجلة • 11 دقيقة 3.304 -0.117 -3.43% العقود الآجلة للبنزين • 11 دقيقة 2.434 -0.069 -2.76% انقر هنا للحصول على 150+ أسعار النفط العالمية العقود الآجلة للبنزين • 11 دقيقة 2.434 -0.069 -2.76% العقود الآجلة لزيت التدفئة • 11 دقيقة 3.304 -0.117 -3.43% العقود الآجلة لخام غرب تكساس الوسيط ميدلاند • 15 ساعة 85.65 +2.73 +3.29% مرجع سلة أوبك • يومين 80.12 -9.23 -10.33% مرجع السلة الهندية • يومين 89.38 +0.14 +0.16% انقر هنا للحصول على أكثر من 150 سعرًا عالميًا للنفط\nاعتبارًا من 1 يناير، يتم تحديث بعض الخلطات كل ساعة. أنشئ حسابًا مجانيًا لتتمكن من الوصول إلى أسعار أسرع. ما أغطيه تسفيتانا باراسكوفا هي صحافية في مجال الطاقة والسلع الأساسية، وقد ساهمت في موقع Oilprice.com منذ ما يقرب من عقد من الزمن، حيث تغطي أسواق الطاقة العالمية والسلع...\nقفزت أسعار الغاز الطبيعي القياسية في أوروبا بنحو 2٪ في وقت مبكر من يوم الأربعاء في أمستردام بعد اصطدام ناقلتين للغاز الطبيعي المسال بالقرب من مضيق هرمز يوم الثلاثاء. وقفز سعر الشهر الأول في مرفق نقل الملكية الهولندي (TTF)، وهو المعيار القياسي لتجارة الغاز في أوروبا، بنسبة 1.7٪ ليصل إلى 70 يورو لكل ميجاوات في الساعة مرة أخرى. عند 76.15 دولارًا (71.295 يورو) لكل ميجاوات في الساعة، وصل السعر الأوروبي إلى أعلى مستوى حتى الآن هذا الأسبوع، بعد تجدد المخاوف بشأن أمن شحنات الغاز الطبيعي المسال عبر مضيق هرمز، حيث تخلفت تدفقات الغاز عن مستويات ما قبل الحرب بأكثر من 50٪ منذ بدء الصراع الإيراني في نهاية فبراير. وزاد الحادثان اللذان وقعا في الساعات الماضية من المخاوف من احتمال تأخير انتعاش الإمدادات من الشرق الأوسط بشكل أكبر وزيادة تضييق سوق الغاز الطبيعي المسال. في الحادث الأول، قالت عمليات التجارة البحرية في المملكة المتحدة (UKMTO) يوم الثلاثاء إنها تلقت تقريرا عن حادث مع ناقلة غاز طبيعي مسال على بعد 7 أميال بحرية جنوب شرق خورفكان، الإمارات العربية المتحدة. أفاد مسؤول منظمات المجتمع المدني لناقلة غاز طبيعي مسال أن السفينة أصيبت بقذيفة مجهولة على جانب الميناء، مما أدى إلى نشوب حريق تم إخماده منذ ذلك الحين. وقالت UKMTO إن جميع أفراد الطاقم تم تحديدهم. وفي هجوم ثان، أكدت شركة قطر لنقل الغاز (ناقلات) أن ناقلة الغاز الطبيعي المسال \"الشمال\" المملوكة لها بشكل مشترك، تعرضت لجسم مجهول في الخليج العربي يوم الثلاثاء. ولحقت أضرار بالسفينة نتيجة الحادث، لكن لم يصب أي من أفراد الطاقم بأذى. وكانت حادثة يوم الثلاثاء التي شملت شركة نقل الغاز الطبيعي المسال المملوكة لقطر هي الحادثة الثالثة من نوعها التي أبلغت عنها ناقلات خلال ما يزيد قليلاً عن أسبوعين. وتعرضت ناقلة الخرسعة الأسبوع الماضي لجسم غير محدد، في حين أصيبت الناقلة أم صلال بجسم مجهول أثناء عبورها الخليج العربي في 7 ديسمبر/كانون الأول. وعلى الرغم من الانخفاض الأخير في أسعار الغاز الأوروبية بسبب التدفقات القياسية للغاز الطبيعي المسال الأمريكي، إلا أن المخاطر لا تزال مرتفعة مع دخول أوروبا فصل الشتاء بأدنى مخزونات منذ أكثر من عقد من الزمن. ولا تؤدي الهجمات في الشرق الأوسط إلا إلى تفاقم المخاوف بشأن العرض. النفط الإيراني لا يزال يتحرك عبر العراق في نوفمبر على الرغم من الولايات المتحدة الحصار، تقول FGE إن أوبك تفقد قبضتها على أسواق النفط بعد الحرب الإيرانية تشير استطلاعات الصناعة إلى ارتفاع النفط لفترة أطول اترك تعليقًا انتعشت معظم صادرات النفط الشعبية عبر هرمز، ولكن بتكلفة\nالمواد المقدمة على هذا الموقع هي لأغراض إعلامية وتعليمية فقط وليس المقصود منها تقديم المشورة الضريبية أو القانونية أو الاستثمارية. لا يعتبر أي شيء وارد في موقع الويب بمثابة توصية أو التماس أو عرض لشراء أو بيع ورقة مالية لأي شخص في أي هيئة محلفين."
    }
   }
  },
@@ -4332,11 +4373,11 @@
    "ts": 1798026034000,
    "cat": "تكنولوجيا",
    "country": "الإمارات",
-   "score": 55.573661888888886,
+   "score": 55.36926416666667,
    "verifiedBy": [
     "سكاي نيوز عربية"
    ],
-   "verifiedAt": 1798036557928,
+   "verifiedAt": 1798036894679,
    "matches": 1,
    "world": true,
    "realImg": "https://www.skynewsarabia.com/images/v1/2025/08/18/1814420/1200/630/1-1814420.jpg",
@@ -4823,11 +4864,11 @@
    "ts": 1798024106000,
    "cat": "اقتصاد",
    "country": "روسيا",
-   "score": 59.39543966666667,
+   "score": 59.19104194444444,
    "verifiedBy": [
     "الجزيرة نت"
    ],
-   "verifiedAt": 1798036557927,
+   "verifiedAt": 1798036894678,
    "matches": 1,
    "world": true,
    "realImg": "https://www.aljazeera.net/wp-content/uploads/2026/10/afp_6ad4b7800657-1792325504.jpg?resize=1920%2C1440",
@@ -4849,7 +4890,7 @@
    "en": {
     "title": "Russia loses gains from the Iran war with the lowest oil production in a year",
     "summary": "Russia's oil production fell to its lowest level in a year at 8.8 million barrels per day, due to Ukrainian attacks on refineries and difficulties in exporting the surplus, which limits Moscow's benefit from high oil prices.",
-    "body": "Russia's crude oil production fell to its lowest level since 2003, after repeated Ukrainian attacks on refineries forced Russian oil companies to reduce production, in light of the difficulties they face in exporting surplus crude that they are unable to refine or store. Russia's production, the third largest producer of crude oil in the world, decreased by about 900,000 barrels per day within a year, reaching 8.48 million barrels per day last November, according to data from the Organization of the Petroleum Exporting Countries (OPEC) and the Joint Organizations Data Initiative (GODI), which were reported by Bloomberg Agency in a report published the day before yesterday, Monday. The decline came despite the increase in the volume of production allowed to Russia under the OPEC Plus alliance agreement by about 500,000 barrels per day over the past year, which reflects the extent of the pressures that the Russian oil sector is exposed to as a result of the war. The decrease in production limits Moscow’s ability to benefit from the rise in oil prices resulting from the Iran war, at a time when some of the Middle East supplies have begun to return due to the shrinking demand for Russian crude in Asian markets. By intensifying its attacks on the Russian energy sector, Kiev seeks to reduce fuel supplies to Russian forces, limit Moscow's oil revenues, and increase the economic cost of the war. The International Energy Agency confirmed, in its monthly report issued on December 11, that the Ukrainian attacks pushed refining activity in Russia to its lowest levels since the collapse of the Soviet Union. Kpler, a company specializing in tracking energy markets, estimates that the average quantities of crude processed by Russian refineries last month amounted to 3.2 million barrels per day, while Energy Aspects Consulting estimates it at about 3.7 million barrels, according to Bloomberg. It is difficult to determine the actual volume of refining activity in light of the secrecy imposed by the Russian authorities on sector data. Fuel supply disruptions prompted the Russian government last July to impose temporary restrictions on exports of gasoline, diesel, ship fuel, and gas oil until the end of January 2027, with exceptions for some products and exporters. The attacks on refineries forced Russian oil companies to increase the quantities of crude destined for export by more than one million barrels per day, according to Sergey Vakulenko, an expert in the energy sector and researcher at the Carnegie Endowment for International Peace. However, Vakulenko pointed out in his interview with Bloomberg that it is difficult to find new buyers in a short time, given the limited potential customer base in light of the Western sanctions imposed on Moscow. Russia also faces restrictions related to the limited oil storage capacity compared to major producers such as the United States and Saudi Arabia, as well as maritime shipping disruptions resulting from bad weather conditions during the winter and security tensions in the Black Sea. These restrictions mean that oil companies cannot direct all the quantities that refineries are unable to process to export or storage, forcing them to reduce production from the fields. These difficulties coincide with the tightening of European sanctions, as the European Union Council this month adopted the 22nd package of sanctions on Russia, and extended economic sanctions until the end of 2029. The package included adding 74 ships to the list of sanctions imposed on what is known as the Russian shadow fleet, and imposing additional restrictions on the services provided to oil tankers and on the equipment and services needed to repair and modernize the Russian energy infrastructure. During the first months of the Iran war, Russian oil companies benefited from the efforts of Indian and Chinese refineries to secure alternative supplies for crude coming from the Middle East, in light of the disruption of shipping traffic through the Strait of Hormuz. But the partial recovery of Gulf supplies has reduced the attractiveness of Russian crude to Asian buyers, coinciding with an increase in Moscow's need to export the surplus that it is unable to refine domestically. India, one of the largest buyers of Russian oil, imported about 1.7 million barrels per day from Russia last November, compared to about 2.5 million barrels per day during June and July, a decrease of approximately 32%, according to tanker tracking data compiled by Bloomberg. Thus, Russia faces simultaneous pressures from a decline in its ability to produce fuel domestically and a decline in opportunities to sell crude oil abroad. The Russian federal budget relies on revenues from the oil and gas sectors, and preliminary data published by the Russian Ministry of Finance this month showed that these revenues amounted to 7.21 trillion rubles ($87.1 billion) during the first 11 months of the current year, equivalent to about 19.5% of total budget revenues. The Russian budget for the next three years is based on reducing the basic price of oil approved in the financial base to 50 dollars"
+    "body": "Russia's crude oil production fell to its lowest level since 2003, after repeated Ukrainian attacks on refineries forced Russian oil companies to reduce production, in light of the difficulties they face in exporting surplus crude that they are unable to refine or store. Russia's production, the third largest producer of crude oil in the world, decreased by about 900,000 barrels per day within a year, reaching 8.48 million barrels per day last November, according to data from the Organization of the Petroleum Exporting Countries (OPEC) and the Joint Organizations Data Initiative (GODI), which were reported by Bloomberg Agency in a report published the day before yesterday, Monday. The decline came despite the increase in the volume of production allowed to Russia under the OPEC Plus alliance agreement by about 500,000 barrels per day over the past year, which reflects the extent of the pressures that the Russian oil sector is exposed to as a result of the war. The decrease in production limits Moscow’s ability to benefit from the rise in oil prices resulting from the Iran war, at a time when some of the Middle East supplies have begun to return due to the shrinking demand for Russian crude in Asian markets. By intensifying its attacks on the Russian energy sector, Kiev seeks to reduce fuel supplies to Russian forces, limit Moscow's oil revenues, and increase the economic cost of the war. The International Energy Agency confirmed, in its monthly report issued on December 11, that the Ukrainian attacks pushed refining activity in Russia to its lowest levels since the collapse of the Soviet Union. Kpler, a company specializing in tracking energy markets, estimates that the average quantities of crude processed by Russian refineries last month amounted to 3.2 million barrels per day, while Energy Aspects Consulting estimates it at about 3.7 million barrels, according to Bloomberg. It is difficult to determine the actual volume of refining activity in light of the secrecy imposed by the Russian authorities on sector data. Fuel supply disruptions prompted the Russian government last July to impose temporary restrictions on exports of gasoline, diesel, ship fuel, and gas oil until the end of January 2027, with exceptions for some products and exporters. The attacks on refineries forced Russian oil companies to increase the quantities of crude destined for export by more than one million barrels per day, according to Sergey Vakulenko, an expert in the energy sector and researcher at the Carnegie Endowment for International Peace. However, Vakulenko pointed out in his interview with Bloomberg that it is difficult to find new buyers in a short time, given the limited potential customer base in light of the Western sanctions imposed on Moscow. Russia also faces restrictions related to the limited oil storage capacity compared to major producers such as the United States and Saudi Arabia, as well as maritime shipping disruptions resulting from bad weather conditions during the winter and security tensions in the Black Sea. These restrictions mean that oil companies cannot direct all the quantities that refineries are unable to process to export or storage, forcing them to reduce production from the fields. These difficulties coincide with the tightening of European sanctions, as the European Union Council this month adopted the 22nd package of sanctions on Russia, and extended the implementation of economic sanctions until the end of 2029. The package included adding 74 ships to the list of sanctions imposed on what is known as the Russian shadow fleet, and imposing additional restrictions on the services provided to oil tankers and on the equipment and services needed to repair and modernize the Russian energy infrastructure. During the first months of the Iran war, Russian oil companies benefited from the efforts of Indian and Chinese refineries to secure alternative supplies for crude coming from the Middle East, in light of the disruption of shipping traffic through the Strait of Hormuz. But the partial recovery of Gulf supplies has reduced the attractiveness of Russian crude to Asian buyers, coinciding with an increase in Moscow's need to export the surplus that it is unable to refine domestically. India, one of the largest buyers of Russian oil, imported about 1.7 million barrels per day from Russia last November, compared to about 2.5 million barrels per day during June and July, a decrease of approximately 32%, according to tanker tracking data compiled by Bloomberg. Thus, Russia faces simultaneous pressures from a decline in its ability to produce fuel domestically and a decline in opportunities to sell crude oil abroad. The Russian federal budget relies on revenues from the oil and gas sectors, and preliminary data published by the Russian Ministry of Finance this month showed that these revenues amounted to 7.21 trillion rubles ($87.1 billion) during the first 11 months of the current year, equivalent to about 19.5% of total budget revenues. The Russian budget for the next three years is based on reducing the basic price of oil approved in the financial base to 50 dollars"
    }
   }
  },
@@ -5242,11 +5283,11 @@
    "ts": 1798023036000,
    "cat": "اقتصاد",
    "country": "أمريكا",
-   "score": 58.92427911111111,
+   "score": 58.53715305555556,
    "verifiedBy": [
     "Euronews"
    ],
-   "verifiedAt": 1798036260064,
+   "verifiedAt": 1798036894678,
    "matches": 1,
    "world": true,
    "realImg": "https://images.euronews.com/articles/stories/10/04/61/24/1200x675_cmsv2_40038099-9e9a-5b9e-a09d-93ca7941f085-10046124.jpg",
@@ -5255,7 +5296,7 @@
    "imgLicensed": false,
    "singleSource": true,
    "breaking": true,
-   "breakingSince": 1798034160806,
+   "breakingSince": 1798036894678,
    "numbersRemoved": [
     "12"
    ],
@@ -5777,7 +5818,7 @@
    "ts": 1798021289000,
    "cat": "سياسة",
    "country": "أمريكا",
-   "score": 79.34449722222223,
+   "score": 78.46954194444444,
    "verifiedBy": [
     "Egypt Independent",
     "France 24 English",
@@ -5785,7 +5826,7 @@
     "Hellenic Shipping News",
     "Euronews"
    ],
-   "verifiedAt": 1798035461382,
+   "verifiedAt": 1798036894675,
    "matches": 8,
    "world": true,
    "realImg": "https://amayei.nyc3.digitaloceanspaces.com/2026/12/c-gettyimages-2311276231_jpg.jpg",
@@ -5805,7 +5846,7 @@
    },
    "ar": {
     "title": "ترامب يقول \"لا توجد خطة فورية\" لإيران بعد لقائه مع رئيس الوزراء الإسرائيلي الجديد",
-    "summary": "التقى رئيس الوزراء الإسرائيلي الجديد غادي آيزنكوت مع دونالد ترامب يوم الثلاثاء في أول قمة ثنائية له، سعيا إلى إعادة ضبط العلاقات وسط تراجع تاريخي في الدعم الشعبي الأمريكي لإسرائيل. وناقش الزعيمان الحرب الأمريكية على إيران، حيث قال ترامب إنه لا توجد حاجة إلى اتخاذ مزيد من الإجراءات الفورية. في غضون ذلك، حذر آيزنكوت من أن إيران ستدفع ثمنا باهظا لأي هجوم يشمل أسلحة غير تقليدية",
+    "summary": "التقى رئيس الوزراء الإسرائيلي الجديد غادي آيزنكوت مع دونالد ترامب يوم الثلاثاء في أول قمة ثنائية له، سعياً إلى إعادة ضبط العلاقات وسط تراجع تاريخي في الدعم الشعبي الأمريكي لإسرائيل. وناقش الزعيمان الحرب الأمريكية على إيران، حيث قال ترامب إنه لا توجد حاجة إلى اتخاذ مزيد من الإجراءات الفورية. في غضون ذلك، حذر آيزنكوت من أن إيران ستدفع ثمنا باهظا لأي هجوم يشمل أسلحة غير تقليدية",
     "body": "محادثاته يوم الثلاثاء مع غادي آيزنكوت، الذي تولى منصبه منذ 12 يوما فقط، كانت بداية ما يأمل المسؤولون الأمريكيون أن تكون إعادة ضبط في العلاقات الأمريكية مع إسرائيل، التي تدهورت بشدة وسط الحرب مع إيران والحملة الإسرائيلية المستمرة في قطاع غزة. وفيما يتعلق بمجموعة من القضايا – إيران وغزة وسوريا ولبنان والضفة الغربية – يأمل المسؤولون الأمريكيون أن يتمكن آيزنكوت من رسم مسار مختلف عن سلفه، الذي توترت علاقته الوثيقة مع ترامب بسبب نهجه العدواني تجاه المنطقة. وقال ترامب وهو يمسك بيد آيزنكوت ويصافحه لفترة طويلة لمدة 35 ثانية عند مدخل منتجع مارالاغو، وهو عقار ترامب في بالم بيتش: “إنه يبدو كرجل لطيف بالنسبة لي”. \"سمعت أنه صعب أيضًا.\"\nوبعد أكثر من ساعة خلف الأبواب المغلقة، قدم ترامب تقييما إيجابيا مماثلا، حتى عندما أكد قراره بوقف ما يقرب من 4 مليارات دولار من المساعدات لإسرائيل. وقال إنه يعتقد أن آيزنكوت سيصلح العلاقات مع بعض جيران إسرائيل، وفتح الباب أمام إمكانية التطبيع الذي طال انتظاره في العلاقات الإسرائيلية السعودية. قبل ساعات من وصول آيزنكوت إلى مارالاغو، حجز نتنياهو لنفسه لإجراء مقابلة على قناة “فوكس آند فريندز”، على ما يبدو على أمل جذب انتباه ترامب إلى برنامج من المعروف أنه يشاهده بشكل منتظم. وانتقد رئيس الوزراء السابق خليفته ووصفه بالضعيف، وأصدر نفس التحذير الذي سبق أن أعرب عنه لترامب على انفراد بأن إيران تستعد لهجوم وشيك يتطلب تجديدًا فوريًا للحرب. وحذر رئيس الوزراء السابق من أن \"الوقت ينفد\". \"الأجندة الأكثر أهمية هي اتخاذ إجراءات ضد إيران من شأنها أن تساعد في إسقاط هذا النظام\".\nوقال أحد المسؤولين إن ترامب لم يكن يراقب. (وقال الرئيس الأمريكي بعد لقائه مع آيزنكوت إنه “لا توجد خطة فورية” فيما يتعلق بإيران).\nويبدو أن ترامب حول اهتمامه الكامل إلى نظيره الجديد، الذي وصل إلى ويست بالم بيتش صباح الثلاثاء وكان يخطط للعودة إلى إسرائيل بمجرد اختتام اجتماعه مع ترامب. الرئيس الأمريكي دونالد ترامب يحيي رئيس الوزراء الإسرائيلي غادي آيزنكوت في مارالاغو في بالم بيتش، فلوريدا، في 22 كانون الأول/ديسمبر. Saul Loeb/AFP/Getty Images\nوقال ترامب وهو يجلس إلى جانب آيزنكوت في مارالاغو: “لقد سمعت الكثير من الأشياء الرائعة عنه على مر السنين”. \"الناس لديهم احترام كبير له. لدينا نفس الاحترام.\"\nوخلال زيارة عطلة إلى مارالاغو قبل عام، عمل نتنياهو على إقناع ترامب بشن حرب مشتركة ضد إيران. وبعد مرور ما يقرب من عام، لا يزال الصراع دون حل. وأيد آيزنكوت، وهو من الصقور الأمنيين، على نطاق واسع العمليات العسكرية الأمريكية الإسرائيلية المشتركة في إيران لكنه انتقد ما اعتبره افتقارا إلى الاستراتيجية. وعلى عكس نتنياهو، الذي جعل تغيير النظام في إيران “المهمة الوطنية الأكثر أهمية لإسرائيل”، يضع آيزنكوت وقف البرنامج النووي الإيراني في المقام الأول – وهو الهدف الذي يتقاسمه مع ترامب. وكان ترامب قد قال في وقت سابق إن حملة القصف قد تستأنف في إيران في العام الجديد. وأشار هذا الأسبوع إلى وجود أعمال غير مكتملة هناك. لكن بعد اجتماع يوم الثلاثاء، قال إن العمل لن يحدث وشيكًا في إيران، التي أكد أنها تعرضت لأضرار بالغة خلال الحرب الأمريكية الإسرائيلية. وعقب اللقاء، قال آيزنكوت للصحفيين إن موضوع إيران هيمن على المحادثات. وقال آيزنكوت إنه طلب تشكيل فريق استراتيجي أمريكي إسرائيلي مشترك، بقيادة رئيس مجلس الأمن القومي، نيتسان ألون، لتنسيق استمرار الحملة ضد إيران. واعتبر المسؤولون الأميركيون لقاء الثلاثاء بين ترامب وآيزنكوت بمثابة جلسة \"للتعرف عليك\" لرجلين لا تربطهما علاقة عميقة، ولكن لديهما قضايا متعددة يجب عليهما العمل معًا. وقال مسؤول إن ترامب كان يتطلع إلى بناء الثقة مع آيزنكوت والتعرف عليه شخصيا. في البداية، خطط المسؤولون لدعوة آيزنكوت لزيارة البيت الأبيض في الشهر المقبل في أول زيارة له، بحسب ما قاله أشخاص مطلعون على الأمر. وهذا موقع أكثر تقليدية للقاء الحليفين للمرة الأولى. ولكن بعد عدة مكالمات هاتفية ب"
    }
   }
@@ -5823,11 +5864,11 @@
    "ts": 1798021163000,
    "cat": "عربي",
    "country": "لبنان",
-   "score": 70.59693966666666,
+   "score": 70.39254194444445,
    "verifiedBy": [
     "سكاي نيوز عربية"
    ],
-   "verifiedAt": 1798036557925,
+   "verifiedAt": 1798036894675,
    "matches": 1,
    "world": true,
    "realImg": "https://www.skynewsarabia.com/images/v1/2026/12/23/1913128/1200/630/1-1913128.jpeg",
@@ -6605,11 +6646,11 @@
    "ts": 1798020061000,
    "cat": "تكنولوجيا",
    "country": "",
-   "score": 50.92349522222222,
+   "score": 50.7190975,
    "verifiedBy": [
     "الجزيرة نت"
    ],
-   "verifiedAt": 1798036557929,
+   "verifiedAt": 1798036894680,
    "matches": 1,
    "world": false,
    "realImg": "https://www.aljazeera.net/wp-content/uploads/2026/12/1fywlyt-1798017487.png?resize=1920%2C1440",
@@ -6628,7 +6669,7 @@
    "en": {
     "title": "Violet.. an unlocked phone that puts artificial intelligence in the place of the application store",
     "summary": "The Violet phone offers a different experience based on artificial intelligence technologies without an application store, as the user builds the applications he needs, but does the phone include any other features?",
-    "body": "Artificial intelligence has become a major component in newly released smartphones, as all companies are trying to better integrate the technology into their phones by giving them higher capabilities, but the “Immortal Protocols” company decided to follow an approach that differs from the usual mobile phone companies, according to a report by the American “Digital Trends” website. This approach depends on introducing its own operating system, called Violet OS, which is based on artificial intelligence and without a usual application store as happens in Android or iPhone phones, and making it available in an open source form to anyone who wants to modify it. The system, in the phone, which comes at a price of only $99, relies mainly on programming enhanced by artificial intelligence, as the user can program and create any application he desires using the application that accompanies the phone and is present on Mac computers at the present time. The company does not force users to pay any monthly subscriptions to use artificial intelligence models in application programming or even to install applications on the phone. The company also does not impose a specific artificial intelligence model on users, although its accompanying application comes with the open source “Inkling 2 Mini” model developed by Thinking Machine Lab and released in November 2026. The user can link his account in “OpenAI” or Anthropic directly with the tool, in addition to the possibility of linking local models directly to it. The new “Violet” phone is originally a modified version of the “Moto G Play” phone that Motorola introduced in 2024 for about $124 and can be purchased used from the “Ebay” store for about $90 sometimes, according to a report by the American technical site “XDA Developers.” The phone comes with 6 main applications pre-installed, which are the “Lady Bird” browser, the instant chat application “Beachat,” an artificial intelligence agent called “Violet” for the company, the music application “Loco Music,” and the settings application. This means that the initial version of the system will not include the usual applications and social media platforms such as Facebook or Spotify, until any phone user programs an external version that works directly with these services. The phone currently does not support traditional calls or text messages, according to the XDA report, which makes it more of a test phone than a phone intended for daily use. The uniqueness of the “Violet” phone is highlighted in the privacy features that it includes more than just the advantages of artificial intelligence and application programming in particular, because the company built the phone system around a “kernel” called “Sel 4”, which is a kernel designed to preserve users’ privacy and relies at its core on mathematical verification. The kernel also provides an additional privacy feature called the “Capabilities System,” which revolves around dividing the system and its capabilities, such as the camera or GPS sensors, into separate capabilities that no application can access unless it has a digital key that explicitly grants it this permission. This mechanism fully protects phone users and its system if an application is hacked or there is a malicious application on the phone, or even if the entire phone system is hacked. This does not mean that the hacker can access the camera or other sensors on the phone. The company provides its users with a direct experience of the innovative phone system through its official website, but it is closer to a live demonstration of the system, and not a working version that is installed directly in the phone. Violet does not build its phone from scratch, but rather recycles the Moto G Play 2024 phone without any significant difference in the phone’s hardware. The phone comes with a Snapdragon 680 processor, 4 GB RAM, 64 GB storage capacity, and a 5,000 mAh battery. It also relies on a 6.5-inch screen with a refresh rate of 90 Hz, a 50-megapixel rear camera, an 8-megapixel front camera, a fingerprint sensor, a USB-C port, a 3.5 mm headphone jack, and support for 4G networks, Wi-Fi, and Bluetooth."
+    "body": "Artificial intelligence has become a major component in newly released smartphones, as all companies are trying to better integrate the technology into their phones by giving them higher capabilities, but the “Immortal Protocols” company decided to follow an approach that differs from the usual mobile phone companies, according to a report by the American “Digital Trends” website. This approach relies on introducing its own operating system, called Violet OS, which is based on artificial intelligence and without a usual application store as happens in Android or iPhone phones, and making it available in open source to anyone who wants to modify it. The system, in the phone, which comes at a price of only $99, relies mainly on programming enhanced by artificial intelligence, as the user can program and create any application he desires using the application that accompanies the phone and is present on Mac computers at the present time. The company does not force users to pay any monthly subscriptions to use artificial intelligence models in application programming or even to install applications on the phone. The company also does not impose a specific artificial intelligence model on users, although its accompanying application comes with the open source “Inkling 2 Mini” model developed by Thinking Machine Lab and released in November 2026. The user can link his account in “Open AI” or Anthropic directly with the tool, in addition to the possibility of linking local models directly to it. The new “Violet” phone is originally a modified version of the “Moto G Play” phone that Motorola introduced in 2024 for about $124 and can be purchased used from the “Ebay” store for about $90 sometimes, according to a report by the American technical site “XDA Developers.” The phone comes with 6 main applications pre-installed, which are the “Lady Bird” browser, the instant chat application “Beachat,” an artificial intelligence agent called “Violet” for the company, the music application “Loco Music,” and the settings application. This means that the initial version of the system will not include the usual applications and social media platforms such as Facebook or Spotify, until any phone user programs an external version that works directly with these services. The phone currently does not support traditional calls or text messages, according to the XDA report, which makes it more of a test phone than a phone intended for daily use. The uniqueness of the “Violet” phone is highlighted in the privacy features that it includes more than just the advantages of artificial intelligence and application programming in particular, because the company built the phone system around a “kernel” called “Sel 4”, which is a kernel designed to preserve users’ privacy and relies at its core on mathematical verification. The kernel also provides an additional privacy feature called the “Capabilities System,” which revolves around dividing the system and its capabilities, such as the camera or GPS sensors, into separate capabilities that no application can access unless it has a digital key that explicitly grants it this permission. This mechanism fully protects phone users and its system if an application is hacked or there is a malicious application on the phone, or even if the entire phone system is hacked. This does not mean that the hacker can access the camera or other sensors on the phone. The company provides its users with a direct experience of the innovative phone system through its official website, but it is closer to a live demonstration of the system, and not a working version that is installed directly in the phone. Violet does not build its phone from scratch, but rather recycles the Moto G Play 2024 phone without any significant difference in the phone’s hardware. The phone comes with a Snapdragon 680 processor, 4 GB RAM, 64 GB storage capacity, and a 5,000 mAh battery. It also relies on a 6.5-inch screen with a refresh rate of 90 Hz, a 50-megapixel rear camera, an 8-megapixel front camera, a fingerprint sensor, a USB-C port, a 3.5 mm headphone jack, and support for 4G networks, Wi-Fi, and Bluetooth."
    }
   }
  },
@@ -6686,11 +6727,11 @@
    "ts": 1798020012000,
    "cat": "عربي",
    "country": "",
-   "score": 68.89355077777778,
+   "score": 68.68915305555555,
    "verifiedBy": [
     "الجزيرة نت"
    ],
-   "verifiedAt": 1798036557925,
+   "verifiedAt": 1798036894676,
    "matches": 1,
    "world": false,
    "realImg": "https://www.aljazeera.net/wp-content/uploads/2026/12/84sh6s84y-1798026938.jpg?resize=1920%2C1440",
@@ -6849,12 +6890,12 @@
    "ts": 1798019454000,
    "cat": "سياسة",
    "country": "",
-   "score": 78.64881016666666,
+   "score": 77.34815305555556,
    "verifiedBy": [
     "Egypt Independent",
     "Daily News Egypt"
    ],
-   "verifiedAt": 1798034765127,
+   "verifiedAt": 1798036894675,
    "matches": 2,
    "world": false,
    "realImg": "https://amayei.nyc3.digitaloceanspaces.com/2026/05/1792891.webp",
@@ -8444,11 +8485,11 @@
    "ts": 1798015853000,
    "cat": "عالمي",
    "country": "",
-   "score": 66.35193966666667,
+   "score": 66.14754194444444,
    "verifiedBy": [
     "CNN عربي"
    ],
-   "verifiedAt": 1798036557926,
+   "verifiedAt": 1798036894676,
    "matches": 1,
    "world": false,
    "realImg": "https://cnn-arabic-images.cnn.io/cloudinary/image/upload/w_1920,h_1008,c_fill,q_auto,g_center/t_cnnarabic_watermark_logo_v5/cnnarabic/2026/12/23/images/353457.jpg",
@@ -9042,47 +9083,6 @@
     "title": "Electronic chips: Washington takes a tougher stance towards Beijing",
     "summary": "On Monday, December, the US Congress passed a landmark bill aimed at restricting exports of electronic chips. This decision came in light of suspicions about the diversion of American chips to China, in the context of a case related to the company “Nvidia”: the head of the group, Jensen Huang, was in a relationship with a woman named Alice Huang, who was suspected of being a Chinese spy. The new law could lead to retaliatory measures from Beijing",
     "body": "On Monday, December 21, the US Congress passed a landmark bill aimed at restricting exports of electronic chips. This decision came in light of suspicions about the diversion of American chips to China, in the context of a case related to the company “Nvidia”: the head of the group, Jensen Huang, was in a relationship with a woman named Alice Huang, who was suspected of being a Chinese spy. The new law could lead to retaliatory measures from Beijing."
-   }
-  }
- },
- {
-  "id": "e8fd06d45e",
-  "title": "الاحتلال يزعم اغتيال قائد في القسام وسط غزة.. وارتفاع وفيات البرد",
-  "label": "سياسة، إسرائيل",
-  "cat": "سياسة",
-  "ts": 1798014285000,
-  "s": {
-   "link": "https://arabi21.com/story/1810636/%D8%A7%D9%84%D8%A7%D8%AD%D8%AA%D9%84%D8%A7%D9%84-%D9%8A%D8%B2%D8%B9%D9%85-%D8%A7%D8%BA%D8%AA%D9%8A%D8%A7%D9%84-%D9%82%D8%A7%D8%A6%D8%AF-%D9%81%D9%8A-%D8%A7%D9%84%D9%82%D8%B3%D8%A7%D9%85-%D9%88%D8%B3%D8%B7-%D8%BA%D8%B2%D8%A9-%D9%88%D8%A7%D8%B1%D8%AA%D9%81%D8%A7%D8%B9-%D9%88%D9%81%D9%8A%D8%A7%D8%AA-%D8%A7%D9%84%D8%A8%D8%B1%D8%AF",
-   "src": "عربي21",
-   "lang": "ar",
-   "ts": 1798014285000,
-   "cat": "سياسة",
-   "country": "إسرائيل",
-   "score": 62.25119022222222,
-   "verifiedBy": [
-    "عربي21",
-    "القدس العربي دولي"
-   ],
-   "verifiedAt": 1798020656027,
-   "matches": 2,
-   "world": true,
-   "realImg": "",
-   "realVideo": "",
-   "hasRealMedia": false,
-   "imgLicensed": false,
-   "singleSource": false,
-   "breaking": false,
-   "breakingSince": 0,
-   "numbersRemoved": [],
-   "ar": {
-    "title": "الاحتلال يزعم اغتيال قائد في القسام وسط غزة.. وارتفاع وفيات البرد",
-    "summary": "زعم جيش الاحتلال الإسرائيلي اغتيال قائد في كتائب القسام الجناح العسكري لحركة حماس خلال غارة جوية استهدفت مدينة دير البلح وسط قطاع غزة، بينما أفادت لجنة طوارئ الشتاء في القطاع بارتفاع..",
-    "body": "زعم جيش الاحتلال الإسرائيلي اغتيال قائد في كتائب القسام الجناح العسكري لحركة حماس خلال غارة جوية استهدفت مدينة دير البلح وسط قطاع غزة، بينما أفادت لجنة طوارئ الشتاء في القطاع بارتفاع.."
-   },
-   "en": {
-    "title": "The occupation claims the assassination of a Qassam commander in central Gaza... and a rise in cold deaths",
-    "summary": "The Israeli occupation army claimed the assassination of a commander in the Al-Qassam Brigades, the military wing of the Hamas movement, during an air strike targeting the city of Deir al-Balah in the central Gaza Strip, while the Winter Emergency Committee in the Strip reported an increase in",
-    "body": "The Israeli occupation army claimed the assassination of a commander in the Al-Qassam Brigades, the military wing of the Hamas movement, during an air strike targeting the city of Deir al-Balah in the central Gaza Strip, while the Winter Emergency Committee in the Strip reported an increase in..."
    }
   }
  }
