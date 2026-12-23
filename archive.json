@@ -1,5 +1,45 @@
 [
  {
+  "id": "009446f210",
+  "title": "ليبيا تعيد فتح خط أنابيب النفط الحمادة-الزاوية وتستأنف عملياته",
+  "label": "اقتصاد، ليبيا",
+  "cat": "اقتصاد",
+  "ts": 1798067640000,
+  "s": {
+   "link": "https://www.arabnews.com/middle-east/libya-reopens-al-hamadaaz-zawiya-oil-pipeline-resumes-operations-3017594",
+   "src": "Arab News",
+   "lang": "en",
+   "ts": 1798067640000,
+   "cat": "اقتصاد",
+   "country": "ليبيا",
+   "score": 65.73788833333333,
+   "verifiedBy": [
+    "Arab News"
+   ],
+   "verifiedAt": 1798068074798,
+   "matches": 1,
+   "world": true,
+   "realImg": "https://assets.maestronewsroom.com/media/30f6532d-717b-4366-9158-9c455299fcd9/1790469959880-68bc0f8d79946445.jpg",
+   "realVideo": "",
+   "hasRealMedia": true,
+   "imgLicensed": false,
+   "singleSource": true,
+   "breaking": true,
+   "breakingSince": 1798068074798,
+   "numbersRemoved": [],
+   "en": {
+    "title": "Libya reopens Al-Hamada–AZ Zawiya oil pipeline, resumes operations",
+    "summary": "Libya has resumed operations of the Al-Hamada-Az Zawiya oil pipeline after an armed group previously shut it down in October. The pipeline links the Hamada oilfield to the Zawiya refinery.",
+    "body": "Libya has resumed operations of the Al-Hamada-Az Zawiya oil pipeline after an armed group previously shut it down in October. The pipeline links the Hamada oilfield to the Zawiya refinery."
+   },
+   "ar": {
+    "title": "ليبيا تعيد فتح خط أنابيب النفط الحمادة-الزاوية وتستأنف عملياته",
+    "summary": "استأنفت ليبيا تشغيل خط أنابيب النفط الحمادة - الزاوية بعد أن أغلقته مجموعة مسلحة في أكتوبر الماضي. ويربط خط الأنابيب حقل الحمادة النفطي بمصفاة الزاوية.",
+    "body": "استأنفت ليبيا تشغيل خط أنابيب النفط الحمادة - الزاوية بعد أن أغلقته مجموعة مسلحة في أكتوبر الماضي. ويربط خط الأنابيب حقل الحمادة النفطي بمصفاة الزاوية."
+   }
+  }
+ },
+ {
   "id": "c605d3e64a",
   "title": "دجاج مقلي وكعكة الفراولة والتمر: عيد الميلاد على الطريقة اليابانية",
   "label": "عالمي، اليابان",
@@ -12,11 +52,11 @@
    "ts": 1798066852000,
    "cat": "عالمي",
    "country": "اليابان",
-   "score": 63.450347111111114,
+   "score": 63.25633277777778,
    "verifiedBy": [
     "BBC World"
    ],
-   "verifiedAt": 1798067759313,
+   "verifiedAt": 1798068074798,
    "matches": 1,
    "world": true,
    "realImg": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/aa94/live/b1960f40-faa7-11f1-85a8-35c443523bff.jpg",
@@ -52,11 +92,11 @@
    "ts": 1798066848000,
    "cat": "عالمي",
    "country": "",
-   "score": 63.447902666666664,
+   "score": 63.253888333333336,
    "verifiedBy": [
     "BBC World"
    ],
-   "verifiedAt": 1798067759313,
+   "verifiedAt": 1798068074798,
    "matches": 2,
    "world": false,
    "realImg": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/1b35/live/49e77fc0-feb5-11f1-9254-ef00a0bb8b1e.jpg",
@@ -92,11 +132,11 @@
    "ts": 1798066483000,
    "cat": "صحة",
    "country": "الهند",
-   "score": 63.22484711111111,
+   "score": 63.030832777777775,
    "verifiedBy": [
     "BBC World"
    ],
-   "verifiedAt": 1798067759313,
+   "verifiedAt": 1798068074798,
    "matches": 1,
    "world": true,
    "realImg": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/7432/live/350b4a70-fd41-11f1-ad09-436e17b59a2d.jpg",
@@ -132,11 +172,11 @@
    "ts": 1798066348000,
    "cat": "صحة",
    "country": "",
-   "score": 61.142347111111114,
+   "score": 60.94833277777778,
    "verifiedBy": [
     "سكاي نيوز عربية"
    ],
-   "verifiedAt": 1798067759313,
+   "verifiedAt": 1798068074799,
    "matches": 1,
    "world": false,
    "realImg": "https://www.skynewsarabia.com/images/v1/2026/12/24/1913263/1200/630/1-1913263.jpg",
@@ -174,11 +214,11 @@
    "ts": 1798065655000,
    "cat": "عالمي",
    "country": "العراق",
-   "score": 78.7188471111111,
+   "score": 78.52483277777777,
    "verifiedBy": [
     "سكاي نيوز عربية"
    ],
-   "verifiedAt": 1798067759312,
+   "verifiedAt": 1798068074798,
    "matches": 2,
    "world": true,
    "realImg": "https://www.skynewsarabia.com/images/v1/2026/12/24/1913261/1200/630/1-1913261.jpg",
@@ -214,11 +254,11 @@
    "ts": 1798065638000,
    "cat": "عالمي",
    "country": "",
-   "score": 59.70845822222222,
+   "score": 59.51444388888889,
    "verifiedBy": [
     "Euronews"
    ],
-   "verifiedAt": 1798067759313,
+   "verifiedAt": 1798068074799,
    "matches": 1,
    "world": false,
    "realImg": "https://images.euronews.com/articles/stories/10/04/68/50/1200x675_cmsv2_f9c68eda-e40d-56f6-93f5-4fba97e6f07f-10046850.jpg",
@@ -254,11 +294,11 @@
    "ts": 1798065174000,
    "cat": "عالمي",
    "country": "",
-   "score": 62.42490266666667,
+   "score": 62.23088833333333,
    "verifiedBy": [
     "Al Jazeera English"
    ],
-   "verifiedAt": 1798067759313,
+   "verifiedAt": 1798068074799,
    "matches": 1,
    "world": false,
    "realImg": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b2c29b6d1b3-1798056374.jpg?resize=1920%2C1440",
@@ -294,12 +334,12 @@
    "ts": 1798064607000,
    "cat": "سياسة",
    "country": "أمريكا",
-   "score": 65.07840266666668,
+   "score": 64.88438833333333,
    "verifiedBy": [
     "Euronews"
    ],
-   "verifiedAt": 1798067759313,
-   "matches": 1,
+   "verifiedAt": 1798068074798,
+   "matches": 2,
    "world": true,
    "realImg": "https://images.euronews.com/articles/stories/10/04/68/49/1200x675_cmsv2_61f169f4-b4b0-58dc-8b67-93d6513f8d9e-10046849.jpg",
    "realVideo": "https://video.euronews.com/mp4/FHD/64/94/36/01/FHD_PYR_6494361_20261223221208.mp4",
@@ -378,12 +418,12 @@
    "ts": 1798063684000,
    "cat": "رياضة",
    "country": "",
-   "score": 42.514347111111114,
+   "score": 42.32033277777778,
    "verifiedBy": [
     "CNN عربي",
     "الأناضول"
    ],
-   "verifiedAt": 1798067759316,
+   "verifiedAt": 1798068074802,
    "matches": 3,
    "world": false,
    "realImg": "https://media.cnn.com/api/v1/images/stellar/prod/353502.jpg?c=16x9&q=w_800,c_fill",
@@ -419,13 +459,13 @@
    "ts": 1798063596000,
    "cat": "فن",
    "country": "",
-   "score": 55.46056933333333,
+   "score": 55.266555,
    "verifiedBy": [
     "القدس العربي دولي",
     "الشرق الأوسط",
     "DW عربية"
    ],
-   "verifiedAt": 1798067759314,
+   "verifiedAt": 1798068074800,
    "matches": 3,
    "world": false,
    "realImg": "https://alquds.com/community/covers/pieces/5530/share.png?site=alquds&amp;v=05db7d081e3c77bfd594f372de7c3cf060b11c2efcbdbf5dd81d4b0c8a62c225",
@@ -626,11 +666,11 @@
    "ts": 1798062493000,
    "cat": "عالمي",
    "country": "إيران",
-   "score": 59.78651377777778,
+   "score": 59.59249944444444,
    "verifiedBy": [
     "BBC عربي"
    ],
-   "verifiedAt": 1798067759313,
+   "verifiedAt": 1798068074799,
    "matches": 2,
    "world": true,
    "realImg": "https://ichef.bbci.co.uk/news/1200/branded_arabic/5d30/live/61ac5590-fef6-11f1-b2da-2b3f653cd9b4.jpg",
@@ -706,11 +746,11 @@
    "ts": 1798061967000,
    "cat": "رياضة",
    "country": "",
-   "score": 42.10526161111111,
+   "score": 40.271055,
    "verifiedBy": [
     "الشرق الأوسط"
    ],
-   "verifiedAt": 1798065144941,
+   "verifiedAt": 1798068074802,
    "matches": 1,
    "world": false,
    "realImg": "https://static.srpcdigital.com/styles/1200x600/public/2026-12/1923174.jpeg.webp?VersionId=t2v.m8fDt65Dr_HYFqd728vmdR4i2WD0",
@@ -719,7 +759,7 @@
    "imgLicensed": false,
    "singleSource": true,
    "breaking": true,
-   "breakingSince": 1798065144941,
+   "breakingSince": 1798068074802,
    "numbersRemoved": [],
    "ar": {
     "title": "ماستانتونو يعيد النظر في مستقبله مع فيورنتينا",
@@ -746,12 +786,12 @@
    "ts": 1798061950000,
    "cat": "سياسة",
    "country": "لبنان",
-   "score": 62.45468044444444,
+   "score": 62.260666111111114,
    "verifiedBy": [
     "القدس العربي دولي",
     "عربي21"
    ],
-   "verifiedAt": 1798067759313,
+   "verifiedAt": 1798068074799,
    "matches": 2,
    "world": true,
    "realImg": "https://cdn.alquds.com/uploads/17a65655adba25bb69841205b74523f0.jpg",
@@ -828,14 +868,14 @@
    "ts": 1798061755000,
    "cat": "سياسة",
    "country": "أمريكا",
-   "score": 62.33551377777778,
+   "score": 62.14149944444444,
    "verifiedBy": [
     "فرانس 24 عربي",
     "القدس العربي دولي",
     "الشرق الأوسط"
    ],
-   "verifiedAt": 1798067759313,
-   "matches": 3,
+   "verifiedAt": 1798068074799,
+   "matches": 4,
    "world": true,
    "realImg": "https://s.france24.com/media/display/05f5497e-ff13-11f1-b0f5-c96e65c7c051/w:1280/p:16x9/b2855516afaa8d16e5dcb2c5f230fa9a3507abf6w.jpg",
    "realVideo": "",
@@ -954,11 +994,11 @@
    "ts": 1798061207000,
    "cat": "سياسة",
    "country": "روسيا",
-   "score": 64.0006248888889,
+   "score": 63.80661055555556,
    "verifiedBy": [
     "سكاي نيوز عربية"
    ],
-   "verifiedAt": 1798067759313,
+   "verifiedAt": 1798068074798,
    "matches": 1,
    "world": true,
    "realImg": "https://www.skynewsarabia.com/images/v1/2026/12/24/1913257/1200/630/1-1913257.JPG",
@@ -1001,7 +1041,7 @@
    "verifiedBy": [
     "الخبر دلوقتي"
    ],
-   "verifiedAt": 1798067763413,
+   "verifiedAt": 1798068080472,
    "matches": 1,
    "world": false,
    "realImg": "",
@@ -1246,11 +1286,11 @@
    "ts": 1798059909000,
    "cat": "سياسة",
    "country": "فرنسا",
-   "score": 79.20740266666667,
+   "score": 79.01338833333332,
    "verifiedBy": [
     "فرانس 24 عربي"
    ],
-   "verifiedAt": 1798067759312,
+   "verifiedAt": 1798068074798,
    "matches": 1,
    "world": true,
    "realImg": "https://s.france24.com/media/display/592d2a0c-ff0f-11f1-bce9-dda51d11c6f2/w:1280/p:16x9/AP26354728076595.jpg",
@@ -1453,11 +1493,11 @@
    "ts": 1798058899000,
    "cat": "تكنولوجيا",
    "country": "كندا",
-   "score": 56.23037272222222,
+   "score": 54.396166111111114,
    "verifiedBy": [
     "Arab News"
    ],
-   "verifiedAt": 1798065144939,
+   "verifiedAt": 1798068074800,
    "matches": 1,
    "world": true,
    "realImg": "https://assets.maestronewsroom.com/media/30f6532d-717b-4366-9158-9c455299fcd9/1789464305702-e041fdb6e771aa9d.jpg",
@@ -1466,7 +1506,7 @@
    "imgLicensed": false,
    "singleSource": true,
    "breaking": true,
-   "breakingSince": 1798065144939,
+   "breakingSince": 1798068074800,
    "numbersRemoved": [],
    "en": {
     "title": "Warnings of cyber disruptions spur demand for small bills at Canadian ATMs",
@@ -1493,7 +1533,7 @@
    "ts": 1798058831000,
    "cat": "سياسة",
    "country": "",
-   "score": 80.5486248888889,
+   "score": 80.35461055555555,
    "verifiedBy": [
     "Egyptian Gazette",
     "Egypt Independent",
@@ -1501,7 +1541,7 @@
     "France 24 English",
     "UN News"
    ],
-   "verifiedAt": 1798067759312,
+   "verifiedAt": 1798068074798,
    "matches": 5,
    "world": false,
    "realImg": "https://egyptian-gazette.com/wp-content/uploads/2026/12/IMG_8583.webp",
@@ -1664,11 +1704,11 @@
    "ts": 1798058226000,
    "cat": "سياسة",
    "country": "إيران",
-   "score": 62.178902666666666,
+   "score": 61.98488833333333,
    "verifiedBy": [
     "سكاي نيوز عربية"
    ],
-   "verifiedAt": 1798067759313,
+   "verifiedAt": 1798068074799,
    "matches": 4,
    "world": true,
    "realImg": "https://www.skynewsarabia.com/images/v1/2026/12/23/1913247/1200/630/1-1913247.JPG",
@@ -1746,11 +1786,11 @@
    "ts": 1798058065000,
    "cat": "اقتصاد",
    "country": "قطر",
-   "score": 77.08051377777778,
+   "score": 76.88649944444444,
    "verifiedBy": [
     "الأناضول"
    ],
-   "verifiedAt": 1798067759312,
+   "verifiedAt": 1798068074798,
    "matches": 1,
    "world": true,
    "realImg": "https://web-cdnprod.aa.com.tr/uploads/Contents/2026/12/23/thumbs_b_c_a8330ecdcba9fb832dc876f25a20c650.jpg",
@@ -1907,11 +1947,11 @@
    "ts": 1798057679000,
    "cat": "عربي",
    "country": "السودان",
-   "score": 70.84462488888889,
+   "score": 70.65061055555555,
    "verifiedBy": [
     "الأناضول"
    ],
-   "verifiedAt": 1798067759312,
+   "verifiedAt": 1798068074798,
    "matches": 1,
    "world": true,
    "realImg": "https://web-cdnprod.aa.com.tr/uploads/Contents/2026/12/23/thumbs_b_c_3649a181c1ac31315e530ff9d92ac30a.jpg",
@@ -2031,14 +2071,14 @@
    "ts": 1798057524000,
    "cat": "سياسة",
    "country": "",
-   "score": 62.749902666666664,
+   "score": 62.555888333333336,
    "verifiedBy": [
     "NYT World",
     "Gulf News",
     "BBC World",
     "France 24 English"
    ],
-   "verifiedAt": 1798067759313,
+   "verifiedAt": 1798068074799,
    "matches": 4,
    "world": false,
    "realImg": "",
@@ -2154,12 +2194,12 @@
    "ts": 1798056890000,
    "cat": "سياسة",
    "country": "باكستان",
-   "score": 79.36245822222222,
+   "score": 79.16844388888889,
    "verifiedBy": [
     "Egyptian Gazette",
     "Euronews"
    ],
-   "verifiedAt": 1798067759312,
+   "verifiedAt": 1798068074798,
    "matches": 2,
    "world": true,
    "realImg": "https://egyptian-gazette.com/wp-content/uploads/2026/12/IMG_8580.webp",
@@ -2397,11 +2437,11 @@
    "ts": 1798056067000,
    "cat": "اقتصاد",
    "country": "أمريكا",
-   "score": 62.85951377777778,
+   "score": 62.66549944444444,
    "verifiedBy": [
     "Al Jazeera English"
    ],
-   "verifiedAt": 1798067759313,
+   "verifiedAt": 1798068074799,
    "matches": 1,
    "world": true,
    "realImg": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1798056040.jpg?resize=1920%2C1080&amp;quality=80",
@@ -2479,29 +2519,30 @@
    "ts": 1798055440000,
    "cat": "اقتصاد",
    "country": "العراق",
-   "score": 62.47634711111111,
+   "score": 62.282332777777775,
    "verifiedBy": [
-    "Al Jazeera English"
+    "Al Jazeera English",
+    "Arab News"
    ],
-   "verifiedAt": 1798067759313,
-   "matches": 1,
+   "verifiedAt": 1798068074799,
+   "matches": 2,
    "world": true,
    "realImg": "https://www.aljazeera.com/wp-content/uploads/2026/12/reuters_6b2c0ecf-1798049487.jpg?resize=1920%2C1440",
    "realVideo": "",
    "hasRealMedia": true,
    "imgLicensed": false,
-   "singleSource": true,
-   "breaking": true,
-   "breakingSince": 1798065364665,
+   "singleSource": false,
+   "breaking": false,
+   "breakingSince": 0,
    "numbersRemoved": [],
    "en": {
     "title": "Drone attacks target three oil tankers near Basra, Iraq halts oil exports",
-    "summary": "A security official tells Al Jazeera Iraq is unable to export oil as drone attacks escalate near the port of Basra.",
+    "summary": "Two oil tankers were attacked by drones near Iraq’s Basra port, with minor damage reported on one vessel. This incident marks an increase in shipping strikes since the US-Israeli conflict with Iran began.",
     "body": "Three oil tankers have been attacked by drones near the Basra port in southern Iraq, an Iraqi security official told Al Jazeera.\nThe security source said Iraq was unable to export oil on Wednesday due to the escalating attacks on oil tankers.\nThe Basra Provincial Council said that an investigative committee established by Iraqi Prime Minister Ali al-Zaidi confirmed the attacks did not originate from within Iraqi territory.\nAl-Zaidi has also ordered officials to travel to Iran to investigate “causes and motives”.\nWednesday’s attacks came shortly after the prime minister had directed the formation of two committees to follow up on similar incidents on Tuesday, when at least two oil tankers were attacked in the port of Basra and territorial waters.\nThe intensified shipping attacks over the past two days have followed Monday’s killing in Iraq of members of Iran’s Islamic Revolutionary Guard Corps. ‌⁠Tehran blamed the United States for the killings, and al-Zaidi condemned them as a violation of international law.\nHowever, even before Monday’s drone strike, Iraqi territorial waters had come increasingly under attack.\nThree oil tankers were attacked by unidentified drones on December 15 and 16.\nIraq’s Security Media Cell reported that the first two tankers were attack within two hours of one another, indicating that the first incident occurred at 1:45pm local time (10:45 GMT) when the tanker “Floria” was targeted by a drone and the attack resulted in material damage.\nSimilarly, the oil tanker “MT Wildbeast” was targeted at 3:00pm (12:00 GMT).\nThe third tanker “Stella” was targeted by two drones around 4:50pm (13:50 GMT) southwest of the Basra oil port, within territorial waters, sustaining material damage.\nPrime Minister al-Zaidi created two committees to investigate the attacks, the prime minister’s media office announced.\nThe first committee, headed by Hadi al-Amiri, secretary-general of the Badr Organisation, will visit Iran to establish the “causes and motives” behind the attacks. The Badr organisation is a key Iranian-backed political group.\nThe second committee, chaired by National Security Adviser Qasim al-Aboudi, is tasked with investigating the circumstances behind the attacks and assessing their repercussions on Iraq’s security. Al-Zaidi gave the committee 24 hours to report the results of the investigation.\nLast week, three oil tankers were attacked by unidentified drones, including tankers contracted with Iraq’s State Oil Marketing Organization (SOMO).\nFollowing the attack, the Baghdad government promised to pursue those involved, regardless of who was responsible, and considered the attacks a violation of Iraq’s sovereignty and a direct threat to its economic security.\nOil accounts for about 90 percent of Iraqi government revenues. Most of Iraq’s oil exports normally pass through the port of Basra.\nIraq, OPEC’s second-largest oil producer, has been seeking foreign investment to expand production and modernise its export infrastructure. Last week, the country signed preliminary agreements with US energy giants Chevron and ExxonMobil to develop major oilfields."
    },
    "ar": {
     "title": "هجمات بطائرات بدون طيار تستهدف ثلاث ناقلات نفط قرب البصرة والعراق يوقف صادرات النفط",
-    "summary": "قال مسؤول أمني لقناة الجزيرة إن العراق غير قادر على تصدير النفط مع تصاعد هجمات الطائرات بدون طيار بالقرب من ميناء البصرة.",
+    "summary": "تعرضت ناقلتا نفط لهجوم بطائرات بدون طيار بالقرب من ميناء البصرة العراقي، مع وقوع أضرار طفيفة في إحدى السفن. ويمثل هذا الحادث زيادة في ضربات الشحن منذ بدء الصراع الأمريكي الإسرائيلي مع إيران.",
     "body": "قال مسؤول أمني عراقي لقناة الجزيرة إن ثلاث ناقلات نفط تعرضت لهجوم بطائرات بدون طيار بالقرب من ميناء البصرة بجنوب العراق. وقال المصدر الأمني ​​إن العراق لم يتمكن من تصدير النفط يوم الأربعاء بسبب تصاعد الهجمات على ناقلات النفط. وقال مجلس محافظة البصرة إن لجنة تحقيق شكلها رئيس الوزراء العراقي علي الزيدي أكدت أن الهجمات لم تنطلق من داخل الأراضي العراقية. كما أمر الزيدي المسؤولين بالسفر إلى إيران للتحقيق في \"الأسباب والدوافع\". وجاءت هجمات الأربعاء بعد وقت قصير من توجيه رئيس الوزراء بتشكيل لجنتين لمتابعة حوادث مماثلة وقعت يوم الثلاثاء، عندما تعرضت ناقلتا نفط على الأقل لهجوم في ميناء البصرة والمياه الإقليمية. وجاءت هجمات الشحن المكثفة خلال اليومين الماضيين في أعقاب مقتل أعضاء في الحرس الثوري الإسلامي الإيراني يوم الاثنين في العراق. ‌⁠ألقت طهران باللوم على الولايات المتحدة في عمليات القتل، وأدانها الزيدي باعتبارها انتهاكًا للقانون الدولي. ومع ذلك، حتى قبل غارة الطائرات بدون طيار يوم الاثنين، كانت المياه الإقليمية العراقية تتعرض للهجوم بشكل متزايد. تعرضت ثلاث ناقلات نفط لهجوم بطائرات بدون طيار مجهولة يومي 15 و16 ديسمبر/كانون الأول. وذكرت خلية الإعلام الأمني ​​العراقي أن الهجوم على الناقلتين الأوليين بفارق ساعتين عن بعضهما البعض، مشيرة إلى أن الحادث الأول وقع عند الساعة 1:45 ظهراً بالتوقيت المحلي (10:45 بتوقيت جرينتش) عندما تم استهداف الناقلة “فلوريا” بطائرة بدون طيار وأدى الهجوم إلى أضرار مادية. وبالمثل، تم استهداف ناقلة النفط “إم تي وايلد بيست” عند الساعة 3:00 بعد الظهر (12:00 بتوقيت جرينتش). وتم استهداف الناقلة الثالثة “ستيلا” بطائرتين مسيرتين حوالي الساعة 4.50 مساء (13.50 بتوقيت جرينتش) جنوب غرب ميناء البصرة النفطي، داخل المياه الإقليمية، مما أدى إلى إصابتها بأضرار مادية. وأعلن المكتب الإعلامي لرئيس الوزراء أن رئيس الوزراء الزيدي شكل لجنتين للتحقيق في الهجمات. ومن المقرر أن تزور اللجنة الأولى، برئاسة هادي العامري، الأمين العام لمنظمة بدر، إيران لتحديد \"الأسباب والدوافع\" وراء الهجمات. ومنظمة بدر هي جماعة سياسية رئيسية مدعومة من إيران. أما اللجنة الثانية، برئاسة مستشار الأمن الوطني قاسم العبودي، فهي مكلفة بالتحقيق في ملابسات الهجمات وتقييم تداعياتها على أمن العراق. وأمهل الزيدي اللجنة 24 ساعة لتقرير نتائج التحقيق. وفي الأسبوع الماضي، تعرضت ثلاث ناقلات نفط لهجوم بطائرات بدون طيار مجهولة الهوية، بما في ذلك ناقلات متعاقدة مع شركة تسويق النفط الحكومية العراقية (سومو). ووعدت حكومة بغداد عقب الهجوم بملاحقة المتورطين بغض النظر عن المسؤولين عنه، واعتبرت الهجمات انتهاكا لسيادة العراق وتهديدا مباشرا لأمنه الاقتصادي. ويشكل النفط نحو 90 بالمئة من إيرادات الحكومة العراقية. وتمر معظم صادرات النفط العراقية عادة عبر ميناء البصرة. ويسعى العراق، ثاني أكبر منتج للنفط في منظمة أوبك، إلى جذب استثمارات أجنبية لتوسيع الإنتاج وتحديث البنية التحتية للتصدير. وفي الأسبوع الماضي، وقعت البلاد اتفاقيات أولية مع شركتي الطاقة الأميركيتين العملاقتين شيفرون وإكسون موبيل لتطوير حقول النفط الرئيسية."
    }
   }
@@ -2850,12 +2891,12 @@
    "ts": 1798054424000,
    "cat": "رياضة",
    "country": "السعودية",
-   "score": 42.41503538888889,
+   "score": 39.66144388888889,
    "verifiedBy": [
     "Al Jazeera English",
-    "Gulf News"
+    "Arab News"
    ],
-   "verifiedAt": 1798063867602,
+   "verifiedAt": 1798068074802,
    "matches": 2,
    "world": true,
    "realImg": "https://www.aljazeera.com/wp-content/uploads/2026/12/AFP__20261223__E3BP98G__v1__HighRes__FblKuwKsaSuperCupAhliNassrPodium-1798052947.jpg?resize=1920%2C1440",
@@ -2870,12 +2911,12 @@
    ],
    "en": {
     "title": "Cristiano Ronaldo goal helps Al-Nassr beat Al-Ahli to win Saudi Super Cup",
-    "summary": "Al-Nassr beat Al-Ahli 3-1 in Saudi Super Cup final as former Manchester United and Real Madrid star nears 1, goals",
+    "summary": "DUBAI: Cristiano Ronaldo scored from the penalty spot to help Al-Nassr to the Saudi Super Cup title after a 3-1 win over Al-Ahli at Jaber Al-Ahmad International Stadium in Kuwait. It was Al-Nassr’s first win in the competition, indeed any Saudi domestic cup, since Ronaldo joined the club in late. Al-Ahli’s early game-plan seemed to consist mainly of direct long passes to the imposing Ivan Toney to unsettle the Nassr defense. Unsurprisingly, the first chance of the match fell to Al-Ahli",
     "body": "Al-Nassr’s Cristiano ⁠Ronaldo ⁠converted a penalty as his side beat Al-Ahli 3-1 to win ⁠the Saudi Super Cup at Jaber Al-Ahmad International Stadium in Kuwait.\nRakan Al ⁠Ghamdi opened the scoring for Al Nassr in Wednesday’s match after Joao Felix set him up in the ninth minute.\nEngland striker Ivan Toney levelled ‌for Al Ahli from the penalty spot just before the hour mark after the decision was confirmed by VAR.\nThe 41-year-old Ronaldo won a penalty after being fouled by Saeed Baattia, and he ⁠dispatched the spot-kick to ⁠put Al-Nassr ahead in the 72nd minute.\nThe former Real Madrid and Manchester United forward is now ⁠eight goals short of reaching 1,000 career goals.\nSenegal’s Sadio Mane, ⁠who hit the post in ⁠the first half, sealed the win with a close-range finish in the 88th minute.\nAl-Nassr claimed their ‌third Saudi Super Cup title, surpassing the record of Al-Ahli, who beat ‌the ‌Riyadh-based club in last year’s final.\nRonaldo, whose contract with Al-Nassr runs until July 2027, began his career with Sporting Lisbon in his native Portugal before his move to United, where his status as a global superstar was built. After a second spell with United, he moved to the Saudi Pro League in 2023.\nBorn in Funchal, he scored 146 goals in 234 matches while representing his country and was part of Portugal’s side at the 2006 FIFA World Cup, having made his national team debut in 2003. He retired from international football in November ."
    },
    "ar": {
     "title": "هدف كريستيانو رونالدو يساعد النصر على الفوز على الأهلي للفوز بكأس السوبر السعودي",
-    "summary": "فاز النصر على الأهلي 3-1 في نهائي كأس السوبر السعودي، فيما يقترب نجم مانشستر يونايتد وريال مدريد السابق من تسجيل الأهداف",
+    "summary": "دبي: سجل كريستيانو رونالدو من ركلة جزاء ليساعد النصر على الفوز بلقب كأس السوبر السعودي بعد الفوز 3-1 على الأهلي على استاد جابر الأحمد الدولي في الكويت. وكان هذا أول فوز للنصر في المسابقة، وفي الواقع أي كأس محلي سعودي، منذ انضمام رونالدو إلى النادي في وقت متأخر. يبدو أن خطة اللعب المبكرة للأهلي كانت تتكون بشكل أساسي من تمريرات طويلة مباشرة إلى اللاعب المهيب إيفان توني",
     "body": "سجل كريستيانو ⁠رونالدو لاعب النصر ركلة جزاء ليقود فريقه للفوز على الأهلي 3-1 ليفوز بكأس السوبر السعودي على ستاد جابر الأحمد الدولي في الكويت. افتتح راكان الغامدي التسجيل للنصر في مباراة الأربعاء بعد تمريرة حاسمة من جواو فيليكس في الدقيقة التاسعة. وأدرك المهاجم الإنجليزي إيفان توني التعادل للأهلي من ركلة جزاء قبل مرور ساعة من عمر المباراة بعد تأكيد القرار بواسطة حكم الفيديو المساعد. وحصل رونالدو البالغ من العمر 41 عاماً على ركلة جزاء بعد تعرضه للعرقلة من قبل سعيد باتية، وأرسل ركلة الجزاء ليضع النصر في المقدمة في الدقيقة 72. أصبح مهاجم ريال مدريد ومانشستر يونايتد السابق الآن على بعد ثمانية أهداف من الوصول إلى 1000 هدف في مسيرته. وحقق السنغالي ساديو ماني، الذي سدد في القائم في الشوط الأول، الفوز بتسديدة من مسافة قريبة في الدقيقة 88. حقق النصر لقبه الثالث في كأس السوبر السعودي، متجاوزاً الرقم القياسي للأهلي الذي تغلب على النادي الذي يتخذ من الرياض مقراً له في نهائي العام الماضي. بدأ رونالدو، الذي يمتد عقده مع النصر حتى يوليو 2027، مسيرته مع سبورتنج لشبونة في موطنه البرتغال قبل انتقاله إلى يونايتد، حيث تم بناء مكانته كنجم عالمي. وبعد فترة ثانية مع يونايتد، انتقل إلى الدوري السعودي للمحترفين في عام 2023. ولد في فونشال، وسجل 146 هدفًا في 234 مباراة أثناء تمثيل بلاده وكان جزءًا من منتخب البرتغال في كأس العالم لكرة القدم 2006، بعد أن شارك لأول مرة مع المنتخب الوطني في عام 2003. اعتزل كرة القدم الدولية في نوفمبر."
    }
   }
@@ -3140,11 +3181,11 @@
    "ts": 1798053718000,
    "cat": "اقتصاد",
    "country": "السعودية",
-   "score": 56.42401377777777,
+   "score": 56.229999444444445,
    "verifiedBy": [
     "الأناضول"
    ],
-   "verifiedAt": 1798067759314,
+   "verifiedAt": 1798068074799,
    "matches": 1,
    "world": true,
    "realImg": "https://web-cdnprod.aa.com.tr/uploads/Contents/2026/12/23/thumbs_b_c_37013ef626e509112da4b9d7bcab20b6.jpg",
@@ -3264,11 +3305,11 @@
    "ts": 1798053475000,
    "cat": "سياسة",
    "country": "إسرائيل",
-   "score": 60.275513777777775,
+   "score": 60.08149944444445,
    "verifiedBy": [
     "NYT World"
    ],
-   "verifiedAt": 1798067759313,
+   "verifiedAt": 1798068074799,
    "matches": 1,
    "world": true,
    "realImg": "",
@@ -3454,47 +3495,6 @@
   }
  },
  {
-  "id": "c3238d1e1b",
-  "title": "ليبيا تعيد فتح خط أنابيب النفط الحمادة–الزاوية وتستأنف عملياته",
-  "label": "اقتصاد، ليبيا",
-  "cat": "اقتصاد",
-  "ts": 1798052711000,
-  "s": {
-   "link": "https://alquds.com/ar/posts/531766-libya-reopens-hamada-zawiya-oil-pipeline",
-   "src": "القدس العربي دولي",
-   "lang": "ar",
-   "ts": 1798052711000,
-   "cat": "اقتصاد",
-   "country": "ليبيا",
-   "score": 60.47677594444444,
-   "verifiedBy": [
-    "القدس العربي دولي",
-    "الجزيرة نت"
-   ],
-   "verifiedAt": 1798061757296,
-   "matches": 2,
-   "world": true,
-   "realImg": "https://cdn.alquds.com/uploads/2aa647394975794b0f87dd2aa8371119.jpg",
-   "realVideo": "",
-   "hasRealMedia": true,
-   "imgLicensed": false,
-   "singleSource": false,
-   "breaking": false,
-   "breakingSince": 0,
-   "numbersRemoved": [],
-   "ar": {
-    "title": "ليبيا تعيد فتح خط أنابيب النفط الحمادة–الزاوية وتستأنف عملياته",
-    "summary": "أعادت ليبيا تشغيل خط نفط الحمادة–الزاوية بعد إغلاقه منذ نهاية أكتوبر، والذي تسبب في فقدان نحو 634 ألف برميل بقيمة 56.8 مليون دولار حتى 14 ديسمبر، بينما تدعم إعادة فتحه استقرار الإنتاج.",
-    "body": "أعلن رئيس المؤسسة الوطنية للنفط مسعود سليمان عبر منصة فيسبوك أن خط أنابيب النفط الحمادة-الزاوية أعيد فتحه واستؤنفت عملياته.\nكانت المؤسسة قد أفادت في أكتوبر بأن جماعة مسلحة أغلقت صماما في الخط الرئيسي لنقل النفط الخام الذي يربط حقل الحمادة بمصفاة الزاوية، وتدير شركة الخليج العربي للنفط التابعة للمؤسسة حقل الحمادة.\nأوضح سليمان أن إعادة فتح الخط من المتوقع أن تدعم استقرار الإنتاج وتضمن استمرارية العمليات النفطية."
-   },
-   "en": {
-    "title": "Libya reopens the Hamada-Zawiya oil pipeline and resumes operations",
-    "summary": "Libya has restarted the Hamada-Zawiya oil pipeline after its closure since the end of October, which caused the loss of about 634 thousand barrels worth $56.8 million until December 14, while its reopening supports production stability.",
-    "body": "The head of the National Oil Corporation, Masoud Suleiman, announced on the Facebook platform that the Hamada-Zawiya oil pipeline has been reopened and its operations have resumed. The corporation had reported in October that an armed group had closed a valve in the main line for transporting crude oil linking the Hamada field to the Zawiya refinery. The corporation’s Arabian Gulf Oil Company manages the Hamada field. Suleiman explained that reopening the line is expected to support production stability and ensure the continuity of oil operations."
-   }
-  }
- },
- {
   "id": "087d84c193",
   "title": "المدعون يسقطون التهم ضد المؤلف الذي يقولون إن روايته عن مصاص الدماء ألهمت جريمة قتل",
   "label": "عالمي",
@@ -3627,11 +3627,11 @@
    "ts": 1798052410000,
    "cat": "سياسة",
    "country": "إسبانيا",
-   "score": 59.17567533333333,
+   "score": 58.43066611111111,
    "verifiedBy": [
     "France 24 English"
    ],
-   "verifiedAt": 1798066857796,
+   "verifiedAt": 1798068074799,
    "matches": 1,
    "world": true,
    "realImg": "https://s.france24.com/media/display/ac4269c0-fefe-11f1-af01-c96e65c7c051/w:1280/p:16x9/2026-12-23T134803Z-555302314-RC2ODPAL62N7-RTRMADP-3-SPAIN-ELECTION-PARLIAMENT.jpg",
@@ -3640,7 +3640,7 @@
    "imgLicensed": false,
    "singleSource": true,
    "breaking": true,
-   "breakingSince": 1798065965470,
+   "breakingSince": 1798068074799,
    "numbersRemoved": [],
    "en": {
     "title": "Spain's conservatives take control of new parliament with support from far right",
@@ -4043,11 +4043,11 @@
    "ts": 1798051769000,
    "cat": "فن",
    "country": "فرنسا",
-   "score": 50.23295822222222,
+   "score": 50.03894388888889,
    "verifiedBy": [
     "France 24 English"
    ],
-   "verifiedAt": 1798067759315,
+   "verifiedAt": 1798068074801,
    "matches": 1,
    "world": true,
    "realImg": "https://s.france24.com/media/display/d6aed8c4-feef-11f1-a485-b345180e84f4/w:1280/p:16x9/AFP-20261020-HL-FSCHEIBER-3349704-v1-HighRes-FranceNightCityCenterOrder.jpg",
@@ -4252,11 +4252,11 @@
    "ts": 1798051289000,
    "cat": "سياسة",
    "country": "",
-   "score": 58.939624888888886,
+   "score": 58.74561055555556,
    "verifiedBy": [
     "NYT World"
    ],
-   "verifiedAt": 1798067759313,
+   "verifiedAt": 1798068074799,
    "matches": 1,
    "world": false,
    "realImg": "",
@@ -4454,11 +4454,11 @@
    "ts": 1798050717000,
    "cat": "اقتصاد",
    "country": "",
-   "score": 58.59006933333333,
+   "score": 58.396055,
    "verifiedBy": [
     "NYT World"
    ],
-   "verifiedAt": 1798067759313,
+   "verifiedAt": 1798068074799,
    "matches": 1,
    "world": false,
    "realImg": "",
@@ -4619,11 +4619,11 @@
    "ts": 1798050571000,
    "cat": "عربي",
    "country": "إسرائيل",
-   "score": 66.50084711111111,
+   "score": 66.30683277777777,
    "verifiedBy": [
     "الأناضول"
    ],
-   "verifiedAt": 1798067759312,
+   "verifiedAt": 1798068074798,
    "matches": 1,
    "world": true,
    "realImg": "https://web-cdnprod.aa.com.tr/uploads/Contents/2026/12/23/thumbs_b_c_e93137e4a5fee685155fb7fcdd1e63b6.jpg",
@@ -4784,11 +4784,11 @@
    "ts": 1798049844000,
    "cat": "عربي",
    "country": "المغرب",
-   "score": 67.05656933333333,
+   "score": 66.862555,
    "verifiedBy": [
     "الشرق الأوسط"
    ],
-   "verifiedAt": 1798067759312,
+   "verifiedAt": 1798068074798,
    "matches": 1,
    "world": true,
    "realImg": "https://static.srpcdigital.com/styles/1200x600/public/2026-12/1923017.png.webp?VersionId=1l47cBMIKIRS9sf3ycaHEa6kQBmIDyCo",
@@ -5271,11 +5271,11 @@
    "ts": 1798048577000,
    "cat": "عربي",
    "country": "",
-   "score": 66.28229155555556,
+   "score": 66.08827722222222,
    "verifiedBy": [
     "الشرق الأوسط"
    ],
-   "verifiedAt": 1798067759312,
+   "verifiedAt": 1798068074798,
    "matches": 1,
    "world": false,
    "realImg": "https://static.srpcdigital.com/styles/1200x600/public/2026-12/1922873.jpeg.webp?VersionId=Vq9N4m4Q2M3X2OQCqv1AAXT0Kurd6N2m",
@@ -5435,11 +5435,11 @@
    "ts": 1798047850000,
    "cat": "عربي",
    "country": "إسرائيل",
-   "score": 71.97152005555556,
+   "score": 66.64399944444445,
    "verifiedBy": [
     "الجزيرة نت"
    ],
-   "verifiedAt": 1798059360401,
+   "verifiedAt": 1798068074798,
    "matches": 1,
    "world": true,
    "realImg": "https://www.aljazeera.net/wp-content/uploads/2026/12/afp_6b2c27b8c7fd-1798055864.jpg?resize=1920%2C1440",
@@ -5448,7 +5448,7 @@
    "imgLicensed": false,
    "singleSource": true,
    "breaking": true,
-   "breakingSince": 1798059360401,
+   "breakingSince": 1798068074798,
    "numbersRemoved": [],
    "ar": {
     "title": "شهادة عائد من غزة.. رفح لم تعد موجودة وأفق لا نهاية له من الخيام",
@@ -5561,11 +5561,11 @@
    "ts": 1798047363000,
    "cat": "تكنولوجيا",
    "country": "السعودية",
-   "score": 49.180594944444444,
+   "score": 47.34638833333333,
    "verifiedBy": [
     "Arab News"
    ],
-   "verifiedAt": 1798065144940,
+   "verifiedAt": 1798068074801,
    "matches": 1,
    "world": true,
    "realImg": "https://assets.maestronewsroom.com/media/30f6532d-717b-4366-9158-9c455299fcd9/1798045677795-ba496af31a567722.jpg",
@@ -5574,7 +5574,7 @@
    "imgLicensed": false,
    "singleSource": true,
    "breaking": true,
-   "breakingSince": 1798065144940,
+   "breakingSince": 1798068074801,
    "numbersRemoved": [
     "2026"
    ],
@@ -7621,13 +7621,13 @@
    "ts": 1798041739000,
    "cat": "فن",
    "country": "",
-   "score": 46.10351377777778,
+   "score": 45.90949944444444,
    "verifiedBy": [
     "BBC World",
     "France 24 English",
     "DW English"
    ],
-   "verifiedAt": 1798067759316,
+   "verifiedAt": 1798068074801,
    "matches": 3,
    "world": false,
    "realImg": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/31e9/live/b5fc1c30-feff-11f1-83aa-1be806eb3ef7.jpg",
@@ -7948,13 +7948,13 @@
    "ts": 1798040400000,
    "cat": "سياسة",
    "country": "الكويت",
-   "score": 66.285236,
+   "score": 66.09122166666667,
    "verifiedBy": [
     "الرؤية عمان",
     "الشرق الأوسط",
     "CNN عربي"
    ],
-   "verifiedAt": 1798067759312,
+   "verifiedAt": 1798068074798,
    "matches": 3,
    "world": true,
    "realImg": "https://alroya.om/thumb/830x506/uploads/images/2026/12/gfcXc.jpeg",
@@ -8454,12 +8454,12 @@
    "ts": 1798038600000,
    "cat": "تكنولوجيا",
    "country": "",
-   "score": 41.185236,
+   "score": 40.99122166666666,
    "verifiedBy": [
     "الرؤية عمان",
     "الشرق الأوسط"
    ],
-   "verifiedAt": 1798067759316,
+   "verifiedAt": 1798068074802,
    "matches": 2,
    "world": false,
    "realImg": "https://alroya.om/thumb/830x506/uploads/images/2026/12/XFdSO.png",
