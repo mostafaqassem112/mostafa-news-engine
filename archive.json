@@ -1,5 +1,85 @@
 [
  {
+  "id": "a385288d2b",
+  "title": "تجربة الحياة البرية",
+  "label": "عالمي",
+  "cat": "عالمي",
+  "ts": 1797985223000,
+  "s": {
+   "link": "https://www.arabnews.com/ksa-today/wildlife-experience-3017474",
+   "src": "Arab News",
+   "lang": "en",
+   "ts": 1797985223000,
+   "cat": "عالمي",
+   "country": "",
+   "score": 59.23866372222222,
+   "verifiedBy": [
+    "Arab News"
+   ],
+   "verifiedAt": 1797986474167,
+   "matches": 1,
+   "world": false,
+   "realImg": "https://assets.maestronewsroom.com/media/30f6532d-717b-4366-9158-9c455299fcd9/1797985214085-dc4ca83ffbe2c502.jpeg",
+   "realVideo": "",
+   "hasRealMedia": true,
+   "imgLicensed": false,
+   "singleSource": true,
+   "breaking": true,
+   "breakingSince": 1797986474167,
+   "numbersRemoved": [],
+   "en": {
+    "title": "Wildlife experience",
+    "summary": "BLVD Forest returns to Boulevard World with rare exotic animals in an African-inspired setting, offering visitors interactive wildlife experiences. For more details and tickets, visit webook.com .",
+    "body": "BLVD Forest returns to Boulevard World with rare exotic animals in an African-inspired setting, offering visitors interactive wildlife experiences. For more details and tickets, visit webook.com ."
+   },
+   "ar": {
+    "title": "تجربة الحياة البرية",
+    "summary": "تعود غابة BLVD إلى عالم البوليفارد مع حيوانات غريبة نادرة في بيئة مستوحاة من الطراز الأفريقي، مما يوفر للزوار تجارب الحياة البرية التفاعلية. لمزيد من التفاصيل والتذاكر، قم بزيارة webbook.com.",
+    "body": "تعود غابة BLVD إلى عالم البوليفارد مع حيوانات غريبة نادرة في بيئة مستوحاة من الطراز الأفريقي، مما يوفر للزوار تجارب الحياة البرية التفاعلية. لمزيد من التفاصيل والتذاكر، قم بزيارة webbook.com."
+   }
+  }
+ },
+ {
+  "id": "8136ff0362",
+  "title": "مخلوقات صغيرة",
+  "label": "تكنولوجيا",
+  "cat": "تكنولوجيا",
+  "ts": 1797985169000,
+  "s": {
+   "link": "https://www.arabnews.com/ksa-today/tiny-creatures-3017473",
+   "src": "Arab News",
+   "lang": "en",
+   "ts": 1797985169000,
+   "cat": "تكنولوجيا",
+   "country": "",
+   "score": 49.20566372222222,
+   "verifiedBy": [
+    "Arab News"
+   ],
+   "verifiedAt": 1797986474170,
+   "matches": 1,
+   "world": false,
+   "realImg": "https://assets.maestronewsroom.com/media/30f6532d-717b-4366-9158-9c455299fcd9/1797901806064-6b81c6eb0db385cc.jpg",
+   "realVideo": "",
+   "hasRealMedia": true,
+   "imgLicensed": false,
+   "singleSource": true,
+   "breaking": true,
+   "breakingSince": 1797986474170,
+   "numbersRemoved": [],
+   "en": {
+    "title": "Tiny creatures",
+    "summary": "Visit Ithra Library for a family storytelling session exploring the world through the eyes of tiny creatures, followed by a hands-on creative activity and a shared breakfast. More details on the Ithra app.",
+    "body": "Visit Ithra Library for a family storytelling session exploring the world through the eyes of tiny creatures, followed by a hands-on creative activity and a shared breakfast. More details on the Ithra app."
+   },
+   "ar": {
+    "title": "مخلوقات صغيرة",
+    "summary": "تفضل بزيارة مكتبة إثراء لحضور جلسة عائلية لسرد القصص واستكشاف العالم من خلال عيون المخلوقات الصغيرة، يتبعها نشاط إبداعي عملي ووجبة إفطار مشتركة. مزيد من التفاصيل على تطبيق إثراء.",
+    "body": "تفضل بزيارة مكتبة إثراء لحضور جلسة عائلية لسرد القصص واستكشاف العالم من خلال عيون المخلوقات الصغيرة، يتبعها نشاط إبداعي عملي ووجبة إفطار مشتركة. مزيد من التفاصيل على تطبيق إثراء."
+   }
+  }
+ },
+ {
   "id": "901bff710c",
   "title": "تحالف \"دعم الشرعية\" يعلن اعتراض 3 هجمات باتجاه السعودية",
   "label": "عربي، السعودية",
@@ -12,17 +92,17 @@
    "ts": 1797984964000,
    "cat": "عربي",
    "country": "السعودية",
-   "score": 59.26821705555555,
+   "score": 59.080385944444444,
    "verifiedBy": [
     "عربي21",
     "الأناضول"
    ],
-   "verifiedAt": 1797986173118,
+   "verifiedAt": 1797986474167,
    "matches": 3,
    "world": true,
-   "realImg": "",
+   "realImg": "https://i.arabi21.com/arabi21/1200x630/320261494141128049139.jpg",
    "realVideo": "",
-   "hasRealMedia": false,
+   "hasRealMedia": true,
    "imgLicensed": false,
    "singleSource": false,
    "breaking": false,
@@ -53,12 +133,12 @@
    "ts": 1797984827000,
    "cat": "عالمي",
    "country": "إيران",
-   "score": 62.18449483333333,
+   "score": 61.99666372222222,
    "verifiedBy": [
     "BBC عربي",
     "الشرق الأوسط"
    ],
-   "verifiedAt": 1797986173118,
+   "verifiedAt": 1797986474167,
    "matches": 3,
    "world": true,
    "realImg": "https://ichef.bbci.co.uk/news/1200/branded_arabic/c2a4/live/6f1c8800-fe22-11f1-8a12-ff4890b186c7.png",
@@ -94,11 +174,11 @@
    "ts": 1797984573000,
    "cat": "تكنولوجيا",
    "country": "إيران",
-   "score": 61.02927261111111,
+   "score": 60.8414415,
    "verifiedBy": [
     "سكاي نيوز عربية"
    ],
-   "verifiedAt": 1797986173118,
+   "verifiedAt": 1797986474167,
    "matches": 1,
    "world": true,
    "realImg": "https://www.skynewsarabia.com/images/v1/2026/12/23/1913013/1200/630/1-1913013.jpg",
@@ -134,11 +214,11 @@
    "ts": 1797984267000,
    "cat": "عربي",
    "country": "",
-   "score": 58.84227261111111,
+   "score": 58.6544415,
    "verifiedBy": [
     "فرانس 24 عربي"
    ],
-   "verifiedAt": 1797986173118,
+   "verifiedAt": 1797986474168,
    "matches": 1,
    "world": false,
    "realImg": "https://s.france24.com/media/display/6ee571dc-1c59-11f0-af00-005056bf30b7/w:1280/p:16x9/000_9NR9W8-1.jpg",
@@ -162,6 +242,47 @@
   }
  },
  {
+  "id": "8af00a402f",
+  "title": "ثنائية إيزاكسن تمنح لاتسيو الفوز على إنتر في نهائي كأس السوبر الإيطالي",
+  "label": "رياضة، إيطاليا",
+  "cat": "رياضة",
+  "ts": 1797983986000,
+  "s": {
+   "link": "https://www.arabnews.com/football/isaksen-double-earns-lazio-victory-over-inter-in-italian-super-cup-final-3017471",
+   "src": "Arab News",
+   "lang": "en",
+   "ts": 1797983986000,
+   "cat": "رياضة",
+   "country": "إيطاليا",
+   "score": 42.482719277777775,
+   "verifiedBy": [
+    "Arab News",
+    "Gulf News"
+   ],
+   "verifiedAt": 1797986474170,
+   "matches": 2,
+   "world": true,
+   "realImg": "https://assets.maestronewsroom.com/media/30f6532d-717b-4366-9158-9c455299fcd9/1797983903086-1d50ce6abcd8ee41.jpg",
+   "realVideo": "",
+   "hasRealMedia": true,
+   "imgLicensed": false,
+   "singleSource": false,
+   "breaking": false,
+   "breakingSince": 0,
+   "numbersRemoved": [],
+   "en": {
+    "title": "Isaksen double earns Lazio victory over Inter in Italian Super Cup final",
+    "summary": "MILAN, Italy: Serie A leaders Lazio survived a late Inter Milan onslaught to clinch a thrilling 2-1 victory ​in the Italian Super Cup final thanks to Gustav Isaksen’s double and Christos Mandas’ string of stunning saves at San Siro on Tuesday. Inter won the domestic double last season, with Lazio qualifying for the Super Cup as Coppa Italia runners-up after losing to the Milan side in the final in May. The Super Cup reverted to a one-off match in Italy after three successive editions featuring f",
+    "body": "MILAN, Italy: Serie A leaders Lazio survived a late Inter Milan onslaught to clinch a thrilling 2-1 victory ​in the Italian Super Cup final thanks to Gustav Isaksen’s double and Christos Mandas’ string of stunning saves at San Siro on Tuesday. Inter won the domestic double last season, with Lazio qualifying for the Super Cup as Coppa Italia runners-up after losing to the Milan side in the final in May. The Super Cup reverted to a one-off match in Italy after three successive editions featuring f"
+   },
+   "ar": {
+    "title": "ثنائية إيزاكسن تمنح لاتسيو الفوز على إنتر في نهائي كأس السوبر الإيطالي",
+    "summary": "ميلانو ، إيطاليا: نجا لاتسيو متصدر دوري الدرجة الأولى الإيطالي من هجمة متأخرة من إنتر ميلان ليحقق فوزًا مثيرًا 2-1 في نهائي كأس السوبر الإيطالية بفضل ثنائية جوستاف إيساكسن وسلسلة كريستوس مانداس المذهلة في سان سيرو يوم الثلاثاء. وفاز إنتر بالثنائية المحلية الموسم الماضي، فيما تأهل لاتسيو لكأس السوبر بصفته وصيف كأس إيطاليا بعد خسارته أمام ميلان في النهائي.",
+    "body": "ميلانو ، إيطاليا: نجا لاتسيو متصدر دوري الدرجة الأولى الإيطالي من هجمة متأخرة من إنتر ميلان ليحقق فوزًا مثيرًا 2-1 في نهائي كأس السوبر الإيطالية بفضل ثنائية جوستاف إيساكسن وسلسلة كريستوس مانداس المذهلة في سان سيرو يوم الثلاثاء. وفاز إنتر بالثنائية المحلية الموسم الماضي، فيما تأهل لاتسيو لكأس السوبر بصفته وصيف بطل كأس إيطاليا بعد خسارته أمام ميلان في النهائي في مايو الماضي. عادت كأس السوبر إلى مباراة واحدة في إيطاليا بعد ثلاث نسخ متتالية ضمت f"
+   }
+  }
+ },
+ {
   "id": "4c127003a6",
   "title": "تصعيد بحري في الخليج: هجمات قبالة العراق وواشنطن تستهدف سفينة في خليج عُمان",
   "label": "عربي، إيران",
@@ -174,11 +295,11 @@
    "ts": 1797983914000,
    "cat": "عربي",
    "country": "إيران",
-   "score": 61.62655038888889,
+   "score": 61.43871927777778,
    "verifiedBy": [
     "BBC عربي"
    ],
-   "verifiedAt": 1797986173118,
+   "verifiedAt": 1797986474167,
    "matches": 1,
    "world": true,
    "realImg": "https://ichef.bbci.co.uk/news/1200/branded_arabic/a04b/live/69065de0-fe5b-11f1-857b-116d6e26972c.jpg",
@@ -214,13 +335,13 @@
    "ts": 1797983880000,
    "cat": "رياضة",
    "country": "الجزائر",
-   "score": 42.605772611111114,
+   "score": 42.4179415,
    "verifiedBy": [
     "القدس العربي دولي",
     "الأناضول",
     "الجزيرة نت"
    ],
-   "verifiedAt": 1797986173121,
+   "verifiedAt": 1797986474170,
    "matches": 3,
    "world": true,
    "realImg": "https://cdn.alquds.com/uploads/2b887b493a030eeacf2d04f72bc019bc.jpg",
@@ -339,14 +460,14 @@
    "ts": 1797983182000,
    "cat": "سياسة",
    "country": "إيران",
-   "score": 66.17921705555555,
+   "score": 65.99138594444445,
    "verifiedBy": [
     "سكاي نيوز عربية",
     "CNN عربي",
     "فرانس 24 عربي"
    ],
-   "verifiedAt": 1797986173118,
-   "matches": 5,
+   "verifiedAt": 1797986474167,
+   "matches": 6,
    "world": true,
    "realImg": "https://www.skynewsarabia.com/images/v1/2026/12/23/1913011/1200/630/1-1913011.JPG",
    "realVideo": "",
@@ -358,12 +479,12 @@
    "numbersRemoved": [],
    "ar": {
     "title": "إيران وسوريا وغزة.. ترامب يكشف ما دار في اجتماعه مع آيزنكوت",
-    "summary": "أكد الرئيس الأمريكي دونالد ترامب الثلاثاء، عقب لقائه الأول برئيس الوزراء الإسرائيلي الجديد غادي آيزنكوت في فلوريدا، أن واشنطن لا تملك خطة فورية بشأن إيران، مبديا استعداده لدعم إسرائيل إذا اتخذت إجراءات ضد حماس بسبب عدم إلقائها السلاح. كما أعرب عن اعتقاده بأن إسرائيل ستعيد أراضي إلى سوريا، وأن السعودية تقترب من الانضمام إلى اتفاقيات إبراهام.",
+    "summary": "واشنطن: أعلن الرئيس الأمريكي دونالد ترامب دعمه لرئيس الوزراء الإسرائيلي الجديد غادي آيزنكوت في اتخاذ قرار بشأن التعامل مع حركة المقاومة الإسلامية الفلسطينية (حماس)، بما في ذلك دخول إسرائيل ونزع سلاح الحركة إذا اقتضى الأمر، فيما كشف أن محادثاتهما تناولت إيران وسوريا والاحتجاجات الداخلية في إسرائيل. وقال ترامب، خلال مؤتمر صحافي مشترك مع آيزنكوت عقب [",
     "body": "كشف الرئيس الأميركي دونالد ترامب عن الملفات التي ناقشها مع رئيس الوزراء الإسرائيلي غادي آيزنكوت، في لقائهما الأول الذي عقد الثلاثاء في فلوريدا.\nوقال ترامب في تصريحات للصحفيين وإلى جانبه آيزنكوت، إنهما ناقشا ملفي إيران وحزب الله اللبناني.\nوأوضح الرئيس الأميركي: \"ليست هناك خطة فورية بخصوص إيران \"، لكنه قال إن على طهران أن \"تحسن التصرف\".\nوصرح ترامب: \"سوف نرى ما سيحدث. لا توجد خطة فورية. نحن لا نسعى لأي شيء فوري\"، مكررا التأكيد على إن \"إيران في وضع سيئ جدا\" وفقا لتعبيره.\nوكانت صحيفة \"هآرتس\" الإسرائيلية أشارت إلى أن آيزنكوت سيطرح على ترامب موقفا مفاده أنه لا ضرورة لشن هجوم فوري على إيران.\nوفي سياق متصل، أبدى ترامب اعتقاده أن \" إسرائيل ستعيد أراضي إلى سوريا\".\nوقال: \"سوريا تريد انسحاب إسرائيل من أراضيها. أعتقد أن إسرائيل ستعيد أراضي إلى سوريا\".\nواستطرد: \"رفعنا العقوبات الأميركية عن سوريا مما منحهم فرصة للتنفس، وسوريا تبلي بلاء حسنا الآن. أجل، إنهم يرغبون في أن تنسحب إسرائيل من أراضيهم\".\nوفي ملف غزة، قال ترامب إن \"ما سيتم فعله حيال حركة حماس متروك لآيزنكوت\".\nوتابع: \"سأدعم إسرائيل إذا اتخذت إجراء ضد حماس بسبب عدم إلقاء سلاحها، حتى لو كان قرارها الدخول إلى قطاع غزة ⁠ونزع ​سلاح الحركة\".\nفي المقابل، قال آيزنكوت إنه عقد \"اجتماعا جيدا جدا\" مع ترامب، و\"ناقشنا الكثير من القضايا\".\nكما وجه آيزنكوت الشكر لترامب على \"مساهمة الولايات المتحدة في أمن إسرائيل\"، ووصفه بـ\"أفضل صديق لإسرائيل\".\nوقالت هيئة البث الإسرائيلية (كان)، إن لقاء ترمب وآيزنكوت استمر نصف ساعة وحدهما، تلاه اجتماع مصغر بمشاركة وفدي الولايات المتحدة وإسرائيلي.\nوفي ختام الاجتماع الموسع، كان من المقرر أن يلتقي رئيس الوزراء الإسرائيلي وزير الدفاع الأميركي بيت هيغسيث."
    },
    "en": {
     "title": "Iran, Syria and Gaza.. Trump reveals what happened in his meeting with Eisenkot",
-    "summary": "US President Donald Trump confirmed on Tuesday, following his first meeting with new Israeli Prime Minister Gadi Eisenkot in Florida, that Washington does not have an immediate plan regarding Iran, expressing his readiness to support Israel if it takes measures against Hamas due to it not laying down its weapons. He also expressed his belief that Israel would return lands to Syria, and that Saudi Arabia was close to joining the Abraham Accords.",
+    "summary": "Washington: US President Donald Trump announced his support for the new Israeli Prime Minister Gadi Eisenkot in making a decision regarding dealing with the Palestinian Islamic Resistance Movement (Hamas), including entering Israel and disarming the movement if necessary, while revealing that their talks dealt with Iran, Syria, and internal protests in Israel. Trump said, during a joint press conference with Eisenkot after [",
     "body": "US President Donald Trump revealed the files he discussed with Israeli Prime Minister Gadi Eisenkot, in their first meeting held on Tuesday in Florida. Trump said in statements to reporters, alongside Eisenkot, that they discussed the files of Iran and Lebanese Hezbollah. The US President explained: “There is no immediate plan regarding Iran,” but he said that Tehran must “behave.” Trump stated: “We will see what happens. There is no immediate plan. We are not seeking anything immediate,” reiterating that “Iran is in a very bad situation,” as he put it. The Israeli newspaper \"Haaretz\" indicated that Eisenkot would present to Trump a position stating that there is no need to launch an immediate attack on Iran. In a related context, Trump expressed his belief that “Israel will return lands to Syria.” He said: \"Syria wants Israel to withdraw from its lands. I believe that Israel will return lands to Syria.\" He continued: \"We lifted the American sanctions on Syria, which gave them a chance to breathe, and Syria is doing well now. Yes, they want Israel to withdraw from their lands.\" Regarding the Gaza file, Trump said, “What will be done about the Hamas movement is up to Eisenkot.” He continued: \"I will support Israel if it takes action against Hamas for not laying down its weapons, even if its decision is to enter the Gaza Strip and disarm the movement.\" On the other hand, Eisenkot said that he had a “very good meeting” with Trump, and “we discussed many issues.” Eisenkot also thanked Trump for “the United States’ contribution to Israel’s security,” and described him as “Israel’s best friend.” The Israeli Broadcasting Authority (KAN) said that Trump and Eisenkot's meeting lasted half an hour alone, followed by a mini-meeting with the participation of the US and Israeli delegations. At the conclusion of the expanded meeting, the Israeli Prime Minister was scheduled to meet with US Defense Secretary Pete Hegseth."
    }
   }
@@ -381,13 +502,13 @@
    "ts": 1797982484000,
    "cat": "سياسة",
    "country": "اليابان",
-   "score": 63.7526615,
+   "score": 63.564830388888886,
    "verifiedBy": [
     "القدس العربي",
     "سكاي نيوز عربية",
     "القدس العربي دولي"
    ],
-   "verifiedAt": 1797986173118,
+   "verifiedAt": 1797986474167,
    "matches": 3,
    "world": true,
    "realImg": "https://www.alquds.co.uk/wp-content/uploads/2026/12/20261221221625reup-2026-12-21t221448z_1634847_rc2lcpafjxcg_rtrmadp_3_northkorea-politics.h-1.jpg",
@@ -423,14 +544,14 @@
    "ts": 1797981962000,
    "cat": "سياسة",
    "country": "إيران",
-   "score": 64.4336615,
+   "score": 64.24583038888889,
    "verifiedBy": [
     "CNN عربي",
     "سكاي نيوز عربية",
     "الجزيرة نت",
     "الشرق الأوسط"
    ],
-   "verifiedAt": 1797986173118,
+   "verifiedAt": 1797986474167,
    "matches": 4,
    "world": true,
    "realImg": "https://cnn-arabic-images.cnn.io/cloudinary/image/upload/w_1920,h_1008,c_fill,q_auto,g_center/t_cnnarabic_watermark_logo_v5/cnnarabic/2026/12/23/images/353415.jpg",
@@ -466,11 +587,11 @@
    "ts": 1797981700000,
    "cat": "سياسة",
    "country": "أمريكا",
-   "score": 64.27355038888888,
+   "score": 64.08571927777777,
    "verifiedBy": [
     "Euronews"
    ],
-   "verifiedAt": 1797986173118,
+   "verifiedAt": 1797986474167,
    "matches": 1,
    "world": true,
    "realImg": "https://images.euronews.com/articles/stories/10/04/56/66/1200x675_cmsv2_7c63316d-c592-54f8-9f65-f03550f2c869-10045666.jpg",
@@ -506,11 +627,11 @@
    "ts": 1797981692000,
    "cat": "سياسة",
    "country": "إسرائيل",
-   "score": 66.26866150000001,
+   "score": 66.0808303888889,
    "verifiedBy": [
     "NYT World"
    ],
-   "verifiedAt": 1797986173118,
+   "verifiedAt": 1797986474167,
    "matches": 1,
    "world": true,
    "realImg": "",
@@ -588,12 +709,12 @@
    "ts": 1797980634000,
    "cat": "رياضة",
    "country": "",
-   "score": 40.62210594444444,
+   "score": 40.43427483333333,
    "verifiedBy": [
     "القدس العربي دولي",
     "الشرق الأوسط"
    ],
-   "verifiedAt": 1797986173121,
+   "verifiedAt": 1797986474170,
    "matches": 2,
    "world": false,
    "realImg": "https://cdn.alquds.com/uploads/82dc3aec08fec0fdbe9074f4c17a0104.jpg",
@@ -711,13 +832,13 @@
    "ts": 1797979873000,
    "cat": "سياسة",
    "country": "إيران",
-   "score": 62.15705038888889,
+   "score": 61.969219277777775,
    "verifiedBy": [
     "القدس العربي دولي",
     "الجزيرة نت",
     "الشرق الأوسط"
    ],
-   "verifiedAt": 1797986173118,
+   "verifiedAt": 1797986474167,
    "matches": 3,
    "world": true,
    "realImg": "https://cdn.alquds.com/uploads/ef1078e089daee08c7bdc1405dea2ad5.jpg",
@@ -879,11 +1000,11 @@
    "ts": 1797978991000,
    "cat": "عالمي",
    "country": "أمريكا",
-   "score": 59.61805038888889,
+   "score": 59.43021927777778,
    "verifiedBy": [
     "Al Jazeera English"
    ],
-   "verifiedAt": 1797986173118,
+   "verifiedAt": 1797986474167,
    "matches": 1,
    "world": true,
    "realImg": "https://www.aljazeera.com/wp-content/uploads/2026/12/ap_6b2acfbc8b913-1797967804.jpg?resize=1920%2C1440",
@@ -904,7 +1025,7 @@
    "ar": {
     "title": "الولايات المتحدة توافق على نظام إنذار باليستي بقيمة مليار دولار للمملكة العربية السعودية: ما نعرفه",
     "summary": "وقالت وزارة الخارجية إن البيع المقترح سيعزز أهداف السياسة الخارجية والأمن القومي للولايات المتحدة",
-    "body": "وافقت إدارة الرئيس الأمريكي دونالد ترامب على صفقة محتملة بقيمة 12 مليار دولار لتزويد المملكة العربية السعودية بنظام إنذار للصواريخ الباليستية ونظام اتصالات عبر الأقمار الصناعية مع استمرار صراع المملكة مع الحوثيين المدعومين من إيران في اليمن. وقالت وزارة الخارجية الأمريكية في بيان يوم الاثنين إن البيع المقترح سيسهم في تحقيق أهداف السياسة الخارجية الأمريكية وأهداف الأمن القومي من خلال تحسين أمن حليف رئيسي من خارج الناتو. ويضرب الحوثيون البنية التحتية للطاقة في المملكة العربية السعودية والأهداف المدنية والمواقع التجارية بالصواريخ والطائرات بدون طيار منذ اندلاع الصراع في يوليو. وقد أعربت واشنطن، التي هي نفسها متورطة في حرب طويلة الأمد على طهران، عن دعمها للرياض ضد الحوثيين، لكنها لم تصل إلى حد المساهمة بنشاط في المجهود الحربي للرياض. وطلبت المملكة العربية السعودية شراء أقمار صناعية للتحذير من الصواريخ الباليستية ومحطات مراقبة أرضية عبر الأقمار الصناعية وغيرها من أجهزة أمن الاتصالات ومعدات الاتصالات، وفقًا لوزارة الخارجية. كما طلبت الرياض قطع الغيار والبرمجيات والدعم الفني والأقمار الصناعية وخدمات التدريب، من بين مواد أخرى. وقالت وزارة الخارجية يوم الاثنين إنها أخطرت الكونجرس بالبيع المحتمل في 18 ديسمبر كانون الأول. وأضافت أن الحكومة الأمريكية ستختار المقاول الرئيسي من خلال المشتريات التنافسية. ويتبادل الحوثيون والتحالف العسكري الذي تقوده السعودية والذي يقاتل إلى جانب الحكومة اليمنية المعترف بها دوليا، إطلاق النار بشكل شبه يومي منذ انهيار هدنة استمرت أربع سنوات في حربهم الطويلة في يوليو/تموز. واستهدف الحوثيون المملكة بطائرات مسيرة وصواريخ، وضربوا البنية التحتية النفطية والمطارات. وفي الوقت نفسه، كثفت المملكة العربية السعودية ضرباتها الجوية على معاقل الحوثيين في اليمن. وقد استخدم التنظيم أسلحته بشكل منسق، حيث مزج طائرات بدون طيار وصواريخ بسرعات متفاوتة لإرباك الدفاعات الجوية. وقال محمد الباشا، المحلل الأمني ​​الأمريكي اليمني ومؤسس تقرير الباشا، إن الصفقة الأخيرة المحتملة ستساعد في تقليل اعتماد المملكة العربية السعودية على معدات حلفائها الغربيين الخاصة بقدرات الإنذار المبكر. وقال الباشا لقناة الجزيرة: \"هذا استثمار استراتيجي طويل الأجل في البنية الأمنية والدفاعية الوطنية للمملكة العربية السعودية. تريد الرياض تطوير اتصالاتها عبر الأقمار الصناعية السيادية وقدرات الإنذار المبكر بالصواريخ الباليستية وتقليل اعتمادها على الولايات المتحدة وشركائها الأوروبيين\". لكنه قال إن الاتفاق الجديد لن يحل احتياجات المملكة الفورية لمواجهة هجمات الحوثيين اليومية. وأدت الهجمات إلى إلغاء فعاليات كبرى في السعودية وتقليص الرحلات الجوية في مطار الرياض المغلق منذ أسابيع. كما استهدفت المجموعة اليمنية سلسلة من المباني التاريخية في الرياض التي تضم بعض أبرز الشركات السعودية، فيما يبدو أنها حملة منسقة لاختراق شعور المملكة بالأمان وتشويه أبرز رموز نجاحها. وفي الآونة الأخيرة، أدى هجوم للحوثيين في 9 ديسمبر/كانون الأول إلى تدمير برج المملكة، وهو ناطحة سحاب في الرياض تشتهر بقوسها المقلوب، مما أدى إلى إصابة 13 شخصا. وذكرت وكالة أسوشيتد برس للأنباء في سبتمبر/أيلول، نقلاً عن مسؤولين إقليميين، أن المملكة العربية السعودية تعاني من نقص في الصواريخ الاعتراضية ولجأت إلى الحلفاء الإقليميين والغربيين للحصول على المساعدة. ومنذ ذلك الحين، أظهر بعض حلفاء السعودية أشكالاً مختلفة من الدعم. وتعهدت فرنسا والمملكة المتحدة ومصر وباكستان وتركيا في أكتوبر بتقديم الدعم العسكري للسعودية. وقالت فرنسا إنها بدأت إرسال أصول إلى السعودية بعد أن تعهد الرئيس إيمانويل ماكرون بنشر قوات وأنظمة دفاع جوي للمساعدة في حماية مدينة ينبع الساحلية على البحر الأحمر والتي تعرضت لهجوم من الحوثيين. وتعهدت المملكة المتحدة بنشر طائرات مقاتلة للمساعدة في حماية المملكة من هجمات الحوثيين. وافق البرلمان المصري على تقديم الدعم العسكري للسعودية مع اشتداد هجمات الحوثيين. وفي نوفمبر/تشرين الثاني، وافقت باكستان - التي وقعت على اتفاقية ثلاثية للدفاع المشترك - على التعاون"
+    "body": "وافقت إدارة الرئيس الأمريكي دونالد ترامب على صفقة محتملة بقيمة 12 مليار دولار لتزويد المملكة العربية السعودية بنظام إنذار للصواريخ الباليستية ونظام اتصالات عبر الأقمار الصناعية مع استمرار صراع المملكة مع الحوثيين المدعومين من إيران في اليمن. وقالت وزارة الخارجية الأمريكية في بيان يوم الاثنين إن البيع المقترح سيسهم في تحقيق أهداف السياسة الخارجية الأمريكية وأهداف الأمن القومي من خلال تحسين أمن حليف رئيسي من خارج الناتو. ويضرب الحوثيون البنية التحتية للطاقة في المملكة العربية السعودية والأهداف المدنية والمواقع التجارية بالصواريخ والطائرات بدون طيار منذ اندلاع الصراع في يوليو. وقد أعربت واشنطن، التي هي نفسها متورطة في حرب طويلة الأمد على طهران، عن دعمها للرياض ضد الحوثيين، لكنها لم تصل إلى حد المساهمة بنشاط في المجهود الحربي للرياض. وطلبت المملكة العربية السعودية شراء أقمار صناعية للتحذير من الصواريخ الباليستية ومحطات مراقبة أرضية عبر الأقمار الصناعية وغيرها من أجهزة أمن الاتصالات ومعدات الاتصالات، وفقًا لوزارة الخارجية. كما طلبت الرياض قطع الغيار والبرمجيات والدعم الفني والأقمار الصناعية وخدمات التدريب، من بين مواد أخرى. وقالت وزارة الخارجية يوم الاثنين إنها أخطرت الكونجرس بالبيع المحتمل في 18 ديسمبر كانون الأول. وأضافت أن الحكومة الأمريكية ستختار المقاول الرئيسي من خلال المشتريات التنافسية. ويتبادل الحوثيون والتحالف العسكري الذي تقوده السعودية والذي يقاتل إلى جانب الحكومة اليمنية المعترف بها دوليا، إطلاق النار بشكل شبه يومي منذ انهيار هدنة استمرت أربع سنوات في حربهم الطويلة في يوليو/تموز. واستهدف الحوثيون المملكة بطائرات مسيرة وصواريخ، وضربوا البنية التحتية النفطية والمطارات. وفي الوقت نفسه، كثفت المملكة العربية السعودية ضرباتها الجوية على معاقل الحوثيين في اليمن. وقد استخدم التنظيم أسلحته بشكل منسق، حيث مزج طائرات بدون طيار وصواريخ بسرعات متفاوتة لإرباك الدفاعات الجوية. وقال محمد الباشا، المحلل الأمني ​​الأمريكي اليمني ومؤسس تقرير الباشا، إن الصفقة الأخيرة المحتملة ستساعد في تقليل اعتماد المملكة العربية السعودية على معدات حلفائها الغربيين الخاصة بقدرات الإنذار المبكر. وقال الباشا لقناة الجزيرة: \"هذا استثمار استراتيجي طويل الأجل في البنية الأمنية والدفاعية الوطنية للمملكة العربية السعودية. تريد الرياض تطوير اتصالاتها عبر الأقمار الصناعية السيادية وقدرات الإنذار المبكر بالصواريخ الباليستية وتقليل اعتمادها على الولايات المتحدة وشركائها الأوروبيين\". لكنه قال إن الاتفاق الجديد لن يحل احتياجات المملكة الفورية لمواجهة هجمات الحوثيين اليومية. وأدت الهجمات إلى إلغاء فعاليات كبرى في السعودية وتقليص الرحلات الجوية في مطار الرياض المغلق منذ أسابيع. كما استهدفت المجموعة اليمنية سلسلة من المباني التاريخية في الرياض التي تضم بعض أبرز الشركات السعودية، فيما يبدو أنها حملة منسقة لاختراق شعور المملكة بالأمان وتشويه أبرز رموز نجاحها. وفي الآونة الأخيرة، أدى هجوم للحوثيين في 9 ديسمبر/كانون الأول إلى تدمير برج المملكة، وهو ناطحة سحاب في الرياض تشتهر بقوسها المقلوب، مما أدى إلى إصابة 13 شخصا. وذكرت وكالة أسوشيتد برس للأنباء في سبتمبر/أيلول، نقلاً عن مسؤولين إقليميين، أن المملكة العربية السعودية تعاني من نقص في الصواريخ الاعتراضية ولجأت إلى الحلفاء الإقليميين والغربيين للحصول على المساعدة. ومنذ ذلك الحين، أظهر بعض حلفاء السعودية أشكالاً مختلفة من الدعم. وتعهدت فرنسا والمملكة المتحدة ومصر وباكستان وتركيا في أكتوبر بتقديم الدعم العسكري للسعودية. وقالت فرنسا إنها بدأت إرسال أصول إلى السعودية بعد أن تعهد الرئيس إيمانويل ماكرون بنشر قوات وأنظمة دفاع جوي للمساعدة في حماية مدينة ينبع الساحلية على البحر الأحمر والتي تعرضت لهجوم من الحوثيين. وتعهدت المملكة المتحدة بنشر طائرات مقاتلة للمساعدة في حماية المملكة من هجمات الحوثيين. وافق البرلمان المصري على تقديم الدعم العسكري للمملكة العربية السعودية مع اشتداد هجمات الحوثيين. وفي نوفمبر/تشرين الثاني، وقعت باكستان اتفاقية ثلاثية للدفاع المشترك"
    }
   }
  },
@@ -1208,14 +1329,15 @@
    "ts": 1797977754000,
    "cat": "سياسة",
    "country": "إيران",
-   "score": 80.86210594444444,
+   "score": 80.67427483333333,
    "verifiedBy": [
     "Egyptian Gazette",
     "BBC World",
+    "Arab News",
     "Daily News Egypt"
    ],
-   "verifiedAt": 1797986173116,
-   "matches": 5,
+   "verifiedAt": 1797986474166,
+   "matches": 6,
    "world": true,
    "realImg": "https://egyptian-gazette.com/wp-content/uploads/2026/12/PHOTO-2026-12-23-00-18-50.webp",
    "realVideo": "",
@@ -1227,13 +1349,13 @@
    "numbersRemoved": [],
    "en": {
     "title": "Trump: No ‘immediate plan’ with Eisenkot for new Iran strikes",
-    "summary": "President Donald Trump said Tuesday that he and new Israeli leader Gadi Eisenkot have “no immediate plan” to take new military action against Iran. Trump offered the comments after meeting for more than an hour of talks with Eisenkot, who replaced longtime Israeli Prime Minister Benjamin Netanyahu. The president asserted that Iran is on its [",
-    "body": "President Donald Trump said Tuesday that he and new Israeli leader Gadi Eisenkot have “no immediate plan” to take new military action against Iran.\nTrump offered the comments after meeting for more than an hour of talks with Eisenkot, who replaced longtime Israeli Prime Minister Benjamin Netanyahu.\nThe president asserted that Iran is on its heels militarily and economically and that new action was not needed at the moment. His comments came after Netanyahu earlier on Tuesday urged Trump and Eisenkot to carry out new strikes on Iran.\nTrump said he believes Israel and Syria will reach an understanding, suggesting Israel could return territory it currently occupies in Syria.\n“Israel is going to get along well with Syria. I’m quite sure of it, and I believe they’ll, you know, the territory that Syria is, I believe that Israel will be granting that back,” Trump told reporters.\nThe change in Israeli leadership could offer Trump an opportunity to revive stalled negotiations between Israel and Syria.\nIsraeli forces occupy territory in the Syrian-controlled part of the Golan Heights, beyond areas Israel has held since 1967. Earlier negotiations made little progress.\nTensions increased last week when Israeli artillery fire killed four Nepali United Nations peacekeepers in Syria. Israel said it had not intended to strike the UN facility.\nEisenkot must decide whether Israel can meet its security objectives through negotiations rather than continuing the military strategy pursued under Netanyahu.\nTrump told reporters that he believes Saudi Arabia is close to joining the Abraham Accords, a set of US-brokered agreements to normalize relations with Israel.\nSaudi Arabia has not signed the accords because it wants an irreversible path to a Palestinian state before recognising Israel.\nTrump began his first face-to-face talks with Eisenkot, on Tuesday, opening a new chapter in relations between the allies that could offer Washington greater scope for cooperation on Gaza, Iran and Middle East diplomacy.\nEisenkot, who took office this month after ousting Benjamin Netanyahu following an October election, is the first Israeli prime minister Trump has worked with other than Netanyahu.\nTrump greeted Eisenkot at an entrance to his Mar-a-Lago estate in Florida, telling reporters ‌the new Israeli leader “looks like a nice man to me.” “I hear he’s plenty tough, too,” Trump added of the former Israeli military chief.\nFor Trump, the change in Israeli leadership offers a chance to work with a prime minister who may be more willing than Netanyahu to advance his priorities, including Trump’s peace plan for Gaza. Although Netanyahu was a close ally, the two men sometimes clashed over Gaza and other issues.\nA priority for Eisenkot will be establishing trust with Trump and conveying to the president that he is true to his word, according to a person briefed on the visit.\nEisenkot is expected to press Trump to maintain $3.8 billion in annual US military aid to Israel until 2028, the person said. Trump announced in November that he and Netanyahu had agreed to end the funding this year.\nOne potential opening is in Syria, where US envoy Thomas Barrack has said Washington wants stalled negotiations between Israel and Syria to resume under Eisenkot.\nIn an interview with Axios on ⁠Tuesday, Trump suggested Netanyahu was trying to undermine Eisenkot’s government by encouraging protests against it, some of which have turned violent.\nAsked if he thought Netanyahu was trying to sabotage Tuesday’s meeting, Trump was quoted by Axios as saying: “I don’t know if he is trying to sabotage the meeting, but he is certainly trying to sabotage the new government.”\nTrump also said he believed Eisenkot wanted to reach a deal with Syria and questioned the desirability of a change in government in Iran.\nTrump, while at times frustrated with Netanyahu, ultimately deferred to him on major national security matters, launching a joint war against Iran in February that the Israeli leader had lo"
+    "summary": "PALM BEACH, Florida: President Donald Trump said Tuesday that he and new Israeli Prime Minister Gadi Eisenkot have “no immediate plan” to take new military action against Iran. Trump offered the comments after meeting for more than an hour of talks with Eisenkot, who earlier this month replaced longtime Israeli Prime Minister Benjamin Netanyahu. The US president asserted that Iran is on its heels militarily and economically and that new action was not needed at the moment. His comments came afte",
+    "body": "President Donald Trump said Tuesday that he and new Israeli leader Gadi Eisenkot have “no immediate plan” to take new military action against Iran.\nTrump offered the comments after meeting for more than an hour of talks with Eisenkot, who replaced longtime Israeli Prime Minister Benjamin Netanyahu.\nThe president asserted that Iran is on its heels militarily and economically and that new action was not needed at the moment. His comments came after Netanyahu earlier on Tuesday urged Trump and Eisenkot to carry out new strikes on Iran.\nTrump said he believes Israel and Syria will reach an understanding, suggesting Israel could return territory it currently occupies in Syria.\n“Israel is going to get along well with Syria. I’m quite sure of it, and I believe they’ll, you know, the territory that Syria is, I believe that Israel will be granting that back,” Trump told reporters.\nThe change in Israeli leadership could offer Trump an opportunity to revive stalled negotiations between Israel and Syria.\nIsraeli forces occupy territory in the Syrian-controlled part of the Golan Heights, beyond areas Israel has held since 1967. Earlier negotiations made little progress.\nTensions increased last week when Israeli artillery fire killed four Nepali United Nations peacekeepers in Syria. Israel said it had not intended to strike the UN facility.\nEisenkot must decide whether Israel can meet its security objectives through negotiations rather than continuing the military strategy pursued under Netanyahu.\nThe two leaders also appeared closely aligned on Gaza and the need to disarm Hamas.\nAsked whether he agreed with Eisenkot’s previous statements that Israel would take military action against Hamas if the group refused to disarm, Trump expressed hope that disarmament could be achieved.\nEisenkot has publicly embraced Trump’s plan for Gaza, including efforts by the president’s Board of Peace to disarm Hamas and rebuild the territory.\nBoth Eisenkot and Israeli Defence Minister Avigdor Liberman have pledged to work with the board, potentially easing some of the tensions that marked relations between the Trump and Netanyahu governments over Gaza, the Times reported.\nTrump told reporters that he believes Saudi Arabia is close to joining the Abraham Accords, a set of US-brokered agreements to normalize relations with Israel.\nSaudi Arabia has not signed the accords because it wants an irreversible path to a Palestinian state before recognising Israel.\nTrump began his first face-to-face talks with Eisenkot, on Tuesday, opening a new chapter in relations between the allies that could offer Washington greater scope for cooperation on Gaza, Iran and Middle East diplomacy.\nEisenkot, who took office this month after ousting Benjamin Netanyahu following an October election, is the first Israeli prime minister Trump has worked with other than Netanyahu.\nTrump greeted Eisenkot at an entrance to his Mar-a-Lago estate in Florida, telling reporters ‌the new Israeli leader “looks like a nice man to me.” “I hear he’s plenty tough, too,” Trump added of the former Israeli military chief.\nFor Trump, the change in Israeli leadership offers a chance to work with a prime minister who may be more willing than Netanyahu to advance his priorities, including Trump’s peace plan for Gaza. Although Netanyahu was a close ally, the two men sometimes clashed over Gaza and other issues.\nA priority for Eisenkot will be establishing trust with Trump and conveying to the president that he is true to his word, according to a person briefed on the visit.\nEisenkot is expected to press Trump to maintain $3.8 billion in annual US military aid to Israel until 2028, the person said. Trump announced in November that he and Netanyahu had agreed to end the funding this year.\nOne potential opening is in Syria, where US envoy Thomas Barrack has said Washington wants stalled negotiations between Israel and Syria to resume under Eisenkot.\nIn an interview with Axios on ⁠Tuesday, Trump suggested Netanyahu"
    },
    "ar": {
     "title": "ترامب: لا توجد خطة فورية مع آيزنكوت لضربات جديدة على إيران",
-    "summary": "قال الرئيس الأمريكي دونالد ترامب يوم الثلاثاء إنه والزعيم الإسرائيلي الجديد غادي آيزنكوت ليس لديهما “خطة فورية” للقيام بعمل عسكري جديد ضد إيران. وأدلى ترامب بهذه التصريحات بعد اجتماعه لأكثر من ساعة من المحادثات مع آيزنكوت، الذي حل محل رئيس الوزراء الإسرائيلي بنيامين نتنياهو منذ فترة طويلة. وأكد الرئيس أن إيران في طريقها إلى",
-    "body": "قال الرئيس الأمريكي دونالد ترامب يوم الثلاثاء إنه والزعيم الإسرائيلي الجديد غادي آيزنكوت ليس لديهما “خطة فورية” للقيام بعمل عسكري جديد ضد إيران. وأدلى ترامب بهذه التصريحات بعد اجتماعه لأكثر من ساعة من المحادثات مع آيزنكوت، الذي حل محل رئيس الوزراء الإسرائيلي بنيامين نتنياهو منذ فترة طويلة. وأكد الرئيس أن إيران في أعقابها عسكريًا واقتصاديًا، وأنه ليست هناك حاجة إلى إجراء جديد في الوقت الحالي. وجاءت تصريحاته بعد أن حث نتنياهو في وقت سابق من يوم الثلاثاء ترامب وآيزنكوت على تنفيذ ضربات جديدة ضد إيران. وقال ترامب إنه يعتقد أن إسرائيل وسوريا ستتوصلان إلى تفاهم، مما يشير إلى أن إسرائيل قد تعيد الأراضي التي تحتلها حاليا في سوريا. وقال ترامب للصحفيين: \"إسرائيل ستنسجم بشكل جيد مع سوريا. أنا متأكد من ذلك، وأعتقد أنهم سوف يستعيدون الأراضي التي تقع عليها سوريا، وأعتقد أن إسرائيل ستعيدها\". إن التغيير في القيادة الإسرائيلية يمكن أن يوفر لترامب فرصة لإحياء المفاوضات المتوقفة بين إسرائيل وسوريا. وتحتل القوات الإسرائيلية أراض في الجزء الذي تسيطر عليه سوريا من مرتفعات الجولان، خارج المناطق التي تسيطر عليها إسرائيل منذ عام 1967. ولم تحقق المفاوضات السابقة تقدما يذكر. وتزايدت التوترات الأسبوع الماضي عندما قتلت نيران المدفعية الإسرائيلية أربعة من قوات حفظ السلام النيبالية التابعة للأمم المتحدة في سوريا. وقالت إسرائيل إنها لم تكن تنوي مهاجمة المنشأة التابعة للأمم المتحدة. ويجب على آيزنكوت أن يقرر ما إذا كانت إسرائيل قادرة على تحقيق أهدافها الأمنية من خلال المفاوضات بدلاً من مواصلة الاستراتيجية العسكرية المتبعة في عهد نتنياهو. وقال ترامب للصحفيين إنه يعتقد أن المملكة العربية السعودية قريبة من الانضمام إلى اتفاقيات إبراهيم، وهي مجموعة من الاتفاقيات التي توسطت فيها الولايات المتحدة لتطبيع العلاقات مع إسرائيل. ولم توقع السعودية على الاتفاقيات لأنها تريد طريقا لا رجعة فيه نحو إقامة دولة فلسطينية قبل الاعتراف بإسرائيل. وبدأ ترامب محادثاته المباشرة الأولى مع آيزنكوت يوم الثلاثاء، ليفتح فصلا جديدا في العلاقات بين الحليفين يمكن أن يوفر لواشنطن مجالا أكبر للتعاون في دبلوماسية غزة وإيران والشرق الأوسط. وآيزنكوت، الذي تولى منصبه هذا الشهر بعد الإطاحة ببنيامين نتنياهو عقب انتخابات أكتوبر، هو أول رئيس وزراء إسرائيلي يعمل ترامب معه غير نتنياهو. واستقبل ترامب آيزنكوت عند مدخل منزله في مارالاغو في فلوريدا، وقال للصحفيين إن الزعيم الإسرائيلي الجديد “يبدو كرجل لطيف بالنسبة لي”. وأضاف ترامب عن القائد العسكري الإسرائيلي السابق: “سمعت أنه صارم للغاية أيضًا”. بالنسبة لترامب، فإن التغيير في القيادة الإسرائيلية يوفر فرصة للعمل مع رئيس وزراء قد يكون أكثر استعدادًا من نتنياهو لتعزيز أولوياته، بما في ذلك خطة ترامب للسلام في غزة. وعلى الرغم من أن نتنياهو كان حليفا وثيقا، إلا أن الرجلين اختلفا في بعض الأحيان حول غزة وقضايا أخرى. وستكون الأولوية بالنسبة لأيزنكوت هي بناء الثقة مع ترامب وإبلاغ الرئيس بأنه صادق في كلمته، وفقا لشخص مطلع على الزيارة. وقال المصدر إنه من المتوقع أن يضغط آيزنكوت على ترامب للحفاظ على 3.8 مليار دولار من المساعدات العسكرية الأمريكية السنوية لإسرائيل حتى عام 2028. وأعلن ترامب في نوفمبر أنه اتفق مع نتنياهو على إنهاء التمويل هذا العام. أحد الفرص المحتملة هو سوريا، حيث قال المبعوث الأمريكي توماس باراك إن واشنطن تريد استئناف المفاوضات المتوقفة بين إسرائيل وسوريا تحت قيادة آيزنكوت. وفي مقابلة مع موقع أكسيوس يوم الثلاثاء، أشار ترامب إلى أن نتنياهو يحاول تقويض حكومة آيزنكوت من خلال تشجيع الاحتجاجات ضدها، والتي تحول بعضها إلى أعمال عنف. وردا على سؤال عما إذا كان يعتقد أن نتنياهو يحاول تخريب اجتماع الثلاثاء، نقل موقع أكسيوس عن ترامب قوله: “لا أعرف ما إذا كان يحاول تخريب الاجتماع، لكنه يحاول بالتأكيد تخريب الحكومة الجديدة”.\nوقال ترامب أيضا إنه يعتقد أن آيزنكوت يريد التوصل إلى اتفاق مع سوريا وشكك في مدى استصواب تغيير الحكومة في إيران. ورغم أن ترامب كان محبطاً في بعض الأحيان من نتنياهو، إلا أنه أذعن له في نهاية المطاف في مسائل الأمن القومي الكبرى، وشن حرباً مشتركة ضد إيران في فبراير/شباط الماضي، والتي كان الزعيم الإسرائيلي يتطلع إليها."
+    "summary": "بالم بيتش (فلوريدا) (أ ف ب) - قال الرئيس الأميركي دونالد ترامب الثلاثاء إنه ورئيس الوزراء الإسرائيلي الجديد غادي آيزنكوت ليس لديهما \"خطة فورية\" للقيام بعمل عسكري جديد ضد إيران. وأدلى ترامب بهذه التصريحات بعد اجتماعه لأكثر من ساعة من المحادثات مع آيزنكوت، الذي حل في وقت سابق من هذا الشهر محل رئيس الوزراء الإسرائيلي بنيامين نتنياهو. وأكد الرئيس الأمريكي أن إيران في أعقابها",
+    "body": "قال الرئيس الأمريكي دونالد ترامب يوم الثلاثاء إنه والزعيم الإسرائيلي الجديد غادي آيزنكوت ليس لديهما “خطة فورية” للقيام بعمل عسكري جديد ضد إيران. وأدلى ترامب بهذه التصريحات بعد اجتماعه لأكثر من ساعة من المحادثات مع آيزنكوت، الذي حل محل رئيس الوزراء الإسرائيلي بنيامين نتنياهو منذ فترة طويلة. وأكد الرئيس أن إيران في أعقابها عسكريًا واقتصاديًا، وأنه ليست هناك حاجة إلى إجراء جديد في الوقت الحالي. وجاءت تصريحاته بعد أن حث نتنياهو في وقت سابق من يوم الثلاثاء ترامب وآيزنكوت على تنفيذ ضربات جديدة ضد إيران. وقال ترامب إنه يعتقد أن إسرائيل وسوريا ستتوصلان إلى تفاهم، مما يشير إلى أن إسرائيل قد تعيد الأراضي التي تحتلها حاليا في سوريا. وقال ترامب للصحفيين: \"إسرائيل ستنسجم بشكل جيد مع سوريا. أنا متأكد من ذلك، وأعتقد أنهم سوف يستعيدون الأراضي التي تقع عليها سوريا، وأعتقد أن إسرائيل ستعيدها\". إن التغيير في القيادة الإسرائيلية يمكن أن يوفر لترامب فرصة لإحياء المفاوضات المتوقفة بين إسرائيل وسوريا. وتحتل القوات الإسرائيلية أراض في الجزء الذي تسيطر عليه سوريا من مرتفعات الجولان، خارج المناطق التي تسيطر عليها إسرائيل منذ عام 1967. ولم تحقق المفاوضات السابقة تقدما يذكر. وتزايدت التوترات الأسبوع الماضي عندما قتلت نيران المدفعية الإسرائيلية أربعة من قوات حفظ السلام النيبالية التابعة للأمم المتحدة في سوريا. وقالت إسرائيل إنها لم تكن تنوي مهاجمة المنشأة التابعة للأمم المتحدة. ويجب على آيزنكوت أن يقرر ما إذا كانت إسرائيل قادرة على تحقيق أهدافها الأمنية من خلال المفاوضات بدلاً من مواصلة الاستراتيجية العسكرية المتبعة في عهد نتنياهو. كما بدا أن الزعيمين متفقان بشكل وثيق فيما يتعلق بغزة والحاجة إلى نزع سلاح حماس. وردا على سؤال عما إذا كان يتفق مع تصريحات آيزنكوت السابقة بأن إسرائيل ستتخذ إجراء عسكريا ضد حماس إذا رفضت الجماعة نزع سلاحها، أعرب ترامب عن أمله في إمكانية تحقيق نزع السلاح. وقد تبنى آيزنكوت علناً خطة ترامب لغزة، بما في ذلك الجهود التي بذلها مجلس السلام التابع للرئيس لنزع سلاح حماس وإعادة بناء المنطقة. وذكرت صحيفة التايمز أن آيزنكوت ووزير الدفاع الإسرائيلي أفيغدور ليبرمان تعهدا بالعمل مع المجلس، مما قد يخفف بعض التوترات التي ميزت العلاقات بين حكومتي ترامب ونتنياهو بشأن غزة. وقال ترامب للصحفيين إنه يعتقد أن المملكة العربية السعودية قريبة من الانضمام إلى اتفاقيات إبراهيم، وهي مجموعة من الاتفاقيات التي توسطت فيها الولايات المتحدة لتطبيع العلاقات مع إسرائيل. ولم توقع السعودية على الاتفاقيات لأنها تريد طريقا لا رجعة فيه نحو إقامة دولة فلسطينية قبل الاعتراف بإسرائيل. وبدأ ترامب محادثاته المباشرة الأولى مع آيزنكوت يوم الثلاثاء، ليفتح فصلا جديدا في العلاقات بين الحليفين يمكن أن يوفر لواشنطن مجالا أكبر للتعاون في دبلوماسية غزة وإيران والشرق الأوسط. وآيزنكوت، الذي تولى منصبه هذا الشهر بعد الإطاحة ببنيامين نتنياهو عقب انتخابات أكتوبر، هو أول رئيس وزراء إسرائيلي يعمل ترامب معه غير نتنياهو. واستقبل ترامب آيزنكوت عند مدخل منزله في مارالاغو في فلوريدا، وقال للصحفيين إن الزعيم الإسرائيلي الجديد “يبدو كرجل لطيف بالنسبة لي”. وأضاف ترامب عن القائد العسكري الإسرائيلي السابق: “سمعت أنه صارم للغاية أيضًا”. بالنسبة لترامب، فإن التغيير في القيادة الإسرائيلية يوفر فرصة للعمل مع رئيس وزراء قد يكون أكثر استعدادًا من نتنياهو لتعزيز أولوياته، بما في ذلك خطة ترامب للسلام في غزة. وعلى الرغم من أن نتنياهو كان حليفا وثيقا، إلا أن الرجلين اصطدما في بعض الأحيان بشأن غزة وقضايا أخرى. وستكون الأولوية بالنسبة لأيزنكوت هي بناء الثقة مع ترامب وإبلاغ الرئيس بأنه صادق في كلمته، وفقا لشخص مطلع على الزيارة. وقال المصدر إنه من المتوقع أن يضغط آيزنكوت على ترامب للحفاظ على 3.8 مليار دولار من المساعدات العسكرية الأمريكية السنوية لإسرائيل حتى عام 2028. وأعلن ترامب في نوفمبر أنه اتفق مع نتنياهو على إنهاء التمويل هذا العام. أحد الفرص المحتملة هو سوريا، حيث قال المبعوث الأمريكي توماس باراك إن واشنطن تريد استئناف المفاوضات المتوقفة بين إسرائيل وسوريا تحت قيادة آيزنكوت. وفي مقابلة مع موقع أكسيوس يوم الثلاثاء، اقترح ترامب نتنياهو"
    }
   }
  },
@@ -1452,11 +1574,11 @@
    "ts": 1797977193000,
    "cat": "سياسة",
    "country": "",
-   "score": 61.51927261111111,
+   "score": 61.3314415,
    "verifiedBy": [
     "CNN عربي"
    ],
-   "verifiedAt": 1797986173118,
+   "verifiedAt": 1797986474167,
    "matches": 1,
    "world": false,
    "realImg": "https://media.cnn.com/api/v1/images/stellar/prod/353413.jpg?c=16x9&q=w_800,c_fill",
@@ -1535,12 +1657,12 @@
    "ts": 1797977084000,
    "cat": "سياسة",
    "country": "إسرائيل",
-   "score": 63.55554716666666,
+   "score": 62.26483038888889,
    "verifiedBy": [
     "سكاي نيوز عربية",
     "الأناضول"
    ],
-   "verifiedAt": 1797984638142,
+   "verifiedAt": 1797986474167,
    "matches": 2,
    "world": true,
    "realImg": "https://www.skynewsarabia.com/images/v1/2026/12/23/1913005/1200/630/1-1913005.jpg",
@@ -1698,11 +1820,11 @@
    "ts": 1797976556000,
    "cat": "اقتصاد",
    "country": "",
-   "score": 59.129994833333335,
+   "score": 58.94216372222222,
    "verifiedBy": [
     "الأناضول"
    ],
-   "verifiedAt": 1797986173118,
+   "verifiedAt": 1797986474168,
    "matches": 1,
    "world": false,
    "realImg": "https://web-cdnprod.aa.com.tr/uploads/Contents/2026/12/23/thumbs_b_c_a148e975bce846480123b48599741d8c.jpg",
@@ -1778,12 +1900,12 @@
    "ts": 1797976006000,
    "cat": "سياسة",
    "country": "",
-   "score": 59.79388372222222,
+   "score": 59.60605261111111,
    "verifiedBy": [
     "القدس العربي دولي",
     "الشرق الأوسط"
    ],
-   "verifiedAt": 1797986173118,
+   "verifiedAt": 1797986474167,
    "matches": 2,
    "world": false,
    "realImg": "https://cdn.alquds.com/uploads/baac6cace9c3751817e0353cf094275e.jpg",
@@ -1860,12 +1982,12 @@
    "ts": 1797975684000,
    "cat": "سياسة",
    "country": "لبنان",
-   "score": 84.7191496111111,
+   "score": 79.40927483333334,
    "verifiedBy": [
     "Egyptian Gazette",
     "Arab News"
    ],
-   "verifiedAt": 1797977785914,
+   "verifiedAt": 1797986474166,
    "matches": 2,
    "world": true,
    "realImg": "https://egyptian-gazette.com/wp-content/uploads/2026/12/PHOTO-2026-12-22-23-40-24.webp",
@@ -1901,11 +2023,11 @@
    "ts": 1797975193000,
    "cat": "تكنولوجيا",
    "country": "",
-   "score": 58.419094055555554,
+   "score": 53.109219277777775,
    "verifiedBy": [
     "Arab News"
    ],
-   "verifiedAt": 1797977785917,
+   "verifiedAt": 1797986474169,
    "matches": 1,
    "world": false,
    "realImg": "https://assets.maestronewsroom.com/media/shared/wires/afp/20260610/b57a33828671-AFP_B6KY9KE.jpg",
@@ -1914,7 +2036,7 @@
    "imgLicensed": false,
    "singleSource": true,
    "breaking": true,
-   "breakingSince": 1797977785917,
+   "breakingSince": 1797986474169,
    "numbersRemoved": [],
    "en": {
     "title": "Anthropic AI agents lied, cheated more than company knew, independent evaluator says",
@@ -1982,14 +2104,15 @@
    "ts": 1797975006000,
    "cat": "سياسة",
    "country": "أمريكا",
-   "score": 79.18277261111112,
+   "score": 78.9949415,
    "verifiedBy": [
     "Egyptian Gazette",
     "BBC World",
+    "Arab News",
     "Euronews"
    ],
-   "verifiedAt": 1797986173117,
-   "matches": 3,
+   "verifiedAt": 1797986474166,
+   "matches": 4,
    "world": true,
    "realImg": "https://egyptian-gazette.com/wp-content/uploads/2026/12/images-31.webp",
    "realVideo": "",
@@ -2001,12 +2124,12 @@
    "numbersRemoved": [],
    "en": {
     "title": "Trump sells Red Cross HQ to his own foundation",
-    "summary": "US President Donald Trump announced on Tuesday that his administration had agreed to sell the historic Washington headquarters of the American Red Cross for $25 million to the non-profit foundation he has set up to build a post-presidential library, a fraction of its assessed value. In a proposal that ‌appeared to have little precedent, Trump [",
+    "summary": "WASHINGTON: US President Donald Trump said Tuesday that his administration will sell the American Red Cross headquarters to his own presidential library foundation for use as a White House extension, in a deal that critics branded corrupt and vowed to oppose. Billionaire real estate tycoon Trump said the purchase of the building in Washington would create extra space for staff currently working in the cramped West Wing of the White House, and claimed he was doing it for the good of US taxpayer",
     "body": "US President Donald Trump announced on Tuesday that his administration had agreed to sell the historic Washington headquarters of the American Red Cross for $25 million to the non-profit foundation he has set up to build a post-presidential library, a fraction of its assessed value.\nIn a proposal that ‌appeared to have little precedent, Trump said he intended to make the property a “badly needed” extension of the nearby White House complex, raising the extraordinary prospect of Trump becoming the landlord of executive-branch offices used by his successors after his term ends in 2029.\nThe American Red Cross said it was not consulted and was urgently seeking a meeting with the Trump administration, while Democratic lawmakers, who are set to control both chambers of Congress in January, asserted a sale would be illegal under federal law and would likely face legal challenges in court.\nCongress granted the non-profit humanitarian organization a permanent headquarters in 1913 at the site across the street from the White House, saying it would serve as a national monument to the women who nursed wounded soldiers in the US Civil War.\nThe $25 million sale agreement was first confirmed on Monday by the General Services Administration, which manages federal property, ⁠and covers an entire city block near the White House that includes the imposing Red Cross headquarters, fronted with white marble and Corinthian columns, a classical architectural style long favored by Trump.\nThe sale price is less than a quarter of the property’s assessed value, according to property tax records.\n“The Red Cross Building needs a lot of work, and is very expensive for the GSA to operate, especially since there is ZERO rental income produced,” Trump, who found fame as a New York real-estate developer before becoming president, said in a statement on social media. “In that sense, it is considered a very big burden on our Government and American Taxpayers.”\nThe Egyptian Gazette is the oldest English-language daily newspaper in the Middle East. It was first published on January 26, 1880 and it is part of El Tahrir Printing and Publishing House.\nCopyrights for © Egyptian Gazette - Administered by Digital Transformation Management."
    },
    "ar": {
     "title": "ترامب يبيع المقر الرئيسي للصليب الأحمر لمؤسسته الخاصة",
-    "summary": "أعلن الرئيس الأمريكي دونالد ترامب يوم الثلاثاء أن إدارته وافقت على بيع المقر التاريخي للصليب الأحمر الأمريكي في واشنطن مقابل 25 مليون دولار للمؤسسة غير الربحية التي أنشأها لبناء مكتبة ما بعد الرئاسة، وهو جزء صغير من قيمتها المقدرة. في اقتراح يبدو أنه لم يسبق له مثيل، قام ترامب ببيع المقر الرئيسي للصليب الأحمر إلى مؤسسته الخاصة.",
+    "summary": "واشنطن: أعلن الرئيس الأميركي دونالد ترامب الثلاثاء أن إدارته ستبيع مقر الصليب الأحمر الأميركي لمؤسسة مكتبته الرئاسية لاستخدامه كامتداد للبيت الأبيض، في صفقة وصفها منتقدون بأنها فاسدة وتعهدوا بمعارضتها. وقال الملياردير ترامب، قطب العقارات، إن شراء المبنى في واشنطن سيخلق مساحة إضافية للموظفين الذين يعملون حاليا فيه",
     "body": "أعلن الرئيس الأمريكي دونالد ترامب يوم الثلاثاء أن إدارته وافقت على بيع المقر التاريخي للصليب الأحمر الأمريكي في واشنطن مقابل 25 مليون دولار للمؤسسة غير الربحية التي أنشأها لبناء مكتبة ما بعد الرئاسة، وهو جزء صغير من قيمتها المقدرة. وفي اقتراح يبدو أنه ليس له سابقة تذكر، قال ترامب إنه يعتزم جعل العقار امتدادًا “مطلوب بشدة” لمجمع البيت الأبيض القريب، مما يزيد من الاحتمال الاستثنائي لأن يصبح ترامب هو المالك لمكاتب السلطة التنفيذية التي يستخدمها خلفاؤه بعد انتهاء فترة ولايته في عام 2029. وقال الصليب الأحمر الأمريكي إنه لم تتم استشارته ويسعى بشكل عاجل لعقد اجتماع مع إدارة ترامب، في حين أكد المشرعون الديمقراطيون، الذين من المقرر أن يسيطروا على مجلسي الكونجرس في يناير، أن البيع سيكون غير قانوني بموجب القانون الفيدرالي ومن المرجح أن يواجهوا تحديات قانونية في المحكمة. ومنح الكونجرس المنظمة الإنسانية غير الهادفة للربح مقرا دائما في عام 1913 في الموقع المقابل للبيت الأبيض، قائلا إنه سيكون بمثابة نصب تذكاري وطني للنساء اللاتي قامن برعاية الجنود الجرحى في الحرب الأهلية الأمريكية. تم تأكيد اتفاقية البيع بقيمة 25 مليون دولار لأول مرة يوم الاثنين من قبل إدارة الخدمات العامة، التي تدير الممتلكات الفيدرالية، وتغطي مبنى سكني بأكمله بالقرب من البيت الأبيض يضم مقر الصليب الأحمر المهيب، المواجه بالرخام الأبيض والأعمدة الكورنثية، وهو الطراز المعماري الكلاسيكي الذي يفضله ترامب منذ فترة طويلة. سعر البيع أقل من ربع القيمة المقدرة للعقار، وفقا لسجلات ضريبة الأملاك. وقال ترامب، الذي ذاع صيته كمطور عقاري في نيويورك قبل أن يصبح رئيسا، في بيان على وسائل التواصل الاجتماعي: \"مبنى الصليب الأحمر يحتاج إلى الكثير من العمل، وهو أمر مكلف للغاية بالنسبة لـ GSA لتشغيله، خاصة وأن دخل الإيجار الناتج صفر\". \"وبهذا المعنى، فهو يعتبر عبئا كبيرا جدا على حكومتنا ودافعي الضرائب الأمريكيين.\"\nتعد صحيفة إيجيبشيان جازيت أقدم صحيفة يومية تصدر باللغة الإنجليزية في الشرق الأوسط. تم نشره لأول مرة في 26 يناير 1880 وهو جزء من دار التحرير للطباعة والنشر. حقوق الطبع والنشر © للجريدة المصرية - تحت إدارة إدارة التحول الرقمي."
    }
   }
@@ -2024,16 +2147,16 @@
    "ts": 1797974933000,
    "cat": "سياسة",
    "country": "روسيا",
-   "score": 59.1381615,
+   "score": 58.95033038888889,
    "verifiedBy": [
     "فرانس 24 عربي"
    ],
-   "verifiedAt": 1797986173118,
+   "verifiedAt": 1797986474168,
    "matches": 2,
    "world": true,
-   "realImg": "https://s.france24.com/media/display/f597fc00-fe51-11f1-b17e-c96e65c7c051/w:1280/p:16x9/AP26350583113004.jpg",
+   "realImg": "",
    "realVideo": "",
-   "hasRealMedia": true,
+   "hasRealMedia": false,
    "imgLicensed": false,
    "singleSource": true,
    "breaking": true,
@@ -2042,12 +2165,12 @@
    "ar": {
     "title": "هجمات روسية دامية على أوكرانيا وانقطاع الكهرباء والتدفئة في كييف قبيل هدنة عيد الميلاد",
     "summary": "كثفت روسيا هجماتها على أوكرانيا الثلاثاء، ما أسفر عن سقوط قتلى وجرحى وانقطاع إمدادات الكهرباء والتدفئة والمياه في أجزاء من العاصمة كييف، قبل أقل من يومين من الموعد المقرر لبدء هدنة عيد الميلاد. وحذر الرئيس الأوكراني فولوديمير زيلينسكي من أن موسكو تسعى إلى تدمير جميع جسور مدينة زابوريجيا.",
-    "body": "كثفت روسيا هجماتها على أوكرانيا الثلاثاء، ما أسفر عن سقوط قتلى وجرحى وانقطاع إمدادات الكهرباء والتدفئة والمياه في أجزاء من العاصمة كييف، قبل أقل من يومين من الموعد المقرر لبدء هدنة عيد الميلاد. وحذر الرئيس الأوكراني فولوديمير زيلينسكي من أن موسكو تسعى إلى تدمير جميع جسور مدينة زابوريجيا.\nإعداد: فرانس24 شنت روسيا مساء الثلاثاء هجمات بصواريخ بالستية على العاصمة الأوكرانية كييف، مستهدفة البنية التحتية ومباني سكنية، ما أسفر عن مقتل شخص واحد على الأقل وإصابة ستة آخرين، بحسب السلطات المحلية.\nوقال رئيس بلدية كييف فيتالي كليتشكو إن العديد من مرافق البنية التحتية تضررت، مشيرا إلى انقطاع إمدادات الكهرباء والتدفئة والمياه في الضفة اليسرى من المدينة ومناطق أخرى. وأعلنت السلطات فرض انقطاعات طارئة في التيار الكهربائي بالعاصمة.\nوأوضح كليتشكو أنه عُثر على جثة شخص في فناء مبنى سكني تعرض لأضرار جسيمة، فيما تحاول فرق الطوارئ إنقاذ عائلة محاصرة داخل شقتها. كما تعرضت مدرسة للقصف.\nوكان هجوم روسي سابق بمسيّرات على كييف قد أسفر عن إصابة شخصين، فيما أنقذت فرق الطوارئ ستة أشخاص من الطابق العلوي لأحد المباني السكنية.\nوجاءت الهجمات قبل أقل من يومين من الموعد المقرر لبدء سلسلة من عمليات وقف إطلاق النار خلال فترة الأعياد، تعهد الطرفان بالالتزام بها.\nوفي زابوريجيا بجنوب شرق أوكرانيا، أعلنت هيئة الطوارئ مقتل ستة أشخاص وإصابة تسعة آخرين، بينهم طفل، جراء قصف روسي استمر نحو ثلاث ساعات، وألحق أضرارا بمبنيين سكنيين ومبنى تابع للصليب الأحمر وخمس سيارات ومتجر.\nوكثفت موسكو خلال الشهر الجاري هجماتها على المدينة الواقعة على نهر دنيبرو قرب خط المواجهة، والتي كان يبلغ عدد سكانها قبل الحرب نحو 700 ألف نسمة.\nوحذر زيلينسكي من أن روسيا تريد \"شطر زابوريجيا إلى نصفين\"، قائلا خلال اجتماع مع سفراء أوكرانيا : \"هذا هو هدف روسيا بالتأكيد: تدمير كل الجسور\".\nووصف الوضع في المدينة بأنه \"صعب للغاية\"، بعدما حذر الاثنين من تزايد عدد الهجمات عليها \"مرات عدة\".\nوكان رئيس هيئة الأركان العامة للجيش الروسي فاليري غيراسيموف قد أطلع الرئيس فلاديمير بوتين، خلال اجتماع بُث تلفزيونيا في وقت سابق من الشهر الجاري، على خطط لاقتحام المدينة خلال الأشهر المقبلة.\nوفي منطقة دنيبروبتروفسك بجنوب شرق البلاد، أسفرت هجمات روسية بالمدفعية والمسيّرات عن سقوط قتلى، بحسب السلطات المحلية.\nوفي وقت سابق الثلاثاء، أعلن زيلينسكي، عقب اتصال بنظيره الأمريكي دونالد ترامب، أنه يتوقع وصول شحنة جديدة من الذخائر بالغة الأهمية للدفاع الجوي إلى أوكرانيا قريبا.\nوكتب زيلينسكي على تيلغرام \"شكرته على القرار المتعلق بالدفاع الجوي... وهي خطوة أخرى في توريد صواريخ اعتراضية، من المفترض أن تصل قريبا جدا\".\nوأضاف أنه يتوقع الإفراج عن 700 أسير حرب أوكراني في عملية تبادل مقبلة مع روسيا، بعد تنفيذ أكبر عملية تبادل من هذا النوع منذ بداية الحرب الأسبوع الماضي بتشجيع من الولايات المتحدة.\nعلى صعيد آخر، كشفت روسيا النقاب الثلاثاء عن نصب لتكريم الجنود الكوريين الشماليين الذين قضوا خلال قتالهم إلى جانب القوات الروسية للتصدي للتوغل الأوكراني في منطقة كورسك عام 2024، مشيدة بـ\"روابط الصداقة الراسخة\" بين الدولتين.\nوتقدّر كوريا الجنوبية أن يكون نحو ألفي كوري شمالي قد قضوا في القتال إلى جانب القوات الروسية، فيما تعطي أوكرانيا حصيلة أعلى بكثير.\nوباتت بيونغ يانغ من أقرب الحلفاء العسكريين والسياسيين لموسكو منذ هجومها على أوكرانيا عام 2022.\nودشن وزير الدفاع الروسي أندري بيلوسوف النصب في مدينة كورسك خلال مراسم حضرها مسؤولون عسكريون من كوريا الشمالية.\nويظهر النصب جنديا كوريا شماليا يحمل بندقية وعلم بلده إلى جانب جندي روسي.\nوقال بيلوسوف في تسجيل مصوّر نشرته وزارة الدفاع الروسية \"كانت العملية في منطقة كورسك شهادة على تضامننا وروابط الصداقة الراسخة\".\nوأضاف \"اليوم، نقف مجددا جنبا إلى جنب ونتصدى معا للتحديات والتهديدات الحديثة ونناضل من أجل سيادة دولتينا\".\nالصفحة غير متوفرة المحتوى الذي تريدون تصفحه لم يعد في الخدمة أو غير متوفر حاليا."
+    "body": "كثفت روسيا هجماتها على أوكرانيا الثلاثاء، ما أسفر عن سقوط قتلى وجرحى وانقطاع إمدادات الكهرباء والتدفئة والمياه في أجزاء من العاصمة كييف، قبل أقل من يومين من الموعد المقرر لبدء هدنة عيد الميلاد. وحذر الرئيس الأوكراني فولوديمير زيلينسكي من أن موسكو تسعى إلى تدمير جميع جسور مدينة زابوريجيا."
    },
    "en": {
     "title": "Bloody Russian attacks on Ukraine and power and heating outages in Kiev ahead of the Christmas truce",
     "summary": "Russia intensified its attacks on Ukraine on Tuesday, resulting in deaths and injuries and the disruption of electricity, heating and water supplies in parts of the capital, Kiev, less than two days before the Christmas truce was scheduled to begin. Ukrainian President Volodymyr Zelensky warned that Moscow seeks to destroy all bridges in the city of Zaporizhya.",
-    "body": "Russia intensified its attacks on Ukraine on Tuesday, resulting in deaths and injuries and the disruption of electricity, heating and water supplies in parts of the capital, Kiev, less than two days before the Christmas truce was scheduled to begin. Ukrainian President Volodymyr Zelensky warned that Moscow seeks to destroy all bridges in the city of Zaporizhya. Prepared by: France 24 On Tuesday evening, Russia launched ballistic missile attacks on the Ukrainian capital, Kiev, targeting infrastructure and residential buildings, killing at least one person and wounding six others, according to local authorities. Kiev Mayor Vitali Klitschko said that many infrastructure facilities were damaged, noting the interruption of electricity, heating and water supplies in the left bank of the city and other areas. The authorities announced emergency power outages in the capital. Klitschko explained that the body of a person was found in the courtyard of an apartment building that was severely damaged, while emergency teams were trying to rescue a family trapped inside their apartment. A school was also bombed. A previous Russian drone attack on Kiev resulted in two people being injured, while emergency teams rescued six people from the top floor of a residential building. The attacks came less than two days before the scheduled start of a series of ceasefire operations during the holiday period, which both parties pledged to adhere to. In Zaporizhya, southeastern Ukraine, the Emergency Authority announced that six people were killed and nine others were injured, including a child, as a result of Russian bombing that lasted about three hours, and caused damage to two residential buildings, a Red Cross building, five cars, and a store. This month, Moscow intensified its attacks on the city located on the Dnipro River near the front line, which had a population of about 700,000 people before the war. Zelensky warned that Russia wanted to \"split Zaporizhya in half,\" saying during a meeting with Ukrainian ambassadors: \"This is certainly Russia's goal: to destroy all bridges.\" He described the situation in the city as \"extremely difficult,\" after warning Monday that the number of attacks on it had increased \"several times.\" Chief of the General Staff of the Russian Army, Valery Gerasimov, informed President Vladimir Putin, during a televised meeting earlier this month, of plans to storm the city in the coming months. In the Dnipropetrovsk region in the southeast of the country, Russian artillery and drone attacks resulted in deaths, according to local authorities. Earlier Tuesday, Zelensky announced, following a call with his American counterpart, Donald Trump, that he expected a new shipment of extremely important air defense munitions to arrive in Ukraine soon. “I thanked him for the decision regarding air defense... It is another step in the supply of interceptor missiles, which should arrive very soon,” Zelensky wrote on Telegram. He added that he expected the release of 700 Ukrainian prisoners of war in an upcoming exchange with Russia, after carrying out the largest exchange of this kind since the beginning of the war last week, with the encouragement of the United States. On the other hand, Russia unveiled on Tuesday a monument honoring North Korean soldiers who died while fighting alongside Russian forces to confront the Ukrainian incursion into the Kursk region in 2024, praising the “established ties of friendship” between the two countries. South Korea estimates that about two thousand North Koreans died fighting alongside Russian forces, while Ukraine gives a much higher toll. Pyongyang has become one of Moscow's closest military and political allies since its attack on Ukraine in 2022. Russian Defense Minister Andrei Belousov inaugurated the monument in the city of Kursk during a ceremony attended by North Korean military officials. The monument shows a North Korean soldier carrying a rifle and his country's flag next to a Russian soldier. \"The operation in the Kursk region was a testament to our solidarity and solid bonds of friendship,\" Belousov said in a video released by the Russian Defense Ministry. He added, \"Today, we once again stand side by side, confronting modern challenges and threats together, and fighting for the sovereignty of our two countries.\" The page is not available. The content you want to browse is no longer in service or is currently unavailable."
+    "body": "Russia intensified its attacks on Ukraine on Tuesday, resulting in deaths and injuries and the disruption of electricity, heating and water supplies in parts of the capital, Kiev, less than two days before the Christmas truce was scheduled to begin. Ukrainian President Volodymyr Zelensky warned that Moscow seeks to destroy all bridges in the city of Zaporizhya."
    }
   }
  },
@@ -2105,12 +2228,12 @@
    "ts": 1797974626000,
    "cat": "سياسة",
    "country": "",
-   "score": 78.95055038888889,
+   "score": 78.76271927777778,
    "verifiedBy": [
     "Egyptian Gazette",
     "Al Jazeera English"
    ],
-   "verifiedAt": 1797986173117,
+   "verifiedAt": 1797986474166,
    "matches": 2,
    "world": false,
    "realImg": "https://egyptian-gazette.com/wp-content/uploads/2026/12/PHOTO-2026-12-22-23-20-11.webp",
@@ -2189,11 +2312,11 @@
    "ts": 1797974506000,
    "cat": "اقتصاد",
    "country": "",
-   "score": 62.877217055555555,
+   "score": 62.689385944444446,
    "verifiedBy": [
     "Al Jazeera English"
    ],
-   "verifiedAt": 1797986173118,
+   "verifiedAt": 1797986474167,
    "matches": 1,
    "world": false,
    "realImg": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1797974464.jpg?resize=1920%2C1080&amp;quality=80",
@@ -2272,11 +2395,11 @@
    "ts": 1797974342000,
    "cat": "عالمي",
    "country": "",
-   "score": 74.77699483333333,
+   "score": 74.58916372222222,
    "verifiedBy": [
     "Al Jazeera English"
    ],
-   "verifiedAt": 1797986173117,
+   "verifiedAt": 1797986474167,
    "matches": 1,
    "world": false,
    "realImg": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1797973887.jpg?resize=1920%2C1080&amp;quality=80",
@@ -2315,11 +2438,11 @@
    "ts": 1797973770000,
    "cat": "اقتصاد",
    "country": "إسرائيل",
-   "score": 62.61252833333333,
+   "score": 62.23960816666666,
    "verifiedBy": [
     "Al Jazeera English"
    ],
-   "verifiedAt": 1797985867175,
+   "verifiedAt": 1797986474167,
    "matches": 1,
    "world": true,
    "realImg": "https://www.aljazeera.com/wp-content/uploads/2026/12/reuters_6b2ad311-1797968657.jpg?resize=1920%2C1440",
@@ -2328,7 +2451,7 @@
    "imgLicensed": false,
    "singleSource": true,
    "breaking": true,
-   "breakingSince": 1797985867175,
+   "breakingSince": 1797986474167,
    "numbersRemoved": [
     "2027"
    ],
@@ -2510,7 +2633,7 @@
  },
  {
   "id": "e8f49ec28f",
-  "title": "الرقائق الأمريكية زودت الطائرات الإيرانية بدون طيار التي هاجمت القوات الأمريكية",
+  "title": "الرقائق الأمريكية زودت الطائرات بدون طيار الإيرانية التي هاجمت القوات الأمريكية",
   "label": "تكنولوجيا، إيران",
   "cat": "تكنولوجيا",
   "ts": 1797973205000,
@@ -2521,11 +2644,11 @@
    "ts": 1797973205000,
    "cat": "تكنولوجيا",
    "country": "إيران",
-   "score": 55.0821615,
+   "score": 54.89433038888889,
    "verifiedBy": [
     "NYT World"
    ],
-   "verifiedAt": 1797986173119,
+   "verifiedAt": 1797986474168,
    "matches": 1,
    "world": true,
    "realImg": "",
@@ -2542,7 +2665,7 @@
     "body": "Nvidia chips were found this year in Iranian drones that were used to attack U.S. forces in the Middle East, as concerns over chip smuggling rise."
    },
    "ar": {
-    "title": "الرقائق الأمريكية زودت الطائرات الإيرانية بدون طيار التي هاجمت القوات الأمريكية",
+    "title": "الرقائق الأمريكية زودت الطائرات بدون طيار الإيرانية التي هاجمت القوات الأمريكية",
     "summary": "تم العثور على رقائق إنفيديا هذا العام في طائرات بدون طيار إيرانية استخدمت لمهاجمة القوات الأمريكية في الشرق الأوسط، مع تزايد المخاوف بشأن تهريب الرقائق.",
     "body": "تم العثور على رقائق إنفيديا هذا العام في طائرات بدون طيار إيرانية استخدمت لمهاجمة القوات الأمريكية في الشرق الأوسط، مع تزايد المخاوف بشأن تهريب الرقائق."
    }
@@ -2602,11 +2725,11 @@
    "ts": 1797973166000,
    "cat": "اقتصاد",
    "country": "إيران",
-   "score": 59.05832816666667,
+   "score": 58.87049705555555,
    "verifiedBy": [
     "الجزيرة نت"
    ],
-   "verifiedAt": 1797986173118,
+   "verifiedAt": 1797986474168,
    "matches": 1,
    "world": true,
    "realImg": "https://www.aljazeera.net/wp-content/uploads/2026/11/PIc-88774524-1795280966.jpg?resize=1920%2C1440",
@@ -2762,12 +2885,12 @@
    "ts": 1797972460000,
    "cat": "اقتصاد",
    "country": "",
-   "score": 58.62688372222222,
+   "score": 58.43905261111111,
    "verifiedBy": [
     "الجزيرة نت",
     "الشرق الأوسط"
    ],
-   "verifiedAt": 1797986173119,
+   "verifiedAt": 1797986474168,
    "matches": 2,
    "world": false,
    "realImg": "https://www.aljazeera.net/wp-content/uploads/2026/10/doc-d3qn9wf-1793382286.jpg?resize=1920%2C1440",
@@ -2843,12 +2966,12 @@
    "ts": 1797972096000,
    "cat": "سياسة",
    "country": "إسرائيل",
-   "score": 60.404439277777776,
+   "score": 60.21660816666667,
    "verifiedBy": [
     "NYT World",
     "BBC World"
    ],
-   "verifiedAt": 1797986173118,
+   "verifiedAt": 1797986474167,
    "matches": 4,
    "world": true,
    "realImg": "",
@@ -2884,11 +3007,11 @@
    "ts": 1797972060000,
    "cat": "سياسة",
    "country": "",
-   "score": 59.38243927777778,
+   "score": 59.19460816666667,
    "verifiedBy": [
     "DW English"
    ],
-   "verifiedAt": 1797986173118,
+   "verifiedAt": 1797986474167,
    "matches": 1,
    "world": false,
    "realImg": "",
@@ -2909,7 +3032,7 @@
    "ar": {
     "title": "عملية وقف إطلاق النار في مجلس السلام في غزة تتعثر وسط جمود سياسي",
     "summary": "تحدد خطة وقف إطلاق النار التي طرحها دونالد ترامب مسارًا للمضي قدمًا في غزة، لكن تنفيذها يواجه عقبات أمنية وإدارية كبيرة",
-    "body": "بينما يستعد الرئيس الأمريكي دونالد ترامب لاستضافة رئيس الوزراء الإسرائيلي الجديد، غادي آيزنكوت، على بعد آلاف الأميال في فلوريدا، يظل الفلسطينيون في غزة في طي النسيان مع تعثر عملية وقف إطلاق النار. \"الحياة بائسة بكل معنى الكلمة. من المستحيل وصف ما نمر به الآن. نحن نعيش في حالة من الارتباك التام\"، يقول أيمن عماد لـ DW عبر الهاتف من مدينة غزة. يعمل خريج علوم الكمبيوتر البالغ من العمر 24 عامًا في متجر القرطاسية الخاص بشقيقه ليتمكن من تدبر أموره. لقد دُمر منزل عائلته في الحرب، ويعتبر نفسه محظوظاً لاستئجار شقة في مدينة غزة مع والده وإخوته بدلاً من العيش في خيمة، كما يفعل معظم النازحين في غزة هذا الشتاء. وقال: \"حتى مشاهدة مشاهد المخيمات أمر صعب بالنسبة لنا، لذا تخيل كيف يكون الأمر بالنسبة لأولئك الذين يعيشون هناك بالفعل\". إن ما يثقل كاهله، وعلى الفلسطينيين الآخرين في غزة، هو أنه لا يبدو أن هناك أي مخرج من هذا الوضع. يقول عماد: \"كل المقترحات التي يتحدثون عنها حبر على ورق، ولا يوجد شيء على الأرض. لقد وقعوا اتفاق وقف إطلاق النار، لكن لا يوجد وقف لإطلاق النار، والقصف مستمر. تحدثوا عن قوة دولية، لكن لا يوجد شيء هنا. تحدثوا عن المساعدات، لكن ما بالكاد يصل بالكاد يساعد\". لدى الناس في غزة أسباب وجيهة للحذر بشأن الحكومة الإسرائيلية الجديدة، بقيادة رئيس الأركان العسكري السابق غادي آيزنكوت، الذي تولى منصبه في 10 ديسمبر/كانون الأول. وقد بدأ وقف إطلاق النار بين إسرائيل وحماس منذ أكتوبر/تشرين الأول 2025، ومع ذلك فإن إسرائيل تضرب المنطقة بشكل شبه يومي، قائلة إنها تستهدف المسلحين. وكثيراً ما يكون المدنيون بين القتلى والجرحى. وقُتل أكثر من 1700 شخص منذ بدء وقف إطلاق النار، منهم العشرات منذ تولت الحكومة الجديدة مهامها، وفقاً لوزارة الصحة في غزة. ولا يزال محمد الحلو يعمل نجاراً، ولكن بشكل مختلف تماماً عن ذي قبل. \"أصنع أشياء من خشب البليت، لأنه لا يدخل أي خشب إلى غزة. اعتدت أن أصنع خزائن وأسرة. وقال عبر الهاتف من غزة لـ DW: \"الآن نصنع إطارات النوافذ بحيث يمكن تثبيت القماش عليها\". الدخل محدود، كما يقول، لأن قلة من الناس يستطيعون شراء الكثير. \"هناك الكثير من الشائعات حول دور القوة الدولية، والكثير من الشائعات عن أن مرحلة جديدة على وشك البدء، وأن الحكومة الإسرائيلية ستجري تغييرات في غزة. وقال الحلو: \"إلى أن يحدث شيء فعليًا على الأرض، كل هذا مجرد كلام فارغ\". وبعد مرور أكثر من عام على إعلانها، لا تزال خطة إدارة ترامب المكونة من 20 نقطة لوقف إطلاق النار عالقة. ودعت حماس إلى نزع سلاحها، وانسحاب الجيش الإسرائيلي، ودخول المزيد من المساعدات والسلع إلى غزة، والبدء في إعادة الإعمار. هناك ثلاثة لاعبين يحملون المفتاح: إسرائيل، التي تحتل معظم الأراضي؛ وحماس التي تسيطر على الباقي؛ ومجلس السلام المكلف بالإشراف على وقف إطلاق النار. ووصل بنيامين نتنياهو والمجلس إلى طريق مسدود بشأن تسلسل الخطوات، حيث انتقد مسؤولون أمريكيون رئيس الوزراء السابق لعدم المضي قدما في العملية. لقد التزمت حكومة آيزنكوت بتنفيذ خطة ترامب مع الولايات المتحدة والمجلس، لكن مبادئها التوجيهية تجعل إعادة الإعمار مشروطة بنزع سلاح حماس، وتجريد القطاع من السلاح و\"نزع التطرف\".\nيوم الأحد، قال وزير الدفاع أفيغدور ليبرمان لمسؤولي مجلس السلام أن أمامهم ثلاثة أشهر لضمان نزع سلاح حماس، وإلا فإن \"إسرائيل ستتحرك لنزع سلاحها بكل الوسائل المتاحة لها\".\nوبعد لقاء الممثل الأعلى لمجلس السلام في غزة، نيكولاي ملادينوف، مع آيزنكوت يوم الاثنين، قال المجلس في بيان له إن \"نزع السلاح من خلال الوسائل الدبلوماسية\" لديه فرصة \"محددة زمنيا\" للنجاح. \"الناس يعيشون على أمل لم يتحقق. ورحبوا بوقف إطلاق النار قبل عام وأعربوا عن أملهم في أن يكون خبرا جيدا. لكن داخل غزة، أدركوا أن الأمور كانت صعبة وستستغرق وقتا طويلا. وقال مصطفى إبراهيم، المحلل السياسي، في اتصال هاتفي مع DW: \"لقد تلاشى هذا الأمل بعد أشهر من عجز الوسطاء عن التحرك واصطفاف الإدارة الأمريكية مع وجهة النظر الإسرائيلية\"."
+    "body": "بينما يستعد الرئيس الأمريكي دونالد ترامب لاستضافة رئيس الوزراء الإسرائيلي الجديد، غادي آيزنكوت، على بعد آلاف الأميال في فلوريدا، يظل الفلسطينيون في غزة في طي النسيان مع تعثر عملية وقف إطلاق النار. \"الحياة بائسة بكل معنى الكلمة. من المستحيل وصف ما نمر به الآن. نحن نعيش في حالة من الارتباك التام\"، يقول أيمن عماد لـ DW عبر الهاتف من مدينة غزة. يعمل خريج علوم الكمبيوتر البالغ من العمر 24 عامًا في متجر القرطاسية الخاص بشقيقه ليتمكن من تدبر أموره. لقد دُمر منزل عائلته في الحرب، ويعتبر نفسه محظوظاً لاستئجار شقة في مدينة غزة مع والده وإخوته بدلاً من العيش في خيمة، كما يفعل معظم النازحين في غزة هذا الشتاء. وقال: \"حتى مشاهدة مشاهد المخيمات أمر صعب بالنسبة لنا، لذا تخيل كيف يكون الأمر بالنسبة لأولئك الذين يعيشون هناك بالفعل\". إن ما يثقل كاهله، وعلى الفلسطينيين الآخرين في غزة، هو أنه لا يبدو أن هناك أي مخرج من هذا الوضع. يقول عماد: \"كل المقترحات التي يتحدثون عنها حبر على ورق، ولا يوجد شيء على الأرض. لقد وقعوا اتفاق وقف إطلاق النار، لكن لا يوجد وقف لإطلاق النار، والقصف مستمر. تحدثوا عن قوة دولية، لكن لا يوجد شيء هنا. تحدثوا عن المساعدات، لكن ما بالكاد يصل بالكاد يساعد\". لدى الناس في غزة أسباب وجيهة للحذر بشأن الحكومة الإسرائيلية الجديدة، بقيادة رئيس الأركان العسكري السابق غادي آيزنكوت، الذي تولى منصبه في 10 ديسمبر/كانون الأول. وقد بدأ وقف إطلاق النار بين إسرائيل وحماس منذ أكتوبر/تشرين الأول 2025، ومع ذلك فإن إسرائيل تضرب المنطقة بشكل شبه يومي، قائلة إنها تستهدف المسلحين. وكثيراً ما يكون المدنيون بين القتلى والجرحى. وقُتل أكثر من 1700 شخص منذ بدء وقف إطلاق النار، منهم العشرات منذ تولت الحكومة الجديدة مهامها، وفقاً لوزارة الصحة في غزة. ولا يزال محمد الحلو يعمل نجاراً، ولكن بشكل مختلف تماماً عن ذي قبل. \"أنا أصنع أشياء من خشب البليت، لأنه لا يدخل أي خشب إلى غزة. اعتدت أن أصنع خزائن وأسرة. وقال عبر الهاتف من غزة لـ DW: \"الآن نصنع إطارات النوافذ بحيث يمكن تثبيت القماش عليها\". الدخل محدود، كما يقول، لأن قلة من الناس يستطيعون شراء الكثير. \"هناك الكثير من الشائعات حول دور القوة الدولية، والكثير من الشائعات عن أن مرحلة جديدة على وشك البدء، وأن الحكومة الإسرائيلية ستجري تغييرات في غزة. وقال الحلو: \"إلى أن يحدث شيء فعليًا على الأرض، كل هذا مجرد كلام فارغ\". وبعد مرور أكثر من عام على إعلانها، لا تزال خطة إدارة ترامب المكونة من 20 نقطة لوقف إطلاق النار عالقة. ودعت حماس إلى نزع سلاحها، وانسحاب الجيش الإسرائيلي، ودخول المزيد من المساعدات والسلع إلى غزة، والبدء في إعادة الإعمار. هناك ثلاثة لاعبين يحملون المفتاح: إسرائيل، التي تحتل معظم الأراضي؛ وحماس التي تسيطر على الباقي؛ ومجلس السلام المكلف بالإشراف على وقف إطلاق النار. ووصل بنيامين نتنياهو والمجلس إلى طريق مسدود بشأن تسلسل الخطوات، حيث انتقد مسؤولون أمريكيون رئيس الوزراء السابق لعدم المضي قدما في العملية. لقد التزمت حكومة آيزنكوت بتنفيذ خطة ترامب مع الولايات المتحدة والمجلس، لكن مبادئها التوجيهية تجعل إعادة الإعمار مشروطة بنزع سلاح حماس، وتجريد القطاع من السلاح و\"نزع التطرف\".\nيوم الأحد، قال وزير الدفاع أفيغدور ليبرمان لمسؤولي مجلس السلام أن أمامهم ثلاثة أشهر لضمان نزع سلاح حماس، وإلا فإن \"إسرائيل ستتحرك لنزع سلاحها بكل الوسائل المتاحة لها\".\nوبعد لقاء الممثل الأعلى لمجلس السلام في غزة، نيكولاي ملادينوف، مع آيزنكوت يوم الاثنين، قال المجلس في بيان له إن \"نزع السلاح من خلال الوسائل الدبلوماسية\" لديه فرصة \"محددة زمنيا\" للنجاح. \"الناس يعيشون على أمل لم يتحقق. ورحبوا بوقف إطلاق النار قبل عام وأعربوا عن أملهم في أن يكون خبرا جيدا. لكن داخل غزة، أدركوا أن الأمور كانت صعبة وستستغرق وقتا طويلا. وقال مصطفى إبراهيم، المحلل السياسي، في اتصال هاتفي مع DW: \"لقد تلاشى هذا الأمل بعد أشهر من عجز الوسطاء عن التحرك واصطفاف الإدارة الأمريكية مع وجهة النظر الإسرائيلية\"."
    }
   }
  },
@@ -3521,11 +3644,11 @@
    "ts": 1797969228000,
    "cat": "صحة",
    "country": "",
-   "score": 49.65177261111111,
+   "score": 49.463941500000004,
    "verifiedBy": [
     "الشرق الأوسط"
    ],
-   "verifiedAt": 1797986173120,
+   "verifiedAt": 1797986474169,
    "matches": 1,
    "world": false,
    "realImg": "https://static.srpcdigital.com/styles/1200x600/public/2026-12/1921829.jpeg.webp?VersionId=ZYdkiRhH_.UARFqRtAhIcZRZ0LIUT_Zs",
@@ -4100,16 +4223,16 @@
    "ts": 1797967505000,
    "cat": "تكنولوجيا",
    "country": "أمريكا",
-   "score": 50.598828166666664,
+   "score": 50.410997055555555,
    "verifiedBy": [
     "France 24 English"
    ],
-   "verifiedAt": 1797986173120,
+   "verifiedAt": 1797986474169,
    "matches": 1,
    "world": true,
-   "realImg": "https://s.france24.com/media/display/b04a88da-fe32-11f1-b86a-b345180e84f4/w:1280/p:16x9/nimia-vierge.jpg",
+   "realImg": "",
    "realVideo": "",
-   "hasRealMedia": true,
+   "hasRealMedia": false,
    "imgLicensed": false,
    "singleSource": true,
    "breaking": true,
@@ -4118,12 +4241,12 @@
    "en": {
     "title": "How the Nvidia scandal rattled the US in the AI race with China",
     "summary": "A romantic affair, an alleged spy and microchips smuggled to China",
-    "body": "A romantic affair, an alleged spy and microchips smuggled to China… The Jensen Huang scandal took an explosive turn when the Nvidia CEO was summoned to testify before Congress, accused of jeopardizing US national security, and President Donald Trump personally intervened in the case. Behind the scandal lies a more significant issue: the future of America's AI dominance. Is the US at risk of losing its technological edge to China?\nOne of your browser extensions seems to be blocking the video player from loading. To watch this content, you may need to disable it on this site.\nNvidia boss Jensen Huang is one of the most powerful men on the planet.\nIn October 2025, his company became the highest-valued corporation in stock market history.\nThe chips it develops power artificial models used by the likes of Amazon , Apple , Microsoft and Meta .\nWhen US President Donald Trump travelled to China this year to discuss artificial intelligence with President Xi Jinping , Huang was invited aboard Air Force One.\nSince then, the Nvidia boss has made headlines for much more personal reasons.\nIn November 2026, news broke that he had been having an affair with Alice Huang, a businesswoman suspected of being a spy with ties to Chinese intelligence services.\nThe scandal quickly took on a political dimension: the relationship may have allowed China to obtain Nvidia chips illegally, jeopardizing the United States' technological lead.\nHuang was summoned by Congress, accused of compromising US national security.\nHow did an affair turn into a matter of national – and maybe even global – importance? Why did Trump fight for Huang’s return as Nvidia CEO? And why did the affair grip the tech world, the news and social media... raising issues that extend far beyond the realm of artificial intelligence?\nPage not found The content you requested does not exist or is not available anymore."
+    "body": "A romantic affair, an alleged spy and microchips smuggled to China… The Jensen Huang scandal took an explosive turn when the Nvidia CEO was summoned to testify before Congress, accused of jeopardizing US national security, and President Donald Trump personally intervened in the case. Behind the scandal lies a more significant issue: the future of America's AI dominance. Is the US at risk of losing its technological edge to China?"
    },
    "ar": {
     "title": "كيف هزت فضيحة إنفيديا الولايات المتحدة في سباق الذكاء الاصطناعي مع الصين؟",
     "summary": "علاقة رومانسية وجاسوس مزعوم وتهريب رقائق دقيقة إلى الصين",
-    "body": "علاقة رومانسية وجاسوس مزعوم وتهريب رقائق دقيقة إلى الصين... اتخذت فضيحة جنسن هوانغ منحى متفجرا عندما تم استدعاء الرئيس التنفيذي لشركة إنفيديا للإدلاء بشهادته أمام الكونجرس، المتهم بتعريض الأمن القومي الأمريكي للخطر، وتدخل الرئيس دونالد ترامب شخصيا في القضية. ووراء الفضيحة تكمن قضية أكثر أهمية: مستقبل هيمنة الذكاء الاصطناعي في أميركا. فهل تواجه الولايات المتحدة خطر خسارة تفوقها التكنولوجي لصالح الصين؟ يبدو أن أحد ملحقات متصفحك يمنع مشغل الفيديو من التحميل. لمشاهدة هذا المحتوى، قد تحتاج إلى تعطيله على هذا الموقع. يعد رئيس Nvidia Jensen Huang أحد أقوى الرجال على هذا الكوكب. وفي أكتوبر 2025، أصبحت شركته الشركة الأعلى قيمة في تاريخ سوق الأوراق المالية. وتقوم الرقائق التي تطورها بتطوير نماذج صناعية تستخدمها شركات مثل أمازون وأبل ومايكروسوفت وميتا. وعندما سافر الرئيس الأمريكي دونالد ترامب إلى الصين هذا العام لمناقشة الذكاء الاصطناعي مع الرئيس شي جين بينج، تمت دعوة هوانج على متن طائرة الرئاسة. منذ ذلك الحين، تصدر رئيس شركة Nvidia عناوين الأخبار لأسباب شخصية أكثر بكثير. في نوفمبر 2026، انتشرت أنباء عن أنه كان على علاقة غرامية مع أليس هوانغ، سيدة الأعمال المشتبه في كونها جاسوسة ولها علاقات مع أجهزة المخابرات الصينية. وسرعان ما اتخذت الفضيحة بعدا سياسيا: ربما سمحت العلاقة للصين بالحصول على رقائق إنفيديا بشكل غير قانوني، مما يعرض التفوق التكنولوجي للولايات المتحدة للخطر. واستدعى الكونجرس هوانج بتهمة تعريض الأمن القومي الأمريكي للخطر. فكيف تحولت قضية ما إلى مسألة ذات أهمية وطنية - وربما حتى عالمية -؟ لماذا ناضل ترامب من أجل عودة هوانغ كرئيس تنفيذي لشركة Nvidia؟ ولماذا سيطرت القضية على عالم التكنولوجيا والأخبار ووسائل التواصل الاجتماعي.. وأثارت قضايا تتجاوز نطاق الذكاء الاصطناعي؟ لم يتم العثور على الصفحة المحتوى الذي طلبته غير موجود أو لم يعد متاحًا."
+    "body": "علاقة رومانسية وجاسوس مزعوم وتهريب رقائق دقيقة إلى الصين... اتخذت فضيحة جنسن هوانغ منحى متفجرا عندما تم استدعاء الرئيس التنفيذي لشركة إنفيديا للإدلاء بشهادته أمام الكونجرس، المتهم بتعريض الأمن القومي الأمريكي للخطر، وتدخل الرئيس دونالد ترامب شخصيا في القضية. ووراء الفضيحة تكمن قضية أكثر أهمية: مستقبل هيمنة الذكاء الاصطناعي في أميركا. فهل تواجه الولايات المتحدة خطر خسارة تفوقها التكنولوجي لصالح الصين؟"
    }
   }
  },
@@ -4387,11 +4510,11 @@
    "ts": 1797965974000,
    "cat": "عربي",
    "country": "السودان",
-   "score": 65.66321705555555,
+   "score": 65.47538594444444,
    "verifiedBy": [
     "الشرق الأوسط"
    ],
-   "verifiedAt": 1797986173118,
+   "verifiedAt": 1797986474167,
    "matches": 1,
    "world": true,
    "realImg": "https://static.srpcdigital.com/styles/1200x600/public/2026-12/1921751.png.webp?VersionId=BIKlQTpNxkmWBErA5mlIeXAxJZIN4Nn8",
@@ -4467,11 +4590,11 @@
    "ts": 1797965753000,
    "cat": "عربي",
    "country": "",
-   "score": 65.5281615,
+   "score": 65.34033038888889,
    "verifiedBy": [
     "الشرق الأوسط"
    ],
-   "verifiedAt": 1797986173118,
+   "verifiedAt": 1797986474167,
    "matches": 1,
    "world": false,
    "realImg": "https://static.srpcdigital.com/styles/1200x600/public/2026-12/1921465.jpeg.webp?VersionId=hvhtr0DBthNnhIY8GHiqYB6fyfqi5fa6",
@@ -6566,12 +6689,12 @@
    "ts": 1797959321000,
    "cat": "عربي",
    "country": "ليبيا",
-   "score": 62.59749483333333,
+   "score": 62.40966372222222,
    "verifiedBy": [
     "CNN عربي",
     "الشرق الأوسط"
    ],
-   "verifiedAt": 1797986173118,
+   "verifiedAt": 1797986474167,
    "matches": 2,
    "world": true,
    "realImg": "https://media.cnn.com/api/v1/images/stellar/prod/353408.jpg?c=16x9&q=w_800,c_fill",
@@ -8261,12 +8384,12 @@
    "ts": 1797953998000,
    "cat": "سياسة",
    "country": "",
-   "score": 64.52963944444444,
+   "score": 64.15671927777777,
    "verifiedBy": [
     "الشرق الأوسط",
     "سكاي نيوز عربية"
    ],
-   "verifiedAt": 1797985867175,
+   "verifiedAt": 1797986474167,
    "matches": 2,
    "world": false,
    "realImg": "https://static.srpcdigital.com/styles/1200x600/public/2026-12/1921311.jpeg.webp?VersionId=BoNDCr9ydKxu.aM_CK.wVfLBiY8pGxEA",
@@ -8940,132 +9063,6 @@
     "title": "Lapid: Netanyahu continues to harm Israel and its security",
     "summary": "Criticizing the opposition leader Netanyahu's interview with an American news network prior to the meeting between Eisenkot and Trump..",
     "body": "On Tuesday, Israeli Foreign Minister Yair Lapid sharply criticized former Prime Minister and opposition leader Benjamin Netanyahu, accusing him of leading a campaign that harms Israel and its security. Lapid said, in a post on the American “X” company platform, that Netanyahu’s moves continue to harm the State of Israel and its security. He added: \"Never before has an Israeli opposition leader given an interview to an American media outlet a few hours before the Prime Minister met with the American President.\" On Tuesday morning, the American Fox News network conducted an interview with Netanyahu on the “Fox & Friends” program, coinciding with the arrival of Prime Minister Gadi Eisenkot in Florida, and hours before his first meeting with US President Donald Trump at the Mar-a-Lago resort. Lapid continued: “Netanyahu does not just seek to harm the government, he seeks to harm the state.” Netanyahu said during the interview: “I fear that the current government had an opportunity to act quickly within a critical window of time to prevent Iran from developing a lethal weapon.” He added: \"If they decide to act now, I have previously announced that I will support such action, but I believe that time is running out. In fact, a lot of time has already been lost, and the decisive moment is approaching. We must act.\" Netanyahu had claimed, earlier Tuesday, that Eisenkot and Defense Minister Avigdor Lieberman had canceled a planned strike against Iran on December 9, that is, one day before the new government took office. Israel and Iran exchanged direct strikes in April and October 2024, before Tel Aviv, with American support, launched an aggression against Iran on June 13, 2025, which lasted 12 days and witnessed Washington’s participation in bombing Iranian nuclear facilities. On February 28, 2026, the United States and Israel launched a new aggression against Iran, which ended with a truce on April 8, followed by Washington and Tehran signing a memorandum of understanding on June 18. But the American-Iranian confrontations have renewed since July, following the faltering implementation of the understandings and the continuation of disputes regarding navigation in the Strait of Hormuz."
-   }
-  }
- },
- {
-  "id": "3da55ae1ce",
-  "title": "الجيش اليمني: تحييد حوثيا في عملية استهداف",
-  "label": "عربي، اليمن",
-  "cat": "عربي",
-  "ts": 1797952238000,
-  "s": {
-   "link": "https://www.aa.com.tr/ar/%D8%A7%D9%84%D9%8A%D9%85%D9%86/%D8%A7%D9%84%D8%AC%D9%8A%D8%B4-%D8%A7%D9%84%D9%8A%D9%85%D9%86%D9%8A-%D8%AA%D8%AD%D9%8A%D9%8A%D8%AF-473-%D8%AD%D9%88%D8%AB%D9%8A%D8%A7-%D9%81%D9%8A-1061-%D8%B9%D9%85%D9%84%D9%8A%D8%A9-%D8%A7%D8%B3%D8%AA%D9%87%D8%AF%D8%A7%D9%81-/4167548",
-   "src": "الأناضول",
-   "lang": "ar",
-   "ts": 1797952238000,
-   "cat": "عربي",
-   "country": "اليمن",
-   "score": 57.70378933333333,
-   "verifiedBy": [
-    "الأناضول"
-   ],
-   "verifiedAt": 1797954366971,
-   "matches": 1,
-   "world": true,
-   "realImg": "https://web-cdnprod.aa.com.tr/uploads/Contents/2026/12/22/thumbs_b_c_dba50d4312ec048048a46edd35176d11.jpg",
-   "realVideo": "",
-   "hasRealMedia": true,
-   "imgLicensed": false,
-   "singleSource": true,
-   "breaking": true,
-   "breakingSince": 1797954366971,
-   "numbersRemoved": [
-    "473",
-    "1061",
-    "379",
-    "89"
-   ],
-   "ar": {
-    "title": "الجيش اليمني: تحييد حوثيا في عملية استهداف",
-    "summary": "بينهم في تعز، فيما أسفرت العمليات عن تدمير وإعطاب وسيلة ومعدة قتالية، وفق بيان للجيش",
-    "body": "أعلن الجيش اليمني، الثلاثاء، \"تحييد\" 473 من عناصر جماعة الحوثي وقياداتها الميدانية خلال 1061 عملية استهداف نفذها في الساعات الماضية بمختلف جبهات القتال.\nجاء ذلك في بيان للمتحدث باسم القوات المسلحة اليمنية العقيد الركن ماجد النزيلي، بشأن مستجدات عملية \"فجر اليمن\" المستمرة منذ أكتوبر/ تشرين الأول 2026.\nوقال النزيلي إن عمليات الاستهداف توزعت بين 96 غارة جوية و908 عمليات بالمدفعية و33 بالطيران المسيّر و24 براجمات الصواريخ، وأسفرت عن تحييد 473 حوثيا وتدمير وإعطاب 89 وسيلة ومعدة قتالية.\nوأوضح أن قوات الجيش خاضت منذ عصر الاثنين وحتى فجر الثلاثاء معارك في جبهات صبر بمحافظة تعز (جنوب غرب)، صدت خلالها هجمات متتالية للحوثيين، قبل أن تشن هجوما مضادا بإسناد جوي.\nوأشار إلى أن العمليات العسكرية في محور تعز أسفرت عن تحييد 379 من عناصر الجماعة وقياداتها الميدانية.\nكما أفاد باستهداف مواقع الحوثيين وتجمعاتهم وتحصيناتهم في محافظات مأرب والجوف وحجة ولحج وشبوة والضالع.\nواتهم النزيلي الحوثيين بقصف أحياء سكنية في تعز واستهداف سيارة إسعاف بطائرة مسيّرة، وإطلاق قذائف باتجاه مدينة مأرب، فضلا عن انفجار لغم تابع للجماعة بسيارة مدنية في الجوف.\nوأكد استمرار العمليات العسكرية حتى استعادة الدولة وعاصمتها صنعاء، والتزام الجيش بأحكام القانون الدولي الإنساني وحماية المدنيين والأعيان المدنية.\nوتجددت المواجهات بين القوات الحكومية والحوثيين منتصف 2026، خصوصا في محافظات تعز ولحج ومأرب، ما أنهى الهدوء النسبي الذي شهده اليمن منذ بدء الهدنة الأممية في أبريل/ نيسان 2022.\nوفي 10 ديسمبر/ كانون الأول الجاري، أعلنت منظمة الصحة العالمية أن التصعيد العسكري باليمن أسفر عن مقتل وإصابة نحو 15 ألف شخص بين مطلع أغسطس/ آب و8 ديسمبر الجاري.\nكما رصدت المنظمة الدولية للهجرة نزوح أكثر من 412 ألف شخص منذ تجدد التصعيد في يونيو/ حزيران الماضي وحتى 15 ديسمبر الجاري.\nويشهد اليمن حربا منذ سيطرة الحوثيين على العاصمة صنعاء ومحافظات عدة في سبتمبر/ أيلول 2014، فيما تقود السعودية منذ مارس/ آذار 2015 تحالفا عسكريا لدعم الحكومة اليمنية المعترف بها دوليا."
-   },
-   "en": {
-    "title": "Yemeni Army: Neutralizing Houthis in a targeting operation",
-    "summary": "Among them in Taiz, while the operations resulted in the destruction and damage of combat vehicles and equipment, according to an army statement",
-    "body": "The Yemeni army announced, on Tuesday, the \"neutralization\" of 473 members of the Houthi group and its field leaders during 1,061 targeting operations it carried out in the past hours on various combat fronts. This came in a statement by the spokesman for the Yemeni Armed Forces, Colonel Majid Al-Nuzaili, regarding the developments of the “Yemen Dawn” operation, which has been ongoing since October 2026. Al-Nuzaili said that the targeting operations were divided between 96 air strikes, 908 artillery operations, 33 drone operations, and 24 missile launchers, and resulted in the neutralization of 473 Houthis and the destruction and damage of 89 combat vehicles and equipment. He explained that the army forces fought battles from Monday afternoon until Tuesday dawn on the Sabr fronts in Taiz Governorate (southwest), during which they repelled successive Houthi attacks, before launching a counterattack with air support. He pointed out that the military operations in the Taiz axis resulted in the neutralization of 379 members of the group and its field leaders. He also reported targeting Houthi positions, gatherings, and fortifications in the governorates of Ma’rib, Al-Jawf, Hajjah, Lahj, Shabwa, and Al-Dhalea. Al-Nazili accused the Houthis of bombing residential neighborhoods in Taiz, targeting an ambulance with a drone, and firing shells towards the city of Ma’rib, in addition to exploding a mine belonging to the group in a civilian car in Al-Jawf. He stressed the continuation of military operations until the restoration of the state and its capital, Sana'a, and the army's commitment to the provisions of international humanitarian law and the protection of civilians and civilian objects. Confrontations renewed between government forces and the Houthis in mid-2026, especially in the governorates of Taiz, Lahj, and Marib, which ended the relative calm that Yemen had witnessed since the start of the UN truce in April 2022. On December 10, the World Health Organization announced that the military escalation in Yemen resulted in the death and injury of about 15,000 people between the beginning of August and December 8. The International Organization for Migration also monitored the displacement of more than 412,000 people since the renewed escalation last June until December 15. Yemen has been witnessing a war since the Houthis took control of the capital, Sanaa, and several governorates in September 2014, while Saudi Arabia has been leading a military coalition since March 2015 to support the internationally recognized Yemeni government."
-   }
-  }
- },
- {
-  "id": "1879b07d42",
-  "title": "ملك الأردن وأمير الكويت يبحثان جهود خفض التصعيد الإقليمي",
-  "label": "عربي، الكويت",
-  "cat": "عربي",
-  "ts": 1797952233000,
-  "s": {
-   "link": "https://www.aa.com.tr/ar/%D8%A7%D9%84%D8%AF%D9%88%D9%84-%D8%A7%D9%84%D8%B9%D8%B1%D8%A8%D9%8A%D8%A9/%D9%85%D9%84%D9%83-%D8%A7%D9%84%D8%A3%D8%B1%D8%AF%D9%86-%D9%88%D8%A3%D9%85%D9%8A%D8%B1-%D8%A7%D9%84%D9%83%D9%88%D9%8A%D8%AA-%D9%8A%D8%A8%D8%AD%D8%AB%D8%A7%D9%86-%D8%AC%D9%87%D9%88%D8%AF-%D8%AE%D9%81%D8%B6-%D8%A7%D9%84%D8%AA%D8%B5%D8%B9%D9%8A%D8%AF-%D8%A7%D9%84%D8%A5%D9%82%D9%84%D9%8A%D9%85%D9%8A/4167546",
-   "src": "الأناضول",
-   "lang": "ar",
-   "ts": 1797952233000,
-   "cat": "عربي",
-   "country": "الكويت",
-   "score": 57.88463483333334,
-   "verifiedBy": [
-    "الأناضول"
-   ],
-   "verifiedAt": 1797954066306,
-   "matches": 2,
-   "world": true,
-   "realImg": "https://web-cdnprod.aa.com.tr/uploads/Contents/2026/12/22/thumbs_b_c_682afb6145efa8e4013ca82322d5a2f6.jpg",
-   "realVideo": "",
-   "hasRealMedia": true,
-   "imgLicensed": false,
-   "singleSource": true,
-   "breaking": true,
-   "breakingSince": 1797954066306,
-   "numbersRemoved": [],
-   "ar": {
-    "title": "ملك الأردن وأمير الكويت يبحثان جهود خفض التصعيد الإقليمي",
-    "summary": "بحث أمير الكويت الشيخ مشعل الأحمد الجابر الصباح، مع العاهل الأردني الملك عبد الله الثاني، الثلاثاء، تطورات الأوضاع في الشرق الأوسط.",
-    "body": "بحث ملك الأردن عبد الله الثاني وأمير الكويت الشيخ مشعل الأحمد الجابر الصباح، الثلاثاء، جهود خفض التصعيد الإقليمي واستعادة الاستقرار، وسبل تعزيز التعاون الثنائي.\nجاء ذلك خلال مباحثات عقداها في قصر بيان بالكويت، بحضور وليّي عهد البلدين، وفق بيان للديوان الملكي الأردني.\nوشدد الملك عبد الله الثاني على \"أهمية تكثيف الجهود العربية والدولية لخفض التصعيد الإقليمي واستعادة الاستقرار\"، مؤكدا أن \"أمن دول الخليج محوري لأمن المنطقة\".\nوفي الشأن الفلسطيني، أكد الملك ضرورة استعادة الزخم لجهود إقامة الدولة الفلسطينية المستقلة وفق حل الدولتين.\nكما شدد على ضرورة السماح بالتدفق الفوري للمساعدات الإغاثية إلى قطاع غزة للحد من معاناة الأهالي، خاصة خلال فصل الشتاء، وتجنب أي إجراءات تصعيدية في الضفة الغربية والقدس.\nوبشأن سوريا، أكد الجانبان \"أهمية دعم الجهود الرامية إلى الحفاظ على أمنها واستقرارها وسيادتها ووحدة أراضيها\".\nوعلى صعيد العلاقات الثنائية، أكد الملك عمق العلاقات الأخوية بين الأردن والكويت وأهمية تعزيزها بما يخدم مصالح الشعبين.\nمن جانبه، أعرب الشيخ مشعل عن حرصه على تعميق العلاقات الثنائية، وتقديره لوقوف الأردن إلى جانب الكويت وشعبها.\nووصل الملك عبد الله الثاني إلى الكويت في وقت سابق الثلاثاء، في زيارة عمل ليوم واحد رافقه خلالها ولي العهد الأمير الحسين بن عبد الله الثاني.\nوتأتي الزيارة بعد يومين من تأكيد الملك، خلال مباحثات مع وزير الخارجية الإستوني مارغوس تساهكنا في عمّان، ضرورة تكثيف الجهود الدولية للتوصل إلى تهدئة شاملة ومستدامة تحفظ أمن الدول العربية واستقرار شعوبها.\nومنذ 28 فبراير/ شباط الماضي، تشهد المنطقة تصعيدا عسكريا إثر شن الولايات المتحدة وإسرائيل حربا على إيران، ردت عليها طهران باستهداف إسرائيل وما تقول إنها منشآت عسكرية أمريكية في دول عربية."
-   },
-   "en": {
-    "title": "The King of Jordan and the Emir of Kuwait discuss efforts to reduce regional escalation",
-    "summary": "The Emir of Kuwait, Sheikh Meshaal Al-Ahmad Al-Jaber Al-Sabah, discussed with Jordanian King Abdullah II, on Tuesday, developments in the situation in the Middle East.",
-    "body": "King Abdullah II of Jordan and Emir of Kuwait Sheikh Meshaal Al-Ahmad Al-Jaber Al-Sabah discussed, on Tuesday, efforts to reduce regional escalation and restore stability, and ways to enhance bilateral cooperation. This came during discussions held at Bayan Palace in Kuwait, in the presence of the Crown Princes of the two countries, according to a statement by the Jordanian Royal Court. King Abdullah II stressed \"the importance of intensifying Arab and international efforts to reduce regional escalation and restore stability,\" stressing that \"the security of the Gulf states is pivotal to the security of the region.\" Regarding the Palestinian issue, the King stressed the need to restore momentum to efforts to establish an independent Palestinian state according to the two-state solution. He also stressed the need to allow the immediate flow of relief aid to the Gaza Strip to reduce the suffering of the people, especially during the winter, and to avoid any escalatory measures in the West Bank and Jerusalem. Regarding Syria, the two sides stressed \"the importance of supporting efforts aimed at preserving its security, stability, sovereignty and territorial integrity.\" At the level of bilateral relations, the King stressed the depth of fraternal relations between Jordan and Kuwait and the importance of strengthening them in a way that serves the interests of the two peoples. For his part, Sheikh Meshaal expressed his keenness to deepen bilateral relations, and his appreciation for Jordan’s standing by Kuwait and its people. King Abdullah II arrived in Kuwait earlier Tuesday, on a one-day working visit during which he was accompanied by Crown Prince Hussein bin Abdullah II. The visit comes two days after the King stressed, during discussions with Estonian Foreign Minister Margus Tsahkna in Amman, the need to intensify international efforts to reach a comprehensive and sustainable truce that preserves the security of the Arab countries and the stability of their people. Since last February 28, the region has witnessed a military escalation after the United States and Israel launched a war against Iran, to which Tehran responded by targeting Israel and what it says are American military installations in Arab countries."
-   }
-  }
- },
- {
-  "id": "ad80f5a0f0",
-  "title": "إيران: انفجارات في 4 ناقلات نفط بمضيق هرمز",
-  "label": "اقتصاد، إيران",
-  "cat": "اقتصاد",
-  "ts": 1797952226000,
-  "s": {
-   "link": "https://www.aa.com.tr/ar/%D8%AF%D9%88%D9%84%D9%8A/%D8%A5%D9%8A%D8%B1%D8%A7%D9%86-%D8%A7%D9%86%D9%81%D8%AC%D8%A7%D8%B1%D8%A7%D8%AA-%D9%81%D9%8A-4-%D9%86%D8%A7%D9%82%D9%84%D8%A7%D8%AA-%D9%86%D9%81%D8%B7-%D8%A8%D9%85%D8%B6%D9%8A%D9%82-%D9%87%D8%B1%D9%85%D8%B2/4167545",
-   "src": "الأناضول",
-   "lang": "ar",
-   "ts": 1797952226000,
-   "cat": "اقتصاد",
-   "country": "إيران",
-   "score": 58.357747777777774,
-   "verifiedBy": [
-    "الأناضول",
-    "CNN عربي"
-   ],
-   "verifiedAt": 1797963102143,
-   "matches": 2,
-   "world": true,
-   "realImg": "https://web-cdnprod.aa.com.tr/uploads/Contents/2026/12/22/thumbs_b_c_c9b1076e8be6ad349a6c8b267826117c.jpg",
-   "realVideo": "",
-   "hasRealMedia": true,
-   "imgLicensed": false,
-   "singleSource": false,
-   "breaking": false,
-   "breakingSince": 0,
-   "numbersRemoved": [],
-   "ar": {
-    "title": "إيران: انفجارات في 4 ناقلات نفط بمضيق هرمز",
-    "summary": "طالت انفجارات أربع ناقلات نفط في شرق وغرب مضيق هرمز، الثلاثاء، بعد \"اصطدامها بألغام بحرية\"، حسبما نقلت وسائل إعلام إيرانية عن \"القوة البحرية للحرس الثوري\".",
-    "body": "أعلن الحرس الثوري الإيراني، الثلاثاء، وقوع انفجارات في 4 ناقلات نفط شرقي وغربي مضيق هرمز منذ منتصف الليل.\nوقالت القوات البحرية التابعة للحرس الثوري في بيان، إن ناقلتين تعرضتا لانفجارات وحرائق أثناء قيامهما بنقل النفط الخام من سفينة إلى أخرى \"دون ترخيص\"، شرقي المضيق.\nوأضافت أن \"ناقلتين أخريين شاركتا في عمليات تهريب النفط الخام خلال الأيام الماضية، اصطدمتا بألغام بحرية غربي المضيق، ما أدى إلى اشتعال النيران فيهما\".\nوكان الحرس الثوري الإيراني أعلن في وقت سابق الثلاثاء، تعرض ناقلتي نفط لانفجارات إثر اصطدامهما بألغام بحرية شرقي وغربي المضيق.\nكما أعلن الجيش الإيراني، صباح الثلاثاء، اشتعال النيران في ناقلة نفط إثر اصطدامها بلغم بحري شرقي المضيق.\nوفي 2 مارس/ آذار الماضي، فرضت إيران قيودا على الملاحة عبر مضيق هرمز، عقب اندلاع الحرب إثر العدوان الأمريكي الإسرائيلي عليها في 28 فبراير/ شباط.\nوأُعيد فتح المضيق عقب تفاهم بين طهران وواشنطن بوساطة باكستانية في يونيو/ حزيران، قبل إغلاقه مجددا إثر استئناف القوات الأمريكية هجماتها على إيران في 8 يوليو/ تموز، بعد تعثر تنفيذ التفاهم.\nوشهد الشهران الأخيران ارتفاعا ملحوظا في عدد السفن التي أعلنت إيران استهدافها أو اصطدامها بألغام بحرية في مضيق هرمز."
-   },
-   "en": {
-    "title": "Iran: Explosions in 4 oil tankers in the Strait of Hormuz",
-    "summary": "Explosions affected four oil tankers in the east and west of the Strait of Hormuz, on Tuesday, after they \"collided with sea mines,\" according to Iranian media, citing the \"Revolutionary Guard Naval Force.\"",
-    "body": "On Tuesday, the Iranian Revolutionary Guard announced that explosions had occurred in 4 oil tankers east and west of the Strait of Hormuz since midnight. The Revolutionary Guards' naval forces said in a statement that two tankers were exposed to explosions and fires while they were transporting crude oil from one ship to another \"without a license\" east of the strait. She added, \"Two other tankers that participated in crude oil smuggling operations during the past days collided with sea mines west of the strait, causing them to catch fire.\" The Iranian Revolutionary Guard announced earlier Tuesday that two oil tankers were exposed to explosions after they collided with naval mines east and west of the strait. The Iranian army also announced, on Tuesday morning, that an oil tanker caught fire after it collided with a sea mine east of the strait. On March 2, Iran imposed restrictions on navigation through the Strait of Hormuz, following the outbreak of war following the American-Israeli aggression against it on February 28. The Strait was reopened following a Pakistani-brokered understanding between Tehran and Washington in June, before it was closed again after US forces resumed their attacks on Iran on July 8, after implementation of the understanding faltered. The last two months have witnessed a noticeable increase in the number of ships that Iran announced targeting or colliding with sea mines in the Strait of Hormuz."
    }
   }
  }
