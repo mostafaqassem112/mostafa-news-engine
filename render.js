@@ -145,7 +145,7 @@ const arLabel=primaryIsAr?"النص الكامل":"الترجمة العربية
 const secLabel=primaryIsAr?"English translation":"النص الأصلي (English)";
 const trNote=primaryIsAr?"الترجمة الإنجليزية آلية.":"الترجمة العربية آلية من النص الإنجليزي، والنص الأصلي بالإنجليزي أسفل الصفحة.";
 return `<!doctype html><html lang="ar" dir="rtl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="robots" content="index,follow"><link rel="canonical" href="${BASE}/s/${sid(s)}"><script type="application/ld+json">${ldStory(s)}</script><title>${esc(s.ar.title)} | الخبر دلوقتي</title>
+<meta name="robots" content="${s.manual?"index,follow":"noindex,follow"}"><link rel="canonical" href="${BASE}/s/${sid(s)}"><script type="application/ld+json">${ldStory(s)}</script><title>${esc(s.ar.title)} | الخبر دلوقتي</title>
 ${og(s.ar.title,(s.ar.summary||s.en.summary||"").slice(0,190),"/s/"+sid(s),"/assets/og/"+sid(s)+".png")}
 <link rel="icon" href="/assets/logo-192.png"><link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;800&family=Inter:wght@400;600&display=swap" rel="stylesheet">
 <style>body{margin:0;background:#f5f6f9;font-family:"Cairo",sans-serif;color:#12182a;line-height:1.9}
@@ -232,7 +232,7 @@ d.stories.forEach(s=>{const id=sid(s);const e={id,title:s.ar.title,label:s.cat+(
 arch=arch.slice(0,220);
 fs.writeFileSync(archPath,JSON.stringify(arch,null,1));
 const legacyPage=a=>`<!doctype html><html lang="ar" dir="rtl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="robots" content="index,follow"><link rel="canonical" href="${BASE}/s/${a.id}"><meta property="og:type" content="article"><meta property="og:site_name" content="الخبر دلوقتي | NEWS NOW"><meta property="og:locale" content="ar_EG"><meta property="og:title" content="${esc(a.title)}"><meta property="og:description" content="${esc(a.title)} — خبر من أرشيف الخبر دلوقتي"><meta property="og:image" content="${BASE}/assets/og/${a.id}.png"><meta property="og:url" content="${BASE}/s/${a.id}"><meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="${esc(a.title)}"><meta name="twitter:image" content="${BASE}/assets/og/${a.id}.png"><title>${esc(a.title)} | الخبر دلوقتي</title>
+<meta name="robots" content="noindex,follow"><link rel="canonical" href="${BASE}/s/${a.id}"><meta property="og:type" content="article"><meta property="og:site_name" content="الخبر دلوقتي | NEWS NOW"><meta property="og:locale" content="ar_EG"><meta property="og:title" content="${esc(a.title)}"><meta property="og:description" content="${esc(a.title)} — خبر من أرشيف الخبر دلوقتي"><meta property="og:image" content="${BASE}/assets/og/${a.id}.png"><meta property="og:url" content="${BASE}/s/${a.id}"><meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="${esc(a.title)}"><meta name="twitter:image" content="${BASE}/assets/og/${a.id}.png"><title>${esc(a.title)} | الخبر دلوقتي</title>
 <link rel="icon" href="/assets/logo-192.png"><link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;800&display=swap" rel="stylesheet">
 <style>body{margin:0;background:#f5f6f9;font-family:"Cairo",sans-serif;color:#12182a;line-height:1.9}.wrap{max-width:760px;margin:0 auto;padding:18px}
 header{background:#0b1220;padding:10px 16px}header img{height:48px}.card{background:#fff;border-radius:16px;padding:22px 24px;margin-top:18px}
