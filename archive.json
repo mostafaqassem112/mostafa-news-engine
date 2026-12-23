@@ -12,12 +12,12 @@
    "ts": 1797984964000,
    "cat": "عربي",
    "country": "السعودية",
-   "score": 59.636131,
+   "score": 59.45330611111111,
    "verifiedBy": [
     "عربي21",
     "الأناضول"
    ],
-   "verifiedAt": 1797985569284,
+   "verifiedAt": 1797985867175,
    "matches": 3,
    "world": true,
    "realImg": "",
@@ -53,12 +53,12 @@
    "ts": 1797984827000,
    "cat": "عالمي",
    "country": "إيران",
-   "score": 62.55240877777778,
+   "score": 62.36958388888889,
    "verifiedBy": [
     "BBC عربي",
     "الشرق الأوسط"
    ],
-   "verifiedAt": 1797985569284,
+   "verifiedAt": 1797985867175,
    "matches": 3,
    "world": true,
    "realImg": "https://ichef.bbci.co.uk/news/1200/branded_arabic/c2a4/live/6f1c8800-fe22-11f1-8a12-ff4890b186c7.png",
@@ -94,11 +94,11 @@
    "ts": 1797984573000,
    "cat": "تكنولوجيا",
    "country": "إيران",
-   "score": 61.39718655555556,
+   "score": 61.21436166666667,
    "verifiedBy": [
     "سكاي نيوز عربية"
    ],
-   "verifiedAt": 1797985569284,
+   "verifiedAt": 1797985867175,
    "matches": 1,
    "world": true,
    "realImg": "https://www.skynewsarabia.com/images/v1/2026/12/23/1913013/1200/630/1-1913013.jpg",
@@ -134,11 +134,11 @@
    "ts": 1797984267000,
    "cat": "عربي",
    "country": "",
-   "score": 59.21018655555555,
+   "score": 59.027361666666664,
    "verifiedBy": [
     "فرانس 24 عربي"
    ],
-   "verifiedAt": 1797985569284,
+   "verifiedAt": 1797985867175,
    "matches": 1,
    "world": false,
    "realImg": "https://s.france24.com/media/display/6ee571dc-1c59-11f0-af00-005056bf30b7/w:1280/p:16x9/000_9NR9W8-1.jpg",
@@ -174,11 +174,11 @@
    "ts": 1797983914000,
    "cat": "عربي",
    "country": "إيران",
-   "score": 61.99446433333333,
+   "score": 61.811639444444445,
    "verifiedBy": [
     "BBC عربي"
    ],
-   "verifiedAt": 1797985569284,
+   "verifiedAt": 1797985867175,
    "matches": 1,
    "world": true,
    "realImg": "https://ichef.bbci.co.uk/news/1200/branded_arabic/a04b/live/69065de0-fe5b-11f1-857b-116d6e26972c.jpg",
@@ -214,13 +214,13 @@
    "ts": 1797983880000,
    "cat": "رياضة",
    "country": "الجزائر",
-   "score": 42.97368655555555,
+   "score": 42.790861666666665,
    "verifiedBy": [
     "القدس العربي دولي",
     "الأناضول",
     "الجزيرة نت"
    ],
-   "verifiedAt": 1797985569287,
+   "verifiedAt": 1797985867177,
    "matches": 3,
    "world": true,
    "realImg": "https://cdn.alquds.com/uploads/2b887b493a030eeacf2d04f72bc019bc.jpg",
@@ -297,11 +297,11 @@
    "ts": 1797983863000,
    "cat": "عربي",
    "country": "إيران",
-   "score": 58.96329766666667,
+   "score": 58.780472777777774,
    "verifiedBy": [
     "فرانس 24 عربي"
    ],
-   "verifiedAt": 1797985569285,
+   "verifiedAt": 1797985867175,
    "matches": 1,
    "world": true,
    "realImg": "https://s.france24.com/media/display/55d0e760-d528-11f1-a626-1beafce15fea/w:1280/p:16x9/%D9%85%D8%AC%D8%AA%D8%A8%D9%89.jpg",
@@ -339,13 +339,13 @@
    "ts": 1797983182000,
    "cat": "سياسة",
    "country": "إيران",
-   "score": 66.54713100000001,
+   "score": 66.36430611111112,
    "verifiedBy": [
     "سكاي نيوز عربية",
     "CNN عربي",
     "فرانس 24 عربي"
    ],
-   "verifiedAt": 1797985569284,
+   "verifiedAt": 1797985867175,
    "matches": 5,
    "world": true,
    "realImg": "https://www.skynewsarabia.com/images/v1/2026/12/23/1913011/1200/630/1-1913011.JPG",
@@ -381,18 +381,18 @@
    "ts": 1797982484000,
    "cat": "سياسة",
    "country": "اليابان",
-   "score": 64.12057544444444,
+   "score": 63.93775055555555,
    "verifiedBy": [
     "القدس العربي",
     "سكاي نيوز عربية",
     "القدس العربي دولي"
    ],
-   "verifiedAt": 1797985569284,
+   "verifiedAt": 1797985867175,
    "matches": 3,
    "world": true,
-   "realImg": "https://www.alquds.co.uk/wp-content/uploads/2026/12/20261221221625reup-2026-12-21t221448z_1634847_rc2lcpafjxcg_rtrmadp_3_northkorea-politics.h-1.jpg",
+   "realImg": "",
    "realVideo": "",
-   "hasRealMedia": true,
+   "hasRealMedia": false,
    "imgLicensed": false,
    "singleSource": false,
    "breaking": false,
@@ -401,12 +401,12 @@
    "ar": {
     "title": "كوريا الشمالية تهدد باستهداف اليابان بسبب تعزيز قدراتها العسكرية",
     "summary": "سيول: اتّهمت بيونغ يانغ طوكيو بتصعيد التوترات العسكرية في المنطقة، وحذّرت بأن اليابان قد تصبح هدفا بسبب تعزيزاتها العسكرية “المتهوّرة”، وفق ما أفادت وكالة الأنباء المركزية الكورية الرسمية الأربعاء. نقلت وكالة الأنباء عن ناطق باسم وزارة الخارجية قوله “في ما يتعلق بالتحركات العسكرية اليابانية المتهوّرة، كانت جمهورية كوريا الشعبية الديمقراطية قد حذّرت بأنها ستضطر حتما [",
-    "body": "سيول: اتّهمت بيونغ يانغ طوكيو بتصعيد التوترات العسكرية في المنطقة، وحذّرت بأن اليابان قد تصبح هدفا بسبب تعزيزاتها العسكرية “المتهوّرة”، وفق ما أفادت وكالة الأنباء المركزية الكورية الرسمية الأربعاء.\nنقلت وكالة الأنباء عن ناطق باسم وزارة الخارجية قوله “في ما يتعلق بالتحركات العسكرية اليابانية المتهوّرة، كانت جمهورية كوريا الشعبية الديمقراطية قد حذّرت بأنها ستضطر حتما لاعتبار المناطق التي تُنشر فيها أسلحة هجومية بعيدة المدى… أهدافا رئيسية لأنظمة الأسلحة الاستراتيجية التابعة للبلاد”.\nوتابعت “إذا ما استمرت اليابان، وهي دولة ارتكبت جرائم حرب، في السعي لتحقيق أحلام يقظة عفا عليها الزمن، وعملت على تصعيد التوتر العسكري في المنطقة، متجاهلة الواقع الموضوعي وتغير الظروف، فإن النتيجة الحتمية ستكون تحوّل الأرخبيل الياباني بأسره إلى هدف لجمهورية كوريا الشعبية الديمقراطية”.\nويأتي هذا التصريح بعد أيام من إعلان اليابان أنها بصدد إجراء مراجعة شاملة لاستراتيجيتها للأمن القومي، وأنها أقرّت زيادات كبيرة في ميزانية الدفاع.\nويهدف المخطط إلى تعزيز قدرة اليابان على القتال في صراع طويل في وقت تتزايد الاحتكاكات في المنطقة.\nكما تعهدت طوكيو بدرس إمكان الحصول على غواصات تعمل بالطاقة النووية، ومن المتوقع اتخاذ قرار بهذا الشأن بحلول مارس/ آذار 2028.\nوتعمل اليابان على تعزيز إنفاقها الدفاعي وتوسيع تعاونها الأمني في آسيا، استجابة لفتور علاقاتها مع بكين، فيما تعمل دول أخرى مثل كوريا الشمالية وروسيا على توسيع قدراتها العسكرية.\nكما تنشر طوكيو منصات إطلاق صواريخ في جزر نائية وهي بصدد تخفيف القيود المفروضة على تصدير الأسلحة، في الوقت الذي تتخلى تدريجا عن نهجها السلمي التقليدي الذي كان يحصر استخدام القوة في أغراض الدفاع عن النفس داخل أراضيها فقط.\nوفي معرض تعليقه على استراتيجية اليابان الأمنية الجديدة، قال الناطق “لقد انكشفت مجددا بوضوح محاولة اليابان الخطيرة لإعادة الغزو، في وقت تثير التحركات الوقحة للقوى العسكرية الجديدة الرامية إلى تحويل اليابان إلى عملاق عسكري رئيسي قلقا بالغا في المنطقة”."
+    "body": "سيول: اتّهمت بيونغ يانغ طوكيو بتصعيد التوترات العسكرية في المنطقة، وحذّرت بأن اليابان قد تصبح هدفا بسبب تعزيزاتها العسكرية “المتهوّرة”، وفق ما أفادت وكالة الأنباء المركزية الكورية الرسمية الأربعاء. نقلت وكالة الأنباء عن ناطق باسم وزارة الخارجية قوله “في ما يتعلق بالتحركات العسكرية اليابانية المتهوّرة، كانت جمهورية كوريا الشعبية الديمقراطية قد حذّرت بأنها ستضطر حتما […]"
    },
    "en": {
     "title": "North Korea threatens to target Japan due to enhancing its military capabilities",
     "summary": "Seoul: Pyongyang accused Tokyo of escalating military tensions in the region, and warned that Japan could become a target due to its “reckless” military reinforcements, the official Korean Central News Agency reported on Wednesday. The news agency quoted a Foreign Ministry spokesman as saying, “With regard to Japan’s reckless military moves, the Democratic People’s Republic of Korea had warned that it would inevitably have to [",
-    "body": "Seoul: Pyongyang accused Tokyo of escalating military tensions in the region, and warned that Japan could become a target due to its “reckless” military reinforcements, the official Korean Central News Agency reported on Wednesday. “With regard to Japan’s reckless military moves, the Democratic People’s Republic of Korea has warned that it will inevitably have to consider areas where long-range offensive weapons are deployed... as prime targets for the country’s strategic weapons systems,” the news agency quoted a Foreign Ministry spokesman as saying. She continued, “If Japan, a country that has committed war crimes, continues to pursue outdated daydreams and works to escalate military tension in the region, ignoring objective reality and changing circumstances, the inevitable result will be that the entire Japanese archipelago becomes a target for the Democratic People’s Republic of Korea.” This statement comes days after Japan announced that it was conducting a comprehensive review of its national security strategy, and that it had approved significant increases in the defense budget. The plan aims to strengthen Japan's ability to fight in a prolonged conflict at a time of increasing friction in the region. Tokyo has also pledged to study the possibility of obtaining nuclear-powered submarines, and a decision on this matter is expected by March 2028. Japan is working to enhance its defense spending and expand its security cooperation in Asia, in response to the cooling of its relations with Beijing, while other countries such as North Korea and Russia are working to expand their military capabilities. Tokyo is also deploying missile launchers on remote islands and is in the process of easing restrictions on arms exports, while gradually abandoning its traditional peaceful approach, which limited the use of force to self-defense purposes only within its territory. Commenting on Japan's new security strategy, the spokesman said, \"Japan's dangerous attempt to re-invade has once again been clearly exposed, at a time when the brazen moves of the new military powers aimed at turning Japan into a major military giant raise grave concern in the region.\""
+    "body": "Seoul: Pyongyang accused Tokyo of escalating military tensions in the region, and warned that Japan could become a target due to its “reckless” military reinforcements, the official Korean Central News Agency reported on Wednesday. The news agency quoted a Foreign Ministry spokesman as saying, “With regard to Japan’s reckless military moves, the Democratic People’s Republic of Korea had warned that it would inevitably have to […]"
    }
   }
  },
@@ -423,14 +423,14 @@
    "ts": 1797981962000,
    "cat": "سياسة",
    "country": "إيران",
-   "score": 64.80157544444444,
+   "score": 64.61875055555555,
    "verifiedBy": [
     "CNN عربي",
     "سكاي نيوز عربية",
     "الجزيرة نت",
     "الشرق الأوسط"
    ],
-   "verifiedAt": 1797985569284,
+   "verifiedAt": 1797985867175,
    "matches": 4,
    "world": true,
    "realImg": "https://cnn-arabic-images.cnn.io/cloudinary/image/upload/w_1920,h_1008,c_fill,q_auto,g_center/t_cnnarabic_watermark_logo_v5/cnnarabic/2026/12/23/images/353415.jpg",
@@ -466,11 +466,11 @@
    "ts": 1797981700000,
    "cat": "سياسة",
    "country": "أمريكا",
-   "score": 64.64146433333333,
+   "score": 64.45863944444444,
    "verifiedBy": [
     "Euronews"
    ],
-   "verifiedAt": 1797985569284,
+   "verifiedAt": 1797985867175,
    "matches": 1,
    "world": true,
    "realImg": "https://images.euronews.com/articles/stories/10/04/56/66/1200x675_cmsv2_7c63316d-c592-54f8-9f65-f03550f2c869-10045666.jpg",
@@ -588,12 +588,12 @@
    "ts": 1797980634000,
    "cat": "رياضة",
    "country": "",
-   "score": 40.99001988888889,
+   "score": 40.807195,
    "verifiedBy": [
     "القدس العربي دولي",
     "الشرق الأوسط"
    ],
-   "verifiedAt": 1797985569287,
+   "verifiedAt": 1797985867177,
    "matches": 2,
    "world": false,
    "realImg": "https://cdn.alquds.com/uploads/82dc3aec08fec0fdbe9074f4c17a0104.jpg",
@@ -629,12 +629,12 @@
    "ts": 1797980473000,
    "cat": "سياسة",
    "country": "روسيا",
-   "score": 58.891631,
+   "score": 58.70880611111111,
    "verifiedBy": [
     "Gulf News",
     "BBC World"
    ],
-   "verifiedAt": 1797985569285,
+   "verifiedAt": 1797985867175,
    "matches": 2,
    "world": true,
    "realImg": "https://media.assettype.com/gulfnews%2F2026-12-19%2Fqy3h3n9r%2Fpreview.jpg?w=1200&amp;ar=40%3A21&amp;auto=format%2Ccompress&amp;ogImage=true&amp;mode=crop&amp;enlarge=true&amp;overlay=false&amp;overlay_position=bottom&amp;overlay_width=100",
@@ -711,13 +711,13 @@
    "ts": 1797979873000,
    "cat": "سياسة",
    "country": "إيران",
-   "score": 62.52496433333333,
+   "score": 62.34213944444444,
    "verifiedBy": [
     "القدس العربي دولي",
     "الجزيرة نت",
     "الشرق الأوسط"
    ],
-   "verifiedAt": 1797985569284,
+   "verifiedAt": 1797985867175,
    "matches": 3,
    "world": true,
    "realImg": "https://cdn.alquds.com/uploads/ef1078e089daee08c7bdc1405dea2ad5.jpg",
@@ -879,11 +879,11 @@
    "ts": 1797978991000,
    "cat": "عالمي",
    "country": "أمريكا",
-   "score": 59.985964333333335,
+   "score": 59.80313944444445,
    "verifiedBy": [
     "Al Jazeera English"
    ],
-   "verifiedAt": 1797985569284,
+   "verifiedAt": 1797985867175,
    "matches": 1,
    "world": true,
    "realImg": "https://www.aljazeera.com/wp-content/uploads/2026/12/ap_6b2acfbc8b913-1797967804.jpg?resize=1920%2C1440",
@@ -1085,11 +1085,11 @@
    "ts": 1797977826000,
    "cat": "عالمي",
    "country": "",
-   "score": 59.27401988888889,
+   "score": 59.091195,
    "verifiedBy": [
     "Al Jazeera English"
    ],
-   "verifiedAt": 1797985569284,
+   "verifiedAt": 1797985867175,
    "matches": 1,
    "world": false,
    "realImg": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1797977795.jpg?resize=1920%2C1080&amp;quality=80",
@@ -1208,13 +1208,13 @@
    "ts": 1797977754000,
    "cat": "سياسة",
    "country": "إيران",
-   "score": 81.23001988888889,
+   "score": 81.047195,
    "verifiedBy": [
     "Egyptian Gazette",
     "BBC World",
     "Daily News Egypt"
    ],
-   "verifiedAt": 1797985569283,
+   "verifiedAt": 1797985867174,
    "matches": 5,
    "world": true,
    "realImg": "https://egyptian-gazette.com/wp-content/uploads/2026/12/PHOTO-2026-12-23-00-18-50.webp",
@@ -1452,11 +1452,11 @@
    "ts": 1797977193000,
    "cat": "سياسة",
    "country": "",
-   "score": 62.06854661111111,
+   "score": 61.704361666666664,
    "verifiedBy": [
     "CNN عربي"
    ],
-   "verifiedAt": 1797985269525,
+   "verifiedAt": 1797985867175,
    "matches": 1,
    "world": false,
    "realImg": "https://media.cnn.com/api/v1/images/stellar/prod/353413.jpg?c=16x9&q=w_800,c_fill",
@@ -1465,7 +1465,7 @@
    "imgLicensed": false,
    "singleSource": true,
    "breaking": true,
-   "breakingSince": 1797981685275,
+   "breakingSince": 1797985867175,
    "numbersRemoved": [],
    "ar": {
     "title": "ترامب يثير جدلاً بإعلانه ضم مقر الصليب الأحمر إلى البيت الأبيض: \"يحتاج مساحة\"",
@@ -1658,11 +1658,11 @@
    "ts": 1797976561000,
    "cat": "رياضة",
    "country": "",
-   "score": 41.797790222222226,
+   "score": 38.31813944444444,
    "verifiedBy": [
     "الشرق الأوسط"
    ],
-   "verifiedAt": 1797980174057,
+   "verifiedAt": 1797985867178,
    "matches": 1,
    "world": false,
    "realImg": "https://static.srpcdigital.com/styles/1200x600/public/2026-12/1921882.jpeg.webp?VersionId=P0n4SH15q3FRluwsI1EGCh.MeB4fImkg",
@@ -1671,7 +1671,7 @@
    "imgLicensed": false,
    "singleSource": true,
    "breaking": true,
-   "breakingSince": 1797979277514,
+   "breakingSince": 1797985867178,
    "numbersRemoved": [],
    "ar": {
     "title": "فينيسيوس: أقبل صافرات الاستهجان... لكنني لن أقبل «العنصرية»",
@@ -1698,11 +1698,11 @@
    "ts": 1797976556000,
    "cat": "اقتصاد",
    "country": "",
-   "score": 59.67926883333333,
+   "score": 59.315083888888886,
    "verifiedBy": [
     "الأناضول"
    ],
-   "verifiedAt": 1797985269526,
+   "verifiedAt": 1797985867175,
    "matches": 1,
    "world": false,
    "realImg": "https://web-cdnprod.aa.com.tr/uploads/Contents/2026/12/23/thumbs_b_c_a148e975bce846480123b48599741d8c.jpg",
@@ -1711,7 +1711,7 @@
    "imgLicensed": false,
    "singleSource": true,
    "breaking": true,
-   "breakingSince": 1797981685276,
+   "breakingSince": 1797985867175,
    "numbersRemoved": [],
    "ar": {
     "title": "هيئة بريطانية تعلن وقوع حادث بحري في مضيق هرمز",
@@ -1778,12 +1778,12 @@
    "ts": 1797976006000,
    "cat": "سياسة",
    "country": "",
-   "score": 60.161797666666665,
+   "score": 59.97897277777778,
    "verifiedBy": [
     "القدس العربي دولي",
     "الشرق الأوسط"
    ],
-   "verifiedAt": 1797985569284,
+   "verifiedAt": 1797985867175,
    "matches": 2,
    "world": false,
    "realImg": "https://cdn.alquds.com/uploads/baac6cace9c3751817e0353cf094275e.jpg",
@@ -1819,12 +1819,12 @@
    "ts": 1797975924000,
    "cat": "عالمي",
    "country": "",
-   "score": 57.21057005555556,
+   "score": 55.92886166666666,
    "verifiedBy": [
     "France 24 English",
     "BBC World"
    ],
-   "verifiedAt": 1797983773781,
+   "verifiedAt": 1797985867176,
    "matches": 2,
    "world": false,
    "realImg": "https://s.france24.com/media/display/81cf152a-fe4b-11f1-b855-b345180e84f4/w:1280/p:16x9/DL00006260-VOD-00023722-01.jpg",
@@ -1941,12 +1941,12 @@
    "ts": 1797975123000,
    "cat": "سياسة",
    "country": "روسيا",
-   "score": 63.62218655555556,
+   "score": 63.43936166666667,
    "verifiedBy": [
     "BBC World",
     "DW English"
    ],
-   "verifiedAt": 1797985569284,
+   "verifiedAt": 1797985867175,
    "matches": 2,
    "world": true,
    "realImg": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/ced0/live/b602eb20-fe1c-11f1-857b-116d6e26972c.jpg",
@@ -1982,14 +1982,14 @@
    "ts": 1797975006000,
    "cat": "سياسة",
    "country": "أمريكا",
-   "score": 79.55068655555556,
+   "score": 79.36786166666667,
    "verifiedBy": [
     "Egyptian Gazette",
     "BBC World",
     "Al Jazeera English",
     "Euronews"
    ],
-   "verifiedAt": 1797985569283,
+   "verifiedAt": 1797985867174,
    "matches": 4,
    "world": true,
    "realImg": "https://egyptian-gazette.com/wp-content/uploads/2026/12/images-31.webp",
@@ -2106,12 +2106,12 @@
    "ts": 1797974626000,
    "cat": "سياسة",
    "country": "",
-   "score": 79.31846433333334,
+   "score": 79.13563944444445,
    "verifiedBy": [
     "Egyptian Gazette",
     "Al Jazeera English"
    ],
-   "verifiedAt": 1797985569283,
+   "verifiedAt": 1797985867174,
    "matches": 2,
    "world": false,
    "realImg": "https://egyptian-gazette.com/wp-content/uploads/2026/12/PHOTO-2026-12-22-23-20-11.webp",
@@ -2149,12 +2149,12 @@
    "ts": 1797974611000,
    "cat": "عربي",
    "country": "ليبيا",
-   "score": 56.309297666666666,
+   "score": 56.12647277777778,
    "verifiedBy": [
     "BBC عربي",
     "سكاي نيوز عربية"
    ],
-   "verifiedAt": 1797985569285,
+   "verifiedAt": 1797985867176,
    "matches": 2,
    "world": true,
    "realImg": "https://ichef.bbci.co.uk/news/1200/branded_arabic/91e2/live/08bdd330-fe21-11f1-b462-6bbda1ac84cb.png",
@@ -2273,11 +2273,11 @@
    "ts": 1797974342000,
    "cat": "عالمي",
    "country": "",
-   "score": 75.14490877777777,
+   "score": 74.96208388888888,
    "verifiedBy": [
     "Al Jazeera English"
    ],
-   "verifiedAt": 1797985569284,
+   "verifiedAt": 1797985867175,
    "matches": 1,
    "world": false,
    "realImg": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1797973887.jpg?resize=1920%2C1080&amp;quality=80",
@@ -2316,11 +2316,11 @@
    "ts": 1797973770000,
    "cat": "اقتصاد",
    "country": "إسرائيل",
-   "score": 66.64016244444444,
+   "score": 62.61252833333333,
    "verifiedBy": [
     "Al Jazeera English"
    ],
-   "verifiedAt": 1797979277510,
+   "verifiedAt": 1797985867175,
    "matches": 1,
    "world": true,
    "realImg": "https://www.aljazeera.com/wp-content/uploads/2026/12/reuters_6b2ad311-1797968657.jpg?resize=1920%2C1440",
@@ -2329,7 +2329,7 @@
    "imgLicensed": false,
    "singleSource": true,
    "breaking": true,
-   "breakingSince": 1797977785915,
+   "breakingSince": 1797985867175,
    "numbersRemoved": [
     "2027"
    ],
@@ -2400,11 +2400,11 @@
    "ts": 1797973428000,
    "cat": "سياسة",
    "country": "لبنان",
-   "score": 57.76771327777778,
+   "score": 57.403528333333334,
    "verifiedBy": [
     "الأناضول"
    ],
-   "verifiedAt": 1797985269526,
+   "verifiedAt": 1797985867176,
    "matches": 1,
    "world": true,
    "realImg": "https://web-cdnprod.aa.com.tr/uploads/Contents/2026/12/23/thumbs_b_c_8ca312883c7925efdec3d1e256041a3f.jpg",
@@ -2413,7 +2413,7 @@
    "imgLicensed": false,
    "singleSource": true,
    "breaking": true,
-   "breakingSince": 1797981685276,
+   "breakingSince": 1797985867176,
    "numbersRemoved": [],
    "ar": {
     "title": "لبنان.. مواجهات بين أنصار \"حزب الله\" والقوى الأمنية في بيروت",
@@ -2440,11 +2440,11 @@
    "ts": 1797973422000,
    "cat": "سياسة",
    "country": "إيران",
-   "score": 57.582686555555554,
+   "score": 57.399861666666666,
    "verifiedBy": [
     "الأناضول"
    ],
-   "verifiedAt": 1797985569285,
+   "verifiedAt": 1797985867176,
    "matches": 1,
    "world": true,
    "realImg": "https://web-cdnprod.aa.com.tr/uploads/Contents/2026/12/23/thumbs_b_c_9c92f31eef53f06e01c9baf0a82d7b90.jpg",
@@ -2511,7 +2511,7 @@
  },
  {
   "id": "e8f49ec28f",
-  "title": "الرقائق الأمريكية زودت الطائرات بدون طيار الإيرانية التي هاجمت القوات الأمريكية",
+  "title": "الرقائق الأمريكية زودت الطائرات الإيرانية بدون طيار التي هاجمت القوات الأمريكية",
   "label": "تكنولوجيا، إيران",
   "cat": "تكنولوجيا",
   "ts": 1797973205000,
@@ -2522,11 +2522,11 @@
    "ts": 1797973205000,
    "cat": "تكنولوجيا",
    "country": "إيران",
-   "score": 55.6314355,
+   "score": 55.267250555555556,
    "verifiedBy": [
     "NYT World"
    ],
-   "verifiedAt": 1797985269526,
+   "verifiedAt": 1797985867176,
    "matches": 1,
    "world": true,
    "realImg": "",
@@ -2535,7 +2535,7 @@
    "imgLicensed": false,
    "singleSource": true,
    "breaking": true,
-   "breakingSince": 1797981685276,
+   "breakingSince": 1797985867176,
    "numbersRemoved": [],
    "en": {
     "title": "U.S. Chips Powered Iranian Drones That Attacked American Forces",
@@ -2543,7 +2543,7 @@
     "body": "Nvidia chips were found this year in Iranian drones that were used to attack U.S. forces in the Middle East, as concerns over chip smuggling rise."
    },
    "ar": {
-    "title": "الرقائق الأمريكية زودت الطائرات بدون طيار الإيرانية التي هاجمت القوات الأمريكية",
+    "title": "الرقائق الأمريكية زودت الطائرات الإيرانية بدون طيار التي هاجمت القوات الأمريكية",
     "summary": "تم العثور على رقائق إنفيديا هذا العام في طائرات بدون طيار إيرانية استخدمت لمهاجمة القوات الأمريكية في الشرق الأوسط، مع تزايد المخاوف بشأن تهريب الرقائق.",
     "body": "تم العثور على رقائق إنفيديا هذا العام في طائرات بدون طيار إيرانية استخدمت لمهاجمة القوات الأمريكية في الشرق الأوسط، مع تزايد المخاوف بشأن تهريب الرقائق."
    }
@@ -2763,12 +2763,12 @@
    "ts": 1797972460000,
    "cat": "اقتصاد",
    "country": "",
-   "score": 58.99479766666666,
+   "score": 58.811972777777775,
    "verifiedBy": [
     "الجزيرة نت",
     "الشرق الأوسط"
    ],
-   "verifiedAt": 1797985569285,
+   "verifiedAt": 1797985867175,
    "matches": 2,
    "world": false,
    "realImg": "https://www.aljazeera.net/wp-content/uploads/2026/10/doc-d3qn9wf-1793382286.jpg?resize=1920%2C1440",
@@ -2844,12 +2844,12 @@
    "ts": 1797972096000,
    "cat": "سياسة",
    "country": "إسرائيل",
-   "score": 60.77235322222222,
+   "score": 60.589528333333334,
    "verifiedBy": [
     "NYT World",
     "BBC World"
    ],
-   "verifiedAt": 1797985569284,
+   "verifiedAt": 1797985867175,
    "matches": 4,
    "world": true,
    "realImg": "",
@@ -2885,11 +2885,11 @@
    "ts": 1797972060000,
    "cat": "سياسة",
    "country": "",
-   "score": 59.931713277777774,
+   "score": 59.56752833333333,
    "verifiedBy": [
     "DW English"
    ],
-   "verifiedAt": 1797985269525,
+   "verifiedAt": 1797985867175,
    "matches": 1,
    "world": false,
    "realImg": "",
@@ -2898,7 +2898,7 @@
    "imgLicensed": false,
    "singleSource": true,
    "breaking": true,
-   "breakingSince": 1797981685276,
+   "breakingSince": 1797985867175,
    "numbersRemoved": [
     "20"
    ],
@@ -3522,11 +3522,11 @@
    "ts": 1797969228000,
    "cat": "صحة",
    "country": "",
-   "score": 50.20104661111111,
+   "score": 49.836861666666664,
    "verifiedBy": [
     "الشرق الأوسط"
    ],
-   "verifiedAt": 1797985269528,
+   "verifiedAt": 1797985867177,
    "matches": 1,
    "world": false,
    "realImg": "https://static.srpcdigital.com/styles/1200x600/public/2026-12/1921829.jpeg.webp?VersionId=ZYdkiRhH_.UARFqRtAhIcZRZ0LIUT_Zs",
@@ -3535,7 +3535,7 @@
    "imgLicensed": false,
    "singleSource": true,
    "breaking": true,
-   "breakingSince": 1797981685277,
+   "breakingSince": 1797985867177,
    "numbersRemoved": [],
    "ar": {
     "title": "من تحسين الهضم إلى دعم صحة القلب... 7 فوائد محتملة لشاي الزنجبيل",
@@ -3726,11 +3726,11 @@
    "ts": 1797968681000,
    "cat": "سياسة",
    "country": "",
-   "score": 56.68540877777778,
+   "score": 56.502583888888886,
    "verifiedBy": [
     "الجزيرة نت"
    ],
-   "verifiedAt": 1797985569285,
+   "verifiedAt": 1797985867176,
    "matches": 1,
    "world": false,
    "realImg": "https://www.aljazeera.net/wp-content/uploads/2026/12/image-1797978722.jpg?resize=1920%2C1080&amp;quality=80",
@@ -4468,11 +4468,11 @@
    "ts": 1797965753000,
    "cat": "عربي",
    "country": "",
-   "score": 65.89607544444445,
+   "score": 65.71325055555556,
    "verifiedBy": [
     "الشرق الأوسط"
    ],
-   "verifiedAt": 1797985569284,
+   "verifiedAt": 1797985867175,
    "matches": 1,
    "world": false,
    "realImg": "https://static.srpcdigital.com/styles/1200x600/public/2026-12/1921465.jpeg.webp?VersionId=hvhtr0DBthNnhIY8GHiqYB6fyfqi5fa6",
@@ -6567,12 +6567,12 @@
    "ts": 1797959321000,
    "cat": "عربي",
    "country": "ليبيا",
-   "score": 62.96540877777778,
+   "score": 62.78258388888889,
    "verifiedBy": [
     "CNN عربي",
     "الشرق الأوسط"
    ],
-   "verifiedAt": 1797985569284,
+   "verifiedAt": 1797985867175,
    "matches": 2,
    "world": true,
    "realImg": "https://media.cnn.com/api/v1/images/stellar/prod/353408.jpg?c=16x9&q=w_800,c_fill",
@@ -8262,12 +8262,12 @@
    "ts": 1797953998000,
    "cat": "سياسة",
    "country": "",
-   "score": 64.71246433333333,
+   "score": 64.52963944444444,
    "verifiedBy": [
     "الشرق الأوسط",
     "سكاي نيوز عربية"
    ],
-   "verifiedAt": 1797985569284,
+   "verifiedAt": 1797985867175,
    "matches": 2,
    "world": false,
    "realImg": "https://static.srpcdigital.com/styles/1200x600/public/2026-12/1921311.jpeg.webp?VersionId=BoNDCr9ydKxu.aM_CK.wVfLBiY8pGxEA",
