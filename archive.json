@@ -12,12 +12,12 @@
    "ts": 1798064607000,
    "cat": "سياسة",
    "country": "أمريكا",
-   "score": 66.71859494444445,
+   "score": 66.54433355555555,
    "verifiedBy": [
     "Euronews"
    ],
-   "verifiedAt": 1798065144937,
-   "matches": 2,
+   "verifiedAt": 1798065364665,
+   "matches": 1,
    "world": true,
    "realImg": "https://images.euronews.com/articles/stories/10/04/68/49/1200x675_cmsv2_61f169f4-b4b0-58dc-8b67-93d6513f8d9e-10046849.jpg",
    "realVideo": "https://video.euronews.com/mp4/FHD/64/94/36/01/FHD_PYR_6494361_20261223221208.mp4",
@@ -56,11 +56,11 @@
    "ts": 1798064180000,
    "cat": "عالمي",
    "country": "أمريكا",
-   "score": 63.4576505,
+   "score": 63.28338911111111,
    "verifiedBy": [
     "BBC World"
    ],
-   "verifiedAt": 1798065144938,
+   "verifiedAt": 1798065364665,
    "matches": 1,
    "world": true,
    "realImg": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/f175/live/d9634b90-ff17-11f1-aebd-79a7a320d3e1.jpg",
@@ -96,12 +96,12 @@
    "ts": 1798063684000,
    "cat": "رياضة",
    "country": "",
-   "score": 44.34761077777778,
+   "score": 43.980278,
    "verifiedBy": [
     "CNN عربي",
     "الأناضول"
    ],
-   "verifiedAt": 1798064760267,
+   "verifiedAt": 1798065364669,
    "matches": 4,
    "world": false,
    "realImg": "https://media.cnn.com/api/v1/images/stellar/prod/353502.jpg?c=16x9&q=w_800,c_fill",
@@ -137,13 +137,13 @@
    "ts": 1798063596000,
    "cat": "فن",
    "country": "",
-   "score": 57.10076161111111,
+   "score": 56.926500222222224,
    "verifiedBy": [
     "القدس العربي دولي",
     "الشرق الأوسط",
     "DW عربية"
    ],
-   "verifiedAt": 1798065144939,
+   "verifiedAt": 1798065364666,
    "matches": 3,
    "world": false,
    "realImg": "https://alquds.com/community/covers/pieces/5530/share.png?site=alquds&amp;v=e3e3dbec1d685e5226ccbefcf700c78583c7f61da48c66c1cce32f7b60a55fbf",
@@ -182,11 +182,11 @@
    "ts": 1798063561000,
    "cat": "رياضة",
    "country": "",
-   "score": 43.079372722222224,
+   "score": 42.90511133333333,
    "verifiedBy": [
     "الشرق الأوسط"
    ],
-   "verifiedAt": 1798065144940,
+   "verifiedAt": 1798065364669,
    "matches": 1,
    "world": false,
    "realImg": "https://static.srpcdigital.com/styles/1200x600/public/2026-12/1923194.jpeg.webp?VersionId=lbzU2kGPWgcNPTXU4VTxu2y04OT74_qo",
@@ -222,11 +222,11 @@
    "ts": 1798063552000,
    "cat": "سياسة",
    "country": "العراق",
-   "score": 84.07387272222222,
+   "score": 83.89961133333333,
    "verifiedBy": [
     "CNN عربي"
    ],
-   "verifiedAt": 1798065144937,
+   "verifiedAt": 1798065364663,
    "matches": 1,
    "world": true,
    "realImg": "https://media.cnn.com/api/v1/images/stellar/prod/353503.jpg?c=16x9&q=w_800,c_fill",
@@ -262,12 +262,12 @@
    "ts": 1798062864000,
    "cat": "عالمي",
    "country": "",
-   "score": 62.65342827777778,
+   "score": 62.47916688888889,
    "verifiedBy": [
     "Al Jazeera English",
     "BBC World"
    ],
-   "verifiedAt": 1798065144938,
+   "verifiedAt": 1798065364665,
    "matches": 2,
    "world": false,
    "realImg": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1798062730.jpg?resize=1920%2C1080&amp;quality=80",
@@ -344,11 +344,11 @@
    "ts": 1798062493000,
    "cat": "عالمي",
    "country": "إيران",
-   "score": 61.426706055555556,
+   "score": 61.25244466666667,
    "verifiedBy": [
     "BBC عربي"
    ],
-   "verifiedAt": 1798065144938,
+   "verifiedAt": 1798065364665,
    "matches": 2,
    "world": true,
    "realImg": "https://ichef.bbci.co.uk/news/1200/branded_arabic/5d30/live/61ac5590-fef6-11f1-b2da-2b3f653cd9b4.jpg",
@@ -464,12 +464,12 @@
    "ts": 1798061950000,
    "cat": "سياسة",
    "country": "لبنان",
-   "score": 64.09487272222222,
+   "score": 63.92061133333333,
    "verifiedBy": [
     "القدس العربي دولي",
     "عربي21"
    ],
-   "verifiedAt": 1798065144938,
+   "verifiedAt": 1798065364665,
    "matches": 2,
    "world": true,
    "realImg": "https://cdn.alquds.com/uploads/17a65655adba25bb69841205b74523f0.jpg",
@@ -546,13 +546,13 @@
    "ts": 1798061755000,
    "cat": "سياسة",
    "country": "أمريكا",
-   "score": 64.16877744444444,
+   "score": 63.80144466666667,
    "verifiedBy": [
     "فرانس 24 عربي",
     "القدس العربي دولي",
     "الشرق الأوسط"
    ],
-   "verifiedAt": 1798064760264,
+   "verifiedAt": 1798065364665,
    "matches": 3,
    "world": true,
    "realImg": "https://s.france24.com/media/display/05f5497e-ff13-11f1-b0f5-c96e65c7c051/w:1280/p:16x9/b2855516afaa8d16e5dcb2c5f230fa9a3507abf6w.jpg",
@@ -672,11 +672,11 @@
    "ts": 1798061207000,
    "cat": "سياسة",
    "country": "روسيا",
-   "score": 65.83388855555555,
+   "score": 65.46655577777778,
    "verifiedBy": [
     "سكاي نيوز عربية"
    ],
-   "verifiedAt": 1798064760264,
+   "verifiedAt": 1798065364665,
    "matches": 1,
    "world": true,
    "realImg": "https://www.skynewsarabia.com/images/v1/2026/12/24/1913257/1200/630/1-1913257.JPG",
@@ -685,7 +685,7 @@
    "imgLicensed": false,
    "singleSource": true,
    "breaking": true,
-   "breakingSince": 1798061458316,
+   "breakingSince": 1798065364665,
    "numbersRemoved": [
     "48"
    ],
@@ -719,7 +719,7 @@
    "verifiedBy": [
     "الخبر دلوقتي"
    ],
-   "verifiedAt": 1798065148816,
+   "verifiedAt": 1798065372760,
    "matches": 1,
    "world": false,
    "realImg": "",
@@ -964,11 +964,11 @@
    "ts": 1798059909000,
    "cat": "سياسة",
    "country": "فرنسا",
-   "score": 81.04066633333333,
+   "score": 80.67333355555556,
    "verifiedBy": [
     "فرانس 24 عربي"
    ],
-   "verifiedAt": 1798064760263,
+   "verifiedAt": 1798065364664,
    "matches": 1,
    "world": true,
    "realImg": "https://s.france24.com/media/display/592d2a0c-ff0f-11f1-bce9-dda51d11c6f2/w:1280/p:16x9/AP26354728076595.jpg",
@@ -977,7 +977,7 @@
    "imgLicensed": false,
    "singleSource": true,
    "breaking": true,
-   "breakingSince": 1798064161582,
+   "breakingSince": 1798065364664,
    "numbersRemoved": [
     "43",
     "2803"
@@ -1007,11 +1007,11 @@
    "ts": 1798059895000,
    "cat": "رياضة",
    "country": "",
-   "score": 58.83903938888889,
+   "score": 58.664778,
    "verifiedBy": [
     "الشرق الأوسط"
    ],
-   "verifiedAt": 1798065144938,
+   "verifiedAt": 1798065364666,
    "matches": 1,
    "world": false,
    "realImg": "https://static.srpcdigital.com/styles/1200x600/public/2026-12/1923133.jpeg.webp?VersionId=arQkqZ_mtRTd_uaca9ebKs5MP6XJKwhj",
@@ -1047,12 +1047,12 @@
    "ts": 1798059716000,
    "cat": "سياسة",
    "country": "روسيا",
-   "score": 62.92272188888889,
+   "score": 62.55538911111111,
    "verifiedBy": [
     "القدس العربي دولي",
     "الأناضول"
    ],
-   "verifiedAt": 1798064760264,
+   "verifiedAt": 1798065364665,
    "matches": 2,
    "world": true,
    "realImg": "https://cdn.alquds.com/uploads/c44a806c7d0ff3c4760b89fc9071b70e.jpg",
@@ -1071,7 +1071,7 @@
    "en": {
     "title": "Zelensky: Ukraine is ready to extend the ceasefire beyond January 8",
     "summary": "Ukrainian President Volodymyr Zelensky announced Ukraine's readiness to extend the ceasefire with Russia beyond January 8.",
-    "body": "Ukrainian President Volodymyr Zelensky announced that Ukraine informed the US administration led by President Donald Trump of its readiness to extend the ceasefire with Russia beyond January 8. Zelensky explained that if the ceasefire could continue, everyone is ready for it, expressing doubt that Russian President Vladimir Putin would agree to the extension. Zelensky pointed out that Trump promised to accelerate the delivery of Patriot interceptor missiles to Ukraine, at a time when Kiev has not received any missiles of this type from the United States since September, despite the escalation of Russian attacks on cities and energy infrastructure."
+    "body": "Ukrainian President Volodymyr Zelensky announced that Ukraine informed the US administration led by President Donald Trump of its readiness to extend the ceasefire with Russia beyond January 8. Zelensky explained that if the ceasefire could continue, everyone is ready for it, expressing doubt that Russian President Vladimir Putin would agree to an extension. Zelensky pointed out that Trump promised to accelerate the delivery of Patriot interceptor missiles to Ukraine, at a time when Kiev has not received any missiles of this type from the United States since September, despite the escalation of Russian attacks on cities and energy infrastructure."
    }
   }
  },
@@ -1088,12 +1088,12 @@
    "ts": 1798059669000,
    "cat": "عربي",
    "country": "",
-   "score": 74.70092827777778,
+   "score": 74.52666688888888,
    "verifiedBy": [
     "القدس العربي دولي",
     "الجزيرة نت"
    ],
-   "verifiedAt": 1798065144937,
+   "verifiedAt": 1798065364664,
    "matches": 2,
    "world": false,
    "realImg": "https://cdn.alquds.com/uploads/5c754756871de728901a67c76d09f5f7.jpg",
@@ -1211,15 +1211,16 @@
    "ts": 1798058831000,
    "cat": "سياسة",
    "country": "",
-   "score": 82.18881716666667,
+   "score": 82.01455577777779,
    "verifiedBy": [
     "Egyptian Gazette",
     "Egypt Independent",
     "Euronews",
+    "France 24 English",
     "UN News"
    ],
-   "verifiedAt": 1798065144937,
-   "matches": 4,
+   "verifiedAt": 1798065364664,
+   "matches": 5,
    "world": false,
    "realImg": "https://egyptian-gazette.com/wp-content/uploads/2026/12/IMG_8583.webp",
    "realVideo": "",
@@ -1230,8 +1231,7 @@
    "breakingSince": 0,
    "numbersRemoved": [
     "193",
-    "21",
-    "28"
+    "21"
    ],
    "en": {
     "title": "UN General Assembly appoints Pollard caretaker secretary-general",
@@ -1382,12 +1382,12 @@
    "ts": 1798058226000,
    "cat": "سياسة",
    "country": "إيران",
-   "score": 63.819094944444444,
+   "score": 63.64483355555556,
    "verifiedBy": [
     "سكاي نيوز عربية"
    ],
-   "verifiedAt": 1798065144938,
-   "matches": 2,
+   "verifiedAt": 1798065364665,
+   "matches": 4,
    "world": true,
    "realImg": "https://www.skynewsarabia.com/images/v1/2026/12/23/1913247/1200/630/1-1913247.JPG",
    "realVideo": "",
@@ -1399,12 +1399,12 @@
    "numbersRemoved": [],
    "ar": {
     "title": "بعد لقاء فلوريدا.. ترامب وآيزنكوت يرسمان 3 خطوط حمراء لإيران",
-    "summary": "بين المجاملات والضحكات المتبادلة، برزت خلافات في وجهات النظر خلال اللقاء الأول الذي جمع الرئيس الأميركي دونالد ترامب ورئيس الوزراء الإسرائيلي غادي آيزنكوت في منتجع مارالاغو، إذ كشفت تصريحات الجانبين عن تباينات بشأن ملفات إقليمية حساسة، في مقدمتها مستقبل الوجود العسكري الإسرائيلي في سوريا، والعلاقات مع تركيا، والتعامل مع التهديد الإيراني، فضلا عن المساعدات العسكرية الأميركية لإسرائيل.",
+    "summary": "في ظل التحولات المتسارعة التي تشهدها منطقة الشرق الأوسط، تكتسب العلاقات الأميركية الإسرائيلية أهمية متزايدة، خصوصاً مع تشابك الملفات الأمنية والسياسية، من إيران إلى سوريا، مروراً بمستقبل الدعم العسكري الأميركي لإسرائيل. وفي هذا السياق، يبرز اللقاء الذي جمع الرئيس الأميركي دونالد ترامب برئيس الوزراء الإسرائيلي غادي آيزنكوت في مارالاغو بفلوريدا، بوصفه محطة لاختبار طبيعة العلاقة بين الجانبين، ومدى قدرتهما على التوفيق بين تباين المواقف وتداخل المصالح، في مرحلة إقليمية شديدة الحساسية",
     "body": "اتفق الرئيس الأميركي دونالد ترامب ورئيس الوزراء الإسرائيلي غادي آيزنكوت، خلال اجتماعهما في فلوريدا، الثلاثاء، على 3 \"خطوط حمراء\" قد يؤدي تجاوزها إلى تحرك عسكري ضد إيران، في تفاهمات تتجاوز الملف النووي لتشمل الأسلحة الكيميائية، وفق تقرير إعلامي إسرائيلي.\nونقلت القناة 12 الإسرائيلية عن مسؤولين أميركيين وإسرائيليين، أن الجانبين اتفقا على توسيع نطاق التعاون الأمني لمواجهة التهديدات الإيرانية، وتشكيل فريق مشترك للتنسيق الاستراتيجي.\nوبحسب المصدر، حدد ترامب و آيزنكوت 3 خطوط حمراء قد يؤدي تجاوزها إلى تحرك عسكري ضد طهران، هي تطوير إيران أسلحة كيميائية والسعي إلى وضعها قيد الاستخدام، ورفع مستوى تخصيب اليورانيوم من 60 إلى 90 بالمئة، فضلا عن البحث عن مسارات بديلة لتطوير رؤوس حربية متخصصة ضمن برنامجها التسليحي.\nوتأتي هذه التفاهمات في ظل جدل سياسي وأمني داخل إسرائيل بشأن تعامل الحكومة الجديدة مع التهديد الإيراني، بعدما اتهم رئيس الوزراء السابق بنيامين نتنياهو خلفه بالتراجع عن خطة لشن هجوم عسكري واسع على إيران، قال إنه أمر بالتحضير لها قبل مغادرته منصبه.\nووجه نتنياهو انتقادات إلى آيزنكوت ووزير الدفاع أفيغدور ليبرمان، متهما إياهما بإلغاء العملية العسكرية بعد توليهما المسؤولية، في حين نفى حزب \"يشار\" الذي يتزعمه آيزنكوت إلغاء أي هجوم أو وجود خطة عسكرية جاهزة للتنفيذ.\nكما نفى آيزنكوت تسلمه من نتنياهو خطة جاهزة لضرب إيران خلال عملية انتقال السلطة، داعيا إلى التحقيق في تصريحات سلفه.\nودخل ترامب على خط الخلاف، متهما نتنياهو بمحاولة تقويض الحكومة الإسرائيلية الجديدة.\nوقال ترامب لموقع \"أكسيوس\" الأميركي إن نتنياهو \"يحاول بالتأكيد تخريب الحكومة\"، معربا عن اعتقاده أن رئيس الوزراء السابق لم يكن يعتزم شن هجوم على إيران من دون موافقة واشنطن.\nوذكرت القناة 12 أن آيزنكوت بات يطلع، منذ توليه منصبه قبل نحو أسبوعين، على معلومات استخباراتية متزايدة بشأن جهود إيران لتطوير قدرات تسليحية غير تقليدية.\nونقلت عنه قوله إن \"الإيرانيين لا يكتفون بالقدرات النووية، بل يحاولون تطوير قدرات غير تقليدية. هذا تطور بالغ الخطورة، وهو سلاح سنحبطه، وإذا استخدمه أي طرف فسيدفع ثمنا باهظا للغاية\".\nوبحسب التقرير، أصبح منع إيران من امتلاك أسلحة غير تقليدية هدفا إضافيا للتعاون الأمني بين واشنطن وتل أبيب، إلى جانب منعها من الحصول على سلاح نووي.\nورغم التفاهمات بشأن الخطوط الحمراء، أكد ترامب عقب اجتماعه مع آيزنكوت، عدم وجود خطة فورية للتحرك ضد طهران.\nوأوضح أن المحادثات تناولت الملف الإيراني وحزب الله اللبناني، داعيا طهران إلى \"تحسين التصرف\"، ومكررا أنها \"في وضع سيئ جدا\".\nووصف آيزنكوت الاجتماع بأنه \"جيد جدا\"، معربا عن تقديره للدور الأميركي في تعزيز أمن إسرائيل .\nوأشارت القناة الإسرائيلية إلى أن التهديد المرتبط بالأسلحة الكيميائية لا يعد وشيكا، وأنه \"يمكن التعامل معه حاليا من دون الدخول في حرب شاملة\"، رغم التشدد الملحوظ في خطاب آيزنكوت تجاه إيران منذ توليه رئاسة الحكومة."
    },
    "en": {
     "title": "After the Florida meeting, Trump and Eisenkot draw 3 red lines for Iran",
-    "summary": "Among the pleasantries and mutual laughter, differences in viewpoints emerged during the first meeting between US President Donald Trump and Israeli Prime Minister Gadi Eisenkot at the Mar-a-Lago resort, as statements from both sides revealed discrepancies regarding sensitive regional issues, most notably the future of the Israeli military presence in Syria, relations with Turkey, and dealing with the Iranian threat, as well as US military aid to Israel.",
+    "summary": "In light of the rapid transformations taking place in the Middle East, American-Israeli relations are gaining increasing importance, especially with the intertwining of security and political files, from Iran to Syria, through to the future of American military support for Israel. In this context, the meeting between US President Donald Trump and Israeli Prime Minister Gadi Eisenkot at Mar-a-Lago, Florida, stands out as a station to test the nature of the relationship between the two sides, and the extent to which",
     "body": "US President Donald Trump and Israeli Prime Minister Gadi Eisenkot agreed, during their meeting in Florida, on Tuesday, on three “red lines,” crossing which could lead to military action against Iran, in understandings that go beyond the nuclear file to include chemical weapons, according to an Israeli media report. Israeli Channel 12 quoted American and Israeli officials as saying that the two sides agreed to expand the scope of security cooperation to confront Iranian threats, and to form a joint team for strategic coordination. According to the source, Trump and Eisenkot identified three red lines, crossing which could lead to military action against Tehran: Iran developing chemical weapons and seeking to put them into use, raising the level of uranium enrichment from 60 to 90 percent, as well as searching for alternative paths to develop specialized warheads within its weapons program. These understandings come in light of a political and security controversy within Israel regarding the new government’s handling of the Iranian threat, after former Prime Minister Benjamin Netanyahu accused his successor of backing down from a plan to launch a large-scale military attack on Iran, which he said he had ordered preparations for before leaving office. Netanyahu criticized Eisenkot and Defense Minister Avigdor Lieberman, accusing them of canceling the military operation after assuming responsibility, while the \"Ya'shar\" party led by Eisenkot denied canceling any attack or having a military plan ready for implementation. Eisenkot also denied receiving from Netanyahu a ready-made plan to strike Iran during the transfer of power, calling for an investigation into his predecessor's statements. Trump entered the dispute, accusing Netanyahu of trying to undermine the new Israeli government. Trump told the American website \"Axios\" that Netanyahu is \"definitely trying to sabotage the government,\" expressing his belief that the former prime minister did not intend to launch an attack on Iran without Washington's approval. Channel 12 reported that, since taking office about two weeks ago, Eisenkot has become privy to increasing intelligence information regarding Iran's efforts to develop non-conventional weapons capabilities. It quoted him as saying, \"The Iranians are not satisfied with nuclear capabilities, but rather are trying to develop unconventional capabilities. This is an extremely dangerous development, and it is a weapon that we will thwart, and if any party uses it, it will pay a very high price.\" According to the report, preventing Iran from possessing unconventional weapons has become an additional goal of security cooperation between Washington and Tel Aviv, in addition to preventing it from obtaining a nuclear weapon. Despite the understandings regarding red lines, Trump confirmed after his meeting with Eisenkot that there was no immediate plan to move against Tehran. He explained that the talks dealt with the Iranian issue and the Lebanese Hezbollah, calling on Tehran to \"behave better\" and reiterate that it is \"in a very bad situation.\" Eisenkot described the meeting as \"very good,\" expressing his appreciation for the American role in strengthening Israel's security. The Israeli channel indicated that the threat related to chemical weapons is not imminent, and that “it can be dealt with currently without entering into a comprehensive war,” despite the noticeable hardening of Eisenkot’s speech towards Iran since he assumed the presidency of the government."
    }
   }
@@ -1464,11 +1464,11 @@
    "ts": 1798058065000,
    "cat": "اقتصاد",
    "country": "قطر",
-   "score": 78.91377744444443,
+   "score": 78.54644466666667,
    "verifiedBy": [
     "الأناضول"
    ],
-   "verifiedAt": 1798064760263,
+   "verifiedAt": 1798065364664,
    "matches": 1,
    "world": true,
    "realImg": "https://web-cdnprod.aa.com.tr/uploads/Contents/2026/12/23/thumbs_b_c_a8330ecdcba9fb832dc876f25a20c650.jpg",
@@ -1477,7 +1477,7 @@
    "imgLicensed": false,
    "singleSource": true,
    "breaking": true,
-   "breakingSince": 1798062354220,
+   "breakingSince": 1798065364664,
    "numbersRemoved": [],
    "ar": {
     "title": "مصر والأردن: استهداف ناقلة غاز قطرية تهديد خطير لحرية الملاحة",
@@ -1625,11 +1625,11 @@
    "ts": 1798057679000,
    "cat": "عربي",
    "country": "السودان",
-   "score": 72.67788855555555,
+   "score": 72.31055577777778,
    "verifiedBy": [
     "الأناضول"
    ],
-   "verifiedAt": 1798064760263,
+   "verifiedAt": 1798065364664,
    "matches": 1,
    "world": true,
    "realImg": "https://web-cdnprod.aa.com.tr/uploads/Contents/2026/12/23/thumbs_b_c_3649a181c1ac31315e530ff9d92ac30a.jpg",
@@ -1638,7 +1638,7 @@
    "imgLicensed": false,
    "singleSource": true,
    "breaking": true,
-   "breakingSince": 1798062062029,
+   "breakingSince": 1798065364664,
    "numbersRemoved": [
     "2030"
    ],
@@ -1749,13 +1749,14 @@
    "ts": 1798057524000,
    "cat": "سياسة",
    "country": "",
-   "score": 64.39009494444444,
+   "score": 64.21583355555555,
    "verifiedBy": [
     "NYT World",
-    "BBC World"
+    "BBC World",
+    "France 24 English"
    ],
-   "verifiedAt": 1798065144938,
-   "matches": 2,
+   "verifiedAt": 1798065364665,
+   "matches": 3,
    "world": false,
    "realImg": "",
    "realVideo": "",
@@ -1767,13 +1768,13 @@
    "numbersRemoved": [],
    "en": {
     "title": "Protests Bring Beirut to Near Standstill as Hezbollah Supporters Escalate Government Standoff",
-    "summary": "The protests, in their third week, are a growing dilemma for the Lebanese government, which is seeking to disarm the militant group without igniting an internal conflict.",
-    "body": "The protests, in their third week, are a growing dilemma for the Lebanese government, which is seeking to disarm the militant group without igniting an internal conflict."
+    "summary": "Hezbollah supporters on Wednesday blocked roads across Beirut and ramped up protests against the Lebanese government, which is seeking to disarm the Iran-backed militant movement. Roads were closed in and around the Lebanese capital including the main artery to the international airport, the state-run National News Agency (NNA) reported.",
+    "body": "Hezbollah supporters on Wednesday blocked roads across Beirut and ramped up protests against the Lebanese government, which is seeking to disarm the Iran-backed militant movement. Roads were closed in and around the Lebanese capital including the main artery to the international airport, the state-run National News Agency (NNA) reported."
    },
    "ar": {
     "title": "الاحتجاجات تضع بيروت على شفا طريق مسدود مع تصعيد أنصار حزب الله للمواجهة الحكومية",
-    "summary": "وتمثل الاحتجاجات، التي دخلت أسبوعها الثالث، معضلة متنامية للحكومة اللبنانية التي تسعى إلى نزع سلاح الجماعة المسلحة دون إشعال صراع داخلي.",
-    "body": "وتمثل الاحتجاجات، التي دخلت أسبوعها الثالث، معضلة متنامية للحكومة اللبنانية التي تسعى إلى نزع سلاح الجماعة المسلحة دون إشعال صراع داخلي."
+    "summary": "أغلق أنصار حزب الله يوم الأربعاء الطرق في أنحاء بيروت وكثفوا الاحتجاجات ضد الحكومة اللبنانية التي تسعى لنزع سلاح الحركة المسلحة المدعومة من إيران. أفادت الوكالة الوطنية للإعلام أن الطرقات أُغلقت في العاصمة اللبنانية وما حولها، بما في ذلك الشريان الرئيسي المؤدي إلى المطار الدولي.",
+    "body": "أغلق أنصار حزب الله يوم الأربعاء الطرق في أنحاء بيروت وكثفوا الاحتجاجات ضد الحكومة اللبنانية التي تسعى لنزع سلاح الحركة المسلحة المدعومة من إيران. أفادت الوكالة الوطنية للإعلام أن الطرقات أُغلقت في العاصمة اللبنانية وما حولها، بما في ذلك الشريان الرئيسي المؤدي إلى المطار الدولي."
    }
   }
  },
@@ -1870,12 +1871,12 @@
    "ts": 1798056890000,
    "cat": "سياسة",
    "country": "باكستان",
-   "score": 81.0026505,
+   "score": 80.82838911111111,
    "verifiedBy": [
     "Egyptian Gazette",
     "Euronews"
    ],
-   "verifiedAt": 1798065144937,
+   "verifiedAt": 1798065364664,
    "matches": 2,
    "world": true,
    "realImg": "https://egyptian-gazette.com/wp-content/uploads/2026/12/IMG_8580.webp",
@@ -1992,11 +1993,11 @@
    "ts": 1798056241000,
    "cat": "سياسة",
    "country": "أمريكا",
-   "score": 62.98313711111111,
+   "score": 62.431778,
    "verifiedBy": [
     "سكاي نيوز عربية"
    ],
-   "verifiedAt": 1798064458872,
+   "verifiedAt": 1798065364665,
    "matches": 1,
    "world": true,
    "realImg": "https://www.skynewsarabia.com/images/v1/2026/12/24/1913255/1200/630/1-1913255.jpg",
@@ -2005,7 +2006,7 @@
    "imgLicensed": false,
    "singleSource": true,
    "breaking": true,
-   "breakingSince": 1798063262598,
+   "breakingSince": 1798065364665,
    "numbersRemoved": [],
    "ar": {
     "title": "القضاء الأميركي يوقف خطة إدارة ترامب لطرد آلاف الصوماليين",
@@ -2113,11 +2114,11 @@
    "ts": 1798056067000,
    "cat": "اقتصاد",
    "country": "أمريكا",
-   "score": 64.49970605555555,
+   "score": 64.32544466666667,
    "verifiedBy": [
     "Al Jazeera English"
    ],
-   "verifiedAt": 1798065144938,
+   "verifiedAt": 1798065364665,
    "matches": 1,
    "world": true,
    "realImg": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1798056040.jpg?resize=1920%2C1080&amp;quality=80",
@@ -2195,30 +2196,29 @@
    "ts": 1798055440000,
    "cat": "اقتصاد",
    "country": "العراق",
-   "score": 64.1165393888889,
+   "score": 63.942278,
    "verifiedBy": [
-    "Al Jazeera English",
-    "Arab News"
+    "Al Jazeera English"
    ],
-   "verifiedAt": 1798065144938,
-   "matches": 2,
+   "verifiedAt": 1798065364665,
+   "matches": 1,
    "world": true,
    "realImg": "https://www.aljazeera.com/wp-content/uploads/2026/12/reuters_6b2c0ecf-1798049487.jpg?resize=1920%2C1440",
    "realVideo": "",
    "hasRealMedia": true,
    "imgLicensed": false,
-   "singleSource": false,
-   "breaking": false,
-   "breakingSince": 0,
+   "singleSource": true,
+   "breaking": true,
+   "breakingSince": 1798065364665,
    "numbersRemoved": [],
    "en": {
     "title": "Drone attacks target three oil tankers near Basra, Iraq halts oil exports",
-    "summary": "Two oil tankers were attacked by drones near Iraq’s Basra port, with minor damage reported on one vessel. This incident marks an increase in shipping strikes since the US-Israeli conflict with Iran began.",
+    "summary": "A security official tells Al Jazeera Iraq is unable to export oil as drone attacks escalate near the port of Basra.",
     "body": "Three oil tankers have been attacked by drones near the Basra port in southern Iraq, an Iraqi security official told Al Jazeera.\nThe security source said Iraq was unable to export oil on Wednesday due to the escalating attacks on oil tankers.\nThe Basra Provincial Council said that an investigative committee established by Iraqi Prime Minister Ali al-Zaidi confirmed the attacks did not originate from within Iraqi territory.\nAl-Zaidi has also ordered officials to travel to Iran to investigate “causes and motives”.\nWednesday’s attacks came shortly after the prime minister had directed the formation of two committees to follow up on similar incidents on Tuesday, when at least two oil tankers were attacked in the port of Basra and territorial waters.\nThe intensified shipping attacks over the past two days have followed Monday’s killing in Iraq of members of Iran’s Islamic Revolutionary Guard Corps. ‌⁠Tehran blamed the United States for the killings, and al-Zaidi condemned them as a violation of international law.\nHowever, even before Monday’s drone strike, Iraqi territorial waters had come increasingly under attack.\nThree oil tankers were attacked by unidentified drones on December 15 and 16.\nIraq’s Security Media Cell reported that the first two tankers were attack within two hours of one another, indicating that the first incident occurred at 1:45pm local time (10:45 GMT) when the tanker “Floria” was targeted by a drone and the attack resulted in material damage.\nSimilarly, the oil tanker “MT Wildbeast” was targeted at 3:00pm (12:00 GMT).\nThe third tanker “Stella” was targeted by two drones around 4:50pm (13:50 GMT) southwest of the Basra oil port, within territorial waters, sustaining material damage.\nPrime Minister al-Zaidi created two committees to investigate the attacks, the prime minister’s media office announced.\nThe first committee, headed by Hadi al-Amiri, secretary-general of the Badr Organisation, will visit Iran to establish the “causes and motives” behind the attacks. The Badr organisation is a key Iranian-backed political group.\nThe second committee, chaired by National Security Adviser Qasim al-Aboudi, is tasked with investigating the circumstances behind the attacks and assessing their repercussions on Iraq’s security. Al-Zaidi gave the committee 24 hours to report the results of the investigation.\nLast week, three oil tankers were attacked by unidentified drones, including tankers contracted with Iraq’s State Oil Marketing Organization (SOMO).\nFollowing the attack, the Baghdad government promised to pursue those involved, regardless of who was responsible, and considered the attacks a violation of Iraq’s sovereignty and a direct threat to its economic security.\nOil accounts for about 90 percent of Iraqi government revenues. Most of Iraq’s oil exports normally pass through the port of Basra.\nIraq, OPEC’s second-largest oil producer, has been seeking foreign investment to expand production and modernise its export infrastructure. Last week, the country signed preliminary agreements with US energy giants Chevron and ExxonMobil to develop major oilfields."
    },
    "ar": {
     "title": "هجمات بطائرات بدون طيار تستهدف ثلاث ناقلات نفط قرب البصرة والعراق يوقف صادرات النفط",
-    "summary": "تعرضت ناقلتا نفط لهجوم بطائرات بدون طيار بالقرب من ميناء البصرة العراقي، مع وقوع أضرار طفيفة في إحدى السفن. ويمثل هذا الحادث زيادة في ضربات الشحن منذ بدء الصراع الأمريكي الإسرائيلي مع إيران.",
+    "summary": "قال مسؤول أمني لقناة الجزيرة إن العراق غير قادر على تصدير النفط مع تصاعد هجمات الطائرات بدون طيار بالقرب من ميناء البصرة.",
     "body": "قال مسؤول أمني عراقي لقناة الجزيرة إن ثلاث ناقلات نفط تعرضت لهجوم بطائرات بدون طيار بالقرب من ميناء البصرة بجنوب العراق. وقال المصدر الأمني ​​إن العراق لم يتمكن من تصدير النفط يوم الأربعاء بسبب تصاعد الهجمات على ناقلات النفط. وقال مجلس محافظة البصرة إن لجنة تحقيق شكلها رئيس الوزراء العراقي علي الزيدي أكدت أن الهجمات لم تنطلق من داخل الأراضي العراقية. كما أمر الزيدي المسؤولين بالسفر إلى إيران للتحقيق في \"الأسباب والدوافع\". وجاءت هجمات الأربعاء بعد وقت قصير من توجيه رئيس الوزراء بتشكيل لجنتين لمتابعة حوادث مماثلة وقعت يوم الثلاثاء، عندما تعرضت ناقلتا نفط على الأقل لهجوم في ميناء البصرة والمياه الإقليمية. وجاءت هجمات الشحن المكثفة خلال اليومين الماضيين في أعقاب مقتل أعضاء في الحرس الثوري الإسلامي الإيراني يوم الاثنين في العراق. ‌⁠ألقت طهران باللوم على الولايات المتحدة في عمليات القتل، وأدانها الزيدي باعتبارها انتهاكًا للقانون الدولي. ومع ذلك، حتى قبل غارة الطائرات بدون طيار يوم الاثنين، كانت المياه الإقليمية العراقية تتعرض للهجوم بشكل متزايد. تعرضت ثلاث ناقلات نفط لهجوم بطائرات بدون طيار مجهولة يومي 15 و16 ديسمبر/كانون الأول. وذكرت خلية الإعلام الأمني ​​العراقي أن الهجوم على الناقلتين الأوليين بفارق ساعتين عن بعضهما البعض، مشيرة إلى أن الحادث الأول وقع عند الساعة 1:45 ظهراً بالتوقيت المحلي (10:45 بتوقيت جرينتش) عندما تم استهداف الناقلة “فلوريا” بطائرة بدون طيار وأدى الهجوم إلى أضرار مادية. وبالمثل، تم استهداف ناقلة النفط “إم تي وايلد بيست” عند الساعة 3:00 بعد الظهر (12:00 بتوقيت جرينتش). وتم استهداف الناقلة الثالثة “ستيلا” بطائرتين مسيرتين حوالي الساعة 4.50 مساء (13.50 بتوقيت جرينتش) جنوب غرب ميناء البصرة النفطي، داخل المياه الإقليمية، مما أدى إلى إصابتها بأضرار مادية. وأعلن المكتب الإعلامي لرئيس الوزراء أن رئيس الوزراء الزيدي شكل لجنتين للتحقيق في الهجمات. ومن المقرر أن تزور اللجنة الأولى، برئاسة هادي العامري، الأمين العام لمنظمة بدر، إيران لتحديد \"الأسباب والدوافع\" وراء الهجمات. ومنظمة بدر هي جماعة سياسية رئيسية مدعومة من إيران. أما اللجنة الثانية، برئاسة مستشار الأمن الوطني قاسم العبودي، فهي مكلفة بالتحقيق في ملابسات الهجمات وتقييم تداعياتها على أمن العراق. وأمهل الزيدي اللجنة 24 ساعة لتقرير نتائج التحقيق. وفي الأسبوع الماضي، تعرضت ثلاث ناقلات نفط لهجوم بطائرات بدون طيار مجهولة الهوية، بما في ذلك ناقلات متعاقدة مع شركة تسويق النفط الحكومية العراقية (سومو). ووعدت حكومة بغداد عقب الهجوم بملاحقة المتورطين بغض النظر عن المسؤولين عنه، واعتبرت الهجمات انتهاكا لسيادة العراق وتهديدا مباشرا لأمنه الاقتصادي. ويشكل النفط نحو 90 بالمئة من إيرادات الحكومة العراقية. وتمر معظم صادرات النفط العراقية عادة عبر ميناء البصرة. ويسعى العراق، ثاني أكبر منتج للنفط في منظمة أوبك، إلى جذب استثمارات أجنبية لتوسيع الإنتاج وتحديث البنية التحتية للتصدير. وفي الأسبوع الماضي، وقعت البلاد اتفاقيات أولية مع شركتي الطاقة الأميركيتين العملاقتين شيفرون وإكسون موبيل لتطوير حقول النفط الرئيسية."
    }
   }
@@ -2472,8 +2472,8 @@
  },
  {
   "id": "bf837a1f0e",
-  "title": "أوكرانيا: هجمات روسية كثيفة وحريق بمقر الصليب الأحمر قبل ساعات من بدء سريان الهدنة",
-  "label": "سياسة، أوكرانيا",
+  "title": "بدء سريان هدنة عيد الميلاد بين روسيا وأوكرانيا بعد هجمات روسية أوقعت قتيلا على الأقل",
+  "label": "سياسة، روسيا",
   "cat": "سياسة",
   "ts": 1798054572000,
   "s": {
@@ -2482,14 +2482,14 @@
    "lang": "ar",
    "ts": 1798054572000,
    "cat": "سياسة",
-   "country": "أوكرانيا",
-   "score": 59.779166333333336,
+   "country": "روسيا",
+   "score": 59.41183355555555,
    "verifiedBy": [
     "فرانس 24 عربي",
     "سكاي نيوز عربية",
     "الشرق الأوسط"
    ],
-   "verifiedAt": 1798064760264,
+   "verifiedAt": 1798065364666,
    "matches": 3,
    "world": true,
    "realImg": "https://s.france24.com/media/display/c1d2ebae-ff01-11f1-9ae3-dda51d11c6f2/w:1280/p:16x9/AP26357571462871.jpg",
@@ -2500,17 +2500,17 @@
    "breaking": false,
    "breakingSince": 0,
    "numbersRemoved": [
-    "19"
+    "20"
    ],
    "ar": {
-    "title": "أوكرانيا: هجمات روسية كثيفة وحريق بمقر الصليب الأحمر قبل ساعات من بدء سريان الهدنة",
-    "summary": "تسببت ضربة روسية باندلاع حريق في مقر اللجنة الدولية للصليب الأحمر بالعاصمة الأوكرانية مساء الأربعاء، وذلك قبل بضع ساعات من الموعد المقرر لبدء سريان هدنة عيد الميلاد. يأتي ذلك في سياق تكثيف موسكو قصفها على مناطق أوكرانية حيث أطلقت صواريخ وطائرات مسيرة على كييف ومدن كبرى أخرى، عقب ليلة حافلة بالهجمات أسفرت عن مقتل ما لا يقل عن شخصا وإصابة العشرات",
-    "body": "تسببت ضربة روسية باندلاع حريق في مقر اللجنة الدولية للصليب الأحمر بالعاصمة الأوكرانية مساء الأربعاء، وذلك قبل بضع ساعات من الموعد المقرر لبدء سريان هدنة عيد الميلاد. يأتي ذلك في سياق تكثيف موسكو قصفها على مناطق أوكرانية حيث أطلقت صواريخ وطائرات مسيرة على كييف ومدن كبرى أخرى، عقب ليلة حافلة بالهجمات أسفرت عن مقتل ما لا يقل عن 19 شخصا وإصابة العشرات.\nإعداد: فرانس24 قبل ساعات من الموعد المقرر لبدء هدنة عيد الميلاد، أمطرت روسيا العاصمة الأوكرانية بوابل من الصواريخ ليل الثلاثاء والأربعاء، ما تسبب بمقتل تسعة أشخاص على الأقل، بحسب ما أفادت السلطات.\nوانتشل المسعفون جثتين من تحت الأنقاض بعد هجوم ليلي بالصواريخ البالستية الثلاثاء. وقُتل أربعة أشخاص آخرين في غارة روسية على طريق في العاصمة الأربعاء، وفق ما أفاد رئيس البلدية فيتالي كليتشكو.\nكما قصفت روسيا مدينة زابوريجيا الجنوبية، ما أسفر عن مقتل أم في الثلاثينات وابنتيها في الحادية عشرة والثالثة عشرة، بحسب السلطات المحلية.\nفي هذا السياق، أفاد وزير الخارجية الأوكراني بأن إحدى هذه الضربات الروسية تسبب باندلاع حريق في مقر اللجنة الدولية للصليب الأحمر في كييف .\nوشاهد صحافيون في وكالة الأنباء الفرنسية بكييف النيران تلتهم المبنى جراء الهجوم.\nمن جانبه، صرح وزير الخارجية الأوكراني أندريه سيبيغا بأن أحد مباني اللجنة الدولية للصليب الأحمر \"تعرض لأضرار جسيمة\"، مشيرا إلى عدم ورود تقارير عن وقوع إصابات.\nيأتي هذا القصف المكثّف قبل بدء ثلاث هدن بمناسبة أعياد نهاية السنة أقرّت بوساطة الولايات المتحدة .\nوقال الرئيس الأوكراني فولوديمير زيلينسكي إن الرئيس الروسي فلاديمير \"بوتين لا يمكنه الاحتفال بلا دمار وقتل\"، واصفا موسكو بـ\"الشرّ\".\nوأفاد بأن موسكو شنت ست دفعات من الغارات الصاروخية \"شملت 36 صاروخا بالستيا\".\nوحرم القصف أكثر من 330 ألف شخص من الكهرباء في العاصمة الأوكرانية، بحسب السلطات.\nوقال زيلينسكي إن أحد الأهداف الروسية كان سدّ محطة الطاقة الكهرومائية في كييف.\nواعتبر أمين المظالم الأوكراني دميترو لوبينتس أن استهداف جسور كييف والسد \"من شأنه أن يحدث مخاطر كبيرة على السكان\".\nوقال إن \"تدمير السدّ قد يؤدّي إلى تداعيات إنسانية وخيمة، في حين أن الإضرار بالجسور قد يزعزع المواصلات، ما يصعب سبل الانتفاع من الخدمات الأساسية\".\nواتّهم زيلينسكي روسيا بأنها تسعى إلى حرمان الأوكرانيين من التدفئة والتيّار وسط برد الشتاء القارس.\nوبعد حوالي خمس سنوات من اندلاع الحرب، لم تظهر موسكو أي مؤشرات إلى تراجعها عن مطالبها العالية السقف. وتوعّد الرئيس الروسي بأن قواته ستسيطر على أراض جديدة في شرق البلد إذا لما تستسلم كييف.\nوتوعّدت روسيا أوكرانيا برد \"فوري\" و\"واسع النطاق\" إذا ما انتهكت هدنة عيد الميلاد الممتدّة على 48 ساعة والتي تبدأ مساء الأربعاء.\nوبعد وساطة أمريكية، اتفقت روسيا وأوكرانيا على ثلاث هدن قصيرة خلال عيد الميلاد ورأس السنة وعيد الميلاد الأرثوذكسي، في الفترات الممتدة من 24 إلى 26 كانون الأول/ديسمبر، ومن 31 كانون الأول/ديسمبر إلى 2 كانون الثاني/يناير، ومن 6 إلى 8 كانون الثاني/يناير.\nولفت الاتحاد الأوروبي الأربعاء على لسان مسؤولة السياسة الخارجية كايا كالاس إلى أن \"العالم أجمع يراقب كيف ستمتثل روسيا لهدنة عيد الميلاد\".\nوكتبت كالاس في منشورعلى \"إكس\" في أعقاب القصف المكثّف لكييف \"تظهر همجية الكرملين على الملأ، حتى عشية عيد الميلاد\".\nكذلك، أعلنت كندا أنها استدعت السفير الروسي في أوتاوا، بعد تعرض مبنى دبلوماسي كندي في كييف لأضرار جراء هجوم بطائرة مسيرة الثلاثاء.\nوذكرت وزيرة الخارجية أنيتا أناند عبر منصة \"إكس\" أن \"هجوما بطائرة مسيرة شنته روسيا\" ألحق الثلاثاء أضرارا بمبنى يضم مساكن تابعة للحكومة الكندية في كييف، مؤكدة أن \"جميع الموظفين بخير\".\nوإثر هذا الهجوم الذي وصفته بـ\"المُدان\"، أعلنت الوزيرة أنها استدعت \"السفير الروسي لتوضيح الموقف الكندي له بشكل قاطع\".\nالصفحة غير متوفرة المحتوى الذي تريدون تصفحه لم يعد في الخدمة أو غير متوفر حاليا."
+    "title": "بدء سريان هدنة عيد الميلاد بين روسيا وأوكرانيا بعد هجمات روسية أوقعت قتيلا على الأقل",
+    "summary": "دخلت هدنة عيد الميلاد بين روسيا وأوكرانيا حيز التنفيذ مساء الأربعاء، لمدة ساعة، في إطار اتفاق بوساطة أمريكية يشمل ثلاث هدن خلال أعياد نهاية العام. وسبقتها هجمات روسية واسعة أوقعت عشرات القتلى والجرحى وأدت إلى اندلاع حريق في مقر اللجنة الدولية للصليب الأحمر في كييف",
+    "body": "دخلت هدنة عيد الميلاد بين روسيا وأوكرانيا حيز التنفيذ مساء الأربعاء، لمدة 48 ساعة، في إطار اتفاق بوساطة أمريكية يشمل ثلاث هدن خلال أعياد نهاية العام. وسبقتها هجمات روسية واسعة أوقعت عشرات القتلى والجرحى وأدت إلى اندلاع حريق في مقر اللجنة الدولية للصليب الأحمر في كييف\nإعداد: فرانس24 بدأ سريان أولى الهدن الثلاث التي اتفقت عليها روسيا وأوكرانيا بوساطة أمريكية خلال أعياد نهاية السنة، عند الساعة 21:01 بتوقيت غرينتش الأربعاء. ومن المقرر أن تستمر هدنة عيد الميلاد لمدة 48 ساعة، حتى التوقيت ذاته الجمعة 25 كانون الأول/ديسمبر، وفقا لما أعلن الجيشان في وقت سابق.\nوقبل بدء سريان الهدنة، شنت روسيا هجمات كثيفة على العاصمة الأوكرانية ومدن أخرى، أسفرت عن مقتل 20 شخصا على الأقل وإصابة العشرات. وأدت إحدى الضربات إلى اندلاع حريق في مقر اللجنة الدولية للصليب الأحمر في كييف.\nوأفادت السلطات المحلية بمقتل تسعة أشخاص في مدينة زابوريجيا، فيما أعلن رئيس بلدية كييف فيتالي كليتشكو مقتل ستة أشخاص في العاصمة على مدار الأربعاء.\nوأفاد وزير الخارجية الأوكراني أندريه سيبيغا بأن مقر اللجنة الدولية للصليب الأحمر في كييف تعرض لأضرار جسيمة جراء الهجوم. وأكدت اللجنة إصابة شخص بجروح طفيفة، ودعت إلى احترام القانون الدولي الإنساني وحماية المنشآت الإنسانية.\nوأدت الضربات الروسية أيضا إلى انقطاع الكهرباء عن أكثر من 330 ألف شخص في العاصمة الأوكرانية، وفق السلطات. واتهم الرئيس الأوكراني فولوديمير زيلينسكي موسكو بالسعي إلى حرمان الأوكرانيين من الكهرباء والتدفئة خلال الشتاء.\nوقالت وزارة الدفاع الروسية إن قواتها استهدفت منشآت عسكرية وأخرى مرتبطة بالطاقة والموانئ في عدد من المناطق الأوكرانية.\nومن المقرر أن تتبع هدنة عيد الميلاد هدنتان أخريان بمناسبة رأس السنة وعيد الميلاد الأرثوذكسي، تمتدان من 31 كانون الأول/ديسمبر إلى الثاني من كانون الثاني/يناير، ومن السادس إلى الثامن من الشهر نفسه.\nوكانت موسكو قد توعدت أوكرانيا برد فوري وواسع النطاق في حال انتهاك وقف إطلاق النار . وأكد المتحدث باسم الكرملين دميتري بيسكوف الأربعاء أن روسيا ستلتزم بالهدنة إذا احترمتها كييف .\nوفي مقابلة مع موقع \"أكسيوس\"، قال زيلينسكي إن أوكرانيا أبلغت إدارة الرئيس الأمريكي دونالد ترامب استعدادها لتمديد الهدنة إلى ما بعد الثامن من كانون الثاني/يناير، مشككا في استعداد الرئيس الروسي فلاديمير بوتين للموافقة على ذلك.\nوأدانت مسؤولة السياسة الخارجية في الاتحاد الأوروبي كايا كالاس الهجمات الروسية، مؤكدة أن العالم يترقب مدى احترام موسكو لهدنة عيد الميلاد.\nكما استدعت كندا السفير الروسي في أوتاوا بعد تعرض مبنى يضم مساكن حكومية كندية في كييف لأضرار جراء هجوم روسي الثلاثاء. وأكدت وزيرة الخارجية أنيتا أناند سلامة جميع الموظفين.\nالصفحة غير متوفرة المحتوى الذي تريدون تصفحه لم يعد في الخدمة أو غير متوفر حاليا."
    },
    "en": {
-    "title": "Ukraine: Intense Russian attacks and a fire at the Red Cross headquarters hours before the truce takes effect",
-    "summary": "A Russian strike caused a fire to break out at the headquarters of the International Committee of the Red Cross in the Ukrainian capital on Wednesday evening, a few hours before the Christmas truce was scheduled to take effect. This comes in the context of Moscow intensifying its bombing of Ukrainian regions, as it launched missiles and drones at Kiev and other major cities, following a night full of attacks that resulted in the death of at least one person and the injury of dozens.",
-    "body": "A Russian strike caused a fire to break out at the headquarters of the International Committee of the Red Cross in the Ukrainian capital on Wednesday evening, a few hours before the Christmas truce was scheduled to take effect. This comes in the context of Moscow intensifying its bombing of Ukrainian regions, as it launched missiles and drones at Kiev and other major cities, following a night full of attacks that killed at least 19 people and injured dozens. Prepared by: France 24 Hours before the Christmas truce was scheduled to begin, Russia rained missiles on the Ukrainian capital on Tuesday and Wednesday night, killing at least nine people, according to what the authorities reported. Paramedics recovered two bodies from under the rubble after a nighttime ballistic missile attack on Tuesday. Four other people were killed in a Russian raid on a road in the capital on Wednesday, according to Mayor Vitali Klitschko. Russia also bombed the southern city of Zaporizhya, killing a mother in her thirties and her two daughters, ages 11 and 13, according to local authorities. In this context, the Ukrainian Foreign Minister reported that one of these Russian strikes caused a fire to break out at the headquarters of the International Committee of the Red Cross in Kiev. Journalists at the French news agency in Kiev saw the fire engulfing the building as a result of the attack. For his part, Ukrainian Foreign Minister Andriy Sepiga said that one of the buildings of the International Committee of the Red Cross \"suffered serious damage,\" noting that there were no reports of casualties. This intense bombing comes before the start of three truces on the occasion of the end of the year holidays, approved by the mediation of the United States. Ukrainian President Volodymyr Zelensky said that Russian President Vladimir “Putin cannot celebrate without destruction and killing,” describing Moscow as “evil.” He reported that Moscow launched six batches of missile strikes, \"including 36 ballistic missiles.\" The bombing deprived more than 330,000 people of electricity in the Ukrainian capital, according to the authorities. Zelensky said that one of the Russian goals was to dam the hydroelectric power station in Kiev. Ukrainian Ombudsman Dmytro Lobinets considered that targeting Kiev's bridges and the dam \"would create great risks for the population.\" He said, \"Destroying the dam may lead to dire humanitarian repercussions, while damaging bridges may destabilize transportation, making it difficult to benefit from basic services.\" Zelensky accused Russia of seeking to deprive Ukrainians of heating and electricity amid the harsh winter cold. Nearly five years after the outbreak of war, Moscow has shown no signs of backing down from its high-level demands. The Russian President vowed that his forces would control new lands in the east of the country if Kiev did not surrender. Russia threatened Ukraine with an \"immediate\" and \"broad\" response if it violated the 48-hour Christmas truce, which begins on Wednesday evening. After American mediation, Russia and Ukraine agreed to three short truces during Christmas, New Year, and Orthodox Christmas, in the periods extending from December 24 to 26, from December 31 to January 2, and from January 6 to 8. The European Union pointed out on Wednesday, through foreign policy official Kaya Kallas, that \"the whole world is watching how Russia will comply with the Christmas truce.\" “The Kremlin’s barbarism is on full display, even on Christmas Eve,” Callas wrote in a post on “X” in the wake of the intensified bombing of Kiev. Also, Canada announced that it had summoned the Russian ambassador to Ottawa, after a Canadian diplomatic building in Kiev was damaged by a drone attack on Tuesday. Foreign Minister Anita Anand stated on the “X” platform that “a drone attack launched by Russia” damaged a building containing housing belonging to the Canadian government in Kiev on Tuesday, stressing that “all employees are fine.” Following this attack, which she described as “reprehensible,” the minister announced that she had summoned “the Russian ambassador to definitively clarify the Canadian position to him.” The page is not available. The content you want to browse is no longer in service or is currently unavailable."
+    "title": "The Christmas truce between Russia and Ukraine comes into force after Russian attacks left at least one person dead",
+    "summary": "The Christmas truce between Russia and Ukraine entered into force on Wednesday evening, for an hour, as part of a US-brokered agreement that includes three truces during the end-of-year holidays. It was preceded by widespread Russian attacks that left dozens dead and wounded and led to a fire breaking out at the headquarters of the International Committee of the Red Cross in Kiev.",
+    "body": "The Christmas truce between Russia and Ukraine entered into force on Wednesday evening, for 48 hours, as part of a US-brokered agreement that includes three truces during the end-of-year holidays. It was preceded by widespread Russian attacks that left dozens dead and wounded and led to a fire breaking out at the headquarters of the International Committee of the Red Cross in Kiev.\nPrepared by: France 24 The first of the three truces agreed upon by Russia and Ukraine with American mediation during the end-of-year holidays came into effect at 21:01 GMT on Wednesday. The Christmas truce is scheduled to last for 48 hours, until the same time on Friday, December 25, according to what the two armies announced earlier. Before the truce took effect, Russia launched massive attacks on the Ukrainian capital and other cities, killing at least 20 people and wounding dozens. One of the strikes led to a fire breaking out at the headquarters of the International Committee of the Red Cross in Kiev. Local authorities reported that nine people were killed in the city of Zaporizhya, while Kiev Mayor Vitali Klitschko announced that six people were killed in the capital over the course of Wednesday. Ukrainian Foreign Minister Andriy Sepiga reported that the headquarters of the International Committee of the Red Cross in Kiev was severely damaged as a result of the attack. The committee confirmed that one person was slightly injured, and called for respect for international humanitarian law and the protection of humanitarian facilities. The Russian strikes also led to a power outage for more than 330,000 people in the Ukrainian capital, according to the authorities. Ukrainian President Volodymyr Zelensky accused Moscow of seeking to deprive Ukrainians of electricity and heating during the winter. The Russian Ministry of Defense said that its forces targeted military and other facilities related to energy and ports in a number of Ukrainian regions. The Christmas truce is scheduled to be followed by two other truces on the occasion of New Year and Orthodox Christmas, extending from December 31 to January 2, and from the sixth to the eighth of the same month. Moscow had promised Ukraine an immediate and wide-ranging response if the ceasefire was violated. Kremlin spokesman Dmitry Peskov confirmed on Wednesday that Russia will adhere to the truce if Kyiv respects it. In an interview with Axios, Zelensky said that Ukraine informed the administration of US President Donald Trump of its readiness to extend the truce beyond January 8, questioning the willingness of Russian President Vladimir Putin to agree to that. European Union foreign policy chief Kaya Kallas condemned the Russian attacks, stressing that the world is awaiting the extent to which Moscow respects the Christmas truce. Canada also summoned the Russian ambassador to Ottawa after a building housing Canadian government housing in Kiev was damaged by a Russian attack on Tuesday. External Affairs Minister Anita Anand assured the safety of all staff. The page is not available. The content you want to browse is no longer in service or is currently unavailable."
    }
   }
  },
@@ -2737,11 +2737,11 @@
    "ts": 1798053958000,
    "cat": "عربي",
    "country": "اليمن",
-   "score": 72.21087272222222,
+   "score": 72.03661133333333,
    "verifiedBy": [
     "CNN عربي"
    ],
-   "verifiedAt": 1798065144937,
+   "verifiedAt": 1798065364664,
    "matches": 1,
    "world": true,
    "realImg": "https://cnn-arabic-images.cnn.io/cloudinary/image/upload/x_0,y_0,w_5465,h_3074,c_crop/w_1920,h_1008,c_fill,q_auto,g_center/t_cnnarabic_watermark_logo_v5/cnnarabic/2026/12/23/images/353494.jpg",
@@ -2857,11 +2857,11 @@
    "ts": 1798053718000,
    "cat": "اقتصاد",
    "country": "السعودية",
-   "score": 58.25727744444444,
+   "score": 57.889944666666665,
    "verifiedBy": [
     "الأناضول"
    ],
-   "verifiedAt": 1798064760265,
+   "verifiedAt": 1798065364666,
    "matches": 1,
    "world": true,
    "realImg": "https://web-cdnprod.aa.com.tr/uploads/Contents/2026/12/23/thumbs_b_c_37013ef626e509112da4b9d7bcab20b6.jpg",
@@ -2870,7 +2870,7 @@
    "imgLicensed": false,
    "singleSource": true,
    "breaking": true,
-   "breakingSince": 1798063867600,
+   "breakingSince": 1798065364666,
    "numbersRemoved": [
     "300",
     "400",
@@ -2981,11 +2981,11 @@
    "ts": 1798053475000,
    "cat": "سياسة",
    "country": "إسرائيل",
-   "score": 61.91570605555555,
+   "score": 61.741444666666666,
    "verifiedBy": [
     "NYT World"
    ],
-   "verifiedAt": 1798065144938,
+   "verifiedAt": 1798065364665,
    "matches": 1,
    "world": true,
    "realImg": "",
@@ -3061,17 +3061,17 @@
    "ts": 1798053015000,
    "cat": "تكنولوجيا",
    "country": "إيران",
-   "score": 52.634594944444444,
+   "score": 52.46033355555556,
    "verifiedBy": [
     "عربي21",
     "سكاي نيوز عربية"
    ],
-   "verifiedAt": 1798065144939,
+   "verifiedAt": 1798065364667,
    "matches": 3,
    "world": true,
-   "realImg": "https://i.arabi21.com/arabi21/1200x630/12202324211911364532656.jpg",
+   "realImg": "",
    "realVideo": "",
-   "hasRealMedia": true,
+   "hasRealMedia": false,
    "imgLicensed": false,
    "singleSource": false,
    "breaking": false,
@@ -3344,11 +3344,11 @@
    "ts": 1798052410000,
    "cat": "سياسة",
    "country": "إسبانيا",
-   "score": 60.641970444444446,
+   "score": 60.090611333333335,
    "verifiedBy": [
     "France 24 English"
    ],
-   "verifiedAt": 1798064458873,
+   "verifiedAt": 1798065364666,
    "matches": 1,
    "world": true,
    "realImg": "https://s.france24.com/media/display/ac4269c0-fefe-11f1-af01-c96e65c7c051/w:1280/p:16x9/2026-12-23T134803Z-555302314-RC2ODPAL62N7-RTRMADP-3-SPAIN-ELECTION-PARLIAMENT.jpg",
@@ -3357,7 +3357,7 @@
    "imgLicensed": false,
    "singleSource": true,
    "breaking": true,
-   "breakingSince": 1798061135412,
+   "breakingSince": 1798065364666,
    "numbersRemoved": [],
    "en": {
     "title": "Spain's conservatives take control of new parliament with support from far right",
@@ -3514,11 +3514,11 @@
    "ts": 1798052045000,
    "cat": "سياسة",
    "country": "سوريا",
-   "score": 61.04181716666667,
+   "score": 60.86755577777778,
    "verifiedBy": [
     "BBC Middle East"
    ],
-   "verifiedAt": 1798065144938,
+   "verifiedAt": 1798065364665,
    "matches": 1,
    "world": true,
    "realImg": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/7772/live/8ca5f230-fefe-11f1-9fa6-cf13276c3d88.jpg",
@@ -3749,7 +3749,7 @@
  },
  {
   "id": "d1c32d687e",
-  "title": "كيف أصبحت \"المدينة الوردية\" تولوز ثالث أكبر مدينة في فرنسا؟",
+  "title": "كيف أصبحت \"المدينة الوردية\" تولوز ثالث أكبر مدينة في فرنسا",
   "label": "فن، فرنسا",
   "cat": "فن",
   "ts": 1798051769000,
@@ -3760,11 +3760,11 @@
    "ts": 1798051769000,
    "cat": "فن",
    "country": "فرنسا",
-   "score": 52.06622188888889,
+   "score": 51.698889111111114,
    "verifiedBy": [
     "France 24 English"
    ],
-   "verifiedAt": 1798064760266,
+   "verifiedAt": 1798065364667,
    "matches": 1,
    "world": true,
    "realImg": "https://s.france24.com/media/display/d6aed8c4-feef-11f1-a485-b345180e84f4/w:1280/p:16x9/AFP-20261020-HL-FSCHEIBER-3349704-v1-HighRes-FranceNightCityCenterOrder.jpg",
@@ -3773,7 +3773,7 @@
    "imgLicensed": false,
    "singleSource": true,
    "breaking": true,
-   "breakingSince": 1798063070290,
+   "breakingSince": 1798065364667,
    "numbersRemoved": [
     "1901"
    ],
@@ -3783,7 +3783,7 @@
     "body": "Since 1901, France's three largest cities haven’t changed: Paris on top, then Marseilles with the Mediterranean at its doorstep and finally Lyon, the former Roman capital. But this year, Toulouse, which once had a fraction of the population of the other cities, has moved into the third spot, overtaking the birthplace of cinema.\nBy: Kal BERJIKIAN Like many of France 's cities, Toulouse has a reputation that precedes it – with its rose-tinted buildings lending to its nickname the \"pink city\".\nThe city is known in France and Europe for its rugby team, Stade Toulousain – one of the best in the world – and the current Olympic champion, Antoine Dupont.\nClaude Nougaro sang about the city 50 years ago in the French song \"O Toulouse\", and more recently the band Bigflo produced the popular song \"Ici c’est Toulouse\", or \"This is Toulouse\" in English.\nBut Toulouse has also remained in the shadow of its rivals: Marseilles in the south, Lyon in the centre of France and the country's capital, Paris .\nIn 1962, the city counted just 325,000 inhabitants, while the capital of France's Auvergne-Rhône-Alpes region, Lyon, had more than half a million people living within its borders.\nNow Toulouse has surpassed it, with a population of 523,875, around 5,000 more than Lyon, according to the French National Institute of Statistics and Economic Studies (INSEE) .\nThis achievement is even more noteworthy because in just over 60 years, Toulouse's population grew by around 200,000 people, while Lyon's shrank by 17,079.\nThe city is sprawling and \"very sparsely populated\", according to Michel Grossetti, a CNRS researcher at the Interdisciplinary Laboratory for Solidarity, Societies, and Territories.\nThe size of the city of Toulouse is roughly 10 percent larger than that of Paris, despite more than 2 million people living within the capital's borders – four times that of the \"pink city\".\n\"The population growth in Toulouse is the combined result of the municipality’s size, its relatively low density (there is still room for development) and the growth of the metropolitan area,\" Grossetti added.\n\"We have reached a point of saturation in Lyon, where very few new construction projects are still possible,\" Jérôme Harnois, director of INSEE Auvergne-Rhône-Alpes, said during the presentation of INSEE's figures.\n\"Lyon has 2 percent single-family homes, while the share in Toulouse stands at 15 percent. As a result, Lyon residents are moving further and further away from the city centre.”\nAccording to INSEE, Lyon's population decreased, with a net migration rate 0.72 percent lower than the previous year, while Toulouse recorded a 0.37 percent increase in that same period.\nParisians are also leaving their once-beloved capital, with its population dropping by more than 83,000 people from 2017 to 2023 .\nToulouse's boom is decades in the making, with previous city governments transforming it into an industry hub.\nToday, both Airbus and CNES, France’s space agency, call the city home. So does the famous French astronaut Thomas Pesquet.\n\"It is clear that what characterises Toulouse is the very strong presence of 'engineers and technical managers in business',\" Grossetti said.\n\"Employees in this category account for 12.2 percent of the workforce in the Toulouse employment area, 9.9 percent in the Paris employment area.\"\nAnother reason the city is appealing is that it is a \"good hub\", Vanguelis Panayotis, a hospitality and tourism expert and CEO of MKG Consulting, explained.\n\"Toulouse has a kind of real infrastructure in terms of airports, so they can easily connect with not only the rest of France but also the rest of Europe.\"\nAccording to the French magazine “L’Étudiant” , it ranks as the best city when it comes to \"quality of life, student experience (leisure), employment and economic vitality, and overall appeal\".\nAround 120,000 young people study in Toulouse, 22 percent of its current population.\nPanayotis said that the fact that Toulouse is an educational hub also helps "
    },
    "ar": {
-    "title": "كيف أصبحت \"المدينة الوردية\" تولوز ثالث أكبر مدينة في فرنسا؟",
+    "title": "كيف أصبحت \"المدينة الوردية\" تولوز ثالث أكبر مدينة في فرنسا",
     "summary": "منذ , لم تتغير أكبر ثلاث مدن في فرنسا: باريس في الأعلى, ثم مرسيليا والبحر الأبيض المتوسط ​​​​على عتبة بابها وأخيراً ليون, العاصمة الرومانية السابقة. لكن هذا العام، انتقلت تولوز، التي كان عدد سكانها في السابق يمثل نسبة ضئيلة من سكان المدن الأخرى، إلى المركز الثالث، متجاوزة مهد السينما.",
     "body": "منذ عام 1901، لم تتغير أكبر ثلاث مدن في فرنسا: باريس في الأعلى، ثم مرسيليا مع البحر الأبيض المتوسط ​​على عتبة بابها، وأخيراً ليون، العاصمة الرومانية السابقة. ولكن هذا العام، انتقلت تولوز، التي كان عدد سكانها في يوم من الأيام جزءًا صغيرًا من سكان المدن الأخرى، إلى المركز الثالث، متجاوزة مهد السينما. بقلم: كال برجيكيان، مثل العديد من المدن الفرنسية، تتمتع تولوز بسمعة تسبقها - بمبانيها ذات اللون الوردي التي تضفي على لقبها \"المدينة الوردية\". تشتهر المدينة في فرنسا وأوروبا بفريق الرجبي الخاص بها، ملعب تولوزان - أحد أفضل الفرق في العالم - والبطل الأولمبي الحالي أنطوان دوبونت. وغنى كلود نوغارو عن المدينة قبل 50 عاما في الأغنية الفرنسية \"O Toulouse\"، ومؤخرا أنتجت فرقة Bigflo الأغنية الشعبية \"Ici c’est Toulouse\"، أو \"This is Toulouse\" باللغة الإنجليزية. لكن تولوز ظلت أيضًا في ظل منافسيها: مرسيليا في الجنوب، وليون في وسط فرنسا، وعاصمة البلاد باريس. في عام 1962، كان عدد سكان المدينة 325.000 نسمة فقط، في حين كان عدد سكان مدينة ليون، عاصمة منطقة أوفيرني-رون-ألب الفرنسية، أكثر من نصف مليون شخص يعيشون داخل حدودها. والآن تجاوزتها تولوز، حيث يبلغ عدد سكانها 523875 نسمة، أي أكثر بنحو 5000 نسمة من ليون، وفقا للمعهد الوطني الفرنسي للإحصاء والدراسات الاقتصادية (INSEE). يعد هذا الإنجاز جديرًا بالملاحظة لأنه خلال ما يزيد قليلاً عن 60 عامًا، زاد عدد سكان تولوز بنحو 200 ألف نسمة، بينما تقلص عدد سكان ليون بمقدار 17079 نسمة. المدينة مترامية الأطراف و\"ذات كثافة سكانية منخفضة للغاية\"، وفقًا لميشيل غروسيتي، الباحث في المركز الوطني للبحوث العلمية في المختبر متعدد التخصصات للتضامن والمجتمعات والأقاليم. حجم مدينة تولوز أكبر بحوالي 10% من حجم مدينة باريس، على الرغم من أن أكثر من مليوني شخص يعيشون داخل حدود العاصمة - أي أربعة أضعاف عدد \"المدينة الوردية\". وأضاف غروسيتي أن \"النمو السكاني في تولوز هو نتيجة مشتركة لحجم البلدية وكثافتها المنخفضة نسبيا (لا يزال هناك مجال للتنمية) ونمو المنطقة الحضرية\". وقال جيروم هارنويس، مدير المعهد الوطني للإحصاء والدراسات الاقتصادية في أوفيرني رون ألب، خلال عرض أرقام المعهد: \"لقد وصلنا إلى نقطة التشبع في ليون، حيث لا يزال هناك عدد قليل جدًا من مشاريع البناء الجديدة ممكنة\". \"تمتلك ليون 2 في المائة من المنازل المخصصة لعائلة واحدة، في حين تبلغ الحصة في تولوز 15 في المائة. ونتيجة لذلك، يبتعد سكان ليون أكثر فأكثر عن وسط المدينة\".\nوفقًا للمعهد الوطني للإحصاء والدراسات الاقتصادية، انخفض عدد سكان ليون، حيث انخفض صافي معدل الهجرة بنسبة 0.72 في المائة عن العام السابق، بينما سجلت تولوز زيادة بنسبة 0.37 في المائة في نفس الفترة. ويغادر الباريسيون أيضًا عاصمتهم التي كانت محبوبة ذات يوم، حيث انخفض عدد سكانها بأكثر من 83000 شخص في الفترة من 2017 إلى 2023. استغرق ازدهار تولوز عقودًا من الزمن، حيث قامت حكومات المدينة السابقة بتحويلها إلى مركز صناعي. واليوم، تعتبر كل من شركة إيرباص ووكالة الفضاء الفرنسية CNES، المدينة موطنًا لها. وكذلك يفعل رائد الفضاء الفرنسي الشهير توماس بيسكيه. وقال غروسيتي: \"من الواضح أن ما يميز تولوز هو الحضور القوي للغاية للمهندسين والمديرين الفنيين في مجال الأعمال\". \"الموظفون في هذه الفئة يمثلون 12.2 بالمائة من القوى العاملة في منطقة التوظيف بتولوز، و9.9 بالمائة في منطقة التوظيف بباريس.\"\nوأوضح فانجيليس بانايوتيس، خبير الضيافة والسياحة والرئيس التنفيذي لشركة MKG Consulting، أن السبب الآخر الذي يجعل المدينة جذابة هو أنها \"مركز جيد\". \"تتمتع تولوز بنوع من البنية التحتية الحقيقية فيما يتعلق بالمطارات، لذا يمكنها الاتصال بسهولة ليس فقط مع بقية فرنسا ولكن أيضًا مع بقية أوروبا.\"\nوفقًا لمجلة \"L’Étudiant\" الفرنسية، فقد تم تصنيفها كأفضل مدينة عندما يتعلق الأمر \"بنوعية الحياة، وتجربة الطلاب (الترفيه)، والتوظيف والحيوية الاقتصادية، والجاذبية العامة\". ويدرس في تولوز حوالي 120 ألف شاب، أي 22% من سكانها الحاليين. وقال بانايوتيس إن كون تولوز مركزًا تعليميًا يساعد أيضًا"
    }
@@ -4171,11 +4171,11 @@
    "ts": 1798050717000,
    "cat": "اقتصاد",
    "country": "",
-   "score": 60.23026161111111,
+   "score": 60.056000222222224,
    "verifiedBy": [
     "NYT World"
    ],
-   "verifiedAt": 1798065144938,
+   "verifiedAt": 1798065364666,
    "matches": 1,
    "world": false,
    "realImg": "",
@@ -4336,11 +4336,11 @@
    "ts": 1798050571000,
    "cat": "عربي",
    "country": "إسرائيل",
-   "score": 68.33411077777778,
+   "score": 67.966778,
    "verifiedBy": [
     "الأناضول"
    ],
-   "verifiedAt": 1798064760263,
+   "verifiedAt": 1798065364664,
    "matches": 1,
    "world": true,
    "realImg": "https://web-cdnprod.aa.com.tr/uploads/Contents/2026/12/23/thumbs_b_c_e93137e4a5fee685155fb7fcdd1e63b6.jpg",
@@ -4349,7 +4349,7 @@
    "imgLicensed": false,
    "singleSource": true,
    "breaking": true,
-   "breakingSince": 1798063867599,
+   "breakingSince": 1798065364664,
    "numbersRemoved": [
     "11"
    ],
@@ -4501,11 +4501,11 @@
    "ts": 1798049844000,
    "cat": "عربي",
    "country": "المغرب",
-   "score": 68.889833,
+   "score": 68.52250022222222,
    "verifiedBy": [
     "الشرق الأوسط"
    ],
-   "verifiedAt": 1798064760263,
+   "verifiedAt": 1798065364664,
    "matches": 1,
    "world": true,
    "realImg": "https://static.srpcdigital.com/styles/1200x600/public/2026-12/1923017.png.webp?VersionId=1l47cBMIKIRS9sf3ycaHEa6kQBmIDyCo",
@@ -4514,7 +4514,7 @@
    "imgLicensed": false,
    "singleSource": true,
    "breaking": true,
-   "breakingSince": 1798062354220,
+   "breakingSince": 1798065364664,
    "numbersRemoved": [],
    "ar": {
     "title": "جنات تنفي إساءتها لمنير... وتبرئ أصالة",
@@ -4784,11 +4784,11 @@
    "ts": 1798049081000,
    "cat": "صحة",
    "country": "",
-   "score": 50.23048383333333,
+   "score": 50.056222444444444,
    "verifiedBy": [
     "الشرق الأوسط"
    ],
-   "verifiedAt": 1798065144940,
+   "verifiedAt": 1798065364668,
    "matches": 1,
    "world": false,
    "realImg": "https://static.srpcdigital.com/styles/1200x600/public/2026-12/1923004.jpeg.webp?VersionId=uVGiJ93dAZy5y_sFSFuwpd8nK7_j41bX",
@@ -5238,11 +5238,11 @@
    "ts": 1798047415000,
    "cat": "تكنولوجيا",
    "country": "",
-   "score": 53.21237272222222,
+   "score": 53.03811133333333,
    "verifiedBy": [
     "Al Jazeera English"
    ],
-   "verifiedAt": 1798065144939,
+   "verifiedAt": 1798065364667,
    "matches": 1,
    "world": false,
    "realImg": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b2bed57c680-1798040919.jpg?resize=1920%2C1440",
@@ -6348,11 +6348,11 @@
    "ts": 1798044850000,
    "cat": "عالمي",
    "country": "",
-   "score": 66.64487272222222,
+   "score": 66.47061133333332,
    "verifiedBy": [
     "CNN عربي"
    ],
-   "verifiedAt": 1798065144937,
+   "verifiedAt": 1798065364665,
    "matches": 1,
    "world": false,
    "realImg": "https://media.cnn.com/api/v1/images/stellar/prod/353483.jpg?c=16x9&q=w_800,c_fill",
@@ -6388,11 +6388,11 @@
    "ts": 1798044813000,
    "cat": "اقتصاد",
    "country": "",
-   "score": 72.62226161111111,
+   "score": 72.44800022222222,
    "verifiedBy": [
     "الجزيرة نت"
    ],
-   "verifiedAt": 1798065144937,
+   "verifiedAt": 1798065364664,
    "matches": 1,
    "world": false,
    "realImg": "https://www.aljazeera.net/wp-content/uploads/2025/09/020-1757313843.jpg?resize=1920%2C1364",
@@ -7338,13 +7338,14 @@
    "ts": 1798041739000,
    "cat": "فن",
    "country": "",
-   "score": 47.743706055555556,
+   "score": 47.56944466666667,
    "verifiedBy": [
     "BBC World",
+    "France 24 English",
     "DW English"
    ],
-   "verifiedAt": 1798065144940,
-   "matches": 2,
+   "verifiedAt": 1798065364668,
+   "matches": 3,
    "world": false,
    "realImg": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/31e9/live/b5fc1c30-feff-11f1-83aa-1be806eb3ef7.jpg",
    "realVideo": "",
@@ -7356,13 +7357,13 @@
    "numbersRemoved": [],
    "en": {
     "title": "Hollywood remembers 'extraordinary' Clint Eastwood after death aged 96",
-    "summary": "Eastwood rose to fame as a spaghetti western star. The Oscar-winning actor and filmmaker continued directing until 2024.",
+    "summary": "Clint Eastwood briefly ventured into politics, serving as mayor of the Californian town of Carmel for two years in the 1980s. He later made headlines at the 2012 Republican National Convention, where he endorsed presidential nominee Mitt Romney with a rambling speech addressed to an empty chair representing then-President Barack Obama, a performance that was widely mocked. US President Donald Trump has yet to comment directly on Eastwood’s passing, but shared a video of the so-called “empty chair” speech and reposted a Truth Social user’s tribute describing the actor as a “true American icon”. He passed away at the age of 96. France 24 correspondent Wassim Cornet tells us more from Los Angeles.",
     "body": "Tributes have poured in following the death of actor and director Clint Eastwood, with Hollywood peers celebrating his towering career and his friendship behind the scenes.\n\"They say you should never meet your heroes. They never met Clint,\" said actor Arnold Schwarzenegger.\nDirector Steven Spielberg said Eastwood \"made some of the best movies of the past 55 years\", while Barbra Streisand agreed that Eastwood left \"an indelible mark on American cinema\".\nEastwood, whose films included Dirty Harry, Unforgiven and The Good, The Bad and The Ugly, died \"of natural causes\" at the age of 96 on Tuesday at his ranch in California, his spokesperson said.\nIn his tribute, Schwarzenegger said Eastwood had been his idol, and then \"the man on the screen became my friend\" and \"my teacher\".\n\"I could ask him anything, and he never held back. He gave the best advice in the world,\" Schwarzenegger wrote in an X post.\nSpielberg said Eastwood had been \"my pal\" since 1971, and reflected that his choices as a director \"seemed effortless because he trusted his gut\".\nThe Jaws and Jurassic Park filmmaker added: \"I just loved hanging around with him talking shop. As time goes by I will miss him more and more.\"\nStreisand praised Eastwood for his \"rare combination of strength, sensitivity, and artistic independence\".\nThe actress and singer, who presented Eastwood with two Oscars, wrote on Instagram: \"Whether in front of the camera or behind it, he always brought a distinctive vision and an unmistakable authenticity to his work.\"\nEastwood appeared in more than 60 films over a career spanning seven decades.\nHe gained international recognition as the Man With No Name, the taciturn gunslinger in Italian director Sergio Leone's Dollars trilogy in the 1960s.\nAfter the spectacular Old West shoot-outs of The Good, The Bad and The Ugly, Eastwood reappeared, gun in hand, in the 1970s as maverick San Francisco police inspector Dirty Harry.\nEastwood also went on to become one of Hollywood's most acclaimed directors. He won four competitive Oscars - best director and best picture for 1992's Unforgiven, and the same awards for 2004's Million Dollar Baby.\nUS President Donald Trump was among those to pay tribute to the \"fantastic\" Eastwood, writing on social media that he \"had a style that was unique - the coolest of them all\".\nHilary Swank, who was directed by Eastwood in a performance that earned her the Oscar for best actress for Million Dollar Baby, said he was \"nothing short of magic\".\n\"Your kindness, humility, gentleness, deep presence, quiet grace and hilarious sense of humour made an indelible mark on me,\" she wrote on Instagram.\nMorgan Freeman, who starred with Eastwood in both Unforgiven and Million Dollar Baby, hailed Eastwood as \"not only a legendary filmmaker, but a friend\".\n\"We were blessed to have had the privilege of working with him and experiencing firsthand his remarkable talent, his quiet wisdom, and his generosity of spirit,\" Freeman said in a joint statement with film producer Lori McCreary.\nShe praised him for \"the extraordinary, unforgettable scenes you wove together as an actor, director, and producer\" and \"the performances you sculpted in other artists that illuminated the screen\".\nOthers paying tribute included Avengers director Joe Russo, who wrote on X: \"He wasn't just a movie star, he WAS Hollywood.\"\nGuardians of the Galaxy film-maker James Gunn said he would have been \"heartbroken\" by the news \"if it wasn't for the wonderful life he lived and the marvellous legacy he left behind\", adding: \"It still doesn't stop the tears.\"\nGunn called himself \"a Clint Eastwood superfan growing up\" and said he was \"fortunate enough to meet Clint, and found him hilarious and kind\".\nDwayne Johnson said that although he never worked with Eastwood, he looked to his example \"as an actor, artist and man of code\".\n\"Through all that grit, ruggedness, tough times, and good times - you always maintained a charm, a laugh, and a smile that kept everything so beautifully gr"
    },
    "ar": {
     "title": "هوليوود تستذكر كلينت إيستوود \"الاستثنائي\" بعد وفاته عن عمر يناهز 96 عامًا",
-    "summary": "صعد إيستوود إلى الشهرة باعتباره نجم السباغيتي الغربي. واصل الممثل والمخرج الحائز على جائزة الأوسكار الإخراج حتى عام 2024.",
-    "body": "توالت التعازي بعد وفاة الممثل والمخرج كلينت إيستوود، حيث احتفل أقرانه في هوليوود بمسيرته المهنية الشاهقة وصداقته خلف الكواليس. وقال الممثل أرنولد شوارزنيجر \"يقولون إنه لا ينبغي عليك أبدا أن تقابل أبطالك. إنهم لم يلتقوا قط بكلينت\". قال المخرج ستيفن سبيلبرغ إن إيستوود \"صنع بعضًا من أفضل الأفلام في الـ 55 عامًا الماضية\"، بينما وافقت باربرا سترايسند على أن إيستوود ترك \"بصمة لا تمحى على السينما الأمريكية\". وقال المتحدث باسم إيستوود، إن إيستوود، الذي شملت أفلامه Dirty Harry وUnforgiven وThe Good وThe Bad and The Ugly، توفي \"لأسباب طبيعية\" عن عمر ناهز 96 عامًا يوم الثلاثاء في مزرعته في كاليفورنيا. وفي تكريمه، قال شوارزنيجر إن إيستوود كان مثله الأعلى، وبعد ذلك \"أصبح الرجل الذي يظهر على الشاشة صديقي\" و\"معلمي\". وكتب شوارزنيجر في منشور على موقع X: \"كان بإمكاني أن أسأله أي شيء، ولم يتراجع أبدًا. لقد قدم أفضل نصيحة في العالم\". قال سبيلبرغ إن إيستوود كان \"صديقي\" منذ عام 1971، وعكس أن اختياراته كمخرج \"بدت سهلة لأنه كان يثق بحدسه\". وأضاف مخرج فيلم The Jaws and Jurassic Park: \"لقد أحببت التسكع معه في محل الحديث. ومع مرور الوقت سأفتقده أكثر فأكثر\".\nأشاد سترايسند بإيستوود \"لمزيجه النادر من القوة والحساسية والاستقلال الفني\". وكتبت الممثلة والمغنية، التي قدمت لإيستوود جائزتي أوسكار، على إنستغرام: \"سواء أمام الكاميرا أو خلفها، كان يجلب دائما رؤية مميزة وأصالة لا لبس فيها إلى عمله\".\nظهر إيستوود في أكثر من 60 فيلمًا خلال مسيرة مهنية امتدت لسبعة عقود. حصل على شهرة دولية بصفته \"الرجل بلا اسم\"، وهو حامل السلاح قليل الكلام في ثلاثية \"دولارات\" للمخرج الإيطالي سيرجيو ليون في الستينيات. بعد عمليات إطلاق النار المذهلة في الغرب القديم لفيلم The Good وThe Bad وThe Ugly، عاد إيستوود إلى الظهور ممسكًا بمسدس في يده في السبعينيات بصفته مفتش شرطة سان فرانسيسكو المنشق Dirty Harry. كما أصبح إيستوود أحد أكثر مخرجي هوليود شهرة. فاز بأربع جوائز أوسكار تنافسية - أفضل مخرج وأفضل فيلم عن فيلم \"Unforgiven\" عام 1992، ونفس الجوائز عن فيلم \"Million Dollar Baby\" عام 2004. وكان الرئيس الأمريكي دونالد ترامب من بين الذين أشادوا بإيستوود \"الرائع\"، وكتب على وسائل التواصل الاجتماعي أنه \"كان لديه أسلوب فريد من نوعه، والأروع على الإطلاق\". وقالت هيلاري سوانك، التي أخرجها إيستوود في العرض الذي حصل على جائزة الأوسكار لأفضل ممثلة عن فيلم Million Dollar Baby، إنه \"لم يكن أقل من السحر\". وكتبت على إنستغرام: \"لطفك، وتواضعك، ولطفك، وحضورك العميق، ونعمتك الهادئة، وروح الدعابة المضحكة، تركت بصمة لا تمحى علي\". مورجان فريمان، الذي لعب دور البطولة مع إيستوود في كليهما غير مغفور و طفل المليون دولار، أشاد بإيستوود ووصفه بأنه \"ليس مجرد مخرج أفلام أسطوري، بل صديقًا\". وقال فريمان في بيان مشترك مع المنتج السينمائي لوري ماكريري: \"لقد حظينا بشرف العمل معه وتجربة موهبته الرائعة وحكمته الهادئة وكرم روحه\". وأشادت به على \"المشاهد غير العادية التي لا تُنسى التي نسجتها معًا كممثل ومخرج ومنتج\" و\"العروض التي نحتها في فنانين آخرين وأضاءت الشاشة\". ومن بين الآخرين الذين أشادوا بمخرج Avengers جو روسو، الذي كتب على X: \"لم يكن مجرد نجم سينمائي، بل كان هوليوود\".\nوقال جيمس غان، مخرج فيلم Guardians of the Galaxy، إنه كان سيشعر \"بحزن شديد\" بسبب هذه الأخبار \"لولا الحياة الرائعة التي عاشها والإرث الرائع الذي تركه وراءه\"، مضيفاً: \"ما زال الأمر لا يمنع الدموع\".\nأطلق غان على نفسه اسم \"أحد المعجبين الكبار بكلينت إيستوود أثناء نشأته\" وقال إنه \"محظوظ بما يكفي لمقابلة كلينت، ووجده مرحًا ولطيفًا\". قال دواين جونسون إنه على الرغم من أنه لم يعمل أبدًا مع إيستوود، إلا أنه نظر إلى مثاله \"كممثل وفنان ورجل كود\". \"من خلال كل تلك العزيمة والصلابة والأوقات الصعبة والأوقات الجيدة - كنت دائمًا تحافظ على السحر والضحكة والابتسامة التي أبقت كل شيء جميلًا للغاية."
+    "summary": "دخل كلينت إيستوود في السياسة لفترة وجيزة، حيث شغل منصب عمدة مدينة كارمل في كاليفورنيا لمدة عامين في الثمانينيات. تصدر لاحقًا عناوين الأخبار في المؤتمر الوطني للحزب الجمهوري لعام 2012، حيث أيد المرشح الرئاسي ميت رومني بخطاب متجول موجه إلى كرسي فارغ يمثل الرئيس آنذاك باراك أوباما، وهو الأداء الذي قوبل بالسخرية على نطاق واسع. الرئيس الأمريكي دونالد ترامب",
+    "body": "توالت التعازي بعد وفاة الممثل والمخرج كلينت إيستوود، حيث احتفل أقرانه في هوليوود بمسيرته المهنية الشاهقة وصداقته خلف الكواليس. وقال الممثل أرنولد شوارزنيجر \"يقولون إنه لا ينبغي عليك أبدا أن تقابل أبطالك. إنهم لم يلتقوا قط بكلينت\". قال المخرج ستيفن سبيلبرغ إن إيستوود \"صنع بعضًا من أفضل الأفلام في الـ 55 عامًا الماضية\"، بينما وافقت باربرا سترايسند على أن إيستوود ترك \"بصمة لا تمحى على السينما الأمريكية\". وقال المتحدث باسم إيستوود، إن إيستوود، الذي شملت أفلامه Dirty Harry وUnforgiven وThe Good وThe Bad and The Ugly، توفي \"لأسباب طبيعية\" عن عمر ناهز 96 عامًا يوم الثلاثاء في مزرعته في كاليفورنيا. وفي تكريمه، قال شوارزنيجر إن إيستوود كان مثله الأعلى، وبعد ذلك \"أصبح الرجل الذي يظهر على الشاشة صديقي\" و\"معلمي\". وكتب شوارزنيجر في منشور على موقع X: \"كان بإمكاني أن أسأله أي شيء، ولم يتراجع أبدًا. لقد قدم أفضل نصيحة في العالم\". قال سبيلبرغ إن إيستوود كان \"صديقي\" منذ عام 1971، وعكس أن اختياراته كمخرج \"بدت سهلة لأنه كان يثق بحدسه\". وأضاف مخرج فيلم The Jaws and Jurassic Park: \"لقد أحببت التسكع معه في محل الحديث. ومع مرور الوقت سأفتقده أكثر فأكثر\".\nأشاد سترايسند بإيستوود \"لمزيجه النادر من القوة والحساسية والاستقلال الفني\". وكتبت الممثلة والمغنية، التي قدمت لإيستوود جائزتي أوسكار، على إنستغرام: \"سواء أمام الكاميرا أو خلفها، كان يجلب دائما رؤية مميزة وأصالة لا لبس فيها إلى عمله\".\nظهر إيستوود في أكثر من 60 فيلمًا خلال مسيرة مهنية امتدت لسبعة عقود. حصل على شهرة دولية بصفته \"الرجل بلا اسم\"، وهو حامل السلاح قليل الكلام في ثلاثية \"دولارات\" للمخرج الإيطالي سيرجيو ليون في الستينيات. بعد عمليات إطلاق النار المذهلة في الغرب القديم لفيلم The Good وThe Bad وThe Ugly، عاد إيستوود إلى الظهور ممسكًا بمسدس في يده في السبعينيات بصفته مفتش شرطة سان فرانسيسكو المنشق Dirty Harry. كما أصبح إيستوود أحد أكثر المخرجين شهرة في هوليود. فاز بأربع جوائز أوسكار تنافسية - أفضل مخرج وأفضل فيلم عن فيلم \"Unforgiven\" عام 1992، ونفس الجوائز عن فيلم \"Million Dollar Baby\" عام 2004. وكان الرئيس الأمريكي دونالد ترامب من بين الذين أشادوا بإيستوود \"الرائع\"، وكتب على وسائل التواصل الاجتماعي أنه \"كان لديه أسلوب فريد من نوعه، والأروع على الإطلاق\". وقالت هيلاري سوانك، التي أخرجها إيستوود في العرض الذي حصل على جائزة الأوسكار لأفضل ممثلة عن فيلم Million Dollar Baby، إنه \"لم يكن أقل من السحر\". وكتبت على إنستغرام: \"لطفك، وتواضعك، ولطفك، وحضورك العميق، ونعمتك الهادئة، وروح الدعابة المضحكة، تركت بصمة لا تمحى علي\". مورجان فريمان، الذي لعب دور البطولة مع إيستوود في كليهما غير مغفور و طفل المليون دولار، أشاد بإيستوود ووصفه بأنه \"ليس مجرد مخرج أفلام أسطوري، بل صديقًا\". وقال فريمان في بيان مشترك مع المنتج السينمائي لوري ماكريري: \"لقد حظينا بشرف العمل معه وتجربة موهبته الرائعة وحكمته الهادئة وكرم روحه\". وأشادت به على \"المشاهد غير العادية التي لا تُنسى التي نسجتها معًا كممثل ومخرج ومنتج\" و\"العروض التي نحتها في فنانين آخرين وأضاءت الشاشة\". ومن بين الآخرين الذين أشادوا بمخرج Avengers جو روسو، الذي كتب على X: \"لم يكن مجرد نجم سينمائي، بل كان هوليوود\".\nوقال جيمس غان، مخرج فيلم Guardians of the Galaxy، إنه كان سيشعر \"بحزن شديد\" بسبب هذه الأخبار \"لولا الحياة الرائعة التي عاشها والإرث الرائع الذي تركه وراءه\"، مضيفاً: \"ما زال الأمر لا يمنع الدموع\".\nأطلق غان على نفسه اسم \"أحد المعجبين الكبار بكلينت إيستوود أثناء نشأته\" وقال إنه \"محظوظ بما يكفي لمقابلة كلينت، ووجده مرحًا ولطيفًا\". قال دواين جونسون إنه على الرغم من أنه لم يعمل أبدًا مع إيستوود، إلا أنه نظر إلى مثاله \"كممثل وفنان ورجل كود\". \"من خلال كل تلك العزيمة والصلابة والأوقات الصعبة والأوقات الجيدة - كنت دائمًا تحافظ على السحر والضحكة والابتسامة التي أبقت كل شيء جميلًا للغاية."
    }
   }
  },
@@ -7664,13 +7665,13 @@
    "ts": 1798040400000,
    "cat": "سياسة",
    "country": "الكويت",
-   "score": 67.92542827777777,
+   "score": 67.75116688888889,
    "verifiedBy": [
     "الرؤية عمان",
     "الشرق الأوسط",
     "CNN عربي"
    ],
-   "verifiedAt": 1798065144937,
+   "verifiedAt": 1798065364665,
    "matches": 3,
    "world": true,
    "realImg": "https://alroya.om/thumb/830x506/uploads/images/2026/12/gfcXc.jpeg",
@@ -8170,12 +8171,12 @@
    "ts": 1798038600000,
    "cat": "تكنولوجيا",
    "country": "",
-   "score": 43.01849966666666,
+   "score": 42.65116688888889,
    "verifiedBy": [
     "الرؤية عمان",
     "الشرق الأوسط"
    ],
-   "verifiedAt": 1798064760267,
+   "verifiedAt": 1798065364669,
    "matches": 2,
    "world": false,
    "realImg": "https://alroya.om/thumb/830x506/uploads/images/2026/12/XFdSO.png",
@@ -8211,13 +8212,13 @@
    "ts": 1798038576000,
    "cat": "عالمي",
    "country": "",
-   "score": 63.81076161111111,
+   "score": 63.636500222222224,
    "verifiedBy": [
     "سكاي نيوز عربية",
     "CNN عربي",
     "الشرق الأوسط"
    ],
-   "verifiedAt": 1798065144938,
+   "verifiedAt": 1798065364665,
    "matches": 3,
    "world": false,
    "realImg": "https://www.skynewsarabia.com/images/v1/2026/12/23/1913199/1200/630/1-1913199.jpg",
