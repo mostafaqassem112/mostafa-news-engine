@@ -41,6 +41,7 @@ for (const m of list) {
     world: !!(m.country && m.country !== "مصر"),
     realImg: /^https?:/i.test(img) ? img : "",
     manualImage: /^file:/i.test(img) ? img.slice(5) : "",
+    imageCredit: String(m.image_credit || m.imageCredit || ""),
     realVideo: "", hasRealMedia: /^https?:/i.test(img),
     sourceName, sourceUrl,          // kept for the log and the archive, never rendered
     ar: { title: titleAr, summary: excerpt, body: bodyAr },
