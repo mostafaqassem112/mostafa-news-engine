@@ -1,5 +1,87 @@
 [
  {
+  "id": "c878c071f3",
+  "title": "الاحتجاجات تضع بيروت على شفا طريق مسدود مع تصعيد أنصار حزب الله للمواجهة الحكومية",
+  "label": "سياسة",
+  "cat": "سياسة",
+  "ts": 1798030198000,
+  "s": {
+   "link": "https://www.nytimes.com/2026/12/23/world/middleeast/lebanon-beirut-protests-hezbollah.html",
+   "src": "NYT World",
+   "lang": "en",
+   "ts": 1798030198000,
+   "cat": "سياسة",
+   "country": "",
+   "score": 68.78442261111111,
+   "verifiedBy": [
+    "NYT World",
+    "France 24 English"
+   ],
+   "verifiedAt": 1798030563003,
+   "matches": 2,
+   "world": false,
+   "realImg": "",
+   "realVideo": "",
+   "hasRealMedia": false,
+   "imgLicensed": false,
+   "singleSource": false,
+   "breaking": false,
+   "breakingSince": 0,
+   "numbersRemoved": [],
+   "en": {
+    "title": "Protests Bring Beirut to Near Standstill as Hezbollah Supporters Escalate Government Standoff",
+    "summary": "Hezbollah supporters on Wednesday blocked roads across Beirut and ramped up protests against the Lebanese government, which is seeking to disarm the Iran-backed militant movement. Roads were closed in and around the Lebanese capital including the main artery to the international airport, the state-run National News Agency (NNA) reported.",
+    "body": "Hezbollah supporters on Wednesday blocked roads across Beirut and ramped up protests against the Lebanese government, which is seeking to disarm the Iran-backed militant movement. Roads were closed in and around the Lebanese capital including the main artery to the international airport, the state-run National News Agency (NNA) reported."
+   },
+   "ar": {
+    "title": "الاحتجاجات تضع بيروت على شفا طريق مسدود مع تصعيد أنصار حزب الله للمواجهة الحكومية",
+    "summary": "أغلق أنصار حزب الله يوم الأربعاء الطرق في أنحاء بيروت وكثفوا الاحتجاجات ضد الحكومة اللبنانية التي تسعى لنزع سلاح الحركة المسلحة المدعومة من إيران. أفادت الوكالة الوطنية للإعلام أن الطرقات أُغلقت في العاصمة اللبنانية وما حولها، بما في ذلك الشريان الرئيسي المؤدي إلى المطار الدولي.",
+    "body": "أغلق أنصار حزب الله يوم الأربعاء الطرق في أنحاء بيروت وكثفوا الاحتجاجات ضد الحكومة اللبنانية التي تسعى لنزع سلاح الحركة المسلحة المدعومة من إيران. أفادت الوكالة الوطنية للإعلام أن الطرقات أُغلقت في العاصمة اللبنانية وما حولها، بما في ذلك الشريان الرئيسي المؤدي إلى المطار الدولي."
+   }
+  }
+ },
+ {
+  "id": "fdb3cdf32a",
+  "title": "لقاء ترامب وآيزنكوت: اتفاق على غزة وخلافات بشأن إيران",
+  "label": "سياسة، أمريكا",
+  "cat": "سياسة",
+  "ts": 1798029838000,
+  "s": {
+   "link": "https://www.france24.com/ar/%D9%81%D9%8A%D8%AF%D9%8A%D9%88/20261223-%D9%84%D9%82%D8%A7%D8%A1-%D8%AA%D8%B1%D8%A7%D9%85%D8%A8-%D9%88%D8%A2%D9%8A%D8%B2%D9%86%D9%83%D9%88%D8%AA-%D8%A7%D8%AA%D9%81%D8%A7%D9%82-%D8%B9%D9%84%D9%89-%D8%BA%D8%B2%D8%A9-%D9%88%D8%AE%D9%84%D8%A7%D9%81%D8%A7%D8%AA-%D8%A8%D8%B4%D8%A3%D9%86-%D8%A5%D9%8A%D8%B1%D8%A7%D9%86",
+   "src": "فرانس 24 عربي",
+   "lang": "ar",
+   "ts": 1798029838000,
+   "cat": "سياسة",
+   "country": "أمريكا",
+   "score": 65.56442261111111,
+   "verifiedBy": [
+    "فرانس 24 عربي",
+    "سكاي نيوز عربية"
+   ],
+   "verifiedAt": 1798030563004,
+   "matches": 6,
+   "world": true,
+   "realImg": "https://s.france24.com/media/display/ef85fc1a-fecc-11f1-86af-b345180e84f4/w:1280/p:16x9/AR-20261223-130718-131307-CS.jpg",
+   "realVideo": "",
+   "hasRealMedia": true,
+   "imgLicensed": false,
+   "singleSource": false,
+   "breaking": false,
+   "breakingSince": 0,
+   "numbersRemoved": [],
+   "ar": {
+    "title": "لقاء ترامب وآيزنكوت: اتفاق على غزة وخلافات بشأن إيران",
+    "summary": "بين المجاملات والضحكات المتبادلة، برزت خلافات في وجهات النظر خلال اللقاء الأول الذي جمع الرئيس الأميركي دونالد ترامب ورئيس الوزراء الإسرائيلي غادي آيزنكوت في منتجع مارالاغو، إذ كشفت تصريحات الجانبين عن تباينات بشأن ملفات إقليمية حساسة، في مقدمتها مستقبل الوجود العسكري الإسرائيلي في سوريا، والعلاقات مع تركيا، والتعامل مع التهديد الإيراني، فضلا عن المساعدات العسكرية الأميركية لإسرائيل.",
+    "body": "بين المجاملات والضحكات المتبادلة، برزت خلافات في وجهات النظر خلال اللقاء الأول الذي جمع الرئيس الأميركي دونالد ترامب ورئيس الوزراء الإسرائيلي غادي آيزنكوت في منتجع مارالاغو، إذ كشفت تصريحات الجانبين عن تباينات بشأن ملفات إقليمية حساسة، في مقدمتها مستقبل الوجود العسكري الإسرائيلي في سوريا، والعلاقات مع تركيا، والتعامل مع التهديد الإيراني، فضلا عن المساعدات العسكرية الأميركية لإسرائيل."
+   },
+   "en": {
+    "title": "Trump and Eisenkot meeting: agreement on Gaza and disagreements over Iran",
+    "summary": "Among the pleasantries and mutual laughter, differences in viewpoints emerged during the first meeting between US President Donald Trump and Israeli Prime Minister Gadi Eisenkot at the Mar-a-Lago resort, as statements from both sides revealed discrepancies regarding sensitive regional issues, most notably the future of the Israeli military presence in Syria, relations with Turkey, and dealing with the Iranian threat, as well as US military aid to Israel.",
+    "body": "Among the pleasantries and mutual laughter, differences in viewpoints emerged during the first meeting between US President Donald Trump and Israeli Prime Minister Gadi Eisenkot at the Mar-a-Lago resort, as statements from both sides revealed discrepancies regarding sensitive regional issues, most notably the future of the Israeli military presence in Syria, relations with Turkey, and dealing with the Iranian threat, as well as US military aid to Israel."
+   }
+  }
+ },
+ {
   "id": "3c59fad68b",
   "title": "الدوحة تستضيف ختام سلسلة كأس العالم للجمباز للأجهزة في أبريل المقبل",
   "label": "رياضة، قطر",
@@ -12,11 +94,11 @@
    "ts": 1798029790000,
    "cat": "رياضة",
    "country": "قطر",
-   "score": 43.719766444444446,
+   "score": 43.53508927777778,
    "verifiedBy": [
     "الشرق الأوسط"
    ],
-   "verifiedAt": 1798030257678,
+   "verifiedAt": 1798030563008,
    "matches": 1,
    "world": true,
    "realImg": "https://static.srpcdigital.com/styles/1200x600/public/2026-12/1922361.jpeg.webp?VersionId=KxUuHS_l.Id7ZlYhTYURY.7n1Cuy4fS0",
@@ -56,11 +138,11 @@
    "ts": 1798029717000,
    "cat": "فن",
    "country": "السعودية",
-   "score": 57.675155333333336,
+   "score": 57.49047816666667,
    "verifiedBy": [
     "الشرق الأوسط"
    ],
-   "verifiedAt": 1798030257676,
+   "verifiedAt": 1798030563006,
    "matches": 1,
    "world": true,
    "realImg": "https://static.srpcdigital.com/styles/1200x600/public/2026-12/1922283.jpeg.webp?VersionId=4DTOPK1IaeC7XN.wqgNdOER9devE90EA",
@@ -98,11 +180,11 @@
    "ts": 1798029650000,
    "cat": "اقتصاد",
    "country": "",
-   "score": 67.63421088888889,
+   "score": 67.44953372222221,
    "verifiedBy": [
     "سكاي نيوز عربية"
    ],
-   "verifiedAt": 1798030257673,
+   "verifiedAt": 1798030563003,
    "matches": 1,
    "world": false,
    "realImg": "https://www.skynewsarabia.com/images/v1/2026/12/23/1913169/1200/630/1-1913169.jpg",
@@ -140,12 +222,12 @@
    "ts": 1798029643000,
    "cat": "سياسة",
    "country": "روسيا",
-   "score": 69.62993311111111,
+   "score": 69.44525594444445,
    "verifiedBy": [
     "BBC World",
     "Al Jazeera English"
    ],
-   "verifiedAt": 1798030257673,
+   "verifiedAt": 1798030563003,
    "matches": 3,
    "world": true,
    "realImg": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/b594/live/ced442c0-febc-11f1-b629-6b90790b66f4.jpg",
@@ -183,12 +265,12 @@
    "ts": 1798029572000,
    "cat": "سياسة",
    "country": "إسرائيل",
-   "score": 68.58654422222222,
+   "score": 68.40186705555556,
    "verifiedBy": [
     "NYT World",
     "BBC World"
    ],
-   "verifiedAt": 1798030257673,
+   "verifiedAt": 1798030563003,
    "matches": 4,
    "world": true,
    "realImg": "",
@@ -224,12 +306,12 @@
    "ts": 1798029458000,
    "cat": "عالمي",
    "country": "",
-   "score": 60.51687755555555,
+   "score": 60.332200388888886,
    "verifiedBy": [
     "CNN عربي",
     "عربية تكنولوجيا"
    ],
-   "verifiedAt": 1798030257675,
+   "verifiedAt": 1798030563005,
    "matches": 2,
    "world": false,
    "realImg": "https://cnn-arabic-images.cnn.io/cloudinary/image/upload/x_0,y_629,w_5992,h_3370,c_crop/w_1920,h_1008,c_fill,q_auto,g_center/t_cnnarabic_watermark_logo_v5/cnnarabic/2026/12/23/images/353471.jpg",
@@ -265,12 +347,12 @@
    "ts": 1798028800000,
    "cat": "اقتصاد",
    "country": "",
-   "score": 83.11476644444444,
+   "score": 82.93008927777777,
    "verifiedBy": [
     "عربي21",
     "الجزيرة نت"
    ],
-   "verifiedAt": 1798030257672,
+   "verifiedAt": 1798030563002,
    "matches": 2,
    "world": false,
    "realImg": "",
@@ -309,12 +391,12 @@
    "ts": 1798028758000,
    "cat": "رياضة",
    "country": "",
-   "score": 43.089099777777776,
+   "score": 42.90442261111111,
    "verifiedBy": [
     "القدس العربي دولي",
     "الشرق الأوسط"
    ],
-   "verifiedAt": 1798030257678,
+   "verifiedAt": 1798030563008,
    "matches": 3,
    "world": false,
    "realImg": "https://cdn.alquds.com/uploads/73554626f73afc1c05003c0ae3f332aa.jpg",
@@ -350,12 +432,12 @@
    "ts": 1798028641000,
    "cat": "سياسة",
    "country": "إيران",
-   "score": 65.01759977777778,
+   "score": 64.83292261111112,
    "verifiedBy": [
     "فرانس 24 عربي",
     "سكاي نيوز عربية"
    ],
-   "verifiedAt": 1798030257674,
+   "verifiedAt": 1798030563004,
    "matches": 2,
    "world": true,
    "realImg": "https://s.france24.com/media/display/6819cc8a-fec6-11f1-bafd-93f4f5b28d02/w:1280/p:16x9/AR-20261223-100635-100816-CS.jpg",
@@ -391,12 +473,12 @@
    "ts": 1798028473000,
    "cat": "سياسة",
    "country": "إيران",
-   "score": 64.91493311111111,
+   "score": 64.73025594444445,
    "verifiedBy": [
     "فرانس 24 عربي",
     "سكاي نيوز عربية"
    ],
-   "verifiedAt": 1798030257674,
+   "verifiedAt": 1798030563004,
    "matches": 2,
    "world": true,
    "realImg": "https://s.france24.com/media/display/e1899b54-fec6-11f1-b8e8-b345180e84f4/w:1280/p:16x9/AR-20261223-100907-101038-CS.jpg",
@@ -555,12 +637,12 @@
    "ts": 1798028073000,
    "cat": "عربي",
    "country": "",
-   "score": 75.67048866666667,
+   "score": 75.4858115,
    "verifiedBy": [
     "الأناضول",
     "الشرق الأوسط"
    ],
-   "verifiedAt": 1798030257672,
+   "verifiedAt": 1798030563002,
    "matches": 2,
    "world": false,
    "realImg": "https://web-cdnprod.aa.com.tr/uploads/Contents/2026/12/23/thumbs_b_c_67bd37aaba3d1c10db90351036edd64f.jpg",
@@ -636,12 +718,12 @@
    "ts": 1798027899000,
    "cat": "سياسة",
    "country": "باكستان",
-   "score": 65.56415533333333,
+   "score": 65.37947816666667,
    "verifiedBy": [
     "Euronews",
     "Al Jazeera English"
    ],
-   "verifiedAt": 1798030257674,
+   "verifiedAt": 1798030563004,
    "matches": 2,
    "world": true,
    "realImg": "https://images.euronews.com/articles/stories/10/04/59/60/1200x675_cmsv2_9b713348-9841-5ed8-9cc3-a75e046279a3-10045960.jpg",
@@ -679,11 +761,11 @@
    "ts": 1798027892000,
    "cat": "اقتصاد",
    "country": "",
-   "score": 66.55987755555556,
+   "score": 66.37520038888889,
    "verifiedBy": [
     "سكاي نيوز عربية"
    ],
-   "verifiedAt": 1798030257673,
+   "verifiedAt": 1798030563004,
    "matches": 1,
    "world": false,
    "realImg": "https://www.skynewsarabia.com/images/v1/2026/12/23/1913162/1200/630/1-1913162.png",
@@ -802,11 +884,11 @@
    "ts": 1798027431000,
    "cat": "عالمي",
    "country": "أوكرانيا",
-   "score": 60.27815533333333,
+   "score": 60.093478166666664,
    "verifiedBy": [
     "France 24 English"
    ],
-   "verifiedAt": 1798030257675,
+   "verifiedAt": 1798030563005,
    "matches": 1,
    "world": true,
    "realImg": "https://s.france24.com/media/display/92927412-f89f-11f1-b038-93f4f5b28d02/w:1280/p:16x9/cover-donbass.jpg",
@@ -884,13 +966,13 @@
    "ts": 1798027200000,
    "cat": "اقتصاد",
    "country": "",
-   "score": 65.13698866666667,
+   "score": 64.95231150000001,
    "verifiedBy": [
     "OilPrice",
     "Hellenic Shipping News",
     "gCaptain"
    ],
-   "verifiedAt": 1798030257674,
+   "verifiedAt": 1798030563004,
    "matches": 3,
    "world": false,
    "realImg": "https://d32r1sh890xpii.cloudfront.net/article/1200x675/2026-12-23_q5oetzfplu.jpg",
@@ -972,12 +1054,12 @@
    "ts": 1798026311000,
    "cat": "سياسة",
    "country": "أمريكا",
-   "score": 67.5937108888889,
+   "score": 67.40903372222222,
    "verifiedBy": [
     "Al Jazeera English",
     "BBC World"
    ],
-   "verifiedAt": 1798030257673,
+   "verifiedAt": 1798030563003,
    "matches": 3,
    "world": true,
    "realImg": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b2a8b751916-1797950325.jpg?resize=1920%2C1440",
@@ -1013,11 +1095,11 @@
    "ts": 1798026034000,
    "cat": "تكنولوجيا",
    "country": "الإمارات",
-   "score": 59.424433111111114,
+   "score": 59.23975594444445,
    "verifiedBy": [
     "سكاي نيوز عربية"
    ],
-   "verifiedAt": 1798030257675,
+   "verifiedAt": 1798030563005,
    "matches": 1,
    "world": true,
    "realImg": "https://www.skynewsarabia.com/images/v1/2025/08/18/1814420/1200/630/1-1814420.jpg",
@@ -1055,11 +1137,11 @@
    "ts": 1798025556000,
    "cat": "سياسة",
    "country": "لبنان",
-   "score": 62.132322,
+   "score": 61.947644833333335,
    "verifiedBy": [
     "الأناضول"
    ],
-   "verifiedAt": 1798030257674,
+   "verifiedAt": 1798030563005,
    "matches": 3,
    "world": true,
    "realImg": "https://web-cdnprod.aa.com.tr/uploads/Contents/2026/12/23/thumbs_b_c_4996398ffbbb1ffbc810e3fc3c24b1b8.jpg",
@@ -1095,11 +1177,11 @@
    "ts": 1798025409000,
    "cat": "عربي",
    "country": "الكويت",
-   "score": 75.04248866666666,
+   "score": 74.8578115,
    "verifiedBy": [
     "الشرق الأوسط"
    ],
-   "verifiedAt": 1798030257673,
+   "verifiedAt": 1798030563003,
    "matches": 1,
    "world": true,
    "realImg": "https://static.srpcdigital.com/styles/1200x600/public/2026-12/1922289.png.webp?VersionId=bk9O.0tXD4WP6Wfwkx17v5rGAqWhqRzc",
@@ -1215,11 +1297,11 @@
    "ts": 1798025150000,
    "cat": "سياسة",
    "country": "",
-   "score": 63.88421088888889,
+   "score": 63.69953372222222,
    "verifiedBy": [
     "CNN عربي"
    ],
-   "verifiedAt": 1798030257674,
+   "verifiedAt": 1798030563004,
    "matches": 1,
    "world": false,
    "realImg": "https://media.cnn.com/api/v1/images/stellar/prod/cnnarabic-2026-12-23-images-353464.jpg?c=16x9&q=w_800,c_fill",
@@ -1258,11 +1340,11 @@
    "ts": 1798025120000,
    "cat": "سياسة",
    "country": "لبنان",
-   "score": 65.86587755555556,
+   "score": 65.6812003888889,
    "verifiedBy": [
     "BBC عربي"
    ],
-   "verifiedAt": 1798030257673,
+   "verifiedAt": 1798030563004,
    "matches": 1,
    "world": true,
    "realImg": "https://ichef.bbci.co.uk/news/1200/branded_arabic/0949/live/3b832b60-feaf-11f1-9254-ef00a0bb8b1e.jpg",
@@ -1338,11 +1420,11 @@
    "ts": 1798024860000,
    "cat": "سياسة",
    "country": "روسيا",
-   "score": 65.70698866666666,
+   "score": 65.5223115,
    "verifiedBy": [
     "NYT World"
    ],
-   "verifiedAt": 1798030257673,
+   "verifiedAt": 1798030563004,
    "matches": 1,
    "world": true,
    "realImg": "",
@@ -1959,11 +2041,11 @@
    "ts": 1798023342000,
    "cat": "سياسة",
    "country": "",
-   "score": 62.779322,
+   "score": 62.594644833333334,
    "verifiedBy": [
     "Euronews"
    ],
-   "verifiedAt": 1798030257674,
+   "verifiedAt": 1798030563004,
    "matches": 1,
    "world": false,
    "realImg": "https://images.euronews.com/articles/stories/10/04/60/64/1200x675_cmsv2_2800f78b-113c-5ab8-8af7-08e4cc7b5737-10046064.jpg",
@@ -2001,12 +2083,12 @@
    "ts": 1798023294000,
    "cat": "عالمي",
    "country": "",
-   "score": 60.298440722222225,
+   "score": 59.5653115,
    "verifiedBy": [
     "BBC World",
     "Euronews"
    ],
-   "verifiedAt": 1798029360917,
+   "verifiedAt": 1798030563005,
    "matches": 2,
    "world": false,
    "realImg": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/bb18/live/1f293ae0-fe5f-11f1-87cb-bf3be5f69e8b.jpg",
@@ -2044,11 +2126,11 @@
    "ts": 1798023036000,
    "cat": "اقتصاد",
    "country": "أمريكا",
-   "score": 62.592321999999996,
+   "score": 62.407644833333336,
    "verifiedBy": [
     "Euronews"
    ],
-   "verifiedAt": 1798030257674,
+   "verifiedAt": 1798030563004,
    "matches": 1,
    "world": true,
    "realImg": "https://images.euronews.com/articles/stories/10/04/61/24/1200x675_cmsv2_40038099-9e9a-5b9e-a09d-93ca7941f085-10046124.jpg",
@@ -2207,13 +2289,13 @@
    "ts": 1798022913000,
    "cat": "سياسة",
    "country": "لبنان",
-   "score": 62.517155333333335,
+   "score": 62.33247816666667,
    "verifiedBy": [
     "Euronews",
     "Al Jazeera English",
     "DW English"
    ],
-   "verifiedAt": 1798030257674,
+   "verifiedAt": 1798030563004,
    "matches": 3,
    "world": true,
    "realImg": "https://images.euronews.com/articles/stories/10/04/61/27/1200x675_cmsv2_795eb799-1a10-57bc-bf50-d0b4f4fa9a17-10046127.jpg",
@@ -2289,11 +2371,11 @@
    "ts": 1798022356000,
    "cat": "تكنولوجيا",
    "country": "",
-   "score": 55.35040816666667,
+   "score": 54.99208927777778,
    "verifiedBy": [
     "الشرق الأوسط"
    ],
-   "verifiedAt": 1798029971237,
+   "verifiedAt": 1798030563007,
    "matches": 1,
    "world": false,
    "realImg": "https://static.srpcdigital.com/styles/1200x600/public/2026-12/1922141.jpeg.webp?VersionId=KV_EAefnJIhvC6kNaHyW1vJ4pRBByZzb",
@@ -2302,7 +2384,7 @@
    "imgLicensed": false,
    "singleSource": true,
    "breaking": true,
-   "breakingSince": 1798026651826,
+   "breakingSince": 1798030563007,
    "numbersRemoved": [
     "2026"
    ],
@@ -2312,9 +2394,9 @@
     "body": "هل يمكن إرسال رائحة القهوة عبر الإنترنت، أو استخدام أنسجة دماغية حية للتعرف على الحروف، أو تطوير روبوت يتحرك باستخدام العضلات بدلاً من المحركات الكهربائية؟ كانت هذه بعض الأفكار التي اختبرها علماء خلال 2026، ضمن أبحاث تجمع بين الهندسة وعلم الأحياء والفيزياء وعلوم الحاسوب.\nوتجاوزت بعض هذه التجارب مرحلة التصورات النظرية إلى نماذج مختبرية أظهرت نتائج قابلة للقياس، بينما لا تزال تطبيقاتها العملية تحتاج إلى مزيد من البحث والتطوير. وفيما يلي ثماني تجارب علمية وتقنية غير مألوفة شهدها العام.\nفي جامعة بريستول البريطانية، اختبر باحثون إمكانية توظيف أنسجة عصبية بشرية نمت في المختبر لمعالجة المعلومات المستمدة من حاسة اللمس، ضمن تجربة نُشرت نتائجها في 16 أكتوبر (تشرين الأول).\nواستخدم الفريق تجمعات خلوية عصبية مصغرة (Brain Organoids)، تحتوي على نحو 10 آلاف خلية عصبية، وربطها بمنظومة إلكترونية تستقبل المعلومات من مستشعر اصطناعي يعمل باللمس، استُخدم للتعرف على الأنماط البارزة التي تتكون منها حروف «برايل».\nولا يعني ذلك أن الأنسجة العصبية تستطيع قراءة الكلمات أو فهم اللغة، وإنما أنها أظهرت قدرة على معالجة إشارات تحمل معلومات يمكن تصنيفها. وتندرج التجربة ضمن أبحاث الحوسبة الحيوية الهجينة (Biohybrid Computing)، التي تستكشف إمكانية الجمع بين المكونات الإلكترونية والخلايا العصبية الحية لتطوير أنظمة حاسوبية أكثر كفاءة في استهلاك الطاقة.\nوفي يوليو (تموز)، أعلن باحثون في جامعة مينيسوتا الأميركية تطوير خلية اصطناعية أطلقوا عليها اسم «سباد سيل» (SpudCell)، تستطيع تنفيذ مراحل أساسية من دورة حياة الخلايا البيولوجية، بما يشمل النمو وتكرار مادتها الوراثية والانقسام.\nويمثل الانقسام أحد التحديات التي تواجه الباحثين في مجال تصنيع الخلايا، إذ تعتمد الخلايا الطبيعية على بنى داخلية تساعدها على الانقسام وتوزيع مكوناتها. واعتمد الفريق على آلية مختلفة، تستخدم بروتينات تتجمع على سطح الغشاء الخلوي، وتولد ضغطاً ميكانيكياً يؤدي إلى انقسامه، دون الحاجة إلى البنية الداعمة التي تستخدمها الخلايا الطبيعية في هذه العملية.\nويستكشف الباحثون من خلال هذه التجارب إمكانات بناء أنظمة بيولوجية من مكونات محددة، بدلاً من الاعتماد حصراً على تعديل الخلايا الموجودة في الطبيعة، وهو مسار قد يفتح مستقبلاً مجالات جديدة في الهندسة البيولوجية والتصنيع الحيوي. ومع ذلك، لا يمثل الإنجاز تصنيع كائن حي متكامل، إذ لا تزال الخلايا الاصطناعية تواجه قيوداً وظيفية كبيرة، كما أُعلنت النتائج في يوليو ضمن مسودة بحثية لم تخضع آنذاك للتحكيم العلمي.\nوبدلاً من استخدام المحركات الكهربائية لتوليد الحركة، استعان باحثون في المعهد الفيدرالي السويسري للتكنولوجيا في زيوريخ (ETH Zurich) بخلايا عضلية مأخوذة من الفئران، لتطوير روبوتات صغيرة تستطيع المشي والقفز والسباحة والإمساك بالأجسام.\nوجمع الفريق بين تصميم الأنسجة العضلية وهياكل اصطناعية مرنة مصنوعة من مواد هلامية مائية، بحيث تتحول انقباضات العضلات إلى حركة ميكانيكية. ونجح أحد النماذج في المشي بسرعة بلغت 6.2 مليمتر في الثانية، وهي سرعة وصفها الباحثون بأنها الأعلى، مقارنة بطول الجسم، بين الروبوتات الحيوية الهجينة المخصصة للمشي التي أُبلغ عنها حتى ذلك الوقت.\nوتختلف هذه التقنية عن المحاولات التي تستلهم آلية عمل العضلات لتصميم محركات اصطناعية، إذ تعتمد بصورة مباشرة على أنسجة عضلية حية لتوليد الحركة. ولا تزال النماذج التي طورها الفريق محدودة الحجم والقدرات، لكنها تتيح للباحثين اختبار وسائل جديدة لتحريك الأنظمة الروبوتية المرنة، باستخدام الخصائص الطبيعية للأنسجة البيولوجية.\nفي مسعى لإضافة حاسة الشم إلى التجارب الرقمية، طور باحثون في جامعة ولاية أوهايو الأميركية منظومة تحمل اسم «سينترونيك» (Scentronic)، تجمع بين مستشعرات إلكترونية وتقنيات الذكاء الاصطناعي وأجهزة قابلة للارتداء لإطلاق الروائح.\nوتعتمد التقنية، التي نُشرت نتائجها في دورية «ساينس أدفانسز» (Science Advances)، على استخدام أنف إلكتروني لرصد الروائح وتحليلها، ثم تصنيف البيانات المستمدة منه باستخدام خوارزميات التعلم الآلي، وإرسال إشارات رقمية إلى جهاز يعيد إنتاج روائح محددة. وقد درّب الباحثون النظام على خمس روائح، شملت القهوة والبرتقال وكعكة الشوكولاته، وأظهرت الاختبارات قدرة المشاركين على التعرف على الروائح المنفردة بنسبة بلغت نحو 73 في المائة، وعلى مزيج من رائحتين بنسبة بلغت نحو 71 في المائة.\nوطور الفريق أشكالاً مختلفة للجهاز، منها سوار يمكن تقريبه من الأنف، وقلادة مزودة بخمس قنوات لإطلاق الروائح عند استقبال الإشارات. ولا تنقل التقنية جزيئات الروائح نفسها عبر الشبكات، وإنما تنقل المعلومات الرقمية اللازمة لإطلاق روائ"
    },
    "en": {
-    "title": "أغرب التجارب التقنية في... حين يتحول الخيال العلمي إلى أبحاث مختبرية",
-    "summary": "",
-    "body": ""
+    "title": "The strangest technical experiments... while science fiction turns into laboratory research",
+    "summary": "The year witnessed extraordinary technological experiments, including biocomputing, the digitization of smells, cell manufacturing, quantum teleportation, and the development of self-repairing materials",
+    "body": "Could it be possible to transmit the smell of coffee over the Internet, use living brain tissue to recognize letters, or develop a robot that moves using muscles rather than electric motors? These were some of the ideas that scientists tested during 2026, as part of research that combines engineering, biology, physics and computer science. Some of these experiments have gone beyond the stage of theoretical concepts to laboratory models that have shown measurable results, while their practical applications still require further research and development. Here are eight unusual scientific and technical experiments witnessed this year. At the University of Bristol in Britain, researchers tested the possibility of employing human nervous tissue grown in the laboratory to process information derived from the sense of touch, in an experiment whose results were published on October 16. The team used miniature brain organoids, containing about 10,000 neurons, and connected them to an electronic system that receives information from an artificial touch sensor that was used to recognize the prominent patterns that make up Braille letters. This does not mean that nervous tissue can read words or understand language, but rather that it has demonstrated the ability to process signals that carry information that can be classified. The experiment falls within Biohybrid Computing research, which explores the possibility of combining electronic components with living neurons to develop more energy-efficient computing systems. In July, researchers at the University of Minnesota announced the development of an artificial cell they called “SpudCell,” which can carry out basic stages of the life cycle of biological cells, including growth, duplication of their genetic material, and division. Division represents one of the challenges facing researchers in the field of cell manufacturing, as natural cells depend on internal structures that help them divide and distribute their components. The team relied on a different mechanism, which uses proteins that accumulate on the surface of the cell membrane and generate mechanical pressure that leads to its division, without the need for the supportive structure that normal cells use in this process. Through these experiments, researchers are exploring the possibilities of building biological systems from specific components, instead of relying exclusively on modifying cells found in nature, a path that may open new fields in biological engineering and biomanufacturing in the future. However, the achievement does not represent the manufacture of an integrated organism, as artificial cells still face significant functional limitations, as the results were announced in July in a research draft that was not subject to scientific review at the time. Instead of using electric motors to generate movement, researchers at the Swiss Federal Institute of Technology in Zurich (ETH Zurich) used muscle cells taken from mice to develop small robots that can walk, jump, swim and grasp objects. The team combined muscle tissue design with flexible artificial structures made of hydrogels, so that muscle contractions are transformed into mechanical movement. One model managed to walk at a speed of 6.2 millimeters per second, a speed that the researchers described as the highest speed, relative to body length, of any hybrid walking biobot reported to that time. This technology differs from attempts that are inspired by the mechanism of muscle action to design artificial motors, as it relies directly on living muscle tissue to generate movement. The models developed by the team are still limited in size and capabilities, but they allow researchers to test new ways to move flexible robotic systems, using the natural properties of biological tissue. In an effort to add the sense of smell to digital experiences, researchers at Ohio State University have developed a system called “Scentronic,” which combines electronic sensors, artificial intelligence technologies, and wearable devices to release scents. The technology, the results of which were published in the journal Science Advances, relies on using an electronic nose to monitor and analyze smells, then classifying the data derived from it using machine learning algorithms, and sending digital signals to a device that reproduces specific smells. The researchers trained the system on five scents, including coffee, orange, and chocolate cake, and tests showed that participants were able to recognize individual scents at a rate of about 73 percent, and on a mixture of two scents at a rate of about 71 percent. The team developed different forms of the device, including a bracelet that can be brought close to the nose, and a necklace equipped with five channels to release scents when receiving signals. The technology does not transmit the scent molecules themselves across networks, but rather the digital information needed to release scents"
    }
   }
  },
@@ -2487,47 +2569,6 @@
   }
  },
  {
-  "id": "c878c071f3",
-  "title": "الاحتجاجات تضع بيروت على شفا طريق مسدود مع تصعيد أنصار حزب الله للمواجهة الحكومية",
-  "label": "سياسة",
-  "cat": "سياسة",
-  "ts": 1798021656000,
-  "s": {
-   "link": "https://www.nytimes.com/2026/12/23/world/middleeast/lebanon-beirut-protests-hezbollah.html",
-   "src": "NYT World",
-   "lang": "en",
-   "ts": 1798021656000,
-   "cat": "سياسة",
-   "country": "",
-   "score": 64.664581,
-   "verifiedBy": [
-    "NYT World",
-    "France 24 English"
-   ],
-   "verifiedAt": 1798028759297,
-   "matches": 3,
-   "world": false,
-   "realImg": "",
-   "realVideo": "",
-   "hasRealMedia": false,
-   "imgLicensed": false,
-   "singleSource": false,
-   "breaking": false,
-   "breakingSince": 0,
-   "numbersRemoved": [],
-   "en": {
-    "title": "Protests Bring Beirut to Near Standstill as Hezbollah Supporters Escalate Government Standoff",
-    "summary": "Hezbollah supporters on Wednesday blocked roads across Beirut and ramped up protests against the Lebanese government, which is seeking to disarm the Iran-backed militant movement. Roads were closed in and around the Lebanese capital including the main artery to the international airport, the state-run National News Agency (NNA) reported.",
-    "body": "Hezbollah supporters on Wednesday blocked roads across Beirut and ramped up protests against the Lebanese government, which is seeking to disarm the Iran-backed militant movement. Roads were closed in and around the Lebanese capital including the main artery to the international airport, the state-run National News Agency (NNA) reported."
-   },
-   "ar": {
-    "title": "الاحتجاجات تضع بيروت على شفا طريق مسدود مع تصعيد أنصار حزب الله للمواجهة الحكومية",
-    "summary": "أغلق أنصار حزب الله يوم الأربعاء الطرق في أنحاء بيروت وكثفوا الاحتجاجات ضد الحكومة اللبنانية التي تسعى لنزع سلاح الحركة المسلحة المدعومة من إيران. أفادت الوكالة الوطنية للإعلام أن الطرقات أُغلقت في العاصمة اللبنانية وما حولها، بما في ذلك الشريان الرئيسي المؤدي إلى المطار الدولي.",
-    "body": "أغلق أنصار حزب الله يوم الأربعاء الطرق في أنحاء بيروت وكثفوا الاحتجاجات ضد الحكومة اللبنانية التي تسعى لنزع سلاح الحركة المسلحة المدعومة من إيران. أفادت الوكالة الوطنية للإعلام أن الطرقات أُغلقت في العاصمة اللبنانية وما حولها، بما في ذلك الشريان الرئيسي المؤدي إلى المطار الدولي."
-   }
-  }
- },
- {
   "id": "6b0317a67b",
   "title": "الصين تدرس حظر تصدير المعادن النادرة ردا على واشنطن",
   "label": "اقتصاد، الصين",
@@ -2621,7 +2662,7 @@
    "ts": 1798021289000,
    "cat": "سياسة",
    "country": "أمريكا",
-   "score": 82.52471088888889,
+   "score": 82.34003372222222,
    "verifiedBy": [
     "Egypt Independent",
     "BBC World",
@@ -2629,7 +2670,7 @@
     "Euronews",
     "France 24 English"
    ],
-   "verifiedAt": 1798030257672,
+   "verifiedAt": 1798030563002,
    "matches": 7,
    "world": true,
    "realImg": "https://amayei.nyc3.digitaloceanspaces.com/2026/12/c-gettyimages-2311276231_jpg.jpg",
@@ -2667,11 +2708,11 @@
    "ts": 1798021163000,
    "cat": "عربي",
    "country": "لبنان",
-   "score": 74.44771088888889,
+   "score": 74.26303372222222,
    "verifiedBy": [
     "سكاي نيوز عربية"
    ],
-   "verifiedAt": 1798030257673,
+   "verifiedAt": 1798030563003,
    "matches": 1,
    "world": true,
    "realImg": "https://www.skynewsarabia.com/images/v1/2026/12/23/1913128/1200/630/1-1913128.jpeg",
@@ -3245,12 +3286,12 @@
    "ts": 1798020414000,
    "cat": "سياسة",
    "country": "أمريكا",
-   "score": 63.98998866666667,
+   "score": 63.8053115,
    "verifiedBy": [
     "Al Jazeera English",
     "France 24 English"
    ],
-   "verifiedAt": 1798030257674,
+   "verifiedAt": 1798030563004,
    "matches": 2,
    "world": true,
    "realImg": "https://www.aljazeera.com/wp-content/uploads/2026/12/reuters_6b2b9ddc-1798020572.jpg?resize=1920%2C1440",
@@ -3573,12 +3614,12 @@
    "ts": 1798019454000,
    "cat": "سياسة",
    "country": "",
-   "score": 81.403322,
+   "score": 81.21864483333333,
    "verifiedBy": [
     "Egypt Independent",
     "Daily News Egypt"
    ],
-   "verifiedAt": 1798030257672,
+   "verifiedAt": 1798030563002,
    "matches": 2,
    "world": false,
    "realImg": "https://amayei.nyc3.digitaloceanspaces.com/2026/05/1792891.webp",
@@ -4090,13 +4131,13 @@
    "ts": 1798018610000,
    "cat": "سياسة",
    "country": "فرنسا",
-   "score": 61.25234333333333,
+   "score": 60.70286705555556,
    "verifiedBy": [
     "France 24 English",
     "DW English",
     "Al Jazeera English"
    ],
-   "verifiedAt": 1798029659980,
+   "verifiedAt": 1798030563005,
    "matches": 5,
    "world": true,
    "realImg": "https://s.france24.com/media/display/3ec047ca-feb1-11f1-88c7-c96e65c7c051/w:1280/p:16x9/EN-20261223-090512-090710-CS.jpg",
@@ -4464,11 +4505,11 @@
    "ts": 1798017417000,
    "cat": "عربي",
    "country": "لبنان",
-   "score": 69.15848866666667,
+   "score": 68.9738115,
    "verifiedBy": [
     "الأناضول"
    ],
-   "verifiedAt": 1798030257673,
+   "verifiedAt": 1798030563003,
    "matches": 1,
    "world": true,
    "realImg": "https://web-cdnprod.aa.com.tr/uploads/Contents/2026/12/23/thumbs_b_c_96e5d26aa72d362933a27cf07eb892bf.jpg",
@@ -5168,11 +5209,11 @@
    "ts": 1798015853000,
    "cat": "عالمي",
    "country": "",
-   "score": 70.20271088888889,
+   "score": 70.01803372222221,
    "verifiedBy": [
     "CNN عربي"
    ],
-   "verifiedAt": 1798030257673,
+   "verifiedAt": 1798030563003,
    "matches": 1,
    "world": false,
    "realImg": "https://media.cnn.com/api/v1/images/stellar/prod/353457.jpg?c=16x9&q=w_800,c_fill",
@@ -5375,11 +5416,11 @@
    "ts": 1798015363000,
    "cat": "سياسة",
    "country": "إسرائيل",
-   "score": 60.90326644444444,
+   "score": 60.71858927777778,
    "verifiedBy": [
     "Al Jazeera English"
    ],
-   "verifiedAt": 1798030257674,
+   "verifiedAt": 1798030563005,
    "matches": 1,
    "world": true,
    "realImg": "https://www.aljazeera.com/wp-content/uploads/2026/12/getty_6b1e46c046-1797146304.jpg?resize=1920%2C1440",
@@ -5823,11 +5864,11 @@
    "ts": 1798013935000,
    "cat": "عربي",
    "country": "إيران",
-   "score": 67.03059977777778,
+   "score": 66.8459226111111,
    "verifiedBy": [
     "الأناضول"
    ],
-   "verifiedAt": 1798030257673,
+   "verifiedAt": 1798030563004,
    "matches": 1,
    "world": true,
    "realImg": "https://web-cdnprod.aa.com.tr/uploads/Contents/2026/12/23/thumbs_b_c_2d96921c7048aedc7b490db1e2bb87bc.jpg",
@@ -6066,11 +6107,11 @@
    "ts": 1798013066000,
    "cat": "صحة",
    "country": "",
-   "score": 53.49954422222222,
+   "score": 53.31486705555555,
    "verifiedBy": [
     "BBC World"
    ],
-   "verifiedAt": 1798030257677,
+   "verifiedAt": 1798030563007,
    "matches": 1,
    "world": false,
    "realImg": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/2bba/live/9d419830-fe70-11f1-b712-a9927e494361.jpg",
@@ -6639,11 +6680,11 @@
    "ts": 1798012482000,
    "cat": "رياضة",
    "country": "السودان",
-   "score": 55.80735177777777,
+   "score": 51.95797816666666,
    "verifiedBy": [
     "الجزيرة نت"
    ],
-   "verifiedAt": 1798024260099,
+   "verifiedAt": 1798030563007,
    "matches": 1,
    "world": true,
    "realImg": "https://www.aljazeera.net/wp-content/uploads/2026/11/reuters_6afc5274-1794921076.jpg?resize=1920%2C1440",
@@ -6652,17 +6693,17 @@
    "imgLicensed": false,
    "singleSource": true,
    "breaking": true,
-   "breakingSince": 1798023960968,
+   "breakingSince": 1798030563007,
    "numbersRemoved": [],
    "ar": {
     "title": "منتخب مصر يستهدف 9 محترفين جدد قبل مواجهتي أنغولا وجنوب السودان",
     "summary": "يخطط علي ماهر لتوسيع خيارات منتخب مصر بضم 9 محترفين مبدئيا إلى معسكر مارس/آذار، مع متابعة مستوياتهم وتحديد الأسماء النهائية قبل مواجهتي أنغولا وجنوب السودان.",
-    "body": "استقر علي ماهر، المدير الفني لمنتخب مصر، على ضم 9 لاعبين محترفين إلى القائمة المبدئية لمعسكر مارس/آذار المقبل، في إطار خطة الجهاز الفني لتوسيع قاعدة الاختيارات والاستفادة من المواهب المصرية مزدوجة الجنسية.\nويستعد المنتخب المصري لمواجهتي أنغولا وجنوب السودان في الجولتين الخامسة والسادسة من تصفيات كأس أمم أفريقيا 2027، على أن تُحسم الأسماء النهائية للمحترفين بعد متابعة مستوياتهم مع أنديتهم خلال الأسابيع المقبلة.\nوبحسب ما أورده موقع \"اليوم السابع\" المصري، فإن ماهر يعتزم حسم الأسماء النهائية وعدد المحترفين المنضمين إلى المعسكر بعد متابعة مستوياتهم مع أنديتهم خلال الأسابيع المقبلة.\nولم يكشف الموقع عن أسماء اللاعبين التسعة بالكامل، مكتفيا بالإشارة إلى أربعة منهم، هم سليم طلب، لاعب وسط هيرتا برلين الألماني، ويونس إبراهيم، لاعب برايتون الإنجليزي، وتيبو غابرييل، لاعب ماينز الألماني، وعمر عبد المجيد، لاعب غرويتر فورت الألماني.\nوجاءت هذه التحركات بعدما طلب ماهر إعداد تقرير عن اللاعبين المحترفين مزدوجي الجنسية، بالاستناد إلى ترشيحات لجنة اكتشاف المحترفين التابعة للاتحاد المصري لكرة القدم، بهدف الاستفادة من المواهب ذات الأصول المصرية الناشطة في الدوريات الأوروبية.\nويتطلع الجهاز الفني إلى تكرار تجربة هيثم حسن، الذي انضم إلى منتخب مصر بعدما سبق له تمثيل منتخبات فرنسا في الفئات السنية، وشارك مع \"الفراعنة\" في كأس العالم 2026.\nوبحسب الموقع، حدد ماهر مجموعة من المعايير للمفاضلة بين اللاعبين المرشحين، في مقدمتها المشاركة بصفة أساسية مع أنديتهم، ومدى تأثيرهم في نتائج الفرق، والمستوى الفني خلال المباريات.\nكما منح الأولوية للعناصر القادرة على تقديم إضافة حقيقية داخل الملعب والالتزام بالتعليمات الفنية، بعيدا عن الشهرة أو التاريخ السابق للاعبين.\nومن المقرر أن ينطلق معسكر المنتخب المصري في 20 مارس/آذار بمركز المنتخبات الوطنية بمدينة السادس من أكتوبر، فيما يدرس الجهاز الفني تقديم موعده ثلاثة أو أربعة أيام، بالتنسيق مع رابطة الأندية واتحاد الكرة، لتوفير وقت إضافي للاستعداد للمباراتين.\nويلتقي المنتخب المصري مع أنغولا على ملعب 11 نوفمبر في العاصمة لواندا، قبل مواجهة جنوب السودان في الجولة السادسة والأخيرة من التصفيات.\nوتكتسب مواجهة أنغولا أهمية خاصة، في ظل تصدرها المجموعة الثانية برصيد 10 نقاط، ما يجعل تحقيق نتيجة إيجابية أمرا مهما في حسابات التأهل.\nويستهدف الجهاز الفني استغلال المعسكر لمنح المحترفين الجدد فرصة للاندماج مع المجموعة والتعرف إلى أفكار المدرب، مع الحفاظ على الاستقرار الفني، في ظل ضيق الوقت والطابع الرسمي للمباراتين.\nوتولى علي ماهر تدريب منتخب مصر في 7 نوفمبر/تشرين الثاني الماضي خلفا لحسام حسن، وقاد \"الفراعنة\" في مباراتين ضمن تصفيات كأس الأمم الأفريقية أمام مالاوي، انتهت الأولى بفوز مصر بخماسية نظيفة، والثانية بالتعادل السلبي."
+    "body": "استقر علي ماهر، المدير الفني لمنتخب مصر، على ضم 9 لاعبين محترفين إلى القائمة المبدئية لمعسكر مارس/آذار المقبل، في إطار خطة الجهاز الفني لتوسيع قاعدة الاختيارات والاستفادة من المواهب المصرية مزدوجة الجنسية.\nويستعد المنتخب المصري لمواجهتي أنغولا وجنوب السودان في الجولتين الخامسة والسادسة من تصفيات كأس أمم أفريقيا 2027، على أن تُحسم الأسماء النهائية للمحترفين بعد متابعة مستوياتهم مع أنديتهم خلال الأسابيع المقبلة.\nوحسب ما أورده موقع \"اليوم السابع\" المصري، فإن ماهر يعتزم حسم الأسماء النهائية وعدد المحترفين المنضمين إلى المعسكر بعد متابعة مستوياتهم مع أنديتهم خلال الأسابيع المقبلة.\nولم يكشف الموقع عن أسماء اللاعبين التسعة بالكامل، مكتفيا بالإشارة إلى 4 محترفين، هم سليم طلب (لاعب وسط هيرتا برلين الألماني) ويونس إبراهيم (برايتون الإنجليزي) وتيبو غابرييل (ماينز الألماني) وعمر عبد المجيد (غرويتر فورت الألماني).\nوجاءت هذه التحركات بعدما طلب ماهر إعداد تقرير عن اللاعبين المحترفين مزدوجي الجنسية، بالاستناد إلى ترشيحات لجنة اكتشاف المحترفين التابعة للاتحاد المصري لكرة القدم، بهدف الاستفادة من المواهب ذات الأصول المصرية الناشطة في الدوريات الأوروبية.\nويتطلع الجهاز الفني إلى تكرار تجربة هيثم حسن، الذي انضم إلى منتخب مصر بعدما سبق له تمثيل منتخبات فرنسا في الفئات السنية، وشارك مع \"الفراعنة\" في كأس العالم 2026.\nوحسب \"اليوم السابع\" حدد ماهر مجموعة من المعايير للمفاضلة بين اللاعبين المرشحين، في مقدمتها المشاركة بصفة أساسية مع أنديتهم، ومدى تأثيرهم في نتائج الفرق، والمستوى الفني خلال المباريات.\nكما منح الأولوية للعناصر القادرة على تقديم إضافة حقيقية داخل الملعب والالتزام بالتعليمات الفنية، بعيدا عن الشهرة أو التاريخ السابق للاعبين.\nومن المقرر أن ينطلق معسكر المنتخب المصري في 20 مارس/آذار بمركز المنتخبات الوطنية بمدينة السادس من أكتوبر، فيما يدرس الجهاز الفني تقديم موعده 4 أو 4 أيام، بالتنسيق مع رابطة الأندية واتحاد الكرة، لتوفير وقت إضافي للاستعداد للمباراتين.\nويلتقي المنتخب المصري مع أنغولا على ملعب 11 نوفمبر في العاصمة لواندا، قبل مواجهة جنوب السودان في الجولة السادسة والأخيرة من التصفيات.\nوتكتسب مواجهة أنغولا أهمية خاصة، في ظل تصدرها المجموعة الثانية برصيد 10 نقاط، ما يجعل تحقيق نتيجة إيجابية أمرا مهما في حسابات التأهل.\nويستهدف الجهاز الفني المصري استغلال المعسكر لمنح المحترفين الجدد فرصة للاندماج مع المجموعة والتعرف إلى أفكار المدرب، مع الحفاظ على الاستقرار الفني، في ظل ضيق الوقت والطابع الرسمي للمباراتين.\nوكان ماهر قد تولى تدريب منتخب مصر في 7 نوفمبر/تشرين الثاني الماضي خلفا لحسام حسن، وقاد \"الفراعنة\" في مباراتين ضمن تصفيات كأس الأمم الأفريقية أمام ملاوي. وقد انتهت الأولى بفوز مصر بخماسية نظيفة، والثانية بالتعادل السلبي."
    },
    "en": {
     "title": "The Egyptian national team targets 9 new professionals before facing Angola and South Sudan",
     "summary": "Ali Maher plans to expand the options of the Egyptian national team by initially including 9 professionals in the March camp, while monitoring their levels and determining the final names before facing Angola and South Sudan.",
-    "body": "Ali Maher, the coach of the Egyptian national team, has decided to include 9 professional players in the initial roster for the camp next March, as part of the technical staff’s plan to expand the selection base and benefit from dual-national Egyptian talent. The Egyptian national team is preparing to face Angola and South Sudan in the fifth and sixth rounds of the 2027 African Cup of Nations qualifiers, with the final names of the professionals being decided after monitoring their levels with their clubs during the coming weeks. According to what was reported by the Egyptian “Youm 7” website, Maher intends to decide the final names and the number of professionals joining the camp after monitoring their levels with their clubs during the coming weeks. The website did not reveal the full names of the nine players, only referring to four of them: Salim Talab, the German midfielder for Hertha Berlin, Younes Ibrahim, the English player for Brighton, Thibaut Gabriel, the German player for Mainz, and Omar Abdel Majeed, the German player for Gruyter Wurt. These moves came after Maher requested the preparation of a report on professional players with dual citizenship, based on the nominations of the Professional Discovery Committee of the Egyptian Football Association, with the aim of benefiting from talents of Egyptian origins active in European leagues. The technical staff is looking forward to repeating the experience of Haitham Hassan, who joined the Egyptian national team after previously representing France’s national teams in the Sunni categories, and participated with the “Pharaohs” in the 2026 World Cup. According to the website, Maher identified a set of criteria to differentiate between the nominated players, the most important of which is their primary participation with their clubs, the extent of their influence on the teams’ results, and the technical level during the matches. He also gave priority to elements capable of providing a real addition on the field and adhering to technical instructions, regardless of the fame or previous history of the players. The Egyptian national team camp is scheduled to begin on March 20 at the National Teams Center in 6th of October City, while the technical staff is considering moving its date forward by three or four days, in coordination with the Club Association and the Football Association, to provide additional time to prepare for the two matches. The Egyptian national team will meet Angola at the November 11 Stadium in the capital, Luanda, before facing South Sudan in the sixth and final round of the qualifiers. The confrontation with Angola is of special importance, given that it leads Group B with 10 points, which makes achieving a positive result important in qualifying calculations. The technical staff aims to exploit the camp to give the new professionals an opportunity to integrate with the group and learn about the coach’s ideas, while maintaining technical stability, in light of the limited time and the official nature of the two matches. Ali Maher took over as coach of the Egyptian national team on November 7, succeeding Hossam Hassan, and led the “Pharaohs” in two matches in the African Cup of Nations qualifiers against Malawi. The first ended with Egypt winning 5-0, and the second in a goalless draw."
+    "body": "Ali Maher, the coach of the Egyptian national team, has decided to include 9 professional players in the initial roster for the camp next March, as part of the technical staff’s plan to expand the selection base and benefit from dual-national Egyptian talent. The Egyptian national team is preparing to face Angola and South Sudan in the fifth and sixth rounds of the 2027 African Cup of Nations qualifiers, with the final names of the professionals being decided after monitoring their levels with their clubs during the coming weeks. According to what was reported by the Egyptian “Youm 7” website, Maher intends to decide the final names and the number of professionals joining the camp after monitoring their levels with their clubs during the coming weeks. The website did not reveal the full names of the nine players, only referring to 4 professionals, namely Salim Talab (Hertha Berlin midfielder, Germany), Younes Ibrahim (Brighton, England), Thibaut Gabriel (Mainz, Germany), and Omar Abdel Majeed (Grueter Wurt, Germany). These moves came after Maher requested the preparation of a report on professional players with dual citizenship, based on the nominations of the Professional Discovery Committee of the Egyptian Football Association, with the aim of benefiting from talents of Egyptian origins active in European leagues. The technical staff is looking forward to repeating the experience of Haitham Hassan, who joined the Egyptian national team after previously representing France’s national teams in the Sunni categories, and participated with the “Pharaohs” in the 2026 World Cup. According to Al-Youm Al-Sabea, Maher identified a set of criteria to differentiate between the nominated players, the most important of which is their primary participation with their clubs, the extent of their influence on the teams’ results, and the technical level during the matches. He also gave priority to elements capable of providing a real addition on the field and adhering to technical instructions, regardless of the fame or previous history of the players. The Egyptian national team camp is scheduled to begin on March 20 at the National Teams Center in 6th of October City, while the technical staff is considering moving its date forward by 4 or 4 days, in coordination with the Club Association and the Football Association, to provide additional time to prepare for the two matches. The Egyptian national team will meet Angola at the November 11 Stadium in the capital, Luanda, before facing South Sudan in the sixth and final round of the qualifiers. The confrontation with Angola is of special importance, given that it leads Group B with 10 points, which makes achieving a positive result important in qualifying calculations. The Egyptian technical staff aims to exploit the camp to give the new professionals an opportunity to integrate with the group and learn about the coach’s ideas, while maintaining technical stability, in light of the time constraints and the official nature of the two matches. Maher took over coaching the Egyptian national team on November 7, succeeding Hossam Hassan, and led the “Pharaohs” in two matches in the African Cup of Nations qualifiers against Malawi. The first ended with Egypt winning 5-0, and the second in a goalless draw."
    }
   }
  },
@@ -6763,11 +6804,11 @@
    "ts": 1798012259000,
    "cat": "عربي",
    "country": "",
-   "score": 68.00637755555556,
+   "score": 67.82170038888889,
    "verifiedBy": [
     "الجزيرة نت"
    ],
-   "verifiedAt": 1798030257673,
+   "verifiedAt": 1798030563003,
    "matches": 1,
    "world": false,
    "realImg": "https://www.aljazeera.net/wp-content/uploads/2026/12/655-2-1797883031.jpg?resize=1920%2C1280&amp;quality=80",
@@ -7414,11 +7455,11 @@
    "ts": 1798009896000,
    "cat": "عربي",
    "country": "",
-   "score": 65.562322,
+   "score": 65.37764483333333,
    "verifiedBy": [
     "فرانس 24 عربي"
    ],
-   "verifiedAt": 1798030257674,
+   "verifiedAt": 1798030563004,
    "matches": 1,
    "world": false,
    "realImg": "https://s.france24.com/media/display/fe8970b6-fe9f-11f1-9d5f-b345180e84f4/w:1280/p:16x9/miniature-egypte-1.jpg",
@@ -9055,49 +9096,6 @@
     "title": "أسعار النفط تنخفض مع إشارة ترامب إلى عدم توجيه ضربات فورية لإيران",
     "summary": "انخفضت أسعار النفط الخام اليوم بعد أن قال الرئيس ترامب إنه لا توجد خطط فورية لاستئناف الضربات على إيران. وفي وقت كتابة هذا التقرير، كان سعر خام برنت يتداول بسعر دولار. للبرميل، وتم تداول خام غرب تكساس الوسيط بسعر دولار، وكلاهما منخفض عن إغلاق يوم الثلاثاء ولكنه أعلى مما كان عليه في بداية الأسبوع مع استمرار الهجمات على الناقلات، مما أثر على معدل تدفقات النفط من الشرق الأوسط. ص",
     "body": "الصفحة الرئيسية أسعار النفط العقود الآجلة للنفط عدد الحفارات الطاقة الطاقة العامة أسعار النفط الخام النفط التدفئة أسعار الغاز الغاز الطبيعي الفحم أخبار الشركة مقابلات الجغرافيا السياسية الطاقة البديلة الطاقة النووية الطاقة الشمسية الطاقة الكهرومائية الطاقة المتجددة الطاقة الحرارية الأرضية طاقة الرياح خلايا الوقود طاقة المد والجزر الوقود الحيوي البيئة الاحتباس الحراري الانسكابات النفطية أخبار الشركة الأخبار العاجلة مقالات مميزة حسابي احصل على حصري إنتل جميع الأسعار مزيج أوبك الكندي يمزج الولايات المتحدة. مزيج العقود الآجلة لخام غرب تكساس الوسيط • 11 دقيقة 83.09 -1.25 -1.48% العقود الآجلة لخام برنت • 11 دقيقة 92.22 -1.68 -1.79% خام مربان المادي • 1 يوم 86.95 +1.04 +1.21% العقود الآجلة للغاز الطبيعي • 11 دقيقة 3.520 -0.059 -1.65% زيت التدفئة العقود الآجلة • 14 دقيقة 3.357 -0.065 -1.89% العقود الآجلة للبنزين • 17 دقيقة 2.465 -0.038 -1.53% انقر هنا للحصول على 150+ أسعار النفط العالمية العقود الآجلة للبنزين • 17 دقيقة 2.465 -0.038 -1.53% العقود الآجلة لزيت التدفئة • 14 دقيقة 3.357 -0.065 -1.89% العقود الآجلة لخام غرب تكساس الوسيط ميدلاند • 9 ساعات 85.65 +2.73 +3.29% مرجع سلة أوبك • يومين 80.12 -9.23 -10.33% مرجع السلة الهندي • يومين 89.38 +0.14 +0.16% انقر هنا للحصول على أكثر من 150 سعرًا عالميًا للنفط\nاعتبارًا من 1 يناير، يتم تحديث بعض الخلطات كل ساعة. أنشئ حسابًا مجانيًا لتتمكن من الوصول إلى أسعار أسرع. ما أغطيه تكتب إيرينا سلاف عن أسواق الطاقة العالمية منذ عام 2007، وتغطي صناعة النفط والغاز، وأمن الطاقة، والسلع الأساسية،...\nانخفضت أسعار النفط الخام اليوم بعد أن قال الرئيس ترامب إنه لا توجد خطط فورية لاستئناف الضربات على إيران. في وقت كتابة هذا التقرير، كان تداول خام برنت عند 92.95 دولارًا للبرميل، وكان تداول خام غرب تكساس الوسيط عند 83.73 دولارًا، وكلاهما منخفض عن إغلاق يوم الثلاثاء ولكنه أعلى مما كانا عليه في بداية الأسبوع مع استمرار هجمات الناقلات، مما أثر على معدل تدفقات النفط من الشرق الأوسط. تحدث الرئيس ترامب عن إيران بعد لقائه مع رئيس الوزراء الإسرائيلي الجديد غادي آيزنكوت، قائلاً إن الولايات المتحدة وإسرائيل ليس لديهما خطط فورية لاستئناف الأعمال العدائية ضد إيران. وقال ترامب، بحسب ما نقلت عنه وكالة أسوشييتد برس: “نحن لا نبحث عن أي شيء فوري”. أداء إيران سيئ للغاية. وبطبيعة الحال، إذا كانت الأشهر الـ 11 الماضية تشير إلى أي شيء، فإن الرئيس الأمريكي يمكن أن يأمر بضربات جديدة على إيران في أقرب وقت ممكن غدًا على الرغم من هذا الإعلان. ومع ذلك، كان رد فعل أسواق النفط كما هو متوقع. وفي الوقت نفسه، قصفت القوات الإيرانية ما لا يقل عن أربع ناقلات نفط منذ بداية الأسبوع، وواصل الحوثيون اليمنيون استهداف البنية التحتية للطاقة السعودية. وفي الولايات المتحدة، وفقًا لرويترز، من المتوقع أن تنخفض مخزونات النفط الخام بمقدار متواضع قدره 800 ألف برميل الأسبوع الماضي. وقد أدى هذا التعطيل المستمر في صادرات النفط من الشرق الأوسط إلى وضع حد للأسعار، لكنه لم يضيف إلى إمكاناتها الصعودية بشكل كبير حيث يركز السوق على الحلول التي توصل إليها المصدرون لمواصلة بيع النفط الخام. لكن المزيد من التصعيد قد يغير هذا الوضع. في حين يبدو أن معظم المحللين غير مقتنعين باحتمال حدوث مثل هذا التطور، فقد خالف RBC الاتجاه هذا الأسبوع، قائلًا إنه حتى بدون مزيد من التصعيد، فإن استمرار الاضطراب الحالي من شأنه أن يبقي الأسعار مرتفعة. وفي حالة التصعيد، سيعود خام برنت إلى ما فوق 100 دولار، بل وربما يصل إلى 120 دولارًا للبرميل. شل تتخلى عن المزيد من أصول الطاقة المتجددة فرنسا تحث تجار تجزئة الوقود على الحفاظ على التخفيضات حتى نهاية فبراير انبعاثات التكنولوجيا الكبرى ترتفع بسبب الطلب المتزايد على الذكاء الاصطناعي اترك تعليق الناقلات الأكثر شهرة المتجهة إلى الصين والتي تحمل 1.3 مليون برميل من النفط الفنزويلي تتراجع\nالمواد المقدمة على هذا الموقع هي لأغراض إعلامية وتعليمية فقط وليس المقصود منها تقديم المشورة الضريبية أو القانونية أو الاستثمارية. لا يجوز اعتبار أي شيء وارد في موقع الويب بمثابة توصية أو التماس أو عرض لشراء أو بيع ضمان لأي شخص في أي ولاية قضائية."
-   }
-  }
- },
- {
-  "id": "87790c828b",
-  "title": "وفاة كلينت إيستوود، مخرج هوليوود الحائز على جائزة الأوسكار، عن عمر يناهز 96 عاما",
-  "label": "فن",
-  "cat": "فن",
-  "ts": 1798003928000,
-  "s": {
-   "link": "https://www.aljazeera.com/news/2026/12/23/clint-eastwood-oscar-winning-hollywood-director-dies-aged-96?traffic_source=rss",
-   "src": "Al Jazeera English",
-   "lang": "en",
-   "ts": 1798003928000,
-   "cat": "فن",
-   "country": "",
-   "score": 55.987433611111115,
-   "verifiedBy": [
-    "Al Jazeera English",
-    "DW English",
-    "Gulf News",
-    "France 24 English"
-   ],
-   "verifiedAt": 1798013775637,
-   "matches": 5,
-   "world": false,
-   "realImg": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b2b4ad27cc8-1797999314.jpg?resize=1920%2C1440",
-   "realVideo": "",
-   "hasRealMedia": true,
-   "imgLicensed": false,
-   "singleSource": false,
-   "breaking": false,
-   "breakingSince": 0,
-   "numbersRemoved": [],
-   "en": {
-    "title": "Clint Eastwood, Oscar-winning Hollywood director, dies aged 96",
-    "summary": "From the mysterious gunslinger in spaghetti Westerns to an Oscar-winning director, Clint Eastwood carved out a unique place in Hollywood. He died peacefully of natural causes.",
-    "body": "Clint Eastwood, the legendary Hollywood actor and Oscar-winning director, has died at the age of 96.\nSusie Arons, a spokesperson for the Eastwood family, said the actor-director died peacefully of natural causes on Tuesday at his ranch in Carmel, California.\nA man of few words as an actor and a prolific director, he had more than 100 films to his credit over a seven-decade career, including Unforgiven and Million Dollar Baby, which earned Oscars for Best Picture and Best Director, with Eastwood at the helm.\nArons, the family spokesperson, described Eastwood as “a towering, singular figure in the entertainment industry” and said he appeared “in films into his 90s”.\nEastwood first hit the silver screen in the mid-1950s, then rose to stardom for his roles in 1960s westerns, starting with the 1964 classic A Fistful of Dollars and including his beloved turn as Blondie, the wandering gunslinger in The Good, the Bad and the Ugly.\nHe famously portrayed the hard-talking and ruthless police inspector Harry Callahan in Dirty Harry.\nEastwood won Academy Awards for producing and directing the 1992 Western Unforgiven and two more for producing and directing the 2004 Million Dollar Baby, the moving tale of an underdog boxer.\nHe was nominated for seven other Oscars and given a lifetime achievement award.\nHe even made a foray into politics in 1986, when he was elected mayor of Carmel, the small oceanside town where he owned a restaurant.\nBorn on May 31, 1930, in San Francisco, Eastwood grew up in Oakland and Piedmont, California.\nHe was a college dropout when he began his acting career in 1955 and became known to audiences for his strong, silent-type image by the mid-1960s. He made his directorial debut with Play Misty for Me in 1971, later building a reputation for unshowy, classical storytelling in more than 30 feature films.\nA self-described libertarian, Eastwood endorsed Republican Mitt Romney for president in 2012 and delivered a memorable address at the 2012 Republican National Convention, in which he mocked former President Barack Obama by addressing an empty chair.\nEastwood was married twice and had eight children, including the actors Scott Eastwood, Morgan Eastwood and Francesca Eastwood. In 2014, he and his second wife, Dina Eastwood, divorced.\nHe also had a long-term relationship with Sondra Locke, which ended in a highly publicised court battle. The two co-starred in six movies, including The Outlaw Josey Wales.\n“Before I ever set foot in America, I knew Clint Eastwood. I was a teenager in Austria, lifting weights and dreaming, and there he was on the screen in those Westerns. The poncho. The cigar. The squint. He barely said a word, and you couldn’t look at anybody else,” Schwarznegger wrote. “The man on the screen became my friend. My teacher. I could ask him anything, and he never held back. He gave the best advice in the world. I know how lucky I am. As kids, we all dream about meeting our idols. Somehow, I turned mine into my buddy.”\n“As a director, his choices seemed effortless because he trusted his gut. After a take most directors call ‘cut’. Clint would say, ‘that’s enough of that,'” he wrote. “He rode alone but had a shorthand with his actors and crew and made some of the best movies of the past 55 years. I just loved hanging around with him talking shop. As time goes by I will miss him more and more.”"
-   },
-   "ar": {
-    "title": "وفاة كلينت إيستوود، مخرج هوليوود الحائز على جائزة الأوسكار، عن عمر يناهز 96 عاما",
-    "summary": "من حامل السلاح الغامض في أفلام السباغيتي الغربية إلى المخرج الحائز على جائزة الأوسكار، احتل كلينت إيستوود مكانًا فريدًا في هوليوود. توفي بسلام لأسباب طبيعية.",
-    "body": "توفي كلينت إيستوود، ممثل هوليوود الأسطوري والمخرج الحائز على جائزة الأوسكار، عن عمر يناهز 96 عامًا. وقالت سوزي أرونز، المتحدثة باسم عائلة إيستوود، إن الممثل والمخرج توفي بسلام لأسباب طبيعية يوم الثلاثاء في مزرعته في كارمل، كاليفورنيا. كان رجلاً قليل الكلام كممثل ومخرج غزير الإنتاج، وكان لديه أكثر من 100 فيلم في رصيده على مدى سبعة عقود من حياته المهنية، بما في ذلك فيلم \"غير مغفور\" و\"مليون دولار طفل\"، الذي حصل على جائزة الأوسكار لأفضل فيلم وأفضل مخرج، مع إيستوود على رأس الفيلم. ووصف آرونز، المتحدث باسم العائلة، إيستوود بأنه \"شخصية بارزة وفريدة في صناعة الترفيه\" وقال إنه ظهر \"في الأفلام حتى التسعينيات من عمره\". ظهر إيستوود على الشاشة الفضية لأول مرة في منتصف الخمسينيات من القرن الماضي، ثم صعد إلى النجومية بفضل أدواره في أفلام الغرب الأمريكي في الستينيات، بدءًا من الفيلم الكلاسيكي عام 1964 بعنوان \"حفنة من الدولارات\" (A Fistful of Dollars) بما في ذلك دوره المحبوب في دور بلوندي، حامل السلاح المتجول في The Good, the Bad and the Ugly. اشتهر بتصوير مفتش الشرطة القاسي هاري كالاهان في فيلم Dirty Harry. فاز إيستوود بجوائز الأوسكار عن إنتاج وإخراج فيلم Western Unforgiven عام 1992 وجائزتين أخريين عن إنتاج وإخراج فيلم Million Dollar Baby عام 2004، وهو قصة مؤثرة لملاكم مستضعف. تم ترشيحه لسبع جوائز أوسكار أخرى وحصل على جائزة الإنجاز مدى الحياة. حتى أنه دخل عالم السياسة في عام 1986، عندما تم انتخابه رئيسًا لبلدية الكرمل، وهي بلدة صغيرة تقع على ساحل المحيط حيث كان يمتلك مطعمًا. ولد إيستوود في 31 مايو 1930 في سان فرانسيسكو، ونشأ في أوكلاند وبيدمونت، كاليفورنيا. لقد كان متسربًا من الكلية عندما بدأ مسيرته التمثيلية في عام 1955 وأصبح معروفًا لدى الجماهير بصورته القوية الصامتة بحلول منتصف الستينيات. ظهر لأول مرة في الإخراج مع Play Misty for Me في عام 1971، وبنى لاحقًا سمعة طيبة في السرد القصصي الكلاسيكي غير المبهرج في أكثر من 30 فيلمًا روائيًا. وصف نفسه بأنه متحرر، أيد إيستوود الجمهوري ميت رومني لمنصب الرئيس في عام 2012 وألقى خطابًا لا يُنسى في المؤتمر الوطني للحزب الجمهوري لعام 2012، حيث سخر من الرئيس السابق باراك أوباما من خلال مخاطبة كرسي فارغ. تزوج إيستوود مرتين وأنجب ثمانية أطفال، من بينهم الممثلين سكوت إيستوود ومورجان إيستوود وفرانشيسكا إيستوود. وفي عام 2014، انفصل عن زوجته الثانية دينا إيستوود. كان لديه أيضًا علاقة طويلة الأمد مع سوندرا لوك، والتي انتهت بمعركة قضائية حظيت بتغطية إعلامية كبيرة. شارك الاثنان في بطولة ستة أفلام، بما في ذلك The Outlaw Josey Wales. \"قبل أن تطأ قدماي أمريكا، كنت أعرف كلينت إيستوود. كنت مراهقًا في النمسا، أرفع الأثقال وأحلم، وكان هناك على الشاشة في تلك الأفلام الغربية. المعطف. السيجار. الحول. \"كتب شوارزنيجر: \"بالكاد قال كلمة واحدة، ولا يمكنك النظر إلى أي شخص آخر. \"الرجل الذي يظهر على الشاشة أصبح صديقي. معلمي. كان بإمكاني أن أسأله أي شيء، ولم يتراجع أبدًا. وقدم أفضل النصائح في العالم. أعرف كم أنا محظوظ. كأطفال، نحلم جميعًا بلقاء أصنامنا. بطريقة ما، حولت صديقي إلى صديقي.\n\"كمخرج، بدت خياراته سهلة لأنه كان يثق بحدسه. بعد لقطة ما، يسميها معظم المخرجين \"قطع\". كتب كلينت: «هذا يكفي». \"لقد ركب بمفرده ولكن كان لديه علاقات مختصرة مع ممثليه وطاقم العمل وأنتج بعضًا من أفضل الأفلام على مدار الـ 55 عامًا الماضية. أحببت التسكع معه في متجر الحديث. مع مرور الوقت، سأفتقده أكثر فأكثر.\""
    }
   }
  }
