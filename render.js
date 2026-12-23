@@ -134,7 +134,7 @@ document.querySelectorAll('.fchip').forEach(function(b){b.addEventListener('clic
  filt()})});
 window.googleTranslateElementInit=function(){new google.translate.TranslateElement({pageLanguage:'ar',autoDisplay:false},'gt_root')};
 var sc=document.createElement('script');sc.src='https://translate.google.com/translate_a/element.js?cb=googleTranslateElementInit';sc.async=true;document.body.appendChild(sc);
-</script><div id="gt_root" style="position:fixed;left:-9999px;top:0"></div></body></html>`;
+</script><div id="gt_root" style="position:fixed;left:-9999px;top:0"></div><!-- Cloudflare Web Analytics --><script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "0087c299b3e4456d9a9a5f4d2e09bdc5"}'></script><!-- End Cloudflare Web Analytics --></body></html>`;
 const paras=t=>String(t||"").split(/\n+/).map(x=>x.trim()).filter(x=>x.length>1).map(x=>`<p>${esc(x)}</p>`).join("");
 const dt=ts=>new Date(ts).toLocaleString("ar-EG",{timeZone:"Africa/Cairo",dateStyle:"medium",timeStyle:"short"});
 const ldStory=s=>JSON.stringify({"@context":"https://schema.org","@type":"NewsArticle",headline:s.ar.title,description:(s.ar.summary||s.en.summary||"").slice(0,200),inLanguage:"ar",datePublished:new Date(s.ts).toISOString(),dateModified:new Date(s.ts).toISOString(),articleSection:s.cat,isAccessibleForFree:true,author:{"@type":"Organization",name:"الخبر دلوقتي"},publisher:{"@type":"Organization",name:"الخبر دلوقتي",logo:{"@type":"ImageObject",url:BASE+"/assets/logo-192.png",width:192,height:192}},mainEntityOfPage:BASE+"/s/"+sid(s),image:[BASE+"/assets/og/"+sid(s)+".png"]});
@@ -187,7 +187,7 @@ ${(s.verifiedBy&&s.verifiedBy.length>=2&&!s.singleSource)?'<div class="ver">✓ 
 ${s.ar.summary?`<p class="lede">${esc(s.ar.summary)}</p>`:""}
 ${(s.en.summary||"").trim()?`<div class="en"><h2 class="sec">English</h2><p>${esc(s.en.summary)}</p></div>`:""}
 <nav class="fn"><a href="/c/${CATSLUG[s.cat]||"news"}">المزيد في ${esc(s.cat)} ←</a><a href="/today">ملخص اليوم</a><a href="/archive">الأرشيف</a><a href="/">كل الأخبار</a></nav>
-</div></div></body></html>`;
+</div></div><!-- Cloudflare Web Analytics --><script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "0087c299b3e4456d9a9a5f4d2e09bdc5"}'></script><!-- End Cloudflare Web Analytics --></body></html>`;
 };
 require("fs").mkdirSync("/tmp/gen/site/s",{recursive:true});
 d.stories.forEach(s=>fs.writeFileSync("/tmp/gen/site/s/"+sid(s)+".html",stpl(s)));
@@ -249,7 +249,7 @@ img.hero{width:100%;border-radius:12px;margin-top:14px}.back{display:inline-bloc
 <div class="wrap"><div class="card"><span class="chip">${esc(a.label||a.cat)}</span><h1>${esc(a.title)}</h1>
 <img class="hero" src="/assets/og/${a.id}.png" alt="رسم توضيحي">
 <p style="color:#7a8496;font-size:13px;font-weight:700">خبر من أرشيف الموقع</p>
-<a class="back" href="/">← كل الأخبار</a> · <a class="back" href="/archive">الأرشيف</a></div></div></body></html>`;
+<a class="back" href="/">← كل الأخبار</a> · <a class="back" href="/archive">الأرشيف</a></div></div><!-- Cloudflare Web Analytics --><script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "0087c299b3e4456d9a9a5f4d2e09bdc5"}'></script><!-- End Cloudflare Web Analytics --></body></html>`;
 arch.filter(a=>!curIds.has(a.id)).forEach(a=>{
   const p="/tmp/gen/site/s/"+a.id+".html";
   if(fs.existsSync(p)) return;

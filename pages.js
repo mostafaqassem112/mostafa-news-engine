@@ -69,7 +69,7 @@ function page({ title, desc, path, body, ld, noindex }) {
 <style>${css}</style>${ld ? `<script type="application/ld+json">${JSON.stringify(ld)}</script>` : ""}</head><body>
 ${nav}<div class="wrap"><div class="card">${body}</div>
 <div class="cats">${catList.map(c => `<a href="/c/${slug(c)}">${esc(c)}</a>`).join("")}</div>
-</div>${foot}</body></html>`;
+</div>${foot}<!-- Cloudflare Web Analytics --><script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "0087c299b3e4456d9a9a5f4d2e09bdc5"}'></script><!-- End Cloudflare Web Analytics --></body></html>`;
 }
 
 const org = { "@context": "https://schema.org", "@type": "NewsMediaOrganization", name: "الخبر دلوقتي", alternateName: "NEWS NOW", url: BASE, logo: { "@type": "ImageObject", url: BASE + "/assets/logo-192.png", width: 192, height: 192 }, email: EMAIL, description: "موقع إخباري عربي يترجم وينشر الأخبار العربية والعالمية بالعربية والإنجليزية." };
