@@ -1,5 +1,86 @@
 [
  {
+  "id": "8caaace77c",
+  "title": "بينما يدفع ترامب كوبا لزعيم جديد، يتقدم وريث كاسترو إلى الأمام",
+  "label": "سياسة",
+  "cat": "سياسة",
+  "ts": 1798068804000,
+  "s": {
+   "link": "https://www.nytimes.com/2026/12/23/world/americas/cuba-trump-castro-heir-oscar-perez-oliva.html",
+   "src": "NYT World",
+   "lang": "en",
+   "ts": 1798068804000,
+   "cat": "سياسة",
+   "country": "",
+   "score": 68.91243205555556,
+   "verifiedBy": [
+    "NYT World"
+   ],
+   "verifiedAt": 1798068955220,
+   "matches": 1,
+   "world": false,
+   "realImg": "",
+   "realVideo": "",
+   "hasRealMedia": false,
+   "imgLicensed": false,
+   "singleSource": true,
+   "breaking": true,
+   "breakingSince": 1798068955220,
+   "numbersRemoved": [],
+   "en": {
+    "title": "As Trump Pushes Cuba for New Leader, a Castro Heir Steps Forward",
+    "summary": "With the Trump administration squeezing Cuba, its deputy prime minister has taken a central role and has been pushed as a potential future leader.",
+    "body": "With the Trump administration squeezing Cuba, its deputy prime minister has taken a central role and has been pushed as a potential future leader."
+   },
+   "ar": {
+    "title": "بينما يدفع ترامب كوبا لزعيم جديد، يتقدم وريث كاسترو إلى الأمام",
+    "summary": "ومع ضغوط إدارة ترامب على كوبا، تولى نائب رئيس وزرائها دورًا مركزيًا وتم الدفع به كزعيم محتمل في المستقبل.",
+    "body": "ومع ضغوط إدارة ترامب على كوبا، تولى نائب رئيس وزرائها دورًا مركزيًا وتم الدفع به كزعيم محتمل في المستقبل."
+   }
+  }
+ },
+ {
+  "id": "0dd01ad35e",
+  "title": "السعودية تعترض مسيّرات للحوثيين وبغداد تنفي انطلاق الهجمات على ناقلات النفط من أراضيها",
+  "label": "سياسة، إيران",
+  "cat": "سياسة",
+  "ts": 1798068785000,
+  "s": {
+   "link": "https://www.france24.com/ar/%D8%A7%D9%84%D8%B4%D8%B1%D9%82-%D8%A7%D9%84%D8%A3%D9%88%D8%B3%D8%B7/20261223-%D8%A7%D9%84%D8%B3%D8%B9%D9%88%D8%AF%D9%8A%D8%A9-%D8%A7%D9%84%D8%AD%D9%88%D8%AB%D9%8A%D9%88%D9%86-%D9%85%D8%B3%D9%8A%D9%91%D8%B1%D8%A7%D8%AA-%D8%A7%D9%84%D8%B1%D9%8A%D8%A7%D8%B6-%D9%85%D8%B6%D9%8A%D9%82-%D9%87%D8%B1%D9%85%D8%B2-%D9%86%D8%A7%D9%82%D9%84%D8%A7%D8%AA-%D8%A7%D9%84%D9%86%D9%81%D8%B7-%D8%A7%D9%84%D8%B9%D8%B1%D8%A7%D9%82-%D8%A5%D9%8A%D8%B1%D8%A7%D9%86-%D8%A2%D9%8A%D8%B2%D9%86%D9%83%D9%88%D8%AA-%D8%AA%D8%B1%D8%A7%D9%85%D8%A8",
+   "src": "فرانس 24 عربي",
+   "lang": "ar",
+   "ts": 1798068785000,
+   "cat": "سياسة",
+   "country": "إيران",
+   "score": 65.90082094444445,
+   "verifiedBy": [
+    "فرانس 24 عربي",
+    "الشرق الأوسط"
+   ],
+   "verifiedAt": 1798068955220,
+   "matches": 2,
+   "world": true,
+   "realImg": "https://s.france24.com/media/display/62144c4a-fbef-11f1-a117-216aed18483f/w:1280/p:16x9/2026-12-19T083615Z-1287303194-RC2UAPAA9XCU-RTRMADP-3-IRAN-CRISIS-YEMEN-AIRSTRIKES.jpg",
+   "realVideo": "",
+   "hasRealMedia": true,
+   "imgLicensed": false,
+   "singleSource": false,
+   "breaking": false,
+   "breakingSince": 0,
+   "numbersRemoved": [],
+   "ar": {
+    "title": "السعودية تعترض مسيّرات للحوثيين وبغداد تنفي انطلاق الهجمات على ناقلات النفط من أراضيها",
+    "summary": "تعرضت ناقلتا نفط لهجوم قبالة ميناء البصرة الأربعاء، فيما تحدثت وسائل إعلام إيرانية عن اشتعال النيران في أربع ناقلات قرب مضيق هرمز. وتأتي هذه التطورات في ظل تصاعد المواجهة بين السعودية والحوثيين، وتحذير رئيس الوزراء الإسرائيلي غادي آيزنكوت إيران من رد كبير على أي هجوم بأسلحة غير تقليدية.",
+    "body": "تعرضت ناقلتا نفط لهجوم قبالة ميناء البصرة الأربعاء، فيما تحدثت وسائل إعلام إيرانية عن اشتعال النيران في أربع ناقلات قرب مضيق هرمز. وتأتي هذه التطورات في ظل تصاعد المواجهة بين السعودية والحوثيين، وتحذير رئيس الوزراء الإسرائيلي غادي آيزنكوت إيران من رد كبير على أي هجوم بأسلحة غير تقليدية.\nإعداد: فرانس24 أعلن التحالف بقيادة السعودية الأربعاء اعتراض وتدمير أربع طائرات مسيّرة أطلقتها جماعة الحوثي اليمنية باتجاه منطقة الرياض.\nوكشفت وكالة صناعة الدفاع التركية عن مساع لإنتاج طائرات حربية ومعدات عسكرية بشكل مشترك مع السعودية، عقب زيارة وزير سعودي لمنشآت الشركة المصنعة للمقاتلة التركية \"قآن\".\nوفي العراق خلصت لجنة تحقيق إلى أن الهجمات على ناقلات النفط لم تنطلق من داخل الأراضي العراقية، وفق ما أفادت وكالة الأنباء الرسمية الأربعاء.\nوكانت خلية الإعلام الأمني في العراق قد أعلنت تعرض ناقلتي نفط لهجوم بمسيّرات في مياه تقع جنوب ميناء البصرة، من دون تسجيل خسائر بشرية، مشيرة إلى تعرض إحدى الناقلتين لأضرار محدودة.\nوأصدر رئيس الحكومة العراقية علي الزيدي تعليمات بتشكيل لجنة برئاسة هادي العامري لمتابعة الهجمات على السفن المحملة بالنفط قبالة السواحل العراقية، وكلفها بزيارة إيران للوقوف على أسباب الاعتداءات ودوافعها.\nونقلت وسائل إعلام رسمية إيرانية عن الحرس الثوري قوله إن النيران اشتعلت في أربع ناقلات نفط قرب مضيق هرمز بعد اصطدامها بألغام، مشيرا إلى أنها كانت ضالعة في عمليات نقل نفط غير مصرح بها من سفينة إلى أخرى. ولم يتسن التحقق من التقرير بشكل مستقل.\nوفي الخليج، أعلنت شركة قطر لنقل الغاز \"ناقلات\" إصابة ناقلة للغاز الطبيعي المسال بجسم مجهول الثلاثاء، ما ألحق بها أضرارا من دون تسجيل إصابات بين أفراد طاقمها. وأوضحت الشركة أنها تعمل على تقييم الأضرار وأي تلوث محتمل.\nوقال رئيس الوزراء الإسرائيلي غادي آيزنكوت إنه اتفق مع الرئيس الأمريكي دونالد ترامب، خلال لقائهما في فلوريدا، على منع إيران من تطوير أسلحة كيميائية أو غيرها من الأسلحة غير التقليدية، متوعدا برد كبير في حال استخدام هذه الأسلحة.\nوكان ترامب قد استبعد وجود خطة فورية لاستئناف الحرب ضد إيران، وأكد أن الولايات المتحدة ستدعم إسرائيل إذا تحركت ضد حركة حماس في حال رفضها نزع سلاحها.\nوتوعدت إيران برد حاسم وقاس على الهجوم الذي أسفر عن مقتل ثلاثة إيرانيين وقيادي في كتائب حزب الله العراقية الثلاثاء. واتهم الحرس الثوري الولايات المتحدة بالمسؤولية عن الهجوم.\nوفي لبنان، صعد مناصرو حزب الله احتجاجاتهم ضد قرار الحكومة تجريد الحزب من سلاحه، وقطعوا طرقا في بيروت ومناطق أخرى بحواجز مشتعلة. وأعلنت إسرائيل شن غارات في شرق لبنان على مواقع قالت إنها تستخدم لتخزين أسلحة الحزب.\nالصفحة غير متوفرة المحتوى الذي تريدون تصفحه لم يعد في الخدمة أو غير متوفر حاليا."
+   },
+   "en": {
+    "title": "Saudi Arabia intercepts Houthi marches, and Baghdad denies launching attacks on oil tankers from its territory",
+    "summary": "Two oil tankers were attacked off the port of Basra on Wednesday, while Iranian media reported that four tankers caught fire near the Strait of Hormuz. These developments come in light of the escalation of the confrontation between Saudi Arabia and the Houthis, and Israeli Prime Minister Gadi Eisenkot's warning to Iran of a major response to any attack with non-conventional weapons.",
+    "body": "Two oil tankers were attacked off the port of Basra on Wednesday, while Iranian media reported that four tankers caught fire near the Strait of Hormuz. These developments come in light of the escalation of the confrontation between Saudi Arabia and the Houthis, and Israeli Prime Minister Gadi Eisenkot's warning to Iran of a major response to any attack with non-conventional weapons. Prepared by: France 24 The Saudi-led coalition announced on Wednesday the interception and destruction of four drones launched by the Yemeni Houthi group towards the Riyadh region. The Turkish Defense Industry Agency revealed efforts to produce warplanes and military equipment jointly with Saudi Arabia, following a Saudi minister’s visit to the facilities of the Turkish fighter manufacturer Qan. In Iraq, an investigation committee concluded that the attacks on oil tankers were not launched from within Iraqi territory, according to what the official news agency reported on Wednesday. The Security Media Cell in Iraq announced that two oil tankers were attacked with drones in waters located south of the port of Basra, without recording any casualties, noting that one of the tankers suffered limited damage. Iraqi Prime Minister Ali Al-Zaidi issued instructions to form a committee headed by Hadi Al-Amiri to follow up on attacks on ships carrying oil off the Iraqi coast, and assigned it to visit Iran to find out the causes and motives of the attacks. Iranian official media quoted the Revolutionary Guard as saying that four oil tankers caught fire near the Strait of Hormuz after colliding with mines, indicating that they were involved in unauthorized oil transfers from one ship to another. The report could not be independently verified. In the Gulf, Qatar Gas Transport Company (Nakilat) announced that a liquefied natural gas tanker was hit by an unknown object on Tuesday, causing damage to it, but no injuries were recorded among its crew members. The company explained that it is working to assess the damage and any possible contamination. Israeli Prime Minister Gadi Eisenkot said that he agreed with US President Donald Trump, during their meeting in Florida, to prevent Iran from developing chemical weapons or other non-conventional weapons, vowing a major response if these weapons are used. Trump had ruled out an immediate plan to resume the war against Iran, and stressed that the United States would support Israel if it moved against Hamas if it refused to disarm. Iran vowed a decisive and harsh response to the attack that killed three Iranians and a leader in the Iraqi Hezbollah Brigades on Tuesday. The Revolutionary Guard accused the United States of responsibility for the attack. In Lebanon, Hezbollah supporters escalated their protests against the government's decision to disarm the party, and blocked roads in Beirut and other areas with burning barriers. Israel announced raids in eastern Lebanon on sites it said were being used to store the party's weapons. The page is not available. The content you want to browse is no longer in service or is currently unavailable."
+   }
+  }
+ },
+ {
   "id": "933f6174cd",
   "title": "الشرطة البرازيلية تحبط مخططا لشنّ هجمات قبيل تنصيب لولا رئيسا",
   "label": "عربي",
@@ -12,13 +93,13 @@
    "ts": 1798068330000,
    "cat": "عربي",
    "country": "",
-   "score": 59.8036005,
+   "score": 59.62276538888889,
    "verifiedBy": [
     "القدس العربي",
     "الشرق الأوسط",
     "سكاي نيوز عربية"
    ],
-   "verifiedAt": 1798068660297,
+   "verifiedAt": 1798068955221,
    "matches": 3,
    "world": false,
    "realImg": "https://media.alquds.co.uk/2026/12/20261223173808reup-2026-12-23t173629z_1886934473_rc261pa8yw66_rtrmadp_3_brazil-politics.h-1.jpg",
@@ -54,12 +135,12 @@
    "ts": 1798068262000,
    "cat": "سياسة",
    "country": "إيران",
-   "score": 68.76204494444445,
+   "score": 68.58120983333333,
    "verifiedBy": [
     "BBC عربي",
     "فرانس 24 عربي"
    ],
-   "verifiedAt": 1798068660296,
+   "verifiedAt": 1798068955220,
    "matches": 3,
    "world": true,
    "realImg": "https://ichef.bbci.co.uk/news/1200/branded_arabic/c7b1/live/7eead650-ff1d-11f1-857b-116d6e26972c.jpg",
@@ -136,14 +217,14 @@
    "ts": 1798068113000,
    "cat": "سياسة",
    "country": "أمريكا",
-   "score": 85.6709893888889,
+   "score": 85.49015427777778,
    "verifiedBy": [
     "Egyptian Gazette",
     "Al Jazeera English",
     "BBC World"
    ],
-   "verifiedAt": 1798068660295,
-   "matches": 4,
+   "verifiedAt": 1798068955219,
+   "matches": 5,
    "world": true,
    "realImg": "https://egyptian-gazette.com/wp-content/uploads/2026/12/IMG_8592-scaled.webp",
    "realVideo": "",
@@ -220,11 +301,11 @@
    "ts": 1798067304000,
    "cat": "عالمي",
    "country": "",
-   "score": 63.36239111111111,
+   "score": 62.99576538888889,
    "verifiedBy": [
     "Al Jazeera English"
    ],
-   "verifiedAt": 1798068355829,
+   "verifiedAt": 1798068955221,
    "matches": 1,
    "world": false,
    "realImg": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1798067279.jpg?resize=1920%2C1080&amp;quality=80",
@@ -233,7 +314,7 @@
    "imgLicensed": false,
    "singleSource": true,
    "breaking": true,
-   "breakingSince": 1798068355829,
+   "breakingSince": 1798068955221,
    "numbersRemoved": [],
    "en": {
     "title": "Baby Jesus painted in a keffiyeh on Bethlehem separation wall",
@@ -260,11 +341,11 @@
    "ts": 1798066852000,
    "cat": "عالمي",
    "country": "اليابان",
-   "score": 62.900378277777776,
+   "score": 62.71954316666667,
    "verifiedBy": [
     "BBC World"
    ],
-   "verifiedAt": 1798068660296,
+   "verifiedAt": 1798068955221,
    "matches": 1,
    "world": true,
    "realImg": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/aa94/live/b1960f40-faa7-11f1-85a8-35c443523bff.jpg",
@@ -300,11 +381,11 @@
    "ts": 1798066848000,
    "cat": "عالمي",
    "country": "",
-   "score": 62.89793383333333,
+   "score": 62.717098722222225,
    "verifiedBy": [
     "BBC World"
    ],
-   "verifiedAt": 1798068660296,
+   "verifiedAt": 1798068955221,
    "matches": 2,
    "world": false,
    "realImg": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/1b35/live/49e77fc0-feb5-11f1-9254-ef00a0bb8b1e.jpg",
@@ -340,11 +421,11 @@
    "ts": 1798066483000,
    "cat": "صحة",
    "country": "الهند",
-   "score": 62.67487827777778,
+   "score": 62.494043166666664,
    "verifiedBy": [
     "BBC World"
    ],
-   "verifiedAt": 1798068660296,
+   "verifiedAt": 1798068955221,
    "matches": 1,
    "world": true,
    "realImg": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/7432/live/350b4a70-fd41-11f1-ad09-436e17b59a2d.jpg",
@@ -363,7 +444,7 @@
    "ar": {
     "title": "الطبيب يواجه عمالقة الرعاية الصحية في الهند لإنقاذ الأطفال",
     "summary": "أصبح طبيب أطفال هندي شخصية عامة من خلال توليه شركات الأدوية القوية.",
-    "body": "خارج مصعد أحد الفنادق في دلهي مؤخرًا، تفاجأ الدكتور سيفارانجاني سانتوش. تعرف عليها رجل برفقة ابنه وصديق وأوقفها. أخبرها أنه هو نفسه طبيب. هناك تحيات وأحاديث متحمسة وطلبات لالتقاط صور شخصية. وهذا ليس الاستقبال الذي يتوقعه المرء من طبيب أطفال متواضع. لكن الدكتور سانتوش لم يعد مجرد طبيب يعالج الأطفال. أصبحت السيدة البالغة من العمر 49 عامًا شخصية عامة، مع مليون متابع على إنستغرام وحملة استمرت ثماني سنوات ضد التسويق المضلل لمنتجات معالجة الجفاف عن طريق الفم، الأمر الذي جعلها في مواجهة مع بعض أكبر شركات الرعاية الصحية الاستهلاكية في الهند. نشأت الدكتورة سانتوش في عائلة من الأطباء في مدينة حيدر أباد الجنوبية، حيث كان جدها ووالدها يمارسان الطب. بدا أن اتباع خطاهم أمر لا مفر منه تقريبًا، على الرغم من أنها فكرت لفترة وجيزة في مسارات أخرى. قالت لي: \"عندما كنت أشاهد الأفلام التي يقوم فيها مفتش بعمل جيد حقًا أو محامٍ يقاتل من أجل قضية جيدة ويفوز، اعتدت أن ألهمني لكي أصبح ضابطة شرطة أو محامية\". \"أنا دائمًا هذا النوع المثالي من الأشخاص.\"\nبدأت حملتها منذ حوالي 10 سنوات، عندما سألت إحدى الأمهات عما إذا كان مشروب الفاكهة المعبأ الشهير هو نفس أملاح معالجة الجفاف عن طريق الفم، أو ORS، التي تستخدم لعلاج الجفاف. \"قلت:\" يجب أن يكون هو نفسه \". وتتذكر قائلة: \"لم أفكر في الأمر أبدًا\". لكن الدكتور سانتوش بدأ يلاحظ أن بعض الأطفال المصابين بالإسهال لم يتحسنوا على الرغم من أن والديهم أعطوهم ما يعتقدون أنه أملاح الإماهة الفموية. وكان البعض يزداد سوءًا ويحتاجون إلى دخول المستشفى. طلبت من الآباء إحضار الحزم التي كانوا يستخدمونها. ما أذهلها هو أن ORSL، وهو مشروب إلكتروليت قائم على الفاكهة، يحتوي على ما يقرب من 10 أضعاف كمية السكر التي توصي بها منظمة الصحة العالمية، كما تقول، ومع ذلك تم تسويقه بطريقة يمكن أن \"تسبب الارتباك\". وتوضح أن السكر الزائد يمكن أن يسحب الماء إلى الأمعاء بدلاً من مساعدة الجسم على امتصاصه، مما قد يؤدي إلى تفاقم الإسهال والجفاف. بدأت الدكتورة سانتوش باستجواب الممثلين الطبيين الذين زاروا عيادتها: لماذا كانوا يبيعون المشروب على أنه أملاح الإماهة الفموية؟ وتقول إنه سرعان ما ظهر إخلاء المسؤولية على العبوة: \"لا تعطيه أثناء الإسهال\".\nوتقدر أنه في وقت ما، كان ما يقرب من 90٪ من الآباء الذين استشاروها بشأن معالجة الجفاف يستخدمون هذه المشروبات السكرية. غالبًا ما كانت أكياس أملاح الإماهة الفموية الأصلية غير متوفرة في الصيدليات. وتقول إن الحافز التجاري كان واضحًا: \"هامش الربح أقل جدًا بالنسبة لهذه الأكياس\".\nأدركت الدكتورة سانتوش أنها بحاجة إلى نقل المعركة إلى ما هو أبعد من عيادتها، لكن لم يكن لديها أدنى فكرة عن كيفية القيام بذلك. وفي عام 2018، لجأت إلى شقيقها وابن عمها للحصول على المشورة. وتقول: \"لقد قالوا إن الطريقة الوحيدة التي يمكنك من خلالها القيام بذلك هي من خلال وسائل التواصل الاجتماعي\". وساعد أقاربها في فتح حساباتها. \"حتى ذلك الحين لم أكن أعرف ما هو تويتر، ولم أكن أعرف ما هو إنستغرام.\"\nووضعتها الحملة في مواجهة شركات قوية وعرّضتها للإساءة عبر الإنترنت. وحذرت إحدى الرسائل: \"سوف تُقتل. ألا تعلم أن الأشخاص الطيبين يُقتلون؟\"\nوكانت عائلتها تخشى على سلامتها، لكن الدكتورة سانتوش كانت أكثر انزعاجًا بسبب بطء وتيرة العملية التنظيمية. \"كم عدد الأطفال الذين يجب أن يموتوا؟ كم عدد الأطفال الذين سيدخلون المستشفى؟ لماذا تستغرق هذه الحالة وقتا طويلا؟\" تقول. لكن تقريرًا إخباريًا أشار إلى أنه لا يزال بإمكان الشركات استخدام أملاح الإماهة الفموية في علامتها التجارية مع إخلاء المسؤولية. غاضبة، سجلت مقطع فيديو تنتقد فيه هيئة سلامة الغذاء. لقد قامت بفحص الموقع الإلكتروني للهيئة التنظيمية وأدركت أنها حققت انتصارًا تاريخيًا. سحب الأمر الصادر في 14 أكتوبر الأذونات السابقة، مما سمح للعلامات التجارية باستخدام \"ORS\" في أسمائهم. وحظر توضيح خارجي في اليوم التالي استخدامه في العلامات التجارية وأسماء المنتجات، بما في ذلك كبادئة أو لاحقة، للمنتجات - بما في ذلك المشروبات القائمة على الفاكهة - التي لا تستوفي معايير منظمة الصحة العالمية. قالت له: \"لا\". \"هذه المشاعر التي أشعر بها، الكثير من الأمهات في الهند اللاتي دعمنني، سيشعرن بنفس الشعور. لذلك أريد أن أشاركهن إياها.\"\nوقال Kenvue، صانع ORSL، في بيان"
+    "body": "خارج مصعد أحد الفنادق في دلهي مؤخرًا، تفاجأ الدكتور سيفارانجاني سانتوش. تعرف عليها رجل برفقة ابنه وصديق وأوقفها. أخبرها أنه هو نفسه طبيب. هناك تحيات وأحاديث متحمسة وطلبات لالتقاط صور شخصية. وهذا ليس الاستقبال الذي يتوقعه المرء من طبيب أطفال متواضع. لكن الدكتور سانتوش لم يعد مجرد طبيب يعالج الأطفال. أصبحت السيدة البالغة من العمر 49 عامًا شخصية عامة، مع مليون متابع على إنستغرام وحملة استمرت ثماني سنوات ضد التسويق المضلل لمنتجات معالجة الجفاف عن طريق الفم، الأمر الذي جعلها في مواجهة مع بعض أكبر شركات الرعاية الصحية الاستهلاكية في الهند. نشأت الدكتورة سانتوش في عائلة من الأطباء في مدينة حيدر أباد الجنوبية، حيث كان جدها ووالدها يمارسان الطب. بدا أن اتباع خطاهم أمر لا مفر منه تقريبًا، على الرغم من أنها فكرت لفترة وجيزة في مسارات أخرى. قالت لي: \"عندما كنت أشاهد الأفلام التي يقوم فيها مفتش بعمل جيد حقًا أو محامٍ يقاتل من أجل قضية جيدة ويفوز، اعتدت أن ألهمني لكي أصبح ضابطة شرطة أو محامية\". \"أنا دائمًا هذا النوع المثالي من الأشخاص.\"\nبدأت حملتها منذ حوالي 10 سنوات، عندما سألت إحدى الأمهات عما إذا كان مشروب الفاكهة المعبأ الشهير هو نفس أملاح معالجة الجفاف عن طريق الفم، أو ORS، التي تستخدم لعلاج الجفاف. \"قلت:\" يجب أن يكون هو نفسه \". تتذكر قائلة: \"لم أفكر في الأمر أبدًا\". لكن الدكتور سانتوش بدأ يلاحظ أن بعض الأطفال المصابين بالإسهال لم يتحسنوا على الرغم من أن والديهم أعطوهم ما يعتقدون أنه أملاح الإماهة الفموية. وكان البعض يزداد سوءًا ويحتاجون إلى دخول المستشفى. طلبت من الآباء إحضار الحزم التي كانوا يستخدمونها. ما أذهلها هو أن ORSL، وهو مشروب إلكتروليت قائم على الفاكهة، يحتوي على ما يقرب من 10 أضعاف كمية السكر التي توصي بها منظمة الصحة العالمية، كما تقول، ومع ذلك تم تسويقه بطريقة يمكن أن \"تسبب الارتباك\". وتوضح أن السكر الزائد يمكن أن يسحب الماء إلى الأمعاء بدلاً من مساعدة الجسم على امتصاصه، مما قد يؤدي إلى تفاقم الإسهال والجفاف. بدأت الدكتورة سانتوش باستجواب الممثلين الطبيين الذين زاروا عيادتها: لماذا كانوا يبيعون المشروب على أنه أملاح الإماهة الفموية؟ وتقول إنه سرعان ما ظهر إخلاء المسؤولية على العبوة: \"لا تعطيه أثناء الإسهال\".\nوتقدر أنه في وقت ما، كان ما يقرب من 90٪ من الآباء الذين استشاروها بشأن معالجة الجفاف يستخدمون هذه المشروبات السكرية. غالبًا ما كانت أكياس أملاح الإماهة الفموية الأصلية غير متوفرة في الصيدليات. وتقول إن الحافز التجاري كان واضحًا: \"هامش الربح أقل جدًا بالنسبة لهذه الأكياس\".\nأدركت الدكتورة سانتوش أنها بحاجة إلى نقل المعركة إلى ما هو أبعد من عيادتها، لكن لم يكن لديها أدنى فكرة عن كيفية القيام بذلك. وفي عام 2018، لجأت إلى شقيقها وابن عمها للحصول على المشورة. وتقول: \"لقد قالوا إن الطريقة الوحيدة التي يمكنك من خلالها القيام بذلك هي من خلال وسائل التواصل الاجتماعي\". وساعد أقاربها في فتح حساباتها. \"حتى ذلك الحين لم أكن أعرف ما هو تويتر، ولم أكن أعرف ما هو إنستغرام.\"\nووضعتها الحملة في مواجهة شركات قوية وعرّضتها للإساءة عبر الإنترنت. وحذرت إحدى الرسائل: \"سوف تُقتل. ألا تعلم أن الأشخاص الطيبين يُقتلون؟\"\nوكانت عائلتها تخشى على سلامتها، لكن الدكتورة سانتوش كانت أكثر انزعاجًا بسبب بطء وتيرة العملية التنظيمية. \"كم عدد الأطفال الذين يجب أن يموتوا؟ كم عدد الأطفال الذين سيدخلون المستشفى؟ لماذا تستغرق هذه الحالة وقتا طويلا؟\" تقول. لكن تقريرًا إخباريًا أشار إلى أنه لا يزال بإمكان الشركات استخدام أملاح الإماهة الفموية في علامتها التجارية مع إخلاء المسؤولية. غاضبة، سجلت مقطع فيديو تنتقد فيه هيئة سلامة الغذاء. لقد قامت بفحص الموقع الإلكتروني للهيئة التنظيمية وأدركت أنها حققت انتصارًا تاريخيًا. سحب الأمر الصادر في 14 أكتوبر الأذونات السابقة، مما سمح للعلامات التجارية باستخدام \"ORS\" في أسمائهم. وحظر توضيح خارجي في اليوم التالي استخدامه في العلامات التجارية وأسماء المنتجات، بما في ذلك كبادئة أو لاحقة، للمنتجات - بما في ذلك المشروبات القائمة على الفاكهة - التي لا تستوفي معايير منظمة الصحة العالمية. قالت له: \"لا\". \"هذه المشاعر التي أشعر بها، الكثير من الأمهات في الهند اللاتي دعمنني، سيشعرن بنفس الشعور. لذلك أريد أن أشاركهن إياها.\"\nوقال Kenvue، صانع ORSL، في بيان"
    }
   }
  },
@@ -380,11 +461,11 @@
    "ts": 1798066348000,
    "cat": "صحة",
    "country": "",
-   "score": 60.592378277777776,
+   "score": 60.41154316666667,
    "verifiedBy": [
     "سكاي نيوز عربية"
    ],
-   "verifiedAt": 1798068660297,
+   "verifiedAt": 1798068955221,
    "matches": 1,
    "world": false,
    "realImg": "https://www.skynewsarabia.com/images/v1/2026/12/24/1913263/1200/630/1-1913263.jpg",
@@ -422,11 +503,11 @@
    "ts": 1798065655000,
    "cat": "عالمي",
    "country": "العراق",
-   "score": 78.16887827777778,
+   "score": 77.98804316666667,
    "verifiedBy": [
     "سكاي نيوز عربية"
    ],
-   "verifiedAt": 1798068660296,
+   "verifiedAt": 1798068955220,
    "matches": 2,
    "world": true,
    "realImg": "https://www.skynewsarabia.com/images/v1/2026/12/24/1913261/1200/630/1-1913261.jpg",
@@ -462,11 +543,11 @@
    "ts": 1798065638000,
    "cat": "عالمي",
    "country": "",
-   "score": 59.34428,
+   "score": 58.97765427777778,
    "verifiedBy": [
     "Euronews"
    ],
-   "verifiedAt": 1798068355830,
+   "verifiedAt": 1798068955221,
    "matches": 1,
    "world": false,
    "realImg": "https://images.euronews.com/articles/stories/10/04/68/50/1200x675_cmsv2_f9c68eda-e40d-56f6-93f5-4fba97e6f07f-10046850.jpg",
@@ -475,7 +556,7 @@
    "imgLicensed": false,
    "singleSource": true,
    "breaking": true,
-   "breakingSince": 1798066559190,
+   "breakingSince": 1798068955221,
    "numbersRemoved": [],
    "en": {
     "title": "Finland: Final Christmas preparations are underway at Santa's Arctic home",
@@ -485,7 +566,7 @@
    "ar": {
     "title": "فنلندا: الاستعدادات النهائية لعيد الميلاد جارية في منزل سانتا في القطب الشمالي",
     "summary": "يقوم سانتا كلوز باستعداداته النهائية لرحلته التقليدية عشية عيد الميلاد حول العالم. في المناظر الطبيعية المغطاة بالثلوج في روفانيمي، في لابلاند الفنلندية، يقوم الأب عيد الميلاد بإطعام حيوان الرنة الخاص به وركوب الزلاجة قبل الليلة الكبيرة.",
-    "body": "في قرية سانتا كلوز، التي تقع على الدائرة القطبية الشمالية على بعد حوالي ثمانية كيلومترات شمال روفانيمي، ينشغل الأقزام بتغليف الهدايا ومساعدة سانتا في التدقيق في قوائم أمنيات الأطفال. تحت أشجار الصنوبر المغطاة بالثلوج والمباني الخشبية ذات الإضاءة الخافتة، يستمتع الزائرون بضجة الاحتفالات بينما تسير الاستعدادات لعيد الميلاد على قدم وساق. مكتب بريد سانتا كلوز الرئيسي، المكتب الرسمي الوحيد في العالم، الذي أسسته هيئة البريد الفنلندية في أوائل الثمانينيات، يتعامل مع ما يقرب من 500000 خطاب وبطاقة وطرود سنويًا من أكثر من 200 دولة. يعمل ثلاثة أقزام على مدار العام، ويتضخم عددهم إلى حوالي 13 خلال فترة الذروة في شهر ديسمبر. يحتفل أحد قارئي الرسائل بالموسم من خلال إضاءة فانوس عند الوصول إلى العمل. يمكن للزوار مقابلة بابا نويل في مكتب سانتا كلوز، المفتوح يومياً من الساعة 8 صباحاً حتى 8 مساءً حتى 3 يناير. الدخول إلى القرية مجاني ."
+    "body": "في قرية سانتا كلوز، التي تقع على الدائرة القطبية الشمالية على بعد حوالي ثمانية كيلومترات شمال روفانيمي، ينشغل الأقزام بتغليف الهدايا ومساعدة سانتا في التدقيق في قوائم أمنيات الأطفال. تحت أشجار الصنوبر المغطاة بالثلوج والمباني الخشبية ذات الإضاءة الخافتة، يستمتع الزائرون بضجة الاحتفالات بينما تسير الاستعدادات لعيد الميلاد على قدم وساق. مكتب بريد سانتا كلوز الرئيسي، المكتب الرسمي الوحيد في العالم، الذي أسسته هيئة البريد الفنلندية في أوائل الثمانينيات، يتعامل مع ما يقرب من 500000 خطاب وبطاقة وطرود سنويًا من أكثر من 200 دولة. يعمل ثلاثة أقزام على مدار العام، ويتضخم عددهم إلى حوالي 13 خلال ذروة شهر ديسمبر. يحتفل أحد قارئي الرسائل بالموسم من خلال إضاءة فانوس عند الوصول إلى العمل. يمكن للزوار مقابلة بابا نويل في مكتب سانتا كلوز، المفتوح يومياً من الساعة 8 صباحاً حتى 8 مساءً حتى 3 يناير. الدخول إلى القرية مجاني ."
    }
   }
  },
@@ -542,11 +623,11 @@
    "ts": 1798064607000,
    "cat": "سياسة",
    "country": "أمريكا",
-   "score": 64.52843383333334,
+   "score": 64.34759872222222,
    "verifiedBy": [
     "Euronews"
    ],
-   "verifiedAt": 1798068660296,
+   "verifiedAt": 1798068955220,
    "matches": 1,
    "world": true,
    "realImg": "https://images.euronews.com/articles/stories/10/04/68/49/1200x675_cmsv2_61f169f4-b4b0-58dc-8b67-93d6513f8d9e-10046849.jpg",
@@ -626,12 +707,12 @@
    "ts": 1798063684000,
    "cat": "رياضة",
    "country": "",
-   "score": 41.964378277777776,
+   "score": 41.78354316666667,
    "verifiedBy": [
     "CNN عربي",
     "الأناضول"
    ],
-   "verifiedAt": 1798068660299,
+   "verifiedAt": 1798068955223,
    "matches": 3,
    "world": false,
    "realImg": "https://media.cnn.com/api/v1/images/stellar/prod/353502.jpg?c=16x9&q=w_800,c_fill",
@@ -667,13 +748,13 @@
    "ts": 1798063596000,
    "cat": "فن",
    "country": "",
-   "score": 54.9106005,
+   "score": 54.729765388888886,
    "verifiedBy": [
     "القدس العربي دولي",
     "الشرق الأوسط",
     "DW عربية"
    ],
-   "verifiedAt": 1798068660298,
+   "verifiedAt": 1798068955222,
    "matches": 3,
    "world": false,
    "realImg": "https://alquds.com/community/covers/pieces/5530/share.png?site=alquds&amp;v=05db7d081e3c77bfd594f372de7c3cf060b11c2efcbdbf5dd81d4b0c8a62c225",
@@ -695,7 +776,7 @@
    "en": {
     "title": "American actor and director Clint Eastwood in brief",
     "summary": "Four-time Oscar-winning star actor and director Clint Eastwood grew up in the Depression and experienced financial hardship as a child. He was born in San Francisco, and his parents worked in different jobs, forcing the family to change places of residence frequently. Eastwood attended Oakland Technical High School, worked various jobs himself, including working as a firefighter, and developed his talent as a pianist. He joined the army in general during the Korean War. Ka",
-    "body": "Four-time Oscar-winning star actor and director Clint Eastwood grew up in the Depression and experienced financial hardship as a child. He was born in San Francisco, and his parents worked in different jobs, forcing the family to change places of residence frequently. Eastwood attended Oakland Technical High School, worked various jobs himself, including working as a firefighter, and developed his talent as a pianist. He joined the army in 1951 during the Korean War. Eastwood struggled to establish a career in acting. In 1955, he played the role of a laboratory technician in the film “Revenge of the Creature.” Then a comedic role in the movie “Francis in the Navy” (also in 1955). Film director Arthur Lupine recognized his potential and helped him get work and a contract with Universal. His luck changed after four years of working poorly paid jobs. His roles became completely different from the roles of silent, introverted characters that he portrayed in the first Western films. He landed the role of \"Rowdy Yates\" in the Western series \"Rawhide,\" which quickly became one of the top ten television shows and kept Eastwood busy until 1965. By then he was feeling more financially secure and looking forward to new horizons. When several actors turned down the role of the Man with No Name in Sergio Leone's For a Fistful of Dollars (1964), an Italian Western, Eastwood accepted the $15,000 fee and the opportunity to travel with his wife to Europe and take a summer vacation from Rawhide. The film - a remake of Akira Kurosawa's Yojimbo (1961) - was a hit in Europe, although it was not initially released in the United States. The following year, Eastwood was brought back to star in the sequel, “For a Fistful of Dollars.” This time his salary was fifty thousand dollars, a small percentage of the profits, and a red Ferrari. In 1966, after Rawhide ended, Eastwood left to film the much better-financed The Good, the Bad, and the Ugly, co-starring Lee Van Cleef and Eli Wallach. His fee at the time amounted to a quarter of a million dollars, with the promise of 10% of the profits. However, both films were not shown in his country. He was an international star, but he needed a local hit. This came in the form of a rather dark Western, Hang Them High (1968), directed by Ted Post, who had previously worked on Rawhide. The success of this film, combined with the late and profitable run of the Dollars trilogy in the United States, made Eastwood, as he approached forty, a superstar, and thanks to his investments in the lands around Carmel south of Monterey he became even richer. He founded his own production company, Malpaso, which strengthened his financial situation for the future. Clint Eastwood was also an outspoken political figure, a Republican and then a Libertarian, and briefly served as mayor of Carmel in his native California. This ascension speaks far beyond Eastwood's quiet charm, handsomeness and sly smile. His ambition and enormous energy were backed by a ruthlessness usually attributed to Hollywood moguls. After being a minor actor in Hollywood in the mid-1950s, Eastwood became an award-winning director. He directed 45 films, including the Oscar-winning Unforgiven (1992) and Million Dollar Girl (2004). Before his passing, he was the most famous star in the world and an influential businessman with a fortune estimated at hundreds of millions of dollars. Clint Eastwood, actor, director, and producer, was born on May 31, 1930, and died on December 22, 2026."
+    "body": "Four-time Oscar-winning star actor and director Clint Eastwood grew up in the Depression and experienced financial hardship as a child. He was born in San Francisco, and his parents worked in different jobs, forcing the family to change places of residence frequently. Eastwood attended Oakland Technical High School, worked various jobs himself, including working as a firefighter, and developed his talent as a pianist. He joined the army in 1951 during the Korean War. Eastwood struggled to establish a career in acting. In 1955, he played the role of a laboratory technician in the film “Revenge of the Creature.” Then a comedic role in the movie “Francis in the Navy” (also in 1955). Film director Arthur Lupine recognized his potential and helped him get work and a contract with Universal. His luck changed after four years of working poorly paid jobs. His roles became completely different from the roles of silent, introverted characters that he portrayed in the first Western films. He landed the role of \"Rowdy Yates\" in the Western series \"Rawhide,\" which quickly became one of the top ten television shows and kept Eastwood busy until 1965. By then he was feeling more financially secure and looking forward to new horizons. When several actors turned down the role of the Man with No Name in Sergio Leone's For a Fistful of Dollars (1964), an Italian Western, Eastwood accepted the $15,000 fee and the opportunity to travel with his wife to Europe and take a summer vacation from Rawhide. The film - a remake of Akira Kurosawa's Yojimbo (1961) - was a hit in Europe, although it was not initially released in the United States. The following year, Eastwood was brought back to star in the sequel, “For a Fistful of Dollars.” This time his salary was fifty thousand dollars, a small percentage of the profits, and a red Ferrari. In 1966, after Rawhide ended, Eastwood left to film the much better-financed The Good, the Bad, and the Ugly, co-starring Lee Van Cleef and Eli Wallach. His fee at the time amounted to a quarter of a million dollars, with the promise of 10% of the profits. However, the two films were not shown in his country. He was an international star, but he needed a local hit movie. This came in the form of a rather dark Western, Hang Them High (1968), directed by Ted Post, who had previously worked on Rawhide. The success of this film, combined with the late and profitable run of the Dollars trilogy in the United States, made Eastwood, as he approached forty, a superstar, and thanks to his investments in the lands around Carmel south of Monterey he became even richer. He founded his own production company, Malpaso, which strengthened his financial situation for the future. Clint Eastwood was also an outspoken political figure, a Republican and then a Libertarian, and briefly served as mayor of Carmel in his native California. This ascension speaks far beyond Eastwood's quiet charm, handsomeness and sly smile. His ambition and enormous energy were backed by a ruthlessness usually attributed to Hollywood moguls. After being a minor actor in Hollywood in the mid-1950s, Eastwood became an award-winning director. He directed 45 films, including the Oscar-winning Unforgiven (1992) and Million Dollar Girl (2004). Before his passing, he was the most famous star in the world and an influential businessman with a fortune estimated at hundreds of millions of dollars. Clint Eastwood, actor, director, and producer, was born on May 31, 1930, and died on December 22, 2026."
    }
   }
  },
@@ -712,11 +793,11 @@
    "ts": 1798063561000,
    "cat": "رياضة",
    "country": "",
-   "score": 40.88921161111111,
+   "score": 40.7083765,
    "verifiedBy": [
     "الشرق الأوسط"
    ],
-   "verifiedAt": 1798068660300,
+   "verifiedAt": 1798068955224,
    "matches": 1,
    "world": false,
    "realImg": "https://static.srpcdigital.com/styles/1200x600/public/2026-12/1923194.jpeg.webp?VersionId=lbzU2kGPWgcNPTXU4VTxu2y04OT74_qo",
@@ -752,11 +833,11 @@
    "ts": 1798063552000,
    "cat": "سياسة",
    "country": "العراق",
-   "score": 81.88371161111111,
+   "score": 81.7028765,
    "verifiedBy": [
     "CNN عربي"
    ],
-   "verifiedAt": 1798068660295,
+   "verifiedAt": 1798068955220,
    "matches": 1,
    "world": true,
    "realImg": "https://media.cnn.com/api/v1/images/stellar/prod/353503.jpg?c=16x9&q=w_800,c_fill",
@@ -874,11 +955,11 @@
    "ts": 1798062493000,
    "cat": "عالمي",
    "country": "إيران",
-   "score": 59.23654494444445,
+   "score": 59.05570983333333,
    "verifiedBy": [
     "BBC عربي"
    ],
-   "verifiedAt": 1798068660297,
+   "verifiedAt": 1798068955221,
    "matches": 2,
    "world": true,
    "realImg": "https://ichef.bbci.co.uk/news/1200/branded_arabic/5d30/live/61ac5590-fef6-11f1-b2da-2b3f653cd9b4.jpg",
@@ -898,6 +979,46 @@
     "title": "BBC resorts to the United Nations after Iranian threats to consider it a “military target”",
     "summary": "The BBC turned to the United Nations after Iran classified it as a “hostile media network,” and an Iranian military official said it may be a “military target,” amid escalating threats and harassment targeting its Persian service journalists and their families, including death threats that the body described as “unprecedented.”",
     "body": "The BBC said it turned to the United Nations after Iran classified it as a “hostile media network,” and after an Iranian official said it might be a “military target.” The authority added that there was also a “wider escalation in threats” targeting journalists working for BBC News Persian and their families, including “unprecedented” death threats online, and security incidents. “We must stop using this language and making these threats,” BBC News global director Jonathan Munro said in a statement. “Iran must end the persecution of our journalists for doing their work.” The Iranian Ministry of Foreign Affairs and the Iranian Embassy in London were contacted to obtain a comment. BBC News Persian, affiliated with the BBC World Service, has about 24 million followers weekly, and is the largest international Persian-speaking media outlet in Iran, according to the authority. On Wednesday, the BBC sent an appeal to UN special rapporteurs, who are independent experts responsible for monitoring human rights situations. It also submitted an updated memorandum to the United Nations Independent International Fact-Finding Mission on the Islamic Republic of Iran, which is assessing allegations of human rights violations in the country. The authority said in a statement that its memorandum cited the statements of the military official who said that the BBC, instead of being seen as a media outlet, “could be included in Iran’s bank of military objectives,” along with other Persian-speaking media outlets. The memo also said that a BBC News Persian employee was included on a list of “hostile media figures” and that the organization had been designated a “hostile media network” under new Iranian espionage laws passed in September 2025. “Those accused of crimes related to espionage face more severe penalties, including the death penalty,” the body said. The BBC also reported details of incidents targeting BBC Persian journalists in 2026, including:\nThe commission also said that the families of journalists in Iran are being harassed in an attempt to influence BBC news coverage or pressure journalists to return to the country, and that the authorities have ordered the confiscation of the assets of Iranian journalists living in exile. “The announcement that the BBC could be considered a legitimate military target represents a dangerous escalation in Iran’s unlawful efforts to silence independent journalism,” said Jennifer Robinson, legal advisor to the BBC World Service, calling on the United Nations and the international community to take a firm response. She added, \"Intentionally targeting journalists constitutes a war crime. This threat comes in light of increasing cross-border repression, and the continued targeting and systematic harassment of BBC employees and their families in Iran.\" Munro, who is also deputy director of BBC News, added: “While BBC News Persian staff provide their audiences with trusted journalism, they face increasing harassment and risks at the hands of the Iranian authorities.” He continued: \"In a development that raises great concern, an Iranian military official said earlier this year that our journalists may be military targets. We must stop using this language and making these threats.\" National Union of Journalists general secretary Laura Davison echoed the same message, saying that targeting BBC News Persian staff and their families represents a deliberate attempt to prevent them from doing their work. \"Without global condemnation and holding Iran accountable, we risk facing more attempts to silence valuable journalism and obstruct its work,\" she said. The Iranian authorities have blocked the BBC News Persian website since 2006, and BBC Persian's satellite television broadcasts are often subject to interference, in light of an official ban imposed on foreign television channels. Its employees do not work from inside Iran because of the “ongoing and often escalating risks” they face, according to the BBC. The fact-finding mission had previously concluded that the Iranian authorities threatened and intimidated, in 2022, journalists working outside the country, including journalists at BBC Persian whose assets were also frozen. The mission also confirmed that the Iranian Ministry of Foreign Affairs classified BBC News Persian as a “terrorist” organization at the end of the same year. Iranians recently spoke to the BBC about the “escalation in the rate of torture and executions” in the country, which human rights activists say falls within a broader pattern of torture and violations, the severity of which has increased since the bloody crackdown on nationwide protests in January. Meanwhile, two men were sentenced to prison in London last week for spying on behalf of the Iranian Revolutionary Guard on people including two journalists working for the IRGC."
+   }
+  }
+ },
+ {
+  "id": "b920c14d99",
+  "title": "طلاب كوريون جنوبيون يحتجون على الإطاحة برئيس المحكمة العليا",
+  "label": "سياسة",
+  "cat": "سياسة",
+  "ts": 1798062220000,
+  "s": {
+   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/23/south-korean-students-protest-ousting-of-supreme-court-chief-justice?traffic_source=rss",
+   "src": "Al Jazeera English",
+   "lang": "en",
+   "ts": 1798062220000,
+   "cat": "سياسة",
+   "country": "",
+   "score": 65.88887650000001,
+   "verifiedBy": [
+    "Al Jazeera English"
+   ],
+   "verifiedAt": 1798068955220,
+   "matches": 1,
+   "world": false,
+   "realImg": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1798062176.jpg?resize=1920%2C1080&amp;quality=80",
+   "realVideo": "",
+   "hasRealMedia": true,
+   "imgLicensed": false,
+   "singleSource": true,
+   "breaking": true,
+   "breakingSince": 1798068955220,
+   "numbersRemoved": [],
+   "en": {
+    "title": "South Korean students protest ousting of Supreme Court chief justice",
+    "summary": "Thousands of South Korean students protest the government's push to oust the Supreme Court chief justice.",
+    "body": "Thousands of university students in South Korea marched to protest the ruling party’s push to oust the Supreme Court chief justice. Near Seoul’s Yonsei University, they chanted slogans accusing the Democratic Party of undermining judicial independence."
+   },
+   "ar": {
+    "title": "طلاب كوريون جنوبيون يحتجون على الإطاحة برئيس المحكمة العليا",
+    "summary": "احتج آلاف الطلاب الكوريين الجنوبيين على مسعى الحكومة للإطاحة برئيس المحكمة العليا.",
+    "body": "تظاهر الآلاف من طلاب الجامعات في كوريا الجنوبية للاحتجاج على سعي الحزب الحاكم للإطاحة برئيس المحكمة العليا. وبالقرب من جامعة يونسي في سيول، رددوا شعارات تتهم الحزب الديمقراطي بتقويض استقلال القضاء."
    }
   }
  },
@@ -994,12 +1115,12 @@
    "ts": 1798061950000,
    "cat": "سياسة",
    "country": "لبنان",
-   "score": 61.90471161111111,
+   "score": 61.7238765,
    "verifiedBy": [
     "القدس العربي دولي",
     "عربي21"
    ],
-   "verifiedAt": 1798068660297,
+   "verifiedAt": 1798068955221,
    "matches": 2,
    "world": true,
    "realImg": "https://cdn.alquds.com/uploads/17a65655adba25bb69841205b74523f0.jpg",
@@ -1076,13 +1197,13 @@
    "ts": 1798061755000,
    "cat": "سياسة",
    "country": "أمريكا",
-   "score": 61.785544944444446,
+   "score": 61.60470983333333,
    "verifiedBy": [
     "فرانس 24 عربي",
     "القدس العربي دولي",
     "الشرق الأوسط"
    ],
-   "verifiedAt": 1798068660297,
+   "verifiedAt": 1798068955221,
    "matches": 4,
    "world": true,
    "realImg": "https://s.france24.com/media/display/05f5497e-ff13-11f1-b0f5-c96e65c7c051/w:1280/p:16x9/b2855516afaa8d16e5dcb2c5f230fa9a3507abf6w.jpg",
@@ -1202,11 +1323,11 @@
    "ts": 1798061207000,
    "cat": "سياسة",
    "country": "روسيا",
-   "score": 63.450656055555555,
+   "score": 63.26982094444445,
    "verifiedBy": [
     "سكاي نيوز عربية"
    ],
-   "verifiedAt": 1798068660296,
+   "verifiedAt": 1798068955220,
    "matches": 1,
    "world": true,
    "realImg": "https://www.skynewsarabia.com/images/v1/2026/12/24/1913257/1200/630/1-1913257.JPG",
@@ -1249,7 +1370,7 @@
    "verifiedBy": [
     "الخبر دلوقتي"
    ],
-   "verifiedAt": 1798068673260,
+   "verifiedAt": 1798068961845,
    "matches": 1,
    "world": false,
    "realImg": "",
@@ -1494,11 +1615,11 @@
    "ts": 1798059909000,
    "cat": "سياسة",
    "country": "فرنسا",
-   "score": 78.65743383333333,
+   "score": 78.47659872222222,
    "verifiedBy": [
     "فرانس 24 عربي"
    ],
-   "verifiedAt": 1798068660296,
+   "verifiedAt": 1798068955220,
    "matches": 1,
    "world": true,
    "realImg": "https://s.france24.com/media/display/592d2a0c-ff0f-11f1-bce9-dda51d11c6f2/w:1280/p:16x9/AP26354728076595.jpg",
@@ -1537,11 +1658,11 @@
    "ts": 1798059895000,
    "cat": "رياضة",
    "country": "",
-   "score": 56.64887827777778,
+   "score": 56.46804316666666,
    "verifiedBy": [
     "الشرق الأوسط"
    ],
-   "verifiedAt": 1798068660297,
+   "verifiedAt": 1798068955221,
    "matches": 1,
    "world": false,
    "realImg": "https://static.srpcdigital.com/styles/1200x600/public/2026-12/1923133.jpeg.webp?VersionId=arQkqZ_mtRTd_uaca9ebKs5MP6XJKwhj",
@@ -1741,7 +1862,7 @@
    "ts": 1798058831000,
    "cat": "سياسة",
    "country": "",
-   "score": 79.99865605555556,
+   "score": 79.81782094444443,
    "verifiedBy": [
     "Egyptian Gazette",
     "Egypt Independent",
@@ -1749,7 +1870,7 @@
     "France 24 English",
     "UN News"
    ],
-   "verifiedAt": 1798068660296,
+   "verifiedAt": 1798068955220,
    "matches": 5,
    "world": false,
    "realImg": "https://egyptian-gazette.com/wp-content/uploads/2026/12/IMG_8583.webp",
@@ -1994,11 +2115,11 @@
    "ts": 1798058065000,
    "cat": "اقتصاد",
    "country": "قطر",
-   "score": 76.53054494444444,
+   "score": 76.34970983333334,
    "verifiedBy": [
     "الأناضول"
    ],
-   "verifiedAt": 1798068660296,
+   "verifiedAt": 1798068955220,
    "matches": 1,
    "world": true,
    "realImg": "https://web-cdnprod.aa.com.tr/uploads/Contents/2026/12/23/thumbs_b_c_a8330ecdcba9fb832dc876f25a20c650.jpg",
@@ -2155,11 +2276,11 @@
    "ts": 1798057679000,
    "cat": "عربي",
    "country": "السودان",
-   "score": 70.29465605555555,
+   "score": 70.11382094444444,
    "verifiedBy": [
     "الأناضول"
    ],
-   "verifiedAt": 1798068660296,
+   "verifiedAt": 1798068955220,
    "matches": 1,
    "world": true,
    "realImg": "https://web-cdnprod.aa.com.tr/uploads/Contents/2026/12/23/thumbs_b_c_3649a181c1ac31315e530ff9d92ac30a.jpg",
@@ -2279,14 +2400,14 @@
    "ts": 1798057524000,
    "cat": "سياسة",
    "country": "",
-   "score": 62.19993383333333,
+   "score": 62.019098722222225,
    "verifiedBy": [
     "NYT World",
     "Gulf News",
     "BBC World",
     "France 24 English"
    ],
-   "verifiedAt": 1798068660297,
+   "verifiedAt": 1798068955221,
    "matches": 4,
    "world": false,
    "realImg": "",
@@ -2402,12 +2523,12 @@
    "ts": 1798056890000,
    "cat": "سياسة",
    "country": "باكستان",
-   "score": 78.81248938888889,
+   "score": 78.63165427777778,
    "verifiedBy": [
     "Egyptian Gazette",
     "Euronews"
    ],
-   "verifiedAt": 1798068660296,
+   "verifiedAt": 1798068955220,
    "matches": 2,
    "world": true,
    "realImg": "https://egyptian-gazette.com/wp-content/uploads/2026/12/IMG_8580.webp",
@@ -2483,11 +2604,11 @@
    "ts": 1798056452000,
    "cat": "سياسة",
    "country": "",
-   "score": 59.54482272222222,
+   "score": 59.36398761111111,
    "verifiedBy": [
     "الجزيرة نت"
    ],
-   "verifiedAt": 1798068660297,
+   "verifiedAt": 1798068955221,
    "matches": 2,
    "world": false,
    "realImg": "https://www.aljazeera.net/wp-content/uploads/2026/12/ap_6b27421411bf9-1797734932.jpg?resize=1920%2C1440",
@@ -2767,11 +2888,11 @@
    "ts": 1798055440000,
    "cat": "اقتصاد",
    "country": "العراق",
-   "score": 61.92637827777778,
+   "score": 61.745543166666664,
    "verifiedBy": [
     "Al Jazeera English"
    ],
-   "verifiedAt": 1798068660297,
+   "verifiedAt": 1798068955221,
    "matches": 1,
    "world": true,
    "realImg": "https://www.aljazeera.com/wp-content/uploads/2026/12/reuters_6b2c0ecf-1798049487.jpg?resize=1920%2C1440",
@@ -3428,11 +3549,11 @@
    "ts": 1798053718000,
    "cat": "اقتصاد",
    "country": "السعودية",
-   "score": 55.87404494444444,
+   "score": 55.693209833333334,
    "verifiedBy": [
     "الأناضول"
    ],
-   "verifiedAt": 1798068660297,
+   "verifiedAt": 1798068955222,
    "matches": 1,
    "world": true,
    "realImg": "https://web-cdnprod.aa.com.tr/uploads/Contents/2026/12/23/thumbs_b_c_37013ef626e509112da4b9d7bcab20b6.jpg",
@@ -4168,11 +4289,11 @@
    "ts": 1798051987000,
    "cat": "اقتصاد",
    "country": "أمريكا",
-   "score": 60.002002222222224,
+   "score": 59.6353765,
    "verifiedBy": [
     "Al Jazeera English"
    ],
-   "verifiedAt": 1798068355830,
+   "verifiedAt": 1798068955221,
    "matches": 1,
    "world": true,
    "realImg": "https://www.aljazeera.com/wp-content/uploads/2026/12/reuters_6b2c0f10-1798049552.jpg?resize=1920%2C1440",
@@ -4181,7 +4302,7 @@
    "imgLicensed": false,
    "singleSource": true,
    "breaking": true,
-   "breakingSince": 1798068355830,
+   "breakingSince": 1798068955221,
    "numbersRemoved": [],
    "en": {
     "title": "US new home sales hit four-year low amid mortgage rate spike",
@@ -4279,7 +4400,7 @@
  },
  {
   "id": "d1c32d687e",
-  "title": "كيف أصبحت \"المدينة الوردية\" تولوز ثالث أكبر مدينة في فرنسا؟",
+  "title": "كيف أصبحت \"المدينة الوردية\" تولوز ثالث أكبر مدينة في فرنسا",
   "label": "فن، فرنسا",
   "cat": "فن",
   "ts": 1798051769000,
@@ -4290,11 +4411,11 @@
    "ts": 1798051769000,
    "cat": "فن",
    "country": "فرنسا",
-   "score": 49.682989388888885,
+   "score": 49.50215427777778,
    "verifiedBy": [
     "France 24 English"
    ],
-   "verifiedAt": 1798068660299,
+   "verifiedAt": 1798068955223,
    "matches": 1,
    "world": true,
    "realImg": "https://s.france24.com/media/display/d6aed8c4-feef-11f1-a485-b345180e84f4/w:1280/p:16x9/AFP-20261020-HL-FSCHEIBER-3349704-v1-HighRes-FranceNightCityCenterOrder.jpg",
@@ -4313,7 +4434,7 @@
     "body": "Since 1901, France's three largest cities haven’t changed: Paris on top, then Marseilles with the Mediterranean at its doorstep and finally Lyon, the former Roman capital. But this year, Toulouse, which once had a fraction of the population of the other cities, has moved into the third spot, overtaking the birthplace of cinema.\nBy: Kal BERJIKIAN Like many of France 's cities, Toulouse has a reputation that precedes it – with its rose-tinted buildings lending to its nickname the \"pink city\".\nThe city is known in France and Europe for its rugby team, Stade Toulousain – one of the best in the world – and the current Olympic champion, Antoine Dupont.\nClaude Nougaro sang about the city 50 years ago in the French song \"O Toulouse\", and more recently the band Bigflo produced the popular song \"Ici c’est Toulouse\", or \"This is Toulouse\" in English.\nBut Toulouse has also remained in the shadow of its rivals: Marseilles in the south, Lyon in the centre of France and the country's capital, Paris .\nIn 1962, the city counted just 325,000 inhabitants, while the capital of France's Auvergne-Rhône-Alpes region, Lyon, had more than half a million people living within its borders.\nNow Toulouse has surpassed it, with a population of 523,875, around 5,000 more than Lyon, according to the French National Institute of Statistics and Economic Studies (INSEE) .\nThis achievement is even more noteworthy because in just over 60 years, Toulouse's population grew by around 200,000 people, while Lyon's shrank by 17,079.\nThe city is sprawling and \"very sparsely populated\", according to Michel Grossetti, a CNRS researcher at the Interdisciplinary Laboratory for Solidarity, Societies, and Territories.\nThe size of the city of Toulouse is roughly 10 percent larger than that of Paris, despite more than 2 million people living within the capital's borders – four times that of the \"pink city\".\n\"The population growth in Toulouse is the combined result of the municipality’s size, its relatively low density (there is still room for development) and the growth of the metropolitan area,\" Grossetti added.\n\"We have reached a point of saturation in Lyon, where very few new construction projects are still possible,\" Jérôme Harnois, director of INSEE Auvergne-Rhône-Alpes, said during the presentation of INSEE's figures.\n\"Lyon has 2 percent single-family homes, while the share in Toulouse stands at 15 percent. As a result, Lyon residents are moving further and further away from the city centre.”\nAccording to INSEE, Lyon's population decreased, with a net migration rate 0.72 percent lower than the previous year, while Toulouse recorded a 0.37 percent increase in that same period.\nParisians are also leaving their once-beloved capital, with its population dropping by more than 83,000 people from 2017 to 2023 .\nToulouse's boom is decades in the making, with previous city governments transforming it into an industry hub.\nToday, both Airbus and CNES, France’s space agency, call the city home. So does the famous French astronaut Thomas Pesquet.\n\"It is clear that what characterises Toulouse is the very strong presence of 'engineers and technical managers in business',\" Grossetti said.\n\"Employees in this category account for 12.2 percent of the workforce in the Toulouse employment area, 9.9 percent in the Paris employment area.\"\nAnother reason the city is appealing is that it is a \"good hub\", Vanguelis Panayotis, a hospitality and tourism expert and CEO of MKG Consulting, explained.\n\"Toulouse has a kind of real infrastructure in terms of airports, so they can easily connect with not only the rest of France but also the rest of Europe.\"\nAccording to the French magazine “L’Étudiant” , it ranks as the best city when it comes to \"quality of life, student experience (leisure), employment and economic vitality, and overall appeal\".\nAround 120,000 young people study in Toulouse, 22 percent of its current population.\nPanayotis said that the fact that Toulouse is an educational hub also helps "
    },
    "ar": {
-    "title": "كيف أصبحت \"المدينة الوردية\" تولوز ثالث أكبر مدينة في فرنسا؟",
+    "title": "كيف أصبحت \"المدينة الوردية\" تولوز ثالث أكبر مدينة في فرنسا",
     "summary": "منذ , لم تتغير أكبر ثلاث مدن في فرنسا: باريس في الأعلى, ثم مرسيليا والبحر الأبيض المتوسط ​​​​على عتبة بابها وأخيراً ليون, العاصمة الرومانية السابقة. لكن هذا العام، انتقلت تولوز، التي كان عدد سكانها في السابق يمثل نسبة ضئيلة من سكان المدن الأخرى، إلى المركز الثالث، متجاوزة مهد السينما.",
     "body": "منذ عام 1901، لم تتغير أكبر ثلاث مدن في فرنسا: باريس في الأعلى، ثم مرسيليا مع البحر الأبيض المتوسط ​​على عتبة بابها، وأخيراً ليون، العاصمة الرومانية السابقة. ولكن هذا العام، انتقلت تولوز، التي كان عدد سكانها في يوم من الأيام جزءًا صغيرًا من سكان المدن الأخرى، إلى المركز الثالث، متجاوزة مهد السينما. بقلم: كال برجيكيان، مثل العديد من المدن الفرنسية، تتمتع تولوز بسمعة تسبقها - بمبانيها ذات اللون الوردي التي تضفي على لقبها \"المدينة الوردية\". تشتهر المدينة في فرنسا وأوروبا بفريق الرجبي الخاص بها، ملعب تولوزان - أحد أفضل الفرق في العالم - والبطل الأولمبي الحالي أنطوان دوبونت. وغنى كلود نوغارو عن المدينة قبل 50 عاما في الأغنية الفرنسية \"O Toulouse\"، ومؤخرا أنتجت فرقة Bigflo الأغنية الشعبية \"Ici c’est Toulouse\"، أو \"This is Toulouse\" باللغة الإنجليزية. لكن تولوز ظلت أيضًا في ظل منافسيها: مرسيليا في الجنوب، وليون في وسط فرنسا، وعاصمة البلاد باريس. في عام 1962، كان عدد سكان المدينة 325.000 نسمة فقط، في حين كان عدد سكان مدينة ليون، عاصمة منطقة أوفيرني-رون-ألب الفرنسية، أكثر من نصف مليون شخص يعيشون داخل حدودها. والآن تجاوزتها تولوز، حيث يبلغ عدد سكانها 523875 نسمة، أي أكثر بنحو 5000 نسمة من ليون، وفقا للمعهد الوطني الفرنسي للإحصاء والدراسات الاقتصادية (INSEE). يعد هذا الإنجاز جديرًا بالملاحظة لأنه خلال ما يزيد قليلاً عن 60 عامًا، زاد عدد سكان تولوز بنحو 200 ألف نسمة، بينما تقلص عدد سكان ليون بمقدار 17079 نسمة. المدينة مترامية الأطراف و\"ذات كثافة سكانية منخفضة للغاية\"، وفقًا لميشيل غروسيتي، الباحث في المركز الوطني للبحوث العلمية في المختبر متعدد التخصصات للتضامن والمجتمعات والأقاليم. حجم مدينة تولوز أكبر بحوالي 10% من حجم مدينة باريس، على الرغم من أن أكثر من مليوني شخص يعيشون داخل حدود العاصمة - أي أربعة أضعاف عدد \"المدينة الوردية\". وأضاف غروسيتي أن \"النمو السكاني في تولوز هو نتيجة مشتركة لحجم البلدية وكثافتها المنخفضة نسبيا (لا يزال هناك مجال للتنمية) ونمو المنطقة الحضرية\". وقال جيروم هارنويس، مدير المعهد الوطني للإحصاء والدراسات الاقتصادية في أوفيرني رون ألب، خلال عرض أرقام المعهد: \"لقد وصلنا إلى نقطة التشبع في ليون، حيث لا يزال هناك عدد قليل جدًا من مشاريع البناء الجديدة ممكنة\". \"تمتلك ليون 2 في المائة من المنازل المخصصة لعائلة واحدة، في حين تبلغ الحصة في تولوز 15 في المائة. ونتيجة لذلك، يبتعد سكان ليون أكثر فأكثر عن وسط المدينة\".\nوفقًا للمعهد الوطني للإحصاء والدراسات الاقتصادية، انخفض عدد سكان ليون، حيث انخفض صافي معدل الهجرة بنسبة 0.72 في المائة عن العام السابق، بينما سجلت تولوز زيادة بنسبة 0.37 في المائة في نفس الفترة. ويغادر الباريسيون أيضًا عاصمتهم التي كانت محبوبة ذات يوم، حيث انخفض عدد سكانها بأكثر من 83000 شخص في الفترة من 2017 إلى 2023. استغرق ازدهار تولوز عقودًا من الزمن، حيث قامت حكومات المدينة السابقة بتحويلها إلى مركز صناعي. واليوم، تعتبر كل من شركة إيرباص ووكالة الفضاء الفرنسية CNES، المدينة موطنًا لها. وكذلك يفعل رائد الفضاء الفرنسي الشهير توماس بيسكيه. وقال غروسيتي: \"من الواضح أن ما يميز تولوز هو الحضور القوي للغاية للمهندسين والمديرين الفنيين في مجال الأعمال\". \"الموظفون في هذه الفئة يمثلون 12.2 بالمائة من القوى العاملة في منطقة التوظيف بتولوز، و9.9 بالمائة في منطقة التوظيف بباريس.\"\nوأوضح فانجيليس بانايوتيس، خبير الضيافة والسياحة والرئيس التنفيذي لشركة MKG Consulting، أن السبب الآخر الذي يجعل المدينة جذابة هو أنها \"مركز جيد\". \"تتمتع تولوز بنوع من البنية التحتية الحقيقية فيما يتعلق بالمطارات، لذا يمكنها الاتصال بسهولة ليس فقط مع بقية فرنسا ولكن أيضًا مع بقية أوروبا.\"\nوفقًا لمجلة \"L’Étudiant\" الفرنسية، فقد تم تصنيفها كأفضل مدينة عندما يتعلق الأمر \"بنوعية الحياة، وتجربة الطلاب (الترفيه)، والتوظيف والحيوية الاقتصادية، والجاذبية العامة\". ويدرس في تولوز حوالي 120 ألف شاب، أي 22% من سكانها الحاليين. وقال بانايوتيس إن كون تولوز مركزًا تعليميًا يساعد أيضًا"
    }
@@ -4483,46 +4604,6 @@
     "title": "إسرائيل توافق على الحوار السوري",
     "summary": "بالم بيتش (فلوريدا) (رويترز) – قال رئيس الوزراء الإسرائيلي جادي أيزنكوت للصحفيين بعد أول اجتماع شخصي له مع الرئيس الأمريكي دونالد ترامب في فلوريدا إن إسرائيل وافقت على الحوار بشأن سوريا، مما يعيد فتح مسار دبلوماسي محتمل بعد أشهر من الجمود. آيزنكوت: “اتفقنا على إجراء حوار بشأن سوريا ولكننا لم نقرر البنية”",
     "body": "بالم بيتش (فلوريدا) (رويترز) – قال رئيس الوزراء الإسرائيلي جادي أيزنكوت للصحفيين بعد أول اجتماع شخصي له مع الرئيس الأمريكي دونالد ترامب في فلوريدا إن إسرائيل وافقت على الحوار بشأن سوريا، مما يعيد فتح مسار دبلوماسي محتمل بعد أشهر من الجمود. وقال آيزنكوت بعد لقائه مع ترامب يوم الثلاثاء، حيث ناقش الاثنان أيضا إيران وغزة: “لقد اتفقنا على إجراء حوار بشأن سوريا ولكننا لم نتخذ قرارا بشأن الهيكلة”. تعد صحيفة إيجيبشيان جازيت أقدم صحيفة يومية تصدر باللغة الإنجليزية في الشرق الأوسط. تم نشره لأول مرة في 26 يناير 1880 وهو جزء من دار التحرير للطباعة والنشر. حقوق الطبع والنشر © للجريدة المصرية - تحت إدارة إدارة التحول الرقمي."
-   }
-  }
- },
- {
-  "id": "8caaace77c",
-  "title": "بينما يدفع ترامب كوبا لزعيم جديد، يتقدم وريث كاسترو إلى الأمام",
-  "label": "سياسة",
-  "cat": "سياسة",
-  "ts": 1798051289000,
-  "s": {
-   "link": "https://www.nytimes.com/2026/12/23/world/americas/cuba-trump-castro-heir-oscar-perez-oliva.html",
-   "src": "NYT World",
-   "lang": "en",
-   "ts": 1798051289000,
-   "cat": "سياسة",
-   "country": "",
-   "score": 58.74561055555556,
-   "verifiedBy": [
-    "NYT World"
-   ],
-   "verifiedAt": 1798068074799,
-   "matches": 1,
-   "world": false,
-   "realImg": "",
-   "realVideo": "",
-   "hasRealMedia": false,
-   "imgLicensed": false,
-   "singleSource": true,
-   "breaking": true,
-   "breakingSince": 1798067459976,
-   "numbersRemoved": [],
-   "en": {
-    "title": "As Trump Pushes Cuba for New Leader, a Castro Heir Steps Forward",
-    "summary": "With the Trump administration squeezing Cuba, its deputy prime minister has taken a central role and has been pushed as a potential future leader.",
-    "body": "With the Trump administration squeezing Cuba, its deputy prime minister has taken a central role and has been pushed as a potential future leader."
-   },
-   "ar": {
-    "title": "بينما يدفع ترامب كوبا لزعيم جديد، يتقدم وريث كاسترو إلى الأمام",
-    "summary": "ومع ضغوط إدارة ترامب على كوبا، تولى نائب رئيس وزرائها دورًا مركزيًا وتم الدفع به كزعيم محتمل في المستقبل.",
-    "body": "ومع ضغوط إدارة ترامب على كوبا، تولى نائب رئيس وزرائها دورًا مركزيًا وتم الدفع به كزعيم محتمل في المستقبل."
    }
   }
  },
@@ -4866,11 +4947,11 @@
    "ts": 1798050571000,
    "cat": "عربي",
    "country": "إسرائيل",
-   "score": 65.95087827777778,
+   "score": 65.77004316666667,
    "verifiedBy": [
     "الأناضول"
    ],
-   "verifiedAt": 1798068660296,
+   "verifiedAt": 1798068955220,
    "matches": 1,
    "world": true,
    "realImg": "https://web-cdnprod.aa.com.tr/uploads/Contents/2026/12/23/thumbs_b_c_e93137e4a5fee685155fb7fcdd1e63b6.jpg",
@@ -5031,11 +5112,11 @@
    "ts": 1798049844000,
    "cat": "عربي",
    "country": "المغرب",
-   "score": 66.50660049999999,
+   "score": 66.3257653888889,
    "verifiedBy": [
     "الشرق الأوسط"
    ],
-   "verifiedAt": 1798068660296,
+   "verifiedAt": 1798068955220,
    "matches": 1,
    "world": true,
    "realImg": "https://static.srpcdigital.com/styles/1200x600/public/2026-12/1923017.png.webp?VersionId=1l47cBMIKIRS9sf3ycaHEa6kQBmIDyCo",
@@ -5518,11 +5599,11 @@
    "ts": 1798048577000,
    "cat": "عربي",
    "country": "",
-   "score": 65.73232272222222,
+   "score": 65.55148761111111,
    "verifiedBy": [
     "الشرق الأوسط"
    ],
-   "verifiedAt": 1798068660296,
+   "verifiedAt": 1798068955220,
    "matches": 1,
    "world": false,
    "realImg": "https://static.srpcdigital.com/styles/1200x600/public/2026-12/1922873.jpeg.webp?VersionId=Vq9N4m4Q2M3X2OQCqv1AAXT0Kurd6N2m",
@@ -5682,11 +5763,11 @@
    "ts": 1798047850000,
    "cat": "عربي",
    "country": "إسرائيل",
-   "score": 66.28804494444444,
+   "score": 66.10720983333333,
    "verifiedBy": [
     "الجزيرة نت"
    ],
-   "verifiedAt": 1798068660296,
+   "verifiedAt": 1798068955220,
    "matches": 1,
    "world": true,
    "realImg": "https://www.aljazeera.net/wp-content/uploads/2026/12/afp_6b2c27b8c7fd-1798055864.jpg?resize=1920%2C1440",
@@ -5722,12 +5803,12 @@
    "ts": 1798047686000,
    "cat": "اقتصاد",
    "country": "إيران",
-   "score": 54.18782272222222,
+   "score": 54.00698761111111,
    "verifiedBy": [
     "الجزيرة نت",
     "الشرق الأوسط"
    ],
-   "verifiedAt": 1798068660298,
+   "verifiedAt": 1798068955222,
    "matches": 2,
    "world": true,
    "realImg": "https://www.aljazeera.net/wp-content/uploads/2026/07/ap_6a630a5757e30-1784875607.jpg?resize=1920%2C1440",
@@ -7868,13 +7949,13 @@
    "ts": 1798041739000,
    "cat": "فن",
    "country": "",
-   "score": 45.55354494444444,
+   "score": 45.37270983333333,
    "verifiedBy": [
     "BBC World",
     "France 24 English",
     "DW English"
    ],
-   "verifiedAt": 1798068660299,
+   "verifiedAt": 1798068955223,
    "matches": 3,
    "world": false,
    "realImg": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/31e9/live/b5fc1c30-feff-11f1-83aa-1be806eb3ef7.jpg",
@@ -7893,7 +7974,7 @@
    "ar": {
     "title": "هوليوود تستذكر كلينت إيستوود \"الاستثنائي\" بعد وفاته عن عمر يناهز 96 عامًا",
     "summary": "دخل كلينت إيستوود في السياسة لفترة وجيزة، حيث شغل منصب عمدة مدينة كارمل في كاليفورنيا لمدة عامين في الثمانينيات. تصدر لاحقًا عناوين الأخبار في المؤتمر الوطني للحزب الجمهوري لعام 2012، حيث أيد المرشح الرئاسي ميت رومني بخطاب متجول موجه إلى كرسي فارغ يمثل الرئيس آنذاك باراك أوباما، وهو الأداء الذي قوبل بالسخرية على نطاق واسع. الرئيس الأمريكي دونالد ترامب",
-    "body": "توالت التعازي بعد وفاة الممثل والمخرج كلينت إيستوود، حيث احتفل أقرانه في هوليوود بمسيرته المهنية الشاهقة وصداقته خلف الكواليس. وقال الممثل أرنولد شوارزنيجر \"يقولون إنه لا ينبغي عليك أبدا أن تقابل أبطالك. إنهم لم يلتقوا قط بكلينت\". قال المخرج ستيفن سبيلبرغ إن إيستوود \"صنع بعضًا من أفضل الأفلام في الـ 55 عامًا الماضية\"، بينما وافقت باربرا سترايسند على أن إيستوود ترك \"بصمة لا تمحى على السينما الأمريكية\". وقال المتحدث باسم إيستوود، إن إيستوود، الذي شملت أفلامه Dirty Harry وUnforgiven وThe Good وThe Bad and The Ugly، توفي \"لأسباب طبيعية\" عن عمر ناهز 96 عامًا يوم الثلاثاء في مزرعته في كاليفورنيا. وفي تكريمه، قال شوارزنيجر إن إيستوود كان مثله الأعلى، وبعد ذلك \"أصبح الرجل الذي يظهر على الشاشة صديقي\" و\"معلمي\". وكتب شوارزنيجر في منشور على موقع X: \"كان بإمكاني أن أسأله أي شيء، ولم يتراجع أبدًا. لقد قدم أفضل نصيحة في العالم\". قال سبيلبرغ إن إيستوود كان \"صديقي\" منذ عام 1971، وعكس أن اختياراته كمخرج \"بدت سهلة لأنه كان يثق بحدسه\". وأضاف مخرج فيلم The Jaws and Jurassic Park: \"لقد أحببت التسكع معه في محل الحديث. ومع مرور الوقت سأفتقده أكثر فأكثر\".\nأشاد سترايسند بإيستوود \"لمزيجه النادر من القوة والحساسية والاستقلال الفني\". وكتبت الممثلة والمغنية، التي قدمت لإيستوود جائزتي أوسكار، على إنستغرام: \"سواء أمام الكاميرا أو خلفها، كان يجلب دائما رؤية مميزة وأصالة لا لبس فيها إلى عمله\".\nظهر إيستوود في أكثر من 60 فيلمًا خلال مسيرة مهنية امتدت لسبعة عقود. حصل على شهرة دولية بصفته \"الرجل بلا اسم\"، وهو حامل السلاح قليل الكلام في ثلاثية \"دولارات\" للمخرج الإيطالي سيرجيو ليون في الستينيات. بعد عمليات إطلاق النار المذهلة في الغرب القديم لفيلم The Good وThe Bad وThe Ugly، عاد إيستوود إلى الظهور ممسكًا بمسدس في يده في السبعينيات بصفته مفتش شرطة سان فرانسيسكو المنشق Dirty Harry. كما أصبح إيستوود أحد أكثر مخرجي هوليود شهرة. فاز بأربع جوائز أوسكار تنافسية - أفضل مخرج وأفضل فيلم عن فيلم \"Unforgiven\" عام 1992، ونفس الجوائز عن فيلم \"Million Dollar Baby\" عام 2004. وكان الرئيس الأمريكي دونالد ترامب من بين الذين أشادوا بإيستوود \"الرائع\"، وكتب على وسائل التواصل الاجتماعي أنه \"كان لديه أسلوب فريد من نوعه، والأروع على الإطلاق\". وقالت هيلاري سوانك، التي أخرجها إيستوود في العرض الذي حصل على جائزة الأوسكار لأفضل ممثلة عن فيلم Million Dollar Baby، إنه \"لم يكن أقل من السحر\". وكتبت على إنستغرام: \"لطفك، وتواضعك، ولطفك، وحضورك العميق، ونعمتك الهادئة، وروح الدعابة المضحكة، تركت بصمة لا تمحى علي\". مورجان فريمان، الذي لعب دور البطولة مع إيستوود في كليهما غير مغفور و طفل المليون دولار، أشاد بإيستوود ووصفه بأنه \"ليس مجرد مخرج أفلام أسطوري، بل صديقًا\". وقال فريمان في بيان مشترك مع المنتج السينمائي لوري ماكريري: \"لقد حظينا بشرف العمل معه وتجربة موهبته الرائعة وحكمته الهادئة وكرم روحه\". وأشادت به على \"المشاهد غير العادية التي لا تُنسى التي نسجتها معًا كممثل ومخرج ومنتج\" و\"العروض التي نحتها في فنانين آخرين وأضاءت الشاشة\". ومن بين الآخرين الذين أشادوا بمخرج Avengers جو روسو، الذي كتب على X: \"لم يكن مجرد نجم سينمائي، بل كان هوليوود\".\nوقال جيمس غان، مخرج فيلم Guardians of the Galaxy، إنه كان سيشعر \"بحزن شديد\" بسبب هذه الأخبار \"لولا الحياة الرائعة التي عاشها والإرث الرائع الذي تركه وراءه\"، مضيفاً: \"ما زال الأمر لا يمنع الدموع\".\nأطلق غان على نفسه اسم \"أحد المعجبين الكبار بكلينت إيستوود أثناء نشأته\" وقال إنه \"محظوظ بما يكفي لمقابلة كلينت، ووجده مرحًا ولطيفًا\". قال دواين جونسون إنه على الرغم من أنه لم يعمل أبدًا مع إيستوود، إلا أنه نظر إلى مثاله \"كممثل وفنان ورجل كود\". \"من خلال كل تلك العزيمة والصلابة والأوقات الصعبة والأوقات الجيدة - حافظت دائمًا على السحر والضحكة والابتسامة التي أبقت كل شيء جميلًا للغاية."
+    "body": "توالت التعازي بعد وفاة الممثل والمخرج كلينت إيستوود، حيث احتفل أقرانه في هوليوود بمسيرته المهنية الشاهقة وصداقته خلف الكواليس. وقال الممثل أرنولد شوارزنيجر \"يقولون إنه لا ينبغي عليك أبدا أن تقابل أبطالك. إنهم لم يلتقوا قط بكلينت\". قال المخرج ستيفن سبيلبرغ إن إيستوود \"صنع بعضًا من أفضل الأفلام في الـ 55 عامًا الماضية\"، بينما وافقت باربرا سترايسند على أن إيستوود ترك \"بصمة لا تمحى على السينما الأمريكية\". وقال المتحدث باسم إيستوود، إن إيستوود، الذي شملت أفلامه Dirty Harry وUnforgiven وThe Good وThe Bad and The Ugly، توفي \"لأسباب طبيعية\" عن عمر ناهز 96 عامًا يوم الثلاثاء في مزرعته في كاليفورنيا. وفي تكريمه، قال شوارزنيجر إن إيستوود كان مثله الأعلى، وبعد ذلك \"أصبح الرجل الذي يظهر على الشاشة صديقي\" و\"معلمي\". وكتب شوارزنيجر في منشور على موقع X: \"كان بإمكاني أن أسأله أي شيء، ولم يتراجع أبدًا. لقد قدم أفضل نصيحة في العالم\". قال سبيلبرغ إن إيستوود كان \"صديقي\" منذ عام 1971، وعكس أن اختياراته كمخرج \"بدت سهلة لأنه كان يثق بحدسه\". وأضاف مخرج فيلم The Jaws and Jurassic Park: \"لقد أحببت التسكع معه في محل الحديث. ومع مرور الوقت سأفتقده أكثر فأكثر\".\nأشاد سترايسند بإيستوود \"لمزيجه النادر من القوة والحساسية والاستقلال الفني\". وكتبت الممثلة والمغنية، التي قدمت لإيستوود جائزتي أوسكار، على إنستغرام: \"سواء أمام الكاميرا أو خلفها، كان يجلب دائما رؤية مميزة وأصالة لا لبس فيها إلى عمله\".\nظهر إيستوود في أكثر من 60 فيلمًا خلال مسيرة مهنية امتدت لسبعة عقود. حصل على شهرة دولية بصفته \"الرجل بلا اسم\"، وهو حامل السلاح قليل الكلام في ثلاثية \"دولارات\" للمخرج الإيطالي سيرجيو ليون في الستينيات. بعد عمليات إطلاق النار المذهلة في الغرب القديم لفيلم The Good وThe Bad وThe Ugly، عاد إيستوود إلى الظهور ممسكًا بمسدس في يده في السبعينيات بصفته مفتش شرطة سان فرانسيسكو المنشق Dirty Harry. كما أصبح إيستوود أحد أكثر مخرجي هوليود شهرة. فاز بأربع جوائز أوسكار تنافسية - أفضل مخرج وأفضل فيلم عن فيلم \"Unforgiven\" عام 1992، ونفس الجوائز عن فيلم \"Million Dollar Baby\" عام 2004. وكان الرئيس الأمريكي دونالد ترامب من بين الذين أشادوا بإيستوود \"الرائع\"، وكتب على وسائل التواصل الاجتماعي أنه \"كان لديه أسلوب فريد من نوعه، والأروع على الإطلاق\". وقالت هيلاري سوانك، التي أخرجها إيستوود في العرض الذي حصل على جائزة الأوسكار لأفضل ممثلة عن فيلم Million Dollar Baby، إنه \"لم يكن أقل من السحر\". وكتبت على إنستغرام: \"لطفك، وتواضعك، ولطفك، وحضورك العميق، ونعمتك الهادئة، وروح الدعابة المضحكة، تركت بصمة لا تمحى علي\". مورجان فريمان، الذي لعب دور البطولة مع إيستوود في كليهما غير مغفور و طفل المليون دولار، أشاد بإيستوود ووصفه بأنه \"ليس مجرد مخرج أفلام أسطوري، بل صديقًا\". وقال فريمان في بيان مشترك مع المنتج السينمائي لوري ماكريري: \"لقد حظينا بشرف العمل معه وتجربة موهبته الرائعة وحكمته الهادئة وكرم روحه\". وأشادت به على \"المشاهد غير العادية التي لا تُنسى التي نسجتها معًا كممثل ومخرج ومنتج\" و\"العروض التي نحتها في فنانين آخرين وأضاءت الشاشة\". ومن بين الآخرين الذين أشادوا بمخرج Avengers جو روسو، الذي كتب على X: \"لم يكن مجرد نجم سينمائي، بل كان هوليوود\".\nوقال جيمس غان، مخرج فيلم Guardians of the Galaxy، إنه كان سيشعر \"بحزن شديد\" بسبب هذه الأخبار \"لولا الحياة الرائعة التي عاشها والإرث الرائع الذي تركه وراءه\"، مضيفاً: \"ما زال الأمر لا يمنع الدموع\".\nأطلق غان على نفسه اسم \"أحد المعجبين الكبار بكلينت إيستوود أثناء نشأته\" وقال إنه \"محظوظ بما يكفي لمقابلة كلينت، ووجده مرحًا ولطيفًا\". قال دواين جونسون إنه على الرغم من أنه لم يعمل أبدًا مع إيستوود، إلا أنه نظر إلى مثاله \"كممثل وفنان ورجل كود\". \"من خلال كل تلك العزيمة والصلابة والأوقات الصعبة والأوقات الجيدة - كنت دائمًا تحافظ على السحر والضحكة والابتسامة التي أبقت كل شيء جميلًا للغاية."
    }
   }
  },
@@ -8195,13 +8276,13 @@
    "ts": 1798040400000,
    "cat": "سياسة",
    "country": "الكويت",
-   "score": 65.73526716666666,
+   "score": 65.55443205555555,
    "verifiedBy": [
     "الرؤية عمان",
     "الشرق الأوسط",
     "CNN عربي"
    ],
-   "verifiedAt": 1798068660296,
+   "verifiedAt": 1798068955220,
    "matches": 3,
    "world": true,
    "realImg": "https://alroya.om/thumb/830x506/uploads/images/2026/12/gfcXc.jpeg",
@@ -8701,12 +8782,12 @@
    "ts": 1798038600000,
    "cat": "تكنولوجيا",
    "country": "",
-   "score": 40.635267166666665,
+   "score": 40.45443205555556,
    "verifiedBy": [
     "الرؤية عمان",
     "الشرق الأوسط"
    ],
-   "verifiedAt": 1798068660300,
+   "verifiedAt": 1798068955224,
    "matches": 2,
    "world": false,
    "realImg": "https://alroya.om/thumb/830x506/uploads/images/2026/12/XFdSO.png",
@@ -8784,12 +8865,12 @@
    "ts": 1798038446000,
    "cat": "اقتصاد",
    "country": "",
-   "score": 51.73131716666666,
+   "score": 49.36032094444444,
    "verifiedBy": [
     "سكاي نيوز عربية",
     "الشرق الأوسط"
    ],
-   "verifiedAt": 1798065144940,
+   "verifiedAt": 1798068955223,
    "matches": 2,
    "world": false,
    "realImg": "https://www.skynewsarabia.com/images/v1/2023/06/28/1632971/1200/630/1-1632971.JPG",
@@ -8974,89 +9055,6 @@
     "title": "\"كارول الأجراس\" تعود إلى كييف",
     "summary": "في أوكرانيا، اكتسبت إحدى لحنات عيد الميلاد أهمية خاصة. \"ترنيمة الأجراس\" كتبها الملحن الأوكراني ميكولا ليونتوفيتش، الذي اعتمدها على ترنيمة شعبية تقليدية تُغنى لتمني الرخاء للعائلات في العام الجديد. وصل اللحن إلى الجماهير الأمريكية في عشرينيات القرن الماضي وتم إعطاؤه لاحقًا الكلمات الإنجليزية التي يعرفها الكثير منا اليوم. لكن ليونتوفيتش لم يعش قط ليرى تكوينه يصبح C",
     "body": "يبدو أن أحد ملحقات متصفحك يمنع مشغل الفيديو من التحميل. لمشاهدة هذا المحتوى، قد تحتاج إلى تعطيله على هذا الموقع. في أوكرانيا، اكتسبت إحدى لحنات عيد الميلاد أهمية خاصة. \"ترنيمة الأجراس\" كتبها الملحن الأوكراني ميكولا ليونتوفيتش، الذي اعتمدها على ترنيمة شعبية تقليدية تُغنى لتمني الرخاء للعائلات في العام الجديد. وصل اللحن إلى الجماهير الأمريكية في عشرينيات القرن العشرين، ثم أُعطي لاحقًا الكلمات الإنجليزية التي يعرفها الكثير منا اليوم. لكن ليونتوفيتش لم يعش قط ليرى أن مؤلفاته أصبحت من كلاسيكيات عيد الميلاد: فقد قُتل بالرصاص في عام 1921 على يد عميل للشرطة السرية السوفيتية. وبعد أكثر من قرن من الزمان، اتخذ اللحن معنى جديدا، ليصبح رمزا للهوية الثقافية والمقاومة في أوكرانيا. هنا إلين جينسفورد."
-   }
-  }
- },
- {
-  "id": "548199eb60",
-  "title": "المصري مصطفى محمد يرحل عن كونيا سبور",
-  "label": "رياضة",
-  "cat": "رياضة",
-  "ts": 1798037893000,
-  "s": {
-   "link": "https://aawsat.com/node/5356057",
-   "src": "الشرق الأوسط",
-   "lang": "ar",
-   "ts": 1798037893000,
-   "cat": "رياضة",
-   "country": "",
-   "score": 61.71810972222222,
-   "verifiedBy": [
-    "الشرق الأوسط"
-   ],
-   "verifiedAt": 1798038365235,
-   "matches": 1,
-   "world": false,
-   "realImg": "https://static.srpcdigital.com/styles/1200x600/public/2026-12/1922544.jpeg.webp?VersionId=I7h.fIn_SyJWCD60aqCQddr.qlhgwcPh",
-   "realVideo": "",
-   "hasRealMedia": true,
-   "imgLicensed": false,
-   "singleSource": true,
-   "breaking": true,
-   "breakingSince": 1798038038442,
-   "numbersRemoved": [],
-   "ar": {
-    "title": "المصري مصطفى محمد يرحل عن كونيا سبور",
-    "summary": "أعلن كونيا سبور الأربعاء إنهاء تعاقده مع المهاجم مصطفى محمد، ليرحل اللاعب المصري بعد نحو ثلاثة أشهر من انضمامه للنادي المنافس في الدوري التركي الممتاز.",
-    "body": "أعلن كونيا سبور، الأربعاء، إنهاء تعاقده مع المهاجم مصطفى محمد، ليرحل اللاعب المصري بعد نحو ثلاثة أشهر من انضمامه للنادي المنافس في الدوري التركي الممتاز لكرة القدم.\nولم يكن مصطفى محمد (29 عاماً) من اللاعبين الرئيسيين في الفريق، وسجَّل هدفين فقط خلال 14 مباراة في مختلف المسابقات هذا الموسم.\nوقال كونيا، عبر موقعه على الإنترنت، إنه أبلغ مصطفى محمد بالاستغناء عنه إلى جانب إبريما كولي وديوغو غونسالفيش أيضاً.\nوانضم مصطفى محمد إلى كونيا سبور قادماً من نانت الفرنسي، في سبتمبر (أيلول) الماضي. وسبق له خوض تجربة مع غلاطة سراي التركي، بعدما استهل مسيرته مع الزمالك المصري.\nولم يكن المهاجم، الذي سجَّل 14 هدفاً في 61 مباراة دولية مع منتخب مصر، ضمن التشكيلة التي بلغت دور الـ16 في كأس العالم 2026."
-   },
-   "en": {
-    "title": "Egyptian Mostafa Mohamed leaves Konyaspor",
-    "summary": "Konyaspor announced on Wednesday the termination of its contract with striker Mostafa Mohamed, leaving the Egyptian player about three months after joining the competing club in the Turkish Super League.",
-    "body": "Konyaspor announced, on Wednesday, the termination of its contract with striker Mostafa Mohamed, leaving the Egyptian player about three months after joining the club competing in the Turkish Premier League. Mustafa Mohamed (29 years old) was not one of the main players in the team, and scored only two goals during 14 matches in various competitions this season. Cunha said, on his website, that he informed Mustafa Mohamed of his dismissal, along with Ebrima Kole and Diogo Gonçalves as well. Mustafa Mohamed joined Konyaspor from Nantes, France, last September. He previously had an experience with Galatasaray in Turkey, after starting his career with Zamalek in Egypt. The striker, who scored 14 goals in 61 international matches with the Egyptian national team, was not part of the squad that reached the round of 16 in the 2026 World Cup."
-   }
-  }
- },
- {
-  "id": "7ba744c0ac",
-  "title": "سوريا: حكم قضائي بإعدام قائد الشرطة العسكرية السابق في قضية تعذيب بسجن صيدنايا",
-  "label": "سياسة، سوريا",
-  "cat": "سياسة",
-  "ts": 1798037875000,
-  "s": {
-   "link": "https://www.france24.com/ar/%D8%A7%D9%84%D8%B4%D8%B1%D9%82-%D8%A7%D9%84%D8%A3%D9%88%D8%B3%D8%B7/20261223-%D8%B3%D9%88%D8%B1%D9%8A%D8%A7-%D8%AD%D9%83%D9%85-%D9%82%D8%B6%D8%A7%D8%A6%D9%8A-%D8%A5%D8%B9%D8%AF%D8%A7%D9%85-%D9%82%D8%A7%D8%A6%D8%AF-%D8%A7%D9%84%D8%B4%D8%B1%D8%B7%D8%A9-%D8%A7%D9%84%D8%B9%D8%B3%D9%83%D8%B1%D9%8A%D8%A9-%D8%A3%D8%AD%D9%85%D8%AF-%D8%A7%D9%84%D8%B4%D8%B1%D8%B9-%D9%82%D8%B6%D9%8A%D8%A9-%D8%AA%D8%B9%D8%B0%D9%8A%D8%A8-%D8%B3%D8%AC%D9%86-%D8%B5%D9%8A%D8%AF%D9%86%D8%A7%D9%8A%D8%A7",
-   "src": "فرانس 24 عربي",
-   "lang": "ar",
-   "ts": 1798037875000,
-   "cat": "سياسة",
-   "country": "سوريا",
-   "score": 60.57517522222222,
-   "verifiedBy": [
-    "فرانس 24 عربي",
-    "الشرق الأوسط"
-   ],
-   "verifiedAt": 1798046760069,
-   "matches": 3,
-   "world": true,
-   "realImg": "https://s.france24.com/media/display/ca4a37ae-af77-11f0-808c-005056bf30b7/w:1280/p:16x9/ac6eeb2d91f3025e0b4b4a7964abff29a7db47e1.jpg",
-   "realVideo": "",
-   "hasRealMedia": true,
-   "imgLicensed": false,
-   "singleSource": false,
-   "breaking": false,
-   "breakingSince": 0,
-   "numbersRemoved": [
-    "2011"
-   ],
-   "ar": {
-    "title": "سوريا: حكم قضائي بإعدام قائد الشرطة العسكرية السابق في قضية تعذيب بسجن صيدنايا",
-    "summary": "قضت محكمة الجنايات الرابعة المختصة بالعدالة الانتقالية في دمشق، الأربعاء، حكما بإعدام قائد الشرطة العسكرية السابق اللواء أكرم سلوم العبد الله حكما وجاهيا، إثر إدانته بالتدخل في تعذيب أفضى إلى الموت داخل سجن صيدنايا العسكري خلال حقبة النظام السابق. ومنذ توليها الحكم، تعهدت السلطات الجديدة تحقيق العدالة والمساءلة عن فظائع ارتُكبت خلال حكم بشار الأسد، لا سيما بعد الاحتجاجات الشعبية التي انطلقت عام وسحقت بالقوة",
-    "body": "قضت محكمة الجنايات الرابعة المختصة بالعدالة الانتقالية في دمشق، الأربعاء، حكما بإعدام قائد الشرطة العسكرية السابق اللواء أكرم سلوم العبد الله حكما وجاهيا، إثر إدانته بالتدخل في تعذيب أفضى إلى الموت داخل سجن صيدنايا العسكري خلال حقبة النظام السابق. ومنذ توليها الحكم، تعهدت السلطات الجديدة تحقيق العدالة والمساءلة عن فظائع ارتُكبت خلال حكم بشار الأسد، لا سيما بعد الاحتجاجات الشعبية التي انطلقت عام 2011 وسحقت بالقوة.\nإعداد: فرانس24 أعلنت وزارة العدل السورية الأربعاء أن القضاء أصدر حكما حضوريا بالإعدام بحق قائد الشرطة العسكرية السابق، بعد إدانته في قضية تعذيب أفضى إلى الموت في سجن صيدنايا سيء السمعة، خلال حكم الرئيس المخلوع بشار الأسد .\nوقالت الوزارة إن محكمة الجنايات الرابعة المختصة بالعدالة الانتقالية في دمشق أصدرت خلال جلسة علنية، \"حكما وجاهيا بالإعدام بحق أكرم سلوم عبدالله، بجناية التعذيب المفضي إلى الموت، بصفته مسؤولا عن أعمال التعذيب التي وقعت في سجن صيدنايا خلال توليه منصب قائد الشرطة العسكرية في زمن النظام البائد\".\nوأفاد التلفزيون السوري الرسمي بأن العبد الله تولى قيادة الشرطة العسكرية برتبة لواء بين عامي 2013 و2016، وكان سجن صيدنايا تحت إمرته بالكامل خلال تلك الفترة.\nوأضاف أنه كان مسؤولا عن تزوير تقارير وفاة معتقلين حملت توقيعه وختمه، وعزت وفاتهم إلى أسباب طبيعية رغم ظهور آثار تعذيب على جثثهم.\nوأعلنت وزارة الداخلية السورية في 22 تشرين الأول/أكتوبر 2025 توقيف عبد الله. وفي جلسة عقدت في التاسع من كانون الأول/ديسمبر، التمس في أقواله الأخيرة البراءة والرحمة، فيما جدّدت النيابة العامة طلب إدانته وإنزال أشد العقوبات بحقه، وفق ما أوردالتلفزيون الرسمي.\nوكان سجن صيدنايا العسكري قرب دمشق رمزا للقمع في ظل حكم بشار الأسد. واحتشد آلاف السوريين أمامه بعيد إطاحة الرئيس السابق في كانون الأول/ديسمبر 2024، بحثا عن أقارب لهم فُقدوا بعد اعتقالهم.\nوقدّرت منظمة العفو الدولية في تقرير نشرته عام 2017 أن ما بين خمسة آلاف و13 ألف شخص أُعدموا شنقا خارج نطاق القضاء في السجن بين أيلول/سبتمبر 2011 وكانون الأول/ديسمبر 2015.\nومنذ توليها الحكم، تعهدت السلطات الجديدة تحقيق العدالة والمساءلة عن فظائع ارتُكبت خلال حكمه، لا سيما بعد الاحتجاجات الشعبية التي انطلقت عام 2011 وسحقت بالقوة. وشرع القضاء منذ نيسان/أبريل في محاكمات علنية، حضوريا وغيابيا، لمسؤولين سياسيين وأمنيين سابقين.\nوكانت المحكمة نفسها أصدرت في آب/أغسطس أحكاما غيابية بالإعدام بحق بشار الأسد وشقيقه ماهر وخمسة مسؤولين أمنيين سابقين. كما حكمت حضوريا بالإعدام على كل من المسؤول الأمني السابق عاطف نجيب ووسيم الأسد، ابن عم الرئيس المخلوع.\nالصفحة غير متوفرة المحتوى الذي تريدون تصفحه لم يعد في الخدمة أو غير متوفر حاليا."
-   },
-   "en": {
-    "title": "Syria: A judicial ruling sentenced the former military police commander to death in a torture case in Saydnaya prison",
-    "summary": "On Wednesday, the Fourth Criminal Court for Transitional Justice in Damascus issued a pre-trial death sentence to the former military police chief, Major General Akram Salloum Al-Abdullah, after he was convicted of interfering in torture that led to death inside the Sednaya military prison during the era of the former regime. Since assuming power, the new authorities have pledged to achieve justice and accountability for atrocities committed during the rule of Bashar al-Assad, especially after the popular protests that began in 2017.",
-    "body": "On Wednesday, the Fourth Criminal Court for Transitional Justice in Damascus issued a pre-trial death sentence to the former military police chief, Major General Akram Salloum Al-Abdullah, after he was convicted of interfering in torture that led to death inside the Sednaya military prison during the era of the former regime. Since assuming power, the new authorities have pledged to achieve justice and accountability for atrocities committed during Bashar al-Assad's rule, especially after the popular protests that began in 2011 and were forcefully crushed. Prepared by: France 24 The Syrian Ministry of Justice announced on Wednesday that the judiciary issued a death sentence against the former military police commander, after convicting him in a case of torture that led to death in the notorious Sednaya prison, during the rule of ousted President Bashar al-Assad. The Ministry said that the Fourth Criminal Court responsible for transitional justice in Damascus issued, during a public session, “a pre-trial death sentence against Akram Salloum Abdullah, for the crime of torture leading to death, as he was responsible for the acts of torture that occurred in Sednaya prison during his tenure as commander of the military police during the time of the former regime.” Syrian state television reported that Al-Abdullah assumed command of the military police with the rank of major general between 2013 and 2016, and that Saydnaya prison was entirely under his command during that period. He added that he was responsible for falsifying death reports of detainees that bore his signature and stamp, and attributed their deaths to natural causes despite signs of torture appearing on their bodies. On October 22, 2025, the Syrian Ministry of Interior announced the arrest of Abdullah. In a session held on December 9, in his last statements, he pleaded for innocence and mercy, while the Public Prosecution renewed its request to convict him and impose the most severe penalties against him, according to what was reported on state television. The Saydnaya military prison near Damascus was a symbol of repression under Bashar al-Assad's rule. Thousands of Syrians gathered in front of him shortly after the overthrow of the former president in December 2024, searching for relatives who went missing after their arrest. Amnesty International estimated in a report published in 2017 that between five thousand and 13 thousand people were hanged extrajudicially in prison between September 2011 and December 2015. Since assuming power, the new authorities have pledged to achieve justice and accountability for atrocities committed during his rule, especially after the popular protests that began in 2011 and were crushed by force. Since April, the judiciary has begun public trials, in presence and in absentia, of former political and security officials. In August, the same court issued death sentences in absentia against Bashar al-Assad, his brother Maher, and five former security officials. It also sentenced former security official Atef Naguib and Wassim al-Assad, the cousin of the ousted president, to death in person. The page is not available. The content you want to browse is no longer in service or is currently unavailable."
    }
   }
  }
