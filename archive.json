@@ -1,5 +1,46 @@
 [
  {
+  "id": "901bff710c",
+  "title": "تحالف \"دعم الشرعية\" يعلن اعتراض 3 هجمات باتجاه السعودية",
+  "label": "عربي، السعودية",
+  "cat": "عربي",
+  "ts": 1797984964000,
+  "s": {
+   "link": "https://arabi21.com/story/1810577/%D8%AA%D8%AD%D8%A7%D9%84%D9%81-%D8%AF%D8%B9%D9%85-%D8%A7%D9%84%D8%B4%D8%B1%D8%B9%D9%8A%D8%A9-%D9%8A%D8%B9%D9%84%D9%86-%D8%A7%D8%B9%D8%AA%D8%B1%D8%A7%D8%B6-3-%D9%87%D8%AC%D9%85%D8%A7%D8%AA-%D8%A8%D8%A7%D8%AA%D8%AC%D8%A7%D9%87-%D8%A7%D9%84%D8%B3%D8%B9%D9%88%D8%AF%D9%8A%D8%A9",
+   "src": "عربي21",
+   "lang": "ar",
+   "ts": 1797984964000,
+   "cat": "عربي",
+   "country": "السعودية",
+   "score": 59.81749105555556,
+   "verifiedBy": [
+    "عربي21",
+    "الأناضول"
+   ],
+   "verifiedAt": 1797985269526,
+   "matches": 3,
+   "world": true,
+   "realImg": "",
+   "realVideo": "",
+   "hasRealMedia": false,
+   "imgLicensed": false,
+   "singleSource": false,
+   "breaking": false,
+   "breakingSince": 0,
+   "numbersRemoved": [],
+   "ar": {
+    "title": "تحالف \"دعم الشرعية\" يعلن اعتراض 3 هجمات باتجاه السعودية",
+    "summary": "الرياض: أعلن التحالف الذي تقوده السعودية في اليمن، اعتراض وتدمير طائرتين مسيّرتين وصاروخ طوّاف (كروز) أطلقتها جماعة الحوثي باتجاه غرب المملكة العربية السعودية. وأضاف التحالف، في منشور على منصة إكس ليل الثلاثاء/الأربعاء أن قواته الجوية نفذت ضربات جوية مركزة استهدفت مواقع لإمدادات وتحشيدات عناصر جماعة الحوثي في محافظة تعز باليمن. (د ب أ)",
+    "body": "الرياض: أعلن التحالف الذي تقوده السعودية في اليمن، اعتراض وتدمير طائرتين مسيّرتين وصاروخ طوّاف (كروز) أطلقتها جماعة الحوثي باتجاه غرب المملكة العربية السعودية. وأضاف التحالف، في منشور على منصة إكس ليل الثلاثاء/الأربعاء أن قواته الجوية نفذت ضربات جوية مركزة استهدفت مواقع لإمدادات وتحشيدات عناصر جماعة الحوثي في محافظة تعز باليمن. (د ب أ)"
+   },
+   "en": {
+    "title": "The \"Supporting Legitimacy\" coalition announces the interception of 3 attacks towards Saudi Arabia",
+    "summary": "Riyadh: The Saudi-led coalition in Yemen announced the interception and destruction of two drones and a cruise missile launched by the Houthi group towards western Saudi Arabia. The coalition added, in a post on the (dpa)",
+    "body": "Riyadh: The Saudi-led coalition in Yemen announced the interception and destruction of two drones and a cruise missile launched by the Houthi group towards western Saudi Arabia. The coalition added, in a post on the (dpa)"
+   }
+  }
+ },
+ {
   "id": "abaec486f8",
   "title": "آيزنكوت يلتقي ترامب، وإيران تتصدر المحادثات بينهما",
   "label": "عالمي، إيران",
@@ -12,12 +53,12 @@
    "ts": 1797984827000,
    "cat": "عالمي",
    "country": "إيران",
-   "score": 62.91982161111111,
+   "score": 62.733768833333336,
    "verifiedBy": [
     "BBC عربي",
     "الشرق الأوسط"
    ],
-   "verifiedAt": 1797984967862,
+   "verifiedAt": 1797985269525,
    "matches": 3,
    "world": true,
    "realImg": "https://ichef.bbci.co.uk/news/1200/branded_arabic/c2a4/live/6f1c8800-fe22-11f1-8a12-ff4890b186c7.png",
@@ -53,11 +94,11 @@
    "ts": 1797984573000,
    "cat": "تكنولوجيا",
    "country": "إيران",
-   "score": 61.76459938888889,
+   "score": 61.57854661111111,
    "verifiedBy": [
     "سكاي نيوز عربية"
    ],
-   "verifiedAt": 1797984967862,
+   "verifiedAt": 1797985269525,
    "matches": 1,
    "world": true,
    "realImg": "https://www.skynewsarabia.com/images/v1/2026/12/23/1913013/1200/630/1-1913013.jpg",
@@ -93,11 +134,11 @@
    "ts": 1797984267000,
    "cat": "عربي",
    "country": "",
-   "score": 59.57759938888889,
+   "score": 59.39154661111111,
    "verifiedBy": [
     "فرانس 24 عربي"
    ],
-   "verifiedAt": 1797984967862,
+   "verifiedAt": 1797985269526,
    "matches": 1,
    "world": false,
    "realImg": "https://s.france24.com/media/display/6ee571dc-1c59-11f0-af00-005056bf30b7/w:1280/p:16x9/000_9NR9W8-1.jpg",
@@ -133,11 +174,11 @@
    "ts": 1797983914000,
    "cat": "عربي",
    "country": "إيران",
-   "score": 62.361877166666666,
+   "score": 62.17582438888889,
    "verifiedBy": [
     "BBC عربي"
    ],
-   "verifiedAt": 1797984967862,
+   "verifiedAt": 1797985269525,
    "matches": 1,
    "world": true,
    "realImg": "https://ichef.bbci.co.uk/news/1200/branded_arabic/a04b/live/69065de0-fe5b-11f1-857b-116d6e26972c.jpg",
@@ -173,13 +214,13 @@
    "ts": 1797983880000,
    "cat": "رياضة",
    "country": "الجزائر",
-   "score": 43.70865827777778,
+   "score": 43.15504661111111,
    "verifiedBy": [
     "القدس العربي دولي",
     "الأناضول",
     "الجزيرة نت"
    ],
-   "verifiedAt": 1797984638144,
+   "verifiedAt": 1797985269528,
    "matches": 3,
    "world": true,
    "realImg": "https://cdn.alquds.com/uploads/2b887b493a030eeacf2d04f72bc019bc.jpg",
@@ -256,11 +297,11 @@
    "ts": 1797983863000,
    "cat": "عربي",
    "country": "إيران",
-   "score": 59.3307105,
+   "score": 59.14465772222222,
    "verifiedBy": [
     "فرانس 24 عربي"
    ],
-   "verifiedAt": 1797984967863,
+   "verifiedAt": 1797985269526,
    "matches": 1,
    "world": true,
    "realImg": "https://s.france24.com/media/display/55d0e760-d528-11f1-a626-1beafce15fea/w:1280/p:16x9/%D9%85%D8%AC%D8%AA%D8%A8%D9%89.jpg",
@@ -298,13 +339,13 @@
    "ts": 1797983182000,
    "cat": "سياسة",
    "country": "إيران",
-   "score": 66.91454383333334,
+   "score": 66.72849105555557,
    "verifiedBy": [
     "سكاي نيوز عربية",
     "CNN عربي",
     "فرانس 24 عربي"
    ],
-   "verifiedAt": 1797984967862,
+   "verifiedAt": 1797985269525,
    "matches": 5,
    "world": true,
    "realImg": "https://www.skynewsarabia.com/images/v1/2026/12/23/1913011/1200/630/1-1913011.JPG",
@@ -340,13 +381,14 @@
    "ts": 1797982484000,
    "cat": "سياسة",
    "country": "اليابان",
-   "score": 64.48798827777779,
+   "score": 64.3019355,
    "verifiedBy": [
     "القدس العربي",
-    "سكاي نيوز عربية"
+    "سكاي نيوز عربية",
+    "القدس العربي دولي"
    ],
-   "verifiedAt": 1797984967862,
-   "matches": 2,
+   "verifiedAt": 1797985269525,
+   "matches": 3,
    "world": true,
    "realImg": "https://www.alquds.co.uk/wp-content/uploads/2026/12/20261221221625reup-2026-12-21t221448z_1634847_rc2lcpafjxcg_rtrmadp_3_northkorea-politics.h-1.jpg",
    "realVideo": "",
@@ -381,14 +423,14 @@
    "ts": 1797981962000,
    "cat": "سياسة",
    "country": "إيران",
-   "score": 65.16898827777777,
+   "score": 64.9829355,
    "verifiedBy": [
     "CNN عربي",
     "سكاي نيوز عربية",
     "الجزيرة نت",
     "الشرق الأوسط"
    ],
-   "verifiedAt": 1797984967862,
+   "verifiedAt": 1797985269525,
    "matches": 4,
    "world": true,
    "realImg": "https://cnn-arabic-images.cnn.io/cloudinary/image/upload/w_1920,h_1008,c_fill,q_auto,g_center/t_cnnarabic_watermark_logo_v5/cnnarabic/2026/12/23/images/353415.jpg",
@@ -424,11 +466,11 @@
    "ts": 1797981700000,
    "cat": "سياسة",
    "country": "أمريكا",
-   "score": 65.00887716666666,
+   "score": 64.82282438888889,
    "verifiedBy": [
     "Euronews"
    ],
-   "verifiedAt": 1797984967862,
+   "verifiedAt": 1797985269525,
    "matches": 1,
    "world": true,
    "realImg": "https://images.euronews.com/articles/stories/10/04/56/66/1200x675_cmsv2_7c63316d-c592-54f8-9f65-f03550f2c869-10045666.jpg",
@@ -464,11 +506,11 @@
    "ts": 1797981692000,
    "cat": "سياسة",
    "country": "إسرائيل",
-   "score": 67.00398827777778,
+   "score": 66.8179355,
    "verifiedBy": [
     "NYT World"
    ],
-   "verifiedAt": 1797984967862,
+   "verifiedAt": 1797985269525,
    "matches": 1,
    "world": true,
    "realImg": "",
@@ -546,12 +588,12 @@
    "ts": 1797980634000,
    "cat": "رياضة",
    "country": "",
-   "score": 41.72499161111111,
+   "score": 41.171379944444446,
    "verifiedBy": [
     "القدس العربي دولي",
     "الشرق الأوسط"
    ],
-   "verifiedAt": 1797984638144,
+   "verifiedAt": 1797985269529,
    "matches": 2,
    "world": false,
    "realImg": "https://cdn.alquds.com/uploads/82dc3aec08fec0fdbe9074f4c17a0104.jpg",
@@ -587,12 +629,12 @@
    "ts": 1797980473000,
    "cat": "سياسة",
    "country": "روسيا",
-   "score": 59.25904383333334,
+   "score": 59.072991055555555,
    "verifiedBy": [
     "Gulf News",
     "BBC World"
    ],
-   "verifiedAt": 1797984967863,
+   "verifiedAt": 1797985269526,
    "matches": 2,
    "world": true,
    "realImg": "https://media.assettype.com/gulfnews%2F2026-12-19%2Fqy3h3n9r%2Fpreview.jpg?w=1200&amp;ar=40%3A21&amp;auto=format%2Ccompress&amp;ogImage=true&amp;mode=crop&amp;enlarge=true&amp;overlay=false&amp;overlay_position=bottom&amp;overlay_width=100",
@@ -669,13 +711,13 @@
    "ts": 1797979873000,
    "cat": "سياسة",
    "country": "إيران",
-   "score": 63.259936055555556,
+   "score": 62.70632438888889,
    "verifiedBy": [
     "القدس العربي دولي",
     "الجزيرة نت",
     "الشرق الأوسط"
    ],
-   "verifiedAt": 1797984638142,
+   "verifiedAt": 1797985269525,
    "matches": 3,
    "world": true,
    "realImg": "https://cdn.alquds.com/uploads/ef1078e089daee08c7bdc1405dea2ad5.jpg",
@@ -837,11 +879,11 @@
    "ts": 1797978991000,
    "cat": "عالمي",
    "country": "أمريكا",
-   "score": 60.35337716666667,
+   "score": 60.167324388888886,
    "verifiedBy": [
     "Al Jazeera English"
    ],
-   "verifiedAt": 1797984967862,
+   "verifiedAt": 1797985269525,
    "matches": 1,
    "world": true,
    "realImg": "https://www.aljazeera.com/wp-content/uploads/2026/12/ap_6b2acfbc8b913-1797967804.jpg?resize=1920%2C1440",
@@ -1043,11 +1085,11 @@
    "ts": 1797977826000,
    "cat": "عالمي",
    "country": "",
-   "score": 59.64143272222222,
+   "score": 59.455379944444445,
    "verifiedBy": [
     "Al Jazeera English"
    ],
-   "verifiedAt": 1797984967862,
+   "verifiedAt": 1797985269526,
    "matches": 1,
    "world": false,
    "realImg": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1797977795.jpg?resize=1920%2C1080&amp;quality=80",
@@ -1166,13 +1208,13 @@
    "ts": 1797977754000,
    "cat": "سياسة",
    "country": "إيران",
-   "score": 81.59743272222222,
+   "score": 81.41137994444443,
    "verifiedBy": [
     "Egyptian Gazette",
     "BBC World",
     "Daily News Egypt"
    ],
-   "verifiedAt": 1797984967861,
+   "verifiedAt": 1797985269524,
    "matches": 5,
    "world": true,
    "realImg": "https://egyptian-gazette.com/wp-content/uploads/2026/12/PHOTO-2026-12-23-00-18-50.webp",
@@ -1370,11 +1412,11 @@
    "ts": 1797977193000,
    "cat": "سياسة",
    "country": "",
-   "score": 62.25459938888889,
+   "score": 62.06854661111111,
    "verifiedBy": [
     "CNN عربي"
    ],
-   "verifiedAt": 1797984967862,
+   "verifiedAt": 1797985269525,
    "matches": 1,
    "world": false,
    "realImg": "https://media.cnn.com/api/v1/images/stellar/prod/353413.jpg?c=16x9&q=w_800,c_fill",
@@ -1616,11 +1658,11 @@
    "ts": 1797976556000,
    "cat": "اقتصاد",
    "country": "",
-   "score": 59.86532161111111,
+   "score": 59.67926883333333,
    "verifiedBy": [
     "الأناضول"
    ],
-   "verifiedAt": 1797984967862,
+   "verifiedAt": 1797985269526,
    "matches": 1,
    "world": false,
    "realImg": "https://web-cdnprod.aa.com.tr/uploads/Contents/2026/12/23/thumbs_b_c_a148e975bce846480123b48599741d8c.jpg",
@@ -1696,12 +1738,12 @@
    "ts": 1797976006000,
    "cat": "سياسة",
    "country": "",
-   "score": 61.260681166666664,
+   "score": 60.34315772222222,
    "verifiedBy": [
     "القدس العربي دولي",
     "الشرق الأوسط"
    ],
-   "verifiedAt": 1797983773780,
+   "verifiedAt": 1797985269525,
    "matches": 2,
    "world": false,
    "realImg": "https://cdn.alquds.com/uploads/baac6cace9c3751817e0353cf094275e.jpg",
@@ -1859,12 +1901,12 @@
    "ts": 1797975123000,
    "cat": "سياسة",
    "country": "روسيا",
-   "score": 63.98959938888889,
+   "score": 63.80354661111111,
    "verifiedBy": [
     "BBC World",
     "DW English"
    ],
-   "verifiedAt": 1797984967862,
+   "verifiedAt": 1797985269525,
    "matches": 2,
    "world": true,
    "realImg": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/ced0/live/b602eb20-fe1c-11f1-857b-116d6e26972c.jpg",
@@ -1900,14 +1942,14 @@
    "ts": 1797975006000,
    "cat": "سياسة",
    "country": "أمريكا",
-   "score": 79.91809938888889,
+   "score": 79.73204661111112,
    "verifiedBy": [
     "Egyptian Gazette",
     "BBC World",
     "Al Jazeera English",
     "Euronews"
    ],
-   "verifiedAt": 1797984967861,
+   "verifiedAt": 1797985269524,
    "matches": 4,
    "world": true,
    "realImg": "https://egyptian-gazette.com/wp-content/uploads/2026/12/images-31.webp",
@@ -1943,11 +1985,11 @@
    "ts": 1797974933000,
    "cat": "سياسة",
    "country": "روسيا",
-   "score": 59.87348827777778,
+   "score": 59.6874355,
    "verifiedBy": [
     "فرانس 24 عربي"
    ],
-   "verifiedAt": 1797984967862,
+   "verifiedAt": 1797985269526,
    "matches": 2,
    "world": true,
    "realImg": "https://s.france24.com/media/display/f597fc00-fe51-11f1-b17e-c96e65c7c051/w:1280/p:16x9/AP26350583113004.jpg",
@@ -2024,12 +2066,12 @@
    "ts": 1797974626000,
    "cat": "سياسة",
    "country": "",
-   "score": 79.68587716666667,
+   "score": 79.4998243888889,
    "verifiedBy": [
     "Egyptian Gazette",
     "Al Jazeera English"
    ],
-   "verifiedAt": 1797984967861,
+   "verifiedAt": 1797985269524,
    "matches": 2,
    "world": false,
    "realImg": "https://egyptian-gazette.com/wp-content/uploads/2026/12/PHOTO-2026-12-22-23-20-11.webp",
@@ -2108,11 +2150,11 @@
    "ts": 1797974506000,
    "cat": "اقتصاد",
    "country": "",
-   "score": 63.61254383333333,
+   "score": 63.42649105555556,
    "verifiedBy": [
     "Al Jazeera English"
    ],
-   "verifiedAt": 1797984967862,
+   "verifiedAt": 1797985269525,
    "matches": 1,
    "world": false,
    "realImg": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1797974464.jpg?resize=1920%2C1080&amp;quality=80",
@@ -2191,11 +2233,11 @@
    "ts": 1797974342000,
    "cat": "عالمي",
    "country": "",
-   "score": 75.5123216111111,
+   "score": 75.32626883333333,
    "verifiedBy": [
     "Al Jazeera English"
    ],
-   "verifiedAt": 1797984967862,
+   "verifiedAt": 1797985269525,
    "matches": 1,
    "world": false,
    "realImg": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1797973887.jpg?resize=1920%2C1080&amp;quality=80",
@@ -2318,11 +2360,11 @@
    "ts": 1797973428000,
    "cat": "سياسة",
    "country": "لبنان",
-   "score": 57.953766055555555,
+   "score": 57.76771327777778,
    "verifiedBy": [
     "الأناضول"
    ],
-   "verifiedAt": 1797984967863,
+   "verifiedAt": 1797985269526,
    "matches": 1,
    "world": true,
    "realImg": "https://web-cdnprod.aa.com.tr/uploads/Contents/2026/12/23/thumbs_b_c_8ca312883c7925efdec3d1e256041a3f.jpg",
@@ -2440,11 +2482,11 @@
    "ts": 1797973205000,
    "cat": "تكنولوجيا",
    "country": "إيران",
-   "score": 55.81748827777778,
+   "score": 55.6314355,
    "verifiedBy": [
     "NYT World"
    ],
-   "verifiedAt": 1797984967863,
+   "verifiedAt": 1797985269526,
    "matches": 1,
    "world": true,
    "realImg": "",
@@ -2521,11 +2563,11 @@
    "ts": 1797973166000,
    "cat": "اقتصاد",
    "country": "إيران",
-   "score": 59.79365494444444,
+   "score": 59.607602166666666,
    "verifiedBy": [
     "الجزيرة نت"
    ],
-   "verifiedAt": 1797984967862,
+   "verifiedAt": 1797985269526,
    "matches": 1,
    "world": true,
    "realImg": "https://www.aljazeera.net/wp-content/uploads/2026/11/PIc-88774524-1795280966.jpg?resize=1920%2C1440",
@@ -2681,12 +2723,12 @@
    "ts": 1797972460000,
    "cat": "اقتصاد",
    "country": "",
-   "score": 59.3622105,
+   "score": 59.17615772222222,
    "verifiedBy": [
     "الجزيرة نت",
     "الشرق الأوسط"
    ],
-   "verifiedAt": 1797984967862,
+   "verifiedAt": 1797985269526,
    "matches": 2,
    "world": false,
    "realImg": "https://www.aljazeera.net/wp-content/uploads/2026/10/doc-d3qn9wf-1793382286.jpg?resize=1920%2C1440",
@@ -2762,12 +2804,12 @@
    "ts": 1797972096000,
    "cat": "سياسة",
    "country": "إسرائيل",
-   "score": 61.139766055555555,
+   "score": 60.95371327777778,
    "verifiedBy": [
     "NYT World",
     "BBC World"
    ],
-   "verifiedAt": 1797984967862,
+   "verifiedAt": 1797985269525,
    "matches": 4,
    "world": true,
    "realImg": "",
@@ -2803,11 +2845,11 @@
    "ts": 1797972060000,
    "cat": "سياسة",
    "country": "",
-   "score": 60.117766055555556,
+   "score": 59.931713277777774,
    "verifiedBy": [
     "DW English"
    ],
-   "verifiedAt": 1797984967862,
+   "verifiedAt": 1797985269525,
    "matches": 1,
    "world": false,
    "realImg": "",
@@ -3440,11 +3482,11 @@
    "ts": 1797969228000,
    "cat": "صحة",
    "country": "",
-   "score": 50.387099388888885,
+   "score": 50.20104661111111,
    "verifiedBy": [
     "الشرق الأوسط"
    ],
-   "verifiedAt": 1797984967864,
+   "verifiedAt": 1797985269528,
    "matches": 1,
    "world": false,
    "realImg": "https://static.srpcdigital.com/styles/1200x600/public/2026-12/1921829.jpeg.webp?VersionId=ZYdkiRhH_.UARFqRtAhIcZRZ0LIUT_Zs",
@@ -4019,11 +4061,11 @@
    "ts": 1797967505000,
    "cat": "تكنولوجيا",
    "country": "أمريكا",
-   "score": 51.33415494444444,
+   "score": 51.14810216666667,
    "verifiedBy": [
     "France 24 English"
    ],
-   "verifiedAt": 1797984967864,
+   "verifiedAt": 1797985269528,
    "matches": 1,
    "world": true,
    "realImg": "https://s.france24.com/media/display/b04a88da-fe32-11f1-b86a-b345180e84f4/w:1280/p:16x9/nimia-vierge.jpg",
@@ -4306,11 +4348,11 @@
    "ts": 1797965974000,
    "cat": "عربي",
    "country": "السودان",
-   "score": 66.39854383333333,
+   "score": 66.21249105555555,
    "verifiedBy": [
     "الشرق الأوسط"
    ],
-   "verifiedAt": 1797984967862,
+   "verifiedAt": 1797985269525,
    "matches": 1,
    "world": true,
    "realImg": "https://static.srpcdigital.com/styles/1200x600/public/2026-12/1921751.png.webp?VersionId=BIKlQTpNxkmWBErA5mlIeXAxJZIN4Nn8",
@@ -4386,11 +4428,11 @@
    "ts": 1797965753000,
    "cat": "عربي",
    "country": "",
-   "score": 66.26348827777778,
+   "score": 66.0774355,
    "verifiedBy": [
     "الشرق الأوسط"
    ],
-   "verifiedAt": 1797984967862,
+   "verifiedAt": 1797985269525,
    "matches": 1,
    "world": false,
    "realImg": "https://static.srpcdigital.com/styles/1200x600/public/2026-12/1921465.jpeg.webp?VersionId=hvhtr0DBthNnhIY8GHiqYB6fyfqi5fa6",
@@ -4854,6 +4896,46 @@
     "title": "في هدير الصخور والطين من فيضان نيبال، أصبحت يتيمة",
     "summary": "وقالت منى تامانج، وهي واحدة من مئات الأطفال الذين فقدوا والديهم في الفيضانات الكارثية في نيبال: \"لا أعرف لماذا لم يركضوا معي\".",
     "body": "وقالت منى تامانج، وهي واحدة من مئات الأطفال الذين فقدوا والديهم في الفيضانات الكارثية في نيبال: \"لا أعرف لماذا لم يركضوا معي\"."
+   }
+  }
+ },
+ {
+  "id": "6993b84087",
+  "title": "راتب بالملايين ومكافأة خاصة.. تفاصيل عقد محمد هاني الجديد مع الأهلي",
+  "label": "رياضة",
+  "cat": "رياضة",
+  "ts": 1797964200000,
+  "s": {
+   "link": "https://www.aljazeera.net/sport/2026/12/23/%d8%b1%d8%a7%d8%aa%d8%a8-%d8%a8%d8%a7%d9%84%d9%85%d9%84%d8%a7%d9%8a%d9%8a%d9%86-%d9%88%d9%85%d9%83%d8%a7%d9%81%d8%a3%d8%a9-%d8%ae%d8%a7%d8%b5%d8%a9-%d8%aa%d9%81%d8%a7%d8%b5%d9%8a%d9%84?traffic_source=rss",
+   "src": "الجزيرة نت",
+   "lang": "ar",
+   "ts": 1797964200000,
+   "cat": "رياضة",
+   "country": "",
+   "score": 50.12837994444445,
+   "verifiedBy": [
+    "الجزيرة نت"
+   ],
+   "verifiedAt": 1797985269528,
+   "matches": 2,
+   "world": false,
+   "realImg": "https://www.aljazeera.net/wp-content/uploads/2026/12/reuters_6b2ac1d9-1797964249.jpg?resize=1920%2C1440",
+   "realVideo": "",
+   "hasRealMedia": true,
+   "imgLicensed": false,
+   "singleSource": true,
+   "breaking": true,
+   "breakingSince": 1797985269528,
+   "numbersRemoved": [],
+   "ar": {
+    "title": "راتب بالملايين ومكافأة خاصة.. تفاصيل عقد محمد هاني الجديد مع الأهلي",
+    "summary": "حسم النادي الأهلي المصري مستقبل قائده محمد هاني بتجديد عقده، ليواصل الظهير الأيمن الدولي مسيرته مع الفريق الذي بدأ فيه مشواره الكروي وتوج معه بالعديد من البطولات المحلية والقارية.",
+    "body": "حسم النادي الأهلي المصري ملف تجديد عقد الظهير الأيمن الدولي محمد هاني، بعدما وقّع اللاعب على عقود تمديد ارتباطه بالقلعة الحمراء لمدة 3 مواسم إضافية، ليستمر مع الفريق حتى صيف 2030، بحسب تقارير صحفية مصرية.\nوذكر موقع \"مصراوي\"، نقلا عن مصدر داخل الأهلي، أن هاني وقّع على عقده الجديد خلال جلسة جمعته بمدير الكرة وائل جمعة ومدير إدارة التعاقدات عصام سراج، عقب التوصل إلى اتفاق بشأن التفاصيل المالية.\nوجاء تجديد عقد هاني (30 عاما) قبل أيام من انطلاق فترة الانتقالات الشتوية، التي كان سيحق للاعب خلالها التوقيع لأي ناد آخر، في ظل انتهاء عقده السابق بنهاية الموسم الجاري.\nوكشف موقع \"مصراوي\"، نقلا عن مصدر داخل الأهلي، أن الاتفاق يتضمن تعديل راتب اللاعب اعتبارا من الموسم الجاري، تعويضا عن بند نسبة المشاركة الذي كان أحد أبرز نقاط الخلاف خلال المفاوضات.\nوسيحصل هاني على راتب سنوي قدره 26 مليون جنيه مصري في موسم 2027-2028، يرتفع بواقع مليون جنيه كل موسم، ليصل إلى 28 مليون جنيه في الموسم الثالث والأخير من عقده الجديد.\nويتضمن الاتفاق أيضا حصول اللاعب على مكافأة مالية إضافية قدرها 8 ملايين جنيه، فضلا عن امتيازات تتعلق بالعوائد المالية لمشاركته في الحملات الإعلانية لرعاة النادي.\nويعد هاني أحد أبناء قطاع الناشئين بالأهلي، إذ تدرج في الفرق السنية قبل تصعيده إلى الفريق الأول، ليقضي كامل مسيرته الاحترافية حتى الآن بقميص القلعة الحمراء.\nوتُوِّج هاني بـ24 لقبا مع الأهلي، بواقع 8 ألقاب للدوري المصري و6 لكأس السوبر المصري و4 لكأس مصر، إلى جانب 4 ألقاب لدوري أبطال أفريقيا ولقبين لكأس السوبر الأفريقي.\nكما أسهم في حصول الأهلي على الميدالية البرونزية لكأس العالم للأندية في 3 مناسبات، أعوام 2020 و2021 و2023.\nوبات هاني خامس لاعب يجدد الأهلي عقده خلال الموسم الجاري، بعد إمام عاشور ومروان عطية ومصطفى شوبير وكريم الدبيس، في حين تواصل إدارة النادي مساعيها لحسم ملف تجديد عقد المدافع ياسر إبراهيم."
+   },
+   "en": {
+    "title": "A salary in the millions and a special bonus.. Details of Mohamed Hani’s new contract with Al-Ahly",
+    "summary": "The Egyptian Al-Ahly club decided the future of its captain, Mohamed Hani, by renewing his contract, so that the international right-back continues his career with the team in which he began his football career and won many local and continental championships with him.",
+    "body": "The Egyptian Al-Ahly club decided to renew the contract of international right-back Mohamed Hani, after the player signed contracts extending his association with the Red Castle for an additional 3 seasons, to continue with the team until the summer of 2030, according to Egyptian press reports. The Masrawy website, quoting a source within Al-Ahly, reported that Hani signed his new contract during a session that brought him together with Director of Football Wael Gomaa and Director of the Contracting Department Issam Siraj, after reaching an agreement on the financial details. The renewal of Hani's contract (30 years old) came days before the start of the winter transfer period, during which the player would have been entitled to sign for any other club, in light of the expiration of his previous contract at the end of the current season. Masrawy website, quoting a source within Al-Ahly, revealed that the agreement includes amending the player’s salary starting from the current season, as compensation for the participation percentage clause, which was one of the most prominent points of disagreement during the negotiations. Hani will receive an annual salary of 26 million Egyptian pounds in the 2027-2028 season, which will increase by one million pounds each season, reaching 28 million pounds in the third and final season of his new contract. The agreement also includes the player receiving an additional financial reward of 8 million pounds, as well as privileges related to financial returns for his participation in advertising campaigns for the club’s sponsors. Hani is a member of Al-Ahly’s youth sector, as he rose through the Sunni teams before being promoted to the first team, spending his entire professional career so far in the Red Castle shirt. Hani won 24 titles with Al-Ahly, including 8 Egyptian League titles, 6 Egyptian Super Cup titles, and 4 Egyptian Cup titles, in addition to 4 African Champions League titles and two African Super Cup titles. He also contributed to Al-Ahly winning the bronze medal in the Club World Cup on 3 occasions, in 2020, 2021, and 2023. Hani became the fifth player whose contract was renewed by Al-Ahly during the current season, after Emam Ashour, Marawan Attia, Mustafa Schubert and Karim Al-Dabis, while the club management continues its efforts to resolve the file for renewing the contract of defender Yasser Ibrahim."
    }
   }
  },
@@ -6445,12 +6527,12 @@
    "ts": 1797959321000,
    "cat": "عربي",
    "country": "ليبيا",
-   "score": 63.332821611111115,
+   "score": 63.14676883333333,
    "verifiedBy": [
     "CNN عربي",
     "الشرق الأوسط"
    ],
-   "verifiedAt": 1797984967862,
+   "verifiedAt": 1797985269525,
    "matches": 2,
    "world": true,
    "realImg": "https://media.cnn.com/api/v1/images/stellar/prod/353408.jpg?c=16x9&q=w_800,c_fill",
@@ -8140,12 +8222,12 @@
    "ts": 1797953998000,
    "cat": "سياسة",
    "country": "",
-   "score": 65.44743605555556,
+   "score": 64.89382438888889,
    "verifiedBy": [
     "الشرق الأوسط",
     "سكاي نيوز عربية"
    ],
-   "verifiedAt": 1797984638142,
+   "verifiedAt": 1797985269525,
    "matches": 2,
    "world": false,
    "realImg": "https://static.srpcdigital.com/styles/1200x600/public/2026-12/1921311.jpeg.webp?VersionId=BoNDCr9ydKxu.aM_CK.wVfLBiY8pGxEA",
@@ -8986,88 +9068,6 @@
     "title": "The poverty rate in Egypt will rise to 36.6% in 2023/24",
     "summary": "The Egyptian Statistics Authority announces that the poverty rate in Egypt has risen to 36.6% in 2023-2024, compared to 33.5% in 2021-2022, with a significant increase in the inflation rate.",
     "body": "The Central Agency for Public Mobilization and Statistics announced late yesterday, Monday, that the poverty rate in Egypt has risen to 36.6% in the year 2023-2024, compared to 33.5% in 2021-2022, which means that more than one in three Egyptians is classified as poor, according to the statistics agency’s classification, after record inflation led to the erosion of... ⁠⁠Household purchasing power. The Central Agency for Public Mobilization and Statistics’ publication of the results of the income, expenditure, and consumption research for the year 2023-2024 comes more than two years after the end of the survey work, and about 6 years since the last complete official announcement of the research results in December 2020, as the agency was content with making partial data available for the 2021-2022 research. These numbers constitute an official reference basis at a time when Egypt is changing the way it supports the poorest segments of society, as the Egyptian government is reducing fuel and electricity subsidies within the framework of the International Monetary Fund program that ended this month. Egypt is scheduled to announce its economic plan, after the end of the agreement with the International Monetary Fund, this week, and it plans for cash support to replace in-kind food support by mid-2027. The survey conducted by the Egyptian Statistics Authority included 24,350 families, from a sample of about 27,000 families, and was conducted in the period between October 2023 and September 2024, a period that witnessed a decrease in Egypt’s foreign currency revenues. It included expanding the IMF loan in March 2024 to $8 billion. The latest reading published by the Central Agency for Public Mobilization and Statistics recorded the poverty rate at 29.7% for the period 2019-2020. The Central Agency for Public Mobilization and Statistics sets the poverty line between about 2,130 Egyptian pounds (about 39.6 dollars) to 2,370 pounds (about 44.1 dollars) per person per month, depending on the region, which is considered low when calculated in dollars, despite its rise from 857 pounds, which was the poverty line, according to the Statistics Authority, in 2019-2020. The high level of inflation, which peaked at 40.3% in September 2023 just before the start of the survey, eroded the purchasing power of the Egyptian pound, as food prices in urban areas rose by about 74% at their peak. Food and beverages accounted for 40.2% of household spending, up from 31.1% in 2019-2020, in addition to the rise in electricity, gas, and fuel prices. It is noteworthy that Egypt witnessed two increases in fuel prices during the current year, the first last March, and the second on December 10, in light of the rising costs of energy imports, shipping, and insurance, and the government’s confirmation of its inability to continue bearing the increasing burden of rising fuel prices globally. Taking the two increases together, the price of 80 gasoline increased by about 28.2% compared to its levels before March, while the cumulative increase in diesel reached 28.6%. The rise in the exchange rate of the dollar against the Egyptian pound also contributed to an increase in the cost of imported raw materials and intermediate and final goods, which in turn contributed to price jumps over the past years. On the other hand, only 1.2% of families reported that their annual income exceeded 390,000 pounds ($7,253), and even their average monthly income was about 43,700 pounds ($813). The agency stated that government support mitigated the severity of the impact, as subsidies of all kinds, including food support, electricity support, cooking gas, transportation, and cash assistance programs, contributed to reducing the poverty rate by about 10 percentage points. Without these subsidies, the rate would have reached 46.9%. A separate multidimensional index measuring deprivation in the areas of health, education and housing rose to 23.8% from 21.3%. The agency said power outages were the biggest challenge, even as access to clean water, sanitation, health care and housing improved. The rate of ownership of basic goods was low, with 4.8% of families owning a car and 14% of an air conditioner, despite 78.7% of families owning a smartphone. Services are declining in the countryside, as only 42.2% of homes are connected to the public sewage network, compared to 94.8% in cities."
-   }
-  }
- },
- {
-  "id": "630dfddcd5",
-  "title": "الولايات المتحدة توافق على بيع نظام إنذار باليستي للسعودية بمليارات الدولارات",
-  "label": "عالمي، أمريكا",
-  "cat": "عالمي",
-  "ts": 1797951968000,
-  "s": {
-   "link": "https://www.aljazeera.com/news/2026/12/22/us-approves-12bn-ballistic-warning-system-sale-to-saudi-arabia?traffic_source=rss",
-   "src": "Al Jazeera English",
-   "lang": "en",
-   "ts": 1797951968000,
-   "cat": "عالمي",
-   "country": "أمريكا",
-   "score": 62.34845388888889,
-   "verifiedBy": [
-    "Al Jazeera English"
-   ],
-   "verifiedAt": 1797954678771,
-   "matches": 1,
-   "world": true,
-   "realImg": "https://www.aljazeera.com/wp-content/uploads/2026/12/2026-10-25T120236Z_1414124486_RC2BAOAU0ISE_RTRMADP_3_IRAN-CRISIS-SAUDI-1797949826.jpg?resize=1200%2C630",
-   "realVideo": "",
-   "hasRealMedia": true,
-   "imgLicensed": false,
-   "singleSource": true,
-   "breaking": true,
-   "breakingSince": 1797954366970,
-   "numbersRemoved": [
-    "12"
-   ],
-   "en": {
-    "title": "US approves $bn ballistic warning system sale to Saudi Arabia",
-    "summary": "The administration of United States President Donald Trump has approved a $12bn sale of ballistic missile warning and satellite communications systems to Saudi Arabia, amid the ongoing conflict with the Yemen-based Houthis.",
-    "body": "The administration of United States President Donald Trump has approved a $12bn sale of ballistic missile warning and satellite communications systems to Saudi Arabia, amid the ongoing conflict with the Yemen-based Houthis.\nThe US Department of State announced the approval in a statement late Monday. Under US law, the White House must notify Congress of arms sales to foreign countries. Lawmakers then have 30 days to raise opposition to any sales.\nThe latest approval includes ballistic missile warning satellites, satellite ground control stations, encryption and communication equipment, and US support and training.\n“This proposed sale will contribute to the foreign policy goals and national security objectives of the United States by improving the security of a Major Non-NATO Ally,” the State Department said in a statement.\nThe approval comes as Saudi Arabia has dealt with an onslaught of drone and missile attacks from the Yemen-based Houthis, who have been fighting a Saudi-led coalition supporting Yemen’s internationally recognised government.\nA ceasefire between both sides broke down in July, with the Houthis seizing territory along the strategic Bab al-Mandeb strait in September.\nThe Houthis have since targeted energy infrastructure, airports and prominent residential buildings in Saudi Arabia, while the Saudi-led coalition has increased strikes on Houthi-controlled territories.\nThe attacks have drawn attention to the limits of Saudi Arabia’s advanced air defence systems, with experts noting that the sheer scale of the country, its long border with Yemen, and its orientation of equipment to respond to Iranian attacks amid the US-Israel war launched on February 28 have further constrained its ability to thwart mixed drone and missile barrages.\nThe kingdom has also contended with Iran’s claimed strikes on its air defence systems, although a full accounting of damages has not been released, as well as overall limited stockpiles of US-made Patriot and Terminal High Altitude Area Defense (THAAD) munitions, according to experts.\nThe Associated Press reported in October that Riyadh had launched a major investigation into how its air defence was unable to thwart a Houthi attack on Riyadh’s King Khalid International Airport that killed 13 and wounded more than 300.\nSaudi Arabia is regularly among the top buyers of US weapons and military equipment, accounting for 12 percent of all US arms sold to foreign countries from 2021 to 2025, according to the Stockholm International Peace Research Institute.\nRecently approved sales have included $9bn for Patriot missiles and related equipment in January, $5bn for bomb guidance kits and related equipment in September, and $24bn for 48 F-35 Lightning II Joint Strike Fighter aircraft and engines in September.\nThe kingdom has also reportedly sought support from European countries in replenishing its defensive weapons stock, although no major deals have been announced.\nIn March, Saudi Arabia and Ukraine signed a defence agreement that included expertise sharing on drones and air defence. In August, Riyadh signed a collective defence and cooperation agreement with Pakistan and Turkiye, dubbed the Mecca Joint Defence Agreement.\nThe latest approval comes after the US and Saudi Arabia signed a deal earlier this year to boost Riyadh’s civilian nuclear programme. The US Congress did not move to stop the agreement in December, amid criticism that it could open the door to eventual domestic enrichment.\nThe White House has said the deal will not move forward unless Saudi Arabia normalises ties with Israel under the Abraham Accords, a prospect Riyadh has long opposed."
-   },
-   "ar": {
-    "title": "الولايات المتحدة توافق على بيع نظام إنذار باليستي للسعودية بمليارات الدولارات",
-    "summary": "وافقت إدارة الرئيس الأمريكي دونالد ترامب على بيع أنظمة إنذار للصواريخ الباليستية وأنظمة اتصالات عبر الأقمار الصناعية للمملكة العربية السعودية بقيمة 12 مليار دولار، وسط الصراع المستمر مع الحوثيين في اليمن. وأعلنت وزارة الخارجية الأمريكية الم",
-    "body": "وافقت إدارة الرئيس الأمريكي دونالد ترامب على بيع أنظمة إنذار للصواريخ الباليستية وأنظمة اتصالات عبر الأقمار الصناعية للمملكة العربية السعودية بقيمة 12 مليار دولار، وسط الصراع المستمر مع الحوثيين في اليمن. وأعلنت وزارة الخارجية الأمريكية الموافقة في بيان لها في وقت متأخر من يوم الاثنين. وبموجب القانون الأمريكي، يتعين على البيت الأبيض إخطار الكونجرس بمبيعات الأسلحة إلى دول أجنبية. وبعد ذلك، يكون لدى المشرعين 30 يومًا لإثارة المعارضة لأي مبيعات. وتشمل الموافقة الأخيرة أقمارًا صناعية للتحذير من الصواريخ الباليستية، ومحطات مراقبة أرضية عبر الأقمار الصناعية، ومعدات تشفير واتصالات، ودعمًا وتدريبًا أمريكيًا. وقالت وزارة الخارجية في بيان: \"هذا البيع المقترح سيسهم في تحقيق أهداف السياسة الخارجية وأهداف الأمن القومي للولايات المتحدة من خلال تحسين أمن حليف رئيسي من خارج الناتو\". وتأتي الموافقة في الوقت الذي تتعامل فيه المملكة العربية السعودية مع هجوم بطائرات بدون طيار وهجمات صاروخية من الحوثيين المتمركزين في اليمن، والذين يقاتلون تحالفًا تقوده السعودية يدعم الحكومة اليمنية المعترف بها دوليًا. وانهار وقف إطلاق النار بين الجانبين في يوليو/تموز، مع سيطرة الحوثيين على الأراضي على طول مضيق باب المندب الاستراتيجي في سبتمبر/أيلول. ومنذ ذلك الحين، استهدف الحوثيون البنية التحتية للطاقة والمطارات والمباني السكنية البارزة في المملكة العربية السعودية، في حين زاد التحالف الذي تقوده السعودية من ضرباته على الأراضي التي يسيطر عليها الحوثيون. وقد لفتت الهجمات الانتباه إلى حدود أنظمة الدفاع الجوي المتقدمة في المملكة العربية السعودية، حيث أشار الخبراء إلى أن النطاق الهائل للبلاد، وحدودها الطويلة مع اليمن، وتوجيه المعدات للرد على الهجمات الإيرانية وسط الحرب الأمريكية الإسرائيلية التي بدأت في 28 فبراير / شباط، قد زاد من تقييد قدرتها على إحباط وابل الصواريخ والطائرات بدون طيار. وتصدت المملكة أيضًا للضربات الإيرانية المزعومة على أنظمة الدفاع الجوي الخاصة بها، على الرغم من عدم الكشف عن حساب كامل للأضرار، بالإضافة إلى المخزون المحدود الإجمالي من ذخائر باتريوت وذخائر الدفاع عن المناطق عالية الارتفاع (ثاد) الأمريكية الصنع، وفقًا للخبراء. ذكرت وكالة أسوشيتد برس في أكتوبر / تشرين الأول أن الرياض بدأت تحقيقا كبيرا في كيفية عدم قدرة دفاعها الجوي على إحباط هجوم الحوثيين على مطار الملك خالد الدولي بالرياض والذي أسفر عن مقتل 13 شخصا وإصابة أكثر من 300 آخرين. تعد المملكة العربية السعودية بانتظام من بين أكبر المشترين للأسلحة والمعدات العسكرية الأمريكية، حيث تمثل 12 بالمائة من جميع الأسلحة الأمريكية المباعة إلى دول أجنبية من عام 2021 إلى عام 2025، وفقًا لمعهد ستوكهولم الدولي لأبحاث السلام. وشملت المبيعات التي تمت الموافقة عليها مؤخرًا 9 مليارات دولار لصواريخ باتريوت والمعدات ذات الصلة في يناير/كانون الثاني، و5 مليارات دولار لمعدات توجيه القنابل والمعدات ذات الصلة في سبتمبر/أيلول، و24 مليار دولار لشراء 48 طائرة ومحركات من طراز F-35 Lightning II Joint Strike Fighter في سبتمبر/أيلول. وبحسب ما ورد طلبت المملكة أيضًا الدعم من الدول الأوروبية لتجديد مخزونها من الأسلحة الدفاعية، على الرغم من عدم الإعلان عن أي صفقات كبيرة. وفي مارس/آذار، وقعت المملكة العربية السعودية وأوكرانيا اتفاقية دفاعية تضمنت تبادل الخبرات في مجال الطائرات بدون طيار والدفاع الجوي. وفي أغسطس/آب، وقعت الرياض اتفاقية دفاع وتعاون جماعية مع باكستان وتركيا، أُطلق عليها اسم \"اتفاقية مكة للدفاع المشترك\". وتأتي الموافقة الأخيرة بعد أن وقعت الولايات المتحدة والمملكة العربية السعودية اتفاقا في وقت سابق من هذا العام لتعزيز البرنامج النووي المدني للرياض. ولم يتحرك الكونجرس الأمريكي لوقف الاتفاق في ديسمبر/كانون الأول، وسط انتقادات بأنه قد يفتح الباب أمام التخصيب المحلي في نهاية المطاف. وقال البيت الأبيض إن الاتفاق لن يمضي قدما ما لم تقم السعودية بتطبيع العلاقات مع إسرائيل بموجب اتفاقيات إبراهيم، وهو احتمال عارضته الرياض منذ فترة طويلة."
-   }
-  }
- },
- {
-  "id": "7688c19b5c",
-  "title": "حزب فوكس اليميني المتطرف في إسبانيا يدعم فيجو كرئيس للوزراء، ولم يتخذ بعد قرارًا بشأن الائتلاف",
-  "label": "سياسة، إسبانيا",
-  "cat": "سياسة",
-  "ts": 1797951947000,
-  "s": {
-   "link": "https://www.arabnews.com/world/spains-far-right-vox-to-back-feijoo-as-pm-yet-to-decide-on-coalition-3017414",
-   "src": "Arab News",
-   "lang": "en",
-   "ts": 1797951947000,
-   "cat": "سياسة",
-   "country": "إسبانيا",
-   "score": 65.97544066666666,
-   "verifiedBy": [
-    "Arab News"
-   ],
-   "verifiedAt": 1797951994264,
-   "matches": 1,
-   "world": true,
-   "realImg": "https://assets.maestronewsroom.com/media/shared/wires/reuters/20261129/e7127de96e97-2026-11-29T232226Z_924189194_RC2YXOA8GZKZ_RTRMADP_3_SPAIN-ELECTION.JPG",
-   "realVideo": "",
-   "hasRealMedia": true,
-   "imgLicensed": false,
-   "singleSource": true,
-   "breaking": true,
-   "breakingSince": 1797951994264,
-   "numbersRemoved": [],
-   "en": {
-    "title": "Spain’s far-right Vox to back Feijoo as PM, yet to decide on coalition",
-    "summary": "MADRID: Spanish far-right party Vox confirmed on Tuesday it would vote to make the leader of the conservative People’s Party (PP), Alberto Nunez Feijoo, Spain’s next prime minister although it has not yet decided whether to join a coalition government. “Feijoo’s investiture is a done deal, as you all know,” Vox leader Santiago Abascal told reporters in the lower house, where the new legislature will meet for the first time on Wednesday. Abascal added his party’s role in the future government",
-    "body": "MADRID: Spanish far-right party Vox confirmed on Tuesday it would vote to make the leader of the conservative People’s Party (PP), Alberto Nunez Feijoo, Spain’s next prime minister although it has not yet decided whether to join a coalition government. “Feijoo’s investiture is a done deal, as you all know,” Vox leader Santiago Abascal told reporters in the lower house, where the new legislature will meet for the first time on Wednesday. Abascal added his party’s role in the future government"
-   },
-   "ar": {
-    "title": "حزب فوكس اليميني المتطرف في إسبانيا يدعم فيجو كرئيس للوزراء، ولم يتخذ بعد قرارًا بشأن الائتلاف",
-    "summary": "مدريد: أكد حزب فوكس اليميني المتطرف الإسباني، الثلاثاء، أنه سيصوت لصالح تعيين زعيم حزب الشعب المحافظ، ألبرتو نونيز فيجو، رئيسًا لوزراء إسبانيا المقبل، على الرغم من أنه لم يقرر بعد ما إذا كان سينضم إلى حكومة ائتلافية. وقال زعيم حزب فوكس سانتياغو أباسكال للصحفيين في مجلس النواب، حيث ستنتخب الهيئة التشريعية الجديدة: \"إن تنصيب فيجو هو اتفاق محسوم، كما تعلمون جميعا\".",
-    "body": "مدريد: أكد حزب فوكس اليميني المتطرف الإسباني، الثلاثاء، أنه سيصوت لصالح تعيين زعيم حزب الشعب المحافظ، ألبرتو نونيز فيجو، رئيسًا لوزراء إسبانيا المقبل، على الرغم من أنه لم يقرر بعد ما إذا كان سينضم إلى حكومة ائتلافية. وقال زعيم حزب فوكس سانتياغو أباسكال للصحفيين في مجلس النواب، حيث تجتمع الهيئة التشريعية الجديدة للمرة الأولى يوم الأربعاء، إن “تنصيب فيجو هو اتفاق مبرم، كما تعلمون جميعا”. وأضاف أباسكال دور حزبه في الحكومة المقبلة"
    }
   }
  }
