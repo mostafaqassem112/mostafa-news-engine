@@ -58,9 +58,8 @@ jobs:
           mkdir -p /tmp/gen/site/video
           if [ -d "$GITHUB_WORKSPACE/video" ]; then cp "$GITHUB_WORKSPACE"/video/*.mp4 /tmp/gen/site/video/ 2>/dev/null || true; fi
           cd /tmp/gen
-          mkdir -p /tmp/gen/site/assets/ai /tmp/gen/site/assets/real
-          if [ -d "$GITHUB_WORKSPACE/ai" ]; then cp "$GITHUB_WORKSPACE"/ai/*.jpg /tmp/gen/site/assets/ai/ 2>/dev/null || true; fi
-          if [ -d "$GITHUB_WORKSPACE/real" ]; then cp "$GITHUB_WORKSPACE"/real/*.jpg /tmp/gen/site/assets/real/ 2>/dev/null || true; fi
+          mkdir -p /tmp/gen/site/assets/sections
+          if [ -d "$GITHUB_WORKSPACE/sections" ]; then cp "$GITHUB_WORKSPACE"/sections/*.png /tmp/gen/site/assets/sections/ 2>/dev/null || true; fi
           node gen.js
           node manual.js
           node qualityfix.js
@@ -70,9 +69,11 @@ jobs:
           cp /tmp/gen/manual.json /tmp/gen/site/manual.json 2>/dev/null || echo '[]' > /tmp/gen/site/manual.json
           node pages.js
           python3 ogimg.py
+          python3 webp.py
+          cp "$GITHUB_WORKSPACE/_headers" /tmp/gen/site/_headers
+          cp "$GITHUB_WORKSPACE/indexnow-key.txt" "/tmp/gen/site/$(cat "$GITHUB_WORKSPACE/indexnow-key.txt").txt"
           mkdir -p "$GITHUB_WORKSPACE/ai" "$GITHUB_WORKSPACE/real"
-          cp /tmp/gen/site/assets/ai/*.jpg "$GITHUB_WORKSPACE/ai/" 2>/dev/null || true
-          cp /tmp/gen/site/assets/real/*.jpg "$GITHUB_WORKSPACE/real/" 2>/dev/null || true
+
           cd /tmp/gen/site
           zip -qr /tmp/gen/site-auto.zip .
           cp /tmp/gen/archive.json "$GITHUB_WORKSPACE/archive.json"
@@ -84,6 +85,10 @@ jobs:
           CLOUDFLARE_API_TOKEN: ${{ secrets.CF_API_TOKEN }}
           CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CF_ACCOUNT_ID }}
         run: npx --yes wrangler@3 pages deploy /tmp/gen/site --project-name mostafa-news --branch main --commit-dirty=true
+
+      - name: indexnow
+        continue-on-error: true
+        run: python3 "$GITHUB_WORKSPACE/indexnow.py"
 
       - name: keep archive
         continue-on-error: true

@@ -12,7 +12,7 @@ const CATC={"رياضة":"#0f766e","اقتصاد":"#b45309","تكنولوجيا"
 const vidBlock=videos.length?`<div class="vidbox">${videos.map(v=>`<div class="vidcard"><div class="vidhead"><span class="vidtag">فيديو</span><b>${esc(v.label||"نشرة")}</b><span class="viddate">${esc(v.date||"")}</span></div><video controls playsinline preload="metadata" poster="/assets/og.png" src="/video/${esc(v.file)}"></video><p class="vidnote">${esc(v.note||"ملخص أهم أخبار اليوم بصوت عربي وترجمة إنجليزية")}</p></div>`).join("")}</div>`:"";
 const card=s=>`<article class="card" data-cat="${esc(s.cat)}" data-q="${esc((s.ar.title+' '+s.ar.summary+' '+s.en.title+' '+s.en.summary).toLowerCase())}">
   <div class="body">
-    <img class="thumb" src="assets/thumb/${sid(s)}.jpg" alt="" loading="lazy" width="132" height="72" onerror="this.style.display='none'">
+    <img class="thumb" src="assets/sections/${CATSLUG[s.cat]||"news"}.webp" alt="" loading="lazy" width="132" height="72" onerror="this.style.display='none'">
     <div class="meta">
       <span class="mark"><img src="assets/logo-192.png" alt=""></span>
       <span class="chip" style="--c:${CATC[s.cat]||"#475569"}">${esc(s.cat)}</span>
@@ -183,7 +183,7 @@ figure.hero figcaption{font-size:11.5px;color:#8b95a7;margin-top:6px}
 <h1>${esc(s.ar.title)}</h1>
 <div class="meta"><span>${esc(dt(s.ts))}</span></div>
 ${(s.verifiedBy&&s.verifiedBy.length>=2&&!s.singleSource)?'<div class="ver">✓ خبر مؤكد</div>':(s.breaking?'<div class="brk">عاجل — بانتظار تأكيد مصدر تاني خلال ٦٠ دقيقة</div>':'')}
-<figure class="hero"><img src="${fs.existsSync("/tmp/gen/site/assets/real/"+sid(s)+".jpg")?("/assets/real/"+sid(s)+".jpg"):("/assets/og/"+sid(s)+".png")}" alt="${esc(s.ar.title)}" onerror="this.onerror=null;this.src='/assets/og/${sid(s)}.png'"><figcaption>${fs.existsSync("/tmp/gen/site/assets/real/"+sid(s)+".jpg")?'<span class="ai">صورة من الحدث</span> صورة نشرها المصدر مع الخبر':(fs.existsSync("/tmp/gen/site/assets/ai/"+sid(s)+".jpg")?'<span class="ai">صورة مولّدة</span> صورة مولّدة بالذكاء الاصطناعي، مش صورة من الحدث':'<span class="ai">صورة</span> كارت الخبر')}</figcaption></figure>
+<figure class="hero"><img src="/assets/sections/${CATSLUG[s.cat]||"news"}.webp" alt="${esc(s.ar.title)}" width="1200" height="630" loading="lazy"><figcaption><span class="ai">رسم توضيحي</span> رسم من إعداد الموقع، مش صورة من الحدث</figcaption></figure>
 ${s.ar.summary?`<p class="lede">${esc(s.ar.summary)}</p>`:""}
 ${(s.en.summary||"").trim()?`<div class="en"><h2 class="sec">English</h2><p>${esc(s.en.summary)}</p></div>`:""}
 <nav class="fn"><a href="/c/${CATSLUG[s.cat]||"news"}">المزيد في ${esc(s.cat)} ←</a><a href="/today">ملخص اليوم</a><a href="/archive">الأرشيف</a><a href="/">كل الأخبار</a></nav>

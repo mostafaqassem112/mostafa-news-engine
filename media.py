@@ -119,18 +119,4 @@ def copy_local(item):
         return -1
 
 
-with ThreadPoolExecutor(max_workers=8) as ex:
-    real = list(ex.map(get_real, [(sid_of(s), s.get("realImg", "")) for s in uniq]))
-    loc = list(ex.map(copy_local, [(sid_of(s), s.get("manualImage", "")) for s in uniq if s.get("manualImage")]))
-print("real: new", real.count(1), "| failed", -real.count(-1), "| cached", real.count(0))
-
-need = []
-for s in uniq:
-    i = sid_of(s)
-    if os.path.exists(os.path.join(REAL, i + ".jpg")):
-        continue
-    need.append((i, ai_prompt(s)))
-
-with ThreadPoolExecutor(max_workers=4) as ex:
-    gen = list(ex.map(get_ai, need))
-print("ai: new", gen.count(1), "| failed", -gen.count(-1), "| cached", gen.count(0), "| needed", len(need))
+print("images: source photos and AI photos are disabled by editorial policy")
