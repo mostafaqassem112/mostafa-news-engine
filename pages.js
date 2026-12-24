@@ -67,7 +67,7 @@ function page({ title, desc, path, body, ld, noindex }) {
 <link rel="canonical" href="${url}">${noindex ? '<meta name="robots" content="noindex,follow">' : '<meta name="robots" content="index,follow">'}
 <meta property="og:type" content="website"><meta property="og:site_name" content="الخبر دلوقتي | NEWS NOW"><meta property="og:title" content="${esc(title)}"><meta property="og:description" content="${esc(desc)}"><meta property="og:image" content="${BASE}/assets/og.png"><meta property="og:url" content="${url}">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="icon" href="/assets/logo-192.png"><link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;800&display=swap" rel="stylesheet">
+<link rel="alternate" type="application/rss+xml" title="الخبر دلوقتي" href="/rss.xml"><link rel="icon" href="/assets/logo-192.png"><link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;800&display=swap" rel="stylesheet">
 <style>${css}</style>${ld ? `<script type="application/ld+json">${JSON.stringify(ld)}</script>` : ""}</head><body>
 ${nav}<div class="wrap"><div class="card">${body}</div>
 <div class="cats">${catList.map(c => `<a href="/c/${slug(c)}">${esc(c)}</a>`).join("")}</div>
@@ -325,7 +325,29 @@ Allow: /
 Disallow: /posts.txt
 
 Sitemap: ${BASE}/sitemap.xml
+Sitemap: ${BASE}/news-sitemap.xml
 `);
+
+/* ---------- Google News sitemap + RSS (only our own rewritten stories) ---------- */
+const manualStories = d.stories.filter(s => s.manual).sort((a, b) => b.ts - a.ts);
+const freshNews = manualStories.filter(s => Date.now() - s.ts < 48 * 3600 * 1000);
+const newsXml = `<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
+${freshNews.map(s => `  <url><loc>${BASE}/s/${sid(s.link)}</loc><news:news><news:publication><news:name>الخبر دلوقتي</news:name><news:language>ar</news:language></news:publication><news:publication_date>${new Date(s.ts).toISOString()}</news:publication_date><news:title>${esc(s.ar.title)}</news:title></news:news></url>`).join("\n")}
+</urlset>`;
+fs.writeFileSync(SITE + "/news-sitemap.xml", newsXml);
+
+const rssItems = manualStories.slice(0, 30).map(s => {
+  const img = s.manualImage ? ("/" + s.manualImage) : (s.realImg || "");
+  return `<item><title>${esc(s.ar.title)}</title><link>${BASE}/s/${sid(s.link)}</link><guid isPermaLink="true">${BASE}/s/${sid(s.link)}</guid><pubDate>${new Date(s.ts).toUTCString()}</pubDate><description>${esc(s.ar.summary || "")}</description>${img ? `<enclosure url="${BASE}${img}" type="image/jpeg"/>` : ""}</item>`;
+}).join("");
+fs.writeFileSync(SITE + "/rss.xml", `<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel>
+<title>الخبر دلوقتي</title><link>${BASE}</link><description>أخبار مصر والعالم بصياغتنا، مع صورة حقيقية لكل خبر.</description><language>ar</language><lastBuildDate>${new Date().toUTCString()}</lastBuildDate>
+<atom:link href="${BASE}/rss.xml" rel="self" type="application/rss+xml"/>
+${rssItems}
+</channel></rss>`);
+console.log("news-sitemap:", freshNews.length, "| rss items:", Math.min(manualStories.length, 30));
 
 const urls = [
   ["/", d.updated], ["/world", d.updated], ["/today", d.updated], ["/archive", d.updated],
