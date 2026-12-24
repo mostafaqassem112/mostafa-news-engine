@@ -47,6 +47,17 @@ def when(s):
 stories = [s for s in feed.get("stories", []) if s.get("manual")]
 stories.sort(key=when)  # oldest first so the channel reads in order
 
+# never post backlog: stories older than FRESH_HOURS are marked as posted without sending
+FRESH_HOURS = 6
+now_ms = int(datetime.datetime.utcnow().timestamp() * 1000)
+cutoff = now_ms - FRESH_HOURS * 3600 * 1000
+stale = [s for s in stories if sid(s) not in seen and when(s) and when(s) < cutoff]
+for s in stale:
+    seen.add(sid(s))
+    posted.append(sid(s))
+if stale:
+    print("tg: skipped %d old stories (older than %dh)" % (len(stale), FRESH_HOURS))
+
 fresh = [s for s in stories if sid(s) not in seen][-MAX_PER_RUN:]
 if not fresh:
     print("tg: nothing new")
