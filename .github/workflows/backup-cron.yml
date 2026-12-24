@@ -1,0 +1,63 @@
+name: backup-cron
+
+# Safety net for the Cloudflare worker cron (news-cron).
+# It never adds a build on a healthy day: it only dispatches when no build
+# has run for 18+ minutes and nothing is queued or running.
+
+on:
+  schedule:
+    - cron: "*/10 * * * *"
+  workflow_dispatch:
+
+permissions:
+  actions: write
+  contents: read
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: dispatch only if the pipeline looks stale
+        env:
+          GH_TOKEN: ${{ secrets.GH_PAT }}
+        run: |
+          python3 - <<'EOF'
+          import json, os, sys, datetime, urllib.request
+
+          REPO = "mostafaqassem112/mostafa-news-engine"
+          tok = os.environ.get("GH_TOKEN", "").strip()
+          if not tok:
+              print("backup: no GH_PAT secret, skipping")
+              sys.exit(0)
+
+          def gh(url, method="GET", body=None):
+              req = urllib.request.Request(
+                  url, method=method,
+                  data=json.dumps(body).encode() if body else None,
+                  headers={"Authorization": "Bearer " + tok,
+                           "Accept": "application/vnd.github+json",
+                           "Content-Type": "application/json"})
+              with urllib.request.urlopen(req, timeout=30) as r:
+                  raw = r.read().decode()
+              return json.loads(raw) if raw.strip() else {}
+
+          runs = gh("https://api.github.com/repos/%s/actions/workflows/hourly.yml/runs?per_page=5" % REPO)["workflow_runs"]
+          busy = any(r.get("status") in ("queued", "in_progress") for r in runs)
+          now = datetime.datetime.utcnow()
+          ages = []
+          for r in runs:
+              try:
+                  t = datetime.datetime.strptime(r["created_at"], "%Y-%m-%dT%H:%M:%SZ")
+                  ages.append((now - t).total_seconds() / 60)
+              except Exception:
+                  pass
+          last = min(ages) if ages else 999
+          print("backup: minutes since last build %.1f | busy=%s" % (last, busy))
+          if busy or last < 18:
+              print("backup: pipeline healthy, nothing to do")
+              sys.exit(0)
+          gh("https://api.github.com/repos/%s/actions/workflows/hourly.yml/dispatches" % REPO,
+             "POST", {"ref": "main"})
+          print("backup: pipeline looked stale, dispatched one build")
+          EOF
