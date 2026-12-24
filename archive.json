@@ -12,11 +12,11 @@
    "ts": 1798075187000,
    "cat": "عالمي",
    "country": "",
-   "score": 62.59293094444445,
+   "score": 62.411322166666665,
    "verifiedBy": [
     "NYT World"
    ],
-   "verifiedAt": 1798075862346,
+   "verifiedAt": 1798076158455,
    "matches": 1,
    "world": false,
    "realImg": "",
@@ -55,20 +55,21 @@
    "ts": 1798074761000,
    "cat": "سياسة",
    "country": "أمريكا",
-   "score": 69.33259761111111,
+   "score": 69.15098883333334,
    "verifiedBy": [
-    "Al Jazeera English"
+    "Al Jazeera English",
+    "Gulf News"
    ],
-   "verifiedAt": 1798075862345,
-   "matches": 1,
+   "verifiedAt": 1798076158454,
+   "matches": 2,
    "world": true,
    "realImg": "https://www.aljazeera.com/wp-content/uploads/2026/12/reuters_6b2c452f-1798063407.jpg?resize=1920%2C1440",
    "realVideo": "",
    "hasRealMedia": true,
    "imgLicensed": false,
-   "singleSource": true,
-   "breaking": true,
-   "breakingSince": 1798075862345,
+   "singleSource": false,
+   "breaking": false,
+   "breakingSince": 0,
    "numbersRemoved": [],
    "en": {
     "title": "US judge halts Trump administration’s bid to expel Somali refugees",
@@ -95,11 +96,11 @@
    "ts": 1798074572000,
    "cat": "سياسة",
    "country": "",
-   "score": 68.21709761111111,
+   "score": 68.03548883333333,
    "verifiedBy": [
     "NYT World"
    ],
-   "verifiedAt": 1798075862345,
+   "verifiedAt": 1798076158454,
    "matches": 1,
    "world": false,
    "realImg": "",
@@ -177,13 +178,13 @@
    "ts": 1798073351000,
    "cat": "اقتصاد",
    "country": "العراق",
-   "score": 66.47093094444445,
+   "score": 66.28932216666666,
    "verifiedBy": [
     "سكاي نيوز عربية",
     "فرانس 24 عربي",
     "الشرق الأوسط"
    ],
-   "verifiedAt": 1798075862346,
+   "verifiedAt": 1798076158455,
    "matches": 4,
    "world": true,
    "realImg": "https://www.skynewsarabia.com/images/v2/2026/10/23/1900255/1200/630/1-1900255.jpg",
@@ -219,12 +220,12 @@
    "ts": 1798073272000,
    "cat": "سياسة",
    "country": "أمريكا",
-   "score": 64.42265316666666,
+   "score": 64.2410443888889,
    "verifiedBy": [
     "القدس العربي",
     "الشرق الأوسط"
    ],
-   "verifiedAt": 1798075862346,
+   "verifiedAt": 1798076158455,
    "matches": 2,
    "world": true,
    "realImg": "https://media.alquds.co.uk/2026/12/3ipj-14-730x438-1-730x438-1.jpg",
@@ -260,11 +261,11 @@
    "ts": 1798073214000,
    "cat": "سياسة",
    "country": "أوكرانيا",
-   "score": 65.38720872222223,
+   "score": 65.20559994444444,
    "verifiedBy": [
     "CNN عربي"
    ],
-   "verifiedAt": 1798075862346,
+   "verifiedAt": 1798076158455,
    "matches": 1,
    "world": true,
    "realImg": "https://media.cnn.com/api/v1/images/stellar/prod/353505.jpg?c=16x9&q=w_800,c_fill",
@@ -300,12 +301,12 @@
    "ts": 1798072905000,
    "cat": "عالمي",
    "country": "أمريكا",
-   "score": 58.19837538888889,
+   "score": 58.01676661111111,
    "verifiedBy": [
     "القدس العربي دولي",
     "فرانس 24 عربي"
    ],
-   "verifiedAt": 1798075862346,
+   "verifiedAt": 1798076158456,
    "matches": 2,
    "world": true,
    "realImg": "https://cdn.alquds.com/uploads/eb075edd5efad4c57add7da4de030c97.jpg",
@@ -341,11 +342,11 @@
    "ts": 1798072839000,
    "cat": "عالمي",
    "country": "",
-   "score": 62.158042055555555,
+   "score": 61.97643327777778,
    "verifiedBy": [
     "Al Jazeera English"
    ],
-   "verifiedAt": 1798075862346,
+   "verifiedAt": 1798076158455,
    "matches": 1,
    "world": false,
    "realImg": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1798072758.jpg?resize=1620%2C1080&amp;quality=80",
@@ -364,7 +365,7 @@
    "ar": {
     "title": "كاثرين بولارد تصبح أول امرأة تقود الأمم المتحدة على أساس مؤقت",
     "summary": "عينت الأمم المتحدة كاثرين بولارد من غيانا أمينا عاما مؤقتا.",
-    "body": "عينت الأمم المتحدة كاثرين بولارد من غيانا أمينة عامة مؤقتة، لتكون بذلك أول امرأة تتولى قيادة المنظمة. وستتولى منصبها لمدة شهرين بعد فشل مجلس الأمن في الاتفاق على خليفة دائم لأنطونيو غوتيريش."
+    "body": "عينت الأمم المتحدة كاثرين بولارد من غيانا أمينة عامة مؤقتة، لتكون بذلك أول امرأة تتولى قيادة المنظمة. وستتولى منصبها لمدة شهرين بعد فشل مجلس الأمن في الاتفاق على خليفة دائم لأنطونيو غوتيريس."
    }
   }
  },
@@ -381,12 +382,12 @@
    "ts": 1798072788000,
    "cat": "عالمي",
    "country": "روسيا",
-   "score": 61.12687538888889,
+   "score": 60.94526661111111,
    "verifiedBy": [
     "BBC عربي",
     "الأناضول"
    ],
-   "verifiedAt": 1798075862346,
+   "verifiedAt": 1798076158455,
    "matches": 2,
    "world": true,
    "realImg": "https://ichef.bbci.co.uk/news/1200/branded_arabic/1503/live/5d393f00-ff2d-11f1-98a3-c1a7b2fcc972.jpg",
@@ -408,13 +409,13 @@
    "en": {
     "title": "A two-day Christmas ceasefire between Ukraine and Russia takes effect",
     "summary": "A ceasefire between Russia and Ukraine took effect for an hour on the occasion of Christmas, amid cautious calm, after Russian strikes that killed at least one person. This is the first of three truces agreed upon by the two countries during the holiday period, amid hopes that it will pave the way for a longer-term peace.",
-    "body": "A two-day Christmas ceasefire between Ukraine and Russia came into force, after a series of Russian strikes over the past 24 hours killed at least 16 people and injured many more people, according to authorities. The ceasefire, which entered into force at nine o'clock on Wednesday evening GMT, came after a day that witnessed intense bombing of the Ukrainian capital, Kiev, as well as the cities of Zaporizhya and Dnipro. This is the first of three truces, each lasting 48 hours, that the two countries committed to observing during the holiday period. The next two truces will include New Year and Christmas for Orthodox Christians on January 6 and 7. Shortly after the agreement entered into force, the Russian and Ukrainian Defense Ministries confirmed their commitment to it, but the two countries also pledged to respond to any violations. The agreement received the support of US President Donald Trump, who made two separate phone calls with the leaders of the two countries in this regard earlier in December. Shortly after the ceasefire took effect, the truce appeared to be holding across Ukraine. In the city of Sumy, which is about 32 kilometers from the Russian border, calm prevailed. The city, which was accustomed to the sound of explosions day and night, began to enjoy the first moments of silence, while a humid winter fog descended over the city immersed in darkness. Online, residents discussed how to take advantage of these two precious days, whether by taking the children to the park, gathering around a Christmas tree in a public square, listening to the silence, or simply sleeping. Some remained skeptical in the absence of a permanent ceasefire. Even if the three truces hold, it is likely that blood will be shed in the periods between them and after they end. Political activist Rodion Pashuk wrote on the X platform: “Calm may prevail in Kiev and Lviv, but does it really make any difference whether you are killed today or tomorrow?”\nRussia launched its large-scale invasion of Ukraine in February 2022, while Kiev has been demanding a permanent ceasefire for many years. Ukrainian President Volodymyr Zelensky said earlier this month that Ukraine's position is \"not to return to war after this ceasefire.\" The authorities said that a wave of Russian air attacks, which included more than 80 missiles and 200 drones, according to Agence France-Presse, began late Tuesday, and continued in some areas throughout Wednesday, before the ceasefire entered into force. Nine people were killed in Zaporizhya within 24 hours, including a 34-year-old woman and her two daughters, aged 11 and 13. The city, located in the south of the country near the front line, has been subjected to intense attacks for several weeks. Six people were killed in Kiev since late Tuesday and throughout the day on Wednesday, including at least four who were killed in a Russian strike targeting the Podilsky district of the capital, during the hours before the ceasefire took effect. The Ukrainian Foreign Minister also said that Russia targeted the offices of the International Committee of the Red Cross delegation in Kiev, causing a fire to break out in the building. In the city of Dnipro, located slightly to the north, a 58-year-old woman was killed and a 79-year-old man was injured in a strike that occurred on Tuesday night, according to the region’s governor. Following the strikes, European Union foreign policy chief Kaya Kallas said that “Moscow’s brutality is clearly evident,” and that “the world will be watching” the extent to which it respects the ceasefire agreement. Olha, 41, lives near Kiev and says she has “no words” to describe what the attacks have been like over the past few weeks. “It is difficult,” she told the BBC. “According to what we know about the Russians, they say one thing and do another.” She adds: “I am not 100 percent confident that we will enjoy a period of calm.” But she plans to spend Christmas with her friends and catch up on the sleep she's been missing lately, and she hopes the ceasefire will hold in the cities and throughout Ukraine as well. Like many Ukrainians, Olaha is skeptical that these truces can pave the way for a longer period of peace. “Honestly, I don’t think the war will end soon, and I don’t have any friends who think so either,” she says. The first one adds: “Calm may prevail now, but after that we expect to witness a greater number of missile attacks.” Ukrainians on social media praised the ceasefire shortly after it took effect, expressing their hope that it would lead to a longer cessation of fighting. One wrote on Wednesday: “What we need is not a temporary pause in the fighting"
+    "body": "A two-day Christmas ceasefire between Ukraine and Russia came into force, after a series of Russian strikes over the past 24 hours killed at least 16 people and injured many more people, according to authorities. The ceasefire, which entered into force at nine o'clock on Wednesday evening GMT, came after a day that witnessed intense bombing of the Ukrainian capital, Kiev, as well as the cities of Zaporizhya and Dnipro. This is the first of three truces, each lasting 48 hours, that the two countries committed to observing during the holiday period. The next two truces will include New Year and Christmas for Orthodox Christians on January 6 and 7. Shortly after the agreement entered into force, the Russian and Ukrainian Defense Ministries confirmed their commitment to it, but the two countries also pledged to respond to any violations. The agreement received the support of US President Donald Trump, who made two separate phone calls with the leaders of the two countries in this regard earlier in December. Shortly after the ceasefire took effect, the truce appeared to be holding across Ukraine. In the city of Sumy, which is about 32 kilometers from the Russian border, calm prevailed. The city, which was accustomed to the sound of explosions day and night, began to enjoy the first moments of silence, while a humid winter fog descended over the city immersed in darkness. Online, residents discussed how to take advantage of these two precious days, whether by taking the children to the park, gathering around a Christmas tree in a public square, listening to the silence, or simply sleeping. Some remained skeptical in the absence of a permanent ceasefire. Even if the three truces hold, it is likely that blood will be shed in the periods between them and after they end. Political activist Rodion Pashuk wrote on the X platform: “Calm may prevail in Kiev and Lviv, but does it really make any difference whether you are killed today or tomorrow?”\nRussia launched its large-scale invasion of Ukraine in February 2022, while Kiev has been demanding a permanent ceasefire for many years. Ukrainian President Volodymyr Zelensky said earlier this month that Ukraine's position is \"not to return to war after this ceasefire.\" The authorities said that a wave of Russian air attacks, which included more than 80 missiles and 200 drones, according to Agence France-Presse, began late Tuesday, and continued in some areas throughout Wednesday, before the ceasefire entered into force. Nine people were killed in Zaporizhya within 24 hours, including a 34-year-old woman and her two daughters, aged 11 and 13. The city, located in the south of the country near the front line, has been subjected to intense attacks for several weeks. Six people were killed in Kiev since late Tuesday and throughout the day on Wednesday, including at least four who were killed in a Russian strike targeting the Podilsky district of the capital, during the hours before the ceasefire took effect. The Ukrainian Foreign Minister also said that Russia targeted the offices of the International Committee of the Red Cross delegation in Kiev, causing a fire to break out in the building. In the city of Dnipro, located slightly to the north, a 58-year-old woman was killed and a 79-year-old man was injured in a strike that occurred on Tuesday night, according to the region’s governor. Following the strikes, European Union foreign policy chief Kaya Kallas said that “Moscow’s brutality is clearly evident,” and that “the world will be watching” the extent to which it respects the ceasefire agreement. Olha, 41, lives near Kiev and says she has “no words” to describe what the attacks have been like over the past few weeks. “It is difficult,” she told the BBC. “According to what we know about the Russians, they say one thing and do another.” She adds, “I am not 100 percent confident that we will enjoy a period of calm.” But she plans to spend Christmas with her friends and catch up on the sleep she's been missing lately, and she hopes the ceasefire will hold in the cities and throughout Ukraine as well. Like many Ukrainians, Olaha is skeptical that these truces can pave the way for a longer period of peace. “Honestly, I don’t think the war will end soon, and I don’t have any friends who think so either,” she says. The first one adds: “Calm may prevail now, but after that we expect to witness a greater number of missile attacks.” Ukrainians on social media praised the ceasefire shortly after it took effect, expressing their hope that it would lead to a longer cessation of fighting. “What we need is not a temporary pause in the fighting,” one wrote on Wednesday"
    }
   }
  },
  {
   "id": "518699b687",
-  "title": "تمديد الهدنة التجارية بين الولايات المتحدة والصين ستة أشهر",
+  "title": "الولايات المتحدة والصين تتفقان على تمديد الهدنة التجارية ستة أشهر",
   "label": "اقتصاد، أمريكا",
   "cat": "اقتصاد",
   "ts": 1798072769000,
@@ -425,13 +426,13 @@
    "ts": 1798072769000,
    "cat": "اقتصاد",
    "country": "أمريكا",
-   "score": 68.11526427777778,
+   "score": 67.9336555,
    "verifiedBy": [
     "BBC World",
     "Al Jazeera English",
     "France 24 English"
    ],
-   "verifiedAt": 1798075862345,
+   "verifiedAt": 1798076158454,
    "matches": 3,
    "world": true,
    "realImg": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/85d9/live/ed059a40-ff2b-11f1-98a3-c1a7b2fcc972.jpg",
@@ -443,14 +444,14 @@
    "breakingSince": 0,
    "numbersRemoved": [],
    "en": {
-    "title": "US-China trade truce extended by six months",
+    "title": "US and China agree to extend trade truce by six months",
     "summary": "The United States and China have agreed to extend their trade truce by six months, keeping tariffs at current levels until 10 July and averting a fresh escalation between the world's two largest economies, US President Donald Trump said Wednesday.",
-    "body": "The US and China have agreed to extend their trade truce by six months, Treasury Secretary Scott Bessent and Trade Representative Jamieson Greer announced on Wednesday.\nThe pair said in a statement that the extension \"avoids unnecessary disruption to the economy, while we intensify our efforts to restore critical industries\".\nThe move comes as US President Donald Trump weighs whether to approve a sweeping bipartisan law to tighten restrictions on advanced American semiconductor exports - a proposal that Beijing has criticised.\nChina has yet to comment on the agreement. The BBC has contacted the Chinese embassy in Washington DC for comment.\nBessent posted on X that Washington's relationship with Beijing was \"the strongest it has ever been\" on the back of four \"historic\" meetings with President Xi Jinping.\n\"We will continue to work with our Chinese counterparts to deliver a trading relationship that brings more production back to the US, while safeguarding our national security,\" Bessent wrote.\nTrump said during an agricultural event in Florida on Wednesday that the six-month extension would help \"avoid further escalation\" and allow the US to \"continue our unprecedented progress\".\nThe deal would also be great for farmers, Trump said during a signing of a new law that will expand access to loans for US producers.\n\"It's good for China, and it's good for us because China's our number one buyer, and they're going to buy now more than they've ever bought before,\" Trump said.\nThe move means that the trade truce agreement struck by the sides in South Korea in October 2025 will now stay in place until at least 10 July next year.\nThe truce led to substantial reduction in tariffs between the world's two biggest economies as well as the removal of export controls that threatened to impair global economic growth.\nUnder the deal, Beijing agreed to suspend export restrictions on rare earths , which are essential for most technology manufacturing and of which China refines 90% of global supplies. Beijing also agreed to buy more US agricultural products.\nThe extension will give the two sides more time to work through their outstanding disagreements, such as export controls on computer chips and other technology.\nTrump on Tuesday declined to commit to signing an export control legislation that would restrict sales of the most advanced American AI chips abroad. The bill was passed through both chambers of Congress in the past week.\nBeijing has threatened retaliation over the proposed law , calling the rules \"egregious in nature\"."
+    "body": "The US and China have agreed to extend their trade truce by six months, Treasury Secretary Scott Bessent and Trade Representative Jamieson Greer announced on Wednesday.\nThe pair said in a statement that the extension \"avoids unnecessary disruption to the economy, while we intensify our efforts to restore critical industries\".\nThe move comes as US President Donald Trump weighs whether to approve a sweeping bipartisan law to tighten restrictions on advanced American semiconductor exports - a proposal that Beijing has criticised .\nChina has yet to comment on the agreement. The BBC has contacted the Chinese embassy in Washington DC for comment.\nBessent posted on X that Washington's relationship with Beijing was \"the strongest it has ever been\" on the back of four \"historic\" meetings with President Xi Jinping.\n\"We will continue to work with our Chinese counterparts to deliver a trading relationship that brings more production back to the US, while safeguarding our national security,\" Bessent wrote.\nTrump said during an agricultural event in Florida on Wednesday that the six-month extension would help \"avoid further escalation\" and allow the US to \"continue our unprecedented progress\".\nThe truce extension would also be great for farmers, Trump said during a signing of a new law that will expand access to loans and other measures for American producers.\nBeijing had previously agreed to buy more US agricultural products as part of a truce agreement with the White House.\nThe latest agreement was \"good for China, and it's good for us because China's our number one buyer, and they're going to buy now more than they've ever bought before,\" Trump said.\nThe president has long argued that tariffs would address trade imbalances between the US and its economic partners.\nLast year, the US bought more than $200bn more goods from China than it sold to it, down by roughly half from its 2018 peak.\nThe extension means that the trade truce agreement struck by the sides in South Korea in October 2025 will now stay in place until at least 10 July next year.\nThe sides had agreed to a substantial reduction in tariffs between the world's two biggest economies as well as the removal of export controls that threatened to impair global economic growth.\nUnder the deal, Beijing agreed to buy US agricultural goods as well as to suspend export restrictions on rare earths , which are essential for most technology manufacturing and of which China refines 90% of global supplies.\nThe latest extension will be useful to both sides given this week's new export controls on computer chips that Congress passed, former Assistant US Trade Representative for China Jeff Moon told the BBC.\nTrump has so far declined to commit to signing the export control legislation that would restrict sales of the most advanced American AI chips abroad.\nSemiconductors are at the centre of the US and China's technology race as chips power AI development, modern military systems and economic competitiveness.\nThe US president would need time to work out an arrangement with Beijing and prevent retaliation, Moon said.\nBeijing, meanwhile, wants the time because it believes Trump has temporarily lost control of US export policy, but could gradually blunt Congress' tougher measures through weak enforcement, Moon added.\nBeijing has threatened retaliation over the proposed law , calling the rules \"egregious in nature\"."
    },
    "ar": {
-    "title": "تمديد الهدنة التجارية بين الولايات المتحدة والصين ستة أشهر",
+    "title": "الولايات المتحدة والصين تتفقان على تمديد الهدنة التجارية ستة أشهر",
     "summary": "اتفقت الولايات المتحدة والصين على تمديد الهدنة التجارية بينهما لمدة ستة أشهر، مع إبقاء الرسوم الجمركية عند مستوياتها الحالية حتى 10 يوليو وتجنب تصعيد جديد بين أكبر اقتصادين في العالم، حسبما أعلن الرئيس الأمريكي دونالد ترامب يوم الأربعاء.",
-    "body": "أعلن وزير الخزانة سكوت بيسنت والممثل التجاري جاميسون جرير، اليوم الأربعاء، أن الولايات المتحدة والصين اتفقتا على تمديد الهدنة التجارية بينهما لمدة ستة أشهر. وقال الزوجان في بيان إن التمديد \"يتجنب حدوث اضطراب غير ضروري للاقتصاد، بينما نكثف جهودنا لاستعادة الصناعات الحيوية\". وتأتي هذه الخطوة في الوقت الذي يدرس فيه الرئيس الأمريكي دونالد ترامب ما إذا كان سيوافق على قانون شامل من الحزبين لتشديد القيود على صادرات أشباه الموصلات الأمريكية المتقدمة – وهو الاقتراح الذي انتقدته بكين. ولم تعلق الصين بعد على الاتفاقية. اتصلت بي بي سي بالسفارة الصينية في واشنطن العاصمة للتعليق. ونشر بيسنت على موقع X أن علاقة واشنطن مع بكين كانت \"الأقوى على الإطلاق\" على خلفية أربعة اجتماعات \"تاريخية\" مع الرئيس شي جين بينغ. وكتب بيسنت: \"سنواصل العمل مع نظرائنا الصينيين لإقامة علاقة تجارية تعيد المزيد من الإنتاج إلى الولايات المتحدة، مع حماية أمننا القومي\". وقال ترامب خلال حدث زراعي في فلوريدا يوم الأربعاء إن التمديد لمدة ستة أشهر سيساعد على \"تجنب المزيد من التصعيد\" ويسمح للولايات المتحدة \"بمواصلة تقدمنا ​​غير المسبوق\". وقال ترامب خلال توقيعه على قانون جديد سيوسع إمكانية الحصول على القروض للمنتجين الأمريكيين، إن الصفقة ستكون رائعة أيضًا للمزارعين. وقال ترامب: \"هذا أمر جيد بالنسبة للصين، وهو أمر جيد بالنسبة لنا لأن الصين هي المشتري رقم واحد لدينا، وسوف يشترون الآن أكثر مما اشتروه من قبل\". وتعني هذه الخطوة أن اتفاقية الهدنة التجارية التي أبرمها الجانبان في كوريا الجنوبية في أكتوبر 2025 ستظل سارية حتى 10 يوليو على الأقل من العام المقبل. وأدت الهدنة إلى تخفيض كبير في الرسوم الجمركية بين أكبر اقتصادين في العالم، فضلا عن إزالة ضوابط التصدير التي هددت بإضعاف النمو الاقتصادي العالمي. وبموجب الاتفاق، وافقت بكين على تعليق قيود التصدير على العناصر الأرضية النادرة، والتي تعتبر ضرورية لمعظم الصناعات التكنولوجية والتي تقوم الصين بتكرير 90٪ من الإمدادات العالمية منها. ووافقت بكين أيضًا على شراء المزيد من المنتجات الزراعية الأمريكية. وسيمنح التمديد الجانبين المزيد من الوقت للعمل على حل خلافاتهما العالقة، مثل ضوابط التصدير على رقائق الكمبيوتر وغيرها من التكنولوجيا. ورفض ترامب يوم الثلاثاء الالتزام بالتوقيع على تشريع لمراقبة الصادرات من شأنه أن يقيد مبيعات رقائق الذكاء الاصطناعي الأمريكية الأكثر تقدما في الخارج. وقد تمت الموافقة على مشروع القانون من خلال مجلسي الكونجرس في الأسبوع الماضي. وهددت بكين بالانتقام من القانون المقترح، ووصفت القواعد بأنها \"فظيعة بطبيعتها\"."
+    "body": "أعلن وزير الخزانة سكوت بيسنت والممثل التجاري جاميسون جرير، اليوم الأربعاء، أن الولايات المتحدة والصين اتفقتا على تمديد الهدنة التجارية بينهما لمدة ستة أشهر. وقال الزوجان في بيان إن التمديد \"يتجنب حدوث اضطراب غير ضروري للاقتصاد، بينما نكثف جهودنا لاستعادة الصناعات الحيوية\". وتأتي هذه الخطوة في الوقت الذي يدرس فيه الرئيس الأمريكي دونالد ترامب ما إذا كان سيوافق على قانون شامل من الحزبين لتشديد القيود على صادرات أشباه الموصلات الأمريكية المتقدمة - وهو اقتراح انتقدته بكين. ولم تعلق الصين بعد على الاتفاقية. اتصلت بي بي سي بالسفارة الصينية في واشنطن العاصمة للتعليق. ونشر بيسنت على موقع X أن علاقة واشنطن مع بكين كانت \"الأقوى على الإطلاق\" على خلفية أربعة اجتماعات \"تاريخية\" مع الرئيس شي جين بينغ. وكتب بيسنت: \"سنواصل العمل مع نظرائنا الصينيين لإقامة علاقة تجارية تعيد المزيد من الإنتاج إلى الولايات المتحدة، مع حماية أمننا القومي\". وقال ترامب خلال حدث زراعي في فلوريدا يوم الأربعاء إن التمديد لمدة ستة أشهر سيساعد على \"تجنب المزيد من التصعيد\" ويسمح للولايات المتحدة \"بمواصلة تقدمنا ​​غير المسبوق\". وقال ترامب خلال توقيعه على قانون جديد من شأنه أن يوسع إمكانية الحصول على القروض وغيرها من التدابير للمنتجين الأمريكيين، إن تمديد الهدنة سيكون أيضًا أمرًا رائعًا للمزارعين. وكانت بكين قد وافقت في السابق على شراء المزيد من المنتجات الزراعية الأمريكية كجزء من اتفاق هدنة مع البيت الأبيض. وقال ترامب إن الاتفاق الأخير كان \"جيدا للصين، وهو جيد بالنسبة لنا لأن الصين هي المشتري رقم واحد لدينا، وسوف يشترون الآن أكثر مما اشتروه من قبل\". ولطالما جادل الرئيس بأن التعريفات الجمركية ستعالج الاختلالات التجارية بين الولايات المتحدة وشركائها الاقتصاديين. في العام الماضي، اشترت الولايات المتحدة من الصين سلعا تزيد قيمتها على 200 مليار دولار عما باعتها لها، بانخفاض نحو النصف عن ذروتها في عام 2018. ويعني التمديد أن اتفاقية الهدنة التجارية التي أبرمها الجانبان في كوريا الجنوبية في أكتوبر 2025 ستظل سارية حتى 10 يوليو على الأقل من العام المقبل. واتفق الجانبان على تخفيض كبير في الرسوم الجمركية بين أكبر اقتصادين في العالم، فضلا عن إزالة ضوابط التصدير التي تهدد بإضعاف النمو الاقتصادي العالمي. وبموجب الاتفاق، وافقت بكين على شراء السلع الزراعية الأمريكية وكذلك تعليق قيود التصدير على العناصر الأرضية النادرة، والتي تعتبر ضرورية لمعظم الصناعات التكنولوجية والتي تقوم الصين بتكرير 90٪ من الإمدادات العالمية منها. وقال جيف مون، المساعد السابق للممثل التجاري الأمريكي للصين، لبي بي سي إن التمديد الأخير سيكون مفيدا لكلا الجانبين نظرا لضوابط التصدير الجديدة هذا الأسبوع على رقائق الكمبيوتر التي أقرها الكونجرس. ورفض ترامب حتى الآن الالتزام بالتوقيع على تشريع مراقبة الصادرات الذي من شأنه أن يقيد مبيعات رقائق الذكاء الاصطناعي الأمريكية الأكثر تقدما في الخارج. تقع أشباه الموصلات في قلب السباق التكنولوجي في الولايات المتحدة والصين، حيث تعمل الرقائق على تعزيز تطوير الذكاء الاصطناعي والأنظمة العسكرية الحديثة والقدرة التنافسية الاقتصادية. وقال مون إن الرئيس الأمريكي سيحتاج إلى وقت للتوصل إلى ترتيب مع بكين ومنع الانتقام. وأضاف مون أن بكين، في الوقت نفسه، تريد الوقت لأنها تعتقد أن ترامب فقد السيطرة مؤقتًا على سياسة التصدير الأمريكية، لكنها يمكن أن تخفف تدريجيًا من إجراءات الكونجرس الأكثر صرامة من خلال ضعف التنفيذ. وهددت بكين بالانتقام من القانون المقترح، ووصفت القواعد بأنها \"فظيعة بطبيعتها\"."
    }
   }
  },
@@ -551,11 +552,11 @@
    "ts": 1798071231000,
    "cat": "رياضة",
    "country": "المغرب",
-   "score": 43.17537538888889,
+   "score": 42.99376661111111,
    "verifiedBy": [
     "سكاي نيوز عربية"
    ],
-   "verifiedAt": 1798075862349,
+   "verifiedAt": 1798076158458,
    "matches": 1,
    "world": true,
    "realImg": "https://www.skynewsarabia.com/images/v1/2026/12/24/1913267/1200/630/1-1913267.jpg",
@@ -593,11 +594,11 @@
    "ts": 1798070785000,
    "cat": "عربي",
    "country": "",
-   "score": 56.90281983333333,
+   "score": 56.72121105555556,
    "verifiedBy": [
     "الشرق الأوسط"
    ],
-   "verifiedAt": 1798075862347,
+   "verifiedAt": 1798076158456,
    "matches": 1,
    "world": false,
    "realImg": "https://static.srpcdigital.com/styles/1200x600/public/2026-12/1923243.jpeg.webp?VersionId=m5yJZvzXRsH9IcVcu0fWZo6DaUM7ZiUB",
@@ -633,12 +634,12 @@
    "ts": 1798070692000,
    "cat": "عربي",
    "country": "السعودية",
-   "score": 56.8459865,
+   "score": 56.66437772222222,
    "verifiedBy": [
     "الشرق الأوسط",
     "الرؤية عمان"
    ],
-   "verifiedAt": 1798075862347,
+   "verifiedAt": 1798076158456,
    "matches": 2,
    "world": true,
    "realImg": "https://static.srpcdigital.com/styles/1200x600/public/2026-12/1923177.jpeg.webp?VersionId=Hpu5zqknRPNgteiv8NHEaVg4HBoq9mUW",
@@ -758,13 +759,13 @@
    "ts": 1798070133000,
    "cat": "سياسة",
    "country": "أمريكا",
-   "score": 62.50437538888889,
+   "score": 62.32276661111111,
    "verifiedBy": [
     "فرانس 24 عربي",
     "سكاي نيوز عربية",
     "الجزيرة نت"
    ],
-   "verifiedAt": 1798075862346,
+   "verifiedAt": 1798076158455,
    "matches": 4,
    "world": true,
    "realImg": "https://s.france24.com/media/display/1879df3e-a166-11f1-b2da-005056bfb2b6/w:1280/p:16x9/AP26159716848955.jpg",
@@ -840,11 +841,11 @@
    "ts": 1798069899000,
    "cat": "عالمي",
    "country": "",
-   "score": 75.36137538888889,
+   "score": 75.17976661111112,
    "verifiedBy": [
     "CNN عربي"
    ],
-   "verifiedAt": 1798075862345,
+   "verifiedAt": 1798076158454,
    "matches": 1,
    "world": false,
    "realImg": "https://media.cnn.com/api/v1/images/stellar/prod/353504.jpg?c=16x9&q=w_800,c_fill",
@@ -1207,12 +1208,12 @@
    "ts": 1798068262000,
    "cat": "سياسة",
    "country": "إيران",
-   "score": 64.3609865,
+   "score": 64.17937772222223,
    "verifiedBy": [
     "BBC عربي",
     "فرانس 24 عربي"
    ],
-   "verifiedAt": 1798075862346,
+   "verifiedAt": 1798076158455,
    "matches": 2,
    "world": true,
    "realImg": "https://ichef.bbci.co.uk/news/1200/branded_arabic/c7b1/live/7eead650-ff1d-11f1-857b-116d6e26972c.jpg",
@@ -1289,14 +1290,14 @@
    "ts": 1798068113000,
    "cat": "سياسة",
    "country": "أمريكا",
-   "score": 81.26993094444444,
+   "score": 81.08832216666667,
    "verifiedBy": [
     "Egyptian Gazette",
     "Al Jazeera English",
     "France 24 English",
     "BBC World"
    ],
-   "verifiedAt": 1798075862344,
+   "verifiedAt": 1798076158452,
    "matches": 6,
    "world": true,
    "realImg": "https://egyptian-gazette.com/wp-content/uploads/2026/12/IMG_8592-scaled.webp",
@@ -1492,11 +1493,11 @@
    "ts": 1798066483000,
    "cat": "صحة",
    "country": "الهند",
-   "score": 58.273819833333334,
+   "score": 58.09221105555555,
    "verifiedBy": [
     "BBC World"
    ],
-   "verifiedAt": 1798075862346,
+   "verifiedAt": 1798076158456,
    "matches": 1,
    "world": true,
    "realImg": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/7432/live/350b4a70-fd41-11f1-ad09-436e17b59a2d.jpg",
@@ -1532,11 +1533,11 @@
    "ts": 1798066348000,
    "cat": "صحة",
    "country": "",
-   "score": 56.19131983333333,
+   "score": 56.009711055555556,
    "verifiedBy": [
     "سكاي نيوز عربية"
    ],
-   "verifiedAt": 1798075862347,
+   "verifiedAt": 1798076158456,
    "matches": 1,
    "world": false,
    "realImg": "https://www.skynewsarabia.com/images/v1/2026/12/24/1913263/1200/630/1-1913263.jpg",
@@ -1574,11 +1575,11 @@
    "ts": 1798065655000,
    "cat": "عالمي",
    "country": "العراق",
-   "score": 73.76781983333333,
+   "score": 73.58621105555555,
    "verifiedBy": [
     "سكاي نيوز عربية"
    ],
-   "verifiedAt": 1798075862345,
+   "verifiedAt": 1798076158454,
    "matches": 2,
    "world": true,
    "realImg": "https://www.skynewsarabia.com/images/v1/2026/12/24/1913261/1200/630/1-1913261.jpg",
@@ -1682,6 +1683,46 @@
   }
  },
  {
+  "id": "11543fa587",
+  "title": "ساندرز يتوعد بعرقلة صفقات ترمب لتسليح إسرائيل",
+  "label": "عربي، إسرائيل",
+  "cat": "عربي",
+  "ts": 1798064664000,
+  "s": {
+   "link": "https://www.aljazeera.net/news/2026/12/24/%d8%b3%d8%a7%d9%86%d8%af%d8%b1%d8%b2-%d9%8a%d8%aa%d9%88%d8%b9%d8%af-%d8%a8%d8%b9%d8%b1%d9%82%d9%84%d8%a9-%d8%b5%d9%81%d9%82%d8%a7%d8%aa-%d8%aa%d8%b1%d9%85%d8%a8-%d9%84%d8%aa%d8%b3%d9%84%d9%8a%d8%ad?traffic_source=rss",
+   "src": "الجزيرة نت",
+   "lang": "ar",
+   "ts": 1798064664000,
+   "cat": "عربي",
+   "country": "إسرائيل",
+   "score": 53.98059994444444,
+   "verifiedBy": [
+    "الجزيرة نت"
+   ],
+   "verifiedAt": 1798076158457,
+   "matches": 1,
+   "world": true,
+   "realImg": "https://www.aljazeera.net/wp-content/uploads/2026/12/getty_6b2c60ce68-1798070478.jpg?resize=1920%2C1440",
+   "realVideo": "",
+   "hasRealMedia": true,
+   "imgLicensed": false,
+   "singleSource": true,
+   "breaking": true,
+   "breakingSince": 1798076158457,
+   "numbersRemoved": [],
+   "ar": {
+    "title": "ساندرز يتوعد بعرقلة صفقات ترمب لتسليح إسرائيل",
+    "summary": "أعلن السيناتور الأمريكي بيرني ساندرز عزمه التحرك داخل مجلس الشيوخ لمنع صفقات تسليح إسرائيل، بعدما مضت إدارة ترمب في صفقات بقيمة تقارب 7 مليارات دولار رغم اعتراضات عليها من ديمقراطيين في الكونغرس.",
+    "body": "أعلن السيناتور الأمريكي بيرني ساندرز عزمه التحرك داخل مجلس الشيوخ لعرقلة صفقات أسلحة جديدة لإسرائيل، بعدما مضت إدارة الرئيس دونالد ترمب قبل أيام في إجراءات بيع أسلحة لتل أبيب بقيمة تقارب 7 مليارات دولار، رغم اعتراضات عليها من بعض قيادات الديمقراطيين في الكونغرس.\nوقال ساندرز -في تدوينة على منصة \"إكس\"- إن إدارة ترمب تسعى إلى إنفاق 2.8 مليار دولار من أموال دافعي الضرائب الأمريكيين على قنابل تزن ألفيْ رطل (نحو 907 كيلوغرامات) لصالح إسرائيل، مشيرا إلى أنها من نوع الأسلحة التي استُخدمت في ارتكاب الإبادة الجماعية في قطاع غزة.\nوأضاف أنه سيعمل -فور استئناف الكونغرس أعماله- مع أعضاء آخرين في مجلس الشيوخ لفرض تصويت على منع هذه الصفقات، داعيا إلى وقف تقديم المساعدات العسكرية لإسرائيل.\nوكانت إدارة ترمب قد أخطرت الكونغرس -الجمعة الماضي- بصفقات أسلحة لإسرائيل بقيمة تقارب 7 مليارات دولار، تشمل قنابل ثقيلة وذخائر موجهة وصواريخ اعتراضية، متجاوزة اعتراضات سبق أن أبداها مشرعون ديمقراطيون، وفق وكالة رويترز.\nورجحت صحيفة نيويورك تايمز أن تكون إدارة ترمب قد اختارت توقيت إخطار الكونغرس بالصفقات قُبيل عطلة نهاية العام، لتضييق هامش تحرك المشرعين وتفادي اعتراضات الديمقراطيين. وجاءت هذه الخطوة قبل 4 أيام من لقاء ترمب برئيس الوزراء الإسرائيلي غادي آيزنكوت في فلوريدا.\nونددت السيناتورة جين شاهين -وهي أبرز الأعضاء الديمقراطيين في لجنة العلاقات الخارجية بمجلس الشيوخ- بالقرار، معتبرة أنه يعكس تجاهلا لدور الكونغرس، وطالبت الإدارة بالتراجع عنه.\nكما اتهم غريغوري ميكس -الرئيس المرتقب للجنة الشؤون الخارجية بمجلس النواب- إدارة ترمب باستغلال عطلة نهاية العام لتمرير الصفقات، معربا عن مخاوفه من استخدام الأسلحة في انتهاك القانون الأمريكي والدولي في غزة ولبنان.\nوفي المقابل، بررت وزارة الخارجية الأمريكية المضي في الصفقات بالحاجة إلى تجديد مخزون إسرائيل العسكري، مؤكدة أنها أجرت مشاورات مع الكونغرس بشأنها.\nوبموجب قانون مراقبة تصدير الأسلحة الأمريكي، فإن أمام الكونغرس 15 يوما من تاريخ إخطاره رسميا بمعظم صفقات الأسلحة الكبرى لإسرائيل لإقرار تشريع يمنع تنفيذها.\nغير أن هذه المهلة تنقضي في 2 يناير/كانون الثاني المقبل، أي قبل يوم واحد من تولي الديمقراطيين السيطرة على مجلسيْ الكونغرس، مما يحد من فرص نجاح مساعيهم لوقف الصفقات، وفق صحيفة نيويورك تايمز.\nوفي حديث سابق للجزيرة، استبعد كبير الباحثين في المجلس الأمريكي للسياسة الخارجية جيمس روبنز نجاح الديمقراطيين في إلغاء الصفقة بعد المضي في إجراءاتها، لكنه لم يستبعد إخضاعها للمراجعة وعقد جلسات استماع في الكونغرس بشأن استخدام إسرائيل للأسلحة الأمريكية.\nومن جانبه، توقع أستاذ العلوم السياسية بالجامعة الأمريكية في باريس زياد ماجد اتساع نطاق الاعتراضات الديمقراطية مستقبلا، والمطالبة بفرض شروط على تسليح إسرائيل تضمن عدم استخدام الأسلحة الأمريكية في انتهاك القانون الدولي ."
+   },
+   "en": {
+    "title": "Sanders vows to block Trump's deals to arm Israel",
+    "summary": "US Senator Bernie Sanders announced his intention to move within the Senate to prevent arms deals with Israel, after the Trump administration proceeded with deals worth approximately $7 billion despite objections from Democrats in Congress.",
+    "body": "US Senator Bernie Sanders announced his intention to move within the Senate to obstruct new arms deals to Israel, after the administration of President Donald Trump a few days ago proceeded with measures to sell arms to Tel Aviv worth approximately $7 billion, despite objections to it from some Democratic leaders in Congress. Sanders said - in a blog post on the \"X\" platform - that the Trump administration seeks to spend $2.8 billion of American taxpayer money on bombs weighing two thousand pounds (about 907 kilograms) for the benefit of Israel, noting that they are the type of weapons that were used to commit genocide in the Gaza Strip. He added that he would work - as soon as Congress resumes its work - with other members of the Senate to impose a vote on blocking these deals, calling for a halt to providing military aid to Israel. The Trump administration notified Congress - last Friday - of arms deals to Israel worth approximately $7 billion, including heavy bombs, guided munitions, and interceptor missiles, overcoming objections previously raised by Democratic lawmakers, according to Reuters. The New York Times suggested that the Trump administration had chosen the timing of notifying Congress of the deals, before the end-of-year holiday, to narrow the scope for lawmakers to move and avoid Democratic objections. This step came 4 days before Trump's meeting with Israeli Prime Minister Gadi Eisenkot in Florida. Senator Jeanne Shaheen - the most prominent Democratic member of the Senate Foreign Relations Committee - denounced the decision, considering that it reflects a disregard for the role of Congress, and demanded that the administration retract it. Gregory Meeks, the prospective Chairman of the House Foreign Affairs Committee, also accused the Trump administration of using the end-of-year holiday to pass deals, expressing his fears about the use of weapons to violate American and international law in Gaza and Lebanon. On the other hand, the US State Department justified proceeding with the deals by the need to replenish Israel’s military stock, stressing that it had conducted consultations with Congress regarding them. Under the US Arms Export Control Act, Congress has 15 days from the date it is officially notified of most major arms deals to Israel to pass legislation preventing their implementation. However, this deadline expires next January 2, that is, one day before the Democrats take control of both chambers of Congress, which limits the chances of success in their efforts to stop the deals, according to the New York Times. In a previous interview with Al Jazeera, James Robbins, chief researcher at the American Foreign Policy Council, ruled out the Democrats' success in canceling the deal after proceeding with its procedures, but he did not rule out subjecting it to review and holding hearings in Congress regarding Israel's use of American weapons. For his part, Ziad Majed, professor of political science at the American University in Paris, expected the scope of democratic objections to expand in the future, and the demand to impose conditions on arming Israel to ensure that American weapons are not used in violation of international law."
+   }
+  }
+ },
+ {
   "id": "bf7f56dae0",
   "title": "أوكرانيا: رجال الإطفاء يكافحون النيران في مكاتب اللجنة الدولية للصليب الأحمر في كييف بعد الهجوم الروسي",
   "label": "سياسة، أمريكا",
@@ -1694,11 +1735,11 @@
    "ts": 1798064607000,
    "cat": "سياسة",
    "country": "أمريكا",
-   "score": 60.127375388888886,
+   "score": 59.94576661111111,
    "verifiedBy": [
     "Euronews"
    ],
-   "verifiedAt": 1798075862346,
+   "verifiedAt": 1798076158455,
    "matches": 1,
    "world": true,
    "realImg": "https://images.euronews.com/articles/stories/10/04/68/49/1200x675_cmsv2_61f169f4-b4b0-58dc-8b67-93d6513f8d9e-10046849.jpg",
@@ -1820,13 +1861,13 @@
    "ts": 1798063596000,
    "cat": "فن",
    "country": "",
-   "score": 50.509542055555556,
+   "score": 50.327933277777774,
    "verifiedBy": [
     "القدس العربي دولي",
     "الشرق الأوسط",
     "DW عربية"
    ],
-   "verifiedAt": 1798075862348,
+   "verifiedAt": 1798076158457,
    "matches": 3,
    "world": false,
    "realImg": "https://alquds.com/community/covers/pieces/5530/share.png?site=alquds&amp;v=05db7d081e3c77bfd594f372de7c3cf060b11c2efcbdbf5dd81d4b0c8a62c225",
@@ -1865,11 +1906,11 @@
    "ts": 1798063561000,
    "cat": "رياضة",
    "country": "",
-   "score": 36.48815316666666,
+   "score": 36.30654438888889,
    "verifiedBy": [
     "الشرق الأوسط"
    ],
-   "verifiedAt": 1798075862350,
+   "verifiedAt": 1798076158459,
    "matches": 1,
    "world": false,
    "realImg": "https://static.srpcdigital.com/styles/1200x600/public/2026-12/1923194.jpeg.webp?VersionId=lbzU2kGPWgcNPTXU4VTxu2y04OT74_qo",
@@ -1905,11 +1946,11 @@
    "ts": 1798063552000,
    "cat": "سياسة",
    "country": "العراق",
-   "score": 77.66035755555555,
+   "score": 77.3010443888889,
    "verifiedBy": [
     "CNN عربي"
    ],
-   "verifiedAt": 1798075568768,
+   "verifiedAt": 1798076158453,
    "matches": 1,
    "world": true,
    "realImg": "https://media.cnn.com/api/v1/images/stellar/prod/353503.jpg?c=16x9&q=w_800,c_fill",
@@ -1918,7 +1959,7 @@
    "imgLicensed": false,
    "singleSource": true,
    "breaking": true,
-   "breakingSince": 1798072258702,
+   "breakingSince": 1798076158453,
    "numbersRemoved": [],
    "ar": {
     "title": "القاهرة تُصدر بياناً عن \"تعرض ناقلة نفط على متنها بحارة مصريون لاعتداء\" قرب البصرة",
@@ -1926,9 +1967,9 @@
     "body": "صورة أرشيفية Copy link شارك Post to X Post to Facebook بريد إلكتروني تم نسخ الرابط (CNN)-- أعلنت وزارة الخارجية المصرية، الأربعاء، أنها تتابع ملابسات \"تعرض ناقلة نفط على متنها بحارة مصريون لاعتداء مسلح\" بالقرب من سواحل البصرة العراقية.\nوأضافت الوزارة، في بيان عبر فيسبوك، أن\"ناقلة النفط أوفيليا، التي ترفع علم جمهورية بنما، تعرضت لاعتداء مسلح بمنطقة الخليج بالقرب من سواحل البصرة، الثلاثاء، وعلى متنها عدد من البحارة، من بينهم 3 بحارة مصريين\".\nوتابعت: \"وجه وزير الخارجية بدر عبدالعاطي كلاً من السفارة المصرية في بغداد والقنصلية المصرية في البصرة بسرعة التواصل مع السلطات العراقية للاطمئنان على سلامة البحارة المصريين، كما وجه القطاع القنصلي بالوزارة بالتواصل مع أسرهم لإطلاعهم على مستجدات الموقف والجهود المبذولة في هذا الشأن\".\nوذكرت أن \"القنصلية المصرية في البصرة تواصلت مع السلطات العراقية، حيث تم التأكد من سلامة البحارة المصريين الثلاثة عقب مغادرتهم الناقلة وتوجههم إلى البصرة، كما أفادت السلطات العراقية بعدم تعرض الناقلة لأضرار جسيمة، وأنه من المقرر الانتهاء من أعمال إصلاحها ومغادرتها إلى ميناء الوصول خلال الساعات المقبلة\".\nولفتت الوزارة إلى أن \"القطاع القنصلي بالوزارة تواصل مباشرة مع البحارة المصريين للاطمئنان على سلامتهم، وتقديم كافة أوجه الدعم والمساعدة القنصلية اللازمة، وذلك في إطار حرص وزارة الخارجية على متابعة أوضاع المواطنين المصريين بالخارج وضمان أمنهم وسلامتهم\".\nوفي سياق متصل، نقلت وكالة الأنباء العراقية (واع)، عن رئيس اللجنة الأمنية في مجلس محافظة البصرة عقيل الفريجي، الأربعاء، تأكيده أن اللجنة المكلفة بالتحقيق في استهداف الناقلات النفطية \"ثبت لديها أن الهجمات لم تنطلق من داخل الأراضي العراقية\"، وأضاف أن \"التحقيقات مستمرة لمعرفة طبيعة المسيرات واتجاهاتها وتحديد مواقع انطلاقها \"."
    },
    "en": {
-    "title": "القاهرة تُصدر بياناً عن \"تعرض ناقلة نفط على متنها بحارة مصريون لاعتداء\" قرب البصرة",
-    "summary": "",
-    "body": ""
+    "title": "Cairo issues a statement about “an oil tanker carrying Egyptian sailors was attacked” near Basra",
+    "summary": "The Egyptian Ministry of Foreign Affairs announced, on Wednesday, that it was following up on the circumstances of “an oil tanker with Egyptian sailors on board being subjected to an armed attack” near the coast of Basra, Iraq.",
+    "body": "Archive photo Copy link Share Post to The ministry added, in a statement on Facebook, that “the oil tanker Ophelia, flying the flag of the Republic of Panama, was subjected to an armed attack in the Gulf region near the coast of Basra, on Tuesday, with a number of sailors on board, including 3 Egyptian sailors.” She continued: \"Foreign Minister Badr Abdel-Ati directed the Egyptian Embassy in Baghdad and the Egyptian Consulate in Basra to quickly communicate with the Iraqi authorities to ensure the safety of the Egyptian sailors. He also directed the Ministry's consular sector to communicate with their families to inform them of the latest developments in the situation and the efforts made in this regard.\" It stated, \"The Egyptian Consulate in Basra contacted the Iraqi authorities, where the safety of the three Egyptian sailors was confirmed after they left the tanker and headed to Basra. The Iraqi authorities also reported that the tanker was not exposed to serious damage, and that its repair work is scheduled to be completed and its departure to the port of arrival in the coming hours.\" The Ministry pointed out that \"the Ministry's consular sector communicated directly with the Egyptian sailors to ensure their safety, and to provide all necessary consular support and assistance, within the framework of the Ministry of Foreign Affairs' keenness to follow up on the conditions of Egyptian citizens abroad and ensure their security and safety.\" In a related context, the Iraqi News Agency (INA) quoted the head of the Security Committee in the Basra Provincial Council, Aqeel Al-Fariji, on Wednesday, as confirming that the committee charged with investigating the targeting of oil tankers “has proven that the attacks did not launch from within Iraqi territory,” and added that “investigations are continuing to determine the nature of the marches and their directions and determine their starting locations.”"
    }
   }
  },
@@ -1986,12 +2027,12 @@
    "ts": 1798062806000,
    "cat": "سياسة",
    "country": "",
-   "score": 59.02676427777778,
+   "score": 58.8451555,
    "verifiedBy": [
     "الجزيرة نت",
     "سكاي نيوز عربية"
    ],
-   "verifiedAt": 1798075862346,
+   "verifiedAt": 1798076158455,
    "matches": 3,
    "world": false,
    "realImg": "https://www.aljazeera.net/wp-content/uploads/2026/12/leb-9-1798064064.jpeg?resize=1920%2C1280&amp;quality=80",
@@ -2027,11 +2068,11 @@
    "ts": 1798062801000,
    "cat": "عربي",
    "country": "باكستان",
-   "score": 53.023708722222224,
+   "score": 52.84209994444444,
    "verifiedBy": [
     "الجزيرة نت"
    ],
-   "verifiedAt": 1798075862347,
+   "verifiedAt": 1798076158457,
    "matches": 1,
    "world": true,
    "realImg": "https://www.aljazeera.net/wp-content/uploads/2026/03/Kandahar-1773939379.jpg?resize=1920%2C1280&amp;quality=80",
@@ -2108,11 +2149,11 @@
    "ts": 1798062493000,
    "cat": "عالمي",
    "country": "إيران",
-   "score": 54.8354865,
+   "score": 54.65387772222222,
    "verifiedBy": [
     "BBC عربي"
    ],
-   "verifiedAt": 1798075862347,
+   "verifiedAt": 1798076158457,
    "matches": 2,
    "world": true,
    "realImg": "https://ichef.bbci.co.uk/news/1200/branded_arabic/5d30/live/61ac5590-fef6-11f1-b2da-2b3f653cd9b4.jpg",
@@ -2350,13 +2391,13 @@
    "ts": 1798061755000,
    "cat": "سياسة",
    "country": "أمريكا",
-   "score": 57.3844865,
+   "score": 57.202877722222226,
    "verifiedBy": [
     "فرانس 24 عربي",
     "القدس العربي دولي",
     "الشرق الأوسط"
    ],
-   "verifiedAt": 1798075862347,
+   "verifiedAt": 1798076158456,
    "matches": 4,
    "world": true,
    "realImg": "https://s.france24.com/media/display/05f5497e-ff13-11f1-b0f5-c96e65c7c051/w:1280/p:16x9/b2855516afaa8d16e5dcb2c5f230fa9a3507abf6w.jpg",
@@ -2518,11 +2559,11 @@
    "ts": 1798061182000,
    "cat": "فن",
    "country": "",
-   "score": 50.03431983333333,
+   "score": 49.85271105555555,
    "verifiedBy": [
     "الجزيرة نت"
    ],
-   "verifiedAt": 1798075862348,
+   "verifiedAt": 1798076158457,
    "matches": 1,
    "world": false,
    "realImg": "https://www.aljazeera.net/wp-content/uploads/2026/12/epa_6b2c5fedb915-1798070253.jpg?resize=1920%2C1440",
@@ -2563,7 +2604,7 @@
    "verifiedBy": [
     "الخبر دلوقتي"
    ],
-   "verifiedAt": 1798075869775,
+   "verifiedAt": 1798076164338,
    "matches": 1,
    "world": false,
    "realImg": "",
@@ -2808,11 +2849,11 @@
    "ts": 1798059909000,
    "cat": "سياسة",
    "country": "فرنسا",
-   "score": 74.2563753888889,
+   "score": 74.0747666111111,
    "verifiedBy": [
     "فرانس 24 عربي"
    ],
-   "verifiedAt": 1798075862345,
+   "verifiedAt": 1798076158454,
    "matches": 1,
    "world": true,
    "realImg": "https://s.france24.com/media/display/592d2a0c-ff0f-11f1-bce9-dda51d11c6f2/w:1280/p:16x9/AP26354728076595.jpg",
@@ -2851,11 +2892,11 @@
    "ts": 1798059895000,
    "cat": "رياضة",
    "country": "",
-   "score": 52.42552422222222,
+   "score": 52.066211055555556,
    "verifiedBy": [
     "الشرق الأوسط"
    ],
-   "verifiedAt": 1798075568770,
+   "verifiedAt": 1798076158457,
    "matches": 1,
    "world": false,
    "realImg": "https://static.srpcdigital.com/styles/1200x600/public/2026-12/1923133.jpeg.webp?VersionId=arQkqZ_mtRTd_uaca9ebKs5MP6XJKwhj",
@@ -2864,7 +2905,7 @@
    "imgLicensed": false,
    "singleSource": true,
    "breaking": true,
-   "breakingSince": 1798072258705,
+   "breakingSince": 1798076158457,
    "numbersRemoved": [],
    "ar": {
     "title": "«الدوري المصري»: فوز «قيصري» للزمالك على طلائع الجيش... وسموحة يكسر انتصارات بيراميدز",
@@ -2872,9 +2913,9 @@
     "body": "تغلب الزمالك بعشرة لاعبين على ضيفه طلائع الجيش 1 - صفر، الأربعاء، في المباراة التي احتضنها ملعب هيئة قناة السويس بالإسماعيلية، بينما تعادل بيراميدز سلبياً مع مُضيفه سموحة في أول تعثر له منذ بداية الموسم، وذلك ضمن منافسات الجولة 12 من الدوري المصري الممتاز لكرة القدم. ورفع الزمالك رصيده إلى 26 نقطة في المركز الثالث، بينما تجمد رصيد طلائع الجيش عند عشر نقاط في المركز 16.\nوفي المقابل، رفع بيراميدز رصيده إلى 34 نقطة في الصدارة بفارق ثماني نقاط عن الأهلي صاحب المركز الثاني الذي يلتقي الخميس مع سيراميكا كليوباترا في ختام الجولة، بينما رفع سموحة رصيده إلى 16 نقطة في المركز 12.\nوأكمل الزمالك المباراة بعشرة لاعبين بعد طرد مهاجمه أحمد شريف لحصوله على البطاقة الصفراء الثانية إثر تدخل عنيف في الدقيقة 39.\nوحاصر طلائع الجيش مضيفه في نصف ملعبه خلال الشوط الثاني مستغلاً النقص العددي، لكنه لم ينجح في ترجمة هجماته المتتالية إلى هدف التعادل.\nولعب إسلام محارب ضربة رأس من داخل منطقة الجزاء في الدقيقة 70 أمسكها المهدي سليمان حارس الزمالك، قبل أن ترد العارضة تسديدة قوية من محمد عاطف في الدقيقة التالية.\nوأشهر الحكم البطاقة الحمراء في وجه معتمد جمال مدرب الزمالك بسبب الاعتراض قبل نهاية المباراة بربع ساعة. ورد الدباغ بتسديدة ارتطمت بعارضة مرمى طلائع الجيش في الدقيقة 78.\nوفي مباراة جرت في التوقيت نفسه بالإسكندرية، أوقف سموحة سلسلة انتصارات ضيفه بيراميدز بانتزاعه تعادلاً سلبياً ليفقد الأخير أول نقطتين له في الدوري هذا الموسم.\nوشهدت الدقيقة 12 تمريرة عرضية لسموحة من ركلة ركنية على رأس محمد رجب الذي لعب كرة مرت أعلى العارضة، قبل أن يكرر المحاولة في منتصف الشوط الأول من ركلة حرة مرت فوق العارضة أيضاً.\nومع مرور نصف ساعة، أطلق أحمد عاطف لاعب بيراميدز تصويبة قوية من داخل منطقة الجزاء مرت بجوار المرمى، ثم تصدى حارس بيراميدز لضربة رأس من بابي بادجي قبل نهاية الشوط الأول بعشر دقائق إثر رمية تماس طولية نفذها علي جمال.\nومع انطلاق الشوط الثاني، ارتطمت تسديدة قوية لأحمد عبد القادر لاعب بيراميدز بالدفاع، ثم مرت تسديدة محمود صابر من خارج منطقة الجزاء بعيداً عن المرمى في الدقيقة 71.\nواقترب بيراميدز من التسجيل في الدقيقة 81 بعد انطلاقة ناصر ماهر وتمريرته إلى يوسف إبراهيم (أوباما) الذي سدد من انفراد ليتصدى لها حسين تيمور حارس سموحة، قبل أن يسدد مصطفى عبد الرؤوف (زيكو) كرة من انفراد في الدقيقة 89 مرت بجوار القائم الأيسر."
    },
    "en": {
-    "title": "«الدوري المصري»: فوز «قيصري» للزمالك على طلائع الجيش... وسموحة يكسر انتصارات بيراميدز",
-    "summary": "",
-    "body": ""
+    "title": "“Egyptian League”: “Kayseri” wins for Zamalek over Vanguards of El Gaish... and Smouha breaks Pyramids’ victories",
+    "summary": "Zamalek, with ten players, defeated its guest Talaea El Gaish 1-0 on Wednesday in the match hosted by the Suez Canal Authority Stadium in Ismailia.",
+    "body": "Zamalek, with ten players, defeated its guest, Talaea El Gaish, 1-0, on Wednesday, in the match hosted by the Suez Canal Authority Stadium in Ismailia, while Pyramids tied 0-0 with its host, Smouha, in its first stumble since the beginning of the season, in the 12th round of the Egyptian Premier League. Zamalek raised its score to 26 points in third place, while Tala’ea El Gaish’s score froze at ten points in 16th place. On the other hand, Pyramids raised its score to 34 points in the lead, eight points behind Al-Ahly, who is in second place, which will meet Thursday with Ceramica Cleopatra at the end of the round, while Smouha raised its score to 16 points in 12th place. Zamalek completed the match with ten players after its striker, Ahmed Sherif, was sent off for receiving the second yellow card following a violent intervention in the 39th minute. Vanguards of El Gaish besieged its host in its half of the field during the second half, taking advantage of the numerical deficiency, but did not succeed in translating its successive attacks into an equalizer. Islam Mohareb played a header from inside the penalty area in the 70th minute, which was caught by Zamalek goalkeeper Mahdi Soliman, before the crossbar was returned by a powerful shot from Mohamed Atef in the next minute. The referee showed the red card to Motamed Gamal, the Zamalek coach, due to the objection a quarter of an hour before the end of the match. Al-Dabbagh responded with a shot that hit the crossbar of Talaia El-Geish’s goal in the 78th minute. In a match that took place at the same time in Alexandria, Smouha stopped the series of victories for its guest, Pyramids, by snatching a goalless draw, causing the latter to lose its first two points in the league this season. The 12th minute saw a cross pass to Smouha from a corner kick on the head of Mohamed Ragab, who played a ball that went over the crossbar, before he repeated the attempt in the middle of the first half from a free kick that also went over the crossbar. With the passage of half an hour, Pyramids player Ahmed Atef fired a powerful shot from inside the penalty area that passed near the goal. Then the Pyramids goalkeeper blocked a header from Babi Badji ten minutes before the end of the first half following a long throw-in carried out by Ali Gamal. With the start of the second half, a powerful shot by Ahmed Abdel Qader, the Pyramids player, hit the defence, then Mahmoud Saber’s shot from outside the penalty area passed away from the goal in the 71st minute. Pyramids came close to scoring in the 81st minute after Nasser Maher’s run and his pass to Youssef Ibrahim (Obama), who shot from alone, but it was blocked by Hussein Taymour, Smouha’s goalkeeper, before Mostafa Abdel Raouf (Zico) shot a shot from alone. In the 89th minute, it passed near the left post."
    }
   }
  },
@@ -3095,7 +3136,7 @@
    "ts": 1798058831000,
    "cat": "سياسة",
    "country": "",
-   "score": 75.59759761111111,
+   "score": 75.41598883333333,
    "verifiedBy": [
     "Egyptian Gazette",
     "Egypt Independent",
@@ -3103,7 +3144,7 @@
     "France 24 English",
     "UN News"
    ],
-   "verifiedAt": 1798075862345,
+   "verifiedAt": 1798076158454,
    "matches": 5,
    "world": false,
    "realImg": "https://egyptian-gazette.com/wp-content/uploads/2026/12/IMG_8583.webp",
@@ -3348,11 +3389,11 @@
    "ts": 1798058065000,
    "cat": "اقتصاد",
    "country": "قطر",
-   "score": 72.1294865,
+   "score": 71.94787772222222,
    "verifiedBy": [
     "الأناضول"
    ],
-   "verifiedAt": 1798075862345,
+   "verifiedAt": 1798076158454,
    "matches": 1,
    "world": true,
    "realImg": "https://web-cdnprod.aa.com.tr/uploads/Contents/2026/12/23/thumbs_b_c_a8330ecdcba9fb832dc876f25a20c650.jpg",
@@ -3509,11 +3550,11 @@
    "ts": 1798057679000,
    "cat": "عربي",
    "country": "السودان",
-   "score": 65.89359761111112,
+   "score": 65.71198883333332,
    "verifiedBy": [
     "الأناضول"
    ],
-   "verifiedAt": 1798075862346,
+   "verifiedAt": 1798076158455,
    "matches": 1,
    "world": true,
    "realImg": "https://web-cdnprod.aa.com.tr/uploads/Contents/2026/12/23/thumbs_b_c_3649a181c1ac31315e530ff9d92ac30a.jpg",
@@ -3633,13 +3674,13 @@
    "ts": 1798057524000,
    "cat": "سياسة",
    "country": "",
-   "score": 57.79887538888889,
+   "score": 57.61726661111111,
    "verifiedBy": [
     "NYT World",
     "Gulf News",
     "BBC World"
    ],
-   "verifiedAt": 1798075862347,
+   "verifiedAt": 1798076158456,
    "matches": 3,
    "world": false,
    "realImg": "",
@@ -3658,7 +3699,7 @@
    "ar": {
     "title": "الاحتجاجات تضع بيروت على شفا طريق مسدود مع تصعيد أنصار حزب الله للمواجهة الحكومية",
     "summary": "وتمثل الاحتجاجات، التي دخلت أسبوعها الثالث، معضلة متنامية للحكومة اللبنانية التي تسعى إلى نزع سلاح الجماعة المسلحة دون إشعال صراع داخلي.",
-    "body": "وتمثل الاحتجاجات، التي دخلت أسبوعها الثالث، معضلة متزايدة للحكومة اللبنانية التي تسعى إلى نزع سلاح الجماعة المسلحة دون إشعال صراع داخلي."
+    "body": "وتمثل الاحتجاجات، التي دخلت أسبوعها الثالث، معضلة متنامية للحكومة اللبنانية التي تسعى إلى نزع سلاح الجماعة المسلحة دون إشعال صراع داخلي."
    }
   }
  },
@@ -3755,12 +3796,12 @@
    "ts": 1798056890000,
    "cat": "سياسة",
    "country": "باكستان",
-   "score": 74.41143094444445,
+   "score": 74.22982216666666,
    "verifiedBy": [
     "Egyptian Gazette",
     "Euronews"
    ],
-   "verifiedAt": 1798075862345,
+   "verifiedAt": 1798076158454,
    "matches": 2,
    "world": true,
    "realImg": "https://egyptian-gazette.com/wp-content/uploads/2026/12/IMG_8580.webp",
@@ -4038,11 +4079,11 @@
    "ts": 1798056067000,
    "cat": "اقتصاد",
    "country": "أمريكا",
-   "score": 57.908486499999995,
+   "score": 57.72687772222222,
    "verifiedBy": [
     "Al Jazeera English"
    ],
-   "verifiedAt": 1798075862346,
+   "verifiedAt": 1798076158456,
    "matches": 1,
    "world": true,
    "realImg": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1798056040.jpg?resize=1920%2C1080&amp;quality=80",
@@ -4120,11 +4161,11 @@
    "ts": 1798055703000,
    "cat": "اقتصاد",
    "country": "",
-   "score": 57.68604205555555,
+   "score": 57.50443327777778,
    "verifiedBy": [
     "BBC World"
    ],
-   "verifiedAt": 1798075862347,
+   "verifiedAt": 1798076158456,
    "matches": 1,
    "world": false,
    "realImg": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/4598/live/0e6a4550-feb4-11f1-9254-ef00a0bb8b1e.jpg",
@@ -4143,7 +4184,7 @@
    "ar": {
     "title": "\"مبولة جماعية\": سئمت مجالس سيدني من حفلات عيد الميلاد الصاخبة التي يقيمها الرحالة على الشاطئ",
     "summary": "التوتر بشأن الحفلات التي يغذيها الكحول وجبال القمامة التي خلفتها وراءها يتصاعد منذ سنوات.",
-    "body": "عندما وصلت كاثال لينش لأول مرة إلى سيدني منذ أربع سنوات كرحالة أيرلندية، كان هناك الكثير من الأشياء المجهولة. لكن الشيء الوحيد الذي كان يعرفه على وجه اليقين هو المكان الذي سيحتفل فيه بعيد الميلاد الأول له في أستراليا: شاطئ برونتي. وقال الشاب البالغ من العمر 29 عاما لبي بي سي بينما كان يتجه للسباحة على نفس الشاطئ في وقت سابق من هذا الأسبوع: \"إنه الحدث الذي يجب أن أذهب إليه\". لسنوات، يتجمع آلاف المسافرين والمغتربين، بعيدًا عن عائلاتهم، في 25 ديسمبر/كانون الأول في حديقة عشبية كبيرة على بعد أمتار من المحيط للاحتفال بما يسمى \"عيد ميلاد الأيتام\". يقول لينش: \"لقد أتيت إلى أستراليا، وتريد قضاء عيد الميلاد على الشاطئ، وهذا هو المكان الذي يأتي إليه جميع الأصدقاء الأيرلنديين والإنجليز الآخرين\". الآن أصبح مقيمًا دائمًا ولم يعد \"يتيمًا\"، لديه خطط أخرى هذا العام، لكنه يتذكر باعتزاز الاحتفالات الاحتفالية: \"لقد كان الأفضل\".\nرغم ذلك، لا يشارك العديد من السكان المحليين نفس الولع بالاحتفالات الصاخبة. تتجمع حشود عالية من المخمورين تصل إلى 15000 شخص في الحديقة الصغيرة، وغالبًا ما تتطلب المزيد من الأمن، مما يؤدي إلى تخويف رواد الشاطئ، وفي بعض المناسبات خرق القانون. لكن أولئك الذين يعيشون في المنطقة يُتركون أيضًا للتعامل مع مخلفات يوم الملاكمة الكبرى: تنظيف جبل العلب الفارغة والزجاجات المكسورة والقمامة العامة التي تُركت وراءها عندما ينحسر بحر قبعات سانتا والأجساد البرونزية. كما تسببت حفلات مماثلة في شاطئ كوجي المجاور في حدوث توتر لسنوات عديدة، وقد نالت السلطات في كلا الموقعين ما يكفي. هذا العام، تكثف الشرطة دورياتها وستفرض حظرًا على الكحول، في حين حذرت المجالس المحلية رواد الحفلات، في ملصقات ملصقة في جميع أنحاء الضواحي، من الابتعاد. إن الحملة - التي يقول النقاد إنها \"قاسية\" وتشكل تهديدًا لطريقة الحياة الأسترالية - تثير حربًا على امتداد الخط الساحلي الأكثر شهرة في البلاد. في أستراليا، غالبًا ما يأتي صباح يوم الملاكمة بتقارير إخبارية غاضبة حول الموسيقى الصاخبة والإفراط في شرب الخمر والسلوك الجامح على الواجهة البحرية لسيدني في عيد الميلاد. نظرًا لأن شاطئ بوندي يعد موطنًا لأجواء عيد الميلاد الأكثر ملائمة للعائلة هذه الأيام، فقد كانت برونتي وكوجي المجاورتين من النقاط الساخنة على مدار العقد الماضي. في عام 2024، دفع مجلس ويفرلي فاتورة مكونة من ستة أرقام لإزالة أكوام القمامة، بالإضافة إلى الأموال التي خصصوها لمزيد من الشرطة والأمن في ذلك اليوم. ومع إغلاق أعمال البناء لأجزاء كبيرة من متنزه برونتي العام الماضي، تحرك التجمع الجماهيري ببساطة بضعة كيلومترات أسفل الخط الساحلي إلى كوجي. اجتذبت حفلة رقص غير مصرح بها على الشاطئ والشاطئ الأمامي، مع مجموعات DJ المنبثقة، حشدًا يقدر بنحو 15000 شخص وولدت 20 طنًا من القمامة - وهو ما يكفي لملء حاوية شحن. وقد تم تحويل أجزاء من الشاطئ الأمامي إلى \"مبولة جماعية\"، غضب السكان المحليون، ونشروا صورًا لرجال يستخدمون الحديقة كمرحاض. عاشت مارغريت في المنطقة لأكثر من خمسة عقود، لكنها تجد نفسها الآن تتجنب الشاطئ في يوم عيد الميلاد حيث أصبحت الحفلات التي كانت مقبولة في السابق أكبر وأكثر صخبًا. تقول السيدة البالغة من العمر 75 عاماً، وهي تستعد للسباحة في حوض السباحة الصخري في برونتي: \"إنها رحلة صعبة للغاية\". \"نريد دعم السياح والتأكد من أنهم يستمتعون ببلدنا وأسلوب حياتنا. ولكن كمجتمع، نريد - خاصة في يوم عيد الميلاد - أن نستمتع به بأنفسنا\".\nوقال رئيس وزراء الولاية كريس مينز في وقت سابق من هذا الشهر: \"نريدهم أن يفعلوا ذلك بطريقة مسؤولة وألا يمتصوا الكثير من موارد دافعي الضرائب في نيو ساوث ويلز\". ولكن بعد سنوات من التوسل إلى المحتفلين ليكونوا أكثر احتراما وينظفوا أنفسهم، تصر المجالس المحلية الآن على عدم الحضور على الإطلاق. قال عمدة ويفرلي ستيفن لويس: \"برونتي ليست المكان المناسب للاحتفال\"، وهي رسالة مكتوبة على اللافتات التي وضعها مجلسه في جميع أنحاء المنطقة. وبالمثل ، طلب مجلس راندويك من الرحالة \"منح Coogee فرصة تفويت عيد الميلاد هذا العام\". وسيشهد كلا الشاطئين دوريات إضافية للشرطة والأمن، مع فرض حظر كامل على الكحول والزجاج وقمع السلوك المعادي للمجتمع. ويؤكد مجلس ويفرلي أنه \"لا يُمنع أحد\" وأن \"الشاطئ متاح للجميع\" - لكنه يقول إن كلاً من السكان المحليين والزوار \"أ\""
+    "body": "عندما وصلت كاثال لينش لأول مرة إلى سيدني منذ أربع سنوات كرحالة أيرلندية، كان هناك الكثير من الأشياء المجهولة. لكن الشيء الوحيد الذي كان يعرفه على وجه اليقين هو المكان الذي سيحتفل فيه بعيد الميلاد الأول له في أستراليا: شاطئ برونتي. وقال الشاب البالغ من العمر 29 عاما لبي بي سي بينما كان يتجه للسباحة على نفس الشاطئ في وقت سابق من هذا الأسبوع: \"إنه الحدث الذي يجب أن أذهب إليه\". لسنوات، يتجمع آلاف المسافرين والمغتربين، بعيدًا عن عائلاتهم، في 25 ديسمبر/كانون الأول في حديقة عشبية كبيرة على بعد أمتار من المحيط للاحتفال بما يسمى \"عيد ميلاد الأيتام\". يقول لينش: \"لقد أتيت إلى أستراليا، وتريد قضاء عيد الميلاد على الشاطئ، وهذا هو المكان الذي يأتي إليه جميع الأصدقاء الأيرلنديين والإنجليز الآخرين\". الآن أصبح مقيمًا دائمًا ولم يعد \"يتيمًا\"، لديه خطط أخرى هذا العام، لكنه يتذكر باعتزاز الاحتفالات الاحتفالية: \"لقد كان الأفضل\".\nرغم ذلك، لا يشارك العديد من السكان المحليين نفس الولع بالاحتفالات الصاخبة. تتجمع حشود عالية من المخمورين تصل إلى 15000 شخص في الحديقة الصغيرة، وغالبًا ما تتطلب المزيد من الأمن، مما يؤدي إلى تخويف رواد الشاطئ، وفي بعض المناسبات خرق القانون. لكن أولئك الذين يعيشون في المنطقة يُتركون أيضًا للتعامل مع مخلفات يوم الملاكمة الكبرى: تنظيف جبل العلب الفارغة والزجاجات المكسورة والقمامة العامة التي تُركت وراءها عندما ينحسر بحر قبعات سانتا والأجساد البرونزية. كما تسببت حفلات مماثلة في شاطئ كوجي المجاور في حدوث توتر لسنوات عديدة، وقد نالت السلطات في كلا الموقعين ما يكفي. هذا العام، تكثف الشرطة دورياتها وستفرض حظرًا على الكحول، في حين حذرت المجالس المحلية رواد الحفلات، في ملصقات ملصقة في جميع أنحاء الضواحي، من الابتعاد. إن الحملة - التي يقول النقاد إنها \"قاسية\" وتشكل تهديدًا لطريقة الحياة الأسترالية - تثير حربًا على امتداد الخط الساحلي الأكثر شهرة في البلاد. في أستراليا، غالبًا ما يأتي صباح يوم الملاكمة بتقارير إخبارية غاضبة حول الموسيقى الصاخبة والإفراط في شرب الخمر والسلوك الجامح على الواجهة البحرية لسيدني في عيد الميلاد. نظرًا لأن شاطئ بوندي يعد موطنًا لأجواء عيد الميلاد الأكثر ملائمة للعائلة هذه الأيام، فقد كانت برونتي وكوجي المجاورتين من النقاط الساخنة على مدار العقد الماضي. في عام 2024، دفع مجلس ويفرلي فاتورة مكونة من ستة أرقام لإزالة أكوام القمامة، بالإضافة إلى الأموال التي خصصوها لمزيد من الشرطة والأمن في ذلك اليوم. ومع إغلاق أعمال البناء لأجزاء كبيرة من متنزه برونتي العام الماضي، تحرك التجمع الجماهيري ببساطة بضعة كيلومترات أسفل الخط الساحلي إلى كوجي. اجتذبت حفلة رقص غير مصرح بها على الشاطئ والشاطئ الأمامي، مع مجموعات DJ المنبثقة، حشدًا يقدر بنحو 15000 شخص وولدت 20 طنًا من القمامة - وهو ما يكفي لملء حاوية شحن. وقد تم تحويل أجزاء من الشاطئ الأمامي إلى \"مبولة جماعية\"، غضب السكان المحليون، ونشروا صورًا لرجال يستخدمون الحديقة كمرحاض. عاشت مارغريت في المنطقة لأكثر من خمسة عقود، لكنها تجد نفسها الآن تتجنب الشاطئ في يوم عيد الميلاد حيث أصبحت الحفلات التي كانت مقبولة في السابق أكبر وأكثر صخبًا. تقول السيدة البالغة من العمر 75 عاماً، وهي تستعد للسباحة في حوض السباحة الصخري في برونتي: \"إنها رحلة صعبة للغاية\". \"نريد دعم السياح والتأكد من أنهم يستمتعون ببلدنا وأسلوب حياتنا. ولكن كمجتمع، نريد - خاصة في يوم عيد الميلاد - أن نستمتع به بأنفسنا\".\nوقال رئيس وزراء الولاية كريس مينز في وقت سابق من هذا الشهر: \"نريدهم أن يفعلوا ذلك بطريقة مسؤولة وألا يمتصوا الكثير من موارد دافعي الضرائب في نيو ساوث ويلز\". ولكن بعد سنوات من التوسل إلى المحتفلين ليكونوا أكثر احتراما وينظفوا أنفسهم، تصر المجالس المحلية الآن على عدم الحضور على الإطلاق. قال عمدة ويفرلي ستيفن لويس: \"برونتي ليست المكان المناسب للاحتفال\"، وهي رسالة مكتوبة على اللافتات التي وضعها مجلسه في جميع أنحاء المنطقة. وبالمثل ، طلب مجلس راندويك من الرحالة \"منح Coogee فرصة تفويت عيد الميلاد هذا العام\". وسيشهد كلا الشاطئين دوريات إضافية للشرطة والأمن، مع فرض حظر كامل على الكحول والزجاج وقمع السلوك المعادي للمجتمع. ويؤكد مجلس ويفرلي أنه \"لا يُمنع أحد\" وأن \"الشاطئ متاح للجميع\" - لكنه يقول إن السكان المحليين والزوار \"أ\""
    }
   }
  },
@@ -4160,11 +4201,11 @@
    "ts": 1798055440000,
    "cat": "اقتصاد",
    "country": "العراق",
-   "score": 57.525319833333334,
+   "score": 57.34371105555556,
    "verifiedBy": [
     "Al Jazeera English"
    ],
-   "verifiedAt": 1798075862347,
+   "verifiedAt": 1798076158456,
    "matches": 1,
    "world": true,
    "realImg": "https://www.aljazeera.com/wp-content/uploads/2026/12/reuters_6b2c0ecf-1798049487.jpg?resize=1920%2C1440",
@@ -9001,46 +9042,6 @@
     "title": "United Nations: 6,000 Yemenis have sought refuge in Djibouti and Somalia for protection",
     "summary": "The United Nations High Commissioner for Refugees has warned that the number of newly displaced people inside Yemen may exceed 1,000 by May",
     "body": "The United Nations High Commissioner for Refugees announced on Wednesday that 6,000 Yemenis have sought refuge in Djibouti and Somalia seeking international protection since the beginning of last September, in light of the escalation of fighting and the worsening displacement crisis in the country. The Commission said, in a statement, that more than 400,000 people have been forced to be displaced inside Yemen since the beginning of August 2026, while 6,000 others have taken refuge in Djibouti and Somalia since the beginning of September 2026. It warned that if the current conditions continue, the number of newly displaced people inside Yemen may exceed 800,000 people by May 2027. It added that it is urgently seeking to secure $61.5 million to help hundreds of thousands who have been forced to To flee their homes as a result of the fighting. The Commission indicated that the conflict is increasingly affecting about 66,000 refugees and asylum seekers in Yemen. She pointed to reports of deaths and injuries among them, in light of the difficulty of verifying the numbers due to the state of instability. This comes with the escalation of the wave of displacement in Yemen, as the International Organization for Migration announced, on December 21, that it had monitored the displacement of about 446,000 people since the beginning of 2026, most of them as a result of the ongoing escalation since last August. In the same context, the European Union warned, on Wednesday, of the deteriorating humanitarian conditions and the risk of famine in Yemen. He pointed out that the escalation since August led to the displacement of more than 400,000 people and exacerbated the suffering of millions of civilians. This coincided with the continuation of confrontations between government forces and the Houthis in the governorates of Taiz (southwest) and Ma’rib (central), where the Yemeni army announced, on Tuesday, thwarting Houthi attacks in Taiz, while accusing the group of targeting the city of Ma’rib with three ballistic missiles. Yemen has been witnessing a war since the Houthis took control of the capital, Sanaa, and several governorates in September 2014, before an Arab coalition led by Saudi Arabia intervened in March 2015, in support of the internationally recognized Yemeni government. The Houthis control most of the northern and western governorates, while government forces and their allies control the temporary capital, Aden, and large areas in the east and south of the country."
-   }
-  }
- },
- {
-  "id": "8a56118aea",
-  "title": "حماس: الإبادة بغزة لم تتوقف رغم اتفاق وقف النار وتغيير حكومة إسرائيل",
-  "label": "عربي، إسرائيل",
-  "cat": "عربي",
-  "ts": 1798042446000,
-  "s": {
-   "link": "https://www.aa.com.tr/ar/%D8%A7%D9%84%D8%AF%D9%88%D9%84-%D8%A7%D9%84%D8%B9%D8%B1%D8%A8%D9%8A%D8%A9/%D8%AD%D9%85%D8%A7%D8%B3-%D8%A7%D9%84%D8%A5%D8%A8%D8%A7%D8%AF%D8%A9-%D8%A8%D8%BA%D8%B2%D8%A9-%D9%84%D9%85-%D8%AA%D8%AA%D9%88%D9%82%D9%81-%D8%B1%D8%BA%D9%85-%D8%A7%D8%AA%D9%81%D8%A7%D9%82-%D9%88%D9%82%D9%81-%D8%A7%D9%84%D9%86%D8%A7%D8%B1-%D9%88%D8%AA%D8%BA%D9%8A%D9%8A%D8%B1-%D8%AD%D9%83%D9%88%D9%85%D8%A9-%D8%A5%D8%B3%D8%B1%D8%A7%D8%A6%D9%8A%D9%84/4168978",
-   "src": "الأناضول",
-   "lang": "ar",
-   "ts": 1798042446000,
-   "cat": "عربي",
-   "country": "إسرائيل",
-   "score": 57.10472077777778,
-   "verifiedBy": [
-    "الأناضول"
-   ],
-   "verifiedAt": 1798045562331,
-   "matches": 1,
-   "world": true,
-   "realImg": "https://web-cdnprod.aa.com.tr/uploads/Contents/2026/12/23/thumbs_b_c_9b7ba49e8a3e9c7102823df769ff2cb5.jpg",
-   "realVideo": "",
-   "hasRealMedia": true,
-   "imgLicensed": false,
-   "singleSource": true,
-   "breaking": true,
-   "breakingSince": 1798042862541,
-   "numbersRemoved": [],
-   "ar": {
-    "title": "حماس: الإبادة بغزة لم تتوقف رغم اتفاق وقف النار وتغيير حكومة إسرائيل",
-    "summary": "الحركة طالبت الوسطاء بتحرك فوري لإلزام تل أبيب بتنفيذ استحقاقات اتفاق وقف إطلاق النار",
-    "body": "قالت حركة حماس، الأربعاء، إن حرب الإبادة الجماعية الإسرائيلية في قطاع غزة لم تتوقف رغم اتفاق وقف إطلاق النار وتغيير الحكومة الإسرائيلية التي صعّدت عدوانها وانتهاكاتها بحق الفلسطينيين.\nوأضافت حماس، في بيان، أن \"تواصل اعتداءات الاحتلال على قطاع غزة وارتقاء 6 شهداء اليوم يؤكدان إصراره على مواصلة عدوانه وجرائمه بحق شعبنا الفلسطيني\".\nوأشارت إلى أن إسرائيل تفاقم الكارثة الإنسانية في غزة بمواصلة الحصار ومنع إدخال مواد الإيواء والتدفئة واستهداف خيام النازحين.\nوفي 10 ديسمبر/ كانون الأول الجاري، نالت حكومة آيزنكوت ثقة الكنيست بـ58 صوتا مقابل 50، وامتناع 11 نائبا وغياب آخر، لتنهي حكم بنيامين نتنياهو عقب انتخابات 27 أكتوبر/ تشرين الأول الماضي التي أفقدت معسكره الأغلبية البرلمانية.\nواستنكرت حماس \"الصمت الدولي وتجاهل مجلس السلام لجرائم الاحتلال اليومية، بما يوفر الغطاء لاستمرار الانتهاكات بحق المدنيين والأطفال\".\nوطالبت الوسطاء والأطراف المعنية بـ\"تحرك فوري لوقف جرائم الاحتلال وإلزامه باستحقاقات اتفاق وقف إطلاق النار الذي يترنح بفعل انتهاكاته\".\nورغم سريان اتفاق وقف إطلاق النار منذ 10 أكتوبر/ تشرين الأول 2025، يواصل الجيش الإسرائيلي خروقاته التي أسفرت عن مقتل ألف و823 فلسطينيا وإصابة 6 آلاف و583 آخرين، وفق أحدث حصيلة لوزارة الصحة في غزة.\nوأعلن الرئيس الأمريكي دونالد ترامب، في 15 يناير/ كانون الثاني 2026، تأسيس مجلس السلام ضمن خطته المكونة من 20 بندا بشأن غزة، قبل توقيع ميثاقه في 22 من الشهر ذاته بمدينة دافوس السويسرية.\nويتولى المجلس، برئاسة ترامب، الإشراف على ترتيبات إدارة غزة خلال المرحلة الانتقالية وحشد موارد الإعمار ومتابعة خطة وقف إطلاق النار التي أقرها مجلس الأمن الدولي بالقرار 2803 لعام 2025.\nولاحقا، ارتفعت حصيلة قتلى الهجمات الإسرائيلية على قطاع غزة إلى 8 فلسطينيين، إثر مقتل فلسطيني بقصف استهدف مركبة في مدينة خان يونس جنوبي القطاع، وفق مصدر طبي للأناضول.\nومن بين القتلى شاب كان يستعد لعقد قرانه بعد يومين، وآخر توفي متأثرا بجروح أصيب بها قبل أيام.\nكما أصيب فلسطينيون آخرون بهجمات إسرائيلية متفرقة على القطاع، بالتزامن مع تنفيذ الجيش عمليات نسف واسعة لمنازل ومنشآت شرقي مدينة غزة.\nومنذ أكتوبر/ تشرين الأول 2023، ترتكب إسرائيل بدعم أمريكي إبادة جماعية في قطاع غزة، أسفرت عن مقتل نحو 75 ألف فلسطيني وإصابة أكثر من 176 ألفا، معظمهم نساء وأطفال، وتدمير نحو 90 بالمئة من البنية التحتية.\nوتنظر محكمة العدل الدولية، وهي الجهاز القضائي الرئيس للأمم المتحدة، في دعوى قدمتها جنوب إفريقيا، وانضمت إليها دول عديدة، تتهم إسرائيل بارتكاب جريمة إبادة جماعية بحق الفلسطينيين في غزة."
-   },
-   "en": {
-    "title": "Hamas: The genocide in Gaza did not stop despite the ceasefire agreement and the change of the Israeli government",
-    "summary": "The movement called on the mediators to take immediate action to oblige Tel Aviv to implement the entitlements of the ceasefire agreement",
-    "body": "Hamas said on Wednesday that the Israeli genocidal war in the Gaza Strip did not stop despite the ceasefire agreement and the change of the Israeli government, which escalated its aggression and violations against the Palestinians. Hamas added, in a statement, that “the occupation’s continued attacks on the Gaza Strip and the rise of six martyrs today confirm its insistence on continuing its aggression and crimes against our Palestinian people.” She pointed out that Israel is exacerbating the humanitarian catastrophe in Gaza by continuing the siege, preventing the entry of shelter and heating materials, and targeting the tents of the displaced. On December 10, Eisenkot's government won the confidence of the Knesset by 58 votes to 50, with 11 abstentions and the absence of another, ending the rule of Benjamin Netanyahu following the elections of last October 27, which lost his camp's parliamentary majority. Hamas denounced \"the international silence and the Peace Council's disregard for the occupation's daily crimes, which provides cover for the continued violations against civilians and children.\" It called on the mediators and concerned parties to take \"immediate action to stop the occupation's crimes and commit it to the obligations of the ceasefire agreement, which is faltering due to its violations.\" Although the ceasefire agreement has been in effect since October 10, 2025, the Israeli army continues its violations that resulted in the death of 1,823 Palestinians and the injury of 6,583 others, according to the latest toll of the Ministry of Health in Gaza. On January 15, 2026, US President Donald Trump announced the establishment of the Peace Council as part of his 20-item plan regarding Gaza, before signing its charter on the 22nd of the same month in the Swiss city of Davos. The Council, headed by Trump, is responsible for supervising the arrangements for administering Gaza during the transitional phase, mobilizing reconstruction resources, and following up on the ceasefire plan approved by the UN Security Council in Resolution 2803 for the year 2025. Later, the death toll from the Israeli attacks on the Gaza Strip rose to 8 Palestinians, following the death of a Palestinian in a bombing that targeted a vehicle in the city of Khan Yunis, south of the Strip, according to a medical source for Anadolu. Among the dead was a young man who was preparing to get married two days later, and another who died from injuries he sustained a few days ago. Other Palestinians were also injured in separate Israeli attacks on the Gaza Strip, coinciding with the army carrying out massive bombing operations on homes and facilities east of Gaza City. Since October 2023, Israel, with American support, has been committing genocide in the Gaza Strip, resulting in the killing of about 75,000 Palestinians, the injury of more than 176,000, most of them women and children, and the destruction of about 90 percent of the infrastructure. The International Court of Justice, the main judicial body of the United Nations, is considering a lawsuit submitted by South Africa, joined by several countries, accusing Israel of committing genocide against the Palestinians in Gaza."
    }
   }
  }
