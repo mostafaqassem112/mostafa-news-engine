@@ -1,0 +1,98 @@
+#!/usr/bin/env python3
+"""Post new stories from the site to the Telegram channel @lkhabar_now.
+Runs after every build; posts only stories it has not posted before."""
+import json, os, sys, datetime, urllib.request, hashlib
+
+TOKEN = os.environ.get("TELEGRAM_BOT_TOKEN", "").strip()
+CHAT = os.environ.get("TELEGRAM_CHAT_ID", "@lkhabar_now").strip()
+WS = os.environ.get("GITHUB_WORKSPACE", "/tmp/gen")
+BASE = "https://mostafa-news.pages.dev"
+STATE = os.path.join(WS, "tg-state.json")
+MAX_PER_RUN = 3
+
+if not TOKEN:
+    print("tg: no TELEGRAM_BOT_TOKEN, skipping")
+    sys.exit(0)
+
+feed = None
+for p in ("/tmp/gen/feed.json", os.path.join(WS, "feed.json")):
+    if os.path.exists(p):
+        try:
+            feed = json.load(open(p, encoding="utf-8"))
+            break
+        except Exception:
+            feed = None
+if not feed:
+    print("tg: no feed.json, skipping")
+    sys.exit(0)
+
+state = {}
+if os.path.exists(STATE):
+    try:
+        state = json.load(open(STATE, encoding="utf-8"))
+    except Exception:
+        state = {}
+posted = state.get("posted", [])
+seen = set(posted)
+
+def sid(s):
+    return hashlib.md5(str(s.get("link", "")).encode()).hexdigest()[:10]
+
+def when(s):
+    try:
+        return int(s.get("ts") or 0)
+    except Exception:
+        return 0
+
+stories = [s for s in feed.get("stories", []) if s.get("manual")]
+stories.sort(key=when)  # oldest first so the channel reads in order
+
+fresh = [s for s in stories if sid(s) not in seen][-MAX_PER_RUN:]
+if not fresh:
+    print("tg: nothing new")
+    sys.exit(0)
+
+def post(text):
+    data = urllib.parse.urlencode({
+        "chat_id": CHAT, "text": text, "disable_web_page_preview": "false",
+    }).encode()
+    req = urllib.request.Request("https://api.telegram.org/bot%s/sendMessage" % TOKEN, data=data)
+    with urllib.request.urlopen(req, timeout=30) as r:
+        return json.load(r)
+
+import urllib.parse
+ok = 0
+for s in fresh:
+    title = str(s.get("ar", {}).get("title", "")).strip()
+    summary = str(s.get("ar", {}).get("summary", "")).strip()
+    link = BASE + "/s/" + sid(s)
+    if not title:
+        continue
+    body = title
+    if summary:
+        body += "\n\n" + (summary[:240] + "…" if len(summary) > 240 else summary)
+    body += "\n\n" + link
+    try:
+        res = post(body)
+        if res.get("ok"):
+            ok += 1
+            seen.add(sid(s))
+            posted.append(sid(s))
+            print("tg posted:", title[:60])
+        else:
+            print("tg error:", json.dumps(res, ensure_ascii=False)[:200])
+    except Exception as e:
+        msg = ""
+        try:
+            msg = e.read().decode()[:200]
+        except Exception:
+            pass
+        print("tg failed:", e, msg)
+
+state["posted"] = posted[-400:]
+state["last_run"] = datetime.datetime.utcnow().isoformat()
+try:
+    json.dump(state, open(STATE, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
+except Exception as e:
+    print("tg state write failed:", e)
+print("tg: posted %d of %d new" % (ok, len(fresh)))
