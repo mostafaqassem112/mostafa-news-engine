@@ -1,5 +1,45 @@
 [
  {
+  "id": "a37cc7c65b",
+  "title": "«التحالف»: اعتراض باليستي أطلقه الحوثيون باتجاه شرق السعودية",
+  "label": "عربي، السعودية",
+  "cat": "عربي",
+  "ts": 1798077689000,
+  "s": {
+   "link": "https://aawsat.com/node/5356293",
+   "src": "الشرق الأوسط",
+   "lang": "ar",
+   "ts": 1798077689000,
+   "cat": "عربي",
+   "country": "السعودية",
+   "score": 59.83754344444444,
+   "verifiedBy": [
+    "الشرق الأوسط"
+   ],
+   "verifiedAt": 1798077963529,
+   "matches": 2,
+   "world": true,
+   "realImg": "https://static.srpcdigital.com/styles/1200x600/public/2026-12/1923265.jpeg.webp?VersionId=nkxIpU7pepFtmNhK4lnc9oRPDW39_oCx",
+   "realVideo": "",
+   "hasRealMedia": true,
+   "imgLicensed": false,
+   "singleSource": true,
+   "breaking": true,
+   "breakingSince": 1798077963529,
+   "numbersRemoved": [],
+   "ar": {
+    "title": "«التحالف»: اعتراض باليستي أطلقه الحوثيون باتجاه شرق السعودية",
+    "summary": "أعلن تحالف دعم الشرعية في اليمن أن الدفاعات الجوية اعترضت ودمَّرت صاروخ طواف «كروز» و6 طائرات مسيَّرة أطلقتها الميليشيا الحوثية نحو السعودية، الأربعاء.",
+    "body": "أعلن اللواء الركن تركي المالكي، المتحدث باسم تحالف دعم الشرعية في اليمن، فجر اليوم (الخميس)، اعتراض وتدمير صاروخ باليستي أطلقته الميليشيا الحوثية الإرهابية باتجاه شرق السعودية، مشيراً إلى سقوط شظايا الاعتراض دون وقوع إصابات.\n- اعتراض وتدمير صاروخ باليستي أطلقته الميليشيا الحوثية الإرهابية باتجاه شرق المملكة.\nوكان الدفاع المدني السعودي قد أعلن زوال الخطر عن المنطقة الشرقية عقب وقت قصير من إطلاق صافرات الإنذار المبكر في حالات الطوارئ، ضمن الإجراءات المتبعة للتحذير من خطر."
+   },
+   "en": {
+    "title": "“Coalition”: Ballistic interception launched by the Houthis towards eastern Saudi Arabia",
+    "summary": "The Coalition to Support Legitimacy in Yemen announced that air defenses intercepted and destroyed a cruise missile and 6 drones launched by the Houthi militia towards Saudi Arabia, on Wednesday.",
+    "body": "Major General Turki Al-Maliki, spokesman for the Coalition to Support Legitimacy in Yemen, announced at dawn today (Thursday) the interception and destruction of a ballistic missile launched by the terrorist Houthi militia towards eastern Saudi Arabia, noting that fragments of the interceptor fell without causing any casualties. - Intercepting and destroying a ballistic missile launched by the terrorist Houthi militia towards the east of the Kingdom. The Saudi Civil Defense announced that the danger had passed from the Eastern Region shortly after sounding the early warning sirens in emergency situations, as part of the procedures followed to warn of danger."
+   }
+  }
+ },
+ {
   "id": "ade2742df1",
   "title": "يجتاح الطقس القاسي الولايات المتحدة في أكثر أيام السفر ازدحامًا قبل عيد الميلاد",
   "label": "عالمي، أمريكا",
@@ -12,11 +52,11 @@
    "ts": 1798076772000,
    "cat": "عالمي",
    "country": "أمريكا",
-   "score": 63.463553833333336,
+   "score": 63.277154555555555,
    "verifiedBy": [
     "BBC World"
    ],
-   "verifiedAt": 1798077658612,
+   "verifiedAt": 1798077963529,
    "matches": 1,
    "world": true,
    "realImg": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/2669/live/f125ef90-ff39-11f1-8e7e-f1e5bb030fb5.jpg",
@@ -52,11 +92,11 @@
    "ts": 1798076584000,
    "cat": "عربي",
    "country": "إيران",
-   "score": 59.348664944444444,
+   "score": 59.16226566666667,
    "verifiedBy": [
     "الشرق الأوسط"
    ],
-   "verifiedAt": 1798077658612,
+   "verifiedAt": 1798077963529,
    "matches": 1,
    "world": true,
    "realImg": "https://static.srpcdigital.com/styles/1200x600/public/2026-12/1923261_0.jpeg.webp?VersionId=7J.RDo9mGGT6.8AxB4GcxymAwM0Ept6k",
@@ -134,11 +174,11 @@
    "ts": 1798075187000,
    "cat": "عالمي",
    "country": "",
-   "score": 61.49494272222222,
+   "score": 61.308543444444446,
    "verifiedBy": [
     "NYT World"
    ],
-   "verifiedAt": 1798077658612,
+   "verifiedAt": 1798077963529,
    "matches": 1,
    "world": false,
    "realImg": "",
@@ -177,12 +217,12 @@
    "ts": 1798074761000,
    "cat": "سياسة",
    "country": "أمريكا",
-   "score": 68.23460938888888,
+   "score": 68.0482101111111,
    "verifiedBy": [
     "Al Jazeera English",
     "Gulf News"
    ],
-   "verifiedAt": 1798077658611,
+   "verifiedAt": 1798077963528,
    "matches": 2,
    "world": true,
    "realImg": "https://www.aljazeera.com/wp-content/uploads/2026/12/reuters_6b2c452f-1798063407.jpg?resize=1920%2C1440",
@@ -218,11 +258,11 @@
    "ts": 1798074572000,
    "cat": "سياسة",
    "country": "",
-   "score": 67.11910938888889,
+   "score": 66.9327101111111,
    "verifiedBy": [
     "NYT World"
    ],
-   "verifiedAt": 1798077658611,
+   "verifiedAt": 1798077963528,
    "matches": 1,
    "world": false,
    "realImg": "",
@@ -300,13 +340,13 @@
    "ts": 1798073351000,
    "cat": "اقتصاد",
    "country": "العراق",
-   "score": 65.37294272222222,
+   "score": 65.18654344444445,
    "verifiedBy": [
     "سكاي نيوز عربية",
     "فرانس 24 عربي",
     "الشرق الأوسط"
    ],
-   "verifiedAt": 1798077658611,
+   "verifiedAt": 1798077963529,
    "matches": 4,
    "world": true,
    "realImg": "https://www.skynewsarabia.com/images/v2/2026/10/23/1900255/1200/630/1-1900255.jpg",
@@ -342,12 +382,12 @@
    "ts": 1798073272000,
    "cat": "سياسة",
    "country": "أمريكا",
-   "score": 63.32466494444444,
+   "score": 63.13826566666667,
    "verifiedBy": [
     "القدس العربي",
     "الشرق الأوسط"
    ],
-   "verifiedAt": 1798077658612,
+   "verifiedAt": 1798077963529,
    "matches": 2,
    "world": true,
    "realImg": "https://media.alquds.co.uk/2026/12/3ipj-14-730x438-1-730x438-1.jpg",
@@ -383,11 +423,11 @@
    "ts": 1798073214000,
    "cat": "سياسة",
    "country": "أوكرانيا",
-   "score": 64.2892205,
+   "score": 64.10282122222222,
    "verifiedBy": [
     "CNN عربي"
    ],
-   "verifiedAt": 1798077658612,
+   "verifiedAt": 1798077963529,
    "matches": 1,
    "world": true,
    "realImg": "https://media.cnn.com/api/v1/images/stellar/prod/353505.jpg?c=16x9&q=w_800,c_fill",
@@ -423,12 +463,12 @@
    "ts": 1798072905000,
    "cat": "عالمي",
    "country": "أمريكا",
-   "score": 57.100387166666664,
+   "score": 56.91398788888889,
    "verifiedBy": [
     "القدس العربي دولي",
     "فرانس 24 عربي"
    ],
-   "verifiedAt": 1798077658612,
+   "verifiedAt": 1798077963530,
    "matches": 2,
    "world": true,
    "realImg": "https://cdn.alquds.com/uploads/eb075edd5efad4c57add7da4de030c97.jpg",
@@ -504,12 +544,12 @@
    "ts": 1798072788000,
    "cat": "عالمي",
    "country": "روسيا",
-   "score": 60.028887166666664,
+   "score": 59.84248788888889,
    "verifiedBy": [
     "BBC عربي",
     "الأناضول"
    ],
-   "verifiedAt": 1798077658612,
+   "verifiedAt": 1798077963529,
    "matches": 2,
    "world": true,
    "realImg": "https://ichef.bbci.co.uk/news/1200/branded_arabic/1503/live/5d393f00-ff2d-11f1-98a3-c1a7b2fcc972.jpg",
@@ -529,7 +569,7 @@
     "body": "بدأ سريان وقف إطلاق النار بين أوكرانيا وروسيا لمدة يومين بمناسبة عيد الميلاد، بعدما أسفرت سلسلة من الضربات الروسية خلال الساعات الـ24 الماضية عن مقتل 16 شخصاً على الأقل وإصابة عدد أكبر بكثير من الأشخاص، بحسب السلطات.\nوجاء وقف إطلاق النار، الذي دخل حيز التنفيذ عند الساعة التاسعة من مساء الأربعاء بتوقيت غرينتش، بعد يوم شهد قصفاً مكثفاً على العاصمة الأوكرانية كييف، فضلاً عن مدينتي زابوريجيا ودنيبرو.\nوهذه أولى ثلاث هدن، مدة كل منها 48 ساعة، التزم البلدان بمراعاتها خلال فترة الأعياد. وستشمل الهدنتان المقبلتان رأس السنة الميلادية وعيد الميلاد لدى المسيحيين الأرثوذكس في السادس والسابع من يناير/كانون الثاني.\nوأكدت وزارتا الدفاع الروسية والأوكرانية، بعد وقت قصير من دخول الاتفاق حيز التنفيذ، التزامهما به، لكن البلدين تعهدا أيضاً بالرد على أي انتهاكات.\nوحظي الاتفاق بدعم الرئيس الأمريكي دونالد ترامب، الذي أجرى اتصالين هاتفيين منفصلين مع زعيمي البلدين بهذا الشأن في وقت سابق من ديسمبر/كانون الأول.\nوبعد وقت قصير من بدء سريان وقف إطلاق النار، بدا أن الهدنة صامدة في أنحاء أوكرانيا.\nوفي مدينة سومي، التي تبعد نحو 32 كيلومتراً عن الحدود الروسية، ساد الهدوء. وأخذت المدينة، التي اعتادت دوي الانفجارات ليلاً ونهاراً، تنعم بلحظات الصمت الأولى، فيما خيّم ضباب شتوي رطب على المدينة الغارقة في الظلام.\nوعبر الإنترنت، ناقش السكان كيفية الاستفادة من هذين اليومين الثمينين، سواء باصطحاب الأطفال إلى الحديقة، أو التجمع حول شجرة عيد الميلاد في ساحة عامة، أو الإصغاء إلى الصمت، أو ببساطة النوم.\nوظل البعض متشككاً في ظل غياب وقف دائم لإطلاق النار. فحتى لو صمدت الهدن الثلاث، يُرجّح أن تُراق الدماء في الفترات الفاصلة بينها وبعد انتهائها.\nوكتب الناشط السياسي روديون باشوك على منصة إكس: \"قد يسود الهدوء في كييف ولفيف، لكن هل يُحدث حقاً أي فرق أن تُقتل اليوم أم غداً؟\"\nوكانت روسيا قد شنت غزوها واسع النطاق لأوكرانيا في فبراير/شباط 2022، فيما تطالب كييف منذ سنوات عديدة بوقف دائم لإطلاق النار.\nوقال الرئيس الأوكراني فولوديمير زيلينسكي، في وقت سابق من الشهر الجاري، إن موقف أوكرانيا هو \"ألا نعود إلى الحرب بعد وقف إطلاق النار هذا\".\nوقالت السلطات إن موجة من الهجمات الجوية الروسية، شملت أكثر من 80 صاروخاً و200 طائرة مسيّرة بحسب وكالة فرانس برس، بدأت في وقت متأخر من الثلاثاء، واستمرت في بعض المناطق طوال الأربعاء، قبل دخول وقف إطلاق النار حيز التنفيذ.\nوقُتل تسعة أشخاص في زابوريجيا خلال 24 ساعة، من بينهم امرأة تبلغ من العمر 34 عاماً وابنتاها البالغتان من العمر 11 و13 عاماً. وتتعرض المدينة الواقعة جنوبي البلاد بالقرب من خط المواجهة لهجمات مكثفة منذ عدة أسابيع.\nوقُتل ستة أشخاص في كييف منذ وقت متأخر من الثلاثاء وعلى مدار يوم الأربعاء، من بينهم أربعة على الأقل قُتلوا في ضربة روسية استهدفت حي بوديلسكي في العاصمة، خلال الساعات التي سبقت دخول وقف إطلاق النار حيز التنفيذ.\nوقال وزير الخارجية الأوكراني أيضاً إن روسيا استهدفت مكاتب بعثة اللجنة الدولية للصليب الأحمر في كييف، ما أدى إلى اندلاع حريق في المبنى.\nوفي مدينة دنيبرو، الواقعة إلى الشمال قليلاً، قُتلت امرأة تبلغ من العمر 58 عاماً وأُصيب رجل يبلغ من العمر 79 عاماً، في ضربة وقعت ليل الثلاثاء الأربعاء، بحسب حاكم المنطقة.\nوعقب الضربات، قالت مسؤولة السياسة الخارجية في الاتحاد الأوروبي، كايا كالاس، إن \"وحشية موسكو تتجلى بوضوح\"، وإن \"العالم سيراقب\" مدى احترامها لاتفاق وقف إطلاق النار.\nتعيش أولها، البالغة من العمر 41 عاماً، بالقرب من كييف، وتقول إنها \"لا تجد كلمات\" تصف بها ما كانت عليه الهجمات خلال الأسابيع القليلة الماضية.\nوتقول لبي بي سي: \"الأمر صعب، فبحسب ما نعرفه عن الروس، يقولون شيئاً ويفعلون شيئاً آخر\".\nوتضيف أولها: \"لست واثقة بنسبة 100 في المئة من أننا سننعم بفترة من الهدوء\".\nلكنها تخطط لقضاء عيد الميلاد مع أصدقائها وتعويض ما فاتها من النوم، إذ لم تحظَ بقسط كافٍ منه في الآونة الأخيرة، وتأمل أن يصمد وقف إطلاق النار في المدن وفي جميع أنحاء أوكرانيا أيضاً.\nوعلى غرار كثير من الأوكرانيين، تشكك أولها في إمكانية أن تمهّد هذه الهدن الطريق لفترة أطول من السلام.\nوتقول: \"بصراحة، لا أعتقد أن الحرب ستنتهي قريباً، وليس لديّ أي أصدقاء يعتقدون ذلك أيضاً\".\nوتضيف أولها: \"قد يسود الهدوء الآن، لكننا نتوقع بعد ذلك أن نشهد عدداً أكبر من الهجمات الصاروخية\".\nوأشاد أوكرانيون على مواقع التواصل الاجتماعي بوقف إطلاق النار بعد وقت قصير من دخوله حيز التنفيذ، معربين عن أملهم في أن يؤدي إلى توقف القتال لفترة أطول.\nوكتب أحدهم الأربعاء: \"ما نحتاج إليه ليس توقفاً مؤقتاً للقتال"
    },
    "en": {
-    "title": "A two-day ceasefire between Ukraine and Russia comes into effect on the occasion of Christmas",
+    "title": "A two-day Christmas ceasefire between Ukraine and Russia takes effect",
     "summary": "A ceasefire between Russia and Ukraine took effect for an hour on the occasion of Christmas, amid cautious calm, after Russian strikes that killed at least one person. This is the first of three truces agreed upon by the two countries during the holiday period, amid hopes that it will pave the way for a longer-term peace.",
     "body": "A two-day Christmas ceasefire between Ukraine and Russia came into force, after a series of Russian strikes over the past 24 hours killed at least 16 people and injured many more people, according to authorities. The ceasefire, which entered into force at nine o'clock on Wednesday evening GMT, came after a day that witnessed intense bombing of the Ukrainian capital, Kiev, as well as the cities of Zaporizhya and Dnipro. This is the first of three truces, each lasting 48 hours, that the two countries committed to observing during the holiday period. The next two truces will include New Year and Christmas for Orthodox Christians on January 6 and 7. Shortly after the agreement entered into force, the Russian and Ukrainian Defense Ministries confirmed their commitment to it, but the two countries also pledged to respond to any violations. The agreement received the support of US President Donald Trump, who made two separate phone calls with the leaders of the two countries in this regard earlier in December. Shortly after the ceasefire took effect, the truce appeared to be holding across Ukraine. In the city of Sumy, which is about 32 kilometers from the Russian border, calm prevailed. The city, which was accustomed to the sound of explosions day and night, began to enjoy the first moments of silence, while a humid winter fog descended over the city immersed in darkness. Online, residents discussed how to take advantage of these two precious days, whether by taking the children to the park, gathering around a Christmas tree in a public square, listening to the silence, or simply sleeping. Some remained skeptical in the absence of a permanent ceasefire. Even if the three truces hold, it is likely that blood will be shed in the periods between them and after they end. Political activist Rodion Pashuk wrote on the X platform: “Calm may prevail in Kiev and Lviv, but does it really make any difference whether you are killed today or tomorrow?”\nRussia launched its large-scale invasion of Ukraine in February 2022, while Kiev has been demanding a permanent ceasefire for many years. Ukrainian President Volodymyr Zelensky said earlier this month that Ukraine's position is \"not to return to war after this ceasefire.\" The authorities said that a wave of Russian air attacks, which included more than 80 missiles and 200 drones, according to Agence France-Presse, began late Tuesday, and continued in some areas throughout Wednesday, before the ceasefire entered into force. Nine people were killed in Zaporizhya within 24 hours, including a 34-year-old woman and her two daughters, aged 11 and 13. The city, located in the south of the country near the front line, has been subjected to intense attacks for several weeks. Six people were killed in Kiev since late Tuesday and throughout the day on Wednesday, including at least four who were killed in a Russian strike targeting the Podilsky district of the capital, during the hours before the ceasefire took effect. The Ukrainian Foreign Minister also said that Russia targeted the offices of the International Committee of the Red Cross delegation in Kiev, causing a fire to break out in the building. In the city of Dnipro, located slightly to the north, a 58-year-old woman was killed and a 79-year-old man was injured in a strike that occurred on Tuesday night, according to the region’s governor. Following the strikes, European Union foreign policy chief Kaya Kallas said that “Moscow’s brutality is clearly evident,” and that “the world will be watching” the extent to which it respects the ceasefire agreement. Olha, 41, lives near Kiev and says she has “no words” to describe what the attacks have been like over the past few weeks. “It is difficult,” she told the BBC. “According to what we know about the Russians, they say one thing and do another.” She adds, “I am not 100 percent confident that we will enjoy a period of calm.” But she plans to spend Christmas with her friends and catch up on the sleep she's been missing lately, and she hopes the ceasefire will hold in the cities and throughout Ukraine as well. Like many Ukrainians, Olaha is skeptical that these truces can pave the way for a longer period of peace. “Honestly, I don’t think the war will end soon, and I don’t have any friends who think so either,” she says. The first one adds: “Calm may prevail now, but after that we expect to witness a greater number of missile attacks.” Ukrainians on social media praised the ceasefire shortly after it took effect, expressing their hope that it would lead to a longer cessation of fighting. “What we need is not a temporary pause in the fighting,” one wrote on Wednesday"
    }
@@ -548,13 +588,13 @@
    "ts": 1798072769000,
    "cat": "اقتصاد",
    "country": "أمريكا",
-   "score": 67.01727605555556,
+   "score": 66.83087677777777,
    "verifiedBy": [
     "BBC World",
     "Al Jazeera English",
     "France 24 English"
    ],
-   "verifiedAt": 1798077658611,
+   "verifiedAt": 1798077963528,
    "matches": 3,
    "world": true,
    "realImg": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/85d9/live/ed059a40-ff2b-11f1-98a3-c1a7b2fcc972.jpg",
@@ -674,11 +714,11 @@
    "ts": 1798071231000,
    "cat": "رياضة",
    "country": "المغرب",
-   "score": 42.07738716666667,
+   "score": 41.89098788888889,
    "verifiedBy": [
     "سكاي نيوز عربية"
    ],
-   "verifiedAt": 1798077658615,
+   "verifiedAt": 1798077963532,
    "matches": 1,
    "world": true,
    "realImg": "https://www.skynewsarabia.com/images/v1/2026/12/24/1913267/1200/630/1-1913267.jpg",
@@ -799,11 +839,11 @@
    "ts": 1798070480000,
    "cat": "سياسة",
    "country": "",
-   "score": 65.61844272222223,
+   "score": 65.43204344444445,
    "verifiedBy": [
     "Al Jazeera English"
    ],
-   "verifiedAt": 1798077658611,
+   "verifiedAt": 1798077963529,
    "matches": 1,
    "world": false,
    "realImg": "https://www.aljazeera.com/wp-content/uploads/2026/12/2026-12-22T045954Z_1326400545_RC2QCPAKBZHR_RTRMADP_3_MALAYSIA-POLITICS-1798065493_a26479-1798070331.jpg?resize=1200%2C630&amp;quality=80",
@@ -824,7 +864,7 @@
    "ar": {
     "title": "الماليزي أنور ينجو من خروج باريسان ناسيونال، لكن الاختبارات الصعبة تنتظره",
     "summary": "يتمسك أنور إبراهيم بالسلطة بعد استقالة باريسان ناسيونال، لكنه يواجه أشهرا مضطربة وانتخابات صعبة",
-    "body": "كوالالمبور، ماليزيا – احتفظ رئيس الوزراء الماليزي أنور إبراهيم بأغلبيته البرلمانية على الرغم من خروج شريك رئيسي في الائتلاف، حيث تعهد حلفاؤه من ولايتي صباح وساراواك في بورنيو بإبقائه في السلطة. وتبدو حكومته آمنة في الوقت الراهن. لكن المحللين يتوقعون أن يجعل الحليف الذي انسحب - باريسان ناسيونال - الأشهر المقبلة مضطربة، ويقولون إن الفوز في الانتخابات المقبلة، المقرر حلول فبراير 2028، سيكون أكثر صعوبة. وقالت آيرا أزهري، الرئيس التنفيذي لمؤسسة آيدياز، وهي مؤسسة بحثية ماليزية: \"لا أعتقد أن أنور يجب أن يكون واثقاً أكثر من اللازم\". \"الأمور لا تزال غير مستقرة تماما.\"\nواندلعت الأزمة يوم الاثنين عندما قالت باريسان ناسيونال إنها فقدت الثقة في أنور وأعلنت استقالة وزرائها. كما جددت دعوتها لإجراء انتخابات مبكرة. واتهم رئيس الكتلة أحمد زاهد حميدي أنور بمحاولة استبداله كنائب لرئيس الوزراء بزعيم آخر من حزبه، المنظمة الوطنية الماليزية المتحدة (UMNO). ووصفها الزاهد بأنها محاولة لتقسيم الحزب. من جانبه، كان أنور قد زعم الأسبوع الماضي أنه كانت هناك مؤامرة لـ\"إسقاط\" حكومته، لكنها \"فشلت\". ولم يذكر من يقف وراء المؤامرة، لكن أحد مساعديه أشار إلى \"أطراف معينة داخل المنظمة الوطنية الماليزية المتحدة\"، وفقًا لموقع ماليزيااكيني الإخباري. وتمثل المواجهة أخطر تحدٍ لأنور منذ توليه منصبه على رأس حكومة الوحدة في نوفمبر 2022. وقال يوم الثلاثاء إن 126 من أصل 218 نائبًا أكدوا له دعمهم، أي 16 أكثر مما يحتاجه للحصول على أغلبية بسيطة. قبل خروج باريسان ناسيونال، كان لديه أغلبية ساحقة بلغت 156. وأصر أنور على أنه قادر على إكمال فترة ولايته، وقال للصحفيين إنه يرى \"مجالًا أكبر\" لدفع أجندته التشريعية \"بشكل شامل وسريع\". ويشغل تحالف أنور، باكاتان هارابان، 75 مقعدًا. ويأتي باقي دعمه من شركاء أصغر، وعلى رأسهم كتلتان في صباح وساراواك تشغلان 30 مقعدًا بينهما. وقال جيمس تشين، أستاذ الدراسات الآسيوية في جامعة تسمانيا في أستراليا، إن المشرعين من الدول الغنية بالموارد، الذين كانوا يتفاوضون من أجل قدر أكبر من الحكم الذاتي، \"يلعبون دوراً حاسماً\" في إبقاء أنور في منصبه. وقال تشين: \"كان أنور يلعب معهم الكرة... حيث منحهم تنازلات ومنحهم منحاً خاصة\". \"إنه نوع من شراء ولائهم.\"\nبالنسبة لصباح، ارتفعت المنحة الخاصة التي حصلت عليها هذا العام إلى 1.5 مليار رينجت (360 مليون دولار) من 600 مليون (144 مليون دولار) في العام السابق، بينما تستمر المحادثات حول مطالبتها بحصة أكبر من الإيرادات الفيدرالية. وفي الوقت نفسه، تسعى ولاية ساراواك إلى فرض سيطرة أكبر على نفطها وغازها. وقال ماسيدي مانجون، نائب رئيس ائتلاف صباح، غابونجان راكيات صباح، إن التحالف سيدعم الحكومة حتى نهاية فترة ولايتها. وقال لقناة الجزيرة: “كان الاعتبار الأهم لدينا دائمًا هو الاستقرار السياسي”. وأضاف أن أنور \"يستحق أن يحصل على المساحة والدعم لإكمال فترة ولايته الحالية\". كما أعاد حزب غابونجان بارتي ساراواك (GPS)، الذي يحكم ساراواك، تأكيد دعمه. وقال أسرول هادي عبد الله ساني، نائب الرئيس المساعد في مجموعة آسيا، وهي شركة استشارية، إن دعم الكتلتين هو \"في نهاية المطاف مجرد معاملات وليس التزاماً شخصياً لأنور\". ومع ذلك، قال إنه يتوقع أن يبقى أنور في منصبه حتى عام 2028، مشيراً إلى أن الحكومات السابقة نجت بأغلبيات أقل. كانت الشراكة بين أنور وباريسان ناسيونال بقيادة الزاهد غير مستقرة منذ البداية. وكانت المنظمة الوطنية الماليزية المتحدة، الحزب المهيمن في باريسان ناسيونال، قد قادت الحكومة الماليزية منذ الاستقلال في عام 1957 حتى عام 2018، عندما أطاح بها الناخبون بسبب فضيحة فساد ضخمة تورط فيها نجيب رزاق، رئيس الوزراء ورئيس الحزب آنذاك. وهو يقضي الآن عقوبة السجن بتهمة الفساد تحت الإقامة الجبرية. وأعقب ذلك سنوات من عدم الاستقرار، حيث تولى ثلاثة رؤساء للوزراء في أربع سنوات. ثم أنتجت الانتخابات في عام 2022 أول برلمان معلق في تاريخ ماليزيا. وجاء تحالف أنور، باكاتان هارابان، في المركز الأول لكنه خسر 30 مقعدا أقل من الأغلبية. باريسان ن"
+    "body": "كوالالمبور، ماليزيا – احتفظ رئيس الوزراء الماليزي أنور إبراهيم بأغلبيته البرلمانية على الرغم من خروج شريك رئيسي في الائتلاف، حيث تعهد حلفاؤه من ولايتي صباح وساراواك في بورنيو بإبقائه في السلطة. وتبدو حكومته آمنة في الوقت الراهن. لكن المحللين يتوقعون أن يجعل الحليف الذي انسحب - باريسان ناسيونال - الأشهر المقبلة مضطربة، ويقولون إن الفوز في الانتخابات المقبلة، المقرر حلول فبراير 2028، سيكون أكثر صعوبة. وقالت آيرا أزهري، الرئيس التنفيذي لمؤسسة آيدياز، وهي مؤسسة بحثية ماليزية: \"لا أعتقد أن أنور يجب أن يكون واثقاً أكثر من اللازم\". \"الأمور لا تزال غير مستقرة تماما.\"\nواندلعت الأزمة يوم الاثنين عندما قالت باريسان ناسيونال إنها فقدت الثقة في أنور وأعلنت استقالة وزرائها. كما جددت دعوتها لإجراء انتخابات مبكرة. واتهم رئيس الكتلة أحمد زاهد حميدي أنور بمحاولة استبداله كنائب لرئيس الوزراء بزعيم آخر من حزبه، المنظمة الوطنية الماليزية المتحدة (UMNO). ووصفها الزاهد بأنها محاولة لتقسيم الحزب. من جانبه، كان أنور قد زعم الأسبوع الماضي أنه كانت هناك مؤامرة لـ\"إسقاط\" حكومته، لكنها \"فشلت\". ولم يذكر من يقف وراء المؤامرة، لكن أحد مساعديه أشار إلى \"أطراف معينة داخل المنظمة الوطنية الماليزية المتحدة\"، وفقًا لموقع ماليزيااكيني الإخباري. وتمثل المواجهة أخطر تحدٍ لأنور منذ توليه منصبه على رأس حكومة الوحدة في نوفمبر 2022. وقال يوم الثلاثاء إن 126 من أصل 218 نائبًا أكدوا له دعمهم، أي 16 أكثر مما يحتاجه للحصول على أغلبية بسيطة. قبل خروج باريسان ناسيونال، كان لديه أغلبية ساحقة بلغت 156. وأصر أنور على أنه قادر على إكمال فترة ولايته، وقال للصحفيين إنه يرى \"مجالًا أكبر\" لدفع أجندته التشريعية \"بشكل شامل وسريع\". ويشغل تحالف أنور، باكاتان هارابان، 75 مقعدًا. ويأتي باقي دعمه من شركاء أصغر، وعلى رأسهم كتلتان في صباح وساراواك تشغلان 30 مقعدًا بينهما. وقال جيمس تشين، أستاذ الدراسات الآسيوية في جامعة تسمانيا في أستراليا، إن المشرعين من الدول الغنية بالموارد، الذين كانوا يتفاوضون من أجل قدر أكبر من الحكم الذاتي، \"يلعبون دوراً حاسماً\" في إبقاء أنور في منصبه. وقال تشين: \"كان أنور يلعب معهم الكرة... ويمنحهم تنازلات ويمنحهم منحاً خاصة\". \"إنه نوع من شراء ولائهم.\"\nبالنسبة لصباح، ارتفعت المنحة الخاصة التي حصلت عليها هذا العام إلى 1.5 مليار رينجت (360 مليون دولار) من 600 مليون (144 مليون دولار) في العام السابق، بينما تستمر المحادثات حول مطالبتها بحصة أكبر من الإيرادات الفيدرالية. وفي الوقت نفسه، تسعى ولاية ساراواك إلى فرض سيطرة أكبر على نفطها وغازها. وقال ماسيدي مانجون، نائب رئيس ائتلاف صباح، غابونجان راكيات صباح، إن التحالف سيدعم الحكومة حتى نهاية فترة ولايتها. وقال لقناة الجزيرة: “كان الاعتبار الأهم لدينا دائمًا هو الاستقرار السياسي”. وأضاف أن أنور \"يستحق أن يحصل على المساحة والدعم لإكمال فترة ولايته الحالية\". كما أعاد حزب غابونجان بارتي ساراواك (GPS)، الذي يحكم ساراواك، تأكيد دعمه. وقال أسرول هادي عبد الله ساني، نائب الرئيس المساعد في مجموعة آسيا، وهي شركة استشارية، إن دعم الكتلتين هو \"في نهاية المطاف مجرد معاملات وليس التزاماً شخصياً لأنور\". ومع ذلك، قال إنه يتوقع أن يبقى أنور في منصبه حتى عام 2028، مشيراً إلى أن الحكومات السابقة نجت بأغلبيات أصغر. كانت الشراكة بين أنور وباريسان ناسيونال بقيادة الزاهد غير مستقرة منذ البداية. وكانت المنظمة الوطنية الماليزية المتحدة، الحزب المهيمن في باريسان ناسيونال، قد قادت الحكومة الماليزية منذ الاستقلال في عام 1957 حتى عام 2018، عندما أطاح بها الناخبون بسبب فضيحة فساد ضخمة تورط فيها نجيب رزاق، رئيس الوزراء ورئيس الحزب آنذاك. وهو يقضي الآن عقوبة السجن بتهمة الفساد تحت الإقامة الجبرية. وأعقب ذلك سنوات من عدم الاستقرار، حيث تولى ثلاثة رؤساء للوزراء في أربع سنوات. ثم أنتجت الانتخابات في عام 2022 أول برلمان معلق في تاريخ ماليزيا. وجاء تحالف أنور، باكاتان هارابان، في المركز الأول لكنه خسر 30 مقعدا أقل من الأغلبية. باريسان ن"
    }
   }
  },
@@ -841,11 +881,11 @@
    "ts": 1798070400000,
    "cat": "سياسة",
    "country": "إيران",
-   "score": 65.56955383333333,
+   "score": 65.38315455555556,
    "verifiedBy": [
     "Al Jazeera English"
    ],
-   "verifiedAt": 1798077658611,
+   "verifiedAt": 1798077963529,
    "matches": 1,
    "world": true,
    "realImg": "https://www.aljazeera.com/wp-content/uploads/2026/12/AFP__20261216__E2N64BU__v2__HighRes__TopshotIranUsIsraelWarDailyLife-1798063282.jpg?resize=1920%2C1440",
@@ -881,13 +921,13 @@
    "ts": 1798070133000,
    "cat": "سياسة",
    "country": "أمريكا",
-   "score": 61.40638716666667,
+   "score": 61.21998788888889,
    "verifiedBy": [
     "فرانس 24 عربي",
     "سكاي نيوز عربية",
     "الجزيرة نت"
    ],
-   "verifiedAt": 1798077658612,
+   "verifiedAt": 1798077963529,
    "matches": 4,
    "world": true,
    "realImg": "https://s.france24.com/media/display/1879df3e-a166-11f1-b2da-005056bfb2b6/w:1280/p:16x9/AP26159716848955.jpg",
@@ -963,11 +1003,11 @@
    "ts": 1798069899000,
    "cat": "عالمي",
    "country": "",
-   "score": 74.26338716666666,
+   "score": 74.07698788888888,
    "verifiedBy": [
     "CNN عربي"
    ],
-   "verifiedAt": 1798077658611,
+   "verifiedAt": 1798077963528,
    "matches": 1,
    "world": false,
    "realImg": "https://media.cnn.com/api/v1/images/stellar/prod/353504.jpg?c=16x9&q=w_800,c_fill",
@@ -1073,7 +1113,7 @@
  },
  {
   "id": "2cc7c12db4",
-  "title": "ميانمار توقف هجماتها خلال عيد الميلاد مع استمرار الغارات الجوية",
+  "title": "ميانمار توقف هجماتها خلال عيد الميلاد مع استمرار الضربات الجوية",
   "label": "سياسة",
   "cat": "سياسة",
   "ts": 1798069035000,
@@ -1084,11 +1124,11 @@
    "ts": 1798069035000,
    "cat": "سياسة",
    "country": "",
-   "score": 64.92069866666667,
+   "score": 64.54898788888889,
    "verifiedBy": [
     "Al Jazeera English"
    ],
-   "verifiedAt": 1798077353280,
+   "verifiedAt": 1798077963529,
    "matches": 1,
    "world": false,
    "realImg": "https://www.aljazeera.com/wp-content/uploads/2026/12/reuters_6b2c440c-1798063116.jpg?resize=1920%2C1440",
@@ -1097,7 +1137,7 @@
    "imgLicensed": false,
    "singleSource": true,
    "breaking": true,
-   "breakingSince": 1798077353280,
+   "breakingSince": 1798077963529,
    "numbersRemoved": [
     "24",
     "26"
@@ -1108,9 +1148,9 @@
     "body": "Myanmar’s military will halt offensive operations for Christmas, President Min Aung Hlaing has announced, as air strikes and fighting continue across the country.\nIn a televised speech on state media on Wednesday, the former army chief and 2021 coup leader said the pause would let Christian communities celebrate the holiday.\nMin Aung Hlaing said the 36-hour pause would begin on Thursday and end on Saturday and would not include “self-defence” measures allowing troops to respond if attacked. Because the conditional ceasefire was decided unilaterally, it was unclear whether armed groups would observe it.\nChristmas is not widely observed in Myanmar, a mostly Buddhist country, but several of the major groups the military is fighting have Christian members.\nNay Phone Latt, a spokesperson for the National Unity Government, which coordinates opposition to military rule, dismissed the announcement as untrustworthy.\nHe said a short ceasefire would not erase “years of daily torture and killings of civilians”.\nMilitary offensives and air strikes are continuing in the front-line states and regions of Rakhine, eastern Shan, Chin, Sagaing and Magway.\nMyanmar Now, an independent news outlet, reported that air strikes killed at least 18 people in Karenni and Rakhine states over the weekend, citing locals and resistance authorities.\nAn earlier unilateral pause did not stop the bombing. A monitoring group, Myanmar Witness, documented 65 military air strikes after the army declared a ceasefire in April 2025 following a major earthquake .\nMyanmar’s civil war intensified after the military overthrew the elected government in February 2021 and arrested Aung San Suu Kyi. The army is fighting long-established ethnic armies and newer resistance groups formed since the coup.\nThe war has killed more than 100,000 people and displaced 3.8 million.\nMin Aung Hlaing was sworn in as president in April after an election UN experts dismissed as a “sham”. The military has since been regaining ground , helped by conscription, a heavy air campaign and Chinese backing.\nHis government plans a peace conference in the capital, Naypyidaw, from February 5 to 9. Reuters reported on December 14 that a new peace plan could offer economic incentives to armed groups while the military keeps fighting.\nMin Aung Hlaing’s April call for armed groups to join talks within 100 days was rebuffed ."
    },
    "ar": {
-    "title": "ميانمار توقف هجماتها خلال عيد الميلاد مع استمرار الغارات الجوية",
+    "title": "ميانمار توقف هجماتها خلال عيد الميلاد مع استمرار الضربات الجوية",
     "summary": "أعلن رئيس ميانمار مين أونج هلاينج أن جيش ميانمار سيوقف عملياته الهجومية بمناسبة عيد الميلاد، مع استمرار الغارات الجوية والقتال في جميع أنحاء البلاد. وفي خطاب متلفز بثته وسائل الإعلام الرسمية يوم الأربعاء، قال قائد الجيش السابق وزعيم انقلاب ",
-    "body": "أعلن رئيس ميانمار مين أونج هلاينج أن جيش ميانمار سيوقف عملياته الهجومية بمناسبة عيد الميلاد، مع استمرار الغارات الجوية والقتال في جميع أنحاء البلاد. وفي خطاب متلفز بثته وسائل الإعلام الرسمية يوم الأربعاء، قال قائد الجيش السابق وزعيم انقلاب 2021 إن التوقف سيسمح للمجتمعات المسيحية بالاحتفال بالعيد. وقال مين أونج هلاينج إن الهدنة لمدة 36 ساعة ستبدأ يوم الخميس وتنتهي يوم السبت ولن تشمل إجراءات \"الدفاع عن النفس\" التي تسمح للقوات بالرد إذا تعرضت لهجوم. ولأن وقف إطلاق النار المشروط قد تقرر من جانب واحد، لم يكن من الواضح ما إذا كانت الجماعات المسلحة ستلتزم به. ولا يتم الاحتفال بعيد الميلاد على نطاق واسع في ميانمار، وهي دولة ذات أغلبية بوذية، لكن العديد من الجماعات الرئيسية التي يقاتلها الجيش تضم أعضاء مسيحيين. ورفض ناي فون لات، المتحدث باسم حكومة الوحدة الوطنية، التي تنسق المعارضة للحكم العسكري، هذا الإعلان ووصفه بأنه غير جدير بالثقة. وقال إن وقف إطلاق النار القصير لن يمحو \"سنوات من التعذيب اليومي وقتل المدنيين\". وتستمر الهجمات العسكرية والغارات الجوية في ولايات ومناطق خط المواجهة في راخين وشرق شان وتشين وساجاينج وماجواي. وذكرت وكالة ميانمار الآن الإخبارية المستقلة أن الغارات الجوية أسفرت عن مقتل ما لا يقل عن 18 شخصًا في ولايتي كاريني وراخين خلال عطلة نهاية الأسبوع، نقلاً عن السكان المحليين وسلطات المقاومة. والتوقف السابق من جانب واحد لم يوقف القصف. ووثقت مجموعة المراقبة ميانمار ويتنس 65 غارة جوية عسكرية بعد أن أعلن الجيش وقف إطلاق النار في أبريل 2025 في أعقاب زلزال كبير. اشتدت الحرب الأهلية في ميانمار بعد أن أطاح الجيش بالحكومة المنتخبة في فبراير 2021 واعتقل أونغ سان سو تشي. ويقاتل الجيش جيوشاً عرقية راسخة وجماعات مقاومة أحدث تشكلت منذ الانقلاب. وأودت الحرب بحياة أكثر من 100 ألف شخص وشردت 3.8 مليون. وأدى مين أونج هلاينج اليمين الدستورية رئيسا للبلاد في أبريل/نيسان بعد انتخابات وصفها خبراء الأمم المتحدة بأنها \"زائفة\". ومنذ ذلك الحين، بدأ الجيش يستعيد الأرض، بمساعدة التجنيد الإجباري، وحملة جوية مكثفة ودعم صيني. وتخطط حكومته لعقد مؤتمر للسلام في العاصمة نايبيداو في الفترة من 5 إلى 9 فبراير/شباط. وذكرت رويترز في 14 ديسمبر/كانون الأول أن خطة سلام جديدة يمكن أن تقدم حوافز اقتصادية للجماعات المسلحة بينما يواصل الجيش القتال. وقد رُفضت الدعوة التي أطلقها مين أونج هلاينج في إبريل/نيسان للجماعات المسلحة للانضمام إلى المحادثات في غضون 100 يوم."
+    "body": "أعلن رئيس ميانمار مين أونج هلاينج أن جيش ميانمار سيوقف عملياته الهجومية بمناسبة عيد الميلاد، مع استمرار الغارات الجوية والقتال في جميع أنحاء البلاد. وفي خطاب متلفز بثته وسائل الإعلام الرسمية يوم الأربعاء، قال قائد الجيش السابق وزعيم انقلاب 2021 إن التوقف سيسمح للمجتمعات المسيحية بالاحتفال بالعيد. وقال مين أونج هلاينج إن الهدنة لمدة 36 ساعة ستبدأ يوم الخميس وتنتهي يوم السبت ولن تشمل إجراءات \"الدفاع عن النفس\" التي تسمح للقوات بالرد إذا تعرضت لهجوم. ولأن وقف إطلاق النار المشروط قد تقرر من جانب واحد، لم يكن من الواضح ما إذا كانت الجماعات المسلحة ستلتزم به. ولا يتم الاحتفال بعيد الميلاد على نطاق واسع في ميانمار، وهي دولة ذات أغلبية بوذية، لكن العديد من الجماعات الرئيسية التي يقاتلها الجيش تضم أعضاء مسيحيين. ورفض ناي فون لات، المتحدث باسم حكومة الوحدة الوطنية، التي تنسق المعارضة للحكم العسكري، هذا الإعلان ووصفه بأنه غير جدير بالثقة. وأضاف أن وقف إطلاق النار القصير لن يمحو \"سنوات من التعذيب اليومي وقتل المدنيين\". وتستمر الهجمات العسكرية والغارات الجوية في ولايات ومناطق خط المواجهة في راخين وشرق شان وتشين وساجاينج وماجواي. وذكرت وكالة ميانمار الآن الإخبارية المستقلة أن الغارات الجوية أسفرت عن مقتل ما لا يقل عن 18 شخصًا في ولايتي كاريني وراخين خلال عطلة نهاية الأسبوع، نقلاً عن السكان المحليين وسلطات المقاومة. والتوقف السابق من جانب واحد لم يوقف القصف. ووثقت مجموعة المراقبة ميانمار ويتنس 65 غارة جوية عسكرية بعد أن أعلن الجيش وقف إطلاق النار في أبريل 2025 في أعقاب زلزال كبير. اشتدت الحرب الأهلية في ميانمار بعد أن أطاح الجيش بالحكومة المنتخبة في فبراير 2021 واعتقل أونغ سان سو تشي. ويقاتل الجيش جيوشاً عرقية راسخة وجماعات مقاومة أحدث تشكلت منذ الانقلاب. وأودت الحرب بحياة أكثر من 100 ألف شخص وشردت 3.8 مليون. وأدى مين أونج هلاينج اليمين الدستورية رئيسا للبلاد في أبريل/نيسان بعد انتخابات وصفها خبراء الأمم المتحدة بأنها \"زائفة\". ومنذ ذلك الحين، بدأ الجيش يستعيد الأرض، بمساعدة التجنيد الإجباري، وحملة جوية مكثفة ودعم صيني. وتخطط حكومته لعقد مؤتمر للسلام في العاصمة نايبيداو في الفترة من 5 إلى 9 فبراير/شباط. وذكرت رويترز في 14 ديسمبر/كانون الأول أن خطة سلام جديدة يمكن أن تقدم حوافز اقتصادية للجماعات المسلحة بينما يواصل الجيش القتال. وقد رُفضت الدعوة التي أطلقها مين أونج هلاينج في إبريل/نيسان للجماعات المسلحة للانضمام إلى المحادثات في غضون 100 يوم."
    }
   }
  },
@@ -1290,12 +1330,12 @@
    "ts": 1798068262000,
    "cat": "سياسة",
    "country": "إيران",
-   "score": 63.262998277777776,
+   "score": 63.076599,
    "verifiedBy": [
     "BBC عربي",
     "فرانس 24 عربي"
    ],
-   "verifiedAt": 1798077658612,
+   "verifiedAt": 1798077963529,
    "matches": 2,
    "world": true,
    "realImg": "https://ichef.bbci.co.uk/news/1200/branded_arabic/c7b1/live/7eead650-ff1d-11f1-857b-116d6e26972c.jpg",
@@ -1372,14 +1412,14 @@
    "ts": 1798068113000,
    "cat": "سياسة",
    "country": "أمريكا",
-   "score": 80.17194272222221,
+   "score": 79.98554344444445,
    "verifiedBy": [
     "Egyptian Gazette",
     "Al Jazeera English",
     "France 24 English",
     "BBC World"
    ],
-   "verifiedAt": 1798077658610,
+   "verifiedAt": 1798077963527,
    "matches": 6,
    "world": true,
    "realImg": "https://egyptian-gazette.com/wp-content/uploads/2026/12/IMG_8592-scaled.webp",
@@ -1575,11 +1615,11 @@
    "ts": 1798066483000,
    "cat": "صحة",
    "country": "الهند",
-   "score": 57.17583161111111,
+   "score": 56.98943233333333,
    "verifiedBy": [
     "BBC World"
    ],
-   "verifiedAt": 1798077658612,
+   "verifiedAt": 1798077963530,
    "matches": 1,
    "world": true,
    "realImg": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/7432/live/350b4a70-fd41-11f1-ad09-436e17b59a2d.jpg",
@@ -1598,7 +1638,7 @@
    "ar": {
     "title": "الطبيب يواجه عمالقة الرعاية الصحية في الهند لإنقاذ الأطفال",
     "summary": "أصبح طبيب أطفال هندي شخصية عامة من خلال توليه شركات الأدوية القوية.",
-    "body": "خارج مصعد أحد الفنادق في دلهي مؤخرًا، تفاجأ الدكتور سيفارانجاني سانتوش. تعرف عليها رجل برفقة ابنه وصديق وأوقفها. أخبرها أنه هو نفسه طبيب. هناك تحيات وأحاديث متحمسة وطلبات لالتقاط صور شخصية. وهذا ليس الاستقبال الذي يتوقعه المرء من طبيب أطفال متواضع. لكن الدكتور سانتوش لم يعد مجرد طبيب يعالج الأطفال. أصبحت السيدة البالغة من العمر 49 عامًا شخصية عامة، مع مليون متابع على إنستغرام وحملة استمرت ثماني سنوات ضد التسويق المضلل لمنتجات معالجة الجفاف عن طريق الفم، الأمر الذي جعلها في مواجهة مع بعض أكبر شركات الرعاية الصحية الاستهلاكية في الهند. نشأت الدكتورة سانتوش في عائلة من الأطباء في مدينة حيدر أباد الجنوبية، حيث كان جدها ووالدها يمارسان الطب. بدا أن اتباع خطاهم أمر لا مفر منه تقريبًا، على الرغم من أنها فكرت لفترة وجيزة في مسارات أخرى. قالت لي: \"عندما كنت أشاهد الأفلام التي يقوم فيها مفتش بعمل جيد حقًا أو محامٍ يقاتل من أجل قضية جيدة ويفوز، اعتدت أن ألهمني لكي أصبح ضابطة شرطة أو محامية\". \"أنا دائمًا هذا النوع المثالي من الأشخاص.\"\nبدأت حملتها منذ حوالي 10 سنوات، عندما سألت إحدى الأمهات عما إذا كان مشروب الفاكهة المعبأ الشهير هو نفس أملاح معالجة الجفاف عن طريق الفم، أو ORS، التي تستخدم لعلاج الجفاف. \"قلت:\" يجب أن يكون هو نفسه \". وتتذكر قائلة: \"لم أفكر في الأمر أبدًا\". لكن الدكتور سانتوش بدأ يلاحظ أن بعض الأطفال المصابين بالإسهال لم يتحسنوا على الرغم من أن والديهم أعطوهم ما يعتقدون أنه أملاح الإماهة الفموية. وكان البعض يزداد سوءًا ويحتاجون إلى دخول المستشفى. طلبت من الآباء إحضار الحزم التي كانوا يستخدمونها. ما أذهلها هو أن ORSL، وهو مشروب إلكتروليت قائم على الفاكهة، يحتوي على ما يقرب من 10 أضعاف كمية السكر التي توصي بها منظمة الصحة العالمية، كما تقول، ومع ذلك تم تسويقه بطريقة يمكن أن \"تسبب الارتباك\". وتوضح أن السكر الزائد يمكن أن يسحب الماء إلى الأمعاء بدلاً من مساعدة الجسم على امتصاصه، مما قد يؤدي إلى تفاقم الإسهال والجفاف. بدأت الدكتورة سانتوش باستجواب الممثلين الطبيين الذين زاروا عيادتها: لماذا كانوا يبيعون المشروب على أنه أملاح الإماهة الفموية؟ وتقول إنه سرعان ما ظهر إخلاء المسؤولية على العبوة: \"لا تعطيه أثناء الإسهال\".\nوتقدر أنه في وقت ما، كان ما يقرب من 90٪ من الآباء الذين استشاروها بشأن معالجة الجفاف يستخدمون هذه المشروبات السكرية. غالبًا ما كانت أكياس أملاح الإماهة الفموية الأصلية غير متوفرة في الصيدليات. وتقول إن الحافز التجاري كان واضحًا: \"هامش الربح أقل جدًا بالنسبة لهذه الأكياس\".\nأدركت الدكتورة سانتوش أنها بحاجة إلى نقل المعركة إلى ما هو أبعد من عيادتها، لكن لم يكن لديها أدنى فكرة عن كيفية القيام بذلك. وفي عام 2018، لجأت إلى شقيقها وابن عمها للحصول على المشورة. وتقول: \"لقد قالوا إن الطريقة الوحيدة التي يمكنك من خلالها القيام بذلك هي من خلال وسائل التواصل الاجتماعي\". وساعد أقاربها في فتح حساباتها. \"حتى ذلك الحين لم أكن أعرف ما هو تويتر، ولم أكن أعرف ما هو إنستغرام.\"\nووضعتها الحملة في مواجهة شركات قوية وعرّضتها للإساءة عبر الإنترنت. وحذرت إحدى الرسائل: \"سوف تُقتل. ألا تعلم أن الأشخاص الطيبين يُقتلون؟\"\nوكانت عائلتها تخشى على سلامتها، لكن الدكتورة سانتوش كانت أكثر انزعاجًا بسبب بطء وتيرة العملية التنظيمية. \"كم عدد الأطفال الذين يجب أن يموتوا؟ كم عدد الأطفال الذين سيدخلون المستشفى؟ لماذا تستغرق هذه الحالة وقتا طويلا؟\" تقول. لكن تقريرًا إخباريًا أشار إلى أنه لا يزال بإمكان الشركات استخدام أملاح الإماهة الفموية في علامتها التجارية مع إخلاء المسؤولية. غاضبة، سجلت مقطع فيديو تنتقد فيه هيئة سلامة الغذاء. لقد قامت بفحص الموقع الإلكتروني للهيئة التنظيمية وأدركت أنها حققت انتصارًا تاريخيًا. سحب الأمر الصادر في 14 أكتوبر الأذونات السابقة، مما سمح للعلامات التجارية باستخدام \"ORS\" في أسمائهم. وحظر توضيح خارجي في اليوم التالي استخدامه في العلامات التجارية وأسماء المنتجات، بما في ذلك كبادئة أو لاحقة، للمنتجات - بما في ذلك المشروبات القائمة على الفاكهة - التي لا تستوفي معايير منظمة الصحة العالمية. قالت له: \"لا\". \"هذه المشاعر التي أشعر بها، الكثير من الأمهات في الهند اللاتي دعمنني، سيشعرن بنفس الشعور. لذلك أريد أن أشاركهن إياها.\"\nوقال Kenvue، صانع ORSL، في بيان"
+    "body": "خارج مصعد أحد الفنادق في دلهي مؤخرًا، تفاجأ الدكتور سيفارانجاني سانتوش. تعرف عليها رجل برفقة ابنه وصديق وأوقفها. أخبرها أنه هو نفسه طبيب. هناك تحيات وأحاديث متحمسة وطلبات لالتقاط صور شخصية. وهذا ليس الاستقبال الذي يتوقعه المرء من طبيب أطفال متواضع. لكن الدكتور سانتوش لم يعد مجرد طبيب يعالج الأطفال. أصبحت السيدة البالغة من العمر 49 عامًا شخصية عامة، مع مليون متابع على إنستغرام وحملة استمرت ثماني سنوات ضد التسويق المضلل لمنتجات معالجة الجفاف عن طريق الفم، الأمر الذي جعلها في مواجهة مع بعض أكبر شركات الرعاية الصحية الاستهلاكية في الهند. نشأت الدكتورة سانتوش في عائلة من الأطباء في مدينة حيدر أباد الجنوبية، حيث كان جدها ووالدها يمارسان الطب. بدا أن اتباع خطاهم أمر لا مفر منه تقريبًا، على الرغم من أنها فكرت لفترة وجيزة في مسارات أخرى. قالت لي: \"عندما كنت أشاهد الأفلام التي يقوم فيها مفتش بعمل جيد حقًا أو محامٍ يقاتل من أجل قضية جيدة ويفوز، اعتدت أن ألهمني لكي أصبح ضابطة شرطة أو محامية\". \"أنا دائمًا هذا النوع المثالي من الأشخاص.\"\nبدأت حملتها منذ حوالي 10 سنوات، عندما سألت إحدى الأمهات عما إذا كان مشروب الفاكهة المعبأ الشهير هو نفس أملاح معالجة الجفاف عن طريق الفم، أو ORS، التي تستخدم لعلاج الجفاف. \"قلت:\" يجب أن يكون هو نفسه \". وتتذكر قائلة: \"لم أفكر في الأمر أبدًا\". لكن الدكتور سانتوش بدأ يلاحظ أن بعض الأطفال المصابين بالإسهال لم يتحسنوا على الرغم من أن والديهم أعطوهم ما يعتقدون أنه أملاح الإماهة الفموية. وكان البعض يزداد سوءًا ويحتاجون إلى دخول المستشفى. طلبت من الآباء إحضار الحزم التي كانوا يستخدمونها. ما أذهلها هو أن ORSL، وهو مشروب إلكتروليت قائم على الفاكهة، يحتوي على ما يقرب من 10 أضعاف كمية السكر التي توصي بها منظمة الصحة العالمية، كما تقول، ومع ذلك تم تسويقه بطريقة يمكن أن \"تسبب الارتباك\". وتوضح أن السكر الزائد يمكن أن يسحب الماء إلى الأمعاء بدلاً من مساعدة الجسم على امتصاصه، مما قد يؤدي إلى تفاقم الإسهال والجفاف. بدأت الدكتورة سانتوش باستجواب الممثلين الطبيين الذين زاروا عيادتها: لماذا كانوا يبيعون المشروب على أنه أملاح الإماهة الفموية؟ وتقول إنه سرعان ما ظهر إخلاء المسؤولية على العبوة: \"لا تعطيه أثناء الإسهال\".\nوتقدر أنه في وقت ما، كان ما يقرب من 90٪ من الآباء الذين استشاروها بشأن معالجة الجفاف يستخدمون هذه المشروبات السكرية. غالبًا ما كانت أكياس أملاح الإماهة الفموية الأصلية غير متوفرة في الصيدليات. وتقول إن الحافز التجاري كان واضحًا: \"هامش الربح أقل جدًا بالنسبة لهذه الأكياس\".\nأدركت الدكتورة سانتوش أنها بحاجة إلى نقل المعركة إلى ما هو أبعد من عيادتها، لكن لم يكن لديها أدنى فكرة عن كيفية القيام بذلك. وفي عام 2018، لجأت إلى شقيقها وابن عمها للحصول على المشورة. وتقول: \"لقد قالوا إن الطريقة الوحيدة التي يمكنك من خلالها القيام بذلك هي من خلال وسائل التواصل الاجتماعي\". وساعد أقاربها في فتح حساباتها. \"حتى ذلك الحين لم أكن أعرف ما هو تويتر، ولم أكن أعرف ما هو إنستغرام.\"\nووضعتها الحملة في مواجهة شركات قوية وعرّضتها للإساءة عبر الإنترنت. وحذرت إحدى الرسائل: \"سوف تُقتل. ألا تعلم أن الأشخاص الطيبين يُقتلون؟\"\nوكانت عائلتها تخشى على سلامتها، لكن الدكتورة سانتوش كانت أكثر انزعاجًا بسبب بطء وتيرة العملية التنظيمية. \"كم عدد الأطفال الذين يجب أن يموتوا؟ كم عدد الأطفال الذين سيدخلون المستشفى؟ لماذا تستغرق هذه الحالة وقتا طويلا؟\" تقول. لكن تقريرًا إخباريًا أشار إلى أنه لا يزال بإمكان الشركات استخدام أملاح الإماهة الفموية في علامتها التجارية مع إخلاء المسؤولية. غاضبة، سجلت مقطع فيديو تنتقد فيه هيئة سلامة الغذاء. لقد قامت بفحص الموقع الإلكتروني للهيئة التنظيمية وأدركت أنها حققت انتصارًا تاريخيًا. سحب الأمر الصادر في 14 أكتوبر الأذونات السابقة، مما سمح للعلامات التجارية باستخدام \"ORS\" في أسمائها. وحظر توضيح خارجي في اليوم التالي استخدامه في العلامات التجارية وأسماء المنتجات، بما في ذلك كبادئة أو لاحقة، للمنتجات - بما في ذلك المشروبات القائمة على الفاكهة - التي لا تستوفي معايير منظمة الصحة العالمية. قالت له: \"لا\". \"هذه المشاعر التي أشعر بها، الكثير من الأمهات في الهند اللاتي دعمنني، سيشعرن بنفس الشعور. لذلك أريد أن أشاركهن إياها.\"\nوقال Kenvue، صانع ORSL، في بيان"
    }
   }
  },
@@ -1615,11 +1655,11 @@
    "ts": 1798066348000,
    "cat": "صحة",
    "country": "",
-   "score": 55.09333161111111,
+   "score": 54.90693233333333,
    "verifiedBy": [
     "سكاي نيوز عربية"
    ],
-   "verifiedAt": 1798077658613,
+   "verifiedAt": 1798077963530,
    "matches": 1,
    "world": false,
    "realImg": "https://www.skynewsarabia.com/images/v1/2026/12/24/1913263/1200/630/1-1913263.jpg",
@@ -1657,11 +1697,11 @@
    "ts": 1798065942000,
    "cat": "سياسة",
    "country": "روسيا",
-   "score": 60.030532,
+   "score": 59.65882122222222,
    "verifiedBy": [
     "الجزيرة نت"
    ],
-   "verifiedAt": 1798077353281,
+   "verifiedAt": 1798077963529,
    "matches": 1,
    "world": true,
    "realImg": "https://www.aljazeera.net/wp-content/uploads/2026/12/afp_6b2c70cb59a9-1798074571.jpg?resize=1920%2C1440",
@@ -1670,7 +1710,7 @@
    "imgLicensed": false,
    "singleSource": true,
    "breaking": true,
-   "breakingSince": 1798077353281,
+   "breakingSince": 1798077963529,
    "numbersRemoved": [],
    "ar": {
     "title": "احتفاء أمريكي بـ\"هدنة الميلاد\" وترمب يتوقع التزام موسكو وكييف بها",
@@ -1697,11 +1737,11 @@
    "ts": 1798065655000,
    "cat": "عالمي",
    "country": "العراق",
-   "score": 72.6698316111111,
+   "score": 72.48343233333333,
    "verifiedBy": [
     "سكاي نيوز عربية"
    ],
-   "verifiedAt": 1798077658611,
+   "verifiedAt": 1798077963528,
    "matches": 2,
    "world": true,
    "realImg": "https://www.skynewsarabia.com/images/v1/2026/12/24/1913261/1200/630/1-1913261.jpg",
@@ -1817,11 +1857,11 @@
    "ts": 1798064664000,
    "cat": "عربي",
    "country": "إسرائيل",
-   "score": 53.0642205,
+   "score": 52.877821222222224,
    "verifiedBy": [
     "الجزيرة نت"
    ],
-   "verifiedAt": 1798077658613,
+   "verifiedAt": 1798077963531,
    "matches": 1,
    "world": true,
    "realImg": "https://www.aljazeera.net/wp-content/uploads/2026/12/getty_6b2c60ce68-1798070478.jpg?resize=1920%2C1440",
@@ -1857,11 +1897,11 @@
    "ts": 1798064607000,
    "cat": "سياسة",
    "country": "أمريكا",
-   "score": 59.029387166666666,
+   "score": 58.842987888888885,
    "verifiedBy": [
     "Euronews"
    ],
-   "verifiedAt": 1798077658612,
+   "verifiedAt": 1798077963529,
    "matches": 1,
    "world": true,
    "realImg": "https://images.euronews.com/articles/stories/10/04/68/49/1200x675_cmsv2_61f169f4-b4b0-58dc-8b67-93d6513f8d9e-10046849.jpg",
@@ -1983,13 +2023,13 @@
    "ts": 1798063596000,
    "cat": "فن",
    "country": "",
-   "score": 49.41155383333333,
+   "score": 49.225154555555555,
    "verifiedBy": [
     "القدس العربي دولي",
     "الشرق الأوسط",
     "DW عربية"
    ],
-   "verifiedAt": 1798077658614,
+   "verifiedAt": 1798077963531,
    "matches": 3,
    "world": false,
    "realImg": "https://alquds.com/community/covers/pieces/5530/share.png?site=alquds&amp;v=05db7d081e3c77bfd594f372de7c3cf060b11c2efcbdbf5dd81d4b0c8a62c225",
@@ -2011,7 +2051,7 @@
    "en": {
     "title": "American actor and director Clint Eastwood in brief",
     "summary": "Four-time Oscar-winning star actor and director Clint Eastwood grew up in the Depression and experienced financial hardship as a child. He was born in San Francisco, and his parents worked in different jobs, forcing the family to change places of residence frequently. Eastwood attended Oakland Technical High School, worked various jobs himself, including working as a firefighter, and developed his talent as a pianist. He joined the army in general during the Korean War. Ka",
-    "body": "Four-time Oscar-winning star actor and director Clint Eastwood grew up in the Depression and experienced financial hardship as a child. He was born in San Francisco, and his parents worked in different jobs, forcing the family to change places of residence frequently. Eastwood attended Oakland Technical High School, worked various jobs himself, including working as a firefighter, and developed his talent as a pianist. He joined the army in 1951 during the Korean War. Eastwood struggled to establish a career in acting. In 1955, he played the role of a laboratory technician in the film “Revenge of the Creature.” Then a comedic role in the movie “Francis in the Navy” (also in 1955). Film director Arthur Lupine recognized his potential and helped him get work and a contract with Universal. His luck changed after four years of working poorly paid jobs. His roles became completely different from the roles of silent, introverted characters that he portrayed in the first Western films. He landed the role of \"Rowdy Yates\" in the Western series \"Rawhide,\" which quickly became one of the top ten television shows and kept Eastwood busy until 1965. By then he was feeling more financially secure and looking forward to new horizons. When several actors turned down the role of the Man with No Name in Sergio Leone's For a Fistful of Dollars (1964), an Italian Western, Eastwood accepted the $15,000 fee and the opportunity to travel with his wife to Europe and take a summer vacation from Rawhide. The film - a remake of Akira Kurosawa's Yojimbo (1961) - was a hit in Europe, although it was not initially released in the United States. The following year, Eastwood was brought back to star in the sequel, “For a Fistful of Dollars.” This time his salary was fifty thousand dollars, a small percentage of the profits, and a red Ferrari. In 1966, after Rawhide ended, Eastwood left to film the much better-financed The Good, the Bad, and the Ugly, co-starring Lee Van Cleef and Eli Wallach. His fee at the time amounted to a quarter of a million dollars, with the promise of 10% of the profits. However, both films were not shown in his country. He was an international star, but he needed a local hit. This came in the form of a rather dark Western, Hang Them High (1968), directed by Ted Post, who had previously worked on Rawhide. The success of this film, combined with the late and profitable run of the Dollars trilogy in the United States, made Eastwood, as he approached forty, a superstar, and thanks to his investments in the lands around Carmel south of Monterey he became even richer. He founded his own production company, Malpaso, which strengthened his financial situation for the future. Clint Eastwood was also an outspoken political figure, a Republican and then a Libertarian, and briefly served as mayor of Carmel in his native California. This ascension speaks far beyond Eastwood's quiet charm, handsomeness and sly smile. His ambition and enormous energy were backed by a ruthlessness usually attributed to Hollywood moguls. After being a minor actor in Hollywood in the mid-1950s, Eastwood became an award-winning director. He directed 45 films, including the Oscar-winning Unforgiven (1992) and Million Dollar Girl (2004). Before his passing, he was the most famous star in the world and an influential businessman with a fortune estimated at hundreds of millions of dollars. Clint Eastwood, actor, director, and producer, was born on May 31, 1930, and died on December 22, 2026."
+    "body": "Four-time Oscar-winning star actor and director Clint Eastwood grew up in the Depression and experienced financial hardship as a child. He was born in San Francisco, and his parents worked in different jobs, forcing the family to change places of residence frequently. Eastwood attended Oakland Technical High School, worked various jobs himself, including working as a firefighter, and developed his talent as a pianist. He joined the army in 1951 during the Korean War. Eastwood struggled to establish a career in acting. In 1955, he played the role of a laboratory technician in the film “Revenge of the Creature.” Then a comedic role in the movie “Francis in the Navy” (also in 1955). Film director Arthur Lupine recognized his potential and helped him get work and a contract with Universal. His luck changed after four years of working poorly paid jobs. His roles became completely different from the roles of silent, introverted characters that he portrayed in the first Western films. He landed the role of \"Rowdy Yates\" in the Western series \"Rawhide,\" which quickly became one of the top ten television shows and kept Eastwood busy until 1965. By then he was feeling more financially secure and looking forward to new horizons. When several actors turned down the role of the Man with No Name in Sergio Leone's For a Fistful of Dollars (1964), an Italian Western, Eastwood accepted the $15,000 fee and the opportunity to travel with his wife to Europe and take a summer vacation from Rawhide. The film - a remake of Akira Kurosawa's Yojimbo (1961) - was a hit in Europe, although it was not initially released in the United States. The following year, Eastwood was brought back to star in the sequel, “For a Fistful of Dollars.” This time his salary was fifty thousand dollars, a small percentage of the profits, and a red Ferrari. In 1966, after Rawhide ended, Eastwood left to film the much better-financed The Good, the Bad, and the Ugly, co-starring Lee Van Cleef and Eli Wallach. His fee at the time amounted to a quarter of a million dollars, with the promise of 10% of the profits. However, the two films were not shown in his country. He was an international star, but he needed a local hit movie. This came in the form of a rather dark Western, Hang Them High (1968), directed by Ted Post, who had previously worked on Rawhide. The success of this film, combined with the late and profitable run of the Dollars trilogy in the United States, made Eastwood, as he approached forty, a superstar, and thanks to his investments in the lands around Carmel south of Monterey he became even richer. He founded his own production company, Malpaso, which strengthened his financial situation for the future. Clint Eastwood was also an outspoken political figure, a Republican and then a Libertarian, and briefly served as mayor of Carmel in his native California. This ascension speaks far beyond Eastwood's quiet charm, handsomeness and sly smile. His ambition and enormous energy were backed by a ruthlessness usually attributed to Hollywood moguls. After being a minor actor in Hollywood in the mid-1950s, Eastwood became an award-winning director. He directed 45 films, including the Oscar-winning Unforgiven (1992) and Million Dollar Girl (2004). Before his passing, he was the most famous star in the world and an influential businessman with a fortune estimated at hundreds of millions of dollars. Clint Eastwood, actor, director, and producer, was born on May 31, 1930, and died on December 22, 2026."
    }
   }
  },
@@ -2028,11 +2068,11 @@
    "ts": 1798063561000,
    "cat": "رياضة",
    "country": "",
-   "score": 35.39016494444444,
+   "score": 35.20376566666667,
    "verifiedBy": [
     "الشرق الأوسط"
    ],
-   "verifiedAt": 1798077658615,
+   "verifiedAt": 1798077963533,
    "matches": 1,
    "world": false,
    "realImg": "https://static.srpcdigital.com/styles/1200x600/public/2026-12/1923194.jpeg.webp?VersionId=lbzU2kGPWgcNPTXU4VTxu2y04OT74_qo",
@@ -2068,11 +2108,11 @@
    "ts": 1798063552000,
    "cat": "سياسة",
    "country": "العراق",
-   "score": 76.38466494444444,
+   "score": 76.19826566666666,
    "verifiedBy": [
     "CNN عربي"
    ],
-   "verifiedAt": 1798077658610,
+   "verifiedAt": 1798077963527,
    "matches": 1,
    "world": true,
    "realImg": "https://media.cnn.com/api/v1/images/stellar/prod/353503.jpg?c=16x9&q=w_800,c_fill",
@@ -2190,11 +2230,11 @@
    "ts": 1798062801000,
    "cat": "عربي",
    "country": "باكستان",
-   "score": 51.9257205,
+   "score": 51.73932122222222,
    "verifiedBy": [
     "الجزيرة نت"
    ],
-   "verifiedAt": 1798077658613,
+   "verifiedAt": 1798077963531,
    "matches": 1,
    "world": true,
    "realImg": "https://www.aljazeera.net/wp-content/uploads/2026/03/Kandahar-1773939379.jpg?resize=1920%2C1280&amp;quality=80",
@@ -2513,13 +2553,13 @@
    "ts": 1798061755000,
    "cat": "سياسة",
    "country": "أمريكا",
-   "score": 56.28649827777778,
+   "score": 56.100099,
    "verifiedBy": [
     "فرانس 24 عربي",
     "القدس العربي دولي",
     "الشرق الأوسط"
    ],
-   "verifiedAt": 1798077658613,
+   "verifiedAt": 1798077963530,
    "matches": 4,
    "world": true,
    "realImg": "https://s.france24.com/media/display/05f5497e-ff13-11f1-b0f5-c96e65c7c051/w:1280/p:16x9/b2855516afaa8d16e5dcb2c5f230fa9a3507abf6w.jpg",
@@ -2681,11 +2721,11 @@
    "ts": 1798061182000,
    "cat": "فن",
    "country": "",
-   "score": 48.93633161111111,
+   "score": 48.749932333333334,
    "verifiedBy": [
     "الجزيرة نت"
    ],
-   "verifiedAt": 1798077658614,
+   "verifiedAt": 1798077963531,
    "matches": 1,
    "world": false,
    "realImg": "https://www.aljazeera.net/wp-content/uploads/2026/12/epa_6b2c5fedb915-1798070253.jpg?resize=1920%2C1440",
@@ -2726,7 +2766,7 @@
    "verifiedBy": [
     "الخبر دلوقتي"
    ],
-   "verifiedAt": 1798077666559,
+   "verifiedAt": 1798077971871,
    "matches": 1,
    "world": false,
    "realImg": "",
@@ -2971,11 +3011,11 @@
    "ts": 1798059909000,
    "cat": "سياسة",
    "country": "فرنسا",
-   "score": 73.15838716666667,
+   "score": 72.97198788888889,
    "verifiedBy": [
     "فرانس 24 عربي"
    ],
-   "verifiedAt": 1798077658611,
+   "verifiedAt": 1798077963528,
    "matches": 1,
    "world": true,
    "realImg": "https://s.france24.com/media/display/592d2a0c-ff0f-11f1-bce9-dda51d11c6f2/w:1280/p:16x9/AP26354728076595.jpg",
@@ -3014,11 +3054,11 @@
    "ts": 1798059895000,
    "cat": "رياضة",
    "country": "",
-   "score": 51.14983161111111,
+   "score": 50.96343233333333,
    "verifiedBy": [
     "الشرق الأوسط"
    ],
-   "verifiedAt": 1798077658614,
+   "verifiedAt": 1798077963531,
    "matches": 1,
    "world": false,
    "realImg": "https://static.srpcdigital.com/styles/1200x600/public/2026-12/1923133.jpeg.webp?VersionId=arQkqZ_mtRTd_uaca9ebKs5MP6XJKwhj",
@@ -3258,7 +3298,7 @@
    "ts": 1798058831000,
    "cat": "سياسة",
    "country": "",
-   "score": 74.49960938888889,
+   "score": 74.31321011111112,
    "verifiedBy": [
     "Egyptian Gazette",
     "Egypt Independent",
@@ -3266,7 +3306,7 @@
     "France 24 English",
     "UN News"
    ],
-   "verifiedAt": 1798077658611,
+   "verifiedAt": 1798077963528,
    "matches": 5,
    "world": false,
    "realImg": "https://egyptian-gazette.com/wp-content/uploads/2026/12/IMG_8583.webp",
@@ -3511,11 +3551,11 @@
    "ts": 1798058065000,
    "cat": "اقتصاد",
    "country": "قطر",
-   "score": 71.03149827777777,
+   "score": 70.845099,
    "verifiedBy": [
     "الأناضول"
    ],
-   "verifiedAt": 1798077658611,
+   "verifiedAt": 1798077963528,
    "matches": 1,
    "world": true,
    "realImg": "https://web-cdnprod.aa.com.tr/uploads/Contents/2026/12/23/thumbs_b_c_a8330ecdcba9fb832dc876f25a20c650.jpg",
@@ -3672,11 +3712,11 @@
    "ts": 1798057679000,
    "cat": "عربي",
    "country": "السودان",
-   "score": 64.79560938888889,
+   "score": 64.60921011111111,
    "verifiedBy": [
     "الأناضول"
    ],
-   "verifiedAt": 1798077658612,
+   "verifiedAt": 1798077963529,
    "matches": 1,
    "world": true,
    "realImg": "https://web-cdnprod.aa.com.tr/uploads/Contents/2026/12/23/thumbs_b_c_3649a181c1ac31315e530ff9d92ac30a.jpg",
@@ -3796,13 +3836,13 @@
    "ts": 1798057524000,
    "cat": "سياسة",
    "country": "",
-   "score": 56.70088716666667,
+   "score": 56.51448788888889,
    "verifiedBy": [
     "NYT World",
     "Gulf News",
     "BBC World"
    ],
-   "verifiedAt": 1798077658613,
+   "verifiedAt": 1798077963530,
    "matches": 3,
    "world": false,
    "realImg": "",
@@ -3918,12 +3958,12 @@
    "ts": 1798056890000,
    "cat": "سياسة",
    "country": "باكستان",
-   "score": 73.31344272222222,
+   "score": 73.12704344444444,
    "verifiedBy": [
     "Egyptian Gazette",
     "Euronews"
    ],
-   "verifiedAt": 1798077658611,
+   "verifiedAt": 1798077963528,
    "matches": 2,
    "world": true,
    "realImg": "https://egyptian-gazette.com/wp-content/uploads/2026/12/IMG_8580.webp",
@@ -8996,47 +9036,6 @@
     "title": "France: The Elysee announces that the date of the presidential elections will be brought forward by one week",
     "summary": "The Elysee Palace announced today, Wednesday, that the date of the French presidential elections will be moved forward by one week, with the first round being held in April of the year, and the run-off round in April of the year. Voices rose, especially from the right, demanding a change in the dates because the second round of the elections was scheduled for the day following the official May 1 holiday, during which trade unions usually organize street protests in major cities.",
     "body": "The Elysee Palace announced today, Wednesday, that the date of the French presidential elections will be moved forward by one week, with the first round being held on April 11, 2027, and the runoff on April 25, 2027. Voices rose, especially from the right, demanding that the dates be changed because the second round of elections was scheduled for the day following the official May 1 holiday, during which labor unions usually organize protests in... Streets in major cities."
-   }
-  }
- },
- {
-  "id": "0461a6294c",
-  "title": "فرنسا تقدم موعد الانتخابات الرئاسية لمدة أسبوع",
-  "label": "سياسة، فرنسا",
-  "cat": "سياسة",
-  "ts": 1798043184000,
-  "s": {
-   "link": "https://egyptian-gazette.com/world/france-brings-presidential-election-forward-a-week/",
-   "src": "Egyptian Gazette",
-   "lang": "en",
-   "ts": 1798043184000,
-   "cat": "سياسة",
-   "country": "فرنسا",
-   "score": 77.95338755555555,
-   "verifiedBy": [
-    "Egyptian Gazette",
-    "France 24 English"
-   ],
-   "verifiedAt": 1798056359075,
-   "matches": 3,
-   "world": true,
-   "realImg": "https://egyptian-gazette.com/wp-content/uploads/2026/12/IMG_1052.webp",
-   "realVideo": "",
-   "hasRealMedia": true,
-   "imgLicensed": false,
-   "singleSource": false,
-   "breaking": false,
-   "breakingSince": 0,
-   "numbersRemoved": [],
-   "en": {
-    "title": "France brings presidential election forward a week",
-    "summary": "France will bring forward the dates of its two-round presidential election by ​a week, the Elysee said on Wednesday, ‌moving the first round forward to April 11 and the second round to April ​25. There had been calls, notably from ​the political right, for the dates ⁠to be changed because the run-off ​vote had been [",
-    "body": "France will bring forward the dates of its two-round presidential election by ​a week, the Elysee said on Wednesday, ‌moving the first round forward to April 11 and the second round to April ​25.\nThere had been calls, notably from ​the political right, for the dates ⁠to be changed because the run-off ​vote had been scheduled a day ​after the May 1 public holiday, which typically sees trade unions lead street protests in ​major cities.\nAfter violent unrest in ‌cities ⁠across France this autumn, there was particular concern about the possibility of violence around the vote.\nThe race to succeed ​President Emmanuel ​Macron is fragmented, ⁠with more than 30 candidates seeking to replace him.\nFar-right National ​Rally (RN) leader Marine Le Pen ​is ⁠leading in the polls for the first round, with hard-left France Unbowed leader ⁠Jean-Luc ​Melenchon and free-marketeer David ​Lisnard her closest challengers.\nThe Egyptian Gazette is the oldest English-language daily newspaper in the Middle East. It was first published on January 26, 1880 and it is part of El Tahrir Printing and Publishing House.\nCopyrights for © Egyptian Gazette - Administered by Digital Transformation Management."
-   },
-   "ar": {
-    "title": "فرنسا تقدم موعد الانتخابات الرئاسية لمدة أسبوع",
-    "summary": "قال قصر الإليزيه، اليوم الأربعاء، إن فرنسا ستقدم مواعيد الانتخابات الرئاسية التي ستجرى على جولتين لمدة أسبوع، مع تقديم الجولة الأولى إلى 11 أبريل والجولة الثانية إلى 25 أبريل. كانت هناك دعوات، لا سيما من اليمين السياسي، لتغيير المواعيد ⁠لأن تصويت جولة الإعادة كان قد تم.",
-    "body": "قال قصر الإليزيه، اليوم الأربعاء، إن فرنسا ستقدم مواعيد الانتخابات الرئاسية التي ستجرى على جولتين لمدة أسبوع، مع تقديم الجولة الأولى إلى 11 أبريل والجولة الثانية إلى 25 أبريل. كانت هناك دعوات، لا سيما من اليمين السياسي، لتغيير التواريخ لأن تصويت جولة الإعادة كان مقررًا بعد يوم واحد من العطلة الرسمية في الأول من مايو، والتي تشهد عادةً النقابات العمالية تقود احتجاجات الشوارع في المدن الكبرى. وبعد الاضطرابات العنيفة التي شهدتها المدن في مختلف أنحاء فرنسا هذا الخريف، كانت هناك مخاوف خاصة بشأن احتمال وقوع أعمال عنف في محيط التصويت. أصبح السباق لخلافة الرئيس إيمانويل ماكرون مجزأ، حيث يسعى أكثر من 30 مرشحا لخلافته. تتصدر زعيمة حزب التجمع الوطني اليميني المتطرف مارين لوبان استطلاعات الرأي للجولة الأولى، مع أقرب منافسيها زعيم حزب فرنسا غير الملتزم اليساري جان لوك ميلينشون وديفيد ليسنار من دعاة السوق الحرة. تعد صحيفة إيجيبشيان جازيت أقدم صحيفة يومية تصدر باللغة الإنجليزية في الشرق الأوسط. تم نشره لأول مرة في 26 يناير 1880 وهو جزء من دار التحرير للطباعة والنشر. حقوق الطبع والنشر © للجريدة المصرية - تحت إدارة إدارة التحول الرقمي."
    }
   }
  }
