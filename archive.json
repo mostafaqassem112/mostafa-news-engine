@@ -12,7 +12,7 @@
    "ts": 1798101843000,
    "cat": "سياسة",
    "country": "روسيا",
-   "score": 69.93295683333334,
+   "score": 69.75046316666666,
    "verifiedBy": [
     "BBC World",
     "Egyptian Gazette",
@@ -20,7 +20,7 @@
     "NYT World",
     "DW English"
    ],
-   "verifiedAt": 1798101961172,
+   "verifiedAt": 1798102259789,
    "matches": 5,
    "world": true,
    "realImg": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/df9c/live/76a57e50-fee1-11f1-9964-5fae67907ab3.jpg",
@@ -56,11 +56,11 @@
    "ts": 1798101777000,
    "cat": "عربي",
    "country": "السعودية",
-   "score": 60.8926235,
+   "score": 60.71012983333333,
    "verifiedBy": [
     "CNN عربي"
    ],
-   "verifiedAt": 1798101961173,
+   "verifiedAt": 1798102259790,
    "matches": 1,
    "world": true,
    "realImg": "https://media.cnn.com/api/v1/images/stellar/prod/353525.jpg?c=16x9&q=w_800,c_fill",
@@ -84,6 +84,46 @@
   }
  },
  {
+  "id": "d344440a56",
+  "title": "جمهورية الكونغو الديمقراطية: عيد الميلاد يجلب لحظة نادرة من الفرح إلى غوما التي ضربتها الحرب",
+  "label": "سياسة",
+  "cat": "سياسة",
+  "ts": 1798101580000,
+  "s": {
+   "link": "https://www.euronews.com/video/2026/12/24/dr-congo-christmas-brings-a-rare-moment-of-joy-to-war-hit-goma",
+   "src": "Euronews",
+   "lang": "en",
+   "ts": 1798101580000,
+   "cat": "سياسة",
+   "country": "",
+   "score": 66.58974094444444,
+   "verifiedBy": [
+    "Euronews"
+   ],
+   "verifiedAt": 1798102259789,
+   "matches": 1,
+   "world": false,
+   "realImg": "https://images.euronews.com/articles/stories/10/04/71/18/1200x675_cmsv2_92fc516f-20c7-56f3-af92-f151fab3411d-10047118.jpg",
+   "realVideo": "https://video.euronews.com/mp4/FHD/64/96/37/03/FHD_PYR_6496373_20261224083436.mp4",
+   "hasRealMedia": true,
+   "imgLicensed": false,
+   "singleSource": true,
+   "breaking": true,
+   "breakingSince": 1798102259789,
+   "numbersRemoved": [],
+   "en": {
+    "title": "DR Congo: Christmas brings a rare moment of joy to war-hit Goma",
+    "summary": "Children in war-hit Goma enjoyed a rare moment of festive cheer as Santa Claus arrived with sweets, games and Christmas entertainment. The initiative offered families a welcome respite from the hardships of conflict.",
+    "body": "Arriving in a decorated vehicle, a performer dressed as Father Christmas handed out sweets, greeted young spectators and danced during the first Santa Claus Village in Mawe Hai , in Goma , the capital of North Kivu province. Held over 23 and 24 December , the two-day event offered children Christmas baking, painting and colouring, photographs with Father Christmas, elf performances and a Nutcracker show, while parents captured the moment on camera.\nBehind the red suit stood Michel Beganya , a 26-year-old entrepreneur with albinism whose resilience has made him a familiar figure. His verdict on the event was simple: amid the war, “a child’s smile is a miracle”.\nGoma has been under the control of the M23 rebel group since January 2025 , and fighting has intensified in recent weeks across North Kivu , triggering fresh displacement. Against that backdrop, the festivities gave families a rare chance to gather and share a moment of joy.\nOrganisers hoped to offer children a brief respite from the hardships of daily life, easing stress and strengthening community ties. The initiative also reflects residents’ determination to keep social and cultural life alive in eastern DR Congo ."
+   },
+   "ar": {
+    "title": "جمهورية الكونغو الديمقراطية: عيد الميلاد يجلب لحظة نادرة من الفرح إلى غوما التي ضربتها الحرب",
+    "summary": "استمتع الأطفال في غوما التي تضررت من الحرب بلحظة نادرة من البهجة الاحتفالية مع وصول بابا نويل محملاً بالحلويات والألعاب ووسائل الترفيه الخاصة بعيد الميلاد. وقد قدمت هذه المبادرة للعائلات فترة راحة من مصاعب الصراع.",
+    "body": "عند وصوله في سيارة مزينة، قام فنان يرتدي زي بابا نويل بتوزيع الحلويات، واستقبل المتفرجين الصغار ورقص خلال أول قرية سانتا كلوز في ماوي هاي، في غوما، عاصمة مقاطعة شمال كيفو. عقدت أكثر من 23 و 24 ديسمبر , قدم الحدث الذي استمر يومين للأطفال خبز عيد الميلاد, الرسم والتلوين, صور فوتوغرافية مع الأب عيد الميلاد, عروض قزم وعرض كسارة البندق, بينما التقط الآباء اللحظة بالكاميرا. خلف البدلة الحمراء وقف ميشيل بيجانيا، رجل الأعمال البالغ من العمر 26 عامًا والمصاب بالمهق والذي جعلته مرونته شخصية مألوفة. وكان حكمه على هذا الحدث بسيطاً: في خضم الحرب، \"ابتسامة الطفل معجزة\". وتخضع غوما لسيطرة جماعة إم23 المتمردة منذ يناير/كانون الثاني 2025، وقد اشتد القتال في الأسابيع الأخيرة عبر شمال كيفو، مما أدى إلى نزوح جديد. وعلى هذه الخلفية، أعطت الاحتفالات العائلات فرصة نادرة للاجتماع ومشاركة لحظة من الفرح. ويأمل المنظمون في منح الأطفال فترة راحة قصيرة من مصاعب الحياة اليومية، وتخفيف التوتر وتعزيز الروابط المجتمعية. وتعكس المبادرة أيضًا تصميم السكان على الحفاظ على الحياة الاجتماعية والثقافية حية في شرق جمهورية الكونغو الديمقراطية."
+   }
+  }
+ },
+ {
   "id": "430d923dfe",
   "title": "ترمب يصف «الفيدرالي» بأنه «أكبر مشكلة»... ويحمّله مسؤولية ارتفاع الديون والتكاليف",
   "label": "اقتصاد",
@@ -96,11 +136,11 @@
    "ts": 1798101303000,
    "cat": "اقتصاد",
    "country": "",
-   "score": 65.60295683333334,
+   "score": 65.42046316666666,
    "verifiedBy": [
     "الشرق الأوسط"
    ],
-   "verifiedAt": 1798101961172,
+   "verifiedAt": 1798102259789,
    "matches": 1,
    "world": false,
    "realImg": "https://static.srpcdigital.com/styles/1200x600/public/2026-12/1923372.jpeg.webp?VersionId=KxtNmTFAJ511pLlsxcVfZmsu.gc3TUUT",
@@ -119,7 +159,7 @@
    "en": {
     "title": "Trump describes the Federal Reserve as “the biggest problem”... and holds it responsible for the rise in debt and costs",
     "summary": "US President Donald Trump held the Federal Reserve and its “ridiculous” interest rates responsible for the country’s debts and rising costs.",
-    "body": "US President Donald Trump held the Federal Reserve and its “ridiculous” interest rates responsible for the country’s debts and rising costs. Trump wrote in a post on his “Truth Social” platform: “The biggest problem we face is not China, but rather the Federal Reserve and its ridiculous decisions to raise interest rates!” He added: “We should have the lowest interest rates in the world, and then we will quickly be able to reduce our debts and costs,” according to what the American newspaper “The Hill” reported. The Federal Reserve raised interest rates by 25 basis points earlier this month, after the Federal Open Market Committee voted unanimously in favor of raising the target range for the federal funds rate to between 4 and 4.25 percent. Federal Reserve Chairman Kevin Warsh said at the time, “This monetary policy measure will help support the return of inflation to the committee’s target of 2 percent in a timely manner.” The annual inflation rate reached 3.7 percent in November, according to the latest CPI data issued on December 10, a decrease of 0.1 percentage points from the previous month. Inflation has remained above the Fed's 2 percent target since 2021. The decision to raise interest rates sparked immediate criticism from Trump, who said at the time: \"The Federal Reserve is doing everything in its power to eliminate what may become the greatest economy in the history of America.\" Trump added, in his previous post in December: “Instead of raising interest rates, they should lower them, and use the resulting massive financial savings to pay off debt, which will lower interest costs and push our economy to prosperity.” The US President has been pressuring the Federal Reserve to lower interest rates for a year. Prior to the decision to raise interest, Trump wrote in a post on “Truth Social,” addressing the central bank: “The United States should pay the lowest interest rate compared to any country in the world, as was the case in the past.” Meanwhile, other experts had mixed opinions on the decision, with some pointing out that inflation caused by supply shocks cannot be mitigated by raising interest rates. James E. Thorn, chief market strategist at Wellington Altus, reiterated that the rise in inflation is due to supply shocks, not excessive demand. Thorne said in a post on the “X” platform: “The decline in prices coinciding with the rise in quantities reflects a surge in productivity on the supply side. Raising interest rates does not address supply shocks, but only causes severe damage to the housing sector.” For his part, the head of investment strategies and chief economist at AMP, Shane Oliver, indicated in a post on the “X” platform that the latest personal consumption expenditures data came “very high for the Fed,” adding that the money markets are pricing in the possibility of raising interest rates in January. The majority of financial brokerage firms on Wall Street expect the Federal Reserve to raise interest rates at least twice in 2027. According to a Reuters report, 6 major financial brokerage firms expect to raise interest rates by 25 basis points in both January and March, while the Wells Fargo Investment Institute and Morgan Stanley expect 3 increases with a total of 75 basis points."
+    "body": "US President Donald Trump held the Federal Reserve and its “ridiculous” interest rates responsible for the country’s debts and rising costs. Trump wrote in a post on his “Truth Social” platform: “The biggest problem we face is not China, but rather the Federal Reserve and its ridiculous decisions to raise interest rates!” He added: “We should have the lowest interest rates in the world, and then we will quickly be able to reduce our debts and costs,” according to what the American newspaper “The Hill” reported. The Federal Reserve raised interest rates by 25 basis points earlier this month, after the Federal Open Market Committee voted unanimously in favor of raising the target range for the federal funds rate to between 4 and 4.25 percent. Federal Reserve Chairman Kevin Warsh said at the time, “This monetary policy measure will help support the return of inflation to the committee’s target of 2 percent in a timely manner.” The annual inflation rate reached 3.7 percent in November, according to the latest CPI data issued on December 10, a decrease of 0.1 percentage points from the previous month. Inflation has remained above the Fed's 2 percent target since 2021. The decision to raise interest rates sparked immediate criticism from Trump, who said at the time: \"The Federal Reserve is doing everything in its power to eliminate what may become the greatest economy in the history of America.\" Trump added, in his previous post in December: “Instead of raising interest rates, they should lower them, and use the resulting massive financial savings to pay off debt, which will lower interest costs and push our economy to prosperity.” The US President has been pressuring the Federal Reserve to lower interest rates for a year. Prior to the decision to raise interest, Trump wrote in a post on “Truth Social,” addressing the central bank: “The United States should pay the lowest interest rate compared to any country in the world, as was the case in the past.” Meanwhile, other experts had mixed opinions on the decision, with some pointing out that inflation caused by supply shocks cannot be mitigated by raising interest rates. James E. Thorn, chief market strategist at Wellington Altus, reiterated that the rise in inflation is due to supply shocks, not excessive demand. Thorne said in a post on the “X” platform: “The decline in prices coinciding with the rise in quantities reflects a surge in productivity on the supply side. Raising interest rates does not address supply shocks, but only causes severe damage to the housing sector.” For his part, the head of investment strategies and chief economist at AMP, Shane Oliver, indicated in a post on the “X” platform that the latest personal consumption expenditures data came “very high for the Fed,” adding that the money markets are pricing in the possibility of raising interest rates in January. The majority of financial brokerage firms on Wall Street expect the Federal Reserve to raise interest rates at least twice in 2027. According to a Reuters report, 6 major financial brokerage firms expect to raise interest rates by 25 basis points in both January and March, while the Wells Fargo Investment Institute and Morgan Stanley expect 3 increases for a total of 75 basis points."
    }
   }
  },
@@ -136,11 +176,11 @@
    "ts": 1798101265000,
    "cat": "اقتصاد",
    "country": "",
-   "score": 64.57973461111112,
+   "score": 64.39724094444443,
    "verifiedBy": [
     "الأناضول"
    ],
-   "verifiedAt": 1798101961172,
+   "verifiedAt": 1798102259789,
    "matches": 2,
    "world": false,
    "realImg": "https://web-cdnprod.aa.com.tr/uploads/Contents/2026/12/24/thumbs_b_c_5189d661cb83ca19537f79a981826897.jpg",
@@ -176,11 +216,11 @@
    "ts": 1798100838000,
    "cat": "عالمي",
    "country": "",
-   "score": 78.31879016666667,
+   "score": 78.1362965,
    "verifiedBy": [
     "CNN عربي"
    ],
-   "verifiedAt": 1798101961171,
+   "verifiedAt": 1798102259788,
    "matches": 1,
    "world": false,
    "realImg": "https://media.cnn.com/api/v1/images/stellar/prod/353548.jpg?c=16x9&q=w_800,c_fill",
@@ -216,12 +256,12 @@
    "ts": 1798100789000,
    "cat": "عربي",
    "country": "أمريكا",
-   "score": 59.28884572222222,
+   "score": 59.106352055555554,
    "verifiedBy": [
     "الشرق الأوسط",
     "فرانس 24 عربي"
    ],
-   "verifiedAt": 1798101961173,
+   "verifiedAt": 1798102259790,
    "matches": 2,
    "world": true,
    "realImg": "https://static.srpcdigital.com/styles/1200x600/public/2026-12/1923355.jpeg.webp?VersionId=ergi4_rogBNvj5t9UyC45IAAblP_0jyf",
@@ -259,11 +299,11 @@
    "ts": 1798100733000,
    "cat": "اقتصاد",
    "country": "اليابان",
-   "score": 65.25462350000001,
+   "score": 65.07212983333334,
    "verifiedBy": [
     "الشرق الأوسط"
    ],
-   "verifiedAt": 1798101961172,
+   "verifiedAt": 1798102259789,
    "matches": 2,
    "world": true,
    "realImg": "https://static.srpcdigital.com/styles/1200x600/public/2026-12/1923356.jpeg.webp?VersionId=iMZclohqhtzKkwgN0Su3K117m34HT9s9",
@@ -299,13 +339,13 @@
    "ts": 1798100656000,
    "cat": "سياسة",
    "country": "إيران",
-   "score": 66.20756794444443,
+   "score": 66.02507427777778,
    "verifiedBy": [
     "CNN عربي",
     "القدس العربي",
     "عربي21"
    ],
-   "verifiedAt": 1798101961172,
+   "verifiedAt": 1798102259789,
    "matches": 3,
    "world": true,
    "realImg": "https://media.cnn.com/api/v1/images/stellar/prod/353547.jpg?c=16x9&q=w_800,c_fill",
@@ -341,12 +381,12 @@
    "ts": 1798100560000,
    "cat": "عربي",
    "country": "إسرائيل",
-   "score": 59.148901277777775,
+   "score": 58.96640761111111,
    "verifiedBy": [
     "القدس العربي",
     "الأناضول"
    ],
-   "verifiedAt": 1798101961173,
+   "verifiedAt": 1798102259790,
    "matches": 2,
    "world": true,
    "realImg": "https://media.alquds.co.uk/2026/12/6-advmo-806538d7-ecb5-45c7-8614-39324a7ef61b.jpg",
@@ -422,11 +462,11 @@
    "ts": 1798100383000,
    "cat": "سياسة",
    "country": "إيران",
-   "score": 64.0407346111111,
+   "score": 63.85824094444445,
    "verifiedBy": [
     "الأناضول"
    ],
-   "verifiedAt": 1798101961172,
+   "verifiedAt": 1798102259789,
    "matches": 1,
    "world": true,
    "realImg": "https://web-cdnprod.aa.com.tr/uploads/Contents/2026/12/24/thumbs_b_c_e9a0ffae6e5fb40cb913f600269f0139.jpg",
@@ -464,11 +504,11 @@
    "ts": 1798100375000,
    "cat": "سياسة",
    "country": "تركيا",
-   "score": 64.03584572222222,
+   "score": 63.853352055555554,
    "verifiedBy": [
     "الأناضول"
    ],
-   "verifiedAt": 1798101961172,
+   "verifiedAt": 1798102259789,
    "matches": 1,
    "world": true,
    "realImg": "https://web-cdnprod.aa.com.tr/uploads/Contents/2026/12/24/thumbs_b_c_d8f30067ff47191dd3e75ebf6d19b2b1.jpg",
@@ -504,12 +544,12 @@
    "ts": 1798100275000,
    "cat": "اقتصاد",
    "country": "اليابان",
-   "score": 64.9747346111111,
+   "score": 64.79224094444444,
    "verifiedBy": [
     "القدس العربي دولي",
     "الرؤية عمان"
    ],
-   "verifiedAt": 1798101961172,
+   "verifiedAt": 1798102259789,
    "matches": 2,
    "world": true,
    "realImg": "https://cdn.alquds.com/uploads/bf5255335c5040a1d6446a88bec6f286.jpg",
@@ -545,11 +585,11 @@
    "ts": 1798100261000,
    "cat": "تكنولوجيا",
    "country": "إيران",
-   "score": 60.96617905555556,
+   "score": 60.78368538888889,
    "verifiedBy": [
     "سكاي نيوز عربية"
    ],
-   "verifiedAt": 1798101961173,
+   "verifiedAt": 1798102259790,
    "matches": 1,
    "world": true,
    "realImg": "https://www.skynewsarabia.com/images/v1/2026/12/24/1913313/1200/630/1-1913313.jpeg",
@@ -587,11 +627,11 @@
    "ts": 1798100242000,
    "cat": "عالمي",
    "country": "",
-   "score": 60.95456794444444,
+   "score": 60.772074277777776,
    "verifiedBy": [
     "France 24 English"
    ],
-   "verifiedAt": 1798101961173,
+   "verifiedAt": 1798102259790,
    "matches": 1,
    "world": false,
    "realImg": "https://s.france24.com/media/display/b5312dfc-ff6f-11f1-84a8-c96e65c7c051/w:1280/p:16x9/AP26358027128970.jpg",
@@ -708,12 +748,12 @@
    "ts": 1798099725000,
    "cat": "عالمي",
    "country": "",
-   "score": 58.6386235,
+   "score": 58.456129833333335,
    "verifiedBy": [
     "القدس العربي دولي",
     "الجزيرة نت"
    ],
-   "verifiedAt": 1798101961173,
+   "verifiedAt": 1798102259790,
    "matches": 2,
    "world": false,
    "realImg": "https://cdn.alquds.com/uploads/0b649ff601f75cb26d05e41dee930725.jpg",
@@ -730,9 +770,9 @@
     "body": "أعلنت لجنة الانضباط في الاتحاد الدولي لكرة القدم معاقبة نادي بوياكا شيكو الكولومبي بخصم 24 نقطة من رصيده في دوري الدرجة الثانية خلال موسم 2027. شملت العقوبة غرامة مالية قدرها 50 ألف دولار بسبب مخالفة اللوائح المتعلقة بالتلاعب بنتائج المباريات.\nقررت اللجنة خصم 12 نقطة من رصيد الفريق في مرحلة الذهاب و12 نقطة أخرى في مرحلة الإياب من الموسم المذكور. كلف الاتحاد الكولومبي لكرة القدم بتنفيذ هذا القرار.\nألزم النادي بتخصيص قيمة الغرامة كاملة لتمويل خطة مكافحة التلاعب بنتائج المباريات. يجب أن تكون الخطة معتمدة من الاتحاد الدولي خلال 60 يوما من إخطار النادي بالعقوبة.\nاستند القرار إلى المادة 20 من قانون الانضباط التابع للاتحاد الدولي والخاصة بالتلاعب بالمباريات. لم يقدم الاتحاد تفاصيل وقائع التلاعب أو المباريات المعنية حتى الآن.\nمنح الاتحاد الدولي النادي مهلة 10 أيام لطلب الحيثيات الكاملة للقرار. ستُنشر هذه الحيثيات عبر الموقع القانوني عند تقديم الطلب.\nيحق للنادي استئناف العقوبة أمام لجنة الاستئناف في الاتحاد الدولي. أعلن بوياكا شيكو رفضه للعقوبة وعزمه على الطعن فيها.\nأكد النادي في بيان رسمي أنه أبلغ السلطات المحلية عن محاولات محتملة للتلاعب بنتائج المباريات منذ عام 2020. أعرب عن استيائه العميق من القرار معتبرا إياه غير عادل.\nقدم النادي عدة بلاغات إلى النيابة العامة الكولومبية ورابطة الدوري والاتحاد الكولومبي لكرة القدم. أشار إلى إبلاغ الرأي العام عن محاولة رشوة محتملة في نوفمبر 2023.\nسلم النادي خلال التحقيق 105 مستندات تضمنت تسجيلات صوتية وبلاغات رسمية ووثائق تثبت التحقيقات المحلية. شملت المواد أيضا تحليلات من شركة سبورت رادار المتخصصة في مراقبة المراهنات.\nركز تحقيق الاتحاد الدولي على شبهات تلاعب داخل أرض الملعب من خلال تصرفات فردية لبعض اللاعبين. أكد النادي عدم اتفاقه مع استنتاجات التقرير وأعلن استمراره في الطعن فور تسلم الحيثيات الكاملة."
    },
    "en": {
-    "title": "FIFA punishes Boyaca Chico with a 24-point deduction for match-fixing",
+    "title": "FIFA punishes Boyaca Chico club with a 24-point deduction due to match-fixing",
     "summary": "24 points at once...a heavy penalty imposed by FIFA on a Colombian club, putting its next season in front of a complicated scenario.",
-    "body": "The FIFA Disciplinary Committee announced that the Colombian club Boyaca Chico was punished by deducting 24 points from its score in the second division during the 2027 season. The penalty included a fine of $50,000 for violating the regulations related to match-fixing. The committee decided to deduct 12 points from the team’s score in the first leg and another 12 points in the second leg of the aforementioned season. The Colombian Football Federation was tasked with implementing this decision. The club was obligated to allocate the full value of the fine to fund the plan to combat match-fixing. The plan must be approved by the International Federation within 60 days of notifying the club of the penalty. The decision was based on Article 20 of the FIFA Disciplinary Code regarding match-fixing. The Federation has not yet provided details of the incidents of manipulation or the matches in question. The International Federation gave the club 10 days to request the full reasons for the decision. These reasons will be published on the legal website when submitting the application. The club has the right to appeal the penalty before the International Federation Appeals Committee. Boyaka Chico announced his rejection of the punishment and his intention to appeal it. The club confirmed in an official statement that it had reported possible attempts to fix matches to the local authorities since 2020. It expressed its deep dissatisfaction with the decision, considering it unfair. The club submitted several reports to the Colombian Public Prosecution, the League and the Colombian Football Federation. He indicated that a possible bribery attempt would be reported to the public in November 2023. During the investigation, the club handed over 105 documents, including audio recordings, official reports, and documents proving local investigations. The material also included analyzes from Sportradar, a company specializing in betting monitoring. The International Federation's investigation focused on suspicions of manipulation on the field through the individual actions of some players. The club confirmed its disagreement with the conclusions of the report and announced its continuation of the appeal as soon as it receives the full merits."
+    "body": "The FIFA Disciplinary Committee announced that the Colombian club Boyaca Chico was punished by deducting 24 points from its score in the second division during the 2027 season. The penalty included a fine of $50,000 for violating the regulations related to match-fixing. The committee decided to deduct 12 points from the team’s score in the first leg and another 12 points in the second leg of the aforementioned season. The Colombian Football Federation was charged with implementing this decision. The club was obligated to allocate the full value of the fine to fund the plan to combat match-fixing. The plan must be approved by the International Federation within 60 days of notifying the club of the penalty. The decision was based on Article 20 of the FIFA Disciplinary Code regarding match-fixing. The Federation has not yet provided details of the incidents of manipulation or the matches in question. The International Federation gave the club 10 days to request the full reasons for the decision. These reasons will be published on the legal website when submitting the application. The club has the right to appeal the penalty before the International Federation Appeals Committee. Boyaka Chico announced his rejection of the punishment and his intention to appeal it. The club confirmed in an official statement that it had reported possible attempts to fix matches to the local authorities since 2020. It expressed its deep dissatisfaction with the decision, considering it unfair. The club submitted several reports to the Colombian Public Prosecution, the League and the Colombian Football Federation. He indicated that a possible bribery attempt would be reported to the public in November 2023. During the investigation, the club handed over 105 documents, including audio recordings, official reports, and documents proving local investigations. The material also included analyzes from Sportradar, a company specializing in betting monitoring. The International Federation's investigation focused on suspicions of manipulation on the field through the individual actions of some players. The club confirmed its disagreement with the conclusions of the report and announced its continuation of the appeal as soon as it receives the full merits."
    }
   }
  },
@@ -789,11 +829,11 @@
    "ts": 1798099644000,
    "cat": "سياسة",
    "country": "",
-   "score": 68.5891235,
+   "score": 68.40662983333334,
    "verifiedBy": [
     "Al Jazeera English"
    ],
-   "verifiedAt": 1798101961172,
+   "verifiedAt": 1798102259789,
    "matches": 1,
    "world": false,
    "realImg": "https://www.aljazeera.com/wp-content/uploads/2026/12/reuters_6b2cc63c-1798096444.jpg?resize=1920%2C1440",
@@ -912,11 +952,11 @@
    "ts": 1798099475000,
    "cat": "عالمي",
    "country": "العراق",
-   "score": 62.48584572222222,
+   "score": 62.30335205555556,
    "verifiedBy": [
     "Al Jazeera English"
    ],
-   "verifiedAt": 1798101961173,
+   "verifiedAt": 1798102259790,
    "matches": 1,
    "world": true,
    "realImg": "https://www.aljazeera.com/wp-content/uploads/2026/12/ap_6b2ccf30bc470-1798098736.jpg?resize=1920%2C1440",
@@ -993,12 +1033,12 @@
    "ts": 1798099129000,
    "cat": "عربي",
    "country": "الصين",
-   "score": 58.27440127777778,
+   "score": 58.09190761111111,
    "verifiedBy": [
     "عربي21",
     "الرؤية عمان"
    ],
-   "verifiedAt": 1798101961174,
+   "verifiedAt": 1798102259790,
    "matches": 2,
    "world": true,
    "realImg": "",
@@ -1034,12 +1074,12 @@
    "ts": 1798098867000,
    "cat": "عالمي",
    "country": "ألمانيا",
-   "score": 77.11429016666666,
+   "score": 76.93179649999999,
    "verifiedBy": [
     "CNN عربي",
     "القدس العربي دولي"
    ],
-   "verifiedAt": 1798101961171,
+   "verifiedAt": 1798102259788,
    "matches": 2,
    "world": true,
    "realImg": "https://media.cnn.com/api/v1/images/stellar/prod/353537.jpg?c=16x9&q=w_800,c_fill",
@@ -1157,12 +1197,12 @@
    "ts": 1798098424000,
    "cat": "عربي",
    "country": "إسرائيل",
-   "score": 57.843567944444445,
+   "score": 57.66107427777778,
    "verifiedBy": [
     "القدس العربي",
     "الأناضول"
    ],
-   "verifiedAt": 1798101961174,
+   "verifiedAt": 1798102259791,
    "matches": 2,
    "world": true,
    "realImg": "https://media.alquds.co.uk/2026/12/8-advmo-36284ef8-147f-4824-af75-28de2a73bfeb.jpg",
@@ -1241,11 +1281,11 @@
    "ts": 1798097997000,
    "cat": "عالمي",
    "country": "أمريكا",
-   "score": 59.76624161111111,
+   "score": 59.40012983333333,
    "verifiedBy": [
     "France 24 English"
    ],
-   "verifiedAt": 1798101661043,
+   "verifiedAt": 1798102259790,
    "matches": 1,
    "world": true,
    "realImg": "https://s.france24.com/media/display/3dce5324-ff6b-11f1-9381-dda51d11c6f2/w:1280/p:16x9/AP26357482611643.jpg",
@@ -1254,7 +1294,7 @@
    "imgLicensed": false,
    "singleSource": true,
    "breaking": true,
-   "breakingSince": 1798098357041,
+   "breakingSince": 1798102259790,
    "numbersRemoved": [],
    "en": {
     "title": "Heavy rain and snow disrupt holiday air travel across the eastern US",
@@ -1264,7 +1304,7 @@
    "ar": {
     "title": "الأمطار الغزيرة والثلوج تعطل السفر الجوي خلال العطلات عبر شرق الولايات المتحدة",
     "summary": "استيقظ المسافرون في وسط وشرق الولايات المتحدة على ليلة عيد الميلاد العاصفة بعد يوم من تأخر الرحلات الجوية في جميع أنحاء البلاد. قد تتسبب الأمطار الغزيرة التي تبدأ ليل الخميس في حدوث فيضانات من نيويورك إلى ماين خلال أحد أكثر مواسم السفر ازدحامًا هذا العام، بينما من المتوقع أن تمتد الرياح العاتية والعواصف الرعدية من منطقة البحيرات العظمى السفلى إلى ولايتي كارولينا وفلوريدا.",
-    "body": "استيقظ المسافرون في وسط وشرق الولايات المتحدة على ليلة عيد الميلاد العاصفة بعد يوم من تأخر الرحلات الجوية في جميع أنحاء البلاد. قد تتسبب الأمطار الغزيرة التي تبدأ ليل الخميس في حدوث فيضانات من نيويورك إلى ماين خلال أحد أكثر مواسم السفر ازدحامًا هذا العام، بينما من المتوقع أن تمتد الرياح العاتية والعواصف الرعدية من منطقة البحيرات العظمى السفلى إلى ولايتي كارولينا وفلوريدا. بقلم: فرانس 24 استيقظ المسافرون لقضاء العطلات في وسط وشرق الولايات المتحدة على ليلة عيد ميلاد عاصفة بعد يوم من تأخر الرحلات الجوية في جميع أنحاء البلاد. وفي شمال شرق البلاد، قد تتسبب الأمطار الغزيرة التي تبدأ ليلة الخميس في حدوث فيضانات من نيويورك إلى ماين خلال أحد أكثر مواسم السفر ازدحامًا هذا العام. ومن المتوقع أن تمتد الرياح القوية والعواصف الرعدية الشديدة من منطقة البحيرات العظمى السفلى إلى ولايتي كارولينا وفلوريدا، مما يجعل بداية العطلة عاصفة ورطبة. أدت الظروف الشبيهة بالعاصفة الثلجية في وسط ولاية أيوا وجنوب مينيسوتا إلى تقطع السبل بالسائقين وتسببت في عشرات الحوادث يوم الأربعاء. وقالت هيئة الأرصاد الجوية الوطنية إن العاصفة الشتوية تسببت في سقوط ثلوج يزيد ارتفاعها عن 30 سنتيمترا في بعض المناطق عبر ممر ضيق بوسط ولاية أيوا. أبلغت السلطات عن وجود مركبات متوقفة وشاحنات نصف نقل مهجورة. يمكن أن تؤدي زخات الثلوج والتأثيرات المتبقية من عاصفة الأربعاء إلى خلق ظروف سفر صعبة في المنطقة يوم الخميس. في منطقة الغرب الأوسط العلوي ومنطقة البحيرات العظمى، من الممكن أن تهب الرياح على الثلوج المتساقطة مؤخرًا عبر الطرق وتتسبب في انخفاض الرؤية. في وقت لاحق من يوم الخميس، يمكن أن تشهد بحيرة إيري ثلوجًا كثيفة، مما يخلق ظروفًا خطيرة على الطريق حول بوفالو، نيويورك. وبحلول ليلة الأربعاء، تم تأجيل أكثر من 10000 رحلة جوية في جميع أنحاء البلاد، مع إلغاء أكثر من 400 رحلة. أظهر موقع تتبع الرحلات FlightAware عددًا كبيرًا من التأخيرات يوم الأربعاء في مطار أوهير بشيكاغو وفي أتلانتا ودالاس وأورلاندو وفلوريدا وكانساس سيتي بولاية ميسوري. وقالت العديد من المطارات إنها تراقب التوقعات عن كثب لضمان توفر عدد كاف من العمال للمساعدة خلال أسوأ الأحوال الجوية. لم يتم العثور على الصفحة المحتوى الذي طلبته غير موجود أو لم يعد متاحًا."
+    "body": "استيقظ المسافرون في وسط وشرق الولايات المتحدة على ليلة عيد الميلاد العاصفة بعد يوم من تأخر الرحلات الجوية في جميع أنحاء البلاد. قد تتسبب الأمطار الغزيرة التي تبدأ ليل الخميس في حدوث فيضانات من نيويورك إلى ماين خلال أحد أكثر مواسم السفر ازدحامًا هذا العام، بينما من المتوقع أن تمتد الرياح العاتية والعواصف الرعدية من منطقة البحيرات العظمى السفلى إلى ولايتي كارولينا وفلوريدا. بقلم: فرانس 24 استيقظ المسافرون لقضاء العطلات في وسط وشرق الولايات المتحدة على ليلة عيد ميلاد عاصفة بعد يوم من تأخر الرحلات الجوية في جميع أنحاء البلاد. وفي شمال شرق البلاد، قد تتسبب الأمطار الغزيرة التي تبدأ ليلة الخميس في حدوث فيضانات من نيويورك إلى ماين خلال أحد أكثر مواسم السفر ازدحامًا هذا العام. ومن المتوقع أن تمتد الرياح القوية والعواصف الرعدية الشديدة من منطقة البحيرات العظمى السفلى إلى ولايتي كارولينا وفلوريدا، مما يجعل بداية العطلة عاصفة ورطبة. أدت الظروف الشبيهة بالعاصفة الثلجية في وسط ولاية أيوا وجنوب مينيسوتا إلى تقطع السبل بالسائقين وتسببت في عشرات الحوادث يوم الأربعاء. وقالت هيئة الأرصاد الجوية الوطنية إن العاصفة الشتوية تسببت في سقوط ثلوج يزيد ارتفاعها عن 30 سنتيمترا في بعض المناطق عبر ممر ضيق بوسط ولاية أيوا. أبلغت السلطات عن وجود مركبات متوقفة وشاحنات نصف نقل مهجورة. يمكن أن تؤدي زخات الثلوج والتأثيرات المتبقية من عاصفة الأربعاء إلى خلق ظروف سفر صعبة في المنطقة يوم الخميس. في منطقة الغرب الأوسط العلوي ومنطقة البحيرات العظمى، من الممكن أن تهب الرياح على الثلوج المتساقطة مؤخرًا عبر الطرق وتتسبب في انخفاض الرؤية. في وقت لاحق من يوم الخميس، يمكن أن تشهد بحيرة إيري ثلوجًا كثيفة، مما يخلق ظروفًا خطيرة على الطرق حول بوفالو، نيويورك. وبحلول ليلة الأربعاء، تم تأجيل أكثر من 10000 رحلة جوية في جميع أنحاء البلاد، مع إلغاء أكثر من 400 رحلة. أظهر موقع تتبع الرحلات FlightAware عددًا كبيرًا من التأخيرات يوم الأربعاء في مطار أوهير بشيكاغو وفي أتلانتا ودالاس وأورلاندو وفلوريدا وكانساس سيتي بولاية ميسوري. وقالت عدة مطارات إنها تراقب التوقعات عن كثب لضمان توفر عدد كاف من العمال للمساعدة خلال أسوأ الأحوال الجوية. لم يتم العثور على الصفحة المحتوى الذي طلبته غير موجود أو لم يعد متاحًا."
    }
   }
  },
@@ -1526,11 +1566,11 @@
    "ts": 1798097043000,
    "cat": "عالمي",
    "country": "",
-   "score": 56.9996235,
+   "score": 56.81712983333333,
    "verifiedBy": [
     "فرانس 24 عربي"
    ],
-   "verifiedAt": 1798101961174,
+   "verifiedAt": 1798102259791,
    "matches": 1,
    "world": false,
    "realImg": "https://s.france24.com/media/display/249699be-a563-11f1-a85a-005056bfb2b6/w:1280/p:16x9/2026-08-31T171033Z-78116127-RC2Y8NA7BWYN-RTRMADP-3-NEPAL-FLOODS.jpg",
@@ -1690,11 +1730,11 @@
    "ts": 1798096886000,
    "cat": "اقتصاد",
    "country": "الصين",
-   "score": 62.90367905555556,
+   "score": 62.72118538888889,
    "verifiedBy": [
     "الشرق الأوسط"
    ],
-   "verifiedAt": 1798101961173,
+   "verifiedAt": 1798102259789,
    "matches": 2,
    "world": true,
    "realImg": "https://static.srpcdigital.com/styles/1200x600/public/2026-12/1923338.jpeg.webp?VersionId=nv.g7oiQoBDMdbu5j5Zq21HRNS8JitMM",
@@ -1770,12 +1810,12 @@
    "ts": 1798096768000,
    "cat": "عربي",
    "country": "",
-   "score": 56.831567944444444,
+   "score": 56.64907427777778,
    "verifiedBy": [
     "عربي21",
     "سكاي نيوز عربية"
    ],
-   "verifiedAt": 1798101961174,
+   "verifiedAt": 1798102259791,
    "matches": 2,
    "world": false,
    "realImg": "",
@@ -2095,12 +2135,12 @@
    "ts": 1798095908000,
    "cat": "عربي",
    "country": "السعودية",
-   "score": 59.30601238888889,
+   "score": 59.12351872222222,
    "verifiedBy": [
     "BBC عربي",
     "الشرق الأوسط"
    ],
-   "verifiedAt": 1798101961173,
+   "verifiedAt": 1798102259790,
    "matches": 2,
    "world": true,
    "realImg": "https://ichef.bbci.co.uk/news/1200/branded_arabic/5a65/live/af48d8d0-ff66-11f1-9898-dd7b9c3a0ba8.jpg",
@@ -2176,11 +2216,11 @@
    "ts": 1798095316000,
    "cat": "سياسة",
    "country": "",
-   "score": 65.94423461111111,
+   "score": 65.76174094444444,
    "verifiedBy": [
     "Al Jazeera English"
    ],
-   "verifiedAt": 1798101961172,
+   "verifiedAt": 1798102259789,
    "matches": 1,
    "world": false,
    "realImg": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1798095305.jpg?resize=1920%2C1080&amp;quality=80",
@@ -2344,12 +2384,12 @@
    "ts": 1798094787000,
    "cat": "سياسة",
    "country": "أوكرانيا",
-   "score": 65.62095683333334,
+   "score": 65.43846316666666,
    "verifiedBy": [
     "Al Jazeera English",
     "France 24 English"
    ],
-   "verifiedAt": 1798101961172,
+   "verifiedAt": 1798102259789,
    "matches": 2,
    "world": true,
    "realImg": "https://www.aljazeera.com/wp-content/uploads/2026/12/reuters_6b2b8364-1798013796.jpg?resize=1920%2C1440",
@@ -2587,11 +2627,11 @@
    "ts": 1798093743000,
    "cat": "رياضة",
    "country": "السعودية",
-   "score": 40.98295683333333,
+   "score": 40.80046316666667,
    "verifiedBy": [
     "France 24 English"
    ],
-   "verifiedAt": 1798101961175,
+   "verifiedAt": 1798102259792,
    "matches": 1,
    "world": true,
    "realImg": "https://s.france24.com/media/display/bd145558-ff2e-11f1-bcbd-216aed18483f/w:1280/p:16x9/CR7-2.jpg",
@@ -2630,11 +2670,11 @@
    "ts": 1798093614000,
    "cat": "عربي",
    "country": "لبنان",
-   "score": 74.9041235,
+   "score": 74.72162983333334,
    "verifiedBy": [
     "سكاي نيوز عربية"
    ],
-   "verifiedAt": 1798101961172,
+   "verifiedAt": 1798102259788,
    "matches": 1,
    "world": true,
    "realImg": "https://www.skynewsarabia.com/images/v1/2026/12/24/1913307/1200/630/1-1913307.jpeg",
@@ -2716,11 +2756,11 @@
    "ts": 1798093502000,
    "cat": "رياضة",
    "country": "",
-   "score": 40.83567905555555,
+   "score": 40.653185388888886,
    "verifiedBy": [
     "سكاي نيوز عربية"
    ],
-   "verifiedAt": 1798101961176,
+   "verifiedAt": 1798102259792,
    "matches": 1,
    "world": false,
    "realImg": "https://www.skynewsarabia.com/images/v1/2026/12/24/1913302/1200/630/1-1913302.png",
@@ -2796,14 +2836,14 @@
    "ts": 1798092591000,
    "cat": "عالمي",
    "country": "إيران",
-   "score": 71.27895683333332,
+   "score": 71.09646316666667,
    "verifiedBy": [
     "الأناضول",
     "القدس العربي",
     "الجزيرة نت",
     "الشرق الأوسط"
    ],
-   "verifiedAt": 1798101961172,
+   "verifiedAt": 1798102259789,
    "matches": 4,
    "world": true,
    "realImg": "https://web-cdnprod.aa.com.tr/uploads/Contents/2026/12/24/thumbs_b_c_19f65a3aebc437d455895ff6b232e62e.jpg",
@@ -2841,11 +2881,11 @@
    "ts": 1798092080000,
    "cat": "عالمي",
    "country": "",
-   "score": 56.96667905555555,
+   "score": 56.784185388888886,
    "verifiedBy": [
     "BBC Middle East"
    ],
-   "verifiedAt": 1798101961174,
+   "verifiedAt": 1798102259791,
    "matches": 1,
    "world": false,
    "realImg": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/10c4/live/afd181a0-fd75-11f1-bba7-8df62552dfa9.jpg",
@@ -2867,7 +2907,7 @@
    "ar": {
     "title": "المغارة، التي يعتقد أنها مسقط رأس السيد المسيح، تخضع لأول عملية تجديد منذ سنوات",
     "summary": "تحت كاتدرائية كنيسة المهد الرائعة التي يعود تاريخها إلى القرن السادس في بيت لحم، يقع الكهف الصخري الصغير والأقدم حيث يُعتقد أن قصة عيد الميلاد بدأت منذ ألفي عام. وهذا العام - ولأول مرة منذ حوالي 600 عام - يجري العمل المطلوب بشكل عاجل لترميم",
-    "body": "تحت كاتدرائية كنيسة المهد الرائعة التي يعود تاريخها إلى القرن السادس في بيت لحم، يقع الكهف الصخري الصغير والأقدم حيث يُعتقد أن قصة عيد الميلاد بدأت منذ ألفي عام. وهذا العام - ولأول مرة منذ حوالي 600 عام - يجري العمل المطلوب بشكل عاجل لترميم هذا المكان المحمل بالمعنى الروحي والتاريخي. بينما يمر الحجاج المسيحيون، وهم ينحنون للصلاة بالقرب من النجمة الفضية التي تشير إلى المكان المحدد الذي يقال أن يسوع ولد فيه، فإن ستارة بيضاء تحجب رؤية معظم مغارة المهد. يمكن رؤية موقع زاوية يُعتقد أنه كان بمثابة مذود حيث وُضع يسوع. يقول جيانماركو بياتسنتي، رئيس شركة بياتسنتي الإيطالية، التي تقوم بتنفيذ عملية الترميم: \"إن إتاحة الفرصة لنا للعمل مباشرة في الموقع يسمح لنا بتعميق فهمنا لتاريخ مثل هذا الفضاء المهم والقديم\". \"يواصل الموقع الكشف عن رؤى غير متوقعة حول تاريخه. على سبيل المثال، تُنسب درجات المدخل، التي يُعتقد أنها تعود إلى القرن السابع، إلى القرن الرابع. وتسلط هذه الاكتشافات ضوءًا جديدًا على الماضي القديم للمغارة، وتكشف عن تاريخ أكثر ثراءً مما كان معروفًا من قبل\".\nتسببت حرب إيران - التي أجبرت العمال على مغادرة الموقع حفاظًا على سلامتهم بعد اعتراض الصواريخ الإيرانية فوق الضفة الغربية المحتلة - بالإضافة إلى التقييم الهندسي الذي استغرق وقتًا أطول من المتوقع في تأخير عملية الترميم. \"لكن الكنائس أخبرتنا أن الوقت ليس مشكلة: ما يهم هو أداء المهمة بشكل صحيح. يقول بياشينتي: \"لقد منحنا هذا مرونة أكبر\". \"في بعض الأحيان يمكن أن تتقدم أعمال الترميم بسرعة، لكن التحقيقات تستغرق وقتًا أطول، خاصة عندما يكشف فتح جزء من الهيكل عن شيء غير متوقع يتطلب المزيد من الفحص\".\nكان لا بد من التوصل إلى اتفاق بشأن الترميم الحساس للغاية بين الأوصياء الثلاثة على الموقع المقدس - الكنيسة الأرثوذكسية اليونانية، والكنيسة الأرمنية الأرثوذكسية، والرهبانية الفرنسيسكانية الرومانية الكاثوليكية. وتشرف على المشروع الرئاسة الفلسطينية. وهو يكمل العمل السابق في مجمع الكنيسة الذي ترك في حالة سيئة من الإصلاح وسط نزاعات طويلة الأمد بين الكنائس. يقول رئيس بلدية بيت لحم، حنا حنانيا، إن \"ترميم مغارة المهد يمثل علامة فارقة تاريخية لبيت لحم وفلسطين والعالم المسيحي برمته\". \"بالنسبة لشعب بيت لحم، فإن أهميتها تتجاوز مكانتها الدينية الدولية. فهي تشكل جزءا لا يتجزأ من هويتنا الجماعية وتراثنا الثقافي ومسؤوليتنا الممتدة منذ قرون لحماية الأماكن المقدسة الموكلة إلينا\".\nوبعد الانتهاء من احتفالات عيد الميلاد الماضي في يناير/كانون الثاني - عندما تحتفل الكنائس الأرثوذكسية اليونانية والأرمنية - تمت إزالة المذابح والصور التاريخية والمصابيح وأغطية الجدران وبدأ المرممون الإيطاليون والمحليون في العمل. وكان على الكنائس أن توافق على تعليق خدماتها الدينية في المغارة. عندما قمنا بالتصوير في الداخل قبل عام، كانت الجدران الرخامية والفسيفسائية والحجرية العارية سوداء بسبب قرون من السخام الناتج عن حرق مصابيح الزيت والشموع. ولكن الآن تم تنظيف المناطق المكشوفة من الصخور بدقة. ومع استمرار العمل، لا يُسمح بتصوير المغارة أو تصويرها. ويقول مسؤولو الكنيسة إنه يتم إجراء الدراسات العلمية والأثرية، وسيتم الإعلان عن جميع الاكتشافات الجديدة رسميًا عند الانتهاء من العمل. عندما يقوم القائمون على الترميم بعملية التنظيف، فإنهم يهتمون بالحفاظ على المواد الأصلية. ويتم أيضًا اتخاذ بعض الخطوات العملية، مثل إصلاح التيار الكهربائي واستبدال نظام التهوية لتحسين جودة الهواء في الكهف وضمان وصول الزوار إليه بأمان. ويتم تنفيذ تعزيزات هيكلية سرية خارج مدخل ومخرج المغارة التي يستخدمها الحجاج، حيث حدد المهندسون نقاط الضعف المحتملة في حالة وقوع زلزال. في عام 1834، تسبب زلزال قوي في أضرار جسيمة لكنيسة المهد وهناك"
+    "body": "تحت كاتدرائية كنيسة المهد الرائعة التي يعود تاريخها إلى القرن السادس في بيت لحم، يقع الكهف الصخري الصغير والأقدم حيث يُعتقد أن قصة عيد الميلاد بدأت منذ ألفي عام. وهذا العام - ولأول مرة منذ حوالي 600 عام - يجري العمل المطلوب بشكل عاجل لترميم هذا المكان المحمل بالمعنى الروحي والتاريخي. بينما يمر الحجاج المسيحيون، وهم ينحنون للصلاة بالقرب من النجمة الفضية التي تشير إلى المكان المحدد الذي يقال أن يسوع ولد فيه، فإن ستارة بيضاء تحجب رؤية معظم مغارة المهد. يمكن رؤية موقع زاوية يُعتقد أنه كان بمثابة مذود حيث وُضع يسوع. يقول جيانماركو بياتسنتي، رئيس شركة بياتسنتي الإيطالية، التي تقوم بتنفيذ عملية الترميم: \"إن إتاحة الفرصة لنا للعمل مباشرة في الموقع يسمح لنا بتعميق فهمنا لتاريخ مثل هذا الفضاء المهم والقديم\". \"يواصل الموقع الكشف عن رؤى غير متوقعة حول تاريخه. على سبيل المثال، تُنسب درجات المدخل، التي يُعتقد أنها تعود إلى القرن السابع، إلى القرن الرابع. وتسلط هذه الاكتشافات ضوءًا جديدًا على الماضي القديم للمغارة، وتكشف عن تاريخ أكثر ثراءً مما كان معروفًا من قبل\".\nتسببت حرب إيران - التي أجبرت العمال على مغادرة الموقع حفاظًا على سلامتهم بعد اعتراض الصواريخ الإيرانية فوق الضفة الغربية المحتلة - بالإضافة إلى التقييم الهندسي الذي استغرق وقتًا أطول من المتوقع في تأخير عملية الترميم. \"لكن الكنائس أخبرتنا أن الوقت ليس مشكلة: ما يهم هو أداء المهمة بشكل صحيح. يقول بياشينتي: \"لقد منحنا هذا مرونة أكبر\". \"في بعض الأحيان يمكن أن تتقدم أعمال الترميم بسرعة، لكن التحقيقات تستغرق وقتًا أطول، خاصة عندما يكشف فتح جزء من الهيكل عن شيء غير متوقع يتطلب المزيد من الفحص\".\nكان لا بد من التوصل إلى اتفاق بشأن الترميم الحساس للغاية بين الأوصياء الثلاثة على الموقع المقدس - الكنيسة الأرثوذكسية اليونانية، والكنيسة الأرمنية الأرثوذكسية، والرهبانية الفرنسيسكانية الرومانية الكاثوليكية. وتشرف على المشروع الرئاسة الفلسطينية. وهو يكمل العمل السابق في مجمع الكنيسة الذي ترك في حالة سيئة من الإصلاح وسط نزاعات طويلة الأمد بين الكنائس. يقول رئيس بلدية بيت لحم، حنا حنانيا، إن \"ترميم مغارة المهد يمثل علامة فارقة تاريخية لبيت لحم وفلسطين والعالم المسيحي برمته\". \"بالنسبة لشعب بيت لحم، فإن أهميتها تتجاوز مكانتها الدينية الدولية. فهي تشكل جزءا لا يتجزأ من هويتنا الجماعية وتراثنا الثقافي ومسؤوليتنا الممتدة منذ قرون لحماية الأماكن المقدسة الموكلة إلينا.\"\nوبعد الانتهاء من احتفالات عيد الميلاد الماضي في يناير/كانون الثاني - عندما تحتفل الكنائس الأرثوذكسية اليونانية والأرمنية - تمت إزالة المذابح والصور التاريخية والمصابيح وأغطية الجدران وبدأ المرممون الإيطاليون والمحليون في العمل. وكان على الكنائس أن توافق على تعليق خدماتها الدينية في المغارة. عندما قمنا بالتصوير في الداخل قبل عام، كانت الجدران الرخامية والفسيفسائية والحجرية العارية سوداء بسبب قرون من السخام الناتج عن حرق مصابيح الزيت والشموع. ولكن الآن تم تنظيف المناطق المكشوفة من الصخور بدقة. ومع استمرار العمل، لا يُسمح بتصوير المغارة أو تصويرها بالفيديو. ويقول مسؤولو الكنيسة إنه يتم إجراء الدراسات العلمية والأثرية، وسيتم الإعلان عن جميع الاكتشافات الجديدة رسميًا عند الانتهاء من العمل. عندما يقوم القائمون على الترميم بعملية التنظيف، فإنهم يهتمون بالحفاظ على المواد الأصلية. ويتم أيضًا اتخاذ بعض الخطوات العملية، مثل إصلاح التيار الكهربائي واستبدال نظام التهوية لتحسين جودة الهواء في الكهف وضمان وصول الزوار إليه بأمان. ويتم تنفيذ تعزيزات هيكلية سرية خارج مدخل ومخرج المغارة التي يستخدمها الحجاج، حيث حدد المهندسون نقاط الضعف المحتملة في حالة وقوع زلزال. في عام 1834، تسبب زلزال قوي في أضرار جسيمة لكنيسة المهد وهناك"
    }
   }
  },
@@ -2970,11 +3010,11 @@
    "ts": 1798091753000,
    "cat": "تكنولوجيا",
    "country": "",
-   "score": 55.76684572222222,
+   "score": 55.584352055555556,
    "verifiedBy": [
     "سكاي نيوز عربية"
    ],
-   "verifiedAt": 1798101961174,
+   "verifiedAt": 1798102259791,
    "matches": 1,
    "world": false,
    "realImg": "https://www.skynewsarabia.com/images/v1/2026/12/24/1913296/1200/630/1-1913296.png",
@@ -3757,12 +3797,12 @@
    "ts": 1798088631000,
    "cat": "رياضة",
    "country": "الجزائر",
-   "score": 35.85895683333333,
+   "score": 35.676463166666665,
    "verifiedBy": [
     "القدس العربي",
     "الشرق الأوسط"
    ],
-   "verifiedAt": 1798101961176,
+   "verifiedAt": 1798102259793,
    "matches": 2,
    "world": true,
    "realImg": "https://media.alquds.co.uk/2026/12/3-advmo-7760af54-cb24-4f61-8b63-fa8dddf910f7.jpg",
@@ -3919,13 +3959,13 @@
    "ts": 1798087847000,
    "cat": "اقتصاد",
    "country": "أمريكا",
-   "score": 61.37984572222222,
+   "score": 61.197352055555555,
    "verifiedBy": [
     "BBC World",
     "Al Jazeera English",
     "France 24 English"
    ],
-   "verifiedAt": 1798101961173,
+   "verifiedAt": 1798102259790,
    "matches": 3,
    "world": true,
    "realImg": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/85d9/live/ed059a40-ff2b-11f1-98a3-c1a7b2fcc972.jpg",
@@ -3961,11 +4001,11 @@
    "ts": 1798087347000,
    "cat": "اقتصاد",
    "country": "",
-   "score": 58.25790827777777,
+   "score": 57.8917965,
    "verifiedBy": [
     "الجزيرة نت"
    ],
-   "verifiedAt": 1798101661044,
+   "verifiedAt": 1798102259791,
    "matches": 1,
    "world": false,
    "realImg": "https://www.aljazeera.net/wp-content/uploads/2026/12/epa_6b1f8d7ca983-1797229948.jpg?resize=1920%2C1440",
@@ -3974,7 +4014,7 @@
    "imgLicensed": false,
    "singleSource": true,
    "breaking": true,
-   "breakingSince": 1798099257582,
+   "breakingSince": 1798102259790,
    "numbersRemoved": [
     "3657",
     "48"
@@ -4209,11 +4249,11 @@
    "ts": 1798085668000,
    "cat": "سياسة",
    "country": "",
-   "score": 57.416337999999996,
+   "score": 56.86574094444444,
    "verifiedBy": [
     "الجزيرة نت"
    ],
-   "verifiedAt": 1798101358894,
+   "verifiedAt": 1798102259791,
    "matches": 1,
    "world": false,
    "realImg": "https://www.aljazeera.net/wp-content/uploads/2026/12/afp_6b2ca7bcb94d-1798088636.jpg?resize=1200%2C675",
@@ -4222,7 +4262,7 @@
    "imgLicensed": false,
    "singleSource": true,
    "breaking": true,
-   "breakingSince": 1798098051912,
+   "breakingSince": 1798102259791,
    "numbersRemoved": [
     "15"
    ],
@@ -4251,11 +4291,11 @@
    "ts": 1798085199000,
    "cat": "سياسة",
    "country": "",
-   "score": 59.7616235,
+   "score": 59.57912983333333,
    "verifiedBy": [
     "BBC World"
    ],
-   "verifiedAt": 1798101961173,
+   "verifiedAt": 1798102259790,
    "matches": 1,
    "world": false,
    "realImg": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/a281/live/d1aacf00-ff43-11f1-8330-bdc32ca227b5.jpg",
@@ -4294,11 +4334,11 @@
    "ts": 1798084998000,
    "cat": "فن",
    "country": "أمريكا",
-   "score": 48.638790166666666,
+   "score": 48.4562965,
    "verifiedBy": [
     "الجزيرة نت"
    ],
-   "verifiedAt": 1798101961175,
+   "verifiedAt": 1798102259792,
    "matches": 1,
    "world": true,
    "realImg": "https://www.aljazeera.net/wp-content/uploads/2025/08/emily-1755797009.jpg?resize=1920%2C1440",
@@ -5040,13 +5080,13 @@
    "ts": 1798080305000,
    "cat": "عربي",
    "country": "",
-   "score": 65.77084572222222,
+   "score": 65.58835205555556,
    "verifiedBy": [
     "الجزيرة نت",
     "سكاي نيوز عربية",
     "الشرق الأوسط"
    ],
-   "verifiedAt": 1798101961172,
+   "verifiedAt": 1798102259789,
    "matches": 3,
    "world": false,
    "realImg": "https://www.aljazeera.net/wp-content/uploads/2026/12/4-1798089241.jpeg?resize=1920%2C1440",
@@ -7340,13 +7380,13 @@
    "ts": 1798066605000,
    "cat": "فن",
    "country": "",
-   "score": 40.3986235,
+   "score": 40.21612983333333,
    "verifiedBy": [
     "BBC World",
     "NYT World",
     "DW English"
    ],
-   "verifiedAt": 1798101961176,
+   "verifiedAt": 1798102259793,
    "matches": 5,
    "world": false,
    "realImg": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/fca6/live/5386cc90-ff6c-11f1-b462-6bbda1ac84cb.jpg",
@@ -8532,7 +8572,7 @@
    "verifiedBy": [
     "الخبر دلوقتي"
    ],
-   "verifiedAt": 1798101970838,
+   "verifiedAt": 1798102265032,
    "matches": 1,
    "world": false,
    "realImg": "",
@@ -9009,46 +9049,6 @@
     "title": "قُتل على الأقل في حادث مروري بولاية تشياباس المكسيكية",
     "summary": "مكسيكو سيتي: لقي ما لا يقل عن شخص مصرعه في حادث مروري لحافلة في ولاية تشياباس المكسيكية يوم الأربعاء، حسبما ذكرت السلطات المحلية. أصيب تسعة أشخاص ونقلوا إلى المستشفى، حيث يرقدون في حالة حرجة، بعد سقوط خدمة نقل الركاب في وادٍ سحيق.",
     "body": "مكسيكو سيتي: لقي ما لا يقل عن شخص مصرعه في حادث مروري لحافلة في ولاية تشياباس المكسيكية يوم الأربعاء، حسبما ذكرت السلطات المحلية. أصيب تسعة أشخاص ونقلوا إلى المستشفى، حيث يرقدون في حالة حرجة، بعد سقوط خدمة نقل الركاب في وادٍ سحيق."
-   }
-  }
- },
- {
-  "id": "d66a77e71c",
-  "title": "آيزنكوت يبحث مع رئيس وزراء بريطانيا ملف إيران وأوضاع غزة والضفة",
-  "label": "عربي، بريطانيا",
-  "cat": "عربي",
-  "ts": 1798059253000,
-  "s": {
-   "link": "https://www.aa.com.tr/ar/%D8%AF%D9%88%D9%84%D9%8A/%D8%A2%D9%8A%D8%B2%D9%86%D9%83%D9%88%D8%AA-%D9%8A%D8%A8%D8%AD%D8%AB-%D9%85%D8%B9-%D8%B1%D8%A6%D9%8A%D8%B3-%D9%88%D8%B2%D8%B1%D8%A7%D8%A1-%D8%A8%D8%B1%D9%8A%D8%B7%D8%A7%D9%86%D9%8A%D8%A7-%D9%85%D9%84%D9%81-%D8%A5%D9%8A%D8%B1%D8%A7%D9%86-%D9%88%D8%A3%D9%88%D8%B6%D8%A7%D8%B9-%D8%BA%D8%B2%D8%A9-%D9%88%D8%A7%D9%84%D8%B6%D9%81%D8%A9/4169204",
-   "src": "الأناضول",
-   "lang": "ar",
-   "ts": 1798059253000,
-   "cat": "عربي",
-   "country": "بريطانيا",
-   "score": 46.27710422222222,
-   "verifiedBy": [
-    "الأناضول"
-   ],
-   "verifiedAt": 1798080078047,
-   "matches": 1,
-   "world": true,
-   "realImg": "https://web-cdnprod.aa.com.tr/uploads/Contents/2026/12/23/thumbs_b_c_26037e7df87fc04a3d273e4b1b582e6f.jpg",
-   "realVideo": "",
-   "hasRealMedia": true,
-   "imgLicensed": false,
-   "singleSource": true,
-   "breaking": true,
-   "breakingSince": 1798079758214,
-   "numbersRemoved": [],
-   "ar": {
-    "title": "آيزنكوت يبحث مع رئيس وزراء بريطانيا ملف إيران وأوضاع غزة والضفة",
-    "summary": "خلال محادثة هاتفية هي الأولى وفق بيان لمكتب رئيس وزراء إسرائيل..",
-    "body": "بحث رئيس الوزراء الإسرائيلي غادي آيزنكوت، في اتصال هاتفي مع نظيره البريطاني آندي بيرنهام، عددا من الملفات الإقليمية، بينها \"التهديد الإيراني\" والأوضاع في قطاع غزة والضفة الغربية المحتلة.\nوقال مكتب آيزنكوت، في بيان مساء الأربعاء، إن الاتصال هو الأول بين رئيس الوزراء الإسرائيلي الجديد وبيرنهام، مشيرا إلى أن الجانبين أكدا أهمية العلاقات الاستراتيجية بين إسرائيل وبريطانيا وضرورة تعميقها وتعزيزها.\nوأوضح البيان أن الجانبين \"ناقشا سلسلة من القضايا الإقليمية، بينها التهديد الإيراني، ونشاط مجلس السلام في قطاع غزة، والأوضاع في يهودا والسامرة (التسمية التوراتية للضفة الغربية)، فضلا عن الوضع على الجبهة الشمالية (لبنان)\".\nونقل البيان عن آيزنكوت قوله إن حكومته ملتزمة، قبل كل شيء، بأمن المواطنين الإسرائيليين، معتبرا أن ذلك يتطلب تفكيك قدرات حركة حماس على الحكم وقدراتها العسكرية، و\"منع نشوء تهديد غير تقليدي من جانب إيران\".\nوفيما يتعلق بالضفة الغربية المحتلة، قال البيان إن آيزنكوت أبلغ نظيره البريطاني بأن الحكومة الإسرائيلية \"تنظر بخطورة بالغة إلى أحداث الجريمة القومية هناك\"، في إشارة إلى اعتداءات المستوطنين على الفلسطينيين.\nوادعى أن هذه الاعتداءات \"لا تمثل المواطنين الإسرائيليين\"، مؤكدا أن \"الحكومة ستعمل بحزم للقضاء عليها\".\nوتشهد الضفة الغربية المحتلة، بما فيها القدس الشرقية، تصاعدا في إرهاب المستوطنين بحق الفلسطينيين وممتلكاتهم، بالتزامن مع تكثيف الجيش الإسرائيلي اقتحاماته واعتقالاته منذ بدء حرب الإبادة الجماعية في غزة في أكتوبر/ تشرين الأول 2023.\nومنذ أكتوبر/ تشرين الأول 2023، ترتكب إسرائيل بدعم أمريكي إبادة جماعية في غزة، أسفرت عن مقتل نحو 75 ألف فلسطيني وإصابة قرابة 177 ألفا.\nورغم سريان اتفاق لوقف إطلاق النار منذ 10 أكتوبر/ تشرين الأول 2025، تواصل إسرائيل خرقه وتقييد دخول المساعدات الإنسانية إلى القطاع."
-   },
-   "en": {
-    "title": "Eisenkot discusses with the British Prime Minister the Iranian file and the situation in Gaza and the West Bank",
-    "summary": "During a telephone conversation, which was the first, according to a statement by the Israeli Prime Minister’s Office..",
-    "body": "In a phone call with his British counterpart, Andy Burnham, Israeli Prime Minister Gadi Eisenkot discussed a number of regional files, including the “Iranian threat” and the situation in the Gaza Strip and the occupied West Bank. Eisenkot's office said, in a statement on Wednesday evening, that the contact was the first between the new Israeli prime minister and Burnham, noting that the two sides stressed the importance of strategic relations between Israel and Britain and the necessity of deepening and strengthening them. The statement explained that the two sides \"discussed a series of regional issues, including the Iranian threat, the activity of the Peace Council in the Gaza Strip, and the situation in Judea and Samaria (the biblical name for the West Bank), as well as the situation on the northern front (Lebanon).\" The statement quoted Eisenkot as saying that his government is committed, above all, to the security of Israeli citizens, considering that this requires dismantling Hamas’ governance and military capabilities, and “preventing the emergence of a non-traditional threat from Iran.” Regarding the occupied West Bank, the statement said that Eisenkot informed his British counterpart that the Israeli government “views with great seriousness the incidents of national crime there,” in reference to settler attacks on Palestinians. He claimed that these attacks \"do not represent Israeli citizens,\" stressing that \"the government will work firmly to eliminate them.\" The occupied West Bank, including East Jerusalem, is witnessing an escalation in settler terrorism against Palestinians and their property, coinciding with the Israeli army’s intensification of its raids and arrests since the start of the genocidal war in Gaza in October 2023. Since October 2023, Israel, with American support, has been committing genocide in Gaza, resulting in the killing of about 75,000 Palestinians and the injury of nearly 177,000. Although a ceasefire agreement has been in effect since October 10, 2025, Israel continues to violate it and restrict the entry of humanitarian aid into the Strip."
    }
   }
  }
