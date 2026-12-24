@@ -4,7 +4,7 @@ Runs after every build; posts only stories it has not posted before."""
 import json, os, sys, datetime, urllib.request, hashlib
 
 TOKEN = os.environ.get("TELEGRAM_BOT_TOKEN", "").strip()
-CHAT = os.environ.get("TELEGRAM_CHAT_ID", "@lkhabar_now").strip()
+CHAT = os.environ.get("TELEGRAM_CHAT_ID", "@alkhabar_now").strip()
 WS = os.environ.get("GITHUB_WORKSPACE", "/tmp/gen")
 BASE = "https://mostafa-news.pages.dev"
 STATE = os.path.join(WS, "tg-state.json")
