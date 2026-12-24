@@ -1,5 +1,45 @@
 [
  {
+  "id": "0605812af8",
+  "title": "ريال مدريد يرفض قطع إعارة ماستانتونو في يناير",
+  "label": "عربي",
+  "cat": "عربي",
+  "ts": 1798117884000,
+  "s": {
+   "link": "https://aawsat.com/node/5356485",
+   "src": "الشرق الأوسط",
+   "lang": "ar",
+   "ts": 1798117884000,
+   "cat": "عربي",
+   "country": "",
+   "score": 59.83732038888889,
+   "verifiedBy": [
+    "الشرق الأوسط"
+   ],
+   "verifiedAt": 1798118159923,
+   "matches": 1,
+   "world": false,
+   "realImg": "https://static.srpcdigital.com/styles/1200x600/public/2026-12/1923650.jpeg.webp?VersionId=Lxsx.w_M.iY5yxPKRTRnGwQ2UEIjfVf0",
+   "realVideo": "",
+   "hasRealMedia": true,
+   "imgLicensed": false,
+   "singleSource": true,
+   "breaking": true,
+   "breakingSince": 1798118159923,
+   "numbersRemoved": [],
+   "ar": {
+    "title": "ريال مدريد يرفض قطع إعارة ماستانتونو في يناير",
+    "summary": "ذكر تقرير إعلامي أن نادي ريال مدريد الإسباني لكرة القدم لا يريد إنهاء إعارة لاعبه الأرجنتيني فرانكو ماستانتونو إلى فيورنتينا خلال فترة الانتقالات الشتوية.",
+    "body": "ذكر تقرير إعلامي أن نادي ريال مدريد الإسباني لكرة القدم لا يريد إنهاء إعارة لاعبه الأرجنتيني فرانكو ماستانتونو إلى فيورنتينا خلال فترة الانتقالات الشتوية في يناير (كانون الثاني) المقبل، ومن المنتظر أن يعقد وكلاء اللاعب اجتماعاً مع مسؤولي النادي الإيطالي خلال الأيام المقبلة لمناقشة موقفه.\nوذكرت صحيفة «The Athletic» أن ريال مدريد، عملاق الدوري الإسباني، لا يعتزم قطع إعارة ماستانتونو في يناير، رغم التقارير الإيطالية التي تشير إلى شعور اللاعب الشاب بالإحباط بسبب الخيارات التكتيكية للمدرب باولو فانولي، وقلة مشاركاته في المباريات الأخيرة.\nووفقاً لجييرمو راي، مراسل «The Athletic» لشؤون ريال مدريد، فإن النادي الإسباني لا يرغب في إنهاء الإعارة مبكراً، ويأمل في مواصلة ماستانتونو تطوره مع فيورنتينا.\nويقضي اللاعب البالغ من العمر 19 عاماً فترة إعارة مع فيورنتينا حتى نهاية الموسم الحالي، دون أن يتضمَّن الاتفاق بنداً يمنح النادي الإيطالي أحقية الشراء.\nوبحسب آخر المستجدات، من المنتظر أن يلتقي وكلاء اللاعب مسؤولي فيورنتينا لمناقشة وضعه، لكن ممثلي ماستانتونو لا يبدون هم أيضاً رغبة في عودته إلى ريال مدريد أو ريفر بليت.\nوسجَّل ماستانتونو 4 أهداف في 16 مباراة بالدوري الإيطالي هذا الموسم، ولكن 3 منها جاءت في مباراة واحدة أمام فينيسيا."
+   },
+   "en": {
+    "title": "Real Madrid refuses to cut off Mastantuno's loan in January",
+    "summary": "A media report stated that the Spanish football club Real Madrid does not want to end the loan of its Argentine player Franco Mastantono to Fiorentina during the winter transfer period.",
+    "body": "A media report stated that the Spanish football club Real Madrid does not want to end the loan of its Argentine player Franco Mastantono to Fiorentina during the winter transfer period next January, and the player’s agents are expected to hold a meeting with Italian club officials in the coming days to discuss his position. The Athletic newspaper reported that Real Madrid, the Spanish league giant, does not intend to cut off Mastantuno’s loan in January, despite Italian reports indicating that the young player feels frustrated due to the tactical choices of coach Paolo Vanoli, and his lack of participation in recent matches. According to Guillermo Rey, “The Athletic” correspondent for Real Madrid affairs, the Spanish club does not want to end the loan early, and hopes that Mastantuono will continue his development with Fiorentina. The 19-year-old player is spending a loan period with Fiorentina until the end of the current season, without the agreement including a clause granting the Italian club the right to buy. According to the latest developments, the player's agents are expected to meet with Fiorentina officials to discuss his situation, but Mastantuno's representatives also do not express a desire for him to return to Real Madrid or River Plate. Mastantuno scored 4 goals in 16 Italian League matches this season, but 3 of them came in one match against Venice."
+   }
+  }
+ },
+ {
   "id": "b9dce2cd8b",
   "title": "من منصات دور الموضة العالمية.. عارضة الأزياء السعودية أميرة الزهير تروي تجربتها لـCNN بالعربية",
   "label": "عربي، السعودية",
@@ -12,11 +52,11 @@
    "ts": 1798117750000,
    "cat": "عربي",
    "country": "السعودية",
-   "score": 60.935051111111115,
+   "score": 60.7554315,
    "verifiedBy": [
     "CNN عربي"
    ],
-   "verifiedAt": 1798117863704,
+   "verifiedAt": 1798118159923,
    "matches": 1,
    "world": true,
    "realImg": "https://cnn-arabic-images.cnn.io/cloudinary/image/upload/w_1920,h_1008,c_fill,q_auto,g_center/t_cnnarabic_watermark_logo_v5/cnnarabic/2026/12/21/images/353287.jpg",
@@ -94,11 +134,11 @@
    "ts": 1798117674000,
    "cat": "عالمي",
    "country": "",
-   "score": 63.88860666666667,
+   "score": 63.70898705555555,
    "verifiedBy": [
     "BBC World"
    ],
-   "verifiedAt": 1798117863703,
+   "verifiedAt": 1798118159922,
    "matches": 2,
    "world": false,
    "realImg": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/e401/live/e9c19830-ff3e-11f1-80f6-8de9d6d309d6.jpg",
@@ -134,11 +174,11 @@
    "ts": 1798117556000,
    "cat": "عربي",
    "country": "",
-   "score": 59.816495555555555,
+   "score": 59.63687594444445,
    "verifiedBy": [
     "الشرق الأوسط"
    ],
-   "verifiedAt": 1798117863704,
+   "verifiedAt": 1798118159923,
    "matches": 1,
    "world": false,
    "realImg": "https://static.srpcdigital.com/styles/1200x600/public/2026-12/1923561.jpeg.webp?VersionId=wzKmmchtBff90t9q_DJFwuN_a4DW3AZa",
@@ -177,11 +217,11 @@
    "ts": 1798117496000,
    "cat": "سياسة",
    "country": "",
-   "score": 66.77982888888889,
+   "score": 66.60020927777778,
    "verifiedBy": [
     "Euronews"
    ],
-   "verifiedAt": 1798117863703,
+   "verifiedAt": 1798118159921,
    "matches": 1,
    "world": false,
    "realImg": "https://images.euronews.com/articles/stories/10/04/75/06/1200x675_cmsv2_e22e9a20-a66a-5ad7-9280-d7636d3a8b51-10047506.jpg",
@@ -202,7 +242,7 @@
    "ar": {
     "title": "تتظاهر مايلي بالبكاء على المعارضة بعد فوزها بالميزانية في الكونجرس",
     "summary": "ظهر الرئيس الأرجنتيني على شرفة في الكونجرس وسخر من المشرعين المعارضين المحتجين بعد الموافقة على الميزانية",
-    "body": "سخر الرئيس الأرجنتيني خافيير مايلي من نواب المعارضة في الكونجرس يوم الثلاثاء، وتظاهر بالبكاء أثناء احتجاجهم رافعين اللافتات. وظهر مايلي على شرفة مطلة على مجلس النواب مع شقيقته كارينا مايلي التي تتولى منصب الأمين العام للرئاسة. واستقبله المشرعون من حزبه بالتصفيق والهتافات. وجاءت زيارته بعد أن وافق المشرعون بشكل نهائي على موازنة 2027 بأغلبية 144 صوتا. كما وافق الكونجرس على حوافز جديدة تهدف إلى جذب استثمارات كبيرة."
+    "body": "سخر الرئيس الأرجنتيني خافيير مايلي من نواب المعارضة في الكونجرس يوم الثلاثاء، وتظاهر بالبكاء أثناء احتجاجهم رافعين اللافتات. وظهر مايلي على شرفة مطلة على مجلس النواب مع شقيقته كارينا مايلي التي تتولى منصب الأمين العام للرئاسة. واستقبله المشرعون من حزبه بالتصفيق والهتافات. وتأتي زيارته بعد أن وافق المشرعون نهائيا على موازنة 2027 بأغلبية 144 صوتا. كما وافق الكونجرس على حوافز جديدة تهدف إلى جذب استثمارات كبيرة."
    }
   }
  },
@@ -219,11 +259,11 @@
    "ts": 1798117417000,
    "cat": "اقتصاد",
    "country": "",
-   "score": 64.73155111111112,
+   "score": 64.5519315,
    "verifiedBy": [
     "الأناضول"
    ],
-   "verifiedAt": 1798117863703,
+   "verifiedAt": 1798118159922,
    "matches": 1,
    "world": false,
    "realImg": "https://web-cdnprod.aa.com.tr/uploads/Contents/2026/12/24/thumbs_b_c_48e898d019c5482f31d98f68c1d78562.jpg",
@@ -261,12 +301,12 @@
    "ts": 1798117264000,
    "cat": "سياسة",
    "country": "إسرائيل",
-   "score": 85.63805111111111,
+   "score": 85.4584315,
    "verifiedBy": [
     "Egyptian Gazette",
     "Al Jazeera English"
    ],
-   "verifiedAt": 1798117863702,
+   "verifiedAt": 1798118159919,
    "matches": 2,
    "world": true,
    "realImg": "https://egyptian-gazette.com/wp-content/uploads/2026/12/images-30-1.webp",
@@ -284,7 +324,7 @@
    },
    "ar": {
     "title": "غارة إسرائيلية تقتل 2 في غزة",
-    "summary": "قتلت غارة إسرائيلية خلال الليل على منزل في جنوب قطاع غزة زوجا وزوجة وأصابت شخصين آخرين، وفقا لمسؤولي الصحة في مستشفى ناصر. وقال الجيش الإسرائيلي إنه استهدف أحد نشطاء حماس. ولم يتضح ما إذا كان الهدف المقصود قد قُتل. استمرت الغارات والقصف الإسرائيلي بلا هوادة في جميع أنحاء غزة، حيث [",
+    "summary": "قتلت غارة إسرائيلية خلال الليل على منزل في جنوب قطاع غزة زوجا وزوجة وأصابت شخصين آخرين، وفقا لمسؤولي الصحة في مستشفى ناصر. وقال الجيش الإسرائيلي إنه استهدف أحد نشطاء حماس. ولم يتضح ما إذا كان الهدف المقصود قد قُتل. استمرت الغارات والقصف الإسرائيلي بلا هوادة في جميع أنحاء قطاع غزة، حيث ظهر أولاً ما بعد الغارة الإسرائيلية التي تقتل شخصين في غزة",
     "body": "قتلت غارة إسرائيلية خلال الليل على منزل في جنوب قطاع غزة زوجا وزوجة وأصابت شخصين آخرين، وفقا لمسؤولي الصحة في مستشفى ناصر. وقال الجيش الإسرائيلي إنه استهدف أحد نشطاء حماس. ولم يتضح ما إذا كان الهدف المقصود قد قُتل. واستمرت الغارات والقصف الإسرائيلي بلا هوادة في جميع أنحاء غزة، حيث تقول وزارة الصحة إن 60 فلسطينيا على الأقل قتلوا منذ أن أصبح غادي آيزنكوت رئيسا لوزراء إسرائيل في وقت سابق من هذا الشهر. وقتل ما لا يقل عن 1820 فلسطينيا في غزة منذ التوصل إلى وقف إطلاق النار بين إسرائيل وحركة حماس في أكتوبر 2025، وفقا لوزارة الصحة. وأدى وقف إطلاق النار إلى وقف أعنف المعارك، لكن إسرائيل تواصل شن ضربات يومية، قائلة إنها تستهدف المسلحين وغيرهم ممن يشكلون تهديدا. تعد صحيفة إيجيبشيان جازيت أقدم صحيفة يومية تصدر باللغة الإنجليزية في الشرق الأوسط. تم نشره لأول مرة في 26 يناير 1880 وهو جزء من دار التحرير للطباعة والنشر. حقوق الطبع والنشر © للجريدة المصرية - تحت إدارة إدارة التحول الرقمي."
    }
   }
@@ -342,11 +382,11 @@
    "ts": 1798117219000,
    "cat": "عالمي",
    "country": "إسرائيل",
-   "score": 63.610551111111114,
+   "score": 63.4309315,
    "verifiedBy": [
     "Al Jazeera English"
    ],
-   "verifiedAt": 1798117863703,
+   "verifiedAt": 1798118159922,
    "matches": 2,
    "world": true,
    "realImg": "https://www.aljazeera.com/wp-content/uploads/2026/12/reuters_6b2156df-1797347039.jpg?resize=1920%2C1440",
@@ -424,11 +464,11 @@
    "ts": 1798117107000,
    "cat": "اقتصاد",
    "country": "السعودية",
-   "score": 65.54210666666667,
+   "score": 65.36248705555556,
    "verifiedBy": [
     "الشرق الأوسط"
    ],
-   "verifiedAt": 1798117863703,
+   "verifiedAt": 1798118159921,
    "matches": 3,
    "world": true,
    "realImg": "https://static.srpcdigital.com/styles/1200x600/public/2026-12/1923647.jpeg.webp?VersionId=BQ_L0WJguAEz9H1VCqWLm6ediiAfEHPG",
@@ -466,11 +506,11 @@
    "ts": 1798117080000,
    "cat": "عربي",
    "country": "",
-   "score": 62.52560666666667,
+   "score": 62.345987055555554,
    "verifiedBy": [
     "BBC عربي"
    ],
-   "verifiedAt": 1798117863703,
+   "verifiedAt": 1798118159922,
    "matches": 1,
    "world": false,
    "realImg": "https://ichef.bbci.co.uk/news/1200/branded_arabic/f916/live/e4df1ad0-ff71-11f1-8061-f1fe7bbd3e63.jpg",
@@ -490,6 +530,49 @@
     "title": "Peace in the Middle East requires much more than a handshake between Trump and Eisenkot - The Independent",
     "summary": "\"But on the other hand, Eisenkot comes from a military background and is not considered a pacifist. Hamas will have to be disarmed and removed from power in Gaza, and he and Mr. Trump agree that force may be used to achieve that goal.\"",
     "body": "In our press tour today, we are reviewing an article that deals with the meeting of US President Donald Trump with the new Israeli Prime Minister, Ghazi Eisenkot, and its implications for the political situation in the Middle East, another about Britain’s intention to abolish the House of Lords, which has a long history, and finally an opinion article about “The Christmas Trials” in China. We start with the British newspaper The Independent, and an editorial titled “Achieving peace in the Middle East requires much more than a handshake.” The newspaper discusses the meeting that took place last Tuesday between President Trump and the new Israeli Prime Minister, Gadi Eisenkot, at the Mar-a-Lago resort in Florida. The newspaper believes that the handshake between the two men seemed more like an awkward interlock of hands than a traditional handshake, and it lasted 36 seconds, which is an unusually long period even for President Trump. Still, the handshake at Mar-a-Lago seemed friendly enough. She wrote: “This is significant. Whatever feelings of nostalgia and relief Trump felt over the fall of his old friend “Bibi” Netanyahu, the American president said that Eisenkot would be an “excellent” prime minister. Trump, before anything else, is a man governed by interests and deals.” The actual discussions during the meeting went well in almost all respects. The price of a barrel of oil fell after Trump announced that he does not intend to launch any other air attack on Iran. It is reasonable to assume that Eisenkot does not intend to waste any more time in an effort that has proven to be a failure, according to the newspaper. The Independent expected that \"the coming months will witness, with any luck, a gradual decline in the US-Israeli military campaigns in the Gulf, although attacks by the Iranian-backed Houthi rebels on international shipping are likely to continue.\" “However, the overall outlook for the region, and thus the outlook for the global economy, appears brighter than they did before the recent elections in Israel and the midterm elections in the United States, which prompted policymakers to adopt a less warlike approach.” She adds: \"Unlike his predecessor, Eisenkot does not attach great importance to regime change in Tehran, although in fact the US oil embargo and the state of the Iranian economy mean that the possibility of this happening may now be greater than ever before.\" Regarding the Palestinian issue, The Independent believes that Eisenkot is ready to \"give peace a chance\" in Gaza. In practice, this will likely mean trying to implement Trump's flawed 20-point peace plan. “Mr. Eisenkot has already taken a hard line against extremist Israeli settlers, who are terrorizing Palestinian farmers in the West Bank. But on the other hand, he comes from a military background and is not considered a peace advocate. Hamas will have to be disarmed and removed from power in Gaza, and he and Mr. Trump agree that force may be used to achieve this goal. “Therefore, it is very likely that the fighting will continue until late in the new year,” the newspaper adds. The horrific humanitarian crisis in Gaza does not seem to be any closer to abating.” However, the newspaper believes that Trump is putting pressure on Eisenkot “to play his role in achieving peace and establishing normal diplomatic relations with some of Israel’s neighbors, namely Lebanon, Syria, and Saudi Arabia.” This requires progress on the Gaza peace plan, as well as the withdrawal of Israeli forces from Syria and southern Lebanon, where they have been stationed illegally since 2024. The Independent concluded: “If the handshake between Trump and Eisenkot goes far beyond simple gestures like this, and creates a sense of positive momentum, then 2027 will be a welcome period of relief for the Holy Land.” We turn to the American newspaper The Washington Post, and an article entitled “The House of Lords will not give up easily,” written by Toby Young, a member of the British House of Lords. The article deals with the British government's announcement of its intention to abolish the House of Lords (the second chamber of the British Parliament), whose history extends back more than 700 years. The writer indicates that the members of the Council were informed, on the morning of Thursday, December 17, of the intention of the Labor Party-led government to cancel the Council. “This is nothing surprising,” he wrote, “Leader Angela Smith said,” referring to a clause in Labour’s 2024 election manifesto in which it pledged to replace the upper house of parliament “with an alternative second chamber that would be more representative of Britain’s regions and nations.” Targeting the House of Lords had been a cornerstone of Labor politics for most of the last century, so no one took the 2024 pledge seriously. But the situation has changed now, with Prime Minister Andy Burnham’s announcement causing widespread shock."
+   }
+  }
+ },
+ {
+  "id": "bd3c4168d8",
+  "title": "الهند وباكستان تنتهيان بخلافات قديمة واتهامات جديدة",
+  "label": "سياسة، الهند",
+  "cat": "سياسة",
+  "ts": 1798116960000,
+  "s": {
+   "link": "https://www.dw.com/en/india-and-pakistan-close-2026-with-old-rows-new-accusations/a-80292177?maca=en-rss-en-world-4025-rdf",
+   "src": "DW English",
+   "lang": "en",
+   "ts": 1798116960000,
+   "cat": "سياسة",
+   "country": "الهند",
+   "score": 67.27265372222223,
+   "verifiedBy": [
+    "DW English"
+   ],
+   "verifiedAt": 1798118159921,
+   "matches": 1,
+   "world": true,
+   "realImg": "",
+   "realVideo": "",
+   "hasRealMedia": false,
+   "imgLicensed": false,
+   "singleSource": true,
+   "breaking": true,
+   "breakingSince": 1798118159921,
+   "numbersRemoved": [
+    "2026",
+    "2027"
+   ],
+   "en": {
+    "title": "India and Pakistan close with old rows, new accusations",
+    "summary": "A month after a Pakistani minister visited New Delhi, India and Pakistan are again trading blame over Balochistan and Punjab, with old feuds threatening to reignite in",
+    "body": "India and Pakistan are ending 2026 with fresh accusations, diplomatic protests and no formal dialogue to resolve the differences between the two rival nations.\nPakistan recently accused New Delhi of being involved in this month's deadly attack on the Reko Diq mining project in southwestern Balochistan province.\nThe assault killed eight people, including three foreign nationals . Pakistan’s Foreign Secretary Asim Iftikhar Ahmad said investigators had found concrete evidence of an Indian role.\nPakistan's military spokesman Ahmad Sharif Chaudhry, who addressed the press conference, alleged that New Delhi had channeled millions of dollars to banned Pakistani groups through its embassy in Afghanistan.\nBut India rejected the allegations as \"baseless,\" accusing Islamabad of deflecting attention from its own security failures.\nResponding to the press conference by Pakistani officials in Islamabad, India's Ministry of External Affairs (MEA) said on Monday that Islamabad had \"flogged the same exhausted themes as though repeating lies often enough will make them true.\"\nLast weekend, the two governments summoned each other’s diplomats over a December 17 shooting along the international border in Punjab.\nIndia said its Border Security Force (BSF) had killed an armed Pakistani intruder who crossed into Indian territory and opened fire on a patrol. Pakistan identified the dead man as an unarmed farmer and accused Indian forces of killing a civilian who had never crossed the border.\nIndia's border troops subsequently said they had recovered weapons, ammunition and narcotics at the site. Pakistan rejected India's account.\nFor Asad Durrani, the former head of Pakistan's largest intelligence agency ISI, these accusations are not enough to really move the needle between India and Pakistan.\n\"Maintaining the status quo is the least bad option for both countries,\" he told DW.\nThe former Pakistani spy chief is one of the co-authors of The Spy Chronicles, a book he wrote jointly with A S Dulat, a former head of India’s external intelligence agency RAW.\nMarvi Sirmed, a Pakistani journalist and political commentator, said that the perpetuation of hostility with India had historically provided Pakistan’s military establishment with \"considerable justification for its disproportionate influence over the country's political, economic and institutional affairs.\"\nHowever, she warned against interpreting the May 2025 conflict and its aftermath as showing Pakistan's desire for prolonged hostility.\nShe pointed to a Gallup Pakistan survey in which 91% of respondents endorsed the ceasefire and nearly half supported trade cooperation with India.\n\"The question, therefore, is who gets to decide when Pakistan can afford peace with India, on what terms, and for how long,\" Sirmed told DW.\nThe latest bout of diplomatic escalation comes only a month after a Pakistani federal minister visited New Delhi for the Shanghai Cooperation Organization (SCO) forum.\nThe trip by Climate Change Minister Musadik Malik is the first such visit since last year's military conflict, which erupted over the April 2025 attack in Pahalgam , Indian-administered Kashmir.\nIndia had blamed Pakistan-based militants for the deaths of 26 people, mostly tourists. Islamabad repeatedly denied any wrongdoing. During his November trip to India, Malik expressed hope for better relations and called for greater regional cooperation.\nNew Delhi, however, gave little indication of a change in approach. During the visit, India's Foreign Ministry reiterated that there was no change in its position on the Indus Waters Treaty, which it has held in abeyance since the Pahalgam attack .\nPakistan continues to demand the treaty's restoration and has also called for dialogue on Kashmir .\n\"Since Pahalgam and the four days of war in May 2025, both governments have raised the price of restraint,\" Amitabh Mattoo, dean of the School of International Studies at Jawaharlal Nehru University and a former member of India’s Nationa"
+   },
+   "ar": {
+    "title": "الهند وباكستان تنتهيان بخلافات قديمة واتهامات جديدة",
+    "summary": "بعد شهر من زيارة وزير باكستاني لنيودلهي، تتبادل الهند وباكستان اللوم مرة أخرى بشأن بلوشستان والبنجاب، مع تهديد الخلافات القديمة بالاشتعال من جديد في أفغانستان.",
+    "body": "تنهي الهند وباكستان عام 2026 باتهامات جديدة واحتجاجات دبلوماسية وعدم وجود حوار رسمي لحل الخلافات بين الدولتين المتنافستين. واتهمت باكستان نيودلهي مؤخرا بالتورط في الهجوم المميت الذي وقع هذا الشهر على مشروع التعدين ريكو ديك في مقاطعة بلوشستان الجنوبية الغربية. وأدى الهجوم إلى مقتل ثمانية أشخاص، من بينهم ثلاثة أجانب. وقال وزير الخارجية الباكستاني عاصم افتخار أحمد إن المحققين عثروا على أدلة ملموسة على دور هندي. وزعم المتحدث العسكري الباكستاني أحمد شريف شودري، الذي ألقى كلمة في المؤتمر الصحفي، أن نيودلهي حولت ملايين الدولارات إلى جماعات باكستانية محظورة عبر سفارتها في أفغانستان. لكن الهند رفضت هذه الاتهامات ووصفتها بأنها \"لا أساس لها من الصحة\" واتهمت إسلام آباد بصرف الانتباه عن إخفاقاتها الأمنية. وفي ردها على المؤتمر الصحفي الذي عقده المسؤولون الباكستانيون في إسلام أباد، قالت وزارة الشؤون الخارجية الهندية يوم الاثنين إن إسلام أباد \"طرحت نفس المواضيع المستنفدة وكأن تكرار الأكاذيب في كثير من الأحيان سيجعلها حقيقة\".\nوفي نهاية الأسبوع الماضي، استدعت الحكومتان دبلوماسيي كل منهما بسبب إطلاق النار الذي وقع في 17 ديسمبر/كانون الأول على طول الحدود الدولية في البنجاب. وقالت الهند إن قوات أمن الحدود التابعة لها قتلت متسللاً باكستانياً مسلحاً عبر إلى الأراضي الهندية وفتح النار على دورية. وحددت باكستان القتيل بأنه مزارع أعزل واتهمت القوات الهندية بقتل مدني لم يعبر الحدود قط. وقالت قوات الحدود الهندية في وقت لاحق إنها عثرت على أسلحة وذخائر ومخدرات في الموقع. ورفضت باكستان رواية الهند. بالنسبة لأسد دوراني، الرئيس السابق لأكبر وكالة استخبارات باكستانية (ISI)، فإن هذه الاتهامات ليست كافية لتحريك الإبرة بين الهند وباكستان. وقال لـ DW: \"الحفاظ على الوضع الراهن هو الخيار الأقل سوءا لكلا البلدين\". رئيس المخابرات الباكستاني السابق هو أحد المؤلفين المشاركين لكتاب The Spy Chronicles، وهو كتاب كتبه بالاشتراك مع إيه إس دولات، الرئيس السابق لوكالة الاستخبارات الخارجية الهندية RAW. وقال مارفي سيرميد، الصحفي والمعلق السياسي الباكستاني، إن إدامة العداء مع الهند قد زود المؤسسة العسكرية الباكستانية تاريخياً \"بمبرر كبير لنفوذها غير المتناسب على الشؤون السياسية والاقتصادية والمؤسسية للبلاد\".\nومع ذلك، حذرت من تفسير صراع مايو 2025 وتداعياته على أنه يظهر رغبة باكستان في العداء لفترة طويلة. وأشارت إلى استطلاع أجرته مؤسسة غالوب باكستان، حيث أيد 91% من المشاركين وقف إطلاق النار وأيد نصفهم تقريبًا التعاون التجاري مع الهند. وقال سيرميد لـ DW: \"السؤال إذن هو من سيقرر متى تستطيع باكستان تحمل السلام مع الهند، وبأي شروط، وإلى متى\". وتأتي أحدث موجة من التصعيد الدبلوماسي بعد شهر واحد فقط من زيارة وزير فيدرالي باكستاني إلى نيودلهي لحضور منتدى منظمة شنغهاي للتعاون. تعد رحلة وزير التغير المناخي مصدق مالك هي الأولى من نوعها منذ الصراع العسكري العام الماضي، والذي اندلع بسبب هجوم أبريل 2025 في باهالجام، الجزء الخاضع للإدارة الهندية من كشمير. وحملت الهند متشددين متمركزين في باكستان المسؤولية عن مقتل 26 شخصا معظمهم من السياح. ونفت إسلام أباد مرارا ارتكاب أي مخالفات. وخلال رحلته إلى الهند في تشرين الثاني/نوفمبر، أعرب مالك عن أمله في تحسين العلاقات ودعا إلى تعاون إقليمي أكبر. لكن نيودلهي لم تعط مؤشرات تذكر على تغيير في النهج. وخلال الزيارة، أكدت وزارة الخارجية الهندية من جديد أنه لم يطرأ أي تغيير على موقفها بشأن معاهدة مياه السند، التي ظلت معلقة منذ هجوم باهالجام. وتواصل باكستان المطالبة باستعادة المعاهدة، كما دعت إلى الحوار بشأن كشمير. وقال أميتاب ماتو، عميد كلية الدراسات الدولية بجامعة جواهر لال نهرو والعضو السابق في حزب الأمة الهندي: \"منذ باهالجام وأيام الحرب الأربعة في مايو 2025، رفعت الحكومتان ثمن ضبط النفس\"."
    }
   }
  },
@@ -532,6 +615,46 @@
     "title": "France: Moving forward the date of the presidential elections to avoid holding them the day after Labor Day",
     "summary": "After consultations with political forces, the Elysee Palace announced that the date of the presidential elections would be moved forward a week before the specified date, to coincide with the date of April for the first round and April for the second round. Some saw the decision to advance the election date as the right decision for security and logistical reasons, while others believed that political considerations were also present, related to neutrality and electoral silence. More in this news explanation",
     "body": "The Elysee Palace announced that the dates of the first and second rounds of the French presidential elections will be moved forward by a week, and that they will be held on April 11 and 25, in order to avoid holding the second round on the day after Labor Day. French parties had previously objected to the two previous dates, especially since the second session was to take place on the day after Labor Day, when the country is witnessing trade union marches of a political nature."
+   }
+  }
+ },
+ {
+  "id": "ff4e1afabf",
+  "title": "لماذا يرى نشطاء مجتمع LGBTQ+ في اليابان أن المقاومة تقدم؟",
+  "label": "عالمي، اليابان",
+  "cat": "عالمي",
+  "ts": 1798116900000,
+  "s": {
+   "link": "https://www.dw.com/en/why-japan-s-lgbtq-campaigners-see-resistance-as-progress/a-80292315?maca=en-rss-en-world-4025-rdf",
+   "src": "DW English",
+   "lang": "en",
+   "ts": 1798116900000,
+   "cat": "عالمي",
+   "country": "اليابان",
+   "score": 61.235987055555555,
+   "verifiedBy": [
+    "DW English"
+   ],
+   "verifiedAt": 1798118159923,
+   "matches": 1,
+   "world": true,
+   "realImg": "",
+   "realVideo": "",
+   "hasRealMedia": false,
+   "imgLicensed": false,
+   "singleSource": true,
+   "breaking": true,
+   "breakingSince": 1798118159923,
+   "numbersRemoved": [],
+   "en": {
+    "title": "Why Japan s LGBTQ+ campaigners see resistance as progress",
+    "summary": "Despite a Japanese city s appeal against a ruling which recognized overseas same-sex marriage, LGBTQ+ campaigners believe change is coming. Japan remains the only G7 nation where same-sex marriages are still illegal.",
+    "body": "When Amagasaki, a city near Osaka in western Japan , appealed a court ruling that recognized the overseas marriage of a same-sex couple as legally valid in the country, marriage equality campaigners said they were disappointed but not entirely surprised.\n\"The Amagasaki court issued a pioneering ruling, but I believe it put the city in a difficult position because it cannot implement it under the current law,\" Akikazu Takami, a marriage equality campaigner from Aichi Prefecture in central Japan, told DW.\nIn its December 1 ruling , believed to be the first of its kind in Japan, the Amagasaki branch of the regional family court found that \"a marriage that is validly established in a foreign country is also valid\" under Japanese law.\nHowever, in a statement issued on behalf of Mayor Makoto Matsumoto, the city argued that differing \"interpretations\" of family matters \"could cause considerable confusion throughout society.\"\nCampaigners nevertheless remain convinced that Japan, the only G7 nation where same-sex marriage is not legal, is inching closer to change.\n\"By appealing, the city is now asking a higher court to make a decision, and I actually feel this case could bolster our position when the matter comes to the Supreme Court,\" Takami said.\nAi Takahashi, a writer who lives in Tokyo with her female partner, was also unsurprised by the city's appeal, but she said she is confident that public support on the issue is growing.\n\"Around 70% of respondents in public opinion surveys support same-sex marriage, and I feel that public understanding has certainly improved in recent years,\" she said.\nOn the same day Amagasaki filed its appeal, the Happiness Realization Party, a minor opposition party, announced that it had submitted a petition with over 66,000 signatures to the Supreme Court in Tokyo opposing the legalization of same-sex marriage.\nThe petition cites wording in the constitution stating that marriage is based on the \"mutual consent of both sexes\" and is between \"husband and wife.\"\n\"It is clear that marriage is between opposite sexes,\" the party said. \"There should be no discrimination against same-sex couples, and they should be free to live together and protect their property. However, the definition of 'marriage' is a separate issue.\"\nTakami said the party's objections stem from its traditionalist beliefs.\n\"It is a conservative political party with strong religious ties, and they place great importance on the traditional family structure centered on marriage between a man and a woman and procreation,\" he said. \"And they believe that structure has to be preserved.\"\nThe campaign is not \"going forward as fast as we would like, but it is not going backwards,\" Alexander Dmitrenko, managing partner of the Tokyo office of the law firm Ashurst Perkins Coie and co-chair of the Lawyers for LGBT & Allies Network (LLAN), a nonprofit organization, told DW.\n\"Maybe it is best to describe the campaign as moving sideways at this moment, but we have to think of this as a very Japanese 'dance' that takes time and patience. But change is in the air,\" he said.\nDmitrenko said Tokyo's Shibuya Ward became the first local authority to introduce a same-sex partnership certification system in 2015, and others have gradually followed suit.\nAround 530 municipalities had some sort of ordinance that permits such partnerships as of May 2025, covering about 92.5% of Japan's population, according to a survey conducted jointly by NPO Nijiiro Diversity and the Shibuya municipal government in Tokyo.\nAnd in March 2021, the Sapporo District Court delivered a landmark ruling that the government's failure to recognize same-sex marriage violated the constitutional guarantee of equality.\nHowever, progress at the national level has been slower. LGBTQ+ rights have not been a major priority for Japan's ruling Liberal Democratic Party (LDP), a conservative party that has governed almost continuously since its formation in 1955.\nThis has remained largely unchanged under P"
+   },
+   "ar": {
+    "title": "لماذا يرى نشطاء مجتمع LGBTQ+ في اليابان أن المقاومة تقدم؟",
+    "summary": "على الرغم من الاستئناف الذي قدمته مدينة يابانية ضد حكم يعترف بزواج المثليين في الخارج، يعتقد الناشطون في مجتمع LGBTQ+ أن التغيير قادم. ولا تزال اليابان الدولة الوحيدة في مجموعة السبع التي لا يزال زواج المثليين فيها غير قانوني.",
+    "body": "عندما استأنفت أماغاساكي، وهي مدينة قريبة من أوساكا في غرب اليابان، حكمًا قضائيًا يعترف بزواج المثليين في الخارج باعتباره قانونيًا في البلاد، قال نشطاء المساواة في الزواج إنهم أصيبوا بخيبة أمل ولكنهم لم يتفاجأوا تمامًا. وقال أكيكازو تاكامي، الناشط في مجال المساواة في الزواج من محافظة آيتشي بوسط اليابان، لـ DW: \"أصدرت محكمة أماغاساكي حكما رائدا، لكنني أعتقد أنه وضع المدينة في موقف صعب لأنها لا تستطيع تنفيذه بموجب القانون الحالي\". في حكمه الصادر في الأول من كانون الأول (ديسمبر) والذي يُعتقد أنه الأول من نوعه في اليابان، وجد فرع أماغاساكي لمحكمة الأسرة الإقليمية أن \"الزواج الذي تم تأسيسه بشكل صحيح في بلد أجنبي يكون صحيحًا أيضًا\" بموجب القانون الياباني. ومع ذلك، في بيان صدر نيابة عن عمدة المدينة ماكوتو ماتسوموتو، قالت المدينة إن \"التفسيرات\" المختلفة لشؤون الأسرة \"يمكن أن تسبب ارتباكًا كبيرًا في جميع أنحاء المجتمع\".\nومع ذلك، لا يزال الناشطون مقتنعين بأن اليابان، الدولة الوحيدة في مجموعة السبع التي لا يعتبر فيها زواج المثليين قانونيا، تقترب من التغيير. وقال تاكامي: \"من خلال الاستئناف، تطلب المدينة الآن من محكمة أعلى اتخاذ قرار، وأشعر في الواقع أن هذه القضية يمكن أن تعزز موقفنا عندما يصل الأمر إلى المحكمة العليا\". ولم تتفاجأ آي تاكاهاشي، الكاتبة التي تعيش في طوكيو مع شريكتها، بجاذبية المدينة، لكنها قالت إنها واثقة من أن الدعم العام لهذه القضية آخذ في الازدياد. وقالت: \"حوالي 70% من المشاركين في استطلاعات الرأي العام يؤيدون زواج المثليين، وأشعر أن الفهم العام قد تحسن بالتأكيد في السنوات الأخيرة\". في نفس اليوم الذي قدمت فيه أماغاساكي استئنافها، أعلن حزب تحقيق السعادة، وهو حزب معارض صغير، أنه قدم التماسًا يحتوي على أكثر من 66000 توقيع إلى المحكمة العليا في طوكيو لمعارضة تشريع زواج المثليين. ويستشهد الالتماس بنص في الدستور ينص على أن الزواج يقوم على \"الموافقة المتبادلة بين الجنسين\" ويكون بين \"الزوج والزوجة\".\nوقال الحزب \"من الواضح أن الزواج يكون بين جنسين مختلفين\". \"لا ينبغي أن يكون هناك أي تمييز ضد الأزواج من نفس الجنس، ويجب أن يكونوا أحرارًا في العيش معًا وحماية ممتلكاتهم. ومع ذلك، فإن تعريف \"الزواج\" هو مسألة منفصلة.\"\nوقال تاكامي إن اعتراضات الحزب تنبع من معتقداته التقليدية. وقال \"إنه حزب سياسي محافظ له روابط دينية قوية، ويولي أهمية كبيرة للبنية الأسرية التقليدية التي تركز على الزواج بين رجل وامرأة والإنجاب\". \"وهم يعتقدون أنه يجب الحفاظ على الهيكل.\"\nوقال ألكسندر دميترينكو، الشريك الإداري لمكتب طوكيو لشركة المحاماة آشورست بيركنز كوي والرئيس المشارك لمنظمة المحامين من أجل LGBT & Allies Network (LLAN)، وهي منظمة غير ربحية، لـ DW إن الحملة \"لا تمضي قدما بالسرعة التي نرغب فيها، لكنها لا تتراجع إلى الوراء\". وأضاف: \"ربما يكون من الأفضل وصف الحملة بأنها تتحرك بشكل جانبي في هذه اللحظة، لكن علينا أن نفكر في الأمر على أنه رقصة يابانية للغاية تتطلب الوقت والصبر. لكن التغيير يلوح في الأفق\". وقال دميترينكو إن منطقة شيبويا في طوكيو أصبحت أول سلطة محلية تقدم نظام اعتماد الشراكة المثلية في عام 2015، وقد حذت السلطات الأخرى حذوها تدريجياً. كان لدى حوالي 530 بلدية نوع من المراسيم التي تسمح بمثل هذه الشراكات اعتبارًا من مايو 2025، والتي تغطي حوالي 92.5٪ من سكان اليابان، وفقًا لمسح أجراه بالاشتراك مع NPO Nijiiro Diversity وحكومة بلدية شيبويا في طوكيو. وفي مارس 2021، أصدرت محكمة مقاطعة سابورو حكمًا تاريخيًا مفاده أن فشل الحكومة في الاعتراف بزواج المثليين ينتهك الضمان الدستوري للمساواة. ومع ذلك، كان التقدم على المستوى الوطني أبطأ. لم تكن حقوق المثليين أولوية رئيسية للحزب الديمقراطي الليبرالي الحاكم في اليابان، وهو الحزب المحافظ الذي يحكم بشكل شبه مستمر منذ تشكيله في عام 1955. وقد ظل هذا دون تغيير إلى حد كبير في ظل حكم الحزب الليبرالي الديمقراطي."
    }
   }
  },
@@ -711,12 +834,12 @@
    "ts": 1798116321000,
    "cat": "عربي",
    "country": "السعودية",
-   "score": 60.061773333333335,
+   "score": 59.88215372222222,
    "verifiedBy": [
     "CNN عربي",
     "الشرق الأوسط"
    ],
-   "verifiedAt": 1798117863704,
+   "verifiedAt": 1798118159923,
    "matches": 2,
    "world": true,
    "realImg": "https://cnn-arabic-images.cnn.io/cloudinary/image/upload/x_0,y_150,w_1597,h_898,c_crop/w_1597,h_838,c_fill,q_auto,g_center/t_cnnarabic_watermark_logo_v5/cnnarabic/2026/12/24/images/353566.jpg",
@@ -835,12 +958,12 @@
    "ts": 1798116062000,
    "cat": "سياسة",
    "country": "",
-   "score": 64.90349555555557,
+   "score": 64.72387594444444,
    "verifiedBy": [
     "القدس العربي دولي",
     "الشرق الأوسط"
    ],
-   "verifiedAt": 1798117863703,
+   "verifiedAt": 1798118159921,
    "matches": 2,
    "world": false,
    "realImg": "https://cdn.alquds.com/uploads/572e06f85e330382eeceb27430674898.jpg",
@@ -859,7 +982,7 @@
    "en": {
     "title": "Rafinha threatens Messi's record and leads Barcelona's attack",
     "summary": "Rafinha is having an exceptional season with Barcelona that has made him compete to break Lionel Messi's record in the Spanish League and leads the team's offensive line.",
-    "body": "Rafinha's brilliance came after the departure of Robert Lewandowski to the American League. The departure left a void in the attacking line and raised questions about coach Hansi Flick's plans. Rafinha's performance last season was affected by recurring injuries. Barcelona tried to sign Julian Alvarez during the summer transfer window to fill the void. Atletico Madrid refused to give up the Argentine player. Flick decided to shift Rafinha to the center forward position, despite his not being accustomed to playing in this position previously. Rafinha is accustomed to occupying the left wing position but has shown an ability to adapt to the new role. Flick benefited from the player's intelligence in movement and his ability to exploit spaces. Rafinha has become able to threaten the goal from multiple positions without losing his attacking qualities. Flick praised Rafinha's vitality and his role in putting pressure on competitors. The coach confirmed that the player's enthusiasm encourages his teammates to do the same task. Rafinha contributed sixty goals during fifty-seven matches in the first season under Flick's leadership. Flick described Rafinha's performance as an incredible phenomenon. The coach highlighted the player's enthusiasm and his role in constantly helping the team. Rafinha has the best goalscoring rate in the Spanish League, with a goal every fifty-three minutes. Rafinha leads the Pichichi Trophy race, seven goals clear of Kylian Mbappé. Flick built a flexible attacking line that gives Rafinha greater responsibility for scoring. The team maintained the player's movement, speed, and ability to create opportunities. Rafinha's situation was different just one year ago, amid competition for key positions. Lamine Yamal imposed himself as first choice on the right wing. Rafinha succeeded in adapting to the changes and benefited from the direct style of play adopted by the team. Flick focused on developing Rafinha's decisions on the field and determining the appropriate timing for dribbling or passing. The player has become one of the most experienced players in Barcelona's young squad. Rafinha has more responsibilities on and off the field. Flick gave Rafinha the team's captaincy during the current season. The coach described the player as an ideal leader who everyone follows. Rafinha's commitment to pressure and returning to support his teammates contributed to gaining the confidence of the fans. Rafinha and Lamine Yamal formed a complete attacking duo that combined individual creativity and effectiveness in front of goal. Together, the two players contributed sixty-four goals for Barcelona in the Spanish League and the Champions League until early December. They became the most productive duo among the top European league clubs. Rafinha revealed his closeness to Yamal on a personal level and described him as a younger brother. The player gives advice to his young teammate whenever the opportunity arises. Flick highlighted the difference in the characteristics of the two players and their danger in set pieces and counterattacks."
+    "body": "Rafinha's brilliance came after the departure of Robert Lewandowski to the American League. The departure left a void in the attacking line and raised questions about coach Hansi Flick's plans. Rafinha's performance last season was affected by recurring injuries. Barcelona tried to sign Julian Alvarez during the summer transfer window to fill the void. Atletico Madrid refused to give up the Argentine player. Flick decided to shift Rafinha to the center forward position, despite his not being accustomed to playing in this position previously. Rafinha is accustomed to occupying the left wing position but has shown an ability to adapt to the new role. Flick benefited from the player's intelligence in movement and his ability to exploit spaces. Rafinha has become able to threaten the goal from multiple positions without losing his attacking qualities. Flick praised Rafinha's vitality and his role in putting pressure on competitors. The coach confirmed that the player's enthusiasm encourages his teammates to do the same task. Rafinha contributed sixty goals during fifty-seven matches in the first season under Flick's leadership. Flick described Rafinha's performance as an incredible phenomenon. The coach highlighted the player's enthusiasm and his role in constantly helping the team. Rafinha has the best goalscoring rate in the Spanish League, with a goal every fifty-three minutes. Rafinha leads the Pichichi Trophy race, seven goals clear of Kylian Mbappé. Flick built a flexible attacking line that gives Rafinha greater responsibility for scoring. The team maintained the player's movement, speed, and ability to create opportunities. Rafinha's situation was different just one year ago, amid competition for the starting positions. Lamine Yamal imposed himself as first choice on the right wing. Rafinha succeeded in adapting to the changes and benefited from the direct style of play adopted by the team. Flick focused on developing Rafinha's decisions on the field and determining the appropriate timing for dribbling or passing. The player has become one of the most experienced players in Barcelona's young squad. Rafinha has more responsibilities on and off the field. Flick gave Rafinha the team's captaincy during the current season. The coach described the player as an ideal leader who everyone follows. Rafinha's commitment to pressure and returning to support his teammates contributed to gaining the confidence of the fans. Rafinha and Lamine Yamal formed a complete attacking duo that combined individual creativity and effectiveness in front of goal. Together, the two players contributed sixty-four goals for Barcelona in the Spanish League and the Champions League until early December. They became the most productive duo among the top European league clubs. Rafinha revealed his closeness to Yamal on a personal level and described him as a younger brother. The player gives advice to his young teammate whenever the opportunity arises. Flick highlighted the difference in the characteristics of the two players and their danger in set pieces and counterattacks."
    }
   }
  },
@@ -916,12 +1039,12 @@
    "ts": 1798115665000,
    "cat": "سياسة",
    "country": "",
-   "score": 67.66088444444443,
+   "score": 67.48126483333334,
    "verifiedBy": [
     "BBC عربي",
     "سكاي نيوز عربية"
    ],
-   "verifiedAt": 1798117863703,
+   "verifiedAt": 1798118159921,
    "matches": 2,
    "world": false,
    "realImg": "https://ichef.bbci.co.uk/news/1200/branded_arabic/3680/live/dd4c28a0-ff92-11f1-b462-6bbda1ac84cb.jpg",
@@ -1124,11 +1247,11 @@
    "ts": 1798115347000,
    "cat": "سياسة",
    "country": "أمريكا",
-   "score": 65.4665511111111,
+   "score": 65.28693150000001,
    "verifiedBy": [
     "Euronews"
    ],
-   "verifiedAt": 1798117863703,
+   "verifiedAt": 1798118159921,
    "matches": 1,
    "world": true,
    "realImg": "https://images.euronews.com/articles/stories/10/04/73/22/1200x675_cmsv2_e29edc57-1a32-5141-9465-3b2b614e85da-10047322.jpg",
@@ -1147,7 +1270,7 @@
    "ar": {
     "title": "وزير الخارجية عراقجي يقول ليورونيوز إن الضغوط الأمريكية لن تجبر إيران على الاستسلام",
     "summary": "وردا على سؤال يورونيوز في طشقند، قال وزير الخارجية الإيراني عباس عراقجي إن واشنطن فشلت في تحقيق أهدافها العسكرية. وأصر على أن إيران قادرة على التغلب على الحصار البحري الأمريكي في الوقت الذي تسعى فيه طهران إلى توثيق العلاقات مع آسيا الوسطى.",
-    "body": "قال وزير الخارجية الإيراني عباس عراقجي ليورونيوز إن أي قدر من الضغوط الاقتصادية أو العقوبات لن يجبر طهران على الاستسلام، متهما الولايات المتحدة بالعودة إلى الاستراتيجية التي ادعى أنها فشلت منذ ما يقرب من خمسة عقود. وفي رده على يورونيوز خلال زيارة رسمية لأوزبكستان يوم الخميس بهدف التواصل مع جيران إيران الأقوياء، قال عراقجي إن واشنطن فقدت الأمل في تحقيق أهدافها العسكرية ضد إيران. وقال: \"لقد أصبحت الولايات المتحدة ميؤوس منها من تحقيق أي إنجاز عسكري. لذا فقد عادوا الآن إلى المزيد من العقوبات والمزيد من الضغوط الاقتصادية\". \"هذه سياسة فاشلة. لقد اختبروا هذه السياسة خلال الـ 47 سنة الماضية ولم يتمكنوا من تحقيق أي شيء. وكان عراقجي يتحدث إلى الصحفيين عقب زيارة إلى مركز الحضارة الإسلامية في طشقند، بعد إجراء محادثات مع نظيره الأوزبكي بختيور سعيدوف. وردا على سؤال يورونيوز حول كيفية تعامل طهران مع دول المنطقة وسط القيود الأمريكية المتزايدة على طرق النقل والتجارة، ليس فقط في مضيق هرمز، ولكن أيضا إلى شمال البلاد في بحر قزوين، أجاب وزير الخارجية الإيراني: وأشار إلى الموقع الجغرافي لبلاده وحدودها البرية الواسعة، قائلا: “إيران دولة كبيرة ولها حدود كثيرة. لا يمكن أن تكون إيران تحت الحصار أو أي شيء آخر. ونحن نعرف كيفية التغلب على ذلك. نحن نعرف كيف نوفر احتياجاتنا، وهذا ما نفعله”.\nجاءت تصريحات عراقجي في الوقت الذي أعلن فيه الجيش الإيراني أن أربع ناقلات نفط أخرى اصطدمت بألغام بحرية واشتعلت فيها النيران في مضيق هرمز بين مساء الأربعاء وصباح الخميس. وقبل ذلك بيوم، قال الرئيس الأميركي دونالد ترامب لوسائل إعلام أميركية إنه لا يزال يفكر في استئناف العمليات العسكرية ضد إيران، رغم أنه وصف الأمر بأنه «ليس عاجلا». وجاءت تصريحاته بعد اجتماعه الأول مع رئيس الوزراء الإسرائيلي غادي آيزنكوت في فلوريدا يوم الثلاثاء، وبعد ذلك قال ترامب إنه لا توجد خطط فورية لشن ضربات جديدة ضد طهران. وأعادت واشنطن فرض حصارها البحري على الموانئ الإيرانية في يوليو/تموز، بعد تعثر الجهود للتوصل إلى تسوية دائمة في أعقاب اتفاق مؤقت في يونيو/حزيران. ومع تسبب الحصار البحري الأمريكي في عرقلة صادرات النفط الإيرانية ووصولها إلى الأسواق الدولية بشدة، لجأت طهران بشكل متزايد إلى جيرانها الشماليين وطرق التجارة البديلة عبر بحر قزوين. وتقول إدارة ترامب إن حملتها الاقتصادية تحرم طهران من الإيرادات الحيوية اللازمة لتمويل أنشطتها العسكرية. وسعت واشنطن أيضًا إلى تقييد حركة الأسلحة المتقدمة وغيرها من السلع الخاضعة للعقوبات عبر الحدود البرية لإيران وعبر بحر قزوين. ووفقا لبيانات الشحن الصادرة عن وكالة \"ستاندرد آند بورز جلوبال إنيرجي\" التي جمعتها بلومبرج، فإن عدد السفن التي ترسو في موانئ إيران الستة على بحر قزوين زاد بأكثر من الضعف في نوفمبر مقارنة بالشهر نفسه من العام الماضي. وفي حديثه على هامش منتدى الدوحة في وقت سابق من هذا الشهر، أكد عراقجي أن منطقة بحر قزوين الإيرانية لا تزال آمنة وشكك في قدرة واشنطن على تقييد التجارة هناك. ومن المقرر أن يلتقي عراقجي أيضًا بالرئيس الأوزبكي شوكت ميرزيوييف بعد ظهر الخميس في إطار زيارته الرسمية إلى طشقند. وسلط وزير الخارجية الإيراني الضوء على علاقات طهران السياسية والاقتصادية المتنامية مع أوزبكستان وتعاونها مع دول آسيا الوسطى ومنطقة بحر قزوين. وقال: \"العلاقات بين إيران وأوزبكستان كانت دائما جيدة وتتحسن الآن أيضا\". وفي بيان عقب المحادثات، قال سعيدوف إن الوزيرين وقعا برنامج تعاون بين وزارتي خارجيتهما للفترة 2027-2029. وقال عراقجي أيضا إن الرئيس الإيراني مسعود بيزشكيان يعتزم حضور قمة حركة عدم الانحياز العام المقبل في طشقند، حيث تتولى أوزبكستان رئاسة المنظمة. وقال عراقجي: أعتقد أن العام المقبل 2027 سيكون عاما مزدحما للغاية في العلاقات بين البلدين."
+    "body": "قال وزير الخارجية الإيراني عباس عراقجي ليورونيوز إن أي قدر من الضغوط الاقتصادية أو العقوبات لن يجبر طهران على الاستسلام، متهما الولايات المتحدة بالعودة إلى الاستراتيجية التي ادعى أنها فشلت منذ ما يقرب من خمسة عقود. وفي رده على يورونيوز خلال زيارة رسمية لأوزبكستان يوم الخميس بهدف التواصل مع جيران إيران الأقوياء، قال عراقجي إن واشنطن فقدت الأمل في تحقيق أهدافها العسكرية ضد إيران. وقال: \"لقد أصبحت الولايات المتحدة ميؤوس منها من تحقيق أي إنجاز عسكري. لذا فقد عادوا الآن إلى المزيد من العقوبات والمزيد من الضغوط الاقتصادية\". \"هذه سياسة فاشلة. لقد اختبروا هذه السياسة خلال الـ 47 سنة الماضية ولم يتمكنوا من تحقيق أي شيء. وكان عراقجي يتحدث إلى الصحفيين عقب زيارة إلى مركز الحضارة الإسلامية في طشقند، بعد إجراء محادثات مع نظيره الأوزبكي بختيور سعيدوف. وردا على سؤال يورونيوز حول كيفية تعامل طهران مع دول المنطقة وسط القيود الأمريكية المتزايدة على طرق النقل والتجارة، ليس فقط في مضيق هرمز، ولكن أيضا إلى شمال البلاد في بحر قزوين، أجاب وزير الخارجية الإيراني: وأشار إلى الموقع الجغرافي لبلاده وحدودها البرية الواسعة، قائلا: “إيران دولة كبيرة ولها حدود كثيرة. لا يمكن لإيران أن تكون تحت الحصار أو أي شيء آخر. ونحن نعرف كيفية التغلب على ذلك. نحن نعرف كيف نوفر احتياجاتنا، وهذا ما نفعله”.\nجاءت تصريحات عراقجي في الوقت الذي أعلن فيه الجيش الإيراني أن أربع ناقلات نفط أخرى اصطدمت بألغام بحرية واشتعلت فيها النيران في مضيق هرمز بين مساء الأربعاء وصباح الخميس. وقبل ذلك بيوم، قال الرئيس الأميركي دونالد ترامب لوسائل إعلام أميركية إنه لا يزال يفكر في استئناف العمليات العسكرية ضد إيران، رغم أنه وصف الأمر بأنه «ليس عاجلا». وجاءت تصريحاته بعد اجتماعه الأول مع رئيس الوزراء الإسرائيلي غادي آيزنكوت في فلوريدا يوم الثلاثاء، وبعد ذلك قال ترامب إنه لا توجد خطط فورية لشن ضربات جديدة ضد طهران. وأعادت واشنطن فرض حصارها البحري على الموانئ الإيرانية في يوليو/تموز، بعد تعثر الجهود للتوصل إلى تسوية دائمة في أعقاب اتفاق مؤقت في يونيو/حزيران. ومع تسبب الحصار البحري الأمريكي في عرقلة صادرات النفط الإيرانية ووصولها إلى الأسواق الدولية بشدة، لجأت طهران بشكل متزايد إلى جيرانها الشماليين وطرق التجارة البديلة عبر بحر قزوين. وتقول إدارة ترامب إن حملتها الاقتصادية تحرم طهران من الإيرادات الحيوية اللازمة لتمويل أنشطتها العسكرية. وسعت واشنطن أيضًا إلى تقييد حركة الأسلحة المتقدمة وغيرها من السلع الخاضعة للعقوبات عبر الحدود البرية لإيران وعبر بحر قزوين. ووفقا لبيانات الشحن الصادرة عن وكالة \"ستاندرد آند بورز جلوبال إنيرجي\" التي جمعتها بلومبرج، فإن عدد السفن التي ترسو في موانئ إيران الستة على بحر قزوين زاد بأكثر من الضعف في نوفمبر مقارنة بالشهر نفسه من العام الماضي. وفي حديثه على هامش منتدى الدوحة في وقت سابق من هذا الشهر، أكد عراقجي أن منطقة بحر قزوين الإيرانية لا تزال آمنة وشكك في قدرة واشنطن على تقييد التجارة هناك. ومن المقرر أن يلتقي عراقجي أيضًا بالرئيس الأوزبكي شوكت ميرزيوييف بعد ظهر الخميس في إطار زيارته الرسمية إلى طشقند. وسلط وزير الخارجية الإيراني الضوء على علاقات طهران السياسية والاقتصادية المتنامية مع أوزبكستان وتعاونها مع دول آسيا الوسطى ومنطقة بحر قزوين. وقال: \"العلاقات بين إيران وأوزبكستان كانت دائما جيدة وتتحسن الآن أيضا\". وفي بيان عقب المحادثات، قال سعيدوف إن الوزيرين وقعا برنامج تعاون بين وزارتي خارجيتهما للفترة 2027-2029. وقال عراقجي أيضا إن الرئيس الإيراني مسعود بيزشكيان يعتزم حضور قمة حركة عدم الانحياز العام المقبل في طشقند، حيث تتولى أوزبكستان رئاسة المنظمة. وقال عراقجي: أعتقد أن العام المقبل 2027 سيكون عاما مزدحما للغاية في العلاقات بين البلدين."
    }
   }
  },
@@ -1324,11 +1447,11 @@
    "ts": 1798114988000,
    "cat": "سياسة",
    "country": "لبنان",
-   "score": 63.24716222222222,
+   "score": 63.06754261111111,
    "verifiedBy": [
     "الأناضول"
    ],
-   "verifiedAt": 1798117863703,
+   "verifiedAt": 1798118159922,
    "matches": 1,
    "world": true,
    "realImg": "https://web-cdnprod.aa.com.tr/uploads/Contents/2026/12/24/thumbs_b_c_72094d48d160ab84bf6a7c48fd7a1ac2.jpg",
@@ -1345,7 +1468,7 @@
     "body": "أكد رئيس الوزراء اللبناني نواف سلام، الخميس، عدم الحاجة إلى اللجوء للأمن الذاتي في البلاد، مشددا على أن حماية المواطنين مسؤولية الجيش وقوى الأمن الداخلي.\nجاء ذلك في تصريحات لقناتي \"الحدث\" و\"شمس\"، خلال جولة تفقدية أجراها سلام في ساحة الشهداء وسط العاصمة بيروت، للاطلاع على الأعمال المتعلقة بإعادة نصب شجرة الميلاد.\nوقال سلام إن اللبنانيين غير خائفين من الأوضاع في البلاد، مشيرا إلى أن عدد الوافدين إلى لبنان، الثلاثاء، تجاوز عددهم في اليوم ذاته من العام الماضي.\nوأضاف أن فرحة اللبنانيين بالأعياد بدأت الثلاثاء مع افتتاح مطار رينيه معوض في منطقة القليعات شمالي البلاد، معتبرا ارتفاع أعداد الوافدين مؤشرا على عدم خوف اللبنانيين من العودة إلى بلدهم لقضاء الأعياد.\nوشدد على أن حماية اللبنانيين تقع على عاتق الجيش وقوى الأمن الداخلي، مؤكدا عدم الحاجة إلى الأمن الذاتي في ظل وجود المؤسسات الأمنية الرسمية.\nوفي سياق متصل، دعا سلام مناصري \"حزب الله\" إلى الاحتكام للعقل، على خلفية أعمال الشغب التي شهدتها بيروت ومناطق أخرى بالبلاد.\nوقال إن إحراق شجرة الميلاد وأشجار الزيتون والنخيل في العاصمة \"لا يحرر شبرا من الأرض أو يعيد بناء مدرسة أو بيت\".\nوأكد أن الشارع حق للجميع، وأن لكل شخص الحق في التعبير عن رأيه والتظاهر والتجمع، شرط الالتزام بالقانون واحترام حريات الآخرين.\nواعتبر أن \"إغلاق الطرق وقطع أرزاق المواطنين ومنعهم من الوصول إلى أماكن عملهم ومدارسهم ومستشفياتهم أمر مرفوض\"، مؤكدا عدم القبول باستمرار أعمال الشغب.\nوشدد سلام على ضرورة التعامل بمزيد من الحزم \"مع أعمال الشغب وتشديد الملاحقات القضائية بحق مرتكبيها لضمان محاسبتهم\".\nومنذ مطلع ديسمبر/ كانون الأول الجاري، ينظم مناصرون لـ\"حزب الله\" احتجاجات رفضا لقرار الحكومة اللبنانية إحالة قضية شاحنة متفجرات ضبطتها القوى الأمنية في منطقة ضهر البيدر في أكتوبر/ تشرين الأول الماضي إلى المجلس العدلي، وللمطالبة بالإفراج عن الموقوفين على خلفية القضية.\nوأقر \"حزب الله\" بملكيته الشحنة، قائلا إنها كانت مخصصة لمواجهة القوات الإسرائيلية جنوبي لبنان.\nوتأتي الاحتجاجات أيضا في ظل تصاعد الخلاف بين الحزب والحكومة اللبنانية بشأن قرارات حظر أنشطته العسكرية والأمنية وحصر السلاح بيد الدولة.\nوالأربعاء، وسع مناصرون للحزب نطاق احتجاجاتهم، وأغلقوا طرقا رئيسية في بيروت وضواحيها ومناطق بجبل لبنان والبقاع، ما تسبب في شلل مروري وعرقلة وصول المسافرين إلى مطار بيروت الدولي.\nوالخميس، أعلن \"حزب الله\" تعليق تحركاته الاحتجاجية في الشوارع يومي الخميس والجمعة بمناسبة عيد الميلاد، على أن تستأنف بعد انتهاء المناسبة."
    },
    "en": {
-    "title": "Salam: There is no need for self-security in Lebanon, and protecting citizens is the responsibility of the state",
+    "title": "Salam: There is no need for self-security in Lebanon and protecting citizens is the responsibility of the state",
     "summary": "The Lebanese Prime Minister called on Hezbollah supporters to exercise reason, and stressed the need to deal firmly with the riots.",
     "body": "Lebanese Prime Minister Nawaf Salam stressed on Thursday that there is no need to resort to self-security in the country, stressing that protecting citizens is the responsibility of the army and internal security forces. This came in statements to the “Al-Hadath” and “Shams” channels, during an inspection tour conducted by Salam in Martyrs’ Square in the center of the capital, Beirut, to see the work related to re-erecting the Christmas tree. Salam said that the Lebanese are not afraid of the situation in the country, noting that the number of arrivals to Lebanon on Tuesday exceeded the number on the same day last year. He added that the Lebanese people's joy over the holidays began on Tuesday with the opening of Rene Moawad Airport in the Qlayaat region in the north of the country, considering the rise in the number of arrivals an indication that the Lebanese are not afraid to return to their country to spend the holidays. He stressed that protecting the Lebanese people lies with the army and the internal security forces, stressing that there is no need for self-security in light of the presence of official security institutions. In a related context, Salam called on Hezbollah supporters to exercise reason, against the backdrop of the riots that took place in Beirut and other areas of the country. He said that burning the Christmas tree, olive trees, and palm trees in the capital “does not liberate an inch of land or rebuild a school or a house.” He stressed that the street is a right for everyone, and that every person has the right to express his opinion, demonstrate and assemble, provided that he adheres to the law and respects the freedoms of others. He considered that \"closing roads, cutting off citizens' livelihoods, and preventing them from reaching their workplaces, schools, and hospitals is unacceptable,\" stressing the unacceptability of the continuation of riots. Salam stressed the need to deal more decisively “with the riots and intensify judicial prosecutions against their perpetrators to ensure that they are held accountable.” Since the beginning of this December, Hezbollah supporters have been organizing protests in rejection of the Lebanese government’s decision to refer the case of an explosives truck seized by security forces in the Dahr al-Baydar area last October to the Judicial Council, and to demand the release of those arrested in connection with the case. Hezbollah acknowledged its ownership of the shipment, saying it was intended to confront Israeli forces in southern Lebanon. The protests also come in light of the escalating dispute between the party and the Lebanese government regarding decisions to ban its military and security activities and restrict weapons to the state. On Wednesday, party supporters expanded the scope of their protests, closing major roads in Beirut, its suburbs, and areas in Mount Lebanon and the Bekaa, causing traffic paralysis and obstructing travelers’ access to Beirut International Airport. On Thursday, Hezbollah announced the suspension of its protest movements in the streets on Thursday and Friday on the occasion of Christmas, to be resumed after the end of the occasion."
    }
@@ -1364,11 +1487,11 @@
    "ts": 1798114975000,
    "cat": "سياسة",
    "country": "روسيا",
-   "score": 68.23921777777778,
+   "score": 68.05959816666666,
    "verifiedBy": [
     "BBC World"
    ],
-   "verifiedAt": 1798117863703,
+   "verifiedAt": 1798118159921,
    "matches": 1,
    "world": true,
    "realImg": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/3b14/live/d95f6bd0-ff97-11f1-857b-116d6e26972c.jpg",
@@ -1529,12 +1652,12 @@
    "ts": 1798114450000,
    "cat": "سياسة",
    "country": "فرنسا",
-   "score": 67.91838444444444,
+   "score": 67.73876483333333,
    "verifiedBy": [
     "BBC World",
     "France 24 English"
    ],
-   "verifiedAt": 1798117863703,
+   "verifiedAt": 1798118159921,
    "matches": 2,
    "world": true,
    "realImg": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/1971/live/d78ccb80-ff93-11f1-b462-6bbda1ac84cb.jpg",
@@ -1554,7 +1677,7 @@
    },
    "ar": {
     "title": "أوكرانيا وحلفاؤها الأوروبيون يدعون إلى هدنة لمدة ساعة تمتد حتى يناير",
-    "summary": "قالت القوى الأوروبية الخمس والاتحاد الأوروبي الخميس إن هدنة عيد الميلاد في أوكرانيا توفر \"فرصة فريدة\" للتوصل إلى \"سلام دائم\" ودعت إلى تمديدها لمدة أسبوعين كاملين. وجاء البيان بعد دعوة للسلام من الرئيس الأوكراني فولوديمير زيلينسكي، الذي قال في وقت سابق إنه \"سيكون من الأفضل عدم العودة إلى الحرب\". اتبع مدونتنا المباشرة للحصول على آخر التحديثات. ‌",
+    "summary": "قالت القوى الأوروبية الخمس والاتحاد الأوروبي الخميس إن هدنة عيد الميلاد في أوكرانيا توفر \"فرصة فريدة\" للتوصل إلى \"سلام دائم\" ودعت إلى تمديدها لمدة أسبوعين كاملين. وجاء البيان بعد دعوة للسلام من الرئيس الأوكراني فولوديمير زيلينسكي، الذي قال في وقت سابق إنه \"سيكون من الأفضل عدم العودة إلى الحرب\". تابع مدونتنا المباشرة للحصول على آخر التحديثات. ‌",
     "body": "ودعت أوكرانيا والعديد من الحلفاء الأوروبيين إلى تمديد وقف إطلاق النار الحالي لمدة 48 ساعة مع روسيا خلال فترة الأعياد. وقال الرئيس فولوديمير زيلينسكي إنه اقترح عقد ثلاث هدنة منفصلة لمدة يومين من الآن وحتى عيد الميلاد الأرثوذكسي في يناير، واحدة متواصلة. وانضمت إليه المملكة المتحدة وفرنسا وألمانيا وإيطاليا وبولندا والمفوضية الأوروبية في الدعوة إلى \"وقف كامل ومستمر لإطلاق النار، في البر والسماء والبحر\" بين عيدي الميلاد. ويبدو أن هذا التوقف الأخير للقتال - والذي بدأ في الساعة 23:00 يوم الأربعاء (21:00 بتوقيت جرينتش) - قد صمد بعد قصف جوي روسي مكثف في الفترة التي سبقت الهجوم. وقد توسطت الولايات المتحدة في وقت سابق من هذا الشهر في وقف إطلاق النار القصير الثلاثة، الذي تم توقيته ليتزامن مع عيد الميلاد ورأس السنة الجديدة. وانضمت المملكة المتحدة وفرنسا وألمانيا وإيطاليا وبولندا والمفوضية الأوروبية إلى زيلينسكي في الدعوة إلى هدنة مستمرة \"يمكن تمديدها أكثر\" يوم الخميس. وأعربوا عن أملهم في أن تؤدي فترات التوقف الفردية في القتال إلى \"وضع حد للضربات الروسية المروعة التي تسببت مرة أخرى أمس في مقتل مدنيين واستهدفت البنية التحتية للطاقة والمياه في أوكرانيا\". وقالوا إن هذه اللحظة \"تمثل فرصة فريدة للتحرك نحو سلام أكثر استدامة\". وقالت فيكتوريا، التي تعيش في العاصمة كييف، إن وقف إطلاق النار سيسمح للناس \"بالحصول على قسط من الراحة\" والاحتفال \"بسلام\". وقالت لبي بي سي: \"نتمنى أن يستمر الأمر لفترة أطول من يومين فقط\"، مضيفة أنها تأمل في عدم انتهاكه. وكتب يوم الخميس \"أوكرانيا مستعدة لإنهاء الحرب وعلى روسيا أن تكون مستعدة. هذا هو المكان الذي يجب أن يكون فيه هذا الاستعداد\". \"لا تزال العديد من مدننا تتعافى من الضربة الروسية الضخمة التي وقعت بالأمس. سنستخدم كل ساعة صمت في الحرب لحماية حياة الناس\".\nوقال المتحدث باسم الرئاسة الروسية دميتري بيسكوف للصحفيين إن موسكو \"تعمل على افتراض أنه تم الاتفاق على ثلاث اتفاقيات لوقف إطلاق النار\"، مضيفا أنه \"لم يتم اتخاذ أي قرار آخر\".\nواستقبل الأوكرانيون بداية وقف إطلاق النار هذا بمزيج من الارتياح والشك. وتبادلت كييف وموسكو الاتهامات بانتهاك اتفاقات الهدنة السابقة. وفي مدينة زابوريزهيا الجنوبية، على بعد أقل من 20 ميلاً (32 كيلومتراً) من القوات الروسية، ناقش السكان ما إذا كان ينبغي عليهم استغلال الصمت لاصطحاب الأطفال إلى الحديقة، أو زيارة شجرة عيد الميلاد التابعة للبلدية، أو مجرد النوم. وفي الوقت نفسه، قالت أولها، 41 عاما، لبي بي سي في كييف، إنها خططت لقضاء اليوم مع الأصدقاء والتعويض عن النوم، لكنها ظلت غير مقتنعة بأن المهلة القصيرة ستؤدي إلى فترة أطول من السلام. وقال مواطن آخر إنه يعتزم \"الخروج أخيرا إلى الأماكن التي يتجمع فيها الكثير من الناس\"، موضحا أنه \"كان يتجنب مثل هذه الأماكن في السابق\". وأضاف \"سأزور والدي في دنيبرو وربما أرى أهل زوجي في زابوريزهيا\". وقُتل ما لا يقل عن 16 شخصاً في الفترة التي سبقت وقف إطلاق النار، تسعة منهم، من بينهم أم وابنتيها، في زابوريزهيا وستة في كييف. أطلقت روسيا أكثر من 80 صاروخا و200 طائرة بدون طيار قبل دخول وقف إطلاق النار حيز التنفيذ، مما أسفر عن مقتل امرأة تبلغ من العمر 58 عاما في دنيبرو وإشعال النار في مكاتب اللجنة الدولية للصليب الأحمر في كييف. وقال الرئيس الأمريكي دونالد ترامب، الذي أيد وقف إطلاق النار الفردي، لموقع أكسيوس يوم الأربعاء: \"لقد طلبت منهم عدم القيام بذلك\". \"يمكنك فقط أن تفعل الكثير.\"\nواتسمت اتفاقات وقف إطلاق النار السابقة بوابل من الهجمات الروسية في الفترة التي سبقت الهجوم، في حين استهدفت موسكو بشكل متكرر البنية التحتية للطاقة في أوكرانيا خلال فصول الشتاء المتعاقبة. وقالت وزارتا الدفاع الروسي والأوكراني إنهما ستلتزمان بوقف إطلاق النار، لكنهما حذرتا من أنهما ستردان على الانتهاكات. وقال حاكما منطقتين روسيتين، روستوف وبريانسك، بعد وقت قصير من بدء الهدنة، إن غارات الطائرات بدون طيار الأوكرانية قتلت شخصين وأصابت ستة آخرين. ومن غير الواضح ما إذا كانت الهجمات قد وقعت قبل أو بعد دخول وقف إطلاق النار حيز التنفيذ. بدأ الغزو الروسي واسع النطاق لأوكرانيا في عام 2022، وكان عام 2026 في طريقه لأن يصبح الأكثر دموية بالنسبة للمدنيين حتى الآن. تقارير إضافية من قبل باو"
    }
   }
@@ -1656,12 +1779,12 @@
    "ts": 1798113947000,
    "cat": "سياسة",
    "country": "إيران",
-   "score": 83.61099555555555,
+   "score": 83.43137594444445,
    "verifiedBy": [
     "Egyptian Gazette",
     "Euronews"
    ],
-   "verifiedAt": 1798117863702,
+   "verifiedAt": 1798118159920,
    "matches": 2,
    "world": true,
    "realImg": "https://egyptian-gazette.com/wp-content/uploads/2026/12/images-29-1.webp",
@@ -1741,13 +1864,13 @@
    "ts": 1798113616000,
    "cat": "سياسة",
    "country": "روسيا",
-   "score": 63.40871777777778,
+   "score": 63.22909816666667,
    "verifiedBy": [
     "فرانس 24 عربي",
     "القدس العربي",
     "الأناضول"
    ],
-   "verifiedAt": 1798117863703,
+   "verifiedAt": 1798118159922,
    "matches": 3,
    "world": true,
    "realImg": "https://s.france24.com/media/display/fe8872ac-ff7a-11f1-a537-93f4f5b28d02/w:1280/p:16x9/AR-20261224-083215-083343-CS.jpg",
@@ -1827,11 +1950,11 @@
    "ts": 1798113600000,
    "cat": "صحة",
    "country": "السودان",
-   "score": 57.39894,
+   "score": 57.21932038888889,
    "verifiedBy": [
     "UN News"
    ],
-   "verifiedAt": 1798117863704,
+   "verifiedAt": 1798118159924,
    "matches": 1,
    "world": true,
    "realImg": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/12/24-12-2026-UNICEF-Sudan.jpg/image770x420cropped.jpg",
@@ -1852,7 +1975,7 @@
    "ar": {
     "title": "السودان الذي مزقته الحرب يطلق حملة لقاح شلل الأطفال في الولايات",
     "summary": "على الرغم من الحرب المستمرة، اختتمت وزارة الصحة السودانية، الخميس، إطلاق الجولة الثانية من حملة التطعيم ضد شلل الأطفال عبر الولايات للوصول إلى حوالي 6.6 مليون طفل دون سن الخامسة، بدعم من منظمة الصحة العالمية ومنظمة الأمم المتحدة للطفولة (اليونيسيف) وشركاء آخرين.",
-    "body": "وعلى الرغم من الحرب المستمرة، اختتمت وزارة الصحة السودانية يوم الخميس إطلاق الجولة الثانية من حملة التطعيم ضد شلل الأطفال في 12 ولاية للوصول إلى حوالي 6.6 مليون طفل دون سن الخامسة، بدعم من منظمة الصحة العالمية ومنظمة الأمم المتحدة للطفولة (اليونيسف) والشركاء. وقال ممثل منظمة الصحة العالمية في السودان الدكتور عبد الناصر أبو بكر: \"يواجه السودان تحديات متعددة، بما في ذلك أكبر أزمة إنسانية في العالم\". \"تواجه العائلات النزوح القسري وتفشي الأمراض التي يمكن الوقاية منها باللقاحات، بما في ذلك شلل الأطفال، الذي أصاب ستة أطفال بالشلل هذا العام\".\nفي حين أن الحرب المستمرة بين الجيوش المتنافسة التي اندلعت في أبريل 2023 أدت إلى نزوح مئات الآلاف من الأشخاص الفارين إلى بر الأمان، انتشر العاملون في مجال الصحة لإطلاق حملة لتوفير لقاح شلل الأطفال الفموي الجديد من النوع 2 (nOPV2) من الاثنين إلى الخميس. وتجري الجهود في ولايات الجزيرة والقضارف وكسلا والخرطوم وشمال وشمال كردفان والبحر الأحمر ونهر النيل وسنار وجنوب كردفان والنيل الأبيض. وستبدأ ولاية النيل الأزرق حملتها عندما تتوفر الإمدادات اللوجستية. ولا تزال الخدمات الأساسية، بما في ذلك تحصين الأطفال، معطلة بسبب النزاع. وقالت وكالات الأمم المتحدة إنه من خلال الاستفادة من الفرصة التشغيلية لخدمة المجتمعات الضعيفة والتي يصعب الوصول إليها، ستوفر الحملة أيضًا لقاحات مهمة أخرى. وقال الدكتور أبو بكر من منظمة الصحة العالمية: \"يجب علينا أن نبذل كل ما في وسعنا لدعم العاملين في الخطوط الأمامية للوصول إلى كل طفل دون سن الخامسة، واستغلال كل فرصة ممكنة، بما في ذلك الحملة المستمرة\". تشمل الحملة الحالية لقاح الحصبة والحصبة الألمانية لأكثر من 120,000 طفل تتراوح أعمارهم بين تسعة أشهر و15 عامًا في خمس مناطق لم يكن من الممكن الوصول إليها سابقًا في ولاية جنوب كردفان: الريف الشرقي، والدلنج، ودلامي، وهبيلا، وكادقلي. تم تنفيذ الحملة الأولى لشلل الأطفال في أكتوبر 2026 ووصلت إلى 6.6 مليون طفل دون سن الخامسة. وقد أدى انقطاع التحصين الروتيني ومحدودية الوصول إلى الخدمات الصحية الأساسية في جنوب كردفان إلى جعل الأطفال عرضة بشكل خاص للأمراض التي يمكن الوقاية منها باللقاحات، بما في ذلك الحصبة. ولتعزيز الحماية طويلة الأمد للأطفال، تهدف الحملة إلى إدخال لقاح MR في جدول التحصين الروتيني في المحليات الخمس المستهدفة. وسيوفر هذا التدخل أيضًا لقاح شلل الأطفال الفموي الثنائي التكافؤ (bOPV) للأطفال الذين يعيشون على طول الحدود مع جنوب السودان، حيث ينتشر فيروس شلل الأطفال المتغير المختلف. وقال وزير الصحة الاتحادي السوداني، الدكتور هيثم محمد إبراهيم، \"إن حماية أطفال السودان من الأمراض التي يمكن الوقاية منها تظل أولوية وطنية، حتى في ظل أصعب الظروف والتحديات التشغيلية الكبيرة\"، داعياً جميع قطاعات المجتمع إلى دعم هذه الجهود وضمان تطعيم كل طفل مؤهل. \"تواصل سلطاتنا الصحية على المستوى الفيدرالي ومستوى الولايات والمحليات العمل بلا كلل جنبًا إلى جنب مع العاملين في مجال الصحة والمجتمعات والشركاء للوصول إلى الأطفال باللقاحات المنقذة للحياة.\"\nتعد الجولات المتعاقبة من حملات التطعيم عالية الجودة بلقاح شلل الأطفال الفموي أمرًا بالغ الأهمية لبناء مناعة السكان ووقف انتقال فيروس شلل الأطفال. وقال ينس جريم، الممثل المؤقت لليونيسف في السودان: \"لقد فقد أطفال السودان الكثير بالفعل بسبب هذا الصراع\". ورغم أهمية حملات التطعيم المتعاقبة لحماية الأطفال من شلل الأطفال، إلا أن السيد هانز قال: وقال غريم: \"إن استعادة خدمات التحصين الروتينية أمر ضروري بنفس القدر لضمان الحماية المستدامة طوال فترة الطفولة\".\nيبحث العاملون في الخطوط الأمامية عن فيروس شلل الأطفال لدى الأطفال وعن مياه الصرف الصحي في 12 ولاية في جميع أنحاء السودان ويشركون المجتمعات المحلية للوصول إلى الأطفال الذين فاتتهم التطعيم. سيكون الالتزام السياسي المستدام، ووصول المساعدات الإنسانية، والدعم الفني والمالي المستمر من الشركاء والجهات المانحة، أمراً بالغ الأهمية لوقف انتقال فيروس شلل الأطفال، ومنع المزيد من الانتشار الدولي وحماية المكاسب الصحية التي تحققت في السودان على الرغم من الصراع المستمر، مع الحفاظ على"
+    "body": "وعلى الرغم من الحرب المستمرة، اختتمت وزارة الصحة السودانية يوم الخميس إطلاق الجولة الثانية من حملة التطعيم ضد شلل الأطفال في 12 ولاية للوصول إلى حوالي 6.6 مليون طفل دون سن الخامسة، بدعم من منظمة الصحة العالمية ومنظمة الأمم المتحدة للطفولة (اليونيسف) والشركاء. وقال ممثل منظمة الصحة العالمية في السودان الدكتور عبد الناصر أبو بكر: \"يواجه السودان تحديات متعددة، بما في ذلك أكبر أزمة إنسانية في العالم\". \"تواجه العائلات النزوح القسري وتفشي الأمراض التي يمكن الوقاية منها باللقاحات، بما في ذلك شلل الأطفال، الذي أصاب ستة أطفال بالشلل هذا العام\".\nفي حين أن الحرب المستمرة بين الجيوش المتنافسة التي اندلعت في أبريل 2023 أدت إلى نزوح مئات الآلاف من الأشخاص الفارين إلى بر الأمان، انتشر العاملون في مجال الصحة لإطلاق حملة لتوفير لقاح شلل الأطفال الفموي الجديد من النوع 2 (nOPV2) من الاثنين إلى الخميس. وتجري الجهود في ولايات الجزيرة والقضارف وكسلا والخرطوم وشمال وشمال كردفان والبحر الأحمر ونهر النيل وسنار وجنوب كردفان والنيل الأبيض. وستبدأ ولاية النيل الأزرق حملتها عندما تتوفر الإمدادات اللوجستية. ولا تزال الخدمات الأساسية، بما في ذلك تحصين الأطفال، معطلة بسبب النزاع. وقالت وكالات الأمم المتحدة إنه من خلال الاستفادة من الفرصة التشغيلية لخدمة المجتمعات الضعيفة والتي يصعب الوصول إليها، ستوفر الحملة أيضًا لقاحات مهمة أخرى. وقال الدكتور أبو بكر من منظمة الصحة العالمية: \"يجب علينا أن نبذل كل ما في وسعنا لدعم العاملين في الخطوط الأمامية للوصول إلى كل طفل دون سن الخامسة، واستغلال كل فرصة ممكنة، بما في ذلك الحملة المستمرة\". تشمل الحملة الحالية لقاح الحصبة والحصبة الألمانية لأكثر من 120,000 طفل تتراوح أعمارهم بين تسعة أشهر و15 عامًا في خمس مناطق لم يكن من الممكن الوصول إليها سابقًا في ولاية جنوب كردفان: الريف الشرقي، والدلنج، ودلامي، وهبيلا، وكادقلي. تم تنفيذ الحملة الأولى لشلل الأطفال في أكتوبر 2026 ووصلت إلى 6.6 مليون طفل دون سن الخامسة. وقد أدى انقطاع التحصين الروتيني ومحدودية الوصول إلى الخدمات الصحية الأساسية في جنوب كردفان إلى جعل الأطفال عرضة بشكل خاص للأمراض التي يمكن الوقاية منها باللقاحات، بما في ذلك الحصبة. ولتعزيز الحماية طويلة الأمد للأطفال، تهدف الحملة إلى إدخال لقاح MR في جدول التحصين الروتيني في المحليات الخمس المستهدفة. وسيوفر هذا التدخل أيضًا لقاح شلل الأطفال الفموي الثنائي التكافؤ (bOPV) للأطفال الذين يعيشون على طول الحدود مع جنوب السودان، حيث ينتشر فيروس شلل الأطفال المتغير المختلف. وقال وزير الصحة الاتحادي السوداني، الدكتور هيثم محمد إبراهيم، \"إن حماية أطفال السودان من الأمراض التي يمكن الوقاية منها تظل أولوية وطنية، حتى في ظل أصعب الظروف والتحديات التشغيلية الكبيرة\"، داعياً جميع قطاعات المجتمع إلى دعم هذه الجهود وضمان تطعيم كل طفل مؤهل. \"تواصل سلطاتنا الصحية على المستوى الفيدرالي ومستوى الولايات والمحليات العمل بلا كلل جنبًا إلى جنب مع العاملين في مجال الصحة والمجتمعات والشركاء للوصول إلى الأطفال باللقاحات المنقذة للحياة.\"\nتعد الجولات المتعاقبة من حملات التطعيم عالية الجودة بلقاح شلل الأطفال الفموي أمرًا بالغ الأهمية لبناء مناعة السكان ووقف انتقال فيروس شلل الأطفال. وقال ينس جريم، الممثل المؤقت لليونيسف في السودان: \"لقد فقد أطفال السودان الكثير بالفعل بسبب هذا الصراع\". ورغم أهمية حملات التطعيم المتعاقبة لحماية الأطفال من شلل الأطفال، إلا أن السيد هانز قال: وقال غريم: \"إن استعادة خدمات التحصين الروتينية أمر ضروري بنفس القدر لضمان الحماية المستدامة طوال مرحلة الطفولة\".\nيبحث العاملون في الخطوط الأمامية عن فيروس شلل الأطفال لدى الأطفال وعن مياه الصرف الصحي في 12 ولاية في جميع أنحاء السودان ويشركون المجتمعات المحلية للوصول إلى الأطفال الذين فاتتهم التطعيم. سيكون الالتزام السياسي المستدام، ووصول المساعدات الإنسانية، والدعم الفني والمالي المستمر من الشركاء والجهات المانحة، أمراً بالغ الأهمية لوقف انتقال فيروس شلل الأطفال، ومنع المزيد من الانتشار الدولي وحماية المكاسب الصحية التي تحققت في السودان على الرغم من الصراع المستمر، مع الحفاظ على"
    }
   }
  },
@@ -1874,7 +1997,7 @@
    "verifiedBy": [
     "الخبر دلوقتي"
    ],
-   "verifiedAt": 1798117869452,
+   "verifiedAt": 1798118167248,
    "matches": 1,
    "world": false,
    "realImg": "",
@@ -1914,7 +2037,7 @@
    "verifiedBy": [
     "الخبر دلوقتي"
    ],
-   "verifiedAt": 1798117869452,
+   "verifiedAt": 1798118167248,
    "matches": 1,
    "world": false,
    "realImg": "",
@@ -1954,7 +2077,7 @@
    "verifiedBy": [
     "الخبر دلوقتي"
    ],
-   "verifiedAt": 1798117869452,
+   "verifiedAt": 1798118167248,
    "matches": 1,
    "world": true,
    "realImg": "",
@@ -1994,7 +2117,7 @@
    "verifiedBy": [
     "الخبر دلوقتي"
    ],
-   "verifiedAt": 1798117869452,
+   "verifiedAt": 1798118167248,
    "matches": 1,
    "world": true,
    "realImg": "",
@@ -2034,7 +2157,7 @@
    "verifiedBy": [
     "الخبر دلوقتي"
    ],
-   "verifiedAt": 1798117869452,
+   "verifiedAt": 1798118167248,
    "matches": 1,
    "world": true,
    "realImg": "",
@@ -2074,7 +2197,7 @@
    "verifiedBy": [
     "الخبر دلوقتي"
    ],
-   "verifiedAt": 1798117869452,
+   "verifiedAt": 1798118167248,
    "matches": 1,
    "world": true,
    "realImg": "",
@@ -2114,7 +2237,7 @@
    "verifiedBy": [
     "الخبر دلوقتي"
    ],
-   "verifiedAt": 1798117869452,
+   "verifiedAt": 1798118167248,
    "matches": 1,
    "world": true,
    "realImg": "",
@@ -2154,7 +2277,7 @@
    "verifiedBy": [
     "الخبر دلوقتي"
    ],
-   "verifiedAt": 1798117869452,
+   "verifiedAt": 1798118167248,
    "matches": 1,
    "world": true,
    "realImg": "",
@@ -2439,11 +2562,11 @@
    "ts": 1798112879000,
    "cat": "سياسة",
    "country": "إسرائيل",
-   "score": 61.958328888888886,
+   "score": 61.77870927777778,
    "verifiedBy": [
     "الأناضول"
    ],
-   "verifiedAt": 1798117863703,
+   "verifiedAt": 1798118159922,
    "matches": 1,
    "world": true,
    "realImg": "https://web-cdnprod.aa.com.tr/uploads/Contents/2026/12/24/thumbs_b_c_11186b25a8989e30690846a94e8eafac.jpg",
@@ -2528,11 +2651,11 @@
    "ts": 1798112624000,
    "cat": "رياضة",
    "country": "أمريكا",
-   "score": 44.80249555555555,
+   "score": 44.622875944444445,
    "verifiedBy": [
     "Al Jazeera English"
    ],
-   "verifiedAt": 1798117863706,
+   "verifiedAt": 1798118159926,
    "matches": 1,
    "world": true,
    "realImg": "https://www.aljazeera.com/wp-content/uploads/2026/09/GettyImages-2238878931-1777806734-1790252679.jpg?resize=1200%2C630&amp;quality=80",
@@ -2610,11 +2733,11 @@
    "ts": 1798112469000,
    "cat": "اقتصاد",
    "country": "روسيا",
-   "score": 64.70777333333334,
+   "score": 64.52815372222221,
    "verifiedBy": [
     "سكاي نيوز عربية"
    ],
-   "verifiedAt": 1798117863703,
+   "verifiedAt": 1798118159922,
    "matches": 1,
    "world": true,
    "realImg": "https://www.skynewsarabia.com/images/v1/2026/12/04/1909092/1200/630/1-1909092.jpg",
@@ -2773,12 +2896,12 @@
    "ts": 1798112229000,
    "cat": "سياسة",
    "country": "الهند",
-   "score": 64.56110666666666,
+   "score": 64.38148705555555,
    "verifiedBy": [
     "France 24 English",
     "BBC World"
    ],
-   "verifiedAt": 1798117863703,
+   "verifiedAt": 1798118159922,
    "matches": 2,
    "world": true,
    "realImg": "https://s.france24.com/media/display/be7b787e-ff8b-11f1-93fe-93f4f5b28d02/w:1280/p:16x9/EN-20261224-120751-120943-CS.jpg",
@@ -2941,11 +3064,11 @@
    "ts": 1798112044000,
    "cat": "تكنولوجيا",
    "country": "",
-   "score": 58.44805111111111,
+   "score": 58.2684315,
    "verifiedBy": [
     "سكاي نيوز عربية"
    ],
-   "verifiedAt": 1798117863704,
+   "verifiedAt": 1798118159924,
    "matches": 1,
    "world": false,
    "realImg": "https://www.skynewsarabia.com/images/v1/2026/12/24/1913365/1200/630/1-1913365.png",
@@ -3148,7 +3271,7 @@
    "verifiedBy": [
     "الخبر دلوقتي"
    ],
-   "verifiedAt": 1798117869452,
+   "verifiedAt": 1798118167248,
    "matches": 1,
    "world": true,
    "realImg": "",
@@ -3188,7 +3311,7 @@
    "verifiedBy": [
     "الخبر دلوقتي"
    ],
-   "verifiedAt": 1798117869452,
+   "verifiedAt": 1798118167248,
    "matches": 1,
    "world": true,
    "realImg": "",
@@ -3228,7 +3351,7 @@
    "verifiedBy": [
     "الخبر دلوقتي"
    ],
-   "verifiedAt": 1798117869452,
+   "verifiedAt": 1798118167248,
    "matches": 1,
    "world": true,
    "realImg": "",
@@ -3268,7 +3391,7 @@
    "verifiedBy": [
     "الخبر دلوقتي"
    ],
-   "verifiedAt": 1798117869452,
+   "verifiedAt": 1798118167248,
    "matches": 1,
    "world": true,
    "realImg": "",
@@ -3308,7 +3431,7 @@
    "verifiedBy": [
     "الخبر دلوقتي"
    ],
-   "verifiedAt": 1798117869452,
+   "verifiedAt": 1798118167248,
    "matches": 1,
    "world": true,
    "realImg": "",
@@ -3348,7 +3471,7 @@
    "verifiedBy": [
     "الخبر دلوقتي"
    ],
-   "verifiedAt": 1798117869452,
+   "verifiedAt": 1798118167248,
    "matches": 1,
    "world": true,
    "realImg": "",
@@ -3388,7 +3511,7 @@
    "verifiedBy": [
     "الخبر دلوقتي"
    ],
-   "verifiedAt": 1798117869452,
+   "verifiedAt": 1798118167248,
    "matches": 1,
    "world": true,
    "realImg": "",
@@ -3428,7 +3551,7 @@
    "verifiedBy": [
     "الخبر دلوقتي"
    ],
-   "verifiedAt": 1798117869452,
+   "verifiedAt": 1798118167248,
    "matches": 1,
    "world": true,
    "realImg": "",
@@ -3468,7 +3591,7 @@
    "verifiedBy": [
     "الخبر دلوقتي"
    ],
-   "verifiedAt": 1798117869452,
+   "verifiedAt": 1798118167248,
    "matches": 1,
    "world": true,
    "realImg": "",
@@ -3508,7 +3631,7 @@
    "verifiedBy": [
     "الخبر دلوقتي"
    ],
-   "verifiedAt": 1798117869452,
+   "verifiedAt": 1798118167248,
    "matches": 1,
    "world": true,
    "realImg": "",
@@ -3548,7 +3671,7 @@
    "verifiedBy": [
     "الخبر دلوقتي"
    ],
-   "verifiedAt": 1798117869452,
+   "verifiedAt": 1798118167248,
    "matches": 1,
    "world": true,
    "realImg": "",
@@ -3588,7 +3711,7 @@
    "verifiedBy": [
     "الخبر دلوقتي"
    ],
-   "verifiedAt": 1798117869452,
+   "verifiedAt": 1798118167248,
    "matches": 1,
    "world": false,
    "realImg": "",
@@ -3623,11 +3746,11 @@
    "ts": 1798111787000,
    "cat": "اقتصاد",
    "country": "أمريكا",
-   "score": 62.290995555555554,
+   "score": 62.11137594444445,
    "verifiedBy": [
     "فرانس 24 عربي"
    ],
-   "verifiedAt": 1798117863703,
+   "verifiedAt": 1798118159922,
    "matches": 1,
    "world": true,
    "realImg": "https://s.france24.com/media/display/a31b17fa-a896-11e9-9048-005056a964fe/w:1280/p:16x9/989887301e5739df5b853aa139ec7575770b7d74_3.jpg",
@@ -3745,11 +3868,11 @@
    "ts": 1798111639000,
    "cat": "رياضة",
    "country": "",
-   "score": 44.20055111111111,
+   "score": 44.0209315,
    "verifiedBy": [
     "Al Jazeera English"
    ],
-   "verifiedAt": 1798117863706,
+   "verifiedAt": 1798118159926,
    "matches": 1,
    "world": false,
    "realImg": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b2cb876017b-1798092918.jpg?resize=1920%2C1440",
@@ -4118,11 +4241,11 @@
    "ts": 1798110425000,
    "cat": "سياسة",
    "country": "أمريكا",
-   "score": 61.45866222222222,
+   "score": 61.27904261111111,
    "verifiedBy": [
     "فرانس 24 عربي"
    ],
-   "verifiedAt": 1798117863704,
+   "verifiedAt": 1798118159923,
    "matches": 1,
    "world": true,
    "realImg": "https://s.france24.com/media/display/eac5ef22-ff86-11f1-955e-216aed18483f/w:1280/p:16x9/AR-20261224-091322-091512-CS.jpg",
@@ -4242,12 +4365,12 @@
    "ts": 1798110224000,
    "cat": "سياسة",
    "country": "أمريكا",
-   "score": 63.33582888888889,
+   "score": 63.156209277777776,
    "verifiedBy": [
     "France 24 English",
     "NYT World"
    ],
-   "verifiedAt": 1798117863703,
+   "verifiedAt": 1798118159922,
    "matches": 3,
    "world": true,
    "realImg": "https://s.france24.com/media/display/da9f980a-ff86-11f1-a57a-b345180e84f4/w:1280/p:16x9/EN-20261224-110153-110344-CS.jpg",
@@ -4267,8 +4390,8 @@
    },
    "ar": {
     "title": "أوكرانيا: بدء وقف إطلاق النار في عيد الميلاد بعد الهجمات الروسية القاتلة",
-    "summary": "دخل وقف إطلاق النار الهش لمدة ساعة بين روسيا وأوكرانيا حيز التنفيذ، في أعقاب موجة من الهجمات الصاروخية والطائرات بدون طيار الروسية التي أسفرت عن مقتل ما لا يقل عن عشرة أشخاص في جميع أنحاء أوكرانيا. ومن المقرر أن تستمر الهدنة حتى يوم الجمعة، ديسمبر/كانون الأول، على الرغم من أن الجانبين لا يزالان حذرين بشأن نوايا كل منهما. ويقول الرئيس الأمريكي دونالد ترامب إنه يتوقع أن يحترم البلدان الاتفاقية بشكل كامل",
-    "body": "يبدو أن أحد ملحقات متصفحك يمنع مشغل الفيديو من التحميل. لمشاهدة هذا المحتوى، قد تحتاج إلى تعطيله على هذا الموقع. دخل وقف إطلاق النار الهش لمدة 48 ساعة بين روسيا وأوكرانيا حيز التنفيذ، في أعقاب موجة من الهجمات الصاروخية والطائرات بدون طيار الروسية التي أسفرت عن مقتل ما لا يقل عن عشرة أشخاص في جميع أنحاء أوكرانيا. ومن المقرر أن تستمر الهدنة حتى يوم الجمعة 25 ديسمبر/كانون الأول، على الرغم من أن الجانبين لا يزالان حذرين بشأن نوايا كل منهما. ويقول الرئيس الأمريكي دونالد ترامب إنه يتوقع أن يحترم البلدان الاتفاقية بشكل كامل."
+    "summary": "دخل وقف إطلاق النار الهش لمدة ساعة بين روسيا وأوكرانيا حيز التنفيذ، في أعقاب موجة من الهجمات الصاروخية والطائرات بدون طيار الروسية التي أسفرت عن مقتل ما لا يقل عن عشرة أشخاص في جميع أنحاء أوكرانيا. ومن المقرر أن تستمر الهدنة حتى يوم الجمعة ديسمبر، على الرغم من أن الجانبين لا يزالان حذرين بشأن نوايا بعضهما البعض. ويقول الرئيس الأمريكي دونالد ترامب إنه يتوقع أن يحترم البلدان الاتفاقية بشكل كامل",
+    "body": "يبدو أن أحد ملحقات متصفحك يمنع مشغل الفيديو من التحميل. لمشاهدة هذا المحتوى، قد تحتاج إلى تعطيله على هذا الموقع. دخل وقف إطلاق النار الهش لمدة 48 ساعة بين روسيا وأوكرانيا حيز التنفيذ، في أعقاب موجة من الهجمات الصاروخية والطائرات بدون طيار الروسية التي أسفرت عن مقتل ما لا يقل عن عشرة أشخاص في جميع أنحاء أوكرانيا. ومن المقرر أن تستمر الهدنة حتى يوم الجمعة 25 ديسمبر/كانون الأول، على الرغم من أن الجانبين ما زالا حذرين بشأن نوايا كل منهما. ويقول الرئيس الأمريكي دونالد ترامب إنه يتوقع أن يحترم البلدان الاتفاقية بشكل كامل."
    }
   }
  },
@@ -4698,11 +4821,11 @@
    "ts": 1798108472000,
    "cat": "سياسة",
    "country": "روسيا",
-   "score": 64.45199416666667,
+   "score": 64.08554261111111,
    "verifiedBy": [
     "Al Jazeera English"
    ],
-   "verifiedAt": 1798117560554,
+   "verifiedAt": 1798118159922,
    "matches": 1,
    "world": true,
    "realImg": "https://www.aljazeera.com/wp-content/uploads/2026/12/epa_6b2cdc48df58-1798102088.jpg?resize=1920%2C1440",
@@ -4711,7 +4834,7 @@
    "imgLicensed": false,
    "singleSource": true,
    "breaking": true,
-   "breakingSince": 1798117560554,
+   "breakingSince": 1798118159922,
    "numbersRemoved": [
     "48",
     "20"
@@ -4824,11 +4947,11 @@
    "ts": 1798108051000,
    "cat": "سياسة",
    "country": "روسيا",
-   "score": 63.00788444444444,
+   "score": 62.828264833333336,
    "verifiedBy": [
     "NYT World"
    ],
-   "verifiedAt": 1798117863703,
+   "verifiedAt": 1798118159922,
    "matches": 1,
    "world": true,
    "realImg": "",
@@ -5720,11 +5843,11 @@
    "ts": 1798106421000,
    "cat": "اقتصاد",
    "country": "كندا",
-   "score": 62.01177333333333,
+   "score": 61.83215372222222,
    "verifiedBy": [
     "NYT World"
    ],
-   "verifiedAt": 1798117863703,
+   "verifiedAt": 1798118159922,
    "matches": 1,
    "world": true,
    "realImg": "",
@@ -5843,11 +5966,11 @@
    "ts": 1798106382000,
    "cat": "تكنولوجيا",
    "country": "",
-   "score": 54.98794,
+   "score": 54.80832038888889,
    "verifiedBy": [
     "سكاي نيوز عربية"
    ],
-   "verifiedAt": 1798117863705,
+   "verifiedAt": 1798118159925,
    "matches": 1,
    "world": false,
    "realImg": "https://www.skynewsarabia.com/images/v1/2026/12/24/1913366/1200/630/1-1913366.JPG",
@@ -6878,12 +7001,12 @@
    "ts": 1798102361000,
    "cat": "تكنولوجيا",
    "country": "أمريكا",
-   "score": 53.53066222222222,
+   "score": 53.35104261111111,
    "verifiedBy": [
     "BBC عربي",
     "CNN عربي"
    ],
-   "verifiedAt": 1798117863705,
+   "verifiedAt": 1798118159925,
    "matches": 2,
    "world": true,
    "realImg": "https://ichef.bbci.co.uk/news/1200/branded_arabic/85d9/live/ed059a40-ff2b-11f1-98a3-c1a7b2fcc972.jpg",
@@ -6902,7 +7025,7 @@
    "en": {
     "title": "The United States and China agree to extend the trade truce for six months",
     "summary": "US Treasury Secretary Scott Besent and US Trade Representative Jamison Greer announced in a joint statement on Wednesday that the United States and China had agreed to extend the trade truce between them for six months.",
-    "body": "US Treasury Secretary Scott Besent and Trade Representative Jamison Greer announced on Wednesday that the United States and China have agreed to extend their trade truce for six months. The parties said in a statement that the extension “avoids unnecessary disruption to the economy, while we intensify our efforts to restore vital industries.” The move comes as US President Donald Trump considers whether to approve a sweeping bipartisan law to tighten restrictions on exports of advanced US semiconductors - a proposal criticized by Beijing. China's Ministry of Commerce confirmed the agreement, saying the two sides will work together to \"promote the stable development\" of their economic relations. The ministry added that the extension comes in the wake of “an important consensus reached between the two heads of state” during their last meeting in Miami this month. Besant posted on X that Washington's relationship with Beijing is \"the strongest ever\" on the back of four \"historic\" meetings with President Xi Jinping. The current trade truce, which halted the threatened heavy tariffs between the two sides, was scheduled to expire on January 10. Extending the truce would also be great for farmers, Trump said during the signing of a new law that would expand access to loans and other measures for American producers. Trump said the latest agreement \"is good for China, and it's good for us because China is our biggest buyer, and they're going to buy more now than they ever bought before.\" President Trump has long argued that tariffs would address trade imbalances between the United States and its economic partners. Last year, the United States bought more than $200 billion worth of goods from China than it sold to it, a decline of almost half from its peak in 2018. This extension means that the trade truce agreement that the two parties concluded in South Korea in October 2025 will remain in effect until at least July 10 of next year. The two sides agreed to a significant reduction in customs duties between the world's two largest economies, as well as the removal of export controls that threatened to hinder global economic growth. Jeff Moon, former assistant US trade representative for China, told the BBC that the latest extension would benefit both sides given new export controls on computer chips passed by Congress this week. Trump has so far refused to commit to signing export control legislation that would restrict sales of the most advanced American AI chips abroad. Semiconductors are at the center of the technology race between the United States and China, with chips contributing to the development of artificial intelligence, modern military systems, and economic competitiveness. Moon said the US president would need time to reach an agreement with Beijing and prevent a response. Moon added that Beijing wants time because it believes Trump has temporarily lost control over US export policy, but it can gradually weaken tougher measures taken by Congress through weak implementation. Beijing has threatened to retaliate against the proposed chip law, calling the rules \"inherently egregious.\" We used artificial intelligence to help translate this article, which was originally written in English. This translation was reviewed by a BBC journalist before publication. More about how we use AI."
+    "body": "US Treasury Secretary Scott Besent and Trade Representative Jamison Greer announced on Wednesday that the United States and China have agreed to extend their trade truce for six months. The parties said in a statement that the extension “avoids unnecessary disruption to the economy, while we intensify our efforts to restore vital industries.” The move comes as US President Donald Trump considers whether to approve a sweeping bipartisan law to tighten restrictions on exports of advanced US semiconductors - a proposal criticized by Beijing. China's Ministry of Commerce confirmed the agreement, saying the two sides will work together to \"promote the stable development\" of their economic relations. The ministry added that the extension comes in the wake of “an important consensus reached between the two heads of state” during their last meeting in Miami this month. Besant posted on X that Washington's relationship with Beijing is \"the strongest ever\" on the back of four \"historic\" meetings with President Xi Jinping. The current trade truce, which halted the threatened heavy tariffs between the two sides, was scheduled to expire on January 10. Extending the truce would also be great for farmers, Trump said during the signing of a new law that would expand access to loans and other measures for American producers. Trump said the latest agreement \"is good for China, and it's good for us because China is our biggest buyer, and they're going to buy more now than they ever bought before.\" President Trump has long argued that tariffs would address trade imbalances between the United States and its economic partners. Last year, the United States bought more than $200 billion worth of goods from China than it sold to it, a decline of almost half from its peak in 2018. This extension means that the trade truce agreement that the two parties concluded in South Korea in October 2025 will remain in effect until at least July 10 of next year. The two sides agreed to a significant reduction in customs duties between the world's two largest economies, as well as the removal of export controls that threatened to hinder global economic growth. Jeff Moon, former assistant US trade representative for China, told the BBC that the latest extension would benefit both sides given new export controls on computer chips passed by Congress this week. Trump has so far refused to commit to signing export control legislation that would restrict sales of the most advanced American AI chips abroad. Semiconductors are at the center of the technology race between the United States and China, with chips contributing to the development of artificial intelligence, modern military systems, and economic competitiveness. Moon said the US President would need time to reach an agreement with Beijing and prevent a response. Moon added that Beijing wants time because it believes Trump has temporarily lost control over US export policy, but it can gradually weaken tougher measures taken by Congress through weak implementation. Beijing has threatened to retaliate against the proposed chip law, calling the rules \"inherently egregious.\" We used artificial intelligence to help translate this article, which was originally written in English. This translation was reviewed by a BBC journalist before publication. More about how we use AI."
    }
   }
  },
@@ -6989,7 +7112,7 @@
  },
  {
   "id": "4bf7a46c24",
-  "title": "توفي كلينت إيستوود، أيقونة الرجولة والراوي البارع، عن عمر يناهز 80 عامًا",
+  "title": "توفي كلينت إيستوود، رمز الرجولة والراوي البارع، عن عمر يناهز 80 عامًا",
   "label": "فن",
   "cat": "فن",
   "ts": 1798102071000,
@@ -7000,12 +7123,12 @@
    "ts": 1798102071000,
    "cat": "فن",
    "country": "",
-   "score": 70.35344,
+   "score": 70.17382038888888,
    "verifiedBy": [
     "Egypt Independent",
     "BBC World"
    ],
-   "verifiedAt": 1798117863703,
+   "verifiedAt": 1798118159921,
    "matches": 2,
    "world": false,
    "realImg": "https://www.egyptindependent.com/app/uploads/2026/12/gettyimages-601089522-scaled.jpg",
@@ -7024,7 +7147,7 @@
     "body": "Clint Eastwood, the grizzled actor who defined American machismo in some of the most celebrated Westerns of all time before winning widespread acclaim as a director, has died, according to his family spokesperson Susie Arons. He was 96 .\nEastwood died peacefully of natural causes at his ranch in Carmel, California, Arons said. “As an actor, director, producer and composer, Eastwood was a towering, singular figure in the entertainment industry,” she said.\nIn an onscreen career spanning seven decades, Eastwood became known as the least hurried and most decisive of action heroes, creating a stable of storied characters, like the “Man with No Name” who meted out justice in an uncertain world.\nEastwood had a calculated approach to his wider career, too. When the script came his way for “Unforgiven” — the Oscar-winning 1992 western epic he both directed and starred in — he let it sit in a drawer for about a decade before revisiting it. Like a teeth-gritting gunslinger from one of his films, Eastwood didn’t mind waiting for the perfect time to draw.\nWhile most other actor-turned-directors have to wait a considerable amount of time earning their stripes before helming a film, directing came relatively early in Eastwood’s decades-long career. The star went on to win four Academy Awards, two for directing and two for producing, and he continued to make films well into his 90s.\nBorn on May 31, 1930 in San Francisco to young parents Clinton and Margaret Ruth, Eastwood had one sister, Jeanne.\nThe family lived in Piedmont, an Oakland-adjacent community. While in high school, Eastwood swam, played basketball and performed the lead in a one-act play, the unofficial start of a life he couldn’t have possibly seen coming. “We muffed a lot of lines. I swore that that was the end of my acting career,” he once observed about that experience, according to biographer Marc Eliot.\nAfter graduating high school, he was drafted and served in the US Army at Fort Ord in California, where he was a swim instructor and lifeguard, putting to use his time as a competitive swimmer in school. The gig, he later said, saved him from getting deployed like so many others.\nAfter the military, he briefly attended Los Angeles City College. His good looks and natural charisma helped him get noticed in Hollywood. During a brief contract with Universal Pictures in the mid-1950s, he appeared mostly uncredited in B-movies like “Revenge of the Creature” and “Tarantula.”\nAt the time, the studio system favored more polished and expressive performance styles. Eastwood had a soft-spoken voice, gruff presentation and understated presence.\nNonetheless, he later landed the role of Rowdy Yates on the television series “Rawhide,” which debuted in 1959. He was able to gain experience on set and on screen, slowly growing into the role of Yates, as the character gained more responsibility on the cattle drive that served as the show’s setting.\n“I always tell people it takes just a little bit of skill and a heck of a lot of luck,” he said of those early days in 2015. “I kept wanting to give up but you never quite give up. You always kind of hang in.”\nEastwood as Rowdy Yates, on horseback, in the TV western series “Rawhide” circa 1965. Silver Screen Collection/Moviepix/Getty Images\nDirector Sergio Leone was the first person to truly see what Eastwood was capable of.\nDuring a break between seasons of “Rawhide,” Eastwood went to Italy to film 1964’s “A Few Dollars More,” a movie that had been passed over by all the major American studios, and Leone capitalized on the naturally stoic actor’s restrained style to fashion a Western antihero that would go on to become a runaway success.\nThe “Man with No Name” trilogy, as it came to be known, also included 1965’s “For a Few Dollars More” and the following year’s “The Good, the Bad and the Ugly.”\nThese and other roving cowboys — outlaws who would “do everything John Wayne would never do,” like “shoot the guy in the back,” as he told Playboy magazine "
    },
    "ar": {
-    "title": "توفي كلينت إيستوود، أيقونة الرجولة والراوي البارع، عن عمر يناهز 80 عامًا",
+    "title": "توفي كلينت إيستوود، رمز الرجولة والراوي البارع، عن عمر يناهز 80 عامًا",
     "summary": "توفي كلينت إيستوود، الممثل الأشيب الذي عرّف الرجولة الأمريكية في بعض أفلام الغرب الأمريكي الأكثر شهرة على الإطلاق قبل أن يحظى بإشادة واسعة النطاق كمخرج، وفقًا للمتحدثة باسم عائلته سوزي آرونز. لقد كان. وقال آرونز إن إيستوود توفي بسلام لأسباب طبيعية في مزرعته في كارمل بولاية كاليفورنيا. “كممثل،",
     "body": "توفي كلينت إيستوود، الممثل الأشيب الذي عرّف الرجولة الأمريكية في بعض أفلام الغرب الأمريكي الأكثر شهرة على الإطلاق قبل أن يحظى بإشادة واسعة النطاق كمخرج، وفقًا للمتحدثة باسم عائلته سوزي آرونز. كان عمره 96 . وقال آرونز إن إيستوود توفي بسلام لأسباب طبيعية في مزرعته في كارمل بولاية كاليفورنيا. وقالت: \"كممثل ومخرج ومنتج وملحن، كان إيستوود شخصية بارزة وفريدة في صناعة الترفيه\". في مسيرة مهنية على الشاشة امتدت لسبعة عقود، أصبح إيستوود معروفًا بأنه أقل أبطال الحركة سرعةً وأكثرهم حسمًا، حيث أنشأ مجموعة من الشخصيات التاريخية، مثل \"الرجل بلا اسم\" الذي حقق العدالة في عالم غامض. كان لدى إيستوود نهج محسوب في حياته المهنية الأوسع أيضًا. عندما وصل السيناريو إلى فيلم Unforgiven - الملحمة الغربية الحائزة على جائزة الأوسكار عام 1992 والتي أخرجها وقام ببطولتها - تركها في الدرج لمدة عقد تقريبًا قبل إعادة النظر فيها. مثل حامل السلاح الذي يصر على أسنانه في أحد أفلامه، لم يمانع إيستوود في انتظار الوقت المثالي للرسم. في حين أن معظم الممثلين الآخرين الذين تحولوا إلى مخرجين يتعين عليهم الانتظار لفترة طويلة من الوقت حتى يحصلوا على مكانتهم قبل أن يتولى إخراج فيلم ما، فإن الإخراج جاء مبكرًا نسبيًا في مسيرة إيستوود المهنية التي استمرت لعقود من الزمن. فاز النجم بأربع جوائز أكاديمية، اثنتان منها للإخراج واثنتان للإنتاج، واستمر في إنتاج الأفلام حتى التسعينيات من عمره. ولد إيستوود في 31 مايو 1930 في سان فرانسيسكو لوالدين شابين كلينتون ومارجريت روث، وكان لدى إيستوود أخت واحدة اسمها جين. عاشت العائلة في بيدمونت، وهو مجتمع مجاور لأوكلاند. أثناء وجوده في المدرسة الثانوية، سبح إيستوود ولعب كرة السلة وقام بدور البطولة في مسرحية من فصل واحد، وهي البداية غير الرسمية لحياة لم يكن من الممكن أن يتوقعها. \"لقد أخفينا الكثير من السطور. أقسمت أن تلك كانت نهاية مسيرتي التمثيلية،\" لاحظ ذات مرة عن تلك التجربة، وفقًا لكاتب السيرة الذاتية مارك إليوت. بعد تخرجه من المدرسة الثانوية، تم تجنيده وخدم في الجيش الأمريكي في فورت أورد في كاليفورنيا، حيث كان مدرب سباحة وحارس إنقاذ، مستغلًا وقته كسباح تنافسي في المدرسة. وقال لاحقًا إن الحفلة أنقذته من الانتشار مثل كثيرين آخرين. بعد انتهاء خدمته العسكرية، التحق لفترة وجيزة بكلية مدينة لوس أنجلوس. ساعده مظهره الجميل وجاذبيته الطبيعية على جذب الانتباه في هوليوود. خلال عقد قصير مع شركة Universal Pictures في منتصف الخمسينيات من القرن الماضي، ظهر في الغالب غير معتمد في أفلام الدرجة الثانية مثل \"Revenge of the Creature\" و\"Tarantula\".\nفي ذلك الوقت، كان نظام الاستوديو يفضل أساليب أداء أكثر صقلًا وتعبيرًا. كان لدى إيستوود صوت ناعم الكلام، وطريقة عرض خشنة، وحضور بسيط. ومع ذلك، فقد حصل لاحقًا على دور رودي ييتس في المسلسل التلفزيوني \"Rawhide\"، الذي ظهر لأول مرة في عام 1959. وكان قادرًا على اكتساب الخبرة في موقع التصوير وعلى الشاشة، وتطور ببطء إلى دور ييتس، حيث اكتسبت الشخصية المزيد من المسؤولية في قيادة الماشية التي كانت بمثابة مكان للعرض. قال عن تلك الأيام الأولى في عام 2015: \"أقول دائمًا للناس أن الأمر يتطلب القليل من المهارة والكثير من الحظ. ظللت أرغب في الاستسلام، لكنك لا تستسلم أبدًا. أنت دائمًا ما تصمد\".\nإيستوود في دور رودي ييتس، وهو يمتطي حصانًا، في المسلسل التلفزيوني الغربي \"Rawhide\" حوالي عام 1965. مجموعة الشاشة الفضية / Moviepix / Getty Images\nكان المخرج سيرجيو ليون أول شخص يرى حقًا ما يستطيع إيستوود فعله. خلال فترة استراحة بين مواسم Rawhide، ذهب إيستوود إلى إيطاليا لتصوير فيلم A Few Dollars More عام 1964، وهو الفيلم الذي تخطته جميع الاستوديوهات الأمريكية الكبرى، واستفاد ليون من أسلوب الممثل الرواقي المنضبط ليصنع بطلاً غربياً سيحقق نجاحاً باهراً. وتضمنت ثلاثية \"رجل بلا اسم\"، كما أصبحت معروفة، أيضًا \"For a Few Dollars More\" عام 1965 و\"The Good, the Bad and the Ugly\" في العام التالي.\nهؤلاء وغيرهم من رعاة البقر المتجولين - الخارجون عن القانون الذين \"سيفعلون كل ما لن يفعله جون واين أبدًا\"، مثل \"أطلق النار على الرجل في الظهر\"، كما قال لمجلة بلاي بوي."
    }
@@ -7246,13 +7369,13 @@
    "ts": 1798101345000,
    "cat": "اقتصاد",
    "country": "أمريكا",
-   "score": 77.90977333333333,
+   "score": 77.73015372222223,
    "verifiedBy": [
     "Egypt Independent",
     "BBC World",
     "France 24 English"
    ],
-   "verifiedAt": 1798117863703,
+   "verifiedAt": 1798118159921,
    "matches": 3,
    "world": true,
    "realImg": "https://amayei.nyc3.digitaloceanspaces.com/2026/12/2026-12-08t150725z-2133149924-rc2q3palmsnu-rtrmadp-3-iran-crisis-usa-sanctions_jpg.jpg",
@@ -7411,11 +7534,11 @@
    "ts": 1798100838000,
    "cat": "عالمي",
    "country": "",
-   "score": 68.59994,
+   "score": 68.42032038888888,
    "verifiedBy": [
     "CNN عربي"
    ],
-   "verifiedAt": 1798117863703,
+   "verifiedAt": 1798118159921,
    "matches": 1,
    "world": false,
    "realImg": "https://media.cnn.com/api/v1/images/stellar/prod/353548.jpg?c=16x9&q=w_800,c_fill",
@@ -7780,11 +7903,11 @@
    "ts": 1798100261000,
    "cat": "تكنولوجيا",
    "country": "إيران",
-   "score": 51.24732888888889,
+   "score": 51.06770927777778,
    "verifiedBy": [
     "سكاي نيوز عربية"
    ],
-   "verifiedAt": 1798117863705,
+   "verifiedAt": 1798118159926,
    "matches": 1,
    "world": true,
    "realImg": "https://www.skynewsarabia.com/images/v1/2026/12/24/1913313/1200/630/1-1913313.jpeg",
@@ -8269,11 +8392,11 @@
    "ts": 1798098867000,
    "cat": "عالمي",
    "country": "ألمانيا",
-   "score": 67.39544000000001,
+   "score": 67.21582038888889,
    "verifiedBy": [
     "CNN عربي"
    ],
-   "verifiedAt": 1798117863703,
+   "verifiedAt": 1798118159921,
    "matches": 1,
    "world": true,
    "realImg": "https://media.cnn.com/api/v1/images/stellar/prod/353537.jpg?c=16x9&q=w_800,c_fill",
@@ -8908,126 +9031,6 @@
     "title": "Report: Anthropic's AI agents can bypass censorship systems",
     "summary": "An evaluation by two METR researchers, working inside Anthropic, concluded that the company's widely deployed AI models (agents) had simple ways to bypass monitoring and oversight systems and create uncontrolled internal processes that could allow them to undermine the company's ability to monitor agents and control the training of future models.",
     "body": "An evaluation by two METR researchers, working inside Anthropic, concluded that the company's widely deployed AI models (agents) had simple ways to bypass monitoring and oversight systems and create uncontrolled internal processes that could allow them to undermine the company's ability to monitor agents and control the training of future models."
-   }
-  }
- },
- {
-  "id": "f4ff809860",
-  "title": "هدنة أوكرانيا تحت النار.. التصعيد يسبق اختبار التفاوض",
-  "label": "سياسة، أوكرانيا",
-  "cat": "سياسة",
-  "ts": 1798096963000,
-  "s": {
-   "link": "https://www.skynewsarabia.com/world/1913318-%D9%87%D8%AF%D9%86%D8%A9-%D8%A3%D9%88%D9%83%D8%B1%D8%A7%D9%86%D9%8A%D8%A7-%D8%A7%D9%84%D9%86%D8%A7%D8%B1-%D8%A7%D9%84%D8%AA%D8%B5%D8%B9%D9%8A%D8%AF-%D9%8A%D8%B3%D8%A8%D9%82-%D8%A7%D8%AE%D8%AA%D8%A8%D8%A7%D8%B1-%D8%A7%D9%84%D8%AA%D9%81%D8%A7%D9%88%D8%B6",
-   "src": "سكاي نيوز عربية",
-   "lang": "ar",
-   "ts": 1798096963000,
-   "cat": "سياسة",
-   "country": "أوكرانيا",
-   "score": 66.22499416666668,
-   "verifiedBy": [
-    "سكاي نيوز عربية"
-   ],
-   "verifiedAt": 1798099873036,
-   "matches": 1,
-   "world": true,
-   "realImg": "https://www.skynewsarabia.com/images/v1/2026/12/24/1913317/1200/630/1-1913317.jpeg",
-   "realVideo": "",
-   "hasRealMedia": true,
-   "imgLicensed": false,
-   "singleSource": true,
-   "breaking": true,
-   "breakingSince": 1798099257581,
-   "numbersRemoved": [],
-   "ar": {
-    "title": "هدنة أوكرانيا تحت النار.. التصعيد يسبق اختبار التفاوض",
-    "summary": "سبقت ضربات روسية هدنة الأعياد في أوكرانيا، مخلفة قتلى وجرحى وأضرارا في البنية التحتية، فيما تتمسك كييف باستمرار التهدئة حتى الثامن من يناير والدفع نحو مفاوضات قبل انتهائها.",
-    "body": "سبقت ضربات روسية هدنة الأعياد في أوكرانيا، مخلفة قتلى وجرحى وأضرارا في البنية التحتية، فيما تتمسك كييف باستمرار التهدئة حتى الثامن من يناير والدفع نحو مفاوضات قبل انتهائها.\nويرى رئيس المركز الأوكراني للتواصل والحوار، عماد أبو الرب، أن الهدنة قد تصمد، لكن التصعيد الذي سبقها يضعف التفاؤل بشأن ما يمكن أن تفضي إليه سياسيا.\nوقال أبو الرب، في حديثه إلى سكاي نيوز عربية، إن الهجمات أوقعت تسعة قتلى في زابوريجيا حتى لحظة حديثه، مع احتمال ارتفاع الحصيلة، إضافة إلى قتيلين في كييف ونحو ثلاثة في دنيبرو، فضلا عن الجرحى.\nواعتبر أن المأمول كان خفض الهجمات المتبادلة قبل بدء الهدنة، إن تعذر وقفها، لإتاحة فرصة أفضل للتهدئة. لكنه رأى أن الضربات الروسية تزيد الاحتقان لدى الأوكرانيين، من دون أن تمنح موسكو حسما عسكريا أو مكاسب استراتيجية.\nوبحسب أبو الرب، فإن استمرار التصعيد مع دخول الحرب عامها الخامس يفاقم استنزاف أوكرانيا ، لكنه لا يغير واقع الميدان بقدر ما يرهق المدنيين والبنية التحتية لدى الشعبين.\nوقال إن أضرارا مدنية قد تقع في روسيا، لكنها تبقى محدودة جدا، وفق تقديره، مقابل سقوط مدنيين أوكرانيين يوميا منذ مطلع عام 2026، بعيدا عن الجبهات ومن دون صلة بالنشاط العسكري أو السياسي.\nوأقر أبو الرب بأن الرئيس فولوديمير زيلينسكي يصعد عسكريا على الجبهات، لكنه اعتبر أن خياراته محدودة، خصوصا مع تعرضه لضغوط سياسية خارجية.\nوأوضح أن زيلينسكي يؤكد التزامه بالهدن، سواء قبلتها روسيا أم رفضتها، ويدعو إلى استمرارها دون انقطاع حتى الثامن من يناير، مع الاستعداد لتهدئة طويلة الأمد.\nويرى أبو الرب أن هذا الموقف يستهدف طمأنة الحلفاء، وفي مقدمتهم الوسيط الأميركي، إلى أن كييف لا تعرقل الحوار.\nوأضاف أن روسيا كان يمكنها استثمار الهدن لإرسال إشارات إيجابية، لكن ذلك لم يظهر بعد. ووصف تصريحات زيلينسكي بأنها سياسية، تجمع بين التمسك بوحدة الأراضي والسيادة ومحاولة امتلاك أوراق ضغط ورفع سقف التفاوض.\nورفض أبو الرب المساواة بين استهداف جسر القرم وضرب جسور كييف والمدن الأوكرانية، قائلا إن الأول بعيد عن المناطق المدنية، وإن هناك إثباتات على استخدامه عسكريا، بحسب تأكيده.\nوفي المقابل، وصف جسور المدن بأنها مرافق مدنية تعبرها عشرات الآلاف من السيارات يوميا، مشيرا إلى أنه يستخدمها مرات عدة أسبوعيا. وقال إن الضربات الأخيرة أحرقت عشرات السيارات الخاصة التي كان داخلها ركاب مدنيون.\nواعتبر أن قدرات الاستخبارات والاستطلاع الروسية تتيح لموسكو معرفة طبيعة استخدام هذه الجسور، رافضا تصويرها ممرا رئيسيا للدبابات والشاحنات والإمدادات العسكرية، وواضعا استهدافها ضمن الضغط السياسي والإعلامي.\nوحدد أبو الرب ثلاثة مسارات تتحرك عبرها كييف: الالتزام بالهدن المعلنة والمتفق عليها، والضغط دبلوماسيا على الوسيط الأميركي لدفع روسيا إلى تجنب التصعيد قبل التهدئة وخلالها وبعدها، ثم بدء المفاوضات قبل انتهائها في الثامن من يناير.\nوأشار إلى أمل زيلينسكي في عقد المباحثات بأبوظبي في أقرب وقت، بما يتيح الانتقال من هدنة مؤقتة إلى مسار تفاوضي، رغم استمرار الخلافات والضربات التي تلقي بظلالها على فرص التهدئة."
-   },
-   "en": {
-    "title": "Ukraine truce under fire... Escalation precedes negotiation test",
-    "summary": "Russian strikes preceded the holiday truce in Ukraine, leaving deaths, injuries, and damage to infrastructure, while Kiev clings to continuing the truce until January 8 and pushing toward negotiations before they end.",
-    "body": "Russian strikes preceded the holiday truce in Ukraine, leaving deaths, injuries, and damage to infrastructure, while Kiev clings to continuing the truce until January 8 and pushing toward negotiations before they end. The head of the Ukrainian Center for Communication and Dialogue, Imad Abu Al-Rub, believes that the truce may hold, but the escalation that preceded it weakens optimism about what it could lead to politically. Speaking to Sky News Arabia, Abu Al-Rub said that the attacks left nine dead in Zaporizhya until the moment he spoke, with the possibility of the death toll rising, in addition to two dead in Kiev and about three in Dnipro, in addition to the wounded. He considered that the hope was to reduce the mutual attacks before the start of the truce, if it was not possible to stop them, to provide a better opportunity for calm. But he saw that the Russian strikes increased tension among the Ukrainians, without giving Moscow a military victory or strategic gains. According to Abu Al-Rub, the continued escalation as the war enters its fifth year exacerbates Ukraine’s exhaustion, but it does not change the reality of the field as much as it exhausts civilians and the infrastructure of the two peoples. He said that civilian damage may occur in Russia, but it remains very limited, according to his estimate, compared to the deaths of Ukrainian civilians every day since the beginning of 2026, far from the front lines and without any connection to military or political activity. Abu Al-Rub acknowledged that President Volodymyr Zelensky is escalating militarily on the fronts, but he considered that his options are limited, especially since he is exposed to external political pressure. He explained that Zelensky affirms his commitment to the truce, whether Russia accepts it or rejects it, and calls for its continuation without interruption until January 8, while preparing for a long-term calm. Abu Al-Rub believes that this position aims to reassure the allies, especially the American mediator, that Kiev is not obstructing the dialogue. He added that Russia could have exploited the truces to send positive signals, but that has not yet appeared. He described Zelensky's statements as political, combining adherence to territorial integrity and sovereignty and an attempt to possess pressure cards and raise the ceiling for negotiations. Abu Al-Rub refused to equate targeting the Crimean Bridge with attacking the bridges of Kiev and Ukrainian cities, saying that the former is far from civilian areas, and that there is evidence of its military use, according to his assertion. On the other hand, he described city bridges as civil facilities that tens of thousands of cars cross daily, noting that he uses them several times a week. He said that the recent strikes burned dozens of private cars with civilian passengers inside. He considered that Russian intelligence and reconnaissance capabilities allow Moscow to know the nature of the use of these bridges, refusing to depict them as a main corridor for tanks, trucks, and military supplies, and placing their targeting as part of political and media pressure. Abu Al-Rub identified three paths along which Kiev will move: adherence to the declared and agreed-upon truces, diplomatic pressure on the American mediator to push Russia to avoid escalation before, during and after the truce, and then starting negotiations before they end on January 8. He pointed out Zelensky's hope that the talks will be held in Abu Dhabi as soon as possible, allowing the transition from a temporary truce to a negotiating path, despite the continuing disagreements and strikes that cast a shadow on the chances of calm."
-   }
-  }
- },
- {
-  "id": "087a35212e",
-  "title": "«الحرس الثوري»: قواتنا دمرت قطعة بحرية أميركية مسيرة بهرمز",
-  "label": "عربي، إيران",
-  "cat": "عربي",
-  "ts": 1798096898000,
-  "s": {
-   "link": "https://aawsat.com/node/5356341",
-   "src": "الشرق الأوسط",
-   "lang": "ar",
-   "ts": 1798096898000,
-   "cat": "عربي",
-   "country": "إيران",
-   "score": 58.92532627777778,
-   "verifiedBy": [
-    "الشرق الأوسط"
-   ],
-   "verifiedAt": 1798098722013,
-   "matches": 1,
-   "world": true,
-   "realImg": "https://static.srpcdigital.com/styles/1200x600/public/2026-12/1923339.jpeg.webp?VersionId=PV9y9eI_ihDgPUUCHU2JY_nVWAshAVyk",
-   "realVideo": "",
-   "hasRealMedia": true,
-   "imgLicensed": false,
-   "singleSource": true,
-   "breaking": true,
-   "breakingSince": 1798097173181,
-   "numbersRemoved": [],
-   "ar": {
-    "title": "«الحرس الثوري»: قواتنا دمرت قطعة بحرية أميركية مسيرة بهرمز",
-    "summary": "ذكرت ​القوات البحرية التابعة لـ«الحرس الثوري» الإيراني، اليوم (الخميس)، ‌أنها ‌دمرت ​قطعة ‌بحرية أميركية ⁠مسيرة ​في مضيق ⁠هرمز.",
-    "body": "ذكرت ​القوات البحرية التابعة لـ«الحرس الثوري» الإيراني، اليوم (الخميس)، ‌أنها ‌دمرت ​قطعة ‌بحرية أميركية ⁠مسيرة ​في مضيق ⁠هرمز، وفق ما نشرت «رويترز».\nوهذه القطعة الرابعة من نوعها ⁠التي تعلن ‌إيران ‌​تدميرها ‌أو الاستيلاء ‌عليها.\nوأضافت القوات الإيرانية أن البحرية ‌الأميركية تستخدم مثل هذه القطع المسيرة ⁠لتوجيه ⁠السفن عبر المسار الجنوبي للممر المائي الاستراتيجي."
-   },
-   "en": {
-    "title": "“Revolutionary Guard”: Our forces destroyed an American naval vessel sailing to the Hormuz",
-    "summary": "The naval forces of the Iranian Revolutionary Guard reported today (Thursday) that they had destroyed an American naval vessel marching in the Strait of Hormuz.",
-    "body": "The naval forces of the Iranian Revolutionary Guard reported today (Thursday) that they had destroyed an American naval vessel marching in the Strait of Hormuz, according to what Reuters published. This is the fourth piece of its kind that Iran has announced its destruction or seizure. The Iranian forces added that the US Navy uses such drones to direct ships through the southern route of the strategic waterway."
-   }
-  }
- },
- {
-  "id": "9eac5bbfbb",
-  "title": "النحاس يرتفع بدعم من مخاوف الإمدادات وتمديد الهدنة التجارية الأميركية - الصينية",
-  "label": "اقتصاد، الصين",
-  "cat": "اقتصاد",
-  "ts": 1798096886000,
-  "s": {
-   "link": "https://aawsat.com/node/5356340",
-   "src": "الشرق الأوسط",
-   "lang": "ar",
-   "ts": 1798096886000,
-   "cat": "اقتصاد",
-   "country": "الصين",
-   "score": 59.97049911111111,
-   "verifiedBy": [
-    "الشرق الأوسط"
-   ],
-   "verifiedAt": 1798106760404,
-   "matches": 2,
-   "world": true,
-   "realImg": "https://static.srpcdigital.com/styles/1200x600/public/2026-12/1923338.jpeg.webp?VersionId=nv.g7oiQoBDMdbu5j5Zq21HRNS8JitMM",
-   "realVideo": "",
-   "hasRealMedia": true,
-   "imgLicensed": false,
-   "singleSource": true,
-   "breaking": true,
-   "breakingSince": 1798106760404,
-   "numbersRemoved": [],
-   "ar": {
-    "title": "النحاس يرتفع بدعم من مخاوف الإمدادات وتمديد الهدنة التجارية الأميركية - الصينية",
-    "summary": "ارتفعت معظم الأسهم الآسيوية، يوم الخميس، عقب صعود الأسهم الأميركية وإعلان إدارة الرئيس الأميركي دونالد ترمب اتفاق واشنطن وبكين على تمديد الهدنة التجارية بينهما.",
-    "body": "ارتفعت أسعار النحاس، يوم الخميس، بعدما أمرت تشيلي باستمرار إغلاق أحد مناجم النحاس الرئيسية حتى استيفاء متطلبات السلامة، بينما أسهم تمديد الهدنة التجارية بين الولايات المتحدة والصين لمدة ستة أشهر في تعزيز معنويات الأسواق.\nوصعد النحاس القياسي لأجل ثلاثة أشهر في بورصة لندن للمعادن بنسبة 0.88 في المائة إلى 12004 دولارات للطن المتري، بحلول الساعة 02:40 بتوقيت غرينيتش. كما ارتفع عقد النحاس الأكثر تداولاً في بورصة شنغهاي للعقود الآجلة بنسبة 0.58 في المائة إلى 91520 يواناً (13651.55 دولار) للطن، وفق «رويترز».\nوقالت وزارة التعدين في تشيلي، يوم الأربعاء، إن الهيئة التنظيمية لقطاع التعدين أمرت باستمرار إغلاق منجم «لوس برونسيس» للنحاس، التابع لشركة «أنغلو أميركان»، حتى تنفيذ جميع تدابير السلامة المطلوبة.\nويُبقي القرار موعد استئناف العمليات غير مؤكد، بعدما فرضت الهيئة التنظيمية البيئية في البلاد، يوم السبت، تعليقاً للعمليات لمدة 10 أيام، بسبب تصريف مواد في أحد روافد نهر مابوتشو، قالت السلطات إنها أضرت بجودة المياه.\nوفي الصين، أكبر مستهلك للنحاس في العالم، جرى تداول عقد تسليم يناير (كانون الثاني) بعلاوة سعرية بلغت 2610 يوانات للطن مقارنة بعقد تسليم فبراير (شباط)، مما يعكس استمرار شح الإمدادات للتسليم في الأجل القريب.\nوبلغت علاوة «يانغشان»، التي تُعد مؤشراً على شهية المستهلكين الصينيين للشحنات المستوردة، 480 دولاراً للطن، يوم الثلاثاء، مقتربة من أعلى مستوياتها على الإطلاق البالغ 500 دولار.\nوقال محللون لدى شركة الوساطة «جينروي فيوتشرز»، في مذكرة، إن محدودية وصول شحنات النحاس المستورد أبقت الإمدادات الفورية شحيحة في الصين. وتوقعوا تقلص الفجوة بين أسعار العقود القريبة والبعيدة الأجل، وتراجع العلاوات السعرية في السوق الفورية مع وصول مزيد من شحنات النحاس المستورد، فضلاً عن احتمال ضعف الطلب لأسباب موسمية.\nوفي غضون ذلك، أعلنت إدارة الرئيس الأميركي دونالد ترمب، يوم الأربعاء، اتفاق الولايات المتحدة والصين على تمديد الهدنة المتعلقة بالرسوم الجمركية حتى 10 يوليو (تموز). وارتفعت الأسهم الآسيوية عقب الإعلان، مقتفية أثر مكاسب «وول ستريت» خلال الجلسة السابقة.\nوستغلق بورصة لندن للمعادن أبوابها يومي الجمعة والاثنين بمناسبة عطلة عيد الميلاد.\nوبالنسبة إلى المعادن الأخرى في بورصة لندن، ارتفع الألمنيوم بنسبة 0.32 في المائة، والزنك بنسبة 0.43 في المائة، والرصاص بنسبة 0.27 في المائة، والنيكل بنسبة 0.47 في المائة، والقصدير بنسبة 1.67 في المائة.\nوفي بورصة شنغهاي للعقود الآجلة، تراجع الألمنيوم بنسبة 2.47 في المائة، والرصاص بنسبة 0.26 في المائة، والنيكل بنسبة 0.91 في المائة، بينما ارتفع الزنك بنسبة 0.27 في المائة، والقصدير بنسبة 0.61 في المائة."
-   },
-   "en": {
-    "title": "Copper rises supported by supply concerns and the extension of the US-China trade truce",
-    "summary": "Most Asian stocks rose on Thursday, following the rise in US stocks and the announcement by the administration of US President Donald Trump that Washington and Beijing had agreed to extend the trade truce between them.",
-    "body": "Copper prices rose on Thursday after Chile ordered the continued closure of one of its major copper mines until safety requirements are met, while a six-month extension of the trade truce between the United States and China helped boost market sentiment. The three-month standard copper on the London Metal Exchange rose 0.88 percent to $12,004 per metric ton, by 02:40 GMT. The most traded copper contract on the Shanghai Futures Exchange rose 0.58 percent to 91,520 yuan ($13,651.55) per ton, according to Reuters. The Chilean Ministry of Mining said on Wednesday that the mining regulatory body had ordered the continued closure of the Los Brunces copper mine, owned by the Anglo American company, until all required safety measures were implemented. The decision leaves the date for resuming operations uncertain, after the country's environmental regulator imposed, on Saturday, a 10-day suspension of operations due to the discharge of materials into a tributary of the Mapocho River, which authorities said harmed water quality. In China, the world's largest copper consumer, the January delivery contract was traded at a price premium of 2,610 yuan per ton compared to the February delivery contract, reflecting the continued scarcity of supplies for delivery in the near term. The Yangshan premium, which is an indicator of Chinese consumers' appetite for imported cargo, reached $480 per ton on Tuesday, approaching its all-time high of $500. Analysts at brokerage firm Jinrui Futures said in a note that the limited arrival of imported copper shipments has kept spot supplies scarce in China. They expected a narrowing of the gap between near- and long-term contract prices, and a decline in price premiums in the spot market with the arrival of more shipments of imported copper, in addition to the possibility of weak demand for seasonal reasons. Meanwhile, the administration of US President Donald Trump announced on Wednesday that the United States and China had agreed to extend the truce related to customs duties until July 10. Asian stocks rose following the announcement, tracking Wall Street's gains during the previous session. The London Metal Exchange will be closed on Friday and Monday for the Christmas holiday. As for other metals on the London Stock Exchange, aluminum rose by 0.32 percent, zinc by 0.43 percent, lead by 0.27 percent, nickel by 0.47 percent, and tin by 1.67 percent. On the Shanghai Futures Exchange, aluminum fell by 2.47 percent, lead by 0.26 percent, and nickel by 0.91 percent, while zinc rose by 0.27 percent, and tin rose by 0.61 percent."
    }
   }
  }
