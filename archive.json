@@ -12,11 +12,11 @@
    "ts": 1798087260000,
    "cat": "عالمي",
    "country": "",
-   "score": 61.81997888888889,
+   "score": 61.638390888888885,
    "verifiedBy": [
     "سكاي نيوز عربية"
    ],
-   "verifiedAt": 1798087562675,
+   "verifiedAt": 1798087859554,
    "matches": 1,
    "world": false,
    "realImg": "https://www.skynewsarabia.com/images/v1/2026/12/24/1913281/1200/630/1-1913281.JPG",
@@ -55,13 +55,13 @@
    "ts": 1798086468000,
    "cat": "عالمي",
    "country": "روسيا",
-   "score": 60.33597888888889,
+   "score": 60.15439088888889,
    "verifiedBy": [
     "CNN عربي",
     "BBC عربي",
     "الأناضول"
    ],
-   "verifiedAt": 1798087562675,
+   "verifiedAt": 1798087859554,
    "matches": 3,
    "world": true,
    "realImg": "https://media.cnn.com/api/v1/images/stellar/prod/353510.jpg?c=16x9&q=w_800,c_fill",
@@ -97,11 +97,11 @@
    "ts": 1798086397000,
    "cat": "عالمي",
    "country": "إيران",
-   "score": 60.29259,
+   "score": 60.111002,
    "verifiedBy": [
     "CNN عربي"
    ],
-   "verifiedAt": 1798087562675,
+   "verifiedAt": 1798087859554,
    "matches": 1,
    "world": true,
    "realImg": "https://media.cnn.com/api/v1/images/stellar/prod/353509.jpg?c=16x9&q=w_800,c_fill",
@@ -137,11 +137,11 @@
    "ts": 1798085984000,
    "cat": "عالمي",
    "country": "باكستان",
-   "score": 61.04020111111111,
+   "score": 60.85861311111111,
    "verifiedBy": [
     "France 24 English"
    ],
-   "verifiedAt": 1798087562675,
+   "verifiedAt": 1798087859554,
    "matches": 1,
    "world": true,
    "realImg": "https://s.france24.com/media/display/cc68d050-b7ef-11f1-8d15-833f01c30b8b/w:1280/p:16x9/000-C98C8ZQ.jpg",
@@ -177,11 +177,11 @@
    "ts": 1798084017000,
    "cat": "عالمي",
    "country": "",
-   "score": 61.838145555555556,
+   "score": 61.65655755555556,
    "verifiedBy": [
     "Al Jazeera English"
    ],
-   "verifiedAt": 1798087562675,
+   "verifiedAt": 1798087859554,
    "matches": 1,
    "world": false,
    "realImg": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b2c55d2314e-1798067666.jpg?resize=1920%2C1440",
@@ -217,11 +217,11 @@
    "ts": 1798083821000,
    "cat": "سياسة",
    "country": "أمريكا",
-   "score": 67.71836777777779,
+   "score": 67.53677977777778,
    "verifiedBy": [
     "Al Jazeera English"
    ],
-   "verifiedAt": 1798087562674,
+   "verifiedAt": 1798087859554,
    "matches": 1,
    "world": true,
    "realImg": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1798083796.jpg?resize=1920%2C1080&amp;quality=80",
@@ -297,11 +297,11 @@
    "ts": 1798083498000,
    "cat": "عالمي",
    "country": "",
-   "score": 61.70649022222222,
+   "score": 61.339390888888886,
    "verifiedBy": [
     "BBC World"
    ],
-   "verifiedAt": 1798087259840,
+   "verifiedAt": 1798087859554,
    "matches": 1,
    "world": false,
    "realImg": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/e401/live/e9c19830-ff3e-11f1-80f6-8de9d6d309d6.jpg",
@@ -310,7 +310,7 @@
    "imgLicensed": false,
    "singleSource": true,
    "breaking": true,
-   "breakingSince": 1798083958160,
+   "breakingSince": 1798087859554,
    "numbersRemoved": [],
    "en": {
     "title": "Peru landslide death toll jumps as rescue efforts continue",
@@ -337,11 +337,11 @@
    "ts": 1798083065000,
    "cat": "عالمي",
    "country": "",
-   "score": 59.256367777777776,
+   "score": 59.07477977777778,
    "verifiedBy": [
     "France 24 English"
    ],
-   "verifiedAt": 1798087562675,
+   "verifiedAt": 1798087859554,
    "matches": 1,
    "world": false,
    "realImg": "https://s.france24.com/media/display/669abbc4-ff1d-11f1-9e9a-b345180e84f4/w:1280/p:16x9/2026-12-23T203718Z-1573123158-RC2LDPALYHNF-RTRMADP-3-PERU-WEATHER.jpg",
@@ -424,14 +424,14 @@
    "ts": 1798082928000,
    "cat": "عربي",
    "country": "إسرائيل",
-   "score": 57.172645555555555,
+   "score": 56.99105755555556,
    "verifiedBy": [
     "عربي21",
     "سكاي نيوز عربية",
     "فرانس 24 عربي",
     "الشرق الأوسط"
    ],
-   "verifiedAt": 1798087562675,
+   "verifiedAt": 1798087859554,
    "matches": 4,
    "world": true,
    "realImg": "",
@@ -469,11 +469,11 @@
    "ts": 1798082747000,
    "cat": "عالمي",
    "country": "",
-   "score": 61.24754577777778,
+   "score": 60.880446444444445,
    "verifiedBy": [
     "Al Jazeera English"
    ],
-   "verifiedAt": 1798087259840,
+   "verifiedAt": 1798087859554,
    "matches": 1,
    "world": false,
    "realImg": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1798082621.jpg?resize=1623%2C1080&amp;quality=80",
@@ -482,7 +482,7 @@
    "imgLicensed": false,
    "singleSource": true,
    "breaking": true,
-   "breakingSince": 1798083661781,
+   "breakingSince": 1798087859554,
    "numbersRemoved": [],
    "en": {
     "title": "Bolivia floods destroy homes as El Nino brings heavy rains",
@@ -551,13 +551,13 @@
    "ts": 1798081866000,
    "cat": "سياسة",
    "country": "",
-   "score": 62.523645555555554,
+   "score": 62.342057555555556,
    "verifiedBy": [
     "القدس العربي دولي",
     "القدس العربي",
     "الجزيرة نت"
    ],
-   "verifiedAt": 1798087562675,
+   "verifiedAt": 1798087859554,
    "matches": 3,
    "world": false,
    "realImg": "https://cdn.alquds.com/uploads/6ebef47efb7df713a304e861d7353bf1.jpg",
@@ -593,12 +593,12 @@
    "ts": 1798081852000,
    "cat": "عربي",
    "country": "السعودية",
-   "score": 56.51509,
+   "score": 56.333502,
    "verifiedBy": [
     "القدس العربي دولي",
     "الشرق الأوسط"
    ],
-   "verifiedAt": 1798087562675,
+   "verifiedAt": 1798087859555,
    "matches": 2,
    "world": true,
    "realImg": "https://cdn.alquds.com/uploads/9dc7f7934af0221d800cfe58d9a8fbaf.jpg",
@@ -634,12 +634,12 @@
    "ts": 1798081533000,
    "cat": "سياسة",
    "country": "إيران",
-   "score": 58.320145555555555,
+   "score": 58.13855755555556,
    "verifiedBy": [
     "Gulf News",
     "Al Jazeera English"
    ],
-   "verifiedAt": 1798087562675,
+   "verifiedAt": 1798087859554,
    "matches": 3,
    "world": true,
    "realImg": "https://media.assettype.com/gulfnews%2F2026-10-17%2Fwx224lt2%2F20260810002f.jpg?w=1200&amp;ar=40%3A21&amp;auto=format%2Ccompress&amp;ogImage=true&amp;mode=crop&amp;enlarge=true&amp;overlay=false&amp;overlay_position=bottom&amp;overlay_width=100",
@@ -675,11 +675,11 @@
    "ts": 1798080662000,
    "cat": "عربي",
    "country": "المغرب",
-   "score": 55.78786777777778,
+   "score": 55.60627977777778,
    "verifiedBy": [
     "فرانس 24 عربي"
    ],
-   "verifiedAt": 1798087562675,
+   "verifiedAt": 1798087859555,
    "matches": 1,
    "world": true,
    "realImg": "https://s.france24.com/media/display/1f2719a0-ff44-11f1-a811-216aed18483f/w:1280/p:16x9/AFP-20130618-Was7651555-v1001-HighRes-MoroccoTowerMarocTelecomEconomyComunucati.jpg",
@@ -760,11 +760,11 @@
    "ts": 1798079563000,
    "cat": "سياسة",
    "country": "أوكرانيا",
-   "score": 61.116256666666665,
+   "score": 60.93466866666667,
    "verifiedBy": [
     "الشرق الأوسط"
    ],
-   "verifiedAt": 1798087562675,
+   "verifiedAt": 1798087859554,
    "matches": 1,
    "world": true,
    "realImg": "https://static.srpcdigital.com/styles/1200x600/public/2026-12/1923264.jpeg.webp?VersionId=q804rKYv0BE7u5W1cPsNW9a3Y1Mtlot2",
@@ -800,11 +800,11 @@
    "ts": 1798079072000,
    "cat": "سياسة",
    "country": "إسرائيل",
-   "score": 64.00171244444445,
+   "score": 63.63461311111111,
    "verifiedBy": [
     "NYT World"
    ],
-   "verifiedAt": 1798087259840,
+   "verifiedAt": 1798087859554,
    "matches": 1,
    "world": true,
    "realImg": "",
@@ -813,7 +813,7 @@
    "imgLicensed": false,
    "singleSource": true,
    "breaking": true,
-   "breakingSince": 1798083661781,
+   "breakingSince": 1798087859554,
    "numbersRemoved": [],
    "en": {
     "title": "Eisenkot Strikes a New Tone to Reset Israel’s Relationship With the U.S",
@@ -881,11 +881,11 @@
    "ts": 1798077848000,
    "cat": "رياضة",
    "country": "السعودية",
-   "score": 38.06820111111111,
+   "score": 37.88661311111111,
    "verifiedBy": [
     "فرانس 24 عربي"
    ],
-   "verifiedAt": 1798087562677,
+   "verifiedAt": 1798087859556,
    "matches": 1,
    "world": true,
    "realImg": "https://s.france24.com/media/display/2abfc43e-ff3e-11f1-af23-216aed18483f/w:1280/p:16x9/2026-12-23T184506Z-1790905495-UP1EMCN1FY95G-RTRMADP-3-SOCCER-SAUDI-AHL-NSR.jpg",
@@ -1004,11 +1004,11 @@
    "ts": 1798077056000,
    "cat": "اقتصاد",
    "country": "السعودية",
-   "score": 59.58420111111111,
+   "score": 59.40261311111111,
    "verifiedBy": [
     "الشرق الأوسط"
    ],
-   "verifiedAt": 1798087562675,
+   "verifiedAt": 1798087859554,
    "matches": 2,
    "world": true,
    "realImg": "https://static.srpcdigital.com/styles/1200x600/public/2026-12/1923262_0.jpeg.webp?VersionId=syzJYz52M10cJhY3Q7.XAqRa4MJpsI43",
@@ -1088,11 +1088,11 @@
    "ts": 1798076584000,
    "cat": "عربي",
    "country": "إيران",
-   "score": 53.481268,
+   "score": 53.114168666666664,
    "verifiedBy": [
     "الشرق الأوسط"
    ],
-   "verifiedAt": 1798087259841,
+   "verifiedAt": 1798087859555,
    "matches": 1,
    "world": true,
    "realImg": "https://static.srpcdigital.com/styles/1200x600/public/2026-12/1923261_0.jpeg.webp?VersionId=7J.RDo9mGGT6.8AxB4GcxymAwM0Ept6k",
@@ -1101,7 +1101,7 @@
    "imgLicensed": false,
    "singleSource": true,
    "breaking": true,
-   "breakingSince": 1798083958161,
+   "breakingSince": 1798087859555,
    "numbersRemoved": [],
    "ar": {
     "title": "إيران تصر على الرد وإسرائيل تحذرها من «ثمن باهظ»",
@@ -1128,12 +1128,12 @@
    "ts": 1798076260000,
    "cat": "عربي",
    "country": "",
-   "score": 53.09775666666667,
+   "score": 52.916168666666664,
    "verifiedBy": [
     "الشرق الأوسط",
     "الرؤية عمان"
    ],
-   "verifiedAt": 1798087562676,
+   "verifiedAt": 1798087859555,
    "matches": 3,
    "world": false,
    "realImg": "https://static.srpcdigital.com/styles/1200x600/public/2026-12/1923252_0.jpeg.webp?VersionId=UFwSVDNalHuku2dSp6pclGRRZAamVEHW",
@@ -1169,11 +1169,11 @@
    "ts": 1798075188000,
    "cat": "عالمي",
    "country": "",
-   "score": 55.62815688888889,
+   "score": 55.26105755555555,
    "verifiedBy": [
     "NYT World"
    ],
-   "verifiedAt": 1798087259841,
+   "verifiedAt": 1798087859555,
    "matches": 1,
    "world": false,
    "realImg": "",
@@ -1182,7 +1182,7 @@
    "imgLicensed": false,
    "singleSource": true,
    "breaking": true,
-   "breakingSince": 1798083958161,
+   "breakingSince": 1798087859555,
    "numbersRemoved": [
     "20",
     "2027"
@@ -1212,12 +1212,12 @@
    "ts": 1798074761000,
    "cat": "سياسة",
    "country": "أمريكا",
-   "score": 62.18170111111111,
+   "score": 62.00011311111111,
    "verifiedBy": [
     "Al Jazeera English",
     "Gulf News"
    ],
-   "verifiedAt": 1798087562675,
+   "verifiedAt": 1798087859554,
    "matches": 2,
    "world": true,
    "realImg": "https://www.aljazeera.com/wp-content/uploads/2026/12/reuters_6b2c452f-1798063407.jpg?resize=1920%2C1440",
@@ -1253,11 +1253,11 @@
    "ts": 1798074572000,
    "cat": "سياسة",
    "country": "",
-   "score": 61.06620111111111,
+   "score": 60.88461311111111,
    "verifiedBy": [
     "NYT World"
    ],
-   "verifiedAt": 1798087562675,
+   "verifiedAt": 1798087859554,
    "matches": 1,
    "world": false,
    "realImg": "",
@@ -1377,12 +1377,12 @@
    "ts": 1798073272000,
    "cat": "سياسة",
    "country": "أمريكا",
-   "score": 57.27175666666667,
+   "score": 57.09016866666667,
    "verifiedBy": [
     "القدس العربي",
     "الشرق الأوسط"
    ],
-   "verifiedAt": 1798087562675,
+   "verifiedAt": 1798087859554,
    "matches": 2,
    "world": true,
    "realImg": "https://media.alquds.co.uk/2026/12/3ipj-14-730x438-1-730x438-1.jpg",
@@ -1418,11 +1418,11 @@
    "ts": 1798073214000,
    "cat": "سياسة",
    "country": "أوكرانيا",
-   "score": 58.236312222222224,
+   "score": 58.05472422222222,
    "verifiedBy": [
     "CNN عربي"
    ],
-   "verifiedAt": 1798087562675,
+   "verifiedAt": 1798087859554,
    "matches": 1,
    "world": true,
    "realImg": "https://media.cnn.com/api/v1/images/stellar/prod/353505.jpg?c=16x9&q=w_800,c_fill",
@@ -1458,12 +1458,12 @@
    "ts": 1798072905000,
    "cat": "عالمي",
    "country": "أمريكا",
-   "score": 51.04747888888889,
+   "score": 50.865890888888885,
    "verifiedBy": [
     "القدس العربي دولي",
     "فرانس 24 عربي"
    ],
-   "verifiedAt": 1798087562676,
+   "verifiedAt": 1798087859555,
    "matches": 2,
    "world": true,
    "realImg": "https://cdn.alquds.com/uploads/eb075edd5efad4c57add7da4de030c97.jpg",
@@ -1583,14 +1583,14 @@
    "ts": 1798072769000,
    "cat": "اقتصاد",
    "country": "أمريكا",
-   "score": 60.96436777777778,
+   "score": 60.782779777777776,
    "verifiedBy": [
     "BBC World",
     "Al Jazeera English",
     "France 24 English",
     "Gulf News"
    ],
-   "verifiedAt": 1798087562675,
+   "verifiedAt": 1798087859554,
    "matches": 4,
    "world": true,
    "realImg": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/85d9/live/ed059a40-ff2b-11f1-98a3-c1a7b2fcc972.jpg",
@@ -1604,12 +1604,12 @@
    "en": {
     "title": "US and China agree to extend trade truce by six months",
     "summary": "The United States and China have agreed to extend their trade truce by six months, keeping tariffs at current levels until 10 July and averting a fresh escalation between the world's two largest economies, US President Donald Trump said Wednesday.",
-    "body": "The US and China have agreed to extend their trade truce by six months, Treasury Secretary Scott Bessent and Trade Representative Jamieson Greer announced on Wednesday.\nThe pair said in a statement that the extension \"avoids unnecessary disruption to the economy, while we intensify our efforts to restore critical industries\".\nThe move comes as US President Donald Trump weighs whether to approve a sweeping bipartisan law to tighten restrictions on advanced American semiconductor exports - a proposal that Beijing has criticised .\nChina has yet to comment on the agreement. The BBC has contacted the Chinese embassy in Washington DC for comment.\nBessent posted on X that Washington's relationship with Beijing was \"the strongest it has ever been\" on the back of four \"historic\" meetings with President Xi Jinping.\n\"We will continue to work with our Chinese counterparts to deliver a trading relationship that brings more production back to the US, while safeguarding our national security,\" Bessent wrote.\nTrump confirmed the six-month extension during an event in Florida, saying the move would help \"avoid further escalation\" and allow the US to \"continue our unprecedented progress\".\nThe truce extension would also be great for farmers, Trump said during a signing of a new law that will expand access to loans and other measures for American producers.\nBeijing had previously agreed to buy more US agricultural products as part of a truce agreement with the White House.\nThe latest agreement was \"good for China, and it's good for us because China's our number one buyer, and they're going to buy now more than they've ever bought before,\" Trump said.\nThe president has long argued that tariffs would address trade imbalances between the US and its economic partners.\nLast year, the US bought more than $200bn more goods from China than it sold to it, down by roughly half from its 2018 peak.\nThe extension means that the trade truce agreement struck by the sides in South Korea in October 2025 will now stay in place until at least 10 July next year.\nThe sides had agreed to a substantial reduction in tariffs between the world's two biggest economies as well as the removal of export controls that threatened to impair global economic growth.\nUnder the deal, Beijing agreed to buy US agricultural goods as well as to suspend export restrictions on rare earths , which are essential for most technology manufacturing and of which China refines 90% of global supplies.\nThe latest extension will be useful to both sides given this week's new export controls on computer chips that Congress passed, former Assistant US Trade Representative for China Jeff Moon told the BBC.\nTrump has so far declined to commit to signing the export control legislation that would restrict sales of the most advanced American AI chips abroad.\nSemiconductors are at the centre of the US and China's technology race as chips power AI development, modern military systems and economic competitiveness.\nThe US president would need time to work out an arrangement with Beijing and prevent retaliation, Moon said.\nBeijing, meanwhile, wants the time because it believes Trump has temporarily lost control of US export policy, but could gradually blunt Congress' tougher measures through weak enforcement, Moon added.\nBeijing has threatened retaliation over the proposed law , calling the rules \"egregious in nature\"."
+    "body": "The US and China have agreed to extend their trade truce by six months, Treasury Secretary Scott Bessent and Trade Representative Jamieson Greer announced on Wednesday.\nThe pair said in a statement that the extension \"avoids unnecessary disruption to the economy, while we intensify our efforts to restore critical industries\".\nThe move comes as US President Donald Trump weighs whether to approve a sweeping bipartisan law to tighten restrictions on advanced American semiconductor exports - a proposal that Beijing has criticised .\nChina's Commerce Ministry confirmed the agreement, saying the sides will work together to \"promote the stable development\" of their economic ties.\nThe extension follows \"important consensus reached by the two heads of state\" during their most recent meeting in Miami this month, the Ministry added.\nBessent posted on X that Washington's relationship with Beijing was \"the strongest it has ever been\" on the back of four \"historic\" meetings with President Xi Jinping.\n\"We will continue to work with our Chinese counterparts to deliver a trading relationship that brings more production back to the US, while safeguarding our national security,\" Bessent wrote.\nThe existing trade truce, which put a pause to steep tariffs threatened between the sides, was set to expire on 10 January.\nTrump confirmed the six-month extension during an event in Florida, saying the move would help \"avoid further escalation\" and allow the US to \"continue our unprecedented progress\".\nThe truce extension would also be great for farmers, Trump said during a signing of a new law that will expand access to loans and other measures for American producers.\nBeijing had previously agreed to buy more US agricultural products as part of a truce agreement with the White House.\nThe latest agreement was \"good for China, and it's good for us because China's our number one buyer, and they're going to buy now more than they've ever bought before,\" Trump said.\nThe president has long argued that tariffs would address trade imbalances between the US and its economic partners.\nLast year, the US bought more than $200bn more goods from China than it sold to it, down by roughly half from its 2018 peak.\nThe extension means that the trade truce agreement struck by the sides in South Korea in October 2025 will now stay in place until at least 10 July next year.\nThe sides had agreed to a substantial reduction in tariffs between the world's two biggest economies as well as the removal of export controls that threatened to impair global economic growth.\nUnder the deal, Beijing agreed to buy US agricultural goods as well as to suspend export restrictions on rare earths , which are essential for most technology manufacturing and of which China refines 90% of global supplies.\nThe latest extension will be useful to both sides given this week's new export controls on computer chips that Congress passed, former Assistant US Trade Representative for China Jeff Moon told the BBC.\nTrump has so far declined to commit to signing the export control legislation that would restrict sales of the most advanced American AI chips abroad.\nSemiconductors are at the centre of the US and China's technology race as chips power AI development, modern military systems and economic competitiveness.\nThe US president would need time to work out an arrangement with Beijing and prevent retaliation, Moon said.\nBeijing, meanwhile, wants the time because it believes Trump has temporarily lost control of US export policy, but could gradually blunt Congress' tougher measures through weak enforcement, Moon added.\nBeijing has threatened retaliation over the proposed law , calling the rules \"egregious in nature\"."
    },
    "ar": {
     "title": "الولايات المتحدة والصين تتفقان على تمديد الهدنة التجارية ستة أشهر",
     "summary": "اتفقت الولايات المتحدة والصين على تمديد الهدنة التجارية بينهما لمدة ستة أشهر، مع إبقاء الرسوم الجمركية عند مستوياتها الحالية حتى 10 يوليو وتجنب تصعيد جديد بين أكبر اقتصادين في العالم، حسبما أعلن الرئيس الأمريكي دونالد ترامب يوم الأربعاء.",
-    "body": "أعلن وزير الخزانة سكوت بيسنت والممثل التجاري جاميسون جرير، اليوم الأربعاء، أن الولايات المتحدة والصين اتفقتا على تمديد الهدنة التجارية بينهما لمدة ستة أشهر. وقال الزوجان في بيان إن التمديد \"يتجنب حدوث اضطراب غير ضروري للاقتصاد، بينما نكثف جهودنا لاستعادة الصناعات الحيوية\". وتأتي هذه الخطوة في الوقت الذي يدرس فيه الرئيس الأمريكي دونالد ترامب ما إذا كان سيوافق على قانون شامل من الحزبين لتشديد القيود على صادرات أشباه الموصلات الأمريكية المتقدمة - وهو اقتراح انتقدته بكين. ولم تعلق الصين بعد على الاتفاقية. اتصلت بي بي سي بالسفارة الصينية في واشنطن العاصمة للتعليق. ونشر بيسنت على موقع X أن علاقة واشنطن مع بكين كانت \"الأقوى على الإطلاق\" على خلفية أربعة اجتماعات \"تاريخية\" مع الرئيس شي جين بينغ. وكتب بيسنت: \"سنواصل العمل مع نظرائنا الصينيين لإقامة علاقة تجارية تعيد المزيد من الإنتاج إلى الولايات المتحدة، مع حماية أمننا القومي\". وأكد ترامب التمديد لمدة ستة أشهر خلال حدث في فلوريدا، قائلاً إن هذه الخطوة ستساعد في \"تجنب المزيد من التصعيد\" وتسمح للولايات المتحدة \"بمواصلة تقدمنا ​​غير المسبوق\". وقال ترامب خلال توقيعه على قانون جديد من شأنه أن يوسع إمكانية الحصول على القروض وغيرها من التدابير للمنتجين الأمريكيين، إن تمديد الهدنة سيكون أيضًا أمرًا رائعًا للمزارعين. وكانت بكين قد وافقت في السابق على شراء المزيد من المنتجات الزراعية الأمريكية كجزء من اتفاق هدنة مع البيت الأبيض. وقال ترامب إن الاتفاق الأخير كان \"جيدا للصين، وهو جيد بالنسبة لنا لأن الصين هي المشتري رقم واحد لدينا، وسوف يشترون الآن أكثر مما اشتروه من قبل\". ولطالما جادل الرئيس بأن التعريفات الجمركية ستعالج الاختلالات التجارية بين الولايات المتحدة وشركائها الاقتصاديين. في العام الماضي، اشترت الولايات المتحدة من الصين سلعا تزيد قيمتها على 200 مليار دولار عما باعتها لها، بانخفاض نحو النصف عن ذروتها في عام 2018. ويعني التمديد أن اتفاقية الهدنة التجارية التي أبرمها الجانبان في كوريا الجنوبية في أكتوبر 2025 ستظل سارية حتى 10 يوليو على الأقل من العام المقبل. واتفق الجانبان على تخفيض كبير في الرسوم الجمركية بين أكبر اقتصادين في العالم، فضلا عن إزالة ضوابط التصدير التي تهدد بإضعاف النمو الاقتصادي العالمي. وبموجب الاتفاق، وافقت بكين على شراء السلع الزراعية الأمريكية وكذلك تعليق قيود التصدير على العناصر الأرضية النادرة، والتي تعتبر ضرورية لمعظم الصناعات التكنولوجية والتي تقوم الصين بتكرير 90٪ من الإمدادات العالمية منها. وقال جيف مون، المساعد السابق للممثل التجاري الأمريكي للصين، لبي بي سي إن التمديد الأخير سيكون مفيدا لكلا الجانبين نظرا لضوابط التصدير الجديدة هذا الأسبوع على رقائق الكمبيوتر التي أقرها الكونجرس. ورفض ترامب حتى الآن الالتزام بالتوقيع على تشريع مراقبة الصادرات الذي من شأنه أن يقيد مبيعات رقائق الذكاء الاصطناعي الأمريكية الأكثر تقدما في الخارج. تقع أشباه الموصلات في قلب السباق التكنولوجي في الولايات المتحدة والصين، حيث تعمل الرقائق على تعزيز تطوير الذكاء الاصطناعي والأنظمة العسكرية الحديثة والقدرة التنافسية الاقتصادية. وقال مون إن الرئيس الأمريكي سيحتاج إلى وقت للتوصل إلى ترتيب مع بكين ومنع الانتقام. وأضاف مون أن بكين، في الوقت نفسه، تريد الوقت لأنها تعتقد أن ترامب فقد السيطرة مؤقتًا على سياسة التصدير الأمريكية، لكنها يمكن أن تخفف تدريجيًا من إجراءات الكونجرس الأكثر صرامة من خلال ضعف التنفيذ. وهددت بكين بالانتقام من القانون المقترح، ووصفت القواعد بأنها \"فظيعة بطبيعتها\"."
+    "body": "أعلن وزير الخزانة سكوت بيسنت والممثل التجاري جاميسون جرير، اليوم الأربعاء، أن الولايات المتحدة والصين اتفقتا على تمديد الهدنة التجارية بينهما لمدة ستة أشهر. وقال الزوجان في بيان إن التمديد \"يتجنب حدوث اضطراب غير ضروري للاقتصاد، بينما نكثف جهودنا لاستعادة الصناعات الحيوية\". وتأتي هذه الخطوة في الوقت الذي يدرس فيه الرئيس الأمريكي دونالد ترامب ما إذا كان سيوافق على قانون شامل من الحزبين لتشديد القيود على صادرات أشباه الموصلات الأمريكية المتقدمة - وهو اقتراح انتقدته بكين. وأكدت وزارة التجارة الصينية الاتفاق قائلة إن الجانبين سيعملان معا \"لتعزيز التنمية المستقرة\" لعلاقاتهما الاقتصادية. وأضافت الوزارة أن التمديد يأتي بعد \"توافق مهم توصل إليه رئيسي الدولتين\" خلال اجتماعهما الأخير في ميامي هذا الشهر. ونشر بيسنت على موقع X أن علاقة واشنطن مع بكين كانت \"الأقوى على الإطلاق\" على خلفية أربعة اجتماعات \"تاريخية\" مع الرئيس شي جين بينغ. وكتب بيسنت: \"سنواصل العمل مع نظرائنا الصينيين لإقامة علاقة تجارية تعيد المزيد من الإنتاج إلى الولايات المتحدة، مع حماية أمننا القومي\". وكان من المقرر أن تنتهي الهدنة التجارية الحالية، والتي أوقفت التعريفات الجمركية الحادة بين الجانبين، في 10 يناير. وأكد ترامب التمديد لمدة ستة أشهر خلال حدث في فلوريدا، قائلاً إن هذه الخطوة ستساعد في \"تجنب المزيد من التصعيد\" وتسمح للولايات المتحدة \"بمواصلة تقدمنا ​​غير المسبوق\". وقال ترامب خلال توقيعه على قانون جديد من شأنه أن يوسع إمكانية الحصول على القروض وغيرها من التدابير للمنتجين الأمريكيين، إن تمديد الهدنة سيكون أيضًا أمرًا رائعًا للمزارعين. وكانت بكين قد وافقت في السابق على شراء المزيد من المنتجات الزراعية الأمريكية كجزء من اتفاق هدنة مع البيت الأبيض. وقال ترامب إن الاتفاق الأخير كان \"جيدا للصين، وهو جيد بالنسبة لنا لأن الصين هي المشتري رقم واحد لدينا، وسوف يشترون الآن أكثر مما اشتروه من قبل\". ولطالما جادل الرئيس بأن التعريفات الجمركية ستعالج الاختلالات التجارية بين الولايات المتحدة وشركائها الاقتصاديين. في العام الماضي، اشترت الولايات المتحدة من الصين سلعا تزيد قيمتها على 200 مليار دولار عما باعتها لها، بانخفاض نحو النصف عن ذروتها في عام 2018. ويعني التمديد أن اتفاقية الهدنة التجارية التي أبرمها الجانبان في كوريا الجنوبية في أكتوبر 2025 ستظل سارية حتى 10 يوليو على الأقل من العام المقبل. واتفق الجانبان على تخفيض كبير في الرسوم الجمركية بين أكبر اقتصادين في العالم، فضلا عن إزالة ضوابط التصدير التي تهدد بإضعاف النمو الاقتصادي العالمي. وبموجب الاتفاق، وافقت بكين على شراء السلع الزراعية الأمريكية وكذلك تعليق قيود التصدير على العناصر الأرضية النادرة، والتي تعتبر ضرورية لمعظم الصناعات التكنولوجية والتي تقوم الصين بتكرير 90٪ من الإمدادات العالمية منها. وقال جيف مون، المساعد السابق للممثل التجاري الأمريكي للصين، لبي بي سي إن التمديد الأخير سيكون مفيدا لكلا الجانبين نظرا لضوابط التصدير الجديدة هذا الأسبوع على رقائق الكمبيوتر التي أقرها الكونجرس. ورفض ترامب حتى الآن الالتزام بالتوقيع على تشريع مراقبة الصادرات الذي من شأنه أن يقيد مبيعات رقائق الذكاء الاصطناعي الأمريكية الأكثر تقدما في الخارج. تقع أشباه الموصلات في قلب السباق التكنولوجي في الولايات المتحدة والصين، حيث تعمل الرقائق على تعزيز تطوير الذكاء الاصطناعي والأنظمة العسكرية الحديثة والقدرة التنافسية الاقتصادية. وقال مون إن الرئيس الأمريكي سيحتاج إلى وقت للتوصل إلى ترتيب مع بكين ومنع الانتقام. وأضاف مون أن بكين، في الوقت نفسه، تريد الوقت لأنها تعتقد أن ترامب فقد السيطرة مؤقتًا على سياسة التصدير الأمريكية، لكنها يمكن أن تخفف تدريجيًا من إجراءات الكونجرس الأكثر صرامة من خلال ضعف التنفيذ. وهددت بكين بالانتقام من القانون المقترح، ووصفت القواعد بأنها \"فظيعة بطبيعتها\"."
    }
   }
  },
@@ -1710,11 +1710,11 @@
    "ts": 1798071549000,
    "cat": "عربي",
    "country": "",
-   "score": 51.21881222222222,
+   "score": 51.03722422222222,
    "verifiedBy": [
     "الجزيرة نت"
    ],
-   "verifiedAt": 1798087562676,
+   "verifiedAt": 1798087859555,
    "matches": 1,
    "world": false,
    "realImg": "https://www.aljazeera.net/wp-content/uploads/2026/12/getty_6b2c8841b6-1798080577.jpg?resize=1920%2C1440",
@@ -1753,11 +1753,11 @@
    "ts": 1798071231000,
    "cat": "رياضة",
    "country": "المغرب",
-   "score": 36.20999022222222,
+   "score": 35.84289088888889,
    "verifiedBy": [
     "سكاي نيوز عربية"
    ],
-   "verifiedAt": 1798087259843,
+   "verifiedAt": 1798087859556,
    "matches": 1,
    "world": true,
    "realImg": "https://www.skynewsarabia.com/images/v1/2026/12/24/1913276/1200/630/1-1913276.jpg",
@@ -1766,7 +1766,7 @@
    "imgLicensed": false,
    "singleSource": true,
    "breaking": true,
-   "breakingSince": 1798083958163,
+   "breakingSince": 1798087859556,
    "numbersRemoved": [
     "27"
    ],
@@ -2000,13 +2000,13 @@
    "ts": 1798070133000,
    "cat": "سياسة",
    "country": "أمريكا",
-   "score": 55.35347888888889,
+   "score": 55.17189088888889,
    "verifiedBy": [
     "فرانس 24 عربي",
     "سكاي نيوز عربية",
     "الجزيرة نت"
    ],
-   "verifiedAt": 1798087562675,
+   "verifiedAt": 1798087859555,
    "matches": 4,
    "world": true,
    "realImg": "https://s.france24.com/media/display/1879df3e-a166-11f1-b2da-005056bfb2b6/w:1280/p:16x9/AP26159716848955.jpg",
@@ -2449,11 +2449,11 @@
    "ts": 1798068262000,
    "cat": "سياسة",
    "country": "إيران",
-   "score": 57.21009,
+   "score": 57.028502,
    "verifiedBy": [
     "BBC عربي"
    ],
-   "verifiedAt": 1798087562675,
+   "verifiedAt": 1798087859554,
    "matches": 1,
    "world": true,
    "realImg": "https://ichef.bbci.co.uk/news/1200/branded_arabic/c7b1/live/7eead650-ff1d-11f1-857b-116d6e26972c.jpg",
@@ -2530,14 +2530,14 @@
    "ts": 1798068113000,
    "cat": "سياسة",
    "country": "أمريكا",
-   "score": 74.11903444444445,
+   "score": 73.93744644444445,
    "verifiedBy": [
     "Egyptian Gazette",
     "Al Jazeera English",
     "France 24 English",
     "BBC World"
    ],
-   "verifiedAt": 1798087562673,
+   "verifiedAt": 1798087859553,
    "matches": 6,
    "world": true,
    "realImg": "https://egyptian-gazette.com/wp-content/uploads/2026/12/IMG_8592-scaled.webp",
@@ -2733,11 +2733,11 @@
    "ts": 1798066483000,
    "cat": "صحة",
    "country": "الهند",
-   "score": 51.30843466666666,
+   "score": 50.941335333333335,
    "verifiedBy": [
     "BBC World"
    ],
-   "verifiedAt": 1798087259842,
+   "verifiedAt": 1798087859555,
    "matches": 1,
    "world": true,
    "realImg": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/7432/live/350b4a70-fd41-11f1-ad09-436e17b59a2d.jpg",
@@ -2746,7 +2746,7 @@
    "imgLicensed": false,
    "singleSource": true,
    "breaking": true,
-   "breakingSince": 1798083958161,
+   "breakingSince": 1798087859555,
    "numbersRemoved": [],
    "en": {
     "title": "The doctor taking on India's healthcare giants to save children",
@@ -2773,11 +2773,11 @@
    "ts": 1798066348000,
    "cat": "صحة",
    "country": "",
-   "score": 49.04042333333333,
+   "score": 48.85883533333333,
    "verifiedBy": [
     "سكاي نيوز عربية"
    ],
-   "verifiedAt": 1798087562676,
+   "verifiedAt": 1798087859555,
    "matches": 1,
    "world": false,
    "realImg": "https://www.skynewsarabia.com/images/v1/2026/12/24/1913263/1200/630/1-1913263.jpg",
@@ -3307,12 +3307,12 @@
    "ts": 1798062806000,
    "cat": "سياسة",
    "country": "",
-   "score": 51.87586777777778,
+   "score": 51.69427977777778,
    "verifiedBy": [
     "الجزيرة نت",
     "سكاي نيوز عربية"
    ],
-   "verifiedAt": 1798087562676,
+   "verifiedAt": 1798087859555,
    "matches": 3,
    "world": false,
    "realImg": "https://www.aljazeera.net/wp-content/uploads/2026/12/leb-9-1798064064.jpeg?resize=1920%2C1280&amp;quality=80",
@@ -3883,7 +3883,7 @@
    "verifiedBy": [
     "الخبر دلوقتي"
    ],
-   "verifiedAt": 1798087570733,
+   "verifiedAt": 1798087863981,
    "matches": 1,
    "world": false,
    "realImg": "",
@@ -4496,7 +4496,7 @@
    "ts": 1798058831000,
    "cat": "سياسة",
    "country": "",
-   "score": 68.44670111111111,
+   "score": 68.2651131111111,
    "verifiedBy": [
     "Egyptian Gazette",
     "Egypt Independent",
@@ -4504,7 +4504,7 @@
     "France 24 English",
     "UN News"
    ],
-   "verifiedAt": 1798087562674,
+   "verifiedAt": 1798087859553,
    "matches": 5,
    "world": false,
    "realImg": "https://egyptian-gazette.com/wp-content/uploads/2026/12/IMG_8583.webp",
@@ -5195,12 +5195,12 @@
    "ts": 1798056890000,
    "cat": "سياسة",
    "country": "باكستان",
-   "score": 67.26053444444445,
+   "score": 67.07894644444444,
    "verifiedBy": [
     "Egyptian Gazette",
     "Euronews"
    ],
-   "verifiedAt": 1798087562674,
+   "verifiedAt": 1798087859554,
    "matches": 2,
    "world": true,
    "realImg": "https://egyptian-gazette.com/wp-content/uploads/2026/12/IMG_8580.webp",
@@ -7495,12 +7495,12 @@
    "ts": 1798050713000,
    "cat": "رياضة",
    "country": "السعودية",
-   "score": 23.485701111111112,
+   "score": 23.304113111111107,
    "verifiedBy": [
     "سكاي نيوز عربية",
     "الرؤية عمان"
    ],
-   "verifiedAt": 1798087562678,
+   "verifiedAt": 1798087859557,
    "matches": 2,
    "world": true,
    "realImg": "https://www.skynewsarabia.com/images/v1/2026/12/23/1913246/1200/630/1-1913246.jpg",
