@@ -49,6 +49,7 @@ jobs:
           set -e
           cp "$GITHUB_WORKSPACE"/*.js "$GITHUB_WORKSPACE"/*.py "$GITHUB_WORKSPACE"/daily.json /tmp/gen/
           if [ -f "$GITHUB_WORKSPACE/manual.json" ]; then cp "$GITHUB_WORKSPACE/manual.json" /tmp/gen/; else echo '[]' > /tmp/gen/manual.json; fi
+          if [ -f "$GITHUB_WORKSPACE/site-verify.html" ]; then cp "$GITHUB_WORKSPACE/site-verify.html" /tmp/gen/; fi
           if [ -d "$GITHUB_WORKSPACE/manual-media" ]; then cp -r "$GITHUB_WORKSPACE"/manual-media /tmp/gen/ 2>/dev/null || true; fi
           mkdir -p /tmp/gen/site/assets/social
           if [ -d "$GITHUB_WORKSPACE/social" ]; then cp "$GITHUB_WORKSPACE"/social/*.jpg /tmp/gen/site/assets/social/ 2>/dev/null || true; fi
