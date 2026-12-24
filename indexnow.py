@@ -25,7 +25,8 @@ def post(urls):
         "keyLocation": "%s/%s.txt" % (BASE, KEY),
         "urlList": urls,
     }).encode()
-    req = urllib.request.Request(url, data=body, headers={"Content-Type": "application/json; charset=utf-8"})
+    req = urllib.request.Request("https://api.indexnow.org/indexnow", data=body,
+                                   headers={"Content-Type": "application/json; charset=utf-8"})
     return urllib.request.urlopen(req, timeout=25).status
 
 
