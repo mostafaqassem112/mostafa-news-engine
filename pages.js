@@ -68,7 +68,7 @@ function page({ title, desc, path, body, ld, noindex }) {
   const url = BASE + path;
   return `<!doctype html><html lang="ar" dir="rtl"><head><meta charset="utf-8"><script async src='https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-1567113628245960' crossorigin='anonymous'></script><meta name="viewport" content="width=device-width,initial-scale=1">${VERIFY ? "\n" + VERIFY : ""}
 <title>${esc(title)}</title><meta name="description" content="${esc(desc)}">
-<link rel="canonical" href="${url}">${noindex ? '<meta name="robots" content="noindex,follow">' : '<meta name="robots" content="index,follow">'}
+<link rel="canonical" href="${url}">${noindex ? '<meta name="robots" content="noindex,follow">' : '<meta name="robots" content="index,follow,max-image-preview:large,max-snippet:-1,max-video-preview:-1">'}
 <meta property="og:type" content="website"><meta property="og:site_name" content="الخبر دلوقتي | NEWS NOW"><meta property="og:title" content="${esc(title)}"><meta property="og:description" content="${esc(desc)}"><meta property="og:image" content="${BASE}/assets/og.png"><meta property="og:url" content="${url}">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="alternate" type="application/rss+xml" title="الخبر دلوقتي" href="/rss.xml"><link rel="manifest" href="/manifest.json"><meta name="theme-color" content="#0b1220"><script src="https://cdn.onesignal.com/sdks/web/v16/OneSignalSDK.page.js" defer></script>

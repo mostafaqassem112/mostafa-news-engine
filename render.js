@@ -32,7 +32,7 @@ const cats=[...new Set(d.stories.map(s=>s.cat))];
 const chips=cats.map(c=>`<button class="fchip" data-c="${esc(c)}">${esc(c)} <b>${d.stories.filter(s=>s.cat===c).length}</b></button>`).join("");
 const upd=new Date(d.updated).toLocaleString("ar-EG",{timeZone:"Africa/Cairo"});
 const html=`<!doctype html><html lang="ar" dir="rtl"><head><meta charset="utf-8"><script async src='https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-1567113628245960' crossorigin='anonymous'></script><meta name="viewport" content="width=device-width,initial-scale=1">${VERIFY?("\n"+VERIFY):""}
-<meta name="robots" content="index,follow"><link rel="canonical" href="https://mostafa-news.pages.dev/"><title>الخبر دلوقتي | NEWS NOW</title>
+<meta name="robots" content="index,follow,max-image-preview:large,max-snippet:-1,max-video-preview:-1"><link rel="canonical" href="https://mostafa-news.pages.dev/"><title>الخبر دلوقتي | NEWS NOW</title>
 ${og("الخبر دلوقتي | NEWS NOW","أهم "+d.stories.length+" خبر عربي وإنجليزي، مترجمة ومؤكدة، تحديث لحظة بلحظة.","/")}
 <link rel="manifest" href="/manifest.json"><meta name="theme-color" content="#0b1220"><script src="https://cdn.onesignal.com/sdks/web/v16/OneSignalSDK.page.js" defer></script>
 <script>
@@ -184,7 +184,7 @@ const arLabel=primaryIsAr?"النص الكامل":"الترجمة العربية
 const secLabel=primaryIsAr?"English translation":"النص الأصلي (English)";
 const trNote=primaryIsAr?"الترجمة الإنجليزية آلية.":"الترجمة العربية آلية من النص الإنجليزي، والنص الأصلي بالإنجليزي أسفل الصفحة.";
 return `<!doctype html><html lang="ar" dir="rtl"><head><meta charset="utf-8"><script async src='https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-1567113628245960' crossorigin='anonymous'></script><meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="robots" content="${s.manual?"index,follow":"noindex,follow"}"><link rel="canonical" href="${BASE}/s/${sid(s)}"><script type="application/ld+json">${ldStory(s)}</script><script type="application/ld+json">${ldBread(s)}</script><title>${esc(s.ar.title)} | الخبر دلوقتي</title>
+<meta name="robots" content="${s.manual?"index,follow,max-image-preview:large,max-snippet:-1,max-video-preview:-1":"noindex,follow"}"><link rel="canonical" href="${BASE}/s/${sid(s)}"><script type="application/ld+json">${ldStory(s)}</script><script type="application/ld+json">${ldBread(s)}</script><title>${esc(s.ar.title)} | الخبر دلوقتي</title>
 ${og(s.ar.title,(s.ar.summary||s.en.summary||"").slice(0,190),"/s/"+sid(s),"/assets/og/"+sid(s)+".png")}
 <link rel="alternate" type="application/rss+xml" title="الخبر دلوقتي" href="/rss.xml"><link rel="manifest" href="/manifest.json"><meta name="theme-color" content="#0b1220"><script src="https://cdn.onesignal.com/sdks/web/v16/OneSignalSDK.page.js" defer></script>
 <script>
