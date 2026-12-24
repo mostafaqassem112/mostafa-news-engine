@@ -1,5 +1,87 @@
 [
  {
+  "id": "010866e787",
+  "title": "وزير الدفاع السعودي يصل بكين لبحث العلاقات الثنائية",
+  "label": "سياسة",
+  "cat": "سياسة",
+  "ts": 1798081866000,
+  "s": {
+   "link": "https://alquds.com/ar/posts/531858-saudi-defense-minister-beijing-visit",
+   "src": "القدس العربي دولي",
+   "lang": "ar",
+   "ts": 1798081866000,
+   "cat": "سياسة",
+   "country": "",
+   "score": 65.82410572222221,
+   "verifiedBy": [
+    "القدس العربي دولي",
+    "القدس العربي"
+   ],
+   "verifiedAt": 1798082162448,
+   "matches": 2,
+   "world": false,
+   "realImg": "https://cdn.alquds.com/uploads/6ebef47efb7df713a304e861d7353bf1.jpg",
+   "realVideo": "",
+   "hasRealMedia": true,
+   "imgLicensed": false,
+   "singleSource": false,
+   "breaking": false,
+   "breakingSince": 0,
+   "numbersRemoved": [],
+   "ar": {
+    "title": "وزير الدفاع السعودي يصل بكين لبحث العلاقات الثنائية",
+    "summary": "الرياض: ذكرت وزارة الدفاع ‌السعودية في بيان أن الوزير الأمير خالد بن سلمان وصل إلى بكين اليوم الخميس في زيارة رسمية لبحث العلاقات الثنائية ومجالات التعاون بين البلدين. وتأتي هذه الزيارة في وقت تواجه فيه المملكة هجمات تشنّها جماعة الحوثي اليمنية ‌استهدف بعضها بنية ‌تحتية للطاقة. وذكرت وزارة الدفاع السعودية أن ‌الزيارة ستتناول أيضا قضايا [",
+    "body": "وصل وزير الدفاع السعودي الأمير خالد بن سلمان إلى بكين اليوم في زيارة رسمية، وفق بيان صادر عن وزارة الدفاع السعودية.\nتهدف الزيارة إلى مناقشة العلاقات الثنائية ومجالات التعاون بين البلدين، إلى جانب قضايا ذات اهتمام مشترك، وسط استمرار هجمات جماعة الحوثي على بعض المنشآت في المملكة."
+   },
+   "en": {
+    "title": "The Saudi Defense Minister arrives in Beijing to discuss bilateral relations",
+    "summary": "Riyadh: The Saudi Ministry of Defense said in a statement that Minister Prince Khalid bin Salman arrived in Beijing today, Thursday, on an official visit to discuss bilateral relations and areas of cooperation between the two countries. This visit comes at a time when the Kingdom is facing attacks launched by the Yemeni Houthi group, some of which targeted energy infrastructure. The Saudi Ministry of Defense stated that the visit will also address issues [",
+    "body": "Saudi Defense Minister Prince Khalid bin Salman arrived in Beijing today on an official visit, according to a statement issued by the Saudi Ministry of Defense. The visit aims to discuss bilateral relations and areas of cooperation between the two countries, in addition to issues of common interest, amid the Houthi group's continued attacks on some facilities in the Kingdom."
+   }
+  }
+ },
+ {
+  "id": "0ec9a4bb2e",
+  "title": "التحالف بقيادة السعودية يعلن تدمير صاروخ باليستي أطلقه الحوثيون",
+  "label": "عربي، السعودية",
+  "cat": "عربي",
+  "ts": 1798081852000,
+  "s": {
+   "link": "https://alquds.com/ar/posts/531857-saudi-coalition-destroys-houthi-missile",
+   "src": "القدس العربي دولي",
+   "lang": "ar",
+   "ts": 1798081852000,
+   "cat": "عربي",
+   "country": "السعودية",
+   "score": 59.81555016666667,
+   "verifiedBy": [
+    "القدس العربي دولي",
+    "الشرق الأوسط"
+   ],
+   "verifiedAt": 1798082162449,
+   "matches": 3,
+   "world": true,
+   "realImg": "https://cdn.alquds.com/uploads/9dc7f7934af0221d800cfe58d9a8fbaf.jpg",
+   "realVideo": "",
+   "hasRealMedia": true,
+   "imgLicensed": false,
+   "singleSource": false,
+   "breaking": false,
+   "breakingSince": 0,
+   "numbersRemoved": [],
+   "ar": {
+    "title": "التحالف بقيادة السعودية يعلن تدمير صاروخ باليستي أطلقه الحوثيون",
+    "summary": "أعلن تحالف دعم الشرعية في اليمن أن الدفاعات الجوية اعترضت ودمَّرت صاروخ طواف «كروز» و6 طائرات مسيَّرة أطلقتها الميليشيا الحوثية نحو السعودية، الأربعاء.",
+    "body": "أعلن تحالف دعم الشرعية في اليمن أن الدفاعات الجوية اعترضت ودمَّرت صاروخ طواف «كروز» و6 طائرات مسيَّرة أطلقتها الميليشيا الحوثية نحو السعودية، الأربعاء."
+   },
+   "en": {
+    "title": "The Saudi-led coalition announces the destruction of a ballistic missile launched by the Houthis",
+    "summary": "The Coalition to Support Legitimacy in Yemen announced that air defenses intercepted and destroyed a cruise missile and 6 drones launched by the Houthi militia towards Saudi Arabia, on Wednesday.",
+    "body": "The Coalition to Support Legitimacy in Yemen announced that air defenses intercepted and destroyed a cruise missile and 6 drones launched by the Houthi militia towards Saudi Arabia, on Wednesday."
+   }
+  }
+ },
+ {
   "id": "2fb2a99e92",
   "title": "اتصالات المغرب توقع اتفاقا لدمج وحدتها في بنين لتصبح أكبر مشغل اتصالات في البلاد",
   "label": "عربي، المغرب",
@@ -12,11 +94,11 @@
    "ts": 1798080662000,
    "cat": "عربي",
    "country": "المغرب",
-   "score": 59.258700222222224,
+   "score": 59.088327944444444,
    "verifiedBy": [
     "فرانس 24 عربي"
    ],
-   "verifiedAt": 1798081880914,
+   "verifiedAt": 1798082162449,
    "matches": 1,
    "world": true,
    "realImg": "https://s.france24.com/media/display/1f2719a0-ff44-11f1-a811-216aed18483f/w:1280/p:16x9/AFP-20130618-Was7651555-v1001-HighRes-MoroccoTowerMarocTelecomEconomyComunucati.jpg",
@@ -55,11 +137,11 @@
    "ts": 1798079985000,
    "cat": "سياسة",
    "country": "إيران",
-   "score": 65.844978,
+   "score": 65.67460572222222,
    "verifiedBy": [
     "CNN عربي"
    ],
-   "verifiedAt": 1798081880914,
+   "verifiedAt": 1798082162448,
    "matches": 1,
    "world": true,
    "realImg": "https://cnn-arabic-images.cnn.io/cloudinary/image/upload/x_0,y_0,w_8245,h_4638,c_crop/w_1920,h_1008,c_fill,q_auto,g_center/t_cnnarabic_watermark_logo_v5/cnnarabic/2026/12/24/images/353507.jpg",
@@ -97,11 +179,11 @@
    "ts": 1798079072000,
    "cat": "سياسة",
    "country": "إسرائيل",
-   "score": 67.28703355555555,
+   "score": 67.11666127777778,
    "verifiedBy": [
     "NYT World"
    ],
-   "verifiedAt": 1798081880914,
+   "verifiedAt": 1798082162448,
    "matches": 1,
    "world": true,
    "realImg": "",
@@ -137,12 +219,12 @@
    "ts": 1798078217000,
    "cat": "عالمي",
    "country": "أوكرانيا",
-   "score": 61.76453355555556,
+   "score": 61.59416127777778,
    "verifiedBy": [
     "Al Jazeera English",
     "BBC World"
    ],
-   "verifiedAt": 1798081880914,
+   "verifiedAt": 1798082162449,
    "matches": 2,
    "world": true,
    "realImg": "https://www.aljazeera.com/wp-content/uploads/2026/12/ap_6b2c5cd91dc03-1798069465.jpg?resize=1920%2C1440",
@@ -178,11 +260,11 @@
    "ts": 1798077848000,
    "cat": "رياضة",
    "country": "السعودية",
-   "score": 41.539033555555555,
+   "score": 41.368661277777775,
    "verifiedBy": [
     "فرانس 24 عربي"
    ],
-   "verifiedAt": 1798081880916,
+   "verifiedAt": 1798082162451,
    "matches": 1,
    "world": true,
    "realImg": "https://s.france24.com/media/display/2abfc43e-ff3e-11f1-af23-216aed18483f/w:1280/p:16x9/2026-12-23T184506Z-1790905495-UP1EMCN1FY95G-RTRMADP-3-SOCCER-SAUDI-AHL-NSR.jpg",
@@ -249,6 +331,50 @@
   }
  },
  {
+  "id": "1500666f05",
+  "title": "السعودية تدعم موازنة اليمن بمبلغ مليون دولار",
+  "label": "اقتصاد، السعودية",
+  "cat": "اقتصاد",
+  "ts": 1798077056000,
+  "s": {
+   "link": "https://aawsat.com/node/5356291",
+   "src": "الشرق الأوسط",
+   "lang": "ar",
+   "ts": 1798077056000,
+   "cat": "اقتصاد",
+   "country": "السعودية",
+   "score": 62.88466127777778,
+   "verifiedBy": [
+    "الشرق الأوسط"
+   ],
+   "verifiedAt": 1798082162449,
+   "matches": 2,
+   "world": true,
+   "realImg": "https://static.srpcdigital.com/styles/1200x600/public/2026-12/1923262_0.jpeg.webp?VersionId=syzJYz52M10cJhY3Q7.XAqRa4MJpsI43",
+   "realVideo": "",
+   "hasRealMedia": true,
+   "imgLicensed": false,
+   "singleSource": true,
+   "breaking": true,
+   "breakingSince": 1798082162449,
+   "numbersRemoved": [
+    "60",
+    "224",
+    "59"
+   ],
+   "ar": {
+    "title": "السعودية تدعم موازنة اليمن بمبلغ مليون دولار",
+    "summary": "وقّعت شركة «براينسا السعودية للخرسانة مسبقة الصنع»، التابعة لشركة «أسمنت المنطقة الشرقية»، عقداً من الباطن بقيمة تقديرية تبلغ مليون ريال",
+    "body": "قدّمت المملكة العربية السعودية دفعة جديدة من دعم الموازنة اليمنية بأكثر من 224 مليون ريال (59.7 مليون دولار)، مُخصصة لتغطية الرواتب.\nوجاء هذا في ما دعا «الاتحاد الأوروبي» الجماعة الحوثية إلى إنهاء حصارها على مدينة تعز فوراً، وفتح الطرق الحيوية أمام المدنيين والإمدادات التجارية والمساعدات الإنسانية.\nوتزامناً مع ذلك، تحركت الحكومة اليمنية باتجاه موسكو لحشد دعم روسي أكبر لمؤسسات الدولة، والضغط على إيران لوقف تدخلاتها العسكرية ودعمها للحوثيين.\nميدانياً، أحبطت القوات اليمنية هجوماً واسعاً شنّه الحوثيون، فجر أمس، على مدينة تعز من 5 محاور، في ثالث محاولة لاقتحام المدينة خلال أيام، وسط تصاعد المواجهات شمالاً وغرباً وشرقاً.\nمن جانب آخر، أعلن تحالف دعم الشرعية في اليمن اعتراض وتدمير صاروخ «كروز» وطائرة مسيّرة أطلقهما الحوثيون باتجاه غرب السعودية، و«مسيَّرة» واحدة نحو منطقة الرياض."
+   },
+   "en": {
+    "title": "Saudi Arabia supports Yemen's budget with one million dollars",
+    "summary": "Saudi Princesa Precast Concrete Company, a subsidiary of the Eastern Province Cement Company, signed a subcontract with an estimated value of one million riyals.",
+    "body": "The Kingdom of Saudi Arabia has provided a new batch of Yemeni budget support of more than 224 million riyals ($59.7 million), allocated to cover salaries. This came as the European Union called on the Houthi group to immediately end its siege on the city of Taiz, and open vital roads to civilians, commercial supplies, and humanitarian aid. At the same time, the Yemeni government moved towards Moscow to mobilize greater Russian support for state institutions, and to pressure Iran to stop its military interventions and support for the Houthis. On the ground, Yemeni forces thwarted a massive attack launched by the Houthis, at dawn yesterday, on the city of Taiz from 5 axes, in the third attempt to storm the city within days, amid escalating confrontations in the north, west and east. On the other hand, the Coalition to Support Legitimacy in Yemen announced the interception and destruction of a cruise missile and a drone launched by the Houthis towards western Saudi Arabia, and one “drone” towards the Riyadh region."
+   }
+  }
+ },
+ {
   "id": "ade2742df1",
   "title": "يجتاح الطقس القاسي الولايات المتحدة في أكثر أيام السفر ازدحامًا قبل عيد الميلاد",
   "label": "عالمي، أمريكا",
@@ -261,11 +387,11 @@
    "ts": 1798076772000,
    "cat": "عالمي",
    "country": "أمريكا",
-   "score": 60.881478,
+   "score": 60.71110572222222,
    "verifiedBy": [
     "BBC World"
    ],
-   "verifiedAt": 1798081880914,
+   "verifiedAt": 1798082162449,
    "matches": 1,
    "world": true,
    "realImg": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/2669/live/f125ef90-ff39-11f1-8e7e-f1e5bb030fb5.jpg",
@@ -301,11 +427,11 @@
    "ts": 1798076584000,
    "cat": "عربي",
    "country": "إيران",
-   "score": 56.76658911111111,
+   "score": 56.59621683333333,
    "verifiedBy": [
     "الشرق الأوسط"
    ],
-   "verifiedAt": 1798081880914,
+   "verifiedAt": 1798082162449,
    "matches": 1,
    "world": true,
    "realImg": "https://static.srpcdigital.com/styles/1200x600/public/2026-12/1923261_0.jpeg.webp?VersionId=7J.RDo9mGGT6.8AxB4GcxymAwM0Ept6k",
@@ -341,12 +467,12 @@
    "ts": 1798076260000,
    "cat": "عربي",
    "country": "",
-   "score": 56.56858911111111,
+   "score": 56.398216833333336,
    "verifiedBy": [
     "الشرق الأوسط",
     "الرؤية عمان"
    ],
-   "verifiedAt": 1798081880914,
+   "verifiedAt": 1798082162449,
    "matches": 3,
    "world": false,
    "realImg": "https://static.srpcdigital.com/styles/1200x600/public/2026-12/1923252_0.jpeg.webp?VersionId=UFwSVDNalHuku2dSp6pclGRRZAamVEHW",
@@ -382,11 +508,11 @@
    "ts": 1798075188000,
    "cat": "عالمي",
    "country": "",
-   "score": 58.913478,
+   "score": 58.743105722222225,
    "verifiedBy": [
     "NYT World"
    ],
-   "verifiedAt": 1798081880914,
+   "verifiedAt": 1798082162449,
    "matches": 1,
    "world": false,
    "realImg": "",
@@ -425,12 +551,12 @@
    "ts": 1798074761000,
    "cat": "سياسة",
    "country": "أمريكا",
-   "score": 65.65253355555555,
+   "score": 65.48216127777778,
    "verifiedBy": [
     "Al Jazeera English",
     "Gulf News"
    ],
-   "verifiedAt": 1798081880914,
+   "verifiedAt": 1798082162449,
    "matches": 2,
    "world": true,
    "realImg": "https://www.aljazeera.com/wp-content/uploads/2026/12/reuters_6b2c452f-1798063407.jpg?resize=1920%2C1440",
@@ -466,11 +592,11 @@
    "ts": 1798074572000,
    "cat": "سياسة",
    "country": "",
-   "score": 64.53703355555555,
+   "score": 64.36666127777778,
    "verifiedBy": [
     "NYT World"
    ],
-   "verifiedAt": 1798081880914,
+   "verifiedAt": 1798082162449,
    "matches": 1,
    "world": false,
    "realImg": "",
@@ -548,13 +674,13 @@
    "ts": 1798073351000,
    "cat": "اقتصاد",
    "country": "العراق",
-   "score": 62.790866888888885,
+   "score": 62.62049461111111,
    "verifiedBy": [
     "سكاي نيوز عربية",
     "فرانس 24 عربي",
     "الشرق الأوسط"
    ],
-   "verifiedAt": 1798081880914,
+   "verifiedAt": 1798082162449,
    "matches": 4,
    "world": true,
    "realImg": "https://www.skynewsarabia.com/images/v2/2026/10/23/1900255/1200/630/1-1900255.jpg",
@@ -590,12 +716,12 @@
    "ts": 1798073272000,
    "cat": "سياسة",
    "country": "أمريكا",
-   "score": 60.74258911111111,
+   "score": 60.572216833333336,
    "verifiedBy": [
     "القدس العربي",
     "الشرق الأوسط"
    ],
-   "verifiedAt": 1798081880914,
+   "verifiedAt": 1798082162449,
    "matches": 2,
    "world": true,
    "realImg": "https://media.alquds.co.uk/2026/12/3ipj-14-730x438-1-730x438-1.jpg",
@@ -631,11 +757,11 @@
    "ts": 1798073214000,
    "cat": "سياسة",
    "country": "أوكرانيا",
-   "score": 61.707144666666665,
+   "score": 61.53677238888889,
    "verifiedBy": [
     "CNN عربي"
    ],
-   "verifiedAt": 1798081880914,
+   "verifiedAt": 1798082162449,
    "matches": 1,
    "world": true,
    "realImg": "https://media.cnn.com/api/v1/images/stellar/prod/353505.jpg?c=16x9&q=w_800,c_fill",
@@ -671,12 +797,12 @@
    "ts": 1798072905000,
    "cat": "عالمي",
    "country": "أمريكا",
-   "score": 54.51831133333333,
+   "score": 54.34793905555556,
    "verifiedBy": [
     "القدس العربي دولي",
     "فرانس 24 عربي"
    ],
-   "verifiedAt": 1798081880915,
+   "verifiedAt": 1798082162450,
    "matches": 2,
    "world": true,
    "realImg": "https://cdn.alquds.com/uploads/eb075edd5efad4c57add7da4de030c97.jpg",
@@ -712,11 +838,11 @@
    "ts": 1798072839000,
    "cat": "عالمي",
    "country": "",
-   "score": 59.04611516666667,
+   "score": 58.30760572222222,
    "verifiedBy": [
     "Al Jazeera English"
    ],
-   "verifiedAt": 1798080953096,
+   "verifiedAt": 1798082162449,
    "matches": 1,
    "world": false,
    "realImg": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1798072758.jpg?resize=1620%2C1080&amp;quality=80",
@@ -725,7 +851,7 @@
    "imgLicensed": false,
    "singleSource": true,
    "breaking": true,
-   "breakingSince": 1798080953096,
+   "breakingSince": 1798082162449,
    "numbersRemoved": [],
    "en": {
     "title": "Catherine Pollard becomes first woman to lead UN on interim basis",
@@ -752,12 +878,12 @@
    "ts": 1798072788000,
    "cat": "عالمي",
    "country": "روسيا",
-   "score": 57.44681133333333,
+   "score": 57.27643905555556,
    "verifiedBy": [
     "BBC عربي",
     "الأناضول"
    ],
-   "verifiedAt": 1798081880914,
+   "verifiedAt": 1798082162449,
    "matches": 2,
    "world": true,
    "realImg": "https://ichef.bbci.co.uk/news/1200/branded_arabic/1503/live/5d393f00-ff2d-11f1-98a3-c1a7b2fcc972.jpg",
@@ -796,14 +922,14 @@
    "ts": 1798072769000,
    "cat": "اقتصاد",
    "country": "أمريكا",
-   "score": 64.43520022222222,
+   "score": 64.26482794444445,
    "verifiedBy": [
     "BBC World",
     "Al Jazeera English",
     "France 24 English",
     "Gulf News"
    ],
-   "verifiedAt": 1798081880914,
+   "verifiedAt": 1798082162449,
    "matches": 4,
    "world": true,
    "realImg": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/85d9/live/ed059a40-ff2b-11f1-98a3-c1a7b2fcc972.jpg",
@@ -923,11 +1049,11 @@
    "ts": 1798071231000,
    "cat": "رياضة",
    "country": "المغرب",
-   "score": 39.49531133333333,
+   "score": 39.324939055555554,
    "verifiedBy": [
     "سكاي نيوز عربية"
    ],
-   "verifiedAt": 1798081880916,
+   "verifiedAt": 1798082162451,
    "matches": 1,
    "world": true,
    "realImg": "https://www.skynewsarabia.com/images/v1/2026/12/24/1913276/1200/630/1-1913276.jpg",
@@ -1048,11 +1174,11 @@
    "ts": 1798070480000,
    "cat": "سياسة",
    "country": "",
-   "score": 63.036366888888885,
+   "score": 62.86599461111111,
    "verifiedBy": [
     "Al Jazeera English"
    ],
-   "verifiedAt": 1798081880914,
+   "verifiedAt": 1798082162449,
    "matches": 1,
    "world": false,
    "realImg": "https://www.aljazeera.com/wp-content/uploads/2026/12/2026-12-22T045954Z_1326400545_RC2QCPAKBZHR_RTRMADP_3_MALAYSIA-POLITICS-1798065493_a26479-1798070331.jpg?resize=1200%2C630&amp;quality=80",
@@ -1130,13 +1256,13 @@
    "ts": 1798070133000,
    "cat": "سياسة",
    "country": "أمريكا",
-   "score": 58.824311333333334,
+   "score": 58.653939055555554,
    "verifiedBy": [
     "فرانس 24 عربي",
     "سكاي نيوز عربية",
     "الجزيرة نت"
    ],
-   "verifiedAt": 1798081880914,
+   "verifiedAt": 1798082162449,
    "matches": 4,
    "world": true,
    "realImg": "https://s.france24.com/media/display/1879df3e-a166-11f1-b2da-005056bfb2b6/w:1280/p:16x9/AP26159716848955.jpg",
@@ -1293,11 +1419,11 @@
    "ts": 1798069474000,
    "cat": "عربي",
    "country": "",
-   "score": 53.42158911111111,
+   "score": 53.25121683333333,
    "verifiedBy": [
     "الجزيرة نت"
    ],
-   "verifiedAt": 1798081880915,
+   "verifiedAt": 1798082162450,
    "matches": 1,
    "world": false,
    "realImg": "https://www.aljazeera.net/wp-content/uploads/2026/11/ap_6afbe82ced538-1794893868.jpg?resize=1920%2C1440",
@@ -1579,11 +1705,11 @@
    "ts": 1798068262000,
    "cat": "سياسة",
    "country": "إيران",
-   "score": 60.68092244444444,
+   "score": 60.51055016666667,
    "verifiedBy": [
     "BBC عربي"
    ],
-   "verifiedAt": 1798081880914,
+   "verifiedAt": 1798082162449,
    "matches": 1,
    "world": true,
    "realImg": "https://ichef.bbci.co.uk/news/1200/branded_arabic/c7b1/live/7eead650-ff1d-11f1-857b-116d6e26972c.jpg",
@@ -1660,14 +1786,14 @@
    "ts": 1798068113000,
    "cat": "سياسة",
    "country": "أمريكا",
-   "score": 77.58986688888889,
+   "score": 77.4194946111111,
    "verifiedBy": [
     "Egyptian Gazette",
     "Al Jazeera English",
     "France 24 English",
     "BBC World"
    ],
-   "verifiedAt": 1798081880912,
+   "verifiedAt": 1798082162447,
    "matches": 6,
    "world": true,
    "realImg": "https://egyptian-gazette.com/wp-content/uploads/2026/12/IMG_8592-scaled.webp",
@@ -1863,11 +1989,11 @@
    "ts": 1798066483000,
    "cat": "صحة",
    "country": "الهند",
-   "score": 54.59375577777777,
+   "score": 54.4233835,
    "verifiedBy": [
     "BBC World"
    ],
-   "verifiedAt": 1798081880915,
+   "verifiedAt": 1798082162450,
    "matches": 1,
    "world": true,
    "realImg": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/7432/live/350b4a70-fd41-11f1-ad09-436e17b59a2d.jpg",
@@ -1945,11 +2071,11 @@
    "ts": 1798065942000,
    "cat": "سياسة",
    "country": "روسيا",
-   "score": 57.26314466666667,
+   "score": 57.09277238888889,
    "verifiedBy": [
     "الجزيرة نت"
    ],
-   "verifiedAt": 1798081880914,
+   "verifiedAt": 1798082162449,
    "matches": 1,
    "world": true,
    "realImg": "https://www.aljazeera.net/wp-content/uploads/2026/12/afp_6b2c70cb59a9-1798074571.jpg?resize=1920%2C1440",
@@ -2145,11 +2271,11 @@
    "ts": 1798064607000,
    "cat": "سياسة",
    "country": "أمريكا",
-   "score": 56.64734816666667,
+   "score": 56.27693905555556,
    "verifiedBy": [
     "Euronews"
    ],
-   "verifiedAt": 1798081554027,
+   "verifiedAt": 1798082162449,
    "matches": 1,
    "world": true,
    "realImg": "https://images.euronews.com/articles/stories/10/04/68/49/1200x675_cmsv2_61f169f4-b4b0-58dc-8b67-93d6513f8d9e-10046849.jpg",
@@ -2158,7 +2284,7 @@
    "imgLicensed": false,
    "singleSource": true,
    "breaking": true,
-   "breakingSince": 1798080078046,
+   "breakingSince": 1798082162449,
    "numbersRemoved": [
     "17",
     "330",
@@ -2316,11 +2442,11 @@
    "ts": 1798063561000,
    "cat": "رياضة",
    "country": "",
-   "score": 32.80808911111111,
+   "score": 32.63771683333333,
    "verifiedBy": [
     "الشرق الأوسط"
    ],
-   "verifiedAt": 1798081880917,
+   "verifiedAt": 1798082162452,
    "matches": 1,
    "world": false,
    "realImg": "https://static.srpcdigital.com/styles/1200x600/public/2026-12/1923194.jpeg.webp?VersionId=lbzU2kGPWgcNPTXU4VTxu2y04OT74_qo",
@@ -2356,11 +2482,11 @@
    "ts": 1798063552000,
    "cat": "سياسة",
    "country": "العراق",
-   "score": 73.8025891111111,
+   "score": 73.63221683333333,
    "verifiedBy": [
     "CNN عربي"
    ],
-   "verifiedAt": 1798081880913,
+   "verifiedAt": 1798082162448,
    "matches": 1,
    "world": true,
    "realImg": "https://media.cnn.com/api/v1/images/stellar/prod/353503.jpg?c=16x9&q=w_800,c_fill",
@@ -2437,12 +2563,12 @@
    "ts": 1798062806000,
    "cat": "سياسة",
    "country": "",
-   "score": 55.346700222222225,
+   "score": 55.176327944444445,
    "verifiedBy": [
     "الجزيرة نت",
     "سكاي نيوز عربية"
    ],
-   "verifiedAt": 1798081880914,
+   "verifiedAt": 1798082162449,
    "matches": 3,
    "world": false,
    "realImg": "https://www.aljazeera.net/wp-content/uploads/2026/12/leb-9-1798064064.jpeg?resize=1920%2C1280&amp;quality=80",
@@ -2968,11 +3094,11 @@
    "ts": 1798061182000,
    "cat": "فن",
    "country": "",
-   "score": 46.35425577777778,
+   "score": 46.1838835,
    "verifiedBy": [
     "الجزيرة نت"
    ],
-   "verifiedAt": 1798081880915,
+   "verifiedAt": 1798082162451,
    "matches": 1,
    "world": false,
    "realImg": "https://www.aljazeera.net/wp-content/uploads/2026/12/epa_6b2c5fedb915-1798070253.jpg?resize=1920%2C1440",
@@ -3013,7 +3139,7 @@
    "verifiedBy": [
     "الخبر دلوقتي"
    ],
-   "verifiedAt": 1798081884872,
+   "verifiedAt": 1798082166800,
    "matches": 1,
    "world": false,
    "realImg": "",
@@ -3626,15 +3752,16 @@
    "ts": 1798058831000,
    "cat": "سياسة",
    "country": "",
-   "score": 71.91753355555555,
+   "score": 71.74716127777778,
    "verifiedBy": [
     "Egyptian Gazette",
     "Egypt Independent",
+    "Euronews",
     "France 24 English",
     "UN News"
    ],
-   "verifiedAt": 1798081880913,
-   "matches": 4,
+   "verifiedAt": 1798082162448,
+   "matches": 5,
    "world": false,
    "realImg": "https://egyptian-gazette.com/wp-content/uploads/2026/12/IMG_8583.webp",
    "realVideo": "",
@@ -4325,12 +4452,12 @@
    "ts": 1798056890000,
    "cat": "سياسة",
    "country": "باكستان",
-   "score": 70.93140372222223,
+   "score": 70.56099461111111,
    "verifiedBy": [
     "Egyptian Gazette",
     "Euronews"
    ],
-   "verifiedAt": 1798081554026,
+   "verifiedAt": 1798082162448,
    "matches": 2,
    "world": true,
    "realImg": "https://egyptian-gazette.com/wp-content/uploads/2026/12/IMG_8580.webp",
@@ -8912,128 +9039,6 @@
     "title": "Gaza Health: The second main generator at Al-Rantisi Children's Hospital broke down",
     "summary": "As a result of running out of maintenance supplies, days after the first generator broke down, amid warnings of the death of children in the coming hours",
     "body": "The Ministry of Health in the Gaza Strip announced on Wednesday that the second main generator at Al-Rantisi Specialized Hospital for Children had stopped working due to running out of maintenance supplies, days after the first generator broke down for the same reasons. The Ministry said, in a statement, that the second generator stopped completely due to the exhaustion of oils and filters required for periodic maintenance, and that it exceeded the maximum operating hours. She explained that the hospital, which is the only hospital specialized in treating children in the Gaza Strip, is currently operating with one generator that frequently malfunctions, providing only 15 percent of its actual electricity needs. She pointed out that the failure of the two main generators led to the complete cessation of the oxygen generation plant, threatening the lives of sick children in the nursery and intensive care departments. She added that the medical and technical teams had to disconnect heating devices from those departments and turn off a number of screens monitoring the children’s vital signs. The Ministry warned that the continuation of the situation portends a disaster, expressing its fear that a number of sick children will die in the coming hours, especially those in critical condition. She confirmed that she had repeatedly warned against reaching this dangerous stage as a result of Israel preventing the entry of maintenance supplies, oils, and filters. It appealed to international and international institutions to take immediate action to save the lives of patients and children, considering that what they are exposed to constitutes a “full-fledged humanitarian crime.” On Sunday, Al-Rantisi Hospital announced that its main electrical generator, with a capacity of 550 kilovolt-amperes, had been out of service, warning that the second generator, with a capacity of 400 kilovolt-amperes, would stop at any moment due to the exhaustion of maintenance supplies. The health sector is suffering from a severe shortage of medicines and medical supplies, due to the Israeli blockade and restrictions imposed on the entry of aid, despite the ceasefire agreement announced on October 10, 2025. Since October 2023, Israel, with American support, has been committing genocide in the Gaza Strip, resulting in the killing of about 75,000 Palestinians, the injury of more than 176,000, most of them women and children, and the destruction of about 90 percent of the infrastructure."
-   }
-  }
- },
- {
-  "id": "dab2b91b53",
-  "title": "كولينا ينتقد تعليقات حكام مصريين",
-  "label": "عربي",
-  "cat": "عربي",
-  "ts": 1798044392000,
-  "s": {
-   "link": "https://aawsat.com/node/5356095",
-   "src": "الشرق الأوسط",
-   "lang": "ar",
-   "ts": 1798044392000,
-   "cat": "عربي",
-   "country": "",
-   "score": 76.36375916666667,
-   "verifiedBy": [
-    "الشرق الأوسط"
-   ],
-   "verifiedAt": 1798047147670,
-   "matches": 1,
-   "world": false,
-   "realImg": "https://static.srpcdigital.com/styles/1200x600/public/2026-12/1922734.jpeg.webp?VersionId=TOkCmJAiwheWOPpZifn6dCqYNbOvHCgk",
-   "realVideo": "",
-   "hasRealMedia": true,
-   "imgLicensed": false,
-   "singleSource": true,
-   "breaking": true,
-   "breakingSince": 1798047147670,
-   "numbersRemoved": [],
-   "ar": {
-    "title": "كولينا ينتقد تعليقات حكام مصريين",
-    "summary": "أعلن الاتحاد المصري لكرة القدم، الأربعاء، تلقيه خطاباً من الاتحاد الدولي لكرة القدم (فيفا) بشأن التعليقات الإعلامية لبعض الحكام المصريين السابقين.",
-    "body": "أعلن الاتحاد المصري لكرة القدم، الأربعاء، تلقيه خطاباً من الاتحاد الدولي لكرة القدم (فيفا) بشأن التعليقات الإعلامية لبعض الحكام المصريين السابقين العاملين ضمن منظومة التحكيم على القرارات التحكيمية في الدوريات المحلية بدول أخرى.\nوذكر الاتحاد المصري لكرة القدم، في بيان عبر مركزه الإعلامي الأربعا، أن مصطفى عزام، الأمين العام للاتحاد، تلقى خطاباً من الإيطالي بيير لويغي كولينا، رئيس لجنة الحكام بـ«فيفا»، بشأن تلك التعليقات وما ترتب عليها من تحفظات لدى بعض الاتحادات الوطنية التي خاطبت الاتحاد الدولي بهذا الشأن.\nوأضاف أن الخطاب تضمَّن طلب «فيفا» دراسة المسألة واتخاذ الإجراءات اللازمة لضمان عدم تكرار مثل هذه التعليقات بما يحافظ على العلاقات المهنية والاحترام المتبادل داخل مجتمع التحكيم الدولي.\nوأوضح الاتحاد المصري أن أمينه العام سيعرض الموضوع على مجلس الإدارة لدراسة الموقف وتحديد الإجراءات المناسبة وإخطار المجلس الأعلى لتنظيم الإعلام بما يتوافق مع لوائح الاتحاد ومبادئ الحوكمة والمسؤولية المهنية.\nوأكد الاتحاد حرصه على الحفاظ على مكانة التحكيم المصري وعلاقاته مع الاتحادات الوطنية والاتحاد الدولي لكرة القدم.\nولم يكشف الاتحاد المصري عن أسماء الحكام المعنيين بالخطاب أو الاتحادات الوطنية التي أبدت تحفظاتها على تلك التعليقات."
-   },
-   "en": {
-    "title": "Colina criticizes the comments of Egyptian rulers",
-    "summary": "The Egyptian Football Association announced on Wednesday that it had received a letter from the International Federation of Association Football (FIFA) regarding the media comments of some former Egyptian referees.",
-    "body": "The Egyptian Football Association announced, on Wednesday, that it had received a letter from the International Federation of Association Football (FIFA) regarding the media comments of some former Egyptian referees working within the arbitration system on arbitration decisions in local leagues in other countries. The Egyptian Football Association stated, in a statement through its Arbaa media center, that Mostafa Azzam, Secretary-General of the Federation, received a letter from Italian Pierluigi Collina, Chairman of the FIFA Referees Committee, regarding those comments and the resulting reservations of some national federations that addressed the International Federation in this regard. He added that the letter included a request from FIFA to study the issue and take the necessary measures to ensure that such comments are not repeated in a way that maintains professional relations and mutual respect within the international arbitration community. The Egyptian Federation explained that its Secretary-General will present the issue to the Board of Directors to study the situation, determine appropriate procedures, and notify the Supreme Council for Media Regulation in accordance with the Federation’s regulations and principles of governance and professional responsibility. The Federation stressed its keenness to preserve the status of Egyptian arbitration and its relations with national federations and the International Federation of Association Football (FIFA). The Egyptian Federation did not reveal the names of the referees involved in the speech or the national federations that expressed their reservations about those comments."
-   }
-  }
- },
- {
-  "id": "cf1afff9b2",
-  "title": "مرفأ بيروت.. القضاء اللبناني في مواجهة أصحاب النفوذ",
-  "label": "سياسة، لبنان",
-  "cat": "سياسة",
-  "ts": 1798044300000,
-  "s": {
-   "link": "https://www.skynewsarabia.com/middle-east/1913218-%D9%85%D8%B1%D9%81%D8%A3-%D8%A8%D9%8A%D8%B1%D9%88%D8%AA-%D8%A7%D9%84%D9%82%D8%B6%D8%A7%D8%A1-%D8%A7%D9%84%D9%84%D8%A8%D9%86%D8%A7%D9%86%D9%8A-%D9%85%D9%88%D8%A7%D8%AC%D9%87%D8%A9-%D8%A3%D8%B5%D8%AD%D8%A7%D8%A8-%D8%A7%D9%84%D9%86%D9%81%D9%88%D8%B0",
-   "src": "سكاي نيوز عربية",
-   "lang": "ar",
-   "ts": 1798044300000,
-   "cat": "سياسة",
-   "country": "لبنان",
-   "score": 61.71830516666667,
-   "verifiedBy": [
-    "سكاي نيوز عربية"
-   ],
-   "verifiedAt": 1798054585555,
-   "matches": 1,
-   "world": true,
-   "realImg": "https://www.skynewsarabia.com/images/v1/2026/12/23/1913216/1200/630/1-1913216.JPG",
-   "realVideo": "",
-   "hasRealMedia": true,
-   "imgLicensed": false,
-   "singleSource": true,
-   "breaking": true,
-   "breakingSince": 1798054585555,
-   "numbersRemoved": [],
-   "ar": {
-    "title": "مرفأ بيروت.. القضاء اللبناني في مواجهة أصحاب النفوذ",
-    "summary": "بعد 6 سنوات من انفجار مرفأ بيروت، أعادت مذكرات التوقيف التي أصدرها المحقق العدلي، القاضي طارق البيطار، بحق مسؤولين كبار، بينهم رئيس الوزراء السابق حسان دياب، الأمل إلى عائلات الضحايا، لكنها أثارت في الوقت نفسه تساؤلات بشأن قدرة الطبقة السياسية على الإفلات مجددا من المحاسبة.",
-    "body": "بعد 6 سنوات من انفجار مرفأ بيروت، أعادت مذكرات التوقيف التي أصدرها المحقق العدلي، القاضي طارق البيطار، بحق مسؤولين كبار، بينهم رئيس الوزراء السابق حسان دياب، الأمل إلى عائلات الضحايا، لكنها أثارت في الوقت نفسه تساؤلات بشأن قدرة الطبقة السياسية على الإفلات مجددا من المحاسبة.\nوكان البيطار قد أنهى، الاثنين، إعداد لائحة اتهام شملت عشرات المسؤولين، ووجه إليهم تهم القتل، كما أصدر مذكرات توقيف جديدة، في تطور قضائي يضع المؤسسات اللبنانية أمام اختبار حقيقي لمدى قدرتها على تنفيذ القرارات القضائية ومحاسبة أصحاب النفوذ .\nوأودى انفجار الرابع من أغسطس 2020 بحياة أكثر من 220 شخصا، ودمر أجزاء واسعة من العاصمة اللبنانية، فيما تعثرت التحقيقات لسنوات بفعل التدخلات السياسية والعراقيل القضائية .\nبالنسبة إلى تاتيانا حصروتي، التي فقدت والدها غسان في الانفجار ، لم تكتمل فرحتها بصدور مذكرات التوقيف، خشية أن تبقى القرارات القضائية حبرا على ورق .\nوقالت تاتيانا، وهي محامية تبلغ من العمر 26 عاما، لوكالة \"رويترز\": \"وقت شوفت مذكرات توقيف نسبيا انبسطت، بس كنت خايفة إنه تصدر مذكرات توقيف وما يحتجز أحد \".\nوكان والدها يعمل في المرفأ منذ أكثر من 30 عاما، ولم يُعثر على جثمانه إلا بعد أسبوعين من الانفجار .\nوتقول تاتيانا إن عائلات الضحايا اضطرت، إلى جانب التعايش مع الحزن وألم الفقدان، إلى خوض معركة طويلة لكشف الحقيقة وتحديد المسؤولين عن الكارثة .\nوأثار القرار الاتهامي اعتراضات من شخصيات سياسية بارزة، بينها الرئيس اللبناني السابق ميشال عون ، الذي كان يتولى الرئاسة عند وقوع الانفجار، وأفادت مصادر قضائية بورود اسمه في تقرير البيطار .\nواعتبر عون، في منشور على منصة \"إكس\"، أن اللائحة تخفي \"تسوية\"، من دون تقديم تفاصيل إضافية .\nمن جانبه، وصف رئيس مجلس النواب نبيه بري الاتهامات بأنها انتقائية و\"لا تستند إلى أي معايير قانونية \".\nويواجه نائبان مقربان من بري، هما وزير المالية السابق علي حسن خليل ووزير الأشغال العامة والنقل السابق غازي زعيتر، اتهامات على خلفية الانفجار .\nورغم استمرار سريان مذكرتي التوقيف بحقهما، لم يتم توقيف أي منهما، فيما ينفي النائبان ارتكاب أي مخالفات، وسبق أن تغيبا عن جلسات الاستجواب، متمسكين بالحصانة البرلمانية .\nوفي تطور آخر، أوقفت السلطات الأمنية المدير العام السابق للأمن العام اللبناني عباس إبراهيم، ووضعت عناصر أمنية أمام غرفته في المستشفى، حيث يتعافى من عملية جراحية .\nوينفي إبراهيم أي مسؤولية شخصية عن الانفجار، فيما استنكرت بلدية كوثرية السياد، مسقط رأسه، مذكرة توقيفه، ووصفته بأنه \"قامة وطنية كبيرة \".\nوفي مواجهة الانتقادات، أكد البيطار أنه لم يوجه اتهامات إلى أي حزب أو فصيل سياسي، نافيا تعرضه لأي تدخلات سياسية خلال تحقيقاته .\nوخلص البيطار إلى أن الانفجار نتج عن \"تراكم أخطاء\" وإهمال مسؤولين سابقين، مستبعدا فرضية وجود مؤامرة متعمدة .\nوكشف أن شحنة نترات الأمونيوم، التي بلغت نحو 2750 طنا، لم يكن مقررا تفريغها في بيروت، لكن نزاعا بشأن شحنة أخرى أدى إلى هجر السفينة التي كانت تنقلها وبقائها من دون طاقم .\nونُقلت المواد لاحقا إلى أحد عنابر المرفأ، حيث خُزنت بطريقة مخالفة للمعايير الدولية، بالقرب من ألعاب نارية ومواد أخرى قابلة للاشتعال .\nوأوضح البيطار أنه وجه الاتهامات إلى مسؤولين كانوا على علم بالمخاطر، ويمتلكون صلاحيات التدخل لمنع الكارثة، لكنهم لم يتخذوا الإجراءات اللازمة .\nووصف القضية بأنها صعبة وشاقة، لأنها تضعه في مواجهة مؤسسات الدولة بمختلف مكوناتها، من الجيش والأمن العام والجمارك إلى القضاء والسياسيين .\nواستأنف البيطار تحقيقاته بعدما تعهد الرئيس جوزاف عون وحكومة نواف سلام، عام 2025، بالمضي قدما في مسار المحاسبة .\nوعلى مدى عقود، شكلت الانقسامات الطائفية والسياسية في لبنان عائقا أمام محاسبة الشخصيات النافذة، خصوصا منذ انتهاء الحرب الأهلية عام 1990 وإقرار قانون العفو العام .\nوترى تاتيانا أن التحولات السياسية التي شهدها لبنان خلال العامين الماضيين مهدت الطريق لصدور القرار الاتهامي، رغم سنوات الانتظار ."
-   },
-   "en": {
-    "title": "Beirut Port.. The Lebanese judiciary confronts influential people",
-    "summary": "Six years after the Beirut Port explosion, the arrest warrants issued by the judicial investigator, Judge Tariq Al-Bitar, against senior officials, including former Prime Minister Hassan Diab, restored hope to the families of the victims, but at the same time raised questions about the ability of the political class to once again evade accountability.",
-    "body": "Six years after the Beirut Port explosion, the arrest warrants issued by the judicial investigator, Judge Tariq Al-Bitar, against senior officials, including former Prime Minister Hassan Diab, restored hope to the families of the victims, but at the same time raised questions about the ability of the political class to once again evade accountability. On Monday, Al-Bitar completed preparing an indictment that included dozens of officials, charging them with murder. He also issued new arrest warrants, in a judicial development that puts Lebanese institutions before a real test of their ability to implement judicial decisions and hold influential people accountable. The explosion of August 4, 2020 claimed the lives of more than 220 people and destroyed large parts of the Lebanese capital, while investigations faltered for years due to political interference and judicial obstacles. For Tatiana Hasrouti, who lost her father, Ghassan, in the explosion, her joy was not complete with the issuance of the arrest warrants, for fear that the judicial decisions would remain a dead letter. Tatiana, a 26-year-old lawyer, told Reuters: “When I saw arrest warrants, I was relatively happy, but I was afraid that arrest warrants would be issued and no one would be detained.” Her father had worked at the port for more than 30 years, and his body was not found until two weeks after the explosion. Tatiana says that the families of the victims were forced, in addition to living with grief and the pain of loss, to fight a long battle to uncover the truth and identify those responsible for the disaster. The indictment raised objections from prominent political figures, including former Lebanese President Michel Aoun, who was assuming the presidency when the explosion occurred, and judicial sources reported that his name was mentioned in Al-Bitar’s report. In a post on the “X” platform, Aoun considered that the list conceals a “settlement,” without providing additional details. For his part, Parliament Speaker Nabih Berri described the accusations as selective and \"not based on any legal standards.\" Two deputies close to Berri, former Minister of Finance Ali Hassan Khalil and former Minister of Public Works and Transport Ghazi Zuaiter, are facing charges in connection with the explosion. Despite the continued validity of the two arrest warrants against them, neither of them was arrested, while the two deputies deny committing any violations, and they have previously been absent from interrogation sessions, insisting on parliamentary immunity. In another development, the security authorities arrested the former Director General of Lebanese General Security, Abbas Ibrahim, and placed security personnel in front of his hospital room, where he was recovering from surgery. Ibrahim denies any personal responsibility for the explosion, while the municipality of Kawthariya al-Siyad, his hometown, denounced his arrest warrant, describing him as a “great national figure.” In the face of criticism, Al-Bitar confirmed that he did not press charges against any party or political faction, denying that he was subjected to any political interference during his investigations. Al-Bitar concluded that the explosion resulted from an “accumulation of errors” and the negligence of former officials, ruling out the hypothesis of an intentional conspiracy. He revealed that the ammonium nitrate shipment, which amounted to about 2,750 tons, was not scheduled to be unloaded in Beirut, but a dispute over another shipment led to the ship that was transporting it being abandoned and left without a crew. The materials were later transferred to one of the port’s holds, where they were stored in violation of international standards, near fireworks and other flammable materials. Al-Bitar explained that he brought charges against officials who were aware of the risks and had the powers to intervene to prevent the disaster, but they did not take the necessary measures. He described the issue as difficult and arduous, because it pits him against state institutions with their various components, from the army, public security, and customs to the judiciary and politicians. Al-Bitar resumed his investigations after President Joseph Aoun and Nawaf Salam’s government pledged, in 2025, to move forward on the path of accountability. For decades, sectarian and political divisions in Lebanon have constituted an obstacle to holding influential figures accountable, especially since the end of the civil war in 1990 and the adoption of the general amnesty law. Tatiana believes that the political transformations that Lebanon witnessed during the past two years paved the way for the issuance of the indictment, despite the years of waiting."
-   }
-  }
- },
- {
-  "id": "8182346503",
-  "title": "مضيق هرمز: العراق يشكل لجنة تحقيق في استهداف ناقلتي نفط",
-  "label": "عربي، إيران",
-  "cat": "عربي",
-  "ts": 1798044223000,
-  "s": {
-   "link": "https://www.france24.com/ar/%D9%81%D9%8A%D8%AF%D9%8A%D9%88/20261223-%D9%85%D8%B6%D9%8A%D9%82-%D9%87%D8%B1%D9%85%D8%B2-%D8%A7%D9%84%D8%B9%D8%B1%D8%A7%D9%82-%D9%8A%D8%B4%D9%83%D9%8A%D9%84-%D9%84%D8%AC%D9%86%D8%A9-%D8%AA%D8%AD%D9%82%D9%8A%D9%82-%D9%81%D9%8A-%D8%A7%D8%B3%D8%AA%D9%87%D8%AF%D8%A7%D9%81-%D9%86%D8%A7%D9%82%D9%84%D8%AA%D9%8A-%D9%86%D9%81%D8%B7-%D9%81%D9%8A",
-   "src": "فرانس 24 عربي",
-   "lang": "ar",
-   "ts": 1798044223000,
-   "cat": "عربي",
-   "country": "إيران",
-   "score": 56.99019283333333,
-   "verifiedBy": [
-    "فرانس 24 عربي",
-    "سكاي نيوز عربية",
-    "الشرق الأوسط"
-   ],
-   "verifiedAt": 1798049156180,
-   "matches": 3,
-   "world": true,
-   "realImg": "https://s.france24.com/media/display/98008dae-feed-11f1-9321-c96e65c7c051/w:1280/p:16x9/AR-20261223-171049-171247-CS.jpg",
-   "realVideo": "",
-   "hasRealMedia": true,
-   "imgLicensed": false,
-   "singleSource": false,
-   "breaking": false,
-   "breakingSince": 0,
-   "numbersRemoved": [],
-   "ar": {
-    "title": "مضيق هرمز: العراق يشكل لجنة تحقيق في استهداف ناقلتي نفط",
-    "summary": "أصدر رئيس الحكومة العراقية علي الزيدي تعليمات بتشكيل لجنة لمتابعة الهجمات التي تتعرض لها سفن قبالة سواحل البلاد، طالبا منها زيارة إيران للوقوف على \"دوافع\" هذه الاعتداءات، في تلميح غير مباشر الى ضلوع طهران فيها.",
-    "body": "أصدر رئيس الحكومة العراقية علي الزيدي تعليمات بتشكيل لجنة لمتابعة الهجمات التي تتعرض لها سفن قبالة سواحل البلاد، طالبا منها زيارة إيران للوقوف على \"دوافع\" هذه الاعتداءات، في تلميح غير مباشر الى ضلوع طهران فيها."
-   },
-   "en": {
-    "title": "Strait of Hormuz: Iraq forms an investigation committee into targeting two oil tankers",
-    "summary": "Iraqi Prime Minister Ali al-Zaidi issued instructions to form a committee to follow up on the attacks on ships off the coast of the country, asking it to visit Iran to find out the “motives” for these attacks, in an indirect allusion to Tehran’s involvement in them.",
-    "body": "Iraqi Prime Minister Ali al-Zaidi issued instructions to form a committee to follow up on the attacks on ships off the coast of the country, asking it to visit Iran to find out the “motives” for these attacks, in an indirect allusion to Tehran’s involvement in them."
    }
   }
  }
