@@ -1,5 +1,45 @@
 [
  {
+  "id": "afcb481b50",
+  "title": "إيران تصر على الرد وإسرائيل تحذرها من «ثمن باهظ»",
+  "label": "عربي، إيران",
+  "cat": "عربي",
+  "ts": 1798076584000,
+  "s": {
+   "link": "https://aawsat.com/node/5356290",
+   "src": "الشرق الأوسط",
+   "lang": "ar",
+   "ts": 1798076584000,
+   "cat": "عربي",
+   "country": "إيران",
+   "score": 59.89512172222222,
+   "verifiedBy": [
+    "الشرق الأوسط"
+   ],
+   "verifiedAt": 1798076764513,
+   "matches": 1,
+   "world": true,
+   "realImg": "https://aawsat.com/s3/files/styles/1200x600/public/2026-12/1923261_0.jpeg.webp",
+   "realVideo": "",
+   "hasRealMedia": true,
+   "imgLicensed": false,
+   "singleSource": true,
+   "breaking": true,
+   "breakingSince": 1798076764513,
+   "numbersRemoved": [],
+   "ar": {
+    "title": "إيران تصر على الرد وإسرائيل تحذرها من «ثمن باهظ»",
+    "summary": "تمسّكت إيران، أمس، بالرد على اغتيال مسؤول في الصناعات الكيميائية غرب طهران، ومقتل 3 من «الحرس الثوري» بضربة أميركية في جنوب العراق، وصفتهم قنوات تابعة لـ«الحرس»",
+    "body": "تمسّكت إيران، أمس، بالرد على اغتيال مسؤول في الصناعات الكيميائية غرب طهران، ومقتل 3 من «الحرس الثوري» بضربة أميركية في جنوب العراق، وصفتهم قنوات تابعة لـ«الحرس» بأنهم قادة ميدانيون في «فيلق القدس».\nوقال المتحدث باسم وزارة الدفاع، رضا طلائي نيك، إن بلاده ستتابع «حتماً» معاقبة الآمرين بالاغتيالات ومنفذيها، فيما توعّد «الحرس الثوري» واشنطن برد «حاسم وقاسٍ».\nوحذّر رئيس الوزراء الإسرائيلي، غادي آيزنكوت، إيران من أنها ستدفع «ثمناً باهظاً» إذا استخدمت أسلحة غير تقليدية، قائلاً إنه اتفق مع الرئيس الأميركي دونالد ترمب على معارضة تطويرها أسلحة كيميائية.\nوأبدى ترمب تريثاً، قائلاً في لقاء مارالاغو إنه لا «خطة فورية» لعمل عسكري، وإن من الأفضل لإيران أن «تُحسن التصرف»."
+   },
+   "en": {
+    "title": "Iran insists on responding, and Israel warns it of a “heavy price”",
+    "summary": "Yesterday, Iran insisted on responding to the assassination of an official in the chemical industries west of Tehran, and the killing of 3 Revolutionary Guard members in an American strike in southern Iraq, described by channels affiliated with the Guard.",
+    "body": "Yesterday, Iran insisted on responding to the assassination of an official in the chemical industries west of Tehran, and the killing of 3 Revolutionary Guard members in an American strike in southern Iraq. Channels affiliated with the Guard described them as field commanders in the Quds Force. Defense Ministry spokesman Reza Talaei Nik said that his country would “inevitably” continue to punish those who ordered the assassinations and those who carried them out, while the Revolutionary Guard threatened Washington with a “decisive and harsh” response. Israeli Prime Minister Gadi Eisenkot warned Iran that it would pay a “heavy price” if it used unconventional weapons, saying that he agreed with US President Donald Trump to oppose its development of chemical weapons. Trump showed patience, saying in the Mar-a-Lago meeting that there was no “immediate plan” for military action, and that it was better for Iran to “behave.”"
+   }
+  }
+ },
+ {
   "id": "4215c01aad",
   "title": "رحيل كلينت إيستوود أحد عمالقة «هوليوود»",
   "label": "عربي",
@@ -12,13 +52,13 @@
    "ts": 1798076260000,
    "cat": "عربي",
    "country": "",
-   "score": 59.88549672222222,
+   "score": 59.69712172222222,
    "verifiedBy": [
     "الشرق الأوسط",
     "الرؤية عمان",
     "سكاي نيوز عربية"
    ],
-   "verifiedAt": 1798076457564,
+   "verifiedAt": 1798076764513,
    "matches": 4,
    "world": false,
    "realImg": "https://static.srpcdigital.com/styles/1200x600/public/2026-12/1923252_0.jpeg.webp?VersionId=UFwSVDNalHuku2dSp6pclGRRZAamVEHW",
@@ -54,11 +94,11 @@
    "ts": 1798075187000,
    "cat": "عالمي",
    "country": "",
-   "score": 62.2297745,
+   "score": 62.0413995,
    "verifiedBy": [
     "NYT World"
    ],
-   "verifiedAt": 1798076457564,
+   "verifiedAt": 1798076764512,
    "matches": 1,
    "world": false,
    "realImg": "",
@@ -97,12 +137,12 @@
    "ts": 1798074761000,
    "cat": "سياسة",
    "country": "أمريكا",
-   "score": 68.96944116666667,
+   "score": 68.78106616666668,
    "verifiedBy": [
     "Al Jazeera English",
     "Gulf News"
    ],
-   "verifiedAt": 1798076457564,
+   "verifiedAt": 1798076764512,
    "matches": 2,
    "world": true,
    "realImg": "https://www.aljazeera.com/wp-content/uploads/2026/12/reuters_6b2c452f-1798063407.jpg?resize=1920%2C1440",
@@ -138,11 +178,11 @@
    "ts": 1798074572000,
    "cat": "سياسة",
    "country": "",
-   "score": 68.03548883333333,
+   "score": 67.66556616666666,
    "verifiedBy": [
     "NYT World"
    ],
-   "verifiedAt": 1798076158454,
+   "verifiedAt": 1798076764512,
    "matches": 1,
    "world": false,
    "realImg": "",
@@ -151,7 +191,7 @@
    "imgLicensed": false,
    "singleSource": true,
    "breaking": true,
-   "breakingSince": 1798072857410,
+   "breakingSince": 1798076764512,
    "numbersRemoved": [],
    "en": {
     "title": "As Trump Pushes Cuba for New Leader, a Castro Heir Steps Forward",
@@ -220,13 +260,13 @@
    "ts": 1798073351000,
    "cat": "اقتصاد",
    "country": "العراق",
-   "score": 66.1077745,
+   "score": 65.9193995,
    "verifiedBy": [
     "سكاي نيوز عربية",
     "فرانس 24 عربي",
     "الشرق الأوسط"
    ],
-   "verifiedAt": 1798076457564,
+   "verifiedAt": 1798076764512,
    "matches": 4,
    "world": true,
    "realImg": "https://www.skynewsarabia.com/images/v2/2026/10/23/1900255/1200/630/1-1900255.jpg",
@@ -262,12 +302,12 @@
    "ts": 1798073272000,
    "cat": "سياسة",
    "country": "أمريكا",
-   "score": 64.05949672222222,
+   "score": 63.87112172222222,
    "verifiedBy": [
     "القدس العربي",
     "الشرق الأوسط"
    ],
-   "verifiedAt": 1798076457564,
+   "verifiedAt": 1798076764512,
    "matches": 2,
    "world": true,
    "realImg": "https://media.alquds.co.uk/2026/12/3ipj-14-730x438-1-730x438-1.jpg",
@@ -303,11 +343,11 @@
    "ts": 1798073214000,
    "cat": "سياسة",
    "country": "أوكرانيا",
-   "score": 65.02405227777777,
+   "score": 64.83567727777778,
    "verifiedBy": [
     "CNN عربي"
    ],
-   "verifiedAt": 1798076457564,
+   "verifiedAt": 1798076764512,
    "matches": 1,
    "world": true,
    "realImg": "https://media.cnn.com/api/v1/images/stellar/prod/353505.jpg?c=16x9&q=w_800,c_fill",
@@ -343,12 +383,12 @@
    "ts": 1798072905000,
    "cat": "عالمي",
    "country": "أمريكا",
-   "score": 57.83521894444444,
+   "score": 57.64684394444444,
    "verifiedBy": [
     "القدس العربي دولي",
     "فرانس 24 عربي"
    ],
-   "verifiedAt": 1798076457564,
+   "verifiedAt": 1798076764513,
    "matches": 2,
    "world": true,
    "realImg": "https://cdn.alquds.com/uploads/eb075edd5efad4c57add7da4de030c97.jpg",
@@ -384,11 +424,11 @@
    "ts": 1798072839000,
    "cat": "عالمي",
    "country": "",
-   "score": 61.79488561111111,
+   "score": 61.60651061111111,
    "verifiedBy": [
     "Al Jazeera English"
    ],
-   "verifiedAt": 1798076457564,
+   "verifiedAt": 1798076764512,
    "matches": 1,
    "world": false,
    "realImg": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1798072758.jpg?resize=1620%2C1080&amp;quality=80",
@@ -424,12 +464,12 @@
    "ts": 1798072788000,
    "cat": "عالمي",
    "country": "روسيا",
-   "score": 60.76371894444444,
+   "score": 60.57534394444444,
    "verifiedBy": [
     "BBC عربي",
     "الأناضول"
    ],
-   "verifiedAt": 1798076457564,
+   "verifiedAt": 1798076764513,
    "matches": 2,
    "world": true,
    "realImg": "https://ichef.bbci.co.uk/news/1200/branded_arabic/1503/live/5d393f00-ff2d-11f1-98a3-c1a7b2fcc972.jpg",
@@ -449,9 +489,9 @@
     "body": "بدأ سريان وقف إطلاق النار بين أوكرانيا وروسيا لمدة يومين بمناسبة عيد الميلاد، بعدما أسفرت سلسلة من الضربات الروسية خلال الساعات الـ24 الماضية عن مقتل 16 شخصاً على الأقل وإصابة عدد أكبر بكثير من الأشخاص، بحسب السلطات.\nوجاء وقف إطلاق النار، الذي دخل حيز التنفيذ عند الساعة التاسعة من مساء الأربعاء بتوقيت غرينتش، بعد يوم شهد قصفاً مكثفاً على العاصمة الأوكرانية كييف، فضلاً عن مدينتي زابوريجيا ودنيبرو.\nوهذه أولى ثلاث هدن، مدة كل منها 48 ساعة، التزم البلدان بمراعاتها خلال فترة الأعياد. وستشمل الهدنتان المقبلتان رأس السنة الميلادية وعيد الميلاد لدى المسيحيين الأرثوذكس في السادس والسابع من يناير/كانون الثاني.\nوأكدت وزارتا الدفاع الروسية والأوكرانية، بعد وقت قصير من دخول الاتفاق حيز التنفيذ، التزامهما به، لكن البلدين تعهدا أيضاً بالرد على أي انتهاكات.\nوحظي الاتفاق بدعم الرئيس الأمريكي دونالد ترامب، الذي أجرى اتصالين هاتفيين منفصلين مع زعيمي البلدين بهذا الشأن في وقت سابق من ديسمبر/كانون الأول.\nوبعد وقت قصير من بدء سريان وقف إطلاق النار، بدا أن الهدنة صامدة في أنحاء أوكرانيا.\nوفي مدينة سومي، التي تبعد نحو 32 كيلومتراً عن الحدود الروسية، ساد الهدوء. وأخذت المدينة، التي اعتادت دوي الانفجارات ليلاً ونهاراً، تنعم بلحظات الصمت الأولى، فيما خيّم ضباب شتوي رطب على المدينة الغارقة في الظلام.\nوعبر الإنترنت، ناقش السكان كيفية الاستفادة من هذين اليومين الثمينين، سواء باصطحاب الأطفال إلى الحديقة، أو التجمع حول شجرة عيد الميلاد في ساحة عامة، أو الإصغاء إلى الصمت، أو ببساطة النوم.\nوظل البعض متشككاً في ظل غياب وقف دائم لإطلاق النار. فحتى لو صمدت الهدن الثلاث، يُرجّح أن تُراق الدماء في الفترات الفاصلة بينها وبعد انتهائها.\nوكتب الناشط السياسي روديون باشوك على منصة إكس: \"قد يسود الهدوء في كييف ولفيف، لكن هل يُحدث حقاً أي فرق أن تُقتل اليوم أم غداً؟\"\nوكانت روسيا قد شنت غزوها واسع النطاق لأوكرانيا في فبراير/شباط 2022، فيما تطالب كييف منذ سنوات عديدة بوقف دائم لإطلاق النار.\nوقال الرئيس الأوكراني فولوديمير زيلينسكي، في وقت سابق من الشهر الجاري، إن موقف أوكرانيا هو \"ألا نعود إلى الحرب بعد وقف إطلاق النار هذا\".\nوقالت السلطات إن موجة من الهجمات الجوية الروسية، شملت أكثر من 80 صاروخاً و200 طائرة مسيّرة بحسب وكالة فرانس برس، بدأت في وقت متأخر من الثلاثاء، واستمرت في بعض المناطق طوال الأربعاء، قبل دخول وقف إطلاق النار حيز التنفيذ.\nوقُتل تسعة أشخاص في زابوريجيا خلال 24 ساعة، من بينهم امرأة تبلغ من العمر 34 عاماً وابنتاها البالغتان من العمر 11 و13 عاماً. وتتعرض المدينة الواقعة جنوبي البلاد بالقرب من خط المواجهة لهجمات مكثفة منذ عدة أسابيع.\nوقُتل ستة أشخاص في كييف منذ وقت متأخر من الثلاثاء وعلى مدار يوم الأربعاء، من بينهم أربعة على الأقل قُتلوا في ضربة روسية استهدفت حي بوديلسكي في العاصمة، خلال الساعات التي سبقت دخول وقف إطلاق النار حيز التنفيذ.\nوقال وزير الخارجية الأوكراني أيضاً إن روسيا استهدفت مكاتب بعثة اللجنة الدولية للصليب الأحمر في كييف، ما أدى إلى اندلاع حريق في المبنى.\nوفي مدينة دنيبرو، الواقعة إلى الشمال قليلاً، قُتلت امرأة تبلغ من العمر 58 عاماً وأُصيب رجل يبلغ من العمر 79 عاماً، في ضربة وقعت ليل الثلاثاء الأربعاء، بحسب حاكم المنطقة.\nوعقب الضربات، قالت مسؤولة السياسة الخارجية في الاتحاد الأوروبي، كايا كالاس، إن \"وحشية موسكو تتجلى بوضوح\"، وإن \"العالم سيراقب\" مدى احترامها لاتفاق وقف إطلاق النار.\nتعيش أولها، البالغة من العمر 41 عاماً، بالقرب من كييف، وتقول إنها \"لا تجد كلمات\" تصف بها ما كانت عليه الهجمات خلال الأسابيع القليلة الماضية.\nوتقول لبي بي سي: \"الأمر صعب، فبحسب ما نعرفه عن الروس، يقولون شيئاً ويفعلون شيئاً آخر\".\nوتضيف أولها: \"لست واثقة بنسبة 100 في المئة من أننا سننعم بفترة من الهدوء\".\nلكنها تخطط لقضاء عيد الميلاد مع أصدقائها وتعويض ما فاتها من النوم، إذ لم تحظَ بقسط كافٍ منه في الآونة الأخيرة، وتأمل أن يصمد وقف إطلاق النار في المدن وفي جميع أنحاء أوكرانيا أيضاً.\nوعلى غرار كثير من الأوكرانيين، تشكك أولها في إمكانية أن تمهّد هذه الهدن الطريق لفترة أطول من السلام.\nوتقول: \"بصراحة، لا أعتقد أن الحرب ستنتهي قريباً، وليس لديّ أي أصدقاء يعتقدون ذلك أيضاً\".\nوتضيف أولها: \"قد يسود الهدوء الآن، لكننا نتوقع بعد ذلك أن نشهد عدداً أكبر من الهجمات الصاروخية\".\nوأشاد أوكرانيون على مواقع التواصل الاجتماعي بوقف إطلاق النار بعد وقت قصير من دخوله حيز التنفيذ، معربين عن أملهم في أن يؤدي إلى توقف القتال لفترة أطول.\nوكتب أحدهم الأربعاء: \"ما نحتاج إليه ليس توقفاً مؤقتاً للقتال"
    },
    "en": {
-    "title": "A two-day Christmas ceasefire between Ukraine and Russia takes effect",
+    "title": "A two-day ceasefire between Ukraine and Russia comes into effect on the occasion of Christmas",
     "summary": "A ceasefire between Russia and Ukraine took effect for an hour on the occasion of Christmas, amid cautious calm, after Russian strikes that killed at least one person. This is the first of three truces agreed upon by the two countries during the holiday period, amid hopes that it will pave the way for a longer-term peace.",
-    "body": "A two-day Christmas ceasefire between Ukraine and Russia came into force, after a series of Russian strikes over the past 24 hours killed at least 16 people and injured many more people, according to authorities. The ceasefire, which entered into force at nine o'clock on Wednesday evening GMT, came after a day that witnessed intense bombing of the Ukrainian capital, Kiev, as well as the cities of Zaporizhya and Dnipro. This is the first of three truces, each lasting 48 hours, that the two countries committed to observing during the holiday period. The next two truces will include New Year and Christmas for Orthodox Christians on January 6 and 7. Shortly after the agreement entered into force, the Russian and Ukrainian Defense Ministries confirmed their commitment to it, but the two countries also pledged to respond to any violations. The agreement received the support of US President Donald Trump, who made two separate phone calls with the leaders of the two countries in this regard earlier in December. Shortly after the ceasefire took effect, the truce appeared to be holding across Ukraine. In the city of Sumy, which is about 32 kilometers from the Russian border, calm prevailed. The city, which was accustomed to the sound of explosions day and night, began to enjoy the first moments of silence, while a humid winter fog descended over the city immersed in darkness. Online, residents discussed how to take advantage of these two precious days, whether by taking the children to the park, gathering around a Christmas tree in a public square, listening to the silence, or simply sleeping. Some remained skeptical in the absence of a permanent ceasefire. Even if the three truces hold, it is likely that blood will be shed in the periods between them and after they end. Political activist Rodion Pashuk wrote on the X platform: “Calm may prevail in Kiev and Lviv, but does it really make any difference whether you are killed today or tomorrow?”\nRussia launched its large-scale invasion of Ukraine in February 2022, while Kiev has been demanding a permanent ceasefire for many years. Ukrainian President Volodymyr Zelensky said earlier this month that Ukraine's position is \"not to return to war after this ceasefire.\" The authorities said that a wave of Russian air attacks, which included more than 80 missiles and 200 drones, according to Agence France-Presse, began late Tuesday, and continued in some areas throughout Wednesday, before the ceasefire entered into force. Nine people were killed in Zaporizhya within 24 hours, including a 34-year-old woman and her two daughters, aged 11 and 13. The city, located in the south of the country near the front line, has been subjected to intense attacks for several weeks. Six people were killed in Kiev since late Tuesday and throughout the day on Wednesday, including at least four who were killed in a Russian strike targeting the Podilsky district of the capital, during the hours before the ceasefire took effect. The Ukrainian Foreign Minister also said that Russia targeted the offices of the International Committee of the Red Cross delegation in Kiev, causing a fire to break out in the building. In the city of Dnipro, located slightly to the north, a 58-year-old woman was killed and a 79-year-old man was injured in a strike that occurred on Tuesday night, according to the region’s governor. Following the strikes, European Union foreign policy chief Kaya Kallas said that “Moscow’s brutality is clearly evident,” and that “the world will be watching” the extent to which it respects the ceasefire agreement. Olha, 41, lives near Kiev and says she has “no words” to describe what the attacks have been like over the past few weeks. “It is difficult,” she told the BBC. “According to what we know about the Russians, they say one thing and do another.” She adds: “I am not 100 percent confident that we will enjoy a period of calm.” But she plans to spend Christmas with her friends and catch up on the sleep she's been missing lately, and she hopes the ceasefire will hold in the cities and throughout Ukraine as well. Like many Ukrainians, Olaha is skeptical that these truces can pave the way for a longer period of peace. “Honestly, I don’t think the war will end soon, and I don’t have any friends who think so either,” she says. The first one adds: “Calm may prevail now, but after that we expect to witness a greater number of missile attacks.” Ukrainians on social media praised the ceasefire shortly after it took effect, expressing their hope that it would lead to a longer cessation of fighting. “What we need is not a temporary pause in the fighting,” one wrote on Wednesday"
+    "body": "A two-day Christmas ceasefire between Ukraine and Russia came into force, after a series of Russian strikes over the past 24 hours killed at least 16 people and injured many more people, according to authorities. The ceasefire, which entered into force at nine o'clock on Wednesday evening GMT, came after a day that witnessed intense bombing of the Ukrainian capital, Kiev, as well as the cities of Zaporizhya and Dnipro. This is the first of three truces, each lasting 48 hours, that the two countries committed to observing during the holiday period. The next two truces will include New Year and Christmas for Orthodox Christians on January 6 and 7. Shortly after the agreement entered into force, the Russian and Ukrainian Defense Ministries confirmed their commitment to it, but the two countries also pledged to respond to any violations. The agreement received the support of US President Donald Trump, who made two separate phone calls with the leaders of the two countries in this regard earlier in December. Shortly after the ceasefire took effect, the truce appeared to be holding across Ukraine. In the city of Sumy, which is about 32 kilometers from the Russian border, calm prevailed. The city, which was accustomed to the sound of explosions day and night, began to enjoy the first moments of silence, while a humid winter fog descended over the city immersed in darkness. Online, residents discussed how to take advantage of these two precious days, whether by taking the children to the park, gathering around a Christmas tree in a public square, listening to the silence, or simply sleeping. Some remained skeptical in the absence of a permanent ceasefire. Even if the three truces hold, it is likely that blood will be shed in the periods between them and after they end. Political activist Rodion Pashuk wrote on the X platform: “Calm may prevail in Kiev and Lviv, but does it really make any difference whether you are killed today or tomorrow?”\nRussia launched its large-scale invasion of Ukraine in February 2022, while Kiev has been demanding a permanent ceasefire for many years. Ukrainian President Volodymyr Zelensky said earlier this month that Ukraine's position is \"not to return to war after this ceasefire.\" The authorities said that a wave of Russian air attacks, which included more than 80 missiles and 200 drones, according to Agence France-Presse, began late Tuesday, and continued in some areas throughout Wednesday, before the ceasefire entered into force. Nine people were killed in Zaporizhya within 24 hours, including a 34-year-old woman and her two daughters, aged 11 and 13. The city, located in the south of the country near the front line, has been subjected to intense attacks for several weeks. Six people were killed in Kiev since late Tuesday and throughout the day on Wednesday, including at least four who were killed in a Russian strike targeting the Podilsky district of the capital, during the hours before the ceasefire took effect. The Ukrainian Foreign Minister also said that Russia targeted the offices of the International Committee of the Red Cross delegation in Kiev, causing a fire to break out in the building. In the city of Dnipro, located slightly to the north, a 58-year-old woman was killed and a 79-year-old man was injured in a strike that occurred on Tuesday night, according to the region’s governor. Following the strikes, European Union foreign policy chief Kaya Kallas said that “Moscow’s brutality is clearly evident,” and that “the world will be watching” the extent to which it respects the ceasefire agreement. Olha, 41, lives near Kiev and says she has “no words” to describe what the attacks have been like over the past few weeks. “It is difficult,” she told the BBC. “According to what we know about the Russians, they say one thing and do another.” She adds, “I am not 100 percent confident that we will enjoy a period of calm.” But she plans to spend Christmas with her friends and catch up on the sleep she's been missing lately, and she hopes the ceasefire will hold in the cities and throughout Ukraine as well. Like many Ukrainians, Olaha is skeptical that these truces can pave the way for a longer period of peace. “Honestly, I don’t think the war will end soon, and I don’t have any friends who think so either,” she says. The first one adds: “Calm may prevail now, but after that we expect to witness a greater number of missile attacks.” Ukrainians on social media praised the ceasefire shortly after it took effect, expressing their hope that it would lead to a longer cessation of fighting. “What we need is not a temporary pause in the fighting,” one wrote on Wednesday"
    }
   }
  },
@@ -468,13 +508,13 @@
    "ts": 1798072769000,
    "cat": "اقتصاد",
    "country": "أمريكا",
-   "score": 67.75210783333333,
+   "score": 67.56373283333333,
    "verifiedBy": [
     "BBC World",
     "Al Jazeera English",
     "France 24 English"
    ],
-   "verifiedAt": 1798076457564,
+   "verifiedAt": 1798076764512,
    "matches": 3,
    "world": true,
    "realImg": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/85d9/live/ed059a40-ff2b-11f1-98a3-c1a7b2fcc972.jpg",
@@ -493,7 +533,7 @@
    "ar": {
     "title": "الولايات المتحدة والصين تتفقان على تمديد الهدنة التجارية ستة أشهر",
     "summary": "اتفقت الولايات المتحدة والصين على تمديد الهدنة التجارية بينهما لمدة ستة أشهر، مع إبقاء الرسوم الجمركية عند مستوياتها الحالية حتى 10 يوليو وتجنب تصعيد جديد بين أكبر اقتصادين في العالم، حسبما أعلن الرئيس الأمريكي دونالد ترامب يوم الأربعاء.",
-    "body": "أعلن وزير الخزانة سكوت بيسنت والممثل التجاري جاميسون جرير، اليوم الأربعاء، أن الولايات المتحدة والصين اتفقتا على تمديد الهدنة التجارية بينهما لمدة ستة أشهر. وقال الزوجان في بيان إن التمديد \"يتجنب حدوث اضطراب غير ضروري للاقتصاد، بينما نكثف جهودنا لاستعادة الصناعات الحيوية\". وتأتي هذه الخطوة في الوقت الذي يدرس فيه الرئيس الأمريكي دونالد ترامب ما إذا كان سيوافق على قانون شامل من الحزبين لتشديد القيود على صادرات أشباه الموصلات الأمريكية المتقدمة - وهو اقتراح انتقدته بكين. ولم تعلق الصين بعد على الاتفاقية. اتصلت بي بي سي بالسفارة الصينية في واشنطن العاصمة للتعليق. ونشر بيسنت على موقع X أن علاقة واشنطن مع بكين كانت \"الأقوى على الإطلاق\" على خلفية أربعة اجتماعات \"تاريخية\" مع الرئيس شي جين بينغ. وكتب بيسنت: \"سنواصل العمل مع نظرائنا الصينيين لإقامة علاقة تجارية تعيد المزيد من الإنتاج إلى الولايات المتحدة، مع حماية أمننا القومي\". وقال ترامب خلال حدث زراعي في فلوريدا يوم الأربعاء إن التمديد لمدة ستة أشهر سيساعد على \"تجنب المزيد من التصعيد\" ويسمح للولايات المتحدة \"بمواصلة تقدمنا ​​غير المسبوق\". وقال ترامب خلال توقيعه على قانون جديد من شأنه أن يوسع إمكانية الحصول على القروض وغيرها من التدابير للمنتجين الأمريكيين، إن تمديد الهدنة سيكون أيضًا أمرًا رائعًا للمزارعين. وكانت بكين قد وافقت في السابق على شراء المزيد من المنتجات الزراعية الأمريكية كجزء من اتفاق هدنة مع البيت الأبيض. وقال ترامب إن الاتفاق الأخير كان \"جيدا للصين، وهو جيد بالنسبة لنا لأن الصين هي المشتري رقم واحد لدينا، وسوف يشترون الآن أكثر مما اشتروه من قبل\". ولطالما جادل الرئيس بأن التعريفات الجمركية ستعالج الاختلالات التجارية بين الولايات المتحدة وشركائها الاقتصاديين. في العام الماضي، اشترت الولايات المتحدة من الصين سلعا تزيد قيمتها على 200 مليار دولار عما باعتها لها، بانخفاض قدره النصف تقريبا عن ذروتها في عام 2018. ويعني التمديد أن اتفاقية الهدنة التجارية التي أبرمها الجانبان في كوريا الجنوبية في أكتوبر 2025 ستظل سارية حتى 10 يوليو على الأقل من العام المقبل. واتفق الجانبان على تخفيض كبير في الرسوم الجمركية بين أكبر اقتصادين في العالم، فضلا عن إزالة ضوابط التصدير التي تهدد بإضعاف النمو الاقتصادي العالمي. وبموجب الاتفاق، وافقت بكين على شراء السلع الزراعية الأمريكية وكذلك تعليق قيود التصدير على العناصر الأرضية النادرة، والتي تعتبر ضرورية لمعظم الصناعات التكنولوجية والتي تقوم الصين بتكرير 90٪ من الإمدادات العالمية منها. وقال جيف مون، المساعد السابق للممثل التجاري الأمريكي للصين، لبي بي سي إن التمديد الأخير سيكون مفيدا لكلا الجانبين نظرا لضوابط التصدير الجديدة هذا الأسبوع على رقائق الكمبيوتر التي أقرها الكونجرس. ورفض ترامب حتى الآن الالتزام بالتوقيع على تشريع مراقبة الصادرات الذي من شأنه أن يقيد مبيعات رقائق الذكاء الاصطناعي الأمريكية الأكثر تقدما في الخارج. تقع أشباه الموصلات في قلب السباق التكنولوجي في الولايات المتحدة والصين، حيث تعمل الرقائق على تعزيز تطوير الذكاء الاصطناعي والأنظمة العسكرية الحديثة والقدرة التنافسية الاقتصادية. وقال مون إن الرئيس الأمريكي سيحتاج إلى وقت للتوصل إلى ترتيب مع بكين ومنع الانتقام. وأضاف مون أن بكين، في الوقت نفسه، تريد الوقت لأنها تعتقد أن ترامب فقد السيطرة مؤقتًا على سياسة التصدير الأمريكية، لكنها يمكن أن تخفف تدريجيًا من إجراءات الكونجرس الأكثر صرامة من خلال ضعف التنفيذ. وهددت بكين بالانتقام من القانون المقترح، ووصفت القواعد بأنها \"فظيعة بطبيعتها\"."
+    "body": "أعلن وزير الخزانة سكوت بيسنت والممثل التجاري جاميسون جرير، اليوم الأربعاء، أن الولايات المتحدة والصين اتفقتا على تمديد الهدنة التجارية بينهما لمدة ستة أشهر. وقال الزوجان في بيان إن التمديد \"يتجنب حدوث اضطراب غير ضروري للاقتصاد، بينما نكثف جهودنا لاستعادة الصناعات الحيوية\". وتأتي هذه الخطوة في الوقت الذي يدرس فيه الرئيس الأمريكي دونالد ترامب ما إذا كان سيوافق على قانون شامل من الحزبين لتشديد القيود على صادرات أشباه الموصلات الأمريكية المتقدمة - وهو اقتراح انتقدته بكين. ولم تعلق الصين بعد على الاتفاقية. اتصلت بي بي سي بالسفارة الصينية في واشنطن العاصمة للتعليق. ونشر بيسنت على موقع X أن علاقة واشنطن مع بكين كانت \"الأقوى على الإطلاق\" على خلفية أربعة اجتماعات \"تاريخية\" مع الرئيس شي جين بينغ. وكتب بيسنت: \"سنواصل العمل مع نظرائنا الصينيين لإقامة علاقة تجارية تعيد المزيد من الإنتاج إلى الولايات المتحدة، مع حماية أمننا القومي\". وقال ترامب خلال حدث زراعي في فلوريدا يوم الأربعاء إن التمديد لمدة ستة أشهر سيساعد على \"تجنب المزيد من التصعيد\" ويسمح للولايات المتحدة \"بمواصلة تقدمنا ​​غير المسبوق\". وقال ترامب خلال توقيعه على قانون جديد من شأنه أن يوسع إمكانية الحصول على القروض وغيرها من التدابير للمنتجين الأمريكيين، إن تمديد الهدنة سيكون أيضًا أمرًا رائعًا للمزارعين. وكانت بكين قد وافقت في السابق على شراء المزيد من المنتجات الزراعية الأمريكية كجزء من اتفاق هدنة مع البيت الأبيض. وقال ترامب إن الاتفاق الأخير كان \"جيدا للصين، وهو جيد بالنسبة لنا لأن الصين هي المشتري رقم واحد لدينا، وسوف يشترون الآن أكثر مما اشتروه من قبل\". ولطالما جادل الرئيس بأن التعريفات الجمركية ستعالج الاختلالات التجارية بين الولايات المتحدة وشركائها الاقتصاديين. في العام الماضي، اشترت الولايات المتحدة من الصين سلعا تزيد قيمتها على 200 مليار دولار عما باعتها لها، بانخفاض نحو النصف عن ذروتها في عام 2018. ويعني التمديد أن اتفاقية الهدنة التجارية التي أبرمها الجانبان في كوريا الجنوبية في أكتوبر 2025 ستظل سارية حتى 10 يوليو على الأقل من العام المقبل. واتفق الجانبان على تخفيض كبير في الرسوم الجمركية بين أكبر اقتصادين في العالم، فضلا عن إزالة ضوابط التصدير التي تهدد بإضعاف النمو الاقتصادي العالمي. وبموجب الاتفاق، وافقت بكين على شراء السلع الزراعية الأمريكية وكذلك تعليق قيود التصدير على العناصر الأرضية النادرة، والتي تعتبر ضرورية لمعظم الصناعات التكنولوجية والتي تقوم الصين بتكرير 90٪ من الإمدادات العالمية منها. وقال جيف مون، المساعد السابق للممثل التجاري الأمريكي للصين، لبي بي سي إن التمديد الأخير سيكون مفيدا لكلا الجانبين نظرا لضوابط التصدير الجديدة هذا الأسبوع على رقائق الكمبيوتر التي أقرها الكونجرس. ورفض ترامب حتى الآن الالتزام بالتوقيع على تشريع مراقبة الصادرات الذي من شأنه أن يقيد مبيعات رقائق الذكاء الاصطناعي الأمريكية الأكثر تقدما في الخارج. تقع أشباه الموصلات في قلب السباق التكنولوجي في الولايات المتحدة والصين، حيث تعمل الرقائق على تعزيز تطوير الذكاء الاصطناعي والأنظمة العسكرية الحديثة والقدرة التنافسية الاقتصادية. وقال مون إن الرئيس الأمريكي سيحتاج إلى وقت للتوصل إلى ترتيب مع بكين ومنع الانتقام. وأضاف مون أن بكين، في الوقت نفسه، تريد الوقت لأنها تعتقد أن ترامب فقد السيطرة مؤقتًا على سياسة التصدير الأمريكية، لكنها يمكن أن تخفف تدريجيًا من إجراءات الكونجرس الأكثر صرامة من خلال ضعف التنفيذ. وهددت بكين بالانتقام من القانون المقترح، ووصفت القواعد بأنها \"فظيعة بطبيعتها\"."
    }
   }
  },
@@ -594,11 +634,11 @@
    "ts": 1798071231000,
    "cat": "رياضة",
    "country": "المغرب",
-   "score": 42.812218944444446,
+   "score": 42.623843944444445,
    "verifiedBy": [
     "سكاي نيوز عربية"
    ],
-   "verifiedAt": 1798076457566,
+   "verifiedAt": 1798076764515,
    "matches": 1,
    "world": true,
    "realImg": "https://www.skynewsarabia.com/images/v1/2026/12/24/1913267/1200/630/1-1913267.jpg",
@@ -801,13 +841,13 @@
    "ts": 1798070133000,
    "cat": "سياسة",
    "country": "أمريكا",
-   "score": 62.14121894444445,
+   "score": 61.952843944444446,
    "verifiedBy": [
     "فرانس 24 عربي",
     "سكاي نيوز عربية",
     "الجزيرة نت"
    ],
-   "verifiedAt": 1798076457564,
+   "verifiedAt": 1798076764512,
    "matches": 4,
    "world": true,
    "realImg": "https://s.france24.com/media/display/1879df3e-a166-11f1-b2da-005056bfb2b6/w:1280/p:16x9/AP26159716848955.jpg",
@@ -883,11 +923,11 @@
    "ts": 1798069899000,
    "cat": "عالمي",
    "country": "",
-   "score": 74.99821894444445,
+   "score": 74.80984394444445,
    "verifiedBy": [
     "CNN عربي"
    ],
-   "verifiedAt": 1798076457563,
+   "verifiedAt": 1798076764512,
    "matches": 1,
    "world": false,
    "realImg": "https://media.cnn.com/api/v1/images/stellar/prod/353504.jpg?c=16x9&q=w_800,c_fill",
@@ -1250,12 +1290,12 @@
    "ts": 1798068262000,
    "cat": "سياسة",
    "country": "إيران",
-   "score": 63.99783005555555,
+   "score": 63.80945505555555,
    "verifiedBy": [
     "BBC عربي",
     "فرانس 24 عربي"
    ],
-   "verifiedAt": 1798076457564,
+   "verifiedAt": 1798076764512,
    "matches": 2,
    "world": true,
    "realImg": "https://ichef.bbci.co.uk/news/1200/branded_arabic/c7b1/live/7eead650-ff1d-11f1-857b-116d6e26972c.jpg",
@@ -1332,14 +1372,14 @@
    "ts": 1798068113000,
    "cat": "سياسة",
    "country": "أمريكا",
-   "score": 80.9067745,
+   "score": 80.7183995,
    "verifiedBy": [
     "Egyptian Gazette",
     "Al Jazeera English",
     "France 24 English",
     "BBC World"
    ],
-   "verifiedAt": 1798076457563,
+   "verifiedAt": 1798076764510,
    "matches": 6,
    "world": true,
    "realImg": "https://egyptian-gazette.com/wp-content/uploads/2026/12/IMG_8592-scaled.webp",
@@ -1535,11 +1575,11 @@
    "ts": 1798066483000,
    "cat": "صحة",
    "country": "الهند",
-   "score": 57.91066338888889,
+   "score": 57.722288388888884,
    "verifiedBy": [
     "BBC World"
    ],
-   "verifiedAt": 1798076457564,
+   "verifiedAt": 1798076764513,
    "matches": 1,
    "world": true,
    "realImg": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/7432/live/350b4a70-fd41-11f1-ad09-436e17b59a2d.jpg",
@@ -1558,7 +1598,7 @@
    "ar": {
     "title": "الطبيب يواجه عمالقة الرعاية الصحية في الهند لإنقاذ الأطفال",
     "summary": "أصبح طبيب أطفال هندي شخصية عامة من خلال توليه شركات الأدوية القوية.",
-    "body": "خارج مصعد أحد الفنادق في دلهي مؤخرًا، تفاجأ الدكتور سيفارانجاني سانتوش. تعرف عليها رجل برفقة ابنه وصديق وأوقفها. أخبرها أنه هو نفسه طبيب. هناك تحيات وأحاديث متحمسة وطلبات لالتقاط صور شخصية. وهذا ليس الاستقبال الذي يتوقعه المرء من طبيب أطفال متواضع. لكن الدكتور سانتوش لم يعد مجرد طبيب يعالج الأطفال. أصبحت السيدة البالغة من العمر 49 عامًا شخصية عامة، مع مليون متابع على إنستغرام وحملة استمرت ثماني سنوات ضد التسويق المضلل لمنتجات معالجة الجفاف عن طريق الفم، الأمر الذي جعلها في مواجهة مع بعض أكبر شركات الرعاية الصحية الاستهلاكية في الهند. نشأت الدكتورة سانتوش في عائلة من الأطباء في مدينة حيدر أباد الجنوبية، حيث كان جدها ووالدها يمارسان الطب. بدا أن اتباع خطاهم أمر لا مفر منه تقريبًا، على الرغم من أنها فكرت لفترة وجيزة في مسارات أخرى. قالت لي: \"عندما كنت أشاهد الأفلام التي يقوم فيها مفتش بعمل جيد حقًا أو محامٍ يقاتل من أجل قضية جيدة ويفوز، اعتدت أن ألهمني لكي أصبح ضابطة شرطة أو محامية\". \"أنا دائمًا هذا النوع المثالي من الأشخاص.\"\nبدأت حملتها منذ حوالي 10 سنوات، عندما سألت إحدى الأمهات عما إذا كان مشروب الفاكهة المعبأ الشهير هو نفس أملاح معالجة الجفاف عن طريق الفم، أو ORS، التي تستخدم لعلاج الجفاف. \"قلت:\" يجب أن يكون هو نفسه \". تتذكر قائلة: \"لم أفكر في الأمر أبدًا\". لكن الدكتور سانتوش بدأ يلاحظ أن بعض الأطفال المصابين بالإسهال لم يتحسنوا على الرغم من أن والديهم أعطوهم ما يعتقدون أنه أملاح الإماهة الفموية. وكان البعض يزداد سوءًا ويحتاجون إلى دخول المستشفى. طلبت من الآباء إحضار الحزم التي كانوا يستخدمونها. ما أذهلها هو أن ORSL، وهو مشروب إلكتروليت قائم على الفاكهة، يحتوي على ما يقرب من 10 أضعاف كمية السكر التي توصي بها منظمة الصحة العالمية، كما تقول، ومع ذلك تم تسويقه بطريقة يمكن أن \"تسبب الارتباك\". وتوضح أن السكر الزائد يمكن أن يسحب الماء إلى الأمعاء بدلاً من مساعدة الجسم على امتصاصه، مما قد يؤدي إلى تفاقم الإسهال والجفاف. بدأت الدكتورة سانتوش باستجواب الممثلين الطبيين الذين زاروا عيادتها: لماذا كانوا يبيعون المشروب على أنه أملاح الإماهة الفموية؟ وتقول إنه سرعان ما ظهر إخلاء المسؤولية على العبوة: \"لا تعطيه أثناء الإسهال\".\nوتقدر أنه في وقت ما، كان ما يقرب من 90٪ من الآباء الذين استشاروها بشأن معالجة الجفاف يستخدمون هذه المشروبات السكرية. غالبًا ما كانت أكياس أملاح الإماهة الفموية الأصلية غير متوفرة في الصيدليات. وتقول إن الحافز التجاري كان واضحًا: \"هامش الربح أقل جدًا بالنسبة لهذه الأكياس\".\nأدركت الدكتورة سانتوش أنها بحاجة إلى نقل المعركة إلى ما هو أبعد من عيادتها، لكن لم يكن لديها أدنى فكرة عن كيفية القيام بذلك. وفي عام 2018، لجأت إلى شقيقها وابن عمها للحصول على المشورة. وتقول: \"لقد قالوا إن الطريقة الوحيدة التي يمكنك من خلالها القيام بذلك هي من خلال وسائل التواصل الاجتماعي\". وساعد أقاربها في فتح حساباتها. \"حتى ذلك الحين لم أكن أعرف ما هو تويتر، ولم أكن أعرف ما هو إنستغرام.\"\nووضعتها الحملة في مواجهة شركات قوية وعرّضتها للإساءة عبر الإنترنت. وحذرت إحدى الرسائل: \"سوف تُقتل. ألا تعلم أن الأشخاص الطيبين يُقتلون؟\"\nوكانت عائلتها تخشى على سلامتها، لكن الدكتورة سانتوش كانت أكثر انزعاجًا بسبب بطء وتيرة العملية التنظيمية. \"كم عدد الأطفال الذين يجب أن يموتوا؟ كم عدد الأطفال الذين سيدخلون المستشفى؟ لماذا تستغرق هذه الحالة وقتا طويلا؟\" تقول. لكن تقريرًا إخباريًا أشار إلى أنه لا يزال بإمكان الشركات استخدام أملاح الإماهة الفموية في علامتها التجارية مع إخلاء المسؤولية. غاضبة، سجلت مقطع فيديو تنتقد فيه هيئة سلامة الغذاء. لقد قامت بفحص الموقع الإلكتروني للهيئة التنظيمية وأدركت أنها حققت انتصارًا تاريخيًا. سحب الأمر الصادر في 14 أكتوبر الأذونات السابقة، مما سمح للعلامات التجارية باستخدام \"ORS\" في أسمائها. وحظر توضيح خارجي في اليوم التالي استخدامه في العلامات التجارية وأسماء المنتجات، بما في ذلك كبادئة أو لاحقة، للمنتجات - بما في ذلك المشروبات القائمة على الفاكهة - التي لا تستوفي معايير منظمة الصحة العالمية. قالت له: \"لا\". \"هذه المشاعر التي أشعر بها، الكثير من الأمهات في الهند اللاتي دعمنني، سيشعرن بنفس الشعور. لذلك أريد أن أشاركهن إياها.\"\nوقال Kenvue، صانع ORSL، في بيان"
+    "body": "خارج مصعد أحد الفنادق في دلهي مؤخرًا، تفاجأ الدكتور سيفارانجاني سانتوش. تعرف عليها رجل برفقة ابنه وصديق وأوقفها. أخبرها أنه هو نفسه طبيب. هناك تحيات وأحاديث متحمسة وطلبات لالتقاط صور شخصية. وهذا ليس الاستقبال الذي يتوقعه المرء من طبيب أطفال متواضع. لكن الدكتور سانتوش لم يعد مجرد طبيب يعالج الأطفال. أصبحت السيدة البالغة من العمر 49 عامًا شخصية عامة، مع مليون متابع على إنستغرام وحملة استمرت ثماني سنوات ضد التسويق المضلل لمنتجات معالجة الجفاف عن طريق الفم، الأمر الذي جعلها في مواجهة مع بعض أكبر شركات الرعاية الصحية الاستهلاكية في الهند. نشأت الدكتورة سانتوش في عائلة من الأطباء في مدينة حيدر أباد الجنوبية، حيث كان جدها ووالدها يمارسان الطب. بدا أن اتباع خطاهم أمر لا مفر منه تقريبًا، على الرغم من أنها فكرت لفترة وجيزة في مسارات أخرى. قالت لي: \"عندما كنت أشاهد الأفلام التي يقوم فيها مفتش بعمل جيد حقًا أو محامٍ يقاتل من أجل قضية جيدة ويفوز، اعتدت أن ألهمني لكي أصبح ضابطة شرطة أو محامية\". \"أنا دائمًا هذا النوع المثالي من الأشخاص.\"\nبدأت حملتها منذ حوالي 10 سنوات، عندما سألت إحدى الأمهات عما إذا كان مشروب الفاكهة المعبأ الشهير هو نفس أملاح معالجة الجفاف عن طريق الفم، أو ORS، التي تستخدم لعلاج الجفاف. \"قلت:\" يجب أن يكون هو نفسه \". وتتذكر قائلة: \"لم أفكر في الأمر أبدًا\". لكن الدكتور سانتوش بدأ يلاحظ أن بعض الأطفال المصابين بالإسهال لم يتحسنوا على الرغم من أن والديهم أعطوهم ما يعتقدون أنه أملاح الإماهة الفموية. وكان البعض يزداد سوءًا ويحتاجون إلى دخول المستشفى. طلبت من الآباء إحضار الحزم التي كانوا يستخدمونها. ما أذهلها هو أن ORSL، وهو مشروب إلكتروليت قائم على الفاكهة، يحتوي على ما يقرب من 10 أضعاف كمية السكر التي توصي بها منظمة الصحة العالمية، كما تقول، ومع ذلك تم تسويقه بطريقة يمكن أن \"تسبب الارتباك\". وتوضح أن السكر الزائد يمكن أن يسحب الماء إلى الأمعاء بدلاً من مساعدة الجسم على امتصاصه، مما قد يؤدي إلى تفاقم الإسهال والجفاف. بدأت الدكتورة سانتوش باستجواب الممثلين الطبيين الذين زاروا عيادتها: لماذا كانوا يبيعون المشروب على أنه أملاح الإماهة الفموية؟ وتقول إنه سرعان ما ظهر إخلاء المسؤولية على العبوة: \"لا تعطيه أثناء الإسهال\".\nوتقدر أنه في وقت ما، كان ما يقرب من 90٪ من الآباء الذين استشاروها بشأن معالجة الجفاف يستخدمون هذه المشروبات السكرية. غالبًا ما كانت أكياس أملاح الإماهة الفموية الأصلية غير متوفرة في الصيدليات. وتقول إن الحافز التجاري كان واضحًا: \"هامش الربح أقل جدًا بالنسبة لهذه الأكياس\".\nأدركت الدكتورة سانتوش أنها بحاجة إلى نقل المعركة إلى ما هو أبعد من عيادتها، لكن لم يكن لديها أدنى فكرة عن كيفية القيام بذلك. وفي عام 2018، لجأت إلى شقيقها وابن عمها للحصول على المشورة. وتقول: \"لقد قالوا إن الطريقة الوحيدة التي يمكنك من خلالها القيام بذلك هي من خلال وسائل التواصل الاجتماعي\". وساعد أقاربها في فتح حساباتها. \"حتى ذلك الحين لم أكن أعرف ما هو تويتر، ولم أكن أعرف ما هو إنستغرام.\"\nووضعتها الحملة في مواجهة شركات قوية وعرّضتها للإساءة عبر الإنترنت. وحذرت إحدى الرسائل: \"سوف تُقتل. ألا تعلم أن الأشخاص الطيبين يُقتلون؟\"\nوكانت عائلتها تخشى على سلامتها، لكن الدكتورة سانتوش كانت أكثر انزعاجًا بسبب بطء وتيرة العملية التنظيمية. \"كم عدد الأطفال الذين يجب أن يموتوا؟ كم عدد الأطفال الذين سيدخلون المستشفى؟ لماذا تستغرق هذه الحالة وقتا طويلا؟\" تقول. لكن تقريرًا إخباريًا أشار إلى أنه لا يزال بإمكان الشركات استخدام أملاح الإماهة الفموية في علامتها التجارية مع إخلاء المسؤولية. غاضبة، سجلت مقطع فيديو تنتقد فيه هيئة سلامة الغذاء. لقد قامت بفحص الموقع الإلكتروني للهيئة التنظيمية وأدركت أنها حققت انتصارًا تاريخيًا. سحب الأمر الصادر في 14 أكتوبر الأذونات السابقة، مما سمح للعلامات التجارية باستخدام \"ORS\" في أسمائهم. وحظر توضيح خارجي في اليوم التالي استخدامه في العلامات التجارية وأسماء المنتجات، بما في ذلك كبادئة أو لاحقة، للمنتجات - بما في ذلك المشروبات القائمة على الفاكهة - التي لا تستوفي معايير منظمة الصحة العالمية. قالت له: \"لا\". \"هذه المشاعر التي أشعر بها، الكثير من الأمهات في الهند اللاتي دعمنني، سيشعرن بنفس الشعور. لذلك أريد أن أشاركهن إياها.\"\nوقال Kenvue، صانع ORSL، في بيان"
    }
   }
  },
@@ -1575,11 +1615,11 @@
    "ts": 1798066348000,
    "cat": "صحة",
    "country": "",
-   "score": 55.82816338888889,
+   "score": 55.63978838888889,
    "verifiedBy": [
     "سكاي نيوز عربية"
    ],
-   "verifiedAt": 1798076457565,
+   "verifiedAt": 1798076764514,
    "matches": 1,
    "world": false,
    "realImg": "https://www.skynewsarabia.com/images/v1/2026/12/24/1913263/1200/630/1-1913263.jpg",
@@ -1617,11 +1657,11 @@
    "ts": 1798065655000,
    "cat": "عالمي",
    "country": "العراق",
-   "score": 73.40466338888888,
+   "score": 73.21628838888888,
    "verifiedBy": [
     "سكاي نيوز عربية"
    ],
-   "verifiedAt": 1798076457564,
+   "verifiedAt": 1798076764512,
    "matches": 2,
    "world": true,
    "realImg": "https://www.skynewsarabia.com/images/v1/2026/12/24/1913261/1200/630/1-1913261.jpg",
@@ -1777,11 +1817,11 @@
    "ts": 1798064607000,
    "cat": "سياسة",
    "country": "أمريكا",
-   "score": 59.764218944444444,
+   "score": 59.57584394444444,
    "verifiedBy": [
     "Euronews"
    ],
-   "verifiedAt": 1798076457564,
+   "verifiedAt": 1798076764513,
    "matches": 1,
    "world": true,
    "realImg": "https://images.euronews.com/articles/stories/10/04/68/49/1200x675_cmsv2_61f169f4-b4b0-58dc-8b67-93d6513f8d9e-10046849.jpg",
@@ -1903,13 +1943,13 @@
    "ts": 1798063596000,
    "cat": "فن",
    "country": "",
-   "score": 50.146385611111114,
+   "score": 49.958010611111106,
    "verifiedBy": [
     "القدس العربي دولي",
     "الشرق الأوسط",
     "DW عربية"
    ],
-   "verifiedAt": 1798076457565,
+   "verifiedAt": 1798076764514,
    "matches": 3,
    "world": false,
    "realImg": "https://alquds.com/community/covers/pieces/5530/share.png?site=alquds&amp;v=05db7d081e3c77bfd594f372de7c3cf060b11c2efcbdbf5dd81d4b0c8a62c225",
@@ -1931,7 +1971,7 @@
    "en": {
     "title": "American actor and director Clint Eastwood in brief",
     "summary": "Four-time Oscar-winning star actor and director Clint Eastwood grew up in the Depression and experienced financial hardship as a child. He was born in San Francisco, and his parents worked in different jobs, forcing the family to change places of residence frequently. Eastwood attended Oakland Technical High School, worked various jobs himself, including working as a firefighter, and developed his talent as a pianist. He joined the army in general during the Korean War. Ka",
-    "body": "Four-time Oscar-winning star actor and director Clint Eastwood grew up in the Depression and experienced financial hardship as a child. He was born in San Francisco, and his parents worked in different jobs, forcing the family to change places of residence frequently. Eastwood attended Oakland Technical High School, worked various jobs himself, including working as a firefighter, and developed his talent as a pianist. He joined the army in 1951 during the Korean War. Eastwood struggled to establish a career in acting. In 1955, he played the role of a laboratory technician in the film “Revenge of the Creature.” Then a comedic role in the movie “Francis in the Navy” (also in 1955). Film director Arthur Lupine recognized his potential and helped him get work and a contract with Universal. His luck changed after four years of working poorly paid jobs. His roles became completely different from the roles of silent, introverted characters that he portrayed in the first Western films. He landed the role of \"Rowdy Yates\" in the Western series \"Rawhide,\" which quickly became one of the top ten television shows and kept Eastwood busy until 1965. By then he was feeling more financially secure and looking forward to new horizons. When several actors turned down the role of the Man with No Name in Sergio Leone's For a Fistful of Dollars (1964), an Italian Western, Eastwood accepted the $15,000 fee and the opportunity to travel with his wife to Europe and take a summer vacation from Rawhide. The film - a remake of Akira Kurosawa's Yojimbo (1961) - was a hit in Europe, although it was not initially released in the United States. The following year, Eastwood was brought back to star in the sequel, “For a Fistful of Dollars.” This time his salary was fifty thousand dollars, a small percentage of the profits, and a red Ferrari. In 1966, after Rawhide ended, Eastwood left to film the much better-financed The Good, the Bad, and the Ugly, co-starring Lee Van Cleef and Eli Wallach. His fee at the time amounted to a quarter of a million dollars, with the promise of 10% of the profits. However, the two films were not shown in his country. He was an international star, but he needed a local hit movie. This came in the form of a rather dark Western, Hang Them High (1968), directed by Ted Post, who had previously worked on Rawhide. The success of this film, combined with the late and profitable run of the Dollars trilogy in the United States, made Eastwood, as he approached forty, a superstar, and thanks to his investments in the lands around Carmel south of Monterey he became even richer. He founded his own production company, Malpaso, which strengthened his financial situation for the future. Clint Eastwood was also an outspoken political figure, a Republican and then a Libertarian, and briefly served as mayor of Carmel in his native California. This ascension speaks far beyond Eastwood's quiet charm, handsomeness and sly smile. His ambition and enormous energy were backed by a ruthlessness usually attributed to Hollywood moguls. After being a minor actor in Hollywood in the mid-1950s, Eastwood became an award-winning director. He directed 45 films, including the Oscar-winning Unforgiven (1992) and Million Dollar Girl (2004). Before his passing, he was the most famous star in the world and an influential businessman with a fortune estimated at hundreds of millions of dollars. Clint Eastwood, actor, director, and producer, was born on May 31, 1930, and died on December 22, 2026."
+    "body": "Four-time Oscar-winning star actor and director Clint Eastwood grew up in the Depression and experienced financial hardship as a child. He was born in San Francisco, and his parents worked in different jobs, forcing the family to change places of residence frequently. Eastwood attended Oakland Technical High School, worked various jobs himself, including working as a firefighter, and developed his talent as a pianist. He joined the army in 1951 during the Korean War. Eastwood struggled to establish a career in acting. In 1955, he played the role of a laboratory technician in the film “Revenge of the Creature.” Then a comedic role in the movie “Francis in the Navy” (also in 1955). Film director Arthur Lupine recognized his potential and helped him get work and a contract with Universal. His luck changed after four years of working poorly paid jobs. His roles became completely different from the roles of silent, introverted characters that he portrayed in the first Western films. He landed the role of \"Rowdy Yates\" in the Western series \"Rawhide,\" which quickly became one of the top ten television shows and kept Eastwood busy until 1965. By then he was feeling more financially secure and looking forward to new horizons. When several actors turned down the role of the Man with No Name in Sergio Leone's For a Fistful of Dollars (1964), an Italian Western, Eastwood accepted the $15,000 fee and the opportunity to travel with his wife to Europe and take a summer vacation from Rawhide. The film - a remake of Akira Kurosawa's Yojimbo (1961) - was a hit in Europe, although it was not initially released in the United States. The following year, Eastwood was brought back to star in the sequel, “For a Fistful of Dollars.” This time his salary was fifty thousand dollars, a small percentage of the profits, and a red Ferrari. In 1966, after Rawhide ended, Eastwood left to film the much better-financed The Good, the Bad, and the Ugly, co-starring Lee Van Cleef and Eli Wallach. His fee at the time amounted to a quarter of a million dollars, with the promise of 10% of the profits. However, both films were not shown in his country. He was an international star, but he needed a local hit. This came in the form of a rather dark Western, Hang Them High (1968), directed by Ted Post, who had previously worked on Rawhide. The success of this film, combined with the late and profitable run of the Dollars trilogy in the United States, made Eastwood, as he approached forty, a superstar, and thanks to his investments in the lands around Carmel south of Monterey he became even richer. He founded his own production company, Malpaso, which strengthened his financial situation for the future. Clint Eastwood was also an outspoken political figure, a Republican and then a Libertarian, and briefly served as mayor of Carmel in his native California. This ascension speaks far beyond Eastwood's quiet charm, handsomeness and sly smile. His ambition and enormous energy were backed by a ruthlessness usually attributed to Hollywood moguls. After being a minor actor in Hollywood in the mid-1950s, Eastwood became an award-winning director. He directed 45 films, including the Oscar-winning Unforgiven (1992) and Million Dollar Girl (2004). Before his passing, he was the most famous star in the world and an influential businessman with a fortune estimated at hundreds of millions of dollars. Clint Eastwood, actor, director, and producer, was born on May 31, 1930, and died on December 22, 2026."
    }
   }
  },
@@ -1948,11 +1988,11 @@
    "ts": 1798063561000,
    "cat": "رياضة",
    "country": "",
-   "score": 36.12499672222222,
+   "score": 35.93662172222222,
    "verifiedBy": [
     "الشرق الأوسط"
    ],
-   "verifiedAt": 1798076457566,
+   "verifiedAt": 1798076764516,
    "matches": 1,
    "world": false,
    "realImg": "https://static.srpcdigital.com/styles/1200x600/public/2026-12/1923194.jpeg.webp?VersionId=lbzU2kGPWgcNPTXU4VTxu2y04OT74_qo",
@@ -1988,11 +2028,11 @@
    "ts": 1798063552000,
    "cat": "سياسة",
    "country": "العراق",
-   "score": 77.11949672222222,
+   "score": 76.93112172222223,
    "verifiedBy": [
     "CNN عربي"
    ],
-   "verifiedAt": 1798076457563,
+   "verifiedAt": 1798076764511,
    "matches": 1,
    "world": true,
    "realImg": "https://media.cnn.com/api/v1/images/stellar/prod/353503.jpg?c=16x9&q=w_800,c_fill",
@@ -2069,12 +2109,12 @@
    "ts": 1798062806000,
    "cat": "سياسة",
    "country": "",
-   "score": 58.66360783333333,
+   "score": 58.47523283333334,
    "verifiedBy": [
     "الجزيرة نت",
     "سكاي نيوز عربية"
    ],
-   "verifiedAt": 1798076457564,
+   "verifiedAt": 1798076764513,
    "matches": 3,
    "world": false,
    "realImg": "https://www.aljazeera.net/wp-content/uploads/2026/12/leb-9-1798064064.jpeg?resize=1920%2C1280&amp;quality=80",
@@ -2110,11 +2150,11 @@
    "ts": 1798062801000,
    "cat": "عربي",
    "country": "باكستان",
-   "score": 52.660552277777775,
+   "score": 52.472177277777774,
    "verifiedBy": [
     "الجزيرة نت"
    ],
-   "verifiedAt": 1798076457565,
+   "verifiedAt": 1798076764514,
    "matches": 1,
    "world": true,
    "realImg": "https://www.aljazeera.net/wp-content/uploads/2026/03/Kandahar-1773939379.jpg?resize=1920%2C1280&amp;quality=80",
@@ -2191,11 +2231,11 @@
    "ts": 1798062493000,
    "cat": "عالمي",
    "country": "إيران",
-   "score": 54.47233005555556,
+   "score": 54.28395505555555,
    "verifiedBy": [
     "BBC عربي"
    ],
-   "verifiedAt": 1798076457565,
+   "verifiedAt": 1798076764514,
    "matches": 2,
    "world": true,
    "realImg": "https://ichef.bbci.co.uk/news/1200/branded_arabic/5d30/live/61ac5590-fef6-11f1-b2da-2b3f653cd9b4.jpg",
@@ -2392,12 +2432,12 @@
    "ts": 1798061792000,
    "cat": "عربي",
    "country": "إسرائيل",
-   "score": 51.04394116666667,
+   "score": 50.85556616666666,
    "verifiedBy": [
     "عربي21",
     "الأناضول"
    ],
-   "verifiedAt": 1798076457565,
+   "verifiedAt": 1798076764514,
    "matches": 2,
    "world": true,
    "realImg": "",
@@ -2433,13 +2473,13 @@
    "ts": 1798061755000,
    "cat": "سياسة",
    "country": "أمريكا",
-   "score": 57.02133005555555,
+   "score": 56.83295505555556,
    "verifiedBy": [
     "فرانس 24 عربي",
     "القدس العربي دولي",
     "الشرق الأوسط"
    ],
-   "verifiedAt": 1798076457565,
+   "verifiedAt": 1798076764513,
    "matches": 4,
    "world": true,
    "realImg": "https://s.france24.com/media/display/05f5497e-ff13-11f1-b0f5-c96e65c7c051/w:1280/p:16x9/b2855516afaa8d16e5dcb2c5f230fa9a3507abf6w.jpg",
@@ -2601,11 +2641,11 @@
    "ts": 1798061182000,
    "cat": "فن",
    "country": "",
-   "score": 49.671163388888885,
+   "score": 49.48278838888889,
    "verifiedBy": [
     "الجزيرة نت"
    ],
-   "verifiedAt": 1798076457565,
+   "verifiedAt": 1798076764514,
    "matches": 1,
    "world": false,
    "realImg": "https://www.aljazeera.net/wp-content/uploads/2026/12/epa_6b2c5fedb915-1798070253.jpg?resize=1920%2C1440",
@@ -2646,7 +2686,7 @@
    "verifiedBy": [
     "الخبر دلوقتي"
    ],
-   "verifiedAt": 1798076466342,
+   "verifiedAt": 1798076770976,
    "matches": 1,
    "world": false,
    "realImg": "",
@@ -2891,11 +2931,11 @@
    "ts": 1798059909000,
    "cat": "سياسة",
    "country": "فرنسا",
-   "score": 73.89321894444444,
+   "score": 73.70484394444443,
    "verifiedBy": [
     "فرانس 24 عربي"
    ],
-   "verifiedAt": 1798076457564,
+   "verifiedAt": 1798076764512,
    "matches": 1,
    "world": true,
    "realImg": "https://s.france24.com/media/display/592d2a0c-ff0f-11f1-bce9-dda51d11c6f2/w:1280/p:16x9/AP26354728076595.jpg",
@@ -2934,11 +2974,11 @@
    "ts": 1798059895000,
    "cat": "رياضة",
    "country": "",
-   "score": 51.884663388888896,
+   "score": 51.69628838888889,
    "verifiedBy": [
     "الشرق الأوسط"
    ],
-   "verifiedAt": 1798076457565,
+   "verifiedAt": 1798076764514,
    "matches": 1,
    "world": false,
    "realImg": "https://static.srpcdigital.com/styles/1200x600/public/2026-12/1923133.jpeg.webp?VersionId=arQkqZ_mtRTd_uaca9ebKs5MP6XJKwhj",
@@ -3178,7 +3218,7 @@
    "ts": 1798058831000,
    "cat": "سياسة",
    "country": "",
-   "score": 75.23444116666667,
+   "score": 75.04606616666666,
    "verifiedBy": [
     "Egyptian Gazette",
     "Egypt Independent",
@@ -3186,7 +3226,7 @@
     "France 24 English",
     "UN News"
    ],
-   "verifiedAt": 1798076457563,
+   "verifiedAt": 1798076764511,
    "matches": 5,
    "world": false,
    "realImg": "https://egyptian-gazette.com/wp-content/uploads/2026/12/IMG_8583.webp",
@@ -3431,11 +3471,11 @@
    "ts": 1798058065000,
    "cat": "اقتصاد",
    "country": "قطر",
-   "score": 71.76633005555556,
+   "score": 71.57795505555555,
    "verifiedBy": [
     "الأناضول"
    ],
-   "verifiedAt": 1798076457564,
+   "verifiedAt": 1798076764512,
    "matches": 1,
    "world": true,
    "realImg": "https://web-cdnprod.aa.com.tr/uploads/Contents/2026/12/23/thumbs_b_c_a8330ecdcba9fb832dc876f25a20c650.jpg",
@@ -3592,11 +3632,11 @@
    "ts": 1798057679000,
    "cat": "عربي",
    "country": "السودان",
-   "score": 65.53044116666666,
+   "score": 65.34206616666667,
    "verifiedBy": [
     "الأناضول"
    ],
-   "verifiedAt": 1798076457564,
+   "verifiedAt": 1798076764512,
    "matches": 1,
    "world": true,
    "realImg": "https://web-cdnprod.aa.com.tr/uploads/Contents/2026/12/23/thumbs_b_c_3649a181c1ac31315e530ff9d92ac30a.jpg",
@@ -3716,13 +3756,13 @@
    "ts": 1798057524000,
    "cat": "سياسة",
    "country": "",
-   "score": 57.435718944444446,
+   "score": 57.247343944444445,
    "verifiedBy": [
     "NYT World",
     "Gulf News",
     "BBC World"
    ],
-   "verifiedAt": 1798076457564,
+   "verifiedAt": 1798076764513,
    "matches": 3,
    "world": false,
    "realImg": "",
@@ -3838,12 +3878,12 @@
    "ts": 1798056890000,
    "cat": "سياسة",
    "country": "باكستان",
-   "score": 74.04827449999999,
+   "score": 73.8598995,
    "verifiedBy": [
     "Egyptian Gazette",
     "Euronews"
    ],
-   "verifiedAt": 1798076457563,
+   "verifiedAt": 1798076764512,
    "matches": 2,
    "world": true,
    "realImg": "https://egyptian-gazette.com/wp-content/uploads/2026/12/IMG_8580.webp",
@@ -4121,11 +4161,11 @@
    "ts": 1798056067000,
    "cat": "اقتصاد",
    "country": "أمريكا",
-   "score": 57.54533005555555,
+   "score": 57.35695505555555,
    "verifiedBy": [
     "Al Jazeera English"
    ],
-   "verifiedAt": 1798076457564,
+   "verifiedAt": 1798076764513,
    "matches": 1,
    "world": true,
    "realImg": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1798056040.jpg?resize=1920%2C1080&amp;quality=80",
@@ -4203,11 +4243,11 @@
    "ts": 1798055703000,
    "cat": "اقتصاد",
    "country": "",
-   "score": 57.32288561111111,
+   "score": 57.13451061111111,
    "verifiedBy": [
     "BBC World"
    ],
-   "verifiedAt": 1798076457564,
+   "verifiedAt": 1798076764513,
    "matches": 1,
    "world": false,
    "realImg": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/4598/live/0e6a4550-feb4-11f1-9254-ef00a0bb8b1e.jpg",
@@ -4243,11 +4283,11 @@
    "ts": 1798055440000,
    "cat": "اقتصاد",
    "country": "العراق",
-   "score": 57.162163388888885,
+   "score": 56.97378838888889,
    "verifiedBy": [
     "Al Jazeera English"
    ],
-   "verifiedAt": 1798076457564,
+   "verifiedAt": 1798076764513,
    "matches": 1,
    "world": true,
    "realImg": "https://www.aljazeera.com/wp-content/uploads/2026/12/reuters_6b2c0ecf-1798049487.jpg?resize=1920%2C1440",
@@ -8997,50 +9037,6 @@
     "title": "تم تقديم موعد الانتخابات الرئاسية الفرنسية لعام 2027 لتجنب التصويت بعد عيد العمال",
     "summary": "أعلن قصر الإليزيه، اليوم الأربعاء، تقديم موعد إجراء الانتخابات الرئاسية المقررة على جولتين في 11 و25 أبريل، منهيا بذلك أسابيع من التكهنات بعد أن احتجت الأحزاب اليمينية على الخطط الأولية لإجراء جولة الإعادة في اليوم التالي لمسيرات عيد العمال. يشاركنا أندرو سميث، قارئ التاريخ الحديث بجامعة كوين ماري في لندن، المزيد من الأفكار.",
     "body": "يبدو أن أحد ملحقات متصفحك يمنع مشغل الفيديو من التحميل. لمشاهدة هذا المحتوى، قد تحتاج إلى تعطيله على هذا الموقع. أعلن قصر الإليزيه، اليوم الأربعاء، تقديم موعد إجراء الانتخابات الرئاسية المقررة على جولتين في 11 و25 أبريل، منهيا بذلك أسابيع من التكهنات بعد أن احتجت الأحزاب اليمينية على الخطط الأولية لإجراء جولة الإعادة في اليوم التالي لمسيرات عيد العمال. يشاركنا أندرو سميث، قارئ التاريخ الحديث بجامعة كوين ماري في لندن، المزيد من الأفكار."
-   }
-  }
- },
- {
-  "id": "013767bab8",
-  "title": "ليبيا تعيد فتح خط نفط \"الحمادة – الزاوية\" بعد خسائر تجاوزت مليون دولار",
-  "label": "اقتصاد، ليبيا",
-  "cat": "اقتصاد",
-  "ts": 1798042967000,
-  "s": {
-   "link": "https://www.aljazeera.net/ebusiness/2026/12/23/%d9%84%d9%8a%d8%a8%d9%8a%d8%a7-%d8%aa%d8%b9%d9%8a%d8%af-%d9%81%d8%aa%d8%ad-%d8%ae%d8%b7-%d9%86%d9%81%d8%b7-%d8%a7%d9%84%d8%ad%d9%85%d8%a7%d8%af%d8%a9?traffic_source=rss",
-   "src": "الجزيرة نت",
-   "lang": "ar",
-   "ts": 1798042967000,
-   "cat": "اقتصاد",
-   "country": "ليبيا",
-   "score": 54.603339166666665,
-   "verifiedBy": [
-    "الجزيرة نت"
-   ],
-   "verifiedAt": 1798063262599,
-   "matches": 1,
-   "world": true,
-   "realImg": "https://www.aljazeera.net/wp-content/uploads/2026/09/libya-oil-7-09-1788810686.jpg?resize=1920%2C1440",
-   "realVideo": "",
-   "hasRealMedia": true,
-   "imgLicensed": false,
-   "singleSource": true,
-   "breaking": true,
-   "breakingSince": 1798063262599,
-   "numbersRemoved": [
-    "56",
-    "634",
-    "14"
-   ],
-   "ar": {
-    "title": "ليبيا تعيد فتح خط نفط \"الحمادة – الزاوية\" بعد خسائر تجاوزت مليون دولار",
-    "summary": "أعادت ليبيا تشغيل خط نفط الحمادة–الزاوية بعد إغلاقه منذ نهاية أكتوبر، والذي تسبب في فقدان نحو ألف برميل بقيمة.8 مليون دولار حتى ديسمبر، بينما تدعم إعادة فتحه استقرار الإنتاج",
-    "body": "أعادت ليبيا فتح خط أنابيب النفط الخام الرابط بين حقول الحمادة ومصفاة الزاوية واستأنفت عمليات الضخ، بعد إغلاق قسري استمر منذ نهاية أكتوبر/تشرين الأول الماضي، تسبب في خسائر تجاوزت 56.8 مليون دولار حتى 14 ديسمبر/كانون الأول الجاري.\nوقال رئيس مجلس إدارة المؤسسة الوطنية للنفط، مسعود سليمان، عبر منصة فيسبوك ، إن إعادة تشغيل الخط من شأنها دعم استقرار الإنتاج وضمان استمرار العمليات النفطية.\nأعلنت المؤسسة الوطنية للنفط في 30 أكتوبر/تشرين الأول الماضي إغلاق مجموعة مسلحة أحد صمامات خط الأنابيب، ما اضطر الفرق الفنية إلى وقف عمليات الضخ حفاظًا على سلامة مرافق الإنتاج.\nويغذي الخط مصفاة الزاوية بالنفط الخام المنتج من حقول الحمادة والطهارة، التابعة لشركة الخليج العربي للنفط، المملوكة للمؤسسة الوطنية للنفط.\nوبلغ متوسط الفاقد من الإنتاج جراء إغلاق الخط 14.4 ألف برميل يوميًا، في حين قدرت المؤسسة قيمة الإنتاج المفقود بنحو 1.5 مليون دولار يوميًا في نوفمبر/تشرين الثاني الماضي، وفق بيان صادر في 21 نوفمبر/تشرين الثاني.\nوارتفع إجمالي الفاقد إلى 634.4 ألف برميل حتى 14 ديسمبر/كانون الأول، بقيمة تقدر بنحو 56.8 مليون دولار، وفق أحدث حصيلة أعلنتها المؤسسة بشأن إغلاق الخط.\nتأتي إعادة فتح الخط في أعقاب سلسلة من الاضطرابات التي شهدها قطاع النفط الليبي خلال الأشهر الماضية، إذ قدرت المؤسسة الوطنية للنفط قيمة الإنتاج المفقود جراء الإغلاقات القسرية في عدد من الحقول وخطوط الأنابيب بنحو 434.5 مليون دولار حتى نهاية نوفمبر/تشرين الثاني.\nانعكست اضطرابات الإمدادات على أنشطة التكرير المحلية، إذ أعلنت المؤسسة في أكتوبر/تشرين الأول أن مصفاة الزاوية عالجت نحو 2.67 مليون طن متري من النفط الخام، بما يعادل 73.3% من مستهدفها السنوي، مرجعة ذلك إلى أعمال الصيانة والظروف الأمنية والتشغيلية ونقص بعض إمدادات الخام.\nبلغ إجمالي إنتاج ليبيا من النفط الخام خلال نوفمبر/تشرين الثاني الماضي نحو 41.3 مليون برميل، بمتوسط يومي يقارب 1.38 مليون برميل، وفق بيانات المؤسسة الوطنية للنفط.\nوتسعى المؤسسة إلى رفع إنتاج البلاد إلى 1.5 مليون برميل يوميًا بنهاية 2026، ضمن إستراتيجيتها لزيادة الإيرادات النفطية وتعزيز القدرة الإنتاجية للبلاد، العضوة في منظمة أوبك والمعفاة من تخفيضات الإنتاج ضمن تحالف أوبك بلس ."
-   },
-   "en": {
-    "title": "Libya reopens the Hamada-Zawiya oil line after losses exceeding one million dollars",
-    "summary": "Libya has restarted the Hamada-Zawiya oil pipeline after its closure since the end of October, which caused the loss of about a thousand barrels worth $.8 million until December, while its reopening supports production stability.",
-    "body": "Libya has reopened the crude oil pipeline linking the Hamada fields and the Zawiya refinery and resumed pumping operations, after a forced closure that has continued since the end of last October, causing losses exceeding $56.8 million as of December 14. The Chairman of the Board of Directors of the National Oil Corporation, Masoud Suleiman, said on the Facebook platform that restarting the line would support production stability and ensure the continuation of oil operations. On October 30, the National Oil Corporation announced that an armed group had closed one of the pipeline valves, forcing technical teams to stop pumping operations in order to preserve the safety of production facilities. The line feeds the Zawiya refinery with crude oil produced from the Hamada and Tahara fields, affiliated with the Arabian Gulf Oil Company, owned by the National Oil Corporation. The average loss of production due to the closure of the line amounted to 14.4 thousand barrels per day, while the corporation estimated the value of lost production at about $1.5 million per day last November, according to a statement issued on November 21. The total loss rose to 634.4 thousand barrels as of December 14, with an estimated value of about $56.8 million, according to the latest toll announced by the Corporation regarding the closure of the line. The reopening of the line comes in the wake of a series of disturbances that the Libyan oil sector has witnessed over the past months, as the National Oil Corporation estimated the value of lost production due to forced closures in a number of fields and pipelines at about $434.5 million until the end of November. Supply disruptions affected local refining activities, as the corporation announced in October that the Zawiya refinery processed about 2.67 million metric tons of crude oil, equivalent to 73.3% of its annual target, attributing this to maintenance work, security and operational conditions, and a shortage of some crude supplies. Libya's total production of crude oil during last November amounted to about 41.3 million barrels, with a daily average of approximately 1.38 million barrels, according to data from the National Oil Corporation. The corporation seeks to raise the country's production to 1.5 million barrels per day by the end of 2026, as part of its strategy to increase oil revenues and enhance the production capacity of the country, which is a member of OPEC and exempt from production cuts within the OPEC Plus alliance."
    }
   }
  }
