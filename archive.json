@@ -1,5 +1,45 @@
 [
  {
+  "id": "8caaace77c",
+  "title": "بينما يدفع ترامب كوبا لزعيم جديد، يتقدم وريث كاسترو إلى الأمام",
+  "label": "سياسة",
+  "cat": "سياسة",
+  "ts": 1798074572000,
+  "s": {
+   "link": "https://www.nytimes.com/2026/12/23/world/americas/cuba-trump-castro-heir-oscar-perez-oliva.html",
+   "src": "NYT World",
+   "lang": "en",
+   "ts": 1798074572000,
+   "cat": "سياسة",
+   "country": "",
+   "score": 68.75133277777778,
+   "verifiedBy": [
+    "NYT World"
+   ],
+   "verifiedAt": 1798074985145,
+   "matches": 1,
+   "world": false,
+   "realImg": "",
+   "realVideo": "",
+   "hasRealMedia": false,
+   "imgLicensed": false,
+   "singleSource": true,
+   "breaking": true,
+   "breakingSince": 1798072857410,
+   "numbersRemoved": [],
+   "en": {
+    "title": "As Trump Pushes Cuba for New Leader, a Castro Heir Steps Forward",
+    "summary": "With the Trump administration squeezing Cuba, its deputy prime minister has taken a central role and has been pushed as a potential future leader.",
+    "body": "With the Trump administration squeezing Cuba, its deputy prime minister has taken a central role and has been pushed as a potential future leader."
+   },
+   "ar": {
+    "title": "بينما يدفع ترامب كوبا لزعيم جديد، يتقدم وريث كاسترو إلى الأمام",
+    "summary": "ومع ضغوط إدارة ترامب على كوبا، تولى نائب رئيس وزرائها دورًا مركزيًا وتم الدفع به كزعيم محتمل في المستقبل.",
+    "body": "ومع ضغوط إدارة ترامب على كوبا، تولى نائب رئيس وزرائها دورًا مركزيًا وتم الدفع به كزعيم محتمل في المستقبل."
+   }
+  }
+ },
+ {
   "id": "aeddde93fe",
   "title": "الولايات المتحدة والصين تمددان الهدنة التجارية لمدة ستة أشهر، وتجميد التعريفات الجمركية حتى يوليو",
   "label": "اقتصاد، أمريكا",
@@ -54,13 +94,13 @@
    "ts": 1798073351000,
    "cat": "اقتصاد",
    "country": "العراق",
-   "score": 67.20327977777778,
+   "score": 67.00516611111111,
    "verifiedBy": [
     "سكاي نيوز عربية",
     "فرانس 24 عربي",
     "الشرق الأوسط"
    ],
-   "verifiedAt": 1798074666726,
+   "verifiedAt": 1798074985145,
    "matches": 4,
    "world": true,
    "realImg": "https://www.skynewsarabia.com/images/v2/2026/10/23/1900255/1200/630/1-1900255.jpg",
@@ -96,12 +136,12 @@
    "ts": 1798073272000,
    "cat": "سياسة",
    "country": "أمريكا",
-   "score": 65.155002,
+   "score": 64.95688833333332,
    "verifiedBy": [
     "القدس العربي",
     "الشرق الأوسط"
    ],
-   "verifiedAt": 1798074666726,
+   "verifiedAt": 1798074985145,
    "matches": 2,
    "world": true,
    "realImg": "https://media.alquds.co.uk/2026/12/3ipj-14-730x438-1-730x438-1.jpg",
@@ -137,11 +177,11 @@
    "ts": 1798073214000,
    "cat": "سياسة",
    "country": "أوكرانيا",
-   "score": 66.11955755555556,
+   "score": 65.92144388888889,
    "verifiedBy": [
     "CNN عربي"
    ],
-   "verifiedAt": 1798074666726,
+   "verifiedAt": 1798074985145,
    "matches": 1,
    "world": true,
    "realImg": "https://media.cnn.com/api/v1/images/stellar/prod/353505.jpg?c=16x9&q=w_800,c_fill",
@@ -177,12 +217,12 @@
    "ts": 1798072905000,
    "cat": "عالمي",
    "country": "أمريكا",
-   "score": 58.930724222222224,
+   "score": 58.73261055555555,
    "verifiedBy": [
     "القدس العربي دولي",
     "فرانس 24 عربي"
    ],
-   "verifiedAt": 1798074666727,
+   "verifiedAt": 1798074985146,
    "matches": 2,
    "world": true,
    "realImg": "https://cdn.alquds.com/uploads/eb075edd5efad4c57add7da4de030c97.jpg",
@@ -218,11 +258,11 @@
    "ts": 1798072839000,
    "cat": "عالمي",
    "country": "",
-   "score": 62.89039088888889,
+   "score": 62.69227722222222,
    "verifiedBy": [
     "Al Jazeera English"
    ],
-   "verifiedAt": 1798074666727,
+   "verifiedAt": 1798074985146,
    "matches": 1,
    "world": false,
    "realImg": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1798072758.jpg?resize=1620%2C1080&amp;quality=80",
@@ -241,7 +281,7 @@
    "ar": {
     "title": "كاثرين بولارد تصبح أول امرأة تقود الأمم المتحدة على أساس مؤقت",
     "summary": "عينت الأمم المتحدة كاثرين بولارد من غيانا أمينا عاما مؤقتا.",
-    "body": "عينت الأمم المتحدة كاثرين بولارد من غيانا أمينة عامة مؤقتة، لتكون بذلك أول امرأة تتولى قيادة المنظمة. وستتولى منصبها لمدة شهرين بعد فشل مجلس الأمن في الاتفاق على خليفة دائم لأنطونيو غوتيريش."
+    "body": "عينت الأمم المتحدة كاثرين بولارد من غيانا أمينة عامة مؤقتة، لتكون بذلك أول امرأة تتولى قيادة المنظمة. وستتولى منصبها لمدة شهرين بعد فشل مجلس الأمن في الاتفاق على خليفة دائم لأنطونيو غوتيريس."
    }
   }
  },
@@ -258,12 +298,12 @@
    "ts": 1798072788000,
    "cat": "عالمي",
    "country": "روسيا",
-   "score": 61.859224222222224,
+   "score": 61.66111055555555,
    "verifiedBy": [
     "BBC عربي",
     "الأناضول"
    ],
-   "verifiedAt": 1798074666727,
+   "verifiedAt": 1798074985146,
    "matches": 2,
    "world": true,
    "realImg": "https://ichef.bbci.co.uk/news/1200/branded_arabic/1503/live/5d393f00-ff2d-11f1-98a3-c1a7b2fcc972.jpg",
@@ -283,9 +323,9 @@
     "body": "بدأ سريان وقف إطلاق النار بين أوكرانيا وروسيا لمدة يومين بمناسبة عيد الميلاد، بعدما أسفرت سلسلة من الضربات الروسية خلال الساعات الـ24 الماضية عن مقتل 16 شخصاً على الأقل وإصابة عدد أكبر بكثير من الأشخاص، بحسب السلطات.\nوجاء وقف إطلاق النار، الذي دخل حيز التنفيذ عند الساعة التاسعة من مساء الأربعاء بتوقيت غرينتش، بعد يوم شهد قصفاً مكثفاً على العاصمة الأوكرانية كييف، فضلاً عن مدينتي زابوريجيا ودنيبرو.\nوهذه أولى ثلاث هدن، مدة كل منها 48 ساعة، التزم البلدان بمراعاتها خلال فترة الأعياد. وستشمل الهدنتان المقبلتان رأس السنة الميلادية وعيد الميلاد لدى المسيحيين الأرثوذكس في السادس والسابع من يناير/كانون الثاني.\nوأكدت وزارتا الدفاع الروسية والأوكرانية، بعد وقت قصير من دخول الاتفاق حيز التنفيذ، التزامهما به، لكن البلدين تعهدا أيضاً بالرد على أي انتهاكات.\nوحظي الاتفاق بدعم الرئيس الأمريكي دونالد ترامب، الذي أجرى اتصالين هاتفيين منفصلين مع زعيمي البلدين بهذا الشأن في وقت سابق من ديسمبر/كانون الأول.\nوبعد وقت قصير من بدء سريان وقف إطلاق النار، بدا أن الهدنة صامدة في أنحاء أوكرانيا.\nوفي مدينة سومي، التي تبعد نحو 32 كيلومتراً عن الحدود الروسية، ساد الهدوء. وأخذت المدينة، التي اعتادت دوي الانفجارات ليلاً ونهاراً، تنعم بلحظات الصمت الأولى، فيما خيّم ضباب شتوي رطب على المدينة الغارقة في الظلام.\nوعبر الإنترنت، ناقش السكان كيفية الاستفادة من هذين اليومين الثمينين، سواء باصطحاب الأطفال إلى الحديقة، أو التجمع حول شجرة عيد الميلاد في ساحة عامة، أو الإصغاء إلى الصمت، أو ببساطة النوم.\nوظل البعض متشككاً في ظل غياب وقف دائم لإطلاق النار. فحتى لو صمدت الهدن الثلاث، يُرجّح أن تُراق الدماء في الفترات الفاصلة بينها وبعد انتهائها.\nوكتب الناشط السياسي روديون باشوك على منصة إكس: \"قد يسود الهدوء في كييف ولفيف، لكن هل يُحدث حقاً أي فرق أن تُقتل اليوم أم غداً؟\"\nوكانت روسيا قد شنت غزوها واسع النطاق لأوكرانيا في فبراير/شباط 2022، فيما تطالب كييف منذ سنوات عديدة بوقف دائم لإطلاق النار.\nوقال الرئيس الأوكراني فولوديمير زيلينسكي، في وقت سابق من الشهر الجاري، إن موقف أوكرانيا هو \"ألا نعود إلى الحرب بعد وقف إطلاق النار هذا\".\nوقالت السلطات إن موجة من الهجمات الجوية الروسية، شملت أكثر من 80 صاروخاً و200 طائرة مسيّرة بحسب وكالة فرانس برس، بدأت في وقت متأخر من الثلاثاء، واستمرت في بعض المناطق طوال الأربعاء، قبل دخول وقف إطلاق النار حيز التنفيذ.\nوقُتل تسعة أشخاص في زابوريجيا خلال 24 ساعة، من بينهم امرأة تبلغ من العمر 34 عاماً وابنتاها البالغتان من العمر 11 و13 عاماً. وتتعرض المدينة الواقعة جنوبي البلاد بالقرب من خط المواجهة لهجمات مكثفة منذ عدة أسابيع.\nوقُتل ستة أشخاص في كييف منذ وقت متأخر من الثلاثاء وعلى مدار يوم الأربعاء، من بينهم أربعة على الأقل قُتلوا في ضربة روسية استهدفت حي بوديلسكي في العاصمة، خلال الساعات التي سبقت دخول وقف إطلاق النار حيز التنفيذ.\nوقال وزير الخارجية الأوكراني أيضاً إن روسيا استهدفت مكاتب بعثة اللجنة الدولية للصليب الأحمر في كييف، ما أدى إلى اندلاع حريق في المبنى.\nوفي مدينة دنيبرو، الواقعة إلى الشمال قليلاً، قُتلت امرأة تبلغ من العمر 58 عاماً وأُصيب رجل يبلغ من العمر 79 عاماً، في ضربة وقعت ليل الثلاثاء الأربعاء، بحسب حاكم المنطقة.\nوعقب الضربات، قالت مسؤولة السياسة الخارجية في الاتحاد الأوروبي، كايا كالاس، إن \"وحشية موسكو تتجلى بوضوح\"، وإن \"العالم سيراقب\" مدى احترامها لاتفاق وقف إطلاق النار.\nتعيش أولها، البالغة من العمر 41 عاماً، بالقرب من كييف، وتقول إنها \"لا تجد كلمات\" تصف بها ما كانت عليه الهجمات خلال الأسابيع القليلة الماضية.\nوتقول لبي بي سي: \"الأمر صعب، فبحسب ما نعرفه عن الروس، يقولون شيئاً ويفعلون شيئاً آخر\".\nوتضيف أولها: \"لست واثقة بنسبة 100 في المئة من أننا سننعم بفترة من الهدوء\".\nلكنها تخطط لقضاء عيد الميلاد مع أصدقائها وتعويض ما فاتها من النوم، إذ لم تحظَ بقسط كافٍ منه في الآونة الأخيرة، وتأمل أن يصمد وقف إطلاق النار في المدن وفي جميع أنحاء أوكرانيا أيضاً.\nوعلى غرار كثير من الأوكرانيين، تشكك أولها في إمكانية أن تمهّد هذه الهدن الطريق لفترة أطول من السلام.\nوتقول: \"بصراحة، لا أعتقد أن الحرب ستنتهي قريباً، وليس لديّ أي أصدقاء يعتقدون ذلك أيضاً\".\nوتضيف أولها: \"قد يسود الهدوء الآن، لكننا نتوقع بعد ذلك أن نشهد عدداً أكبر من الهجمات الصاروخية\".\nوأشاد أوكرانيون على مواقع التواصل الاجتماعي بوقف إطلاق النار بعد وقت قصير من دخوله حيز التنفيذ، معربين عن أملهم في أن يؤدي إلى توقف القتال لفترة أطول.\nوكتب أحدهم الأربعاء: \"ما نحتاج إليه ليس توقفاً مؤقتاً للقتال"
    },
    "en": {
-    "title": "A two-day Christmas ceasefire between Ukraine and Russia takes effect",
+    "title": "A two-day ceasefire between Ukraine and Russia comes into effect on the occasion of Christmas",
     "summary": "A ceasefire between Russia and Ukraine took effect for an hour on the occasion of Christmas, amid cautious calm, after Russian strikes that killed at least one person. This is the first of three truces agreed upon by the two countries during the holiday period, amid hopes that it will pave the way for a longer-term peace.",
-    "body": "A two-day Christmas ceasefire between Ukraine and Russia came into force, after a series of Russian strikes over the past 24 hours killed at least 16 people and injured many more people, according to authorities. The ceasefire, which entered into force at nine o'clock on Wednesday evening GMT, came after a day that witnessed intense bombing of the Ukrainian capital, Kiev, as well as the cities of Zaporizhya and Dnipro. This is the first of three truces, each lasting 48 hours, that the two countries committed to observing during the holiday period. The next two truces will include New Year and Christmas for Orthodox Christians on January 6 and 7. Shortly after the agreement entered into force, the Russian and Ukrainian Defense Ministries confirmed their commitment to it, but the two countries also pledged to respond to any violations. The agreement received the support of US President Donald Trump, who made two separate phone calls with the leaders of the two countries in this regard earlier in December. Shortly after the ceasefire took effect, the truce appeared to be holding across Ukraine. In the city of Sumy, which is about 32 kilometers from the Russian border, calm prevailed. The city, which was accustomed to the sound of explosions day and night, began to enjoy the first moments of silence, while a humid winter fog descended over the city immersed in darkness. Online, residents discussed how to take advantage of these two precious days, whether by taking the children to the park, gathering around a Christmas tree in a public square, listening to the silence, or simply sleeping. Some remained skeptical in the absence of a permanent ceasefire. Even if the three truces hold, it is likely that blood will be shed in the periods between them and after they end. Political activist Rodion Pashuk wrote on the X platform: “Calm may prevail in Kiev and Lviv, but does it really make any difference whether you are killed today or tomorrow?”\nRussia launched its large-scale invasion of Ukraine in February 2022, while Kiev has been demanding a permanent ceasefire for many years. Ukrainian President Volodymyr Zelensky said earlier this month that Ukraine's position is \"not to return to war after this ceasefire.\" The authorities said that a wave of Russian air attacks, which included more than 80 missiles and 200 drones, according to Agence France-Presse, began late Tuesday, and continued in some areas throughout Wednesday, before the ceasefire entered into force. Nine people were killed in Zaporizhya within 24 hours, including a 34-year-old woman and her two daughters, aged 11 and 13. The city, located in the south of the country near the front line, has been subjected to intense attacks for several weeks. Six people were killed in Kiev since late Tuesday and throughout the day on Wednesday, including at least four who were killed in a Russian strike targeting the Podilsky district of the capital, during the hours before the ceasefire took effect. The Ukrainian Foreign Minister also said that Russia targeted the offices of the International Committee of the Red Cross delegation in Kiev, causing a fire to break out in the building. In the city of Dnipro, located slightly to the north, a 58-year-old woman was killed and a 79-year-old man was injured in a strike that occurred on Tuesday night, according to the region’s governor. Following the strikes, European Union foreign policy chief Kaya Kallas said that “Moscow’s brutality is clearly evident,” and that “the world will be watching” the extent to which it respects the ceasefire agreement. Olha, 41, lives near Kiev and says she has “no words” to describe what the attacks have been like over the past few weeks. “It is difficult,” she told the BBC. “According to what we know about the Russians, they say one thing and do another.” She adds: “I am not 100 percent confident that we will enjoy a period of calm.” But she plans to spend Christmas with her friends and catch up on the sleep she's been missing lately, and she hopes the ceasefire will hold in the cities and throughout Ukraine as well. Like many Ukrainians, Olaha is skeptical that these truces can pave the way for a longer period of peace. “Honestly, I don’t think the war will end soon, and I don’t have any friends who think so either,” she says. The first one adds: “Calm may prevail now, but after that we expect to witness a greater number of missile attacks.” Ukrainians on social media praised the ceasefire shortly after it took effect, expressing their hope that it would lead to a longer cessation of fighting. “What we need is not a temporary pause in the fighting,” one wrote on Wednesday"
+    "body": "A two-day Christmas ceasefire between Ukraine and Russia came into force, after a series of Russian strikes over the past 24 hours killed at least 16 people and injured many more people, according to authorities. The ceasefire, which entered into force at nine o'clock on Wednesday evening GMT, came after a day that witnessed intense bombing of the Ukrainian capital, Kiev, as well as the cities of Zaporizhya and Dnipro. This is the first of three truces, each lasting 48 hours, that the two countries committed to observing during the holiday period. The next two truces will include New Year and Christmas for Orthodox Christians on January 6 and 7. Shortly after the agreement entered into force, the Russian and Ukrainian Defense Ministries confirmed their commitment to it, but the two countries also pledged to respond to any violations. The agreement received the support of US President Donald Trump, who made two separate phone calls with the leaders of the two countries in this regard earlier in December. Shortly after the ceasefire took effect, the truce appeared to be holding across Ukraine. In the city of Sumy, which is about 32 kilometers from the Russian border, calm prevailed. The city, which was accustomed to the sound of explosions day and night, began to enjoy the first moments of silence, while a humid winter fog descended over the city immersed in darkness. Online, residents discussed how to take advantage of these two precious days, whether by taking the children to the park, gathering around a Christmas tree in a public square, listening to the silence, or simply sleeping. Some remained skeptical in the absence of a permanent ceasefire. Even if the three truces hold, it is likely that blood will be shed in the periods between them and after they end. Political activist Rodion Pashuk wrote on the X platform: “Calm may prevail in Kiev and Lviv, but does it really make any difference whether you are killed today or tomorrow?”\nRussia launched its large-scale invasion of Ukraine in February 2022, while Kiev has been demanding a permanent ceasefire for many years. Ukrainian President Volodymyr Zelensky said earlier this month that Ukraine's position is \"not to return to war after this ceasefire.\" The authorities said that a wave of Russian air attacks, which included more than 80 missiles and 200 drones, according to Agence France-Presse, began late Tuesday, and continued in some areas throughout Wednesday, before the ceasefire entered into force. Nine people were killed in Zaporizhya within 24 hours, including a 34-year-old woman and her two daughters, aged 11 and 13. The city, located in the south of the country near the front line, has been subjected to intense attacks for several weeks. Six people were killed in Kiev since late Tuesday and throughout the day on Wednesday, including at least four who were killed in a Russian strike targeting the Podilsky district of the capital, during the hours before the ceasefire took effect. The Ukrainian Foreign Minister also said that Russia targeted the offices of the International Committee of the Red Cross delegation in Kiev, causing a fire to break out in the building. In the city of Dnipro, located slightly to the north, a 58-year-old woman was killed and a 79-year-old man was injured in a strike that occurred on Tuesday night, according to the region’s governor. Following the strikes, European Union foreign policy chief Kaya Kallas said that “Moscow’s brutality is clearly evident,” and that “the world will be watching” the extent to which it respects the ceasefire agreement. Olha, 41, lives near Kiev and says she has “no words” to describe what the attacks have been like over the past few weeks. “It is difficult,” she told the BBC. “According to what we know about the Russians, they say one thing and do another.” She adds, “I am not 100 percent confident that we will enjoy a period of calm.” But she plans to spend Christmas with her friends and catch up on the sleep she's been missing lately, and she hopes the ceasefire will hold in the cities and throughout Ukraine as well. Like many Ukrainians, Olaha is skeptical that these truces can pave the way for a longer period of peace. “Honestly, I don’t think the war will end soon, and I don’t have any friends who think so either,” she says. The first one adds: “Calm may prevail now, but after that we expect to witness a greater number of missile attacks.” Ukrainians on social media praised the ceasefire shortly after it took effect, expressing their hope that it would lead to a longer cessation of fighting. “What we need is not a temporary pause in the fighting,” one wrote on Wednesday"
    }
   }
  },
@@ -302,13 +342,13 @@
    "ts": 1798072769000,
    "cat": "اقتصاد",
    "country": "أمريكا",
-   "score": 68.84761311111112,
+   "score": 68.64949944444444,
    "verifiedBy": [
     "BBC World",
     "Al Jazeera English",
     "France 24 English"
    ],
-   "verifiedAt": 1798074666726,
+   "verifiedAt": 1798074985145,
    "matches": 3,
    "world": true,
    "realImg": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/85d9/live/ed059a40-ff2b-11f1-98a3-c1a7b2fcc972.jpg",
@@ -428,11 +468,11 @@
    "ts": 1798071231000,
    "cat": "رياضة",
    "country": "المغرب",
-   "score": 43.90772422222222,
+   "score": 43.70961055555556,
    "verifiedBy": [
     "سكاي نيوز عربية"
    ],
-   "verifiedAt": 1798074666730,
+   "verifiedAt": 1798074985148,
    "matches": 1,
    "world": true,
    "realImg": "https://www.skynewsarabia.com/images/v1/2026/12/24/1913267/1200/630/1-1913267.jpg",
@@ -510,12 +550,12 @@
    "ts": 1798070692000,
    "cat": "عربي",
    "country": "السعودية",
-   "score": 57.578335333333335,
+   "score": 57.380221666666664,
    "verifiedBy": [
     "الشرق الأوسط",
     "الرؤية عمان"
    ],
-   "verifiedAt": 1798074666728,
+   "verifiedAt": 1798074985146,
    "matches": 2,
    "world": true,
    "realImg": "https://static.srpcdigital.com/styles/1200x600/public/2026-12/1923177.jpeg.webp?VersionId=Hpu5zqknRPNgteiv8NHEaVg4HBoq9mUW",
@@ -553,11 +593,11 @@
    "ts": 1798070480000,
    "cat": "سياسة",
    "country": "",
-   "score": 67.44877977777779,
+   "score": 67.25066611111112,
    "verifiedBy": [
     "Al Jazeera English"
    ],
-   "verifiedAt": 1798074666726,
+   "verifiedAt": 1798074985145,
    "matches": 1,
    "world": false,
    "realImg": "https://www.aljazeera.com/wp-content/uploads/2026/12/2026-12-22T045954Z_1326400545_RC2QCPAKBZHR_RTRMADP_3_MALAYSIA-POLITICS-1798065493_a26479-1798070331.jpg?resize=1200%2C630&amp;quality=80",
@@ -578,7 +618,7 @@
    "ar": {
     "title": "الماليزي أنور ينجو من خروج باريسان ناسيونال، لكن الاختبارات الصعبة تنتظره",
     "summary": "يتمسك أنور إبراهيم بالسلطة بعد استقالة باريسان ناسيونال، لكنه يواجه أشهرا مضطربة وانتخابات صعبة",
-    "body": "كوالالمبور، ماليزيا – احتفظ رئيس الوزراء الماليزي أنور إبراهيم بأغلبيته البرلمانية على الرغم من خروج شريك رئيسي في الائتلاف، حيث تعهد حلفاؤه من ولايتي صباح وساراواك في بورنيو بإبقائه في السلطة. وتبدو حكومته آمنة في الوقت الراهن. لكن المحللين يتوقعون أن يجعل الحليف الذي انسحب - باريسان ناسيونال - الأشهر المقبلة مضطربة، ويقولون إن الفوز في الانتخابات المقبلة، المقرر حلول فبراير 2028، سيكون أكثر صعوبة. وقالت آيرا أزهري، الرئيس التنفيذي لمؤسسة آيدياز، وهي مؤسسة بحثية ماليزية: \"لا أعتقد أن أنور يجب أن يكون واثقاً للغاية\". \"الأمور لا تزال غير مستقرة تماما.\"\nواندلعت الأزمة يوم الاثنين عندما قالت باريسان ناسيونال إنها فقدت الثقة في أنور وأعلنت استقالة وزرائها. كما جددت دعوتها لإجراء انتخابات مبكرة. واتهم رئيس الكتلة أحمد زاهد حميدي أنور بمحاولة استبداله كنائب لرئيس الوزراء بزعيم آخر من حزبه، المنظمة الوطنية الماليزية المتحدة (UMNO). ووصفها الزاهد بأنها محاولة لتقسيم الحزب. من جانبه، كان أنور قد زعم الأسبوع الماضي أنه كانت هناك مؤامرة لـ\"إسقاط\" حكومته، لكنها \"فشلت\". ولم يذكر من يقف وراء المؤامرة، لكن أحد مساعديه أشار إلى \"أطراف معينة داخل المنظمة الوطنية الماليزية المتحدة\"، وفقًا لموقع ماليزيااكيني الإخباري. وتمثل المواجهة أخطر تحدٍ لأنور منذ توليه منصبه على رأس حكومة الوحدة في نوفمبر 2022. وقال يوم الثلاثاء إن 126 من أصل 218 نائبًا أكدوا له دعمهم، أي 16 أكثر مما يحتاجه للحصول على أغلبية بسيطة. قبل خروج باريسان ناسيونال، كان لديه أغلبية ساحقة بلغت 156. وأصر أنور على أنه قادر على إكمال فترة ولايته، وقال للصحفيين إنه يرى \"مجالًا أكبر\" لدفع أجندته التشريعية \"بشكل شامل وسريع\". ويشغل تحالف أنور، باكاتان هارابان، 75 مقعدًا. ويأتي باقي دعمه من شركاء أصغر، وعلى رأسهم كتلتان في صباح وساراواك تشغلان 30 مقعدًا بينهما. وقال جيمس تشين، أستاذ الدراسات الآسيوية في جامعة تسمانيا في أستراليا، إن المشرعين من الدول الغنية بالموارد، الذين كانوا يتفاوضون من أجل قدر أكبر من الحكم الذاتي، \"يلعبون دوراً حاسماً\" في إبقاء أنور في منصبه. وقال تشين: “كان أنور يلعب معهم الكرة… ويمنحهم تنازلات ويمنحهم منحاً خاصة”. \"إنه نوع من شراء ولائهم.\"\nبالنسبة لصباح، ارتفعت المنحة الخاصة التي حصلت عليها هذا العام إلى 1.5 مليار رينجت (360 مليون دولار) من 600 مليون (144 مليون دولار) في العام السابق، بينما تستمر المحادثات حول مطالبتها بحصة أكبر من الإيرادات الفيدرالية. وفي الوقت نفسه، تسعى ولاية ساراواك إلى فرض سيطرة أكبر على نفطها وغازها. وقال ماسيدي مانجون، نائب رئيس ائتلاف صباح، غابونجان راكيات صباح، إن التحالف سيدعم الحكومة حتى نهاية فترة ولايتها. وقال لقناة الجزيرة: “كان الاعتبار الأهم لدينا دائمًا هو الاستقرار السياسي”. وأضاف أن أنور \"يستحق أن يحصل على المساحة والدعم لإكمال فترة ولايته الحالية\". كما أعاد حزب غابونجان بارتي ساراواك (GPS)، الذي يحكم ساراواك، تأكيد دعمه. وقال أسرول هادي عبد الله ساني، نائب الرئيس المساعد في مجموعة آسيا، وهي شركة استشارية، إن دعم الكتلتين هو \"في نهاية المطاف مجرد معاملات وليس التزاماً شخصياً لأنور\". ومع ذلك، قال إنه يتوقع أن يبقى أنور في منصبه حتى عام 2028، مشيراً إلى أن الحكومات السابقة نجت بأغلبيات أقل. كانت الشراكة بين أنور وباريسان ناسيونال بقيادة الزاهد غير مستقرة منذ البداية. وكانت المنظمة الوطنية الماليزية المتحدة، الحزب المهيمن في باريسان ناسيونال، قد قادت الحكومة الماليزية منذ الاستقلال في عام 1957 حتى عام 2018، عندما أطاح بها الناخبون بسبب فضيحة فساد ضخمة تورط فيها نجيب رزاق، رئيس الوزراء ورئيس الحزب آنذاك. وهو يقضي الآن عقوبة السجن بتهمة الفساد تحت الإقامة الجبرية. وأعقب ذلك سنوات من عدم الاستقرار، حيث تولى ثلاثة رؤساء للوزراء في أربع سنوات. ثم أنتجت الانتخابات في عام 2022 أول برلمان معلق في تاريخ ماليزيا. وجاء تحالف أنور، باكاتان هارابان، في المركز الأول لكنه خسر 30 مقعدا أقل من الأغلبية. باريسان ن"
+    "body": "كوالالمبور، ماليزيا – احتفظ رئيس الوزراء الماليزي أنور إبراهيم بأغلبيته البرلمانية على الرغم من خروج شريك رئيسي في الائتلاف، حيث تعهد حلفاؤه من ولايتي صباح وساراواك في بورنيو بإبقائه في السلطة. وتبدو حكومته آمنة في الوقت الراهن. لكن المحللين يتوقعون أن يجعل الحليف الذي انسحب - باريسان ناسيونال - الأشهر المقبلة مضطربة، ويقولون إن الفوز في الانتخابات المقبلة، المقرر حلول فبراير 2028، سيكون أكثر صعوبة. وقالت آيرا أزهري، الرئيس التنفيذي لمؤسسة آيدياز، وهي مؤسسة بحثية ماليزية: \"لا أعتقد أن أنور يجب أن يكون واثقاً أكثر من اللازم\". \"الأمور لا تزال غير مستقرة تماما.\"\nواندلعت الأزمة يوم الاثنين عندما قالت باريسان ناسيونال إنها فقدت الثقة في أنور وأعلنت استقالة وزرائها. كما جددت دعوتها لإجراء انتخابات مبكرة. واتهم رئيس الكتلة أحمد زاهد حميدي أنور بمحاولة استبداله كنائب لرئيس الوزراء بزعيم آخر من حزبه، المنظمة الوطنية الماليزية المتحدة (UMNO). ووصفها الزاهد بأنها محاولة لتقسيم الحزب. من جانبه، كان أنور قد زعم الأسبوع الماضي أنه كانت هناك مؤامرة لـ\"إسقاط\" حكومته، لكنها \"فشلت\". ولم يذكر من يقف وراء المؤامرة، لكن أحد مساعديه أشار إلى \"أطراف معينة داخل المنظمة الوطنية الماليزية المتحدة\"، وفقًا لموقع ماليزيااكيني الإخباري. وتمثل المواجهة أخطر تحدٍ لأنور منذ توليه منصبه على رأس حكومة الوحدة في نوفمبر 2022. وقال يوم الثلاثاء إن 126 من أصل 218 نائبًا أكدوا له دعمهم، أي 16 أكثر مما يحتاجه للحصول على أغلبية بسيطة. قبل خروج باريسان ناسيونال، كان لديه أغلبية ساحقة بلغت 156. وأصر أنور على أنه قادر على إكمال فترة ولايته، وقال للصحفيين إنه يرى \"مجالًا أكبر\" لدفع أجندته التشريعية \"بشكل شامل وسريع\". ويشغل تحالف أنور، باكاتان هارابان، 75 مقعدًا. ويأتي باقي دعمه من شركاء أصغر، وعلى رأسهم كتلتان في صباح وساراواك تشغلان 30 مقعدًا بينهما. وقال جيمس تشين، أستاذ الدراسات الآسيوية في جامعة تسمانيا في أستراليا، إن المشرعين من الدول الغنية بالموارد، الذين كانوا يتفاوضون من أجل قدر أكبر من الحكم الذاتي، \"يلعبون دوراً حاسماً\" في إبقاء أنور في منصبه. وقال تشين: \"كان أنور يلعب معهم الكرة... حيث منحهم تنازلات ومنحهم منحاً خاصة\". \"إنه نوع من شراء ولائهم.\"\nبالنسبة لصباح، ارتفعت المنحة الخاصة التي حصلت عليها هذا العام إلى 1.5 مليار رينجت (360 مليون دولار) من 600 مليون (144 مليون دولار) في العام السابق، بينما تستمر المحادثات حول مطالبتها بحصة أكبر من الإيرادات الفيدرالية. وفي الوقت نفسه، تسعى ولاية ساراواك إلى فرض سيطرة أكبر على نفطها وغازها. وقال ماسيدي مانجون، نائب رئيس ائتلاف صباح، غابونجان راكيات صباح، إن التحالف سيدعم الحكومة حتى نهاية فترة ولايتها. وقال لقناة الجزيرة: “كان الاعتبار الأهم لدينا دائمًا هو الاستقرار السياسي”. وأضاف أن أنور \"يستحق أن يحصل على المساحة والدعم لإكمال فترة ولايته الحالية\". كما أعاد حزب غابونجان بارتي ساراواك (GPS)، الذي يحكم ساراواك، تأكيد دعمه. وقال أسرول هادي عبد الله ساني، نائب الرئيس المساعد في مجموعة آسيا، وهي شركة استشارية، إن دعم الكتلتين هو \"في نهاية المطاف مجرد معاملات وليس التزاماً شخصياً لأنور\". ومع ذلك، قال إنه يتوقع أن يبقى أنور في منصبه حتى عام 2028، مشيراً إلى أن الحكومات السابقة نجت بأغلبيات أقل. كانت الشراكة بين أنور وباريسان ناسيونال بقيادة الزاهد غير مستقرة منذ البداية. وكانت المنظمة الوطنية الماليزية المتحدة، الحزب المهيمن في باريسان ناسيونال، قد قادت الحكومة الماليزية منذ الاستقلال في عام 1957 حتى عام 2018، عندما أطاح بها الناخبون بسبب فضيحة فساد ضخمة تورط فيها نجيب رزاق، رئيس الوزراء ورئيس الحزب آنذاك. وهو يقضي الآن عقوبة السجن بتهمة الفساد تحت الإقامة الجبرية. وأعقب ذلك سنوات من عدم الاستقرار، حيث تولى ثلاثة رؤساء للوزراء في أربع سنوات. ثم أنتجت الانتخابات في عام 2022 أول برلمان معلق في تاريخ ماليزيا. وجاء تحالف أنور، باكاتان هارابان، في المركز الأول لكنه خسر 30 مقعدا أقل من الأغلبية. باريسان ن"
    }
   }
  },
@@ -635,13 +675,13 @@
    "ts": 1798070133000,
    "cat": "سياسة",
    "country": "أمريكا",
-   "score": 63.23672422222222,
+   "score": 63.03861055555556,
    "verifiedBy": [
     "فرانس 24 عربي",
     "سكاي نيوز عربية",
     "الجزيرة نت"
    ],
-   "verifiedAt": 1798074666727,
+   "verifiedAt": 1798074985146,
    "matches": 4,
    "world": true,
    "realImg": "https://s.france24.com/media/display/1879df3e-a166-11f1-b2da-005056bfb2b6/w:1280/p:16x9/AP26159716848955.jpg",
@@ -717,11 +757,11 @@
    "ts": 1798069899000,
    "cat": "عالمي",
    "country": "",
-   "score": 76.09372422222222,
+   "score": 75.89561055555555,
    "verifiedBy": [
     "CNN عربي"
    ],
-   "verifiedAt": 1798074666726,
+   "verifiedAt": 1798074985145,
    "matches": 1,
    "world": false,
    "realImg": "https://media.cnn.com/api/v1/images/stellar/prod/353504.jpg?c=16x9&q=w_800,c_fill",
@@ -798,11 +838,11 @@
    "ts": 1798069142000,
    "cat": "عربي",
    "country": "الصين",
-   "score": 56.81594305555556,
+   "score": 56.43299944444445,
    "verifiedBy": [
     "الشرق الأوسط"
    ],
-   "verifiedAt": 1798074363708,
+   "verifiedAt": 1798074985146,
    "matches": 1,
    "world": true,
    "realImg": "https://static.srpcdigital.com/styles/1200x600/public/2026-12/1923242.jpeg.webp?VersionId=CSsyepZVg9BnSIkgAzamGV2xDq5MB2q7",
@@ -811,7 +851,7 @@
    "imgLicensed": false,
    "singleSource": true,
    "breaking": true,
-   "breakingSince": 1798071684600,
+   "breakingSince": 1798074985146,
    "numbersRemoved": [],
    "ar": {
     "title": "مقتل شخصين على الأقل بانفجار في مصنع مواد كيميائية في الصين",
@@ -822,46 +862,6 @@
     "title": "At least two people were killed in an explosion at a chemical factory in China",
     "summary": "An explosion at a chemical factory in northern China on Wednesday night killed at least two people and caused a “major fire,” according to the official Xinhua News Agency.",
     "body": "An explosion at a chemical factory in northern China on Wednesday night killed at least two people and caused a “major fire,” according to the official Xinhua News Agency. The explosion occurred at around 10 p.m. in the city of Yuncheng, with a population of four million people, in Shaanxi Province, according to “Xinhua.” The agency explained that “the explosion caused a large fire and thick columns of smoke rising into the air, and also led to the shattering of windows in a number of nearby buildings.” Emergency services sent additional personnel from neighboring towns to the site of the explosion, according to the Chinese agency. Users of the Chinese social media platform Douyin reported that they felt tremors dozens of kilometers from the site. Video clips posted on the Internet, whose authenticity could not be immediately verified by Agence France-Presse, showed a ball of flame lighting up the sky and glass scattered in rooms."
-   }
-  }
- },
- {
-  "id": "8caaace77c",
-  "title": "بينما يدفع ترامب كوبا لزعيم جديد، يتقدم وريث كاسترو إلى الأمام",
-  "label": "سياسة",
-  "cat": "سياسة",
-  "ts": 1798069043000,
-  "s": {
-   "link": "https://www.nytimes.com/2026/12/23/world/americas/cuba-trump-castro-heir-oscar-perez-oliva.html",
-   "src": "NYT World",
-   "lang": "en",
-   "ts": 1798069043000,
-   "cat": "سياسة",
-   "country": "",
-   "score": 65.5706131111111,
-   "verifiedBy": [
-    "NYT World"
-   ],
-   "verifiedAt": 1798074666726,
-   "matches": 1,
-   "world": false,
-   "realImg": "",
-   "realVideo": "",
-   "hasRealMedia": false,
-   "imgLicensed": false,
-   "singleSource": true,
-   "breaking": true,
-   "breakingSince": 1798072857410,
-   "numbersRemoved": [],
-   "en": {
-    "title": "As Trump Pushes Cuba for New Leader, a Castro Heir Steps Forward",
-    "summary": "With the Trump administration squeezing Cuba, its deputy prime minister has taken a central role and has been pushed as a potential future leader.",
-    "body": "With the Trump administration squeezing Cuba, its deputy prime minister has taken a central role and has been pushed as a potential future leader."
-   },
-   "ar": {
-    "title": "بينما يدفع ترامب كوبا لزعيم جديد، يتقدم وريث كاسترو إلى الأمام",
-    "summary": "ومع ضغوط إدارة ترامب على كوبا، تولى نائب رئيس وزرائها دورًا مركزيًا وتم الدفع به كزعيم محتمل في المستقبل.",
-    "body": "ومع ضغوط إدارة ترامب على كوبا، تولى نائب رئيس وزرائها دورًا مركزيًا وتم الدفع به كزعيم محتمل في المستقبل."
    }
   }
  },
@@ -1124,12 +1124,12 @@
    "ts": 1798068262000,
    "cat": "سياسة",
    "country": "إيران",
-   "score": 65.09333533333333,
+   "score": 64.89522166666666,
    "verifiedBy": [
     "BBC عربي",
     "فرانس 24 عربي"
    ],
-   "verifiedAt": 1798074666726,
+   "verifiedAt": 1798074985145,
    "matches": 2,
    "world": true,
    "realImg": "https://ichef.bbci.co.uk/news/1200/branded_arabic/c7b1/live/7eead650-ff1d-11f1-857b-116d6e26972c.jpg",
@@ -1206,14 +1206,14 @@
    "ts": 1798068113000,
    "cat": "سياسة",
    "country": "أمريكا",
-   "score": 82.00227977777777,
+   "score": 81.8041661111111,
    "verifiedBy": [
     "Egyptian Gazette",
     "Al Jazeera English",
     "France 24 English",
     "BBC World"
    ],
-   "verifiedAt": 1798074666725,
+   "verifiedAt": 1798074985144,
    "matches": 6,
    "world": true,
    "realImg": "https://egyptian-gazette.com/wp-content/uploads/2026/12/IMG_8592-scaled.webp",
@@ -1409,11 +1409,11 @@
    "ts": 1798066483000,
    "cat": "صحة",
    "country": "الهند",
-   "score": 59.00616866666667,
+   "score": 58.808054999999996,
    "verifiedBy": [
     "BBC World"
    ],
-   "verifiedAt": 1798074666727,
+   "verifiedAt": 1798074985146,
    "matches": 1,
    "world": true,
    "realImg": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/7432/live/350b4a70-fd41-11f1-ad09-436e17b59a2d.jpg",
@@ -1449,11 +1449,11 @@
    "ts": 1798066348000,
    "cat": "صحة",
    "country": "",
-   "score": 56.923668666666664,
+   "score": 56.725555,
    "verifiedBy": [
     "سكاي نيوز عربية"
    ],
-   "verifiedAt": 1798074666728,
+   "verifiedAt": 1798074985146,
    "matches": 1,
    "world": false,
    "realImg": "https://www.skynewsarabia.com/images/v1/2026/12/24/1913263/1200/630/1-1913263.jpg",
@@ -1491,11 +1491,11 @@
    "ts": 1798065655000,
    "cat": "عالمي",
    "country": "العراق",
-   "score": 74.50016866666667,
+   "score": 74.302055,
    "verifiedBy": [
     "سكاي نيوز عربية"
    ],
-   "verifiedAt": 1798074666726,
+   "verifiedAt": 1798074985145,
    "matches": 2,
    "world": true,
    "realImg": "https://www.skynewsarabia.com/images/v1/2026/12/24/1913261/1200/630/1-1913261.jpg",
@@ -1531,11 +1531,11 @@
    "ts": 1798065638000,
    "cat": "عالمي",
    "country": "",
-   "score": 55.859348,
+   "score": 55.29166611111111,
    "verifiedBy": [
     "Euronews"
    ],
-   "verifiedAt": 1798074057296,
+   "verifiedAt": 1798074985147,
    "matches": 1,
    "world": false,
    "realImg": "https://images.euronews.com/articles/stories/10/04/68/50/1200x675_cmsv2_f9c68eda-e40d-56f6-93f5-4fba97e6f07f-10046850.jpg",
@@ -1544,7 +1544,7 @@
    "imgLicensed": false,
    "singleSource": true,
    "breaking": true,
-   "breakingSince": 1798074057296,
+   "breakingSince": 1798074985147,
    "numbersRemoved": [],
    "en": {
     "title": "Finland: Final Christmas preparations are underway at Santa's Arctic home",
@@ -1611,20 +1611,20 @@
    "ts": 1798064607000,
    "cat": "سياسة",
    "country": "أمريكا",
-   "score": 61.044554166666664,
+   "score": 60.661610555555555,
    "verifiedBy": [
     "Euronews"
    ],
-   "verifiedAt": 1798074363708,
+   "verifiedAt": 1798074985146,
    "matches": 1,
    "world": true,
-   "realImg": "",
-   "realVideo": "",
-   "hasRealMedia": false,
+   "realImg": "https://images.euronews.com/articles/stories/10/04/68/49/1200x675_cmsv2_61f169f4-b4b0-58dc-8b67-93d6513f8d9e-10046849.jpg",
+   "realVideo": "https://video.euronews.com/mp4/FHD/64/94/36/01/FHD_PYR_6494361_20261223221208.mp4",
+   "hasRealMedia": true,
    "imgLicensed": false,
    "singleSource": true,
    "breaking": true,
-   "breakingSince": 1798072557743,
+   "breakingSince": 1798074985146,
    "numbersRemoved": [
     "17",
     "330",
@@ -1633,12 +1633,12 @@
    "en": {
     "title": "Ukraine: Firefighters battle blaze at ICRC offices in Kyiv after Russian attack",
     "summary": "Russian strikes killed at least people across Ukraine and left more than , without power in Kyiv on Wednesday, hours before a US-brokered Christmas ceasefire. A Russian drone also struck the Red Cross offices in the capital, sparking a fire and slightly injuring one employee",
-    "body": "Russian strikes killed at least people across Ukraine and left more than , without power in Kyiv on Wednesday, hours before a US-brokered Christmas ceasefire. A Russian drone also struck the Red Cross offices in the capital, sparking a fire and slightly injuring one employee"
+    "body": "At least six people were killed in Kyiv , according to AFP , though other reports put the capital’s death toll at seven . Residential blocks were hit and a Russian drone struck the Kyiv offices of the International Committee of the Red Cross ( ICRC ), triggering a major blaze that knocked out part of the building and left one staff member slightly injured. ICRC president Mirjana Spoljaric condemned the strike, stressing the premises were clearly marked and their coordinates shared with both sides. Ukraine’s foreign minister, Andrii Sybiha , said it was “hard to imagine a more cynical attack”.\nStrikes on the energy grid left more than 330,000 people without power in near-freezing temperatures. In Zaporizhzhia , a 34-year-old woman and her two daughters, aged 11 and 13 , were among those killed.\nPresident Volodymyr Zelensky accused Moscow of deliberately targeting Ukraine’s power supply in winter. The barrage came hours before the first of three agreed 48-hour ceasefires began on Wednesday , ahead of further pauses for New Year and Orthodox Christmas . The Kremlin has warned of a “massive and immediate” response to any breach. Nearly five years after Russia’s full-scale invasion, peace talks remain deadlocked."
    },
    "ar": {
     "title": "أوكرانيا: رجال الإطفاء يكافحون النيران في مكاتب اللجنة الدولية للصليب الأحمر في كييف بعد الهجوم الروسي",
     "summary": "أدت الضربات الروسية إلى مقتل ما لا يقل عن أشخاص في جميع أنحاء أوكرانيا وتركت أكثر من , بدون كهرباء في كييف يوم الأربعاء, قبل ساعات من وقف إطلاق النار الذي توسطت فيه الولايات المتحدة في عيد الميلاد. كما قصفت طائرة روسية بدون طيار مكاتب الصليب الأحمر في العاصمة، مما أدى إلى نشوب حريق وإصابة أحد الموظفين بجروح طفيفة",
-    "body": "أدت الضربات الروسية إلى مقتل ما لا يقل عن أشخاص في جميع أنحاء أوكرانيا وتركت أكثر من , بدون كهرباء في كييف يوم الأربعاء, قبل ساعات من وقف إطلاق النار الذي توسطت فيه الولايات المتحدة في عيد الميلاد. كما قصفت طائرة روسية بدون طيار مكاتب الصليب الأحمر في العاصمة، مما أدى إلى نشوب حريق وإصابة أحد الموظفين بجروح طفيفة"
+    "body": "وقُتل ما لا يقل عن ستة أشخاص في كييف، بحسب وكالة فرانس برس، في حين أشارت تقارير أخرى إلى أن عدد القتلى في العاصمة بلغ سبعة. وتعرضت المباني السكنية للقصف وقصفت طائرة روسية بدون طيار مكاتب اللجنة الدولية للصليب الأحمر في كييف، مما أدى إلى اندلاع حريق كبير أدى إلى تدمير جزء من المبنى وإصابة أحد الموظفين بجروح طفيفة. وأدانت رئيسة اللجنة الدولية \"ميريانا سبولجاريك\" الغارة، مؤكدة على أن المباني كانت تحمل علامات واضحة وتم تبادل إحداثياتها مع الجانبين. وقال وزير الخارجية الأوكراني أندريه سيبيها إنه \"من الصعب تصور هجوم أكثر سخرية\". أدت الإضرابات على شبكة الطاقة إلى انقطاع التيار الكهربائي عن أكثر من 330 ألف شخص في درجات حرارة قريبة من التجمد. وفي زابوريزهيا، كانت من بين القتلى امرأة تبلغ من العمر 34 عاماً وابنتيها (11 و13 عاماً). واتهم الرئيس فولوديمير زيلينسكي موسكو باستهداف إمدادات الطاقة في أوكرانيا عمدا في الشتاء. وجاء القصف قبل ساعات من بدء أول اتفاق لوقف إطلاق النار لمدة 48 ساعة من بين ثلاث اتفاقات يوم الأربعاء، قبل فترات توقف أخرى بمناسبة العام الجديد وعيد الميلاد الأرثوذكسي. وحذر الكرملين من رد \"ضخم وفوري\" على أي انتهاك. وبعد ما يقرب من خمس سنوات من الغزو الروسي واسع النطاق، لا تزال محادثات السلام في طريق مسدود."
    }
   }
  },
@@ -1737,13 +1737,13 @@
    "ts": 1798063596000,
    "cat": "فن",
    "country": "",
-   "score": 51.24189088888889,
+   "score": 51.04377722222222,
    "verifiedBy": [
     "القدس العربي دولي",
     "الشرق الأوسط",
     "DW عربية"
    ],
-   "verifiedAt": 1798074666729,
+   "verifiedAt": 1798074985147,
    "matches": 3,
    "world": false,
    "realImg": "https://alquds.com/community/covers/pieces/5530/share.png?site=alquds&amp;v=05db7d081e3c77bfd594f372de7c3cf060b11c2efcbdbf5dd81d4b0c8a62c225",
@@ -1782,11 +1782,11 @@
    "ts": 1798063561000,
    "cat": "رياضة",
    "country": "",
-   "score": 37.220501999999996,
+   "score": 37.02238833333333,
    "verifiedBy": [
     "الشرق الأوسط"
    ],
-   "verifiedAt": 1798074666731,
+   "verifiedAt": 1798074985148,
    "matches": 1,
    "world": false,
    "realImg": "https://static.srpcdigital.com/styles/1200x600/public/2026-12/1923194.jpeg.webp?VersionId=lbzU2kGPWgcNPTXU4VTxu2y04OT74_qo",
@@ -1822,11 +1822,11 @@
    "ts": 1798063552000,
    "cat": "سياسة",
    "country": "العراق",
-   "score": 78.215002,
+   "score": 78.01688833333333,
    "verifiedBy": [
     "CNN عربي"
    ],
-   "verifiedAt": 1798074666725,
+   "verifiedAt": 1798074985145,
    "matches": 1,
    "world": true,
    "realImg": "https://media.cnn.com/api/v1/images/stellar/prod/353503.jpg?c=16x9&q=w_800,c_fill",
@@ -2025,11 +2025,11 @@
    "ts": 1798062493000,
    "cat": "عالمي",
    "country": "إيران",
-   "score": 55.567835333333335,
+   "score": 55.36972166666666,
    "verifiedBy": [
     "BBC عربي"
    ],
-   "verifiedAt": 1798074666728,
+   "verifiedAt": 1798074985147,
    "matches": 2,
    "world": true,
    "realImg": "https://ichef.bbci.co.uk/news/1200/branded_arabic/5d30/live/61ac5590-fef6-11f1-b2da-2b3f653cd9b4.jpg",
@@ -2226,17 +2226,17 @@
    "ts": 1798061792000,
    "cat": "عربي",
    "country": "إسرائيل",
-   "score": 52.139446444444445,
+   "score": 51.941332777777774,
    "verifiedBy": [
     "عربي21",
     "الأناضول"
    ],
-   "verifiedAt": 1798074666729,
+   "verifiedAt": 1798074985147,
    "matches": 2,
    "world": true,
-   "realImg": "",
+   "realImg": "https://i.arabi21.com/arabi21/1200x630/12202623213550436984013.jpg",
    "realVideo": "",
-   "hasRealMedia": false,
+   "hasRealMedia": true,
    "imgLicensed": false,
    "singleSource": false,
    "breaking": false,
@@ -2267,13 +2267,13 @@
    "ts": 1798061755000,
    "cat": "سياسة",
    "country": "أمريكا",
-   "score": 58.116835333333334,
+   "score": 57.91872166666667,
    "verifiedBy": [
     "فرانس 24 عربي",
     "القدس العربي دولي",
     "الشرق الأوسط"
    ],
-   "verifiedAt": 1798074666728,
+   "verifiedAt": 1798074985146,
    "matches": 4,
    "world": true,
    "realImg": "https://s.france24.com/media/display/05f5497e-ff13-11f1-b0f5-c96e65c7c051/w:1280/p:16x9/b2855516afaa8d16e5dcb2c5f230fa9a3507abf6w.jpg",
@@ -2435,11 +2435,11 @@
    "ts": 1798061182000,
    "cat": "فن",
    "country": "",
-   "score": 50.76666866666667,
+   "score": 50.568555,
    "verifiedBy": [
     "الجزيرة نت"
    ],
-   "verifiedAt": 1798074666729,
+   "verifiedAt": 1798074985147,
    "matches": 1,
    "world": false,
    "realImg": "https://www.aljazeera.net/wp-content/uploads/2026/12/epa_6b2c5fedb915-1798070253.jpg?resize=1920%2C1440",
@@ -2480,7 +2480,7 @@
    "verifiedBy": [
     "الخبر دلوقتي"
    ],
-   "verifiedAt": 1798074675345,
+   "verifiedAt": 1798075136006,
    "matches": 1,
    "world": false,
    "realImg": "",
@@ -2725,11 +2725,11 @@
    "ts": 1798059909000,
    "cat": "سياسة",
    "country": "فرنسا",
-   "score": 74.98872422222223,
+   "score": 74.79061055555556,
    "verifiedBy": [
     "فرانس 24 عربي"
    ],
-   "verifiedAt": 1798074666726,
+   "verifiedAt": 1798074985145,
    "matches": 1,
    "world": true,
    "realImg": "https://s.france24.com/media/display/592d2a0c-ff0f-11f1-bce9-dda51d11c6f2/w:1280/p:16x9/AP26354728076595.jpg",
@@ -2768,11 +2768,11 @@
    "ts": 1798059895000,
    "cat": "رياضة",
    "country": "",
-   "score": 52.98016866666667,
+   "score": 52.782055,
    "verifiedBy": [
     "الشرق الأوسط"
    ],
-   "verifiedAt": 1798074666729,
+   "verifiedAt": 1798074985147,
    "matches": 1,
    "world": false,
    "realImg": "https://static.srpcdigital.com/styles/1200x600/public/2026-12/1923133.jpeg.webp?VersionId=arQkqZ_mtRTd_uaca9ebKs5MP6XJKwhj",
@@ -2932,11 +2932,11 @@
    "ts": 1798058950000,
    "cat": "عربي",
    "country": "",
-   "score": 52.313336666666665,
+   "score": 51.204555,
    "verifiedBy": [
     "الجزيرة نت"
    ],
-   "verifiedAt": 1798073173845,
+   "verifiedAt": 1798074985147,
    "matches": 1,
    "world": false,
    "realImg": "https://www.aljazeera.net/wp-content/uploads/2026/12/image-1798068123.jpg?resize=1920%2C1080&amp;quality=80",
@@ -2945,7 +2945,7 @@
    "imgLicensed": false,
    "singleSource": true,
    "breaking": true,
-   "breakingSince": 1798073173845,
+   "breakingSince": 1798074985147,
    "numbersRemoved": [],
    "ar": {
     "title": "\"تحالف الساحل\" يرفض الهيمنة ويبحث عن شراكات جديدة في أفريقيا",
@@ -3012,15 +3012,16 @@
    "ts": 1798058831000,
    "cat": "سياسة",
    "country": "",
-   "score": 76.32994644444445,
+   "score": 76.13183277777777,
    "verifiedBy": [
     "Egyptian Gazette",
     "Egypt Independent",
+    "Euronews",
     "France 24 English",
     "UN News"
    ],
-   "verifiedAt": 1798074666726,
-   "matches": 4,
+   "verifiedAt": 1798074985145,
+   "matches": 5,
    "world": false,
    "realImg": "https://egyptian-gazette.com/wp-content/uploads/2026/12/IMG_8583.webp",
    "realVideo": "",
@@ -3264,16 +3265,16 @@
    "ts": 1798058065000,
    "cat": "اقتصاد",
    "country": "قطر",
-   "score": 72.86183533333333,
+   "score": 72.66372166666667,
    "verifiedBy": [
     "الأناضول"
    ],
-   "verifiedAt": 1798074666726,
+   "verifiedAt": 1798074985145,
    "matches": 1,
    "world": true,
-   "realImg": "https://web-cdnprod.aa.com.tr/uploads/Contents/2026/12/23/thumbs_b_c_a8330ecdcba9fb832dc876f25a20c650.jpg",
+   "realImg": "",
    "realVideo": "",
-   "hasRealMedia": true,
+   "hasRealMedia": false,
    "imgLicensed": false,
    "singleSource": true,
    "breaking": true,
@@ -3282,12 +3283,12 @@
    "ar": {
     "title": "مصر والأردن: استهداف ناقلة غاز قطرية تهديد خطير لحرية الملاحة",
     "summary": "القاهرة وعمّان أدانتا استهداف ناقلة الغاز الطبيعي المسال \"الشمال\" أثناء إبحارها في الخليج العربي، وأكدتا تضامنهما الكامل مع الدوحة",
-    "body": "أدانت مصر والأردن، الأربعاء، استهداف ناقلة الغاز الطبيعي المسال القطرية \"الشمال\" أثناء إبحارها في الخليج العربي، واعتبرتا ذلك انتهاكا صارخا للقانون الدولي وتهديدا خطيرا لحرية الملاحة البحرية.\nوأعربت وزارة الخارجية المصرية، في بيان، عن \"إدانتها واستنكارها الشديدين\" لاستهداف الناقلة التي تملك شركة قطر لنقل الغاز المحدودة \"ناقلات\" حصة فيها.\nواعتبرت أن الاستهداف يمثل \"انتهاكا صارخا للقانون الدولي، وتهديدا خطيرا لأمن وحرية الملاحة البحرية\".\nوجددت تأكيد تضامن مصر الكامل مع قطر ووقوفها إلى جانبها في كل ما تتخذه من إجراءات لحماية أمنها ومصالحها ومقدراتها.\nبدوره، أدان الأردن، في بيان لوزارة الخارجية وشؤون المغتربين، ما وصفه بـ\"الهجوم الإيراني\" على الناقلة، معتبرا إياه \"انتهاكا صارخا للقانون الدولي وتهديدا خطيرا لحرية الملاحة البحرية\".\nوحذرت الوزارة من تداعيات الهجوم على أمن المنطقة واستقرارها والاقتصاد الدولي وحرية التجارة الدولية واستقرار إمدادات الطاقة العالمية.\nوأكدت ضرورة احترام القانون الدولي وضمان حرية الملاحة البحرية وسلامة السفن وأطقمها، مجددة تضامن الأردن مع قطر ودعمه إجراءاتها لحماية أمنها ومصالحها ومقدراتها.\nوفي وقت سابق الأربعاء، أدانت قطر استهداف إيران الناقلة \"الشمال\"، الثلاثاء، واعتبرته \"عملا عدائيا وانتهاكا صارخا للقانون الدولي وميثاق الأمم المتحدة\".\nوطالبت الخارجية القطرية، في بيان، إيران بالوقف الفوري لجميع الأعمال العدائية التي تستهدف دول الجوار، مؤكدة احتفاظ الدوحة بحق اتخاذ التدابير اللازمة لحماية أمنها ومصالحها ومقدراتها وفقا للقانون الدولي.\nوالثلاثاء، أعلنت شركة \"ناقلات\" إصابة الناقلة \"الشمال\" بجسم مجهول أثناء إبحارها في الخليج العربي، دون وقوع إصابات بين أفراد طاقمها.\nولم توضح الخارجية القطرية طبيعة الاستهداف أو حجم الأضرار التي لحقت بالناقلة، فيما لم يصدر على الفور تعليق من السلطات الإيرانية.\nويعد هذا خامس حادث من نوعه تعلن عنه الشركة منذ يوليو/ تموز الماضي، إذ أعلنت في 15 ديسمبر/ كانون الأول الجاري إصابة ناقلتها \"الخرسعة\" بجسم مجهول في مضيق هرمز.\nويأتي الحادث وسط تصاعد الهجمات على السفن التجارية وناقلات الطاقة في مياه الخليج ومضيق هرمز.\nوتشهد الملاحة البحرية بالمنطقة اضطرابات متواصلة منذ اندلاع الحرب الأمريكية الإسرائيلية على إيران في 28 فبراير/ شباط الماضي، وإعادة طهران إغلاق مضيق هرمز في يوليو/ تموز، عقب تعثر تفاهم مع واشنطن بوساطة باكستانية."
+    "body": "القاهرة وعمّان أدانتا استهداف ناقلة الغاز الطبيعي المسال \"الشمال\" أثناء إبحارها في الخليج العربي، وأكدتا تضامنهما الكامل مع الدوحة"
    },
    "en": {
     "title": "Egypt and Jordan: Targeting a Qatari gas tanker is a serious threat to freedom of navigation",
     "summary": "Cairo and Amman condemned the targeting of the liquefied natural gas tanker “Al-Shamal” while it was sailing in the Arabian Gulf, and affirmed their full solidarity with Doha.",
-    "body": "On Wednesday, Egypt and Jordan condemned the targeting of the Qatari liquefied natural gas tanker “Al-Shamal” while it was sailing in the Arabian Gulf, and considered this a blatant violation of international law and a serious threat to freedom of maritime navigation. The Egyptian Ministry of Foreign Affairs expressed, in a statement, its “strong condemnation and denunciation” of targeting the tanker, in which Qatar Gas Transport Company Limited (Nakilat) owns a stake. It considered that the targeting represents “a flagrant violation of international law and a serious threat to the security and freedom of maritime navigation.” She reiterated Egypt's full solidarity with Qatar and its support for Qatar in all measures it takes to protect its security, interests and capabilities. In turn, Jordan condemned, in a statement by the Ministry of Foreign Affairs and Expatriates, what it described as the \"Iranian attack\" on the tanker, considering it \"a blatant violation of international law and a serious threat to freedom of maritime navigation.\" The ministry warned of the repercussions of the attack on the security and stability of the region, the international economy, freedom of international trade, and the stability of global energy supplies. She stressed the need to respect international law and ensure freedom of maritime navigation and the safety of ships and their crews, reiterating Jordan’s solidarity with Qatar and its support for its measures to protect its security, interests and capabilities. Earlier Wednesday, Qatar condemned Iran's targeting of the Al-Shamal tanker on Tuesday, and considered it \"a hostile act and a flagrant violation of international law and the Charter of the United Nations.\" In a statement, the Qatari Foreign Ministry called on Iran to immediately stop all hostilities targeting neighboring countries, stressing that Doha reserves the right to take the necessary measures to protect its security, interests and capabilities in accordance with international law. On Tuesday, Nakilat announced that the tanker “Al Shamal” was hit by an unknown object while sailing in the Arabian Gulf, without any casualties among its crew members. The Qatari Foreign Ministry did not clarify the nature of the targeting or the extent of the damage to the tanker, while there was no immediate comment from the Iranian authorities. This is the fifth accident of its kind announced by the company since last July, as it announced on December 15 that its tanker, Al-Kharsaa, was hit by an unknown object in the Strait of Hormuz. The incident comes amid an escalation of attacks on commercial ships and energy tankers in the Gulf waters and the Strait of Hormuz. Maritime navigation in the region has witnessed continuous disturbances since the outbreak of the US-Israeli war on Iran on February 28, and Tehran re-closed the Strait of Hormuz in July, following a faltering understanding with Washington, mediated by Pakistan."
+    "body": "Cairo and Amman condemned the targeting of the liquefied natural gas tanker “Al-Shamal” while it was sailing in the Arabian Gulf, and affirmed their full solidarity with Doha."
    }
   }
  },
@@ -3425,16 +3426,16 @@
    "ts": 1798057679000,
    "cat": "عربي",
    "country": "السودان",
-   "score": 66.62594644444445,
+   "score": 66.42783277777778,
    "verifiedBy": [
     "الأناضول"
    ],
-   "verifiedAt": 1798074666726,
+   "verifiedAt": 1798074985145,
    "matches": 1,
    "world": true,
-   "realImg": "https://web-cdnprod.aa.com.tr/uploads/Contents/2026/12/23/thumbs_b_c_3649a181c1ac31315e530ff9d92ac30a.jpg",
+   "realImg": "",
    "realVideo": "",
-   "hasRealMedia": true,
+   "hasRealMedia": false,
    "imgLicensed": false,
    "singleSource": true,
    "breaking": true,
@@ -3445,12 +3446,12 @@
    "ar": {
     "title": "قدم.. دعم إفريقي وعربي لطلب السودان المشاركة استثنائيا بمونديال",
     "summary": "رئيس الاتحاد السوداني أعلن دعم رئيس الاتحاد الإفريقي لكرة القدم وعدد من الاتحادات الوطنية، بينها المغرب ومصر",
-    "body": "أعلن رئيس الاتحاد السوداني لكرة القدم معتصم جعفر سر الختم، الأربعاء، حصول مبادرة بلاده للمشاركة استثنائيا في نهائيات كأس العالم 2030 على دعم مسؤولين واتحادات كروية إفريقية وعربية.\nوقال جعفر، في مقابلة مع قناة \"العربية\"، إن المبادرة حظيت بدعم رئيس الاتحاد الإفريقي لكرة القدم \"كاف\" باتريس موتسيبي، وعدد من ممثلي القارة في مجلس الاتحاد الدولي للعبة \"الفيفا\".\nوأوضح أن الاتحاد السوداني خاطب جميع الاتحادات الوطنية لكرة القدم حول العالم، وتقدم بطلب رسمي إلى \"الفيفا\" لمنح منتخب بلاده بطاقة تأهل مباشرة إلى المونديال الذي يستضيفه المغرب وإسبانيا والبرتغال.\nوأشار إلى أن قائمة الداعمين تضم رئيس الاتحاد المصري لكرة القدم هاني أبو ريدة، ونظيره المغربي فوزي لقجع، وممثلين عن موريتانيا وجيبوتي والنيجر، فضلا عن ممثل السعودية في مجلس \"الفيفا\" ياسر المسحل.\nوأكد جعفر أن هذه المساندة تمنح مبادرة بلاده دفعة، رغم صعوبة الحصول على الموافقة، مشددا على أن القرار النهائي بيد \"الفيفا\".\nوفي 18 ديسمبر/ كانون الأول الجاري، أعلن الاتحاد السوداني تقدمه بطلب رسمي إلى \"الفيفا\" للمشاركة استثنائيا في مونديال 2030، استنادا إلى اعتبارات إنسانية ووطنية ورياضية، في ظل الحرب التي تشهدها البلاد منذ أبريل/ نيسان 2023.\nواستندت المبادرة أيضا إلى مكانة السودان التاريخية في كرة القدم الإفريقية، إذ كان أحد مؤسسي \"كاف\" عام 1957، واستضافت عاصمته الخرطوم النسخة الأولى من كأس الأمم الإفريقية في العام ذاته.\nوأوضح الاتحاد أن المبادرة تهدف إلى توظيف كرة القدم جسرا للسلام، وتعزيز الوحدة الوطنية، وإعادة الأمل إلى ملايين السودانيين المتضررين من الحرب.\nوحتى الساعة 20:25 ت.غ، لم يصدر عن \"الفيفا\" قرار رسمي بشأن الطلب السوداني."
+    "body": "رئيس الاتحاد السوداني أعلن دعم رئيس الاتحاد الإفريقي لكرة القدم وعدد من الاتحادات الوطنية، بينها المغرب ومصر"
    },
    "en": {
     "title": "Provided... African and Arab support for Sudan’s request to participate exceptionally in the World Cup",
     "summary": "The President of the Sudanese Federation announced the support of the President of the Confederation of African Football and a number of national federations, including Morocco and Egypt",
-    "body": "The President of the Sudanese Football Association, Moatasem Jaafar Sir Al-Khatm, announced on Wednesday that his country’s initiative to participate exceptionally in the 2030 World Cup finals has received the support of African and Arab officials and football federations. Jaafar said, in an interview with Al Arabiya, that the initiative received the support of the President of the Confederation of African Football (CAF), Patrice Motsepe, and a number of representatives of the continent on the International Federation of Association Football (FIFA). He explained that the Sudanese Federation addressed all national football federations around the world, and submitted an official request to FIFA to grant its country a direct qualification ticket to the World Cup, which is hosted by Morocco, Spain and Portugal. He pointed out that the list of supporters includes the President of the Egyptian Football Association, Hani Abu Raida, his Moroccan counterpart, Fawzi Lakjaa, and representatives of Mauritania, Djibouti, and Niger, as well as the representative of Saudi Arabia in the FIFA Council, Yasser Al-Meshal. Jaafar stressed that this support gives his country's initiative an impetus, despite the difficulty of obtaining approval, stressing that the final decision rests with FIFA. On December 18, the Sudanese Federation announced that it had submitted an official request to FIFA to participate exceptionally in the 2030 World Cup, based on humanitarian, national and sporting considerations, in light of the war that the country has been witnessing since April 2023. The initiative was also based on Sudan's historical position in African football, as it was one of the founders of CAF in 1957, and its capital, Khartoum, hosted the first edition of the African Cup of Nations in the same year. The Federation explained that the initiative aims to use football as a bridge for peace, strengthen national unity, and restore hope to millions of Sudanese affected by the war. As of 20:25 GMT, FIFA had not issued an official decision regarding the Sudanese request."
+    "body": "The President of the Sudanese Federation announced the support of the President of the Confederation of African Football and a number of national federations, including Morocco and Egypt"
    }
   }
  },
@@ -3549,13 +3550,13 @@
    "ts": 1798057524000,
    "cat": "سياسة",
    "country": "",
-   "score": 58.53122422222222,
+   "score": 58.33311055555555,
    "verifiedBy": [
     "NYT World",
     "Gulf News",
     "BBC World"
    ],
-   "verifiedAt": 1798074666727,
+   "verifiedAt": 1798074985146,
    "matches": 3,
    "world": false,
    "realImg": "",
@@ -3671,12 +3672,12 @@
    "ts": 1798056890000,
    "cat": "سياسة",
    "country": "باكستان",
-   "score": 75.32860972222223,
+   "score": 74.94566611111111,
    "verifiedBy": [
     "Egyptian Gazette",
     "Euronews"
    ],
-   "verifiedAt": 1798074363707,
+   "verifiedAt": 1798074985145,
    "matches": 2,
    "world": true,
    "realImg": "https://egyptian-gazette.com/wp-content/uploads/2026/12/IMG_8580.webp",
@@ -3954,11 +3955,11 @@
    "ts": 1798056067000,
    "cat": "اقتصاد",
    "country": "أمريكا",
-   "score": 58.640835333333335,
+   "score": 58.442721666666664,
    "verifiedBy": [
     "Al Jazeera English"
    ],
-   "verifiedAt": 1798074666727,
+   "verifiedAt": 1798074985146,
    "matches": 1,
    "world": true,
    "realImg": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1798056040.jpg?resize=1920%2C1080&amp;quality=80",
@@ -4036,11 +4037,11 @@
    "ts": 1798055703000,
    "cat": "اقتصاد",
    "country": "",
-   "score": 58.41839088888889,
+   "score": 58.22027722222222,
    "verifiedBy": [
     "BBC World"
    ],
-   "verifiedAt": 1798074666727,
+   "verifiedAt": 1798074985146,
    "matches": 1,
    "world": false,
    "realImg": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/4598/live/0e6a4550-feb4-11f1-9254-ef00a0bb8b1e.jpg",
@@ -4059,7 +4060,7 @@
    "ar": {
     "title": "\"مبولة جماعية\": سئمت مجالس سيدني من حفلات عيد الميلاد الصاخبة التي يقيمها الرحالة على الشاطئ",
     "summary": "التوتر بشأن الحفلات التي يغذيها الكحول وجبال القمامة التي خلفتها وراءها يتصاعد منذ سنوات.",
-    "body": "عندما وصلت كاثال لينش لأول مرة إلى سيدني منذ أربع سنوات كرحالة أيرلندية، كان هناك الكثير من الأشياء المجهولة. لكن الشيء الوحيد الذي كان يعرفه على وجه اليقين هو المكان الذي سيحتفل فيه بعيد الميلاد الأول له في أستراليا: شاطئ برونتي. وقال الشاب البالغ من العمر 29 عاما لبي بي سي بينما كان يتجه للسباحة على نفس الشاطئ في وقت سابق من هذا الأسبوع: \"إنه الحدث الذي يجب أن أذهب إليه\". لسنوات، يتجمع آلاف المسافرين والمغتربين، بعيدًا عن عائلاتهم، في 25 ديسمبر/كانون الأول في حديقة عشبية كبيرة على بعد أمتار من المحيط للاحتفال بما يسمى \"عيد ميلاد الأيتام\". يقول لينش: \"لقد أتيت إلى أستراليا، وتريد قضاء عيد الميلاد على الشاطئ، وهذا هو المكان الذي يأتي إليه جميع الأصدقاء الأيرلنديين والإنجليز الآخرين\". الآن أصبح مقيمًا دائمًا ولم يعد \"يتيمًا\"، لديه خطط أخرى هذا العام، لكنه يتذكر باعتزاز الاحتفالات الاحتفالية: \"لقد كان الأفضل\".\nرغم ذلك، لا يشارك العديد من السكان المحليين نفس الولع بالاحتفالات الصاخبة. تتجمع حشود عالية من المخمورين تصل إلى 15000 شخص في الحديقة الصغيرة، وغالبًا ما تتطلب المزيد من الأمن، مما يؤدي إلى تخويف رواد الشاطئ، وفي بعض المناسبات خرق القانون. لكن أولئك الذين يعيشون في المنطقة يُتركون أيضًا للتعامل مع مخلفات يوم الملاكمة الكبرى: تنظيف جبل العلب الفارغة والزجاجات المكسورة والقمامة العامة التي تُركت وراءها عندما ينحسر بحر قبعات سانتا والأجساد البرونزية. كما تسببت حفلات مماثلة في شاطئ كوجي المجاور في حدوث توتر لسنوات عديدة، وقد نالت السلطات في كلا الموقعين ما يكفي. هذا العام، تكثف الشرطة دورياتها وستفرض حظرًا على الكحول، في حين حذرت المجالس المحلية رواد الحفلات، في ملصقات ملصقة في جميع أنحاء الضواحي، من الابتعاد. إن الحملة - التي يقول النقاد إنها \"قاسية\" وتشكل تهديدًا لطريقة الحياة الأسترالية - تثير حربًا على امتداد الخط الساحلي الأكثر شهرة في البلاد. في أستراليا، غالبًا ما يأتي صباح يوم الملاكمة بتقارير إخبارية غاضبة حول الموسيقى الصاخبة والإفراط في شرب الخمر والسلوك الجامح على الواجهة البحرية لسيدني في عيد الميلاد. نظرًا لأن شاطئ بوندي يعد موطنًا لأجواء عيد الميلاد الأكثر ملائمة للعائلة هذه الأيام، فقد كانت برونتي وكوجي المجاورتين من النقاط الساخنة على مدار العقد الماضي. في عام 2024، دفع مجلس ويفرلي فاتورة مكونة من ستة أرقام لإزالة أكوام القمامة، بالإضافة إلى الأموال التي خصصوها لمزيد من الشرطة والأمن في ذلك اليوم. ومع إغلاق أعمال البناء لأجزاء كبيرة من متنزه برونتي العام الماضي، تحرك التجمع الجماهيري ببساطة بضعة كيلومترات أسفل الخط الساحلي إلى كوجي. اجتذبت حفلة رقص غير مصرح بها على الشاطئ والشاطئ الأمامي، مع مجموعات DJ المنبثقة، حشدًا يقدر بنحو 15000 شخص وولدت 20 طنًا من القمامة - وهو ما يكفي لملء حاوية شحن. وقد تم تحويل أجزاء من الشاطئ الأمامي إلى \"مبولة جماعية\"، غضب السكان المحليون، ونشروا صورًا لرجال يستخدمون الحديقة كمرحاض. عاشت مارغريت في المنطقة لأكثر من خمسة عقود، لكنها تجد نفسها الآن تتجنب الشاطئ في يوم عيد الميلاد حيث أصبحت الحفلات التي كانت مقبولة في السابق أكبر وأكثر صخبًا. تقول السيدة البالغة من العمر 75 عامًا، وهي تستعد للسباحة في حوض السباحة الصخري في برونتي: \"إنها رحلة صعبة للغاية\". \"نريد دعم السياح والتأكد من أنهم يستمتعون ببلدنا وأسلوب حياتنا. ولكن كمجتمع، نريد - خاصة في يوم عيد الميلاد - أن نستمتع به بأنفسنا\".\nوقال رئيس وزراء الولاية كريس مينز في وقت سابق من هذا الشهر: \"نريدهم أن يفعلوا ذلك بطريقة مسؤولة وألا يمتصوا الكثير من موارد دافعي الضرائب في نيو ساوث ويلز\". ولكن بعد سنوات من التوسل إلى المحتفلين ليكونوا أكثر احتراما وينظفوا أنفسهم، تصر المجالس المحلية الآن على عدم الحضور على الإطلاق. قال عمدة ويفرلي ستيفن لويس: \"برونتي ليست المكان المناسب للاحتفال\"، وهي رسالة مكتوبة على اللافتات التي وضعها مجلسه في جميع أنحاء المنطقة. وبالمثل ، طلب مجلس راندويك من الرحالة \"منح Coogee فرصة تفويت عيد الميلاد هذا العام\". وسيشهد كلا الشاطئين دوريات إضافية للشرطة والأمن، مع فرض حظر كامل على الكحول والزجاج وقمع السلوك المعادي للمجتمع. ويؤكد مجلس ويفرلي أنه \"لا يُمنع أحد\" وأن \"الشاطئ متاح للجميع\" - لكنه يقول إن السكان المحليين والزوار \"أ\""
+    "body": "عندما وصلت كاثال لينش لأول مرة إلى سيدني منذ أربع سنوات كرحالة أيرلندية، كان هناك الكثير من الأشياء المجهولة. لكن الشيء الوحيد الذي كان يعرفه على وجه اليقين هو المكان الذي سيحتفل فيه بعيد الميلاد الأول له في أستراليا: شاطئ برونتي. وقال الشاب البالغ من العمر 29 عاما لبي بي سي بينما كان يتجه للسباحة على نفس الشاطئ في وقت سابق من هذا الأسبوع: \"إنه الحدث الذي يجب أن أذهب إليه\". لسنوات، يتجمع آلاف المسافرين والمغتربين، بعيدًا عن عائلاتهم، في 25 ديسمبر/كانون الأول في حديقة عشبية كبيرة على بعد أمتار من المحيط للاحتفال بما يسمى \"عيد ميلاد الأيتام\". يقول لينش: \"لقد أتيت إلى أستراليا، وتريد قضاء عيد الميلاد على الشاطئ، وهذا هو المكان الذي يأتي إليه جميع الأصدقاء الأيرلنديين والإنجليز الآخرين\". الآن أصبح مقيمًا دائمًا ولم يعد \"يتيمًا\"، لديه خطط أخرى هذا العام، لكنه يتذكر باعتزاز الاحتفالات الاحتفالية: \"لقد كان الأفضل\".\nرغم ذلك، لا يشارك العديد من السكان المحليين نفس الولع بالاحتفالات الصاخبة. تتجمع حشود عالية من المخمورين تصل إلى 15000 شخص في الحديقة الصغيرة، وغالبًا ما تتطلب المزيد من الأمن، مما يؤدي إلى تخويف رواد الشاطئ، وفي بعض المناسبات خرق القانون. لكن أولئك الذين يعيشون في المنطقة يُتركون أيضًا للتعامل مع مخلفات يوم الملاكمة الكبرى: تنظيف جبل العلب الفارغة والزجاجات المكسورة والقمامة العامة التي تُركت وراءها عندما ينحسر بحر قبعات سانتا والأجساد البرونزية. كما تسببت حفلات مماثلة في شاطئ كوجي المجاور في حدوث توتر لسنوات عديدة، وقد نالت السلطات في كلا الموقعين ما يكفي. هذا العام، تكثف الشرطة دورياتها وستفرض حظرًا على الكحول، في حين حذرت المجالس المحلية رواد الحفلات، في ملصقات ملصقة في جميع أنحاء الضواحي، من الابتعاد. إن الحملة - التي يقول النقاد إنها \"قاسية\" وتشكل تهديدًا لطريقة الحياة الأسترالية - تثير حربًا على امتداد الخط الساحلي الأكثر شهرة في البلاد. في أستراليا، غالبًا ما يأتي صباح يوم الملاكمة بتقارير إخبارية غاضبة حول الموسيقى الصاخبة والإفراط في شرب الخمر والسلوك الجامح على الواجهة البحرية لسيدني في عيد الميلاد. نظرًا لأن شاطئ بوندي يعد موطنًا لأجواء عيد الميلاد الأكثر ملائمة للعائلة هذه الأيام، فقد كانت برونتي وكوجي المجاورتين من النقاط الساخنة على مدار العقد الماضي. في عام 2024، دفع مجلس ويفرلي فاتورة مكونة من ستة أرقام لإزالة أكوام القمامة، بالإضافة إلى الأموال التي خصصوها لمزيد من الشرطة والأمن في ذلك اليوم. ومع إغلاق أعمال البناء لأجزاء كبيرة من متنزه برونتي العام الماضي، تحرك التجمع الجماهيري ببساطة بضعة كيلومترات أسفل الخط الساحلي إلى كوجي. اجتذبت حفلة رقص غير مصرح بها على الشاطئ والشاطئ الأمامي، مع مجموعات DJ المنبثقة، حشدًا يقدر بنحو 15000 شخص وولدت 20 طنًا من القمامة - وهو ما يكفي لملء حاوية شحن. وقد تم تحويل أجزاء من الشاطئ الأمامي إلى \"مبولة جماعية\"، غضب السكان المحليون، ونشروا صورًا لرجال يستخدمون الحديقة كمرحاض. عاشت مارغريت في المنطقة لأكثر من خمسة عقود، لكنها تجد نفسها الآن تتجنب الشاطئ في يوم عيد الميلاد حيث أصبحت الحفلات التي كانت مقبولة في السابق أكبر وأكثر صخبًا. تقول السيدة البالغة من العمر 75 عاماً، وهي تستعد للسباحة في حوض السباحة الصخري في برونتي: \"إنها رحلة صعبة للغاية\". \"نريد دعم السياح والتأكد من أنهم يستمتعون ببلدنا وأسلوب حياتنا. ولكن كمجتمع، نريد - خاصة في يوم عيد الميلاد - أن نستمتع به بأنفسنا\".\nوقال رئيس وزراء الولاية كريس مينز في وقت سابق من هذا الشهر: \"نريدهم أن يفعلوا ذلك بطريقة مسؤولة وألا يمتصوا الكثير من موارد دافعي الضرائب في نيو ساوث ويلز\". ولكن بعد سنوات من التوسل إلى المحتفلين ليكونوا أكثر احتراما وينظفوا أنفسهم، تصر المجالس المحلية الآن على عدم الحضور على الإطلاق. قال عمدة ويفرلي ستيفن لويس: \"برونتي ليست المكان المناسب للاحتفال\"، وهي رسالة مكتوبة على اللافتات التي وضعها مجلسه في جميع أنحاء المنطقة. وبالمثل ، طلب مجلس راندويك من الرحالة \"منح Coogee فرصة تفويت عيد الميلاد هذا العام\". وسيشهد كلا الشاطئين دوريات إضافية للشرطة والأمن، مع فرض حظر كامل على الكحول والزجاج وقمع السلوك المعادي للمجتمع. ويؤكد مجلس ويفرلي أنه \"لا يُمنع أحد\" وأن \"الشاطئ متاح للجميع\" - لكنه يقول إن السكان المحليين والزوار \"أ\""
    }
   }
  },
@@ -4076,11 +4077,11 @@
    "ts": 1798055440000,
    "cat": "اقتصاد",
    "country": "العراق",
-   "score": 58.25766866666667,
+   "score": 58.059554999999996,
    "verifiedBy": [
     "Al Jazeera English"
    ],
-   "verifiedAt": 1798074666727,
+   "verifiedAt": 1798074985146,
    "matches": 1,
    "world": true,
    "realImg": "https://www.aljazeera.com/wp-content/uploads/2026/12/reuters_6b2c0ecf-1798049487.jpg?resize=1920%2C1440",
@@ -4861,11 +4862,11 @@
    "ts": 1798053475000,
    "cat": "سياسة",
    "country": "إسرائيل",
-   "score": 56.05683533333333,
+   "score": 55.85872166666667,
    "verifiedBy": [
     "NYT World"
    ],
-   "verifiedAt": 1798074666728,
+   "verifiedAt": 1798074985146,
    "matches": 1,
    "world": true,
    "realImg": "",
