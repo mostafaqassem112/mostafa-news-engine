@@ -1,5 +1,45 @@
 [
  {
+  "id": "17030de1cd",
+  "title": "إضرام النار بشجرة عيد الميلاد في بيروت مع استمرار الاحتجاجات ضد الحكومة",
+  "label": "سياسة، لبنان",
+  "cat": "سياسة",
+  "ts": 1798095013000,
+  "s": {
+   "link": "https://arabic.cnn.com/middle-east/video/2026/12/24/v207577-beirut-christmas-tree-burns-protests-continue",
+   "src": "CNN عربي",
+   "lang": "ar",
+   "ts": 1798095013000,
+   "cat": "سياسة",
+   "country": "لبنان",
+   "score": 66.79414294444445,
+   "verifiedBy": [
+    "CNN عربي"
+   ],
+   "verifiedAt": 1798095357207,
+   "matches": 1,
+   "world": true,
+   "realImg": "https://media.cnn.com/api/v1/images/stellar/prod/cnnarabic-2026-12-24-images-353518.jpg?c=16x9&q=w_800,c_fill",
+   "realVideo": "",
+   "hasRealMedia": true,
+   "imgLicensed": false,
+   "singleSource": true,
+   "breaking": true,
+   "breakingSince": 1798095357207,
+   "numbersRemoved": [],
+   "ar": {
+    "title": "إضرام النار بشجرة عيد الميلاد في بيروت مع استمرار الاحتجاجات ضد الحكومة",
+    "summary": "أُضرمت النار في شجرة عيد الميلاد في ساحة الشهداء في بيروت يوم الأربعاء، وسط احتجاجات مناهضة للحكومة في العاصمة اللبنانية. ونفى منظمو الاحتجاج المرتبطون بحزب الله أي تورط في الحادث. وينظم حزب الله احتجاجات يومية منذ 1 ديسمبر، مطالبًا الحكومة بالتراجع عن قراراتها التي تحظر أنشطة الحزب العسكرية.",
+    "body": "Video Ad Feedback إضرام النار بشجرة عيد الميلاد في بيروت مع استمرار الاحتجاجات ضد الحكومة نُشر 24 ديسمبر 2026 Copy link شارك Post to X Post to Facebook بريد إلكتروني تم نسخ الرابط أُضرمت النار في شجرة عيد الميلاد في ساحة الشهداء في بيروت يوم الأربعاء، وسط احتجاجات مناهضة للحكومة في العاصمة اللبنانية. ونفى منظمو الاحتجاج المرتبطون بحزب الله أي تورط في الحادث. وينظم حزب الله احتجاجات يومية منذ 1 ديسمبر، مطالبًا الحكومة بالتراجع عن قراراتها التي تحظر أنشطة الحزب العسكرية."
+   },
+   "en": {
+    "title": "A Christmas tree is set on fire in Beirut as protests against the government continue",
+    "summary": "A Christmas tree was set on fire in Beirut's Martyrs' Square on Wednesday, amid anti-government protests in the Lebanese capital. Protest organizers linked to Hezbollah denied any involvement in the incident. Hezbollah has been organizing daily protests since December 1, demanding that the government reverse its decisions banning the party's military activities.",
+    "body": "Video Ad Feedback A Christmas tree is set on fire in Beirut as anti-government protests continue Published December 24, 2026 Copy link Share Post to Protest organizers linked to Hezbollah denied any involvement in the incident. Hezbollah has been organizing daily protests since December 1, demanding that the government reverse its decisions banning the party's military activities."
+   }
+  }
+ },
+ {
   "id": "cc5f05d32d",
   "title": "أمريكا والصين تمددان الهدنة التجارية لـ6 أشهر",
   "label": "سياسة، أمريكا",
@@ -12,13 +52,13 @@
    "ts": 1798094964000,
    "cat": "سياسة",
    "country": "أمريكا",
-   "score": 66.96406605555555,
+   "score": 66.76419849999999,
    "verifiedBy": [
     "CNN عربي",
     "القدس العربي",
     "القدس العربي دولي"
    ],
-   "verifiedAt": 1798095032011,
+   "verifiedAt": 1798095357207,
    "matches": 3,
    "world": true,
    "realImg": "https://media.cnn.com/api/v1/images/stellar/prod/353522.jpg?c=16x9&q=w_800,c_fill",
@@ -54,11 +94,11 @@
    "ts": 1798094715000,
    "cat": "اقتصاد",
    "country": "أمريكا",
-   "score": 65.81189938888889,
+   "score": 65.61203183333333,
    "verifiedBy": [
     "الشرق الأوسط"
    ],
-   "verifiedAt": 1798095032011,
+   "verifiedAt": 1798095357207,
    "matches": 1,
    "world": true,
    "realImg": "https://static.srpcdigital.com/styles/1200x600/public/2026-12/1923301.jpeg.webp?VersionId=RBmyNQpTZK6P7e8XTAhio0SUfQiNcUHy",
@@ -94,11 +134,11 @@
    "ts": 1798094504000,
    "cat": "عالمي",
    "country": "روسيا",
-   "score": 61.68295494444445,
+   "score": 61.48308738888889,
    "verifiedBy": [
     "سكاي نيوز عربية"
    ],
-   "verifiedAt": 1798095032011,
+   "verifiedAt": 1798095357207,
    "matches": 1,
    "world": true,
    "realImg": "https://www.skynewsarabia.com/images/v4/2022/12/26/1583481/1200/630/1-1583481.jpg",
@@ -134,11 +174,11 @@
    "ts": 1798094309000,
    "cat": "عربي",
    "country": "إسرائيل",
-   "score": 58.563788277777775,
+   "score": 58.363920722222225,
    "verifiedBy": [
     "الأناضول"
    ],
-   "verifiedAt": 1798095032012,
+   "verifiedAt": 1798095357207,
    "matches": 1,
    "world": true,
    "realImg": "https://web-cdnprod.aa.com.tr/uploads/Contents/2026/12/24/thumbs_b_c_7511984f199b3fe0e5527306c313905a.jpg",
@@ -174,11 +214,11 @@
    "ts": 1798093872000,
    "cat": "عربي",
    "country": "الكويت",
-   "score": 60.296732722222224,
+   "score": 60.09686516666667,
    "verifiedBy": [
     "CNN عربي"
    ],
-   "verifiedAt": 1798095032011,
+   "verifiedAt": 1798095357207,
    "matches": 1,
    "world": true,
    "realImg": "https://media.cnn.com/api/v1/images/stellar/prod/353519.jpg?c=16x9&q=w_800,c_fill",
@@ -216,11 +256,11 @@
    "ts": 1798093792000,
    "cat": "عالمي",
    "country": "",
-   "score": 63.247843833333334,
+   "score": 63.04797627777778,
    "verifiedBy": [
     "Al Jazeera English"
    ],
-   "verifiedAt": 1798095032011,
+   "verifiedAt": 1798095357207,
    "matches": 1,
    "world": false,
    "realImg": "https://www.aljazeera.com/wp-content/uploads/2026/12/873A1686-copy-1798056339.jpg?resize=1920%2C1440",
@@ -239,7 +279,7 @@
    "ar": {
     "title": "\"يريد أن يروي القصص مرة أخرى\": كيف تساعد جلسات القراءة أطفال غزة",
     "summary": "تمنح مخيمات القراءة في غزة الأطفال مساحة للتعبير عن أنفسهم، وإعادة التواصل مع التعلم، والعثور على لحظات من الفرح.",
-    "body": "مدينة غزة، قطاع غزة – تجلس مها مهنا على أرضية خيمة، وتحيط بها الرسومات الملونة وكتب الأطفال ومواد القراءة، وتنتظر بدء جلسة سرد القصص الأسبوعية. يتجمع الآباء والأطفال بينما تملأ الموسيقى الخيمة ويجذب أحد الراويين الجمهور الصغير إلى عالم من الخيال. بالنسبة لمهنا، 45 عامًا، فإن الدورات التي ينظمها معهد تامر للتعليم المجتمعي في مخيم الجود للنازحين في مدينة غزة هي من بين الأنشطة القليلة التي تتطلع إليها كل أسبوع. وهي تجلب طفليها، كرم البالغ من العمر تسع سنوات وهبة البالغة من العمر سبع سنوات، على أمل أن تمنحهم القصص والأنشطة فترة راحة من ضغوط حرب الإبادة الجماعية التي تشنها إسرائيل على غزة، والتهجير الذي رافقها. وهي قلقة بشكل خاص على كرم الذي قُتل والده محمد أمام عينيه. في أغسطس/آب 2025، أصابت غارة إسرائيلية منزل العائلة في جباليا، شمال غزة. أسفر ذلك عن استشهاد محمد، 45 عاماً، بشظية في الرأس. وقد نجت مها وأطفالها، لكنهم رأوه ملقى على الأرض وينزف. حاول كرم إيقاظ والده. تتذكر مها قائلة: \"لقد ظل يناديه قائلاً: يا أبي، استيقظ. أنت تحبني، أليس كذلك؟ أرجوك استيقظ\". «كان يقبل قدميه، ويمس بطنه، ويطلب منه أن يستيقظ».\nوقالت مها: \"حتى اليوم، لا يزال ابني يتمنى ويدعو قائلاً: \"يا رب، أرجوك أن تعيد والدي، ولو لساعة واحدة فقط، حتى أتمكن من رؤيته وأقول له وداعاً\". وكان كرم قريباً جداً من والده. ونادرا ما ترك جانبه، وكثيرا ما قال محمد إن ابنه هو كل ما يملكه في العالم. وحتى بعد أن يستمتع كرم بالنزهة، يعود حزنه. تقول مها إنه يخبرها أحيانًا أنه يتمنى لو كان والده معهم هناك. وتقول إنها سعيدة برؤية أطفالها يستمعون إلى القصص ويشاركون ويتفاعلون مع بعضهم البعض. لفترة قصيرة، يصبحون مستغرقين في الأنشطة. وقالت: \"إنهم يروون القصص وينظمون أنشطة جميلة تساعدهم على إطلاق بعض ما يحملونه في داخلهم\". لكنها تعلم أن الجلسات لا يمكنها أن تمحو ما شهده كرم بالكامل أو أن تحل محل الأب الذي فقده. وقالت: “إنه ينسى للحظة، لكنه لا يزال طفلاً صغيراً، وما حدث له كان صعباً للغاية”. إن التحديات التي يواجهها الأطفال في غزة تمتد إلى ما هو أبعد من فقدان المنازل والأحباء. تركت سنوات من انقطاع التعليم العديد من الأشخاص يعانون من فجوات في تعليمهم، بما في ذلك مهارات القراءة واللغة. على هذه الخلفية، تسعى حملة \"اقرأ لي\" التي أطلقتها مؤسسة تامر إلى تشجيع الأسر على جعل القراءة جزءًا من حياة أطفالهم اليومية. انطلقت الحملة منذ حوالي سبع سنوات، وكان اسمها سابقًا \"أبي، اقرأ لي\". وهذا العام، قام المعهد بتوسيع نهجه في أعقاب خسارة الآباء على نطاق واسع خلال حرب الإبادة الجماعية التي شنتها إسرائيل، والتي أودت بحياة أكثر من 74 ألف فلسطيني، مما يجعل المبادرة أكثر شمولاً للظروف الأسرية المختلفة التي يعيش فيها الأطفال الآن. وقالت سلوى بعلوشة، المشرفة على النشاط في معهد تامر، “لم نغير الحملة لننكر أو نمحو الخسارة التي تعرض لها الأطفال”. \"نريد أن ننقل رسالة مفادها أنه سواء كان الطفل يعيش مع أمه أو خالته أو جدته أو جده، فلا يزال بإمكانه جمع الطفل معًا حول كتاب والقراءة له.\"\nتستخدم الحملة رواية القصص والفن والأنشطة الإبداعية لجلب لحظات الفرح والأمل والتفاعل للأطفال بعد ثلاث سنوات من الحرب. وتعقد الدورات في حوالي 20 مركزا من مراكز المعهد في مختلف أنحاء غزة. لكن بالنسبة لبلوشة، فإن أهمية القراءة تتجاوز مجرد منح الأطفال ملاذاً مؤقتاً من ظروفهم. توفر الجلسات أيضًا وسيلة لإعادة ربطهم بالتعلم بعد سنوات من انقطاع التعليم. وأوضحت أن القصص يمكن أن تساعد الأطفال على فهم المفاهيم التعليمية مع تطوير المهارات واكتساب الخبرات. ويمكنهم أيضًا تعريفهم بالقيم والمبادئ. وقالت: “يمكنهم استيعاب القيم والمبادئ والمهارات المختلفة من خلال القصص”. \"وهذا يمكن أن يساعد أيضًا الأمهات والآباء وأفراد الأسرة الآخرين"
+    "body": "مدينة غزة، قطاع غزة – تجلس مها مهنا على أرضية خيمة، وتحيط بها الرسومات الملونة وكتب الأطفال ومواد القراءة، وتنتظر بدء جلسة سرد القصص الأسبوعية. يتجمع الآباء والأطفال بينما تملأ الموسيقى الخيمة ويجذب أحد الراويين الجمهور الصغير إلى عالم من الخيال. بالنسبة لمهنا، 45 عامًا، فإن الدورات التي ينظمها معهد تامر للتعليم المجتمعي في مخيم الجود للنازحين في مدينة غزة هي من بين الأنشطة القليلة التي تتطلع إليها كل أسبوع. وهي تجلب طفليها، كرم البالغ من العمر تسع سنوات وهبة البالغة من العمر سبع سنوات، على أمل أن تمنحهم القصص والأنشطة فترة راحة من ضغوط حرب الإبادة الجماعية التي تشنها إسرائيل على غزة، والتهجير الذي رافقها. إنها قلقة بشكل خاص على كرم، الذي قُتل والده محمد أمام عينيه. في أغسطس/آب 2025، أصابت غارة إسرائيلية منزل العائلة في جباليا، شمال غزة. أسفر ذلك عن استشهاد محمد، 45 عاماً، بشظية في الرأس. وقد نجت مها وأطفالها، لكنهم رأوه ملقى على الأرض وينزف. حاول كرم إيقاظ والده. تتذكر مها قائلة: \"لقد ظل يناديه قائلاً: يا أبي، استيقظ. أنت تحبني، أليس كذلك؟ أرجوك استيقظ\". «كان يقبل قدميه، ويمس بطنه، ويطلب منه أن يستيقظ».\nوقالت مها: \"حتى اليوم، لا يزال ابني يتمنى ويدعو قائلاً: \"يا رب، أرجوك أن تعيد والدي، ولو لساعة واحدة فقط، حتى أتمكن من رؤيته وأقول له وداعاً\". وكان كرم قريباً جداً من والده. ونادرا ما ترك جانبه، وكثيرا ما قال محمد إن ابنه هو كل ما يملكه في العالم. وحتى بعد أن يستمتع كرم بالنزهة، يعود حزنه. تقول مها إنه يخبرها أحيانًا أنه يتمنى لو كان والده معهم هناك. وتقول إنها سعيدة برؤية أطفالها يستمعون إلى القصص ويشاركون ويتفاعلون مع بعضهم البعض. لفترة قصيرة، يصبحون مستغرقين في الأنشطة. وقالت: \"إنهم يروون القصص وينظمون أنشطة جميلة تساعدهم على إطلاق بعض ما يحملونه في داخلهم\". لكنها تعرف أن الجلسات لا يمكنها أن تمحو ما شهده كرم بالكامل أو أن تحل محل الأب الذي فقده. وقالت: “إنه ينسى للحظة، لكنه لا يزال طفلاً صغيراً، وما حدث له كان صعباً للغاية”. إن التحديات التي يواجهها الأطفال في غزة تمتد إلى ما هو أبعد من فقدان المنازل والأحباء. تركت سنوات من انقطاع التعليم العديد من الأشخاص يعانون من فجوات في تعليمهم، بما في ذلك مهارات القراءة واللغة. على هذه الخلفية، تسعى حملة \"اقرأ لي\" التي أطلقتها مؤسسة تامر إلى تشجيع الأسر على جعل القراءة جزءًا من حياة أطفالهم اليومية. انطلقت الحملة منذ حوالي سبع سنوات، وكان اسمها سابقًا \"أبي، اقرأ لي\". وهذا العام، قام المعهد بتوسيع نهجه في أعقاب خسارة الآباء على نطاق واسع خلال حرب الإبادة الجماعية التي شنتها إسرائيل، والتي أودت بحياة أكثر من 74 ألف فلسطيني، مما يجعل المبادرة أكثر شمولاً للظروف الأسرية المختلفة التي يعيش فيها الأطفال الآن. وقالت سلوى بعلوشة، المشرفة على النشاط في معهد تامر، “لم نغير الحملة لننكر أو نمحو الخسارة التي تعرض لها الأطفال”. \"نريد أن ننقل رسالة مفادها أنه سواء كان الطفل يعيش مع أمه أو خالته أو جدته أو جده، فلا يزال بإمكانه جمع الطفل معًا حول كتاب والقراءة له.\"\nتستخدم الحملة رواية القصص والفن والأنشطة الإبداعية لجلب لحظات الفرح والأمل والتفاعل للأطفال بعد ثلاث سنوات من الحرب. وتعقد الدورات في حوالي 20 مركزا من مراكز المعهد في مختلف أنحاء غزة. لكن بالنسبة لبلوشة، فإن أهمية القراءة تتجاوز مجرد منح الأطفال ملاذاً مؤقتاً من ظروفهم. توفر الجلسات أيضًا وسيلة لإعادة ربطهم بالتعلم بعد سنوات من انقطاع التعليم. وأوضحت أن القصص يمكن أن تساعد الأطفال على فهم المفاهيم التعليمية مع تطوير المهارات واكتساب الخبرات. ويمكنهم أيضًا تعريفهم بالقيم والمبادئ. وقالت: “يمكنهم استيعاب القيم والمبادئ والمهارات المختلفة من خلال القصص”. \"وهذا يمكن أن يساعد أيضًا الأمهات والآباء وأفراد الأسرة الآخرين"
    }
   }
  },
@@ -256,11 +296,11 @@
    "ts": 1798093743000,
    "cat": "رياضة",
    "country": "السعودية",
-   "score": 45.21789938888889,
+   "score": 45.01803183333333,
    "verifiedBy": [
     "France 24 English"
    ],
-   "verifiedAt": 1798095032013,
+   "verifiedAt": 1798095357209,
    "matches": 1,
    "world": true,
    "realImg": "https://s.france24.com/media/display/bd145558-ff2e-11f1-bcbd-216aed18483f/w:1280/p:16x9/CR7-2.jpg",
@@ -299,11 +339,11 @@
    "ts": 1798093614000,
    "cat": "عربي",
    "country": "لبنان",
-   "score": 79.13906605555556,
+   "score": 78.9391985,
    "verifiedBy": [
     "سكاي نيوز عربية"
    ],
-   "verifiedAt": 1798095032010,
+   "verifiedAt": 1798095357206,
    "matches": 1,
    "world": true,
    "realImg": "https://www.skynewsarabia.com/images/v1/2026/12/24/1913307/1200/630/1-1913307.jpeg",
@@ -341,11 +381,11 @@
    "ts": 1798093571000,
    "cat": "عربي",
    "country": "اليمن",
-   "score": 58.112788277777774,
+   "score": 57.912920722222225,
    "verifiedBy": [
     "الأناضول"
    ],
-   "verifiedAt": 1798095032012,
+   "verifiedAt": 1798095357207,
    "matches": 1,
    "world": true,
    "realImg": "https://web-cdnprod.aa.com.tr/uploads/Contents/2026/12/24/thumbs_b_c_933996ad06dc8ade39e8b185ff164f5a.jpg",
@@ -385,11 +425,11 @@
    "ts": 1798093502000,
    "cat": "رياضة",
    "country": "",
-   "score": 45.07062161111111,
+   "score": 44.87075405555556,
    "verifiedBy": [
     "سكاي نيوز عربية"
    ],
-   "verifiedAt": 1798095032013,
+   "verifiedAt": 1798095357209,
    "matches": 1,
    "world": false,
    "realImg": "https://www.skynewsarabia.com/images/v1/2026/12/24/1913302/1200/630/1-1913302.png",
@@ -465,12 +505,12 @@
    "ts": 1798092591000,
    "cat": "عالمي",
    "country": "إيران",
-   "score": 75.51389938888889,
+   "score": 75.31403183333333,
    "verifiedBy": [
     "الأناضول",
     "الشرق الأوسط"
    ],
-   "verifiedAt": 1798095032010,
+   "verifiedAt": 1798095357206,
    "matches": 2,
    "world": true,
    "realImg": "https://web-cdnprod.aa.com.tr/uploads/Contents/2026/12/24/thumbs_b_c_19f65a3aebc437d455895ff6b232e62e.jpg",
@@ -508,14 +548,14 @@
    "ts": 1798092042000,
    "cat": "عالمي",
    "country": "",
-   "score": 76.17839938888889,
+   "score": 75.97853183333334,
    "verifiedBy": [
     "القدس العربي دولي",
     "الجزيرة نت",
     "سكاي نيوز عربية",
     "الشرق الأوسط"
    ],
-   "verifiedAt": 1798095032010,
+   "verifiedAt": 1798095357206,
    "matches": 4,
    "world": false,
    "realImg": "https://cdn.alquds.com/uploads/5a2cff97ea421a25c76b1c56386c9233.jpg",
@@ -551,12 +591,12 @@
    "ts": 1798091846000,
    "cat": "عربي",
    "country": "أمريكا",
-   "score": 58.058621611111114,
+   "score": 57.85875405555556,
    "verifiedBy": [
     "عربي21",
     "الرؤية عمان"
    ],
-   "verifiedAt": 1798095032012,
+   "verifiedAt": 1798095357207,
    "matches": 2,
    "world": true,
    "realImg": "",
@@ -594,11 +634,11 @@
    "ts": 1798091753000,
    "cat": "تكنولوجيا",
    "country": "",
-   "score": 60.00178827777778,
+   "score": 59.80192072222222,
    "verifiedBy": [
     "سكاي نيوز عربية"
    ],
-   "verifiedAt": 1798095032011,
+   "verifiedAt": 1798095357207,
    "matches": 1,
    "world": false,
    "realImg": "https://www.skynewsarabia.com/images/v1/2026/12/24/1913296/1200/630/1-1913296.png",
@@ -636,13 +676,13 @@
    "ts": 1798091498000,
    "cat": "عربي",
    "country": "السعودية",
-   "score": 57.84595494444444,
+   "score": 57.64608738888889,
    "verifiedBy": [
     "القدس العربي",
     "القدس العربي دولي",
     "الشرق الأوسط"
    ],
-   "verifiedAt": 1798095032012,
+   "verifiedAt": 1798095357207,
    "matches": 3,
    "world": true,
    "realImg": "https://media.alquds.co.uk/2026/12/5-advmo-05c19db0-e20e-4c00-9dfc-ae2b1fa3ba11.jpg",
@@ -678,12 +718,12 @@
    "ts": 1798091445000,
    "cat": "عربي",
    "country": "",
-   "score": 57.813566055555555,
+   "score": 57.6136985,
    "verifiedBy": [
     "عربي21",
     "الشرق الأوسط"
    ],
-   "verifiedAt": 1798095032012,
+   "verifiedAt": 1798095357207,
    "matches": 2,
    "world": false,
    "realImg": "",
@@ -886,11 +926,11 @@
    "ts": 1798090356000,
    "cat": "عربي",
    "country": "",
-   "score": 58.14806605555555,
+   "score": 57.9481985,
    "verifiedBy": [
     "CNN عربي"
    ],
-   "verifiedAt": 1798095032012,
+   "verifiedAt": 1798095357207,
    "matches": 1,
    "world": false,
    "realImg": "https://cnn-arabic-images.cnn.io/cloudinary/image/upload/w_1920,h_1008,c_fill,q_auto,g_center/t_cnnarabic_watermark_logo_v5/cnnarabic/2026/12/24/images/353512.jpg",
@@ -1176,11 +1216,11 @@
    "ts": 1798089674000,
    "cat": "سياسة",
    "country": "",
-   "score": 66.73128827777778,
+   "score": 66.53142072222222,
    "verifiedBy": [
     "Al Jazeera English"
    ],
-   "verifiedAt": 1798095032011,
+   "verifiedAt": 1798095357207,
    "matches": 1,
    "world": false,
    "realImg": "https://www.aljazeera.com/wp-content/uploads/2026/12/reuters_6b2c928f-1798083215.jpg?resize=1920%2C1440",
@@ -1296,12 +1336,12 @@
    "ts": 1798088631000,
    "cat": "رياضة",
    "country": "الجزائر",
-   "score": 40.093899388888886,
+   "score": 39.89403183333333,
    "verifiedBy": [
     "القدس العربي",
     "الشرق الأوسط"
    ],
-   "verifiedAt": 1798095032014,
+   "verifiedAt": 1798095357209,
    "matches": 2,
    "world": true,
    "realImg": "https://media.alquds.co.uk/2026/12/3-advmo-7760af54-cb24-4f61-8b63-fa8dddf910f7.jpg",
@@ -1458,13 +1498,13 @@
    "ts": 1798087847000,
    "cat": "اقتصاد",
    "country": "أمريكا",
-   "score": 65.61478827777778,
+   "score": 65.41492072222222,
    "verifiedBy": [
     "BBC World",
     "Al Jazeera English",
     "France 24 English"
    ],
-   "verifiedAt": 1798095032011,
+   "verifiedAt": 1798095357207,
    "matches": 3,
    "world": true,
    "realImg": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/85d9/live/ed059a40-ff2b-11f1-98a3-c1a7b2fcc972.jpg",
@@ -1478,12 +1518,12 @@
    "en": {
     "title": "US and China agree to extend trade truce by six months",
     "summary": "The United States and China have agreed to extend their trade truce by six months, keeping tariffs at current levels until July 10 and averting a fresh escalation between the world's two largest economies, US President Donald Trump said Wednesday.",
-    "body": "The US and China have agreed to extend their trade truce by six months, Treasury Secretary Scott Bessent and Trade Representative Jamieson Greer announced on Wednesday.\nThe pair said in a statement that the extension \"avoids unnecessary disruption to the economy, while we intensify our efforts to restore critical industries\".\nThe move comes as US President Donald Trump weighs whether to approve a sweeping bipartisan law to tighten restrictions on advanced American semiconductor exports - a proposal that Beijing has criticised .\nChina's Commerce Ministry confirmed the agreement, saying the sides will work together to \"promote the stable development\" of their economic ties.\nThe extension follows \"important consensus reached by the two heads of state\" during their most recent meeting in Miami this month, the Ministry added.\nBessent posted on X that Washington's relationship with Beijing was \"the strongest it has ever been\" on the back of four \"historic\" meetings with President Xi Jinping.\n\"We will continue to work with our Chinese counterparts to deliver a trading relationship that brings more production back to the US, while safeguarding our national security,\" Bessent wrote.\nThe existing trade truce, which put a pause to steep tariffs threatened between the sides, was set to expire on 10 January.\nTrump confirmed the six-month extension during an event in Florida, saying the move would help \"avoid further escalation\" and allow the US to \"continue our unprecedented progress\".\nThe truce extension would also be great for farmers, Trump said during a signing of a new law that will expand access to loans and other measures for American producers.\nBeijing had previously agreed to buy more US agricultural products as part of a truce agreement with the White House.\nThe latest agreement was \"good for China, and it's good for us because China's our number one buyer, and they're going to buy now more than they've ever bought before,\" Trump said.\nThe president has long argued that tariffs would address trade imbalances between the US and its economic partners.\nLast year, the US bought more than $200bn more goods from China than it sold to it, down by roughly half from its 2018 peak.\nThe extension means that the trade truce agreement struck by the sides in South Korea in October 2025 will now stay in place until at least 10 July next year.\nThe sides had agreed to a substantial reduction in tariffs between the world's two biggest economies as well as the removal of export controls that threatened to impair global economic growth.\nUnder the deal, Beijing agreed to buy US agricultural goods as well as to suspend export restrictions on rare earths , which are essential for most technology manufacturing and of which China refines 90% of global supplies.\nThe latest extension will be useful to both sides given this week's new export controls on computer chips that Congress passed, former Assistant US Trade Representative for China Jeff Moon told the BBC.\nTrump has so far declined to commit to signing the export control legislation that would restrict sales of the most advanced American AI chips abroad.\nSemiconductors are at the centre of the US and China's technology race as chips power AI development, modern military systems and economic competitiveness.\nThe US president would need time to work out an arrangement with Beijing and prevent retaliation, Moon said.\nBeijing, meanwhile, wants the time because it believes Trump has temporarily lost control of US export policy, but could gradually blunt Congress' tougher measures through weak enforcement, Moon added.\nBeijing has threatened retaliation over the proposed law , calling the rules \"egregious in nature\"."
+    "body": "The US and China have agreed to extend their trade truce by six months, Treasury Secretary Scott Bessent and Trade Representative Jamieson Greer announced on Wednesday.\nThe pair said in a statement that the extension \"avoids unnecessary disruption to the economy, while we intensify our efforts to restore critical industries\".\nThe move comes as US President Donald Trump weighs whether to approve a sweeping bipartisan law to tighten restrictions on advanced American semiconductor exports - a proposal that Beijing has criticised .\nChina's Commerce Ministry confirmed the agreement, saying the sides will work together to \"promote the stable development\" of their economic ties.\nThe extension follows \"important consensus reached by the two heads of state\" during their most recent meeting in Miami this month, the Ministry added.\nBessent posted on X that Washington's relationship with Beijing was \"the strongest it has ever been\" on the back of four \"historic\" meetings with President Xi Jinping.\n\"We will continue to work with our Chinese counterparts to deliver a trading relationship that brings more production back to the US, while safeguarding our national security,\" Bessent wrote.\nThe existing trade truce, which put a pause to steep tariffs threatened between the sides, was set to expire on 10 January.\nTrump confirmed the six-month extension during an event in Florida, saying the move would help \"avoid further escalation\" and allow the US to \"continue our unprecedented progress\".\nThe truce extension would also be great for farmers, Trump said during a signing of a new law that will expand access to loans and other measures for American producers.\nBeijing had previously agreed to buy more US agricultural products as part of a truce agreement with the White House.\nThe latest agreement was \"good for China, and it's good for us because China's our number one buyer, and they're going to buy now more than they've ever bought before,\" Trump said.\nThe president has long argued that tariffs would address trade imbalances between the US and its economic partners.\nLast year, the US bought more than $200bn more goods from China than it sold to it, down by roughly half from its 2018 peak.\nThe extension means that the trade truce agreement struck by the sides in South Korea in October 2025 will now stay in place until at least 10 July next year.\nThe sides had agreed to a substantial reduction in tariffs between the world's two biggest economies as well as the removal of export controls that threatened to impair global economic growth.\nAs well as agreeing to buy more US agricultural goods under the deal, Beijing promised to suspend export restrictions on rare earths , which are essential for most technology manufacturing and of which China refines 90% of global supplies.\nThe latest extension will benefit both sides given the new export controls on computer chips passed by Congress this week, former Assistant US Trade Representative for China Jeff Moon told the BBC.\nTrump has so far declined to commit to signing the export control legislation that would restrict sales of the most advanced American AI chips abroad.\nSemiconductors are at the centre of the US and China's technology race as chips power AI development, modern military systems and economic competitiveness.\nThe US president would need time to work out an arrangement with Beijing and prevent retaliation, Moon said.\nBeijing, meanwhile, wants the time because it believes Trump has temporarily lost control of US export policy, but could gradually blunt Congress's tougher measures through weak enforcement, Moon added.\nBeijing has threatened retaliation over the proposed chip law , calling the rules \"egregious in nature\"."
    },
    "ar": {
     "title": "الولايات المتحدة والصين تتفقان على تمديد الهدنة التجارية ستة أشهر",
     "summary": "اتفقت الولايات المتحدة والصين على تمديد الهدنة التجارية بينهما لمدة ستة أشهر، مع إبقاء الرسوم الجمركية عند مستوياتها الحالية حتى 10 يوليو وتجنب تصعيد جديد بين أكبر اقتصادين في العالم، حسبما أعلن الرئيس الأمريكي دونالد ترامب يوم الأربعاء.",
-    "body": "أعلن وزير الخزانة سكوت بيسنت والممثل التجاري جاميسون جرير، اليوم الأربعاء، أن الولايات المتحدة والصين اتفقتا على تمديد الهدنة التجارية بينهما لمدة ستة أشهر. وقال الزوجان في بيان إن التمديد \"يتجنب حدوث اضطراب غير ضروري للاقتصاد، بينما نكثف جهودنا لاستعادة الصناعات الحيوية\". وتأتي هذه الخطوة في الوقت الذي يدرس فيه الرئيس الأمريكي دونالد ترامب ما إذا كان سيوافق على قانون شامل من الحزبين لتشديد القيود على صادرات أشباه الموصلات الأمريكية المتقدمة - وهو اقتراح انتقدته بكين. وأكدت وزارة التجارة الصينية الاتفاق قائلة إن الجانبين سيعملان معا \"لتعزيز التنمية المستقرة\" لعلاقاتهما الاقتصادية. وأضافت الوزارة أن التمديد يأتي بعد \"توافق مهم توصل إليه رئيسي الدولتين\" خلال اجتماعهما الأخير في ميامي هذا الشهر. ونشر بيسنت على موقع X أن علاقة واشنطن مع بكين كانت \"الأقوى على الإطلاق\" على خلفية أربعة اجتماعات \"تاريخية\" مع الرئيس شي جين بينغ. وكتب بيسنت: \"سنواصل العمل مع نظرائنا الصينيين لإقامة علاقة تجارية تعيد المزيد من الإنتاج إلى الولايات المتحدة، مع حماية أمننا القومي\". وكان من المقرر أن تنتهي الهدنة التجارية الحالية، والتي أوقفت التعريفات الجمركية الحادة بين الجانبين، في 10 يناير. وأكد ترامب التمديد لمدة ستة أشهر خلال حدث في فلوريدا، قائلاً إن الخطوة ستساعد في \"تجنب المزيد من التصعيد\" وتسمح للولايات المتحدة \"بمواصلة تقدمنا ​​غير المسبوق\". وقال ترامب خلال توقيعه على قانون جديد من شأنه أن يوسع إمكانية الحصول على القروض وغيرها من التدابير للمنتجين الأمريكيين، إن تمديد الهدنة سيكون أيضًا أمرًا رائعًا للمزارعين. وكانت بكين قد وافقت في السابق على شراء المزيد من المنتجات الزراعية الأمريكية كجزء من اتفاق هدنة مع البيت الأبيض. وقال ترامب إن الاتفاق الأخير كان \"جيدا للصين، وهو جيد بالنسبة لنا لأن الصين هي المشتري رقم واحد لدينا، وسوف يشترون الآن أكثر مما اشتروه من قبل\". ولطالما جادل الرئيس بأن التعريفات الجمركية ستعالج الاختلالات التجارية بين الولايات المتحدة وشركائها الاقتصاديين. في العام الماضي، اشترت الولايات المتحدة من الصين سلعا تزيد قيمتها على 200 مليار دولار عما باعتها لها، بانخفاض قدره النصف تقريبا عن ذروتها في عام 2018. ويعني التمديد أن اتفاقية الهدنة التجارية التي أبرمها الجانبان في كوريا الجنوبية في أكتوبر 2025 ستظل سارية حتى 10 يوليو على الأقل من العام المقبل. واتفق الجانبان على تخفيض كبير في الرسوم الجمركية بين أكبر اقتصادين في العالم، فضلا عن إزالة ضوابط التصدير التي تهدد بإضعاف النمو الاقتصادي العالمي. وبموجب الاتفاق، وافقت بكين على شراء السلع الزراعية الأمريكية وكذلك تعليق قيود التصدير على العناصر الأرضية النادرة، والتي تعتبر ضرورية لمعظم الصناعات التكنولوجية والتي تقوم الصين بتكرير 90٪ من الإمدادات العالمية منها. وقال جيف مون، المساعد السابق للممثل التجاري الأمريكي للصين، لبي بي سي إن التمديد الأخير سيكون مفيدا لكلا الجانبين نظرا لضوابط التصدير الجديدة هذا الأسبوع على رقائق الكمبيوتر التي أقرها الكونجرس. ورفض ترامب حتى الآن الالتزام بالتوقيع على تشريع مراقبة الصادرات الذي من شأنه أن يقيد مبيعات رقائق الذكاء الاصطناعي الأمريكية الأكثر تقدما في الخارج. تقع أشباه الموصلات في قلب السباق التكنولوجي في الولايات المتحدة والصين، حيث تعمل الرقائق على تعزيز تطوير الذكاء الاصطناعي والأنظمة العسكرية الحديثة والقدرة التنافسية الاقتصادية. وقال مون إن الرئيس الأمريكي سيحتاج إلى وقت للتوصل إلى ترتيب مع بكين ومنع الانتقام. وأضاف مون أن بكين، في الوقت نفسه، تريد الوقت لأنها تعتقد أن ترامب فقد السيطرة مؤقتًا على سياسة التصدير الأمريكية، لكنها يمكن أن تخفف تدريجيًا من إجراءات الكونجرس الأكثر صرامة من خلال ضعف التنفيذ. وهددت بكين بالانتقام من القانون المقترح، ووصفت القواعد بأنها \"فظيعة بطبيعتها\"."
+    "body": "أعلن وزير الخزانة سكوت بيسنت والممثل التجاري جاميسون جرير، اليوم الأربعاء، أن الولايات المتحدة والصين اتفقتا على تمديد الهدنة التجارية بينهما لمدة ستة أشهر. وقال الزوجان في بيان إن التمديد \"يتجنب حدوث اضطراب غير ضروري للاقتصاد، بينما نكثف جهودنا لاستعادة الصناعات الحيوية\". وتأتي هذه الخطوة في الوقت الذي يدرس فيه الرئيس الأمريكي دونالد ترامب ما إذا كان سيوافق على قانون شامل من الحزبين لتشديد القيود على صادرات أشباه الموصلات الأمريكية المتقدمة - وهو اقتراح انتقدته بكين. وأكدت وزارة التجارة الصينية الاتفاق قائلة إن الجانبين سيعملان معا \"لتعزيز التنمية المستقرة\" لعلاقاتهما الاقتصادية. وأضافت الوزارة أن التمديد يأتي بعد \"توافق مهم توصل إليه رئيسي الدولتين\" خلال اجتماعهما الأخير في ميامي هذا الشهر. ونشر بيسنت على موقع X أن علاقة واشنطن مع بكين كانت \"الأقوى على الإطلاق\" على خلفية أربعة اجتماعات \"تاريخية\" مع الرئيس شي جين بينغ. وكتب بيسنت: \"سنواصل العمل مع نظرائنا الصينيين لإقامة علاقة تجارية تعيد المزيد من الإنتاج إلى الولايات المتحدة، مع حماية أمننا القومي\". وكان من المقرر أن تنتهي الهدنة التجارية الحالية، والتي أوقفت التعريفات الجمركية الحادة بين الجانبين، في 10 يناير. وأكد ترامب التمديد لمدة ستة أشهر خلال حدث في فلوريدا، قائلاً إن هذه الخطوة ستساعد في \"تجنب المزيد من التصعيد\" وتسمح للولايات المتحدة \"بمواصلة تقدمنا ​​غير المسبوق\". وقال ترامب خلال توقيعه على قانون جديد من شأنه أن يوسع إمكانية الحصول على القروض وغيرها من التدابير للمنتجين الأمريكيين، إن تمديد الهدنة سيكون أيضًا أمرًا رائعًا للمزارعين. وكانت بكين قد وافقت في السابق على شراء المزيد من المنتجات الزراعية الأمريكية كجزء من اتفاق هدنة مع البيت الأبيض. وقال ترامب إن الاتفاق الأخير كان \"جيدا للصين، وهو جيد بالنسبة لنا لأن الصين هي المشتري رقم واحد لدينا، وسوف يشترون الآن أكثر مما اشتروه من قبل\". ولطالما جادل الرئيس بأن التعريفات الجمركية ستعالج الاختلالات التجارية بين الولايات المتحدة وشركائها الاقتصاديين. في العام الماضي، اشترت الولايات المتحدة من الصين سلعا تزيد قيمتها على 200 مليار دولار عما باعتها لها، بانخفاض نحو النصف عن ذروتها في عام 2018. ويعني التمديد أن اتفاقية الهدنة التجارية التي أبرمها الجانبان في كوريا الجنوبية في أكتوبر 2025 ستظل سارية حتى 10 يوليو على الأقل من العام المقبل. واتفق الجانبان على تخفيض كبير في الرسوم الجمركية بين أكبر اقتصادين في العالم، فضلا عن إزالة ضوابط التصدير التي تهدد بإضعاف النمو الاقتصادي العالمي. وبالإضافة إلى الموافقة على شراء المزيد من السلع الزراعية الأمريكية بموجب الاتفاق، وعدت بكين بتعليق قيود التصدير على العناصر الأرضية النادرة، والتي تعتبر ضرورية لمعظم الصناعات التكنولوجية والتي تقوم الصين بتكرير 90٪ من الإمدادات العالمية منها. وقال جيف مون، المساعد السابق للممثل التجاري الأمريكي للصين، لبي بي سي إن التمديد الأخير سيفيد الجانبين نظرا لضوابط التصدير الجديدة على رقائق الكمبيوتر التي أقرها الكونجرس هذا الأسبوع. ورفض ترامب حتى الآن الالتزام بالتوقيع على تشريع مراقبة الصادرات الذي من شأنه أن يقيد مبيعات رقائق الذكاء الاصطناعي الأمريكية الأكثر تقدما في الخارج. تقع أشباه الموصلات في قلب السباق التكنولوجي في الولايات المتحدة والصين، حيث تعمل الرقائق على تعزيز تطوير الذكاء الاصطناعي والأنظمة العسكرية الحديثة والقدرة التنافسية الاقتصادية. وقال مون إن الرئيس الأمريكي سيحتاج إلى وقت للتوصل إلى ترتيب مع بكين ومنع الانتقام. وأضاف مون أن بكين، في الوقت نفسه، تريد الوقت لأنها تعتقد أن ترامب فقد السيطرة مؤقتًا على سياسة التصدير الأمريكية، لكنها يمكن أن تخفف تدريجيًا من إجراءات الكونجرس الأكثر صرامة من خلال ضعف التنفيذ. وهددت بكين بالانتقام من قانون الرقائق المقترح، ووصفت القواعد بأنها \"فظيعة بطبيعتها\"."
    }
   }
  },
@@ -1543,11 +1583,11 @@
    "ts": 1798087000000,
    "cat": "عالمي",
    "country": "السعودية",
-   "score": 59.09717716666667,
+   "score": 58.89730961111111,
    "verifiedBy": [
     "Al Jazeera English"
    ],
-   "verifiedAt": 1798095032012,
+   "verifiedAt": 1798095357207,
    "matches": 1,
    "world": true,
    "realImg": "https://www.aljazeera.com/wp-content/uploads/2026/12/ap_6b2ca50b9bfeb-1798087947.jpg?resize=1920%2C1440",
@@ -1665,11 +1705,11 @@
    "ts": 1798085984000,
    "cat": "عالمي",
    "country": "باكستان",
-   "score": 56.476288277777776,
+   "score": 56.27642072222222,
    "verifiedBy": [
     "France 24 English"
    ],
-   "verifiedAt": 1798095032012,
+   "verifiedAt": 1798095357208,
    "matches": 1,
    "world": true,
    "realImg": "https://s.france24.com/media/display/cc68d050-b7ef-11f1-8d15-833f01c30b8b/w:1280/p:16x9/000-C98C8ZQ.jpg",
@@ -1688,7 +1728,7 @@
    "ar": {
     "title": "مقتل عدة أشخاص في غارات جوية باكستانية في أفغانستان مع تصاعد القتال عبر الحدود",
     "summary": "قتلت غارات جوية باكستانية ما لا يقل عن ثمانية مدنيين في شرق أفغانستان يوم الأربعاء، وفقا للأمم المتحدة، مما دفع القوات الأفغانية إلى إعلان مسؤوليتها عن ضربات انتقامية ضد منشأة استخبارات باكستانية. وتمثل هذه الهجمات أحدث تصعيد في الصراع الذي أودى بحياة مئات المدنيين منذ أكتوبر/تشرين الأول.",
-    "body": "(فرانس 24) قتل عدة أشخاص في غارات باكستانية في إقليم باكتيكا شرق أفغانستان، بحسب ما أعلن الجانبان الأربعاء، في أحدث الأعمال العدائية بين الجارتين. وشنت إسلام آباد مرارا مثل هذه الهجمات واتهمت جارتها بدعم المسلحين الذين قتلوا مئات الباكستانيين في الأشهر الأخيرة، وهو ما تنفيه حكومة طالبان الأفغانية. وقالت بعثة الأمم المتحدة في أفغانستان، يوناما، إن \"ثمانية مدنيين على الأقل قتلوا وأصيب 19 آخرون، بينهم أطفال\"، في غارة جوية باكستانية. وقال حمد الله فطرة نائب المتحدث باسم الحكومة إن 12 مدنيا قتلوا \"أغلبهم من النساء والأطفال\" وأصيب 20 آخرون. وقال وزير الإعلام الباكستاني عطاء الله ترار إن الضربات استهدفت موقعين تابعين لجماعة \"فتنة الخوارج\" التي تسميها الحكومة حركة طالبان باكستان المتشددة. وأضاف أن التقارير الأولية أفادت بمقتل 19 من أعضاء حركة طالبان الباكستانية، بينهم قادة. وقال المتحدث باسم وزارة الدفاع الأفغانية، صديق الله نصرت، في وقت لاحق على قناة X إن القوات الأفغانية شنت ضربات انتقامية على \"منشأة استخباراتية مشتركة\" في شمال وزيرستان، مما أدى إلى \"تدميرها بالكامل\". وقال المتحدث: \"تم استخدام المنشأة لجمع إحداثيات المواقع المدنية في أفغانستان من أجل الضربات الجوية العسكرية الباكستانية\". \"كما أنها كانت بمثابة قاعدة للأنشطة المزعزعة للاستقرار وعمليات التجسس المصممة لزعزعة الأمن في أفغانستان.\"\nوتأتي الهجمات الأخيرة في أعقاب ضربة باكستانية في وقت سابق من هذا الشهر في جنوب غرب أفغانستان أسفرت عن مقتل ثلاثة من أفراد قوات الأمن، وفقا لمسؤولي طالبان. وأعلنت إسلام آباد مقتل 36 شخصا على الأقل، وزعمت أن لهم صلات بهجوم في باكستان. وقد فشلت الوساطة من عدة دول في التوصل إلى حل دائم، وتم إغلاق الحدود إلى حد كبير منذ أعمال العنف عبر الحدود قبل أكثر من عام. وتوسع الصراع إلى حرب واسعة النطاق في أواخر فبراير، حيث أسفرت أسابيع من العنف عن مقتل مئات الأشخاص وتشريد عشرات الآلاف، وفقًا للأمم المتحدة. ووقع قتال عنيف على طول الحدود وضربات جوية باكستانية غير مسبوقة على مدن أفغانية بما في ذلك العاصمة كابول وجنوب قندهار حيث يتمركز المرشد الأعلى. وتم الاتفاق على وقف إطلاق النار في مارس/آذار، ولكن وقعت عدة هجمات منذ ذلك الحين، حيث وثقت بعثة الأمم المتحدة مقتل أكثر من 500 مدني في الصراع منذ أكتوبر/تشرين الأول 2025. وتوترت العلاقات بين باكستان وأفغانستان منذ أن تولى مسؤولو طالبان السلطة للمرة الثانية في عام 2021. وقد أثبتت القضايا الأمنية أنها نقطة شائكة، خاصة مطالبة باكستان بأن تكبح أفغانستان حركة طالبان الباكستانية المتشددة. وتتهم إسلام آباد حكومة طالبان بإيواء مسلحين يقفون وراء تصاعد الهجمات، خاصة حركة طالبان الباكستانية التي تشن حملة عنيفة ضد باكستان منذ سنوات. وينفي المسؤولون الأفغان هذا الاتهام ويقولون إن باكستان تؤوي جماعات معادية ولا تحترم سيادتها. لم يتم العثور على الصفحة المحتوى الذي طلبته غير موجود أو لم يعد متاحًا."
+    "body": "(فرانس 24) قتل عدة أشخاص في غارات باكستانية في إقليم باكتيكا شرق أفغانستان، بحسب ما أعلن الجانبان الأربعاء، في أحدث الأعمال العدائية بين الجارتين. وشنت إسلام آباد مرارا مثل هذه الهجمات واتهمت جارتها بدعم المسلحين الذين قتلوا مئات الباكستانيين في الأشهر الأخيرة، وهو ما تنفيه حكومة طالبان الأفغانية. وقالت بعثة الأمم المتحدة في أفغانستان، يوناما، إن \"ثمانية مدنيين على الأقل قتلوا وأصيب 19 آخرون، بينهم أطفال\"، في غارة جوية باكستانية. وقال حمد الله فطرة نائب المتحدث باسم الحكومة إن 12 مدنيا قتلوا \"أغلبهم من النساء والأطفال\" وأصيب 20 آخرون. وقال وزير الإعلام الباكستاني عطاء الله ترار إن الضربات استهدفت موقعين تابعين لجماعة \"فتنة الخوارج\" التي تسميها الحكومة حركة طالبان باكستان المتشددة. وأضاف أن التقارير الأولية أفادت بمقتل 19 من أعضاء حركة طالبان الباكستانية، بينهم قادة. وقال المتحدث باسم وزارة الدفاع الأفغانية، صديق الله نصرت، في وقت لاحق على قناة X إن القوات الأفغانية شنت ضربات انتقامية على \"منشأة استخباراتية مشتركة\" في شمال وزيرستان، مما أدى إلى \"تدميرها بالكامل\". وقال المتحدث: \"تم استخدام المنشأة لجمع إحداثيات المواقع المدنية في أفغانستان من أجل الضربات الجوية العسكرية الباكستانية\". \"كما أنها كانت بمثابة قاعدة للأنشطة المزعزعة للاستقرار وعمليات التجسس المصممة لزعزعة الأمن في أفغانستان.\"\nوتأتي الهجمات الأخيرة في أعقاب ضربة باكستانية في وقت سابق من هذا الشهر في جنوب غرب أفغانستان أسفرت عن مقتل ثلاثة من أفراد قوات الأمن، وفقا لمسؤولين في طالبان. وأعلنت إسلام آباد مقتل 36 شخصا على الأقل، وزعمت أن لهم صلات بهجوم في باكستان. وقد فشلت الوساطة من عدة دول في التوصل إلى حل دائم، وتم إغلاق الحدود إلى حد كبير منذ أعمال العنف عبر الحدود قبل أكثر من عام. وتوسع الصراع إلى حرب واسعة النطاق في أواخر فبراير، حيث أسفرت أسابيع من العنف عن مقتل مئات الأشخاص وتشريد عشرات الآلاف، وفقًا للأمم المتحدة. ووقع قتال عنيف على طول الحدود وضربات جوية باكستانية غير مسبوقة على مدن أفغانية بما في ذلك العاصمة كابول وجنوب قندهار حيث يتمركز المرشد الأعلى. وتم الاتفاق على وقف إطلاق النار في مارس/آذار، ولكن وقعت عدة هجمات منذ ذلك الحين، حيث وثقت بعثة الأمم المتحدة مقتل أكثر من 500 مدني في الصراع منذ أكتوبر/تشرين الأول 2025. وتوترت العلاقات بين باكستان وأفغانستان منذ أن تولى مسؤولو طالبان السلطة للمرة الثانية في عام 2021. وقد أثبتت القضايا الأمنية أنها نقطة شائكة، خاصة مطالبة باكستان بأن تقوم أفغانستان بكبح جماح حركة طالبان الباكستانية المتشددة. وتتهم إسلام آباد حكومة طالبان بإيواء مسلحين يقفون وراء تصاعد الهجمات، خاصة حركة طالبان الباكستانية التي تشن حملة عنيفة ضد باكستان منذ سنوات. وينفي المسؤولون الأفغان هذا الاتهام ويقولون إن باكستان تؤوي جماعات معادية ولا تحترم سيادتها. لم يتم العثور على الصفحة المحتوى الذي طلبته غير موجود أو لم يعد متاحًا."
    }
   }
  },
@@ -1705,11 +1745,11 @@
    "ts": 1798085199000,
    "cat": "سياسة",
    "country": "",
-   "score": 63.996566055555554,
+   "score": 63.7966985,
    "verifiedBy": [
     "BBC World"
    ],
-   "verifiedAt": 1798095032011,
+   "verifiedAt": 1798095357207,
    "matches": 1,
    "world": false,
    "realImg": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/a281/live/d1aacf00-ff43-11f1-8330-bdc32ca227b5.jpg",
@@ -1731,7 +1771,7 @@
    "ar": {
     "title": "قُتل سائق حافلة في سنغافورة برصاص الشرطة بعد مطاردة مثيرة على الطريق السريع",
     "summary": "وتقول الشرطة إن المركبات تضررت وتم علاج الأشخاص من إصابات لا تهدد حياتهم",
-    "body": "توفي سائق حافلة خاصة في سنغافورة بعد أن أطلقت الشرطة النار عليه أثناء مطاردة شملت دهسه عبر حركة المرور على طول الطرق السريعة في البلاد. وقالت الشرطة في بيان إن الحادث الذي وقع ليلة الأربعاء أدى إلى تضرر 45 مركبة وعلاج 21 شخصا من إصابات لا تهدد حياتهم. وأضافوا أن تحقيقا أوليا أظهر أن السائق البالغ من العمر 40 عاما لديه \"تاريخ من المرض العقلي وأظهر علامات تغير في الحالة الذهنية\". وأظهرت مقاطع فيديو درامية انتشرت على مواقع التواصل الاجتماعي، الحافلة وهي تنحرف على الطريق السريع وتصطدم بمركبات أخرى. وقالت الشرطة إنه لم يكن هناك أي راكب على متن الحافلة في ذلك الوقت. وتعود ملكية الحافلة لشركة YYX Transport، وهي شركة خاصة كان السائق يعمل بها، وفقًا لوسائل الإعلام المحلية. وذكرت وسائل إعلام محلية أن صاحب عمل السائق اتصل بالسلطات مساء الأربعاء لإثارة مخاوفه بشأن الحالة العقلية للرجل، وأخبر الشرطة أنه قال إنه يريد القيادة \"لرؤية كائنات فضائية\". وتم نشر ضباط الشرطة لملاحقة السائق الذي واصل القيادة رغم تحذيرات الشرطة المتكررة له بالتوقف. وتوقفت الحافلة عندما أطلق الضباط النار على الرجل، بعد حوالي ساعتين من إعلان الشرطة أنها تلقت المكالمة الأولية لطلب المساعدة. وقالت الشرطة إن الرجل نُقل إلى المستشفى مصابا بطلق ناري في الجزء العلوي من جذعه وتوفي فيما بعد. وكتب كيه شانموجام، وزير الشؤون الداخلية السنغافوري، على فيسبوك أن السائق \"يبدو أنه أصيب بحالة من الفوضى\". \"لقد أخبرت الشرطة أن السلامة العامة تأتي في المقام الأول - وإذا كان أي شخص يهدد السلامة العامة، فيجب على الشرطة استخدام القوة المميتة حسب الضرورة والمبرر بموجب القانون.\"\nوقالت شركة YYX Transport في بيان يوم الخميس إنها \"تشعر بحزن عميق بسبب الحادث\" و\"تأسف بشدة\" للضيق الذي سببه. وقالت الشركة إنها ستتعاون مع السلطات في تحقيقاتها. وتقول الشرطة إنها تبحث في التاريخ الطبي للرجل وتحقق في الأسباب التي أدت إلى الحادث. وجاء في بيان الشرطة \"بناء على التحقيقات الأولية، لا يوجد حاليا أي دليل يشير إلى أن الحادث له صلة بالإرهاب. ويعتقد أن الرجل تصرف بمفرده\". وأضاف: \"سيتم فحص الظروف المحيطة بإطلاق الأسلحة النارية ووفاة الرجل بشكل كامل كجزء من التحقيقات\".\nوحوادث إطلاق النار المميتة من قبل الشرطة نادرة في سنغافورة، حيث يتم فرض قيود مشددة على الأسلحة النارية، وتعد معدلات جرائم العنف من بين أدنى المعدلات في العالم."
+    "body": "توفي سائق حافلة خاصة في سنغافورة بعد أن أطلقت الشرطة النار عليه أثناء مطاردة شملت دهسه عبر حركة المرور على طول الطرق السريعة في البلاد. وقالت الشرطة في بيان إن الحادث الذي وقع ليلة الأربعاء أدى إلى تضرر 45 مركبة وعلاج 21 شخصا من إصابات لا تهدد حياتهم. وأضافوا أن تحقيقا أوليا أظهر أن السائق البالغ من العمر 40 عاما لديه \"تاريخ من المرض العقلي وأظهر علامات تغير في الحالة الذهنية\". وأظهرت مقاطع فيديو درامية انتشرت على مواقع التواصل الاجتماعي، الحافلة وهي تنحرف على الطريق السريع وتصطدم بمركبات أخرى. وقالت الشرطة إنه لم يكن هناك أي راكب على متن الحافلة في ذلك الوقت. وتعود ملكية الحافلة لشركة YYX Transport، وهي شركة خاصة كان السائق يعمل بها، وفقًا لوسائل الإعلام المحلية. وذكرت وسائل إعلام محلية أن صاحب عمل السائق اتصل بالسلطات مساء الأربعاء لإثارة مخاوفه بشأن الحالة العقلية للرجل، وأخبر الشرطة أنه قال إنه يريد القيادة \"لرؤية كائنات فضائية\". وتم نشر ضباط الشرطة لملاحقة السائق الذي واصل القيادة رغم تحذيرات الشرطة المتكررة له بالتوقف. وتوقفت الحافلة عندما أطلق الضباط النار على الرجل، بعد حوالي ساعتين من إعلان الشرطة أنها تلقت المكالمة الأولية لطلب المساعدة. وقالت الشرطة إن الرجل نُقل إلى المستشفى مصابا بطلق ناري في الجزء العلوي من جذعه وتوفي فيما بعد. وكتب كيه شانموجام، وزير الشؤون الداخلية السنغافوري، على فيسبوك أن السائق \"يبدو أنه أصيب بحالة من الفوضى\". \"لقد أخبرت الشرطة أن السلامة العامة تأتي في المقام الأول - وإذا كان أي شخص يهدد السلامة العامة، فيجب على الشرطة استخدام القوة المميتة حسب الضرورة والمبرر بموجب القانون.\"\nوقالت شركة YYX Transport في بيان يوم الخميس إنها \"شعرت بحزن عميق بسبب الحادث\" و\"تأسف بشدة\" للضيق الذي سببه. وقالت الشركة إنها ستتعاون مع السلطات في تحقيقاتها. وتقول الشرطة إنها تبحث في التاريخ الطبي للرجل وتحقق في الأسباب التي أدت إلى الحادث. وجاء في بيان الشرطة \"بناء على التحقيقات الأولية، لا يوجد حاليا أي دليل يشير إلى أن الحادث له صلة بالإرهاب. ويعتقد أن الرجل تصرف بمفرده\". وأضاف: \"سيتم فحص الظروف المحيطة بإطلاق الأسلحة النارية ووفاة الرجل بشكل كامل كجزء من التحقيقات\".\nوحوادث إطلاق النار المميتة من قبل الشرطة نادرة في سنغافورة، حيث يتم فرض قيود مشددة على الأسلحة النارية، وتعد معدلات جرائم العنف من بين أدنى المعدلات في العالم."
    }
   }
  },
@@ -1776,6 +1816,46 @@
   }
  },
  {
+  "id": "b92a158547",
+  "title": "لويس إنريكي يكشف 3 أسباب وراء ابتعاده عن تدريب برشلونة",
+  "label": "عربي",
+  "cat": "عربي",
+  "ts": 1798083838000,
+  "s": {
+   "link": "https://www.aljazeera.net/sport/2026/12/24/%d9%84%d9%88%d9%8a%d8%b3-%d8%a5%d9%86%d8%b1%d9%8a%d9%83%d9%8a-%d8%b3%d8%a7%d9%86-%d8%ac%d9%8a%d8%b1%d9%85%d8%a7%d9%86-%d8%a8%d8%b1%d8%b4%d9%84%d9%88%d9%86%d8%a9?traffic_source=rss",
+   "src": "الجزيرة نت",
+   "lang": "ar",
+   "ts": 1798083838000,
+   "cat": "عربي",
+   "country": "",
+   "score": 53.96497627777778,
+   "verifiedBy": [
+    "الجزيرة نت"
+   ],
+   "verifiedAt": 1798095357208,
+   "matches": 1,
+   "world": false,
+   "realImg": "https://www.aljazeera.net/wp-content/uploads/2026/12/epa_6b2cabeb86a6-1798089707.jpg?resize=1920%2C1440",
+   "realVideo": "",
+   "hasRealMedia": true,
+   "imgLicensed": false,
+   "singleSource": true,
+   "breaking": true,
+   "breakingSince": 1798095357208,
+   "numbersRemoved": [],
+   "ar": {
+    "title": "لويس إنريكي يكشف 3 أسباب وراء ابتعاده عن تدريب برشلونة",
+    "summary": "استبعد لويس إنريكي العودة إلى تدريب برشلونة رغم ارتباطه العاطفي بالنادي الكتالوني، متحدثا عن 3 أسباب بينها وضع الفريق الحالي.",
+    "body": "استبعد الإسباني لويس إنريكي، مدرب باريس سان جيرمان الفرنسي، إمكانية العودة إلى تدريب برشلونة، النادي الذي يشجعه وقاده ثلاثة مواسم بين عامي 2014 و2017، مؤكدا أنه يشعر بالراحة والاستقرار في العاصمة الفرنسية، فضلا عن وجود أسباب أخرى تجعل عودته إلى الفريق الكتالوني أمرا مستبعدا.\nوجاءت تصريحات إنريكي، الأربعاء، خلال حديثه مع وسائل إعلام كتالونية على هامش فعالية نظمتها مؤسسة \"شانا\"، التي تأسست عام 2023 تخليدا لذكرى ابنته، وتهدف لمساعدة الأطفال المصابين بأمراض خطيرة.\nوقال المدرب الإسباني، البالغ 56 عاما، وفقا لما نقلته صحيفة \"سبورت\" الكتالونية: \"بصراحة، أعتقد أنه سيكون من الصعب جدا بالنسبة لي تدريب برشلونة مجددا\".\nشرح إنريكي أن موقفه لا يرتبط فقط بوضعه الحالي مع باريس سان جيرمان، بل أيضا بما يقدمه هانسي فليك منذ توليه قيادة برشلونة، إذ يرى أن المدرب الألماني نجح في بناء فريق يقدم كرة قدم هجومية ويحقق نتائج لافتة، ما يجعله يتمنى استمراره في منصبه.\nوتؤكد أرقام الفريق هذا التقييم؛ إذ أنهى برشلونة عام 2026 متصدرا الدوري الإسباني برصيد 51 نقطة، متقدما بفارق 8 نقاط عن ريال مدريد، بعدما حقق 12 انتصارا متتاليا في المسابقة.\nوقال إنريكي: \"حتى لو كان بيب غوارديولا متاحا حاليا، فإن السنوات تمضي. هانسي فليك يقدم عملا رائعا، وآمل أن يستمر لفترة طويلة\".\nوأوضح إنريكي أن وجود أسماء شابة مرتبطة بتاريخ برشلونة وتخوض تجاربها التدريبية حاليا يجعل فكرة عودته إلى قيادة الفريق أقل احتمالا.\nوأضاف: \"هناك مدربون شباب من أبناء برشلونة يبرزون، مثل سيسك فابريغاس مدرب كومو وسيرجيو بوسكيتس، الذي يتولى بالفعل تدريب الفريق الرديف. لذلك سيكون من الصعب جدا بالنسبة لي العودة إلى برشلونة\".\nوفي المقابل، شدد إنريكي على شعوره بالراحة في باريس سان جيرمان، الذي بدأ معه موسمه الرابع، علما أن عقده مع النادي الفرنسي يمتد حتى يونيو/حزيران 2030.\nوأوضح المدرب الإسباني أنه يحظى بثقة الإدارة ودعمها الكامل، وأن النادي الباريسي بات المكان الذي يشعر فيه بأنه في بيته، مشيرا إلى أنه حقق معه حتى الآن 14 لقبا، مقابل 9 ألقاب في تجربته السابقة مع برشلونة.\nوقال: \"يتبقى لي أربعة أعوام في عقدي مع مكان أشعر فيه بأنني في بيتي، ويواصل النادي منحي الثقة والدعم الكامل. أشعر بأنني في مكاني الصحيح هناك، وأعتقد أن باريس سان جيرمان سيكون النادي الذي قضيت معه أطول فترة تدريبية. بل إن ذلك تحقق بالفعل\".\nوتابع: \"لا أعرف ما الذي سيحدث مستقبلا، لكن من المرجح أن يتولى أشخاص آخرون تدريب برشلونة في السنوات المقبلة\".\nورغم استبعاده العودة إلى النادي الكتالوني، لم يخف إنريكي إعجابه ببرشلونة، مؤكدا أنه لا يزال من مشجعي الفريق الذي يضم لامين جمال. وقال مبتسما: \"أحب كل شيء في برشلونة، أسلوب لعبه وجودة لاعبيه وألوان قميصه\".\nوأضاف: \"آمل ألا نواجه بعضنا مجددا. لقد لعبنا أمامهم مرات كثيرة جدا في السنوات الأخيرة، وأشبه مواجهاتنا بلقاءات مانشستر سيتي وريال مدريد. أتمنى أن نواجه فرقا أخرى، فأنا أستمتع بمشاهدتهم أكثر من اللعب ضدهم\".\nوكان آخر لقاء بين الفريقين في أكتوبر/تشرين الأول الماضي، وانتهى بفوز باريس سان جيرمان 4-2. وسبق للفريقين أن التقيا أربع مرات بقيادة إنريكي للفريق الفرنسي، حقق خلالها سان جيرمان ثلاثة انتصارات مقابل خسارة واحدة."
+   },
+   "en": {
+    "title": "Luis Enrique reveals 3 reasons behind his departure from Barcelona training",
+    "summary": "Luis Enrique ruled out returning to Barcelona's training despite his emotional connection to the Catalan club, speaking about three reasons, including the team's current situation.",
+    "body": "Spaniard Luis Enrique, coach of Paris Saint-Germain, ruled out the possibility of returning to coaching Barcelona, ​​the club he supports and led for three seasons between 2014 and 2017, stressing that he feels comfortable and stable in the French capital, in addition to the presence of other reasons that make his return to the Catalan team unlikely. Enrique's statements came on Wednesday during his talk with Catalan media on the sidelines of an event organized by the Chana Foundation, which was established in 2023 in memory of his daughter, and aims to help children with serious diseases. The 56-year-old Spanish coach said, according to the Catalan newspaper “Sport”: “Honestly, I think it will be very difficult for me to coach Barcelona again.” Enrique explained that his position is not only related to his current situation with Paris Saint-Germain, but also to what Hansi Flick has provided since he took over the leadership of Barcelona, ​​as he believes that the German coach has succeeded in building a team that plays offensive football and achieves remarkable results, which makes him hope that he will continue in his position. The team's numbers confirm this assessment; Barcelona ended the year 2026 leading the Spanish League with 51 points, 8 points ahead of Real Madrid, after achieving 12 consecutive victories in the competition. Enrique said: “Even if Pep Guardiola is currently available, the years go by. Hansi Flick is doing a great job, and I hope he will continue for a long time.” Enrique explained that the presence of young names linked to Barcelona's history and currently undergoing their training experiences makes the idea of ​​his return to leading the team less likely. He added: \"There are young Barcelona coaches who stand out, such as Como's coach Cesc Fabregas and Sergio Busquets, who is already coaching the reserve team. So it will be very difficult for me to return to Barcelona.\" On the other hand, Enrique stressed his feeling of comfort in Paris Saint-Germain, with whom he began his fourth season, noting that his contract with the French club extends until June 2030. The Spanish coach explained that he enjoys the management’s trust and full support, and that the Parisian club has become the place where he feels at home, noting that he has achieved 14 titles with it so far, compared to 9 titles in his previous experience with Barcelona. He said: “I have four years left on my contract with a place where I feel at home, and the club continues to give me confidence and full support. I feel like I'm in the right place there, and I think Paris Saint-Germain will be the club I've spent the longest time as coach. Indeed, this has already been achieved.\" He continued: \"I do not know what will happen in the future, but it is likely that other people will coach Barcelona in the coming years.” Despite ruling out a return to the Catalan club, Enrique did not hide his admiration for Barcelona, ​​stressing that he is still a fan of the team that includes Lamine Jamal. He said with a smile: “I love everything about Barcelona, ​​its playing style, the quality of its players and the colors of its shirt.” He added: “I hope we will not face each other again. We have played against them many times in recent years, and I liken our matches to those of Manchester City and Real Madrid. “I hope we face other teams, as I enjoy watching them more than playing against them.” The last meeting between the two teams was last October, and ended with Paris Saint-Germain winning 4-2. The two teams have previously met four times with Enrique leading the French team, during which Saint-Germain achieved three victories versus one loss."
+   }
+  }
+ },
+ {
   "id": "10847eac01",
   "title": "ترامب يوقع مشروع قانون زراعي بقيمة 1.4 تريليون دولار ليصبح قانونًا",
   "label": "سياسة، أمريكا",
@@ -1788,11 +1868,11 @@
    "ts": 1798083821000,
    "cat": "سياسة",
    "country": "أمريكا",
-   "score": 63.154454944444446,
+   "score": 62.95458738888889,
    "verifiedBy": [
     "Al Jazeera English"
    ],
-   "verifiedAt": 1798095032011,
+   "verifiedAt": 1798095357207,
    "matches": 1,
    "world": true,
    "realImg": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1798083796.jpg?resize=1920%2C1080&amp;quality=80",
@@ -1897,7 +1977,7 @@
  },
  {
   "id": "293aaab33d",
-  "title": "مقتل العشرات بسبب الأمطار الغزيرة الناجمة عن ظاهرة النينيو في بيرو",
+  "title": "مقتل العشرات بسبب الأمطار الغزيرة الناجمة عن ظاهرة النينيو في البيرو",
   "label": "عالمي",
   "cat": "عالمي",
   "ts": 1798083065000,
@@ -1908,11 +1988,11 @@
    "ts": 1798083065000,
    "cat": "عالمي",
    "country": "",
-   "score": 54.69245494444444,
+   "score": 54.492587388888886,
    "verifiedBy": [
     "France 24 English"
    ],
-   "verifiedAt": 1798095032012,
+   "verifiedAt": 1798095357208,
    "matches": 1,
    "world": false,
    "realImg": "https://s.france24.com/media/display/669abbc4-ff1d-11f1-9e9a-b345180e84f4/w:1280/p:16x9/2026-12-23T203718Z-1573123158-RC2LDPALYHNF-RTRMADP-3-PERU-WEATHER.jpg",
@@ -1932,9 +2012,9 @@
     "body": "At least 54 people were killed and 60 remain missing after a mud-and-rock avalanche swept across a highway in southeastern Peru, burying vehicles and destroying homes amid heavy rains linked to the El Niño weather phenomenon. Rescue teams and relatives are searching the debris for survivors.\nBy: FRANCE 24 The death toll from a mud-and-rock avalanche on a road in southeastern Peru rose to 54 on Wednesday, following the disaster triggered by rains linked to the El Niño weather phenomenon.\nThere are now 54 confirmed deaths and 60 people missing, John Ccama, head of the Regional Emergency Operations Center in Puno, told television station Canal N.\nCrushed vehicles lay overturned in a riverbed filled with rocks and mud, while relatives of the missing assisted in search efforts using picks and shovels, AFP reporters witnessed.\n\"The situation is very critical. Several rescue units are being mobilized,\" Ccama said. \"We have information that bodies have been swept away by the river.\"\nAccording to the National Institute of Civil Defence, the vehicles struck by the avalanche included two buses carrying dozens of passengers.\nThe disaster, about 1,400 kilometers (870 miles) southeast of Lima, knocked out a two-kilometer stretch of highway and destroyed 19 homes.\nGabriela Pari Gomez, a 39-year-old shopkeeper, was searching for three relatives who were going to spend Christmas in a nearby town.\n\"This isn't a minor accident. It's a story for the world because there are so many people missing,\" she said through tears.\nSome of the injured, covered in mud and suffering broken limbs, remain hospitalised in San Gaban.\nMore than 50 military personnel have been deployed to reinforce the search operations, according to the defense ministry.\nPeruvian President Keiko Fujimori said she was scrapping a scheduled trip to the United States on December 29 to address the crisis.\n\"Unfortunately, the emergency situation our country is facing as a result of the El Niño phenomenon... requires me to remain in Peru to directly lead the response and relief efforts for our people,\" she wrote in a letter to US President Donald Trump posted on X.\nParts of Peru are experiencing the usual rainy season, which runs from November to April. But others have been battered by the most intense El Niño on record, which has caused deadly floods .\nMonday night's incident came five days after a landslide buried dozens of homes on a hillside in the central city of Huancavelica, killing 25 people.\nPage not found The content you requested does not exist or is not available anymore."
    },
    "ar": {
-    "title": "مقتل العشرات بسبب الأمطار الغزيرة الناجمة عن ظاهرة النينيو في بيرو",
+    "title": "مقتل العشرات بسبب الأمطار الغزيرة الناجمة عن ظاهرة النينيو في البيرو",
     "summary": "لقي ما لا يقل عن أشخاص مصرعهم وما زالوا في عداد المفقودين بعد أن اجتاح انهيار جليدي من الطين والصخور طريقًا سريعًا في جنوب شرق بيرو، مما أدى إلى دفن المركبات وتدمير المنازل وسط هطول أمطار غزيرة مرتبطة بظاهرة النينيو المناخية. وتقوم فرق الإنقاذ والأقارب بالبحث بين الأنقاض عن ناجين",
-    "body": "لقي ما لا يقل عن 54 شخصًا حتفهم ولا يزال 60 في عداد المفقودين بعد أن اجتاح انهيار جليدي من الطين والصخور طريقًا سريعًا في جنوب شرق بيرو، مما أدى إلى دفن المركبات وتدمير المنازل وسط هطول أمطار غزيرة مرتبطة بظاهرة النينيو المناخية. وتقوم فرق الإنقاذ والأقارب بالبحث بين الأنقاض عن ناجين. فرانس 24 ارتفعت حصيلة قتلى انهيار جليدي من الطين والصخور على طريق في جنوب شرق بيرو إلى 54 الأربعاء، في أعقاب الكارثة الناجمة عن الأمطار المرتبطة بظاهرة النينيو المناخية. وقال جون كاما، رئيس مركز عمليات الطوارئ الإقليمي في بونو، لمحطة كانال إن التلفزيونية، إن هناك الآن 54 حالة وفاة مؤكدة و60 مفقودًا. وشاهد مراسلو وكالة فرانس برس سيارات مدمرة مقلوبة في مجرى نهر مليء بالحجارة والطين، بينما ساعد أقارب المفقودين في جهود البحث باستخدام المعاول والمجارف. وقال كاما \"الوضع حرج للغاية. ويجري حاليا تعبئة العديد من وحدات الإنقاذ\". لدينا معلومات تفيد بأن الجثث جرفها النهر\".\nوبحسب المعهد الوطني للدفاع المدني، فإن المركبات التي ضربها الانهيار الجليدي شملت حافلتين تقلان عشرات الركاب. وتسببت الكارثة التي وقعت على بعد نحو 1400 كيلومتر جنوب شرق ليما في تدمير طريق سريع بطول كيلومترين ودمرت 19 منزلا. وكانت غابرييلا باري جوميز، وهي صاحبة متجر تبلغ من العمر 39 عاماً، تبحث عن ثلاثة أقارب كانوا في طريقهم لقضاء عيد الميلاد في بلدة مجاورة. وقالت وهي تبكي \"هذا ليس حادثا بسيطا. إنها قصة للعالم لأن هناك الكثير من الأشخاص المفقودين\". ولا يزال بعض الجرحى، الذين تغطيهم الوحل ويعانون من كسور في الأطراف، في المستشفى في سان غابان. وتم نشر أكثر من 50 عسكريا لتعزيز عمليات البحث، بحسب وزارة الدفاع. وقالت رئيسة بيرو كيكو فوجيموري إنها ألغت زيارة مقررة للولايات المتحدة في 29 ديسمبر كانون الأول لمعالجة الأزمة. وكتبت في رسالة إلى الرئيس الأمريكي دونالد ترامب نشرت على موقع X: \"لسوء الحظ، فإن حالة الطوارئ التي تواجهها بلادنا نتيجة لظاهرة النينيو... تتطلب مني البقاء في بيرو لقيادة جهود الاستجابة والإغاثة لشعبنا بشكل مباشر\". وتشهد أجزاء من بيرو موسم الأمطار المعتاد، الذي يمتد من نوفمبر إلى أبريل. لكن آخرين تعرضوا لضربة شديدة من ظاهرة النينيو الأكثر شدة على الإطلاق، والتي تسببت في فيضانات مميتة. وجاء الحادث الذي وقع ليلة الاثنين بعد خمسة أيام من انهيار أرضي دفن عشرات المنازل على أحد التلال في مدينة هوانكافيليكا بوسط البلاد، مما أسفر عن مقتل 25 شخصا. لم يتم العثور على الصفحة المحتوى الذي طلبته غير موجود أو لم يعد متاحًا."
+    "body": "لقي ما لا يقل عن 54 شخصًا حتفهم ولا يزال 60 في عداد المفقودين بعد أن اجتاح انهيار جليدي من الطين والصخور طريقًا سريعًا في جنوب شرق بيرو، مما أدى إلى دفن المركبات وتدمير المنازل وسط هطول أمطار غزيرة مرتبطة بظاهرة النينيو المناخية. وتقوم فرق الإنقاذ والأقارب بالبحث بين الأنقاض عن ناجين. فرانس 24 ارتفعت حصيلة قتلى انهيار جليدي من الطين والصخور على طريق في جنوب شرق بيرو إلى 54 الأربعاء، في أعقاب الكارثة الناجمة عن الأمطار المرتبطة بظاهرة النينيو المناخية. وقال جون كاما، رئيس مركز عمليات الطوارئ الإقليمي في بونو، لمحطة كانال إن التلفزيونية، إن هناك الآن 54 حالة وفاة مؤكدة و60 مفقودًا. وشاهد مراسلو وكالة فرانس برس سيارات مدمرة مقلوبة في مجرى نهر مليء بالحجارة والطين، بينما ساعد أقارب المفقودين في جهود البحث باستخدام المعاول والمجارف. وقال كاما \"الوضع حرج للغاية. ويجري حاليا تعبئة العديد من وحدات الإنقاذ\". \"لدينا معلومات تفيد بأن الجثث جرفتها النهر.\"\nوبحسب المعهد الوطني للدفاع المدني، فإن المركبات التي ضربها الانهيار الجليدي شملت حافلتين تقلان عشرات الركاب. وتسببت الكارثة التي وقعت على بعد نحو 1400 كيلومتر جنوب شرق ليما في تدمير طريق سريع بطول كيلومترين ودمرت 19 منزلا. وكانت غابرييلا باري جوميز، وهي صاحبة متجر تبلغ من العمر 39 عاماً، تبحث عن ثلاثة من أقاربها الذين كانوا في طريقهم لقضاء عيد الميلاد في بلدة مجاورة. وقالت وهي تبكي \"هذا ليس حادثا بسيطا. إنها قصة للعالم لأن هناك الكثير من الأشخاص المفقودين\". ولا يزال بعض الجرحى، الذين تغطيهم الوحل ويعانون من كسور في الأطراف، في المستشفى في سان غابان. وتم نشر أكثر من 50 عسكريا لتعزيز عمليات البحث، بحسب وزارة الدفاع. وقالت رئيسة بيرو كيكو فوجيموري إنها ألغت زيارة مقررة للولايات المتحدة في 29 ديسمبر/كانون الأول لمعالجة الأزمة. وكتبت في رسالة إلى الرئيس الأمريكي دونالد ترامب نشرت على موقع X: \"لسوء الحظ، فإن حالة الطوارئ التي تواجهها بلادنا نتيجة لظاهرة النينيو... تتطلب مني البقاء في بيرو لقيادة جهود الاستجابة والإغاثة لشعبنا بشكل مباشر\". وتشهد أجزاء من بيرو موسم الأمطار المعتاد، الذي يمتد من نوفمبر إلى أبريل. لكن آخرين تعرضوا لضربة شديدة من ظاهرة النينيو الأكثر شدة على الإطلاق، والتي تسببت في فيضانات مميتة. وجاء الحادث الذي وقع ليلة الاثنين بعد خمسة أيام من انهيار أرضي دفن عشرات المنازل على أحد التلال في مدينة هوانكافيليكا بوسط البلاد، مما أسفر عن مقتل 25 شخصا. لم يتم العثور على الصفحة المحتوى الذي طلبته غير موجود أو لم يعد متاحًا."
    }
   }
  },
@@ -2080,11 +2160,11 @@
    "ts": 1798082417000,
    "cat": "سياسة",
    "country": "",
-   "score": 62.29645494444444,
+   "score": 62.09658738888889,
    "verifiedBy": [
     "BBC World"
    ],
-   "verifiedAt": 1798095032011,
+   "verifiedAt": 1798095357207,
    "matches": 1,
    "world": false,
    "realImg": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/47d8/live/e3844df0-ff3e-11f1-80f6-8de9d6d309d6.jpg",
@@ -2122,13 +2202,13 @@
    "ts": 1798081866000,
    "cat": "سياسة",
    "country": "",
-   "score": 57.95973272222222,
+   "score": 57.759865166666664,
    "verifiedBy": [
     "القدس العربي دولي",
     "القدس العربي",
     "الجزيرة نت"
    ],
-   "verifiedAt": 1798095032012,
+   "verifiedAt": 1798095357207,
    "matches": 3,
    "world": false,
    "realImg": "https://cdn.alquds.com/uploads/6ebef47efb7df713a304e861d7353bf1.jpg",
@@ -2416,11 +2496,11 @@
    "ts": 1798079563000,
    "cat": "سياسة",
    "country": "أوكرانيا",
-   "score": 56.55234383333333,
+   "score": 56.352476277777775,
    "verifiedBy": [
     "الشرق الأوسط"
    ],
-   "verifiedAt": 1798095032012,
+   "verifiedAt": 1798095357208,
    "matches": 1,
    "world": true,
    "realImg": "https://static.srpcdigital.com/styles/1200x600/public/2026-12/1923264.jpeg.webp?VersionId=q804rKYv0BE7u5W1cPsNW9a3Y1Mtlot2",
@@ -2496,11 +2576,11 @@
    "ts": 1798079072000,
    "cat": "سياسة",
    "country": "إسرائيل",
-   "score": 59.25228827777778,
+   "score": 59.05242072222222,
    "verifiedBy": [
     "NYT World"
    ],
-   "verifiedAt": 1798095032012,
+   "verifiedAt": 1798095357207,
    "matches": 1,
    "world": true,
    "realImg": "",
@@ -2536,11 +2616,11 @@
    "ts": 1798078626000,
    "cat": "سياسة",
    "country": "",
-   "score": 56.979732722222224,
+   "score": 56.77986516666667,
    "verifiedBy": [
     "الجزيرة نت"
    ],
-   "verifiedAt": 1798095032012,
+   "verifiedAt": 1798095357208,
    "matches": 1,
    "world": false,
    "realImg": "https://www.aljazeera.net/wp-content/uploads/2026/12/lebanon-1797865575.jpg?resize=1920%2C1440",
@@ -2660,11 +2740,11 @@
    "ts": 1798077774000,
    "cat": "سياسة",
    "country": "لبنان",
-   "score": 55.45906605555555,
+   "score": 55.2591985,
    "verifiedBy": [
     "الشرق الأوسط"
    ],
-   "verifiedAt": 1798095032012,
+   "verifiedAt": 1798095357208,
    "matches": 1,
    "world": true,
    "realImg": "https://static.srpcdigital.com/styles/1200x600/public/2026-12/1923248_0.jpeg.webp?VersionId=TZIYCQt81FnBPH0hO1.iPDCPRAXASe_7",
@@ -2780,11 +2860,11 @@
    "ts": 1798077056000,
    "cat": "اقتصاد",
    "country": "السعودية",
-   "score": 55.02028827777778,
+   "score": 54.820420722222224,
    "verifiedBy": [
     "الشرق الأوسط"
    ],
-   "verifiedAt": 1798095032012,
+   "verifiedAt": 1798095357208,
    "matches": 2,
    "world": true,
    "realImg": "https://static.srpcdigital.com/styles/1200x600/public/2026-12/1923262_0.jpeg.webp?VersionId=syzJYz52M10cJhY3Q7.XAqRa4MJpsI43",
@@ -3110,11 +3190,11 @@
    "ts": 1798074572000,
    "cat": "سياسة",
    "country": "",
-   "score": 56.50228827777778,
+   "score": 56.30242072222222,
    "verifiedBy": [
     "NYT World"
    ],
-   "verifiedAt": 1798095032012,
+   "verifiedAt": 1798095357208,
    "matches": 1,
    "world": false,
    "realImg": "",
@@ -3233,12 +3313,12 @@
    "ts": 1798073272000,
    "cat": "سياسة",
    "country": "أمريكا",
-   "score": 52.70784383333333,
+   "score": 52.50797627777778,
    "verifiedBy": [
     "القدس العربي",
     "الشرق الأوسط"
    ],
-   "verifiedAt": 1798095032013,
+   "verifiedAt": 1798095357208,
    "matches": 2,
    "world": true,
    "realImg": "https://media.alquds.co.uk/2026/12/3ipj-14-730x438-1-730x438-1.jpg",
@@ -4388,14 +4468,14 @@
    "ts": 1798068113000,
    "cat": "سياسة",
    "country": "أمريكا",
-   "score": 69.5551216111111,
+   "score": 69.35525405555555,
    "verifiedBy": [
     "Egyptian Gazette",
     "Al Jazeera English",
     "BBC World",
     "France 24 English"
    ],
-   "verifiedAt": 1798095032011,
+   "verifiedAt": 1798095357206,
    "matches": 5,
    "world": true,
    "realImg": "https://egyptian-gazette.com/wp-content/uploads/2026/12/IMG_8592-scaled.webp",
@@ -5782,7 +5862,7 @@
    "verifiedBy": [
     "الخبر دلوقتي"
    ],
-   "verifiedAt": 1798095042941,
+   "verifiedAt": 1798095362803,
    "matches": 1,
    "world": false,
    "realImg": "",
@@ -6395,15 +6475,16 @@
    "ts": 1798058831000,
    "cat": "سياسة",
    "country": "",
-   "score": 63.88278827777778,
+   "score": 63.68292072222222,
    "verifiedBy": [
     "Egyptian Gazette",
     "Egypt Independent",
+    "Euronews",
     "France 24 English",
     "UN News"
    ],
-   "verifiedAt": 1798095032011,
-   "matches": 4,
+   "verifiedAt": 1798095357207,
+   "matches": 5,
    "world": false,
    "realImg": "https://egyptian-gazette.com/wp-content/uploads/2026/12/IMG_8583.webp",
    "realVideo": "",
@@ -7093,12 +7174,12 @@
    "ts": 1798056890000,
    "cat": "سياسة",
    "country": "باكستان",
-   "score": 62.86200661111111,
+   "score": 62.496754055555556,
    "verifiedBy": [
     "Egyptian Gazette",
     "Euronews"
    ],
-   "verifiedAt": 1798094759592,
+   "verifiedAt": 1798095357207,
    "matches": 2,
    "world": true,
    "realImg": "https://egyptian-gazette.com/wp-content/uploads/2026/12/IMG_8580.webp",
@@ -8966,92 +9047,6 @@
     "title": "The main generators at Al-Rantisi Hospital in Gaza stopped",
     "summary": "The Ministry of Health in the Gaza Strip launched an urgent distress call to international and international institutions, after the main generators at the Al-Rantisi Specialized Hospital for Children were out of service.",
     "body": "The Ministry of Health in the Gaza Strip announced that the second main generator at Al-Rantisi Specialized Hospital for Children had completely stopped working. This was due to the depletion of oils and filters required for regular maintenance and the inability to change them for a long time. The generator exceeded the maximum operating hours by more than a thousand hours. The Ministry explained that the stop occurred days after the first main generator, with a capacity of 550 kilovolt-ampere, went out of service for the same reasons. The operating hours of this generator exceeded 1,400 hours during the past periods. The hospital currently operates with only one generator with a capacity of 165 kVA. The Ministry indicated that the remaining generator frequently malfunctions and provides only 15 percent of the hospital's actual electrical energy needs. Al-Rantisi Hospital is the only specialized hospital for children in the Gaza Strip. The departure of the two main generators led to the complete cessation of the oxygen generating station inside the hospital. This cessation deprives patients and children in nursery and intensive care units of an essential source of life. The situation exposes children to the risk of suffocation and death. Medical and technical teams were forced to disconnect heating devices from the nursery and pediatric intensive care departments. The crews turned off a number of monitoring screens designed to monitor the precise vital signs of hospitalized children. The Ministry warned that the continuation of the situation heralds a real disaster. She expressed her fear of losing a number of sick children in the coming hours. Critical pediatric conditions require close monitoring, heating, and constant care. The Ministry has previously warned repeatedly against reaching this dangerous stage as a result of preventing the entry of maintenance supplies, oils and filters. I appealed to international and international institutions and all free people in the world to take immediate and urgent action to save what can be saved."
-   }
-  }
- },
- {
-  "id": "d1c32d687e",
-  "title": "كيف أصبحت \"المدينة الوردية\" تولوز ثالث أكبر مدينة في فرنسا؟",
-  "label": "فن، فرنسا",
-  "cat": "فن",
-  "ts": 1798051769000,
-  "s": {
-   "link": "https://www.france24.com/en/france/20261223-you-have-heard-of-paris-but-what-about-france-new-third-most-popular-city-toulouse",
-   "src": "France 24 English",
-   "lang": "en",
-   "ts": 1798051769000,
-   "cat": "فن",
-   "country": "فرنسا",
-   "score": 47.11768305555556,
-   "verifiedBy": [
-    "France 24 English"
-   ],
-   "verifiedAt": 1798072857413,
-   "matches": 1,
-   "world": true,
-   "realImg": "https://s.france24.com/media/display/d6aed8c4-feef-11f1-a485-b345180e84f4/w:1280/p:16x9/AFP-20261020-HL-FSCHEIBER-3349704-v1-HighRes-FranceNightCityCenterOrder.jpg",
-   "realVideo": "",
-   "hasRealMedia": true,
-   "imgLicensed": false,
-   "singleSource": true,
-   "breaking": true,
-   "breakingSince": 1798069565466,
-   "numbersRemoved": [
-    "1901"
-   ],
-   "en": {
-    "title": "How the ‘pink city’ of Toulouse became France’s third largest",
-    "summary": "Since , France's three largest cities haven’t changed: Paris on top, then Marseilles with the Mediterranean at its doorstep and finally Lyon, the former Roman capital. But this year, Toulouse, which once had a fraction of the population of the other cities, has moved into the third spot, overtaking the birthplace of cinema",
-    "body": "Since 1901, France's three largest cities haven’t changed: Paris on top, then Marseilles with the Mediterranean at its doorstep and finally Lyon, the former Roman capital. But this year, Toulouse, which once had a fraction of the population of the other cities, has moved into the third spot, overtaking the birthplace of cinema.\nBy: Kal BERJIKIAN Like many of France 's cities, Toulouse has a reputation that precedes it – with its rose-tinted buildings lending to its nickname the \"pink city\".\nThe city is known in France and Europe for its rugby team, Stade Toulousain – one of the best in the world – and the current Olympic champion, Antoine Dupont.\nClaude Nougaro sang about the city 50 years ago in the French song \"O Toulouse\", and more recently the band Bigflo produced the popular song \"Ici c’est Toulouse\", or \"This is Toulouse\" in English.\nBut Toulouse has also remained in the shadow of its rivals: Marseilles in the south, Lyon in the centre of France and the country's capital, Paris .\nIn 1962, the city counted just 325,000 inhabitants, while the capital of France's Auvergne-Rhône-Alpes region, Lyon, had more than half a million people living within its borders.\nNow Toulouse has surpassed it, with a population of 523,875, around 5,000 more than Lyon, according to the French National Institute of Statistics and Economic Studies (INSEE) .\nThis achievement is even more noteworthy because in just over 60 years, Toulouse's population grew by around 200,000 people, while Lyon's shrank by 17,079.\nThe city is sprawling and \"very sparsely populated\", according to Michel Grossetti, a CNRS researcher at the Interdisciplinary Laboratory for Solidarity, Societies, and Territories.\nThe size of the city of Toulouse is roughly 10 percent larger than that of Paris, despite more than 2 million people living within the capital's borders – four times that of the \"pink city\".\n\"The population growth in Toulouse is the combined result of the municipality’s size, its relatively low density (there is still room for development) and the growth of the metropolitan area,\" Grossetti added.\n\"We have reached a point of saturation in Lyon, where very few new construction projects are still possible,\" Jérôme Harnois, director of INSEE Auvergne-Rhône-Alpes, said during the presentation of INSEE's figures.\n\"Lyon has 2 percent single-family homes, while the share in Toulouse stands at 15 percent. As a result, Lyon residents are moving further and further away from the city centre.”\nAccording to INSEE, Lyon's population decreased, with a net migration rate 0.72 percent lower than the previous year, while Toulouse recorded a 0.37 percent increase in that same period.\nParisians are also leaving their once-beloved capital, with its population dropping by more than 83,000 people from 2017 to 2023 .\nToulouse's boom is decades in the making, with previous city governments transforming it into an industry hub.\nToday, both Airbus and CNES, France’s space agency, call the city home. So does the famous French astronaut Thomas Pesquet.\n\"It is clear that what characterises Toulouse is the very strong presence of 'engineers and technical managers in business',\" Grossetti said.\n\"Employees in this category account for 12.2 percent of the workforce in the Toulouse employment area, 9.9 percent in the Paris employment area.\"\nAnother reason the city is appealing is that it is a \"good hub\", Vanguelis Panayotis, a hospitality and tourism expert and CEO of MKG Consulting, explained.\n\"Toulouse has a kind of real infrastructure in terms of airports, so they can easily connect with not only the rest of France but also the rest of Europe.\"\nAccording to the French magazine “L’Étudiant” , it ranks as the best city when it comes to \"quality of life, student experience (leisure), employment and economic vitality, and overall appeal\".\nAround 120,000 young people study in Toulouse, 22 percent of its current population.\nPanayotis said that the fact that Toulouse is an educational hub also helps "
-   },
-   "ar": {
-    "title": "كيف أصبحت \"المدينة الوردية\" تولوز ثالث أكبر مدينة في فرنسا؟",
-    "summary": "منذ , لم تتغير أكبر ثلاث مدن في فرنسا: باريس في الأعلى, ثم مرسيليا والبحر الأبيض المتوسط ​​​​على عتبة بابها وأخيراً ليون, العاصمة الرومانية السابقة. لكن هذا العام، انتقلت تولوز، التي كان عدد سكانها في السابق يمثل نسبة ضئيلة من سكان المدن الأخرى، إلى المركز الثالث، متجاوزة مهد السينما.",
-    "body": "منذ عام 1901، لم تتغير أكبر ثلاث مدن في فرنسا: باريس في الأعلى، ثم مرسيليا مع البحر الأبيض المتوسط ​​على عتبة بابها، وأخيراً ليون، العاصمة الرومانية السابقة. ولكن هذا العام، انتقلت تولوز، التي كان عدد سكانها في يوم من الأيام جزءًا صغيرًا من سكان المدن الأخرى، إلى المركز الثالث، متجاوزة مهد السينما. بقلم: كال برجيكيان، مثل العديد من المدن الفرنسية، تتمتع تولوز بسمعة تسبقها - بمبانيها ذات اللون الوردي التي تضفي على لقبها \"المدينة الوردية\". تشتهر المدينة في فرنسا وأوروبا بفريق الرجبي الخاص بها، ملعب تولوزان - أحد أفضل الفرق في العالم - والبطل الأولمبي الحالي أنطوان دوبونت. وغنى كلود نوغارو عن المدينة قبل 50 عاما في الأغنية الفرنسية \"O Toulouse\"، ومؤخرا أنتجت فرقة Bigflo الأغنية الشعبية \"Ici c’est Toulouse\"، أو \"This is Toulouse\" باللغة الإنجليزية. لكن تولوز ظلت أيضًا في ظل منافسيها: مرسيليا في الجنوب، وليون في وسط فرنسا، وعاصمة البلاد باريس. في عام 1962، كان عدد سكان المدينة 325.000 نسمة فقط، في حين كان عدد سكان مدينة ليون، عاصمة منطقة أوفيرني-رون-ألب الفرنسية، أكثر من نصف مليون شخص يعيشون داخل حدودها. والآن تجاوزتها تولوز، حيث يبلغ عدد سكانها 523875 نسمة، أي أكثر بنحو 5000 نسمة من ليون، وفقا للمعهد الوطني الفرنسي للإحصاء والدراسات الاقتصادية (INSEE). يعد هذا الإنجاز جديرًا بالملاحظة لأنه خلال ما يزيد قليلاً عن 60 عامًا، زاد عدد سكان تولوز بنحو 200 ألف نسمة، بينما تقلص عدد سكان ليون بمقدار 17079 نسمة. المدينة مترامية الأطراف و\"ذات كثافة سكانية منخفضة للغاية\"، وفقًا لميشيل غروسيتي، الباحث في المركز الوطني للبحوث العلمية في المختبر متعدد التخصصات للتضامن والمجتمعات والأقاليم. حجم مدينة تولوز أكبر بحوالي 10% من حجم مدينة باريس، على الرغم من أن أكثر من مليوني شخص يعيشون داخل حدود العاصمة - أي أربعة أضعاف عدد \"المدينة الوردية\". وأضاف غروسيتي أن \"النمو السكاني في تولوز هو نتيجة مشتركة لحجم البلدية وكثافتها المنخفضة نسبيا (لا يزال هناك مجال للتنمية) ونمو المنطقة الحضرية\". وقال جيروم هارنويس، مدير المعهد الوطني للإحصاء والدراسات الاقتصادية في أوفيرني رون ألب، خلال عرض أرقام المعهد: \"لقد وصلنا إلى نقطة التشبع في ليون، حيث لا يزال هناك عدد قليل جدًا من مشاريع البناء الجديدة ممكنة\". \"تمتلك ليون 2 في المائة من المنازل المخصصة لعائلة واحدة، في حين تبلغ الحصة في تولوز 15 في المائة. ونتيجة لذلك، يبتعد سكان ليون أكثر فأكثر عن وسط المدينة\".\nوفقًا للمعهد الوطني للإحصاء والدراسات الاقتصادية، انخفض عدد سكان ليون، حيث انخفض صافي معدل الهجرة بنسبة 0.72 في المائة عن العام السابق، بينما سجلت تولوز زيادة بنسبة 0.37 في المائة في نفس الفترة. ويغادر الباريسيون أيضًا عاصمتهم التي كانت محبوبة ذات يوم، حيث انخفض عدد سكانها بأكثر من 83000 شخص في الفترة من 2017 إلى 2023. استغرق ازدهار تولوز عقودًا من الزمن، حيث قامت حكومات المدينة السابقة بتحويلها إلى مركز صناعي. واليوم، تعتبر كل من شركة إيرباص ووكالة الفضاء الفرنسية CNES، المدينة موطنًا لها. وكذلك يفعل رائد الفضاء الفرنسي الشهير توماس بيسكيه. وقال غروسيتي: \"من الواضح أن ما يميز تولوز هو الحضور القوي للغاية للمهندسين والمديرين الفنيين في مجال الأعمال\". \"الموظفون في هذه الفئة يمثلون 12.2 بالمائة من القوى العاملة في منطقة التوظيف بتولوز، و9.9 بالمائة في منطقة التوظيف بباريس.\"\nوأوضح فانجيليس بانايوتيس، خبير الضيافة والسياحة والرئيس التنفيذي لشركة MKG Consulting، أن السبب الآخر الذي يجعل المدينة جذابة هو أنها \"مركز جيد\". \"تتمتع تولوز بنوع من البنية التحتية الحقيقية فيما يتعلق بالمطارات، لذا يمكنها الاتصال بسهولة ليس فقط مع بقية فرنسا ولكن أيضًا مع بقية أوروبا.\"\nوفقًا لمجلة \"L’Étudiant\" الفرنسية، فقد تم تصنيفها كأفضل مدينة عندما يتعلق الأمر \"بنوعية الحياة، وتجربة الطلاب (الترفيه)، والتوظيف والحيوية الاقتصادية، والجاذبية العامة\". ويدرس في تولوز حوالي 120 ألف شاب، أي 22% من سكانها الحاليين. وقال بانايوتيس إن كون تولوز مركزًا تعليميًا يساعد أيضًا"
-   }
-  }
- },
- {
-  "id": "4824b34dde",
-  "title": "فرنسا: تقديم موعد الانتخابات الرئاسية إلى و أبريل",
-  "label": "سياسة، فرنسا",
-  "cat": "سياسة",
-  "ts": 1798051562000,
-  "s": {
-   "link": "https://www.alquds.co.uk/%d9%81%d8%b1%d9%86%d8%b3%d8%a7-%d8%aa%d9%82%d8%af%d9%8a%d9%85-%d9%85%d9%88%d8%b9%d8%af-%d8%a7%d9%84%d8%a7%d9%86%d8%aa%d8%ae%d8%a7%d8%a8%d8%a7%d8%aa-%d8%a7%d9%84%d8%b1%d8%a6%d8%a7%d8%b3%d9%8a%d8%a9/",
-   "src": "القدس العربي",
-   "lang": "ar",
-   "ts": 1798051562000,
-   "cat": "سياسة",
-   "country": "فرنسا",
-   "score": 64.90577866666666,
-   "verifiedBy": [
-    "القدس العربي",
-    "فرانس 24 عربي",
-    "الجزيرة نت"
-   ],
-   "verifiedAt": 1798053362456,
-   "matches": 4,
-   "world": true,
-   "realImg": "https://media.alquds.co.uk/2026/12/1822.jpg",
-   "realVideo": "",
-   "hasRealMedia": true,
-   "imgLicensed": false,
-   "singleSource": false,
-   "breaking": false,
-   "breakingSince": 0,
-   "numbersRemoved": [
-    "18"
-   ],
-   "ar": {
-    "title": "فرنسا: تقديم موعد الانتخابات الرئاسية إلى و أبريل",
-    "summary": "أعلن قصر الإليزيه اليوم الأربعاء تقديم ​موعد الانتخابات الرئاسية الفرنسية أسبوعا واحدا، على أن تجرى الجولة الأولى في ​أبريل نيسان لعام، وجولة الإعادة يوم أبريل نيسان لعام.وتعالت أصوات، خاصة من ‌اليمين، تطالب بتغيير المواعيد لأن الجولة الثانية من الانتخابات كانت مقررة في اليوم التالي لعطلة الأول من ​مايو أيار الرسمية، التي ‌عادة ما تنظم فيها النقابات العمالية احتجاجات في الشوارع في المدن ‌الكبرى",
-    "body": "باريس- “القدس العربي”: أعلنت الحكومة الفرنسية، الأربعاء، رسميا تقديم موعد الانتخابات الرئاسية لعام 2027، ليُجرى الدور الأول في 11 نيسان/ أبريل المقبل، بدلا من 18 من الشهر نفسه، فيما تُنظم الجولة الثانية في 25 نيسان/ أبريل، بدلا من 2 أيار/ مايو، لتحسم السلطات بذلك الجدل بشأن موعد الاستحقاق، بعد مشاورات سياسية استمرت عدة أسابيع، في انتظار صدور المرسوم الرسمي لدعوة الناخبين.\nوأوضح بيان صادر عن قصر الإليزيه أن الناخبين في غوادلوب ومارتينيك وغويانا وسان بيير وميكلون وسان بارتيليمي وسان مارتان وبولينيزيا الفرنسية سيدلون بأصواتهم يوم السبت الذي يسبق كل جولة، مراعاة لفارق التوقيت.\nويأتي هذا القرار استجابة لمطالب عدد من الأحزاب والشخصيات السياسية التي اعترضت على إجراء الجولة الثانية في 2 أيار/ مايو، أي بعد يوم واحد من الاحتفال بعيد العمال في الأول من الشهر نفسه، وما قد يرافق ذلك من صعوبات تنظيمية وسياسية.\nوكان وزير الداخلية الفرنسي، لوران نونيز، قد أجرى مشاورات مع مختلف التشكيلات السياسية بشأن تغيير موعد الاقتراع، بناء على طلب من الرئيس إيمانويل ماكرون.\nوجاء تغيير موعد الانتخابات في ظل قيود دستورية تحدد الإطار الزمني لإجراء الاقتراع الرئاسي، إذ ينص الدستور الفرنسي على تنظيم الانتخابات قبل انتهاء ولاية الرئيس القائم بما لا يقل عن 20 يوما ولا يزيد على 35 يوما.\nومن المقرر أن تنتهي الولاية الرئاسية الثانية لماكرون عند منتصف ليل 13 أيار/ مايو 2027، وهو ما جعل يومي 11 و25 نيسان/ أبريل الموعدين الممكنين لتقديم جولتي الاقتراع.\nومن المنتظر أن تصدر الحكومة، في موعد أقصاه 31 كانون الثاني/ يناير، المرسوم الرسمي الخاص بدعوة الناخبين إلى صناديق الاقتراع، أي قبل نحو عشرة أسابيع من موعد الانتخابات.\nوكان عدد من المرشحين والقوى السياسية قد طالبوا بتقديم موعد الانتخابات، من بينهم رافاييل غلوكسمان عن الحزب الاشتراكي وحزب “بلايس بوبليك”، ودافيد ليسنار عن حركة “طاقة جديدة”، وبرونو روتايو عن حزب الجمهوريين، وإدوار فيليب عن حزب “آفاق”.\nكما أعلن حزب “التجمع الوطني” اليميني المتطرف تأييده تغيير المواعيد، لكنه حذر من التداعيات المالية والتنظيمية التي قد تواجه الأحزاب المشاركة في الانتخابات نتيجة تعديل الجدول الزمني.\nفي المقابل، أبدت حركة “فرنسا الأبية” اليسارية الراديكالية تحفظها على تغيير قواعد الانتخابات بعد انطلاق الاستعدادات لها، إذ أعرب منسق الحركة، مانويل بومبار، عن عدم ارتياحه لتعديل القواعد في أثناء سير العملية الانتخابية. وتبنت مارين تونديلييه، زعيمة حزب الخضر، موقفا مماثلا، قبل أن تعلن لاحقا دعمها لترشح جان لوك ميلانشون.\nوكانت المتحدثة باسم الحكومة، مود بريجون، قد استبعدت في نهاية تشرين الأول/ أكتوبر الماضي إمكانية تغيير المواعيد، معتبرة أنه لا يوجد مبرر لذلك، قبل أن يتغير موقف السلطة التنفيذية عقب طلب ماكرون إجراء مشاورات مع القوى السياسية.\nوفي تعليقه على المقترح قبل إقراره، أشار وزير الداخلية، لوران نونيز، خلال مقابلة مع إذاعة “فرانس إنتر”، الأحد الماضي، إلى أن لكل موعد مزايا وعيوبا، موضحا أن تقديم جولتي الانتخابات إلى 11 و25 نيسان/ أبريل سيؤدي إلى إطالة الفترة الفاصلة بين الجولة الثانية والتسليم الرسمي للسلطة بصورة غير مسبوقة.\nومن بين التحديات الأخرى التي يطرحها الجدول الزمني الجديد تزامن الجولة الثانية، المقررة في 25 نيسان/ أبريل، مع عطلة عيد الفصح المدرسية في المنطقتين التعليميتين “A” و”B”، وهو ما قد يثير تساؤلات بشأن نسبة مشاركة الناخبين وتنظيم العملية الانتخابية خلال تلك الفترة."
-   },
-   "en": {
-    "title": "France: Presidential elections postponed to April",
-    "summary": "The Elysee Palace announced today, Wednesday, that the date of the French presidential elections will be moved forward by one week, with the first round being held in April of the year, and the run-off round in April of the year. Voices rose, especially from the right, demanding a change in the dates because the second round of the elections was scheduled for the day following the official May 1 holiday, during which trade unions usually organize street protests in major cities.",
-    "body": "Paris - “Al-Quds Al-Arabi”: The French government announced, on Wednesday, officially moving forward the date of the presidential elections to the year 2027, so that the first round will be held on April 11, instead of the 18th of the same month, while the second round will be organized on April 25, instead of May 2, so that the authorities will resolve the controversy regarding the due date, after political consultations that lasted several weeks, awaiting the issuance of the official decree to invite voters. A statement issued by the Elysee Palace explained that voters in Guadeloupe, Martinique, Guyana, Saint Pierre and Miquelon, Saint Barthelemy, Saint Martin and French Polynesia will cast their votes on the Saturday before each round, taking into account the time difference. This decision comes in response to the demands of a number of political parties and figures that objected to holding the second round on May 2, that is, one day after the celebration of Labor Day on the first of the same month, and the organizational and political difficulties that may accompany this. The French Minister of the Interior, Laurent Nunez, had held consultations with various political formations regarding changing the voting date, at the request of President Emmanuel Macron. The change in the election date came in light of constitutional restrictions that determine the time frame for holding the presidential vote, as the French Constitution stipulates that elections be organized no less than 20 days and no more than 35 days before the end of the incumbent president’s term. Macron's second presidential term is scheduled to end at midnight on May 13, 2027, which makes April 11 and 25 the possible dates for submitting the two rounds of ballots. The government is expected to issue, no later than January 31, the official decree on inviting voters to the polls, that is, about ten weeks before the election date. A number of candidates and political forces had called for the election date to be brought forward, including Rafael Glucksmann for the Socialist Party and the Place Public Party, David Lesnar for the New Energy Movement, Bruno Rotayo for the Republicans Party, and Edouard Philippe for the Horizons Party. The far-right National Rally party also announced its support for changing the dates, but warned of the financial and organizational repercussions that parties participating in the elections may face as a result of amending the timetable. On the other hand, the radical leftist “Proud France” movement expressed its reservations about changing the election rules after the start of preparations for them, as the movement’s coordinator, Manuel Bombard, expressed his dissatisfaction with amending the rules during the course of the electoral process. Marine Tondillier, leader of the Green Party, adopted a similar position, before later announcing her support for Jean-Luc Mélenchon's candidacy. At the end of last October, government spokeswoman Maud Bregon ruled out the possibility of changing the dates, considering that there was no justification for that, before the position of the executive authority changed following Macron’s request to hold consultations with political forces. In his comment on the proposal before its approval, the Minister of the Interior, Laurent Nunez, indicated during an interview with France Inter radio last Sunday that each date has advantages and disadvantages, explaining that moving the two rounds of elections to April 11 and 25 will lead to an unprecedented lengthening of the period between the second round and the official handover of power. Another challenge posed by the new timetable is that the second round, scheduled for April 25, coincides with the Easter school holiday in the “A” and “B” school districts, which may raise questions about the rate of voter participation and the organization of the electoral process during that period."
    }
   }
  }
