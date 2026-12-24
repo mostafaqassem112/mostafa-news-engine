@@ -1,5 +1,47 @@
 [
  {
+  "id": "6895cc91ad",
+  "title": "الخليل.. إسرائيل تنذر فلسطينيين بإخلاء أراضيهم تمهيدا لتجريفها",
+  "label": "عربي، إسرائيل",
+  "cat": "عربي",
+  "ts": 1798091200000,
+  "s": {
+   "link": "https://www.aa.com.tr/ar/%D9%81%D9%84%D8%B3%D8%B7%D9%8A%D9%86/%D8%A7%D9%84%D8%AE%D9%84%D9%8A%D9%84-%D8%A5%D8%B3%D8%B1%D8%A7%D8%A6%D9%8A%D9%84-%D8%AA%D9%86%D8%B0%D8%B1-%D9%81%D9%84%D8%B3%D8%B7%D9%8A%D9%86%D9%8A%D9%8A%D9%86-%D8%A8%D8%A5%D8%AE%D9%84%D8%A7%D8%A1-%D8%A3%D8%B1%D8%A7%D8%B6%D9%8A%D9%87%D9%85-%D8%AA%D9%85%D9%87%D9%8A%D8%AF%D8%A7-%D9%84%D8%AA%D8%AC%D8%B1%D9%8A%D9%81%D9%87%D8%A7/4169313",
+   "src": "الأناضول",
+   "lang": "ar",
+   "ts": 1798091200000,
+   "cat": "عربي",
+   "country": "إسرائيل",
+   "score": 58.84556855555556,
+   "verifiedBy": [
+    "الأناضول"
+   ],
+   "verifiedAt": 1798091461850,
+   "matches": 1,
+   "world": true,
+   "realImg": "https://web-cdnprod.aa.com.tr/uploads/Contents/2026/12/24/thumbs_b_c_6bb7cd9a9a8f9318eaff63892e1bf25a.jpg",
+   "realVideo": "",
+   "hasRealMedia": true,
+   "imgLicensed": false,
+   "singleSource": true,
+   "breaking": true,
+   "breakingSince": 1798091461850,
+   "numbersRemoved": [
+    "45"
+   ],
+   "ar": {
+    "title": "الخليل.. إسرائيل تنذر فلسطينيين بإخلاء أراضيهم تمهيدا لتجريفها",
+    "summary": "خلال يوما، ضمن إجراءات تستهدف ممتلكات الفلسطينيين ومصادر رزقهم",
+    "body": "أنذرت إسرائيل فلسطينيين بإخلاء أراضيهم الزراعية خلال 45 يوما في محافظة الخليل جنوبي الضفة الغربية المحتلة، تمهيدا لتجريفها وهدم منشآت مقامة عليها.\nوقال منسق اللجان الشعبية والوطنية لمقاومة الجدار والاستيطان (غير حكومية) راتب الجبور، للأناضول، الأربعاء، إن الإدارة المدنية الإسرائيلية سلمت فلسطينيين في منطقة حوارة إنذارات بإخلاء أراضيهم خلال 45 يوما.\nوأضاف أن \"الإنذارات تشمل اقتلاع أشجار وهدم آبار مياه وأسوار وجدران استنادية، ما يهدد مصادر رزق أصحاب الأراضي\".\nوبحسب وكالة الأنباء الفلسطينية \"وفا\"، طالت الإنذارات الفلسطينيين إبراهيم الجبور وعمر ادعيس الجبور وفارس محمود حمامدة، وشملت أيضا وقف بناء مسكن.\nوتتيح أوامر إخلاء الأراضي لأصحابها تقديم اعتراضات أمام محكمة عسكرية إسرائيلية خلال 45 يوما، وفق مركز القدس للمساعدة القانونية وحقوق الإنسان (غير حكومي).\nومنذ بدء الإبادة الجماعية بغزة في أكتوبر/ تشرين الأول 2023، صعدت إسرائيل عمليات الهدم والاستيلاء على الأراضي والتوسع الاستيطاني وإرهاب المستوطنين بالضفة الغربية، بما فيها القدس الشرقية المحتلة."
+   },
+   "en": {
+    "title": "Hebron.. Israel warns Palestinians to evacuate their lands in preparation for bulldozing them",
+    "summary": "Israel warned Palestinians to evacuate their agricultural lands within 45 days in the Hebron Governorate, south of the occupied West Bank, in preparation for bulldozing them and demolishing facilities built on them. Coordinator of the Popul",
+    "body": "Israel warned Palestinians to evacuate their agricultural lands within 45 days in the Hebron Governorate, south of the occupied West Bank, in preparation for bulldozing them and demolishing facilities built on them. Coordinator of the Popular and National Committees to Resist the Wall and Settlements (non-governmental), Ratib al-Jabour, told Anadolu Agency on Wednesday that the Israeli Civil Administration had delivered warnings to Palestinians in the Huwwara area to evacuate their lands within 45 days. He added, \"The warnings include uprooting trees and demolishing water wells, fences, and retaining walls, which threatens the livelihoods of landowners.\" According to the Palestinian News Agency \"Wafa\", the warnings extended to the Palestinians Ibrahim Al-Jabour, Omar Idis Al-Jabour and Fares Mahmoud Hamamda, and also included stopping the construction of a home. Land eviction orders allow their owners to submit objections before an Israeli military court within 45 days, according to the Jerusalem Center for Legal Aid and Human Rights (non-governmental). Since the start of the Gaza genocide in October 2023, Israel has escalated its demolitions, land seizures, settlement expansion and settler terrorism in the West Bank, including occupied East Jerusalem."
+   }
+  }
+ },
+ {
   "id": "8735448860",
   "title": "أمريكا والصين تمددان الهدنة التجارية 6 أشهر",
   "label": "سياسة، أمريكا",
@@ -12,12 +54,12 @@
    "ts": 1798090829000,
    "cat": "سياسة",
    "country": "أمريكا",
-   "score": 65.78579516666667,
+   "score": 65.61884633333332,
    "verifiedBy": [
     "القدس العربي",
     "القدس العربي دولي"
    ],
-   "verifiedAt": 1798091189417,
+   "verifiedAt": 1798091461849,
    "matches": 2,
    "world": true,
    "realImg": "https://media.alquds.co.uk/2026/12/4-advmo-3a04bddd-6c03-42c8-94bd-af17ece7728b.jpg",
@@ -53,13 +95,13 @@
    "ts": 1798090709000,
    "cat": "سياسة",
    "country": "روسيا",
-   "score": 64.71246183333334,
+   "score": 64.545513,
    "verifiedBy": [
     "الأناضول",
     "فرانس 24 عربي",
     "سكاي نيوز عربية"
    ],
-   "verifiedAt": 1798091189417,
+   "verifiedAt": 1798091461849,
    "matches": 3,
    "world": true,
    "realImg": "https://web-cdnprod.aa.com.tr/uploads/Contents/2026/12/24/thumbs_b_c_da6dbcdc968a9d75c93a0d8040c294a7.jpg",
@@ -95,11 +137,11 @@
    "ts": 1798090363000,
    "cat": "عالمي",
    "country": "",
-   "score": 60.50101738888889,
+   "score": 60.334068555555554,
    "verifiedBy": [
     "CNN عربي"
    ],
-   "verifiedAt": 1798091189418,
+   "verifiedAt": 1798091461850,
    "matches": 1,
    "world": false,
    "realImg": "https://media.cnn.com/api/v1/images/stellar/prod/353517.jpg?c=16x9&q=w_800,c_fill",
@@ -137,11 +179,11 @@
    "ts": 1798090356000,
    "cat": "عربي",
    "country": "",
-   "score": 60.49673961111111,
+   "score": 60.32979077777778,
    "verifiedBy": [
     "CNN عربي"
    ],
-   "verifiedAt": 1798091189418,
+   "verifiedAt": 1798091461850,
    "matches": 1,
    "world": false,
    "realImg": "https://cnn-arabic-images.cnn.io/cloudinary/image/upload/w_1920,h_1008,c_fill,q_auto,g_center/t_cnnarabic_watermark_logo_v5/cnnarabic/2026/12/24/images/353512.jpg",
@@ -177,11 +219,11 @@
    "ts": 1798090227000,
    "cat": "عربي",
    "country": "",
-   "score": 58.417906277777774,
+   "score": 58.250957444444445,
    "verifiedBy": [
     "الأناضول"
    ],
-   "verifiedAt": 1798091189418,
+   "verifiedAt": 1798091461850,
    "matches": 1,
    "world": false,
    "realImg": "https://web-cdnprod.aa.com.tr/uploads/Contents/2026/12/24/thumbs_b_c_95819d9d862fba2ce7d0192a8bb92724.jpg",
@@ -220,11 +262,11 @@
    "ts": 1798090223000,
    "cat": "عربي",
    "country": "",
-   "score": 58.41546183333333,
+   "score": 58.248513,
    "verifiedBy": [
     "الأناضول"
    ],
-   "verifiedAt": 1798091189418,
+   "verifiedAt": 1798091461850,
    "matches": 1,
    "world": false,
    "realImg": "https://web-cdnprod.aa.com.tr/uploads/Contents/2026/12/24/thumbs_b_c_59c72559d01924f61912bc844e5ffff9.jpg",
@@ -427,11 +469,11 @@
    "ts": 1798089674000,
    "cat": "سياسة",
    "country": "",
-   "score": 69.07996183333333,
+   "score": 68.913013,
    "verifiedBy": [
     "Al Jazeera English"
    ],
-   "verifiedAt": 1798091189417,
+   "verifiedAt": 1798091461848,
    "matches": 1,
    "world": false,
    "realImg": "https://www.aljazeera.com/wp-content/uploads/2026/12/reuters_6b2c928f-1798083215.jpg?resize=1920%2C1440",
@@ -467,11 +509,11 @@
    "ts": 1798089630000,
    "cat": "عالمي",
    "country": "أوكرانيا",
-   "score": 60.053072944444445,
+   "score": 59.88612411111111,
    "verifiedBy": [
     "CNN عربي"
    ],
-   "verifiedAt": 1798091189418,
+   "verifiedAt": 1798091461850,
    "matches": 1,
    "world": true,
    "realImg": "https://media.cnn.com/api/v1/images/stellar/prod/cnnarabic-2026-12-24-images-353515.jpg?c=16x9&q=w_800,c_fill",
@@ -507,11 +549,11 @@
    "ts": 1798089215000,
    "cat": "سياسة",
    "country": "الصين",
-   "score": 65.79946183333334,
+   "score": 65.632513,
    "verifiedBy": [
     "CNN عربي"
    ],
-   "verifiedAt": 1798091189417,
+   "verifiedAt": 1798091461849,
    "matches": 1,
    "world": true,
    "realImg": "https://media.cnn.com/api/v1/images/stellar/prod/353514.jpg?c=16x9&q=w_800,c_fill",
@@ -547,12 +589,12 @@
    "ts": 1798088631000,
    "cat": "رياضة",
    "country": "الجزائر",
-   "score": 42.44257294444444,
+   "score": 42.275624111111114,
    "verifiedBy": [
     "القدس العربي",
     "الشرق الأوسط"
    ],
-   "verifiedAt": 1798091189420,
+   "verifiedAt": 1798091461852,
    "matches": 2,
    "world": true,
    "realImg": "https://media.alquds.co.uk/2026/12/3-advmo-7760af54-cb24-4f61-8b63-fa8dddf910f7.jpg",
@@ -588,11 +630,11 @@
    "ts": 1798088374000,
    "cat": "عربي",
    "country": "إسرائيل",
-   "score": 60.28551738888889,
+   "score": 60.118568555555555,
    "verifiedBy": [
     "سكاي نيوز عربية"
    ],
-   "verifiedAt": 1798091189418,
+   "verifiedAt": 1798091461850,
    "matches": 1,
    "world": true,
    "realImg": "https://www.skynewsarabia.com/images/v1/2026/11/30/1908171/1200/630/1-1908171.JPG",
@@ -628,12 +670,12 @@
    "ts": 1798088257000,
    "cat": "رياضة",
    "country": "",
-   "score": 42.21401738888889,
+   "score": 42.047068555555555,
    "verifiedBy": [
     "القدس العربي دولي",
     "الجزيرة نت"
    ],
-   "verifiedAt": 1798091189420,
+   "verifiedAt": 1798091461852,
    "matches": 2,
    "world": false,
    "realImg": "https://cdn.alquds.com/uploads/e5274deea5037376efb2c93e35c41824.jpg",
@@ -709,14 +751,14 @@
    "ts": 1798087847000,
    "cat": "اقتصاد",
    "country": "أمريكا",
-   "score": 67.96346183333333,
+   "score": 67.796513,
    "verifiedBy": [
     "BBC World",
     "Al Jazeera English",
     "France 24 English",
     "Gulf News"
    ],
-   "verifiedAt": 1798091189417,
+   "verifiedAt": 1798091461849,
    "matches": 4,
    "world": true,
    "realImg": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/85d9/live/ed059a40-ff2b-11f1-98a3-c1a7b2fcc972.jpg",
@@ -795,11 +837,11 @@
    "ts": 1798087000000,
    "cat": "عالمي",
    "country": "السعودية",
-   "score": 61.445850722222225,
+   "score": 61.27890188888889,
    "verifiedBy": [
     "Al Jazeera English"
    ],
-   "verifiedAt": 1798091189418,
+   "verifiedAt": 1798091461850,
    "matches": 1,
    "world": true,
    "realImg": "https://www.aljazeera.com/wp-content/uploads/2026/12/ap_6b2ca50b9bfeb-1798087947.jpg?resize=1920%2C1440",
@@ -917,11 +959,11 @@
    "ts": 1798085984000,
    "cat": "عالمي",
    "country": "باكستان",
-   "score": 58.82496183333333,
+   "score": 58.658013,
    "verifiedBy": [
     "France 24 English"
    ],
-   "verifiedAt": 1798091189418,
+   "verifiedAt": 1798091461850,
    "matches": 1,
    "world": true,
    "realImg": "https://s.france24.com/media/display/cc68d050-b7ef-11f1-8d15-833f01c30b8b/w:1280/p:16x9/000-C98C8ZQ.jpg",
@@ -946,7 +988,7 @@
  },
  {
   "id": "5c7c92a78c",
-  "title": "فنلندا تسقط جسمًا طائرًا وتحقق في شبهة انتهاك المجال الجوي",
+  "title": "فنلندا تسقط جسمًا طائرًا وتحقق في انتهاك المجال الجوي",
   "label": "عالمي",
   "cat": "عالمي",
   "ts": 1798084017000,
@@ -957,11 +999,11 @@
    "ts": 1798084017000,
    "cat": "عالمي",
    "country": "",
-   "score": 59.62290627777778,
+   "score": 59.455957444444444,
    "verifiedBy": [
     "Al Jazeera English"
    ],
-   "verifiedAt": 1798091189418,
+   "verifiedAt": 1798091461850,
    "matches": 1,
    "world": false,
    "realImg": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b2c55d2314e-1798067666.jpg?resize=1920%2C1440",
@@ -978,7 +1020,7 @@
     "body": "Finnish fighter jets have shot down a suspected drone or missile over central Finland after it crossed the country’s eastern border with Russia, the Finnish military said.\nThe Air Force said on Wednesday that radar imagery showed an unmanned aircraft entering Finnish airspace from the east. It did not say if the object had originated in Russia, with which Finland shares a 1,340km (830-mile) eastern border.\nFighter jets tracked the object for more than 30 minutes before opening fire at 11:55am (09:55 GMT) above Havukkamaki, a sparsely populated area chosen to minimise the risk to people, the Air Force said.\nPhotographs released by the air force showed a bright but limited fire in a snow-covered forest, with grey smoke rising.\nThe Air Force commander, Timo Herranen, said at a news conference that it was believed to be the first time Finland had opened fire on a hostile target within its borders since World War II. He said he could not “confirm whether it was a drone or a missile”.\nDefence Minister Antti Hakkanen said the incident was being investigated as a suspected violation of territorial sovereignty. The Finnish Border Guard said it was also investigating, was in contact with its Russian counterpart and would provide an update on Thursday.\nPresident Alexander Stubb said the Air Force had acted “quickly and decisively” and the incident showed Finland was “alert and prepared at all times”.\n“War is being waged close to our borders, and we are feeling the effects,” he wrote on X, speaking of Russia’s war on Ukraine.\nPrime Minister Petteri Orpo said he had spoken with the leaders of Finland’s Nordic and Baltic neighbours. Swedish Prime Minister Ulf Kristersson said his country was “always ready to help”.\nJarno Limnell, a member of the Finnish Parliament’s defence committee, called the incident “an exceptional event” and said it was not the time to speculate about the object’s origin.\nFinland has been wary of possible hybrid or conventional attacks from Russia since Moscow launched its full-scale invasion of Ukraine in 2022. Finland joined NATO in 2023 after decades of military nonalignment.\nDrones have repeatedly strayed into the airspace of countries on NATO’s eastern flank during the war, raising questions about the state of air defences there.\nLast month, two Russian missiles and a suspected jet-powered drone came down in Polish territory during a Russian attack on Ukraine, as European troops were holding military exercises in Poland.\nWarsaw denounced the incident as a provocation and has urged its NATO allies to consider shooting down missiles and drones that threaten the alliance’s territory.\nUkrainian drones have also gone astray this year. In March, Finland said that drones that came down in its southeast, one of them identified as Ukrainian, appeared to be linked to Ukraine’s attacks on Russian targets near the Gulf of Finland.\nUkrainian drones have also crashed into a power plant chimney in Estonia, hit empty fuel tanks in Latvia and been shot down by Romanian fighter jets stationed in Lithuania.\nUkrainian officials apologised, saying the drones had been aimed at military sites in Russia and that Russian electronic interference sent them off course.\nIn November, drones likely launched by Ukraine hit the Sparta II , a Russian cargo ship, in the Gulf of Finland. Finnish authorities said the vessel had links to Russia’s armed forces.\nOn Tuesday, Hakkanen said Finland was joining NATO’s integrated air and missile defence, with surveillance operations to begin in early 2027."
    },
    "ar": {
-    "title": "فنلندا تسقط جسمًا طائرًا وتحقق في شبهة انتهاك المجال الجوي",
+    "title": "فنلندا تسقط جسمًا طائرًا وتحقق في انتهاك المجال الجوي",
     "summary": "تبدأ السلطات تحقيقًا في انتهاك إقليمي مشتبه به بعد إسقاط طائرة بدون طيار أو صاروخ محتمل.",
     "body": "قال الجيش الفنلندي إن الطائرات المقاتلة الفنلندية أسقطت طائرة بدون طيار أو صاروخًا مشتبهًا به فوق وسط فنلندا بعد أن عبرت الحدود الشرقية للبلاد مع روسيا. قالت القوات الجوية، اليوم الأربعاء، إن صور الرادار أظهرت طائرة بدون طيار تدخل المجال الجوي الفنلندي من الشرق. ولم تذكر ما إذا كان الجسم قد نشأ في روسيا، التي تشترك معها فنلندا في حدود شرقية بطول 1340 كيلومترًا (830 ميلًا). وقالت القوات الجوية إن الطائرات المقاتلة تتبعت الجسم لأكثر من 30 دقيقة قبل إطلاق النار في الساعة 11:55 صباحا (09:55 بتوقيت جرينتش) فوق هافوكاماكي، وهي منطقة ذات كثافة سكانية منخفضة تم اختيارها لتقليل المخاطر على الناس. وأظهرت صور نشرتها القوات الجوية حريقا متوهجا ولكن محدودا في غابة مغطاة بالثلوج، مع تصاعد الدخان الرمادي. وقال قائد القوات الجوية تيمو هيرانين في مؤتمر صحفي إنه يعتقد أن هذه هي المرة الأولى التي تفتح فيها فنلندا النار على هدف معاد داخل حدودها منذ الحرب العالمية الثانية. وأضاف أنه لا يستطيع \"تأكيد ما إذا كانت طائرة بدون طيار أم صاروخا\". وقال وزير الدفاع أنتي هاكانين إنه يجري التحقيق في الحادث باعتباره انتهاكا مشتبها به للسيادة الإقليمية. وقال حرس الحدود الفنلندي إنه يحقق أيضًا ويتواصل مع نظيره الروسي وسيقدم تحديثًا يوم الخميس. وقال الرئيس ألكسندر ستاب إن القوات الجوية تصرفت \"بسرعة وحسم\" وأظهر الحادث أن فنلندا \"في حالة تأهب ومستعدة في جميع الأوقات\". وكتب على موقع X، متحدثاً عن حرب روسيا على أوكرانيا: \"تدور الحرب بالقرب من حدودنا، ونحن نشعر بآثارها\". وقال رئيس الوزراء بيتري أوربو إنه تحدث مع زعماء جيران فنلندا من بلدان الشمال الأوروبي ودول البلطيق. وقال رئيس الوزراء السويدي أولف كريسترسون إن بلاده \"مستعدة دائما للمساعدة\". ووصف يارنو ليمنيل، عضو لجنة الدفاع بالبرلمان الفنلندي، الحادث بأنه \"حدث استثنائي\"، وقال إن هذا ليس الوقت المناسب للتكهن بأصل القطعة. وتشعر فنلندا بالقلق من هجمات هجينة أو تقليدية محتملة من روسيا منذ أن شنت موسكو غزوها الشامل لأوكرانيا في عام 2022. وانضمت فنلندا إلى حلف شمال الأطلسي في عام 2023 بعد عقود من عدم الانحياز العسكري. ودخلت طائرات بدون طيار بشكل متكرر المجال الجوي للدول الواقعة على الجناح الشرقي لحلف شمال الأطلسي خلال الحرب، مما أثار تساؤلات حول حالة الدفاعات الجوية هناك. وفي الشهر الماضي، سقط صاروخان روسيان وطائرة بدون طيار يشتبه أنها تعمل بالطاقة النفاثة في الأراضي البولندية خلال هجوم روسي على أوكرانيا، بينما كانت القوات الأوروبية تجري تدريبات عسكرية في بولندا. ونددت وارسو بالحادث ووصفته بأنه استفزاز وحثت حلفائها في حلف شمال الأطلسي على التفكير في إسقاط الصواريخ والطائرات بدون طيار التي تهدد أراضي الحلف. كما ضلت الطائرات الأوكرانية بدون طيار هذا العام. وفي مارس/آذار، قالت فنلندا إن الطائرات بدون طيار التي سقطت في جنوب شرقها، والتي تم التعرف على إحداها على أنها أوكرانية، يبدو أنها مرتبطة بهجمات أوكرانيا على أهداف روسية بالقرب من خليج فنلندا. كما اصطدمت طائرات بدون طيار أوكرانية بمدخنة محطة للطاقة في إستونيا، وأصابت خزانات وقود فارغة في لاتفيا، وأسقطتها طائرات مقاتلة رومانية متمركزة في ليتوانيا. واعتذر المسؤولون الأوكرانيون قائلين إن الطائرات بدون طيار كانت تستهدف مواقع عسكرية في روسيا وأن التدخل الإلكتروني الروسي أبعدها عن مسارها. في نوفمبر/تشرين الثاني، ضربت طائرات بدون طيار أطلقتها أوكرانيا على الأرجح سفينة الشحن الروسية \"سبارتا 2\" في خليج فنلندا. وقالت السلطات الفنلندية إن السفينة لها صلات بالقوات المسلحة الروسية. وقال هاكانين يوم الثلاثاء إن فنلندا ستنضم إلى الدفاع الجوي والصاروخي المتكامل لحلف شمال الأطلسي، على أن تبدأ عمليات المراقبة في أوائل عام 2027."
    }
@@ -997,11 +1039,11 @@
    "ts": 1798083821000,
    "cat": "سياسة",
    "country": "أمريكا",
-   "score": 65.5031285,
+   "score": 65.33617966666667,
    "verifiedBy": [
     "Al Jazeera English"
    ],
-   "verifiedAt": 1798091189417,
+   "verifiedAt": 1798091461849,
    "matches": 1,
    "world": true,
    "realImg": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1798083796.jpg?resize=1920%2C1080&amp;quality=80",
@@ -1106,7 +1148,7 @@
  },
  {
   "id": "293aaab33d",
-  "title": "مقتل العشرات بسبب الأمطار الغزيرة الناجمة عن ظاهرة النينيو في بيرو",
+  "title": "مقتل العشرات بسبب الأمطار الغزيرة الناجمة عن ظاهرة النينيو في البيرو",
   "label": "عالمي",
   "cat": "عالمي",
   "ts": 1798083065000,
@@ -1117,11 +1159,11 @@
    "ts": 1798083065000,
    "cat": "عالمي",
    "country": "",
-   "score": 57.0411285,
+   "score": 56.87417966666666,
    "verifiedBy": [
     "France 24 English"
    ],
-   "verifiedAt": 1798091189418,
+   "verifiedAt": 1798091461850,
    "matches": 1,
    "world": false,
    "realImg": "https://s.france24.com/media/display/669abbc4-ff1d-11f1-9e9a-b345180e84f4/w:1280/p:16x9/2026-12-23T203718Z-1573123158-RC2LDPALYHNF-RTRMADP-3-PERU-WEATHER.jpg",
@@ -1141,9 +1183,9 @@
     "body": "At least 54 people were killed and 60 remain missing after a mud-and-rock avalanche swept across a highway in southeastern Peru, burying vehicles and destroying homes amid heavy rains linked to the El Niño weather phenomenon. Rescue teams and relatives are searching the debris for survivors.\nBy: FRANCE 24 The death toll from a mud-and-rock avalanche on a road in southeastern Peru rose to 54 on Wednesday, following the disaster triggered by rains linked to the El Niño weather phenomenon.\nThere are now 54 confirmed deaths and 60 people missing, John Ccama, head of the Regional Emergency Operations Center in Puno, told television station Canal N.\nCrushed vehicles lay overturned in a riverbed filled with rocks and mud, while relatives of the missing assisted in search efforts using picks and shovels, AFP reporters witnessed.\n\"The situation is very critical. Several rescue units are being mobilized,\" Ccama said. \"We have information that bodies have been swept away by the river.\"\nAccording to the National Institute of Civil Defence, the vehicles struck by the avalanche included two buses carrying dozens of passengers.\nThe disaster, about 1,400 kilometers (870 miles) southeast of Lima, knocked out a two-kilometer stretch of highway and destroyed 19 homes.\nGabriela Pari Gomez, a 39-year-old shopkeeper, was searching for three relatives who were going to spend Christmas in a nearby town.\n\"This isn't a minor accident. It's a story for the world because there are so many people missing,\" she said through tears.\nSome of the injured, covered in mud and suffering broken limbs, remain hospitalised in San Gaban.\nMore than 50 military personnel have been deployed to reinforce the search operations, according to the defense ministry.\nPeruvian President Keiko Fujimori said she was scrapping a scheduled trip to the United States on December 29 to address the crisis.\n\"Unfortunately, the emergency situation our country is facing as a result of the El Niño phenomenon... requires me to remain in Peru to directly lead the response and relief efforts for our people,\" she wrote in a letter to US President Donald Trump posted on X.\nParts of Peru are experiencing the usual rainy season, which runs from November to April. But others have been battered by the most intense El Niño on record, which has caused deadly floods .\nMonday night's incident came five days after a landslide buried dozens of homes on a hillside in the central city of Huancavelica, killing 25 people.\nPage not found The content you requested does not exist or is not available anymore."
    },
    "ar": {
-    "title": "مقتل العشرات بسبب الأمطار الغزيرة الناجمة عن ظاهرة النينيو في بيرو",
+    "title": "مقتل العشرات بسبب الأمطار الغزيرة الناجمة عن ظاهرة النينيو في البيرو",
     "summary": "لقي ما لا يقل عن أشخاص مصرعهم وما زالوا في عداد المفقودين بعد أن اجتاح انهيار جليدي من الطين والصخور طريقًا سريعًا في جنوب شرق بيرو، مما أدى إلى دفن المركبات وتدمير المنازل وسط هطول أمطار غزيرة مرتبطة بظاهرة النينيو المناخية. وتقوم فرق الإنقاذ والأقارب بالبحث بين الأنقاض عن ناجين",
-    "body": "لقي ما لا يقل عن 54 شخصًا حتفهم ولا يزال 60 في عداد المفقودين بعد أن اجتاح انهيار جليدي من الطين والصخور طريقًا سريعًا في جنوب شرق بيرو، مما أدى إلى دفن المركبات وتدمير المنازل وسط هطول أمطار غزيرة مرتبطة بظاهرة النينيو المناخية. وتقوم فرق الإنقاذ والأقارب بالبحث بين الأنقاض عن ناجين. فرانس 24 ارتفعت حصيلة قتلى انهيار جليدي من الطين والصخور على طريق في جنوب شرق بيرو إلى 54 الأربعاء، في أعقاب الكارثة الناجمة عن الأمطار المرتبطة بظاهرة النينيو المناخية. وقال جون كاما، رئيس مركز عمليات الطوارئ الإقليمي في بونو، لمحطة كانال إن التلفزيونية، إن هناك الآن 54 حالة وفاة مؤكدة و60 مفقودًا. وشاهد مراسلو وكالة فرانس برس سيارات مدمرة مقلوبة في مجرى نهر مليء بالحجارة والطين، بينما ساعد أقارب المفقودين في جهود البحث باستخدام المعاول والمجارف. وقال كاما \"الوضع حرج للغاية. ويجري حاليا تعبئة العديد من وحدات الإنقاذ\". لدينا معلومات تفيد بأن الجثث جرفها النهر\".\nوبحسب المعهد الوطني للدفاع المدني، فإن المركبات التي ضربها الانهيار الجليدي شملت حافلتين تقلان عشرات الركاب. وتسببت الكارثة التي وقعت على بعد نحو 1400 كيلومتر جنوب شرق ليما في تدمير طريق سريع بطول كيلومترين ودمرت 19 منزلا. وكانت غابرييلا باري جوميز، وهي صاحبة متجر تبلغ من العمر 39 عاماً، تبحث عن ثلاثة أقارب كانوا في طريقهم لقضاء عيد الميلاد في بلدة مجاورة. وقالت وهي تبكي \"هذا ليس حادثا بسيطا. إنها قصة للعالم لأن هناك الكثير من الأشخاص المفقودين\". ولا يزال بعض الجرحى، الذين تغطيهم الوحل ويعانون من كسور في الأطراف، في المستشفى في سان غابان. وتم نشر أكثر من 50 عسكريا لتعزيز عمليات البحث، بحسب وزارة الدفاع. وقالت رئيسة بيرو كيكو فوجيموري إنها ألغت زيارة مقررة للولايات المتحدة في 29 ديسمبر كانون الأول لمعالجة الأزمة. وكتبت في رسالة إلى الرئيس الأمريكي دونالد ترامب نشرت على موقع X: \"لسوء الحظ، فإن حالة الطوارئ التي تواجهها بلادنا نتيجة لظاهرة النينيو... تتطلب مني البقاء في بيرو لقيادة جهود الاستجابة والإغاثة لشعبنا بشكل مباشر\". وتشهد أجزاء من بيرو موسم الأمطار المعتاد، الذي يمتد من نوفمبر إلى أبريل. لكن آخرين تعرضوا لضربة شديدة من ظاهرة النينيو الأكثر شدة على الإطلاق، والتي تسببت في فيضانات مميتة. وجاء الحادث الذي وقع ليلة الاثنين بعد خمسة أيام من انهيار أرضي دفن عشرات المنازل على أحد التلال في مدينة هوانكافيليكا بوسط البلاد، مما أسفر عن مقتل 25 شخصا. لم يتم العثور على الصفحة المحتوى الذي طلبته غير موجود أو لم يعد متاحًا."
+    "body": "لقي ما لا يقل عن 54 شخصًا حتفهم ولا يزال 60 في عداد المفقودين بعد أن اجتاح انهيار جليدي من الطين والصخور طريقًا سريعًا في جنوب شرق بيرو، مما أدى إلى دفن المركبات وتدمير المنازل وسط هطول أمطار غزيرة مرتبطة بظاهرة النينيو المناخية. وتقوم فرق الإنقاذ والأقارب بالبحث بين الأنقاض عن ناجين. فرانس 24 ارتفعت حصيلة قتلى انهيار جليدي من الطين والصخور على طريق في جنوب شرق بيرو إلى 54 الأربعاء، في أعقاب الكارثة الناجمة عن الأمطار المرتبطة بظاهرة النينيو المناخية. وقال جون كاما، رئيس مركز عمليات الطوارئ الإقليمي في بونو، لمحطة كانال إن التلفزيونية، إن هناك الآن 54 حالة وفاة مؤكدة و60 مفقودًا. وشاهد مراسلو وكالة فرانس برس سيارات مدمرة مقلوبة في مجرى نهر مليء بالحجارة والطين، بينما ساعد أقارب المفقودين في جهود البحث باستخدام المعاول والمجارف. وقال كاما \"الوضع حرج للغاية. ويجري حاليا تعبئة العديد من وحدات الإنقاذ\". \"لدينا معلومات تفيد بأن الجثث جرفتها النهر.\"\nوبحسب المعهد الوطني للدفاع المدني، فإن المركبات التي ضربها الانهيار الجليدي شملت حافلتين تقلان عشرات الركاب. وتسببت الكارثة التي وقعت على بعد نحو 1400 كيلومتر جنوب شرق ليما في تدمير طريق سريع بطول كيلومترين ودمرت 19 منزلا. وكانت غابرييلا باري جوميز، وهي صاحبة متجر تبلغ من العمر 39 عاماً، تبحث عن ثلاثة من أقاربها الذين كانوا في طريقهم لقضاء عيد الميلاد في بلدة مجاورة. وقالت وهي تبكي \"هذا ليس حادثا بسيطا. إنها قصة للعالم لأن هناك الكثير من الأشخاص المفقودين\". ولا يزال بعض الجرحى، الذين تغطيهم الوحل ويعانون من كسور في الأطراف، في المستشفى في سان غابان. وتم نشر أكثر من 50 عسكريا لتعزيز عمليات البحث، بحسب وزارة الدفاع. وقالت رئيسة بيرو كيكو فوجيموري إنها ألغت زيارة مقررة للولايات المتحدة في 29 ديسمبر/كانون الأول لمعالجة الأزمة. وكتبت في رسالة إلى الرئيس الأمريكي دونالد ترامب نشرت على موقع X: \"لسوء الحظ، فإن حالة الطوارئ التي تواجهها بلادنا نتيجة لظاهرة النينيو... تتطلب مني البقاء في بيرو لقيادة جهود الاستجابة والإغاثة لشعبنا بشكل مباشر\". وتشهد أجزاء من بيرو موسم الأمطار المعتاد، الذي يمتد من نوفمبر إلى أبريل. لكن آخرين تعرضوا لضربة شديدة من ظاهرة النينيو الأكثر شدة على الإطلاق، والتي تسببت في فيضانات مميتة. وجاء الحادث الذي وقع ليلة الاثنين بعد خمسة أيام من انهيار أرضي دفن عشرات المنازل على أحد التلال في مدينة هوانكافيليكا بوسط البلاد، مما أسفر عن مقتل 25 شخصا. لم يتم العثور على الصفحة المحتوى الذي طلبته غير موجود أو لم يعد متاحًا."
    }
   }
  },
@@ -1204,14 +1246,14 @@
    "ts": 1798082928000,
    "cat": "عربي",
    "country": "إسرائيل",
-   "score": 54.95740627777778,
+   "score": 54.79045744444444,
    "verifiedBy": [
     "عربي21",
     "سكاي نيوز عربية",
     "فرانس 24 عربي",
     "الشرق الأوسط"
    ],
-   "verifiedAt": 1798091189419,
+   "verifiedAt": 1798091461851,
    "matches": 4,
    "world": true,
    "realImg": "",
@@ -1278,7 +1320,7 @@
  },
  {
   "id": "34bd539812",
-  "title": "انتهاء \"طلاق القرن\" في كوريا الجنوبية بتأكيد المحكمة على تسوية بقيمة مليون دولار",
+  "title": "انتهاء \"طلاق القرن\" في كوريا الجنوبية بعد تأكيد المحكمة تسوية بقيمة مليون دولار",
   "label": "سياسة",
   "cat": "سياسة",
   "ts": 1798082417000,
@@ -1289,11 +1331,11 @@
    "ts": 1798082417000,
    "cat": "سياسة",
    "country": "",
-   "score": 64.6451285,
+   "score": 64.47817966666668,
    "verifiedBy": [
     "BBC World"
    ],
-   "verifiedAt": 1798091189417,
+   "verifiedAt": 1798091461849,
    "matches": 1,
    "world": false,
    "realImg": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/47d8/live/e3844df0-ff3e-11f1-80f6-8de9d6d309d6.jpg",
@@ -1312,7 +1354,7 @@
     "body": "A bitter divorce battle involving the chairman of one of South Korea's largest firms has come to an end after the country's Supreme Court dismissed his appeal over the settlement with his former wife .\nChey Tae-won, the chairman of the SK Group conglomerate, is set to pay 944bn won (£554m; $706m) to his former wife Roh Soh-yeong in one of the country's most expensive divorce cases.\nDubbed by local media as \"the divorce of the century\", the nine-year legal saga over finances and corporate ownership has gripped South Korea.\nIt comes more than a decade after Chey's marriage to Roh - the daughter of a former president - unravelled following the discovery that he had a child with another woman.\nWhen contacted by the BBC, SK Group said it did not have a statement on the result.\nIt forwarded a statement from the chairman's lawyers, saying Chey \"respects the Supreme Court's judgment and will faithfully fulfil his obligation to divide the marital assets in accordance with the final ruling\".\nChey will \"devote his full efforts\" to the company's competitiveness and \"creating new engines of growth for the South Korean economy\", the lawyers said.\nChey's firm is one of South Korea's chaebols - large, family-controlled corporations that operate across many industries.\nThe group runs SK Hynix, the semiconductor giant that supplies chips to Nvidia and which in July made a record-setting debut on the US stock market .\nChey, who inherited the SK Group from his father, has an estimated net worth of more than $5bn, according to the Bloomberg Billionaires Index. A large portion of his wealth is tied to stakes in SK Inc, the conglomerate's holding firm.\nThe Supreme Court on Thursday upheld a lower court ruling from July, which decided that Roh was entitled to a third of the pair's marital assets.\nThe dispute, which dates back to 2017, concerns whether Chey's company shares were considered to be joint marital property. Roh and Chey were married in 1988.\nIn an earlier part of the trial, Roh's legal team had successfully argued that Chey had received significant help from his ex-wife's father, Roh Tae-woo, who was South Korea's president from 1988 to 1993.\nThe court determined that the former politician had given Chey 30bn Korean won from his slush fund in 1991, and told Chey to pay 1.38tn won to his ex-wife.\nBut that verdict was overturned last year by the Supreme Court, which ruled that the slush funds were illegally obtained and could not be considered part of the couple's assets.\nChey's lawyers previously said the chairman was \"deeply sorry\" for the concern that the proceedings had caused.\nRoh and Chey met while studying at the University of Chicago and have three children.\nSK Group began as a textile firm in 1953 but quickly grew across multiple industries like telecommunications and energy to become one of South Korea's biggest corporations.\nThe group has gained prominence after the artificial intelligence (AI) boom boosted the business of its chip-making subsidiary, SK Hynix."
    },
    "ar": {
-    "title": "انتهاء \"طلاق القرن\" في كوريا الجنوبية بتأكيد المحكمة على تسوية بقيمة مليون دولار",
+    "title": "انتهاء \"طلاق القرن\" في كوريا الجنوبية بعد تأكيد المحكمة تسوية بقيمة مليون دولار",
     "summary": "انتهت معركة طلاق مريرة شارك فيها رئيس إحدى أكبر الشركات في كوريا الجنوبية، بعد أن رفضت المحكمة العليا في البلاد استئنافه بشأن التسوية مع زوجته السابقة. من المقرر أن يدفع تشي تاي وون، رئيس مجموعة SK Group، 944 مليار وون (554 مليون جنيه استرل",
     "body": "انتهت معركة طلاق مريرة شارك فيها رئيس إحدى أكبر الشركات في كوريا الجنوبية، بعد أن رفضت المحكمة العليا في البلاد استئنافه بشأن التسوية مع زوجته السابقة. من المقرر أن يدفع تشي تاي وون، رئيس مجموعة SK Group، 944 مليار وون (554 مليون جنيه استرليني؛ 706 مليون دولار) لزوجته السابقة روه سوه يونج في واحدة من أغلى قضايا الطلاق في البلاد. اجتاحت كوريا الجنوبية هذه الملحمة القانونية التي أطلقت عليها وسائل الإعلام المحلية اسم \"طلاق القرن\"، والتي استمرت تسع سنوات حول الشؤون المالية وملكية الشركات. ويأتي ذلك بعد مرور أكثر من عشر سنوات على انهيار زواج تشي من روه - ابنة رئيس سابق - عقب اكتشاف إنجابه لطفل من امرأة أخرى. وعندما اتصلت بي بي سي، قالت مجموعة SK Group إنها ليس لديها بيان بشأن النتيجة. وأرسلت بيانا من محامي الرئيس، قائلة إن تشي \"يحترم حكم المحكمة العليا وسيفي بأمانة بالتزامه بتقسيم الأصول الزوجية وفقا للحكم النهائي\". وقال المحامون إن تشي \"سيكرس جهوده الكاملة\" لتعزيز القدرة التنافسية للشركة و\"إنشاء محركات جديدة للنمو للاقتصاد الكوري الجنوبي\". تعد شركة تشي إحدى الشركات العملاقة في كوريا الجنوبية، وهي شركات كبيرة تسيطر عليها عائلات وتعمل في العديد من الصناعات. تدير المجموعة شركة SK Hynix، عملاق أشباه الموصلات الذي يزود شركة Nvidia بالرقائق، والتي حققت رقماً قياسياً لأول مرة في سوق الأسهم الأمريكية في يوليو/تموز. تشي، الذي ورث مجموعة SK من والده، تقدر ثروته الصافية بأكثر من 5 مليارات دولار، وفقا لمؤشر بلومبرج للمليارديرات. يرتبط جزء كبير من ثروته بحصص في شركة SK Inc، الشركة القابضة للمجموعة. وأيدت المحكمة العليا يوم الخميس حكم محكمة أدنى درجة صدر في يوليو/تموز، والذي قرر أن روه يحق له الحصول على ثلث الأصول الزوجية للزوجين. ويتعلق النزاع، الذي يعود تاريخه إلى عام 2017، بما إذا كانت أسهم شركة تشي تعتبر ملكية زوجية مشتركة. تزوج روه وتشي في عام 1988. وفي جزء سابق من المحاكمة، نجح فريق روه القانوني في الزعم بأن تشي تلقى مساعدة كبيرة من والد زوجته السابقة، روه تاي وو، الذي كان رئيس كوريا الجنوبية من عام 1988 إلى عام 1993. وقررت المحكمة أن السياسي السابق أعطى تشي 30 مليار وون كوري من صندوق الرشوة الخاص به في عام 1991، وطلب من تشي أن يدفع 1.38 تريليون وون لزوجته السابقة. ولكن تم إلغاء هذا الحكم العام الماضي من قبل المحكمة العليا، التي قضت بأن الأموال غير المشروعة تم الحصول عليها بشكل غير قانوني ولا يمكن اعتبارها جزءًا من أصول الزوجين. وقال محامو تشي في وقت سابق إن رئيس مجلس الإدارة \"يأسف بشدة\" للقلق الذي تسببت فيه الإجراءات. التقى روه وتشي أثناء الدراسة في جامعة شيكاغو ولديهما ثلاثة أطفال. بدأت SK Group كشركة نسيج في عام 1953 ولكنها نمت بسرعة عبر صناعات متعددة مثل الاتصالات والطاقة لتصبح واحدة من أكبر الشركات في كوريا الجنوبية. اكتسبت المجموعة شهرة بعد أن عززت طفرة الذكاء الاصطناعي أعمال شركة SK Hynix التابعة لها لصناعة الرقائق."
    }
@@ -1331,13 +1373,13 @@
    "ts": 1798081866000,
    "cat": "سياسة",
    "country": "",
-   "score": 60.30840627777778,
+   "score": 60.14145744444444,
    "verifiedBy": [
     "القدس العربي دولي",
     "القدس العربي",
     "الجزيرة نت"
    ],
-   "verifiedAt": 1798091189418,
+   "verifiedAt": 1798091461850,
    "matches": 3,
    "world": false,
    "realImg": "https://cdn.alquds.com/uploads/6ebef47efb7df713a304e861d7353bf1.jpg",
@@ -1455,11 +1497,11 @@
    "ts": 1798080662000,
    "cat": "عربي",
    "country": "المغرب",
-   "score": 53.5726285,
+   "score": 53.405679666666664,
    "verifiedBy": [
     "فرانس 24 عربي"
    ],
-   "verifiedAt": 1798091189419,
+   "verifiedAt": 1798091461851,
    "matches": 1,
    "world": true,
    "realImg": "https://s.france24.com/media/display/1f2719a0-ff44-11f1-a811-216aed18483f/w:1280/p:16x9/AFP-20130618-Was7651555-v1001-HighRes-MoroccoTowerMarocTelecomEconomyComunucati.jpg",
@@ -1540,11 +1582,11 @@
    "ts": 1798079563000,
    "cat": "سياسة",
    "country": "أوكرانيا",
-   "score": 58.90101738888889,
+   "score": 58.73406855555555,
    "verifiedBy": [
     "الشرق الأوسط"
    ],
-   "verifiedAt": 1798091189418,
+   "verifiedAt": 1798091461850,
    "matches": 1,
    "world": true,
    "realImg": "https://static.srpcdigital.com/styles/1200x600/public/2026-12/1923264.jpeg.webp?VersionId=q804rKYv0BE7u5W1cPsNW9a3Y1Mtlot2",
@@ -1741,11 +1783,11 @@
    "ts": 1798077848000,
    "cat": "رياضة",
    "country": "السعودية",
-   "score": 35.85296183333333,
+   "score": 35.686013,
    "verifiedBy": [
     "فرانس 24 عربي"
    ],
-   "verifiedAt": 1798091189421,
+   "verifiedAt": 1798091461852,
    "matches": 1,
    "world": true,
    "realImg": "https://s.france24.com/media/display/2abfc43e-ff3e-11f1-af23-216aed18483f/w:1280/p:16x9/2026-12-23T184506Z-1790905495-UP1EMCN1FY95G-RTRMADP-3-SOCCER-SAUDI-AHL-NSR.jpg",
@@ -1784,11 +1826,11 @@
    "ts": 1798077774000,
    "cat": "سياسة",
    "country": "لبنان",
-   "score": 57.80773961111111,
+   "score": 57.64079077777778,
    "verifiedBy": [
     "الشرق الأوسط"
    ],
-   "verifiedAt": 1798091189418,
+   "verifiedAt": 1798091461850,
    "matches": 1,
    "world": true,
    "realImg": "https://static.srpcdigital.com/styles/1200x600/public/2026-12/1923248_0.jpeg.webp?VersionId=TZIYCQt81FnBPH0hO1.iPDCPRAXASe_7",
@@ -1864,11 +1906,11 @@
    "ts": 1798077543000,
    "cat": "سياسة",
    "country": "العراق",
-   "score": 57.66657294444444,
+   "score": 57.49962411111111,
    "verifiedBy": [
     "الشرق الأوسط"
    ],
-   "verifiedAt": 1798091189418,
+   "verifiedAt": 1798091461850,
    "matches": 1,
    "world": true,
    "realImg": "https://static.srpcdigital.com/styles/1200x600/public/2026-12/1923263_0.jpeg.webp?VersionId=PFaPH_O4dJ8hVcXCJOq_jV53536YPjtB",
@@ -1904,11 +1946,11 @@
    "ts": 1798077056000,
    "cat": "اقتصاد",
    "country": "السعودية",
-   "score": 57.36896183333333,
+   "score": 57.202013,
    "verifiedBy": [
     "الشرق الأوسط"
    ],
-   "verifiedAt": 1798091189418,
+   "verifiedAt": 1798091461850,
    "matches": 2,
    "world": true,
    "realImg": "https://static.srpcdigital.com/styles/1200x600/public/2026-12/1923262_0.jpeg.webp?VersionId=syzJYz52M10cJhY3Q7.XAqRa4MJpsI43",
@@ -1948,11 +1990,11 @@
    "ts": 1798076982000,
    "cat": "عربي",
    "country": "إسرائيل",
-   "score": 52.880582833333335,
+   "score": 52.15679077777778,
    "verifiedBy": [
     "الجزيرة نت"
    ],
-   "verifiedAt": 1798090273721,
+   "verifiedAt": 1798091461851,
    "matches": 1,
    "world": true,
    "realImg": "https://www.aljazeera.net/wp-content/uploads/2026/12/ap_6b2c9e1cb692f-1798086172.jpg?resize=1920%2C1440",
@@ -1961,7 +2003,7 @@
    "imgLicensed": false,
    "singleSource": true,
    "breaking": true,
-   "breakingSince": 1798089671538,
+   "breakingSince": 1798091461851,
    "numbersRemoved": [],
    "ar": {
     "title": "شهيدان وإصابات في خان يونس و\"المطبخ العالمي\" يدعو لتأمين فوري للغذاء بغزة",
@@ -1988,11 +2030,11 @@
    "ts": 1798076772000,
    "cat": "عالمي",
    "country": "أمريكا",
-   "score": 57.410645555555554,
+   "score": 55.02845744444444,
    "verifiedBy": [
     "BBC World"
    ],
-   "verifiedAt": 1798087562675,
+   "verifiedAt": 1798091461850,
    "matches": 1,
    "world": true,
    "realImg": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/2669/live/f125ef90-ff39-11f1-8e7e-f1e5bb030fb5.jpg",
@@ -2001,17 +2043,17 @@
    "imgLicensed": false,
    "singleSource": true,
    "breaking": true,
-   "breakingSince": 1798087562675,
+   "breakingSince": 1798091461850,
    "numbersRemoved": [],
    "en": {
     "title": "Severe weather sweeps across US on busiest travel day before Christmas",
     "summary": "Blizzard warnings are in place across large parts of the central US, with the threat of flash flooding and tornadoes in the south.",
-    "body": "Severe storms are sweeping across parts of the US, disrupting Christmas travel plans for millions of Americans, with Wednesday expected to be among the busiest travel days of the year.\nBlizzard warnings are in effect across large parts of the central US, while the south faces the threat of flash flooding and tornadoes. Heavy snow is hitting Minnesota and Iowa, where hazardous conditions have forced the closure of some highways.\nThe East Coast is braced for strong winds and heavy rain. New Jersey's governor has declared a state of emergency beginning 22:00 local time (03:00GMT).\nMore than 9,000 flights have been cancelled or delayed, according to flight tracking site FlightAware.\nSeveral airlines, including American, Southwest, Delta, and JetBlue are offering many passengers the option to change or cancel their flights.\nThe Federal Aviation Administration (FAA) said last week there would be more than 305,000 flights scheduled between 21-27 December - and Wednesday was expected to be the busiest with 49,297 flights.\nThe FAA warned bad weather was likely to be the \"leading cause of flight delays\" - and it urged passengers to check their flight status before heading to the airport.\n\"Travelers should do their part and plan ahead, be patient and treat fellow passengers and airport personnel with respect,\" Transport Secretary Sean Duffy said.\nHeavy snow is sweeping across parts of Minnesota, Wisconsin, Iowa, and western upstate New York.\nIn Minneapolis, 32-year-old mother Kate Cleary said she had been holed up in her house all day Wednesday since the storm started dumping snow in the morning.\nEven though she grew up in Minnesota, Cleary says this storm \"feels bigger than usual\".\nThe city got its first snow of the year just over a week ago, setting a new record for the latest first snowfall of the season in recorded history.\n\"So it's an abnormal year in the sense that it's been unseasonably warm,\" Cleary said.\nDes Moines, Iowa resident Kate Garner, who hosts a Christmas music show on a local radio station, says the highways being closed causes \"immense chaos\".\n\"Listeners to the show - and friends of mine - are getting in touch to say they are cancelling their Christmas travel plans,\" she said.\nMeanwhile, southeast New York, New Jersey, and Connecticut are under a flood watch with heavy rains and high winds forecast.\nNew Jersey Governor Mikie Sherrill has issued a state of emergency over the next few days as the severe weather could lead to road closures and power outages, in addition to flooding.\nSeveral different types of inclement weather are expected across the US in the coming days, but it's all linked.\nZach Taylor, a meteorologist at the National Weather Service (NWS), told the BBC that the US was experiencing a two-sided storm system.\n\"There's this warm, moist air that's surging from the Gulf up through the East Coast, and then the colder air is racing behind the system,\" he said. \"Those competing air masses are causing all this weather.\"\nThe cold side of the system produces snow, high winds and blizzard conditions, while the warmer side brings thunderstorms, heavy rain and potential flooding.\nBy Christmas Eve, the most severe weather will move across the Great Lakes, Northeast and Eastern Seaboard, where many of the major airports including Chicago and New York are likely to be impacted by snow, ice, rain and wind, BBC Weather forecasts.\nNearly 40 states will be affected by severe weather, the BBC forecast says.\nTornado risk alerts are in effect in parts of Florida, Georgia, Alabama, and Tennessee, and South Carolina. A tornado ripped through eastern Texas on Tuesday night, killing a woman working at a paper mill and injuring some of her colleagues.\nIn Alabama, three people have been safely rescued from \"rising water\" in a creek in Mobile county, local police said.\nThis part of Alabama suffered heavy rain and severe winds on Wednesday, according to the NWS, with an ongoing risk of flash flooding.\nHigh winds are also forecast in"
+    "body": "Severe storms swept across parts of the US on Wednesday, disrupting Christmas travel plans for millions of Americans on what was expected to be among the busiest travel days of the year.\nBlizzard warnings were in effect across large parts of the central US, while the south faced the threat of flash flooding and tornadoes. Heavy snow was hitting Minnesota and Iowa, where hazardous conditions have forced the closure of some highways.\nWith the East Coast braced for strong winds and heavy rain, New Jersey's governor declared a state of emergency beginning 22:00 local time (03:00GMT).\nMore than 9,000 flights had been cancelled or delayed, according to flight tracking site FlightAware.\nSeveral airlines, including American, Southwest, Delta, and JetBlue were offering many passengers the option to change or cancel their flights.\nThe Federal Aviation Administration (FAA) said last week there would be more than 305,000 flights scheduled between 21-27 December - and Wednesday was expected to be the busiest with 49,297 flights.\nThe FAA warned bad weather was likely to be the \"leading cause of flight delays\" - and it urged passengers to check their flight status before heading to the airport.\n\"Travellers should do their part and plan ahead, be patient and treat fellow passengers and airport personnel with respect,\" Transport Secretary Sean Duffy said.\nHeavy snow was sweeping across parts of Minnesota, Wisconsin, Iowa, and western upstate New York.\nIn Minneapolis, 32-year-old mother Kate Cleary said she had been holed up in her house all day on Wednesday since the storm started dumping snow in the morning.\nEven though she grew up in Minnesota, Cleary said this storm \"feels bigger than usual\".\nThe city got its first snow of the year just over a week ago, setting a new record for the latest first snowfall of the season in recorded history.\n\"So it's an abnormal year in the sense that it's been unseasonably warm,\" Cleary said.\nThat was also the case in Canada, where parts of Ontario feared flooding as melting snow was expected to combine with thunderstorms on Thursday.\nGerald Cheng, an Environment Canada meteorologist, told CBC Ottawa the forecast temperature of 15 C was \"20 degrees above normal.\"\nDes Moines, Iowa resident Kate Garner, who hosts a Christmas music show on a local radio station, said the closure of highways caused \"immense chaos\".\n\"Listeners to the show - and friends of mine - are getting in touch to say they are cancelling their Christmas travel plans,\" she said.\nMeanwhile, southeast New York, New Jersey, and Connecticut were under a flood watch with heavy rains and high winds forecast.\nNew Jersey Governor Mikie Sherrill issued a state of emergency over the next few days as the severe weather could lead to road closures and power outages, in addition to flooding.\nSeveral different types of inclement weather were expected across the US in the coming days, but it's all linked.\nZach Taylor, a meteorologist at the National Weather Service (NWS), told the BBC that the US was experiencing a two-sided storm system.\n\"There's this warm, moist air that's surging from the Gulf up through the East Coast, and then the colder air is racing behind the system,\" he said. \"Those competing air masses are causing all this weather.\"\nThe cold side of the system produces snow, high winds and blizzard conditions, while the warmer side brings thunderstorms, heavy rain and potential flooding.\nBy Christmas Eve, the most severe weather will move across the Great Lakes, Northeast and Eastern Seaboard, where many of the major airports including Chicago and New York are likely to be impacted by snow, ice, rain and wind, BBC Weather forecasts.\nNearly 40 states will be affected by severe weather, the BBC forecast says.\nTornado risk alerts are in effect in parts of Florida, Georgia, Alabama, and Tennessee, and South Carolina. A tornado ripped through eastern Texas on Tuesday night, killing a woman working at a paper mill and injuring some of her colleagues.\nIn A"
    },
    "ar": {
     "title": "يجتاح الطقس القاسي الولايات المتحدة في أكثر أيام السفر ازدحامًا قبل عيد الميلاد",
     "summary": "تم إطلاق تحذيرات من عاصفة ثلجية في أجزاء كبيرة من وسط الولايات المتحدة، مع خطر حدوث فيضانات مفاجئة وأعاصير في الجنوب.",
-    "body": "تجتاح العواصف الشديدة أجزاء من الولايات المتحدة، مما عطل خطط السفر لملايين الأمريكيين في عيد الميلاد، ومن المتوقع أن يكون يوم الأربعاء من بين أكثر أيام السفر ازدحامًا خلال العام. وتسري التحذيرات من عاصفة ثلجية في أجزاء كبيرة من وسط الولايات المتحدة، بينما يواجه الجنوب خطر الفيضانات والأعاصير. تضرب الثلوج الكثيفة ولايتي مينيسوتا وأيوا، حيث أجبرت الظروف الخطرة على إغلاق بعض الطرق السريعة. ويستعد الساحل الشرقي لرياح قوية وأمطار غزيرة. أعلن حاكم ولاية نيوجيرسي حالة الطوارئ ابتداءً من الساعة 22:00 بالتوقيت المحلي (03:00 بتوقيت جرينتش). وتم إلغاء أو تأخير أكثر من 9000 رحلة جوية، وفقا لموقع تتبع الرحلات الجوية FlightAware. تقدم العديد من شركات الطيران، بما في ذلك American وSouthwest وDelta وJetBlue، للعديد من الركاب خيار تغيير أو إلغاء رحلاتهم. قالت إدارة الطيران الفيدرالية (FAA) الأسبوع الماضي إنه سيكون هناك أكثر من 305000 رحلة جوية مقررة في الفترة من 21 إلى 27 ديسمبر – ومن المتوقع أن يكون يوم الأربعاء هو الأكثر ازدحامًا بـ 49297 رحلة جوية. وحذرت إدارة الطيران الفيدرالية من أن سوء الأحوال الجوية من المرجح أن يكون \"السبب الرئيسي لتأخير الرحلات\" وحثت الركاب على التحقق من حالة رحلاتهم قبل التوجه إلى المطار. وقال وزير النقل شون دافي: \"يجب على المسافرين القيام بدورهم والتخطيط للمستقبل والتحلي بالصبر ومعاملة زملائهم الركاب وموظفي المطار باحترام\". تجتاح الثلوج الكثيفة أجزاء من ولايات مينيسوتا وويسكونسن وأيوا وغرب ولاية نيويورك. وفي مينيابوليس، قالت الأم كيت كليري البالغة من العمر 32 عاماً، إنها ظلت متحصنة في منزلها طوال يوم الأربعاء منذ أن بدأت العاصفة تتساقط الثلوج في الصباح. وعلى الرغم من أنها نشأت في ولاية مينيسوتا، إلا أن كليري تقول إن هذه العاصفة \"تبدو أكبر من المعتاد\". حصلت المدينة على أول تساقط للثلوج هذا العام منذ ما يزيد قليلاً عن أسبوع، مسجلة رقماً قياسياً جديداً لأحدث تساقط للثلوج هذا الموسم في التاريخ المسجل. وقال كليري \"لذا فهو عام غير طبيعي بمعنى أنه كان دافئا على غير العادة.\" وتقول كيت غارنر، المقيمة في دي موين بولاية أيوا، والتي تستضيف عرضًا موسيقيًا لعيد الميلاد على محطة إذاعية محلية، إن إغلاق الطرق السريعة يسبب \"فوضى هائلة\". وقالت: \"إن مستمعي العرض - وأصدقائي - يتواصلون معي ليقولوا إنهم يلغون خطط سفرهم لعيد الميلاد\". وفي الوقت نفسه، يخضع جنوب شرق نيويورك ونيوجيرسي وكونيتيكت لمراقبة الفيضانات مع توقع هطول أمطار غزيرة ورياح عاتية. أصدر حاكم ولاية نيوجيرسي، ميكي شيريل، حالة الطوارئ خلال الأيام القليلة المقبلة، حيث قد يؤدي الطقس القاسي إلى إغلاق الطرق وانقطاع التيار الكهربائي، بالإضافة إلى الفيضانات. من المتوقع حدوث عدة أنواع مختلفة من الطقس العاصف في جميع أنحاء الولايات المتحدة في الأيام المقبلة، ولكن كل ذلك مرتبط ببعضه البعض. وقال زاك تايلور، خبير الأرصاد الجوية في هيئة الأرصاد الجوية الوطنية، لبي بي سي، إن الولايات المتحدة تشهد عاصفة من الجانبين. وقال: \"هناك هواء دافئ ورطب يتدفق من الخليج إلى الساحل الشرقي، ثم يتسابق الهواء البارد خلف النظام\". \"تلك الكتل الهوائية المتنافسة هي التي تسبب كل هذا الطقس.\"\nينتج الجانب البارد من النظام ثلوجًا ورياحًا شديدة وعواصف ثلجية، بينما يجلب الجانب الأكثر دفئًا عواصف رعدية وأمطارًا غزيرة وفيضانات محتملة. وبحلول ليلة عيد الميلاد، ستتحرك أشد الأحوال الجوية قسوة عبر منطقة البحيرات العظمى والشمال الشرقي والساحل الشرقي، حيث من المحتمل أن تتأثر العديد من المطارات الرئيسية بما في ذلك شيكاغو ونيويورك بالثلوج والجليد والأمطار والرياح، حسبما تتوقع توقعات بي بي سي للطقس. وتقول توقعات بي بي سي إن ما يقرب من 40 ولاية ستتأثر بالطقس القاسي. تسري تنبيهات مخاطر الإعصار في أجزاء من فلوريدا وجورجيا وألاباما وتينيسي وكارولينا الجنوبية. اجتاح إعصار شرق ولاية تكساس مساء الثلاثاء، مما أسفر عن مقتل امرأة تعمل في مصنع للورق وإصابة بعض زملائها. وفي ولاية ألاباما، تم إنقاذ ثلاثة أشخاص بأمان من \"ارتفاع المياه\" في جدول بمقاطعة موبايل، حسبما ذكرت الشرطة المحلية. وتعرض هذا الجزء من ولاية ألاباما لأمطار غزيرة ورياح شديدة يوم الأربعاء، وفقًا للهيئة الوطنية للأرصاد الجوية، مع استمرار خطر حدوث فيضانات مفاجئة. ومن المتوقع أيضًا أن تكون الرياح شديدة في"
+    "body": "اجتاحت عواصف شديدة أجزاء من الولايات المتحدة يوم الأربعاء، مما أدى إلى تعطيل خطط السفر لملايين الأمريكيين في عيد الميلاد فيما كان من المتوقع أن يكون من بين أكثر أيام السفر ازدحاما خلال العام. وكانت التحذيرات من عاصفة ثلجية سارية في أجزاء كبيرة من وسط الولايات المتحدة، بينما واجه الجنوب خطر الفيضانات والأعاصير. وهطلت الثلوج الكثيفة على ولايتي مينيسوتا وأيوا، حيث أجبرت الظروف الخطرة على إغلاق بعض الطرق السريعة. ومع استعداد الساحل الشرقي لرياح قوية وأمطار غزيرة، أعلن حاكم ولاية نيوجيرسي حالة الطوارئ ابتداء من الساعة 22:00 بالتوقيت المحلي (03:00 بتوقيت جرينتش). وتم إلغاء أو تأخير أكثر من 9000 رحلة جوية، وفقا لموقع تتبع الرحلات الجوية فلايت أوير. العديد من شركات الطيران، بما في ذلك أمريكان، وجنوب غرب، ودلتا، وجيت بلو، كانت تقدم للعديد من الركاب خيار تغيير أو إلغاء رحلاتهم. قالت إدارة الطيران الفيدرالية (FAA) الأسبوع الماضي إنه سيكون هناك أكثر من 305000 رحلة جوية مقررة في الفترة من 21 إلى 27 ديسمبر – ومن المتوقع أن يكون يوم الأربعاء هو الأكثر ازدحامًا بـ 49297 رحلة جوية. وحذرت إدارة الطيران الفيدرالية من أن سوء الأحوال الجوية من المرجح أن يكون \"السبب الرئيسي لتأخير الرحلات\" وحثت الركاب على التحقق من حالة رحلاتهم قبل التوجه إلى المطار. وقال وزير النقل شون دافي: \"يجب على المسافرين القيام بدورهم والتخطيط للمستقبل والتحلي بالصبر ومعاملة زملائهم الركاب وموظفي المطار باحترام\". واجتاحت الثلوج الكثيفة أجزاء من ولايات مينيسوتا وويسكونسن وأيوا وغرب ولاية نيويورك. وفي مينيابوليس، قالت الأم كيت كليري البالغة من العمر 32 عاماً، إنها ظلت متحصنة في منزلها طوال يوم الأربعاء منذ أن بدأت العاصفة تتساقط الثلوج في الصباح. وعلى الرغم من أنها نشأت في مينيسوتا، إلا أن كليري قالت إن هذه العاصفة \"تبدو أكبر من المعتاد\". حصلت المدينة على أول تساقط للثلوج هذا العام منذ ما يزيد قليلاً عن أسبوع، مسجلة رقماً قياسياً جديداً لأحدث تساقط للثلوج هذا الموسم في التاريخ المسجل. وقال كليري \"لذا فهو عام غير طبيعي بمعنى أنه كان دافئا على غير العادة.\" وكان هذا هو الحال أيضًا في كندا، حيث تخشى أجزاء من أونتاريو من الفيضانات، حيث من المتوقع أن يمتزج ذوبان الثلوج مع العواصف الرعدية يوم الخميس. وقال جيرالد تشينج، خبير الأرصاد الجوية التابع لوزارة البيئة الكندية، لشبكة سي بي سي أوتاوا إن درجة الحرارة المتوقعة البالغة 15 درجة مئوية \"أعلى بـ 20 درجة من المعدل الطبيعي\".\nوقالت كيت غارنر، المقيمة في دي موين بولاية أيوا، والتي تستضيف عرضًا موسيقيًا لعيد الميلاد على محطة إذاعية محلية، إن إغلاق الطرق السريعة تسبب في \"فوضى هائلة\". وقالت: \"إن مستمعي العرض - وأصدقائي - يتواصلون معي ليقولوا إنهم يلغون خطط سفرهم لعيد الميلاد\". وفي الوقت نفسه، كان جنوب شرق نيويورك ونيوجيرسي وكونيتيكت تحت مراقبة الفيضانات مع توقع هطول أمطار غزيرة ورياح عاتية. وأصدر حاكم ولاية نيوجيرسي ميكي شيريل حالة الطوارئ خلال الأيام القليلة المقبلة حيث قد يؤدي الطقس القاسي إلى إغلاق الطرق وانقطاع التيار الكهربائي، بالإضافة إلى الفيضانات. من المتوقع حدوث عدة أنواع مختلفة من الطقس العاصف في جميع أنحاء الولايات المتحدة في الأيام المقبلة، ولكن كل ذلك مرتبط ببعضه البعض. وقال زاك تايلور، خبير الأرصاد الجوية في هيئة الأرصاد الجوية الوطنية، لبي بي سي، إن الولايات المتحدة تشهد عاصفة من الجانبين. وقال: \"هناك هواء دافئ ورطب يتدفق من الخليج إلى الساحل الشرقي، ثم يتسابق الهواء البارد خلف النظام\". \"تلك الكتل الهوائية المتنافسة هي التي تسبب كل هذا الطقس.\"\nينتج الجانب البارد من النظام ثلوجًا ورياحًا شديدة وعواصف ثلجية، بينما يجلب الجانب الأكثر دفئًا عواصف رعدية وأمطارًا غزيرة وفيضانات محتملة. وبحلول ليلة عيد الميلاد، ستتحرك أشد الأحوال الجوية قسوة عبر منطقة البحيرات العظمى والشمال الشرقي والساحل الشرقي، حيث من المحتمل أن تتأثر العديد من المطارات الرئيسية بما في ذلك شيكاغو ونيويورك بالثلوج والجليد والأمطار والرياح، حسبما تتوقع توقعات بي بي سي للطقس. وتقول توقعات بي بي سي إن ما يقرب من 40 ولاية ستتأثر بالطقس القاسي. تسري تنبيهات مخاطر الإعصار في أجزاء من فلوريدا وجورجيا وألاباما وتينيسي وكارولينا الجنوبية. اجتاح إعصار شرق ولاية تكساس مساء الثلاثاء، مما أسفر عن مقتل امرأة تعمل في مصنع للورق وإصابة بعض زملائها. In A"
    }
   }
  },
@@ -2236,11 +2278,11 @@
    "ts": 1798074572000,
    "cat": "سياسة",
    "country": "",
-   "score": 58.85096183333333,
+   "score": 58.684013,
    "verifiedBy": [
     "NYT World"
    ],
-   "verifiedAt": 1798091189418,
+   "verifiedAt": 1798091461850,
    "matches": 1,
    "world": false,
    "realImg": "",
@@ -2318,13 +2360,13 @@
    "ts": 1798073351000,
    "cat": "اقتصاد",
    "country": "العراق",
-   "score": 57.10479516666666,
+   "score": 56.93784633333333,
    "verifiedBy": [
     "سكاي نيوز عربية",
     "فرانس 24 عربي",
     "الشرق الأوسط"
    ],
-   "verifiedAt": 1798091189418,
+   "verifiedAt": 1798091461850,
    "matches": 4,
    "world": true,
    "realImg": "https://www.skynewsarabia.com/images/v2/2026/10/23/1900255/1200/630/1-1900255.jpg",
@@ -2360,12 +2402,12 @@
    "ts": 1798073272000,
    "cat": "سياسة",
    "country": "أمريكا",
-   "score": 55.05651738888889,
+   "score": 54.889568555555556,
    "verifiedBy": [
     "القدس العربي",
     "الشرق الأوسط"
    ],
-   "verifiedAt": 1798091189419,
+   "verifiedAt": 1798091461850,
    "matches": 2,
    "world": true,
    "realImg": "https://media.alquds.co.uk/2026/12/3ipj-14-730x438-1-730x438-1.jpg",
@@ -2985,13 +3027,13 @@
    "ts": 1798070133000,
    "cat": "سياسة",
    "country": "أمريكا",
-   "score": 53.33926705555555,
+   "score": 52.971290777777774,
    "verifiedBy": [
     "فرانس 24 عربي",
     "سكاي نيوز عربية",
     "الجزيرة نت"
    ],
-   "verifiedAt": 1798090857165,
+   "verifiedAt": 1798091461851,
    "matches": 4,
    "world": true,
    "realImg": "https://s.france24.com/media/display/1879df3e-a166-11f1-b2da-005056bfb2b6/w:1280/p:16x9/AP26159716848955.jpg",
@@ -3515,14 +3557,14 @@
    "ts": 1798068113000,
    "cat": "سياسة",
    "country": "أمريكا",
-   "score": 71.90379516666667,
+   "score": 71.73684633333333,
    "verifiedBy": [
     "Egyptian Gazette",
     "Al Jazeera English",
     "France 24 English",
     "BBC World"
    ],
-   "verifiedAt": 1798091189416,
+   "verifiedAt": 1798091461848,
    "matches": 5,
    "world": true,
    "realImg": "https://egyptian-gazette.com/wp-content/uploads/2026/12/IMG_8592-scaled.webp",
@@ -4909,7 +4951,7 @@
    "verifiedBy": [
     "الخبر دلوقتي"
    ],
-   "verifiedAt": 1798091196190,
+   "verifiedAt": 1798091471301,
    "matches": 1,
    "world": false,
    "realImg": "",
@@ -5522,7 +5564,7 @@
    "ts": 1798058831000,
    "cat": "سياسة",
    "country": "",
-   "score": 66.23146183333333,
+   "score": 66.064513,
    "verifiedBy": [
     "Egyptian Gazette",
     "Egypt Independent",
@@ -5530,7 +5572,7 @@
     "France 24 English",
     "UN News"
    ],
-   "verifiedAt": 1798091189417,
+   "verifiedAt": 1798091461849,
    "matches": 5,
    "world": false,
    "realImg": "https://egyptian-gazette.com/wp-content/uploads/2026/12/IMG_8583.webp",
@@ -6221,12 +6263,12 @@
    "ts": 1798056890000,
    "cat": "سياسة",
    "country": "باكستان",
-   "score": 65.04529516666666,
+   "score": 64.87834633333333,
    "verifiedBy": [
     "Egyptian Gazette",
     "Euronews"
    ],
-   "verifiedAt": 1798091189417,
+   "verifiedAt": 1798091461849,
    "matches": 2,
    "world": true,
    "realImg": "https://egyptian-gazette.com/wp-content/uploads/2026/12/IMG_8580.webp",
@@ -8996,47 +9038,6 @@
     "title": "Man United goalkeeper Lammens: Facing Nottingham Forest is “fateful”",
     "summary": "Belgian Cini Lammens, Man United goalkeeper, confirmed that his team must treat the match against Nottingham Forest, on Sunday, as “the most important match in our lives.”",
     "body": "Belgian Cini Lammens, Manchester United goalkeeper, confirmed that his team, which is at the bottom of the standings, must treat the match against Nottingham Forest in the English Premier League on Sunday as “the most important match in our lives.” United, led by Argentine coach Mauricio Pochettino, will spend the Christmas period at the bottom of the English Premier League table, after gaining only 11 points from the first 16 matches he played. This is the first time since 1936 that United have finished last on December 25 in the Premier League. However, captain Bruno Fernandes confirmed that the team will succeed in remaining in the league, following the strong 2-3 loss to defending champion Arsenal on Sunday. The team, which has won the league title 20 times, will conclude the volatile year 2026 with two matches at Old Trafford against Nottingham Forest and Sunderland. These are decisive matches, and Lammens stressed their extreme importance. The Belgian international said, in statements to Sky Sports: “When you achieve two consecutive victories, it can make a big difference. At this stage of the league, one or two wins may radically change your position in the table.” He added, according to what was reported by the British news agency “PA Media”: “But we also realize, of course, that at this stage, we should not always focus only on the league standings; The most important thing is to deal with each match individually.” He continued: “The next confrontation at home against Forest will be a fateful match for us. In fact, every match at this stage is extremely important.” He concluded by saying: “But we must always look at the next match as the most important match in our lives. This is what we all think about, and this is the approach we must follow.”"
-   }
-  }
- },
- {
-  "id": "d122664a0a",
-  "title": "صحة غزة تحذر من وفاة أطفال بعد توقف مولدي مستشفى الرنتيسي عن العمل",
-  "label": "صحة",
-  "cat": "صحة",
-  "ts": 1798049353000,
-  "s": {
-   "link": "https://arabi21.com/story/1810751/%D8%B5%D8%AD%D8%A9-%D8%BA%D8%B2%D8%A9-%D8%AA%D8%AD%D8%B0%D8%B1-%D9%85%D9%86-%D9%88%D9%81%D8%A7%D8%A9-%D8%A3%D8%B7%D9%81%D8%A7%D9%84-%D8%A8%D8%B9%D8%AF-%D8%AA%D9%88%D9%82%D9%81-%D9%85%D9%88%D9%84%D8%AF%D9%8A-%D9%85%D8%B3%D8%AA%D8%B4%D9%81%D9%89-%D8%A7%D9%84%D8%B1%D9%86%D8%AA%D9%8A%D8%B3%D9%8A-%D8%B9%D9%86-%D8%A7%D9%84%D8%B9%D9%85%D9%84",
-   "src": "عربي21",
-   "lang": "ar",
-   "ts": 1798049353000,
-   "cat": "صحة",
-   "country": "",
-   "score": 58.47299894444444,
-   "verifiedBy": [
-    "عربي21",
-    "الجزيرة نت"
-   ],
-   "verifiedAt": 1798051861394,
-   "matches": 2,
-   "world": false,
-   "realImg": "",
-   "realVideo": "",
-   "hasRealMedia": false,
-   "imgLicensed": false,
-   "singleSource": false,
-   "breaking": false,
-   "breakingSince": 0,
-   "numbersRemoved": [],
-   "ar": {
-    "title": "صحة غزة تحذر من وفاة أطفال بعد توقف مولدي مستشفى الرنتيسي عن العمل",
-    "summary": "حذّرت وزارة الصحة بغزة من وفاة أطفال في أقسام الحضانة والعناية المركزة بمستشفى الرنتيسي، بعد توقف مولداته الرئيسية عن العمل، وناشدت المؤسسات الدولية التدخل العاجل.",
-    "body": "حذّرت وزارة الصحة بغزة من وفاة أطفال في أقسام الحضانة والعناية المركزة بمستشفى الرنتيسي، بعد توقف مولداته الرئيسية عن العمل، وناشدت المؤسسات الدولية التدخل العاجل."
-   },
-   "en": {
-    "title": "Gaza Health warns of the death of children after the generators at Al-Rantisi Hospital stopped working",
-    "summary": "The Ministry of Health in Gaza warned of the death of children in the nursery and intensive care departments of Al-Rantisi Hospital, after its main generators stopped working, and called on international institutions to intervene urgently.",
-    "body": "The Ministry of Health in Gaza warned of the death of children in the nursery and intensive care departments of Al-Rantisi Hospital, after its main generators stopped working, and called on international institutions to intervene urgently."
    }
   }
  }
