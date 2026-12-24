@@ -71,7 +71,21 @@ function page({ title, desc, path, body, ld, noindex }) {
 <link rel="canonical" href="${url}">${noindex ? '<meta name="robots" content="noindex,follow">' : '<meta name="robots" content="index,follow">'}
 <meta property="og:type" content="website"><meta property="og:site_name" content="الخبر دلوقتي | NEWS NOW"><meta property="og:title" content="${esc(title)}"><meta property="og:description" content="${esc(desc)}"><meta property="og:image" content="${BASE}/assets/og.png"><meta property="og:url" content="${url}">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="alternate" type="application/rss+xml" title="الخبر دلوقتي" href="/rss.xml"><link rel="manifest" href="/manifest.json"><meta name="theme-color" content="#0b1220"><script>if('serviceWorker' in navigator){addEventListener('load',function(){navigator.serviceWorker.register('/sw.js').catch(function(){})})}</script><link rel="icon" href="/assets/logo-192.png"><link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;800&display=swap" rel="stylesheet">
+<link rel="alternate" type="application/rss+xml" title="الخبر دلوقتي" href="/rss.xml"><link rel="manifest" href="/manifest.json"><meta name="theme-color" content="#0b1220"><script src="https://cdn.onesignal.com/sdks/web/v16/OneSignalSDK.page.js" defer></script>
+<script>
+window.OneSignalDeferred=window.OneSignalDeferred||[];
+OneSignalDeferred.push(async function(OneSignal){
+  try{
+    await OneSignal.init({
+      appId:"5d9cd62a-17c0-41e8-8a2f-882c61294f8f",
+      safari_web_id:"web.onesignal.auto.0f5ba526-5606-4a7b-90fa-69fc66b30a70",
+      serviceWorkerPath:"/sw.js",
+      serviceWorkerParam:{scope:"/"},
+      promptOptions:{slidedown:{prompts:[{type:"push",autoPrompt:true,delaySeconds:25,text:{actionMessage:"تحب نبعتهولك أول ما ينزل خبر مهم؟",acceptButton:"أيوه",cancelButton:"مش دلوقتي"}}]}}
+    });
+  }catch(e){}
+});
+</script><script>if('serviceWorker' in navigator){addEventListener('load',function(){navigator.serviceWorker.register('/sw.js').catch(function(){})})}</script><link rel="icon" href="/assets/logo-192.png"><link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;800&display=swap" rel="stylesheet">
 <style>${css}</style>${ld ? `<script type="application/ld+json">${JSON.stringify(ld)}</script>` : ""}</head><body>
 ${nav}<div class="wrap"><div class="card">${body}</div>
 <div class="cats">${catList.map(c => `<a href="/c/${slug(c)}">${esc(c)}</a>`).join("")}</div>
@@ -398,6 +412,7 @@ fs.writeFileSync(SITE + "/manifest.json", JSON.stringify({
 }, null, 1));
 
 fs.writeFileSync(SITE + "/sw.js", `/* الخبر دلوقتي — service worker (offline shell + push handler) */
+importScripts("https://cdn.onesignal.com/sdks/web/v16/OneSignalSDK.sw.js");
 const CACHE = "khbr-now-v1";
 const SHELL = ["/", "/assets/logo-192.png", "/assets/wordmark.png", "/manifest.json"];
 

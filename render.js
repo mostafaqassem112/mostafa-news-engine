@@ -34,7 +34,21 @@ const upd=new Date(d.updated).toLocaleString("ar-EG",{timeZone:"Africa/Cairo"});
 const html=`<!doctype html><html lang="ar" dir="rtl"><head><meta charset="utf-8"><script async src='https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-1567113628245960' crossorigin='anonymous'></script><meta name="viewport" content="width=device-width,initial-scale=1">${VERIFY?("\n"+VERIFY):""}
 <meta name="robots" content="index,follow"><link rel="canonical" href="https://mostafa-news.pages.dev/"><title>الخبر دلوقتي | NEWS NOW</title>
 ${og("الخبر دلوقتي | NEWS NOW","أهم "+d.stories.length+" خبر عربي وإنجليزي، مترجمة ومؤكدة، تحديث لحظة بلحظة.","/")}
-<link rel="manifest" href="/manifest.json"><meta name="theme-color" content="#0b1220"><script>if('serviceWorker' in navigator){addEventListener('load',function(){navigator.serviceWorker.register('/sw.js').catch(function(){})})}</script><link rel="icon" href="assets/logo-192.png"><link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;800&family=Inter:wght@400;600;800&display=swap" rel="stylesheet">
+<link rel="manifest" href="/manifest.json"><meta name="theme-color" content="#0b1220"><script src="https://cdn.onesignal.com/sdks/web/v16/OneSignalSDK.page.js" defer></script>
+<script>
+window.OneSignalDeferred=window.OneSignalDeferred||[];
+OneSignalDeferred.push(async function(OneSignal){
+  try{
+    await OneSignal.init({
+      appId:"5d9cd62a-17c0-41e8-8a2f-882c61294f8f",
+      safari_web_id:"web.onesignal.auto.0f5ba526-5606-4a7b-90fa-69fc66b30a70",
+      serviceWorkerPath:"/sw.js",
+      serviceWorkerParam:{scope:"/"},
+      promptOptions:{slidedown:{prompts:[{type:"push",autoPrompt:true,delaySeconds:25,text:{actionMessage:"تحب نبعتهولك أول ما ينزل خبر مهم؟",acceptButton:"أيوه",cancelButton:"مش دلوقتي"}}]}}
+    });
+  }catch(e){}
+});
+</script><script>if('serviceWorker' in navigator){addEventListener('load',function(){navigator.serviceWorker.register('/sw.js').catch(function(){})})}</script><link rel="icon" href="assets/logo-192.png"><link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;800&family=Inter:wght@400;600;800&display=swap" rel="stylesheet">
 <style>
 :root{--navy:#0b1220;--navy2:#141d31;--bg:#f5f6f9;--gold:#c9a227;--red:#c1272d}
 *{box-sizing:border-box}body{margin:0;background:var(--bg);color:#12182a;font-family:"Cairo",system-ui,sans-serif;line-height:1.7}
@@ -172,7 +186,21 @@ const trNote=primaryIsAr?"الترجمة الإنجليزية آلية.":"الت
 return `<!doctype html><html lang="ar" dir="rtl"><head><meta charset="utf-8"><script async src='https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-1567113628245960' crossorigin='anonymous'></script><meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="robots" content="${s.manual?"index,follow":"noindex,follow"}"><link rel="canonical" href="${BASE}/s/${sid(s)}"><script type="application/ld+json">${ldStory(s)}</script><script type="application/ld+json">${ldBread(s)}</script><title>${esc(s.ar.title)} | الخبر دلوقتي</title>
 ${og(s.ar.title,(s.ar.summary||s.en.summary||"").slice(0,190),"/s/"+sid(s),"/assets/og/"+sid(s)+".png")}
-<link rel="alternate" type="application/rss+xml" title="الخبر دلوقتي" href="/rss.xml"><link rel="manifest" href="/manifest.json"><meta name="theme-color" content="#0b1220"><script>if('serviceWorker' in navigator){addEventListener('load',function(){navigator.serviceWorker.register('/sw.js').catch(function(){})})}</script><link rel="icon" href="/assets/logo-192.png"><link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;800&family=Inter:wght@400;600&display=swap" rel="stylesheet">
+<link rel="alternate" type="application/rss+xml" title="الخبر دلوقتي" href="/rss.xml"><link rel="manifest" href="/manifest.json"><meta name="theme-color" content="#0b1220"><script src="https://cdn.onesignal.com/sdks/web/v16/OneSignalSDK.page.js" defer></script>
+<script>
+window.OneSignalDeferred=window.OneSignalDeferred||[];
+OneSignalDeferred.push(async function(OneSignal){
+  try{
+    await OneSignal.init({
+      appId:"5d9cd62a-17c0-41e8-8a2f-882c61294f8f",
+      safari_web_id:"web.onesignal.auto.0f5ba526-5606-4a7b-90fa-69fc66b30a70",
+      serviceWorkerPath:"/sw.js",
+      serviceWorkerParam:{scope:"/"},
+      promptOptions:{slidedown:{prompts:[{type:"push",autoPrompt:true,delaySeconds:25,text:{actionMessage:"تحب نبعتهولك أول ما ينزل خبر مهم؟",acceptButton:"أيوه",cancelButton:"مش دلوقتي"}}]}}
+    });
+  }catch(e){}
+});
+</script><script>if('serviceWorker' in navigator){addEventListener('load',function(){navigator.serviceWorker.register('/sw.js').catch(function(){})})}</script><link rel="icon" href="/assets/logo-192.png"><link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;800&family=Inter:wght@400;600&display=swap" rel="stylesheet">
 <style>body{margin:0;background:#f5f6f9;font-family:"Cairo",sans-serif;color:#12182a;line-height:1.9}
 .wrap{max-width:760px;margin:0 auto;padding:18px}header{background:#0b1220;color:#fff;padding:10px 16px}header img{height:48px}
 .card{background:#fff;border-radius:16px;padding:22px 24px;margin-top:18px;box-shadow:0 4px 18px rgba(11,18,32,.07)}
