@@ -3,6 +3,8 @@ const crypto=require("crypto");
 const d=JSON.parse(fs.readFileSync("/tmp/gen/feed.json","utf8"));
 let videos=[];try{videos=JSON.parse(fs.readFileSync("/tmp/gen/videos.json","utf8"));}catch(e){}
 const BASE="https://mostafa-news.pages.dev";
+let VERIFY="";
+try { VERIFY=require("fs").readFileSync("/tmp/gen/site-verify.html","utf8").trim(); } catch(e){}
 const sid=s=>crypto.createHash("md5").update(s.link).digest("hex").slice(0,10);
 const og=(title,desc,path,img)=>`<meta property="og:type" content="article"><meta property="og:site_name" content="الخبر دلوقتي | NEWS NOW"><meta property="og:locale" content="ar_EG"><meta property="og:title" content="${esc(title)}"><meta property="og:description" content="${esc(desc)}"><meta property="og:image" content="${BASE}${img||"/assets/og.png"}"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:url" content="${BASE}${path}"><meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="${esc(title)}"><meta name="twitter:description" content="${esc(desc)}"><meta name="twitter:image" content="${BASE}${img||"/assets/og.png"}">`;
 const esc=s=>String(s||"").replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/>/g,"&gt;").replace(/"/g,"&quot;");
@@ -27,7 +29,7 @@ const card=s=>`<article class="card" data-cat="${esc(s.cat)}" data-q="${esc((s.a
 const cats=[...new Set(d.stories.map(s=>s.cat))];
 const chips=cats.map(c=>`<button class="fchip" data-c="${esc(c)}">${esc(c)} <b>${d.stories.filter(s=>s.cat===c).length}</b></button>`).join("");
 const upd=new Date(d.updated).toLocaleString("ar-EG",{timeZone:"Africa/Cairo"});
-const html=`<!doctype html><html lang="ar" dir="rtl"><head><meta charset="utf-8"><script async src='https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-1567113628245960' crossorigin='anonymous'></script><meta name="viewport" content="width=device-width,initial-scale=1">
+const html=`<!doctype html><html lang="ar" dir="rtl"><head><meta charset="utf-8"><script async src='https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-1567113628245960' crossorigin='anonymous'></script><meta name="viewport" content="width=device-width,initial-scale=1">${VERIFY?("\n"+VERIFY):""}
 <meta name="robots" content="index,follow"><link rel="canonical" href="https://mostafa-news.pages.dev/"><title>الخبر دلوقتي | NEWS NOW</title>
 ${og("الخبر دلوقتي | NEWS NOW","أهم "+d.stories.length+" خبر عربي وإنجليزي، مترجمة ومؤكدة، تحديث لحظة بلحظة.","/")}
 <link rel="icon" href="assets/logo-192.png"><link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;800&family=Inter:wght@400;600;800&display=swap" rel="stylesheet">
