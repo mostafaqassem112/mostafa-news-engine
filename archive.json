@@ -54,13 +54,13 @@
    "ts": 1798073351000,
    "cat": "اقتصاد",
    "country": "العراق",
-   "score": 67.75840822222222,
+   "score": 67.572848,
    "verifiedBy": [
     "سكاي نيوز عربية",
     "فرانس 24 عربي",
     "الشرق الأوسط"
    ],
-   "verifiedAt": 1798073752900,
+   "verifiedAt": 1798074057295,
    "matches": 4,
    "world": true,
    "realImg": "https://www.skynewsarabia.com/images/v2/2026/10/23/1900255/1200/630/1-1900255.jpg",
@@ -96,12 +96,12 @@
    "ts": 1798073272000,
    "cat": "سياسة",
    "country": "أمريكا",
-   "score": 65.71013044444445,
+   "score": 65.52457022222222,
    "verifiedBy": [
     "القدس العربي",
     "الشرق الأوسط"
    ],
-   "verifiedAt": 1798073752901,
+   "verifiedAt": 1798074057295,
    "matches": 2,
    "world": true,
    "realImg": "https://media.alquds.co.uk/2026/12/3ipj-14-730x438-1-730x438-1.jpg",
@@ -137,11 +137,11 @@
    "ts": 1798073214000,
    "cat": "سياسة",
    "country": "أوكرانيا",
-   "score": 66.67468600000001,
+   "score": 66.48912577777779,
    "verifiedBy": [
     "CNN عربي"
    ],
-   "verifiedAt": 1798073752901,
+   "verifiedAt": 1798074057295,
    "matches": 1,
    "world": true,
    "realImg": "https://media.cnn.com/api/v1/images/stellar/prod/353505.jpg?c=16x9&q=w_800,c_fill",
@@ -177,12 +177,12 @@
    "ts": 1798072905000,
    "cat": "عالمي",
    "country": "أمريكا",
-   "score": 59.485852666666666,
+   "score": 59.300292444444445,
    "verifiedBy": [
     "القدس العربي دولي",
     "فرانس 24 عربي"
    ],
-   "verifiedAt": 1798073752901,
+   "verifiedAt": 1798074057295,
    "matches": 2,
    "world": true,
    "realImg": "https://cdn.alquds.com/uploads/eb075edd5efad4c57add7da4de030c97.jpg",
@@ -206,6 +206,46 @@
   }
  },
  {
+  "id": "cb9d162b94",
+  "title": "كاثرين بولارد تصبح أول امرأة تقود الأمم المتحدة على أساس مؤقت",
+  "label": "عالمي",
+  "cat": "عالمي",
+  "ts": 1798072839000,
+  "s": {
+   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/24/24-12-msv-catherine-pollard-first-woman-un-leader?traffic_source=rss",
+   "src": "Al Jazeera English",
+   "lang": "en",
+   "ts": 1798072839000,
+   "cat": "عالمي",
+   "country": "",
+   "score": 63.25995911111111,
+   "verifiedBy": [
+    "Al Jazeera English"
+   ],
+   "verifiedAt": 1798074057295,
+   "matches": 1,
+   "world": false,
+   "realImg": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1798072758.jpg?resize=1620%2C1080&amp;quality=80",
+   "realVideo": "",
+   "hasRealMedia": true,
+   "imgLicensed": false,
+   "singleSource": true,
+   "breaking": true,
+   "breakingSince": 1798074057295,
+   "numbersRemoved": [],
+   "en": {
+    "title": "Catherine Pollard becomes first woman to lead UN on interim basis",
+    "summary": "The United Nations has appointed Catherine Pollard of Guyana as caretaker secretary-general.",
+    "body": "The United Nations has appointed Catherine Pollard of Guyana as caretaker secretary-general, making her the first woman to lead the organisation. She will serve for two months after the Security Council failed to agree on a permanent successor to Antonio Guterres."
+   },
+   "ar": {
+    "title": "كاثرين بولارد تصبح أول امرأة تقود الأمم المتحدة على أساس مؤقت",
+    "summary": "عينت الأمم المتحدة كاثرين بولارد من غيانا أمينا عاما مؤقتا.",
+    "body": "عينت الأمم المتحدة كاثرين بولارد من غيانا أمينة عامة مؤقتة، لتكون بذلك أول امرأة تتولى قيادة المنظمة. وستتولى منصبها لمدة شهرين بعد فشل مجلس الأمن في الاتفاق على خليفة دائم لأنطونيو غوتيريس."
+   }
+  }
+ },
+ {
   "id": "f510acd3aa",
   "title": "بدء سريان وقف إطلاق النار بين أوكرانيا وروسيا لمدة يومين بمناسبة عيد الميلاد",
   "label": "عالمي، روسيا",
@@ -218,12 +258,12 @@
    "ts": 1798072788000,
    "cat": "عالمي",
    "country": "روسيا",
-   "score": 62.414352666666666,
+   "score": 62.228792444444444,
    "verifiedBy": [
     "BBC عربي",
     "الأناضول"
    ],
-   "verifiedAt": 1798073752901,
+   "verifiedAt": 1798074057295,
    "matches": 2,
    "world": true,
    "realImg": "https://ichef.bbci.co.uk/news/1200/branded_arabic/1503/live/5d393f00-ff2d-11f1-98a3-c1a7b2fcc972.jpg",
@@ -245,7 +285,7 @@
    "en": {
     "title": "A two-day Christmas ceasefire between Ukraine and Russia takes effect",
     "summary": "A ceasefire between Russia and Ukraine took effect for an hour on the occasion of Christmas, amid cautious calm, after Russian strikes that killed at least one person. This is the first of three truces agreed upon by the two countries during the holiday period, amid hopes that it will pave the way for a longer-term peace.",
-    "body": "A two-day Christmas ceasefire between Ukraine and Russia came into force, after a series of Russian strikes over the past 24 hours killed at least 16 people and injured many more people, according to authorities. The ceasefire, which entered into force at nine o'clock on Wednesday evening GMT, came after a day that witnessed intense bombing of the Ukrainian capital, Kiev, as well as the cities of Zaporizhya and Dnipro. This is the first of three truces, each lasting 48 hours, that the two countries committed to observing during the holiday period. The next two truces will include New Year and Christmas for Orthodox Christians on January 6 and 7. Shortly after the agreement entered into force, the Russian and Ukrainian Defense Ministries confirmed their commitment to it, but the two countries also pledged to respond to any violations. The agreement received the support of US President Donald Trump, who made two separate phone calls with the leaders of the two countries in this regard earlier in December. Shortly after the ceasefire took effect, the truce appeared to be holding across Ukraine. In the city of Sumy, which is about 32 kilometers from the Russian border, calm prevailed. The city, which was accustomed to the sound of explosions day and night, began to enjoy the first moments of silence, while a humid winter fog descended over the city immersed in darkness. Online, residents discussed how to take advantage of these two precious days, whether by taking the children to the park, gathering around a Christmas tree in a public square, listening to the silence, or simply sleeping. Some remained skeptical in the absence of a permanent ceasefire. Even if the three truces hold, it is likely that blood will be shed in the periods between them and after they end. Political activist Rodion Pashuk wrote on the X platform: “Calm may prevail in Kiev and Lviv, but does it really make any difference whether you are killed today or tomorrow?”\nRussia launched its large-scale invasion of Ukraine in February 2022, while Kiev has been demanding a permanent ceasefire for many years. Ukrainian President Volodymyr Zelensky said earlier this month that Ukraine's position is \"not to return to war after this ceasefire.\" The authorities said that a wave of Russian air attacks, which included more than 80 missiles and 200 drones, according to Agence France-Presse, began late Tuesday, and continued in some areas throughout Wednesday, before the ceasefire entered into force. Nine people were killed in Zaporizhya within 24 hours, including a 34-year-old woman and her two daughters, aged 11 and 13. The city, located in the south of the country near the front line, has been subjected to intense attacks for several weeks. Six people were killed in Kiev since late Tuesday and throughout the day on Wednesday, including at least four who were killed in a Russian strike targeting the Podilsky district of the capital, during the hours before the ceasefire took effect. The Ukrainian Foreign Minister also said that Russia targeted the offices of the International Committee of the Red Cross delegation in Kiev, causing a fire to break out in the building. In the city of Dnipro, located slightly to the north, a 58-year-old woman was killed and a 79-year-old man was injured in a strike that occurred on Tuesday night, according to the region’s governor. Following the strikes, European Union foreign policy chief Kaya Kallas said that “Moscow’s brutality is clearly evident,” and that “the world will be watching” the extent to which it respects the ceasefire agreement. Olha, 41, lives near Kiev and says she has “no words” to describe what the attacks have been like over the past few weeks. “It is difficult,” she told the BBC. “According to what we know about the Russians, they say one thing and do another.” She adds: “I am not 100 percent confident that we will enjoy a period of calm.” But she plans to spend Christmas with her friends and catch up on the sleep she's been missing lately, and she hopes the ceasefire will hold in the cities and throughout Ukraine as well. Like many Ukrainians, Olaha is skeptical that these truces can pave the way for a longer period of peace. “Honestly, I don’t think the war will end soon, and I don’t have any friends who think so either,” she says. The first one adds: “Calm may prevail now, but after that we expect to witness a greater number of missile attacks.” Ukrainians on social media praised the ceasefire shortly after it took effect, expressing their hope that it would lead to a longer cessation of fighting. One wrote on Wednesday: “What we need is not a temporary pause in the fighting"
+    "body": "A two-day Christmas ceasefire between Ukraine and Russia came into force, after a series of Russian strikes over the past 24 hours killed at least 16 people and injured many more people, according to authorities. The ceasefire, which entered into force at nine o'clock on Wednesday evening GMT, came after a day that witnessed intense bombing of the Ukrainian capital, Kiev, as well as the cities of Zaporizhya and Dnipro. This is the first of three truces, each lasting 48 hours, that the two countries committed to observing during the holiday period. The next two truces will include New Year and Christmas for Orthodox Christians on January 6 and 7. Shortly after the agreement entered into force, the Russian and Ukrainian Defense Ministries confirmed their commitment to it, but the two countries also pledged to respond to any violations. The agreement received the support of US President Donald Trump, who made two separate phone calls with the leaders of the two countries in this regard earlier in December. Shortly after the ceasefire took effect, the truce appeared to be holding across Ukraine. In the city of Sumy, which is about 32 kilometers from the Russian border, calm prevailed. The city, which was accustomed to the sound of explosions day and night, began to enjoy the first moments of silence, while a humid winter fog descended over the city immersed in darkness. Online, residents discussed how to take advantage of these two precious days, whether by taking the children to the park, gathering around a Christmas tree in a public square, listening to the silence, or simply sleeping. Some remained skeptical in the absence of a permanent ceasefire. Even if the three truces hold, it is likely that blood will be shed in the periods between them and after they end. Political activist Rodion Pashuk wrote on the X platform: “Calm may prevail in Kiev and Lviv, but does it really make any difference whether you are killed today or tomorrow?”\nRussia launched its large-scale invasion of Ukraine in February 2022, while Kiev has been demanding a permanent ceasefire for many years. Ukrainian President Volodymyr Zelensky said earlier this month that Ukraine's position is \"not to return to war after this ceasefire.\" The authorities said that a wave of Russian air attacks, which included more than 80 missiles and 200 drones, according to Agence France-Presse, began late Tuesday, and continued in some areas throughout Wednesday, before the ceasefire entered into force. Nine people were killed in Zaporizhya within 24 hours, including a 34-year-old woman and her two daughters, aged 11 and 13. The city, located in the south of the country near the front line, has been subjected to intense attacks for several weeks. Six people were killed in Kiev since late Tuesday and throughout the day on Wednesday, including at least four who were killed in a Russian strike targeting the Podilsky district of the capital, during the hours before the ceasefire took effect. The Ukrainian Foreign Minister also said that Russia targeted the offices of the International Committee of the Red Cross delegation in Kiev, causing a fire to break out in the building. In the city of Dnipro, located slightly to the north, a 58-year-old woman was killed and a 79-year-old man was injured in a strike that occurred on Tuesday night, according to the region’s governor. Following the strikes, European Union foreign policy chief Kaya Kallas said that “Moscow’s brutality is clearly evident,” and that “the world will be watching” the extent to which it respects the ceasefire agreement. Olha, 41, lives near Kiev and says she has “no words” to describe what the attacks have been like over the past few weeks. “It is difficult,” she told the BBC. “According to what we know about the Russians, they say one thing and do another.” She adds, “I am not 100 percent confident that we will enjoy a period of calm.” But she plans to spend Christmas with her friends and catch up on the sleep she's been missing lately, and she hopes the ceasefire will hold in the cities and throughout Ukraine as well. Like many Ukrainians, Olaha is skeptical that these truces can pave the way for a longer period of peace. “Honestly, I don’t think the war will end soon, and I don’t have any friends who think so either,” she says. The first one adds: “Calm may prevail now, but after that we expect to witness a greater number of missile attacks.” Ukrainians on social media praised the ceasefire shortly after it took effect, expressing their hope that it would lead to a longer cessation of fighting. “What we need is not a temporary pause in the fighting,” one wrote on Wednesday"
    }
   }
  },
@@ -262,12 +302,12 @@
    "ts": 1798072707000,
    "cat": "عالمي",
    "country": "أمريكا",
-   "score": 61.9131275,
+   "score": 61.17929244444444,
    "verifiedBy": [
     "سكاي نيوز عربية",
     "الشرق الأوسط"
    ],
-   "verifiedAt": 1798072857411,
+   "verifiedAt": 1798074057295,
    "matches": 2,
    "world": true,
    "realImg": "https://www.skynewsarabia.com/images/v1/2026/12/24/1913269/1200/630/1-1913269.jpg",
@@ -291,6 +331,49 @@
   }
  },
  {
+  "id": "e85920edd9",
+  "title": "إدارة ترامب تقول إن الولايات المتحدة والصين تمددان الهدنة التجارية لمدة 6 أشهر",
+  "label": "اقتصاد، أمريكا",
+  "cat": "اقتصاد",
+  "ts": 1798072220000,
+  "s": {
+   "link": "https://www.aljazeera.com/economy/2026/12/24/us-and-china-extend-trade-truce-by-6-months-trump-administration-says?traffic_source=rss",
+   "src": "Al Jazeera English",
+   "lang": "en",
+   "ts": 1798072220000,
+   "cat": "اقتصاد",
+   "country": "أمريكا",
+   "score": 68.88168133333333,
+   "verifiedBy": [
+    "Al Jazeera English",
+    "France 24 English"
+   ],
+   "verifiedAt": 1798074057295,
+   "matches": 2,
+   "world": true,
+   "realImg": "https://www.aljazeera.com/wp-content/uploads/2026/12/2026-09-23T220223Z_133756511_RC29PNACKYK4_RTRMADP_3_USA-CHINA-1798070894.jpg?resize=1920%2C1440",
+   "realVideo": "",
+   "hasRealMedia": true,
+   "imgLicensed": false,
+   "singleSource": false,
+   "breaking": false,
+   "breakingSince": 0,
+   "numbersRemoved": [
+    "2027"
+   ],
+   "en": {
+    "title": "US and China extend trade truce by 6 months, Trump administration says",
+    "summary": "The United States and China have agreed to extend their trade truce by six months, keeping tariffs at current levels until July and averting a fresh escalation between the world's two largest economies, US President Donald Trump said Wednesday",
+    "body": "The United States and China have agreed to a six-month extension of their trade truce, the administration of US President Donald Trump has announced.\nUS Treasury Secretary Scott Bessent and US Trade Representative Jamieson Greer announced the extension in a joint statement on Wednesday.\n“This avoids unnecessary disruption to the economy, while we intensify our efforts to restore critical industries,” they said.\n“Our priority will always remain the security of the United States, the resilience of our supply chains and the economic prosperity of our citizens, which are advanced by ensuring strategic stability, balance and fairness in the US-China relationship.”\nBessent and Greer added that the Trump administration would continue to work with China to “deliver a trading relationship that brings more production back to the US, while safeguarding our national security”.\nChina has yet to confirm the extension. The Chinese embassy in Washington, DC, did not immediately respond to a request for comment.\nThe announcement comes after Trump and Chinese President Xi Jinping left last week’s G20 summit in Florida without agreeing to extend the truce beyond its scheduled expiry on January 10.\nXi and Trump agreed to the current truce in the US-China trade war in October last year during a meeting on the sidelines of the APEC summit in South Korea.\nIt followed an earlier pause in May last year, when Washington slashed the general tariff rate on Chinese imports from 145 percent to 30 percent, while Beijing cut its tariff rate from 125 percent to 10 percent."
+   },
+   "ar": {
+    "title": "إدارة ترامب تقول إن الولايات المتحدة والصين تمددان الهدنة التجارية لمدة 6 أشهر",
+    "summary": "أعلن الرئيس الأميركي دونالد ترامب الأربعاء أن الولايات المتحدة والصين اتفقتا على تمديد هدنتهما التجارية ستة أشهر، مع إبقاء الرسوم الجمركية عند مستوياتها الحالية حتى يوليو وتجنب تصعيد جديد بين أكبر اقتصادين في العالم.",
+    "body": "أعلنت إدارة الرئيس الأمريكي دونالد ترامب أن الولايات المتحدة والصين اتفقتا على تمديد الهدنة التجارية بينهما لمدة ستة أشهر. وأعلن وزير الخزانة الأمريكي سكوت بيسنت والممثل التجاري الأمريكي جاميسون جرير التمديد في بيان مشترك يوم الأربعاء. وقالوا: \"هذا يتجنب حدوث اضطراب غير ضروري للاقتصاد، بينما نكثف جهودنا لاستعادة الصناعات الحيوية\". \"ستظل أولويتنا دائمًا هي أمن الولايات المتحدة، ومرونة سلاسل التوريد لدينا والرخاء الاقتصادي لمواطنينا، والتي يتم تعزيزها من خلال ضمان الاستقرار الاستراتيجي والتوازن والعدالة في العلاقة بين الولايات المتحدة والصين.\"\nوأضاف بيسنت وجرير أن إدارة ترامب ستواصل العمل مع الصين \"لإقامة علاقة تجارية تعيد المزيد من الإنتاج إلى الولايات المتحدة، مع حماية أمننا القومي\". ولم تؤكد الصين بعد التمديد. ولم ترد السفارة الصينية في واشنطن العاصمة على الفور على طلب للتعليق. ويأتي هذا الإعلان بعد أن غادر ترامب والرئيس الصيني شي جين بينج قمة مجموعة العشرين الأسبوع الماضي في فلوريدا دون الاتفاق على تمديد الهدنة إلى ما بعد انتهاء صلاحيتها المقررة في 10 يناير. وقد وافق شي وترامب على الهدنة الحالية في الحرب التجارية بين الولايات المتحدة والصين في أكتوبر من العام الماضي خلال اجتماع على هامش قمة أبيك في كوريا الجنوبية. وجاء ذلك بعد توقف سابق في مايو من العام الماضي، عندما خفضت واشنطن معدل التعريفة العامة على الواردات الصينية من 145 في المائة إلى 30 في المائة، في حين خفضت بكين معدل التعريفة الجمركية من 125 في المائة إلى 10 في المائة."
+   }
+  }
+ },
+ {
   "id": "d7437ded24",
   "title": "وفاة لاعب الفتح المغربي هلال الفردوسي",
   "label": "رياضة، المغرب",
@@ -303,11 +386,11 @@
    "ts": 1798071231000,
    "cat": "رياضة",
    "country": "المغرب",
-   "score": 44.46285266666666,
+   "score": 44.27729244444444,
    "verifiedBy": [
     "سكاي نيوز عربية"
    ],
-   "verifiedAt": 1798073752903,
+   "verifiedAt": 1798074057297,
    "matches": 1,
    "world": true,
    "realImg": "https://www.skynewsarabia.com/images/v1/2026/12/24/1913267/1200/630/1-1913267.jpg",
@@ -345,11 +428,11 @@
    "ts": 1798070785000,
    "cat": "عربي",
    "country": "",
-   "score": 58.190297111111114,
+   "score": 58.004736888888885,
    "verifiedBy": [
     "الشرق الأوسط"
    ],
-   "verifiedAt": 1798073752901,
+   "verifiedAt": 1798074057296,
    "matches": 1,
    "world": false,
    "realImg": "https://static.srpcdigital.com/styles/1200x600/public/2026-12/1923243.jpeg.webp?VersionId=m5yJZvzXRsH9IcVcu0fWZo6DaUM7ZiUB",
@@ -385,12 +468,12 @@
    "ts": 1798070692000,
    "cat": "عربي",
    "country": "السعودية",
-   "score": 58.13346377777778,
+   "score": 57.947903555555555,
    "verifiedBy": [
     "الشرق الأوسط",
     "الرؤية عمان"
    ],
-   "verifiedAt": 1798073752901,
+   "verifiedAt": 1798074057296,
    "matches": 2,
    "world": true,
    "realImg": "https://static.srpcdigital.com/styles/1200x600/public/2026-12/1923177.jpeg.webp?VersionId=Hpu5zqknRPNgteiv8NHEaVg4HBoq9mUW",
@@ -428,11 +511,11 @@
    "ts": 1798070480000,
    "cat": "سياسة",
    "country": "",
-   "score": 68.00390822222222,
+   "score": 67.818348,
    "verifiedBy": [
     "Al Jazeera English"
    ],
-   "verifiedAt": 1798073752900,
+   "verifiedAt": 1798074057295,
    "matches": 1,
    "world": false,
    "realImg": "https://www.aljazeera.com/wp-content/uploads/2026/12/2026-12-22T045954Z_1326400545_RC2QCPAKBZHR_RTRMADP_3_MALAYSIA-POLITICS-1798065493_a26479-1798070331.jpg?resize=1200%2C630&amp;quality=80",
@@ -453,7 +536,7 @@
    "ar": {
     "title": "الماليزي أنور ينجو من خروج باريسان ناسيونال، لكن الاختبارات الصعبة تنتظره",
     "summary": "يتمسك أنور إبراهيم بالسلطة بعد استقالة باريسان ناسيونال، لكنه يواجه أشهرا مضطربة وانتخابات صعبة",
-    "body": "كوالالمبور، ماليزيا – احتفظ رئيس الوزراء الماليزي أنور إبراهيم بأغلبيته البرلمانية على الرغم من خروج شريك رئيسي في الائتلاف، حيث تعهد حلفاؤه من ولايتي صباح وساراواك في بورنيو بإبقائه في السلطة. وتبدو حكومته آمنة في الوقت الراهن. لكن المحللين يتوقعون أن يجعل الحليف الذي انسحب - باريسان ناسيونال - الأشهر المقبلة مضطربة، ويقولون إن الفوز في الانتخابات المقبلة، المقرر حلول فبراير 2028، سيكون أكثر صعوبة. وقالت آيرا أزهري، الرئيس التنفيذي لمؤسسة آيدياز، وهي مؤسسة بحثية ماليزية: \"لا أعتقد أن أنور يجب أن يكون واثقاً للغاية\". \"الأمور لا تزال غير مستقرة تماما.\"\nواندلعت الأزمة يوم الاثنين عندما قالت باريسان ناسيونال إنها فقدت الثقة في أنور وأعلنت استقالة وزرائها. كما جددت دعوتها لإجراء انتخابات مبكرة. واتهم رئيس الكتلة أحمد زاهد حميدي أنور بمحاولة استبداله كنائب لرئيس الوزراء بزعيم آخر من حزبه، المنظمة الوطنية الماليزية المتحدة (UMNO). ووصفها الزاهد بأنها محاولة لتقسيم الحزب. من جانبه، كان أنور قد زعم الأسبوع الماضي أنه كانت هناك مؤامرة لـ\"إسقاط\" حكومته، لكنها \"فشلت\". ولم يذكر من يقف وراء المؤامرة، لكن أحد مساعديه أشار إلى \"أطراف معينة داخل المنظمة الوطنية الماليزية المتحدة\"، وفقًا لموقع ماليزيااكيني الإخباري. وتمثل المواجهة أخطر تحدٍ لأنور منذ توليه منصبه على رأس حكومة الوحدة في نوفمبر 2022. وقال يوم الثلاثاء إن 126 من أصل 218 نائبًا أكدوا له دعمهم، أي 16 أكثر مما يحتاجه للحصول على أغلبية بسيطة. قبل خروج باريسان ناسيونال، كان لديه أغلبية ساحقة بلغت 156. وأصر أنور على أنه قادر على إكمال فترة ولايته، وقال للصحفيين إنه يرى \"مجالًا أكبر\" لدفع أجندته التشريعية \"بشكل شامل وسريع\". ويشغل تحالف أنور، باكاتان هارابان، 75 مقعدًا. ويأتي باقي دعمه من شركاء أصغر، وعلى رأسهم كتلتان في صباح وساراواك تشغلان 30 مقعدًا بينهما. وقال جيمس تشين، أستاذ الدراسات الآسيوية في جامعة تسمانيا في أستراليا، إن المشرعين من الدول الغنية بالموارد، الذين كانوا يتفاوضون من أجل قدر أكبر من الحكم الذاتي، \"يلعبون دوراً حاسماً\" في إبقاء أنور في منصبه. وقال تشين: “كان أنور يلعب معهم الكرة… ويمنحهم تنازلات ويمنحهم منحاً خاصة”. \"إنه نوع من شراء ولائهم.\"\nبالنسبة لصباح، ارتفعت المنحة الخاصة التي حصلت عليها هذا العام إلى 1.5 مليار رينجت (360 مليون دولار) من 600 مليون (144 مليون دولار) في العام السابق، بينما تستمر المحادثات حول مطالبتها بحصة أكبر من الإيرادات الفيدرالية. وفي الوقت نفسه، تسعى ولاية ساراواك إلى فرض سيطرة أكبر على نفطها وغازها. وقال ماسيدي مانجون، نائب رئيس ائتلاف صباح، غابونجان راكيات صباح، إن التحالف سيدعم الحكومة حتى نهاية فترة ولايتها. وقال لقناة الجزيرة: “كان الاعتبار الأهم لدينا دائمًا هو الاستقرار السياسي”. وأضاف أن أنور \"يستحق أن يحصل على المساحة والدعم لإكمال فترة ولايته الحالية\". كما أعاد حزب غابونجان بارتي ساراواك (GPS)، الذي يحكم ساراواك، تأكيد دعمه. وقال أسرول هادي عبد الله ساني، نائب الرئيس المساعد في مجموعة آسيا، وهي شركة استشارية، إن دعم الكتلتين هو \"في نهاية المطاف مجرد معاملات وليس التزاماً شخصياً لأنور\". ومع ذلك، قال إنه يتوقع أن يبقى أنور في منصبه حتى عام 2028، مشيراً إلى أن الحكومات السابقة نجت بأغلبيات أصغر. كانت الشراكة بين أنور وباريسان ناسيونال بقيادة الزاهد غير مستقرة منذ البداية. وكانت المنظمة الوطنية الماليزية المتحدة، الحزب المهيمن في باريسان ناسيونال، قد قادت الحكومة الماليزية منذ الاستقلال في عام 1957 حتى عام 2018، عندما أطاح بها الناخبون بسبب فضيحة فساد ضخمة تورط فيها نجيب رزاق، رئيس الوزراء ورئيس الحزب آنذاك. وهو يقضي الآن عقوبة السجن بتهمة الفساد تحت الإقامة الجبرية. وأعقب ذلك سنوات من عدم الاستقرار، حيث تولى ثلاثة رؤساء للوزراء في أربع سنوات. ثم أنتجت الانتخابات في عام 2022 أول برلمان معلق في تاريخ ماليزيا. وجاء تحالف أنور، باكاتان هارابان، في المركز الأول لكنه خسر 30 مقعدا أقل من الأغلبية. باريسان ن"
+    "body": "كوالالمبور، ماليزيا – احتفظ رئيس الوزراء الماليزي أنور إبراهيم بأغلبيته البرلمانية على الرغم من خروج شريك رئيسي في الائتلاف، حيث تعهد حلفاؤه من ولايتي صباح وساراواك في بورنيو بإبقائه في السلطة. وتبدو حكومته آمنة في الوقت الراهن. لكن المحللين يتوقعون أن يجعل الحليف الذي انسحب - باريسان ناسيونال - الأشهر المقبلة مضطربة، ويقولون إن الفوز في الانتخابات المقبلة، المقرر حلول فبراير 2028، سيكون أكثر صعوبة. وقالت آيرا أزهري، الرئيس التنفيذي لمؤسسة آيدياز، وهي مؤسسة بحثية ماليزية: \"لا أعتقد أن أنور يجب أن يكون واثقاً أكثر من اللازم\". \"الأمور لا تزال غير مستقرة تماما.\"\nواندلعت الأزمة يوم الاثنين عندما قالت باريسان ناسيونال إنها فقدت الثقة في أنور وأعلنت استقالة وزرائها. كما جددت دعوتها لإجراء انتخابات مبكرة. واتهم رئيس الكتلة أحمد زاهد حميدي أنور بمحاولة استبداله كنائب لرئيس الوزراء بزعيم آخر من حزبه، المنظمة الوطنية الماليزية المتحدة (UMNO). ووصفها الزاهد بأنها محاولة لتقسيم الحزب. من جانبه، كان أنور قد زعم الأسبوع الماضي أنه كانت هناك مؤامرة لـ\"إسقاط\" حكومته، لكنها \"فشلت\". ولم يذكر من يقف وراء المؤامرة، لكن أحد مساعديه أشار إلى \"أطراف معينة داخل المنظمة الوطنية الماليزية المتحدة\"، وفقًا لموقع ماليزيااكيني الإخباري. وتمثل المواجهة أخطر تحدٍ لأنور منذ توليه منصبه على رأس حكومة الوحدة في نوفمبر 2022. وقال يوم الثلاثاء إن 126 من أصل 218 نائبًا أكدوا له دعمهم، أي 16 أكثر مما يحتاجه للحصول على أغلبية بسيطة. قبل خروج باريسان ناسيونال، كان لديه أغلبية ساحقة بلغت 156. وأصر أنور على أنه قادر على إكمال فترة ولايته، وقال للصحفيين إنه يرى \"مجالًا أكبر\" لدفع أجندته التشريعية \"بشكل شامل وسريع\". ويشغل تحالف أنور، باكاتان هارابان، 75 مقعدًا. ويأتي باقي دعمه من شركاء أصغر، وعلى رأسهم كتلتان في صباح وساراواك تشغلان 30 مقعدًا بينهما. وقال جيمس تشين، أستاذ الدراسات الآسيوية في جامعة تسمانيا في أستراليا، إن المشرعين من الدول الغنية بالموارد، الذين كانوا يتفاوضون من أجل قدر أكبر من الحكم الذاتي، \"يلعبون دوراً حاسماً\" في إبقاء أنور في منصبه. وقال تشين: \"كان أنور يلعب معهم الكرة... ويمنحهم تنازلات ويمنحهم منحاً خاصة\". \"إنه نوع من شراء ولائهم.\"\nبالنسبة لصباح، ارتفعت المنحة الخاصة التي حصلت عليها هذا العام إلى 1.5 مليار رينجت (360 مليون دولار) من 600 مليون (144 مليون دولار) في العام السابق، بينما تستمر المحادثات حول مطالبتها بحصة أكبر من الإيرادات الفيدرالية. وفي الوقت نفسه، تسعى ولاية ساراواك إلى فرض سيطرة أكبر على نفطها وغازها. وقال ماسيدي مانجون، نائب رئيس ائتلاف صباح، غابونجان راكيات صباح، إن التحالف سيدعم الحكومة حتى نهاية فترة ولايتها. وقال لقناة الجزيرة: “كان الاعتبار الأهم لدينا دائمًا هو الاستقرار السياسي”. وأضاف أن أنور \"يستحق أن يحصل على المساحة والدعم لإكمال فترة ولايته الحالية\". كما أعاد حزب غابونجان بارتي ساراواك (GPS)، الذي يحكم ساراواك، تأكيد دعمه. وقال أسرول هادي عبد الله ساني، نائب الرئيس المساعد في مجموعة آسيا، وهي شركة استشارية، إن دعم الكتلتين هو \"في نهاية المطاف مجرد معاملات وليس التزاماً شخصياً لأنور\". ومع ذلك، قال إنه يتوقع أن يبقى أنور في منصبه حتى عام 2028، مشيراً إلى أن الحكومات السابقة نجت بأغلبيات أصغر. كانت الشراكة بين أنور وباريسان ناسيونال بقيادة الزاهد غير مستقرة منذ البداية. وكانت المنظمة الوطنية الماليزية المتحدة، الحزب المهيمن في باريسان ناسيونال، قد قادت الحكومة الماليزية منذ الاستقلال في عام 1957 حتى عام 2018، عندما أطاح بها الناخبون بسبب فضيحة فساد ضخمة تورط فيها نجيب رزاق، رئيس الوزراء ورئيس الحزب آنذاك. وهو يقضي الآن عقوبة السجن بتهمة الفساد تحت الإقامة الجبرية. وأعقب ذلك سنوات من عدم الاستقرار، حيث تولى ثلاثة رؤساء للوزراء في أربع سنوات. ثم أنتجت الانتخابات في عام 2022 أول برلمان معلق في تاريخ ماليزيا. وجاء تحالف أنور، باكاتان هارابان، في المركز الأول لكنه خسر 30 مقعدا أقل من الأغلبية. باريسان ن"
    }
   }
  },
@@ -510,13 +593,13 @@
    "ts": 1798070133000,
    "cat": "سياسة",
    "country": "أمريكا",
-   "score": 63.791852666666664,
+   "score": 63.60629244444444,
    "verifiedBy": [
     "فرانس 24 عربي",
     "سكاي نيوز عربية",
     "الجزيرة نت"
    ],
-   "verifiedAt": 1798073752901,
+   "verifiedAt": 1798074057295,
    "matches": 4,
    "world": true,
    "realImg": "https://s.france24.com/media/display/1879df3e-a166-11f1-b2da-005056bfb2b6/w:1280/p:16x9/AP26159716848955.jpg",
@@ -552,11 +635,11 @@
    "ts": 1798070042000,
    "cat": "عالمي",
    "country": "أوكرانيا",
-   "score": 61.73624155555556,
+   "score": 61.55068133333333,
    "verifiedBy": [
     "BBC World"
    ],
-   "verifiedAt": 1798073752901,
+   "verifiedAt": 1798074057295,
    "matches": 1,
    "world": true,
    "realImg": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/e206/live/38cbdfb0-ff14-11f1-83aa-1be806eb3ef7.jpg",
@@ -673,11 +756,11 @@
    "ts": 1798069142000,
    "cat": "عربي",
    "country": "الصين",
-   "score": 57.186241555555554,
+   "score": 57.00068133333333,
    "verifiedBy": [
     "الشرق الأوسط"
    ],
-   "verifiedAt": 1798073752901,
+   "verifiedAt": 1798074057296,
    "matches": 1,
    "world": true,
    "realImg": "https://static.srpcdigital.com/styles/1200x600/public/2026-12/1923242.jpeg.webp?VersionId=CSsyepZVg9BnSIkgAzamGV2xDq5MB2q7",
@@ -713,11 +796,11 @@
    "ts": 1798069043000,
    "cat": "سياسة",
    "country": "",
-   "score": 66.12574155555555,
+   "score": 65.94018133333333,
    "verifiedBy": [
     "NYT World"
    ],
-   "verifiedAt": 1798073752901,
+   "verifiedAt": 1798074057295,
    "matches": 1,
    "world": false,
    "realImg": "",
@@ -836,11 +919,11 @@
    "ts": 1798068936000,
    "cat": "عالمي",
    "country": "أمريكا",
-   "score": 61.06035266666667,
+   "score": 60.874792444444445,
    "verifiedBy": [
     "BBC World"
    ],
-   "verifiedAt": 1798073752901,
+   "verifiedAt": 1798074057295,
    "matches": 1,
    "world": true,
    "realImg": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/f175/live/d9634b90-ff17-11f1-aebd-79a7a320d3e1.jpg",
@@ -859,7 +942,7 @@
    "ar": {
     "title": "يجتاح الطقس القاسي الولايات المتحدة في أكثر أيام السفر ازدحامًا قبل عيد الميلاد",
     "summary": "تم إطلاق تحذيرات من عاصفة ثلجية في أجزاء كبيرة من وسط الولايات المتحدة، مع خطر حدوث فيضانات مفاجئة وأعاصير في الجنوب.",
-    "body": "تجتاح العواصف الشديدة أجزاء من الولايات المتحدة، مما عطل خطط السفر لملايين الأمريكيين في عيد الميلاد، ومن المتوقع أن يكون يوم الأربعاء من بين أكثر أيام السفر ازدحامًا خلال العام. وتسري التحذيرات من عاصفة ثلجية في أجزاء كبيرة من وسط الولايات المتحدة، بينما يواجه الجنوب خطر الفيضانات والأعاصير. تضرب الثلوج الكثيفة ولايتي مينيسوتا وأيوا، حيث أجبرت الظروف الخطرة على إغلاق بعض الطرق السريعة. ويستعد الساحل الشرقي لرياح قوية وأمطار غزيرة. أعلن حاكم ولاية نيوجيرسي حالة الطوارئ ابتداءً من الساعة 22:00 بالتوقيت المحلي (03:00 بتوقيت جرينتش). وتم إلغاء أو تأخير أكثر من 7000 رحلة جوية، وفقا لموقع تتبع الرحلات الجوية FlightAware. تقدم العديد من شركات الطيران، بما في ذلك American وSouthwest وDelta وJetBlue، للعديد من الركاب خيار تغيير أو إلغاء رحلاتهم. قالت إدارة الطيران الفيدرالية (FAA) الأسبوع الماضي إنه سيكون هناك أكثر من 305000 رحلة جوية مقررة في الفترة من 21 إلى 27 ديسمبر – ومن المتوقع أن يكون يوم الأربعاء هو الأكثر ازدحامًا بـ 49297 رحلة جوية. وحذرت إدارة الطيران الفيدرالية من أن سوء الأحوال الجوية من المرجح أن يكون \"السبب الرئيسي لتأخير الرحلات\" وحثت الركاب على التحقق من حالة رحلاتهم قبل التوجه إلى المطار. وقال وزير النقل شون دافي: \"يجب على المسافرين القيام بدورهم والتخطيط للمستقبل والتحلي بالصبر ومعاملة زملائهم الركاب وموظفي المطار باحترام\". تجتاح الثلوج الكثيفة أجزاء من ولايات مينيسوتا وويسكونسن وأيوا ونبراسكا وغرب ولاية نيويورك. وفي مينيابوليس، قالت الأم كيت كليري البالغة من العمر 32 عاماً، إنها ظلت متحصنة في منزلها طوال يوم الأربعاء منذ أن بدأت العاصفة تتساقط الثلوج في الصباح. وعلى الرغم من أنها نشأت في ولاية مينيسوتا، إلا أن كليري تقول إن هذه العاصفة \"تبدو أكبر من المعتاد\". حصلت المنطقة على أول تساقط للثلوج هذا العام منذ ما يزيد قليلاً عن أسبوع، مسجلة رقماً قياسياً جديداً لأحدث تساقط للثلوج هذا الموسم في التاريخ المسجل. وقال كليري \"لذا فهو عام غير طبيعي بمعنى أنه كان دافئا على غير العادة.\" وتقول كيت غارنر، المقيمة في دي موين بولاية أيوا، والتي تستضيف عرضًا موسيقيًا لعيد الميلاد على محطة إذاعية محلية، إن إغلاق الطرق السريعة يسبب \"فوضى هائلة\". وقالت: \"إن مستمعي العرض - وأصدقائي - يتواصلون معي ليقولوا إنهم يلغون خطط سفرهم لعيد الميلاد\". وفي الوقت نفسه، تخضع نيويورك ونيوجيرسي وكونيتيكت لمراقبة الفيضانات مع توقع هطول أمطار غزيرة ورياح شديدة. أصدر حاكم ولاية نيوجيرسي، ميكي شيريل، حالة الطوارئ خلال الأيام القليلة المقبلة، حيث قد يؤدي الطقس القاسي إلى إغلاق الطرق وانقطاع التيار الكهربائي، بالإضافة إلى الفيضانات. من المتوقع حدوث عدة أنواع مختلفة من الطقس العاصف في جميع أنحاء الولايات المتحدة في الأيام المقبلة، ولكن كل ذلك مرتبط ببعضه البعض. وقال زاك تايلور، خبير الأرصاد الجوية في هيئة الأرصاد الجوية الوطنية، لبي بي سي، إن الولايات المتحدة تشهد عاصفة من الجانبين. وقال: \"هناك هواء دافئ ورطب يتدفق من الخليج إلى الساحل الشرقي، ثم يتسابق الهواء البارد خلف النظام\". \"تلك الكتل الهوائية المتنافسة هي التي تسبب كل هذا الطقس.\"\nينتج الجانب البارد من النظام ثلوجًا ورياحًا شديدة وعواصف ثلجية، بينما يجلب الجانب الأكثر دفئًا عواصف رعدية وأمطارًا غزيرة وفيضانات محتملة. وبحلول ليلة عيد الميلاد، ستتحرك أشد الأحوال الجوية قسوة عبر منطقة البحيرات العظمى والشمال الشرقي والساحل الشرقي، حيث من المحتمل أن تتأثر العديد من المطارات الرئيسية بما في ذلك شيكاغو ونيويورك بالثلوج والجليد والأمطار والرياح، حسبما تتوقع توقعات بي بي سي للطقس. وتقول توقعات بي بي سي إن ما يقرب من 40 ولاية ستتأثر بالطقس القاسي. تسري تنبيهات مخاطر الإعصار في أجزاء من فلوريدا وجورجيا وميسيسيبي وألاباما وكارولينا الجنوبية ولويزيانا. اجتاح إعصار شرق ولاية تكساس مساء الثلاثاء، مما أسفر عن مقتل امرأة تعمل في مصنع للورق وإصابة بعض زملائها. وفي ولاية ألاباما، تم إنقاذ ثلاثة أشخاص بأمان من \"ارتفاع المياه\" في جدول بمقاطعة موبايل، حسبما ذكرت الشرطة المحلية. وتعرض هذا الجزء من ولاية ألاباما لأمطار غزيرة ورياح شديدة يوم الأربعاء، وفقًا للهيئة الوطنية للأرصاد الجوية، مع استمرار خطر حدوث فيضانات مفاجئة. الرياح العاتية هي أيضا ف"
+    "body": "تجتاح العواصف الشديدة أجزاء من الولايات المتحدة، مما عطل خطط السفر لملايين الأمريكيين في عيد الميلاد، ومن المتوقع أن يكون يوم الأربعاء من بين أكثر أيام السفر ازدحامًا خلال العام. وتسري التحذيرات من عاصفة ثلجية في أجزاء كبيرة من وسط الولايات المتحدة، بينما يواجه الجنوب خطر الفيضانات والأعاصير. تضرب الثلوج الكثيفة ولايتي مينيسوتا وأيوا، حيث أجبرت الظروف الخطرة على إغلاق بعض الطرق السريعة. ويستعد الساحل الشرقي لرياح قوية وأمطار غزيرة. أعلن حاكم ولاية نيوجيرسي حالة الطوارئ ابتداءً من الساعة 22:00 بالتوقيت المحلي (03:00 بتوقيت جرينتش). وتم إلغاء أو تأخير أكثر من 7000 رحلة جوية، وفقا لموقع تتبع الرحلات الجوية FlightAware. تقدم العديد من شركات الطيران، بما في ذلك American وSouthwest وDelta وJetBlue، للعديد من الركاب خيار تغيير أو إلغاء رحلاتهم. قالت إدارة الطيران الفيدرالية (FAA) الأسبوع الماضي إنه سيكون هناك أكثر من 305000 رحلة جوية مقررة في الفترة من 21 إلى 27 ديسمبر – ومن المتوقع أن يكون يوم الأربعاء هو الأكثر ازدحامًا بـ 49297 رحلة جوية. وحذرت إدارة الطيران الفيدرالية من أن سوء الأحوال الجوية من المرجح أن يكون \"السبب الرئيسي لتأخير الرحلات\" وحثت الركاب على التحقق من حالة رحلاتهم قبل التوجه إلى المطار. وقال وزير النقل شون دافي: \"يجب على المسافرين القيام بدورهم والتخطيط للمستقبل والتحلي بالصبر ومعاملة زملائهم الركاب وموظفي المطار باحترام\". تجتاح الثلوج الكثيفة أجزاء من ولايات مينيسوتا وويسكونسن وأيوا ونبراسكا وغرب ولاية نيويورك. وفي مينيابوليس، قالت الأم كيت كليري البالغة من العمر 32 عاماً، إنها ظلت متحصنة في منزلها طوال يوم الأربعاء منذ أن بدأت العاصفة تتساقط الثلوج في الصباح. وعلى الرغم من أنها نشأت في ولاية مينيسوتا، إلا أن كليري تقول إن هذه العاصفة \"تبدو أكبر من المعتاد\". حصلت المنطقة على أول تساقط للثلوج هذا العام منذ ما يزيد قليلاً عن أسبوع، مسجلة رقماً قياسياً جديداً لأحدث تساقط للثلوج هذا الموسم في التاريخ المسجل. وقال كليري \"لذا فهو عام غير طبيعي بمعنى أنه كان دافئا على غير العادة.\" وتقول كيت غارنر، المقيمة في دي موين بولاية أيوا، والتي تستضيف عرضًا موسيقيًا لعيد الميلاد على محطة إذاعية محلية، إن إغلاق الطرق السريعة يسبب \"فوضى هائلة\". وقالت: \"إن مستمعي العرض - وأصدقائي - يتواصلون معي ليقولوا إنهم يلغون خطط سفرهم لعيد الميلاد\". وفي الوقت نفسه، تخضع نيويورك ونيوجيرسي وكونيتيكت لمراقبة الفيضانات مع توقع هطول أمطار غزيرة ورياح شديدة. أصدر حاكم ولاية نيوجيرسي، ميكي شيريل، حالة الطوارئ خلال الأيام القليلة المقبلة، حيث قد يؤدي الطقس القاسي إلى إغلاق الطرق وانقطاع التيار الكهربائي، بالإضافة إلى الفيضانات. من المتوقع حدوث عدة أنواع مختلفة من الطقس العاصف في جميع أنحاء الولايات المتحدة في الأيام المقبلة، ولكن كل ذلك مرتبط ببعضه البعض. وقال زاك تايلور، خبير الأرصاد الجوية في هيئة الأرصاد الجوية الوطنية، لبي بي سي، إن الولايات المتحدة تشهد عاصفة من الجانبين. وقال: \"هناك هواء دافئ ورطب يتدفق من الخليج إلى الساحل الشرقي، ثم يتسابق الهواء البارد خلف النظام\". \"تلك الكتل الهوائية المتنافسة هي التي تسبب كل هذا الطقس.\"\nينتج الجانب البارد من النظام ثلوجًا ورياحًا شديدة وعواصف ثلجية، بينما يجلب الجانب الأكثر دفئًا عواصف رعدية وأمطارًا غزيرة وفيضانات محتملة. وبحلول ليلة عيد الميلاد، ستتحرك أشد الأحوال الجوية قسوة عبر منطقة البحيرات العظمى والشمال الشرقي والساحل الشرقي، حيث من المحتمل أن تتأثر العديد من المطارات الرئيسية بما في ذلك شيكاغو ونيويورك بالثلوج والجليد والأمطار والرياح، حسبما تتوقع توقعات بي بي سي للطقس. وتقول توقعات بي بي سي إن ما يقرب من 40 ولاية ستتأثر بالطقس القاسي. تسري تنبيهات مخاطر الإعصار في أجزاء من فلوريدا وجورجيا وميسيسيبي وألاباما وكارولينا الجنوبية ولويزيانا. اجتاح إعصار شرق ولاية تكساس مساء الثلاثاء، مما أسفر عن مقتل امرأة تعمل في مصنع للورق وإصابة بعض زملائها. وفي ولاية ألاباما، تم إنقاذ ثلاثة أشخاص بأمان من \"ارتفاع المياه\" في جدول بمقاطعة موبايل، حسبما ذكرت الشرطة المحلية. وتعرض هذا الجزء من ولاية ألاباما لأمطار غزيرة ورياح شديدة يوم الأربعاء، وفقًا للهيئة الوطنية للأرصاد الجوية، مع استمرار خطر حدوث فيضانات مفاجئة. الرياح الشديدة هي أيضا ف"
    }
   }
  },
@@ -999,12 +1082,12 @@
    "ts": 1798068262000,
    "cat": "سياسة",
    "country": "إيران",
-   "score": 65.64846377777778,
+   "score": 65.46290355555556,
    "verifiedBy": [
     "BBC عربي",
     "فرانس 24 عربي"
    ],
-   "verifiedAt": 1798073752901,
+   "verifiedAt": 1798074057295,
    "matches": 2,
    "world": true,
    "realImg": "https://ichef.bbci.co.uk/news/1200/branded_arabic/c7b1/live/7eead650-ff1d-11f1-857b-116d6e26972c.jpg",
@@ -1023,7 +1106,7 @@
    "en": {
     "title": "Trump after his meeting with Eisenkot: There are no immediate plans for further military operations in Iran",
     "summary": "Israeli Prime Minister Gadi Eisenkot said that he informed US President Donald Trump during talks on Tuesday that Israel agreed to hold a dialogue regarding Syria, although it was unclear whether this would include direct talks with Damascus. He stressed that Iran will pay a \"heavy price\" for any attack using chemical weapons or any other non-conventional weapons.",
-    "body": "US President Donald Trump said there are no immediate plans to take additional military measures against Iran, following talks he held with new Israeli Prime Minister Gadi Eisenkot. It was expected that the conflicts in Iran and Gaza would top the agenda of the first meeting between the two leaders, which was held on Tuesday at the US President's Mar-a-Lago resort in Florida. Trump was asked after the meeting about how Israel should deal with the issue of disarming Hamas, which is one of the conditions of his peace plan in Gaza, and he said that this decision is up to Eisenkot. He added: \"I will not have to support that, but I will support their intervention to deal with Hamas if that actually happens.\" “I would like to thank you for your contribution to our national security and prosperity,” the Israeli Prime Minister said after the meeting, which he described as “very good.” Former Israeli Prime Minister Benjamin Netanyahu had said that he was preparing to launch another large-scale attack on Iran on the eve of handing over power to Eisenkot two weeks ago. But Trump said after his meeting with Eisenkot: “We are not seeking to do anything immediately.” The United States and Israel launched a joint attack on Iran in February, killing the Supreme Leader, Ayatollah Ali Khamenei, and igniting a war that quickly spread across the Middle East and claimed the lives of thousands of people. It also led to a sharp rise in oil prices and caused a shock to the global economy. But despite the end of all-out hostilities, the United States and Iran continue to exchange blows intermittently. Eisenkot, who previously served as chief of staff of the Israeli army, said that his top priority was to prevent Iran from possessing a nuclear weapon, pointing out that making regime change a military goal of the war was a \"strategic mistake.\" He added that he agreed with Trump not to allow Iran to develop chemical weapons and other “non-conventional” weapons. He stressed that \"the chemical threat is neither direct nor imminent,\" but warned, \"If anyone uses a weapon of this type, he will pay a very high price.\" An Iranian Ministry of Defense spokesman said on Wednesday that the accusations related to chemical weapons are an attempt by Iran's enemies \"to justify their hostility and failed efforts to ignite wars, and to divert public attention from their internal crises.\" Regarding Gaza, Eisenkot renewed his commitment to fully implementing Trump’s peace plan, which consists of 20 items, which stipulates that Hamas will give up its weapons, the withdrawal of Israeli forces, and the reconstruction of the Strip. The plan has largely faltered since Israel and Hamas agreed to a ceasefire in October 2025. Violence has also continued, with Israel launching almost daily strikes, while living conditions for about 2.1 million Palestinians in the Strip remain extremely poor. Eisenkot stressed that Hamas will be dismantled “either by agreement or by force,” adding: “Under no circumstances can Hamas remain a military and ruling force in the Gaza Strip.” The Palestinian movement agreed to give up its weapons in exchange for a gradual Israeli withdrawal from the areas currently occupied by Israeli forces, which constitute more than 60 percent of the area of ​​the Gaza Strip. However, Israel insisted on the necessity of completely disarming the movement before any withdrawal. In his statements after the meeting, Trump briefly touched on Syria. He said that he expects its relations with Israel to be good under the leadership of interim President Ahmed Al-Sharaa. “I think they... you know, with regard to the Syrian territory, I think Israel will return it,” Trump said. He did not specify whether he was referring to the territories seized by Israel in 2024, or to the occupied Golan Heights, which Israel controlled in 1967 and later annexed, in a move that was not recognized internationally except by the United States and Colombia. Trump has repeatedly and openly expressed his support for Sharaa, whom he described as \"one of the great success stories in the Middle East\" since he led opposition forces that overthrew dictator Bashar al-Assad two years ago, ending a 13-year civil war. Israel responded to the fall of Assad by sending its forces to the demilitarized buffer zone between the occupied Golan and Syria, as well as several neighboring areas. The previous Israeli government pledged to maintain what it called a \"security zone\" there indefinitely, to prevent armed groups from launching attacks on Israeli civilians, and Israeli forces also repeatedly carry out strikes and incursions into Syria. The United States is seeking to resume stalled negotiations on security arrangements that Syria hopes will lead to the reactivation of the 1974 Disengagement Agreement, under which the buffer zone was established and led to the withdrawal of Israeli forces. Eisenkot told reporters after the meeting: “We agreed to hold a dialogue about..."
+    "body": "US President Donald Trump said there are no immediate plans to take additional military measures against Iran, following talks he held with new Israeli Prime Minister Gadi Eisenkot. It was expected that the conflicts in Iran and Gaza would top the agenda of the first meeting between the two leaders, which was held on Tuesday at the US President's Mar-a-Lago resort in Florida. Trump was asked after the meeting about how Israel should deal with the issue of disarming Hamas, which is one of the conditions of his peace plan in Gaza, and he said that this decision is up to Eisenkot. He added: \"I will not have to support that, but I will support their intervention to deal with Hamas if that actually happens.\" “I would like to thank you for your contribution to our national security and prosperity,” the Israeli Prime Minister said after the meeting, which he described as “very good.” Former Israeli Prime Minister Benjamin Netanyahu had said that he was preparing to launch another large-scale attack on Iran on the eve of handing over power to Eisenkot two weeks ago. But Trump said after his meeting with Eisenkot: “We are not seeking to do anything immediately.” The United States and Israel launched a joint attack on Iran in February, killing the Supreme Leader, Ayatollah Ali Khamenei, and igniting a war that quickly spread across the Middle East and claimed the lives of thousands of people. It also led to a sharp rise in oil prices and caused a shock to the global economy. But despite the end of all-out hostilities, the United States and Iran continue to exchange blows intermittently. Eisenkot, who previously served as chief of staff of the Israeli army, said that his top priority was to prevent Iran from possessing a nuclear weapon, pointing out that making regime change a military goal of the war was a \"strategic mistake.\" He added that he agreed with Trump not to allow Iran to develop chemical weapons and other “non-conventional” weapons. He stressed that \"the chemical threat is neither direct nor imminent,\" but warned, \"If anyone uses a weapon of this type, he will pay a very high price.\" An Iranian Ministry of Defense spokesman said on Wednesday that the accusations related to chemical weapons are an attempt by Iran's enemies \"to justify their hostility and failed efforts to ignite wars, and to divert public attention from their internal crises.\" Regarding Gaza, Eisenkot renewed his commitment to fully implementing Trump’s peace plan, which consists of 20 items, which stipulates that Hamas will give up its weapons, the withdrawal of Israeli forces, and the reconstruction of the Strip. The plan has largely faltered since Israel and Hamas agreed to a ceasefire in October 2025. Violence has also continued, with Israel launching almost daily strikes, while living conditions for about 2.1 million Palestinians in the Strip remain extremely poor. Eisenkot stressed that Hamas will be dismantled “either by agreement or by force,” adding: “Under no circumstances can Hamas remain a military and ruling force in the Gaza Strip.” The Palestinian movement agreed to give up its weapons in exchange for a gradual Israeli withdrawal from the areas currently occupied by Israeli forces, which constitute more than 60 percent of the area of ​​the Gaza Strip. However, Israel insisted on the necessity of completely disarming the movement before any withdrawal. In his statements after the meeting, Trump briefly touched on Syria. He said that he expects its relations with Israel to be good under the leadership of interim President Ahmed Al-Sharaa. “I think they... you know, with regard to the Syrian territory, I think Israel will return it,” Trump said. He did not specify whether he was referring to the lands seized by Israel in 2024, or to the occupied Golan Heights, which Israel controlled in 1967 and later annexed, in a move that was not recognized internationally except by the United States and Colombia. Trump has repeatedly and openly expressed his support for Sharaa, whom he described as \"one of the great success stories in the Middle East\" since he led opposition forces that overthrew dictator Bashar al-Assad two years ago, ending a 13-year civil war. Israel responded to the fall of Assad by sending its forces to the demilitarized buffer zone between the occupied Golan and Syria, as well as several neighboring areas. The previous Israeli government pledged to maintain what it called a \"security zone\" there indefinitely, to prevent armed groups from launching attacks on Israeli civilians, and Israeli forces also repeatedly carry out strikes and incursions into Syria. The United States is seeking to resume stalled negotiations on security arrangements that Syria hopes will lead to the reactivation of the 1974 Disengagement Agreement, under which the buffer zone was established and led to the withdrawal of Israeli forces. Eisenkot told reporters after the meeting: “We agreed to hold a dialogue about..."
    }
   }
  },
@@ -1081,14 +1164,14 @@
    "ts": 1798068113000,
    "cat": "سياسة",
    "country": "أمريكا",
-   "score": 82.55740822222222,
+   "score": 82.371848,
    "verifiedBy": [
     "Egyptian Gazette",
     "Al Jazeera English",
     "France 24 English",
     "BBC World"
    ],
-   "verifiedAt": 1798073752899,
+   "verifiedAt": 1798074057293,
    "matches": 6,
    "world": true,
    "realImg": "https://egyptian-gazette.com/wp-content/uploads/2026/12/IMG_8592-scaled.webp",
@@ -1284,11 +1367,11 @@
    "ts": 1798066483000,
    "cat": "صحة",
    "country": "الهند",
-   "score": 59.56129711111111,
+   "score": 59.37573688888889,
    "verifiedBy": [
     "BBC World"
    ],
-   "verifiedAt": 1798073752901,
+   "verifiedAt": 1798074057295,
    "matches": 1,
    "world": true,
    "realImg": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/7432/live/350b4a70-fd41-11f1-ad09-436e17b59a2d.jpg",
@@ -1307,7 +1390,7 @@
    "ar": {
     "title": "الطبيب يواجه عمالقة الرعاية الصحية في الهند لإنقاذ الأطفال",
     "summary": "أصبح طبيب أطفال هندي شخصية عامة من خلال توليه شركات الأدوية القوية.",
-    "body": "خارج مصعد أحد الفنادق في دلهي مؤخرًا، تفاجأ الدكتور سيفارانجاني سانتوش. تعرف عليها رجل برفقة ابنه وصديق وأوقفها. أخبرها أنه هو نفسه طبيب. هناك تحيات وأحاديث متحمسة وطلبات لالتقاط صور شخصية. وهذا ليس الاستقبال الذي يتوقعه المرء من طبيب أطفال متواضع. لكن الدكتور سانتوش لم يعد مجرد طبيب يعالج الأطفال. أصبحت السيدة البالغة من العمر 49 عامًا شخصية عامة، مع مليون متابع على إنستغرام وحملة استمرت ثماني سنوات ضد التسويق المضلل لمنتجات معالجة الجفاف عن طريق الفم، الأمر الذي جعلها في مواجهة مع بعض أكبر شركات الرعاية الصحية الاستهلاكية في الهند. نشأت الدكتورة سانتوش في عائلة من الأطباء في مدينة حيدر أباد الجنوبية، حيث كان جدها ووالدها يمارسان الطب. بدا أن اتباع خطاهم أمر لا مفر منه تقريبًا، على الرغم من أنها فكرت لفترة وجيزة في مسارات أخرى. قالت لي: \"عندما كنت أشاهد الأفلام التي يقوم فيها مفتش بعمل جيد حقًا أو محامٍ يقاتل من أجل قضية جيدة ويفوز، اعتدت أن ألهمني لكي أصبح ضابطة شرطة أو محامية\". \"أنا دائمًا هذا النوع المثالي من الأشخاص.\"\nبدأت حملتها منذ حوالي 10 سنوات، عندما سألت إحدى الأمهات عما إذا كان مشروب الفاكهة المعبأ الشهير هو نفس أملاح معالجة الجفاف عن طريق الفم، أو ORS، التي تستخدم لعلاج الجفاف. \"قلت:\" يجب أن يكون هو نفسه \". تتذكر قائلة: \"لم أفكر في الأمر أبدًا\". لكن الدكتور سانتوش بدأ يلاحظ أن بعض الأطفال المصابين بالإسهال لم يتحسنوا على الرغم من أن والديهم أعطوهم ما يعتقدون أنه أملاح الإماهة الفموية. وكان البعض يزداد سوءًا ويحتاجون إلى دخول المستشفى. طلبت من الآباء إحضار الحزم التي كانوا يستخدمونها. ما أذهلها هو أن ORSL، وهو مشروب إلكتروليت قائم على الفاكهة، يحتوي على ما يقرب من 10 أضعاف كمية السكر التي توصي بها منظمة الصحة العالمية، كما تقول، ومع ذلك تم تسويقه بطريقة يمكن أن \"تسبب الارتباك\". وتوضح أن السكر الزائد يمكن أن يسحب الماء إلى الأمعاء بدلاً من مساعدة الجسم على امتصاصه، مما قد يؤدي إلى تفاقم الإسهال والجفاف. بدأت الدكتورة سانتوش باستجواب الممثلين الطبيين الذين زاروا عيادتها: لماذا كانوا يبيعون المشروب على أنه أملاح الإماهة الفموية؟ وتقول إنه سرعان ما ظهر إخلاء المسؤولية على العبوة: \"لا تعطيه أثناء الإسهال\".\nوتقدر أنه في وقت ما، كان ما يقرب من 90٪ من الآباء الذين استشاروها بشأن معالجة الجفاف يستخدمون هذه المشروبات السكرية. غالبًا ما كانت أكياس أملاح الإماهة الفموية الأصلية غير متوفرة في الصيدليات. وتقول إن الحافز التجاري كان واضحًا: \"هامش الربح أقل جدًا بالنسبة لهذه الأكياس\".\nأدركت الدكتورة سانتوش أنها بحاجة إلى نقل المعركة إلى ما هو أبعد من عيادتها، لكن لم يكن لديها أدنى فكرة عن كيفية القيام بذلك. وفي عام 2018، لجأت إلى شقيقها وابن عمها للحصول على المشورة. وتقول: \"لقد قالوا إن الطريقة الوحيدة التي يمكنك من خلالها القيام بذلك هي من خلال وسائل التواصل الاجتماعي\". وساعد أقاربها في فتح حساباتها. \"حتى ذلك الحين لم أكن أعرف ما هو تويتر، ولم أكن أعرف ما هو إنستغرام.\"\nووضعتها الحملة في مواجهة شركات قوية وعرّضتها للإساءة عبر الإنترنت. وحذرت إحدى الرسائل: \"سوف تُقتل. ألا تعلم أن الأشخاص الطيبين يُقتلون؟\"\nوكانت عائلتها تخشى على سلامتها، لكن الدكتورة سانتوش كانت أكثر انزعاجًا بسبب بطء وتيرة العملية التنظيمية. \"كم عدد الأطفال الذين يجب أن يموتوا؟ كم عدد الأطفال الذين سيدخلون المستشفى؟ لماذا تستغرق هذه الحالة وقتا طويلا؟\" تقول. لكن تقريرًا إخباريًا أشار إلى أنه لا يزال بإمكان الشركات استخدام أملاح الإماهة الفموية في علامتها التجارية مع إخلاء المسؤولية. غاضبة، سجلت مقطع فيديو تنتقد فيه هيئة سلامة الغذاء. لقد قامت بفحص الموقع الإلكتروني للهيئة التنظيمية وأدركت أنها حققت انتصارًا تاريخيًا. سحب الأمر الصادر في 14 أكتوبر الأذونات السابقة، مما سمح للعلامات التجارية باستخدام \"ORS\" في أسمائها. وحظر توضيح خارجي في اليوم التالي استخدامه في العلامات التجارية وأسماء المنتجات، بما في ذلك كبادئة أو لاحقة، للمنتجات - بما في ذلك المشروبات القائمة على الفاكهة - التي لا تستوفي معايير منظمة الصحة العالمية. قالت له: \"لا\". \"هذه المشاعر التي أشعر بها، الكثير من الأمهات في الهند اللاتي دعمنني، سيشعرن بنفس الشعور. لذلك أريد أن أشاركهن إياها.\"\nوقال Kenvue، صانع ORSL، في بيان"
+    "body": "خارج مصعد أحد الفنادق في دلهي مؤخرًا، تفاجأ الدكتور سيفارانجاني سانتوش. تعرف عليها رجل برفقة ابنه وصديق وأوقفها. أخبرها أنه هو نفسه طبيب. هناك تحيات وأحاديث متحمسة وطلبات لالتقاط صور شخصية. وهذا ليس الاستقبال الذي يتوقعه المرء من طبيب أطفال متواضع. لكن الدكتور سانتوش لم يعد مجرد طبيب يعالج الأطفال. أصبحت السيدة البالغة من العمر 49 عامًا شخصية عامة، مع مليون متابع على إنستغرام وحملة استمرت ثماني سنوات ضد التسويق المضلل لمنتجات معالجة الجفاف عن طريق الفم، الأمر الذي جعلها في مواجهة مع بعض أكبر شركات الرعاية الصحية الاستهلاكية في الهند. نشأت الدكتورة سانتوش في عائلة من الأطباء في مدينة حيدر أباد الجنوبية، حيث كان جدها ووالدها يمارسان الطب. بدا أن اتباع خطاهم أمر لا مفر منه تقريبًا، على الرغم من أنها فكرت لفترة وجيزة في مسارات أخرى. قالت لي: \"عندما كنت أشاهد الأفلام التي يقوم فيها مفتش بعمل جيد حقًا أو محامٍ يقاتل من أجل قضية جيدة ويفوز، اعتدت أن ألهمني لكي أصبح ضابطة شرطة أو محامية\". \"أنا دائمًا هذا النوع المثالي من الأشخاص.\"\nبدأت حملتها منذ حوالي 10 سنوات، عندما سألت إحدى الأمهات عما إذا كان مشروب الفاكهة المعبأ الشهير هو نفس أملاح معالجة الجفاف عن طريق الفم، أو ORS، التي تستخدم لعلاج الجفاف. \"قلت:\" يجب أن يكون هو نفسه \". وتتذكر قائلة: \"لم أفكر في الأمر أبدًا\". لكن الدكتور سانتوش بدأ يلاحظ أن بعض الأطفال المصابين بالإسهال لم يتحسنوا على الرغم من أن والديهم أعطوهم ما يعتقدون أنه أملاح الإماهة الفموية. وكان البعض يزداد سوءًا ويحتاجون إلى دخول المستشفى. طلبت من الآباء إحضار الحزم التي كانوا يستخدمونها. ما أذهلها هو أن ORSL، وهو مشروب إلكتروليت قائم على الفاكهة، يحتوي على ما يقرب من 10 أضعاف كمية السكر التي توصي بها منظمة الصحة العالمية، كما تقول، ومع ذلك تم تسويقه بطريقة يمكن أن \"تسبب الارتباك\". وتوضح أن السكر الزائد يمكن أن يسحب الماء إلى الأمعاء بدلاً من مساعدة الجسم على امتصاصه، مما قد يؤدي إلى تفاقم الإسهال والجفاف. بدأت الدكتورة سانتوش باستجواب الممثلين الطبيين الذين زاروا عيادتها: لماذا كانوا يبيعون المشروب على أنه أملاح الإماهة الفموية؟ وتقول إنه سرعان ما ظهر إخلاء المسؤولية على العبوة: \"لا تعطيه أثناء الإسهال\".\nوتقدر أنه في وقت ما، كان ما يقرب من 90٪ من الآباء الذين استشاروها بشأن معالجة الجفاف يستخدمون هذه المشروبات السكرية. غالبًا ما كانت أكياس أملاح الإماهة الفموية الأصلية غير متوفرة في الصيدليات. وتقول إن الحافز التجاري كان واضحًا: \"هامش الربح أقل جدًا بالنسبة لهذه الأكياس\".\nأدركت الدكتورة سانتوش أنها بحاجة إلى نقل المعركة إلى ما هو أبعد من عيادتها، لكن لم يكن لديها أدنى فكرة عن كيفية القيام بذلك. وفي عام 2018، لجأت إلى شقيقها وابن عمها للحصول على المشورة. وتقول: \"لقد قالوا إن الطريقة الوحيدة التي يمكنك من خلالها القيام بذلك هي من خلال وسائل التواصل الاجتماعي\". وساعد أقاربها في فتح حساباتها. \"حتى ذلك الحين لم أكن أعرف ما هو تويتر، ولم أكن أعرف ما هو إنستغرام.\"\nووضعتها الحملة في مواجهة شركات قوية وعرّضتها للإساءة عبر الإنترنت. وحذرت إحدى الرسائل: \"سوف تُقتل. ألا تعلم أن الأشخاص الطيبين يُقتلون؟\"\nوكانت عائلتها تخشى على سلامتها، لكن الدكتورة سانتوش كانت أكثر انزعاجًا بسبب بطء وتيرة العملية التنظيمية. \"كم عدد الأطفال الذين يجب أن يموتوا؟ كم عدد الأطفال الذين سيدخلون المستشفى؟ لماذا تستغرق هذه الحالة وقتا طويلا؟\" تقول. لكن تقريرًا إخباريًا أشار إلى أنه لا يزال بإمكان الشركات استخدام أملاح الإماهة الفموية في علامتها التجارية مع إخلاء المسؤولية. غاضبة، سجلت مقطع فيديو تنتقد فيه هيئة سلامة الغذاء. لقد قامت بفحص الموقع الإلكتروني للهيئة التنظيمية وأدركت أنها حققت انتصارًا تاريخيًا. سحب الأمر الصادر في 14 أكتوبر الأذونات السابقة، مما سمح للعلامات التجارية باستخدام \"ORS\" في أسمائها. وحظر توضيح خارجي في اليوم التالي استخدامه في العلامات التجارية وأسماء المنتجات، بما في ذلك كبادئة أو لاحقة، للمنتجات - بما في ذلك المشروبات القائمة على الفاكهة - التي لا تستوفي معايير منظمة الصحة العالمية. قالت له: \"لا\". \"هذه المشاعر التي أشعر بها، الكثير من الأمهات في الهند اللاتي دعمنني، سيشعرن بنفس الشعور. لذلك أريد أن أشاركهن إياها.\"\nوقال Kenvue، صانع ORSL، في بيان"
    }
   }
  },
@@ -1406,11 +1489,11 @@
    "ts": 1798065638000,
    "cat": "عالمي",
    "country": "",
-   "score": 56.40044777777778,
+   "score": 55.859348,
    "verifiedBy": [
     "Euronews"
    ],
-   "verifiedAt": 1798073173844,
+   "verifiedAt": 1798074057296,
    "matches": 1,
    "world": false,
    "realImg": "https://images.euronews.com/articles/stories/10/04/68/50/1200x675_cmsv2_f9c68eda-e40d-56f6-93f5-4fba97e6f07f-10046850.jpg",
@@ -1419,7 +1502,7 @@
    "imgLicensed": false,
    "singleSource": true,
    "breaking": true,
-   "breakingSince": 1798073173844,
+   "breakingSince": 1798074057296,
    "numbersRemoved": [],
    "en": {
     "title": "Finland: Final Christmas preparations are underway at Santa's Arctic home",
@@ -1429,7 +1512,7 @@
    "ar": {
     "title": "فنلندا: الاستعدادات النهائية لعيد الميلاد جارية في منزل سانتا في القطب الشمالي",
     "summary": "يقوم سانتا كلوز باستعداداته النهائية لرحلته التقليدية عشية عيد الميلاد حول العالم. في المناظر الطبيعية المغطاة بالثلوج في روفانيمي، في لابلاند الفنلندية، يقوم الأب عيد الميلاد بإطعام حيوان الرنة الخاص به وركوب الزلاجة قبل الليلة الكبيرة.",
-    "body": "في قرية سانتا كلوز، التي تقع على الدائرة القطبية الشمالية على بعد حوالي ثمانية كيلومترات شمال روفانيمي، ينشغل الأقزام بتغليف الهدايا ومساعدة سانتا في التدقيق في قوائم أمنيات الأطفال. تحت أشجار الصنوبر المغطاة بالثلوج والمباني الخشبية ذات الإضاءة الخافتة، يستمتع الزائرون بضجة الاحتفالات بينما تسير الاستعدادات لعيد الميلاد على قدم وساق. مكتب بريد سانتا كلوز الرئيسي، المكتب الرسمي الوحيد في العالم، الذي أسسته هيئة البريد الفنلندية في أوائل الثمانينيات، يتعامل مع ما يقرب من 500000 خطاب وبطاقة وطرود سنويًا من أكثر من 200 دولة. يعمل ثلاثة أقزام على مدار العام، ويتضخم عددهم إلى حوالي 13 خلال ذروة شهر ديسمبر. يحتفل أحد قارئي الرسائل بالموسم من خلال إضاءة فانوس عند الوصول إلى العمل. يمكن للزوار مقابلة بابا نويل في مكتب سانتا كلوز، المفتوح يومياً من الساعة 8 صباحاً حتى 8 مساءً حتى 3 يناير. الدخول إلى القرية مجاني ."
+    "body": "في قرية سانتا كلوز، التي تقع على الدائرة القطبية الشمالية على بعد حوالي ثمانية كيلومترات شمال روفانيمي، ينشغل الأقزام بتغليف الهدايا ومساعدة سانتا في التدقيق في قوائم أمنيات الأطفال. تحت أشجار الصنوبر المغطاة بالثلوج والمباني الخشبية ذات الإضاءة الخافتة، يستمتع الزائرون بضجة الاحتفالات بينما تسير الاستعدادات لعيد الميلاد على قدم وساق. مكتب بريد سانتا كلوز الرئيسي، المكتب الرسمي الوحيد في العالم، الذي أسسته هيئة البريد الفنلندية في أوائل الثمانينيات، يتعامل مع ما يقرب من 500000 خطاب وبطاقة وطرود سنويًا من أكثر من 200 دولة. يعمل ثلاثة أقزام على مدار العام، ويتضخم عددهم إلى حوالي 13 خلال فترة الذروة في شهر ديسمبر. يحتفل أحد قارئي الرسائل بالموسم من خلال إضاءة فانوس عند الوصول إلى العمل. يمكن للزوار مقابلة بابا نويل في مكتب سانتا كلوز، المفتوح يومياً من الساعة 8 صباحاً حتى 8 مساءً حتى 3 يناير. الدخول إلى القرية مجاني ."
    }
   }
  },
@@ -1486,11 +1569,11 @@
    "ts": 1798064607000,
    "cat": "سياسة",
    "country": "أمريكا",
-   "score": 61.41485266666667,
+   "score": 61.22929244444445,
    "verifiedBy": [
     "Euronews"
    ],
-   "verifiedAt": 1798073752901,
+   "verifiedAt": 1798074057295,
    "matches": 1,
    "world": true,
    "realImg": "https://images.euronews.com/articles/stories/10/04/68/49/1200x675_cmsv2_61f169f4-b4b0-58dc-8b67-93d6513f8d9e-10046849.jpg",
@@ -1571,12 +1654,12 @@
    "ts": 1798063684000,
    "cat": "رياضة",
    "country": "",
-   "score": 39.94781427777778,
+   "score": 38.665236888888884,
    "verifiedBy": [
     "CNN عربي",
     "الأناضول"
    ],
-   "verifiedAt": 1798071959063,
+   "verifiedAt": 1798074057298,
    "matches": 3,
    "world": false,
    "realImg": "https://media.cnn.com/api/v1/images/stellar/prod/353502.jpg?c=16x9&q=w_800,c_fill",
@@ -1612,13 +1695,13 @@
    "ts": 1798063596000,
    "cat": "فن",
    "country": "",
-   "score": 51.79701933333333,
+   "score": 51.61145911111111,
    "verifiedBy": [
     "القدس العربي دولي",
     "الشرق الأوسط",
     "DW عربية"
    ],
-   "verifiedAt": 1798073752902,
+   "verifiedAt": 1798074057296,
    "matches": 3,
    "world": false,
    "realImg": "https://alquds.com/community/covers/pieces/5530/share.png?site=alquds&amp;v=05db7d081e3c77bfd594f372de7c3cf060b11c2efcbdbf5dd81d4b0c8a62c225",
@@ -1697,11 +1780,11 @@
    "ts": 1798063552000,
    "cat": "سياسة",
    "country": "العراق",
-   "score": 78.77013044444445,
+   "score": 78.58457022222223,
    "verifiedBy": [
     "CNN عربي"
    ],
-   "verifiedAt": 1798073752900,
+   "verifiedAt": 1798074057294,
    "matches": 1,
    "world": true,
    "realImg": "https://media.cnn.com/api/v1/images/stellar/prod/353503.jpg?c=16x9&q=w_800,c_fill",
@@ -1819,11 +1902,11 @@
    "ts": 1798062493000,
    "cat": "عالمي",
    "country": "إيران",
-   "score": 56.478503333333336,
+   "score": 55.937403555555555,
    "verifiedBy": [
     "BBC عربي"
    ],
-   "verifiedAt": 1798073173844,
+   "verifiedAt": 1798074057296,
    "matches": 2,
    "world": true,
    "realImg": "https://ichef.bbci.co.uk/news/1200/branded_arabic/5d30/live/61ac5590-fef6-11f1-b2da-2b3f653cd9b4.jpg",
@@ -1832,7 +1915,7 @@
    "imgLicensed": false,
    "singleSource": true,
    "breaking": true,
-   "breakingSince": 1798073173844,
+   "breakingSince": 1798074057296,
    "numbersRemoved": [],
    "ar": {
     "title": "بي بي سي تلجأ إلى الأمم المتحدة بعد تهديدات إيرانية باعتبارها \"هدفاً عسكرياً\"",
@@ -2020,12 +2103,12 @@
    "ts": 1798061792000,
    "cat": "عربي",
    "country": "إسرائيل",
-   "score": 52.69457488888889,
+   "score": 52.509014666666666,
    "verifiedBy": [
     "عربي21",
     "الأناضول"
    ],
-   "verifiedAt": 1798073752902,
+   "verifiedAt": 1798074057296,
    "matches": 2,
    "world": true,
    "realImg": "",
@@ -2061,13 +2144,13 @@
    "ts": 1798061755000,
    "cat": "سياسة",
    "country": "أمريكا",
-   "score": 58.671963777777776,
+   "score": 58.486403555555555,
    "verifiedBy": [
     "فرانس 24 عربي",
     "القدس العربي دولي",
     "الشرق الأوسط"
    ],
-   "verifiedAt": 1798073752901,
+   "verifiedAt": 1798074057296,
    "matches": 4,
    "world": true,
    "realImg": "https://s.france24.com/media/display/05f5497e-ff13-11f1-b0f5-c96e65c7c051/w:1280/p:16x9/b2855516afaa8d16e5dcb2c5f230fa9a3507abf6w.jpg",
@@ -2229,11 +2312,11 @@
    "ts": 1798061182000,
    "cat": "فن",
    "country": "",
-   "score": 51.32179711111111,
+   "score": 51.13623688888889,
    "verifiedBy": [
     "الجزيرة نت"
    ],
-   "verifiedAt": 1798073752902,
+   "verifiedAt": 1798074057296,
    "matches": 1,
    "world": false,
    "realImg": "https://www.aljazeera.net/wp-content/uploads/2026/12/epa_6b2c5fedb915-1798070253.jpg?resize=1920%2C1440",
@@ -2274,7 +2357,7 @@
    "verifiedBy": [
     "الخبر دلوقتي"
    ],
-   "verifiedAt": 1798073758560,
+   "verifiedAt": 1798074062901,
    "matches": 1,
    "world": false,
    "realImg": "",
@@ -2519,11 +2602,11 @@
    "ts": 1798059909000,
    "cat": "سياسة",
    "country": "فرنسا",
-   "score": 75.54385266666667,
+   "score": 75.35829244444444,
    "verifiedBy": [
     "فرانس 24 عربي"
    ],
-   "verifiedAt": 1798073752900,
+   "verifiedAt": 1798074057294,
    "matches": 1,
    "world": true,
    "realImg": "https://s.france24.com/media/display/592d2a0c-ff0f-11f1-bce9-dda51d11c6f2/w:1280/p:16x9/AP26354728076595.jpg",
@@ -2562,11 +2645,11 @@
    "ts": 1798059895000,
    "cat": "رياضة",
    "country": "",
-   "score": 53.535297111111106,
+   "score": 53.349736888888884,
    "verifiedBy": [
     "الشرق الأوسط"
    ],
-   "verifiedAt": 1798073752902,
+   "verifiedAt": 1798074057296,
    "matches": 1,
    "world": false,
    "realImg": "https://static.srpcdigital.com/styles/1200x600/public/2026-12/1923133.jpeg.webp?VersionId=arQkqZ_mtRTd_uaca9ebKs5MP6XJKwhj",
@@ -2806,7 +2889,7 @@
    "ts": 1798058831000,
    "cat": "سياسة",
    "country": "",
-   "score": 76.88507488888888,
+   "score": 76.69951466666666,
    "verifiedBy": [
     "Egyptian Gazette",
     "Egypt Independent",
@@ -2814,7 +2897,7 @@
     "France 24 English",
     "UN News"
    ],
-   "verifiedAt": 1798073752900,
+   "verifiedAt": 1798074057294,
    "matches": 5,
    "world": false,
    "realImg": "https://egyptian-gazette.com/wp-content/uploads/2026/12/IMG_8583.webp",
@@ -3059,11 +3142,11 @@
    "ts": 1798058065000,
    "cat": "اقتصاد",
    "country": "قطر",
-   "score": 73.41696377777778,
+   "score": 73.23140355555554,
    "verifiedBy": [
     "الأناضول"
    ],
-   "verifiedAt": 1798073752900,
+   "verifiedAt": 1798074057295,
    "matches": 1,
    "world": true,
    "realImg": "https://web-cdnprod.aa.com.tr/uploads/Contents/2026/12/23/thumbs_b_c_a8330ecdcba9fb832dc876f25a20c650.jpg",
@@ -3220,11 +3303,11 @@
    "ts": 1798057679000,
    "cat": "عربي",
    "country": "السودان",
-   "score": 67.18107488888889,
+   "score": 66.99551466666666,
    "verifiedBy": [
     "الأناضول"
    ],
-   "verifiedAt": 1798073752900,
+   "verifiedAt": 1798074057295,
    "matches": 1,
    "world": true,
    "realImg": "https://web-cdnprod.aa.com.tr/uploads/Contents/2026/12/23/thumbs_b_c_3649a181c1ac31315e530ff9d92ac30a.jpg",
@@ -3344,13 +3427,13 @@
    "ts": 1798057524000,
    "cat": "سياسة",
    "country": "",
-   "score": 59.08635266666666,
+   "score": 58.90079244444444,
    "verifiedBy": [
     "NYT World",
     "Gulf News",
     "BBC World"
    ],
-   "verifiedAt": 1798073752901,
+   "verifiedAt": 1798074057295,
    "matches": 3,
    "world": false,
    "realImg": "",
@@ -3368,8 +3451,8 @@
    },
    "ar": {
     "title": "الاحتجاجات تضع بيروت على شفا طريق مسدود مع تصعيد أنصار حزب الله للمواجهة الحكومية",
-    "summary": "وتمثل الاحتجاجات، التي دخلت أسبوعها الثالث، معضلة متزايدة للحكومة اللبنانية التي تسعى إلى نزع سلاح الجماعة المسلحة دون إشعال صراع داخلي.",
-    "body": "وتمثل الاحتجاجات، التي دخلت أسبوعها الثالث، معضلة متزايدة للحكومة اللبنانية التي تسعى إلى نزع سلاح الجماعة المسلحة دون إشعال صراع داخلي."
+    "summary": "وتمثل الاحتجاجات، التي دخلت أسبوعها الثالث، معضلة متنامية للحكومة اللبنانية التي تسعى إلى نزع سلاح الجماعة المسلحة دون إشعال صراع داخلي.",
+    "body": "وتمثل الاحتجاجات، التي دخلت أسبوعها الثالث، معضلة متنامية للحكومة اللبنانية التي تسعى إلى نزع سلاح الجماعة المسلحة دون إشعال صراع داخلي."
    }
   }
  },
@@ -3466,12 +3549,12 @@
    "ts": 1798056890000,
    "cat": "سياسة",
    "country": "باكستان",
-   "score": 75.69890822222223,
+   "score": 75.51334800000001,
    "verifiedBy": [
     "Egyptian Gazette",
     "Euronews"
    ],
-   "verifiedAt": 1798073752900,
+   "verifiedAt": 1798074057294,
    "matches": 2,
    "world": true,
    "realImg": "https://egyptian-gazette.com/wp-content/uploads/2026/12/IMG_8580.webp",
@@ -3749,11 +3832,11 @@
    "ts": 1798056067000,
    "cat": "اقتصاد",
    "country": "أمريكا",
-   "score": 59.19596377777778,
+   "score": 59.010403555555555,
    "verifiedBy": [
     "Al Jazeera English"
    ],
-   "verifiedAt": 1798073752901,
+   "verifiedAt": 1798074057295,
    "matches": 1,
    "world": true,
    "realImg": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1798056040.jpg?resize=1920%2C1080&amp;quality=80",
@@ -4616,11 +4699,11 @@
    "ts": 1798053475000,
    "cat": "سياسة",
    "country": "إسرائيل",
-   "score": 56.611963777777774,
+   "score": 56.42640355555555,
    "verifiedBy": [
     "NYT World"
    ],
-   "verifiedAt": 1798073752901,
+   "verifiedAt": 1798074057296,
    "matches": 1,
    "world": true,
    "realImg": "",
@@ -6747,12 +6830,12 @@
    "ts": 1798047686000,
    "cat": "اقتصاد",
    "country": "إيران",
-   "score": 51.42978111111111,
+   "score": 50.88868133333333,
    "verifiedBy": [
     "الجزيرة نت",
     "الشرق الأوسط"
    ],
-   "verifiedAt": 1798073173845,
+   "verifiedAt": 1798074057296,
    "matches": 2,
    "world": true,
    "realImg": "https://www.aljazeera.net/wp-content/uploads/2026/07/ap_6a630a5757e30-1784875607.jpg?resize=1920%2C1440",
@@ -8893,13 +8976,13 @@
    "ts": 1798041739000,
    "cat": "فن",
    "country": "",
-   "score": 42.43996377777778,
+   "score": 42.254403555555555,
    "verifiedBy": [
     "BBC World",
     "France 24 English",
     "DW English"
    ],
-   "verifiedAt": 1798073752903,
+   "verifiedAt": 1798074057298,
    "matches": 3,
    "world": false,
    "realImg": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/31e9/live/b5fc1c30-feff-11f1-83aa-1be806eb3ef7.jpg",
@@ -8918,7 +9001,7 @@
    "ar": {
     "title": "هوليوود تستذكر كلينت إيستوود \"الاستثنائي\" بعد وفاته عن عمر يناهز 96 عامًا",
     "summary": "دخل كلينت إيستوود في السياسة لفترة وجيزة، حيث شغل منصب عمدة مدينة كارمل في كاليفورنيا لمدة عامين في الثمانينيات. تصدر لاحقًا عناوين الأخبار في المؤتمر الوطني للحزب الجمهوري لعام 2012، حيث أيد المرشح الرئاسي ميت رومني بخطاب متجول موجه إلى كرسي فارغ يمثل الرئيس آنذاك باراك أوباما، وهو الأداء الذي قوبل بالسخرية على نطاق واسع. الرئيس الأمريكي دونالد ترامب",
-    "body": "توالت التعازي بعد وفاة الممثل والمخرج كلينت إيستوود، حيث احتفل أقرانه في هوليوود بمسيرته المهنية الشاهقة وصداقته خلف الكواليس. وقال الممثل أرنولد شوارزنيجر \"يقولون إنه لا ينبغي عليك أبدا أن تقابل أبطالك. إنهم لم يلتقوا قط بكلينت\". قال المخرج ستيفن سبيلبرغ إن إيستوود \"صنع بعضًا من أفضل الأفلام في الـ 55 عامًا الماضية\"، بينما وافقت باربرا سترايسند على أن إيستوود ترك \"بصمة لا تمحى على السينما الأمريكية\". وقال المتحدث باسم إيستوود، إن إيستوود، الذي شملت أفلامه Dirty Harry وUnforgiven وThe Good وThe Bad and The Ugly، توفي \"لأسباب طبيعية\" عن عمر ناهز 96 عامًا يوم الثلاثاء في مزرعته في كاليفورنيا. وفي تكريمه، قال شوارزنيجر إن إيستوود كان مثله الأعلى، وبعد ذلك \"أصبح الرجل الذي يظهر على الشاشة صديقي\" و\"معلمي\". وكتب شوارزنيجر في منشور على موقع X: \"كان بإمكاني أن أسأله أي شيء، ولم يتراجع أبدًا. لقد قدم أفضل نصيحة في العالم\". قال سبيلبرغ إن إيستوود كان \"صديقي\" منذ عام 1971، وعكس أن اختياراته كمخرج \"بدت سهلة لأنه كان يثق بحدسه\". وأضاف مخرج فيلم The Jaws and Jurassic Park: \"لقد أحببت التسكع معه في محل الحديث. ومع مرور الوقت سأفتقده أكثر فأكثر\".\nأشاد سترايسند بإيستوود \"لمزيجه النادر من القوة والحساسية والاستقلال الفني\". وكتبت الممثلة والمغنية، التي قدمت لإيستوود جائزتي أوسكار، على إنستغرام: \"سواء أمام الكاميرا أو خلفها، كان يجلب دائما رؤية مميزة وأصالة لا لبس فيها إلى عمله\".\nظهر إيستوود في أكثر من 60 فيلمًا خلال مسيرة مهنية امتدت لسبعة عقود. حصل على شهرة دولية بصفته \"الرجل بلا اسم\"، وهو حامل السلاح قليل الكلام في ثلاثية \"دولارات\" للمخرج الإيطالي سيرجيو ليون في الستينيات. بعد عمليات إطلاق النار المذهلة في الغرب القديم لفيلم The Good وThe Bad وThe Ugly، عاد إيستوود إلى الظهور ممسكًا بمسدس في يده في السبعينيات بصفته مفتش شرطة سان فرانسيسكو المنشق Dirty Harry. كما أصبح إيستوود أحد أكثر مخرجي هوليود شهرة. فاز بأربع جوائز أوسكار تنافسية - أفضل مخرج وأفضل فيلم عن فيلم \"Unforgiven\" عام 1992، ونفس الجوائز عن فيلم \"Million Dollar Baby\" عام 2004. وكان الرئيس الأمريكي دونالد ترامب من بين الذين أشادوا بإيستوود \"الرائع\"، وكتب على وسائل التواصل الاجتماعي أنه \"كان لديه أسلوب فريد من نوعه، والأروع على الإطلاق\". وقالت هيلاري سوانك، التي أخرجها إيستوود في العرض الذي حصل على جائزة الأوسكار لأفضل ممثلة عن فيلم Million Dollar Baby، إنه \"لم يكن أقل من السحر\". وكتبت على إنستغرام: \"لطفك، وتواضعك، ولطفك، وحضورك العميق، ونعمتك الهادئة، وروح الدعابة المضحكة، تركت بصمة لا تمحى علي\". مورجان فريمان، الذي لعب دور البطولة مع إيستوود في كليهما غير مغفور و طفل المليون دولار، أشاد بإيستوود ووصفه بأنه \"ليس مجرد مخرج أفلام أسطوري، بل صديقًا\". وقال فريمان في بيان مشترك مع المنتج السينمائي لوري ماكريري: \"لقد حظينا بشرف العمل معه وتجربة موهبته الرائعة وحكمته الهادئة وكرم روحه\". وأشادت به على \"المشاهد غير العادية التي لا تُنسى التي نسجتها معًا كممثل ومخرج ومنتج\" و\"العروض التي نحتها في فنانين آخرين وأضاءت الشاشة\". ومن بين الآخرين الذين أشادوا بمخرج Avengers جو روسو، الذي كتب على X: \"لم يكن مجرد نجم سينمائي، بل كان هوليوود\".\nوقال جيمس غان، مخرج فيلم Guardians of the Galaxy، إنه كان سيشعر \"بحزن شديد\" بسبب هذه الأخبار \"لولا الحياة الرائعة التي عاشها والإرث الرائع الذي تركه وراءه\"، مضيفاً: \"ما زال الأمر لا يمنع الدموع\".\nأطلق غان على نفسه اسم \"أحد المعجبين الكبار بكلينت إيستوود أثناء نشأته\" وقال إنه \"محظوظ بما يكفي لمقابلة كلينت، ووجده مرحًا ولطيفًا\". قال دواين جونسون إنه على الرغم من أنه لم يعمل أبدًا مع إيستوود، إلا أنه نظر إلى مثاله \"كممثل وفنان ورجل كود\". \"من خلال كل تلك العزيمة والصلابة والأوقات الصعبة والأوقات الجيدة - حافظت دائمًا على السحر والضحكة والابتسامة التي أبقت كل شيء جميلًا للغاية."
+    "body": "توالت التعازي بعد وفاة الممثل والمخرج كلينت إيستوود، حيث احتفل أقرانه في هوليوود بمسيرته المهنية الشاهقة وصداقته خلف الكواليس. وقال الممثل أرنولد شوارزنيجر \"يقولون إنه لا ينبغي عليك أبدا أن تقابل أبطالك. إنهم لم يلتقوا قط بكلينت\". قال المخرج ستيفن سبيلبرغ إن إيستوود \"صنع بعضًا من أفضل الأفلام في الـ 55 عامًا الماضية\"، بينما وافقت باربرا سترايسند على أن إيستوود ترك \"بصمة لا تمحى على السينما الأمريكية\". وقال المتحدث باسم إيستوود، إن إيستوود، الذي شملت أفلامه Dirty Harry وUnforgiven وThe Good وThe Bad and The Ugly، توفي \"لأسباب طبيعية\" عن عمر ناهز 96 عامًا يوم الثلاثاء في مزرعته في كاليفورنيا. وفي تكريمه، قال شوارزنيجر إن إيستوود كان مثله الأعلى، وبعد ذلك \"أصبح الرجل الذي يظهر على الشاشة صديقي\" و\"معلمي\". وكتب شوارزنيجر في منشور على موقع X: \"كان بإمكاني أن أسأله أي شيء، ولم يتراجع أبدًا. لقد قدم أفضل نصيحة في العالم\". قال سبيلبرغ إن إيستوود كان \"صديقي\" منذ عام 1971، وعكس أن اختياراته كمخرج \"بدت سهلة لأنه كان يثق بحدسه\". وأضاف مخرج فيلم The Jaws and Jurassic Park: \"لقد أحببت التسكع معه في محل الحديث. ومع مرور الوقت سأفتقده أكثر فأكثر\".\nأشاد سترايسند بإيستوود \"لمزيجه النادر من القوة والحساسية والاستقلال الفني\". وكتبت الممثلة والمغنية، التي قدمت لإيستوود جائزتي أوسكار، على إنستغرام: \"سواء أمام الكاميرا أو خلفها، كان يجلب دائما رؤية مميزة وأصالة لا لبس فيها إلى عمله\".\nظهر إيستوود في أكثر من 60 فيلمًا خلال مسيرة مهنية امتدت لسبعة عقود. حصل على شهرة دولية بصفته \"الرجل بلا اسم\"، وهو حامل السلاح قليل الكلام في ثلاثية \"دولارات\" للمخرج الإيطالي سيرجيو ليون في الستينيات. بعد عمليات إطلاق النار المذهلة في الغرب القديم لفيلم The Good وThe Bad وThe Ugly، عاد إيستوود إلى الظهور ممسكًا بمسدس في يده في السبعينيات بصفته مفتش شرطة سان فرانسيسكو المنشق Dirty Harry. كما أصبح إيستوود أحد أكثر مخرجي هوليود شهرة. فاز بأربع جوائز أوسكار تنافسية - أفضل مخرج وأفضل فيلم عن فيلم \"Unforgiven\" عام 1992، ونفس الجوائز عن فيلم \"Million Dollar Baby\" عام 2004. وكان الرئيس الأمريكي دونالد ترامب من بين الذين أشادوا بإيستوود \"الرائع\"، وكتب على وسائل التواصل الاجتماعي أنه \"كان لديه أسلوب فريد من نوعه، والأروع على الإطلاق\". وقالت هيلاري سوانك، التي أخرجها إيستوود في العرض الذي حصل على جائزة الأوسكار لأفضل ممثلة عن فيلم Million Dollar Baby، إنه \"لم يكن أقل من السحر\". وكتبت على إنستغرام: \"لطفك، وتواضعك، ولطفك، وحضورك العميق، ونعمتك الهادئة، وروح الدعابة المضحكة، تركت بصمة لا تمحى علي\". مورجان فريمان، الذي لعب دور البطولة مع إيستوود في كليهما غير مغفور و طفل المليون دولار، أشاد بإيستوود ووصفه بأنه \"ليس مجرد مخرج أفلام أسطوري، بل صديقًا\". وقال فريمان في بيان مشترك مع المنتج السينمائي لوري ماكريري: \"لقد حظينا بشرف العمل معه وتجربة موهبته الرائعة وحكمته الهادئة وكرم روحه\". وأشادت به على \"المشاهد غير العادية التي لا تُنسى التي نسجتها معًا كممثل ومخرج ومنتج\" و\"العروض التي نحتها في فنانين آخرين وأضاءت الشاشة\". ومن بين الآخرين الذين أشادوا بمخرج Avengers جو روسو، الذي كتب على X: \"لم يكن مجرد نجم سينمائي، بل كان هوليوود\".\nوقال جيمس غان، مخرج فيلم Guardians of the Galaxy، إنه كان سيشعر \"بحزن شديد\" بسبب هذه الأخبار \"لولا الحياة الرائعة التي عاشها والإرث الرائع الذي تركه وراءه\"، مضيفاً: \"ما زال الأمر لا يمنع الدموع\".\nأطلق غان على نفسه اسم \"أحد المعجبين الكبار بكلينت إيستوود أثناء نشأته\" وقال إنه \"محظوظ بما يكفي لمقابلة كلينت، ووجده مرحًا ولطيفًا\". قال دواين جونسون إنه على الرغم من أنه لم يعمل أبدًا مع إيستوود، إلا أنه نظر إلى مثاله \"كممثل وفنان ورجل كود\". \"من خلال كل تلك العزيمة والصلابة والأوقات الصعبة والأوقات الجيدة - كنت دائمًا تحافظ على السحر والضحكة والابتسامة التي أبقت كل شيء جميلًا للغاية."
    }
   }
  },
@@ -8960,88 +9043,6 @@
     "title": "US GDP growth was 4.3% in the third quarter",
     "summary": "US economic growth accelerated to 4.3% in the third quarter, and core inflation rose to 3.4% in November, as jobless claims stabilized and expectations for a January rate hike strengthened.",
     "body": "The US government announced that economic growth in the United States accelerated significantly during the third quarter of this year. Estimates indicate that this growth appears to have begun to slow as the end of the year approaches. The report from the Commerce Department's Bureau of Economic Analysis showed that gross domestic product rose at an annual rate of 4.3 percent last quarter. This rate is the fastest in three years without any modification to the previous figure. Estimates of fourth-quarter GDP growth range between 1.5 percent and 2.4 percent. Experts expect a slowdown in consumer spending after two consecutive quarters of strong growth due to the fading effect of tax responses and a decline in stock markets. The growth rate in consumer spending was revised down to 3.9 percent in the third quarter from 4.2 percent previously estimated. When measured in terms of income, the economy grew by 4.6 percent after the figure was revised upward from 4.4 percent."
-   }
-  }
- },
- {
-  "id": "27d6842ea0",
-  "title": "الجيش العراقي يلوح بالرد على استهداف ناقلات النفط",
-  "label": "اقتصاد، العراق",
-  "cat": "اقتصاد",
-  "ts": 1798041647000,
-  "s": {
-   "link": "https://www.skynewsarabia.com/middle-east/1913214-%D8%A7%D9%84%D8%AC%D9%8A%D8%B4-%D8%A7%D9%84%D8%B9%D8%B1%D8%A7%D9%82%D9%8A-%D9%8A%D9%84%D9%88%D8%AD-%D8%A8%D8%A7%D9%84%D8%B1%D8%AF-%D8%A7%D8%B3%D8%AA%D9%87%D8%AF%D8%A7%D9%81-%D9%86%D8%A7%D9%82%D9%84%D8%A7%D8%AA-%D8%A7%D9%84%D9%86%D9%81%D8%B7",
-   "src": "سكاي نيوز عربية",
-   "lang": "ar",
-   "ts": 1798041647000,
-   "cat": "اقتصاد",
-   "country": "العراق",
-   "score": 58.82935744444444,
-   "verifiedBy": [
-    "سكاي نيوز عربية",
-    "الشرق الأوسط"
-   ],
-   "verifiedAt": 1798056664124,
-   "matches": 3,
-   "world": true,
-   "realImg": "https://www.skynewsarabia.com/images/v1/2026/12/23/1913211/1200/630/1-1913211.jpeg",
-   "realVideo": "https://media.skynewsarabia.com/vod/1913209/1913209_480.mp4",
-   "hasRealMedia": true,
-   "imgLicensed": false,
-   "singleSource": false,
-   "breaking": false,
-   "breakingSince": 0,
-   "numbersRemoved": [],
-   "ar": {
-    "title": "الجيش العراقي يلوح بالرد على استهداف ناقلات النفط",
-    "summary": "أكد المتحدث باسم وزارة الدفاع العراقية، اللواء يحيى رسول، الأربعاء، أن جميع الخيارات متاحة أمام القيادة العسكرية للتعامل مع الهجمات التي استهدفت ناقلات النفط، مشددا على جاهزية القوات المسلحة للدفاع عن ثروات البلاد ومصالحها الاقتصادية.",
-    "body": "أكد المتحدث باسم وزارة الدفاع العراقية، اللواء يحيى رسول، الأربعاء، أن جميع الخيارات متاحة أمام القيادة العسكرية للتعامل مع الهجمات التي استهدفت ناقلات النفط، مشددا على جاهزية القوات المسلحة للدفاع عن ثروات البلاد ومصالحها الاقتصادية.\nوقال رسول، في مقابلة مع \"سكاي نيوز عربية\"، إن الأجهزة الاستخباراتية تعمل على تحديد الجهات المسؤولة عن استهداف ناقلتي نفط في البصرة ، جنوبي العراق، مشيرا إلى أن القيادة العسكرية تنتظر نتائج التحقيقات لاتخاذ الإجراءات المناسبة.\nوأضاف أن \"البصرة هي شريان الاقتصاد العراقي، ولن نسمح لأي طرف باستهداف قوت الشعب العراقي\".\nوأوضح اللواء يحيى رسول أن القوات المسلحة تتخذ إجراءات لحماية الموانئ وناقلات النفط وتأمين المياه الإقليمية العراقية، مؤكدا أن استهداف الثروات الوطنية أمر غير مقبول.\nوأقر بأن الهجمات أثرت بدرجة محدودة على عمليات تصدير النفط، مؤكدا استمرار العمل رغم الاعتداءات.\nوشدد على رفض بغداد استخدام الأراضي العراقية لتصفية الحسابات، معربا عن انفتاح العراق على التعاون والتنسيق مع دول الجوار.\nولم يستبعد المتحدث العسكري وجود صلة بين الهجمات الأخيرة والحملة الحكومية لمكافحة الفساد وتهريب النفط، مشيرا إلى احتمال سعي أطراف كانت تستفيد من عمليات التهريب إلى خلط الأوراق واستهداف المصالح الاقتصادية للعراق.\nوأكد أن الحكومة حققت نجاحات في ملاحقة المتورطين في عمليات التهريب، مشددا على استقلالية القرار العراقي والتزام القوات المسلحة بحماية سيادة البلاد ومصالح مواطنيها.\nوتأتي تصريحات رسول بعدما وجه رئيس الوزراء العراقي علي الزيدي ، خلال جلسة استثنائية للمجلس الوزاري للأمن الوطني، بتشكيل لجنتين لمتابعة تداعيات الهجمات على السفن العراقية المحملة بالنفط.\nوتتولى اللجنة الأولى، برئاسة هادي العامري ، زيارة إيران للوقوف على أسباب الاعتداءات ودوافعها، فيما كلفت اللجنة الثانية، برئاسة مستشار الأمن القومي قاسم العبودي، بالتحقيق في طبيعة الهجمات وتحديد الجهات المسؤولة عنها، وتقديم نتائجها خلال 24 ساعة.\nوحذر المجلس من أن استمرار الضربات سيؤثر في مستقبل العلاقات، دون توجيه اتهام مباشر إلى طهران بالمسؤولية عن الهجمات.\nوكان الزيدي قد شدد على أن «قوت الشعب العراقي خط أحمر»، مؤكدا عدم التساهل مع أي اعتداء يستهدف ثروات العراق أو أمن مواطنيه."
-   },
-   "en": {
-    "title": "The Iraqi army threatens to respond to the targeting of oil tankers",
-    "summary": "The spokesman for the Iraqi Ministry of Defense, Major General Yahya Rasoul, confirmed on Wednesday that all options are available to the military leadership to deal with the attacks that targeted oil tankers, stressing the readiness of the armed forces to defend the country’s wealth and economic interests.",
-    "body": "The spokesman for the Iraqi Ministry of Defense, Major General Yahya Rasoul, confirmed on Wednesday that all options are available to the military leadership to deal with the attacks that targeted oil tankers, stressing the readiness of the armed forces to defend the country’s wealth and economic interests. Rasoul said, in an interview with Sky News Arabia, that the intelligence services are working to identify the parties responsible for targeting two oil tankers in Basra, southern Iraq, indicating that the military command is awaiting the results of the investigations to take appropriate measures. He added, \"Basra is the lifeblood of the Iraqi economy, and we will not allow any party to target the livelihood of the Iraqi people.\" Major General Yahya Rasoul explained that the armed forces are taking measures to protect ports and oil tankers and secure Iraqi territorial waters, stressing that targeting national wealth is unacceptable. He acknowledged that the attacks had a limited impact on oil export operations, stressing that work would continue despite the attacks. He stressed Baghdad's refusal to use Iraqi lands to settle scores, expressing Iraq's openness to cooperation and coordination with neighboring countries. The military spokesman did not rule out a link between the recent attacks and the government campaign to combat corruption and oil smuggling, indicating the possibility that parties that were benefiting from smuggling operations were seeking to mix the cards and target Iraq’s economic interests. He stressed that the government had achieved successes in pursuing those involved in smuggling operations, stressing the independence of the Iraqi decision and the commitment of the armed forces to protect the country’s sovereignty and the interests of its citizens. Rasoul's statements come after Iraqi Prime Minister Ali al-Zaidi directed, during an extraordinary session of the Ministerial Council for National Security, the formation of two committees to follow up on the repercussions of the attacks on Iraqi ships loaded with oil. The first committee, headed by Hadi Al-Amiri, will visit Iran to find out the causes and motives of the attacks, while the second committee, headed by National Security Advisor Qasim Al-Aboudi, will be tasked with investigating the nature of the attacks, identifying the parties responsible for them, and presenting its results within 24 hours. The Council warned that the continuation of the strikes would affect the future of relations, without directly accusing Tehran of responsibility for the attacks. Al-Zaidi had stressed that “the strength of the Iraqi people is a red line,” stressing that any attack targeting Iraq’s wealth or the security of its citizens will not be tolerated."
-   }
-  }
- },
- {
-  "id": "228f386e0d",
-  "title": "إسبانيا تقاطع يوروفيجن للعام الثاني احتجاجا على مشاركة إسرائيل",
-  "label": "عربي، إسرائيل",
-  "cat": "عربي",
-  "ts": 1798041251000,
-  "s": {
-   "link": "https://alquds.com/ar/posts/531685-spain-boycotts-eurovision-over-israel",
-   "src": "القدس العربي دولي",
-   "lang": "ar",
-   "ts": 1798041251000,
-   "cat": "عربي",
-   "country": "إسرائيل",
-   "score": 58.65754777777778,
-   "verifiedBy": [
-    "القدس العربي دولي",
-    "الشرق الأوسط"
-   ],
-   "verifiedAt": 1798043456111,
-   "matches": 2,
-   "world": true,
-   "realImg": "https://cdn.alquds.com/uploads/5936b5a006c49d2e397113797bb35096.jpg",
-   "realVideo": "",
-   "hasRealMedia": true,
-   "imgLicensed": false,
-   "singleSource": false,
-   "breaking": false,
-   "breakingSince": 0,
-   "numbersRemoved": [],
-   "ar": {
-    "title": "إسبانيا تقاطع يوروفيجن للعام الثاني احتجاجا على مشاركة إسرائيل",
-    "summary": "أعلنت هيئة الإذاعة والتلفزيون الإسبانية أن إسبانيا لن تشارك في نسخة العام المقبل من مسابقة الأغنية الأوروبية «يوروفيغن» احتجاجاً على مشاركة إسرائيل.",
-    "body": "أعلنت هيئة الإذاعة والتلفزيون الإسبانية العامة قرارها بعدم المشاركة في مسابقة يوروفيجن للأغنية للعام الثاني على التوالي. جاء الإعلان بعد اجتماع مجلس إدارة الهيئة الذي عقد يوم الأربعاء.\nأوضحت الهيئة أن القرار يعكس استمرار الاحتجاج على مشاركة إسرائيل في المسابقة بسبب الحرب الدائرة في غزة. وأكد رئيس الهيئة أن المقاطعة الجديدة تأتي تعبيرا عن موقف متجدد من القضية.\nتحظى القضية الفلسطينية بدعم واسع داخل إسبانيا حيث وصف رئيس الوزراء المنتهية ولايته بيدرو سانشيز الحرب في غزة بأنها إبادة جماعية. ويأتي القرار الإسباني منسجما مع هذا التوجه الشعبي والرسمي.\nانضمت إسبانيا بهذا القرار إلى هولندا وإيرلندا اللتين أعلنتا سابقا عزمهما مقاطعة المسابقة المقرر إقامتها في مدينة بورغاس البلغارية خلال شهر أيار. ويؤكد هذا التوافق الأوروبي على رفض توفير منصة لإسرائيل.\nأشارت منظمة العفو الدولية في إسبانيا إلى أن القرار يرسل رسالة واضحة بعدم جواز تقديم أي منبر يبرر الإبادة الجماعية والتطهير العرقي والفصل العنصري بحق الشعب الفلسطيني. وتعد إسبانيا من أكبر المساهمين الماليين في تمويل الجهة المنظمة للمسابقة.\nفي سياق متصل أعلنت جمهورية التشيك عدم مشاركتها في النسخة المقبلة من المسابقة بسبب تقليص متوقع في موازنة هيئتها الإذاعية العامة بعد الانتقال إلى نظام التمويل الحكومي المباشر."
-   },
-   "en": {
-    "title": "Spain boycotts Eurovision for the second year in protest against Israel's participation",
-    "summary": "The Spanish Radio and Television Corporation announced that Spain will not participate in next year's edition of the Eurovision Song Contest in protest against Israel's participation.",
-    "body": "The Spanish public broadcaster, Radio and Television, announced its decision not to participate in the Eurovision Song Contest for the second year in a row. The announcement came after the Authority's Board of Directors meeting held on Wednesday. The authority explained that the decision reflects the continued protest against Israel’s participation in the competition due to the ongoing war in Gaza. The head of the authority confirmed that the new boycott comes as an expression of a renewed position on the issue. The Palestinian cause enjoys broad support within Spain, with outgoing Prime Minister Pedro Sanchez describing the war in Gaza as genocide. The Spanish decision is consistent with this popular and official trend. With this decision, Spain joined the Netherlands and Ireland, which previously announced their intention to boycott the competition scheduled to be held in the Bulgarian city of Burgas during the month of May. This European consensus confirms the refusal to provide a platform for Israel. Amnesty International in Spain indicated that the resolution sends a clear message that it is inadmissible to provide any platform that justifies genocide, ethnic cleansing and apartheid against the Palestinian people. Spain is one of the largest financial contributors to funding the competition’s organizer. In a related context, the Czech Republic announced that it will not participate in the next edition of the competition due to an expected reduction in the budget of its public broadcaster after moving to the direct government funding system."
    }
   }
  }
