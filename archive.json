@@ -1,5 +1,88 @@
 [
  {
+  "id": "6800ed86a5",
+  "title": "فرنسا: تم تغيير مواعيد الانتخابات الرئاسية لعام 2027",
+  "label": "سياسة، فرنسا",
+  "cat": "سياسة",
+  "ts": 1798106394000,
+  "s": {
+   "link": "https://www.france24.com/en/video/20261224-france-2027-presidential-election-dates-changed",
+   "src": "France 24 English",
+   "lang": "en",
+   "ts": 1798106394000,
+   "cat": "سياسة",
+   "country": "فرنسا",
+   "score": 67.96038961111111,
+   "verifiedBy": [
+    "France 24 English"
+   ],
+   "verifiedAt": 1798106464747,
+   "matches": 3,
+   "world": true,
+   "realImg": "https://s.france24.com/media/display/fac4c424-ff7d-11f1-be36-216aed18483f/w:1280/p:16x9/EN-20261224-100931-101124-CS.jpg",
+   "realVideo": "",
+   "hasRealMedia": true,
+   "imgLicensed": false,
+   "singleSource": true,
+   "breaking": true,
+   "breakingSince": 1798106464747,
+   "numbersRemoved": [],
+   "en": {
+    "title": "France: 2027 presidential election dates changed",
+    "summary": "France's two-round presidential election has been brought forward to April 11 and 25, the Élysée Palace announced Wednesday, ending weeks of speculation after right-wing parties had protested initial plans to hold the runoff vote the day after May Day rallies. Andrew Smith, Reader in Modern History at Queen Mary University of London, shares further insights.",
+    "body": "One of your browser extensions seems to be blocking the video player from loading. To watch this content, you may need to disable it on this site.\nFrance has brought forward the second round of its 2027 presidential election to April 25, instead of May 2. The change follows objections from several potential candidates, who warned that the original date could complicate campaigning and coincide with Labour Day demonstrations, potentially disrupting the vote."
+   },
+   "ar": {
+    "title": "فرنسا: تم تغيير مواعيد الانتخابات الرئاسية لعام 2027",
+    "summary": "أعلن قصر الإليزيه، اليوم الأربعاء، تقديم موعد إجراء الانتخابات الرئاسية المقررة على جولتين في 11 و25 أبريل، منهيا بذلك أسابيع من التكهنات بعد أن احتجت الأحزاب اليمينية على الخطط الأولية لإجراء جولة الإعادة في اليوم التالي لمسيرات عيد العمال. يشاركنا أندرو سميث، قارئ التاريخ الحديث بجامعة كوين ماري في لندن، المزيد من الأفكار.",
+    "body": "يبدو أن أحد ملحقات متصفحك يمنع مشغل الفيديو من التحميل. لمشاهدة هذا المحتوى، قد تحتاج إلى تعطيله على هذا الموقع. قدمت فرنسا موعد الجولة الثانية من انتخاباتها الرئاسية لعام 2027 إلى 25 أبريل، بدلا من 2 مايو. ويأتي هذا التغيير في أعقاب اعتراضات من العديد من المرشحين المحتملين، الذين حذروا من أن الموعد الأصلي قد يؤدي إلى تعقيد الحملات الانتخابية ويتزامن مع مظاهرات عيد العمال، مما قد يؤدي إلى تعطيل التصويت."
+   }
+  }
+ },
+ {
+  "id": "96dafc6424",
+  "title": "سبيس إكس تخطط لشراء رقائق إنفيديا بـ مليار دولار",
+  "label": "تكنولوجيا",
+  "cat": "تكنولوجيا",
+  "ts": 1798106382000,
+  "s": {
+   "link": "https://www.skynewsarabia.com/business/1913370-%D8%B3%D8%A8%D9%8A%D8%B3-%D8%A5%D9%83%D8%B3-%D8%AA%D8%AE%D8%B7%D8%B7-%D9%84%D8%B4%D8%B1%D8%A7%D8%A1-%D8%B1%D9%82%D8%A7%D8%A6%D9%82-%D8%A5%D9%86%D9%81%D9%8A%D8%AF%D9%8A%D8%A7-%D8%A8250-%D9%85%D9%84%D9%8A%D8%A7%D8%B1-%D8%AF%D9%88%D9%84%D8%A7%D8%B1-2027",
+   "src": "سكاي نيوز عربية",
+   "lang": "ar",
+   "ts": 1798106382000,
+   "cat": "تكنولوجيا",
+   "country": "",
+   "score": 61.953056277777776,
+   "verifiedBy": [
+    "سكاي نيوز عربية"
+   ],
+   "verifiedAt": 1798106464748,
+   "matches": 1,
+   "world": false,
+   "realImg": "https://www.skynewsarabia.com/images/v1/2026/12/24/1913366/1200/630/1-1913366.JPG",
+   "realVideo": "",
+   "hasRealMedia": true,
+   "imgLicensed": false,
+   "singleSource": true,
+   "breaking": true,
+   "breakingSince": 1798106464748,
+   "numbersRemoved": [
+    "250",
+    "2027"
+   ],
+   "ar": {
+    "title": "سبيس إكس تخطط لشراء رقائق إنفيديا بـ مليار دولار",
+    "summary": "تعتزم شركة سبيس إكس (SpaceX)، المملوكة للملياردير الأميركي إيلون ماسك، شراء رقائق متقدمة للذكاء الاصطناعي من شركة إنفيديا (Nvidia) بقيمة تصل إلى مليار دولار خلال عام، في خطوة تعكس تعمق الشراكة بين الشركتين وتسارع استثمارات ماسك في البنية التحتية للذكاء الاصطناعي",
+    "body": "تعتزم شركة سبيس إكس (SpaceX)، المملوكة للملياردير الأميركي إيلون ماسك، شراء رقائق متقدمة للذكاء الاصطناعي من شركة إنفيديا (Nvidia) بقيمة تصل إلى 250 مليار دولار خلال عام 2027، في خطوة تعكس تعمق الشراكة بين الشركتين وتسارع استثمارات ماسك في البنية التحتية للذكاء الاصطناعي.\nوبحسب تقرير نشرته صحيفة نيويورك تايمز، أمس الأربعاء، تتضمن خطة المشتريات المزمعة حصول سبيس إكس على أسعار تفضيلية وأولوية في الحصول على المكونات و الرقائق المتقدمة ، بما يسمح لها بتجاوز قوائم الانتظار المعتادة لدى إنفيديا .\nوتعادل قيمة المشتريات المحتملة نحو ثلث المبيعات المتوقعة لإنفيديا خلال عام 2027، والبالغة نحو 700 مليار دولار.\nأفادت نيويورك تايمز بأن إنفيديا قدمت لسبيس إكس مجموعة من الامتيازات التي تتجاوز الترتيبات التجارية التقليدية بين الموردين والعملاء.\nوتشمل هذه الامتيازات أسعاراً مخفضة للرقائق، وأولوية في الحصول على المكونات، وتسريع عمليات التسليم والصيانة.\nكما أرسلت إنفيديا عشرات المهندسين للمساعدة في تطوير مراكز البيانات التابعة لسبيس إكس.\nومن شأن هذه التسهيلات أن تمنح شركة ماسك قدرة أكبر على تسريع بناء بنيتها التحتية الحاسوبية ، في وقت يشهد فيه الطلب العالمي على رقائق الذكاء الاصطناعي المتقدمة ارتفاعاً كبيراً.\nبحسب التقرير، تستند الشراكة بين الشركتين إلى علاقة شخصية وثيقة تجمع الرئيس التنفيذي لسبيس إكس إيلون ماسك والرئيس التنفيذي لإنفيديا جنسن هوانغ .\nوأشار التقرير إلى أن هذه الشراكة كانت ستتعرض لضربة كبيرة لو جرى إبعاد هوانغ نهائياً عن قيادة إنفيديا بعد الفضيحة التي أحاطت به مؤخراً.\nتشغل وحدة الذكاء الاصطناعي التابعة لسبيس إكس نحو مليوني رقاقة متقدمة من إنفيديا، ما يمنح الشركة قدرات حوسبية ضخمة.\nولا تستخدم سبيس إكس هذه القدرات لتطوير أنظمتها الخاصة فحسب، بل تؤجر جزءاً منها لشركات منافسة، من بينها أنثروبيك (Anthropic) وغوغل (Google).\nوبحسب التقرير، تحقق هذه الأنشطة إيرادات بمليارات الدولارات شهرياً، وأصبحت أكبر مصدر لإيرادات الشركة.\nويعكس ذلك التحول المتزايد في نموذج أعمال سبيس إكس، مع توسعها في تقديم خدمات الحوسبة المرتبطة بالذكاء الاصطناعي.\nارتفع الإنفاق الرأسمالي لسبيس إكس بنحو خمسة أضعاف خلال الفترة بين عامي 2023 و2025، مع التوسع الكبير في بناء البنية التحتية الحاسوبية.\nوخلال الأشهر التسعة الأولى من عام 2026، أنفقت الشركة 48.1 مليار دولار.\nكما توقعت إنفاق ما بين 35 و40 مليار دولار إضافية خلال الربع الرابع من العام.\nوبحسب تقديرات المحللين، قد يتجاوز إجمالي التدفقات النقدية الخارجة من سبيس إكس ما تولده من سيولة بنحو 289 مليار دولار خلال الفترة من 2026 إلى 2028.\nوتعكس هذه الأرقام حجم الرهان المالي الذي تضعه الشركة على التوسع في الذكاء الاصطناعي.\nبالتوازي مع مشترياتها الضخمة من إنفيديا، تعمل سبيس إكس بالتعاون مع تسلا ( Tesla ) على تطوير منشأة خاصة لتصنيع الرقائق في ولاية تكساس .\nويحمل المشروع اسم تيرافاب (Terafab)، وتبلغ قيمته الاستثمارية نحو 16.8 مليار دولار.\nويستند المشروع إلى منشأة أولية للبحث والتطوير في مجمع غيغا تكساس بمدينة أوستن، إلى جانب شراكة تصنيع مع شركة إنتل ( Intel ).\nيستهدف مشروع تيرافاب إنتاج أولى الرقائق التجريبية بحلول منتصف عام 2027.\nكما يطمح إلى بدء الإنتاج التجاري واسع النطاق في موعد مبكر قد يصل إلى أواخر عام 2028.\nويصف الموقع الإلكتروني للمشروع هذه المبادرة بأنها: \"أعظم جهد لبناء الرقائق على الإطلاق\".\nويمثل المشروع محاولة من ماسك لتطوير قدرات مستقلة في صناعة المعالجات، بالتزامن مع استمرار اعتماده الكبير على رقائق إنفيديا.\nشهدت العلاقة بين ماسك وهوانغ اختباراً مهماً الشهر الماضي، عندما أُبعد رئيس إنفيديا مؤقتاً عن منصبه بعد إقراره بعلاقة خارج إطار الزواج، يُعتقد أنها كانت مع امرأة مرتبطة بالاستخبارات الصينية ومتورطة في تهريب رقائق الشركة إلى الصين، وفقاً للتقرير.\nوسارع ماسك إلى الدفاع عن هوانغ، معتبراً أنه شخصية لا يمكن الاستغناء عنها في قطاع التكنولوجيا.\nوخلال مشاركته في قمة ديل بوك (DealBook) التي تنظمها نيويورك تايمز، شبه ماسك إبعاد هوانغ عن إنفيديا بطرد أسطورة كرة السلة مايكل جوردان من فريقه.\nكما طالب مراراً بإعادة هوانغ عبر منصات التواصل الاجتماعي، ووقع عريضة تدعم عودته.\nوذهب إلى حد عرض توظيف هوانغ بنفسه إذا قررت إنفيديا الاستغناء عنه نهائياً.\nتعكس خطة مشتريات الرقائق المحتملة حجم الترابط المتزايد بين سبيس إكس وإنفيديا، في وقت تتسابق فيه شركات التكنولوجيا على تأمين قدرات حوسبية ضخمة لتطوير نماذج الذكاء الاصطناعي المتقدمة.\nوبالنسبة إلى إنفيديا، قد تمثل المشتريات المزمعة مصدراً هائلاً للإيرادات خلال عام 2027.\nأما سبيس إكس،"
+   },
+   "en": {
+    "title": "SpaceX plans to buy Nvidia chips for $1 billion",
+    "summary": "SpaceX, owned by American billionaire Elon Musk, intends to purchase advanced artificial intelligence chips from Nvidia at a value of up to one billion dollars within a year, in a move that reflects the deepening of the partnership between the two companies and the acceleration of Musk’s investments in artificial intelligence infrastructure.",
+    "body": "SpaceX, owned by American billionaire Elon Musk, intends to purchase advanced artificial intelligence chips from Nvidia at a value of up to $250 billion during the year 2027, in a move that reflects the deepening of the partnership between the two companies and the acceleration of Musk’s investments in artificial intelligence infrastructure. According to a report published by the New York Times, yesterday, Wednesday, the planned procurement plan includes SpaceX obtaining preferential prices and priority in obtaining advanced components and chips, allowing it to bypass the usual waiting lists at Nvidia. The value of the potential purchases is equivalent to about a third of Nvidia's expected sales during 2027, amounting to about $700 billion. Nvidia has offered SpaceX a range of perks that go beyond traditional business arrangements between suppliers and customers, the New York Times reported. These benefits include discounted chip prices, priority access to components, and accelerated deliveries and maintenance. Nvidia also sent dozens of engineers to help develop SpaceX's data centers. These facilities would give Musk's company greater ability to accelerate the construction of its computing infrastructure, at a time when global demand for advanced artificial intelligence chips is witnessing a significant rise. According to the report, the partnership between the two companies is based on a close personal relationship between SpaceX CEO Elon Musk and NVIDIA CEO Jensen Huang. The report indicated that this partnership would have suffered a major blow if Huang had been permanently removed from the leadership of NVIDIA after the scandal that surrounded him recently. SpaceX's AI unit powers about two million advanced Nvidia chips, giving the company huge computing capabilities. SpaceX not only uses these capabilities to develop its own systems, but also leases part of them to competing companies, including Anthropic and Google. According to the report, these activities generate billions of dollars in revenue each month, and have become the company's largest source of revenue. This reflects the increasing shift in SpaceX's business model, as it expands into providing computing services related to artificial intelligence. SpaceX's capital spending increased nearly five-fold between 2023 and 2025, with a significant expansion in building out computing infrastructure. During the first nine months of 2026, the company spent $48.1 billion. It also expected to spend between 35 and 40 billion additional dollars during the fourth quarter of the year. According to analysts' estimates, SpaceX's total cash flows may exceed the liquidity it generates by about $289 billion during the period from 2026 to 2028. These numbers reflect the size of the financial bet that the company is placing on expanding artificial intelligence. In parallel with its huge purchases from Nvidia, SpaceX is working in cooperation with Tesla to develop a special chip manufacturing facility in Texas. The project is called Terafab, and its investment value is about $16.8 billion. The project is based on an initial R&D facility at the Giga Texas campus in Austin, along with a manufacturing partnership with Intel. The TerraFab project aims to produce its first experimental chips by mid-2027. It also aspires to begin large-scale commercial production as early as late 2028. The project's website describes the initiative as \"the greatest chip-building effort ever.\" The project represents an attempt by Musk to develop independent capabilities in the processor industry, in conjunction with his continued heavy reliance on Nvidia chips. The relationship between Musk and Huang witnessed an important test last month, when the head of Nvidia was temporarily removed from his position after admitting to an extramarital affair, believed to be with a woman linked to Chinese intelligence and involved in smuggling the company’s chips into China, according to the report. Musk was quick to defend Huang, considering him an indispensable figure in the technology sector. During his participation in the DealBook Summit organized by the New York Times, Musk likened Huang's removal from Nvidia to the expulsion of basketball legend Michael Jordan from his team. He also repeatedly called for Huang's return on social media platforms, and signed a petition supporting his return. He went so far as to offer to hire Huang himself if Nvidia decided to let go of him permanently. The potential chip purchases plan reflects the growing interdependence between SpaceX and NVIDIA, at a time when technology companies are racing to secure massive computing power to develop advanced artificial intelligence models. For Nvidia, the planned purchases could represent a huge source of revenue during 2027. As for SpaceX,"
+   }
+  }
+ },
+ {
   "id": "534e2cd541",
   "title": "قتل على الأقل في تفجير شمال غرب باكستان",
   "label": "سياسة، باكستان",
@@ -12,12 +95,12 @@
    "ts": 1798106108000,
    "cat": "سياسة",
    "country": "باكستان",
-   "score": 85.97332988888888,
+   "score": 85.78561183333333,
    "verifiedBy": [
     "Egyptian Gazette",
     "Gulf News"
    ],
-   "verifiedAt": 1798106160272,
+   "verifiedAt": 1798106464746,
    "matches": 2,
    "world": true,
    "realImg": "https://egyptian-gazette.com/wp-content/uploads/2026/12/images-6-2.webp",
@@ -96,11 +179,11 @@
    "ts": 1798105571000,
    "cat": "رياضة",
    "country": "",
-   "score": 43.64516322222222,
+   "score": 43.457445166666666,
    "verifiedBy": [
     "الشرق الأوسط"
    ],
-   "verifiedAt": 1798106160276,
+   "verifiedAt": 1798106464749,
    "matches": 1,
    "world": false,
    "realImg": "https://static.srpcdigital.com/styles/1200x600/public/2026-12/1923380.png.webp?VersionId=kNkpbTDAAy1AtKJYoQRWlWrtMv3JzJFu",
@@ -136,13 +219,13 @@
    "ts": 1798105548000,
    "cat": "عربي",
    "country": "تونس",
-   "score": 59.631107666666665,
+   "score": 59.44338961111111,
    "verifiedBy": [
     "الشرق الأوسط",
     "القدس العربي دولي",
     "الجزيرة نت"
    ],
-   "verifiedAt": 1798106160274,
+   "verifiedAt": 1798106464748,
    "matches": 3,
    "world": true,
    "realImg": "https://static.srpcdigital.com/styles/1200x600/public/2026-12/1923397.jpeg.webp?VersionId=9p2rpq0K3aKthJYabXPcIjf_HrTfilMe",
@@ -178,15 +261,15 @@
    "ts": 1798105095000,
    "cat": "سياسة",
    "country": "لبنان",
-   "score": 68.35427433333334,
+   "score": 68.16655627777777,
    "verifiedBy": [
     "BBC عربي",
     "القدس العربي"
    ],
-   "verifiedAt": 1798106160273,
+   "verifiedAt": 1798106464747,
    "matches": 2,
    "world": true,
-   "realImg": "https://ichef.bbci.co.uk/news/1200/branded_arabic/6371/live/5d773530-fee7-11f1-b9c5-a5d8fb8034de.jpg",
+   "realImg": "https://ichef.bbci.co.uk/news/1200/branded_arabic/3344/live/25e24000-febb-11f1-b629-6b90790b66f4.jpg",
    "realVideo": "",
    "hasRealMedia": true,
    "imgLicensed": false,
@@ -197,12 +280,12 @@
    "ar": {
     "title": "حزب الله اللبناني يُعلّق \"التحركات الشعبية\" يومي الخميس والجمعة، على أن تُستأنف بعد انتهاء عيد الميلاد",
     "summary": "بيروت: أعلن “حزب الله” تعليق جميع احتجاجاته في الشوارع الخميس والجمعة، بمناسبة عيد الميلاد، على أن تُستأنف بعد انتهائه. وقال الحزب في بيان، إنه يجب التأكيد على “حق شعبنا في مقاومة المحتل، وتحرير أرضه، والعودة إلى قراه، وإعادة إعمارها، وتحرير الأسرى”. وتابع: “كذلك بناء دولة عادلة وقادرة تحمي جميع أبنائها وتلتزم الميثاق والدستور”. وجدد الحزب [",
-    "body": "قال رئيس الحكومة اللبنانية، نواف سلام، يوم الأربعاء، إنه أعطى توجيهات بـ \"ضرورة إبداء مزيد من الحزم في التعامل\" مع من وصفهم بـ \"مثيري الشغب\"، و\"التشدّد في ملاحقة المرتكبين أمام القضاء المختصّ لينالوا عقابهم\"، وذلك إثر ما وصفه بالتصعيد وقطع الطرقات في بيروت.\nفيما أكد وزير الداخلية اللبناني، أحمد الحجار \"ضرورة التشدد في الإجراءات والتدابير الأمنية، والتعامل بحزم مع أي أعمال شغب أو إخلال بالنظام العام أو أي تجاوز من شأنه المساس بأمن المواطنين وسلامتهم\"، وفقاً لوسائل إعلام لبنانية.\nيأتي هذا بعدما أعُيد فتح الطرقات المغلقة في العاصمة اللبنانية بيروت في تمام الساعة الثانية عشرة من ظهر الأربعاء، عقب انسحاب مناصرين لجماعة حزب الله منها.\nوكان مؤيدو الحزب، قد أغلقوا في وقت مبكر من صباح اليوم، عدة طرقات في العاصمة اللبنانية بما في ذلك الطريق الرئيسي المؤدي إلى مطار بيروت الدولي، عبر حرق الإطارات وإلقاء النفايات وتعطيل حركة المرور عبر سواتر ترابية.\nورغم أن الاحتجاجات شهدت انتشاراً أمنياً مكثفاً على مداخل العاصمة، فقد أكدت مراسلة بي بي سي عربي في بيروت كارين طربيه أن الطرقات لم تفتح بالقوة، بل بانسحاب المتظاهرين.\nوقال متظاهرون لبي بي سي، إنهم سيعودون في وقت لاحق، لكن في ما يتعلق بهذه الإغلاقات \"فانتهى\".\nفي الأثناء، وجّه الأمين العام لحزب الله، نعيم قاسم، رسالة شكر إلى من وصفهم بـ \"شعب المقاومة\" بمناسبة ما قال إنه \"اليوم العشرين للتجمع الشعبي الكبير دفاعاً عن الوجود،\"، وقال قاسم في رسالته إن لبنان \"سيبقى وطناً نهائياً لجميع أبنائه، وسيقاوم الجيش والشعب والمقاومة بشرف وإباء ومن دون حدود، ولن يكون لبنان موطئاً للطاغية الأمريكي والعدو الإسرائيلي. لبنان لأجدادنا وآبائنا وسيبقى لأبنائنا ومستقبل أجيالنا\"، على حد تعبيره.\nوشكر الأمين العام لحزب الله \"الجيش اللبناني والأجهزة الأمنية التي واكبت الحشود الضخمة المشاركة\".\nوفي شأن الإغلاقات لليوم الثالث والعشرين على التوالي، وصفت طربيه إغلاقات الطرق بـ\"الكبيرة\" وأنها أدت إلى شل الحركة في مناطق عدة. وقالت إن سحابة سوداء غطّت سماء العاصمة نتيجة حرق الإطارات.\nوشوهدت ازدحامات مرورية خانقة خصوصاً على طريق المطار حيث أفرغت شاحنات أتربة لتشكيل سواتر. كما شوهدت كذلك حاويات نفايات مقلوبة وركاماً يسدّ بعض الطرق.\nوتداول مناصرون للحزب دعوة عبر منصات التواصل الاجتماعي إلى \"اعتصامات وتحركات احتجاجية في عدد من المناطق اللبنانية.. استنكاراً لمحاولات السلطة طمس جريمة الاعتداء على المتظاهرين\".\nوفي معلومات لم يتسنَّ لبي بي سي التأكد منها، فإن حزب الله قد يُعلن نوعاً من الهدنة لمدة يومين تزامناً مع عيد الميلاد المجيد، دون أي تأكيدات رسمية حتى الآن.\nأمّا بالنسبة لحركة الطيران، فلم ترد تقارير عن إلغاء أو تأجيل للرحلات، رغم إغلاق الطرقات المؤدية للمطار.\nوقالت مراسلة بي بي سي عربي، إن بعض المسافرين عمدوا إلى النزول في آخر نقطة يمكن الوصول إليها بالسيارة، ثم أكملوا مسيرهم مشياً على الأقدام وهم يجرّون أمتعتهم إلى المطار.\nووصف لبنانيون تحدثوا لبرنامج يوميات الشرق الأوسط عبر بي بي سي عربي، كيف أثر الإغلاق المستمر للطرق على حياتهم اليومية.\nوأشار شخص يعمل سائقاً لتوصيل الطلبات، إلى انخفاض دخله بشكل كبير على خلفية إغلاق الطرق، بينما تحدث آخر عن تأثر مصدر رزقه بشدة بعدما لم يتمكن من دخول العاصمة اللبنانية.\nفي حين، قالت امرأة إنها اضطرت إلى الذهاب إلى المطار سيراً على الأقدام، في ظل عدم وجود وسيلة للوصول إليه.\nوكانت الاحتجاجات بلغت ذروتها الأحد بتظاهرة في وسط بيروت قرب مقر رئاسة الحكومة، تخللتها كلمة عبر الشاشة لنعيم قاسم، وأفاد مصدر أمني في حينها بمشاركة نحو 200 ألف شخص.\nوقُتل شخص أثناء إطلاق نار استهدف محتجين كانوا في طريق العودة من التظاهرة، بحسب ما أفاد الجيش اللبناني. وهذه أول حالة وفاة في صفوف مناصري حزب الله منذ بدء التحركات.\nفي السياق، قالت السلطات اللبنانية اليوم الأربعاء، إنها أوقفت لبنانياً يشتبه بتورطه في حادثة إطلاق النار التي وقعت في منطقة الكولا في العاصمة اللبنانية، وفقاً لما نقلته وكالة الأنباء اللبنانية الرسمية عن المديرية العامة لأمن الدولة.\nويحتج أنصار الحزب منذ أن قرّرت الحكومة في الأول من ديسمبر/كانون الأول، إحالة قضية شحنة من المتفجرات تزن نصف طن، ضُبطت في أكتوبر/تشرين الأول أثناء نقلها من شرق لبنان باتجاه بيروت، على المجلس العدلي، وهي أعلى هيئة قضائية جزائية استثنائية في البلاد.\nوشدّد الحزب في وقت سابق على أن الشحنة جزء من ترسانته المخصصة لمواجهة إسرائيل، وطالب الحكومة بالتراجع عن قرارها، إلى جانب قرار اتخذته في مارس/آذار بحظر الأنشطة العسكرية للحزب.\nفي حين تؤكد الحكومة أنها لن تتراجع عن القرارين، في إطار مساعيها"
+    "body": "أصدر حزب الله اللبناني بياناً يوم الخميس، أعلن من خلاله تعليق ما أسماه بـ\"التحركات الشعبية\" يومي الخميس والجمعة بمناسبة عيد الميلاد المجيد.\nوقال الحزب: \"حرصاً منّا على شركائنا في الوطن لإحياء عيد الميلاد، نعلن تعليق جميع التحركات الشعبية يومي الخميس والجمعة، على أن يتم استئناف هذه التحركات بعد انتهاء المناسبة\".\nوأضاف أن \"الشعب خرج في أضخم تجمع تاريخي في بيروت ليدافع عن حقوقه، وسيواصل تحركه السلمي ضدّ قرارات السلطة الجائرة بحقّ المقاومة وجمهورها\".\nوتابع أن \"إنّ مناسبة الميلاد يجب أن تكون فرصة لهذه السلطة لمراجعة حساباتها ورهاناتها، والعودة عن قراراتها الظالمة\"، وذلك في إشارة إلى قرار الحكومة اللبنانية إحالة ملف قضية متفجرات المعروفة بقضية \"ضهر البيدر\" إلى المجلس العدلي.\nفيما قال رئيس الحكومة اللبنانية، نواف سلام، يوم الأربعاء، إنه أعطى توجيهات بـ \"ضرورة إبداء مزيد من الحزم في التعامل\" مع من وصفهم بـ \"مثيري الشغب\"، و\"التشدّد في ملاحقة المرتكبين أمام القضاء المختصّ لينالوا عقابهم\"، وذلك إثر ما وصفه بالتصعيد وقطع الطرقات في بيروت.\nفيما أكد وزير الداخلية اللبناني، أحمد الحجار \"ضرورة التشدد في الإجراءات والتدابير الأمنية، والتعامل بحزم مع أي أعمال شغب أو إخلال بالنظام العام أو أي تجاوز من شأنه المساس بأمن المواطنين وسلامتهم\"، وفقاً لوسائل إعلام لبنانية.\nيأتي هذا بعدما أعُيد فتح الطرقات المغلقة في العاصمة اللبنانية بيروت في تمام الساعة الثانية عشرة من ظهر الأربعاء، عقب انسحاب مناصرين لجماعة حزب الله منها.\nوكان مؤيدو الحزب، قد أغلقوا في وقت مبكر من صباح اليوم، عدة طرقات في العاصمة اللبنانية بما في ذلك الطريق الرئيسي المؤدي إلى مطار بيروت الدولي، عبر حرق الإطارات وإلقاء النفايات وتعطيل حركة المرور عبر سواتر ترابية.\nورغم أن الاحتجاجات شهدت انتشاراً أمنياً مكثفاً على مداخل العاصمة، فقد أكدت مراسلة بي بي سي عربي في بيروت كارين طربيه أن الطرقات لم تفتح بالقوة، بل بانسحاب المتظاهرين.\nوقال متظاهرون لبي بي سي، إنهم سيعودون في وقت لاحق، لكن في ما يتعلق بهذه الإغلاقات \"فانتهى\".\nفي الأثناء، وجّه الأمين العام لحزب الله، نعيم قاسم، رسالة شكر إلى من وصفهم بـ \"شعب المقاومة\" بمناسبة ما قال إنه \"اليوم العشرين للتجمع الشعبي الكبير دفاعاً عن الوجود،\"، وقال قاسم في رسالته إن لبنان \"سيبقى وطناً نهائياً لجميع أبنائه، وسيقاوم الجيش والشعب والمقاومة بشرف وإباء ومن دون حدود، ولن يكون لبنان موطئاً للطاغية الأمريكي والعدو الإسرائيلي. لبنان لأجدادنا وآبائنا وسيبقى لأبنائنا ومستقبل أجيالنا\"، على حد تعبيره.\nوشكر الأمين العام لحزب الله \"الجيش اللبناني والأجهزة الأمنية التي واكبت الحشود الضخمة المشاركة\".\nوفي شأن إغلاقات يوم الأربعاء، وصفت طربيه إغلاقات الطرق بـ\"الكبيرة\" وأنها أدت إلى شل الحركة في مناطق عدة. وقالت إن سحابة سوداء غطّت سماء العاصمة نتيجة حرق الإطارات.\nوشوهدت ازدحامات مرورية خانقة خصوصاً على طريق المطار حيث أفرغت شاحنات أتربة لتشكيل سواتر. كما شوهدت كذلك حاويات نفايات مقلوبة وركاماً يسدّ بعض الطرق.\nوتداول مناصرون للحزب دعوة عبر منصات التواصل الاجتماعي إلى \"اعتصامات وتحركات احتجاجية في عدد من المناطق اللبنانية.. استنكاراً لمحاولات السلطة طمس جريمة الاعتداء على المتظاهرين\".\nأمّا بالنسبة لحركة الطيران، فلم ترد تقارير عن إلغاء أو تأجيل للرحلات، رغم إغلاق الطرقات المؤدية للمطار.\nوقالت مراسلة بي بي سي عربي، إن بعض المسافرين عمدوا إلى النزول في آخر نقطة يمكن الوصول إليها بالسيارة، ثم أكملوا مسيرهم مشياً على الأقدام وهم يجرّون أمتعتهم إلى المطار.\nووصف لبنانيون تحدثوا لبرنامج يوميات الشرق الأوسط عبر بي بي سي عربي، كيف أثر الإغلاق المستمر للطرق على حياتهم اليومية.\nوأشار شخص يعمل سائقاً لتوصيل الطلبات، إلى انخفاض دخله بشكل كبير على خلفية إغلاق الطرق، بينما تحدث آخر عن تأثر مصدر رزقه بشدة بعدما لم يتمكن من دخول العاصمة اللبنانية.\nفي حين، قالت امرأة إنها اضطرت إلى الذهاب إلى المطار سيراً على الأقدام، في ظل عدم وجود وسيلة للوصول إليه.\nوكانت الاحتجاجات بلغت ذروتها الأحد بتظاهرة في وسط بيروت قرب مقر رئاسة الحكومة، تخللتها كلمة عبر الشاشة لنعيم قاسم، وأفاد مصدر أمني في حينها بمشاركة نحو 200 ألف شخص.\nوقُتل شخص أثناء إطلاق نار استهدف محتجين كانوا في طريق العودة من التظاهرة، بحسب ما أفاد الجيش اللبناني. وهذه أول حالة وفاة في صفوف مناصري حزب الله منذ بدء التحركات.\nفي السياق، قالت السلطات اللبنانية اليوم الأربعاء، إنها أوقفت لبنانياً يشتبه بتورطه في حادثة إطلاق النار التي وقعت في منطقة الكولا في العاصمة اللبنانية، وفقاً لما نقلته وكالة الأنباء اللبنانية الرسمية عن المديرية ا"
    },
    "en": {
     "title": "Lebanese Hezbollah suspends \"popular movements\" on Thursday and Friday, to resume after Christmas",
     "summary": "Beirut: Hezbollah announced the suspension of all its street protests on Thursday and Friday, on the occasion of Christmas, and will resume after its end. The party said in a statement that “the right of our people to resist the occupier, liberate their land, return to their villages, rebuild them, and liberate prisoners” must be affirmed. He continued: “Also, building a just and capable state that protects all its citizens and adheres to the Charter and the Constitution.” The party renewed [",
-    "body": "The Lebanese Prime Minister, Nawaf Salam, said on Wednesday that he had given directives regarding “the necessity of showing more firmness in dealing” with those he described as “rioters,” and “being strict in prosecuting the perpetrators before the competent judiciary to obtain their punishment,” following what he described as the escalation and blocking of roads in Beirut. While the Lebanese Minister of the Interior, Ahmed Al-Hajjar, stressed “the necessity of strict security procedures and measures, and to deal firmly with any riots, disturbance of public order, or any transgression that would affect the security and safety of citizens,” according to Lebanese media. This comes after the closed roads in the Lebanese capital, Beirut, were reopened at twelve o’clock on Wednesday afternoon, following the withdrawal of supporters of the Hezbollah group from them. Early this morning, the party's supporters closed several roads in the Lebanese capital, including the main road leading to Beirut International Airport, by burning tires, throwing waste, and disrupting traffic through dirt barriers. Although the protests witnessed an intense security deployment at the entrances to the capital, BBC Arabic correspondent in Beirut, Karen Tarabay, confirmed that the roads were not opened by force, but rather by the withdrawal of the demonstrators. Demonstrators told the BBC that they would return later, but regarding these closures, \"it's over.\" Meanwhile, the Secretary-General of Hezbollah, Naim Qassem, sent a message of thanks to those he described as “the people of the resistance” on the occasion of what he said was “the twentieth day of the great popular gathering in defense of existence.” Qassem said in his message that Lebanon “will remain a final homeland for all its people, and the army, the people, and the resistance will resist with honor and dignity and without borders, and Lebanon will not be a foothold for the American tyrant and the Israeli enemy. Lebanon is for our grandfathers and fathers and will remain for our children and the future.” Our generations,\" he said. The Secretary-General of Hezbollah thanked \"the Lebanese army and security services that accompanied the huge participating crowds.\" Regarding the closures for the twenty-third day in a row, Tarabay described the road closures as “major” and that they paralyzed movement in several areas. She said that a black cloud covered the sky of the capital as a result of burning tires. Stifling traffic jams were seen, especially on the airport road, where trucks emptied dirt to form barriers. Overturned waste containers and rubble were also seen blocking some roads. Party supporters circulated a call on social media platforms for “sit-ins and protest movements in a number of Lebanese regions... in denunciation of the authorities’ attempts to obscure the crime of assaulting demonstrators.” In information that the BBC could not confirm, Hezbollah may announce a kind of truce for two days coinciding with Christmas, without any official confirmations yet. As for air traffic, there were no reports of cancellation or postponement of flights, despite the closure of the roads leading to the airport. A BBC Arabic correspondent said that some travelers intended to get off at the last point that could be reached by car, then continued their journey on foot while dragging their luggage to the airport. Lebanese who spoke to the Middle East Diary program on BBC Arabic described how the ongoing road closures affected their daily lives. A person who works as a driver to deliver orders indicated that his income had decreased significantly due to the closure of roads, while another spoke of how his source of livelihood was severely affected after he was unable to enter the Lebanese capital. Meanwhile, a woman said that she had to go to the airport on foot, as there was no way to reach it. The protests reached their peak on Sunday with a demonstration in central Beirut near the Prime Minister’s Office, which included a speech via screen by Naeem Qassem, and a security source reported at the time that about 200,000 people participated. One person was killed during shooting targeting protesters who were on their way back from the demonstration, according to the Lebanese army. This is the first death among Hezbollah supporters since the start of the movements. In this context, the Lebanese authorities said on Wednesday that they had arrested a Lebanese man suspected of involvement in the shooting incident that occurred in the Al-Kula area in the Lebanese capital, according to what the official Lebanese News Agency reported from the General Directorate of State Security. Party supporters have been protesting since the government decided on December 1 to refer the case of a shipment of explosives weighing half a ton, which was seized in October while being transported from eastern Lebanon towards Beirut, to the Judicial Council, which is the highest exceptional criminal judicial body in the country. The party had previously stressed that the shipment was part of its arsenal designated to confront Israel, and called on the government to reverse its decision, in addition to a decision it took in March to ban the party’s military activities. While the government confirms that it will not back down from the two decisions, as part of its efforts"
+    "body": "The Lebanese Hezbollah issued a statement on Thursday, in which it announced the suspension of what it called “popular movements” on Thursday and Friday on the occasion of Christmas. The party said: “Out of concern for our partners in the country to celebrate Christmas, we announce the suspension of all popular movements on Thursday and Friday, provided that these movements will be resumed after the end of the occasion.” He added, \"The people came out in the largest historical gathering in Beirut to defend their rights, and will continue their peaceful movement against the authority's unjust decisions against the resistance and its audience.\" He continued, \"The occasion of Christmas must be an opportunity for this authority to review its calculations and bets, and to reverse its unjust decisions,\" in reference to the Lebanese government's decision to refer the file of the explosives case known as the \"Dahr al-Baydar\" case to the Judicial Council. Meanwhile, the Lebanese Prime Minister, Nawaf Salam, said on Wednesday that he had given directives on “the necessity of showing more firmness in dealing” with those he described as “rioters,” and “being strict in prosecuting the perpetrators before the competent judiciary to obtain their punishment,” following what he described as the escalation and blocking of roads in Beirut. While the Lebanese Minister of the Interior, Ahmed Al-Hajjar, stressed “the necessity of strict security procedures and measures, and to deal firmly with any riots, disturbance of public order, or any transgression that would affect the security and safety of citizens,” according to Lebanese media. This comes after the closed roads in the Lebanese capital, Beirut, were reopened at twelve o’clock on Wednesday afternoon, following the withdrawal of supporters of the Hezbollah group from them. Early this morning, the party's supporters closed several roads in the Lebanese capital, including the main road leading to Beirut International Airport, by burning tires, throwing waste, and disrupting traffic through dirt barriers. Although the protests witnessed an intense security deployment at the entrances to the capital, BBC Arabic correspondent in Beirut, Karen Tarabay, confirmed that the roads were not opened by force, but rather by the withdrawal of the demonstrators. Demonstrators told the BBC that they would return later, but regarding these closures, \"it's over.\" Meanwhile, the Secretary-General of Hezbollah, Naim Qassem, sent a message of thanks to those he described as “the people of the resistance” on the occasion of what he said was “the twentieth day of the great popular gathering in defense of existence.” Qassem said in his message that Lebanon “will remain a final homeland for all its people, and the army, the people, and the resistance will resist with honor and dignity and without borders, and Lebanon will not be a foothold for the American tyrant and the Israeli enemy. Lebanon is for our grandfathers and fathers and will remain for our children and the future.” Our generations,\" he said. The Secretary-General of Hezbollah thanked \"the Lebanese army and security services that accompanied the huge participating crowds.\" Regarding Wednesday's closures, Tarabay described the road closures as \"major\" and that they paralyzed movement in several areas. She said that a black cloud covered the sky of the capital as a result of burning tires. Stifling traffic jams were seen, especially on the airport road, where trucks emptied dirt to form barriers. Overturned waste containers and rubble were also seen blocking some roads. Party supporters circulated a call on social media platforms for “sit-ins and protest movements in a number of Lebanese regions... in denunciation of the authorities’ attempts to obscure the crime of assaulting demonstrators.” As for air traffic, there were no reports of cancellation or postponement of flights, despite the closure of the roads leading to the airport. A BBC Arabic correspondent said that some travelers intended to get off at the last point that could be reached by car, then continued their journey on foot while dragging their luggage to the airport. Lebanese who spoke to the Middle East Diary program on BBC Arabic described how the ongoing road closures affected their daily lives. A person who works as a driver to deliver orders indicated that his income had decreased significantly due to the closure of roads, while another spoke of how his source of livelihood was severely affected after he was unable to enter the Lebanese capital. Meanwhile, a woman said that she had to go to the airport on foot, as there was no way to reach it. The protests reached their peak on Sunday with a demonstration in central Beirut near the Prime Minister’s Office, which included a speech via screen by Naeem Qassem, and a security source reported at the time that about 200,000 people participated. One person was killed during shooting targeting protesters who were on their way back from the demonstration, according to the Lebanese army. This is the first death among Hezbollah supporters since the start of the movements. In this context, the Lebanese authorities said today, Wednesday, that they arrested a Lebanese man suspected of involvement in the shooting incident that occurred in the Al-Kula area in the Lebanese capital, according to what the official Lebanese News Agency reported from the National Directorate."
    }
   }
  },
@@ -219,12 +302,12 @@
    "ts": 1798105000000,
    "cat": "عربي",
    "country": "إسرائيل",
-   "score": 59.296218777777774,
+   "score": 59.108500722222225,
    "verifiedBy": [
     "القدس العربي",
     "الأناضول"
    ],
-   "verifiedAt": 1798106160274,
+   "verifiedAt": 1798106464748,
    "matches": 2,
    "world": true,
    "realImg": "https://media.alquds.co.uk/2026/12/6-advmo-806538d7-ecb5-45c7-8614-39324a7ef61b.jpg",
@@ -260,11 +343,11 @@
    "ts": 1798104850000,
    "cat": "عالمي",
    "country": "",
-   "score": 61.20455211111111,
+   "score": 61.016834055555556,
    "verifiedBy": [
     "France 24 English"
    ],
-   "verifiedAt": 1798106160274,
+   "verifiedAt": 1798106464748,
    "matches": 1,
    "world": false,
    "realImg": "https://s.france24.com/media/display/2e9671de-ff7a-11f1-b51b-dda51d11c6f2/w:1280/p:16x9/AP26352100284598-1.jpg",
@@ -304,11 +387,11 @@
    "ts": 1798104825000,
    "cat": "سياسة",
    "country": "",
-   "score": 65.18927433333333,
+   "score": 65.00155627777778,
    "verifiedBy": [
     "فرانس 24 عربي"
    ],
-   "verifiedAt": 1798106160273,
+   "verifiedAt": 1798106464747,
    "matches": 1,
    "world": false,
    "realImg": "https://s.france24.com/media/display/61fc17d8-2d74-11eb-8696-005056a98db9/w:1280/p:16x9/XX%20NW%20HAB%20ECO%20SINGAPORE%20ILLUSTR%2008H.transfer.jpg",
@@ -344,15 +427,16 @@
    "ts": 1798104748000,
    "cat": "سياسة",
    "country": "أمريكا",
-   "score": 85.14221877777777,
+   "score": 84.95450072222222,
    "verifiedBy": [
     "Egyptian Gazette",
     "NYT World",
     "Al Jazeera English",
+    "France 24 English",
     "DW English"
    ],
-   "verifiedAt": 1798106160272,
-   "matches": 5,
+   "verifiedAt": 1798106464747,
+   "matches": 6,
    "world": true,
    "realImg": "https://egyptian-gazette.com/wp-content/uploads/2026/12/3622023.webp",
    "realVideo": "",
@@ -391,12 +475,12 @@
    "ts": 1798104518000,
    "cat": "عالمي",
    "country": "",
-   "score": 59.00166322222222,
+   "score": 58.81394516666667,
    "verifiedBy": [
     "القدس العربي دولي",
     "الشرق الأوسط"
    ],
-   "verifiedAt": 1798106160274,
+   "verifiedAt": 1798106464748,
    "matches": 2,
    "world": false,
    "realImg": "https://cdn.alquds.com/uploads/b513caa0125349e6883c3044bb740cfd.jpg",
@@ -432,11 +516,11 @@
    "ts": 1798104487000,
    "cat": "اقتصاد",
    "country": "أمريكا",
-   "score": 66.05180244444445,
+   "score": 65.79500072222223,
    "verifiedBy": [
     "Euronews"
    ],
-   "verifiedAt": 1798106049464,
+   "verifiedAt": 1798106464747,
    "matches": 2,
    "world": true,
    "realImg": "https://images.euronews.com/articles/stories/10/04/69/72/1200x675_cmsv2_f30f7c25-2282-57d3-8db6-cdcc1fd580a5-10046972.jpg",
@@ -445,7 +529,7 @@
    "imgLicensed": false,
    "singleSource": true,
    "breaking": true,
-   "breakingSince": 1798106049464,
+   "breakingSince": 1798106464747,
    "numbersRemoved": [],
    "en": {
     "title": "Iran says four oil tankers hit sea mines and caught fire in Strait of Hormuz",
@@ -472,14 +556,14 @@
    "ts": 1798104475000,
    "cat": "سياسة",
    "country": "لبنان",
-   "score": 64.97538544444444,
+   "score": 64.78766738888889,
    "verifiedBy": [
     "القدس العربي دولي",
     "الشرق الأوسط",
     "عربي21",
     "الجزيرة نت"
    ],
-   "verifiedAt": 1798106160273,
+   "verifiedAt": 1798106464747,
    "matches": 4,
    "world": true,
    "realImg": "https://cdn.alquds.com/uploads/6f8ee6bb4383a74dcb1ec6007aeb02c3.jpg",
@@ -555,17 +639,17 @@
    "ts": 1798103728000,
    "cat": "رياضة",
    "country": "المغرب",
-   "score": 42.51888544444444,
+   "score": 42.331167388888886,
    "verifiedBy": [
     "عربي21",
     "سكاي نيوز عربية"
    ],
-   "verifiedAt": 1798106160276,
+   "verifiedAt": 1798106464750,
    "matches": 2,
    "world": true,
-   "realImg": "",
+   "realImg": "https://i.arabi21.com/arabi21/1200x630/1220262491446189492999.jpg",
    "realVideo": "",
-   "hasRealMedia": false,
+   "hasRealMedia": true,
    "imgLicensed": false,
    "singleSource": false,
    "breaking": false,
@@ -598,12 +682,12 @@
    "ts": 1798103403000,
    "cat": "سياسة",
    "country": "الصين",
-   "score": 84.32027433333333,
+   "score": 84.13255627777778,
    "verifiedBy": [
     "Egyptian Gazette",
     "Al Jazeera English"
    ],
-   "verifiedAt": 1798106160272,
+   "verifiedAt": 1798106464747,
    "matches": 2,
    "world": true,
    "realImg": "https://egyptian-gazette.com/wp-content/uploads/2026/12/Nepal.avif",
@@ -683,12 +767,12 @@
    "ts": 1798102961000,
    "cat": "سياسة",
    "country": "روسيا",
-   "score": 65.05016322222222,
+   "score": 64.86244516666667,
    "verifiedBy": [
     "CNN عربي",
     "الأناضول"
    ],
-   "verifiedAt": 1798106160273,
+   "verifiedAt": 1798106464747,
    "matches": 2,
    "world": true,
    "realImg": "https://media.cnn.com/api/v1/images/stellar/prod/353553.jpg?c=16x9&q=w_800,c_fill",
@@ -847,11 +931,11 @@
    "ts": 1798102366000,
    "cat": "عالمي",
    "country": "",
-   "score": 58.755635777777776,
+   "score": 58.498834055555555,
    "verifiedBy": [
     "Euronews"
    ],
-   "verifiedAt": 1798106049464,
+   "verifiedAt": 1798106464748,
    "matches": 1,
    "world": false,
    "realImg": "https://images.euronews.com/articles/stories/10/04/41/53/1200x675_cmsv2_31935ea8-5a96-51fe-addb-5ee4aefb4982-10044153.jpg",
@@ -860,7 +944,7 @@
    "imgLicensed": false,
    "singleSource": true,
    "breaking": true,
-   "breakingSince": 1798102560030,
+   "breakingSince": 1798106464748,
    "numbersRemoved": [],
    "en": {
     "title": "António Guterres leaves UN after a decade between diplomacy and the limits of power",
@@ -870,7 +954,7 @@
    "ar": {
     "title": "أنطونيو غوتيريش يغادر الأمم المتحدة بعد عقد من الزمن بين الدبلوماسية وحدود السلطة",
     "summary": "في خطابه الأخير أمام الجمعية العامة للأمم المتحدة، لم يخف الأمين العام أنطونيو جوتيريش عمق خيبة أمله. وقال إن خطوط الصدع في العالم آخذة في الاتساع، وتحولت الشقوق إلى فجوات.",
-    "body": "بعد عقد من الزمان، ينهي أنطونيو غوتيريس ولايته الثانية والأخيرة على رأس الأمم المتحدة يوم الخميس، 31 ديسمبر/كانون الأول 2026. خلال فترة عمله كأمين عام للأمم المتحدة، حاول غوتيريش إسماع صوت المؤسسة على الرغم من أن الخلافات بين القوى العالمية تضعفها بشكل متزايد. وفي خضم الحروب والأزمات الإنسانية وحالة الطوارئ المناخية، تدخل. ولكن في كثير من الأحيان، اصطدمت مناشداته بافتقار الحكومات إلى الإرادة السياسية. ولم يكن رئيس وزراء البرتغال السابق جوتيريس يبحث على الفور عن مرحلة سياسية أخرى عندما استقال في عام 2002، بعد هزيمة ثقيلة في الانتخابات المحلية. وبدلاً من ذلك، كان غوتيريس يذهب إلى الأحياء الفقيرة في ضواحي لشبونة لإعطاء دروس خصوصية في الرياضيات للأطفال. لم يكن يريد أن يأتي الصحفيون أو المصورون أو أطقم التلفزيون. ويقول الصحفي ريكاردو كوستا، الذي غطى مسيرة غوتيريش السياسية، إن هذه كانت زيارات شخصية، ولم يكن المقصود منها تسليط الضوء. ويساعد هذا في تفسير علاقة غوتيريس بالسياسة. وحتى بعد وصوله إلى أعلى المناصب، استمر في القول بأن السياسة يجب أن تكون في خدمة الناس. تم تصوير القصة في ملف نشرته صحيفة الغارديان في يناير/كانون الثاني 2017، عندما كان غوتيريش يستعد لتولي منصب الأمين العام للأمم المتحدة. يصف الملف الشخصي رجلاً مثقفًا مهتمًا بشدة بالناس ومقتنعًا بأن السياسة يجب أن تخدم غرضًا أكبر يتجاوز الغزو والحفاظ على السلطة. ولد غوتيريش في لشبونة عام 1949، ونشأ خلال فترة دكتاتورية إستادو نوفو في البرتغال. أمضى طفولته بين العاصمة البرتغالية ومنزل أجداده لأمه في قرية دوناس في بيرا بايكسا. وقد سمح له ذلك برؤية حقائق اجتماعية مختلفة، بما في ذلك الفقر الريفي في بلد لا يزال بعيدًا عن الحداثة الأوروبية. كانت ثورة 25 أبريل عام 1974 بمثابة بداية دخوله إلى الحياة السياسية في البرتغال الديمقراطية. مهندس بالتدريب، ومحاضر جامعي وكاثوليكي متدين، وجد في الحزب الاشتراكي مساحة لتطوير رؤية سياسية تتمحور حول العدالة الاجتماعية والمساواة. وفي عام 1976، ظهر لأول مرة كعضو في البرلمان في جمعية الجمهورية البرتغالية. ظل غوتيريش عضوًا في البرلمان حتى منتصف التسعينيات، مع استراحة قصيرة بين عامي 1983 و1985. ووصل إلى قيادة الحزب الاشتراكي في عام 1992، متغلبًا على خورخي سامبايو وأصبح زعيمًا للمعارضة التي عانت للتو من الأغلبية المطلقة الثانية على يد الديمقراطي الاشتراكي أنيبال كافاكو سيلفا. مهارته كخطيب وسهولة التحدث عن كل شيء أكسبته، في ذلك الوقت، لقب \"بيكاريتا فالانتي\" (الفأس الثرثار)، الذي صاغه المعلق السياسي الراحل فاسكو بوليدو فالينتي. انتشر هذا اللقب في الأوساط السياسية والصحفية، لكنه اكتسب شهرة إعلامية كبيرة في عام 1995، في حلقة كوميدية أعاقته فيها الرياضيات. بدأت علاقة أنطونيو غوتيريس بالأرقام قبل فترة طويلة من السياسة. وفي عام 1965، فاز بالجائزة الوطنية للمدارس الثانوية والتحق بالمعهد التقني العالي لدراسة الهندسة الكهربائية. أنهى شهادته عام 1971 بعلامة 19، وهي واحدة من أعلى الدرجات في تاريخ الدورة، وبقي في المعهد كمحاضر. لقد كان رجلاً معتادًا على الدقة والمنطق والدقة العددية. ولكن في شهر مايو/أيار، بينما كان يزعم أن الإنفاق على الصحة يجب أن يصل إلى 6% من الناتج المحلي الإجمالي، واجه أنطونيو جوتيريش الصحفي ريكاردو كوستا (المصدر باللغة البرتغالية) بسؤال بسيط على ما يبدو: كم من المال يمثل ذلك؟ لقد تورط المرشح في العملية الحسابية، وتردد، وحاول العثور على الرقم وانتهى به الأمر بالاستسلام، وأنهى حجته بالعبارة الشهيرة الآن: \"على أي حال، عليك فقط إجراء المبالغ\". وقد ترددت هذه العبارة على مر السنين. وفي عالم ما قبل وسائل التواصل الاجتماعي، انتشرت الزلة عبر التلفزيون واستقرت في الذاكرة الجماعية. بل إن فريق الحملة كان يخشى أن تؤدي هذه اللحظة إلى تقويض صورة الدقة والكفاءة التي كانوا يحاولون بناءها. ال"
+    "body": "بعد عقد من الزمان، ينهي أنطونيو غوتيريس ولايته الثانية والأخيرة على رأس الأمم المتحدة يوم الخميس، 31 ديسمبر/كانون الأول 2026. خلال فترة عمله كأمين عام للأمم المتحدة، حاول غوتيريش إسماع صوت المؤسسة على الرغم من أن الخلافات بين القوى العالمية تضعفها بشكل متزايد. وفي خضم الحروب والأزمات الإنسانية وحالة الطوارئ المناخية، تدخل. ولكن في كثير من الأحيان، اصطدمت مناشداته بافتقار الحكومات إلى الإرادة السياسية. ولم يكن رئيس وزراء البرتغال السابق جوتيريس يبحث على الفور عن مرحلة سياسية أخرى عندما استقال في عام 2002، بعد هزيمة ثقيلة في الانتخابات المحلية. وبدلاً من ذلك، كان غوتيريس يذهب إلى الأحياء الفقيرة في ضواحي لشبونة لإعطاء دروس خصوصية في الرياضيات للأطفال. لم يكن يريد أن يأتي الصحفيون أو المصورون أو أطقم التلفزيون. ويقول الصحفي ريكاردو كوستا، الذي غطى مسيرة غوتيريش السياسية، إن هذه كانت زيارات شخصية، ولم يكن المقصود منها تسليط الضوء. ويساعد هذا في تفسير علاقة غوتيريش بالسياسة. وحتى بعد وصوله إلى أعلى المناصب، استمر في القول بأن السياسة يجب أن تكون في خدمة الناس. تم تصوير القصة في ملف نشرته صحيفة الغارديان في يناير/كانون الثاني 2017، عندما كان غوتيريش يستعد لتولي منصب الأمين العام للأمم المتحدة. يصف الملف الشخصي رجلاً مثقفًا مهتمًا بشدة بالناس ومقتنعًا بأن السياسة يجب أن تخدم غرضًا أكبر يتجاوز الغزو والحفاظ على السلطة. ولد غوتيريش في لشبونة عام 1949، ونشأ خلال فترة دكتاتورية إستادو نوفو في البرتغال. أمضى طفولته بين العاصمة البرتغالية ومنزل أجداده لأمه في قرية دوناس في بيرا بايكسا. وقد سمح له ذلك برؤية حقائق اجتماعية مختلفة، بما في ذلك الفقر الريفي في بلد لا يزال بعيدًا عن الحداثة الأوروبية. كانت ثورة 25 أبريل عام 1974 بمثابة بداية دخوله إلى الحياة السياسية في البرتغال الديمقراطية. مهندس بالتدريب، ومحاضر جامعي وكاثوليكي متدين، وجد في الحزب الاشتراكي مساحة لتطوير رؤية سياسية تتمحور حول العدالة الاجتماعية والمساواة. في عام 1976، ظهر لأول مرة كعضو في البرلمان في جمعية الجمهورية البرتغالية. ظل غوتيريش عضوًا في البرلمان حتى منتصف التسعينيات، مع استراحة قصيرة بين عامي 1983 و1985. ووصل إلى قيادة الحزب الاشتراكي في عام 1992، متغلبًا على خورخي سامبايو وأصبح زعيمًا للمعارضة التي عانت للتو من الأغلبية المطلقة الثانية على يد الديمقراطي الاشتراكي أنيبال كافاكو سيلفا. مهارته كخطيب وسهولة التحدث عن كل شيء أكسبته، في ذلك الوقت، لقب \"بيكاريتا فالانتي\" (الفأس الثرثار)، الذي صاغه المعلق السياسي الراحل فاسكو بوليدو فالينتي. انتشر هذا اللقب في الأوساط السياسية والصحفية، لكنه اكتسب شهرة إعلامية كبيرة في عام 1995، في حلقة كوميدية أعاقته فيها الرياضيات. بدأت علاقة أنطونيو غوتيريس بالأرقام قبل فترة طويلة من السياسة. وفي عام 1965، فاز بالجائزة الوطنية للمدارس الثانوية والتحق بالمعهد التقني العالي لدراسة الهندسة الكهربائية. أنهى شهادته عام 1971 بعلامة 19، وهي واحدة من أعلى الدرجات في تاريخ الدورة، وبقي في المعهد كمحاضر. لقد كان رجلاً معتادًا على الدقة والمنطق والدقة العددية. ولكن في شهر مايو/أيار، بينما كان يزعم أن الإنفاق على الصحة يجب أن يصل إلى 6% من الناتج المحلي الإجمالي، واجه أنطونيو جوتيريش الصحفي ريكاردو كوستا (المصدر باللغة البرتغالية) بسؤال بسيط على ما يبدو: كم من المال يمثل ذلك؟ لقد تورط المرشح في العملية الحسابية، وتردد، وحاول العثور على الرقم وانتهى به الأمر بالاستسلام، وأنهى حجته بالعبارة الشهيرة الآن: \"على أي حال، عليك فقط إجراء المبالغ\". وقد ترددت هذه العبارة على مر السنين. وفي عالم ما قبل وسائل التواصل الاجتماعي، انتشرت الزلة عبر التلفزيون واستقرت في الذاكرة الجماعية. بل إن فريق الحملة كان يخشى أن تؤدي هذه اللحظة إلى تقويض صورة الدقة والكفاءة التي كانوا يحاولون بناءها. ال"
    }
   }
  },
@@ -887,12 +971,12 @@
    "ts": 1798102361000,
    "cat": "تكنولوجيا",
    "country": "أمريكا",
-   "score": 60.68349655555556,
+   "score": 60.4957785,
    "verifiedBy": [
     "BBC عربي",
     "CNN عربي"
    ],
-   "verifiedAt": 1798106160274,
+   "verifiedAt": 1798106464748,
    "matches": 2,
    "world": true,
    "realImg": "https://ichef.bbci.co.uk/news/1200/branded_arabic/85d9/live/ed059a40-ff2b-11f1-98a3-c1a7b2fcc972.jpg",
@@ -968,12 +1052,12 @@
    "ts": 1798102262000,
    "cat": "سياسة",
    "country": "",
-   "score": 62.62299655555555,
+   "score": 62.4352785,
    "verifiedBy": [
     "الأناضول",
     "الرؤية عمان"
    ],
-   "verifiedAt": 1798106160274,
+   "verifiedAt": 1798106464748,
    "matches": 2,
    "world": false,
    "realImg": "https://web-cdnprod.aa.com.tr/uploads/Contents/2026/12/24/thumbs_b_c_f89d9d4993fcc0f276f92622b7a01589.jpg",
@@ -1052,11 +1136,11 @@
    "ts": 1798102010000,
    "cat": "سياسة",
    "country": "باكستان",
-   "score": 67.46899655555555,
+   "score": 67.2812785,
    "verifiedBy": [
     "Al Jazeera English"
    ],
-   "verifiedAt": 1798106160273,
+   "verifiedAt": 1798106464747,
    "matches": 2,
    "world": true,
    "realImg": "https://www.aljazeera.com/wp-content/uploads/2026/12/WIDE-PAK-2412-1798101963.png?resize=1920%2C1080&amp;quality=80",
@@ -1094,12 +1178,12 @@
    "ts": 1798101843000,
    "cat": "سياسة",
    "country": "روسيا",
-   "score": 67.43602466666667,
+   "score": 67.17922294444445,
    "verifiedBy": [
     "BBC World",
     "Al Jazeera English"
    ],
-   "verifiedAt": 1798106049464,
+   "verifiedAt": 1798106464747,
    "matches": 2,
    "world": true,
    "realImg": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/df9c/live/76a57e50-fee1-11f1-9964-5fae67907ab3.jpg",
@@ -1135,11 +1219,11 @@
    "ts": 1798101777000,
    "cat": "عربي",
    "country": "السعودية",
-   "score": 58.32660766666667,
+   "score": 58.13888961111111,
    "verifiedBy": [
     "CNN عربي"
    ],
-   "verifiedAt": 1798106160274,
+   "verifiedAt": 1798106464748,
    "matches": 1,
    "world": true,
    "realImg": "https://media.cnn.com/api/v1/images/stellar/prod/353525.jpg?c=16x9&q=w_800,c_fill",
@@ -1175,11 +1259,11 @@
    "ts": 1798101580000,
    "cat": "سياسة",
    "country": "",
-   "score": 64.57257194444445,
+   "score": 64.01850072222223,
    "verifiedBy": [
     "Euronews"
    ],
-   "verifiedAt": 1798105560471,
+   "verifiedAt": 1798106464748,
    "matches": 1,
    "world": false,
    "realImg": "https://images.euronews.com/articles/stories/10/04/71/18/1200x675_cmsv2_92fc516f-20c7-56f3-af92-f151fab3411d-10047118.jpg",
@@ -1188,7 +1272,7 @@
    "imgLicensed": false,
    "singleSource": true,
    "breaking": true,
-   "breakingSince": 1798102344644,
+   "breakingSince": 1798106464748,
    "numbersRemoved": [],
    "en": {
     "title": "DR Congo: Christmas brings a rare moment of joy to war-hit Goma",
@@ -1215,11 +1299,11 @@
    "ts": 1798101443000,
    "cat": "سياسة",
    "country": "إسرائيل",
-   "score": 62.19158022222222,
+   "score": 61.9347785,
    "verifiedBy": [
     "الأناضول"
    ],
-   "verifiedAt": 1798106049464,
+   "verifiedAt": 1798106464748,
    "matches": 1,
    "world": true,
    "realImg": "https://web-cdnprod.aa.com.tr/uploads/Contents/2026/12/24/thumbs_b_c_23a257b8b3f85263d9e6b817fc715b3d.jpg",
@@ -1228,7 +1312,7 @@
    "imgLicensed": false,
    "singleSource": true,
    "breaking": true,
-   "breakingSince": 1798106049464,
+   "breakingSince": 1798106464748,
    "numbersRemoved": [],
    "ar": {
     "title": "قاض أمريكي: بعض عقوبات ترامب على \"الجنائية الدولية\" تنتهك حرية التعبير",
@@ -1298,11 +1382,11 @@
    "ts": 1798101303000,
    "cat": "اقتصاد",
    "country": "",
-   "score": 63.036941,
+   "score": 62.84922294444444,
    "verifiedBy": [
     "الشرق الأوسط"
    ],
-   "verifiedAt": 1798106160274,
+   "verifiedAt": 1798106464748,
    "matches": 1,
    "world": false,
    "realImg": "https://static.srpcdigital.com/styles/1200x600/public/2026-12/1923372.jpeg.webp?VersionId=KxtNmTFAJ511pLlsxcVfZmsu.gc3TUUT",
@@ -1338,11 +1422,11 @@
    "ts": 1798101265000,
    "cat": "اقتصاد",
    "country": "",
-   "score": 62.013718777777775,
+   "score": 61.82600072222222,
    "verifiedBy": [
     "الأناضول"
    ],
-   "verifiedAt": 1798106160274,
+   "verifiedAt": 1798106464748,
    "matches": 3,
    "world": false,
    "realImg": "https://web-cdnprod.aa.com.tr/uploads/Contents/2026/12/24/thumbs_b_c_5189d661cb83ca19537f79a981826897.jpg",
@@ -1419,11 +1503,11 @@
    "ts": 1798100838000,
    "cat": "عالمي",
    "country": "",
-   "score": 75.75277433333333,
+   "score": 75.56505627777778,
    "verifiedBy": [
     "CNN عربي"
    ],
-   "verifiedAt": 1798106160273,
+   "verifiedAt": 1798106464747,
    "matches": 1,
    "world": false,
    "realImg": "https://media.cnn.com/api/v1/images/stellar/prod/353548.jpg?c=16x9&q=w_800,c_fill",
@@ -1545,11 +1629,11 @@
    "ts": 1798100733000,
    "cat": "اقتصاد",
    "country": "اليابان",
-   "score": 62.68860766666667,
+   "score": 62.50088961111111,
    "verifiedBy": [
     "الشرق الأوسط"
    ],
-   "verifiedAt": 1798106160274,
+   "verifiedAt": 1798106464748,
    "matches": 2,
    "world": true,
    "realImg": "https://static.srpcdigital.com/styles/1200x600/public/2026-12/1923356.jpeg.webp?VersionId=iMZclohqhtzKkwgN0Su3K117m34HT9s9",
@@ -1788,11 +1872,11 @@
    "ts": 1798100261000,
    "cat": "تكنولوجيا",
    "country": "إيران",
-   "score": 58.40016322222222,
+   "score": 58.21244516666667,
    "verifiedBy": [
     "سكاي نيوز عربية"
    ],
-   "verifiedAt": 1798106160274,
+   "verifiedAt": 1798106464748,
    "matches": 1,
    "world": true,
    "realImg": "https://www.skynewsarabia.com/images/v1/2026/12/24/1913313/1200/630/1-1913313.jpeg",
@@ -2075,11 +2159,11 @@
    "ts": 1798099644000,
    "cat": "سياسة",
    "country": "",
-   "score": 66.02310766666668,
+   "score": 65.83538961111111,
    "verifiedBy": [
     "Al Jazeera English"
    ],
-   "verifiedAt": 1798106160273,
+   "verifiedAt": 1798106464747,
    "matches": 1,
    "world": false,
    "realImg": "https://www.aljazeera.com/wp-content/uploads/2026/12/reuters_6b2cc63c-1798096444.jpg?resize=1920%2C1440",
@@ -2279,11 +2363,11 @@
    "ts": 1798098867000,
    "cat": "عالمي",
    "country": "ألمانيا",
-   "score": 74.54827433333332,
+   "score": 74.36055627777777,
    "verifiedBy": [
     "CNN عربي"
    ],
-   "verifiedAt": 1798106160273,
+   "verifiedAt": 1798106464747,
    "matches": 1,
    "world": true,
    "realImg": "https://media.cnn.com/api/v1/images/stellar/prod/353537.jpg?c=16x9&q=w_800,c_fill",
@@ -3460,11 +3544,11 @@
    "ts": 1798095316000,
    "cat": "سياسة",
    "country": "",
-   "score": 63.378218777777775,
+   "score": 63.190500722222225,
    "verifiedBy": [
     "Al Jazeera English"
    ],
-   "verifiedAt": 1798106160274,
+   "verifiedAt": 1798106464748,
    "matches": 1,
    "world": false,
    "realImg": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1798095305.jpg?resize=1920%2C1080&amp;quality=80",
@@ -3697,6 +3781,49 @@
   }
  },
  {
+  "id": "8af2c0ee65",
+  "title": "صدارة مصرية ومطاردة جزائرية.. قائمة أفضل أندية أفريقيا عام",
+  "label": "عربي",
+  "cat": "عربي",
+  "ts": 1798094667000,
+  "s": {
+   "link": "https://www.aljazeera.net/sport/2026/12/24/%d8%a7%d8%aa%d8%ad%d8%a7%d8%af-%d8%a7%d9%84%d8%b9%d8%a7%d8%b5%d9%85%d8%a9-%d8%a7%d9%84%d8%b2%d9%85%d8%a7%d9%84%d9%83-%d8%a7%d9%84%d8%aa%d8%b1%d8%ac%d9%8a-%d8%a7%d9%84%d8%a3%d9%87%d9%84%d9%8a?traffic_source=rss",
+   "src": "الجزيرة نت",
+   "lang": "ar",
+   "ts": 1798094667000,
+   "cat": "عربي",
+   "country": "",
+   "score": 71.79388961111111,
+   "verifiedBy": [
+    "الجزيرة نت"
+   ],
+   "verifiedAt": 1798106464747,
+   "matches": 1,
+   "world": false,
+   "realImg": "https://www.aljazeera.net/wp-content/uploads/2026/05/feaa903826bc5-1779458012.jpg?resize=1200%2C675",
+   "realVideo": "",
+   "hasRealMedia": true,
+   "imgLicensed": false,
+   "singleSource": true,
+   "breaking": true,
+   "breakingSince": 1798106464747,
+   "numbersRemoved": [
+    "2026",
+    "20"
+   ],
+   "ar": {
+    "title": "صدارة مصرية ومطاردة جزائرية.. قائمة أفضل أندية أفريقيا عام",
+    "summary": "تصنيف جديد لأفضل ناديا في القارة يحمل مفاجآت بالمراكز الأولى، ويكشف عن حضور عربي لافت و3 أندية جزائرية بين الكبار",
+    "body": "تصدر بيراميدز المصري تصنيف أفضل الأندية الأفريقية لعام 2026، الصادر عن الاتحاد الدولي لتاريخ وإحصاءات كرة القدم \"آي إف إف إتش إس\" (IFFHS) برصيد 160 نقطة، متقدما على اتحاد الجزائر الذي حل ثانيا بـ135 نقطة، فيما جاء ماميلودي صن داونز الجنوب أفريقي ثالثا برصيد 134.75 نقطة.\nواستند تصنيف الاتحاد الدولي إلى نتائج الأندية خلال الفترة من الأول من ديسمبر/كانون الأول 2025 إلى 30 نوفمبر/تشرين الثاني 2026، وشهد تفوق بيراميدز بعدما قدم موسما مميزا توج خلاله بكأس مصر، وأنهى الدوري المصري في المركز الثاني برصيد 54 نقطة، بفارق نقطتين خلف الزمالك البطل، ليضمن المشاركة في دوري أبطال أفريقيا.\nوجاء اتحاد الجزائر بالمركز الثاني بعد موسم حافل بالألقاب، إذ توج بكأس الكونفدرالية الأفريقية للمرة الثانية في تاريخه، عقب فوزه على الزمالك بركلات الترجيح في النهائي، كما احتفظ بكأس الجزائر للموسم الثاني تواليا بعد تغلبه على شباب بلوزداد، قبل أن يضيف كأس السوبر الأفريقي إلى خزائنه بفوزه على صن داونز 3-1 في بريتوريا.\nأما ماميلودي صن داونز، الذي حل ثالثا بفارق ربع نقطة فقط خلف اتحاد الجزائر، فكان أبرز إنجازاته التتويج بدوري أبطال أفريقيا لموسم 2025-2026، بعد تفوقه على الجيش الملكي المغربي بنتيجة 2-1 في مجموع مباراتي النهائي، ليحرز اللقب القاري للمرة الثانية في تاريخه، بعد إنجازه الأول عام 2016.\nواحتل الزمالك المركز الرابع برصيد 131 نقطة، يليه سيمبا التنزاني بـ124 نقطة، ثم الترجي الرياضي التونسي سادسا بـ113 نقطة، والجيش الملكي المغربي سابعا بـ112.75 نقطة، ونهضة بركان ثامنا بـ110 نقاط.\nوشهدت قائمة أفضل 20 ناديا أفريقيا حضور 3 أندية جزائرية، إذ جاء شباب بلوزداد في المركز العاشر مناصفة مع أزام التنزاني برصيد 100 نقطة، بينما احتلت مولودية الجزائر المركز رقم 14 بـ84.5 نقطة.\nكما حل الأهلي المصري بالمركز الـ12 برصيد 93.5 نقطة، يليه الهلال السوداني بـ86 نقطة، فيما جاء أورلاندو بايرتس الجنوب أفريقي في المركز رقم 18 برصيد 70.5 نقطة.\nوتصدرت الجزائر وتنزانيا قائمة الدول الأكثر تمثيلا في التصنيف بـ3 أندية لكل منهما، مقابل ناديين لكل من مصر وجنوب أفريقيا والمغرب وأنغولا."
+   },
+   "en": {
+    "title": "An Egyptian lead and an Algerian chase.. A list of the best clubs in Africa in 2017",
+    "summary": "A new classification of the best clubs on the continent holds surprises in the first places, and reveals a remarkable Arab presence and 3 Algerian clubs among the adults.",
+    "body": "Pyramids of Egypt topped the classification of the best African clubs for the year 2026, issued by the International Federation of Football History and Statistics (IFFHS) with 160 points, ahead of Algeria's Union Club, which came second with 135 points, while South Africa's Mamelodi Sundowns came third with 134.75 points. The International Federation’s classification was based on the clubs’ results during the period from December 1, 2025 to November 30, 2026, and witnessed the superiority of Pyramids after it presented a distinguished season during which it won the Egypt Cup, and finished the Egyptian League in second place with 54 points, two points behind the champion Zamalek, to ensure participation in the African Champions League. USM Alger came in second place after a season full of titles, as it won the African Confederation Cup for the second time in its history, after defeating Zamalek on penalties in the final. It also retained the Algerian Cup for the second season in a row after defeating CS Belouizdad, before adding the African Super Cup to its coffers by defeating Sun Downs 3-1 in Pretoria. As for Mamelodi Sundowns, which finished third, only a quarter of a point behind USM Alger, its most notable achievement was winning the African Champions League for the 2025-2026 season, after defeating the Royal Moroccan Army with a score of 2-1 on aggregate in the final, to win the continental title for the second time in its history, after its first achievement in 2016. Zamalek ranked fourth with 131 points, followed by Simba of Tanzania with 124 points, then Esperance de Tunis sixth with 113 points, the Royal Moroccan Army seventh with 112.75 points, and Nahdet Berkane eighth with 110 points. The list of the top 20 African clubs witnessed the presence of 3 Algerian clubs, as CS Belouizdad came in tenth place, shared equally with Azam of Tanzania, with 100 points, while MC Algiers ranked number 14 with 84.5 points. Al-Ahly of Egypt also came in 12th place with 93.5 points, followed by Al-Hilal of Sudan with 86 points, while Orlando Pirates of South Africa came in 18th place with 70.5 points. Algeria and Tanzania topped the list of countries most represented in the classification with 3 clubs each, compared to two clubs each for Egypt, South Africa, Morocco and Angola."
+   }
+  }
+ },
+ {
   "id": "de90792e7a",
   "title": "حاكمان: مقتل شخصين في هجمات بمسيرات أوكرانية على روسيا",
   "label": "عالمي، روسيا",
@@ -3871,16 +3998,16 @@
    "ts": 1798093743000,
    "cat": "رياضة",
    "country": "السعودية",
-   "score": 38.416941,
+   "score": 38.229222944444444,
    "verifiedBy": [
     "France 24 English"
    ],
-   "verifiedAt": 1798106160277,
+   "verifiedAt": 1798106464750,
    "matches": 2,
    "world": true,
-   "realImg": "https://s.france24.com/media/display/bd145558-ff2e-11f1-bcbd-216aed18483f/w:1280/p:16x9/CR7-2.jpg",
+   "realImg": "",
    "realVideo": "",
-   "hasRealMedia": true,
+   "hasRealMedia": false,
    "imgLicensed": false,
    "singleSource": true,
    "breaking": true,
@@ -3892,12 +4019,12 @@
    "en": {
     "title": "Cristiano Ronaldo scores nd goal as Al-Nassr win Super Cup",
     "summary": "After scoring in the Saudi Super Cup final for his club, Al-Nassr, Cristiano Ronaldo is now just eight goals away from reaching the historic and symbolic milestone of 1, career goals",
-    "body": "One of your browser extensions seems to be blocking the video player from loading. To watch this content, you may need to disable it on this site.\nFrom the show Reading time 1 min After scoring in the Saudi Super Cup final for his club, Al-Nassr, Cristiano Ronaldo is now just eight goals away from reaching the historic and symbolic milestone of 1,000 career goals.\nMeanwhile, in Spain , former football federation president Luis Rubiales has been definitively convicted by the Spanish Supreme Court in the case against Jenni Hermoso, whom he sexually assaulted in 2023 during the World Cup final.\nPage not found The content you requested does not exist or is not available anymore."
+    "body": "After scoring in the Saudi Super Cup final for his club, Al-Nassr, Cristiano Ronaldo is now just eight goals away from reaching the historic and symbolic milestone of 1, career goals"
    },
    "ar": {
     "title": "كريستيانو رونالدو يسجل الهدف الثاني ويقود النصر للفوز بكأس السوبر",
     "summary": "بعد تسجيله في نهائي كأس السوبر السعودي لناديه النصر، أصبح كريستيانو رونالدو الآن على بعد ثمانية أهداف فقط من الوصول إلى الإنجاز التاريخي والرمزي المتمثل في 1000 هدف في مسيرته.",
-    "body": "يبدو أن أحد ملحقات متصفحك يمنع مشغل الفيديو من التحميل. لمشاهدة هذا المحتوى، قد تحتاج إلى تعطيله على هذا الموقع. من العرض وقت القراءة دقيقة واحدة بعد تسجيله في نهائي كأس السوبر السعودي لناديه النصر، أصبح كريستيانو رونالدو الآن على بعد ثمانية أهداف فقط من الوصول إلى الإنجاز التاريخي والرمزي المتمثل في 1000 هدف في مسيرته. في هذه الأثناء، في إسبانيا، أدانت المحكمة العليا الإسبانية رئيس اتحاد كرة القدم السابق لويس روبياليس بشكل نهائي في القضية المرفوعة ضد جيني هيرموسو، التي اعتدى عليها جنسياً في عام 2023 خلال نهائي كأس العالم. لم يتم العثور على الصفحة المحتوى الذي طلبته غير موجود أو لم يعد متاحًا."
+    "body": "بعد تسجيله في نهائي كأس السوبر السعودي لناديه النصر، أصبح كريستيانو رونالدو الآن على بعد ثمانية أهداف فقط من الوصول إلى الإنجاز التاريخي والرمزي المتمثل في 1000 هدف في مسيرته."
    }
   }
  },
@@ -3914,11 +4041,11 @@
    "ts": 1798093614000,
    "cat": "عربي",
    "country": "لبنان",
-   "score": 72.33810766666667,
+   "score": 72.15038961111111,
    "verifiedBy": [
     "سكاي نيوز عربية"
    ],
-   "verifiedAt": 1798106160273,
+   "verifiedAt": 1798106464747,
    "matches": 1,
    "world": true,
    "realImg": "https://www.skynewsarabia.com/images/v1/2026/12/24/1913307/1200/630/1-1913307.jpeg",
@@ -4040,13 +4167,13 @@
    "ts": 1798093466000,
    "cat": "اقتصاد",
    "country": "أمريكا",
-   "score": 59.24766322222222,
+   "score": 59.059945166666665,
    "verifiedBy": [
     "الجزيرة نت",
     "الشرق الأوسط",
     "فرانس 24 عربي"
    ],
-   "verifiedAt": 1798106160274,
+   "verifiedAt": 1798106464748,
    "matches": 3,
    "world": true,
    "realImg": "https://www.aljazeera.net/wp-content/uploads/2026/12/getty_6b21a0f094-1797366000.jpg?resize=1920%2C1440",
@@ -4122,13 +4249,13 @@
    "ts": 1798092591000,
    "cat": "عالمي",
    "country": "إيران",
-   "score": 68.712941,
+   "score": 68.52522294444444,
    "verifiedBy": [
     "الأناضول",
     "القدس العربي",
     "الشرق الأوسط"
    ],
-   "verifiedAt": 1798106160273,
+   "verifiedAt": 1798106464747,
    "matches": 3,
    "world": true,
    "realImg": "https://web-cdnprod.aa.com.tr/uploads/Contents/2026/12/24/thumbs_b_c_19f65a3aebc437d455895ff6b232e62e.jpg",
@@ -4335,11 +4462,11 @@
    "ts": 1798091753000,
    "cat": "تكنولوجيا",
    "country": "",
-   "score": 53.20082988888889,
+   "score": 53.01311183333333,
    "verifiedBy": [
     "سكاي نيوز عربية"
    ],
-   "verifiedAt": 1798106160275,
+   "verifiedAt": 1798106464749,
    "matches": 1,
    "world": false,
    "realImg": "https://www.skynewsarabia.com/images/v1/2026/12/24/1913296/1200/630/1-1913296.png",
@@ -4460,11 +4587,11 @@
    "ts": 1798091366000,
    "cat": "صحة",
    "country": "السودان",
-   "score": 51.96432988888889,
+   "score": 51.776611833333334,
    "verifiedBy": [
     "الجزيرة نت"
    ],
-   "verifiedAt": 1798106160275,
+   "verifiedAt": 1798106464749,
    "matches": 1,
    "world": true,
    "realImg": "https://www.aljazeera.net/wp-content/uploads/2026/12/image-1798101223.jpg?resize=1920%2C1080&amp;quality=80",
@@ -5042,11 +5169,11 @@
    "ts": 1798089674000,
    "cat": "سياسة",
    "country": "",
-   "score": 59.93032988888889,
+   "score": 59.742611833333335,
    "verifiedBy": [
     "Al Jazeera English"
    ],
-   "verifiedAt": 1798106160274,
+   "verifiedAt": 1798106464748,
    "matches": 1,
    "world": false,
    "realImg": "https://www.aljazeera.com/wp-content/uploads/2026/12/reuters_6b2c928f-1798083215.jpg?resize=1920%2C1440",
@@ -5324,13 +5451,13 @@
    "ts": 1798087847000,
    "cat": "اقتصاد",
    "country": "أمريكا",
-   "score": 58.882913555555554,
+   "score": 58.62611183333333,
    "verifiedBy": [
     "BBC World",
     "Al Jazeera English",
     "France 24 English"
    ],
-   "verifiedAt": 1798106049464,
+   "verifiedAt": 1798106464748,
    "matches": 3,
    "world": true,
    "realImg": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/85d9/live/ed059a40-ff2b-11f1-98a3-c1a7b2fcc972.jpg",
@@ -5699,11 +5826,11 @@
    "ts": 1798084998000,
    "cat": "فن",
    "country": "أمريكا",
-   "score": 46.07277433333333,
+   "score": 45.88505627777778,
    "verifiedBy": [
     "الجزيرة نت"
    ],
-   "verifiedAt": 1798106160276,
+   "verifiedAt": 1798106464749,
    "matches": 1,
    "world": true,
    "realImg": "https://www.aljazeera.net/wp-content/uploads/2025/08/emily-1755797009.jpg?resize=1920%2C1440",
@@ -8745,13 +8872,13 @@
    "ts": 1798066605000,
    "cat": "فن",
    "country": "",
-   "score": 37.90169133333333,
+   "score": 37.64488961111111,
    "verifiedBy": [
     "BBC World",
     "NYT World",
     "DW English"
    ],
-   "verifiedAt": 1798106049467,
+   "verifiedAt": 1798106464750,
    "matches": 5,
    "world": false,
    "realImg": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/fca6/live/5386cc90-ff6c-11f1-b462-6bbda1ac84cb.jpg",
@@ -8933,126 +9060,6 @@
     "title": "Egypt issues a statement regarding 3 sailors on board a ship that was attacked",
     "summary": "On Wednesday, the Yemeni Embassy in Cairo issued a statement regarding what was raised on social media about the issuance of new controls to regulate the entry and residence of Yemenis in Egypt.",
     "body": "Egypt announced on Wednesday night that it was monitoring the conditions of three Egyptian sailors who were on board an oil tanker that was attacked near the coast of the Iraqi city of Basra. The Egyptian Ministry of Foreign Affairs said in a statement that it is \"following up the circumstances of the armed attack on the oil tanker (Ophelia), flying the Panama flag, in the Gulf region near the coast of Basra, on Tuesday.\" The ministry reported that the tanker had 3 Egyptian sailors on board, among a larger number of sailors. She added that Egyptian Foreign Minister Badr Abdel Ati directed the Egyptian embassy in Baghdad and the Egyptian consulate in Basra to quickly communicate with the Iraqi authorities to ensure the safety of the Egyptian sailors. The Minister also directed the Ministry's consular sector to communicate with the sailors' families, to inform them of the latest developments in the situation and the efforts made in this regard. The Ministry reported that the Egyptian Consulate in Basra contacted the Iraqi authorities, and the safety of the three Egyptian sailors was confirmed after they left the tanker and headed to Basra. The Iraqi authorities also reported that the tanker was not exposed to serious damage, noting that repair work had been completed and it would depart for the port of arrival in the coming hours. Two security officials and an official at Basra Port told Reuters that the ship \"Ophelia\" was targeted by an unknown projectile in the port on Tuesday, while there were no reports of any casualties on board, and the damage was limited to some shattered glass. The frequency of attacks targeting ships near Basra has increased over the past days. On Wednesday, the head of the Security Committee in the Basra Provincial Council, Aqeel Al-Fariji, confirmed that a committee charged with investigating the targeting of oil tankers had proven that the attacks were not launched from within Iraqi territory."
-   }
-  }
- },
- {
-  "id": "a43bc4759a",
-  "title": "فنلندا: الاستعدادات النهائية لعيد الميلاد جارية في منزل سانتا في القطب الشمالي",
-  "label": "عالمي",
-  "cat": "عالمي",
-  "ts": 1798065638000,
-  "s": {
-   "link": "https://www.euronews.com/video/2026/12/23/finland-final-christmas-preparations-are-underway-at-santas-arctic-home",
-   "src": "Euronews",
-   "lang": "en",
-   "ts": 1798065638000,
-   "cat": "عالمي",
-   "country": "",
-   "score": 51.45886461111111,
-   "verifiedBy": [
-    "Euronews"
-   ],
-   "verifiedAt": 1798081259548,
-   "matches": 1,
-   "world": false,
-   "realImg": "https://images.euronews.com/articles/stories/10/04/68/50/1200x675_cmsv2_f9c68eda-e40d-56f6-93f5-4fba97e6f07f-10046850.jpg",
-   "realVideo": "https://video.euronews.com/mp4/FHD/64/94/44/06/FHD_PYR_6494446_20261223224821.mp4",
-   "hasRealMedia": true,
-   "imgLicensed": false,
-   "singleSource": true,
-   "breaking": true,
-   "breakingSince": 1798081259548,
-   "numbersRemoved": [],
-   "en": {
-    "title": "Finland: Final Christmas preparations are underway at Santa's Arctic home",
-    "summary": "Santa Claus is making his final preparations for his traditional Christmas Eve journey around the world. In the snow-covered landscapes of Rovaniemi, in Finnish Lapland, Father Christmas is feeding his reindeer and taking sleigh rides ahead of the big night.",
-    "body": "At Santa Claus Village , perched on the Arctic Circle some eight kilometres north of Rovaniemi , elves are busy wrapping presents and helping Santa sift through children’s wish lists. Beneath snow-laden pines and softly lit timber buildings, visitors soak up the festive buzz as Christmas preparations hit full stride.\nSanta Claus’s Main Post Office, the only official one in the world, founded by the Finnish Post in the early 1980s, handles roughly 500,000 letters, cards and parcels a year from over 200 countries . Three elves staff it year-round, swelling to about 13 during the December rush. One letter-reader marks the season by lighting a lantern on arrival at work.\nVisitors can meet Father Christmas at the Santa Claus Office , open daily from 8am to 8pm until 3 January . Entry to the village is free ."
-   },
-   "ar": {
-    "title": "فنلندا: الاستعدادات النهائية لعيد الميلاد جارية في منزل سانتا في القطب الشمالي",
-    "summary": "يقوم سانتا كلوز باستعداداته النهائية لرحلته التقليدية عشية عيد الميلاد حول العالم. في المناظر الطبيعية المغطاة بالثلوج في روفانيمي، في لابلاند الفنلندية، يقوم الأب عيد الميلاد بإطعام حيوان الرنة الخاص به وركوب الزلاجة قبل الليلة الكبيرة.",
-    "body": "في قرية سانتا كلوز، التي تقع على الدائرة القطبية الشمالية على بعد حوالي ثمانية كيلومترات شمال روفانيمي، ينشغل الأقزام بتغليف الهدايا ومساعدة سانتا في التدقيق في قوائم أمنيات الأطفال. تحت أشجار الصنوبر المغطاة بالثلوج والمباني الخشبية ذات الإضاءة الخافتة، يستمتع الزائرون بضجة الاحتفالات بينما تسير الاستعدادات لعيد الميلاد على قدم وساق. مكتب بريد سانتا كلوز الرئيسي، المكتب الرسمي الوحيد في العالم، الذي أسسته هيئة البريد الفنلندية في أوائل الثمانينيات، يتعامل مع ما يقرب من 500000 خطاب وبطاقة وطرود سنويًا من أكثر من 200 دولة. يعمل ثلاثة أقزام على مدار العام، ويتضخم عددهم إلى حوالي 13 خلال فترة الذروة في شهر ديسمبر. يحتفل أحد قارئي الرسائل بالموسم من خلال إضاءة فانوس عند الوصول إلى العمل. يمكن للزوار مقابلة بابا نويل في مكتب سانتا كلوز، المفتوح يومياً من الساعة 8 صباحاً حتى 8 مساءً حتى 3 يناير. الدخول إلى القرية مجاني ."
-   }
-  }
- },
- {
-  "id": "37261db13e",
-  "title": "تشيلي تغلق منجمًا كبيرًا للنحاس وسط أزمة التلوث البيئي",
-  "label": "عالمي",
-  "cat": "عالمي",
-  "ts": 1798065174000,
-  "s": {
-   "link": "https://www.aljazeera.com/economy/2026/12/23/chile-shuts-down-major-copper-mine-amid-environmental-contamination-crisis?traffic_source=rss",
-   "src": "Al Jazeera English",
-   "lang": "en",
-   "ts": 1798065174000,
-   "cat": "عالمي",
-   "country": "",
-   "score": 61.13226516666666,
-   "verifiedBy": [
-    "Al Jazeera English"
-   ],
-   "verifiedAt": 1798069872556,
-   "matches": 1,
-   "world": false,
-   "realImg": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b2c29b6d1b3-1798056374.jpg?resize=1920%2C1440",
-   "realVideo": "",
-   "hasRealMedia": true,
-   "imgLicensed": false,
-   "singleSource": true,
-   "breaking": true,
-   "breakingSince": 1798069872556,
-   "numbersRemoved": [],
-   "en": {
-    "title": "Chile shuts down major copper mine amid environmental contamination crisis",
-    "summary": "Anglo American executives face legal scrutiny over the country's 'greatest environmental tragedy'.",
-    "body": "In Chile, an environmental crisis has forced one of the country’s biggest copper mines to grind to a halt, with authorities ordering the closure of Anglo American’s Los Bronces mine .\nOn Wednesday, Chile’s mining regulator ordered the London-based mining giant to shutter operations until it implements measures to ensure the facility, which lies northeast of Santiago, the nation’s capital and most populous city, can operate safely.\nThe decision follows a 10-day suspension of operations ordered on Saturday by Chile’s environmental regulator after discharges into a tributary of the Mapocho River allegedly compromised local water quality.\nAnglo American CEO Duncan Wanblad appeared before prosecutors over the incident.\nA criminal complaint filed against the company’s executives on Tuesday alleges that the mine inflicted serious environmental damage and that the company failed to provide authorities with a complete account of the discharges.\nThe complaint names the mine’s general manager, Felipe Rau Parot, and environmental manager, Kattherin Ferrada Fuentes. Authorities say the full extent of the damage is still unclear.\nWanblad arrived in Chile, the world’s largest copper producer, on Tuesday to help contain the issue and met with Mining Minister Daniel Mas, who said the executive had expressed willingness to cooperate on “reparations” for those affected.\nThe complaint outlines a series of discharges between at least November 25 and December 19 in which acidic, metal-laden liquids typically used in copper extraction, alongside wastewater from the mine’s neutralisation plant, allegedly flowed into the San Francisco stream.\nThe spills began on November 25 after an electrical failure shut down refining pumps, causing the solution to overflow. The company did not disclose the issue for four days, according to authorities.\nProsecutors allege that the discharges severely compromised water quality in the San Francisco and Mapocho rivers, waterways that help supply drinking water to the Chilean capital, which is home to more than 7 million people. The complaint alleges that the contamination amounts to environmental crimes.\n“This is the greatest environmental tragedy the country has ever experienced,” Freddy Faundez, an expert in sustainable innovation at the University of Santiago, told The Associated Press news agency.\n“It directly affects the country’s most populous urban center and has an impact on our health, economy and urban development, while also affecting our central coast.”\nThe mining giant’s executives could face fines, sanctions and possible jail time if found liable for the environmental damage.\nMeanwhile, Anglo American’s stock, which trades on the London Stock Exchange, took a hit over the last five trading days, tumbling 4.3 percent. It rebounded slightly in a single day’s trading, climbing 2.3 percent on Wednesday."
-   },
-   "ar": {
-    "title": "تشيلي تغلق منجمًا كبيرًا للنحاس وسط أزمة التلوث البيئي",
-    "summary": "وفي تشيلي، أجبرت أزمة بيئية أحد أكبر مناجم النحاس في البلاد على التوقف عن العمل، حيث أمرت السلطات بإغلاق منجم لوس برونسز التابع لشركة أنجلو أمريكان. يوم الأربعاء، أمرت هيئة تنظيم التعدين في تشيلي شركة التعدين العملاقة ومقرها لندن بإغلاق الع",
-    "body": "وفي تشيلي، أجبرت أزمة بيئية أحد أكبر مناجم النحاس في البلاد على التوقف عن العمل، حيث أمرت السلطات بإغلاق منجم لوس برونسز التابع لشركة أنجلو أمريكان. يوم الأربعاء، أمرت هيئة تنظيم التعدين في تشيلي شركة التعدين العملاقة ومقرها لندن بإغلاق العمليات حتى تنفذ إجراءات لضمان أن المنشأة، التي تقع شمال شرق سانتياغو، عاصمة البلاد والمدينة الأكثر اكتظاظا بالسكان، يمكنها العمل بأمان. ويأتي هذا القرار بعد تعليق العمليات لمدة 10 أيام بأمر يوم السبت من قبل هيئة تنظيم البيئة في تشيلي بعد أن أدى تصريف المياه في أحد روافد نهر مابوتشو إلى الإضرار بجودة المياه المحلية. مثل الرئيس التنفيذي لشركة Anglo American، Duncan Wanblad، أمام النيابة العامة بشأن الحادث. وتزعم شكوى جنائية تم تقديمها ضد المديرين التنفيذيين للشركة يوم الثلاثاء أن المنجم تسبب في أضرار بيئية جسيمة وأن الشركة فشلت في تزويد السلطات بسرد كامل للتصريفات. وتسمى الشكوى المدير العام للمنجم، فيليبي راو باروت، ومديرة البيئة، كاثرين فيرادا فوينتيس. وتقول السلطات إن الحجم الكامل للأضرار لا يزال غير واضح. ووصل وانبلاد إلى تشيلي، أكبر منتج للنحاس في العالم، يوم الثلاثاء للمساعدة في احتواء المشكلة والتقى بوزير التعدين دانييل ماس، الذي قال إن المدير التنفيذي أبدى استعداده للتعاون بشأن \"تعويضات\" للمتضررين. وتحدد الشكوى سلسلة من عمليات التصريف في الفترة ما بين 25 نوفمبر/تشرين الثاني و19 ديسمبر/كانون الأول على الأقل، حيث يُزعم أن السوائل الحمضية المحملة بالمعادن المستخدمة عادة في استخراج النحاس، إلى جانب مياه الصرف الصحي من محطة التحييد بالمنجم، تدفقت إلى مجرى سان فرانسيسكو. بدأت الانسكابات في 25 تشرين الثاني (نوفمبر) بعد أن أدى عطل كهربائي إلى إغلاق مضخات التكرير، مما أدى إلى فيضان المحلول. ولم تكشف الشركة عن الأمر لمدة أربعة أيام، بحسب السلطات. ويزعم ممثلو الادعاء أن التصريف أضر بشدة بجودة المياه في نهري سان فرانسيسكو ومابوتشو، وهما ممران مائيان يساعدان في توفير مياه الشرب للعاصمة التشيلية، التي يسكنها أكثر من 7 ملايين شخص. وتزعم الشكوى أن التلوث يرقى إلى مستوى الجرائم البيئية. وقال فريدي فاونديز، خبير الابتكار المستدام في جامعة سانتياغو، لوكالة أسوشيتد برس للأنباء: \"هذه أكبر مأساة بيئية شهدتها البلاد على الإطلاق\". \"إنه يؤثر بشكل مباشر على المركز الحضري الأكثر اكتظاظا بالسكان في البلاد وله تأثير على صحتنا واقتصادنا وتنميتنا الحضرية، بينما يؤثر أيضا على ساحلنا الأوسط.\"\nوقد يواجه المسؤولون التنفيذيون في شركة التعدين العملاقة غرامات وعقوبات وربما السجن إذا ثبتت مسؤوليتهم عن الأضرار البيئية. وفي الوقت نفسه، تلقى سهم أنجلو أمريكان، الذي يتم تداوله في بورصة لندن، ضربة قوية خلال أيام التداول الخمسة الماضية، حيث انخفض بنسبة 4.3 في المائة. وانتعش السهم قليلا في تعاملات يوم واحد، حيث ارتفع بنسبة 2.3 بالمئة يوم الأربعاء."
-   }
-  }
- },
- {
-  "id": "11543fa587",
-  "title": "ساندرز يتوعد بعرقلة صفقات ترمب لتسليح إسرائيل",
-  "label": "عربي، إسرائيل",
-  "cat": "عربي",
-  "ts": 1798064664000,
-  "s": {
-   "link": "https://www.aljazeera.net/news/2026/12/24/%d8%b3%d8%a7%d9%86%d8%af%d8%b1%d8%b2-%d9%8a%d8%aa%d9%88%d8%b9%d8%af-%d8%a8%d8%b9%d8%b1%d9%82%d9%84%d8%a9-%d8%b5%d9%81%d9%82%d8%a7%d8%aa-%d8%aa%d8%b1%d9%85%d8%a8-%d9%84%d8%aa%d8%b3%d9%84%d9%8a%d8%ad?traffic_source=rss",
-   "src": "الجزيرة نت",
-   "lang": "ar",
-   "ts": 1798064664000,
-   "cat": "عربي",
-   "country": "إسرائيل",
-   "score": 51.22955372222222,
-   "verifiedBy": [
-    "الجزيرة نت"
-   ],
-   "verifiedAt": 1798080659478,
-   "matches": 1,
-   "world": true,
-   "realImg": "https://www.aljazeera.net/wp-content/uploads/2026/12/getty_6b2c60ce68-1798070478.jpg?resize=1920%2C1440",
-   "realVideo": "",
-   "hasRealMedia": true,
-   "imgLicensed": false,
-   "singleSource": true,
-   "breaking": true,
-   "breakingSince": 1798077353281,
-   "numbersRemoved": [],
-   "ar": {
-    "title": "ساندرز يتوعد بعرقلة صفقات ترمب لتسليح إسرائيل",
-    "summary": "أعلن السيناتور الأمريكي بيرني ساندرز عزمه التحرك داخل مجلس الشيوخ لمنع صفقات تسليح إسرائيل، بعدما مضت إدارة ترمب في صفقات بقيمة تقارب 7 مليارات دولار رغم اعتراضات عليها من ديمقراطيين في الكونغرس.",
-    "body": "أعلن السيناتور الأمريكي بيرني ساندرز عزمه التحرك داخل مجلس الشيوخ لعرقلة صفقات أسلحة جديدة لإسرائيل، بعدما مضت إدارة الرئيس دونالد ترمب قبل أيام في إجراءات بيع أسلحة لتل أبيب بقيمة تقارب 7 مليارات دولار، رغم اعتراضات عليها من بعض قيادات الديمقراطيين في الكونغرس.\nوقال ساندرز -في تدوينة على منصة \"إكس\"- إن إدارة ترمب تسعى إلى إنفاق 2.8 مليار دولار من أموال دافعي الضرائب الأمريكيين على قنابل تزن ألفيْ رطل (نحو 907 كيلوغرامات) لصالح إسرائيل، مشيرا إلى أنها من نوع الأسلحة التي استُخدمت في ارتكاب الإبادة الجماعية في قطاع غزة.\nوأضاف أنه سيعمل -فور استئناف الكونغرس أعماله- مع أعضاء آخرين في مجلس الشيوخ لفرض تصويت على منع هذه الصفقات، داعيا إلى وقف تقديم المساعدات العسكرية لإسرائيل.\nوكانت إدارة ترمب قد أخطرت الكونغرس -الجمعة الماضي- بصفقات أسلحة لإسرائيل بقيمة تقارب 7 مليارات دولار، تشمل قنابل ثقيلة وذخائر موجهة وصواريخ اعتراضية، متجاوزة اعتراضات سبق أن أبداها مشرعون ديمقراطيون، وفق وكالة رويترز.\nورجحت صحيفة نيويورك تايمز أن تكون إدارة ترمب قد اختارت توقيت إخطار الكونغرس بالصفقات قُبيل عطلة نهاية العام، لتضييق هامش تحرك المشرعين وتفادي اعتراضات الديمقراطيين. وجاءت هذه الخطوة قبل 4 أيام من لقاء ترمب برئيس الوزراء الإسرائيلي غادي آيزنكوت في فلوريدا.\nونددت السيناتورة جين شاهين -وهي أبرز الأعضاء الديمقراطيين في لجنة العلاقات الخارجية بمجلس الشيوخ- بالقرار، معتبرة أنه يعكس تجاهلا لدور الكونغرس، وطالبت الإدارة بالتراجع عنه.\nكما اتهم غريغوري ميكس -الرئيس المرتقب للجنة الشؤون الخارجية بمجلس النواب- إدارة ترمب باستغلال عطلة نهاية العام لتمرير الصفقات، معربا عن مخاوفه من استخدام الأسلحة في انتهاك القانون الأمريكي والدولي في غزة ولبنان.\nوفي المقابل، بررت وزارة الخارجية الأمريكية المضي في الصفقات بالحاجة إلى تجديد مخزون إسرائيل العسكري، مؤكدة أنها أجرت مشاورات مع الكونغرس بشأنها.\nوبموجب قانون مراقبة تصدير الأسلحة الأمريكي، فإن أمام الكونغرس 15 يوما من تاريخ إخطاره رسميا بمعظم صفقات الأسلحة الكبرى لإسرائيل لإقرار تشريع يمنع تنفيذها.\nغير أن هذه المهلة تنقضي في 2 يناير/كانون الثاني المقبل، أي قبل يوم واحد من تولي الديمقراطيين السيطرة على مجلسيْ الكونغرس، مما يحد من فرص نجاح مساعيهم لوقف الصفقات، وفق صحيفة نيويورك تايمز.\nوفي حديث سابق للجزيرة، استبعد كبير الباحثين في المجلس الأمريكي للسياسة الخارجية جيمس روبنز نجاح الديمقراطيين في إلغاء الصفقة بعد المضي في إجراءاتها، لكنه لم يستبعد إخضاعها للمراجعة وعقد جلسات استماع في الكونغرس بشأن استخدام إسرائيل للأسلحة الأمريكية.\nومن جانبه، توقع أستاذ العلوم السياسية بالجامعة الأمريكية في باريس زياد ماجد اتساع نطاق الاعتراضات الديمقراطية مستقبلا، والمطالبة بفرض شروط على تسليح إسرائيل تضمن عدم استخدام الأسلحة الأمريكية في انتهاك القانون الدولي ."
-   },
-   "en": {
-    "title": "Sanders vows to block Trump's deals to arm Israel",
-    "summary": "US Senator Bernie Sanders announced his intention to move within the Senate to prevent arms deals with Israel, after the Trump administration proceeded with deals worth approximately $7 billion despite objections from Democrats in Congress.",
-    "body": "US Senator Bernie Sanders announced his intention to move within the Senate to obstruct new arms deals to Israel, after the administration of President Donald Trump a few days ago proceeded with measures to sell arms to Tel Aviv worth approximately $7 billion, despite objections to it from some Democratic leaders in Congress. Sanders said - in a blog post on the \"X\" platform - that the Trump administration seeks to spend $2.8 billion of American taxpayer money on bombs weighing two thousand pounds (about 907 kilograms) for the benefit of Israel, noting that they are the type of weapons that were used to commit genocide in the Gaza Strip. He added that he would work - as soon as Congress resumes its work - with other members of the Senate to impose a vote on blocking these deals, calling for a halt to providing military aid to Israel. The Trump administration notified Congress - last Friday - of arms deals to Israel worth approximately $7 billion, including heavy bombs, guided munitions, and interceptor missiles, overcoming objections previously raised by Democratic lawmakers, according to Reuters. The New York Times suggested that the Trump administration had chosen the timing of notifying Congress of the deals, before the end-of-year holiday, to narrow the scope for lawmakers to move and avoid Democratic objections. This step came 4 days before Trump's meeting with Israeli Prime Minister Gadi Eisenkot in Florida. Senator Jeanne Shaheen - the most prominent Democratic member of the Senate Foreign Relations Committee - denounced the decision, considering that it reflects a disregard for the role of Congress, and demanded that the administration retract it. Gregory Meeks, the prospective Chairman of the House Foreign Affairs Committee, also accused the Trump administration of using the end-of-year holiday to pass deals, expressing his fears about the use of weapons to violate American and international law in Gaza and Lebanon. On the other hand, the US State Department justified proceeding with the deals by the need to replenish Israel’s military stock, stressing that it had conducted consultations with Congress regarding them. Under the US Arms Export Control Act, Congress has 15 days from the date it is officially notified of most major arms deals to Israel to pass legislation preventing their implementation. However, this deadline expires next January 2, that is, one day before the Democrats take control of both chambers of Congress, which limits the chances of success in their efforts to stop the deals, according to the New York Times. In a previous interview with Al Jazeera, James Robbins, chief researcher at the American Foreign Policy Council, ruled out the Democrats' success in canceling the deal after proceeding with its procedures, but he did not rule out subjecting it to review and holding hearings in Congress regarding Israel's use of American weapons. For his part, Ziad Majed, professor of political science at the American University in Paris, expected the scope of democratic objections to expand in the future, and the demand to impose conditions on arming Israel to ensure that American weapons are not used in violation of international law."
    }
   }
  }
