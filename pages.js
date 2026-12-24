@@ -4,6 +4,7 @@ const fs = require("fs"), crypto = require("crypto");
 const SITE = "/tmp/gen/site";
 const BASE = "https://mostafa-news.pages.dev";
 const d = JSON.parse(fs.readFileSync("/tmp/gen/feed.json", "utf8"));
+d.stories = d.stories.filter(s => s.manual);   // public lists: only our own rewritten stories
 let VERIFY = "";
 try { VERIFY = fs.readFileSync("/tmp/gen/site-verify.html", "utf8").trim(); } catch (e) {}
 let arch = [];
@@ -60,6 +61,7 @@ const foot = `<footer><div class="in">
 <div>الخبر دلوقتي — NEWS NOW<br><span style="font-size:13px;color:#8b95a7">أخبار عربية وعالمية، مترجمة ومؤكدة</span></div>
 <div class="nav"><a href="/about">من نحن</a><a href="/contact">اتصل بنا</a><a href="/privacy">الخصوصية</a><a href="/terms">الشروط</a><a href="/archive">الأرشيف</a><a href="/today">يوميات</a></div>
 <div>للتواصل: <span class="mail">${EMAIL}</span></div>
+<div style="width:100%;border-top:1px solid #1c2740;padding-top:14px;margin-top:4px"><div style="font:800 12px Cairo,sans-serif;color:#8b95a7;margin-bottom:8px">الأقسام</div><nav class="nav">${Object.keys(CATMAP).map(c=>`<a href="/c/${slug(c)}">${esc(c)}</a>`).join("")}</nav></div>
 </div></footer>`;
 
 function page({ title, desc, path, body, ld, noindex }) {
@@ -69,7 +71,7 @@ function page({ title, desc, path, body, ld, noindex }) {
 <link rel="canonical" href="${url}">${noindex ? '<meta name="robots" content="noindex,follow">' : '<meta name="robots" content="index,follow">'}
 <meta property="og:type" content="website"><meta property="og:site_name" content="الخبر دلوقتي | NEWS NOW"><meta property="og:title" content="${esc(title)}"><meta property="og:description" content="${esc(desc)}"><meta property="og:image" content="${BASE}/assets/og.png"><meta property="og:url" content="${url}">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="alternate" type="application/rss+xml" title="الخبر دلوقتي" href="/rss.xml"><link rel="icon" href="/assets/logo-192.png"><link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;800&display=swap" rel="stylesheet">
+<link rel="alternate" type="application/rss+xml" title="الخبر دلوقتي" href="/rss.xml"><link rel="manifest" href="/manifest.json"><meta name="theme-color" content="#0b1220"><script>if('serviceWorker' in navigator){addEventListener('load',function(){navigator.serviceWorker.register('/sw.js').catch(function(){})})}</script><link rel="icon" href="/assets/logo-192.png"><link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;800&display=swap" rel="stylesheet">
 <style>${css}</style>${ld ? `<script type="application/ld+json">${JSON.stringify(ld)}</script>` : ""}</head><body>
 ${nav}<div class="wrap"><div class="card">${body}</div>
 <div class="cats">${catList.map(c => `<a href="/c/${slug(c)}">${esc(c)}</a>`).join("")}</div>
@@ -260,7 +262,7 @@ ${catsNav()}`
 
 /* ---------------- archive ---------------- */
 const curIds = new Set(d.stories.map(s => sid(s.link)));
-const oldPages = arch.filter(a => !curIds.has(a.id));
+const oldPages = arch.filter(a => !curIds.has(a.id) && a.s && a.s.manual);
 const groups = {};
 d.stories.slice().sort((a, b) => b.ts - a.ts).forEach(s => { const k = dayKey(s.ts); (groups[k] = groups[k] || []).push(s); });
 fs.writeFileSync(SITE + "/archive.html", page({
@@ -368,4 +370,89 @@ fs.writeFileSync(SITE + "/sitemap.xml", `<?xml version="1.0" encoding="UTF-8"?>
 ${urls.map(([p, ts]) => `  <url><loc>${BASE}${p}</loc><lastmod>${iso(ts)}</lastmod><changefreq>${p === "/" || p === "/world" || p === "/archive" ? "hourly" : "weekly"}</changefreq></url>`).join("\n")}
 </urlset>
 `);
+fs.writeFileSync(SITE + "/sitemap_index.xml", `<?xml version="1.0" encoding="UTF-8"?>
+<sitemapindex xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <sitemap><loc>${BASE}/sitemap.xml</loc><lastmod>${iso(d.updated)}</lastmod></sitemap>
+  <sitemap><loc>${BASE}/news-sitemap.xml</loc><lastmod>${iso(d.updated)}</lastmod></sitemap>
+</sitemapindex>
+`);
+
+/* ---------- web app manifest + service worker (free, no third-party service) ---------- */
+fs.writeFileSync(SITE + "/manifest.json", JSON.stringify({
+  name: "الخبر دلوقتي | NEWS NOW",
+  short_name: "الخبر دلوقتي",
+  description: "أخبار مصر والعالم بصياغتنا، مع صورة لكل خبر.",
+  lang: "ar", dir: "rtl",
+  start_url: "/", scope: "/", display: "standalone", orientation: "portrait",
+  background_color: "#f5f6f9", theme_color: "#0b1220",
+  icons: [
+    { src: "/assets/logo-192.png", sizes: "192x192", type: "image/png", purpose: "any" },
+    { src: "/assets/logo.png", sizes: "512x512", type: "image/png", purpose: "any" },
+    { src: "/assets/logo.png", sizes: "512x512", type: "image/png", purpose: "maskable" }
+  ],
+  shortcuts: [
+    { name: "آخر الأخبار", url: "/" },
+    { name: "الذهب والعملات", url: "/prices" },
+    { name: "أخبار العالم", url: "/world" }
+  ]
+}, null, 1));
+
+fs.writeFileSync(SITE + "/sw.js", `/* الخبر دلوقتي — service worker (offline shell + push handler) */
+const CACHE = "khbr-now-v1";
+const SHELL = ["/", "/assets/logo-192.png", "/assets/wordmark.png", "/manifest.json"];
+
+self.addEventListener("install", function (e) {
+  self.skipWaiting();
+  e.waitUntil(caches.open(CACHE).then(function (c) { return c.addAll(SHELL).catch(function () {}); }));
+});
+
+self.addEventListener("activate", function (e) {
+  e.waitUntil(caches.keys().then(function (keys) {
+    return Promise.all(keys.filter(function (k) { return k !== CACHE; }).map(function (k) { return caches.delete(k); }));
+  }).then(function () { return self.clients.claim(); }));
+});
+
+self.addEventListener("fetch", function (e) {
+  const r = e.request;
+  if (r.method !== "GET") return;
+  let u;
+  try { u = new URL(r.url); } catch (x) { return; }
+  if (u.origin !== location.origin) return;
+  if (r.mode === "navigate" || /\.html$/.test(u.pathname) || u.pathname === "/") {
+    e.respondWith(fetch(r).then(function (res) {
+      const copy = res.clone();
+      caches.open(CACHE).then(function (c) { c.put(r, copy); });
+      return res;
+    }).catch(function () { return caches.match(r).then(function (m) { return m || caches.match("/"); }); }));
+    return;
+  }
+  e.respondWith(caches.match(r).then(function (m) {
+    return m || fetch(r).then(function (res) {
+      if (res && res.ok) { const copy = res.clone(); caches.open(CACHE).then(function (c) { c.put(r, copy); }); }
+      return res;
+    });
+  }));
+});
+
+/* push: the handler is ready; sending needs a push service (see report) */
+self.addEventListener("push", function (e) {
+  let d = { title: "الخبر دلوقتي", body: "في خبر جديد على الموقع", url: "/" };
+  try { d = Object.assign(d, e.data.json()); } catch (x) {}
+  e.waitUntil(self.registration.showNotification(d.title, {
+    body: d.body, icon: "/assets/logo-192.png", badge: "/assets/logo-192.png",
+    dir: "rtl", lang: "ar", data: { url: d.url || "/" }
+  }));
+});
+
+self.addEventListener("notificationclick", function (e) {
+  e.notification.close();
+  const url = (e.notification.data && e.notification.data.url) || "/";
+  e.waitUntil(clients.matchAll({ type: "window" }).then(function (list) {
+    for (const c of list) { if (c.url.indexOf(url) > -1 && "focus" in c) return c.focus(); }
+    return clients.openWindow(url);
+  }));
+});
+`);
+console.log("sitemap_index + manifest + sw written");
+
 console.log("pages:", 4 + catList.length + 1 + editions.length + (editions.length ? 1 : 0), "| sitemap urls:", urls.length, "| categories:", catList.join(","), "| editions:", editions.length);

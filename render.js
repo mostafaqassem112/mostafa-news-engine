@@ -2,6 +2,8 @@ const fs=require("fs");
 const crypto=require("crypto");
 const d=JSON.parse(fs.readFileSync("/tmp/gen/feed.json","utf8"));
 let videos=[];try{videos=JSON.parse(fs.readFileSync("/tmp/gen/videos.json","utf8"));}catch(e){}
+const ALLST=d.stories.slice();                 // every story: pages + archive
+d.stories=d.stories.filter(s=>s.manual);       // public lists: only our own rewritten stories
 const BASE="https://mostafa-news.pages.dev";
 let VERIFY="";
 try { VERIFY=require("fs").readFileSync("/tmp/gen/site-verify.html","utf8").trim(); } catch(e){}
@@ -32,7 +34,7 @@ const upd=new Date(d.updated).toLocaleString("ar-EG",{timeZone:"Africa/Cairo"});
 const html=`<!doctype html><html lang="ar" dir="rtl"><head><meta charset="utf-8"><script async src='https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-1567113628245960' crossorigin='anonymous'></script><meta name="viewport" content="width=device-width,initial-scale=1">${VERIFY?("\n"+VERIFY):""}
 <meta name="robots" content="index,follow"><link rel="canonical" href="https://mostafa-news.pages.dev/"><title>الخبر دلوقتي | NEWS NOW</title>
 ${og("الخبر دلوقتي | NEWS NOW","أهم "+d.stories.length+" خبر عربي وإنجليزي، مترجمة ومؤكدة، تحديث لحظة بلحظة.","/")}
-<link rel="icon" href="assets/logo-192.png"><link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;800&family=Inter:wght@400;600;800&display=swap" rel="stylesheet">
+<link rel="manifest" href="/manifest.json"><meta name="theme-color" content="#0b1220"><script>if('serviceWorker' in navigator){addEventListener('load',function(){navigator.serviceWorker.register('/sw.js').catch(function(){})})}</script><link rel="icon" href="assets/logo-192.png"><link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;800&family=Inter:wght@400;600;800&display=swap" rel="stylesheet">
 <style>
 :root{--navy:#0b1220;--navy2:#141d31;--bg:#f5f6f9;--gold:#c9a227;--red:#c1272d}
 *{box-sizing:border-box}body{margin:0;background:var(--bg);color:#12182a;font-family:"Cairo",system-ui,sans-serif;line-height:1.7}
@@ -109,7 +111,8 @@ ${vidBlock}
 <div id="list">${d.stories.map(card).join("\n")}</div>
 <p class="empty" id="empty">مفيش نتائج للبحث ده.</p>
 </main>
-<footer><div style="max-width:1040px;margin:0 auto;padding:22px 16px 40px;display:flex;gap:16px;flex-wrap:wrap;justify-content:space-between;align-items:center"><div>الخبر دلوقتي، NEWS NOW · أخبار مترجمة ومؤكدة</div><nav style="display:flex;gap:14px;flex-wrap:wrap"><a href="/today" style="color:#c8d1e2;text-decoration:none">ملخص اليوم</a><a href="/archive" style="color:#c8d1e2;text-decoration:none">أرشيف</a><a href="/about" style="color:#c8d1e2;text-decoration:none">من نحن</a><a href="/contact" style="color:#c8d1e2;text-decoration:none">اتصل بنا</a><a href="/privacy" style="color:#c8d1e2;text-decoration:none">الخصوصية</a><a href="/terms" style="color:#c8d1e2;text-decoration:none">الشروط</a></nav><div><a href="mailto:ghairqabillilhall@proton.me" style="color:#c9a227;text-decoration:none;font-weight:700">ghairqabillilhall@proton.me</a></div></div></footer>
+<footer><div style="max-width:1040px;margin:0 auto;padding:22px 16px 40px;display:flex;gap:16px;flex-wrap:wrap;justify-content:space-between;align-items:center"><div>الخبر دلوقتي، NEWS NOW · أخبار مترجمة ومؤكدة</div><nav style="display:flex;gap:14px;flex-wrap:wrap"><a href="/today" style="color:#c8d1e2;text-decoration:none">ملخص اليوم</a><a href="/archive" style="color:#c8d1e2;text-decoration:none">أرشيف</a><a href="/about" style="color:#c8d1e2;text-decoration:none">من نحن</a><a href="/contact" style="color:#c8d1e2;text-decoration:none">اتصل بنا</a><a href="/privacy" style="color:#c8d1e2;text-decoration:none">الخصوصية</a><a href="/terms" style="color:#c8d1e2;text-decoration:none">الشروط</a></nav>
+<div style="width:100%;border-top:1px solid #1c2740;padding-top:14px;margin-top:4px"><div style="font:800 12px Cairo,sans-serif;color:#8b95a7;margin-bottom:8px">الأقسام</div><nav style="display:flex;gap:12px;flex-wrap:wrap">${Object.keys(CATSLUG).map(c=>`<a href="/c/${CATSLUG[c]}" style="color:#c8d1e2;text-decoration:none">${c}</a>`).join("")}</nav></div><div><a href="mailto:ghairqabillilhall@proton.me" style="color:#c9a227;text-decoration:none;font-weight:700">ghairqabillilhall@proton.me</a></div></div></footer>
 <script>
 var LANGS=[["en","English"],["fr","Français"],["de","Deutsch"],["es","Español"],["it","Italiano"],["tr","Türkçe"],["ru","Русский"],["zh-CN","中文"],["ja","日本語"],["hi","हिन्दी"],["ur","اردو"],["fa","فارسی"],["id","Indonesia"]];
 var sel=document.getElementById('gtSel');
@@ -140,6 +143,26 @@ var sc=document.createElement('script');sc.src='https://translate.google.com/tra
 const paras=t=>String(t||"").split(/\n+/).map(x=>x.trim()).filter(x=>x.length>1).map(x=>`<p>${esc(x)}</p>`).join("");
 const dt=ts=>new Date(ts).toLocaleString("ar-EG",{timeZone:"Africa/Cairo",dateStyle:"medium",timeStyle:"short"});
 const ldStory=s=>JSON.stringify({"@context":"https://schema.org","@type":"NewsArticle",headline:s.ar.title,description:(s.ar.summary||s.en.summary||"").slice(0,200),inLanguage:"ar",datePublished:new Date(s.ts).toISOString(),dateModified:new Date(s.ts).toISOString(),articleSection:s.cat,isAccessibleForFree:true,author:[{"@type":"Organization","name":"هيئة تحرير الخبر دلوقتي","url":BASE+"/about"}],publisher:{"@type":"NewsMediaOrganization","name":"الخبر دلوقتي","url":BASE,"logo":{"@type":"ImageObject","url":BASE+"/assets/logo-192.png","width":192,"height":192}},isPartOf:{"@type":"WebSite","name":"الخبر دلوقتي","url":BASE},mainEntityOfPage:BASE+"/s/"+sid(s),image:[BASE+"/assets/og/"+sid(s)+".png"]});
+const shareBox=s=>{const u=BASE+"/s/"+sid(s),t=s.ar.title;
+const w="https://wa.me/?text="+encodeURIComponent(t+"\n"+u);
+const f="https://www.facebook.com/sharer/sharer.php?u="+encodeURIComponent(u);
+const g="https://t.me/share/url?url="+encodeURIComponent(u)+"&text="+encodeURIComponent(t);
+return `<div class="share"><div class="shead">شارك الخبر</div>
+<a class="sb wa" href="${w}" target="_blank" rel="noopener">واتساب</a>
+<a class="sb fb" href="${f}" target="_blank" rel="noopener">فيسبوك</a>
+<a class="sb tg" href="${g}" target="_blank" rel="noopener">تليجرام</a>
+<button class="sb cp" type="button" data-u="${u}" onclick="var b=this,u=b.getAttribute('data-u'),done=function(){b.textContent='تم النسخ ✓';setTimeout(function(){b.textContent='نسخ اللينك'},1800)},fb=function(){var t=document.createElement('textarea');t.value=u;document.body.appendChild(t);t.select();try{document.execCommand('copy')}catch(e){}document.body.removeChild(t);done()};if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(u).then(done,fb)}else{fb()}">نسخ اللينك</button></div>`;};
+const relatedOf=s=>{const pool=ALLST.filter(x=>x.manual&&sid(x)!==sid(s));
+const near=a=>Math.abs((a.ts||0)-(s.ts||0));
+const same=pool.filter(x=>x.cat===s.cat).sort((a,b)=>near(a)-near(b));
+const rest=pool.filter(x=>x.cat!==s.cat).sort((a,b)=>near(a)-near(b));
+return same.concat(rest).slice(0,3);};
+const relBlock=s=>{const r=relatedOf(s);if(!r.length)return "";
+return `<div class="relbox"><div class="shead">أخبار ذات صلة</div>${r.map(x=>`<a class="relrow" href="/s/${sid(x)}"><span class="relcat">${esc(x.cat)}</span><b>${esc(x.ar.title)}</b><span class="reltime">${ago(x.ts)}</span></a>`).join("")}</div>`;};
+const ldBread=s=>JSON.stringify({"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[
+{"@type":"ListItem","position":1,"name":"الرئيسية","item":BASE+"/"},
+{"@type":"ListItem","position":2,"name":s.cat,"item":BASE+"/c/"+(CATSLUG[s.cat]||"news")},
+{"@type":"ListItem","position":3,"name":s.ar.title,"item":BASE+"/s/"+sid(s)}]});
 const stpl=s=>{
 const arBody=s.ar.body||"", enBody=s.en.body||"";
 const primaryIsAr=s.lang==="ar";
@@ -147,9 +170,9 @@ const arLabel=primaryIsAr?"النص الكامل":"الترجمة العربية
 const secLabel=primaryIsAr?"English translation":"النص الأصلي (English)";
 const trNote=primaryIsAr?"الترجمة الإنجليزية آلية.":"الترجمة العربية آلية من النص الإنجليزي، والنص الأصلي بالإنجليزي أسفل الصفحة.";
 return `<!doctype html><html lang="ar" dir="rtl"><head><meta charset="utf-8"><script async src='https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-1567113628245960' crossorigin='anonymous'></script><meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="robots" content="${s.manual?"index,follow":"noindex,follow"}"><link rel="canonical" href="${BASE}/s/${sid(s)}"><script type="application/ld+json">${ldStory(s)}</script><title>${esc(s.ar.title)} | الخبر دلوقتي</title>
+<meta name="robots" content="${s.manual?"index,follow":"noindex,follow"}"><link rel="canonical" href="${BASE}/s/${sid(s)}"><script type="application/ld+json">${ldStory(s)}</script><script type="application/ld+json">${ldBread(s)}</script><title>${esc(s.ar.title)} | الخبر دلوقتي</title>
 ${og(s.ar.title,(s.ar.summary||s.en.summary||"").slice(0,190),"/s/"+sid(s),"/assets/og/"+sid(s)+".png")}
-<link rel="alternate" type="application/rss+xml" title="الخبر دلوقتي" href="/rss.xml"><link rel="icon" href="/assets/logo-192.png"><link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;800&family=Inter:wght@400;600&display=swap" rel="stylesheet">
+<link rel="alternate" type="application/rss+xml" title="الخبر دلوقتي" href="/rss.xml"><link rel="manifest" href="/manifest.json"><meta name="theme-color" content="#0b1220"><script>if('serviceWorker' in navigator){addEventListener('load',function(){navigator.serviceWorker.register('/sw.js').catch(function(){})})}</script><link rel="icon" href="/assets/logo-192.png"><link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;800&family=Inter:wght@400;600&display=swap" rel="stylesheet">
 <style>body{margin:0;background:#f5f6f9;font-family:"Cairo",sans-serif;color:#12182a;line-height:1.9}
 .wrap{max-width:760px;margin:0 auto;padding:18px}header{background:#0b1220;color:#fff;padding:10px 16px}header img{height:48px}
 .card{background:#fff;border-radius:16px;padding:22px 24px;margin-top:18px;box-shadow:0 4px 18px rgba(11,18,32,.07)}
@@ -170,7 +193,22 @@ figure.hero img,figure.hero video{width:100%;border-radius:12px;display:block;ba
 figure.hero figcaption{font-size:11.5px;color:#8b95a7;margin-top:6px}
 .ai{display:inline-block;background:#111827;color:#fff;border-radius:5px;padding:1px 6px;font-size:10px;font-weight:800;margin-inline-end:6px;letter-spacing:.5px}
 .srcname{display:inline-block;margin-top:18px;background:#eef1f7;color:#41506b;padding:9px 16px;border-radius:999px;font-weight:700;font-size:13px}
-.back{display:inline-block;margin-top:16px;color:#1d4ed8;font-weight:700;text-decoration:none;font-size:13px}.crumbs{font-size:12.5px;color:#7a8496;font-weight:700;margin-bottom:8px}.crumbs a{color:#1d4ed8;text-decoration:none}nav.fn{display:flex;gap:14px;flex-wrap:wrap;margin-top:18px;padding-top:14px;border-top:1px dashed #e6e9f0;font-size:13px;font-weight:700}nav.fn a{color:#1d4ed8;text-decoration:none}.latest{background:#fff;border:1px solid #e6e9f0;border-radius:14px;padding:12px 14px;margin:14px 0 10px;box-shadow:0 2px 10px rgba(11,18,32,.05)}
+.back{display:inline-block;margin-top:16px;color:#1d4ed8;font-weight:700;text-decoration:none;font-size:13px}.crumbs{font-size:12.5px;color:#7a8496;font-weight:700;margin-bottom:8px}
+.share{display:flex;gap:8px;flex-wrap:wrap;align-items:center;margin:20px 0 6px;padding-top:16px;border-top:1px dashed #e6e9f0}
+.share .shead{font:800 12.5px "Cairo";color:#5b6577;margin-inline-end:4px}
+.sb{display:inline-flex;align-items:center;gap:6px;border-radius:999px;padding:8px 15px;font:700 12.5px "Cairo";text-decoration:none;border:1px solid #e2e6ef;background:#fff;color:#2b3446;cursor:pointer}
+.sb:hover{text-decoration:none;border-color:#c1272d}
+.sb.wa{background:#25D366;border-color:#25D366;color:#fff}
+.sb.fb{background:#1877F2;border-color:#1877F2;color:#fff}
+.sb.tg{background:#229ED9;border-color:#229ED9;color:#fff}
+.sb.cp{background:#0b1220;border-color:#0b1220;color:#fff}
+.relbox{background:#fff;border:1px solid #e6e9f0;border-radius:14px;padding:12px 14px;margin:18px 0 4px;box-shadow:0 2px 10px rgba(11,18,32,.05)}
+.relbox .shead{font:800 13px "Cairo";color:#c1272d;margin-bottom:8px}
+.relrow{display:flex;gap:9px;align-items:baseline;padding:8px 0;border-top:1px dashed #eef1f6;text-decoration:none;color:#12182a}
+.relrow:first-of-type{border-top:0}
+.relrow b{font:700 14.5px "Cairo";line-height:1.5;flex:1}
+.relcat{background:#eef1f7;color:#41506b;border-radius:6px;padding:2px 7px;font:700 11px "Cairo";white-space:nowrap}
+.reltime{font:700 11.5px "Cairo";color:#7a8496;white-space:nowrap}.crumbs a{color:#1d4ed8;text-decoration:none}nav.fn{display:flex;gap:14px;flex-wrap:wrap;margin-top:18px;padding-top:14px;border-top:1px dashed #e6e9f0;font-size:13px;font-weight:700}nav.fn a{color:#1d4ed8;text-decoration:none}.latest{background:#fff;border:1px solid #e6e9f0;border-radius:14px;padding:12px 14px;margin:14px 0 10px;box-shadow:0 2px 10px rgba(11,18,32,.05)}
 .latest .lhead{font:800 13px "Cairo";color:#c1272d;margin-bottom:8px}
 .latest a{display:flex;justify-content:space-between;gap:12px;align-items:baseline;padding:7px 0;border-top:1px dashed #eef1f6;text-decoration:none;color:#12182a}
 .latest a:first-of-type{border-top:0}
@@ -187,12 +225,15 @@ figure.hero figcaption{font-size:11.5px;color:#8b95a7;margin-top:6px}
 ${(s.verifiedBy&&s.verifiedBy.length>=2&&!s.singleSource)?'<div class="ver">✓ خبر مؤكد</div>':(s.breaking?'<div class="brk">عاجل — بانتظار تأكيد مصدر تاني خلال ٦٠ دقيقة</div>':'')}
 ${(s.manualImage||s.realImg)?`<figure class="hero"><img src="${s.manualImage?("/"+s.manualImage):s.realImg}" alt="${esc(s.ar.title)}" loading="lazy">${s.imageCredit?`<figcaption>${esc(s.imageCredit)}</figcaption>`:""}</figure>`:`<figure class="hero"><img src="/assets/sections/${CATSLUG[s.cat]||"news"}.webp" alt="${esc(s.ar.title)}" width="1200" height="630" loading="lazy"><figcaption><span class="ai">رسم توضيحي</span> رسم من إعداد الموقع، مش صورة من الحدث</figcaption></figure>`}
 ${s.ar.summary?`<p class="lede">${esc(s.ar.summary)}</p>`:""}
+${arBody?paras(arBody):""}
 ${(s.en.summary||"").trim()?`<div class="en"><h2 class="sec">English</h2><p>${esc(s.en.summary)}</p></div>`:""}
+${shareBox(s)}
+${relBlock(s)}
 <nav class="fn"><a href="/c/${CATSLUG[s.cat]||"news"}">المزيد في ${esc(s.cat)} ←</a><a href="/today">ملخص اليوم</a><a href="/archive">الأرشيف</a><a href="/">كل الأخبار</a></nav>
 </div></div><!-- Cloudflare Web Analytics --><script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "0087c299b3e4456d9a9a5f4d2e09bdc5"}'></script><!-- End Cloudflare Web Analytics --></body></html>`;
 };
 require("fs").mkdirSync("/tmp/gen/site/s",{recursive:true});
-d.stories.forEach(s=>fs.writeFileSync("/tmp/gen/site/s/"+sid(s)+".html",stpl(s)));
+ALLST.forEach(s=>fs.writeFileSync("/tmp/gen/site/s/"+sid(s)+".html",stpl(s)));
 fs.writeFileSync("/tmp/gen/site/index.html",html);
 const worldStories=d.stories.filter(s=>s.world);
 const worldHtml=html
@@ -215,7 +256,7 @@ fs.writeFileSync("/tmp/gen/site/posts.txt",posts);
 // keep every story in an archive so old links keep working and cards never vanish
 const archPath="/tmp/gen/archive.json";
 let arch=[];try{arch=JSON.parse(fs.readFileSync(archPath,"utf8"));}catch(e){}
-const curIds=new Set(d.stories.map(s=>sid(s)));
+const curIds=new Set(ALLST.map(s=>sid(s)));
 d.stories.forEach(s=>{const id=sid(s);const e={id,title:s.ar.title,label:s.cat+(s.country?"، "+s.country:""),cat:s.cat,ts:s.ts,s};
   const i=arch.findIndex(a=>a.id===id); if(i>=0) arch[i]=e; else arch.push(e);});
 // one story appears once: same link or same headline never lands twice in the archive
