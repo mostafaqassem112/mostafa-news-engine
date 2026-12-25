@@ -34,8 +34,15 @@ jobs:
           (sudo apt-get update -qq && sudo apt-get install -y -qq fonts-dejavu-core) || echo "apt unavailable, using the bundled latin font"
           mkdir -p /tmp/gen/fonts /tmp/gen/site/assets
           cp "$GITHUB_WORKSPACE/fonts/DejaVuSans-Bold.ttf" /tmp/gen/fonts/lat.ttf
-          curl -sSL -o /tmp/gen/fonts/xb.ttf "https://raw.githubusercontent.com/googlefonts/noto-fonts/main/hinted/ttf/NotoKufiArabic/NotoKufiArabic-ExtraBold.ttf"
-          curl -sSL -o /tmp/gen/fonts/m.ttf "https://raw.githubusercontent.com/googlefonts/noto-fonts/main/hinted/ttf/NotoKufiArabic/NotoKufiArabic-Medium.ttf"
+          # fonts are bundled in the repo so a bad download can never break the build
+          cp "$GITHUB_WORKSPACE/fonts/NotoKufiArabic-ExtraBold.ttf" /tmp/gen/fonts/xb.ttf
+          cp "$GITHUB_WORKSPACE/fonts/NotoKufiArabic-Medium.ttf" /tmp/gen/fonts/m.ttf
+          python3 - <<'FCHK'
+          from fontTools.ttLib import TTFont
+          for p in ("/tmp/gen/fonts/xb.ttf", "/tmp/gen/fonts/m.ttf", "/tmp/gen/fonts/lat.ttf"):
+              TTFont(p)
+          print("fonts ok")
+          FCHK
           for f in logo.png wordmark.png logo-192.png og.png; do
             curl -sSL -o "/tmp/gen/site/assets/$f" "https://mostafa-news.pages.dev/assets/$f"
           done
