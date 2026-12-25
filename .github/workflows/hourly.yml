@@ -43,8 +43,13 @@ jobs:
               TTFont(p)
           print("fonts ok")
           FCHK
+          # brand assets are bundled too: a network hiccup must not kill the build
           for f in logo.png wordmark.png logo-192.png og.png; do
-            curl -sSL -o "/tmp/gen/site/assets/$f" "https://mostafa-news.pages.dev/assets/$f"
+            if [ -f "$GITHUB_WORKSPACE/brand/$f" ]; then
+              cp "$GITHUB_WORKSPACE/brand/$f" "/tmp/gen/site/assets/$f"
+            else
+              curl -sSL -o "/tmp/gen/site/assets/$f" "https://mostafa-news.pages.dev/assets/$f"
+            fi
           done
 
       - name: build site
