@@ -25,7 +25,20 @@ LOGO = BASE + "/site/assets/logo.png"
 NAVY = (11, 18, 32)
 GOLD = (201, 162, 39)
 W, H = 1080, 1350
-TZ = datetime.timezone(datetime.timedelta(hours=2))  # Cairo (EET), fixed: Egypt has no DST since 2023 rules
+try:
+    from zoneinfo import ZoneInfo
+    TZ = ZoneInfo("Africa/Cairo")          # handles Egypt's DST switch, so midnight rolls over correctly
+except Exception:                            # no tzdata on the runner: fall back to fixed EET
+    TZ = datetime.timezone(datetime.timedelta(hours=2))
+
+
+def now_cairo():
+    """Build clock in Cairo. CARD_NOW (ISO) overrides it, for testing the midnight rollover."""
+    raw = os.environ.get("CARD_NOW")
+    if raw:
+        dt = datetime.datetime.fromisoformat(raw)
+        return dt if dt.tzinfo else dt.replace(tzinfo=TZ)
+    return datetime.datetime.now(TZ)
 
 
 def load():
@@ -72,12 +85,12 @@ def build(d, out, H=1350):
     MON = ["يناير","فبراير","مارس","أبريل","مايو","يونيو","يوليو","أغسطس","سبتمبر","أكتوبر","نوفمبر","ديسمبر"]
     # date comes from the moment the card is generated (Cairo time), never from
     # the price reading, and a read time can never be in the future.
-    now_dt = datetime.datetime.now(datetime.timezone(datetime.timedelta(hours=2)))  # Cairo, explicit
+    now_dt = now_cairo()
     read_ms = min(int(d.get("gold_read_at") or 0), int(now_dt.timestamp() * 1000))
     dt = now_dt
     stamp = "%d %s" % (dt.day, MON[dt.month - 1])
     # hard guard: a card may only ever carry today's Cairo date
-    assert dt.date() == datetime.datetime.now(datetime.timezone(datetime.timedelta(hours=2))).date(), stamp
+    assert dt.date() == now_cairo().date(), stamp
     rdt = datetime.datetime.fromtimestamp(read_ms / 1000, TZ)
     clock = "%02d:%02d" % (rdt.hour, rdt.minute)
     print("card generated at %s | price read at %s" % (now_dt.strftime("%Y-%m-%d %H:%M"), rdt.strftime("%H:%M")))
@@ -152,7 +165,7 @@ def build(d, out, H=1350):
 
 def main():
     d = load()
-    now = datetime.datetime.now(TZ)
+    now = now_cairo()
     out_dir = BASE + "/site/assets/social"
     os.makedirs(out_dir, exist_ok=True)
     name = "prices-%s-%s" % (now.strftime("%Y%m%d"), now.strftime("%H"))
