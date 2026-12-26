@@ -81,6 +81,7 @@ jobs:
           node render.js
           cp /tmp/gen/manual.json /tmp/gen/site/manual.json 2>/dev/null || echo '[]' > /tmp/gen/site/manual.json
           python3 prices.py
+          python3 prices_card.py
           node pages.js
           python3 ogimg.py
           python3 webp.py
