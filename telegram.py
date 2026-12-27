@@ -8,6 +8,7 @@ CHAT = os.environ.get("TELEGRAM_CHAT_ID", "@alkhabar_now").strip()
 WS = os.environ.get("GITHUB_WORKSPACE", "/tmp/gen")
 BASE = "https://mostafa-news.pages.dev"
 STATE = os.path.join(WS, "tg-state.json")
+ALT_STATE = "/tmp/gen/tg-state.json"   # build dir: survives a fresh checkout in CI
 MAX_PER_RUN = 3
 
 if not TOKEN:
@@ -27,11 +28,16 @@ if not feed:
     sys.exit(0)
 
 state = {}
-if os.path.exists(STATE):
-    try:
-        state = json.load(open(STATE, encoding="utf-8"))
-    except Exception:
-        state = {}
+state = {}
+for _p in (STATE, ALT_STATE):
+    if os.path.exists(_p):
+        try:
+            _d = json.load(open(_p, encoding="utf-8"))
+            if isinstance(_d, dict) and _d.get("posted"):
+                state = _d
+                break
+        except Exception:
+            pass
 posted = state.get("posted", [])
 seen = set(posted)
 
@@ -102,8 +108,10 @@ for s in fresh:
 
 state["posted"] = posted[-400:]
 state["last_run"] = datetime.datetime.utcnow().isoformat()
-try:
-    json.dump(state, open(STATE, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
-except Exception as e:
-    print("tg state write failed:", e)
+for _p in (STATE, ALT_STATE):
+    try:
+        os.makedirs(os.path.dirname(_p) or ".", exist_ok=True)
+        json.dump(state, open(_p, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
+    except Exception as e:
+        print("tg state write failed:", _p, e)
 print("tg: posted %d of %d new" % (ok, len(fresh)))

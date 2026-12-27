@@ -33,6 +33,8 @@ const chips=cats.map(c=>`<button class="fchip" data-c="${esc(c)}">${esc(c)} <b>$
 const upd=new Date(d.updated).toLocaleString("ar-EG",{timeZone:"Africa/Cairo"});
 const html=`<!doctype html><html lang="ar" dir="rtl"><head><meta charset="utf-8"><script async src='https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-1567113628245960' crossorigin='anonymous'></script><meta name="viewport" content="width=device-width,initial-scale=1">${VERIFY?("\n"+VERIFY):""}
 <meta name="robots" content="index,follow,max-image-preview:large,max-snippet:-1,max-video-preview:-1"><link rel="canonical" href="https://mostafa-news.pages.dev/"><title>الخبر دلوقتي | NEWS NOW</title>
+<meta name="description" content="أهم أخبار مصر والعالم بالعربي، مكتوبة بكلامنا ومؤكدة من أكثر من مصدر، مع أسعار الذهب والعملات والطقس والمواعيد اللي تهم البيت المصري.">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebSite","name":"الخبر دلوقتي","alternateName":"NEWS NOW","url":"https://mostafa-news.pages.dev","inLanguage":"ar","publisher":{"@type":"NewsMediaOrganization","name":"الخبر دلوقتي","url":"https://mostafa-news.pages.dev","logo":{"@type":"ImageObject","url":"https://mostafa-news.pages.dev/assets/logo-192.png","width":192,"height":192}}}</script>
 ${og("الخبر دلوقتي | NEWS NOW","أهم "+d.stories.length+" خبر عربي وإنجليزي، مترجمة ومؤكدة، تحديث لحظة بلحظة.","/")}
 <link rel="manifest" href="/manifest.json"><meta name="theme-color" content="#0b1220"><script src="https://cdn.onesignal.com/sdks/web/v16/OneSignalSDK.page.js" defer></script>
 <script>
@@ -156,6 +158,7 @@ var sc=document.createElement('script');sc.src='https://translate.google.com/tra
 </script><div id="gt_root" style="position:fixed;left:-9999px;top:0"></div><!-- Cloudflare Web Analytics --><script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "0087c299b3e4456d9a9a5f4d2e09bdc5"}'></script><!-- End Cloudflare Web Analytics --></body></html>`;
 const paras=t=>String(t||"").split(/\n+/).map(x=>x.trim()).filter(x=>x.length>1).map(x=>`<p>${esc(x)}</p>`).join("");
 const dt=ts=>new Date(ts).toLocaleString("ar-EG",{timeZone:"Africa/Cairo",dateStyle:"medium",timeStyle:"short"});
+const descOf=s=>{let t=String((s.ar&&(s.ar.summary||s.ar.body))||(s.en&&(s.en.summary||s.en.body))||"").replace(/<[^>]*>/g," ").replace(/\s+/g," ").trim();if(!t)t=String((s.ar&&s.ar.title)||"");if(t.length>158){t=t.slice(0,156);const k=t.lastIndexOf(" ");if(k>80)t=t.slice(0,k);t=t+"…";}return t;};
 const ldStory=s=>JSON.stringify({"@context":"https://schema.org","@type":"NewsArticle",headline:s.ar.title,description:(s.ar.summary||s.en.summary||"").slice(0,200),inLanguage:"ar",datePublished:new Date(s.ts).toISOString(),dateModified:new Date(s.ts).toISOString(),articleSection:s.cat,isAccessibleForFree:true,author:[{"@type":"Organization","name":"هيئة تحرير الخبر دلوقتي","url":BASE+"/about"}],publisher:{"@type":"NewsMediaOrganization","name":"الخبر دلوقتي","url":BASE,"logo":{"@type":"ImageObject","url":BASE+"/assets/logo-192.png","width":192,"height":192}},isPartOf:{"@type":"WebSite","name":"الخبر دلوقتي","url":BASE},mainEntityOfPage:BASE+"/s/"+sid(s),image:[BASE+"/assets/og/"+sid(s)+".png"]});
 const shareBox=s=>{const u=BASE+"/s/"+sid(s),t=s.ar.title;
 const w="https://wa.me/?text="+encodeURIComponent(t+"\n"+u);
@@ -170,7 +173,7 @@ const relatedOf=s=>{const pool=ALLST.filter(x=>x.manual&&sid(x)!==sid(s));
 const near=a=>Math.abs((a.ts||0)-(s.ts||0));
 const same=pool.filter(x=>x.cat===s.cat).sort((a,b)=>near(a)-near(b));
 const rest=pool.filter(x=>x.cat!==s.cat).sort((a,b)=>near(a)-near(b));
-return same.concat(rest).slice(0,3);};
+return same.concat(rest).slice(0,6);};
 const relBlock=s=>{const r=relatedOf(s);if(!r.length)return "";
 return `<div class="relbox"><div class="shead">أخبار ذات صلة</div>${r.map(x=>`<a class="relrow" href="/s/${sid(x)}"><span class="relcat">${esc(x.cat)}</span><b>${esc(x.ar.title)}</b><span class="reltime">${ago(x.ts)}</span></a>`).join("")}</div>`;};
 const ldBread=s=>JSON.stringify({"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[
@@ -184,7 +187,7 @@ const arLabel=primaryIsAr?"النص الكامل":"الترجمة العربية
 const secLabel=primaryIsAr?"English translation":"النص الأصلي (English)";
 const trNote=primaryIsAr?"الترجمة الإنجليزية آلية.":"الترجمة العربية آلية من النص الإنجليزي، والنص الأصلي بالإنجليزي أسفل الصفحة.";
 return `<!doctype html><html lang="ar" dir="rtl"><head><meta charset="utf-8"><script async src='https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-1567113628245960' crossorigin='anonymous'></script><meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="robots" content="${s.manual?"index,follow,max-image-preview:large,max-snippet:-1,max-video-preview:-1":"noindex,follow"}"><link rel="canonical" href="${BASE}/s/${sid(s)}"><script type="application/ld+json">${ldStory(s)}</script><script type="application/ld+json">${ldBread(s)}</script><title>${esc(s.ar.title)} | الخبر دلوقتي</title>
+<meta name="robots" content="${s.manual?"index,follow,max-image-preview:large,max-snippet:-1,max-video-preview:-1":"noindex,follow"}"><link rel="canonical" href="${BASE}/s/${sid(s)}"><meta name="description" content="${esc(descOf(s))}"><script type="application/ld+json">${ldStory(s)}</script><script type="application/ld+json">${ldBread(s)}</script><title>${esc(s.ar.title)} | الخبر دلوقتي</title>
 ${og(s.ar.title,(s.ar.summary||s.en.summary||"").slice(0,190),"/s/"+sid(s),"/assets/og/"+sid(s)+".png")}
 <link rel="alternate" type="application/rss+xml" title="الخبر دلوقتي" href="/rss.xml"><link rel="manifest" href="/manifest.json"><meta name="theme-color" content="#0b1220"><script src="https://cdn.onesignal.com/sdks/web/v16/OneSignalSDK.page.js" defer></script>
 <script>
@@ -270,6 +273,7 @@ const worldHtml=html
   .replace(/<h1 class="lead[^"]*"[^>]*>[^<]*<\/h1>/,'<h1 class="lead" data-ar="أخبار العالم" data-en="World news">أخبار العالم</h1>')
   .replace(/<p class="sub[^>]*>[^<]*<\/p>/,'<p class="sub">'+worldStories.length+' خبر عالمي مترجم للعربي — الشحن والطاقة والمنطقة وأخبار تهم مصر.</p>');
 const worldHtml2=worldHtml
+  .replace(/<meta name="description" content="[^"]*">/,'<meta name="description" content="أخبار العالم بالعربي: الشحن والطاقة والمنطقة وأسعار النفط والغاز، مكتوبة بكلامنا ومؤكدة من أكثر من مصدر، وكل خبر له صلة بمصر.">')
   .replace(/\/assets\/og\.png/g,"/assets/og-world.png")
   .replace(/<meta property="og:url" content="[^"]*">/,'<meta property="og:url" content="https://mostafa-news.pages.dev/world">')
   .replace(/<link rel="canonical" href="[^"]*">/,'<link rel="canonical" href="https://mostafa-news.pages.dev/world">')
