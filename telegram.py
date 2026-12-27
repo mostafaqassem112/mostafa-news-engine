@@ -78,12 +78,30 @@ def post(text):
         return json.load(r)
 
 import urllib.parse
+# --- duplicate guard: content hash + last post time, checked BEFORE sending ---
+COOLDOWN_H = 12
+recent_hashes = state.get("recent_hashes") or {}
+now_ts = datetime.datetime.utcnow().timestamp()
+def content_hash(s):
+    t = str(s.get("ar", {}).get("title", "")).strip()
+    m = str(s.get("ar", {}).get("summary", "")).strip()
+    return hashlib.sha1((t + "|" + m).encode("utf-8")).hexdigest()[:16]
+def on_cooldown(h):
+    try:
+        ts = float(recent_hashes.get(h))
+    except Exception:
+        return False
+    return (now_ts - ts) < COOLDOWN_H * 3600
 ok = 0
 for s in fresh:
     title = str(s.get("ar", {}).get("title", "")).strip()
     summary = str(s.get("ar", {}).get("summary", "")).strip()
     link = BASE + "/s/" + sid(s)
     if not title:
+        continue
+    h = content_hash(s)
+    if on_cooldown(h):
+        print("tg: duplicate guard skipped:", title[:50])
         continue
     body = title
     if summary:
@@ -95,6 +113,7 @@ for s in fresh:
             ok += 1
             seen.add(sid(s))
             posted.append(sid(s))
+            recent_hashes[h] = now_ts
             print("tg posted:", title[:60])
         else:
             print("tg error:", json.dumps(res, ensure_ascii=False)[:200])
@@ -107,6 +126,8 @@ for s in fresh:
         print("tg failed:", e, msg)
 
 state["posted"] = posted[-400:]
+cut = now_ts - 72 * 3600
+state["recent_hashes"] = {k: v for k, v in recent_hashes.items() if float(v) >= cut}
 state["last_run"] = datetime.datetime.utcnow().isoformat()
 for _p in (STATE, ALT_STATE):
     try:
