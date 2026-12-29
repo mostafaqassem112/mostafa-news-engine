@@ -88,6 +88,7 @@ jobs:
           python3 ogimg.py
           python3 webp.py
           cp "$GITHUB_WORKSPACE/_headers" /tmp/gen/site/_headers
+          if [ -f "$GITHUB_WORKSPACE/_redirects" ]; then cp "$GITHUB_WORKSPACE/_redirects" /tmp/gen/site/_redirects; fi
           cp "$GITHUB_WORKSPACE/indexnow-key.txt" "/tmp/gen/site/$(cat "$GITHUB_WORKSPACE/indexnow-key.txt").txt"
           mkdir -p "$GITHUB_WORKSPACE/ai" "$GITHUB_WORKSPACE/real"
 
