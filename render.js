@@ -10,6 +10,7 @@ try { VERIFY=require("fs").readFileSync("/tmp/gen/site-verify.html","utf8").trim
 const sid=s=>crypto.createHash("md5").update(s.link).digest("hex").slice(0,10);
 const og=(title,desc,path,img)=>`<meta property="og:type" content="article"><meta property="og:site_name" content="الخبر دلوقتي | NEWS NOW"><meta property="og:locale" content="ar_EG"><meta property="og:title" content="${esc(title)}"><meta property="og:description" content="${esc(desc)}"><meta property="og:image" content="${BASE}${img||"/assets/og.png"}"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:url" content="${BASE}${path}"><meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="${esc(title)}"><meta name="twitter:description" content="${esc(desc)}"><meta name="twitter:image" content="${BASE}${img||"/assets/og.png"}">`;
 const esc=s=>String(s||"").replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/>/g,"&gt;").replace(/"/g,"&quot;");
+const creditHtml=t=>esc(t).replace(/(https?:\/\/[^\s<]+)/g,u=>`<a href="${u}" rel="nofollow noopener" target="_blank">صفحة الصورة</a>`);
 const ago=ts=>{const m=Math.round((Date.now()-ts)/60000);if(!(m>0))return "الآن";if(m<60)return m+" د";const h=Math.round(m/60);return h<24?h+" س":Math.round(h/24)+" ي";};
 const CATSLUG={"سياسة":"politics","اقتصاد":"business","عربي":"arab","عالمي":"world","رياضة":"sport","تكنولوجيا":"tech","صحة":"health","فن":"arts","أخبار":"news"};
 const CATC={"رياضة":"#0f766e","اقتصاد":"#b45309","تكنولوجيا":"#6d28d9","فن":"#be185d","سياسة":"#1d4ed8","عربي":"#0e7490","عالمي":"#7c3aed","صحة":"#15803d","أخبار":"#475569"};
@@ -254,7 +255,7 @@ figure.hero figcaption{font-size:11.5px;color:#8b95a7;margin-top:6px}
 <h1>${esc(s.ar.title)}</h1>
 <div class="meta"><span>${esc(dt(s.ts))}</span></div>
 ${(s.verifiedBy&&s.verifiedBy.length>=2&&!s.singleSource)?'<div class="ver">✓ خبر مؤكد</div>':(s.breaking?'<div class="brk">عاجل — بانتظار تأكيد مصدر تاني خلال ٦٠ دقيقة</div>':'')}
-${(s.manualImage||s.realImg)?`<figure class="hero"><img src="${s.manualImage?("/"+s.manualImage):s.realImg}" alt="${esc(s.ar.title)}" loading="lazy">${s.imageCredit?`<figcaption>${esc(s.imageCredit)}</figcaption>`:""}</figure>`:`<figure class="hero"><img src="/assets/sections/${CATSLUG[s.cat]||"news"}.webp" alt="${esc(s.ar.title)}" width="1200" height="630" loading="lazy"><figcaption><span class="ai">رسم توضيحي</span> رسم من إعداد الموقع، مش صورة من الحدث</figcaption></figure>`}
+${(s.manualImage||s.realImg)?`<figure class="hero"><img src="${s.manualImage?("/"+s.manualImage):s.realImg}" alt="${esc(s.ar.title)}" loading="lazy">${s.imageCredit?`<figcaption>${creditHtml(s.imageCredit)}</figcaption>`:""}</figure>`:`<figure class="hero"><img src="/assets/sections/${CATSLUG[s.cat]||"news"}.webp" alt="${esc(s.ar.title)}" width="1200" height="630" loading="lazy"><figcaption><span class="ai">رسم توضيحي</span> رسم من إعداد الموقع، مش صورة من الحدث</figcaption></figure>`}
 ${s.ar.summary?`<p class="lede">${esc(s.ar.summary)}</p>`:""}
 ${arBody?paras(arBody):""}
 ${(s.en.summary||"").trim()?`<div class="en"><h2 class="sec">English</h2><p>${esc(s.en.summary)}</p></div>`:""}
