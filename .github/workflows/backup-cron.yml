@@ -20,7 +20,7 @@ jobs:
     steps:
       - name: dispatch only if the pipeline looks stale
         env:
-          GH_TOKEN: ${{ secrets.GH_PAT }}
+          GH_TOKEN: ${{ github.token }}
         run: |
           python3 - <<'EOF'
           import json, os, sys, datetime, urllib.request
