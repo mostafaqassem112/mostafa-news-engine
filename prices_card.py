@@ -140,8 +140,6 @@ def build(d, out, H=1350):
                 (str(fdt.day), fsmall_lat, src_col),
                 (MON[fdt.month - 1], fsmall, src_col),
                 (fx_clock, fsmall_lat, src_col),
-                ("آخر قراءة", fsmall, (150, 162, 182)),
-                (clock, fsmall_lat, (150, 162, 182)),
             ])
         y += Y(40)
     elif fx:
