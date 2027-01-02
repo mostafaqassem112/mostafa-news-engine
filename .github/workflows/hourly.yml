@@ -126,7 +126,7 @@ jobs:
         run: |
           git config user.name "news-bot"
           git config user.email "news-bot@users.noreply.github.com"
-          for f in archive.json breaking.json push-state.json tg-state.json prices-last.json; do
+          for f in archive.json breaking.json push-state.json tg-state.json prices-last.json indexnow-sent.json; do
             if [ -f "/tmp/gen/$f" ]; then cp -f "/tmp/gen/$f" "$f"; fi
             if [ -f "$f" ]; then git add -f "$f"; fi
           done
