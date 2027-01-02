@@ -136,7 +136,7 @@ def build(d, out, H=1350):
             src_same_day = (fdt.date() == now_dt.date())
             src_col = (150, 162, 182) if src_same_day else (232, 186, 104)
             mixed(dr, y + Y(4), [
-                ("سعر المصدر", fsmall, (150, 162, 182)),
+                ("آخر تحديث للعملات", fsmall, (150, 162, 182)),
                 (str(fdt.day), fsmall_lat, src_col),
                 (MON[fdt.month - 1], fsmall, src_col),
                 (fx_clock, fsmall_lat, src_col),
@@ -152,8 +152,8 @@ def build(d, out, H=1350):
     dr.text((W - 44, H - Y(48)), "أسعار استرشادية بتتغير على مدار اليوم", font=ImageFont.truetype(KU_M, FS(28)),
             fill=(190, 200, 216), anchor="rm", direction="rtl", language="ar")
     ftxt = ImageFont.truetype(KU_M, FS(26))
-    dr.text((44, H - Y(48)), "آخر قراءة", font=ftxt, fill=GOLD, anchor="lm", direction="rtl", language="ar")
-    dr.text((44 + dr.textlength("آخر قراءة", font=ftxt) + 12, H - Y(48)), clock, font=ImageFont.truetype(LAT, FS(26)), fill=GOLD, anchor="lm")
+    dr.text((44, H - Y(48)), "آخر قراءة للدهب", font=ftxt, fill=GOLD, anchor="lm", direction="rtl", language="ar")
+    dr.text((44 + dr.textlength("آخر قراءة للدهب", font=ftxt) + 12, H - Y(48)), clock, font=ImageFont.truetype(LAT, FS(26)), fill=GOLD, anchor="lm")
     im.save(out, quality=92, optimize=True)
     print("wrote", out, im.size)
     if H == 1350:
