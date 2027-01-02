@@ -355,7 +355,6 @@ Allow: /
 Disallow: /posts.txt
 
 Sitemap: ${BASE}/sitemap.xml
-Sitemap: ${BASE}/sitemap-all.xml
 Sitemap: ${BASE}/news-sitemap.xml
 `);
 
@@ -398,10 +397,6 @@ ${urls.map(([p, ts]) => `  <url><loc>${BASE}${p}</loc><lastmod>${iso(ts)}</lastm
 </urlset>
 `;
 fs.writeFileSync(SITE + "/sitemap.xml", sitemapXml);
-// alias: a second, freshly-submittable copy. Google's entry for /sitemap.xml has
-// been stuck on "Couldn't fetch" since 24 Dec even though the file is valid and
-// fetchable, and the console has no "remove sitemap" action left.
-fs.writeFileSync(SITE + "/sitemap-all.xml", sitemapXml);
 fs.writeFileSync(SITE + "/sitemap_index.xml", `<?xml version="1.0" encoding="UTF-8"?>
 <sitemapindex xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <sitemap><loc>${BASE}/sitemap.xml</loc><lastmod>${iso(d.updated)}</lastmod></sitemap>
