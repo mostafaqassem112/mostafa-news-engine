@@ -54,7 +54,7 @@ jobs:
                   pass
           last = min(ages) if ages else 999
           print("backup: minutes since last build %.1f | busy=%s" % (last, busy))
-          if busy or last < 18:
+          if busy or last < 12:
               print("backup: pipeline healthy, nothing to do")
               sys.exit(0)
           gh("https://api.github.com/repos/%s/actions/workflows/hourly.yml/dispatches" % REPO,
